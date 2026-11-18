@@ -3,13 +3,34 @@
     "Where every photograph, radiograph, scan and micrograph in img/ came from, and under what terms it is used.",
     "Drawn figures (the .svg files) are original and are not listed; tools/gen-figures.mjs writes them.",
     "test/unit/figures.test.mjs fails if a raster image in img/ is missing from this file, if a listed file has changed (sha256), or if a licence outside the allowed set appears.",
-    "New and replacement pictures must be authentic clinical acquisitions from a verified public-domain source. Accepted terms are U.S. government public domain and CC0 1.0. The existing CC BY records retain their original attribution. See docs/STEP1-VISUAL-AUTHORING.md.",
+    "New and replacement pictures must be authentic clinical acquisitions from a verified public-domain source. Accepted routes are U.S. government public domain, CC0 1.0, and an explicit worldwide public-domain release by the copyright holder recorded on the individual source. The existing CC BY records retain their original attribution. See docs/STEP1-VISUAL-AUTHORING.md.",
     "This file is not served and must not be: it names the subject of each image. The public credits (lib/site/image-credits.json, shown at /credits) are generated from it by tools/image-credits.mjs and carry no file names.",
-    "Every file was downloaded from Wikimedia Commons: the first 35 on 2026-11-12, and the three of q657, q661 and q675 on 2026-11-14. The 13 CDC records were read at phil.cdc.gov and the four journal licences at Europe PMC on the same day; Flickr licences rest on the Wikimedia Commons Flickr review; CC0 own-work files rest on the uploader's declaration.",
+    "The initial collection was downloaded from Wikimedia Commons: the first 35 on 2026-11-12, and the three of q657, q661 and q675 on 2026-11-14. The 13 CDC records were read at phil.cdc.gov and the four journal licences at Europe PMC on the same day; Flickr licences rest on the Wikimedia Commons Flickr review; CC0 own-work files rest on the uploader's declaration.",
     "Additional CC0 photographs were verified against the own-work declaration and licence on the individual Commons file pages recorded below.",
     "Additional CDC images were checked on their individual Public Health Image Library records for public-domain terms and contributor attribution, and matched to the individual Commons file records."
   ],
   "images": [
+    {
+      "file": "img/q283-monitor-sequence.jpg",
+      "sha256": "eb18f6a335e2aa87191f89bbe58a01f455139babeb1e742d16e083e9afaa167b",
+      "bytes": 281168,
+      "width": 864,
+      "height": 616,
+      "group": "pd-author",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "author": "Displaced",
+      "commonsTitle": "File:Torsades converted by AICD ECG strip Lead II.JPG",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Torsades_converted_by_AICD_ECG_strip_Lead_II.JPG",
+      "origin": "Anonymized cardiac monitor acquisition, published by the recorder",
+      "originUrl": "https://commons.wikimedia.org/wiki/File:Torsades_converted_by_AICD_ECG_strip_Lead_II.JPG",
+      "originalSha256": "8eeac7c2a7e03a54fabd603a9031488f9166b50a08dc4823b549222e2363c34b",
+      "changes": "Two consecutive, unscaled segments from the pre-shock recording, read from top to bottom. Removed print header, date, and terminal defibrillator artifact. Preserved the ECG and paper grid; stripped file metadata.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Torsades_converted_by_AICD_ECG_strip_Lead_II.JPG",
+        "basis": "The individual file identifies its uploader as the copyright holder and original creator. In the licensing section the holder dedicates the work to the public domain worldwide and grants unconditional use where dedication is unavailable."
+      }
+    },
     {
       "file": "img/q401-photomicrograph.jpg",
       "sha256": "c6fa766f2459e090085703f9c4375e52180dfdbd804f1322a9c700d3c5eb26bb",
@@ -603,21 +624,22 @@
       "changes": "Cropped to the central part of the field, which removed the dark edge of the microscope field."
     },
     {
-      "file": "img/q661-specimen.jpg",
-      "sha256": "02cf972c0471997f0e01db2be738c220b2519c7943893ad6d7a56d8067de50c1",
-      "bytes": 75001,
-      "width": 621,
-      "height": 512,
+      "file": "img/q661-atrial-specimen.jpg",
+      "sha256": "26d7dd5590c8522c458c62020c2c63d863857e0fc1a1d1f1fcf34d67306557b0",
+      "bytes": 155910,
+      "width": 702,
+      "height": 979,
       "group": "us-government",
       "licence": "Public domain (work of the United States Government)",
       "licenceUrl": null,
       "author": "Armed Forces Institute of Pathology",
-      "commonsTitle": "File:Atrial myxoma.jpg",
-      "commonsPage": "https://commons.wikimedia.org/wiki/File:Atrial_myxoma.jpg",
-      "origin": "AFIP Atlas of Tumor Pathology, by way of the PEIR Digital Library (image 410014)",
-      "originUrl": null,
-      "changes": "Saved again without its embedded data; otherwise unchanged.",
-      "note": "The public-domain statement relied on is the one on Wikimedia Commons. The PEIR Digital Library says that the AFIP fascicles hold both United States Government work and copyrighted material used with permission, and that it tried to remove the copyrighted images from its library; this image was not checked against the fascicle itself. Of the pictures in this file it has the weakest provenance, and it is the first to replace if that statement is ever questioned."
+      "commonsTitle": "Tumors of the cardiovascular system, figure 2 (printed page 8)",
+      "commonsPage": null,
+      "origin": "H. A. McAllister Jr. and J. J. Fenoglio Jr., AFIP Atlas of Tumor Pathology, second series, fascicle 15 (1978), figure 2.",
+      "originUrl": "https://archive.org/details/tumorsofcardiova00mcal/page/8/mode/1up",
+      "changes": "Cropped the gross left atrial specimen in figure 2 from the high-resolution scan. Excluded labels and the second photograph on the page.",
+      "originalSha256": "949475f998cdd346b16fe621c19826ccbec257cb5455ba2dd06cfc64400851bf",
+      "rightsAndSpecimenCheck": "Title page names both AFIP cardiovascular pathologists. Acknowledgments credit AFIP photography staff. The following page enumerates third-party copyrighted figures; figure 2 is not among them. Figure 2 identifies a polypoid mass at the atrial septum and distinguishes its fronds. Source PDF page 26, printed page 8."
     },
     {
       "file": "img/q675-photomicrograph.jpg",
@@ -634,6 +656,28 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Cropped at the top edge to remove the ink that marks the margin; resized."
+    },
+    {
+      "file": "img/q735-hand-radiograph.jpg",
+      "sha256": "2387ccb4bcda1b18a0a7f7d6fc897146548e893a6f12b9d198a3619a6cd84ee9",
+      "bytes": 70470,
+      "width": 832,
+      "height": 960,
+      "group": "pd-author",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "author": "James Heilman, MD",
+      "commonsTitle": "File:Giant cell tumor of bone08.JPG",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Giant_cell_tumor_of_bone08.JPG",
+      "origin": "Own clinical radiograph explicitly released worldwide by the copyright holder on the individual Commons file record.",
+      "originUrl": null,
+      "changes": "Cropped around the fourth metacarpal and adjacent joints and resized.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Giant_cell_tumor_of_bone08.JPG",
+        "basis": "The individual file identifies its uploader as the copyright holder and original creator. In the licensing section the holder dedicates the work to the public domain worldwide and grants unconditional use where dedication is unavailable."
+      },
+      "originalSha256": "37d193a4b83e49202b9f42dcd892210646b163c09c5f2e18031e840b7b522b7f",
+      "rightsAndSpecimenCheck": "Image author identifies the left fourth metacarpal head; license section contains the uploader’s worldwide public-domain dedication. Inspect the expanded lucent head, thin cortex and preserved adjacent joint."
     },
     {
       "file": "img/q1045-marrow-field.jpg",
@@ -730,6 +774,24 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1206-peripheral-cell.jpg",
+      "sha256": "af8ea53edf4e0ad1e96f87597fd358cedc82dee6ccd9395281071e34f7f0f855",
+      "bytes": 7374,
+      "width": 436,
+      "height": 400,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Micrograph of an elliptocyte on a peripheral blood smear 02.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Micrograph_of_an_elliptocyte_on_a_peripheral_blood_smear_02.jpg",
+      "origin": "Clinical micrograph, Wright stain. Original photographer declared own work and CC0 on its individual record.",
+      "originUrl": null,
+      "changes": "Enlarged the original field for display.",
+      "originalSha256": "3aa7b8ea5604cc9e75796d7260ab0e534f5a1281197865951ff4df1184382102",
+      "rightsAndSpecimenCheck": "The source is one cell with a clearly elongated, smooth contour. The patient’s cell frequency is separately reported in the history; a representative cell cannot establish frequency, hemolysis or inheritance."
     },
     {
       "file": "img/q1227-wall-section.jpg",
@@ -860,20 +922,22 @@
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     },
     {
-      "file": "img/q1388-colonic-section.jpg",
-      "sha256": "67ab0726a71ce7a5482c7c0d7f9b50a74c4dcb9e2a76bccfd319e96c6b151501",
-      "bytes": 145887,
-      "width": 596,
-      "height": 980,
+      "file": "img/q1388-colonic-panels.jpg",
+      "sha256": "75e357b4944ac158fcc22dfcc2ba75e8574c075c1e07bc6b0133e2f90dda5635",
+      "bytes": 132063,
+      "width": 950,
+      "height": 504,
       "group": "cc0",
       "licence": "CC0 1.0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "author": "Mikael Häggström, MD",
       "commonsTitle": "File:Histopathology of a pedunculated colonic lipoma.jpg",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_a_pedunculated_colonic_lipoma.jpg",
-      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "origin": "Own work of the pathologist; CC0 on the individual Commons record.",
       "originUrl": null,
-      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+      "changes": "Prepared two crops of the same source slide showing the attachment and a larger-scale detail of the core. Added neutral panel labels.",
+      "originalSha256": "c122abd45400d12f5d5daed4924c0472551036a126b59a6c2c83207c0bcf690e",
+      "rightsAndSpecimenCheck": "The distal stalk remains attached in the field at left. The pale-cell borders and delicate septa are resolvable at right. The crops lie on opposite sides of the source montage join; neither crop spans it."
     },
     {
       "file": "img/q1432-uterine-wall.jpg",
@@ -1100,20 +1164,22 @@
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     },
     {
-      "file": "img/q2227-intestinal-micrograph.jpg",
-      "sha256": "4701d42d79037b1b17f709e14c87fbcd891a3da1f85393fa8b872192ba9ef7fe",
-      "bytes": 202552,
-      "width": 648,
-      "height": 768,
+      "file": "img/q2227-iodine-preparation.jpg",
+      "sha256": "b17d85c9413adb8d408de3af3ac52383d1cbbcf26d6831ea3c8b5c2cafc77876",
+      "bytes": 44872,
+      "width": 675,
+      "height": 600,
       "group": "cdc",
       "licence": "Public domain (work of the United States Government)",
       "licenceUrl": null,
-      "author": "CDC/Dr. Stan Erlandsen",
-      "commonsTitle": "File:Giardia lamblia in a late stage of cell division.jpg",
-      "commonsPage": "https://commons.wikimedia.org/wiki/File:Giardia_lamblia_in_a_late_stage_of_cell_division.jpg",
-      "origin": "CDC Public Health Image Library, image 11652",
-      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=11652",
-      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+      "author": "CDC/Dr. Mae Melvin",
+      "commonsTitle": "Giardia lamblia trophozoite (PHIL 3904)",
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, ID 3904. Individual record identifies the contributor, organism, iodine stain and public-domain reuse terms.",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=3904",
+      "changes": "Cropped the iodine-stained field around the organism and enlarged for display.",
+      "originalSha256": "be1bacfc4ff3747e763636e9b05142633ae5d79f96fb5643e6276a3f0bf04c61",
+      "rightsAndSpecimenCheck": "A rounded broad end contains two similarly sized structures; fine projections extend from a narrower taper and one lateral edge. CDC identifies the pictured trophozoite, the iodine preparation and the photographer. Direct CDC file: https://wwwn.cdc.gov/phil/PHIL_Images/3904/3904_lores.jpg."
     },
     {
       "file": "img/q2248-node-section.jpg",

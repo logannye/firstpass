@@ -230,6 +230,8 @@ test('a stem in parts is shown in its parts, a chart as its numbers', () => {
   assert.deepEqual(parts({ stemBlocks: [{ type: 'chart', values: [12, 8] }] }), [
     { kind: 'chart', title: '', caption: '', points: [{ label: '1', value: 12 }, { label: '2', value: 8 }] },
   ]);
+  assert.deepEqual(parts({ stemBlocks: [{ ...chart, yAxisLabel: 'Stroke volume (mL)' }] })[0].columnHeaders,
+    ['Point', 'Stroke volume (mL)']);
 
   assert.deepEqual(parts({ stemBlocks: [{ type: 'table', caption: 'Hemodynamics',
     headers: ['Measurement', 'Rest'], rows: [['Mean arterial pressure', 88]], rowHeaders: true }] }), [

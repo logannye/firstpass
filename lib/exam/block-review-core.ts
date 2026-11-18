@@ -59,7 +59,7 @@ export type Teaching = {
 export type StemPart =
   | { kind: 'text'; text: string }
   | { kind: 'table'; caption: string; headers: string[]; rows: string[][]; rowHeaders: boolean }
-  | { kind: 'chart'; title: string; caption: string; points: { label: string; value: number }[] };
+  | { kind: 'chart'; title: string; caption: string; columnHeaders?: [string, string]; points: { label: string; value: number }[] };
 
 export type BlockReview = {
   endedAt: string; size: number; correct: number; given: number;
@@ -138,10 +138,13 @@ export function stemPartsOf(stem: string, blocks: unknown): StemPart[] {
     } else if (block.type === 'chart' && Array.isArray(block.values) && block.values.length
       && block.values.every((value) => typeof value === 'number' && Number.isFinite(value))) {
       const labels = Array.isArray(block.labels) ? block.labels : [];
+      const xAxis = typeof block.xAxisLabel === 'string' ? block.xAxisLabel.trim() : '';
+      const yAxis = typeof block.yAxisLabel === 'string' ? block.yAxisLabel.trim() : '';
       parts.push({
         kind: 'chart',
         title: typeof block.title === 'string' ? block.title : '',
         caption: typeof block.caption === 'string' ? block.caption : '',
+        ...(xAxis || yAxis ? { columnHeaders: [xAxis || 'Point', yAxis || 'Value'] as [string, string] } : {}),
         points: (block.values as number[]).slice(0, CHART_POINTS).map((value, index) => ({
           // A point with no label is numbered, as on the exam screen.
           label: typeof labels[index] === 'string' && labels[index] ? labels[index] as string : String(index + 1),

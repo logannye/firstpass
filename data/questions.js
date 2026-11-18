@@ -1103,10 +1103,10 @@ window.STEP1_QUESTIONS = [
     system: "cardiovascular",
     competency: "medical-knowledge",
     disciplines: ["physiology"],
-    stem: "Investigators studying ventricular performance measure stroke volume across a range of end-diastolic volumes in an isolated heart preparation at constant afterload and contractility. The results are shown. Which of the following best explains this relationship at the level of the sarcomere?",
+    stem: "Investigators studying ventricular performance measure stroke volume across a range of end-diastolic volumes in an isolated heart preparation at constant afterload and contractility. The results are shown.\n\nStroke volume by end-diastolic volume. For filling volumes of 80, 100, 120, 140, and 160 mL, the corresponding stroke volumes are 38, 54, 67, 77, and 83 mL.\n\nWhich of the following best explains this relationship at the level of the sarcomere?",
     stemBlocks: [
       {"type":"paragraph","text":"Investigators studying ventricular performance measure stroke volume across a range of end-diastolic volumes in an isolated heart preparation at constant afterload and contractility. The results are shown."},
-      {"type":"chart","variant":"line","title":"Stroke volume at increasing end-diastolic volume","labels":["80","100","120","140","160"],"values":[38,54,67,77,83],"caption":"Stroke volume (vertical axis) at each end-diastolic volume in mL (horizontal axis)"},
+      {"type":"chart","variant":"line","title":"Stroke volume (mL) by end-diastolic volume (mL)","labels":["80","100","120","140","160"],"values":[38,54,67,77,83],"xAxisLabel":"End-diastolic volume (mL)","yAxisLabel":"Stroke volume (mL)","yTicks":[0,20,40,60,80,100],"ariaLabel":"Stroke volume by end-diastolic volume. For filling volumes of 80, 100, 120, 140, and 160 mL, the corresponding stroke volumes are 38, 54, 67, 77, and 83 mL."},
       {"type":"paragraph","text":"Which of the following best explains this relationship at the level of the sarcomere?"}
     ],
     options: [
@@ -1410,12 +1410,7 @@ window.STEP1_QUESTIONS = [
     system: "gastrointestinal",
     competency: "medical-knowledge",
     disciplines: ["physiology"],
-    stem: "A physiologist infuses a lipid-rich solution into the duodenum of a healthy volunteer and measures the plasma concentration of a circulating peptide over the following 40 minutes. The results are shown. The rise in this peptide is followed by gallbladder contraction and increased pancreatic enzyme secretion. Which of the following hormones was most likely measured?",
-    stemBlocks: [
-      {"type":"paragraph","text":"A physiologist infuses a lipid-rich solution into the duodenum of a healthy volunteer and measures the plasma concentration of a circulating peptide over the following 40 minutes. The results are shown."},
-      {"type":"chart","variant":"line","title":"Plasma peptide concentration after duodenal lipid infusion","labels":["0","10","20","30","40"],"values":[2,9,14,11,6],"caption":"Plasma peptide concentration (vertical axis) by minutes after the infusion (horizontal axis)"},
-      {"type":"paragraph","text":"The rise in this peptide is followed by gallbladder contraction and increased pancreatic enzyme secretion. Which of the following hormones was most likely measured?"}
-    ],
+    stem: "A physiologist infuses a lipid-rich solution into the duodenum of a healthy volunteer and measures the plasma concentration of a circulating peptide over the following 40 minutes. The peptide concentration rises, followed by gallbladder contraction and increased pancreatic enzyme secretion. Which of the following hormones was most likely measured?",
     options: [
       { label: "A", text: "Cholecystokinin" },
       { label: "B", text: "Gastrin" },
@@ -1769,12 +1764,7 @@ window.STEP1_QUESTIONS = [
     system: "biostat-epi",
     competency: "practice-based-learning",
     disciplines: [],
-    stem: "In a randomized trial of a new anticoagulant for stroke prevention, participants are followed for 2 years. The proportion of participants in each group who had a stroke is shown. Which of the following is the number of patients who must be treated for 2 years to prevent one stroke?",
-    stemBlocks: [
-      {"type":"paragraph","text":"In a randomized trial of a new anticoagulant for stroke prevention, participants are followed for 2 years. The proportion of participants in each group who had a stroke is shown."},
-      {"type":"chart","title":"Participants with a stroke during 2 years of follow-up","labels":["Placebo: 12%","Anticoagulant: 8%"],"values":[12,8],"caption":"Participants who had a stroke during follow-up, by assigned group"},
-      {"type":"paragraph","text":"Which of the following is the number of patients who must be treated for 2 years to prevent one stroke?"}
-    ],
+    stem: "In a randomized trial of a new anticoagulant for stroke prevention, participants are followed for 2 years. Stroke occurred in 12% of participants receiving placebo and 8% of participants receiving the anticoagulant. Which of the following is the number of patients who must be treated for 2 years to prevent one stroke?",
     options: [
       { label: "A", text: "4" },
       { label: "B", text: "8" },
@@ -3952,7 +3942,7 @@ window.STEP1_QUESTIONS = [
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["pathology", "physiology"],
-    stem: "A 64-year-old man comes to the office because of a 3-week history of constipation, increased urination, and difficulty concentrating. He has smoked two packs of cigarettes daily for 25 years. Physical examination shows dry mucous membranes. Chest x-ray shows a 5-cm cavitary mass near the right hilum. A biopsy specimen of the mass shows nests of polygonal cells with keratin pearls and intercellular bridges. Results of serum studies are shown:\n\nCa²⁺: 13.8 mg/dL\nPhosphorus: 2.1 mg/dL\nParathyroid hormone: 6 pg/mL (N=10–65)\n\nA bone scan shows no abnormalities. Which of the following is the most likely cause of this patient's hypercalcemia?",
+    stem: "A 64-year-old man comes to the office because of a 3-week history of constipation, increased urination, and difficulty concentrating. He has smoked two packs of cigarettes daily for 25 years. Physical examination shows dry mucous membranes. Chest x-ray shows a 5-cm cavitary mass near the right hilum. A biopsy specimen of the mass shows nests of polygonal cells with keratin pearls and intercellular bridges. Results of serum studies are shown:\n\nTotal serum calcium: 13.8 mg/dL\nPhosphorus: 2.1 mg/dL\nParathyroid hormone: 6 pg/mL (N=10–65)\n\nA bone scan shows no abnormalities. Which of the following is the most likely cause of this patient's hypercalcemia?",
     options: [
       { label: "A", text: "Ectopic calcitriol production" },
       { label: "B", text: "Ectopic parathyroid hormone secretion" },
@@ -4192,10 +4182,10 @@ window.STEP1_QUESTIONS = [
     system: "multisystem",
     competency: "medical-knowledge",
     disciplines: ["pharmacology"],
-    stem: "During a phase 1 study, a healthy 30-year-old man receives a single intravenous dose of a new antibiotic that is eliminated by first-order kinetics. Plasma concentrations of the drug are shown. If the drug is instead given by continuous intravenous infusion at a constant rate, which of the following best approximates the time required for the plasma concentration to reach 94% of its steady-state value?",
+    stem: "During a phase 1 study, a healthy 30-year-old man receives a single intravenous dose of a new antibiotic that is eliminated by first-order kinetics. Plasma concentrations of the drug are shown.\n\nPlasma concentration after an intravenous dose\nTime after dose (h) | Concentration (µg/mL)\n0 | 32\n3 | 16\n6 | 8\n9 | 4\n12 | 2\n\nIf the drug is instead given by continuous intravenous infusion at a constant rate, which of the following best approximates the time required for the plasma concentration to reach 94% of its steady-state value?",
     stemBlocks: [
       {"type":"paragraph","text":"During a phase 1 study, a healthy 30-year-old man receives a single intravenous dose of a new antibiotic that is eliminated by first-order kinetics. Plasma concentrations of the drug are shown."},
-      {"type":"chart","variant":"line","title":"Plasma drug concentration after a single intravenous dose","labels":["0 h: 32","3 h: 16","6 h: 8","9 h: 4","12 h: 2"],"values":[32,16,8,4,2],"caption":"Each point is labelled with the hours after the dose and the plasma concentration measured at that time, in μg/mL"},
+      {"type":"table","caption":"Plasma concentration after an intravenous dose","headers":["Time after dose (h)","Concentration (µg/mL)"],"rowHeaders":true,"rows":[["0","32"],["3","16"],["6","8"],["9","4"],["12","2"]]},
       {"type":"paragraph","text":"If the drug is instead given by continuous intravenous infusion at a constant rate, which of the following best approximates the time required for the plasma concentration to reach 94% of its steady-state value?"}
     ],
     options: [
@@ -4362,7 +4352,7 @@ window.STEP1_QUESTIONS = [
     system: "cardiovascular",
     competency: "patient-care-diagnosis",
     disciplines: ["pathology", "physiology"],
-    stem: "A 71-year-old woman comes to the emergency department because of a 3-hour history of palpitations and light-headedness. She has hypertension treated with lisinopril. She does not smoke cigarettes or drink alcohol. Temperature is 36.8°C (98.2°F), pulse is 132/min, respirations are 18/min, and blood pressure is 118/72 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. The lungs are clear to auscultation, and there is no peripheral edema. An ECG rhythm strip is shown. Which of the following is the most likely diagnosis?",
+    stem: "A 71-year-old woman comes to the emergency department because of a 3-hour history of palpitations and light-headedness. She has hypertension treated with lisinopril. She does not smoke cigarettes or drink alcohol. Temperature is 36.8°C (98.2°F), pulse is 132/min, respirations are 18/min, and blood pressure is 118/72 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. The lungs are clear to auscultation, and there is no peripheral edema. A tracing illustrating the rhythm on her ECG is shown. Which of the following is the most likely diagnosis?",
     options: [
       { label: "A", text: "Atrial fibrillation" },
       { label: "B", text: "Atrial flutter" },
@@ -4372,7 +4362,7 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "Ventricular tachycardia" }
     ],
     answer: "A",
-    media: { src: "img/q281-rhythm-strip.svg", alt: "A six-second electrocardiographic rhythm strip on a millimeter grid." }
+    media: { src: "img/q281-rhythm-strip.svg", alt: "Six-second strip at 25 mm/s and 10 mm/mV. Narrow upright spikes are separated by intervals of approximately 0.40, 0.52, 0.36, 0.60, 0.44, 0.34, 0.56, 0.42, 0.50, 0.38, 0.62 and 0.40 seconds. Between spikes there are fine, uneven deflections with no recurring discrete atrial wave." }
   },
   {
     id: "q282",
@@ -4388,14 +4378,14 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Increased preload" }
     ],
     answer: "B",
-    media: { src: "img/q282-pressure-volume.svg", alt: "A graph of left ventricular pressure against left ventricular volume with two loops, one labeled Before and one labeled After." }
+    media: { src: "img/q282-pressure-volume.svg", alt: "Left ventricular pressure–volume loops. Before treatment, volume ranges from 60 to 140 mL and pressure peaks near 115 mm Hg. After treatment, volume ranges from 90 to 140 mL and pressure peaks near 160 mm Hg. Both loops meet at about 140 mL and 12 mm Hg." }
   },
   {
     id: "q283",
     system: "cardiovascular",
     competency: "medical-knowledge",
     disciplines: ["pharmacology", "physiology"],
-    stem: "A 66-year-old man is admitted to the hospital because of a 1-day history of palpitations. An ECG shows atrial flutter. He is given an intravenous antiarrhythmic drug to restore sinus rhythm. Thirty minutes later, he loses consciousness for 20 seconds. A rhythm strip recorded during the episode is shown. Serum potassium and magnesium concentrations are within the reference ranges. This adverse effect is most likely caused by which of the following actions of the drug?",
+    stem: "A 66-year-old man is admitted to the hospital because of a 1-day history of palpitations. An ECG shows atrial flutter. He is given an intravenous antiarrhythmic drug to restore sinus rhythm. Thirty minutes later, he loses consciousness for 20 seconds. An ECG just before the episode shows a corrected QT interval of 560 ms. A representative monitor strip of the rhythm during loss of consciousness is shown in two consecutive rows. Serum potassium and magnesium concentrations are within the reference ranges. This adverse effect is most likely caused by which of the following actions of the drug?",
     options: [
       { label: "A", text: "Blockade of delayed rectifier potassium channels" },
       { label: "B", text: "Blockade of fast sodium channels" },
@@ -4404,7 +4394,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Stimulation of β₁-adrenergic receptors" }
     ],
     answer: "A",
-    media: { src: "img/q283-rhythm-strip.svg", alt: "An electrocardiographic rhythm strip on a millimeter grid." }
+    media: { src: "img/q283-monitor-sequence.jpg", alt: "Two consecutive portions of one monitor strip, read from top to bottom. Broad, rapid complexes repeatedly change shape. Their amplitude grows and recedes, and their dominant deflection shifts from one side of the baseline to the other." }
   },
   {
     id: "q284",
@@ -4420,7 +4410,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Tracheal stenosis" }
     ],
     answer: "E",
-    media: { src: "img/q284-flow-volume.svg", alt: "A graph of airflow against exhaled volume with two loops, one labeled Predicted and one labeled Patient." }
+    media: { src: "img/q284-flow-volume.svg", alt: "Flow versus exhaled volume. The predicted expiratory limb peaks near 8.6 L/s at 0.36 L, then slopes down to zero at 4.2 L. The predicted inspiratory limb bows down to −6 L/s near 2.1 L. The patient’s two limbs are nearly flat at +3 and −3 L/s over much of the middle of the loop. They meet at 0 and 4 L." }
   },
   {
     id: "q285",
@@ -4436,7 +4426,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "D",
-    media: { src: "img/q285-lung-volumes.svg", alt: "A tracing of lung volume over time with five intervals labeled A through E." }
+    media: { src: "img/q285-lung-volumes.svg", alt: "Quiet breathing oscillates between 2.4 and 2.9 L. The trace rises to 5.8 L, falls to 1.2 L, then resumes quiet breathing. The brackets in liters span 2.9–5.8 for A, 2.4–2.9 for B, 1.2–2.4 for C, 0–1.2 for D, and 1.2–5.8 for E." }
   },
   {
     id: "q286",
@@ -4452,7 +4442,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Sodium-glucose cotransporter 2" }
     ],
     answer: "E",
-    media: { src: "img/q286-glucose-handling.svg", alt: "A graph of glucose filtered, reabsorbed, and excreted by the kidneys against plasma glucose concentration, before treatment and after treatment." }
+    media: { src: "img/q286-glucose-handling.svg", alt: "At plasma glucose concentrations of 100, 200, and 400 mg/dL, the filtered loads are approximately 125, 250, and 500 mg/min in both conditions. Before treatment, the reabsorbed amounts are 125, 250, and 375, and the excreted amounts are 0, 0, and 125 mg/min. After treatment, the corresponding reabsorbed amounts are 120, 168, and 170, and the excreted amounts are 5, 82, and 330 mg/min." }
   },
   {
     id: "q287",
@@ -4499,7 +4489,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "100%" }
     ],
     answer: "B",
-    media: { src: "img/q289-pedigree.svg", alt: "A three-generation family pedigree. The patient is marked with an arrow." }
+    media: { src: "img/q289-pedigree.svg", alt: "An unaffected couple has two unaffected daughters, II-2 and II-4, and an affected son who has died. Both daughters have unaffected male partners. The children of II-2 are an unaffected daughter, an affected son marked by the proband arrow, and an unaffected son. The children of II-4 are an affected son and an unaffected daughter." }
   },
   {
     id: "q290",
@@ -4514,7 +4504,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "D" }
     ],
     answer: "C",
-    media: { src: "img/q290-oxygen-content.svg", alt: "A graph of the oxygen content of blood against the partial pressure of oxygen with four curves labeled A through D." }
+    media: { src: "img/q290-oxygen-content.svg", alt: "At oxygen partial pressures of 20, 40, and 80 mm Hg, approximate oxygen contents in mL/dL are 8, 20, and 25 for curve A, 6, 15, and 19 for B, 3, 7.5, and 9.5 for C, and 7.6, 9.3, and 9.8 for D." }
   },
   {
     id: "q291",
@@ -4576,7 +4566,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "C",
-    media: { src: "img/q294-spinal-cord.svg", alt: "A diagram of a cross section of the spinal cord with five sites labeled A through E." }
+    media: { src: "img/q294-spinal-cord.svg", alt: "Transverse cord section with posterior at the top. A spans the posterior midline between the slender gray horns. B is in the white matter to the left and posterolateral to the gray matter. C crosses the midline just anterior to the central canal. D lies within the broad anterior gray horn on the right of the drawing. E is in the left anterolateral white matter." }
   },
   {
     id: "q295",
@@ -4592,7 +4582,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Tumor of the vestibulocochlear nerve" }
     ],
     answer: "D",
-    media: { src: "img/q295-audiogram.svg", alt: "An audiogram that shows hearing level against frequency for air conduction and bone conduction." }
+    media: { src: "img/q295-audiogram.svg", alt: "At 250, 500, 1000, 2000, and 4000 Hz, air and bone thresholds in the tested ear are both 10, 10, 15, 30, and 55 dB, respectively. At 8000 Hz the air threshold is 70 dB, and no bone threshold is plotted." }
   },
   {
     id: "q296",
@@ -4654,7 +4644,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Uniparental disomy" }
     ],
     answer: "C",
-    media: { src: "img/q299-pedigree.svg", alt: "A three-generation family pedigree. The patient is marked with an arrow." }
+    media: { src: "img/q299-pedigree.svg", alt: "An affected woman and an unaffected man have an affected daughter and an affected son. The daughter and her unaffected male partner have three affected children, two boys and a girl. The first boy is marked as the proband. The son and his unaffected female partner have three unaffected children, two girls and a boy." }
   },
   {
     id: "q300",
@@ -4716,7 +4706,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Peptic stricture formation" }
     ],
     answer: "A",
-    media: { src: "img/q303-manometry.svg", alt: "Esophageal pressure tracings recorded at several levels over time during a swallow." }
+    media: { src: "img/q303-manometry.svg", alt: "After the swallow at 4 seconds, proximal pressure rises from about 6 to 76 mm Hg at 5.6 seconds and falls back to baseline. Distal pressure stays near 8 mm Hg. Lower sphincter pressure fluctuates around 56 mm Hg throughout the 20 seconds, with no sustained drop after the swallow." }
   },
   {
     id: "q304",
@@ -4763,7 +4753,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Secretion of parathyroid hormone–related peptide" }
     ],
     answer: "C",
-    media: { src: "img/q306-calcium-pth.svg", alt: "A graph of parathyroid hormone secretion against serum calcium concentration with two curves, one for healthy persons and one for the patient." }
+    media: { src: "img/q306-calcium-pth.svg", alt: "At calcium concentrations of 9.3, 10.1, and 10.9 mg/dL, PTH secretion in healthy persons is approximately 53%, 10%, and 5% of maximum. The patient’s values at those same concentrations are approximately 100%, 95%, and 53%. Both curves approach 5% at the right of the plot." }
   },
   {
     id: "q307",
@@ -4840,7 +4830,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Partial agonist" }
     ],
     answer: "D",
-    media: { src: "img/q311-dose-response.svg", alt: "A graph of contraction against the concentration of drug X with two curves, one for drug X alone and one for drug X with drug Y." }
+    media: { src: "img/q311-dose-response.svg", alt: "At drug X concentrations of 0.1, 1, 10, and 100 nM, contraction is approximately 9%, 50%, 91%, and 99% of maximum with X alone. With drug Y added, the responses are about 4%, 23%, 41%, and 45% on the same scale." }
   },
   {
     id: "q312",
@@ -4857,7 +4847,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Decreased, Decreased", cells: ["Decreased", "Decreased"] }
     ],
     answer: "B",
-    media: { src: "img/q312-enzyme-kinetics.svg", alt: "A double reciprocal plot of reaction velocity against substrate concentration with two lines, one without the drug and one with the drug." }
+    media: { src: "img/q312-enzyme-kinetics.svg", alt: "Both straight lines cross the vertical 1/V axis at the same point above zero. The horizontal 1/[S] intercept without drug is about twice as far to the left of zero as the intercept with drug. The line with drug rises about twice as steeply." }
   },
   {
     id: "q313",
@@ -4916,7 +4906,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "36 months" }
     ],
     answer: "B",
-    media: { src: "img/q316-survival.svg", alt: "A graph of the percentage of patients alive against months after randomization, with one curve for the new drug and one for placebo." }
+    media: { src: "img/q316-survival.svg", alt: "Both groups begin at 100% survival. At months 2, 4, 6, 8, 10, 12, 14, 16, 20, 24, 28, and 32, the new drug curve steps to 96, 91, 86, 80, 74, 68, 63, 58, 47, 39, 32, and 27%. The placebo curve steps to 92, 84, 76, 68, 58, 46, 38, 31, 24, 18, 14, and 11%. Both stay level from month 32 to 36." }
   },
   {
     id: "q317",
@@ -4932,7 +4922,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Study E" }
     ],
     answer: "D",
-    media: { src: "img/q317-forest-plot.svg", alt: "A forest plot of relative risk with 95% confidence intervals for five studies labeled A through E and for a pooled estimate." }
+    media: { src: "img/q317-forest-plot.svg", alt: "Relative risk for stroke, with 95% confidence intervals. Study A is 0.70 (0.38–1.29), B 1.10 (0.52–2.33), C 0.62 (0.30–1.28), D 0.79 (0.69–0.90), and E 0.90 (0.55–1.47). The diamond spans 0.71–0.92 and centers on 0.81. The vertical reference is 1. Estimates below 1 favor the new anticoagulant." }
   },
   {
     id: "q318",
@@ -4993,7 +4983,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Mitral stenosis" }
     ],
     answer: "A",
-    media: { src: "img/q321-pressure-tracings.svg", alt: "A graph of pressure against time over two cardiac cycles with two tracings, one from the left ventricle and one from the aorta." }
+    media: { src: "img/q321-pressure-tracings.svg", alt: "Simultaneous left ventricular and aortic pressures repeat every 0.8 seconds. At time zero they are about 22 and 47 mm Hg. At 0.18 seconds both reach about 158. At 0.33 seconds both are 106. At 0.40 seconds the aorta is near 89 while the ventricle is below 25. The aorta falls to about 49 just before the next cycle." }
   },
   {
     id: "q322",
@@ -5009,7 +4999,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Norepinephrine" }
     ],
     answer: "E",
-    media: { src: "img/q322-membrane-potential.svg", alt: "Two recordings of membrane potential against time over 3 seconds, one labeled Before and one labeled After." }
+    media: { src: "img/q322-membrane-potential.svg", alt: "Both membrane potential traces climb gradually from −60 to −40 mV, rise sharply to about +10 mV, and return to −60 mV. Before treatment, the gradual climb lasts about 0.6 seconds and successive peaks are 0.8 seconds apart. After treatment the climb lasts about 0.3 seconds and peaks are 0.5 seconds apart." }
   },
   {
     id: "q323",
@@ -5055,7 +5045,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "E",
-    media: { src: "img/q325-acid-base.svg", alt: "A graph of plasma bicarbonate concentration against arterial pH with three curves of constant PCO2 and six labeled points, N and A through E." }
+    media: { src: "img/q325-acid-base.svg", alt: "Points are plotted as arterial pH and plasma bicarbonate in mEq/L. N is (7.40, 24), A (7.21, 27), B (7.38, 34), C (7.29, 12), D (7.55, 21), and E (7.50, 36). At pH 7.4, the PCO₂ curves for 20, 40, and 80 mm Hg pass through bicarbonate values of about 12, 24, and 48, respectively." }
   },
   {
     id: "q326",
@@ -5071,7 +5061,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "A",
-    media: { src: "img/q326-nephron.svg", alt: "A diagram of a nephron with five sites labeled A through E." }
+    media: { src: "img/q326-nephron.svg", alt: "Following the tubule from its corpuscle, A marks the first coiled segment in the cortex. B is on the thin descending limb in the medulla. C marks the straight, thicker returning limb above the cortex–medulla boundary. D is on the second coiled segment before it joins a long straight duct. E is on that duct below the boundary." }
   },
   {
     id: "q327",
@@ -5117,7 +5107,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Neither filtered nor secreted" }
     ],
     answer: "C",
-    media: { src: "img/q329-renal-clearance.svg", alt: "A graph of renal clearance against the plasma concentration of substance X with two lines, one for inulin and one for substance X." }
+    media: { src: "img/q329-renal-clearance.svg", alt: "At plasma concentrations of 1, 20, 40, and 100 mg/dL, substance X clearance is about 650, 385, 256, and 177 mL/min. The inulin line stays at 125 mL/min throughout." }
   },
   {
     id: "q330",
@@ -5133,7 +5123,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Polyclonal proliferation of B lymphocytes" }
     ],
     answer: "C",
-    media: { src: "img/q330-southern-blot.svg", alt: "A Southern blot with three lanes labeled Size markers, Granulocytes, and Lymph node." }
+    media: { src: "img/q330-southern-blot.svg", alt: "The DNA size ladder runs from 23 kb near the top to 2.3 kb near the bottom. The granulocyte lane has one band near 18 kb. The lymph node lane has a lighter band at the same height and a second, darker band near 7.5 kb." }
   },
   {
     id: "q331",
@@ -5149,7 +5139,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Uroporphyrinogen decarboxylase" }
     ],
     answer: "C",
-    media: { src: "img/q331-flow-cytometry.svg", alt: "Two flow cytometry dot plots of erythrocytes, one from a healthy control and one from the patient, with CD59 on the horizontal axis and CD55 on the vertical axis." }
+    media: { src: "img/q331-flow-cytometry.svg", alt: "Flow cytometry with CD59 increasing to the right and CD55 increasing upward, both on logarithmic scales. Control events cluster near 10³ on both axes. Patient events form two clusters of similar size, one at the control position and the other near 10 on both axes. The upper-left and lower-right quadrants are nearly empty." }
   },
   {
     id: "q332",
@@ -5195,7 +5185,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "D",
-    media: { src: "img/q334-visual-pathway.svg", alt: "A diagram of the visual pathway seen from above, from the eyes to the occipital cortex, with five sites labeled A through E." }
+    media: { src: "img/q334-visual-pathway.svg", alt: "The diagram labels left and right eyes and occipital cortex. A crosses fibers from the right eye before they meet the fibers from the left. B crosses the midline where fibers from both eyes intersect. C crosses the right bundle after that intersection, before its oval relay. Beyond the relay, D crosses the right outward looping path and E crosses the more direct right path to cortex." }
   },
   {
     id: "q335",
@@ -5211,7 +5201,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Voltage-gated potassium channels" }
     ],
     answer: "D",
-    media: { src: "img/q335-nerve-stimulation.svg", alt: "A recording of ten successive compound muscle action potentials during repetitive nerve stimulation at 30 per second." }
+    media: { src: "img/q335-nerve-stimulation.svg", alt: "Ten responses to stimuli delivered at 30 per second. The successive positive peaks measured from baseline are approximately 1.2, 1.5, 2, 2.5, 3, 3.7, 4.2, 4.6, 4.9, and 5 mV. Each peak is followed by a smaller deflection below baseline." }
   },
   {
     id: "q336",
@@ -5274,7 +5264,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "C",
-    media: { src: "img/q339-skin-section.svg", alt: "A diagram of a cross section of the skin with five levels labeled A through E." }
+    media: { src: "img/q339-skin-section.svg", alt: "A points to the interface between the anucleate surface sheets and flattened granular cells. B is within the layers of large polygonal nucleated cells. C is at the tops of the single row of tall basal cells. D is at the line beneath that row. E is in the wavy fibrous tissue below it." }
   },
   {
     id: "q340",
@@ -5320,7 +5310,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "D" }
     ],
     answer: "D",
-    media: { src: "img/q342-hepatic-lobule.svg", alt: "A diagram of a hepatic lobule with four sites labeled A through D." }
+    media: { src: "img/q342-hepatic-lobule.svg", alt: "A hexagonal lobule has a single round vessel in its center and groups of three lumina at its corners. A points to a peripheral group. Within the lobule, B is closest to the right-hand corner, C is midway from that corner to the central vessel, and D is immediately beside the central vessel." }
   },
   {
     id: "q343",
@@ -5365,7 +5355,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "D" }
     ],
     answer: "C",
-    media: { src: "img/q345-cycle-hormones.svg", alt: "A graph of the relative serum concentrations of four hormones against the day of the menstrual cycle, with curves labeled A through D." }
+    media: { src: "img/q345-cycle-hormones.svg", alt: "The vertical scale gives relative concentration without numeric graduations. A rises modestly near day 3, peaks briefly at day 14, and is low near day 21. B has a broad peak around day 13 and a smaller peak around day 21. C stays low through day 14 and has one broad peak near day 22. D stays low except for a narrow day-14 peak, the tallest on the graph." }
   },
   {
     id: "q346",
@@ -5381,7 +5371,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Klinefelter syndrome" }
     ],
     answer: "A",
-    media: { src: "img/q346-growth-chart.svg", alt: "A growth chart of height against age from 2 to 16 years, with the 5th, 50th, and 95th percentile curves and the height of the patient plotted each year from 2 to 14 years." }
+    media: { src: "img/q346-growth-chart.svg", alt: "At ages 2, 6, 10, 12, and 14 years the child is 80, 104.5, 126, 135.5, and 144.5 cm tall. At those ages the fifth-percentile line is at 82, 107.5, 128, 137.5, and 150 cm. The median is at 87, 115.5, 138.5, 149, and 163.5 cm. The 95th percentile is at 92.5, 124, 150, 163.5, and 177 cm." }
   },
   {
     id: "q347",
@@ -5457,7 +5447,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Somatic gene rearrangement" }
     ],
     answer: "A",
-    media: { src: "img/q351-northern-blot.svg", alt: "A Northern blot with three lanes labeled Size markers, Thyroid, and Brain." }
+    media: { src: "img/q351-northern-blot.svg", alt: "The ladder spans 0.5–4 kb. The thyroid lane has one band at 1.0 kb. The brain lane has one band between 1.0 and 1.5 kb, at about 1.3 kb." }
   },
   {
     id: "q352",
@@ -5473,7 +5463,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "80 L" }
     ],
     answer: "C",
-    media: { src: "img/q352-plasma-concentration.svg", alt: "A graph of plasma drug concentration on a logarithmic scale against time after the dose, with measured points that lie on a straight line." }
+    media: { src: "img/q352-plasma-concentration.svg", alt: "Time is linear and plasma concentration is on a logarithmic scale in mg/L. At 1, 2, 3, 4, 6, 8, and 12 hours, the points are approximately 40, 31, 25, 20, 12.5, 8, and 3 mg/L. The points lie along one straight line, dashed as it extends back to time zero." }
   },
   {
     id: "q353",
@@ -5535,7 +5525,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "0.9" }
     ],
     answer: "A",
-    media: { src: "img/q356-scatter-plot.svg", alt: "A scatter plot of resting heart rate against hours of exercise per week for 40 participants." }
+    media: { src: "img/q356-scatter-plot.svg", alt: "Each dot is one adult. Approximate exercise hours per week and resting beats per minute, in order of exercise are 0.7/81, 0.7/83, 2.7/80, 2.7/87, 2.8/76, 3.5/72, 3.8/70, 3.9/73, 4.5/72, 4.5/72, 4.6/75, 4.9/75, 5.0/76, 5.1/67, 5.3/69, 5.5/72, 5.5/69, 5.6/73, 5.7/69, 6.1/66, 6.7/62, 6.8/70, 6.8/73, 7.0/67, 7.1/67, 7.3/65, 7.4/63, 7.6/67, 7.7/58, 7.8/61, 7.8/59, 7.8/69, 7.9/63, 8.2/62, 8.2/57, 8.3/61, 8.3/64, 8.8/59, 9.0/59, and 9.5/53." }
   },
   {
     id: "q357",
@@ -5551,7 +5541,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Introduction of an effective vaccine" }
     ],
     answer: "B",
-    media: { src: "img/q357-incidence-prevalence.svg", alt: "A graph of incidence and prevalence per 100,000 population against year, with one line for each." }
+    media: { src: "img/q357-incidence-prevalence.svg", alt: "At years 0, 5, 10, 15, and 20, annual incidence is 40, 40, 41, 39, and 40 per 100,000. At the same years, prevalence is 200, 198, 200, 343, and 418 per 100,000." }
   },
   {
     id: "q358",
@@ -5689,7 +5679,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "B",
-    media: { src: "img/q366-cerebral-arteries.svg", alt: "A diagram of the arteries at the base of the brain as seen from below, with five sites labeled A through E." }
+    media: { src: "img/q366-cerebral-arteries.svg", alt: "Inferior view with anterior at the top and the patient’s right on the left. A is the short midline bridge between the anterior paired vessels. B is the link from the right carotid junction back to the posterior part of the ring. C is on the large vessel branching laterally from that carotid junction. D marks the single midline posterior trunk, and E one of the two vessels that join to form it." }
   },
   {
     id: "q367",
@@ -5827,7 +5817,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "C",
-    media: { src: "img/q375-cardiac-output.svg", alt: "A graph of cardiac output and venous return against right atrial pressure, with three curves of each and six labeled points, N and A through E." }
+    media: { src: "img/q375-cardiac-output.svg", alt: "Each point gives right atrial pressure in mm Hg and flow in L/min. Solid rising and falling curves meet at N (0, 5). The solid rising curve meets the lower and upper falling curves at A (−1.2, 3.3) and C (1.3, 6.9). The solid falling curve meets the upper and lower rising curves at B (−1, 5.7) and D (1.5, 3.9). E (3.7, 5.2) is where the lower rising and upper falling curves meet." }
   },
   {
     id: "q376",
@@ -5887,7 +5877,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "D" }
     ],
     answer: "C",
-    media: { src: "img/q379-forced-expiration.svg", alt: "A graph of volume exhaled against time during a forced expiration, with four curves labeled A through D." }
+    media: { src: "img/q379-forced-expiration.svg", alt: "All four curves start at zero. At 1 and 6 seconds, exhaled volume is about 2.3 and 3.0 L for A, 1.0 and 2.5 L for B, 1.6 and 1.7 L for C, and 0.4 and 1.2 L for D." }
   },
   {
     id: "q380",
@@ -5949,7 +5939,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "B",
-    media: { src: "img/q383-biliary-tract.svg", alt: "A diagram of the liver, gallbladder, bile ducts, pancreas, and duodenum, with five sites labeled A through E." }
+    media: { src: "img/q383-biliary-tract.svg", alt: "A marks the duct below the junction of two liver branches and above the gallbladder connection. B marks the branch from the gallbladder. C is below that connection, before the pancreatic duct joins. D is within the duct running the length of the pancreas. E marks the short common segment emptying into the duodenum." }
   },
   {
     id: "q384",
@@ -6010,7 +6000,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Osmotic diuresis" }
     ],
     answer: "A",
-    media: { src: "img/q387-urine-osmolality.svg", alt: "A graph of urine osmolality against time during 8 hours without water and for 2 hours after an injection of desmopressin." }
+    media: { src: "img/q387-urine-osmolality.svg", alt: "Urine osmolality rises from 142 at hour 0 to 156 at hour 4 and 165 mOsm/kg at hour 8 without water. Desmopressin is given at hour 8. The values at hours 9 and 10 are 167 and 168 mOsm/kg." }
   },
   {
     id: "q388",
@@ -6161,7 +6151,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "D" }
     ],
     answer: "D",
-    media: { src: "img/q397-roc-curve.svg", alt: "A receiver operating characteristic curve of sensitivity against 1 minus specificity, with four points labeled A through D." }
+    media: { src: "img/q397-roc-curve.svg", alt: "The horizontal axis is 1 minus specificity and the vertical axis is sensitivity. The marked pairs are A (0.05, 0.45), B (0.15, 0.75), C (0.35, 0.90), and D (0.65, 0.98). A dashed diagonal runs from (0, 0) to (1, 1)." }
   },
   {
     id: "q398",
@@ -6309,7 +6299,7 @@ window.STEP1_QUESTIONS = [
     system: "reproductive-endocrine",
     competency: "patient-care-diagnosis",
     disciplines: ["pathology"],
-    stem: "A 36-year-old woman comes to the office because of a painless lump in the front of her neck that she first noticed 2 months ago. At the age of 9 years, she received radiation therapy to the neck and chest for Hodgkin lymphoma. She takes no medications. Vital signs are within normal limits. Physical examination shows a 2-cm, firm, nontender nodule in the left lobe of the thyroid gland and a 1-cm, firm left cervical lymph node. Serum thyroid-stimulating hormone concentration is within the reference range. Total thyroidectomy is performed. A photomicrograph of the tumor is shown. Which of the following is the most likely diagnosis?",
+    stem: "A 36-year-old woman comes to the office because of a painless lump in the front of her neck that she first noticed 2 months ago. At the age of 9 years, she received radiation therapy to the neck and chest for Hodgkin lymphoma. She takes no medications. Vital signs are within normal limits. Physical examination shows a 2-cm, firm, nontender nodule in the left lobe of the thyroid gland and a 1-cm, firm left cervical lymph node. Serum thyroid-stimulating hormone concentration is within the reference range. Total thyroidectomy is performed. A high-power field from a tumor with the same histology arising in a thyroglossal duct remnant is shown. Which of the following is the most likely diagnosis?",
     options: [
       { label: "A", text: "Anaplastic carcinoma" },
       { label: "B", text: "Follicular adenoma" },
@@ -6318,7 +6308,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Papillary carcinoma" }
     ],
     answer: "E",
-    media: { src: "img/q407-photomicrograph.jpg", alt: "A photomicrograph showing branching fronds with fibrovascular cores lined by crowded, overlapping cells whose nuclei are enlarged, pale, and optically clear; several nuclei have grooves." }
+    media: { src: "img/q407-photomicrograph.jpg", alt: "Closely packed oval nuclei overlap. Many have pale centers and dark thin rims. A line runs along the long axis of several nuclei." }
   },
   {
     id: "q408",
@@ -6422,7 +6412,7 @@ window.STEP1_QUESTIONS = [
     system: "gastrointestinal",
     competency: "medical-knowledge",
     disciplines: ["microbiology", "pharmacology"],
-    stem: "A 29-year-old man comes to the office because of a 3-week history of foul-smelling, greasy stools, abdominal bloating, and excessive flatus. He has not had fever or blood in his stools. Four weeks ago, he returned from a 10-day backpacking trip in the Rocky Mountains, during which he drank untreated water from streams. He has lost 3 kg (7 lb). Vital signs are within normal limits. The abdomen is mildly distended, and bowel sounds are active; there is no tenderness. A photomicrograph of a Giemsa-stained preparation of organisms recovered from his stool is shown. The most appropriate pharmacotherapy for this patient has which of the following mechanisms of action?",
+    stem: "A 29-year-old man comes to the office because of a 3-week history of foul-smelling, greasy stools, abdominal bloating, and excessive flatus. He has not had fever or blood in his stools. Four weeks ago, he returned from a 10-day backpacking trip in the Rocky Mountains, during which he drank untreated water from streams. He has lost 3 kg (7 lb). Vital signs are within normal limits. The abdomen is mildly distended, and bowel sounds are active; there is no tenderness. Stool testing identifies a protozoan. A photomicrograph of a Giemsa-stained laboratory culture of the same organism is shown. The most appropriate pharmacotherapy for this patient has which of the following mechanisms of action?",
     options: [
       { label: "A", text: "Formation of reactive intermediates that damage DNA" },
       { label: "B", text: "Increased permeability of the parasite tegument to calcium" },
@@ -6438,7 +6428,7 @@ window.STEP1_QUESTIONS = [
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
     disciplines: ["pathology", "physiology"],
-    stem: "A 19-year-old woman comes to the emergency department because of a 2-week history of vaginal bleeding, severe nausea and vomiting, palpitations, and tremor of her hands. Her last menstrual period was 12 weeks ago. Temperature is 37.3°C (99.1°F), pulse is 118/min, respirations are 18/min, and blood pressure is 148/92 mm Hg. The thyroid gland is not enlarged, and there is no proptosis. The uterine fundus is palpated at the level of the umbilicus. A urine pregnancy test is positive. Results of serum studies are shown:\n\nThyroid-stimulating hormone: 0.01 μU/mL\nFree thyroxine (FT4): 3.4 ng/dL (N=0.9–1.7)\n\nTransvaginal ultrasonography shows a uterus filled with echogenic material that contains numerous small cystic spaces; no fetus is seen. The uterus is evacuated by suction curettage. A photograph of the tissue removed is shown. This patient's thyroid function test results are most likely caused by an increased serum concentration of which of the following?",
+    stem: "A 19-year-old woman comes to the emergency department because of a 2-week history of vaginal bleeding, severe nausea and vomiting, palpitations, and tremor of her hands. Her last menstrual period was 12 weeks ago. Temperature is 37.3°C (99.1°F), pulse is 118/min, respirations are 18/min, and blood pressure is 148/92 mm Hg. The thyroid gland is not enlarged, and there is no proptosis. The uterine fundus is palpated at the level of the umbilicus. A urine pregnancy test is positive. Results of serum studies are shown:\n\nThyroid-stimulating hormone: 0.01 μU/mL\nFree thyroxine (FT4): 3.4 ng/dL (N=0.9–1.7)\n\nTransvaginal ultrasonography shows a uterus filled with echogenic material that contains numerous small cystic spaces; no fetus is seen. The uterus is evacuated by suction curettage. The photograph shows a fixed hysterectomy specimen from another patient with the same disorder. This patient's thyroid function test results are most likely caused by an increased serum concentration of which of the following?",
     options: [
       { label: "A", text: "Estradiol" },
       { label: "B", text: "Human chorionic gonadotropin" },
@@ -6560,7 +6550,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Increased testicular secretion of human chorionic gonadotropin" }
     ],
     answer: "A",
-    media: { src: "img/q422-specimen.jpg", alt: "A photograph of the cut surface of a liver that is diffusely pale tan and firm, with a fine network of pale scar tissue throughout." }
+    media: { src: "img/q422-specimen.jpg", alt: "The brown-tan liver cut surface is diffusely pale and crossed by fine pale bands. Several round and oval vascular openings are visible." }
   },
   {
     id: "q423",
@@ -6813,7 +6803,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Scattered fibroblasts in dense collagen" }
     ],
     answer: "C",
-    media: { src: "img/q438-specimen.jpg", alt: "A photograph of a round, firm, well-circumscribed mass that has been cut in half; the cut surface is pale tan-white and bulging, with a whorled pattern." }
+    media: { src: "img/q438-specimen.jpg", alt: "The two cut halves of a round, sharply circumscribed uterine mass have pale tan-white surfaces. Curving pale bands form a whorled pattern." }
   },
   {
     id: "q439",
@@ -7029,7 +7019,7 @@ window.STEP1_QUESTIONS = [
     system: "behavioral-nervous",
     competency: "medical-knowledge",
     disciplines: ["pharmacology", "physiology"],
-    stem: "A 7-year-old girl is brought to the office by her mother because of a 2-month history of brief staring spells first noticed by her teacher. The episodes occur many times daily and last a few seconds; during an episode, she stops speaking, her eyelids flutter, and she does not respond to her name. She then resumes her activity immediately and does not recall the episode. She has never fallen or had jerking of her limbs. Growth and development are appropriate for age. Physical and neurologic examinations show no abnormalities. When she is asked to breathe rapidly and deeply for 2 minutes, a typical episode occurs. An electroencephalogram recorded during the episode is shown. Which of the following is the mechanism of action of the most appropriate pharmacotherapy for this patient?",
+    stem: "A 7-year-old girl is brought to the office by her mother because of a 2-month history of brief staring spells first noticed by her teacher. The episodes occur many times daily and last a few seconds; during an episode, she stops speaking, her eyelids flutter, and she does not respond to her name. She then resumes her activity immediately and does not recall the episode. She has never fallen or had jerking of her limbs. Growth and development are appropriate for age. Physical and neurologic examinations show no abnormalities. When she is asked to breathe rapidly and deeply for 2 minutes, a typical episode occurs. A tracing illustrating the EEG pattern during the episode is shown. Which of the following is the mechanism of action of the most appropriate pharmacotherapy for this patient?",
     options: [
       { label: "A", text: "Binding to synaptic vesicle protein 2A" },
       { label: "B", text: "Blockade of NMDA glutamate receptors" },
@@ -7038,7 +7028,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Inhibition of T-type calcium channels" }
     ],
     answer: "E",
-    media: { src: "img/q453-electroencephalogram.svg", alt: "An electroencephalogram with six traces, each labeled by a pair of scalp electrodes. The pattern changes abruptly and at the same moment in all six traces for the middle part of the recording and then returns to its earlier appearance; a scale bar marks 1 second." }
+    media: { src: "img/q453-electroencephalogram.svg", alt: "Six scalp EEG traces from the left and right frontal, central, and parietal regions. From about 1 to 5 seconds, all six change together from low irregular activity to a repeating sharp spike followed by a broader rounded wave of opposite polarity. Complexes occur about one third of a second apart and are largest in the frontal leads. All traces return together to their earlier appearance." }
   },
   {
     id: "q454",
@@ -7693,7 +7683,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "B",
-    media: { src: "img/q496-length-tension.svg", alt: "A graph of tension, as a percentage of maximum, against sarcomere length from 1.0 to 4.0 μm, with a solid line labeled Active and a dashed line labeled Passive. Five points labeled A through E lie along the solid line." }
+    media: { src: "img/q496-length-tension.svg", alt: "Active tension plotted against sarcomere length. A is on the steep rising limb at about 1.5 μm and 46% of maximum. B is on the shallower rising limb at 1.85 μm and 91%. C lies on the flat top at 2.12 μm and 100%. D (2.8 μm, 61%) and E (3.55 μm, 7%) lie on the descending limb. Passive tension starts to rise beyond 2.6 μm." }
   },
   {
     id: "q497",
@@ -7800,7 +7790,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "B",
-    media: { src: "img/q503-tubular-fluid.svg", alt: "A graph of the tubular fluid/plasma concentration ratio, from 0 to 4.0, against proximal tubule length from 0% to 100%. Five lines, labeled A through E at their right ends, all begin at a ratio of 1.0." }
+    media: { src: "img/q503-tubular-fluid.svg", alt: "All five tubular fluid-to-plasma concentration ratios start at 1. Halfway along the proximal tubule, A through E are about 2.4, 1.9, 1.2, 1.0, and 0.03. At the end they are 3.8, 3.0, 1.3, 1.0, and 0.03. E falls close to zero by the first quarter of the tubule." }
   },
   {
     id: "q504",
@@ -7920,7 +7910,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Somatostatin" }
     ],
     answer: "C",
-    media: { src: "img/q511-insulin-curves.svg", alt: "A line graph of plasma insulin concentration in μU/mL (vertical axis, 0 to 100) against time in minutes (horizontal axis, 0 to 180), with a solid curve labeled oral glucose and a dashed curve labeled intravenous glucose." }
+    media: { src: "img/q511-insulin-curves.svg", alt: "At 0, 15, 30, 45, 60, 90, 120, 150, and 180 minutes after oral glucose, insulin is 8, 38, 68, 80, 74, 52, 33, 19, and 11 μU/mL. After intravenous glucose, insulin at the same times is 8, 18, 30, 35, 33, 25, 17, 12, and 9 μU/mL." }
   },
   {
     id: "q512",
@@ -7997,7 +7987,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "500" }
     ],
     answer: "C",
-    media: { src: "img/q516-quantal-dose-response.svg", alt: "A graph of the percentage of patients responding against dose in milligrams on a logarithmic axis from 1 to 500, with a solid S-shaped curve labeled Pain relief, a dashed S-shaped curve labeled Respiratory depression, and a horizontal dashed line at 50%." }
+    media: { src: "img/q516-quantal-dose-response.svg", alt: "Dose is plotted on a logarithmic scale. At doses of 2, 5, and 10 mg about 6%, 50%, and 89% of patients report pain relief. At 50, 100, and 200 mg about 11%, 50%, and 89% have respiratory depression. A horizontal guide marks 50% responding." }
   },
   {
     id: "q517",
@@ -8058,7 +8048,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Vector-borne transmission" }
     ],
     answer: "D",
-    media: { src: "img/q520-epidemic-curve.svg", alt: "A bar graph of the number of new cases in each hour after the supper, on an axis from 0 to 10 hours, with bars in each hour from hour 1 to hour 8." }
+    media: { src: "img/q520-epidemic-curve.svg", alt: "Hourly new case counts after supper. Starting with the interval from 0 to 1 hour, the counts in ten successive one-hour intervals are 0, 3, 14, 22, 16, 7, 2, 1, 0, and 0." }
   },
   {
     id: "q521",
@@ -8181,7 +8171,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "D",
-    media: { src: "img/q528-coagulation-cascade.svg", alt: "A flow diagram of the coagulation cascade in which boxed clotting factors are converted to their active forms, ending in the conversion of fibrinogen to fibrin; five of the active factors are labeled A through E." }
+    media: { src: "img/q528-coagulation-cascade.svg", alt: "The diagram shows XII becoming XIIa. XIIa points to XI becoming XIa (A), and XIa points to IX becoming IXa (B). Tissue factor points to VII becoming VIIa (C). IXa and VIIa point to X becoming Xa (D). Xa points to prothrombin becoming thrombin (E), which points to fibrinogen becoming fibrin." }
   },
   {
     id: "q529",
@@ -8338,14 +8328,14 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "F" }
     ],
     answer: "E",
-    media: { src: "img/q538-brachial-plexus.svg", alt: "A schematic drawing of the brachial plexus with the spinal nerve roots C5 through T1 on the left joining, dividing and recombining toward the right; six parts are labeled A through F." }
+    media: { src: "img/q538-brachial-plexus.svg", alt: "C5 and C6 join at A, C7 runs alone through C, and C8 and T1 join at E. Divisions from A and C meet in B. Divisions from A, C, and E meet in D. A separate division of E continues to a lower bundle, which gives a branch to a shared terminal nerve and a separate lowest branch marked F." }
   },
   {
     id: "q539",
     system: "cardiovascular",
     competency: "medical-knowledge",
     disciplines: ["physiology", "gross-anatomy-embryology"],
-    stem: "A 74-year-old man comes to the office for a routine health maintenance examination. He feels well except for rare episodes of light-headedness that last a few seconds; he has not lost consciousness and has had no chest pain or shortness of breath. He has a 10-year history of hypertension treated with lisinopril. He does not smoke or drink alcohol. Pulse is 56/min and irregular, and blood pressure is 136/82 mm Hg. Cardiac examination shows no murmurs or gallops. The lungs are clear to auscultation. A lead II rhythm strip is shown. Conduction is most likely impaired in which of the following structures?",
+    stem: "A 74-year-old man comes to the office for a routine health maintenance examination. He feels well except for rare episodes of light-headedness that last a few seconds; he has not lost consciousness and has had no chest pain or shortness of breath. He has a 10-year history of hypertension treated with lisinopril. He does not smoke or drink alcohol. Pulse is 56/min and irregular, and blood pressure is 136/82 mm Hg. Cardiac examination shows no murmurs or gallops. The lungs are clear to auscultation. A tracing illustrating the rhythm in lead II is shown. Conduction is most likely impaired in which of the following structures?",
     options: [
       { label: "A", text: "Atrioventricular node" },
       { label: "B", text: "Bundle of His" },
@@ -8354,7 +8344,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Sinoatrial node" }
     ],
     answer: "A",
-    media: { src: "img/q539-rhythm-strip.svg", alt: "A lead II electrocardiographic rhythm strip, about 6 seconds long, on a millimeter grid recorded at 25 mm/s and 10 mm/mV." }
+    media: { src: "img/q539-rhythm-strip.svg", alt: "On a grid at 25 mm/s, small atrial waves recur every 0.80 seconds. In each group, ventricular complexes begin approximately 0.20, 0.30, and 0.35 seconds after the first three atrial waves. The fourth has no following complex. The same sequence repeats." }
   },
   {
     id: "q540",
@@ -8370,7 +8360,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Ventricular septal defect" }
     ],
     answer: "B",
-    media: { src: "img/q540-phonocardiogram.svg", alt: "A phonocardiogram with two rows of tracings labeled Inspiration and Expiration, each showing two cardiac cycles with S1, A2 and P2 marked; a scale bar marks 0.1 second." }
+    media: { src: "img/q540-phonocardiogram.svg", alt: "Each row shows two cycles. In both inspiration and expiration, fine vibrations start about 0.08 seconds after S1, increase then decrease in amplitude, and cease before A2. A2 is about 0.35 seconds after S1, followed about 0.08 seconds later by P2 in both rows." }
   },
   {
     id: "q541",
@@ -8508,7 +8498,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "C",
-    media: { src: "img/q549-bilirubin-pathway.svg", alt: "A diagram showing the blood, a hepatocyte, a bile canaliculus, the intestine, a kidney, and the urine, connected by arrows, five of which are labeled A through E." }
+    media: { src: "img/q549-bilirubin-pathway.svg", alt: "A goes from albumin-bound unconjugated bilirubin in blood to unconjugated bilirubin in a hepatocyte. B joins unconjugated to conjugated bilirubin within the cell. C leads from conjugated bilirubin into the bile canaliculus. D joins conjugated bilirubin to urobilinogen in the intestine. E runs from intestinal urobilinogen toward the kidney, with urine labeled above the kidney." }
   },
   {
     id: "q550",
@@ -8539,7 +8529,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "D" }
     ],
     answer: "B",
-    media: { src: "img/q551-thyroid-follicle.svg", alt: "A diagram showing the blood, a thyroid follicular cell, the colloid, and a peripheral tissue, connected by arrows, four of which are labeled A through D." }
+    media: { src: "img/q551-thyroid-follicle.svg", alt: "A carries iodide from blood into a follicular cell. An unlettered arrow carries iodide on into colloid. B leads from iodide plus thyroglobulin to thyroglobulin bearing T4 and T3 within colloid. C leads back from this material to T4 and T3 in the cell. T4 and T3 then enter blood. D leads from T4 to T3 in peripheral tissue." }
   },
   {
     id: "q552",
@@ -8660,7 +8650,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "D" }
     ],
     answer: "A",
-    media: { src: "img/q559-cell-cycle.svg", alt: "A ring-shaped diagram of the cell cycle, read clockwise, divided into segments labeled G1, S, G2, and M, with a separate circle labeled G0 joined to G1 by two arrows. Four points on the ring are labeled A, B, C, and D." }
+    media: { src: "img/q559-cell-cycle.svg", alt: "The ring runs clockwise from G1 to S, G2, M, and back to G1. G0 branches off G1 with arrows in both directions. A marks the boundary from G1 to S, B lies inside S, C marks the boundary from G2 to M, and D lies inside M." }
   },
   {
     id: "q560",
@@ -8676,7 +8666,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "42.9" }
     ],
     answer: "B",
-    media: { src: "img/q560-follow-up.svg", alt: "A chart with one horizontal line for each of 10 numbered participants, drawn against years since enrollment from 0 to 4. Each line ends in a filled circle (disease diagnosed), ends in an open circle (lost to follow-up), or runs to 4 years without a mark." }
+    media: { src: "img/q560-follow-up.svg", alt: "All ten participants enter at year 0. Participants 1, 3, 6, and 8 reach year 4 without a diagnosis marker. Participant 2 is diagnosed at year 2, and participants 5 and 10 at year 3. Participants 4, 7, and 9 are lost to follow-up at years 2, 3, and 1, respectively." }
   },
   {
     id: "q561",
@@ -8939,7 +8929,7 @@ window.STEP1_QUESTIONS = [
     system: "cardiovascular",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "A 19-year-old man comes to the office because of a 6-month history of episodes of a sudden rapid heartbeat. He has had three episodes; each lasted 10 to 20 minutes and stopped abruptly, once when he bore down. He has not had fainting or chest pain. He has no history of serious illness and takes no medications. He is a college student and does not use illicit drugs. Pulse is 72/min and regular. Physical examination shows no abnormalities. An ECG rhythm strip recorded while he has no symptoms is shown. Which of the following best explains the findings on this patient's ECG?",
+    stem: "A 19-year-old man comes to the office because of a 6-month history of episodes of a sudden rapid heartbeat. He has had three episodes; each lasted 10 to 20 minutes and stopped abruptly, once when he bore down. He has not had fainting or chest pain. He has no history of serious illness and takes no medications. He is a college student and does not use illicit drugs. Pulse is 72/min and regular. Physical examination shows no abnormalities. A tracing illustrating his ECG pattern between episodes is shown. Which of the following best explains the findings on this patient's ECG?",
     options: [
       { label: "A", text: "Accessory atrioventricular conduction pathway" },
       { label: "B", text: "Block in the right bundle branch" },
@@ -8948,7 +8938,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Prolonged ventricular repolarization" }
     ],
     answer: "A",
-    media: { src: "img/q578-rhythm-strip.svg", alt: "An ECG rhythm strip on a ruled grid, labeled 25 mm/s and 10 mm/mV, showing four evenly spaced beats, each with a P wave, a QRS complex, and a T wave." }
+    media: { src: "img/q578-rhythm-strip.svg", alt: "At 25 mm/s and 10 mm/mV, four similar beats are spaced about 0.83 seconds apart. From the start of the small rounded atrial wave to the onset of each ventricular deflection is about 0.10 seconds. A shallow initial ascent lasting about 0.05 seconds leads into a steep upstroke." }
   },
   {
     id: "q579",
@@ -8993,7 +8983,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "D" }
     ],
     answer: "D",
-    media: { src: "img/q581-cardiac-pressures.svg", alt: "A graph of pressure in mm Hg against time in seconds over one cardiac cycle with three curves, identified in a key as left ventricle, aorta, and left atrium. Four dots on the curves are labeled A, B, C, and D." }
+    media: { src: "img/q581-cardiac-pressures.svg", alt: "At A (0.13 s, 10 mm Hg) rising ventricular pressure crosses atrial pressure. At B (0.18 s, 80 mm Hg) it reaches aortic pressure. The ventricular and aortic curves peak near 120, then descend together. At C (0.46 s, 98 mm Hg), ventricular pressure falls below aortic pressure. At D (0.54 s, 12 mm Hg), it falls below atrial pressure." }
   },
   {
     id: "q582",
@@ -9040,7 +9030,7 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "Uncoupling of oxidative phosphorylation" }
     ],
     answer: "A",
-    media: { src: "img/q584-ventilation-response.svg", alt: "A graph of minute ventilation in L/min against arterial PCO₂ in mm Hg with two straight lines identified in a key: a solid line, \"Before the drug\", and a dashed line, \"After the drug\"." }
+    media: { src: "img/q584-ventilation-response.svg", alt: "Minute ventilation versus arterial PCO₂. At 44 and 50 mm Hg, ventilation before the drug is about 23 and 41 L/min. After the drug, the corresponding values are about 4 and 13 L/min. The curves begin near 38 and 44 mm Hg, respectively." }
   },
   {
     id: "q585",
@@ -9088,7 +9078,7 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "F" }
     ],
     answer: "E",
-    media: { src: "img/q587-groin-region.svg", alt: "A schematic drawing of the right groin seen from the front, with the lateral side on the left and the medial side on the right. A band labeled inguinal ligament runs from the anterior superior iliac spine to the pubic tubercle, and three structures labeled nerve, artery, and vein pass beneath it in that order from lateral to medial. Six dots are labeled A through F: A and F lie above the band, and B, C, D, and E lie below it in order from lateral to medial." }
+    media: { src: "img/q587-groin-region.svg", alt: "Anterior view of the right groin. A lies above the middle of the inguinal ligament and F above its medial end near the pubic tubercle. Just below the ligament, B is lateral to the nerve, C is between nerve and artery, D is between artery and vein, and E is medial to the vein." }
   },
   {
     id: "q588",
@@ -9149,7 +9139,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "D",
-    media: { src: "img/q591-steroid-synthesis.svg", alt: "A flow diagram of adrenal steroid synthesis in which named steroids in boxes are joined by arrows that lead from cholesterol to aldosterone, cortisol, and testosterone. The letters A through E mark five of the conversion steps; B, C, and D each mark two arrows." }
+    media: { src: "img/q591-steroid-synthesis.svg", alt: "A leads from cholesterol to pregnenolone. B marks both pregnenolone to 17-hydroxypregnenolone and progesterone to 17-hydroxyprogesterone. C marks progesterone to 11-deoxycorticosterone and 17-hydroxyprogesterone to 11-deoxycortisol. D marks 11-deoxycorticosterone to corticosterone and 11-deoxycortisol to cortisol. E leads from corticosterone to aldosterone." }
   },
   {
     id: "q592",
@@ -9242,7 +9232,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Blockade of muscarinic receptors" }
     ],
     answer: "D",
-    media: { src: "img/q597-infusion-response.svg", alt: "Two graphs over 10 minutes with a bar marking an infusion of drug X from minute 3 to minute 8. The upper graph plots systolic and diastolic blood pressure in mm Hg, and the lower graph plots heart rate per minute." }
+    media: { src: "img/q597-infusion-response.svg", alt: "Drug X is infused from minute 3 to minute 8. Before infusion the blood pressure is 120/80 mm Hg and heart rate 70/min. By about minute 4.5 the values reach 118/54 mm Hg and 116/min and remain there through minute 8. By minute 10 the measurements are again 120/80 mm Hg and 70/min." }
   },
   {
     id: "q598",
@@ -9273,7 +9263,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Scarlet fever" }
     ],
     answer: "C",
-    media: { src: "img/q599-temperature-chart.svg", alt: "A line graph of temperature in degrees Celsius recorded twice a day over 5 days of illness, with an arrow labeled \"Rash first seen\" pointing to one of the recorded values." }
+    media: { src: "img/q599-temperature-chart.svg", alt: "At half-day intervals from day 1 through day 5, temperatures are 39.6, 40.1, 39.8, 40.2, 39.7, 39.5, 37.2, 37.0, and 36.9°C. The arrow for the first appearance of the rash is at day 4, when the temperature is 37.2°C." }
   },
   {
     id: "q600",
@@ -9288,7 +9278,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "D" }
     ],
     answer: "C",
-    media: { src: "img/q600-targets.svg", alt: "Four targets labeled A through D, each made of concentric rings with a cross at the center and 10 dots marking repeated measurements arranged in a different pattern." }
+    media: { src: "img/q600-targets.svg", alt: "Four targets each contain ten dots. A has a tight cluster around the center cross. B has a similarly tight cluster above and to the right of the cross. C has a broad scatter on all sides of the center. D has a broad scatter concentrated below and to the left of the cross." }
   },
   {
     id: "q601",
@@ -9424,7 +9414,7 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "F" }
     ],
     answer: "B",
-    media: { src: "img/q609-lymph-node.svg", alt: "A drawing of a bean-shaped section of a lymph node cut through the indentation on one side, with vessels entering at several points around its surface. Six regions within the node are marked with the letters A through F." }
+    media: { src: "img/q609-lymph-node.svg", alt: "Lymph node section. A is in the narrow space just inside the capsule. B points to the pale center of a peripheral nodule and C to the dark rim of another nodule. D is in the stippled tissue deep to the nodules. Toward the indentation where a vessel leaves the node, E is on a thick gray cord and F in a pale gap between cords." }
   },
   {
     id: "q610",
@@ -9546,7 +9536,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "D",
-    media: { src: "img/q617-knee.svg", alt: "A line drawing of a flexed knee seen from the front with the kneecap removed, showing the ends of the femur, tibia, and fibula and the structures within and beside the joint. Five structures are marked with the letters A through E." }
+    media: { src: "img/q617-knee.svg", alt: "Anterior view of the right knee. A follows the thin lateral cord from femur to fibular head. B lies on the crescent pad above the lateral tibial plateau. In the notch, C is on the deeper band from the medial femoral condyle to the central tibia. D is on the crossing band in front, from the lateral condyle to the central tibia. E follows the broad band down the medial side onto the tibia." }
   },
   {
     id: "q618",
@@ -9591,7 +9581,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "A",
-    media: { src: "img/q620-coronary-arteries.svg", alt: "A line drawing of the front of the heart showing the coronary arteries and their branches. Five sites along the arteries are marked with the letters A through E." }
+    media: { src: "img/q620-coronary-arteries.svg", alt: "Anterior view of the heart. A is near the origin of the artery on the patient’s right, before its branch along the lower border. B is farther along that artery beyond the branch. C marks the short common trunk from the left side of the aortic root. D follows its branch curving around the upper lateral border, and E its branch descending on the anterior surface toward the apex." }
   },
   {
     id: "q621",
@@ -9711,7 +9701,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Pancreatic δ cells" }
     ],
     answer: "D",
-    media: { src: "img/q628-duodenal-infusion.svg", alt: "Two stacked line graphs share a horizontal axis of time from −20 to 60 minutes; a bar above them marks the acid infusion into the duodenum from 0 to 30 minutes. The upper graph plots plasma hormone concentration in pg/mL and the lower graph plots pancreatic bicarbonate output in mEq/h, each measured every 10 minutes." }
+    media: { src: "img/q628-duodenal-infusion.svg", alt: "Acid infusion into the duodenum runs from 0 to 30 minutes. At 0, 10, 20, 30, 40, 50, and 60 minutes, plasma hormone is about 4, 15, 26, 26, 18, 6, and 4 pg/mL. At the same times pancreatic bicarbonate output is about 2, 11, 23, 25, 19, 8, and 2 mEq/h. Both measurements are at their starting levels before infusion." }
   },
   {
     id: "q629",
@@ -9834,7 +9824,7 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "F" }
     ],
     answer: "E",
-    media: { src: "img/q636-lipid-pathway.svg", alt: "A flow diagram of sphingolipid degradation in which each compound is named in a box and arrows join the boxes. Six of the arrows are labeled with the letters A through F." }
+    media: { src: "img/q636-lipid-pathway.svg", alt: "A goes from ceramide trihexoside to lactosylceramide. B goes from galactocerebroside to ceramide. C goes from glucocerebroside to ceramide. D goes from GM1 to GM2 ganglioside and E from GM2 to GM3. F goes from sphingomyelin to ceramide. Unlettered arrows join GM3 to lactosylceramide and lactosylceramide to glucocerebroside." }
   },
   {
     id: "q637",
@@ -10045,7 +10035,7 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "F" }
     ],
     answer: "E",
-    media: { src: "img/q650-brainstem.svg", alt: "A line drawing of the ventral surface of the brainstem and cerebellum in which six nerves are marked with the letters A through F." }
+    media: { src: "img/q650-brainstem.svg", alt: "Ventral brainstem with rostral at the top. A emerges between the cerebral peduncles. B is a thick root leaving the side of the midpons. Three roots emerge along the pontomedullary border. C is nearest the midline and runs upward, D is farther out and runs laterally and upward, and E is the most lateral, running outward and downward. F marks joined rootlets between the medullary pyramid and olive." }
   },
   {
     id: "q651",
@@ -10061,7 +10051,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Lower solubility in lipid" }
     ],
     answer: "D",
-    media: { src: "img/q651-alveolar-inspired-ratio.svg", alt: "A line graph of the ratio of alveolar to inspired partial pressure against time in minutes, with one curve for drug X and one curve for drug Y." }
+    media: { src: "img/q651-alveolar-inspired-ratio.svg", alt: "At the start both alveolar-to-inspired pressure ratios are zero. At 5, 10, and 30 minutes the ratios for drug X are approximately 0.74, 0.82, and 0.93. The ratios for drug Y at the same times are approximately 0.21, 0.25, and 0.35." }
   },
   {
     id: "q652",
@@ -10151,14 +10141,19 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Start of a new medication 1 month ago" }
     ],
     answer: "D",
-    media: { src: "img/q657-photomicrograph.jpg", alt: "Photomicrograph of material scraped from the skin." }
+    media: { src: "img/q657-photomicrograph.jpg", alt: "In the scraping, a broad oval translucent body has several pairs of short projecting appendages clustered near one end. Fine bristles extend beyond its outline." }
   },
   {
     id: "q658",
     system: "cardiovascular",
     competency: "medical-knowledge",
     disciplines: ["physiology"],
-    stem: "An investigator measures the pressures that act across the wall of a capillary in the skeletal muscle of a healthy volunteer. The results are shown. Which of the following is the net pressure, in mm Hg, that moves fluid out of this capillary?",
+    stem: "An investigator measures the pressures that act across the wall of a capillary in the skeletal muscle of a healthy volunteer. The results are shown.\n\nPressures across the capillary wall\nCompartment | Hydrostatic pressure (mm Hg) | Oncotic pressure (mm Hg)\nCapillary | 32 | 28\nInterstitial fluid | −3 | 8\n\nWhich of the following is the net pressure, in mm Hg, that moves fluid out of this capillary?",
+    stemBlocks: [
+      {"type":"paragraph","text":"An investigator measures the pressures that act across the wall of a capillary in the skeletal muscle of a healthy volunteer. The results are shown."},
+      {"type":"table","caption":"Pressures across the capillary wall","headers":["Compartment","Hydrostatic pressure (mm Hg)","Oncotic pressure (mm Hg)"],"rowHeaders":true,"rows":[["Capillary","32","28"],["Interstitial fluid","−3","8"]]},
+      {"type":"paragraph","text":"Which of the following is the net pressure, in mm Hg, that moves fluid out of this capillary?"}
+    ],
     options: [
       { label: "A", text: "4" },
       { label: "B", text: "7" },
@@ -10166,8 +10161,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "15" },
       { label: "E", text: "35" }
     ],
-    answer: "D",
-    media: { src: "img/q658-capillary.svg", alt: "A drawing of a capillary and the interstitial fluid around it, with two pressures labeled inside the capillary and two labeled outside it." }
+    answer: "D"
   },
   {
     id: "q659",
@@ -10205,7 +10199,7 @@ window.STEP1_QUESTIONS = [
     system: "cardiovascular",
     competency: "patient-care-diagnosis",
     disciplines: ["pathology"],
-    stem: "A 47-year-old woman comes to the office because of a 3-month history of fatigue, low-grade fevers, and a 5-kg (11-lb) weight loss. For 1 month, she has become short of breath and light-headed when bending forward to tie her shoes. Two weeks ago, she had weakness of her right hand and slurred speech for 10 minutes. Temperature is 37.9°C (100.2°F), pulse is 92/min, respirations are 16/min, and blood pressure is 112/70 mm Hg. At the apex, a low-pitched early diastolic sound changes in loudness when she sits up. Hemoglobin concentration is 10.8 g/dL, and erythrocyte sedimentation rate is 62 mm/h. Three sets of blood cultures grow no organisms. Echocardiography shows a 4-cm mobile mass in the left atrium. The mass is removed in fragments; a photograph of the specimen is shown. Microscopic examination of the mass is most likely to show which of the following?",
+    stem: "A 47-year-old woman comes to the office because of a 3-month history of fatigue, low-grade fevers, and a 5-kg (11-lb) weight loss. For 1 month, she has become short of breath and light-headed when bending forward to tie her shoes. Two weeks ago, she had weakness of her right hand and slurred speech for 10 minutes. Temperature is 37.9°C (100.2°F), pulse is 92/min, respirations are 16/min, and blood pressure is 112/70 mm Hg. At the apex, a low-pitched early diastolic sound changes in loudness when she sits up. Hemoglobin concentration is 10.8 g/dL, and erythrocyte sedimentation rate is 62 mm/h. Three sets of blood cultures grow no organisms. Echocardiography shows a 4-cm mobile mass in the left atrium. A gross photograph of an opened heart with a mass of the same type is shown. Microscopic examination of the mass is most likely to show which of the following?",
     options: [
       { label: "A", text: "Fibrin and platelets with colonies of bacteria" },
       { label: "B", text: "Layered fibrin, platelets, and erythrocytes" },
@@ -10214,7 +10208,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Striated cells with glycogen-filled vacuoles" }
     ],
     answer: "D",
-    media: { src: "img/q661-specimen.jpg", alt: "Photograph of a surgical specimen." }
+    media: { src: "img/q661-atrial-specimen.jpg", alt: "In the opened heart, a glistening mass protrudes from the upper chamber. Its uneven surface has multiple rounded and fingerlike projections." }
   },
   {
     id: "q662",
@@ -10252,7 +10246,7 @@ window.STEP1_QUESTIONS = [
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["histology-cell-biology", "genetics", "pathology"],
-    stem: "A 28-year-old man comes to the office because he and his wife have been unable to conceive for 2 years. He has had a daily cough that produces sputum all his life, has several \"sinus infections\" a year, and had tubes placed in both ears twice as a child. He has never smoked. Pulse is 76/min, and respirations are 14/min. There are crackles at both lung bases. Heart sounds are loudest to the right of the sternum, and the liver edge is felt beneath the left costal margin. Sweat chloride concentration is 22 mmol/L. Semen analysis shows a normal number of sperm, none of which are motile. CT scan of the chest shows dilated, thick-walled bronchi in both lower lobes. Drawings made from electron micrographs of cross sections of a nasal cilium from a healthy person and from this patient are shown. The structures that are missing from this patient's cilia are composed of which of the following proteins?",
+    stem: "A 28-year-old man comes to the office because he and his wife have been unable to conceive for 2 years. He has had a daily cough that produces sputum all his life, has several \"sinus infections\" a year, and had tubes placed in both ears twice as a child. He has never smoked. Pulse is 76/min, and respirations are 14/min. There are crackles at both lung bases. Heart sounds are loudest to the right of the sternum, and the liver edge is felt beneath the left costal margin. Sweat chloride concentration is 22 mmol/L. Semen analysis shows a normal number of sperm, none of which are motile. CT scan of the chest shows dilated, thick-walled bronchi in both lower lobes. Two cross-sectional models of the axoneme are shown. Model B reproduces a defect that can account for this patient’s findings. Which protein normally forms the projections present in model A and absent from model B?",
     options: [
       { label: "A", text: "Actin" },
       { label: "B", text: "Dynein" },
@@ -10261,7 +10255,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Tubulin" }
     ],
     answer: "B",
-    media: { src: "img/q664-cilium-sections.svg", alt: "Two drawn cross sections of a cilium, one labeled as from a healthy person and one labeled as from the patient." }
+    media: { src: "img/q664-axoneme-models.svg", alt: "Each model has nine outer pairs of circles surrounding two central circles. In A, two short curved projections emerge from one member of each outer pair toward the adjacent pair. B lacks these projections." }
   },
   {
     id: "q665",
@@ -10427,7 +10421,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Phyllodes tumor" }
     ],
     answer: "A",
-    media: { src: "img/q675-photomicrograph.jpg", alt: "Photomicrograph of a biopsy specimen of breast tissue stained with hematoxylin and eosin." }
+    media: { src: "img/q675-photomicrograph.jpg", alt: "In a field of finely textured pale pink tissue, several dark-rimmed spaces near the left edge vary from rounded openings to long, narrow slits." }
   },
   {
     id: "q676",
@@ -10443,7 +10437,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Skipping of an exon during splicing" }
     ],
     answer: "D",
-    media: { src: "img/q676-dna-blot.svg", alt: "A drawn Southern blot with a lane of size markers and three lanes labeled Father, Mother, and Patient, set against a scale of fragment size in kilobases." }
+    media: { src: "img/q676-dna-blot.svg", alt: "The father has a narrow band at about 2.8 kb. The mother has two narrow bands, at about 2.8 and 3.3 kb. The patient has one broad band centered near 6 kb. Larger fragments lie higher on the blot." }
   },
   {
     id: "q677",
@@ -10609,7 +10603,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Tissue factor pathway inhibitor" }
     ],
     answer: "A",
-    media: { src: "img/q687-heparin-response.svg", alt: "Graph of residual thrombin activity versus heparin concentration in the patient’s plasma, with and without an added protein." }
+    media: { src: "img/q687-heparin-response.svg", alt: "At heparin concentrations of 0, 0.5, and 1 U/mL, residual thrombin activity without added protein is approximately 100%, 66%, and 43%. With added protein it is approximately 100%, 20%, and 4% at the same concentrations." }
   },
   {
     id: "q688",
@@ -10715,7 +10709,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Subretinal blood beneath the macula" }
     ],
     answer: "E",
-    media: { src: "img/q694-vision-grid.svg", alt: "Two grids representing the patient’s perception when each eye is tested separately." }
+    media: { src: "img/q694-vision-grid.svg", alt: "A central fixation dot is visible in both grids. With the left eye the horizontal and vertical lines are straight and evenly spaced throughout. With the right eye the lines bow and the squares become uneven close to the fixation dot. The peripheral grid remains straight." }
   },
   {
     id: "q695",
@@ -10746,7 +10740,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Opening of inositol trisphosphate receptors" }
     ],
     answer: "D",
-    media: { src: "img/q696-calcium.svg", alt: "Four traces show the cytosolic calcium response to direct electrical stimulation in two isolated muscle cells before and after a change of solution." }
+    media: { src: "img/q696-calcium.svg", alt: "Each panel marks the time of an electrical stimulus. With calcium in solution, cytosolic calcium rises sharply and declines toward baseline in both X and Y. In calcium-free solution X shows a similar transient, while Y stays at its starting level throughout." }
   },
   {
     id: "q697",
@@ -10791,7 +10785,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Suppression of the sinus node pacemaker current" }
     ],
     answer: "D",
-    media: { src: "img/q699-rate-response.svg", alt: "Paired measurements of QRS duration are plotted against heart rate during exercise before and during treatment." }
+    media: { src: "img/q699-rate-response.svg", alt: "At 60, 80, 100, 120, and 140 beats/min, QRS durations before treatment are 91, 92, 91, 92, and 92 ms. During treatment they are 99, 103, 110, 118, and 130 ms at the same heart rates." }
   },
   {
     id: "q700",
@@ -10807,7 +10801,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Increased, Increased", cells: ["Increased", "Increased"] }
     ],
     answer: "B",
-    media: { src: "img/q700-heart-sounds.svg", alt: "Two sound recordings made at the cardiac apex are displayed on a common scale aligned at the first and second heart sounds." }
+    media: { src: "img/q700-heart-sounds.svg", alt: "Apical sound recordings aligned at S1 and S2. In X, a brief sharp sound occurs a little more than halfway from S1 to S2. In Y, it occurs about a quarter of the way from S1 to S2. In both rows, lower-amplitude vibrations begin immediately after the sharp sound, grow louder, and continue to S2." }
   },
   {
     id: "q701",
@@ -11064,7 +11058,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Slower hydrolysis of GTP" }
     ],
     answer: "E",
-    media: { src: "img/q717-time-course.svg", alt: "Two time courses show the percentage of normal and tumor-derived protein carrying GTP." }
+    media: { src: "img/q717-time-course.svg", alt: "At 0, 2, 4, and 8 minutes, about 100%, 38%, 15%, and 2% of normal protein still has GTP bound. For the tumor-derived protein about 100%, 91%, 84%, and 70% remains bound at those times." }
   },
   {
     id: "q718",
@@ -11127,7 +11121,7 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "Positive, Undetermined", cells: ["Positive", "Undetermined"] }
     ],
     answer: "C",
-    media: { src: "img/q721-county-survey.svg", alt: "Scatter plot of two survey percentages across 12 counties." }
+    media: { src: "img/q721-county-survey.svg", alt: "Each point represents one county. The pairs give percent of adults walking to work followed by percent of adults with hypertension. The twelve pairs are (8, 34), (11, 29), (15, 32), (19, 25), (24, 30), (29, 22), (33, 23), (36, 17), (42, 20), (46, 14), (51, 17), and (55, 10)." }
   },
   {
     id: "q722",
@@ -11204,7 +11198,7 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "Von Willebrand factor receptor GPIb" }
     ],
     answer: "C",
-    media: { src: "img/q726-platelet-traces.svg", alt: "Platelet light-transmission recordings are shown for the patient and a control after addition of three different reagents." }
+    media: { src: "img/q726-platelet-traces.svg", alt: "Vertical position represents light transmission. Following addition of ADP, collagen, or ristocetin, each control trace rises from baseline to a plateau. In the patient the ADP and collagen traces remain flat, while the ristocetin trace rises to a plateau similar to the control." }
   },
   {
     id: "q727",
@@ -11235,7 +11229,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "E" }
     ],
     answer: "A",
-    media: { src: "img/q728-splenic-section.svg", alt: "Schematic section of the spleen with five lettered regions and a central arteriole identified by a separate leader." }
+    media: { src: "img/q728-splenic-section.svg", alt: "A points to the shaded area immediately around the labeled arteriole. B marks the pale outer rim of the large oval containing that arteriole and a round nodule. C is at the pale center of the nodule. D lies outside the oval among slitlike sinusoids. E is in the thin band along the surface of the section." }
   },
   {
     id: "q729",
@@ -11332,7 +11326,7 @@ window.STEP1_QUESTIONS = [
     system: "msk-skin",
     competency: "medical-knowledge",
     disciplines: ["pathology", "histology-cell-biology"],
-    stem: "A 37-year-old woman comes to the office because of increasing pain in her left knee when she stands. The area just above the knee is swollen and tender. A drawing of the distal femoral lesion on x-ray is shown. Which of the following findings is most likely on biopsy of this lesion?",
+    stem: "A 36-year-old woman has several months of pain and swelling at the base of her left ring finger. A radiograph is shown. At surgery, a soft reddish-brown lesion occupies the expanded end of the fourth metacarpal. No cartilaginous nodules are found. Which of the following findings is most likely on biopsy?",
     options: [
       { label: "A", text: "Atypical cells laying down osteoid" },
       { label: "B", text: "Cartilage covering a bony outgrowth" },
@@ -11341,7 +11335,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Sheets of small round blue cells" }
     ],
     answer: "D",
-    media: { src: "img/q735-femoral-lesion.svg", alt: "Frontal schematic of the distal femur. The eccentric lucent, internally septated lesion nearly abuts the articular surface of one condyle. There is no periosteal elevation or external bony projection." }
+    media: { src: "img/q735-hand-radiograph.jpg", alt: "Frontal radiograph of the hand. The head of the fourth metacarpal is expanded by an eccentric lucency extending just below its joint surface. The peripheral cortex is thin; the neighboring joint space is preserved." }
   },
   {
     id: "q736",
@@ -11423,7 +11417,7 @@ window.STEP1_QUESTIONS = [
     system: "cardiovascular",
     competency: "medical-knowledge",
     disciplines: ["physiology", "gross-anatomy-embryology"],
-    stem: "A 72-year-old woman comes to the clinic because of palpitations and lightheadedness. Blood pressure is 118/72 mm Hg. A lead II rhythm strip is shown. Which of the following mechanisms most likely sustains the atrial rhythm?",
+    stem: "A 72-year-old woman comes to the clinic because of palpitations and lightheadedness. Blood pressure is 118/72 mm Hg. A tracing illustrating the rhythm in lead II is shown. Which of the following mechanisms most likely sustains the atrial rhythm?",
     options: [
       { label: "A", text: "Automatic firing of an ectopic atrial focus" },
       { label: "B", text: "Conduction around multiple shifting atrial circuits" },
@@ -11494,7 +11488,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Decreased, Decreased", cells: ["Decreased", "Decreased"] }
     ],
     answer: "A",
-    media: { src: "img/q745-gas-content.svg", alt: "Two curves, R and S, plot total carbon dioxide content against carbon dioxide tension in matched blood samples." }
+    media: { src: "img/q745-gas-content.svg", alt: "At carbon dioxide tensions of 30, 50, and 70 mm Hg, total CO₂ content in sample R is about 44, 53, and 61 mL/dL. For sample S at those same tensions it is about 40, 50, and 57 mL/dL." }
   },
   {
     id: "q746",
@@ -11600,7 +11594,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Tortuous glands with luminal secretions" }
     ],
     answer: "D",
-    media: { src: "img/q752-ovarian-hormones.svg", alt: "Estradiol and progesterone concentrations are plotted against time during one cycle; a shaded interval marks the biopsy window." }
+    media: { src: "img/q752-ovarian-hormones.svg", alt: "The shaded biopsy window spans days 1 to 4 after the first sample. On those four days, estradiol is 56%, 58%, 60%, and 57% of its peak. Progesterone is 90%, 97%, 100%, and 98% of its own peak. By day 10 both are low. Estradiol next peaks on day 19, when progesterone is at 4% of its peak." }
   },
   {
     id: "q753",
@@ -11693,7 +11687,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Ubiquitination of cytosolic proteins" }
     ],
     answer: "B",
-    media: { src: "img/q758-enzyme-distribution.svg", alt: "Activities of three hydrolases inside fibroblasts and in their culture medium." }
+    media: { src: "img/q758-enzyme-distribution.svg", alt: "Activity in units per culture. Inside cells, enzymes I, II, and III measure 100, 100, and 100 in the control and 16, 12, and 20 in the patient. In culture medium, the same enzymes measure 8, 7, and 10 in the control and 89, 92, and 86 in the patient." }
   },
   {
     id: "q759",
@@ -11724,7 +11718,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Trial E" }
     ],
     answer: "B",
-    media: { src: "img/q760-trial-estimates.svg", alt: "Five risk-difference estimates and their 95% confidence intervals." }
+    media: { src: "img/q760-trial-estimates.svg", alt: "Failure-rate difference, shorter minus standard treatment, in percentage points with 95% intervals. Trial A is −4.5 (−7 to −2), B −1.5 (−5 to 2), C 2 (−2 to 6), D 4 (1 to 7), and E 8 (6 to 10). Vertical guides mark zero and +4 percentage points." }
   },
   {
     id: "q761",
@@ -12586,7 +12580,7 @@ window.STEP1_QUESTIONS = [
     system: "msk-skin",
     competency: "medical-knowledge",
     disciplines: ["pathology", "histology-cell-biology"],
-    stem: "A 15-year-old boy is brought to the office because of a hard lump above his right knee. He first noticed it while pulling on his soccer socks six months ago. It grew slightly as he got taller but has never hurt. He plays a full match without difficulty. Examination shows a fixed prominence on the inner aspect of the distal thigh, several centimeters above the joint line. The overlying skin and range of knee motion are normal. A drawing of the coronal CT findings is shown. Which of the following tissues would be expected immediately beneath the fibrous covering at the growing tip of this lesion?",
+    stem: "A 15-year-old boy is brought to the office because of a hard lump above his right knee. He first noticed it while pulling on his soccer socks six months ago. It grew slightly as he got taller but has never hurt. He plays a full match without difficulty. Examination shows a fixed prominence on the inner aspect of the distal thigh, several centimeters above the joint line. The overlying skin and range of knee motion are normal. Radiographs show a stalk projecting away from the knee. The cortex and marrow of the femoral metaphysis continue into the stalk. Which of the following tissues would be expected immediately beneath the fibrous covering at the growing tip of this lesion?",
     options: [
       { label: "A", text: "Elastic cartilage" },
       { label: "B", text: "Fibrocartilage" },
@@ -12594,8 +12588,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Hyaline cartilage" },
       { label: "E", text: "Woven bone" }
     ],
-    answer: "D",
-    media: { src: "img/q817-distal-femur.svg", alt: "Coronal CT schematic of the distal femur. A stalk on the medial metaphysis points away from the knee. The thin cortical outlines and central trabecular space of the stalk join those of the parent bone without an intervening cortex." }
+    answer: "D"
   },
   {
     id: "q818",
@@ -12617,7 +12610,7 @@ window.STEP1_QUESTIONS = [
     system: "cardiovascular",
     competency: "patient-care-diagnosis",
     disciplines: ["physiology"],
-    stem: "A 56-year-old woman comes to the office for an assessment before elective knee replacement. She swims laps three times a week without chest pain or shortness of breath. Her only medication is acetaminophen for knee pain. Her pulse is 72/min and regular. The heart sounds are normal, and there is no peripheral edema. Two simultaneous leads from a routine preoperative ECG are shown. Each QRS complex has a duration of 140 milliseconds. The PR interval is within the reference range. Which of the following best describes the conduction pattern?",
+    stem: "A 56-year-old woman comes to the office for an assessment before elective knee replacement. She swims laps three times a week without chest pain or shortness of breath. Her only medication is acetaminophen for knee pain. Her pulse is 72/min and regular. The heart sounds are normal, and there is no peripheral edema. Representative tracings of two simultaneous leads on her preoperative ECG are shown. Each QRS complex has a duration of 140 milliseconds. The PR interval is within the reference range. Which of the following best describes the conduction pattern?",
     options: [
       { label: "A", text: "Left bundle branch block" },
       { label: "B", text: "Nonspecific intraventricular conduction delay" },
@@ -13287,7 +13280,12 @@ window.STEP1_QUESTIONS = [
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["physiology"],
-    stem: "During general anesthesia, a 54-year-old woman receives positive-pressure ventilation with a tidal volume of 600 mL. Her respiratory muscles are relaxed. A balloon in the esophagus measures the change in pleural pressure. The figure shows the airway and esophageal pressures during pauses when airflow is zero, first at the end of expiration and then at the end of inspiration. Which of the following is the best estimate of static lung compliance, in mL/cm H₂O?",
+    stem: "During general anesthesia, a 54-year-old woman receives positive-pressure ventilation with a tidal volume of 600 mL. Her respiratory muscles are relaxed. A balloon in the esophagus measures the change in pleural pressure. The table shows the airway and esophageal pressures during pauses when airflow is zero, first at the end of expiration and then at the end of inspiration.\n\nPressures during a no-flow pause\nTime | Airway pressure (cm H₂O) | Esophageal pressure (cm H₂O)\nEnd expiration | 8 | 4\nEnd inspiration | 28 | 9\n\nWhich of the following is the best estimate of static lung compliance, in mL/cm H₂O?",
+    stemBlocks: [
+      {"type":"paragraph","text":"During general anesthesia, a 54-year-old woman receives positive-pressure ventilation with a tidal volume of 600 mL. Her respiratory muscles are relaxed. A balloon in the esophagus measures the change in pleural pressure. The table shows the airway and esophageal pressures during pauses when airflow is zero, first at the end of expiration and then at the end of inspiration."},
+      {"type":"table","caption":"Pressures during a no-flow pause","headers":["Time","Airway pressure (cm H₂O)","Esophageal pressure (cm H₂O)"],"rowHeaders":true,"rows":[["End expiration","8","4"],["End inspiration","28","9"]]},
+      {"type":"paragraph","text":"Which of the following is the best estimate of static lung compliance, in mL/cm H₂O?"}
+    ],
     options: [
       { label: "A", text: "30" },
       { label: "B", text: "32" },
@@ -13295,8 +13293,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "67" },
       { label: "E", text: "120" }
     ],
-    answer: "C",
-    media: { src: "img/q863-respiratory-pressures.svg", alt: "Paired bars at two zero-flow pauses. At end expiration, airway pressure is 8 and esophageal pressure is 4 cm H₂O. At end inspiration, airway pressure is 28 and esophageal pressure is 9 cm H₂O." }
+    answer: "C"
   },
   {
     id: "q864",
@@ -13455,7 +13452,7 @@ window.STEP1_QUESTIONS = [
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
     disciplines: ["pathology", "physiology"],
-    stem: "A 49-year-old woman comes to the office because of three months of palpitations and difficulty tolerating warm rooms. She has lost 4 kg (9 lb) despite eating more than usual. Her pulse is 108/min, and a fine tremor is present when she holds her arms outstretched. Serum free thyroxine concentration is increased, and serum thyroid-stimulating hormone concentration is below the limit of detection. An anterior thyroid radioiodine scan is shown. Which of the following mechanisms most likely accounts for the distribution of tracer in this patient?",
+    stem: "A 49-year-old woman comes to the office because of three months of palpitations and difficulty tolerating warm rooms. She has lost 4 kg (9 lb) despite eating more than usual. Her pulse is 108/min, and a fine tremor is present when she holds her arms outstretched. Serum free thyroxine concentration is increased, and serum thyroid-stimulating hormone concentration is below the limit of detection. A radioiodine scan shows intense focal uptake at the lower pole of the left lobe and little uptake throughout the rest of the gland. Which of the following mechanisms most likely accounts for the distribution of tracer in this patient?",
     options: [
       { label: "A", text: "Antibody-mediated stimulation of the entire gland" },
       { label: "B", text: "Autonomous hormone synthesis by a clone of follicular cells" },
@@ -13463,8 +13460,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Production of thyroid hormone by ectopic thyroid tissue" },
       { label: "E", text: "Suppression of the gland by ingested thyroid hormone" }
     ],
-    answer: "B",
-    media: { src: "img/q874-tracer-distribution.svg", alt: "On the anterior view, tracer activity is intense in one round area in the left lobe and faint throughout the remaining thyroid." }
+    answer: "B"
   },
   {
     id: "q875",
@@ -13851,7 +13847,7 @@ window.STEP1_QUESTIONS = [
     system: "cardiovascular",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "A 77-year-old man is brought to the emergency department after briefly losing consciousness while carrying groceries. He regained consciousness before the ambulance arrived. His blood pressure is 106/66 mm Hg. He is alert and has no chest pain. His lungs are clear and he has no peripheral edema. A lead II tracing obtained during cardiac monitoring is shown. While this rhythm persists, which of the following findings is most likely on examination of the jugular venous pulse?",
+    stem: "A 77-year-old man is brought to the emergency department after briefly losing consciousness while carrying groceries. He regained consciousness before the ambulance arrived. His blood pressure is 106/66 mm Hg. He is alert and has no chest pain. His lungs are clear and he has no peripheral edema. A tracing illustrating the lead II rhythm during monitoring is shown. While this rhythm persists, which of the following findings is most likely on examination of the jugular venous pulse?",
     options: [
       { label: "A", text: "Absent a waves" },
       { label: "B", text: "Blunted y descents" },
@@ -13938,7 +13934,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Reduction of the gas volume at quiet end-expiration" }
     ],
     answer: "C",
-    media: { src: "img/q905-volume-measurements.svg", alt: "End-expiratory gas volume by helium dilution and CT is 3.0 L by both methods in the healthy volunteer and 3.7 versus 5.1 L in the patient." }
+    media: { src: "img/q905-volume-measurements-series.svg", alt: "End-expiratory gas volume by helium dilution and CT is 3.0 L by both methods in the healthy volunteer and 3.7 versus 5.1 L in the patient." }
   },
   {
     id: "q906",
@@ -14431,7 +14427,7 @@ window.STEP1_QUESTIONS = [
     system: "msk-skin",
     competency: "patient-care-diagnosis",
     disciplines: ["gross-anatomy-embryology", "pathology"],
-    stem: "A 13-year-old girl twists her ankle while landing from a volleyball jump. She has swelling above the ankle and cannot bear weight. The foot is warm, with intact pulses and sensation. Multiplanar CT confirms a single fracture line in the distal tibia. Its entire course is shown in the coronal schematic. Which Salter-Harris type best describes this injury?",
+    stem: "A 13-year-old girl twists her ankle while landing from a volleyball jump. She has swelling above the ankle and cannot bear weight. The foot is warm, with intact pulses and sensation. CT shows an intra-articular fracture of the distal tibia. The metaphyseal cortex is intact. The fracture pattern is shown in a coronal diagram of the distal tibia. Which Salter-Harris type best describes this injury?",
     options: [
       { label: "A", text: "Type I" },
       { label: "B", text: "Type II" },
@@ -14440,7 +14436,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Type V" }
     ],
     answer: "C",
-    media: { src: "img/q938-distal-tibia.svg", alt: "Coronal schematic showing the entire fracture identified on multiplanar CT of the distal tibia. The open growth plate is drawn as a horizontal shaded band. A fracture line crosses from the ankle joint surface up through the epiphysis, turns along the growth plate, and exits laterally at that level. The bone above the growth plate is intact." }
+    media: { src: "img/q938-distal-tibia.svg", alt: "Diagram of the lower tibia. A line starts at the joint, crosses the bone below the shaded growth plate, and turns along the plate to the outer cortex. The bone above the plate is continuous." }
   },
   {
     id: "q939",
@@ -14538,7 +14534,7 @@ window.STEP1_QUESTIONS = [
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["physiology"],
-    stem: "A volunteer with normal kidney function participates in a study of renal blood flow. An inert marker remains in plasma and does not enter erythrocytes. The kidneys neither make nor destroy it. During a steady infusion, the urine from both kidneys contains a total of 36 mg of marker per minute. Simultaneous plasma concentrations in the renal arterial and venous blood are shown. The hematocrit is 40%. Which of the following values is closest to the total blood flow through both kidneys?",
+    stem: "A volunteer with normal kidney function participates in a study of renal blood flow. An inert marker remains in plasma and does not enter erythrocytes. The kidneys neither make nor destroy it. During a steady infusion, the urine from both kidneys contains a total of 36 mg of marker per minute. Simultaneous concentrations of the marker are 80 mg/L in renal arterial plasma and 20 mg/L in renal venous plasma. The hematocrit is 40%. Which of the following values is closest to the total blood flow through both kidneys?",
     options: [
       { label: "A", text: "450 mL/min" },
       { label: "B", text: "600 mL/min" },
@@ -14546,8 +14542,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "900 mL/min" },
       { label: "E", text: "1000 mL/min" }
     ],
-    answer: "E",
-    media: { src: "img/q945-marker-concentrations.svg", alt: "The arterial plasma contains 80 mg/L of marker and the renal venous plasma contains 20 mg/L." }
+    answer: "E"
   },
   {
     id: "q946",
@@ -14736,7 +14731,12 @@ window.STEP1_QUESTIONS = [
     system: "multisystem",
     competency: "medical-knowledge",
     disciplines: ["pharmacology", "biochemistry"],
-    stem: "An investigator measures initial reaction rates of a purified enzyme with and without a fixed concentration of a new drug. At very high substrate concentrations the rate approaches 100 units/min without the drug and 50 units/min with it. The enzyme concentration is unchanged. Additional measurements are shown:\n\nRate at 0.5 mmol/L substrate: 20 units/min without drug, 17 with drug\nRate at 1 mmol/L substrate: 33 units/min without drug, 25 with drug\nRate at 2 mmol/L substrate: 50 units/min without drug, 33 with drug\n\nWhich of the following changes in apparent kinetic parameters occurred when the drug was added?",
+    stem: "An investigator measures initial reaction rates of a purified enzyme with and without a fixed concentration of a new drug. At very high substrate concentrations the rate approaches 100 units/min without the drug and 50 units/min with it. The enzyme concentration is unchanged. Additional measurements are shown:\n\nInitial reaction rates\nSubstrate concentration (mmol/L) | Without drug (units/min) | With drug (units/min)\n0.5 | 20 | 17\n1 | 33 | 25\n2 | 50 | 33\n\nWhich of the following changes in apparent kinetic parameters occurred when the drug was added?",
+    stemBlocks: [
+      {"type":"paragraph","text":"An investigator measures initial reaction rates of a purified enzyme with and without a fixed concentration of a new drug. At very high substrate concentrations the rate approaches 100 units/min without the drug and 50 units/min with it. The enzyme concentration is unchanged. Additional measurements are shown:"},
+      {"type":"table","caption":"Initial reaction rates","headers":["Substrate concentration (mmol/L)","Without drug (units/min)","With drug (units/min)"],"rowHeaders":true,"rows":[["0.5","20","17"],["1","33","25"],["2","50","33"]]},
+      {"type":"paragraph","text":"Which of the following changes in apparent kinetic parameters occurred when the drug was added?"}
+    ],
     optionHeaders: ["Maximum Velocity", "Michaelis Constant"],
     options: [
       { label: "A", text: "Decreased, Decreased", cells: ["Decreased", "Decreased"] },
@@ -15863,15 +15863,14 @@ window.STEP1_QUESTIONS = [
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
     disciplines: ["pathology"],
-    stem: "Two patients undergo excision of solitary thyroid nodules after fine-needle aspiration shows a follicular growth pattern. Both excisions show follicles lined by uniform cells, and neither has the characteristic nuclei of papillary thyroid carcinoma. The figure shows representative sections perpendicular to each nodule’s capsule. The remaining sections show no vascular invasion or additional suspicious foci. Based on the relationship between each tumor and its capsule, which nodule meets a histologic criterion for follicular carcinoma?",
+    stem: "Two patients undergo lobectomy after fine-needle aspiration of a solitary thyroid nodule shows a follicular growth pattern. Both excisions contain uniform follicles bounded by a fibrous capsule. In nodule A, a rounded bud of follicles extends into the inner half of the capsule, with intact fibrous tissue separating it from normal thyroid. In nodule B, serial sections show a continuous tongue of follicles through the capsule and into adjacent thyroid. Neither nodule shows vascular invasion or papillary-type nuclei. Which nodule meets a histologic criterion for follicular carcinoma?",
     options: [
       { label: "A", text: "Both nodules" },
       { label: "B", text: "Neither nodule" },
       { label: "C", text: "Nodule A only" },
       { label: "D", text: "Nodule B only" }
     ],
-    answer: "D",
-    media: { src: "img/q1032-nodule-margins.svg", alt: "In section A a tongue continuous with the tumor enters but does not cross the capsule. In section B a tongue continuous with the tumor traverses the full capsule and extends into surrounding thyroid." }
+    answer: "D"
   },
   {
     id: "q1033",
@@ -15953,7 +15952,12 @@ window.STEP1_QUESTIONS = [
     system: "multisystem",
     competency: "medical-knowledge",
     disciplines: ["pharmacology", "physiology"],
-    stem: "A 39-year-old man taking oral phenytoin is enrolled in a study of its pharmacokinetics. Three successive dosage regimens are each continued until steady state. The dosing interval, oral bioavailability, plasma albumin concentration, and other medications are unchanged. The study measures the average plasma concentration over each dosing interval. Results are shown below.\n\nRegimen 1: 240 mg/day, 6 mg/L\nRegimen 2: 300 mg/day, 12 mg/L\nRegimen 3: 330 mg/day, 22 mg/L\n\nWhich change in drug handling best accounts for the disproportionate concentration increase?",
+    stem: "A 39-year-old man taking oral phenytoin is enrolled in a study of its pharmacokinetics. Three successive dosage regimens are each continued until steady state. The dosing interval, oral bioavailability, plasma albumin concentration, and other medications are unchanged. The study measures the average plasma concentration over each dosing interval. Results are shown below.\n\nSteady-state phenytoin measurements\nRegimen | Daily dose (mg/day) | Average plasma concentration (mg/L)\n1 | 240 | 6\n2 | 300 | 12\n3 | 330 | 22\n\nWhich change in drug handling best accounts for the disproportionate concentration increase?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A 39-year-old man taking oral phenytoin is enrolled in a study of its pharmacokinetics. Three successive dosage regimens are each continued until steady state. The dosing interval, oral bioavailability, plasma albumin concentration, and other medications are unchanged. The study measures the average plasma concentration over each dosing interval. Results are shown below."},
+      {"type":"table","caption":"Steady-state phenytoin measurements","headers":["Regimen","Daily dose (mg/day)","Average plasma concentration (mg/L)"],"rowHeaders":true,"rows":[["1","240","6"],["2","300","12"],["3","330","22"]]},
+      {"type":"paragraph","text":"Which change in drug handling best accounts for the disproportionate concentration increase?"}
+    ],
     options: [
       { label: "A", text: "Apparent clearance decreases as metabolic capacity is approached" },
       { label: "B", text: "Apparent clearance increases as previously unused enzymes are recruited" },
@@ -16212,7 +16216,7 @@ window.STEP1_QUESTIONS = [
     system: "msk-skin",
     competency: "medical-knowledge",
     disciplines: ["pathology", "biochemistry"],
-    stem: "A 39-year-old woman comes to the office after her left knee became swollen and painful overnight. An aspirate from the joint is examined by compensated polarized light microscopy; the figure shows the crystal shapes. In a separate rotation measurement with a calibrated compensator, the laboratory reports weak positive birefringence. This is her second such attack. Between attacks she can move the knee normally. In her twenties she twice developed a fracture through a metatarsal during ordinary walking. Each fracture took several months to unite despite adequate calcium and vitamin D intake. Her mother has also had fractures of both feet. She lost several primary teeth before starting kindergarten, without trauma or cavities. She has never taken glucocorticoids or medication for osteoporosis. Which of the following findings between attacks would most strongly support one inherited disorder that explains both her skeletal history and the current arthritis?",
+    stem: "A 39-year-old woman comes to the office after her left knee became swollen and painful overnight. Knee aspiration yields short crystals with weak positive birefringence on compensated polarized microscopy. Crystals of the same type in tissue adjacent to a metatarsal joint are shown in the photomicrograph. This is her second such attack. Between attacks she can move the knee normally. In her twenties she twice developed a fracture through a metatarsal during ordinary walking. Each fracture took several months to unite despite adequate calcium and vitamin D intake. Her mother has also had fractures of both feet. She lost several primary teeth before starting kindergarten, without trauma or cavities. She has never taken glucocorticoids or medication for osteoporosis. Which of the following findings between attacks would most strongly support one inherited disorder that explains both her skeletal history and the current arthritis?",
     options: [
       { label: "A", text: "Decreased serum alkaline phosphatase activity" },
       { label: "B", text: "Decreased serum magnesium concentration" },
@@ -16221,7 +16225,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Increased serum uric acid concentration" }
     ],
     answer: "A",
-    media: { src: "img/q1055-joint-aspirate.jpg", alt: "Compensated polarized microscopy of joint fluid shows colored short rods and rhomboid crystals. A horizontal double arrow marks the polarized light axis." }
+    media: { src: "img/q1055-joint-aspirate.jpg", alt: "Polarized-light micrograph of periarticular tissue. Short yellow and blue rods and rhomboids lie among the surrounding pink material. A double arrow marks the light axis." }
   },
   {
     id: "q1056",
@@ -16971,7 +16975,7 @@ window.STEP1_QUESTIONS = [
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["gross-anatomy-embryology", "pathology"],
-    stem: "A 35-year-old man strikes his right flank against a railing when he falls from a ladder. He remains hemodynamically stable but develops hematuria. The figure shows a transverse section through the right kidney based on his CT scan. The shaded collection extends around the renal surface with some intervening fat. The kidney retains its contour, and the collecting system contains excreted contrast without extravasation. Which compartment contains the shaded collection?",
+    stem: "A 35-year-old man strikes his right flank against a railing when he falls from a ladder. He remains hemodynamically stable but develops hematuria. CT shows hemorrhage tracking in the fat around the right kidney without flattening its surface. The diagram shows the corresponding compartment in a transverse anatomical model. The kidney retains its contour, and the collecting system contains excreted contrast without extravasation. Which compartment contains the shaded collection?",
     options: [
       { label: "A", text: "Anterior pararenal space" },
       { label: "B", text: "Perinephric space" },
@@ -17459,15 +17463,14 @@ window.STEP1_QUESTIONS = [
     system: "msk-skin",
     competency: "medical-knowledge",
     disciplines: ["gross-anatomy-embryology", "pathology"],
-    stem: "A 28-year-old man jammed his ring finger against a basketball three weeks ago. The swelling has subsided, but the finger no longer straightens normally. Radiographs show no fracture or joint dislocation. The resting positions of the injured finger and the corresponding uninjured finger are shown in the diagram. He can flex the fingertip against resistance. Which of the following structures was most likely disrupted at the time of injury?",
+    stem: "A 28-year-old man jammed his ring finger against a basketball three weeks ago. The swelling has subsided, but the finger no longer straightens normally. Radiographs show no fracture or joint dislocation. At rest the proximal interphalangeal joint is flexed and the distal interphalangeal joint is hyperextended. He cannot fully extend the proximal interphalangeal joint against resistance. He can flex the fingertip against resistance. Which of the following structures was most likely disrupted at the time of injury?",
     options: [
       { label: "A", text: "Central slip of the extensor apparatus" },
       { label: "B", text: "Flexor digitorum profundus insertion" },
       { label: "C", text: "Flexor digitorum superficialis insertion" },
       { label: "D", text: "Terminal extensor tendon at the distal phalanx" }
     ],
-    answer: "A",
-    media: { src: "img/q1137-digit-posture.svg", alt: "Side views show a straight reference finger. In the injured finger the middle phalanx bends toward the palm relative to the proximal phalanx. The distal phalanx bends back toward the dorsal side relative to the middle phalanx." }
+    answer: "A"
   },
   {
     id: "q1138",
@@ -17702,7 +17705,12 @@ window.STEP1_QUESTIONS = [
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "A 47-year-old man with persistent hypertension and low serum potassium has confirmed primary aldosteronism. CT shows small nodules in both adrenal glands. He undergoes bilateral adrenal venous sampling during cosyntropin stimulation. The nodules are similar in size, and the imaging team cannot determine which, if either, is hormonally active. The venous sample on one side appears more diluted by nonadrenal blood than the one on the other. Both samples meet the laboratory’s criteria for selective adrenal vein cannulation. The same aldosterone assay and the same cortisol assay are used on both sides. Results are shown below.\n\nLeft adrenal vein: Aldosterone 1200 ng/dL, cortisol 600 μg/dL\nRight adrenal vein: Aldosterone 800 ng/dL, cortisol 50 μg/dL\n\nThe laboratory regards a fourfold side-to-side difference in the dilution-corrected aldosterone measurement as evidence of unilateral secretion. Which interpretation is best supported?",
+    stem: "A 47-year-old man with persistent hypertension and low serum potassium has confirmed primary aldosteronism. CT shows small nodules in both adrenal glands. He undergoes bilateral adrenal venous sampling during cosyntropin stimulation. The nodules are similar in size, and the imaging team cannot determine which, if either, is hormonally active. The venous sample on one side appears more diluted by nonadrenal blood than the one on the other. Both samples meet the laboratory’s criteria for selective adrenal vein cannulation. The same aldosterone assay and the same cortisol assay are used on both sides. Results are shown below.\n\nAdrenal venous sampling\nAdrenal vein | Aldosterone (ng/dL) | Cortisol (µg/dL)\nLeft | 1,200 | 600\nRight | 800 | 50\n\nThe laboratory regards a fourfold side-to-side difference in the dilution-corrected aldosterone measurement as evidence of unilateral secretion. Which interpretation is best supported?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A 47-year-old man with persistent hypertension and low serum potassium has confirmed primary aldosteronism. CT shows small nodules in both adrenal glands. He undergoes bilateral adrenal venous sampling during cosyntropin stimulation. The nodules are similar in size, and the imaging team cannot determine which, if either, is hormonally active. The venous sample on one side appears more diluted by nonadrenal blood than the one on the other. Both samples meet the laboratory’s criteria for selective adrenal vein cannulation. The same aldosterone assay and the same cortisol assay are used on both sides. Results are shown below."},
+      {"type":"table","caption":"Adrenal venous sampling","headers":["Adrenal vein","Aldosterone (ng/dL)","Cortisol (µg/dL)"],"rowHeaders":true,"rows":[["Left","1,200","600"],["Right","800","50"]]},
+      {"type":"paragraph","text":"The laboratory regards a fourfold side-to-side difference in the dilution-corrected aldosterone measurement as evidence of unilateral secretion. Which interpretation is best supported?"}
+    ],
     options: [
       { label: "A", text: "Aldosterone secretion is bilateral without meaningful asymmetry" },
       { label: "B", text: "Left-sided secretion predominates after correction by a factor of 1.5" },
@@ -17777,7 +17785,12 @@ window.STEP1_QUESTIONS = [
     system: "multisystem",
     competency: "medical-knowledge",
     disciplines: ["genetics"],
-    stem: "A family participates in a linkage study. The father carries a sequence variant at one locus and has marker alleles of 180 and 192 bases at a nearby locus. Earlier testing established which marker was on each of his two homologs. The mother has no copy of the variant and has two 204-base marker alleles. The figure shows the paternal haplotypes and the combination inherited from him by each child. Which value is the observed recombination fraction between the variant locus and the marker?",
+    stem: "A family participates in a linkage study. The father carries a sequence variant at one locus and has marker alleles of 180 and 192 bases at a nearby locus. Earlier testing linked the variant to his 180-base marker and the usual allele to his 192-base marker. The mother has no copy of the variant and has two 204-base marker alleles. The paternal alleles inherited by each child are shown.\n\nPaternal alleles inherited by each child\nChild | Paternal variant | Paternal marker length (bases)\n1 | Present | 180\n2 | Absent | 192\n3 | Present | 180\n4 | Absent | 192\n5 | Present | 180\n6 | Absent | 180\n7 | Absent | 192\n8 | Present | 180\n\nWhich value is the observed recombination fraction between the variant locus and the marker?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A family participates in a linkage study. The father carries a sequence variant at one locus and has marker alleles of 180 and 192 bases at a nearby locus. Earlier testing linked the variant to his 180-base marker and the usual allele to his 192-base marker. The mother has no copy of the variant and has two 204-base marker alleles. The paternal alleles inherited by each child are shown."},
+      {"type":"table","caption":"Paternal alleles inherited by each child","headers":["Child","Paternal variant","Paternal marker length (bases)"],"rowHeaders":true,"rows":[["1","Present","180"],["2","Absent","192"],["3","Present","180"],["4","Absent","192"],["5","Present","180"],["6","Absent","180"],["7","Absent","192"],["8","Present","180"]]},
+      {"type":"paragraph","text":"Which value is the observed recombination fraction between the variant locus and the marker?"}
+    ],
     options: [
       { label: "A", text: "0%" },
       { label: "B", text: "12.5%" },
@@ -17785,8 +17798,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "37.5%" },
       { label: "E", text: "50%" }
     ],
-    answer: "B",
-    media: { src: "img/q1158-family-transmissions.svg", alt: "Paternal homologs pair variant with 180 and usual allele with 192. Children 1–8 inherited, respectively, variant/180, usual/192, variant/180, usual/192, variant/180, usual/180, usual/192, variant/180." }
+    answer: "B"
   },
   {
     id: "q1159",
@@ -18416,7 +18428,12 @@ window.STEP1_QUESTIONS = [
     system: "biostat-epi",
     competency: "practice-based-learning",
     disciplines: [],
-    stem: "A registry compares 30-day recovery after the same condition at two hospitals. Patients are classified before admission into one of two categories using the same prognostic score. The figure shows complete outcomes for consecutive admissions. A director compares all admissions together and concludes that recovery was more frequent at hospital B. Which interpretation of the stratified data is most accurate?",
+    stem: "A registry compares 30-day recovery after the same condition at two hospitals. Patients are classified before admission into one of two categories using the same prognostic score. The table shows complete outcomes for consecutive admissions. A director compares all admissions together and concludes that recovery was more frequent at hospital B.\n\nPatients recovered at 30 days / patients admitted\nPreadmission risk | Hospital A | Hospital B\nLower | 18 / 20 | 68 / 80\nHigher | 48 / 80 | 10 / 20\n\nWhich interpretation of the stratified data is most accurate?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A registry compares 30-day recovery after the same condition at two hospitals. Patients are classified before admission into one of two categories using the same prognostic score. The table shows complete outcomes for consecutive admissions. A director compares all admissions together and concludes that recovery was more frequent at hospital B."},
+      {"type":"table","caption":"Patients recovered at 30 days / patients admitted","headers":["Preadmission risk","Hospital A","Hospital B"],"rowHeaders":true,"rows":[["Lower","18 / 20","68 / 80"],["Higher","48 / 80","10 / 20"]]},
+      {"type":"paragraph","text":"Which interpretation of the stratified data is most accurate?"}
+    ],
     options: [
       { label: "A", text: "A higher recovery rate at B is present in each risk stratum" },
       { label: "B", text: "A larger higher-risk fraction at A reverses the crude comparison" },
@@ -18424,8 +18441,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Loss to follow-up explains the change in direction" },
       { label: "E", text: "The score separates groups with identical baseline chances of recovery" }
     ],
-    answer: "B",
-    media: { src: "img/q1200-patient-outcomes.svg", alt: "Lower-risk admissions: 18 of 20 patients recovered at hospital A and 68 of 80 at B. Higher-risk admissions: 48 of 80 recovered at A and 10 of 20 at B." }
+    answer: "B"
   },
   {
     id: "q1201",
@@ -18507,7 +18523,7 @@ window.STEP1_QUESTIONS = [
     system: "blood-immune",
     competency: "patient-care-diagnosis",
     disciplines: ["pathology", "genetics"],
-    stem: "A 20-year-old woman is evaluated for mild anemia noted at a routine visit. She recalls mild jaundice during childhood illnesses but has never required transfusion. Her mother and maternal grandfather have had similar blood counts for years. The spleen tip is palpable. Laboratory studies show:\n\nHemoglobin: 11.0 g/dL\nMean corpuscular volume: 89 fL\nReticulocytes: 4.8%\nFerritin: 73 ng/mL\nDirect antiglobulin test: Negative\n\nRepeat testing several weeks later shows similar values. A schematic of a representative field from her freshly prepared peripheral smear is shown beside a reference field. Which of the following is the most likely diagnosis?",
+    stem: "A 20-year-old woman is evaluated for mild anemia noted at a routine visit. She recalls mild jaundice during childhood illnesses but has never required transfusion. Her mother and maternal grandfather have had similar blood counts for years. The spleen tip is palpable. Laboratory studies show:\n\nHemoglobin: 11.0 g/dL\nMean corpuscular volume: 89 fL\nReticulocytes: 4.8%\nFerritin: 73 ng/mL\nDirect antiglobulin test: Negative\n\nRepeat testing several weeks later shows similar values. On two fresh peripheral smears, approximately two thirds of the red cells have the contour of the representative Wright-stained cell in the figure. Which of the following is the most likely diagnosis?",
     options: [
       { label: "A", text: "Autoimmune hemolytic anemia" },
       { label: "B", text: "Hereditary elliptocytosis" },
@@ -18517,7 +18533,7 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "Sickle cell disease" }
     ],
     answer: "B",
-    media: { src: "img/q1206-smear-fields.svg", alt: "Equal-sized reference and patient fields. Reference cells are mostly round with central pallor; most patient cells are smooth, elongated ovals with pale centers and variable orientations." }
+    media: { src: "img/q1206-peripheral-cell.jpg", alt: "The pink red cell is much longer than it is wide, with nearly parallel long sides, a smooth outline and blunt rounded ends." }
   },
   {
     id: "q1207",
@@ -18825,7 +18841,7 @@ window.STEP1_QUESTIONS = [
     system: "gastrointestinal",
     competency: "medical-knowledge",
     disciplines: ["pathology", "histology-cell-biology"],
-    stem: "A 61-year-old woman undergoes cholecystectomy for recurrent postprandial right upper quadrant pain. No mass is palpable in the resected gallbladder. A low-power section of a thickened portion of the wall is shown. Serial sections show that the deep space persists at more than one level, so a single tangential cut is unlikely to account for it. Higher magnification shows a single layer of bland biliary epithelial cells lining the deep space. There is no cytologic atypia or irregular desmoplastic stroma. Which process best explains the illustrated architecture?",
+    stem: "A 61-year-old woman undergoes cholecystectomy for recurrent postprandial right upper quadrant pain. No mass is palpable in the resected gallbladder. A low-power section of a pouch in the gallbladder wall is shown. Serial sections show that the deep space persists at more than one level, so a single tangential cut is unlikely to account for it. Higher magnification shows a single layer of bland biliary epithelial cells lining the pouch. Smooth muscle is attenuated and largely absent over its dome. There is no cytologic atypia or irregular desmoplastic stroma. Which process best explains the illustrated architecture?",
     options: [
       { label: "A", text: "Deposition of cholesterol within lamina propria macrophages" },
       { label: "B", text: "Extension of malignant glands through desmoplastic stroma" },
@@ -18834,7 +18850,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Mechanical dilation of a small blood vessel" }
     ],
     answer: "C",
-    media: { src: "img/q1227-wall-section.jpg", alt: "Low-power micrograph of a gallbladder wall. The folded dark-staining surface turns inward to surround a large smooth recess within the pink wall." }
+    media: { src: "img/q1227-wall-section.jpg", alt: "The folded purple surface continues around a broad pouch projecting outward from the gallbladder lumen. Only a thin rim of tissue covers the dome of the pouch." }
   },
   {
     id: "q1228",
@@ -18992,7 +19008,12 @@ window.STEP1_QUESTIONS = [
     system: "multisystem",
     competency: "medical-knowledge",
     disciplines: ["genetics"],
-    stem: "A child is evaluated for an imprinting disorder. Copy-number analysis shows two copies of the autosomal region in question. The figure shows genotypes of the child and both biological parents at three informative markers spanning the region. At each marker the alleles are readily distinguished. Which event best describes the origin of the two copies present in the child at the tested markers?",
+    stem: "A child is evaluated for an imprinting disorder. Copy-number analysis shows two copies of the autosomal region in question. The table shows genotypes of the child and both biological parents at three informative markers spanning the region. At each marker the alleles are readily distinguished.\n\nAllele lengths at three markers (base pairs)\nFamily member | Marker 1 | Marker 2 | Marker 3\nMother | 101 / 105 | 134 / 142 | 162 / 168\nFather | 109 / 113 | 146 / 150 | 172 / 176\nChild | 101 / 105 | 134 / 142 | 162 / 168\n\nWhich event best describes the origin of the two copies present in the child at the tested markers?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A child is evaluated for an imprinting disorder. Copy-number analysis shows two copies of the autosomal region in question. The table shows genotypes of the child and both biological parents at three informative markers spanning the region. At each marker the alleles are readily distinguished."},
+      {"type":"table","caption":"Allele lengths at three markers (base pairs)","headers":["Family member","Marker 1","Marker 2","Marker 3"],"rowHeaders":true,"rows":[["Mother","101 / 105","134 / 142","162 / 168"],["Father","109 / 113","146 / 150","172 / 176"],["Child","101 / 105","134 / 142","162 / 168"]]},
+      {"type":"paragraph","text":"Which event best describes the origin of the two copies present in the child at the tested markers?"}
+    ],
     options: [
       { label: "A", text: "Biparental inheritance of one homolog from each parent" },
       { label: "B", text: "Duplication of a single maternal homolog" },
@@ -19001,8 +19022,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Loss of the paternal copy without replacement" },
       { label: "F", text: "Trisomy with an additional paternal homolog" }
     ],
-    answer: "C",
-    media: { src: "img/q1238-family-markers.svg", alt: "At markers 1, 2, and 3, the mother has 101/105, 134/142, and 162/168; the father has 109/113, 146/150, and 172/176; the child has 101/105, 134/142, and 162/168." }
+    answer: "C"
   },
   {
     id: "q1239",
@@ -20226,7 +20246,12 @@ window.STEP1_QUESTIONS = [
     system: "biostat-epi",
     competency: "practice-based-learning",
     disciplines: [],
-    stem: "Three households are monitored from the date their first members become ill until the end of one incubation period. Members ill at the start are co-primary cases. Immune status for the others was documented before the event. The figure shows the complete roster and follow-up result for every member. No one enters or leaves a household. What percentage of the initially susceptible household contacts became secondary cases?",
+    stem: "Three households are monitored from the date their first members become ill until the end of one incubation period. Members ill at the start are co-primary cases. Immune status for the others was documented before the event. The table summarizes the follow-up status of every household member. No one enters or leaves a household.\n\nHousehold members by status during follow-up\nHousehold | Ill at start | Susceptible, became ill | Susceptible, remained well | Immune\n1 | 1 | 2 | 1 | 1\n2 | 2 | 1 | 1 | 1\n3 | 1 | 0 | 3 | 1\n\nWhat percentage of the initially susceptible household contacts became secondary cases?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Three households are monitored from the date their first members become ill until the end of one incubation period. Members ill at the start are co-primary cases. Immune status for the others was documented before the event. The table summarizes the follow-up status of every household member. No one enters or leaves a household."},
+      {"type":"table","caption":"Household members by status during follow-up","headers":["Household","Ill at start","Susceptible, became ill","Susceptible, remained well","Immune"],"rowHeaders":true,"rows":[["1","1","2","1","1"],["2","2","1","1","1"],["3","1","0","3","1"]]},
+      {"type":"paragraph","text":"What percentage of the initially susceptible household contacts became secondary cases?"}
+    ],
     options: [
       { label: "A", text: "20.0%" },
       { label: "B", text: "27.3%" },
@@ -20234,8 +20259,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "46.7%" },
       { label: "E", text: "60.0%" }
     ],
-    answer: "C",
-    media: { src: "img/q1320-household-roster.svg", alt: "Household 1 has one primary case, two subsequent cases, one immune contact and one unaffected susceptible contact. Household 2 has two primary cases, one subsequent case, one immune contact and one unaffected susceptible contact. Household 3 has one primary case, one immune contact and three unaffected susceptible contacts." }
+    answer: "C"
   },
   {
     id: "q1321",
@@ -21252,7 +21276,7 @@ window.STEP1_QUESTIONS = [
     system: "gastrointestinal",
     competency: "medical-knowledge",
     disciplines: ["pathology", "histology-cell-biology"],
-    stem: "A 57-year-old woman has episodic cramping and abdominal distention. CT during an attack shows a short segment of colon inside the adjacent distal lumen. At the leading edge is a discrete intraluminal mass. Resection yields the lesion shown in the figure. The CT shows that the leading edge returns to its usual position as her pain subsides. There is no long segment of concentric bowel-wall thickening. The lining on the surface resembles the neighboring colonic mucosa. There is no invasive growth at its base. Which pairing best describes the bulk of the lesion beneath the lining and its role during an attack?",
+    stem: "A 57-year-old woman has episodic cramping and abdominal distention. CT during an attack shows a short segment of colon inside the adjacent distal lumen. At the leading edge is a discrete intraluminal mass. The stalk of the resected lesion is shown in the left panel. The right panel shows an enlarged detail of its core from the same section. The CT shows that the leading edge returns to its usual position as her pain subsides. There is no long segment of concentric bowel-wall thickening. The lining on the surface resembles the neighboring colonic mucosa. There is no invasive growth at its base. Which pairing best describes the bulk of the lesion beneath the lining and its role during an attack?",
     optionHeaders: ["Tissue forming core", "Mechanism of symptoms"],
     options: [
       { label: "A", text: "Dysplastic glands, Fixed constricting stricture", cells: ["Dysplastic glands", "Fixed constricting stricture"] },
@@ -21261,7 +21285,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Smooth muscle bundles, Intermittent mechanical lead point", cells: ["Smooth muscle bundles", "Intermittent mechanical lead point"] }
     ],
     answer: "B",
-    media: { src: "img/q1388-colonic-section.jpg", alt: "Pedunculated mass covered by a thin layer of colonic mucosa. The pale core consists of rounded clear cell profiles in lobules separated by delicate pink septa." }
+    media: { src: "img/q1388-colonic-panels.jpg", alt: "At left, the mucosal surface follows a stalk into the pale protruding mass. At right, the core is divided into large, closely packed clear profiles with delicate pink outlines and occasional narrow pink partitions." }
   },
   {
     id: "q1389",
@@ -21763,7 +21787,7 @@ window.STEP1_QUESTIONS = [
     system: "cardiovascular",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "A 55-year-old woman with metastatic cancer is assessed for worsening breathlessness. Blood pressure is 94/68 mm Hg and her jugular veins are distended. Bedside ultrasound shows a large circumferential pericardial fluid collection without regional ventricular wall-motion abnormalities. A continuous rhythm strip is shown in the figure. Every P wave conducts, the QRS durations remain narrow, and the beat intervals are regular during the recording. Which process best explains the repetitive change in the ventricular complexes?",
+    stem: "A 55-year-old woman with metastatic cancer is assessed for worsening breathlessness. Blood pressure is 94/68 mm Hg and her jugular veins are distended. Bedside ultrasound shows a large circumferential pericardial fluid collection without regional ventricular wall-motion abnormalities. The figure shows a representative tracing of the rhythm. Every P wave conducts, the QRS durations remain narrow, and the beat intervals are regular during the recording. Which process best explains the repetitive change in the ventricular complexes?",
     options: [
       { label: "A", text: "Alternating conduction through a normal and a blocked bundle branch" },
       { label: "B", text: "Alternating ventricular premature beats and sinus beats" },
@@ -22037,7 +22061,12 @@ window.STEP1_QUESTIONS = [
     system: "biostat-epi",
     competency: "practice-based-learning",
     disciplines: [],
-    stem: "Four hundred participants are randomized equally in a two-by-two factorial trial of interventions A and B. The figure shows one-year event counts, with complete follow-up. The prespecified analysis estimates the absolute risk reduction with assignment to A averaged over assignment to B. No adjustment for other variables is required. What is the estimated absolute reduction in one-year risk?",
+    stem: "Four hundred participants are randomized equally in a two-by-two factorial trial of interventions A and B. The table shows one-year event counts, with complete follow-up. The prespecified analysis estimates the absolute risk reduction with assignment to A averaged over assignment to B. No adjustment for other variables is required.\n\nParticipants with an event / participants randomized at baseline\nAssignment to A | Without B | With B\nWithout A | 18 / 100 | 14 / 100\nWith A | 12 / 100 | 8 / 100\n\nWhat is the estimated absolute reduction in one-year risk?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Four hundred participants are randomized equally in a two-by-two factorial trial of interventions A and B. The table shows one-year event counts, with complete follow-up. The prespecified analysis estimates the absolute risk reduction with assignment to A averaged over assignment to B. No adjustment for other variables is required."},
+      {"type":"table","caption":"Participants with an event / participants randomized at baseline","headers":["Assignment to A","Without B","With B"],"rowHeaders":true,"rows":[["Without A","18 / 100","14 / 100"],["With A","12 / 100","8 / 100"]]},
+      {"type":"paragraph","text":"What is the estimated absolute reduction in one-year risk?"}
+    ],
     options: [
       { label: "A", text: "2 percentage points" },
       { label: "B", text: "4 percentage points" },
@@ -22045,8 +22074,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "10 percentage points" },
       { label: "E", text: "12 percentage points" }
     ],
-    answer: "C",
-    media: { src: "img/q1440-trial-arms.svg", alt: "Each arm contains 100 participants. There are 18 events without A or B, 14 with B only, 12 with A only, and 8 with both A and B." }
+    answer: "C"
   },
   {
     id: "q1441",
@@ -22231,7 +22259,7 @@ window.STEP1_QUESTIONS = [
     system: "behavioral-nervous",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "A 28-year-old woman experiences sudden rising abdominal discomfort followed by a feeling that her surroundings are strangely familiar. Her partner then sees her stop responding and repeatedly rub her fingers together. After about a minute she begins answering again but cannot recall the episode. During an inpatient recording she signals the familiar sensation; the figure shows simultaneously recorded channels from the frontal and temporal regions on each side. The earliest sustained evolving rhythm is followed by recruitment of the other channels. In which region does the recorded seizure most likely begin?",
+    stem: "A 28-year-old woman experiences sudden rising abdominal discomfort followed by a feeling that her surroundings are strangely familiar. Her partner then sees her stop responding and repeatedly rub her fingers together. After about a minute she begins answering again but cannot recall the episode. During an inpatient recording she signals the familiar sensation; the figure shows a schematic of the simultaneous frontal and temporal EEG channels on each side. The earliest sustained evolving rhythm is followed by recruitment of the other channels. In which region does the recorded seizure most likely begin?",
     options: [
       { label: "A", text: "Left frontal region" },
       { label: "B", text: "Left temporal region" },
@@ -22239,7 +22267,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Right temporal region" }
     ],
     answer: "B",
-    media: { src: "img/q1453-event-recording.svg", alt: "Four simultaneous traces are labeled left frontal, left temporal, right frontal, and right temporal. The left temporal trace changes first, followed later by the others." }
+    media: { src: "img/q1453-event-recording.svg", alt: "On the common time axis, larger repetitive deflections emerge at approximately 6 seconds in left frontal, 2 seconds in left temporal, 7 seconds in right frontal, and 5 seconds in right temporal. Each trace has low-amplitude mixed activity before that time." }
   },
   {
     id: "q1454",
@@ -22336,7 +22364,7 @@ window.STEP1_QUESTIONS = [
     system: "cardiovascular",
     competency: "patient-care-diagnosis",
     disciplines: ["physiology", "pathology"],
-    stem: "A 35-year-old woman reports an occasional sensation of a skipped heartbeat when sitting quietly. She has no syncope or exertional symptoms. Her resting examination and echocardiogram are normal. An ambulatory recording obtained during the symptom is shown in the figure. Most beats have the same PR interval and a narrow QRS complex. The deflection following the third QRS differs from the corresponding deflection after the first two complexes. Which diagnosis best explains the subsequent pause?",
+    stem: "A 35-year-old woman reports an occasional sensation of a skipped heartbeat when sitting quietly. She has no syncope or exertional symptoms. Her resting examination and echocardiogram are normal. The figure shows a tracing illustrating the rhythm on her ambulatory monitor during the symptom. Most beats have the same PR interval and a narrow QRS complex. The deflection following the third QRS differs from the corresponding deflection after the first two complexes. Which diagnosis best explains the subsequent pause?",
     options: [
       { label: "A", text: "Blocked premature atrial contraction" },
       { label: "B", text: "Complete atrioventricular block" },
@@ -22954,7 +22982,7 @@ window.STEP1_QUESTIONS = [
     system: "cardiovascular",
     competency: "patient-care-diagnosis",
     disciplines: ["genetics", "physiology", "pathology"],
-    stem: "A 15-year-old boy briefly loses consciousness while sprinting and recovers when he stops running. He has had two similar episodes, one during a race and one during an intense argument. He takes no medications, energy drinks, or recreational drugs. An older cousin died while swimming as a teenager. Resting ECG shows sinus rhythm with a QTc of 411 ms, no preexcitation, and no coved ST elevation. Echocardiography and cardiac MRI show normal ventricular dimensions, function, and wall structure. During a physician-supervised exercise study, isolated ventricular ectopic beats appear as heart rate rises. An excerpt from the rhythm that follows is shown in the figure. The rhythm terminates during recovery as the heart rate falls. Electrolyte concentrations are normal. A previous resting ambulatory monitor worn during a weekend without vigorous activity had shown only sinus rhythm. The family confirms that neither he nor anyone in the household takes a cardiac glycoside. Which disorder is most likely?",
+    stem: "A 15-year-old boy briefly loses consciousness while sprinting and recovers when he stops running. He has had two similar episodes, one during a race and one during an intense argument. He takes no medications, energy drinks, or recreational drugs. An older cousin died while swimming as a teenager. Resting ECG shows sinus rhythm with a QTc of 411 ms, no preexcitation, and no coved ST elevation. Echocardiography and cardiac MRI show normal ventricular dimensions, function, and wall structure. During a physician-supervised exercise study, isolated ventricular ectopic beats appear as heart rate rises. The figure shows a tracing illustrating the rhythm that follows. The rhythm terminates during recovery as the heart rate falls. Electrolyte concentrations are normal. A previous resting ambulatory monitor worn during a weekend without vigorous activity had shown only sinus rhythm. The family confirms that neither he nor anyone in the household takes a cardiac glycoside. Which disorder is most likely?",
     options: [
       { label: "A", text: "Arrhythmogenic right ventricular cardiomyopathy" },
       { label: "B", text: "Brugada syndrome" },
@@ -22963,7 +22991,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Preexcitation-mediated reentrant tachycardia" }
     ],
     answer: "C",
-    media: { src: "img/q1501-exertional-rhythm.svg", alt: "Exercise tracing shows a rapid sequence of broad complexes in which the principal deflection alternates above and below the baseline on successive beats." }
+    media: { src: "img/q1501-exercise-segment.svg", alt: "Exercise tracing shows a rapid sequence of broad complexes in which the principal deflection alternates above and below the baseline on successive beats." }
   },
   {
     id: "q1502",
@@ -23099,7 +23127,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Solid epithelial plugs without stromal cores, Intraductal papilloma", cells: ["Solid epithelial plugs without stromal cores", "Intraductal papilloma"] }
     ],
     answer: "C",
-    media: { src: "img/q1510-duct-section.jpg", alt: "A duct space contains branching projections with pink connective-tissue centers covered by orderly layers of epithelial cells. Small vessels are visible within several of the projections." }
+    media: { src: "img/q1510-duct-section.jpg", alt: "Within a light open space, several fingerlike folds have dark purple edges around paler pink centers. Some folds branch; the light space remains open between them." }
   },
   {
     id: "q1511",
@@ -23241,7 +23269,12 @@ window.STEP1_QUESTIONS = [
     system: "biostat-epi",
     competency: "practice-based-learning",
     disciplines: [],
-    stem: "A county surveys residents of two districts. Within each district a simple random sample is examined, everyone selected participates, and the test classifies disease without error. The figure shows district sizes and survey results. The county wants the proportion of all residents with disease. Which estimate accounts for the sampling design?",
+    stem: "A county surveys residents of two districts. Within each district a simple random sample is examined, everyone selected participates, and the test classifies disease without error. The table shows district sizes and survey results. The county wants the proportion of all residents with disease.\n\nDistrict survey results\nDistrict | Residents | Examined | Positive\n1 | 1,000 | 100 | 40\n2 | 4,000 | 100 | 10\n\nWhich estimate accounts for the sampling design?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A county surveys residents of two districts. Within each district a simple random sample is examined, everyone selected participates, and the test classifies disease without error. The table shows district sizes and survey results. The county wants the proportion of all residents with disease."},
+      {"type":"table","caption":"District survey results","headers":["District","Residents","Examined","Positive"],"rowHeaders":true,"rows":[["1","1,000","100","40"],["2","4,000","100","10"]]},
+      {"type":"paragraph","text":"Which estimate accounts for the sampling design?"}
+    ],
     options: [
       { label: "A", text: "10%" },
       { label: "B", text: "16%" },
@@ -23249,8 +23282,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "34%" },
       { label: "E", text: "40%" }
     ],
-    answer: "B",
-    media: { src: "img/q1520-survey-counts.svg", alt: "District 1 has 1,000 residents and 40 of 100 sampled residents test positive. District 2 has 4,000 residents and 10 of 100 sampled residents test positive." }
+    answer: "B"
   },
   {
     id: "q1521",
@@ -23856,7 +23888,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "The plot shows a progressively larger overestimation as readings increase" }
     ],
     answer: "B",
-    media: { src: "img/q1560-device-comparison.svg", alt: "Difference-versus-average scatterplot. The solid central line is zero; horizontal limits are at minus eight and plus eight units. Points show similar scatter throughout the range." }
+    media: { src: "img/q1560-paired-readings.svg", alt: "Across mean readings of about 30 to 150 units, points fall on either side of a mean difference of 0.2 units. The lower and upper limits are −7.9 and 8.4 units. The vertical spread is similar across the horizontal axis." }
   },
   {
     id: "q1561",
@@ -24195,7 +24227,7 @@ window.STEP1_QUESTIONS = [
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "A 39-year-old woman has frequent vomiting for 2 days because of gastric outlet obstruction. Her mouth is dry, and her pulse increases on standing. The following samples are collected before saline or diuretics are given. Urine is alkaline and contains bicarbonate.\n\nSerum pH: 7.52\nSerum bicarbonate: 37 mEq/L\nSerum chloride: 84 mEq/L\nSpot urine sodium: 43 mEq/L\nSpot urine chloride: 6 mEq/L\n\nA trainee suggests that the urine sodium excludes extracellular volume depletion. Which explanation best reconciles the urinary measurements?",
+    stem: "A 39-year-old woman has frequent vomiting for 2 days because of gastric outlet obstruction. Her mouth is dry, and her pulse increases on standing. The following samples are collected before saline or diuretics are given. Urine is alkaline and contains bicarbonate.\n\nArterial blood pH: 7.52\nSerum bicarbonate: 37 mEq/L\nSerum chloride: 84 mEq/L\nSpot urine sodium: 43 mEq/L\nSpot urine chloride: 6 mEq/L\n\nA trainee suggests that the urine sodium excludes extracellular volume depletion. Which explanation best reconciles the urinary measurements?",
     options: [
       { label: "A", text: "Aldosterone deficiency prevents sodium reabsorption" },
       { label: "B", text: "Bicarbonate excretion requires accompanying cations" },
@@ -24309,7 +24341,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "D, inferior vena cava" }
     ],
     answer: "E",
-    media: { src: "img/q1590-operative-plane.svg", alt: "Axial diagram with anterior at top and patient right on the left. The arrow passes behind a bundle containing A and B. D lies immediately behind the arrowhead; C is farther to the patient’s left." }
+    media: { src: "img/q1590-operative-section.svg", alt: "Transverse section, with anterior at the top and patient right on the left. Using coordinates measured from the upper left as percentages of image width and height, the arrow tip is at (35, 53). A is at (39, 26), B at (35, 39), C at (55, 63), and D at (35, 63). The vertebral body is centered at (47, 82)." }
   },
   {
     id: "q1591",
@@ -25322,7 +25354,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Pagetoid migration of isolated cells through the epidermis" }
     ],
     answer: "B",
-    media: { src: "img/q1657-surface-section.jpg", alt: "Beneath the epidermis, numerous small, rounded dark-staining nests are visible within the dermal lesion." }
+    media: { src: "img/q1657-surface-section.jpg", alt: "Beneath a thin dark surface line, the section contains scattered rounded purple islands of different sizes in a paler pink background." }
   },
   {
     id: "q1658",
@@ -26254,7 +26286,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Xanthine oxidase" }
     ],
     answer: "D",
-    media: { src: "img/q1718-metabolite-branches.svg", alt: "The reference is 100 for both metabolites. Patient methylated metabolites measure 15 and active thioguanine nucleotides measure 280 on each reference-normalized scale." }
+    media: { src: "img/q1718-metabolite-branches-series.svg", alt: "The reference is 100 for both metabolites. Patient methylated metabolites measure 15 and active thioguanine nucleotides measure 280 on each reference-normalized scale." }
   },
   {
     id: "q1719",
@@ -26717,7 +26749,7 @@ window.STEP1_QUESTIONS = [
     system: "gastrointestinal",
     competency: "medical-knowledge",
     disciplines: ["gross-anatomy-embryology", "histology-cell-biology", "physiology"],
-    stem: "The figure shows a section along one radius of a hepatic lobule. Labels P and Q mark vascular channels, and the adjacent unmarked circular profiles represent structures intersected by the same plane of section. A tracer in incoming portal venous blood remains intravascular. A second substance is taken up by nearby hepatocytes and secreted into the canaliculi. Which directional pair gives the net movement of the blood tracer and the canalicular substance across the pictured region?",
+    stem: "The figure shows a schematic of one radius of a hepatic lobule. P and Q mark vascular channels. A tracer in incoming portal venous blood remains intravascular. A second substance is taken up by nearby hepatocytes and secreted into the canaliculi. Which directional pair gives the net movement of the blood tracer and the canalicular substance across the pictured region?",
     optionHeaders: ["Blood tracer", "Canalicular substance"],
     options: [
       { label: "A", text: "P toward Q, P toward Q", cells: ["P toward Q", "P toward Q"] },
@@ -26726,7 +26758,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Q toward P, Q toward P", cells: ["Q toward P", "Q toward P"] }
     ],
     answer: "B",
-    media: { src: "img/q1749-lobular-map.svg", alt: "At the upper-left periphery, P is on a large thin-walled channel beside a small muscular vessel and a cuboidal epithelial tube. Q marks a solitary thin-walled channel at the right near the lobule center." }
+    media: { src: "img/q1749-lobular-landmarks.svg", alt: "In the peripheral cluster, P marks a large channel beside two smaller profiles labeled arterial branch and bile duct. Bands extend toward Q, the solitary channel at the center." }
   },
   {
     id: "q1750",
@@ -26872,7 +26904,12 @@ window.STEP1_QUESTIONS = [
     system: "multisystem",
     competency: "medical-knowledge",
     disciplines: ["genetics", "pathology"],
-    stem: "A patient’s blood cells carry one inherited pathogenic variant in a tumor suppressor and one normal allele. Multiple nearby markers are heterozygous and distinguish the parental haplotypes. Paired testing of genomic DNA from blood and a highly purified tumor specimen gives the following results. Markers on a different chromosome remain heterozygous. The analysis has adequate depth to detect a second haplotype if it were present. \n\nCopy number, blood / tumor: 2 / 2\nPathogenic haplotype, blood / tumor: present / present\nNormal haplotype, blood / tumor: present / absent\n\nWhich genetic change at the tumor locus is best supported?",
+    stem: "A patient’s blood cells carry one inherited pathogenic variant in a tumor suppressor and one normal allele. Multiple nearby markers are heterozygous and distinguish the parental haplotypes. Paired testing of genomic DNA from blood and a highly purified tumor specimen gives the following results. Markers on a different chromosome remain heterozygous. The analysis has adequate depth to detect a second haplotype if it were present.\n\nGenomic measurements\nMeasurement | Blood | Tumor\nCopy number | 2 | 2\nPathogenic haplotype | Present | Present\nNormal haplotype | Present | Absent\n\nWhich genetic change at the tumor locus is best supported?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A patient’s blood cells carry one inherited pathogenic variant in a tumor suppressor and one normal allele. Multiple nearby markers are heterozygous and distinguish the parental haplotypes. Paired testing of genomic DNA from blood and a highly purified tumor specimen gives the following results. Markers on a different chromosome remain heterozygous. The analysis has adequate depth to detect a second haplotype if it were present."},
+      {"type":"table","caption":"Genomic measurements","headers":["Measurement","Blood","Tumor"],"rowHeaders":true,"rows":[["Copy number","2","2"],["Pathogenic haplotype","Present","Present"],["Normal haplotype","Present","Absent"]]},
+      {"type":"paragraph","text":"Which genetic change at the tumor locus is best supported?"}
+    ],
     options: [
       { label: "A", text: "Constitutional homozygosity for the pathogenic variant" },
       { label: "B", text: "Copy-neutral loss of the normal haplotype in the tumor" },
@@ -27210,7 +27247,7 @@ window.STEP1_QUESTIONS = [
     system: "cardiovascular",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "A patient with prior myocardial infarction develops a regular wide-complex tachycardia. Atrial activity continues at a slower independent rate. A segment of the simultaneous atrial and ventricular recordings is shown. A baseline normally conducted ventricular complex from the same patient is shown as a reference. No pacemaker is present. Which marked beat represents complete capture of the ventricle by the atrial impulse, and what activation route produced it?",
+    stem: "A patient with prior myocardial infarction develops a regular wide-complex tachycardia. Atrial activity continues at a slower independent rate. Representative tracings of the simultaneous atrial and ventricular signals are shown. The reference depicts the ventricular complex during normally conducted beats. No pacemaker is present. Which marked beat represents complete capture of the ventricle by the atrial impulse, and what activation route produced it?",
     optionHeaders: ["Beat", "Activation route"],
     options: [
       { label: "A", text: "X, Activation entirely through the His–Purkinje system", cells: ["X", "Activation entirely through the His–Purkinje system"] },
@@ -27452,7 +27489,7 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "72%" }
     ],
     answer: "E",
-    media: { src: "img/q1796-patch-intensity.svg", alt: "Corrected intensity in the patch is 100 units before bleaching, 20 immediately afterward, and 72 at the late plateau." }
+    media: { src: "img/q1796-patch-recovery.svg", alt: "Corrected intensity in the patch is 100 units before bleaching, 20 immediately afterward, and 72 at the late plateau." }
   },
   {
     id: "q1797",
@@ -27505,7 +27542,12 @@ window.STEP1_QUESTIONS = [
     system: "biostat-epi",
     competency: "practice-based-learning",
     disciplines: [],
-    stem: "A cohort is followed for one year with complete ascertainment. The figure shows cumulative incidence of an outcome in four exposure groups after standardization to the same age and sex distribution. Researchers want to express the joint association as a departure from additivity on the absolute risk scale. They first calculate the incidence expected if each exposure adds its own absolute excess to the same unexposed baseline. By how many percentage points does observed incidence with both exposures exceed that expectation?",
+    stem: "A cohort is followed for one year with complete ascertainment. The table shows cumulative incidence of an outcome in four exposure groups after standardization to the same age and sex distribution. Researchers want to express the joint association as a departure from additivity on the absolute risk scale. They first calculate the incidence expected if each exposure adds its own absolute excess to the same unexposed baseline.\n\nStandardized one-year cumulative incidence (%)\nExposure A | Exposure B absent | Exposure B present\nAbsent | 5 | 12\nPresent | 9 | 25\n\nBy how many percentage points does observed incidence with both exposures exceed that expectation?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A cohort is followed for one year with complete ascertainment. The table shows cumulative incidence of an outcome in four exposure groups after standardization to the same age and sex distribution. Researchers want to express the joint association as a departure from additivity on the absolute risk scale. They first calculate the incidence expected if each exposure adds its own absolute excess to the same unexposed baseline."},
+      {"type":"table","caption":"Standardized one-year cumulative incidence (%)","headers":["Exposure A","Exposure B absent","Exposure B present"],"rowHeaders":true,"rows":[["Absent","5","12"],["Present","9","25"]]},
+      {"type":"paragraph","text":"By how many percentage points does observed incidence with both exposures exceed that expectation?"}
+    ],
     options: [
       { label: "A", text: "4 percentage points" },
       { label: "B", text: "7 percentage points" },
@@ -27513,8 +27555,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "11 percentage points" },
       { label: "E", text: "20 percentage points" }
     ],
-    answer: "C",
-    media: { src: "img/q1800-group-risk.svg", alt: "The four bars show one-year risks of 5% for neither exposure, 9% for A alone, 12% for B alone and 25% for both." }
+    answer: "C"
   },
   {
     id: "q1801",
@@ -27921,7 +27962,7 @@ window.STEP1_QUESTIONS = [
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["gross-anatomy-embryology", "physiology"],
-    stem: "A patient is evaluated after surgery near the larynx. The figure shows the true vocal folds viewed from above during quiet expiration and attempted deep inspiration. Her voice becomes nearly normal when she speaks softly, but the clinician hears noisy inspiration when she walks quickly along the corridor. There is no obstructing mucosal tumor or swelling. The scope is oriented as indicated, with the anterior commissure at the top. The cricoarytenoid joints move freely on passive testing. During phonation both folds can reach the midline. Which muscle on the affected side has lost its expected action during inspiration?",
+    stem: "A patient has noisy inspiration after surgery near the larynx. There is no mucosal lesion, the cricoarytenoid joints move freely on passive testing, and both vocal folds reach the midline during phonation. The figure shows a model of vocal fold motion viewed from above, with anterior at the top and posterior at the bottom. Which muscle has lost the action needed to widen the glottis on the affected side?",
     options: [
       { label: "A", text: "Left cricothyroid" },
       { label: "B", text: "Left lateral cricoarytenoid" },
@@ -27931,7 +27972,7 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "Right posterior cricoarytenoid" }
     ],
     answer: "C",
-    media: { src: "img/q1827-fold-motion.svg", alt: "At expiration the caudal ends of both folds are near the midline. On inspiration the end labeled R moves far laterally while the end labeled L stays close to its prior position." }
+    media: { src: "img/q1827-fold-motion.svg", alt: "In both superior-view diagrams the anterior ends of the folds meet. During deep inspiration the posterior end on the right moves away from the midline. The posterior end on the left changes little from its position during expiration." }
   },
   {
     id: "q1828",
@@ -27969,7 +28010,12 @@ window.STEP1_QUESTIONS = [
     system: "gastrointestinal",
     competency: "medical-knowledge",
     disciplines: ["pathology", "physiology"],
-    stem: "A 51-year-old woman has intermittent chest pain and difficulty swallowing both solids and liquids. Endoscopy shows no stricture, obstructing mass, or mucosal inflammation. A cardiac evaluation is unrevealing. She takes no opioids. The figure shows measurements from ten upright and ten supine test swallows. The contraction examples are of adequate vigor, and the laboratory has validated the displayed normal limits for this instrument and position. For this protocol, contractions with a distal latency below 4.5 seconds are premature. Values above the position-specific upper reference limit indicate impaired junctional relaxation. Which combination best describes the physiology in this study?",
+    stem: "A 51-year-old woman has intermittent chest pain and difficulty swallowing both solids and liquids. Endoscopy shows no stricture, obstructing mass, or mucosal inflammation. A cardiac evaluation is unrevealing. She takes no opioids. Ten test swallows are recorded in each position. Distal latencies are shown in the plot and integrated junction relaxation pressures are listed in the table. The contractions are of adequate vigor, and the laboratory has validated the displayed normal limits for this instrument and position. For this protocol, contractions with a distal latency below 4.5 seconds are premature. Values above the position-specific upper reference limit indicate impaired junctional relaxation.\n\nMedian integrated junction relaxation pressure (mm Hg)\nPosition | Observed | Upper reference limit\nSupine | 9 | 15\nUpright | 7 | 12\n\nWhich combination best describes the physiology in this study?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A 51-year-old woman has intermittent chest pain and difficulty swallowing both solids and liquids. Endoscopy shows no stricture, obstructing mass, or mucosal inflammation. A cardiac evaluation is unrevealing. She takes no opioids. Ten test swallows are recorded in each position. Distal latencies are shown in the plot and integrated junction relaxation pressures are listed in the table. The contractions are of adequate vigor, and the laboratory has validated the displayed normal limits for this instrument and position. For this protocol, contractions with a distal latency below 4.5 seconds are premature. Values above the position-specific upper reference limit indicate impaired junctional relaxation."},
+      {"type":"table","caption":"Median integrated junction relaxation pressure (mm Hg)","headers":["Position","Observed","Upper reference limit"],"rowHeaders":true,"rows":[["Supine","9","15"],["Upright","7","12"]]},
+      {"type":"paragraph","text":"Which combination best describes the physiology in this study?"}
+    ],
     optionHeaders: ["Distal contraction sequence", "Junctional relaxation"],
     options: [
       { label: "A", text: "Impaired peristaltic timing, Impaired junctional relaxation", cells: ["Impaired peristaltic timing", "Impaired junctional relaxation"] },
@@ -27978,7 +28024,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Normal peristaltic timing, Preserved junctional relaxation", cells: ["Normal peristaltic timing", "Preserved junctional relaxation"] }
     ],
     answer: "B",
-    media: { src: "img/q1830-swallow-summary.svg", alt: "Four of ten swallows in each position have short distal latency; the other distal latencies exceed 4.5 seconds. Median integrated relaxation pressures are 9 supine and 7 upright, below upper limits of 15 and 12 mm Hg." }
+    media: { src: "img/q1830-swallow-latencies.svg", alt: "Distal latency in seconds. The supine and upright rows each have ten dots, at 3.4, 3.7, 3.9, 4.1, 5.1, 5.3, 5.55, 5.8, 6.05, and 6.35 seconds. A dashed vertical line marks 4.5 seconds." }
   },
   {
     id: "q1831",
@@ -28656,7 +28702,12 @@ window.STEP1_QUESTIONS = [
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
     disciplines: ["physiology"],
-    stem: "A healthy woman participates in a longitudinal study before conception and again during an uncomplicated pregnancy. At both visits she has normal blood pressure, kidney function, and serum glucose and takes no diuretic. During pregnancy her usual plasma osmolality is several mOsm/kg below her own earlier value. She has no excessive thirst, polyuria, or edema. Investigators measure thirst and vasopressin as osmolality varies over a modest range. Once secretion begins to rise, its increase per unit rise in osmolality is similar at both visits. Her kidneys concentrate urine normally when the hormone rises. When she drinks water, the hormone is suppressed and dilute urine is produced. The following observations are recorded.\n\nPlasma osmolality at first sustained vasopressin rise, before / during pregnancy: 284 / 277 mOsm/kg\nPlasma osmolality at onset of thirst, before / during pregnancy: 289 / 282 mOsm/kg\n\nWhich change best explains her lower usual plasma osmolality?",
+    stem: "A healthy woman participates in a longitudinal study before conception and again during an uncomplicated pregnancy. At both visits she has normal blood pressure, kidney function, and serum glucose and takes no diuretic. During pregnancy her usual plasma osmolality is several mOsm/kg below her own earlier value. She has no excessive thirst, polyuria, or edema. Investigators measure thirst and vasopressin as osmolality varies over a modest range. Once secretion begins to rise, its increase per unit rise in osmolality is similar at both visits. Her kidneys concentrate urine normally when the hormone rises. When she drinks water, the hormone is suppressed and dilute urine is produced. The following observations are recorded.\n\nPlasma osmolality at each threshold (mOsm/kg)\nThreshold | Before pregnancy | During pregnancy\nFirst sustained vasopressin rise | 284 | 277\nOnset of thirst | 289 | 282\n\nWhich change best explains her lower usual plasma osmolality?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A healthy woman participates in a longitudinal study before conception and again during an uncomplicated pregnancy. At both visits she has normal blood pressure, kidney function, and serum glucose and takes no diuretic. During pregnancy her usual plasma osmolality is several mOsm/kg below her own earlier value. She has no excessive thirst, polyuria, or edema. Investigators measure thirst and vasopressin as osmolality varies over a modest range. Once secretion begins to rise, its increase per unit rise in osmolality is similar at both visits. Her kidneys concentrate urine normally when the hormone rises. When she drinks water, the hormone is suppressed and dilute urine is produced. The following observations are recorded."},
+      {"type":"table","caption":"Plasma osmolality at each threshold (mOsm/kg)","headers":["Threshold","Before pregnancy","During pregnancy"],"rowHeaders":true,"rows":[["First sustained vasopressin rise","284","277"],["Onset of thirst","289","282"]]},
+      {"type":"paragraph","text":"Which change best explains her lower usual plasma osmolality?"}
+    ],
     options: [
       { label: "A", text: "A lower threshold for drinking and retaining water" },
       { label: "B", text: "An increase in renal resistance to vasopressin" },
@@ -28732,7 +28783,7 @@ window.STEP1_QUESTIONS = [
     system: "biostat-epi",
     competency: "practice-based-learning",
     disciplines: [],
-    stem: "A clinic evaluates a molecular test in consecutive patients. Each patient gives one initial specimen and receives an independent reference assessment irrespective of the initial result. The figure shows the first-specimen outcomes for patients in whom the reference assessment confirms disease. Inconclusive reports prompt another visit, but the clinic wants to know how often a patient who truly has disease gets a correct positive answer on the first specimen. What proportion should it report?",
+    stem: "A clinic evaluates a molecular test in consecutive patients. Each patient gives one initial specimen and receives an independent reference assessment irrespective of the initial result. Among 80 patients with disease on the reference assessment, the first specimen yields 68 positive, 4 negative, and 8 inconclusive results. Inconclusive reports prompt another visit, but the clinic wants to know how often a patient who truly has disease gets a correct positive answer on the first specimen. What proportion should it report?",
     options: [
       { label: "A", text: "0.05" },
       { label: "B", text: "0.10" },
@@ -28740,8 +28791,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "0.90" },
       { label: "E", text: "0.94" }
     ],
-    answer: "C",
-    media: { src: "img/q1880-first-specimen.svg", alt: "Eighty reference-positive patients submit a first specimen. Their initial test reports are positive in 68, negative in 4, and inconclusive in 8." }
+    answer: "C"
   },
   {
     id: "q1881",
@@ -28808,7 +28858,12 @@ window.STEP1_QUESTIONS = [
     system: "human-development",
     competency: "medical-knowledge",
     disciplines: ["nutrition"],
-    stem: "Two girls born at term are seen for nutritional follow-up. They are the same age and have similar current body mass index (BMI), height and pubertal stage. Neither has a chronic illness affecting growth. Both have been measured annually with the same technique. Their BMIs in kg/m² at successive ages are listed below. Which feature of these records has been associated in longitudinal cohorts with a greater risk of later obesity?\n\nAge 2 years: Girl X 17.1, girl Y 17.1\nAge 3 years: Girl X 16.0, girl Y 16.3\nAge 4 years: Girl X 15.4, girl Y 15.8\nAge 5 years: Girl X 15.9, girl Y 15.4\nAge 6 years: Girl X 16.3, girl Y 15.0\nAge 7 years: Girl X 16.7, girl Y 15.7\nAge 8 years: Girl X 17.0, girl Y 16.9",
+    stem: "Two girls born at term are seen for nutritional follow-up. They are the same age and have similar current body mass index (BMI), height and pubertal stage. Neither has a chronic illness affecting growth. Both have been measured annually with the same technique. Their annual measurements are shown.\n\nBody mass index by age\nAge (years) | Girl X (kg/m²) | Girl Y (kg/m²)\n2 | 17.1 | 17.1\n3 | 16.0 | 16.3\n4 | 15.4 | 15.8\n5 | 15.9 | 15.4\n6 | 16.3 | 15.0\n7 | 16.7 | 15.7\n8 | 17.0 | 16.9\n\nWhich feature of these records has been associated in longitudinal cohorts with a greater risk of later obesity?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Two girls born at term are seen for nutritional follow-up. They are the same age and have similar current body mass index (BMI), height and pubertal stage. Neither has a chronic illness affecting growth. Both have been measured annually with the same technique. Their annual measurements are shown."},
+      {"type":"table","caption":"Body mass index by age","headers":["Age (years)","Girl X (kg/m²)","Girl Y (kg/m²)"],"rowHeaders":true,"rows":[["2","17.1","17.1"],["3","16.0","16.3"],["4","15.4","15.8"],["5","15.9","15.4"],["6","16.3","15.0"],["7","16.7","15.7"],["8","17.0","16.9"]]},
+      {"type":"paragraph","text":"Which feature of these records has been associated in longitudinal cohorts with a greater risk of later obesity?"}
+    ],
     options: [
       { label: "A", text: "Earlier sustained rise after the BMI nadir in girl X" },
       { label: "B", text: "Greater single-year BMI gain between ages seven and eight in girl Y" },
@@ -28985,7 +29040,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "50 mg/kg/day" }
     ],
     answer: "C",
-    media: { src: "img/q1896-diet-response.svg", alt: "The intake axis runs from ten to fifty in steps of ten. Oxidation falls from sixty units at the first dose to twenty at the middle dose, then stays about level." }
+    media: { src: "img/q1896-diet-response.svg", alt: "The intake axis spans 0 to 50 mg/kg/day. At doses of 10, 15, 20, 25, 30, 35, 40, 45, and 50, the respective mean oxidation readings are approximately 59, 51, 40, 29, 20, 19, 21, 20, and 21 units." }
   },
   {
     id: "q1897",
@@ -29319,7 +29374,12 @@ window.STEP1_QUESTIONS = [
     system: "multisystem",
     competency: "medical-knowledge",
     disciplines: ["pharmacology", "genetics", "biochemistry"],
-    stem: "Two adults have prolonged neuromuscular weakness after single doses of succinylcholine during separate operations. Neither received another neuromuscular blocker. Several weeks later, a laboratory measures plasma enzyme activity before and after adding a fixed excess of dibucaine. Both specimens have similar low activity before inhibition. The figure shows the results. The laboratory defines the dibucaine number as the percentage of baseline activity inhibited. Each assay runs in its linear range with excess substrate and inhibitor. For sample B, what is the dibucaine number and what would happen to that number if twice as much of the same enzyme were assayed?",
+    stem: "Two adults have prolonged neuromuscular weakness after single doses of succinylcholine during separate operations. Neither received another neuromuscular blocker. Several weeks later, a laboratory measures plasma enzyme activity before and after adding a fixed excess of dibucaine. Both specimens have similar low activity before inhibition. The table shows the results. The laboratory defines the dibucaine number as the percentage of baseline activity inhibited. Each assay runs in its linear range with excess substrate and inhibitor.\n\nPlasma enzyme activity (units)\nSample | Baseline | After dibucaine\nA | 40 | 8\nB | 40 | 34\n\nFor sample B, what is the dibucaine number and what would happen to that number if twice as much of the same enzyme were assayed?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Two adults have prolonged neuromuscular weakness after single doses of succinylcholine during separate operations. Neither received another neuromuscular blocker. Several weeks later, a laboratory measures plasma enzyme activity before and after adding a fixed excess of dibucaine. Both specimens have similar low activity before inhibition. The table shows the results. The laboratory defines the dibucaine number as the percentage of baseline activity inhibited. Each assay runs in its linear range with excess substrate and inhibitor."},
+      {"type":"table","caption":"Plasma enzyme activity (units)","headers":["Sample","Baseline","After dibucaine"],"rowHeaders":true,"rows":[["A","40","8"],["B","40","34"]]},
+      {"type":"paragraph","text":"For sample B, what is the dibucaine number and what would happen to that number if twice as much of the same enzyme were assayed?"}
+    ],
     optionHeaders: ["Dibucaine number in B", "Effect of doubling the enzyme"],
     options: [
       { label: "A", text: "15%, Increase toward 80%", cells: ["15%", "Increase toward 80%"] },
@@ -29327,8 +29387,7 @@ window.STEP1_QUESTIONS = [
       { label: "C", text: "85%, Increase toward 100%", cells: ["85%", "Increase toward 100%"] },
       { label: "D", text: "85%, Remain unchanged", cells: ["85%", "Remain unchanged"] }
     ],
-    answer: "B",
-    media: { src: "img/q1918-activity-pairs.svg", alt: "Baseline activity is 40 units in each specimen. After dibucaine, A has 8 units and B has 34 units." }
+    answer: "B"
   },
   {
     id: "q1919",
@@ -30264,7 +30323,7 @@ window.STEP1_QUESTIONS = [
     system: "cardiovascular",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "A patient has isolated aortic regurgitation. A flow-sensitive MRI sequence measures blood crossing a plane just above the aortic valve throughout one cardiac cycle. Net shunt flow is absent. The figure shows the integrated forward and reverse volumes, with reverse volume displayed below zero by convention. Regurgitant fraction is the fraction of the antegrade aortic stroke volume that returns through the valve. What is the regurgitant fraction in this patient?",
+    stem: "A patient has isolated aortic regurgitation. A flow-sensitive MRI sequence measures blood crossing a plane just above the aortic valve throughout one cardiac cycle. Net shunt flow is absent. Integrated volume is +90 mL during antegrade flow and −36 mL during retrograde flow. Regurgitant fraction is the fraction of the antegrade aortic stroke volume that returns through the valve. What is the regurgitant fraction in this patient?",
     options: [
       { label: "A", text: "20%" },
       { label: "B", text: "29%" },
@@ -30272,8 +30331,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "60%" },
       { label: "E", text: "67%" }
     ],
-    answer: "C",
-    media: { src: "img/q1980-cycle-volumes.svg", alt: "Volume above zero is ninety milliliters in the forward direction. Volume below zero is thirty-six milliliters in the reverse direction." }
+    answer: "C"
   },
   {
     id: "q1981",
@@ -30832,7 +30890,7 @@ window.STEP1_QUESTIONS = [
     system: "msk-skin",
     competency: "medical-knowledge",
     disciplines: ["gross-anatomy-embryology", "pathology"],
-    stem: "A 19-year-old soccer player has knee pain after a collision. To assess instability, the examiner obtains standardized stress images of both knees after excluding a fracture. The diagram shows the width of the medial joint space under the same applied load at two knee angles. Measurements were repeated with the patient relaxed. Anterior and posterior drawer maneuvers are symmetric, and varus testing shows no side-to-side difference. Which side and structure best match the loss of restraint demonstrated on the images?",
+    stem: "A 19-year-old soccer player has knee pain after a collision. To assess instability, the examiner obtains standardized stress images of both knees after excluding a fracture. The diagram shows the width of the medial joint space under the same applied load at two knee angles. Measurements were repeated with the patient relaxed. Anterior and posterior drawer maneuvers are symmetric, and varus testing shows no side-to-side difference. Which side and structure best match the loss of restraint indicated by these measurements?",
     options: [
       { label: "A", text: "Left anterior cruciate ligament" },
       { label: "B", text: "Left fibular collateral ligament" },
@@ -31202,7 +31260,7 @@ window.STEP1_QUESTIONS = [
     system: "biostat-epi",
     competency: "practice-based-learning",
     disciplines: [],
-    stem: "A laboratory compares positive marker concentrations in two groups. The raw measurements are strongly right-skewed. Each concentration in ng/mL is transformed to its base-2 logarithm before the group mean is calculated. The figure shows the two means on this transformed scale. The individual raw measurements are unavailable. Which conclusion about the two groups on the original concentration scale follows directly?",
+    stem: "A laboratory compares positive marker concentrations in two groups. The raw measurements are strongly right-skewed. Each concentration in ng/mL is transformed to its base-2 logarithm before the group mean is calculated. The mean log₂ concentration is 3 in group X and 5 in group Y. The individual raw measurements are unavailable. Which conclusion about the two groups on the original concentration scale follows directly?",
     options: [
       { label: "A", text: "Group Y has a geometric mean 2 ng/mL above group X" },
       { label: "B", text: "Group Y has a geometric mean four times that of group X" },
@@ -31210,8 +31268,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Group Y has twice the geometric mean of group X" },
       { label: "E", text: "The arithmetic means differ by 2 ng/mL" }
     ],
-    answer: "B",
-    media: { src: "img/q2041-marker-scale.svg", alt: "On an axis labeled mean log₂ concentration, group X is at 3 and group Y is at 5." }
+    answer: "B"
   },
   {
     id: "q2042",
@@ -31307,15 +31364,20 @@ window.STEP1_QUESTIONS = [
     system: "blood-immune",
     competency: "medical-knowledge",
     disciplines: ["immunology", "genetics"],
-    stem: "A 14-year-old girl with marrow failure is being evaluated for hematopoietic stem cell transplantation. The laboratory has determined which sets of HLA alleles are carried together on each parental chromosome. The family’s results are shown. For clarity, the figure uses only three informative loci and abbreviated allele identifiers. No recombination is detected within the region in this family. The recipient inherited the haplotype bearing HLA-A2 from her mother and the haplotype bearing HLA-B35 from her father. Each of four siblings has a different pair of parental haplotypes. Which sibling inherited the same pair as the recipient?",
+    stem: "A 14-year-old girl with marrow failure is being evaluated for hematopoietic stem cell transplantation. The laboratory has determined which sets of HLA alleles are carried together on each parental chromosome. The family’s results are shown. The laboratory report uses only three informative loci and abbreviated allele identifiers. No recombination is detected within the region in this family. The recipient inherited the haplotype bearing HLA-A2 from her mother and the haplotype bearing HLA-B35 from her father. Each of four siblings has a different pair of parental haplotypes.\n\nParental HLA haplotypes\nParent | Haplotype | HLA-A | HLA-B | HLA-DR\nMother | 1 | A1 | B8 | DR3\nMother | 2 | A2 | B7 | DR15\nFather | 1 | A3 | B44 | DR7\nFather | 2 | A24 | B35 | DR4\n\nHLA-B allele pairs inherited by siblings\nSibling | HLA-B alleles\nI | B8, B44\nII | B8, B35\nIII | B7, B44\nIV | B7, B35\n\nWhich sibling inherited the same pair as the recipient?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A 14-year-old girl with marrow failure is being evaluated for hematopoietic stem cell transplantation. The laboratory has determined which sets of HLA alleles are carried together on each parental chromosome. The family’s results are shown. The laboratory report uses only three informative loci and abbreviated allele identifiers. No recombination is detected within the region in this family. The recipient inherited the haplotype bearing HLA-A2 from her mother and the haplotype bearing HLA-B35 from her father. Each of four siblings has a different pair of parental haplotypes."},
+      {"type":"table","caption":"Parental HLA haplotypes","headers":["Parent","Haplotype","HLA-A","HLA-B","HLA-DR"],"rowHeaders":true,"rows":[["Mother","1","A1","B8","DR3"],["Mother","2","A2","B7","DR15"],["Father","1","A3","B44","DR7"],["Father","2","A24","B35","DR4"]]},
+      {"type":"table","caption":"HLA-B allele pairs inherited by siblings","headers":["Sibling","HLA-B alleles"],"rowHeaders":true,"rows":[["I","B8, B44"],["II","B8, B35"],["III","B7, B44"],["IV","B7, B35"]]},
+      {"type":"paragraph","text":"Which sibling inherited the same pair as the recipient?"}
+    ],
     options: [
       { label: "A", text: "Sibling I" },
       { label: "B", text: "Sibling II" },
       { label: "C", text: "Sibling III" },
       { label: "D", text: "Sibling IV" }
     ],
-    answer: "D",
-    media: { src: "img/q2048-family-markers.svg", alt: "Maternal haplotypes A1–B8–DR3 and A2–B7–DR15; paternal A3–B44–DR7 and A24–B35–DR4. HLA-B pairs: I, 8/44; II, 8/35; III, 7/44; IV, 7/35." }
+    answer: "D"
   },
   {
     id: "q2049",
@@ -31583,7 +31645,7 @@ window.STEP1_QUESTIONS = [
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "A 55-year-old man has right-sided pleuritic pain after a fall. He is alert, speaks in full sentences, and has no signs of circulatory compromise. A sonographer holds the probe at one intercostal location through several breaths. The figure shows a schematic of the motion-mode recording along one fixed ultrasound line. Horizontal lines represent structures that stay at a fixed depth; the granular pattern represents changing echoes beneath the pleural line. The superficial chest-wall pattern remains stable. Which anatomic event best explains the repeated transition seen at this site?",
+    stem: "A 55-year-old man has right-sided pleuritic pain after a fall. He is alert and hemodynamically stable. During bedside ultrasonography, the probe is held at a fixed intercostal space on the right. With inspiration, a short segment of sliding pleura repeatedly enters the field from one side. It withdraws during expiration, leaving a region without sliding. The ribs and superficial chest wall remain in place; the change follows respiration rather than the heartbeat. Which anatomic event best explains this finding?",
     options: [
       { label: "A", text: "Continuous apposition of lung to chest wall with no tidal movement" },
       { label: "B", text: "Continuous separation of pleural layers by a large air collection" },
@@ -31591,8 +31653,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Irregular displacement of the entire transducer between ribs" },
       { label: "E", text: "Transmission of normal cardiac pulsation through a stationary lung" }
     ],
-    answer: "C",
-    media: { src: "img/q2066-motion-strip.svg", alt: "At a single chest location with a stable superficial tracing, horizontal lines below the pleural interface alternate with granular echo bands during each respiratory cycle." }
+    answer: "C"
   },
   {
     id: "q2067",
@@ -33019,7 +33080,8 @@ window.STEP1_QUESTIONS = [
     system: "biostat-epi",
     competency: "practice-based-learning",
     disciplines: [],
-    stem: "Two independent randomized trials estimate the same between-group difference in mean symptom improvement on a common scale. Positive values favor the new treatment. The investigators prespecify a fixed-effect estimate, weighting each trial by the reciprocal of the variance of its estimate. The figure shows the trial estimates, their 95% confidence intervals and their standard errors. Which value is closest to the pooled mean difference?",
+    stem: "Two independent randomized trials estimate the same between-group difference in mean symptom improvement on a common scale. Positive values favor the new treatment. The investigators prespecify a fixed-effect estimate, weighting each trial by the reciprocal of the variance of its estimate. Trial A estimates a difference of +8 points (standard error 2). Trial B estimates −4 points (standard error 4). Which value is closest to the pooled mean difference?",
+    stemBlocks: [{"type": "paragraph", "text": "Two independent randomized trials estimate the same between-group difference in mean symptom improvement on a common scale. Positive values favor the new treatment. The investigators prespecify a fixed-effect estimate, weighting each trial by the reciprocal of the variance of its estimate."}, {"type": "table", "headers": ["Trial", "Mean difference (points)", "Standard error (points)"], "rowHeaders": true, "rows": [["A", "+8", "2"], ["B", "−4", "4"]]}, {"type": "paragraph", "text": "Which value is closest to the pooled mean difference?"}],
     options: [
       { label: "A", text: "−1.6 points" },
       { label: "B", text: "2.0 points" },
@@ -33027,8 +33089,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "5.6 points" },
       { label: "E", text: "8.0 points" }
     ],
-    answer: "D",
-    media: { src: "img/q2160-two-estimates.svg", alt: "Trial A has estimate +8 and standard error 2, with interval approximately +4 to +12. Trial B has estimate −4 and standard error 4, with interval approximately −12 to +4." }
+    answer: "D"
   },
   {
     id: "q2161",
@@ -33709,7 +33770,12 @@ window.STEP1_QUESTIONS = [
     system: "human-development",
     competency: "medical-knowledge",
     disciplines: ["nutrition", "physiology"],
-    stem: "A longitudinal study follows healthy full-term infants. At each visit, investigators use doubly labeled water to measure total daily energy expenditure, including the energy used to synthesize new tissue. Activity records and temperatures remain stable during each measurement week. The infants have no evidence of malabsorption, and none is losing weight or recovering from an illness. Separate body-composition measurements estimate the daily energy retained in newly deposited fat and protein. The figure shows both results per kilogram of body weight at 2 and 10 months of age. Digestive losses have already been accounted for. Which pair of metabolizable dietary energy intakes would support the observed growth at these two visits, respectively?",
+    stem: "A longitudinal study follows healthy full-term infants. At each visit, investigators use doubly labeled water to measure total daily energy expenditure, including the energy used to synthesize new tissue. Activity records and temperatures remain stable during each measurement week. The infants have no evidence of malabsorption, and none is losing weight or recovering from an illness. Separate body-composition measurements estimate the daily energy retained in newly deposited fat and protein. The table shows both results per kilogram of body weight at 2 and 10 months of age. Digestive losses have already been accounted for.\n\nEnergy measurements (kcal/kg/day)\nAge (months) | Expenditure | Deposition\n2 | 70 | 25\n10 | 80 | 5\n\nWhich pair of metabolizable dietary energy intakes would support the observed growth at these two visits, respectively?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A longitudinal study follows healthy full-term infants. At each visit, investigators use doubly labeled water to measure total daily energy expenditure, including the energy used to synthesize new tissue. Activity records and temperatures remain stable during each measurement week. The infants have no evidence of malabsorption, and none is losing weight or recovering from an illness. Separate body-composition measurements estimate the daily energy retained in newly deposited fat and protein. The table shows both results per kilogram of body weight at 2 and 10 months of age. Digestive losses have already been accounted for."},
+      {"type":"table","caption":"Energy measurements (kcal/kg/day)","headers":["Age (months)","Expenditure","Deposition"],"rowHeaders":true,"rows":[["2","70","25"],["10","80","5"]]},
+      {"type":"paragraph","text":"Which pair of metabolizable dietary energy intakes would support the observed growth at these two visits, respectively?"}
+    ],
     options: [
       { label: "A", text: "45 and 75 kcal/kg/day" },
       { label: "B", text: "70 and 80 kcal/kg/day" },
@@ -33717,8 +33783,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "95 and 85 kcal/kg/day" },
       { label: "E", text: "120 and 90 kcal/kg/day" }
     ],
-    answer: "D",
-    media: { src: "img/q2205-infant-measurements.svg", alt: "At two months the expenditure bar is at 70 and the deposition bar at 25. At ten months the corresponding bars are at 80 and 5. Units are kilocalories per kilogram per day." }
+    answer: "D"
   },
   {
     id: "q2206",
@@ -33929,7 +33994,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "An increase in peak timing difference of about 100 ms, with smaller peak septal shortening" }
     ],
     answer: "A",
-    media: { src: "img/q2219-regional-motion.svg", alt: "In setting 1 the solid and dashed curves crest at 160 and 280 milliseconds. In setting 2 they crest at 200 and 220 milliseconds. All four crests lie at 12 percent." }
+    media: { src: "img/q2219-regional-shortening.svg", alt: "In setting 1 the solid and dashed curves crest at 160 and 280 milliseconds. In setting 2 they crest at 200 and 220 milliseconds. All four crests lie at 12 percent." }
   },
   {
     id: "q2220",
@@ -34043,7 +34108,7 @@ window.STEP1_QUESTIONS = [
     system: "gastrointestinal",
     competency: "patient-care-diagnosis",
     disciplines: ["microbiology", "pathology", "nutrition"],
-    stem: "A 28-year-old teacher has 5 weeks of intermittent loose stools, bloating and weight loss. The stools sometimes float and are difficult to flush. There is no fever or visible blood. Fecal fat is increased, but there are few fecal leukocytes. Several common enteric diagnoses are considered. Examination of proximal small-intestinal contents reveals motile organisms. A scanning electron micrograph of a dividing form of the same organism is shown. Which diagnosis best accounts for the organism’s features and the clinical pattern?",
+    stem: "A 28-year-old teacher has 5 weeks of intermittent loose stools, bloating and weight loss. The stools sometimes float and are difficult to flush. There is no fever or visible blood. Fecal fat is increased, but there are few fecal leukocytes. A wet mount of duodenal fluid reveals motile organisms. An iodine-stained light micrograph of a representative organism is shown. Which diagnosis best accounts for the organism’s features and the clinical pattern?",
     options: [
       { label: "A", text: "Amebic colitis" },
       { label: "B", text: "Cryptosporidiosis" },
@@ -34052,7 +34117,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Strongyloidiasis" }
     ],
     answer: "D",
-    media: { src: "img/q2227-intestinal-micrograph.jpg", alt: "Digitally colored scanning electron micrograph showing a paired, heart-shaped protozoal form with rounded flattened surfaces and multiple fine projecting flagella. Scale bar 3 micrometers." }
+    media: { src: "img/q2227-iodine-preparation.jpg", alt: "A single golden organism has a rounded broad end, two adjacent round structures inside it, and a tapered opposite end. Several fine, threadlike projections extend beyond its contour." }
   },
   {
     id: "q2228",
@@ -34545,7 +34610,12 @@ window.STEP1_QUESTIONS = [
     system: "cardiovascular",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "Two adults with exertional dyspnea have left ventricular ejection fractions of 30%, low forward flow and small calculated aortic valve areas at rest. Neither has significant aortic regurgitation. An earlier examination in each patient had been interpreted as inconclusive because of the low resting gradient. Repeated Doppler recordings agree, and the heart rhythm is regular throughout the assessment. During low-dose dobutamine testing, forward stroke volume increases by more than 25% in both. The figure shows the valve areas and transvalvular gradients obtained at rest and at this higher flow. Which patient has the clearer evidence of a fixed severe obstruction, and what does the increase in flow reveal about that patient’s valve?",
+    stem: "Two adults with exertional dyspnea have left ventricular ejection fractions of 30%, low forward flow and small calculated aortic valve areas at rest. Neither has significant aortic regurgitation. An earlier examination in each patient had been interpreted as inconclusive because of the low resting gradient. Repeated Doppler recordings agree, and the heart rhythm is regular throughout the assessment. During low-dose dobutamine testing, forward stroke volume increases by more than 25% in both. The table shows the valve areas and transvalvular gradients obtained at rest and at this higher flow.\n\nDoppler measurements at rest and during dobutamine infusion\nPatient | Flow state | Valve area (cm²) | Mean gradient (mm Hg)\nR | Rest | 0.80 | 22\nR | Stress | 0.82 | 43\nS | Rest | 0.78 | 23\nS | Stress | 1.30 | 27\n\nWhich patient has the clearer evidence of a fixed severe obstruction, and what does the increase in flow reveal about that patient’s valve?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Two adults with exertional dyspnea have left ventricular ejection fractions of 30%, low forward flow and small calculated aortic valve areas at rest. Neither has significant aortic regurgitation. An earlier examination in each patient had been interpreted as inconclusive because of the low resting gradient. Repeated Doppler recordings agree, and the heart rhythm is regular throughout the assessment. During low-dose dobutamine testing, forward stroke volume increases by more than 25% in both. The table shows the valve areas and transvalvular gradients obtained at rest and at this higher flow."},
+      {"type":"table","caption":"Doppler measurements at rest and during dobutamine infusion","headers":["Patient","Flow state","Valve area (cm²)","Mean gradient (mm Hg)"],"rowHeaders":true,"rows":[["R","Rest","0.80","22"],["R","Stress","0.82","43"],["S","Rest","0.78","23"],["S","Stress","1.30","27"]]},
+      {"type":"paragraph","text":"Which patient has the clearer evidence of a fixed severe obstruction, and what does the increase in flow reveal about that patient’s valve?"}
+    ],
     optionHeaders: ["Patient", "Effect of increased flow"],
     options: [
       { label: "A", text: "Patient R, A nearly constant small orifice requires a greater pressure difference at higher flow", cells: ["Patient R", "A nearly constant small orifice requires a greater pressure difference at higher flow"] },
@@ -34553,8 +34623,7 @@ window.STEP1_QUESTIONS = [
       { label: "C", text: "Patient S, A nearly constant small orifice requires a greater pressure difference at higher flow", cells: ["Patient S", "A nearly constant small orifice requires a greater pressure difference at higher flow"] },
       { label: "D", text: "Patient S, The effective opening becomes much larger at higher flow", cells: ["Patient S", "The effective opening becomes much larger at higher flow"] }
     ],
-    answer: "A",
-    media: { src: "img/q2260-stress-valves.svg", alt: "Rest to stress values. Patient R, valve area 0.80 to 0.82 square centimeters and mean gradient 22 to 43 mm Hg. Patient S, valve area 0.78 to 1.30 square centimeters and mean gradient 23 to 27 mm Hg." }
+    answer: "A"
   },
   {
     id: "q2261",
@@ -34637,7 +34706,12 @@ window.STEP1_QUESTIONS = [
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "A 68-year-old man with severe obstructive lung disease has had daytime hypercapnia on several outpatient visits. A postoperative respiratory illness leads to intubation. During his last outpatient visit he was alert and living independently despite the elevated PaCO₂. His outpatient bicarbonate concentration had been stable and he had received no diuretics, gastric drainage or alkali. Four hours after ventilation is started his blood pressure and oxygenation are stable. Arterial measurements are obtained just before intubation and again after four hours.\n\nBefore intubation: pH 7.34, PaCO₂ 72 mm Hg, bicarbonate 38 mEq/L\nFour hours later: pH 7.57, PaCO₂ 42 mm Hg, bicarbonate 37 mEq/L\n\nWhich process best explains the new alkalemia?",
+    stem: "A 68-year-old man with severe obstructive lung disease has had daytime hypercapnia on several outpatient visits. A postoperative respiratory illness leads to intubation. During his last outpatient visit he was alert and living independently despite the elevated PaCO₂. His outpatient bicarbonate concentration had been stable and he had received no diuretics, gastric drainage or alkali. Four hours after ventilation is started his blood pressure and oxygenation are stable. Arterial measurements are obtained just before intubation and again after four hours.\n\nArterial blood measurements\nTime | pH | PaCO₂ (mm Hg) | Bicarbonate (mEq/L)\nBefore intubation | 7.34 | 72 | 38\nFour hours later | 7.57 | 42 | 37\n\nWhich process best explains the new alkalemia?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A 68-year-old man with severe obstructive lung disease has had daytime hypercapnia on several outpatient visits. A postoperative respiratory illness leads to intubation. During his last outpatient visit he was alert and living independently despite the elevated PaCO₂. His outpatient bicarbonate concentration had been stable and he had received no diuretics, gastric drainage or alkali. Four hours after ventilation is started his blood pressure and oxygenation are stable. Arterial measurements are obtained just before intubation and again after four hours."},
+      {"type":"table","caption":"Arterial blood measurements","headers":["Time","pH","PaCO₂ (mm Hg)","Bicarbonate (mEq/L)"],"rowHeaders":true,"rows":[["Before intubation","7.34","72","38"],["Four hours later","7.57","42","37"]]},
+      {"type":"paragraph","text":"Which process best explains the new alkalemia?"}
+    ],
     options: [
       { label: "A", text: "Acute renal retention of bicarbonate triggered by the fall in PaCO₂" },
       { label: "B", text: "Excessive carbon dioxide elimination causing a primary respiratory alkalosis alone" },
@@ -34706,7 +34780,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Variant B, Increased stability of previously synthesized lactase", cells: ["Variant B", "Increased stability of previously synthesized lactase"] }
     ],
     answer: "C",
-    media: { src: "img/q2270-intestinal-reporter.svg", alt: "Variant A reporter signal is 100 units during milk feeding and 18 after maturation. Variant B signal is 99 early and 95 after maturation." }
+    media: { src: "img/q2270-intestinal-reporter-series.svg", alt: "Variant A reporter signal is 100 units during milk feeding and 18 after maturation. Variant B signal is 99 early and 95 after maturation." }
   },
   {
     id: "q2271",
@@ -34728,7 +34802,12 @@ window.STEP1_QUESTIONS = [
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "A 39-year-old woman has progressive proximal weakness, wide violaceous striae, hypertension and repeatedly elevated late-night salivary cortisol. Plasma ACTH is elevated and imaging shows an equivocal 3-mm pituitary focus. The MRI report notes that a lesion of this size is sometimes found incidentally. Chest imaging obtained for another reason shows a stable small pulmonary nodule without a definitive endocrine diagnosis. To determine whether the pituitary focus is clinically relevant, samples are obtained simultaneously from both inferior petrosal sinuses and a peripheral vein, before and after corticotropin-releasing hormone. Catheter position is verified. Plasma ACTH values are listed below.\n\nBaseline: left sinus 111 pg/mL, right sinus 96 pg/mL, peripheral vein 39 pg/mL\nAfter stimulation: left sinus 421 pg/mL, right sinus 348 pg/mL, peripheral vein 82 pg/mL\n\nWhich source is best supported by the relationship between the sampled sites?",
+    stem: "A 39-year-old woman has progressive proximal weakness, wide violaceous striae, hypertension and repeatedly elevated late-night salivary cortisol. Plasma ACTH is elevated and imaging shows an equivocal 3-mm pituitary focus. The MRI report notes that a lesion of this size is sometimes found incidentally. Chest imaging obtained for another reason shows a stable small pulmonary nodule without a definitive endocrine diagnosis. To determine whether the pituitary focus is clinically relevant, samples are obtained simultaneously from both inferior petrosal sinuses and a peripheral vein, before and after corticotropin-releasing hormone. Catheter position is verified. Plasma ACTH values are listed below.\n\nPlasma ACTH (pg/mL)\nTime | Left petrosal sinus | Right petrosal sinus | Peripheral vein\nBaseline | 111 | 96 | 39\nAfter stimulation | 421 | 348 | 82\n\nWhich source is best supported by the relationship between the sampled sites?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A 39-year-old woman has progressive proximal weakness, wide violaceous striae, hypertension and repeatedly elevated late-night salivary cortisol. Plasma ACTH is elevated and imaging shows an equivocal 3-mm pituitary focus. The MRI report notes that a lesion of this size is sometimes found incidentally. Chest imaging obtained for another reason shows a stable small pulmonary nodule without a definitive endocrine diagnosis. To determine whether the pituitary focus is clinically relevant, samples are obtained simultaneously from both inferior petrosal sinuses and a peripheral vein, before and after corticotropin-releasing hormone. Catheter position is verified. Plasma ACTH values are listed below."},
+      {"type":"table","caption":"Plasma ACTH (pg/mL)","headers":["Time","Left petrosal sinus","Right petrosal sinus","Peripheral vein"],"rowHeaders":true,"rows":[["Baseline","111","96","39"],["After stimulation","421","348","82"]]},
+      {"type":"paragraph","text":"Which source is best supported by the relationship between the sampled sites?"}
+    ],
     options: [
       { label: "A", text: "An adrenal cortical adenoma releasing cortisol" },
       { label: "B", text: "An adrenal medullary tumor releasing ACTH into systemic blood" },
@@ -34867,7 +34946,12 @@ window.STEP1_QUESTIONS = [
     system: "biostat-epi",
     competency: "practice-based-learning",
     disciplines: [],
-    stem: "A trial independently randomizes patients to rehabilitative treatment A or its control and to treatment B or its control. The outcome is the number of symptom-free days during a 30-day period. The graph shows the mean in each randomized group. The investigators define additive interaction as the effect of adding A when B is present minus the effect of adding A when B is absent. What is the estimated interaction on the original outcome scale?",
+    stem: "A trial independently randomizes patients to rehabilitative treatment A or its control and to treatment B or its control. The outcome is the number of symptom-free days during a 30-day period. The table shows the mean in each randomized group. The investigators define additive interaction as the effect of adding A when B is present minus the effect of adding A when B is absent.\n\nMean symptom-free days during 30 days of follow-up\nIntervention A | Without B | With B\nWithout A | 13 | 15\nWith A | 17 | 24\n\nWhat is the estimated interaction on the original outcome scale?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A trial independently randomizes patients to rehabilitative treatment A or its control and to treatment B or its control. The outcome is the number of symptom-free days during a 30-day period. The table shows the mean in each randomized group. The investigators define additive interaction as the effect of adding A when B is present minus the effect of adding A when B is absent."},
+      {"type":"table","caption":"Mean symptom-free days during 30 days of follow-up","headers":["Intervention A","Without B","With B"],"rowHeaders":true,"rows":[["Without A","13","15"],["With A","17","24"]]},
+      {"type":"paragraph","text":"What is the estimated interaction on the original outcome scale?"}
+    ],
     options: [
       { label: "A", text: "2 days" },
       { label: "B", text: "4 days" },
@@ -34875,8 +34959,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "9 days" },
       { label: "E", text: "11 days" }
     ],
-    answer: "C",
-    media: { src: "img/q2281-factorial-means.svg", alt: "Without B, the mean is 13 symptom-free days without A and 17 with A. With B, it is 15 days without A and 24 with A." }
+    answer: "C"
   },
   {
     id: "q2282",
@@ -34956,7 +35039,12 @@ window.STEP1_QUESTIONS = [
     system: "blood-immune",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "Two adults being followed for marked thrombocytosis have elevated serum potassium on routine testing. Both return for simultaneous serum and lithium-heparin plasma measurements. The laboratory uses the same analyzer and processes each pair promptly, without hemolysis, difficult venipuncture or potassium-containing additives. Results are shown. In which patient does the discrepancy most strongly suggest that a cellular process after collection accounts for most of the serum elevation, and what is that process?",
+    stem: "Two adults being followed for marked thrombocytosis have elevated serum potassium on routine testing. Both return for simultaneous serum and lithium-heparin plasma measurements. The laboratory uses the same analyzer and processes each pair promptly, without hemolysis, difficult venipuncture or potassium-containing additives. Results are shown.\n\nCounts and paired potassium results\nMeasurement | Patient R | Patient S\nPlatelets (thousands/µL) | 1,110 | 1,080\nSerum potassium (mmol/L) | 6.3 | 6.3\nPlasma potassium (mmol/L) | 4.4 | 6.1\n\nIn which patient does the discrepancy most strongly suggest that a cellular process after collection accounts for most of the serum elevation, and what is that process?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Two adults being followed for marked thrombocytosis have elevated serum potassium on routine testing. Both return for simultaneous serum and lithium-heparin plasma measurements. The laboratory uses the same analyzer and processes each pair promptly, without hemolysis, difficult venipuncture or potassium-containing additives. Results are shown."},
+      {"type":"table","caption":"Counts and paired potassium results","headers":["Measurement","Patient R","Patient S"],"rowHeaders":true,"rows":[["Platelets (thousands/µL)","1,110","1,080"],["Serum potassium (mmol/L)","6.3","6.3"],["Plasma potassium (mmol/L)","4.4","6.1"]]},
+      {"type":"paragraph","text":"In which patient does the discrepancy most strongly suggest that a cellular process after collection accounts for most of the serum elevation, and what is that process?"}
+    ],
     optionHeaders: ["Patient", "Process"],
     options: [
       { label: "A", text: "Patient R, Potassium release from platelets during clot formation", cells: ["Patient R", "Potassium release from platelets during clot formation"] },
@@ -34965,8 +35053,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Patient S, Potassium release from platelets during clot formation", cells: ["Patient S", "Potassium release from platelets during clot formation"] },
       { label: "E", text: "Patient S, Reduced renal potassium excretion before the samples were obtained", cells: ["Patient S", "Reduced renal potassium excretion before the samples were obtained"] }
     ],
-    answer: "A",
-    media: { src: "img/q2287-paired-potassium.svg", alt: "For patients R and S respectively: platelet counts 1,110 and 1,080 thousand per microliter; serum potassium 6.3 and 6.3; plasma potassium 4.4 and 6.1 millimoles per liter." }
+    answer: "A"
   },
   {
     id: "q2288",
@@ -35003,7 +35090,12 @@ window.STEP1_QUESTIONS = [
     system: "behavioral-nervous",
     competency: "patient-care-diagnosis",
     disciplines: ["behavioral-sciences", "physiology"],
-    stem: "Two patients report missing work because of fatigue, irritability and low mood before most menstrual periods over the past year. Neither uses hormones or substances that affect mood. Each prospectively rated eleven symptoms daily for two ovulatory cycles. The number of symptoms rated at least moderately severe on a typical day in each phase is shown. Each patient completed entries throughout the month, including on days she felt well. The first column for each cycle begins after bleeding starts; its paired column describes the final week before the next period. Whenever five or more symptoms occurred, they included marked affective lability. Interviews confirmed that the ratings reflected changes in functioning. The clinician is considering premenstrual dysphoric disorder in one patient and premenstrual worsening of an ongoing mood disorder in the other. Which patient more strongly fits premenstrual dysphoric disorder, and which observation supports the diagnosis?",
+    stem: "Two patients report missing work because of fatigue, irritability and low mood before most menstrual periods over the past year. Neither uses hormones or substances that affect mood. Each prospectively rated eleven symptoms daily for two ovulatory cycles. The number of symptoms rated at least moderately severe on a typical day in each phase is shown. Each patient completed entries throughout the month, including on days she felt well. The observation windows are the week after bleeding starts and the final week before the next period. Whenever five or more symptoms occurred, they included marked affective lability. Interviews confirmed that the ratings reflected changes in functioning. The clinician is considering premenstrual dysphoric disorder in one patient and premenstrual worsening of an ongoing mood disorder in the other.\n\nModerate or severe symptoms per day\nPatient | Cycle | Week after menses begins | Week before next menses\nK | 1 | 0 | 6\nK | 2 | 1 | 6\nL | 1 | 5 | 7\nL | 2 | 5 | 7\n\nWhich patient more strongly fits premenstrual dysphoric disorder, and which observation supports the diagnosis?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Two patients report missing work because of fatigue, irritability and low mood before most menstrual periods over the past year. Neither uses hormones or substances that affect mood. Each prospectively rated eleven symptoms daily for two ovulatory cycles. The number of symptoms rated at least moderately severe on a typical day in each phase is shown. Each patient completed entries throughout the month, including on days she felt well. The observation windows are the week after bleeding starts and the final week before the next period. Whenever five or more symptoms occurred, they included marked affective lability. Interviews confirmed that the ratings reflected changes in functioning. The clinician is considering premenstrual dysphoric disorder in one patient and premenstrual worsening of an ongoing mood disorder in the other."},
+      {"type":"table","caption":"Moderate or severe symptoms per day","headers":["Patient","Cycle","Week after menses begins","Week before next menses"],"rowHeaders":true,"rows":[["K","1","0","6"],["K","2","1","6"],["L","1","5","7"],["L","2","5","7"]]},
+      {"type":"paragraph","text":"Which patient more strongly fits premenstrual dysphoric disorder, and which observation supports the diagnosis?"}
+    ],
     optionHeaders: ["Patient", "Observation"],
     options: [
       { label: "A", text: "Patient K, A fall to at most one moderate symptom in each postmenstrual interval", cells: ["Patient K", "A fall to at most one moderate symptom in each postmenstrual interval"] },
@@ -35011,8 +35103,7 @@ window.STEP1_QUESTIONS = [
       { label: "C", text: "Patient L, A fall to at most one moderate symptom in each postmenstrual interval", cells: ["Patient L", "A fall to at most one moderate symptom in each postmenstrual interval"] },
       { label: "D", text: "Patient L, A stable minimum of five moderate symptoms in both postmenstrual intervals", cells: ["Patient L", "A stable minimum of five moderate symptoms in both postmenstrual intervals"] }
     ],
-    answer: "A",
-    media: { src: "img/q2290-daily-diaries.svg", alt: "Moderate or severe symptoms by week after and before menses in two successive cycles: patient K, zero then six, one then six; patient L, five then seven, five then seven." }
+    answer: "A"
   },
   {
     id: "q2291",
@@ -35231,7 +35322,12 @@ window.STEP1_QUESTIONS = [
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "A physiology laboratory compares adults of similar age, height and smoking history who differ in the amount of fat over the chest wall and abdomen. They have similar FEV₁/FVC ratios and normal respiratory muscle strength. Plethysmography measures the gas remaining in the chest at the end of a normal passive expiration and after maximal expiration. The figure shows the results. For the group with greater truncal fat, what is the approximate change in the volume that can be exhaled from the end of a normal breath to the end of a maximal expiration?",
+    stem: "A physiology laboratory compares adults of similar age, height and smoking history who differ in the amount of fat over the chest wall and abdomen. They have similar FEV₁/FVC ratios and normal respiratory muscle strength. Plethysmography measures the gas remaining in the chest at the end of a normal passive expiration and after maximal expiration. The table shows the results.\n\nGas remaining in the chest (L)\nGroup | After passive expiration | After maximal expiration\nComparison group | 3.0 | 1.2\nGreater truncal fat | 1.9 | 1.1\n\nFor the group with greater truncal fat, what is the approximate change in the volume that can be exhaled from the end of a normal breath to the end of a maximal expiration?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A physiology laboratory compares adults of similar age, height and smoking history who differ in the amount of fat over the chest wall and abdomen. They have similar FEV₁/FVC ratios and normal respiratory muscle strength. Plethysmography measures the gas remaining in the chest at the end of a normal passive expiration and after maximal expiration. The table shows the results."},
+      {"type":"table","caption":"Gas remaining in the chest (L)","headers":["Group","After passive expiration","After maximal expiration"],"rowHeaders":true,"rows":[["Comparison group","3.0","1.2"],["Greater truncal fat","1.9","1.1"]]},
+      {"type":"paragraph","text":"For the group with greater truncal fat, what is the approximate change in the volume that can be exhaled from the end of a normal breath to the end of a maximal expiration?"}
+    ],
     options: [
       { label: "A", text: "Decrease of 0.1 L" },
       { label: "B", text: "Decrease of 1.0 L" },
@@ -35239,8 +35335,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Increase of 1.0 L" },
       { label: "E", text: "No meaningful change" }
     ],
-    answer: "B",
-    media: { src: "img/q2305-two-volumes.svg", alt: "Comparison group: 3.0 L after passive expiration and 1.2 L after maximal expiration. Greater truncal fat: 1.9 L after passive expiration and 1.1 L after maximal expiration." }
+    answer: "B"
   },
   {
     id: "q2306",
@@ -35386,7 +35481,12 @@ window.STEP1_QUESTIONS = [
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
     disciplines: ["biochemistry", "pathology", "physiology"],
-    stem: "A 19-year-old man with type 1 diabetes is treated for ketoacidosis. On arrival he is vomiting, tachypneic and dehydrated. Six hours later he is alert, his breathing is less labored and capillary refill is normal. Both urine samples were obtained shortly after the bladder had been emptied; the same nitroprusside method was used for each.\n\nAdmission: serum bicarbonate 8 mEq/L, anion gap 30 mEq/L, blood beta-hydroxybutyrate 7.8 mmol/L, urine ketones 1+\nAfter six hours: serum bicarbonate 16 mEq/L, anion gap 16 mEq/L, blood beta-hydroxybutyrate 2.2 mmol/L, urine ketones 3+\n\nWhich change best explains the apparently stronger urine reaction?",
+    stem: "A 19-year-old man with type 1 diabetes is treated for ketoacidosis. On arrival he is vomiting, tachypneic and dehydrated. Six hours later he is alert, his breathing is less labored and capillary refill is normal. Both urine samples were obtained shortly after the bladder had been emptied; the same nitroprusside method was used for each.\n\nMeasurements during treatment\nMeasurement | Admission | Six hours\nSerum bicarbonate (mEq/L) | 8 | 16\nAnion gap (mEq/L) | 30 | 16\nBlood β-hydroxybutyrate (mmol/L) | 7.8 | 2.2\nUrine ketones | 1+ | 3+\n\nWhich change best explains the apparently stronger urine reaction?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A 19-year-old man with type 1 diabetes is treated for ketoacidosis. On arrival he is vomiting, tachypneic and dehydrated. Six hours later he is alert, his breathing is less labored and capillary refill is normal. Both urine samples were obtained shortly after the bladder had been emptied; the same nitroprusside method was used for each."},
+      {"type":"table","caption":"Measurements during treatment","headers":["Measurement","Admission","Six hours"],"rowHeaders":true,"rows":[["Serum bicarbonate (mEq/L)","8","16"],["Anion gap (mEq/L)","30","16"],["Blood β-hydroxybutyrate (mmol/L)","7.8","2.2"],["Urine ketones","1+","3+"]]},
+      {"type":"paragraph","text":"Which change best explains the apparently stronger urine reaction?"}
+    ],
     options: [
       { label: "A", text: "Conversion of acetoacetate to beta-hydroxybutyrate as the redox state normalizes" },
       { label: "B", text: "Conversion of beta-hydroxybutyrate to acetoacetate during recovery" },
@@ -35462,7 +35562,13 @@ window.STEP1_QUESTIONS = [
     system: "biostat-epi",
     competency: "practice-based-learning",
     disciplines: [],
-    stem: "Two reviewers grade tissue changes as mild, moderate or severe. They evaluate two sets of 60 specimens. Each cell of the figure shows how often the row reviewer and column reviewer chose that pair of grades. The investigators compare ordinary kappa with an ordinal weighted kappa that gives partial credit for adjacent grades and no credit for a mild-versus-severe disagreement. Compared with set 1, how should the two kappa values change in set 2?",
+    stem: "Two reviewers grade tissue changes as mild, moderate or severe. They evaluate two sets of 60 specimens. Each cell shows how often the two reviewers assigned that pair of grades. The investigators compare ordinary kappa with an ordinal weighted kappa that gives partial credit for adjacent grades and no credit for a mild-versus-severe disagreement.\n\nSet 1 specimen counts by grade\nReviewer 1 | Reviewer 2 mild | Reviewer 2 moderate | Reviewer 2 severe\nMild | 16 | 4 | 0\nModerate | 4 | 12 | 4\nSevere | 0 | 4 | 16\n\nSet 2 specimen counts by grade\nReviewer 1 | Reviewer 2 mild | Reviewer 2 moderate | Reviewer 2 severe\nMild | 14 | 0 | 6\nModerate | 0 | 18 | 2\nSevere | 6 | 2 | 12\n\nCompared with set 1, how should the two kappa values change in set 2?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Two reviewers grade tissue changes as mild, moderate or severe. They evaluate two sets of 60 specimens. Each cell shows how often the two reviewers assigned that pair of grades. The investigators compare ordinary kappa with an ordinal weighted kappa that gives partial credit for adjacent grades and no credit for a mild-versus-severe disagreement."},
+      {"type":"table","caption":"Set 1 specimen counts by grade","headers":["Reviewer 1","Reviewer 2 mild","Reviewer 2 moderate","Reviewer 2 severe"],"rowHeaders":true,"rows":[["Mild","16","4","0"],["Moderate","4","12","4"],["Severe","0","4","16"]]},
+      {"type":"table","caption":"Set 2 specimen counts by grade","headers":["Reviewer 1","Reviewer 2 mild","Reviewer 2 moderate","Reviewer 2 severe"],"rowHeaders":true,"rows":[["Mild","14","0","6"],["Moderate","0","18","2"],["Severe","6","2","12"]]},
+      {"type":"paragraph","text":"Compared with set 1, how should the two kappa values change in set 2?"}
+    ],
     optionHeaders: ["Ordinary kappa", "Weighted kappa"],
     options: [
       { label: "A", text: "Decreases, Decreases", cells: ["Decreases", "Decreases"] },
@@ -35471,8 +35577,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Unchanged, Increases", cells: ["Unchanged", "Increases"] },
       { label: "E", text: "Unchanged, Unchanged", cells: ["Unchanged", "Unchanged"] }
     ],
-    answer: "C",
-    media: { src: "img/q2320-grade-pairs.svg", alt: "Rows and columns are mild, moderate, severe. Set 1 rows: 16, 4, 0; 4, 12, 4; 0, 4, 16. Set 2 rows: 14, 0, 6; 0, 18, 2; 6, 2, 12." }
+    answer: "C"
   },
   {
     id: "q2321",
@@ -35781,7 +35886,12 @@ window.STEP1_QUESTIONS = [
     system: "cardiovascular",
     competency: "medical-knowledge",
     disciplines: ["pharmacology", "physiology"],
-    stem: "Ventricular preparations are paced at two regular rates. After equilibration, action potential duration is measured before and after exposure to one of two drugs. The paired measurements are shown. Investigators are looking for the pattern characteristic of reverse rate dependence seen with the rapid delayed rectifier potassium-current blocker dofetilide. Which preparation shows that pattern, and at which rate is its drug effect larger?",
+    stem: "Ventricular preparations are paced at two regular rates. After equilibration, action potential duration is measured before and after exposure to one of two drugs. The paired measurements are shown. Investigators are looking for the pattern characteristic of reverse rate dependence seen with the rapid delayed rectifier potassium-current blocker dofetilide.\n\nVentricular action potential duration (ms)\nPreparation | Pacing rate (/min) | Before drug (ms) | After drug (ms)\nU | 60 | 300 | 315\nU | 120 | 235 | 275\nV | 60 | 300 | 365\nV | 120 | 235 | 250\n\nWhich preparation shows that pattern, and at which rate is its drug effect larger?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Ventricular preparations are paced at two regular rates. After equilibration, action potential duration is measured before and after exposure to one of two drugs. The paired measurements are shown. Investigators are looking for the pattern characteristic of reverse rate dependence seen with the rapid delayed rectifier potassium-current blocker dofetilide."},
+      {"type":"table","caption":"Ventricular action potential duration (ms)","headers":["Preparation","Pacing rate (/min)","Before drug (ms)","After drug (ms)"],"rowHeaders":true,"rows":[["U","60","300","315"],["U","120","235","275"],["V","60","300","365"],["V","120","235","250"]]},
+      {"type":"paragraph","text":"Which preparation shows that pattern, and at which rate is its drug effect larger?"}
+    ],
     optionHeaders: ["Preparation", "Rate with larger drug effect"],
     options: [
       { label: "A", text: "Preparation U, 120/min", cells: ["Preparation U", "120/min"] },
@@ -35789,8 +35899,7 @@ window.STEP1_QUESTIONS = [
       { label: "C", text: "Preparation V, 120/min", cells: ["Preparation V", "120/min"] },
       { label: "D", text: "Preparation V, 60/min", cells: ["Preparation V", "60/min"] }
     ],
-    answer: "D",
-    media: { src: "img/q2341-paced-duration.svg", alt: "Action potential duration in milliseconds before and after drug exposure: U at 60/min 300 and 315, U at 120/min 235 and 275; V at 60/min 300 and 365, V at 120/min 235 and 250." }
+    answer: "D"
   },
   {
     id: "q2342",
@@ -36011,7 +36120,12 @@ window.STEP1_QUESTIONS = [
     system: "multisystem",
     competency: "medical-knowledge",
     disciplines: ["microbiology", "immunology"],
-    stem: "A veterinarian develops high fever, severe headache and elevated aminotransferases. Chest imaging shows a small patchy infiltrate. Two weeks earlier several animals had given birth at a farm where she worked. Routine blood cultures are negative. She was previously well and has no vascular graft, valvular prosthesis or history of structural heart disease. Several weeks later her fever and headache have resolved and the aminotransferases are falling. Examination shows no cardiac murmur or vascular findings. Serologic samples tested by the same laboratory show the following reciprocal IgG titers to Coxiella burnetii.\n\nDay 5: phase I 16, phase II 32\nWeek 5: phase I 32, phase II 256\n\nWhich interpretation of the results is most likely?",
+    stem: "A veterinarian develops high fever, severe headache and elevated aminotransferases. Chest imaging shows a small patchy infiltrate. Two weeks earlier several animals had given birth at a farm where she worked. Routine blood cultures are negative. She was previously well and has no vascular graft, valvular prosthesis or history of structural heart disease. Several weeks later her fever and headache have resolved and the aminotransferases are falling. Examination shows no cardiac murmur or vascular findings. Serologic samples tested by the same laboratory show the following reciprocal IgG titers to Coxiella burnetii.\n\nReciprocal IgG titers\nSample | Phase I | Phase II\nDay 5 | 16 | 32\nWeek 5 | 32 | 256\n\nWhich interpretation of the results is most likely?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A veterinarian develops high fever, severe headache and elevated aminotransferases. Chest imaging shows a small patchy infiltrate. Two weeks earlier several animals had given birth at a farm where she worked. Routine blood cultures are negative. She was previously well and has no vascular graft, valvular prosthesis or history of structural heart disease. Several weeks later her fever and headache have resolved and the aminotransferases are falling. Examination shows no cardiac murmur or vascular findings. Serologic samples tested by the same laboratory show the following reciprocal IgG titers to Coxiella burnetii."},
+      {"type":"table","caption":"Reciprocal IgG titers","headers":["Sample","Phase I","Phase II"],"rowHeaders":true,"rows":[["Day 5","16","32"],["Week 5","32","256"]]},
+      {"type":"paragraph","text":"Which interpretation of the results is most likely?"}
+    ],
     options: [
       { label: "A", text: "An eightfold phase II IgG rise supports infection during the recent illness" },
       { label: "B", text: "Comparable phase I and phase II responses indicate nonspecific immune stimulation" },
@@ -36317,7 +36431,12 @@ window.STEP1_QUESTIONS = [
     system: "msk-skin",
     competency: "medical-knowledge",
     disciplines: ["physiology", "gross-anatomy-embryology"],
-    stem: "A physiology laboratory compares two muscle responses. One recording was obtained from a muscle after chronic complete loss of its motor nerve supply and the other from an innervated muscle. In an intact motor unit the short-pulse response to surface stimulation is usually mediated by motor axons. The smallest current that elicits a response with a sufficiently long pulse is 3 mA for each recording. Chronaxie is the pulse duration required when the current is twice that long-pulse threshold. Measurements are shown. Which profile is more compatible with denervation, and what is its estimated chronaxie?",
+    stem: "A physiology laboratory compares two muscle responses. One recording was obtained from a muscle after chronic complete loss of its motor nerve supply and the other from an innervated muscle. In an intact motor unit the short-pulse response to surface stimulation is usually mediated by motor axons. The smallest current that elicits a response with a sufficiently long pulse is 3 mA for each recording. Chronaxie is the pulse duration required when the current is twice that long-pulse threshold. Measurements are shown.\n\nMinimum pulse duration for a response (ms)\nCurrent (mA) | Profile P | Profile Q\n4 | 1.5 | 38\n6 | 0.3 | 12\n9 | 0.15 | 5\n\nWhich profile is more compatible with denervation, and what is its estimated chronaxie?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A physiology laboratory compares two muscle responses. One recording was obtained from a muscle after chronic complete loss of its motor nerve supply and the other from an innervated muscle. In an intact motor unit the short-pulse response to surface stimulation is usually mediated by motor axons. The smallest current that elicits a response with a sufficiently long pulse is 3 mA for each recording. Chronaxie is the pulse duration required when the current is twice that long-pulse threshold. Measurements are shown."},
+      {"type":"table","caption":"Minimum pulse duration for a response (ms)","headers":["Current (mA)","Profile P","Profile Q"],"rowHeaders":true,"rows":[["4","1.5","38"],["6","0.3","12"],["9","0.15","5"]]},
+      {"type":"paragraph","text":"Which profile is more compatible with denervation, and what is its estimated chronaxie?"}
+    ],
     optionHeaders: ["Profile", "Estimated chronaxie"],
     options: [
       { label: "A", text: "Profile P, 0.3 ms", cells: ["Profile P", "0.3 ms"] },
@@ -36325,8 +36444,7 @@ window.STEP1_QUESTIONS = [
       { label: "C", text: "Profile Q, 0.3 ms", cells: ["Profile Q", "0.3 ms"] },
       { label: "D", text: "Profile Q, 12 ms", cells: ["Profile Q", "12 ms"] }
     ],
-    answer: "D",
-    media: { src: "img/q2376-excitability.svg", alt: "Minimum pulse duration for P/Q respectively: at 4 mA 1.5/38 ms, at 6 mA 0.3/12 ms, at 9 mA 0.15/5 ms." }
+    answer: "D"
   },
   {
     id: "q2377",
@@ -36394,7 +36512,12 @@ window.STEP1_QUESTIONS = [
     system: "cardiovascular",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "Two patients undergo invasive monitoring after inferior myocardial infarction. The team uses the pulmonary artery pulsatility index to describe the amplitude of the pulmonary artery pressure pulse in relation to mean right atrial pressure. The index is defined as pulmonary artery systolic pressure minus pulmonary artery diastolic pressure, divided by mean right atrial pressure. The end-expiratory pressures are shown. Which patient has the lower index, and what is its value?",
+    stem: "Two patients undergo invasive monitoring after inferior myocardial infarction. The team uses the pulmonary artery pulsatility index to describe the amplitude of the pulmonary artery pressure pulse in relation to mean right atrial pressure. The index is defined as pulmonary artery systolic pressure minus pulmonary artery diastolic pressure, divided by mean right atrial pressure. The end-expiratory pressures are shown.\n\nEnd-expiratory catheter pressures (mm Hg)\nPatient | Pulmonary artery systolic | Pulmonary artery diastolic | Right atrial mean\nR | 24 | 18 | 15\nS | 32 | 14 | 6\n\nWhich patient has the lower index, and what is its value?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Two patients undergo invasive monitoring after inferior myocardial infarction. The team uses the pulmonary artery pulsatility index to describe the amplitude of the pulmonary artery pressure pulse in relation to mean right atrial pressure. The index is defined as pulmonary artery systolic pressure minus pulmonary artery diastolic pressure, divided by mean right atrial pressure. The end-expiratory pressures are shown."},
+      {"type":"table","caption":"End-expiratory catheter pressures (mm Hg)","headers":["Patient","Pulmonary artery systolic","Pulmonary artery diastolic","Right atrial mean"],"rowHeaders":true,"rows":[["R","24","18","15"],["S","32","14","6"]]},
+      {"type":"paragraph","text":"Which patient has the lower index, and what is its value?"}
+    ],
     optionHeaders: ["Patient", "Pulsatility index"],
     options: [
       { label: "A", text: "Patient R, 0.4", cells: ["Patient R", "0.4"] },
@@ -36403,8 +36526,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Patient S, 0.4", cells: ["Patient S", "0.4"] },
       { label: "E", text: "Patient S, 3.0", cells: ["Patient S", "3.0"] }
     ],
-    answer: "A",
-    media: { src: "img/q2381-pressure-pairs.svg", alt: "Patient R: pulmonary artery 24/18 mm Hg, mean right atrial pressure 15 mm Hg. Patient S: pulmonary artery 32/14 mm Hg, mean right atrial pressure 6 mm Hg." }
+    answer: "A"
   },
   {
     id: "q2382",
@@ -36611,7 +36733,12 @@ window.STEP1_QUESTIONS = [
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
     disciplines: ["physiology"],
-    stem: "Two fasting participants with matched lean body mass receive insulin infusions while intravenous glucose is adjusted to hold each plasma glucose concentration constant. Both reach the same steady insulin concentration. A tracer shows negligible hepatic glucose production during the final hour, and no glucose is lost in urine. The results from that hour are shown. Which participant has greater whole-body disposal per kilogram, and what accounts for the difference in the amount infused?",
+    stem: "Two fasting participants with matched lean body mass receive insulin infusions while intravenous glucose is adjusted to hold each plasma glucose concentration constant. Both reach the same steady insulin concentration. A tracer shows negligible hepatic glucose production during the final hour, and no glucose is lost in urine. The results from that hour are shown.\n\nFinal hour at steady state\nMeasurement | G | H\nPlasma glucose (mg/dL) | 90 | 90\nPlasma insulin (µU/mL) | 80 | 80\nGlucose infusion (mg/kg/min) | 4.0 | 8.0\n\nWhich participant has greater whole-body disposal per kilogram, and what accounts for the difference in the amount infused?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Two fasting participants with matched lean body mass receive insulin infusions while intravenous glucose is adjusted to hold each plasma glucose concentration constant. Both reach the same steady insulin concentration. A tracer shows negligible hepatic glucose production during the final hour, and no glucose is lost in urine. The results from that hour are shown."},
+      {"type":"table","caption":"Final hour at steady state","headers":["Measurement","G","H"],"rowHeaders":true,"rows":[["Plasma glucose (mg/dL)","90","90"],["Plasma insulin (µU/mL)","80","80"],["Glucose infusion (mg/kg/min)","4.0","8.0"]]},
+      {"type":"paragraph","text":"Which participant has greater whole-body disposal per kilogram, and what accounts for the difference in the amount infused?"}
+    ],
     optionHeaders: ["Participant", "Explanation"],
     options: [
       { label: "A", text: "Participant G, Faster disappearance of glucose from plasma into tissues", cells: ["Participant G", "Faster disappearance of glucose from plasma into tissues"] },
@@ -36619,8 +36746,7 @@ window.STEP1_QUESTIONS = [
       { label: "C", text: "Participant H, Faster disappearance of glucose from plasma into tissues", cells: ["Participant H", "Faster disappearance of glucose from plasma into tissues"] },
       { label: "D", text: "Participant H, Greater endogenous hepatic glucose production", cells: ["Participant H", "Greater endogenous hepatic glucose production"] }
     ],
-    answer: "C",
-    media: { src: "img/q2395-steady-state.svg", alt: "Final steady plasma glucose 90 mg/dL in both people and insulin 80 µU/mL in both; exogenous glucose infusion G 4.0 and H 8.0 mg/kg/min." }
+    answer: "C"
   },
   {
     id: "q2396",
@@ -36702,7 +36828,12 @@ window.STEP1_QUESTIONS = [
     system: "biostat-epi",
     competency: "practice-based-learning",
     disciplines: [],
-    stem: "Two blood tests for a disease use related antigens, and the same interfering antibody can make both tests positive in people without disease. Each participant receives both tests and an independent reference assessment. A physician considering the two results initially proposes treating them as separate observations because the laboratory used two instruments. The laboratory instead retains each participant’s paired results, including the results from participants in whom the assays disagree. Neither test contributed to the determination of the reference diagnosis. The laboratory wants the positive likelihood ratio for the observation that both tests are positive in the same patient. Counts of the paired results are shown. What is the best estimate from these data?",
+    stem: "Two blood tests for a disease use related antigens, and the same interfering antibody can make both tests positive in people without disease. Each participant receives both tests and an independent reference assessment. A physician considering the two results initially proposes treating them as separate observations because the laboratory used two instruments. The laboratory instead retains each participant’s paired results, including the results from participants in whom the assays disagree. Neither test contributed to the determination of the reference diagnosis. The laboratory wants the positive likelihood ratio for the observation that both tests are positive in the same patient. Counts of the paired results are shown.\n\nParticipants by reference assessment\nPaired results | With disease | No disease\nBoth tests positive | 120 | 24\nFirst test only positive | 30 | 16\nSecond test only positive | 30 | 16\nBoth tests negative | 20 | 344\nTotal | 200 | 400\n\nWhat is the best estimate from these data?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Two blood tests for a disease use related antigens, and the same interfering antibody can make both tests positive in people without disease. Each participant receives both tests and an independent reference assessment. A physician considering the two results initially proposes treating them as separate observations because the laboratory used two instruments. The laboratory instead retains each participant’s paired results, including the results from participants in whom the assays disagree. Neither test contributed to the determination of the reference diagnosis. The laboratory wants the positive likelihood ratio for the observation that both tests are positive in the same patient. Counts of the paired results are shown."},
+      {"type":"table","caption":"Participants by reference assessment","headers":["Paired results","With disease","No disease"],"rowHeaders":true,"rows":[["Both tests positive","120","24"],["First test only positive","30","16"],["Second test only positive","30","16"],["Both tests negative","20","344"],["Total","200","400"]]},
+      {"type":"paragraph","text":"What is the best estimate from these data?"}
+    ],
     options: [
       { label: "A", text: "0.10, from 0.06 divided by 0.60" },
       { label: "B", text: "5.0, from 120 divided by 24" },
@@ -36710,8 +36841,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "16.7, from 1 divided by 0.06" },
       { label: "E", text: "56.25, from 7.5 multiplied by 7.5" }
     ],
-    answer: "C",
-    media: { src: "img/q2401-paired-assays.svg", alt: "Reference-positive group: both positive 120, first only 30, second only 30, neither 20. Reference-negative group: both positive 24, first only 16, second only 16, neither 344." }
+    answer: "C"
   },
   {
     id: "q2402",
@@ -36774,7 +36904,12 @@ window.STEP1_QUESTIONS = [
     system: "blood-immune",
     competency: "medical-knowledge",
     disciplines: ["immunology", "pathology"],
-    stem: "Two postoperative patients receiving heparin have a new platelet count decline. Their clinical pretest probabilities for immune heparin-induced thrombocytopenia are similar. The laboratory compares a binding assay for IgG against platelet factor 4–heparin complexes with a validated functional assay. The functional result is expressed as reporter release from responsive donor platelets; a high response in the heparin condition with appropriate suppression in the specificity control is the laboratory’s positive pattern. All assay controls perform as expected. Results are shown. Which patient’s sample provides stronger evidence for a platelet-activating antibody, and why?",
+    stem: "Two postoperative patients receiving heparin have a new platelet count decline. Their clinical pretest probabilities for immune heparin-induced thrombocytopenia are similar. The laboratory compares a binding assay for IgG against platelet factor 4–heparin complexes with a validated functional assay. The functional result is expressed as reporter release from responsive donor platelets; a high response in the heparin condition with appropriate suppression in the specificity control is the laboratory’s positive pattern. All assay controls perform as expected. Results are shown.\n\nBinding and functional assay results\nPatient sample | S | T\nPF4–heparin IgG binding | Positive | Positive\nReporter release, test | 4% | 82%\nReporter release, control | 3% | 4%\n\nWhich patient’s sample provides stronger evidence for a platelet-activating antibody, and why?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Two postoperative patients receiving heparin have a new platelet count decline. Their clinical pretest probabilities for immune heparin-induced thrombocytopenia are similar. The laboratory compares a binding assay for IgG against platelet factor 4–heparin complexes with a validated functional assay. The functional result is expressed as reporter release from responsive donor platelets; a high response in the heparin condition with appropriate suppression in the specificity control is the laboratory’s positive pattern. All assay controls perform as expected. Results are shown."},
+      {"type":"table","caption":"Binding and functional assay results","headers":["Patient sample","S","T"],"rowHeaders":true,"rows":[["PF4–heparin IgG binding","Positive","Positive"],["Reporter release, test","4%","82%"],["Reporter release, control","3%","4%"]]},
+      {"type":"paragraph","text":"Which patient’s sample provides stronger evidence for a platelet-activating antibody, and why?"}
+    ],
     optionHeaders: ["Sample", "Evidence"],
     options: [
       { label: "A", text: "Patient S, Binding is present without the functional activation pattern", cells: ["Patient S", "Binding is present without the functional activation pattern"] },
@@ -36782,8 +36917,7 @@ window.STEP1_QUESTIONS = [
       { label: "C", text: "Patient T, Binding is present without the functional activation pattern", cells: ["Patient T", "Binding is present without the functional activation pattern"] },
       { label: "D", text: "Patient T, Substantial reporter release occurs selectively in the heparin condition", cells: ["Patient T", "Substantial reporter release occurs selectively in the heparin condition"] }
     ],
-    answer: "D",
-    media: { src: "img/q2406-immune-assays.svg", alt: "Both samples S and T have positive PF4-heparin IgG binding. Reporter release in heparin condition and specificity control: S 4% and 3%; T 82% and 4%." }
+    answer: "D"
   },
   {
     id: "q2407",
@@ -36850,7 +36984,12 @@ window.STEP1_QUESTIONS = [
     system: "behavioral-nervous",
     competency: "patient-care-diagnosis",
     disciplines: ["behavioral-sciences", "physiology"],
-    stem: "Two adults report that they wake much earlier than desired and struggle to take part in evening activities. Work schedules and medications have been stable for months. Neither works nights, and neither reports a recent mood episode. An evaluation finds no sleep-disordered breathing. Diaries collected over two weeks on days free from alarm clocks agree with wrist actigraphy; representative nightly measurements are shown. The clinician is considering an advanced sleep-wake phase rather than sleep-maintenance insomnia. Which diary provides stronger support, and which feature distinguishes it?",
+    stem: "Two adults report that they wake much earlier than desired and struggle to take part in evening activities. Work schedules and medications have been stable for months. Neither works nights, and neither reports a recent mood episode. An evaluation finds no sleep-disordered breathing. Diaries collected over two weeks on days free from alarm clocks agree with wrist actigraphy; representative nightly measurements are shown. The clinician is considering an advanced sleep-wake phase rather than sleep-maintenance insomnia.\n\nUsual pattern on unrestricted days\nDiary measure | Patient E | Patient F\nDesired sleep period | 11 PM – 7 AM | 11 PM – 7 AM\nUsual sleep onset | 10:50 PM | 7:45 PM\nUsual final awakening | 4:40 AM | 3:50 AM\nAwake after sleep onset | 95 min | 10 min\n\nWhich diary provides stronger support, and which feature distinguishes it?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Two adults report that they wake much earlier than desired and struggle to take part in evening activities. Work schedules and medications have been stable for months. Neither works nights, and neither reports a recent mood episode. An evaluation finds no sleep-disordered breathing. Diaries collected over two weeks on days free from alarm clocks agree with wrist actigraphy; representative nightly measurements are shown. The clinician is considering an advanced sleep-wake phase rather than sleep-maintenance insomnia."},
+      {"type":"table","caption":"Usual pattern on unrestricted days","headers":["Diary measure","Patient E","Patient F"],"rowHeaders":true,"rows":[["Desired sleep period","11 PM – 7 AM","11 PM – 7 AM"],["Usual sleep onset","10:50 PM","7:45 PM"],["Usual final awakening","4:40 AM","3:50 AM"],["Awake after sleep onset","95 min","10 min"]]},
+      {"type":"paragraph","text":"Which diary provides stronger support, and which feature distinguishes it?"}
+    ],
     optionHeaders: ["Diary", "Distinguishing feature"],
     options: [
       { label: "A", text: "Patient E, A consolidated sleep period shifted several hours earlier than desired", cells: ["Patient E", "A consolidated sleep period shifted several hours earlier than desired"] },
@@ -36858,8 +36997,7 @@ window.STEP1_QUESTIONS = [
       { label: "C", text: "Patient F, A consolidated sleep period shifted several hours earlier than desired", cells: ["Patient F", "A consolidated sleep period shifted several hours earlier than desired"] },
       { label: "D", text: "Patient F, Prolonged wakefulness after falling asleep at a conventional hour", cells: ["Patient F", "Prolonged wakefulness after falling asleep at a conventional hour"] }
     ],
-    answer: "C",
-    media: { src: "img/q2411-sleep-records.svg", alt: "Desired sleep period 11 PM to 7 AM for both. E: sleep onset 10:50 PM, final awakening 4:40 AM, awake 95 minutes after sleep onset. F: onset 7:45 PM, final awakening 3:50 AM, awake 10 minutes after sleep onset." }
+    answer: "C"
   },
   {
     id: "q2412",
@@ -37214,15 +37352,19 @@ window.STEP1_QUESTIONS = [
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
     disciplines: ["gross-anatomy-embryology", "pathology"],
-    stem: "Two patients are seen for light spotting after positive pregnancy tests. Neither can date the pregnancy reliably from menstrual history, and neither has had previous imaging. The first patient has irregular cycles and remembers a positive home test only recently. The second estimates she is six weeks pregnant but has no record of her last period. Neither has passed tissue. In each patient an experienced sonographer obtains clear views of a single intrauterine embryo. A second examiner independently confirms the measurements and the motion assessment. The records are shown. A validated criterion for pregnancy loss on a single transvaginal scan requires absent cardiac activity in an embryo with a crown–rump length of at least 7 mm. One clinician proposes labeling both examinations as pregnancy loss because neither embryo shows motion. Which interpretation best explains why the size requirement matters here?",
+    stem: "Two patients are seen for light spotting after positive pregnancy tests. Neither can date the pregnancy reliably from menstrual history, and neither has had previous imaging. The first patient has irregular cycles and remembers a positive home test only recently. The second estimates she is six weeks pregnant but has no record of her last period. Neither has passed tissue. In each patient an experienced sonographer obtains clear views of a single intrauterine embryo. A second examiner independently confirms the measurements and the motion assessment. The records are shown. A validated criterion for pregnancy loss on a single transvaginal scan requires absent cardiac activity in an embryo with a crown–rump length of at least 7 mm. One clinician proposes labeling both examinations as pregnancy loss because neither embryo shows motion.\n\nTransvaginal ultrasound findings\nInitial examination | Patient L | Patient M\nEmbryo identified | Yes | Yes\nCrown–rump length | 4.3 mm | 8.4 mm\nCardiac motion | Absent | Absent\n\nWhich interpretation best explains why the size requirement matters here?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Two patients are seen for light spotting after positive pregnancy tests. Neither can date the pregnancy reliably from menstrual history, and neither has had previous imaging. The first patient has irregular cycles and remembers a positive home test only recently. The second estimates she is six weeks pregnant but has no record of her last period. Neither has passed tissue. In each patient an experienced sonographer obtains clear views of a single intrauterine embryo. A second examiner independently confirms the measurements and the motion assessment. The records are shown. A validated criterion for pregnancy loss on a single transvaginal scan requires absent cardiac activity in an embryo with a crown–rump length of at least 7 mm. One clinician proposes labeling both examinations as pregnancy loss because neither embryo shows motion."},
+      {"type":"table","caption":"Transvaginal ultrasound findings","headers":["Initial examination","Patient L","Patient M"],"rowHeaders":true,"rows":[["Embryo identified","Yes","Yes"],["Crown–rump length","4.3 mm","8.4 mm"],["Cardiac motion","Absent","Absent"]]},
+      {"type":"paragraph","text":"Which interpretation best explains why the size requirement matters here?"}
+    ],
     options: [
       { label: "A", text: "Both meet the criterion because a second examiner confirmed the absence of motion" },
       { label: "B", text: "Both remain indeterminate until the date of ovulation is known" },
       { label: "C", text: "Only L meets the criterion because a smaller embryo may still develop detectable cardiac motion" },
       { label: "D", text: "Only M meets the criterion because a smaller embryo may still develop detectable cardiac motion" }
     ],
-    answer: "D",
-    media: { src: "img/q2435-initial-records.svg", alt: "Initial transvaginal measurements for L and M. Embryos are visible in both, with respective crown–rump lengths of 4.3 and 8.4 mm and absent cardiac motion." }
+    answer: "D"
   },
   {
     id: "q2436",
@@ -37289,7 +37431,12 @@ window.STEP1_QUESTIONS = [
     system: "multisystem",
     competency: "medical-knowledge",
     disciplines: ["pharmacology", "histology-cell-biology"],
-    stem: "An investigator briefly exposes two human cell preparations to aspirin and then removes the drug completely. One preparation consists of mature platelets collected at a single time point. The other consists of vascular endothelial cells. Neither preparation receives new cells. The investigator measures each preparation’s capacity to synthesize its characteristic cyclooxygenase-dependent product after stimulation. Control preparations remain viable and show stable product formation without aspirin. The responses are shown. Which explanation best identifies the preparation labeled K?",
+    stem: "An investigator briefly exposes two human cell preparations to aspirin and then removes the drug completely. One preparation consists of mature platelets collected at a single time point. The other consists of vascular endothelial cells. Neither preparation receives new cells. The investigator measures each preparation’s capacity to synthesize its characteristic cyclooxygenase-dependent product after stimulation. Control preparations remain viable and show stable product formation without aspirin. The responses are shown.\n\nProduct formation (% of baseline)\nTime | Culture J | Culture K\nBefore exposure | 100 | 100\nAfter washout, 0 h | 6 | 5\nAfter washout, 24 h | 8 | 78\n\nWhich explanation best identifies the preparation labeled K?",
+    stemBlocks: [
+      {"type":"paragraph","text":"An investigator briefly exposes two human cell preparations to aspirin and then removes the drug completely. One preparation consists of mature platelets collected at a single time point. The other consists of vascular endothelial cells. Neither preparation receives new cells. The investigator measures each preparation’s capacity to synthesize its characteristic cyclooxygenase-dependent product after stimulation. Control preparations remain viable and show stable product formation without aspirin. The responses are shown."},
+      {"type":"table","caption":"Product formation (% of baseline)","headers":["Time","Culture J","Culture K"],"rowHeaders":true,"rows":[["Before exposure","100","100"],["After washout, 0 h","6","5"],["After washout, 24 h","8","78"]]},
+      {"type":"paragraph","text":"Which explanation best identifies the preparation labeled K?"}
+    ],
     options: [
       { label: "A", text: "Endothelial cells reverse acetylation of the original enzyme" },
       { label: "B", text: "Endothelial cells synthesize fresh cyclooxygenase" },
@@ -37297,8 +37444,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Platelets restore thromboxane output by increasing substrate alone" },
       { label: "E", text: "Platelets retain the aspirin-inactivated enzyme throughout washout" }
     ],
-    answer: "B",
-    media: { src: "img/q2440-washout.svg", alt: "Product formation expressed as a percentage of baseline for cultures J and K. Before exposure, both 100. Immediately after washout, 6 and 5. At 24 hours, 8 and 78." }
+    answer: "B"
   },
   {
     id: "q2441",
@@ -37670,7 +37816,12 @@ window.STEP1_QUESTIONS = [
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["physiology"],
-    stem: "A respiratory laboratory plans an altitude experiment. At sea level a participant breathes dry room air containing 21% oxygen. By the time that air reaches the trachea it has warmed to body temperature and is saturated with water vapor. The team wishes to reproduce the same tracheal inspired oxygen tension independently in two test chambers. Their measured ambient pressures and the saturated water vapor pressure are shown. Humidification is complete at each site, and no carbon dioxide is added to the inspired gas. One investigator proposes using the same oxygen fraction in both chambers because water vapor pressure is the same. Which pair of dry oxygen fractions would instead bring the inspired tracheal oxygen tension closest to the sea-level value in each chamber?",
+    stem: "A respiratory laboratory plans an altitude experiment. At sea level a participant breathes dry room air containing 21% oxygen. By the time that air reaches the trachea it has warmed to body temperature and is saturated with water vapor. The team wishes to reproduce the same tracheal inspired oxygen tension independently in two test chambers. Their measured ambient pressures and the saturated water vapor pressure are shown. Humidification is complete at each site, and no carbon dioxide is added to the inspired gas. One investigator proposes using the same oxygen fraction in both chambers because water vapor pressure is the same.\n\nEnvironmental pressures (mm Hg)\nSite | Ambient | Saturated water vapor\nSea level | 760 | 47\nChamber J | 600 | 47\nChamber K | 500 | 47\n\nWhich pair of dry oxygen fractions would instead bring the inspired tracheal oxygen tension closest to the sea-level value in each chamber?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A respiratory laboratory plans an altitude experiment. At sea level a participant breathes dry room air containing 21% oxygen. By the time that air reaches the trachea it has warmed to body temperature and is saturated with water vapor. The team wishes to reproduce the same tracheal inspired oxygen tension independently in two test chambers. Their measured ambient pressures and the saturated water vapor pressure are shown. Humidification is complete at each site, and no carbon dioxide is added to the inspired gas. One investigator proposes using the same oxygen fraction in both chambers because water vapor pressure is the same."},
+      {"type":"table","caption":"Environmental pressures (mm Hg)","headers":["Site","Ambient","Saturated water vapor"],"rowHeaders":true,"rows":[["Sea level","760","47"],["Chamber J","600","47"],["Chamber K","500","47"]]},
+      {"type":"paragraph","text":"Which pair of dry oxygen fractions would instead bring the inspired tracheal oxygen tension closest to the sea-level value in each chamber?"}
+    ],
     optionHeaders: ["Chamber J", "Chamber K"],
     options: [
       { label: "A", text: "0.21, 0.21", cells: ["0.21", "0.21"] },
@@ -37679,8 +37830,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "0.27, 0.33", cells: ["0.27", "0.33"] },
       { label: "E", text: "0.33, 0.27", cells: ["0.33", "0.27"] }
     ],
-    answer: "D",
-    media: { src: "img/q2465-chamber-records.svg", alt: "Barometric pressures for sea level, chamber J and chamber K are 760, 600 and 500 mm Hg, respectively. Saturated water vapor pressure is 47 mm Hg at every site." }
+    answer: "D"
   },
   {
     id: "q2466",
@@ -37747,7 +37897,12 @@ window.STEP1_QUESTIONS = [
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "Two research participants undergo the same intravenous glucose challenge before pregnancy and in the third trimester. Neither was taking medication when tested. The assay reports an index of insulin sensitivity, with a lower value indicating more resistance, and the acute insulin response to the glucose load in arbitrary units. The results are shown. For this comparison, the investigators define beta-cell compensation by the disposition index, the product of sensitivity and insulin response. Both participants secrete more insulin in the third trimester than before pregnancy. Which interpretation of the third-trimester results best fits the measurements?",
+    stem: "Two research participants undergo the same intravenous glucose challenge before pregnancy and in the third trimester. Neither was taking medication when tested. The assay reports an index of insulin sensitivity, with a lower value indicating more resistance, and the acute insulin response to the glucose load in arbitrary units. The results are shown. For this comparison, the investigators define beta-cell compensation by the disposition index, the product of sensitivity and insulin response. Both participants secrete more insulin in the third trimester than before pregnancy.\n\nGlucose challenge and sensitivity measurements\nParticipant and time | Sensitivity index | Insulin response\nH, before pregnancy | 1.0 | 100\nH, third trimester | 0.5 | 200\nR, before pregnancy | 1.0 | 100\nR, third trimester | 0.5 | 120\n\nWhich interpretation of the third-trimester results best fits the measurements?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Two research participants undergo the same intravenous glucose challenge before pregnancy and in the third trimester. Neither was taking medication when tested. The assay reports an index of insulin sensitivity, with a lower value indicating more resistance, and the acute insulin response to the glucose load in arbitrary units. The results are shown. For this comparison, the investigators define beta-cell compensation by the disposition index, the product of sensitivity and insulin response. Both participants secrete more insulin in the third trimester than before pregnancy."},
+      {"type":"table","caption":"Glucose challenge and sensitivity measurements","headers":["Participant and time","Sensitivity index","Insulin response"],"rowHeaders":true,"rows":[["H, before pregnancy","1.0","100"],["H, third trimester","0.5","200"],["R, before pregnancy","1.0","100"],["R, third trimester","0.5","120"]]},
+      {"type":"paragraph","text":"Which interpretation of the third-trimester results best fits the measurements?"}
+    ],
     options: [
       { label: "A", text: "Both had a lower disposition index because sensitivity fell by one half" },
       { label: "B", text: "Both maintained the index because each secreted more insulin" },
@@ -37755,8 +37910,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "H maintained the index while R fell below the pre-pregnancy value" },
       { label: "E", text: "R exceeded the pre-pregnancy index while H merely maintained it" }
     ],
-    answer: "D",
-    media: { src: "img/q2470-challenge.svg", alt: "Sensitivity index and insulin response before pregnancy and in the third trimester. H: 1.0 and 100, then 0.5 and 200. R: 1.0 and 100, then 0.5 and 120." }
+    answer: "D"
   },
   {
     id: "q2471",
@@ -38463,7 +38617,12 @@ window.STEP1_QUESTIONS = [
     system: "multisystem",
     competency: "medical-knowledge",
     disciplines: ["nutrition", "biochemistry", "physiology"],
-    stem: "In a nutrition experiment, an isolated, perfused segment of healthy small intestine receives a meal containing carbon-labeled glutamate. No liver is attached, and tracer-free perfusate enters through the mesenteric artery. Over a fixed interval investigators measure loss of tracer from the lumen and collect all venous outflow from the segment. The figure shows recovery of the tracer carbon. The last two bars represent mutually exclusive forms in that outflow. Of the tracer carbon that disappeared from the lumen, approximately what percentage was recovered as converted products in the venous outflow, and what process accounts for that recovery?",
+    stem: "In a nutrition experiment, an isolated, perfused segment of healthy small intestine receives a meal containing carbon-labeled glutamate. No liver is attached, and tracer-free perfusate enters through the mesenteric artery. Over a fixed interval investigators measure loss of tracer from the lumen and collect all venous outflow from the segment. The two forms of tracer carbon recovered in the venous outflow are mutually exclusive.\n\nTracer carbon during the collection interval\nMeasurement | Percentage of administered tracer dose\nDisappeared from lumen | 82\nRecovered in venous outflow as unchanged glutamate | 12\nRecovered in venous outflow as CO₂ and other metabolites | 48\n\nOf the tracer carbon that disappeared from the lumen, approximately what percentage was recovered as converted products in the venous outflow, and what process accounts for that recovery?",
+    stemBlocks: [
+      {"type":"paragraph","text":"In a nutrition experiment, an isolated, perfused segment of healthy small intestine receives a meal containing carbon-labeled glutamate. No liver is attached, and tracer-free perfusate enters through the mesenteric artery. Over a fixed interval investigators measure loss of tracer from the lumen and collect all venous outflow from the segment. The two forms of tracer carbon recovered in the venous outflow are mutually exclusive."},
+      {"type":"table","caption":"Tracer carbon during the collection interval","headers":["Measurement","Percentage of administered tracer dose"],"rowHeaders":true,"rows":[["Disappeared from lumen","82"],["Recovered in venous outflow as unchanged glutamate","12"],["Recovered in venous outflow as CO₂ and other metabolites","48"]]},
+      {"type":"paragraph","text":"Of the tracer carbon that disappeared from the lumen, approximately what percentage was recovered as converted products in the venous outflow, and what process accounts for that recovery?"}
+    ],
     optionHeaders: ["Fraction of luminal disappearance", "Process"],
     options: [
       { label: "A", text: "15%, Intestinal metabolism", cells: ["15%", "Intestinal metabolism"] },
@@ -38472,8 +38631,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "59%, Intestinal metabolism", cells: ["59%", "Intestinal metabolism"] },
       { label: "E", text: "73%, Intestinal metabolism", cells: ["73%", "Intestinal metabolism"] }
     ],
-    answer: "D",
-    media: { src: "img/q2517-recovery.svg", alt: "Tracer carbon as a percentage of the administered dose: lost from the lumen, 82%; recovered in venous outflow as unchanged glutamate, 12%; recovered in venous outflow as CO₂ and other metabolites, 48%." }
+    answer: "D"
   },
   {
     id: "q2518",
@@ -38891,7 +39049,12 @@ window.STEP1_QUESTIONS = [
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["physiology"],
-    stem: "A 55-year-old woman has single-breath carbon monoxide transfer testing before elective lung resection and again after wound healing. She takes an adequate inspiration and holds her breath for the specified interval on both visits. The laboratory confirms acceptable tracer mixing and adjusts both results for hemoglobin. The volume reported is the accessible alveolar volume measured during the maneuver. Results are shown. The investigator defines the transfer coefficient as DLCO divided by this measured volume. Which combination describes the total transfer capacity and the transfer coefficient at follow-up relative to the original test?",
+    stem: "A 55-year-old woman has single-breath carbon monoxide transfer testing before elective lung resection and again after wound healing. She takes an adequate inspiration and holds her breath for the specified interval on both visits. The laboratory confirms acceptable tracer mixing and adjusts both results for hemoglobin. The volume reported is the accessible alveolar volume measured during the maneuver. Results are shown. The investigator defines the transfer coefficient as DLCO divided by this measured volume.\n\nSingle-breath gas transfer\nExamination | DLCO (mL/min/mm Hg) | Alveolar volume (L)\nBefore resection | 24 | 6.0\nAt follow-up | 18 | 4.0\n\nWhich combination describes the total transfer capacity and the transfer coefficient at follow-up relative to the original test?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A 55-year-old woman has single-breath carbon monoxide transfer testing before elective lung resection and again after wound healing. She takes an adequate inspiration and holds her breath for the specified interval on both visits. The laboratory confirms acceptable tracer mixing and adjusts both results for hemoglobin. The volume reported is the accessible alveolar volume measured during the maneuver. Results are shown. The investigator defines the transfer coefficient as DLCO divided by this measured volume."},
+      {"type":"table","caption":"Single-breath gas transfer","headers":["Examination","DLCO (mL/min/mm Hg)","Alveolar volume (L)"],"rowHeaders":true,"rows":[["Before resection","24","6.0"],["At follow-up","18","4.0"]]},
+      {"type":"paragraph","text":"Which combination describes the total transfer capacity and the transfer coefficient at follow-up relative to the original test?"}
+    ],
     optionHeaders: ["Total DLCO", "Transfer coefficient"],
     options: [
       { label: "A", text: "Decreased, Decreased", cells: ["Decreased", "Decreased"] },
@@ -38900,15 +39063,19 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Increased, Decreased", cells: ["Increased", "Decreased"] },
       { label: "E", text: "Increased, Increased", cells: ["Increased", "Increased"] }
     ],
-    answer: "B",
-    media: { src: "img/q2545-uptake.svg", alt: "Before resection DLCO is 24 mL/min/mm Hg and accessible volume is 6.0 L. At follow-up the corresponding values are 18 and 4.0." }
+    answer: "B"
   },
   {
     id: "q2546",
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["pathology", "pharmacology", "physiology"],
-    stem: "A child with nephrotic-range proteinuria develops edema. Researchers study an additional potential route of sodium retention using collecting-duct principal cells. They apply control fluid or the child’s urine briefly to the apical surface. Both fluids have the same sodium concentration. For every recording the investigators use cells from the same preparation, hold membrane voltage fixed and apply the same volume to the same membrane surface. These conditions allow them to compare currents without a difference in sodium delivery. The researchers then repeat the urine experiment after removing active serine proteases without changing the electrolyte content. Basolateral conditions and the concentration of aldosterone are held fixed. The currents measured before and during application of a channel blocker are shown. Which change in the nephrotic urine condition best explains its additional inward current?",
+    stem: "A child with nephrotic-range proteinuria develops edema. Researchers study an additional potential route of sodium retention using collecting-duct principal cells. They apply control fluid or the child’s urine briefly to the apical surface. Both fluids have the same sodium concentration. For every recording the investigators use cells from the same preparation, hold membrane voltage fixed and apply the same volume to the same membrane surface. These conditions allow them to compare currents without a difference in sodium delivery. The researchers then repeat the urine experiment after removing active serine proteases without changing the electrolyte content. Basolateral conditions and the concentration of aldosterone are held fixed. The currents measured before and during application of a channel blocker are shown.\n\nInward sodium current (arbitrary units)\nApical fluid | Before drug | With amiloride\nControl fluid | 4 | 4\nNephrotic urine | 16 | 5\nUrine after protease depletion | 5 | 4\n\nWhich change in the nephrotic urine condition best explains its additional inward current?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A child with nephrotic-range proteinuria develops edema. Researchers study an additional potential route of sodium retention using collecting-duct principal cells. They apply control fluid or the child’s urine briefly to the apical surface. Both fluids have the same sodium concentration. For every recording the investigators use cells from the same preparation, hold membrane voltage fixed and apply the same volume to the same membrane surface. These conditions allow them to compare currents without a difference in sodium delivery. The researchers then repeat the urine experiment after removing active serine proteases without changing the electrolyte content. Basolateral conditions and the concentration of aldosterone are held fixed. The currents measured before and during application of a channel blocker are shown."},
+      {"type":"table","caption":"Inward sodium current (arbitrary units)","headers":["Apical fluid","Before drug","With amiloride"],"rowHeaders":true,"rows":[["Control fluid","4","4"],["Nephrotic urine","16","5"],["Urine after protease depletion","5","4"]]},
+      {"type":"paragraph","text":"Which change in the nephrotic urine condition best explains its additional inward current?"}
+    ],
     options: [
       { label: "A", text: "Activation of apical epithelial sodium channels by a luminal protease" },
       { label: "B", text: "Activation of apical epithelial sodium channels independently of protease activity" },
@@ -38916,8 +39083,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Enhanced luminal sodium-chloride cotransport that is sensitive to a thiazide" },
       { label: "E", text: "Increased transcription in response to a higher basolateral aldosterone concentration" }
     ],
-    answer: "A",
-    media: { src: "img/q2546-channel-current.svg", alt: "Currents before and during amiloride, in arbitrary units: control fluid 4 and 4; nephrotic urine 16 and 5; urine after protease depletion 5 and 4." }
+    answer: "A"
   },
   {
     id: "q2547",
@@ -39829,7 +39995,12 @@ window.STEP1_QUESTIONS = [
     system: "blood-immune",
     competency: "medical-knowledge",
     disciplines: ["immunology", "histology-cell-biology"],
-    stem: "A laboratory compares T-cell responses from children undergoing evaluation for an immune disorder. Before stimulation, all cells receive an equal amount of fluorescent label. Each division divides the label equally between the two daughters. The figure shows the number of viable cells collected at each fluorescence level in one child's sample. At this time there have been at most two divisions, cell death is negligible, and both daughters of every division are retained. The clinician wants to distinguish how many cells initially responded from how many descendants they produced. How many original cells underwent at least one division, and what percentage of the starting population did they represent?",
+    stem: "A laboratory compares T-cell responses from children undergoing evaluation for an immune disorder. Before stimulation, all cells receive an equal amount of fluorescent label. Each division divides the label equally between the two daughters. The table shows the number of viable cells collected at each fluorescence level in one child's sample. At this time there have been at most two divisions, cell death is negligible, and both daughters of every division are retained. The clinician wants to distinguish how many cells initially responded from how many descendants they produced.\n\nViable cells by tracer intensity\nFluorescence relative to starting intensity | Viable cells collected\nFull | 60\nHalf | 40\nQuarter | 80\n\nHow many original cells underwent at least one division, and what percentage of the starting population did they represent?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A laboratory compares T-cell responses from children undergoing evaluation for an immune disorder. Before stimulation, all cells receive an equal amount of fluorescent label. Each division divides the label equally between the two daughters. The table shows the number of viable cells collected at each fluorescence level in one child's sample. At this time there have been at most two divisions, cell death is negligible, and both daughters of every division are retained. The clinician wants to distinguish how many cells initially responded from how many descendants they produced."},
+      {"type":"table","caption":"Viable cells by tracer intensity","headers":["Fluorescence relative to starting intensity","Viable cells collected"],"rowHeaders":true,"rows":[["Full","60"],["Half","40"],["Quarter","80"]]},
+      {"type":"paragraph","text":"How many original cells underwent at least one division, and what percentage of the starting population did they represent?"}
+    ],
     options: [
       { label: "A", text: "20 cells, 20%" },
       { label: "B", text: "40 cells, 40%" },
@@ -39838,8 +40009,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "80 cells, 80%" },
       { label: "F", text: "120 cells, 67%" }
     ],
-    answer: "B",
-    media: { src: "img/q2607-label-distribution.svg", alt: "Cell counts at full, half and quarter starting fluorescence are 60, 40 and 80, respectively." }
+    answer: "B"
   },
   {
     id: "q2608",
@@ -40321,7 +40491,12 @@ window.STEP1_QUESTIONS = [
     system: "multisystem",
     competency: "medical-knowledge",
     disciplines: ["genetics", "histology-cell-biology"],
-    stem: "Researchers follow an initially methylated set of CpG sites through one round of DNA replication in two samples of normal human somatic cells. They distinguish DNA strands that existed before replication from strands synthesized during it. DNA synthesis completes in both samples, and the nucleotide sequence of the region is unchanged. Results are shown. Which process is selectively impaired in condition B compared with A?",
+    stem: "Researchers follow an initially methylated set of CpG sites through one round of DNA replication in two samples of normal human somatic cells. They distinguish DNA strands that existed before replication from strands synthesized during it. DNA synthesis completes in both samples, and the nucleotide sequence of the region is unchanged. Results are shown.\n\nMethylated CpG sites (%)\nSample | Preexisting strand | New strand\nBefore replication | 91 | —\nDivision 1, condition A | 90 | 87\nDivision 1, condition B | 89 | 8\n\nWhich process is selectively impaired in condition B compared with A?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Researchers follow an initially methylated set of CpG sites through one round of DNA replication in two samples of normal human somatic cells. They distinguish DNA strands that existed before replication from strands synthesized during it. DNA synthesis completes in both samples, and the nucleotide sequence of the region is unchanged. Results are shown."},
+      {"type":"table","caption":"Methylated CpG sites (%)","headers":["Sample","Preexisting strand","New strand"],"rowHeaders":true,"rows":[["Before replication","91","—"],["Division 1, condition A","90","87"],["Division 1, condition B","89","8"]]},
+      {"type":"paragraph","text":"Which process is selectively impaired in condition B compared with A?"}
+    ],
     options: [
       { label: "A", text: "Addition of methyl groups to new cytosines opposite marked parental sites" },
       { label: "B", text: "Demethylation of old cytosines before their DNA strand is copied" },
@@ -40329,15 +40504,19 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Polymerization of the new DNA strands across this region" },
       { label: "E", text: "Retention of methyl groups on parental cytosines through cell division" }
     ],
-    answer: "A",
-    media: { src: "img/q2639-division-records.svg", alt: "Percentage of methylated CpG sites on preexisting and new strands. Before replication: 91%, no new strand. After one division: A 90% and 87%; B 89% and 8%." }
+    answer: "A"
   },
   {
     id: "q2640",
     system: "biostat-epi",
     competency: "practice-based-learning",
     disciplines: [],
-    stem: "A clinic screens 1,000 consecutive participants. A definitive reference examination is performed in all participants who screen positive and in a simple random sample of participants who screen negative. Everyone selected completes the examination, and reference classification is accurate. The numbers are shown. At a planning meeting one analyst proposes reporting disease frequency among the people who had a reference examination. A second analyst points out that returning for the examination was never left to the participant’s discretion and that the selection fraction for each screen result is known. The clinic wants to estimate the proportion of the original 1,000 participants who have the disease. Which pair estimates the number of diseased people among those without a reference examination and the disease prevalence in the full screened sample?",
+    stem: "A clinic screens 1,000 consecutive participants. A definitive reference examination is performed in all participants who screen positive and in a simple random sample of participants who screen negative. Everyone selected completes the examination, and reference classification is accurate. The numbers are shown. At a planning meeting one analyst proposes reporting disease frequency among the people who had a reference examination. A second analyst points out that returning for the examination was never left to the participant’s discretion and that the selection fraction for each screen result is known. The clinic wants to estimate the proportion of the original 1,000 participants who have the disease.\n\nScreening and reference assessment\nScreen result | Screened | Reference test performed | Disease on reference test\nPositive | 100 | 100 | 30\nNegative | 900 | 90 | 3\n\nWhich pair estimates the number of diseased people among those without a reference examination and the disease prevalence in the full screened sample?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A clinic screens 1,000 consecutive participants. A definitive reference examination is performed in all participants who screen positive and in a simple random sample of participants who screen negative. Everyone selected completes the examination, and reference classification is accurate. The numbers are shown. At a planning meeting one analyst proposes reporting disease frequency among the people who had a reference examination. A second analyst points out that returning for the examination was never left to the participant’s discretion and that the selection fraction for each screen result is known. The clinic wants to estimate the proportion of the original 1,000 participants who have the disease."},
+      {"type":"table","caption":"Screening and reference assessment","headers":["Screen result","Screened","Reference test performed","Disease on reference test"],"rowHeaders":true,"rows":[["Positive","100","100","30"],["Negative","900","90","3"]]},
+      {"type":"paragraph","text":"Which pair estimates the number of diseased people among those without a reference examination and the disease prevalence in the full screened sample?"}
+    ],
     optionHeaders: ["Cases without reference exam", "Full prevalence"],
     options: [
       { label: "A", text: "0 people, 3.3%", cells: ["0 people", "3.3%"] },
@@ -40346,8 +40525,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "30 people, 6.3%", cells: ["30 people", "6.3%"] },
       { label: "E", text: "81 people, 11.4%", cells: ["81 people", "11.4%"] }
     ],
-    answer: "C",
-    media: { src: "img/q2640-verification.svg", alt: "Positive screen: 100 screened, 100 reference examinations, 30 diseased. Negative screen: 900 screened, 90 reference examinations, 3 diseased." }
+    answer: "C"
   },
   {
     id: "q2641",
@@ -40702,7 +40880,7 @@ window.STEP1_QUESTIONS = [
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["physiology", "gross-anatomy-embryology"],
-    stem: "A model of a healthy lung measures the same instantaneous inspiratory volume flow through two successive levels of the branching airway tree. Each level includes every open parallel airway at that depth. Gas compression is negligible. The figure shows the total area available for flow across each level. The total flow at that instant is 240 cm³/s. Which combination gives the average forward gas speed at level B and the expected change in the importance of diffusion as gas moves from A to B?",
+    stem: "A model of a healthy lung measures the same instantaneous inspiratory volume flow through two successive levels of the branching airway tree. Each level includes every open parallel airway at that depth. Gas compression is negligible. The total open cross-sectional area is 12 cm² at level A and 120 cm² at level B. The total flow at that instant is 240 cm³/s. Which combination gives the average forward gas speed at level B and the expected change in the importance of diffusion as gas moves from A to B?",
     options: [
       { label: "A", text: "0.5 cm/s; diffusion becomes less important relative to bulk flow" },
       { label: "B", text: "2 cm/s; diffusion becomes less important relative to bulk flow" },
@@ -40711,8 +40889,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "120 cm/s; diffusion becomes less important relative to bulk flow" },
       { label: "F", text: "240 cm/s; diffusion becomes more important relative to bulk flow" }
     ],
-    answer: "C",
-    media: { src: "img/q2664-combined-areas.svg", alt: "A common flow level has total open area 12 cm² at A and 120 cm² at B." }
+    answer: "C"
   },
   {
     id: "q2665",
@@ -40813,7 +40990,12 @@ window.STEP1_QUESTIONS = [
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
     disciplines: ["genetics", "physiology"],
-    stem: "A 17-year-old girl is evaluated because her mother and maternal grandfather developed diabetes before age 25. Genetic testing shows that she carries the family’s pathogenic HNF1A variant. She takes no medication. During an oral glucose challenge, plasma glucose is measured frequently while timed urine is collected. Her maximum measured plasma glucose is 147 mg/dL, yet glucose appears in several urine samples. A sibling without the variant completes the same protocol. Urine is tested immediately, and neither sibling has aminoaciduria, bicarbonate wasting or proteinuria. During the later samples, when plasma concentrations have been stable for 30 minutes, measurements are as follows.\n\nPlasma glucose (carrier/sibling): 139/140 mg/dL\nAbsolute measured GFR (carrier/sibling): 112/113 mL/min\nUrine glucose (carrier/sibling): Present/absent\n\nWhich change best accounts for the urine finding in the carrier?",
+    stem: "A 17-year-old girl is evaluated because her mother and maternal grandfather developed diabetes before age 25. Genetic testing shows that she carries the family’s pathogenic HNF1A variant. She takes no medication. During an oral glucose challenge, plasma glucose is measured frequently while timed urine is collected. Her maximum measured plasma glucose is 147 mg/dL, yet glucose appears in several urine samples. A sibling without the variant completes the same protocol. Urine is tested immediately, and neither sibling has aminoaciduria, bicarbonate wasting or proteinuria. During the later samples, when plasma concentrations have been stable for 30 minutes, measurements are as follows.\n\nMeasurements during the glucose challenge\nMeasurement | Carrier | Sibling\nPlasma glucose (mg/dL) | 139 | 140\nMeasured GFR (mL/min) | 112 | 113\nUrine glucose | Present | Absent\n\nWhich change best accounts for the urine finding in the carrier?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A 17-year-old girl is evaluated because her mother and maternal grandfather developed diabetes before age 25. Genetic testing shows that she carries the family’s pathogenic HNF1A variant. She takes no medication. During an oral glucose challenge, plasma glucose is measured frequently while timed urine is collected. Her maximum measured plasma glucose is 147 mg/dL, yet glucose appears in several urine samples. A sibling without the variant completes the same protocol. Urine is tested immediately, and neither sibling has aminoaciduria, bicarbonate wasting or proteinuria. During the later samples, when plasma concentrations have been stable for 30 minutes, measurements are as follows."},
+      {"type":"table","caption":"Measurements during the glucose challenge","headers":["Measurement","Carrier","Sibling"],"rowHeaders":true,"rows":[["Plasma glucose (mg/dL)","139","140"],["Measured GFR (mL/min)","112","113"],["Urine glucose","Present","Absent"]]},
+      {"type":"paragraph","text":"Which change best accounts for the urine finding in the carrier?"}
+    ],
     options: [
       { label: "A", text: "A higher filtered glucose load at the same plasma glucose" },
       { label: "B", text: "A higher renal threshold for glucose excretion" },
@@ -40902,7 +41084,12 @@ window.STEP1_QUESTIONS = [
     system: "multisystem",
     competency: "medical-knowledge",
     disciplines: ["biochemistry", "nutrition", "genetics"],
-    stem: "A child has poor weight gain, greasy stools and low fat-soluble vitamin concentrations. Intestinal biopsies show preserved villous architecture. A research laboratory compares the child’s fasting and postprandial lipoproteins with those of an age-matched control. Both receive the same fat-containing meal. The small-bowel tissue was obtained during evaluation for ongoing symptoms, and microscopy shows intact absorptive cells without inflammatory destruction. The child has no laboratory evidence of pancreatic enzyme deficiency. These findings prompt the laboratory to compare lipoproteins derived principally from intestine and liver. The results are shown. Which defect best accounts for the combination of measurements in the patient?",
+    stem: "A child has poor weight gain, greasy stools and low fat-soluble vitamin concentrations. Intestinal biopsies show preserved villous architecture. A research laboratory compares the child’s fasting and postprandial lipoproteins with those of an age-matched control. Both receive the same fat-containing meal. The small-bowel tissue was obtained during evaluation for ongoing symptoms, and microscopy shows intact absorptive cells without inflammatory destruction. The child has no laboratory evidence of pancreatic enzyme deficiency. These findings prompt the laboratory to compare lipoproteins derived principally from intestine and liver. The results are shown.\n\nLipoprotein and mucosal measurements\nMeasurement | Control | Patient\nFasting apoB-100 | Present | Present\nApoB-48 after meal | Present | Undetectable\nEnterocyte triglyceride | Reference | Markedly increased\n\nWhich defect best accounts for the combination of measurements in the patient?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A child has poor weight gain, greasy stools and low fat-soluble vitamin concentrations. Intestinal biopsies show preserved villous architecture. A research laboratory compares the child’s fasting and postprandial lipoproteins with those of an age-matched control. Both receive the same fat-containing meal. The small-bowel tissue was obtained during evaluation for ongoing symptoms, and microscopy shows intact absorptive cells without inflammatory destruction. The child has no laboratory evidence of pancreatic enzyme deficiency. These findings prompt the laboratory to compare lipoproteins derived principally from intestine and liver. The results are shown."},
+      {"type":"table","caption":"Lipoprotein and mucosal measurements","headers":["Measurement","Control","Patient"],"rowHeaders":true,"rows":[["Fasting apoB-100","Present","Present"],["ApoB-48 after meal","Present","Undetectable"],["Enterocyte triglyceride","Reference","Markedly increased"]]},
+      {"type":"paragraph","text":"Which defect best accounts for the combination of measurements in the patient?"}
+    ],
     options: [
       { label: "A", text: "Accelerated removal of LDL through increased hepatic receptor activity" },
       { label: "B", text: "Failure of all apoB-particle lipidation in both intestine and liver" },
@@ -40911,8 +41098,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Increased hepatic uptake of otherwise normal chylomicron remnants" },
       { label: "F", text: "Loss of brush-border disaccharidase activity" }
     ],
-    answer: "C",
-    media: { src: "img/q2677-lipid-measurements.svg", alt: "Control and patient: fasting apoB-100 is present in both. After the meal apoB-48 is present in the control and undetectable in the patient. Enterocyte triglyceride is at reference levels in the control and markedly increased in the patient." }
+    answer: "C"
   },
   {
     id: "q2678",
@@ -41130,7 +41316,12 @@ window.STEP1_QUESTIONS = [
     system: "behavioral-nervous",
     competency: "medical-knowledge",
     disciplines: ["physiology", "behavioral-sciences"],
-    stem: "A researcher delivers pairs of vibrations of equal frequency to the same fingertip. A participant indicates which member of each pair feels stronger. For three baseline amplitudes the researcher estimates the smallest amplitude increment producing the same discrimination accuracy. The figure shows the estimates. If relative discrimination is most sensitive when the smallest fraction of the baseline amplitude can be distinguished, at which baseline is the participant most sensitive, and what fraction is required there?",
+    stem: "A researcher delivers pairs of vibrations of equal frequency to the same fingertip. A participant indicates which member of each pair feels stronger. For three baseline amplitudes the researcher estimates the smallest amplitude increment producing the same discrimination accuracy. The table shows the estimates.\n\nVibration discrimination thresholds\nBaseline amplitude (µm) | Minimum increment (µm)\n20 | 2\n40 | 2\n80 | 8\n\nIf relative discrimination is most sensitive when the smallest fraction of the baseline amplitude can be distinguished, at which baseline is the participant most sensitive, and what fraction is required there?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A researcher delivers pairs of vibrations of equal frequency to the same fingertip. A participant indicates which member of each pair feels stronger. For three baseline amplitudes the researcher estimates the smallest amplitude increment producing the same discrimination accuracy. The table shows the estimates."},
+      {"type":"table","caption":"Vibration discrimination thresholds","headers":["Baseline amplitude (µm)","Minimum increment (µm)"],"rowHeaders":true,"rows":[["20","2"],["40","2"],["80","8"]]},
+      {"type":"paragraph","text":"If relative discrimination is most sensitive when the smallest fraction of the baseline amplitude can be distinguished, at which baseline is the participant most sensitive, and what fraction is required there?"}
+    ],
     options: [
       { label: "A", text: "20 µm; 5%" },
       { label: "B", text: "20 µm; 10%" },
@@ -41139,8 +41330,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "80 µm; 5%" },
       { label: "F", text: "80 µm; 10%" }
     ],
-    answer: "C",
-    media: { src: "img/q2692-vibration-increments.svg", alt: "For baseline amplitudes of 20, 40 and 80 micrometers, the minimum discriminable increments are 2, 2 and 8 micrometers." }
+    answer: "C"
   },
   {
     id: "q2693",
@@ -42055,7 +42245,7 @@ window.STEP1_QUESTIONS = [
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
     disciplines: ["gross-anatomy-embryology", "pathology"],
-    stem: "A 35-year-old woman has painless spotting 7 weeks after her last menstrual period. A previous delivery was by low transverse cesarean section. Her vital signs are normal and the cervical os is closed. The figure shows the sagittal location of a gestational sac reconstructed from transvaginal ultrasonography. On repeat scanning the sac remains fixed, has surrounding blood flow and contains an embryo with cardiac activity. Neither adnexa contains a mass. Which combination best describes the implantation site and the tissue that is abnormally thin between the sac and the bladder?",
+    stem: "A 35-year-old woman has painless spotting 7 weeks after her last menstrual period. A previous delivery was by low transverse cesarean section. Her vital signs are normal and the cervical os is closed. On sagittal transvaginal ultrasonography, the endometrial cavity and cervical canal are empty. The sac lies at the level of the old incision, just above the internal os. Only 2 mm of tissue separate the sac from the bladder. On repeat scanning the sac remains fixed, has surrounding blood flow and contains an embryo with cardiac activity. Neither adnexa contains a mass. Which combination best describes the implantation site and the tissue that is abnormally thin between the sac and the bladder?",
     optionHeaders: ["Implantation site", "Thin tissue barrier"],
     options: [
       { label: "A", text: "Anterior lower uterine wall, Myometrium", cells: ["Anterior lower uterine wall", "Myometrium"] },
@@ -42065,8 +42255,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Lower endometrial cavity, Anterior cervical stroma", cells: ["Lower endometrial cavity", "Anterior cervical stroma"] },
       { label: "F", text: "Lower endometrial cavity, Myometrium", cells: ["Lower endometrial cavity", "Myometrium"] }
     ],
-    answer: "A",
-    media: { src: "img/q2752-pelvic-section.svg", alt: "Sagittal sketch with the bladder on the left and the cervix below. The sac lies along the wall next to the bladder, above the cervix. The pale central endometrial space and the cervical canal below it are empty and separate from the sac." }
+    answer: "A"
   },
   {
     id: "q2753",
@@ -42594,7 +42783,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Person J, 26 cm H₂O", cells: ["Person J", "26 cm H₂O"] }
     ],
     answer: "A",
-    media: { src: "img/q2786-pressure-events.svg", alt: "Postobstruction pre-arousal pressure during five events, in cm H₂O: H −10, −12, −9, −11, −13; J −27, −24, −28, −26, −25." }
+    media: { src: "img/q2786-event-pressures.svg", alt: "Postobstruction pre-arousal pressure during five events, in cm H₂O: H −10, −12, −9, −11, −13; J −27, −24, −28, −26, −25." }
   },
   {
     id: "q2787",
@@ -42793,7 +42982,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "80% from W" }
     ],
     answer: "D",
-    media: { src: "img/q2799-protein-pattern.svg", alt: "Source V supplies 0.50 of the lysine target and 1.50 of the combined methionine plus cysteine target. Source W supplies 1.40 and 0.70 respectively. A dashed line marks 1.00." }
+    media: { src: "img/q2799-protein-pattern-series.svg", alt: "Source V supplies 0.50 of the lysine target and 1.50 of the combined methionine plus cysteine target. Source W supplies 1.40 and 0.70 respectively. A dashed line marks 1.00." }
   },
   {
     id: "q2800",
@@ -43758,7 +43947,7 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "1.01 on the right; the right leg has the greater exercise-induced deficit" }
     ],
     answer: "A",
-    media: { src: "img/q2862-limb-pressures.svg", alt: "Resting systolic pressures are 125, 128 and 126 mm Hg in the arm, right ankle and left ankle. After walking they are 150, 151 and 84 mm Hg." }
+    media: { src: "img/q2862-limb-pressures-series.svg", alt: "Resting systolic pressures are 125, 128 and 126 mm Hg in the arm, right ankle and left ankle. After walking they are 150, 151 and 84 mm Hg." }
   },
   {
     id: "q2863",
@@ -43861,8 +44050,8 @@ window.STEP1_QUESTIONS = [
     system: "gastrointestinal",
     competency: "medical-knowledge",
     disciplines: ["gross-anatomy-embryology", "pathology"],
-    stem: "Two adults undergo magnetic resonance cholangiopancreatography. Neither has undergone pancreatic surgery or had necrotizing pancreatitis. The figure shows simplified reconstructions of visible pancreatic tissue and its drainage channels in each adult. The study was technically adequate to identify ducts extending toward the spleen when present. Which reconstruction is most consistent with failure of the dorsal pancreatic bud to develop, and which portion of the gland should remain?",
-    optionHeaders: ["Reconstruction", "Portion remaining"],
+    stem: "A developmental study compares two models of pancreatic tissue and its ducts after rotation and fusion of the foregut structures. In both models the duodenum and spleen are shown as landmarks. Which model shows the expected anatomy if the dorsal pancreatic bud fails to develop, and which portion of the gland should remain?",
+    optionHeaders: ["Anatomical model", "Portion remaining"],
     options: [
       { label: "A", text: "Study P, Body and tail", cells: ["Study P", "Body and tail"] },
       { label: "B", text: "Study P, Uncinate process and inferior head", cells: ["Study P", "Uncinate process and inferior head"] },
@@ -44107,15 +44296,14 @@ window.STEP1_QUESTIONS = [
     system: "human-development",
     competency: "medical-knowledge",
     disciplines: ["nutrition", "physiology"],
-    stem: "A preschool serves the same lunch on two study days. Before lunch, children receive equal volumes of either a low-energy drink or a drink providing 120 kcal more. Each child receives both drinks on separate days in random order. The meals are offered freely, and the amount of food remaining on each plate is weighed. The investigators use servings of the same size and palatability, and families report comparable breakfasts on both days. Measuring the amount left on the plate allows the team to distinguish a smaller serving from an actual change in what the children eat. The figure shows the mean lunch intake in the two conditions. Using only the period from the drink through the end of lunch, what fraction of the extra drink energy did the children offset, on average?",
+    stem: "A preschool serves the same lunch on two study days. Before lunch, children receive equal volumes of either a low-energy drink or a drink providing 120 kcal more. Each child receives both drinks on separate days in random order. The meals are offered freely, and the amount of food remaining on each plate is weighed. The investigators use servings of the same size and palatability, and families report comparable breakfasts on both days. Measuring the amount left on the plate allows the team to distinguish a smaller serving from an actual change in what the children eat. Mean lunch intake is 420 kcal after the low-energy drink and 360 kcal after the higher-energy drink. Using only the period from the drink through the end of lunch, what fraction of the extra drink energy did the children offset, on average?",
     options: [
       { label: "A", text: "25%" },
       { label: "B", text: "50%" },
       { label: "C", text: "75%" },
       { label: "D", text: "100%" }
     ],
-    answer: "B",
-    media: { src: "img/q2885-meal-observations.svg", alt: "Lunch intake averages 420 kcal after drink I and 360 kcal after drink II. Drink II supplies 120 kcal more than drink I." }
+    answer: "B"
   },
   {
     id: "q2886",
@@ -44285,7 +44473,7 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "20 µmol/min of net uptake; synthesis exceeds breakdown" }
     ],
     answer: "D",
-    media: { src: "img/q2896-limb-samples.svg", alt: "Before the meal arterial and venous concentrations are 55 and 65 µmol/L, respectively. After the meal they are 80 and 60 µmol/L." }
+    media: { src: "img/q2896-limb-samples-series.svg", alt: "Before the meal arterial and venous concentrations are 55 and 65 µmol/L, respectively. After the meal they are 80 and 60 µmol/L." }
   },
   {
     id: "q2897",
@@ -44338,7 +44526,7 @@ window.STEP1_QUESTIONS = [
     system: "cardiovascular",
     competency: "medical-knowledge",
     disciplines: ["pathology", "physiology"],
-    stem: "A patient with exertional dyspnea undergoes cardiac MRI with an extracellular gadolinium agent. The figure shows the increase in relaxation rate R1 from precontrast to equilibrium measurements in blood and myocardium. The patient's hematocrit is 40%. The laboratory estimates myocardial extracellular volume fraction as the myocardium-to-blood ratio of these changes multiplied by the plasma fraction. Its healthy reference range at this site is 22%–28%. Which interpretation of this patient's scan is most appropriate?",
+    stem: "A patient with exertional dyspnea undergoes cardiac MRI with an extracellular gadolinium agent. From the precontrast to the equilibrium measurement, relaxation rate R1 increases by 1.50 s⁻¹ in blood and 0.90 s⁻¹ in myocardium. The patient's hematocrit is 40%. The laboratory estimates myocardial extracellular volume fraction as the myocardium-to-blood ratio of these changes multiplied by the plasma fraction. Its healthy reference range at this site is 22%–28%. Which interpretation of this patient's scan is most appropriate?",
     options: [
       { label: "A", text: "16%; the extracellular space is smaller than the reference range" },
       { label: "B", text: "24%; the extracellular space lies within the reference range" },
@@ -44346,8 +44534,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "60%; the extracellular space is expanded" },
       { label: "E", text: "100%; essentially all myocardium is extracellular" }
     ],
-    answer: "C",
-    media: { src: "img/q2900-relaxation-changes.svg", alt: "The increase in myocardial relaxation rate is 0.90 per second. The increase in blood relaxation rate is 1.50 per second." }
+    answer: "C"
   },
   {
     id: "q2901",
@@ -44413,7 +44600,7 @@ window.STEP1_QUESTIONS = [
     system: "respiratory-renal",
     competency: "patient-care-diagnosis",
     disciplines: ["gross-anatomy-embryology", "pathology"],
-    stem: "A 7-week-old infant has stridor at rest and coughs during feeding. Bronchoscopy shows a pulsatile indentation along the trachea close to the carina. Contrast opacifies the pulmonary arteries, and the esophagus is outlined separately. A CT angiogram is obtained to map the vessels before repair. The figure shows a reconstruction viewed from below, with the patient’s right and left indicated. Which arterial branch has an anomalous origin, and where does it cross the midline on its way to the lung?",
+    stem: "A 7-week-old infant has stridor at rest and coughs during feeding. Bronchoscopy shows a pulsatile indentation near the carina. The diagram shows a congenital pulmonary arterial branching pattern in relation to the trachea and esophagus. It is viewed from below, with the infant’s right and left indicated. Which branch has an anomalous origin, and where does it cross the midline on its way to the lung?",
     optionHeaders: ["Anomalous branch", "Midline course"],
     options: [
       { label: "A", text: "Left pulmonary artery, Anterior to the trachea", cells: ["Left pulmonary artery", "Anterior to the trachea"] },
@@ -44424,7 +44611,7 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "Right pulmonary artery, Posterior to the esophagus", cells: ["Right pulmonary artery", "Posterior to the esophagus"] }
     ],
     answer: "B",
-    media: { src: "img/q2905-hilar-reconstruction.svg", alt: "The trunk runs toward the right hilum. A branch from that rightward vessel turns behind the gray airway and in front of the tan esophagus, then reaches the left hilum." }
+    media: { src: "img/q2905-arterial-anatomy.svg", alt: "The trunk runs toward the right hilum. A branch from that rightward vessel turns behind the gray airway and in front of the tan esophagus, then reaches the left hilum." }
   },
   {
     id: "q2906",
@@ -44521,7 +44708,12 @@ window.STEP1_QUESTIONS = [
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "After recovery from a hypothalamic injury, a 28-year-old man has recurrent hypernatremia. He is alert and has water within reach throughout the day. He drinks readily at scheduled meals and has normal swallowing. Between meals he seldom reaches for water, even on days when he sweats during supervised exercise. He has no polyuria or glucosuria. On two visits, specimens are collected at different plasma osmolalities; he rates his sense of thirst before blood is drawn. The higher copeptin concentration falls within the expected response range at that plasma osmolality. When offered a glass of water after either sample, he finishes it without discomfort. There is no prescribed fluid restriction, diuretic use or deliberate avoidance of water. Results are listed as first visit/second visit.\n\nPlasma osmolality: 285/306 mOsm/kg\nPlasma copeptin: 2/13 pmol/L\nUrine osmolality: 210/850 mOsm/kg\nThirst score on a 0–10 scale: 0/0\n\nWhich regulatory defect best explains his recurrent hypernatremia?",
+    stem: "After recovery from a hypothalamic injury, a 28-year-old man has recurrent hypernatremia. He is alert and has water within reach throughout the day. He drinks readily at scheduled meals and has normal swallowing. Between meals he seldom reaches for water, even on days when he sweats during supervised exercise. He has no polyuria or glucosuria. On two visits, specimens are collected at different plasma osmolalities; he rates his sense of thirst before blood is drawn. The higher copeptin concentration falls within the expected response range at that plasma osmolality. When offered a glass of water after either sample, he finishes it without discomfort. There is no prescribed fluid restriction, diuretic use or deliberate avoidance of water. Results from the two visits are shown.\n\nMeasurements and thirst at each visit\nMeasurement | First visit | Second visit\nPlasma osmolality (mOsm/kg) | 285 | 306\nPlasma copeptin (pmol/L) | 2 | 13\nUrine osmolality (mOsm/kg) | 210 | 850\nThirst score (0–10) | 0 | 0\n\nWhich regulatory defect best explains his recurrent hypernatremia?",
+    stemBlocks: [
+      {"type":"paragraph","text":"After recovery from a hypothalamic injury, a 28-year-old man has recurrent hypernatremia. He is alert and has water within reach throughout the day. He drinks readily at scheduled meals and has normal swallowing. Between meals he seldom reaches for water, even on days when he sweats during supervised exercise. He has no polyuria or glucosuria. On two visits, specimens are collected at different plasma osmolalities; he rates his sense of thirst before blood is drawn. The higher copeptin concentration falls within the expected response range at that plasma osmolality. When offered a glass of water after either sample, he finishes it without discomfort. There is no prescribed fluid restriction, diuretic use or deliberate avoidance of water. Results from the two visits are shown."},
+      {"type":"table","caption":"Measurements and thirst at each visit","headers":["Measurement","First visit","Second visit"],"rowHeaders":true,"rows":[["Plasma osmolality (mOsm/kg)","285","306"],["Plasma copeptin (pmol/L)","2","13"],["Urine osmolality (mOsm/kg)","210","850"],["Thirst score (0–10)","0","0"]]},
+      {"type":"paragraph","text":"Which regulatory defect best explains his recurrent hypernatremia?"}
+    ],
     options: [
       { label: "A", text: "Failure of collecting ducts to respond to vasopressin" },
       { label: "B", text: "Failure of hypothalamic osmotic stimulation of vasopressin secretion" },
@@ -44669,7 +44861,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "5 per 1,000 person-years, Increase of 20 percentage points", cells: ["5 per 1,000 person-years", "Increase of 20 percentage points"] }
     ],
     answer: "A",
-    media: { src: "img/q2921-death-counts.svg", alt: "Stacked bars: year 1 has 40 cardiovascular deaths and 160 deaths from other causes; year 2 has 40 cardiovascular deaths and 60 deaths from other causes." }
+    media: { src: "img/q2921-death-counts-series.svg", alt: "Stacked bars: year 1 has 40 cardiovascular deaths and 160 deaths from other causes; year 2 has 40 cardiovascular deaths and 60 deaths from other causes." }
   },
   {
     id: "q2922",
@@ -44764,7 +44956,12 @@ window.STEP1_QUESTIONS = [
     system: "blood-immune",
     competency: "medical-knowledge",
     disciplines: ["immunology", "pathology"],
-    stem: "Two red-cell autoantibodies are tested under the same conditions. Each can activate complement after binding, and both patients have normal complement availability. The figure shows the highest reciprocal serum dilution giving visible red-cell agglutination at each temperature. A dash denotes no reaction even with undiluted serum. An investigator compares their potential for binding red cells in peripheral blood that cools to 32°C. Which finding is most relevant to that comparison?",
+    stem: "Two red-cell autoantibodies are tested under the same conditions. Each can activate complement after binding, and both patients have normal complement availability. The table shows the highest reciprocal serum dilution giving visible red-cell agglutination at each temperature. A dash denotes no reaction even with undiluted serum. An investigator compares their potential for binding red cells in peripheral blood that cools to 32°C.\n\nReciprocal titers at each temperature\nSample | 4°C | 22°C | 32°C | 37°C\nI | 1,024 | 8 | — | —\nII | 256 | 64 | 4 | —\n\nWhich finding is most relevant to that comparison?",
+    stemBlocks: [
+      {"type":"paragraph","text":"Two red-cell autoantibodies are tested under the same conditions. Each can activate complement after binding, and both patients have normal complement availability. The table shows the highest reciprocal serum dilution giving visible red-cell agglutination at each temperature. A dash denotes no reaction even with undiluted serum. An investigator compares their potential for binding red cells in peripheral blood that cools to 32°C."},
+      {"type":"table","caption":"Reciprocal titers at each temperature","headers":["Sample","4°C","22°C","32°C","37°C"],"rowHeaders":true,"rows":[["I","1,024","8","—","—"],["II","256","64","4","—"]]},
+      {"type":"paragraph","text":"Which finding is most relevant to that comparison?"}
+    ],
     options: [
       { label: "A", text: "Antibody I is more likely to bind because it remains reactive at 32°C" },
       { label: "B", text: "Antibody I is more likely to bind because its titer at 4°C is four times that of antibody II" },
@@ -44772,8 +44969,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Antibody II is more likely to bind because its titer at 4°C is four times that of antibody I" },
       { label: "E", text: "Both antibodies are similarly likely to bind because each is reactive at 4°C" }
     ],
-    answer: "C",
-    media: { src: "img/q2928-temperature-readings.svg", alt: "At 4, 22, 32 and 37 degrees Celsius, reciprocal titers for sample I are 1024, 8, no reaction and no reaction. For sample II they are 256, 64, 4 and no reaction." }
+    answer: "C"
   },
   {
     id: "q2929",
@@ -44925,7 +45121,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "1.60, Contraction and relaxation equally", cells: ["1.60", "Contraction and relaxation equally"] }
     ],
     answer: "D",
-    media: { src: "img/q2938-valve-event-times.svg", alt: "Valve events measured in milliseconds after mitral closure. Cycle J: mitral closes at zero, aortic opens at 50 and closes at 300, mitral opens at 340. Cycle K: corresponding times 0, 70, 320, 400." }
+    media: { src: "img/q2938-valve-event-times-series.svg", alt: "Valve events measured in milliseconds after mitral closure. Cycle J: mitral closes at zero, aortic opens at 50 and closes at 300, mitral opens at 340. Cycle K: corresponding times 0, 70, 320, 400." }
   },
   {
     id: "q2939",
@@ -45083,7 +45279,7 @@ window.STEP1_QUESTIONS = [
     system: "gastrointestinal",
     competency: "medical-knowledge",
     disciplines: ["pathology", "physiology"],
-    stem: "Three days after cholecystectomy, a patient develops right upper quadrant discomfort. Ultrasonography identifies a small subhepatic fluid collection but cannot distinguish bile from postoperative serous fluid. A radiotracer taken up by hepatocytes and excreted into bile is administered. The figure shows anterior reconstructions of two images. The bowel loop is on the viewer’s right, and the collection lies below the right lobe of the liver. Which pair of findings is supported by the changes in distribution?",
+    stem: "Three days after cholecystectomy, a patient develops right upper quadrant discomfort. Ultrasonography identifies a small subhepatic fluid collection but cannot distinguish bile from postoperative serous fluid. A radiotracer taken up by hepatocytes and excreted into bile is administered. At 20 minutes, tracer is present in the duodenum and in a small separate focus adjacent to the surgical bed. At 70 minutes, activity has progressed into more distal bowel and the separate focus has enlarged at the site of the collection. Which pair of findings is supported by the changes in distribution?",
     optionHeaders: ["Bile duct to bowel", "Subhepatic collection"],
     options: [
       { label: "A", text: "Downstream transit absent, Collection contains excreted bile", cells: ["Downstream transit absent", "Collection contains excreted bile"] },
@@ -45091,8 +45287,7 @@ window.STEP1_QUESTIONS = [
       { label: "C", text: "Downstream transit present, Collection contains excreted bile", cells: ["Downstream transit present", "Collection contains excreted bile"] },
       { label: "D", text: "Downstream transit present, Collection lacks excreted bile", cells: ["Downstream transit present", "Collection lacks excreted bile"] }
     ],
-    answer: "C",
-    media: { src: "img/q2949-tracer-series.svg", alt: "At 20 minutes a small dark spot appears below the right liver and a short segment of the outlined loop is dark. By 70 minutes the spot is larger and a longer stretch of the loop is dark." }
+    answer: "C"
   },
   {
     id: "q2950",
@@ -45435,7 +45630,12 @@ window.STEP1_QUESTIONS = [
     system: "behavioral-nervous",
     competency: "medical-knowledge",
     disciplines: ["physiology", "pathology"],
-    stem: "During evaluation of a progressive peripheral neuropathy, the same muscle is recorded with its electrodes fixed while its motor nerve is stimulated at two sites. Stimulation is supramaximal at both sites, limb temperature is unchanged and no anomalous branch is present. With proximal stimulation the peak of the compound muscle action potential is smaller. The negative phase, however, lasts much longer and its integrated area changes little. Responses are reproducible.\n\nDistal stimulation: peak 8.0 mV; duration 5.0 ms; area 23 mV·ms\nProximal stimulation: peak 4.9 mV; duration 8.6 ms; area 21 mV·ms\n\nWhich change best explains the dominant effect of proximal stimulation?",
+    stem: "During evaluation of a progressive peripheral neuropathy, the same muscle is recorded with its electrodes fixed while its motor nerve is stimulated at two sites. Stimulation is supramaximal at both sites, limb temperature is unchanged and no anomalous branch is present. With proximal stimulation the peak of the compound muscle action potential is smaller. The negative phase, however, lasts much longer and its integrated area changes little. Responses are reproducible.\n\nCompound muscle action potentials\nStimulation site | Peak amplitude (mV) | Duration (ms) | Area (mV·ms)\nDistal | 8.0 | 5.0 | 23\nProximal | 4.9 | 8.6 | 21\n\nWhich change best explains the dominant effect of proximal stimulation?",
+    stemBlocks: [
+      {"type":"paragraph","text":"During evaluation of a progressive peripheral neuropathy, the same muscle is recorded with its electrodes fixed while its motor nerve is stimulated at two sites. Stimulation is supramaximal at both sites, limb temperature is unchanged and no anomalous branch is present. With proximal stimulation the peak of the compound muscle action potential is smaller. The negative phase, however, lasts much longer and its integrated area changes little. Responses are reproducible."},
+      {"type":"table","caption":"Compound muscle action potentials","headers":["Stimulation site","Peak amplitude (mV)","Duration (ms)","Area (mV·ms)"],"rowHeaders":true,"rows":[["Distal","8.0","5.0","23"],["Proximal","4.9","8.6","21"]]},
+      {"type":"paragraph","text":"Which change best explains the dominant effect of proximal stimulation?"}
+    ],
     options: [
       { label: "A", text: "Greater synchrony of motor axon arrival times" },
       { label: "B", text: "Interruption of conduction in most axons with unchanged timing in surviving axons" },
@@ -45464,7 +45664,7 @@ window.STEP1_QUESTIONS = [
     system: "behavioral-nervous",
     competency: "medical-knowledge",
     disciplines: ["gross-anatomy-embryology", "physiology", "pathology"],
-    stem: "A 65-year-old patient undergoes brain imaging after a recent cerebral infarct. Diffusion MRI shows the acute supratentorial lesion but no lesion in either cerebellar hemisphere or in the pons. Both vertebral arteries, the basilar artery and the major cerebellar arterial branches are patent. The figure shows glucose uptake in corresponding cerebral and cerebellar sections; R and L refer to the patient. Which cerebellar hemisphere has reduced uptake, and which change best explains it?",
+    stem: "A 65-year-old patient has a recent infarct involving the left frontoparietal cortex. Diffusion MRI shows no infarct in the pons or cerebellum. Both vertebral arteries, the basilar artery and the major cerebellar branches are patent. Several days later, fluorodeoxyglucose PET shows decreased metabolism in one cerebellar hemisphere. Which side would be affected, and which change best explains this finding?",
     optionHeaders: ["Cerebellar side", "Change"],
     options: [
       { label: "A", text: "Left, Decreased input through the corticopontocerebellar pathway", cells: ["Left", "Decreased input through the corticopontocerebellar pathway"] },
@@ -45473,8 +45673,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Right, Increased input through the corticopontocerebellar pathway", cells: ["Right", "Increased input through the corticopontocerebellar pathway"] },
       { label: "E", text: "Right, Infarction in a cerebellar arterial territory", cells: ["Right", "Infarction in a cerebellar arterial territory"] }
     ],
-    answer: "C",
-    media: { src: "img/q2974-regional-uptake.svg", alt: "Radiologic orientation labels the viewer’s left as R. The cerebral panel has a pale wedge in the patient’s left cortex. The cerebellar panel shows pallor in the entire right hemisphere. Other regions are dark." }
+    answer: "C"
   },
   {
     id: "q2975",
@@ -45630,7 +45829,7 @@ window.STEP1_QUESTIONS = [
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["pathology", "gross-anatomy-embryology"],
-    stem: "A 63-year-old man had a large pleural effusion drained after chest trauma. A year later he feels well, but CT shows a rounded subpleural opacity in the affected lower lobe. Review of two additional examinations reveals no change in its size over 11 months. The figure shows comparable portions of that lobe before the effusion and at follow-up, with the bronchovascular structures traced. Which combination describes the change in the branches at the opacity and the mechanism most consistent with the surrounding findings?",
+    stem: "A 63-year-old man had a large pleural effusion drained after chest trauma. A year later he feels well, but CT shows a rounded subpleural opacity in the affected lower lobe. Review of two additional examinations reveals no change in its size over 11 months. Compared with a CT obtained before the effusion, the adjacent pleura is thickened, the fissure is displaced toward the opacity and the involved lobe is smaller. Which course of the bronchovascular branches on thin-section CT and which mechanism would best explain these findings?",
     optionHeaders: ["Branch configuration", "Mechanism"],
     options: [
       { label: "A", text: "Branches bend into the opacity, Folding of peripheral lung", cells: ["Branches bend into the opacity", "Folding of peripheral lung"] },
@@ -45638,8 +45837,7 @@ window.STEP1_QUESTIONS = [
       { label: "C", text: "Branches splay around the opacity, Expanding intraparenchymal mass", cells: ["Branches splay around the opacity", "Expanding intraparenchymal mass"] },
       { label: "D", text: "Branches splay around the opacity, Folding of peripheral lung", cells: ["Branches splay around the opacity", "Folding of peripheral lung"] }
     ],
-    answer: "A",
-    media: { src: "img/q2985-lobe-comparison.svg", alt: "Before the effusion three lines fan outward within a larger lung outline. Later all three bend toward the gray focus at the edge of the lobe beside a thickened pleural stripe, and the lower lobe outline is smaller." }
+    answer: "A"
   },
   {
     id: "q2986",
@@ -45825,7 +46023,7 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "Thiamine pyrophosphate" }
     ],
     answer: "B",
-    media: { src: "img/q2997-outlet-vitamin-recovery.svg", alt: "Paired bars show covered and illuminated outlet recoveries: thiamine 98 and 96 percent, riboflavin 98 and 34 percent, and pyridoxine 97 and 94 percent." }
+    media: { src: "img/q2997-outlet-vitamin-recovery-series.svg", alt: "Paired bars show covered and illuminated outlet recoveries: thiamine 98 and 96 percent, riboflavin 98 and 34 percent, and pyridoxine 97 and 94 percent." }
   },
   {
     id: "q2998",
@@ -45876,7 +46074,12 @@ window.STEP1_QUESTIONS = [
     system: "biostat-epi",
     competency: "practice-based-learning",
     disciplines: [],
-    stem: "A clinic compares two referral rules in the same patients. Each rule assigns each patient to a higher-risk group that would be referred or a lower-risk group that would not. Both rules are calculated before outcomes are known, and all patients complete follow-up. The figure shows how the newer rule changes assignments separately for those who do and do not develop the disease. Relative to the older rule, how do the sensitivity and specificity of referral change?",
+    stem: "A clinic compares two referral rules in the same patients. Each rule assigns each patient to a higher-risk group that would be referred or a lower-risk group that would not. Both rules are calculated before outcomes are known, and all patients complete follow-up. The table shows how the newer rule changes assignments separately for those who do and do not develop the disease.\n\nPatients by change in referral category\nOutcome at follow-up | Moved to higher risk | Stayed at same risk | Moved to lower risk\nDeveloped disease | 22 | 71 | 7\nDid not develop disease | 24 | 162 | 14\n\nRelative to the older rule, how do the sensitivity and specificity of referral change?",
+    stemBlocks: [
+      {"type":"paragraph","text":"A clinic compares two referral rules in the same patients. Each rule assigns each patient to a higher-risk group that would be referred or a lower-risk group that would not. Both rules are calculated before outcomes are known, and all patients complete follow-up. The table shows how the newer rule changes assignments separately for those who do and do not develop the disease."},
+      {"type":"table","caption":"Patients by change in referral category","headers":["Outcome at follow-up","Moved to higher risk","Stayed at same risk","Moved to lower risk"],"rowHeaders":true,"rows":[["Developed disease","22","71","7"],["Did not develop disease","24","162","14"]]},
+      {"type":"paragraph","text":"Relative to the older rule, how do the sensitivity and specificity of referral change?"}
+    ],
     optionHeaders: ["Sensitivity", "Specificity"],
     options: [
       { label: "A", text: "Decreases by 15 percentage points, Decreases by 5 percentage points", cells: ["Decreases by 15 percentage points", "Decreases by 5 percentage points"] },
@@ -45885,8 +46088,7 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Increases by 15 percentage points, Increases by 5 percentage points", cells: ["Increases by 15 percentage points", "Increases by 5 percentage points"] },
       { label: "E", text: "Increases by 22 percentage points, Decreases by 12 percentage points", cells: ["Increases by 22 percentage points", "Decreases by 12 percentage points"] }
     ],
-    answer: "C",
-    media: { src: "img/q3001-referral-crossings.svg", alt: "Counts by outcome and change of assignment. Developed disease: 22 moved up, 71 stayed, and 7 moved down. Did not develop disease: 24 moved up, 162 stayed, and 14 moved down." }
+    answer: "C"
   },
   {
     id: "q3002",
