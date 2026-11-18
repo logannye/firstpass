@@ -1227,8 +1227,8 @@ npm run -s build && WEB_TEST_PORT=3111 node --env-file=.env.local \
 ## Explanations
 
 The bank contains 844 questions and 841 approved explanations. Logan approved
-501 of the 504 backlog drafts. The three awaiting revision and review are q181,
-q492, and q637. The original review sheets are identified in
+501 of the 504 backlog drafts. Revised questions and explanations for q181,
+q492, and q637 are in the three-item review packet. The original review sheets are identified in
 `docs/EXPLANATION_REVIEW_PACKETS.md`. The approval record is in
 `docs/APPROVED_EXPLANATIONS.md`.
 

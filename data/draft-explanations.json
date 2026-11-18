@@ -5,150 +5,175 @@
   "drafts": [
     {
       "id": "q181",
-      "questionHash": "1d5f31ec6d6cfe46ef7920e1a328190aca78442565d4e3c34d9b00164aa2ccf3",
+      "questionHash": "27d62584f081e53591366dd3aacee4665f9a3df0ac8e5625a0c995cfa5a837cd",
       "parts": {
+        "point": "An adolescent who can consent to confidential contraceptive care should hear what the clinician can keep private and when disclosure may be necessary.",
+        "right": "She can consent in this setting, so the physician can address her request without first calling her mother. Explaining the exceptions, such as a need to protect her from serious harm, gives her an honest answer about privacy.",
         "wrong": {
-          "A": "Her partner does not need a physical examination to establish her contraceptive eligibility.",
-          "C": "Minor consent rules vary, and many jurisdictions allow minors to consent to contraception. Parental disclosure should not simply be presumed necessary.",
-          "D": "The stem describes peers and no coercion. A duty to report cannot be inferred solely from those facts without the applicable jurisdiction's law.",
-          "E": "Waiting for age 18 would postpone care despite the availability of minor consent in many settings."
-        },
-        "point": "Confidential contraceptive care supports adolescent access. The clinician should explain applicable limits, since consent and disclosure rules vary by jurisdiction.",
-        "right": "The best available response addresses her request directly and avoids imposing an unsupported third-party requirement. Confidentiality should be discussed in the context of local law and its exceptions."
+          "A": "Eligibility for an oral contraceptive depends on the patient’s own history and clinical assessment. Requiring her partner to be examined adds a barrier to her care.",
+          "C": "Calling her mother first would disclose the very information she asked the physician to protect. The local rule in this case allows her to consent independently.",
+          "D": "A request for contraception does not by itself establish abuse. She describes a consensual relationship with a same-age partner, and the visit identifies no specific reason to make a report.",
+          "E": "She can make this decision now. Deferring care until age 18 would leave her pregnancy-prevention goal unaddressed."
+        }
       },
       "checks": [
         {
           "part": "point",
-          "statement": "Confidential contraceptive care supports adolescent access. The clinician should explain applicable limits, since consent and disclosure rules vary by jurisdiction.",
+          "statement": "An adolescent who can consent to confidential contraceptive care should hear what the clinician can keep private and when disclosure may be necessary.",
           "page": 269,
-          "note": "https://publications.aap.org/pediatrics/article/153/5/e2024066327/197125/Confidentiality-in-the-Care-of-Adolescents"
+          "note": "American Academy of Pediatrics, Confidentiality in the Care of Adolescents, https://doi.org/10.1542/peds.2024-066326"
         },
         {
           "part": "right",
-          "statement": "The best available response addresses her request directly and avoids imposing an unsupported third-party requirement. Confidentiality should be discussed in the context of local law and its exceptions.",
-          "page": 269,
-          "note": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2020/04/confidentiality-in-adolescent-health-care Additional support: First Aid 2026 p. 270."
+          "statement": "She can consent in this setting, so the physician can address her request without first calling her mother.",
+          "page": null,
+          "note": "The vignette explicitly establishes the local consent and confidentiality rules. American Academy of Pediatrics, Contraception for Adolescents, https://doi.org/10.1542/peds.2025-072217"
+        },
+        {
+          "part": "right",
+          "statement": "Explaining the exceptions, such as a need to protect her from serious harm, gives her an honest answer about privacy.",
+          "page": 270,
+          "note": "American Academy of Pediatrics, Confidentiality in the Care of Adolescents, https://doi.org/10.1542/peds.2024-066326"
         },
         {
           "part": "wrong.A",
-          "statement": "Her partner does not need a physical examination to establish her contraceptive eligibility.",
-          "page": 269
+          "statement": "Eligibility for an oral contraceptive depends on the patient’s own history and clinical assessment. Requiring her partner to be examined adds a barrier to her care.",
+          "page": null,
+          "note": "The CDC lists the patient examinations and tests needed for contraceptive initiation. It identifies no partner examination requirement. CDC, U.S. Selected Practice Recommendations for Contraceptive Use, https://www.cdc.gov/mmwr/volumes/73/rr/rr7303a1.htm"
         },
         {
           "part": "wrong.C",
-          "statement": "Minor consent rules vary, and many jurisdictions allow minors to consent to contraception. Parental disclosure should not simply be presumed necessary.",
-          "page": 269
+          "statement": "Calling her mother first would disclose the very information she asked the physician to protect. The local rule in this case allows her to consent independently.",
+          "page": null,
+          "note": "Direct application of the stated local rule. American Academy of Pediatrics, Confidentiality in the Care of Adolescents, https://doi.org/10.1542/peds.2024-066326"
         },
         {
           "part": "wrong.D",
-          "statement": "The stem describes peers and no coercion. A duty to report cannot be inferred solely from those facts without the applicable jurisdiction's law.",
-          "page": null,
-          "note": "https://publications.aap.org/pediatrics/article/153/5/e2024066327/197125/Confidentiality-in-the-Care-of-Adolescents"
+          "statement": "A request for contraception does not by itself establish abuse. She describes a consensual relationship with a same-age partner, and the visit identifies no specific reason to make a report.",
+          "page": 270,
+          "note": "Reporting depends on applicable law and the circumstances elicited in the private interview. American Academy of Pediatrics, Confidentiality in the Care of Adolescents, https://doi.org/10.1542/peds.2024-066326"
         },
         {
           "part": "wrong.E",
-          "statement": "Waiting for age 18 would postpone care despite the availability of minor consent in many settings.",
-          "page": 269
+          "statement": "She can make this decision now. Deferring care until age 18 would leave her pregnancy-prevention goal unaddressed.",
+          "page": 269,
+          "note": "American Academy of Pediatrics, Contraception for Adolescents, https://doi.org/10.1542/peds.2025-072217"
         }
       ]
     },
     {
       "id": "q492",
-      "questionHash": "4eef8b2b9a174abfce68cd2d2ea1719e7f11854d6ca5788055cd7bedf726ecf6",
+      "questionHash": "bf7135047e928859782c13502bb89a1508b5cdcb1ef0e5a7119d8704325d890c",
       "parts": {
+        "point": "Long-term lithium use can reduce the collecting duct’s response to antidiuretic hormone (ADH), causing persistent loss of dilute urine. Thirst can compensate until access to water is interrupted.",
+        "right": "His usual drinking had helped replace his urinary losses. During 18 hours with only one small bottle of water, continued polyuria creates a free-water deficit that raises serum sodium and stimulates ADH release. The lithium-exposed kidney responds poorly to ADH, so urine osmolality stays inappropriately low even as plasma ADH rises.",
         "wrong": {
-          "B": "Hypernatremia with low ADH and dilute urine favors central diabetes insipidus, in which hormone secretion is inadequate.",
-          "C": "Concentrated urine with high ADH suggests an effective renal response. Lithium impairs that concentrating response.",
-          "D": "Low sodium, low ADH and dilute urine fit excess water intake more readily than uncompensated renal free-water loss.",
-          "E": "Low sodium with concentrated urine and persistent ADH resembles inappropriate antidiuresis, not lithium-associated dilute polyuria.",
-          "F": "Low ADH ordinarily reduces collecting duct water permeability. Concentrated urine is not the expected consequence."
-        },
-        "point": "Chronic lithium exposure can cause nephrogenic diabetes insipidus, in which the collecting duct responds poorly to antidiuretic hormone.",
-        "right": "Urine remains dilute despite water loss. If intake does not fully replace losses, serum sodium and the osmotic stimulus to release ADH rise. Free access to water can blunt the sodium increase."
+          "B": "A low ADH level despite hypernatremia would suggest deficient hormone secretion, as in central diabetes insipidus. Lithium points to a defect in the kidney’s response.",
+          "C": "Concentrated urine in the presence of high ADH would be the normal renal response to water deprivation. His continuing large-volume urine losses indicate impaired concentration.",
+          "D": "Excess water intake can lower serum sodium, suppress ADH, and produce dilute urine. He has had very little water while his urinary losses have continued.",
+          "E": "Low sodium with concentrated urine and continued ADH activity suggests water retention. His intake and output instead indicate a deficit of water.",
+          "F": "Low ADH reduces collecting duct water permeability and ordinarily favors dilute urine. This row pairs low ADH with concentrated urine and also predicts low sodium despite his water losses."
+        }
       },
       "checks": [
         {
           "part": "point",
-          "statement": "Chronic lithium exposure can cause nephrogenic diabetes insipidus, in which the collecting duct responds poorly to antidiuretic hormone.",
+          "statement": "Long-term lithium use can reduce the collecting duct’s response to antidiuretic hormone (ADH), causing persistent loss of dilute urine.",
           "page": 342,
-          "note": "Additional support: First Aid 2026 p. 592."
+          "note": "First Aid 2026 p. 592. Bedford et al., Lithium-induced Nephrogenic Diabetes Insipidus, https://pmc.ncbi.nlm.nih.gov/articles/PMC2518801/"
+        },
+        {
+          "part": "point",
+          "statement": "Thirst can compensate until access to water is interrupted.",
+          "page": null,
+          "note": "National Institute of Diabetes and Digestive and Kidney Diseases, Diabetes Insipidus, https://www.niddk.nih.gov/health-information/kidney-disease/diabetes-insipidus"
         },
         {
           "part": "right",
-          "statement": "Urine remains dilute despite water loss. If intake does not fully replace losses, serum sodium and the osmotic stimulus to release ADH rise. Free access to water can blunt the sodium increase.",
+          "statement": "His usual drinking had helped replace his urinary losses. During 18 hours with only one small bottle of water, continued polyuria creates a free-water deficit that raises serum sodium and stimulates ADH release.",
+          "page": null,
+          "note": "The interval of inadequate water replacement is specified in the case. National Institute of Diabetes and Digestive and Kidney Diseases, Diabetes Insipidus, https://www.niddk.nih.gov/health-information/kidney-disease/diabetes-insipidus"
+        },
+        {
+          "part": "right",
+          "statement": "The lithium-exposed kidney responds poorly to ADH, so urine osmolality stays inappropriately low even as plasma ADH rises.",
           "page": 342,
-          "note": "Additional support: First Aid 2026 p. 592. https://doi.org/10.1038/s41581-024-00897-z"
+          "note": "Bedford et al., Lithium-induced Nephrogenic Diabetes Insipidus, https://pmc.ncbi.nlm.nih.gov/articles/PMC2518801/"
         },
         {
           "part": "wrong.B",
-          "statement": "Hypernatremia with low ADH and dilute urine favors central diabetes insipidus, in which hormone secretion is inadequate.",
-          "page": 342
+          "statement": "A low ADH level despite hypernatremia would suggest deficient hormone secretion, as in central diabetes insipidus. Lithium points to a defect in the kidney’s response.",
+          "page": 342,
+          "note": "National Institute of Diabetes and Digestive and Kidney Diseases, Diabetes Insipidus, https://www.niddk.nih.gov/health-information/kidney-disease/diabetes-insipidus"
         },
         {
           "part": "wrong.C",
-          "statement": "Concentrated urine with high ADH suggests an effective renal response. Lithium impairs that concentrating response.",
-          "page": 606
+          "statement": "Concentrated urine in the presence of high ADH would be the normal renal response to water deprivation. His continuing large-volume urine losses indicate impaired concentration.",
+          "page": 342,
+          "note": "National Institute of Diabetes and Digestive and Kidney Diseases, Diabetes Insipidus, https://www.niddk.nih.gov/health-information/kidney-disease/diabetes-insipidus"
         },
         {
           "part": "wrong.D",
-          "statement": "Low sodium, low ADH and dilute urine fit excess water intake more readily than uncompensated renal free-water loss.",
+          "statement": "Excess water intake can lower serum sodium, suppress ADH, and produce dilute urine. He has had very little water while his urinary losses have continued.",
           "page": 342
         },
         {
           "part": "wrong.E",
-          "statement": "Low sodium with concentrated urine and persistent ADH resembles inappropriate antidiuresis, not lithium-associated dilute polyuria.",
+          "statement": "Low sodium with concentrated urine and continued ADH activity suggests water retention. His intake and output instead indicate a deficit of water.",
           "page": 342
         },
         {
           "part": "wrong.F",
-          "statement": "Low ADH ordinarily reduces collecting duct water permeability. Concentrated urine is not the expected consequence.",
+          "statement": "Low ADH reduces collecting duct water permeability and ordinarily favors dilute urine. This row pairs low ADH with concentrated urine and also predicts low sodium despite his water losses.",
           "page": 606
         }
       ]
     },
     {
       "id": "q637",
-      "questionHash": "a12a99e191c7750546687ac726e81f00bbcd3dbb89b0cbef8dacedb450c0968d",
+      "questionHash": "560aac3f9f5a4b2714d28df63031b66412395b5e2426c50a86a20e0153fe85c8",
       "parts": {
+        "point": "A resident bacteriophage genome is called a prophage. When expression of one of its genes gives the bacterial host a distinct trait, the change in phenotype is called lysogenic conversion.",
+        "right": "The yellow variant’s pigment enzyme is encoded in the resident viral DNA. Expression of that gene explains why the bacterium makes the pigment.",
         "wrong": {
-          "A": "Conjugation is transfer of genetic information between contacting cells.",
-          "B": "Generalized transduction refers to transfer of bacterial DNA by a phage. The transferred information in that definition belongs to the bacterial genome.",
-          "D": "Transformation refers to uptake of free DNA.",
-          "E": "Transposition describes relocation of a mobile genetic element. The term describes DNA movement rather than a trait conferred by a resident prophage."
-        },
-        "point": "Lysogenic conversion is the term for a change in a bacterial trait attributable to a resident prophage.",
-        "right": "The term refers to the origin of a host trait in genetic information belonging to the prophage. It distinguishes that relationship from movement of preexisting bacterial genes."
+          "A": "Conjugation transfers DNA between bacteria through cell-to-cell contact. The pigment in this case is attributed to a gene belonging to the resident phage.",
+          "B": "In generalized transduction, a phage carries DNA from a donor bacterium. Here the pigment gene belongs to the phage itself.",
+          "D": "Transformation is uptake of free DNA from the surroundings. The defining clue here is the trait expressed by the resident viral genome.",
+          "E": "Transposition moves a mobile DNA element between genetic locations. It describes the element’s movement, whereas the question asks what accounts for the bacterial color."
+        }
       },
       "checks": [
         {
           "part": "point",
-          "statement": "Lysogenic conversion is the term for a change in a bacterial trait attributable to a resident prophage.",
-          "page": 128
+          "statement": "A resident bacteriophage genome is called a prophage. When expression of one of its genes gives the bacterial host a distinct trait, the change in phenotype is called lysogenic conversion.",
+          "page": 128,
+          "note": "ASM Press, Lysogeny, Prophage Induction, and Lysogenic Conversion, https://doi.org/10.1128/9781555816506.ch3"
         },
         {
           "part": "right",
-          "statement": "The term refers to the origin of a host trait in genetic information belonging to the prophage. It distinguishes that relationship from movement of preexisting bacterial genes.",
-          "page": 128
+          "statement": "The yellow variant’s pigment enzyme is encoded in the resident viral DNA. Expression of that gene explains why the bacterium makes the pigment.",
+          "page": null,
+          "note": "The vignette assigns the pigment enzyme to the resident phage genome. The color is an illustrative trait. ASM Press, Lysogeny, Prophage Induction, and Lysogenic Conversion, https://doi.org/10.1128/9781555816506.ch3"
         },
         {
           "part": "wrong.A",
-          "statement": "Conjugation is transfer of genetic information between contacting cells.",
+          "statement": "Conjugation transfers DNA between bacteria through cell-to-cell contact. The pigment in this case is attributed to a gene belonging to the resident phage.",
           "page": 128
         },
         {
           "part": "wrong.B",
-          "statement": "Generalized transduction refers to transfer of bacterial DNA by a phage. The transferred information in that definition belongs to the bacterial genome.",
+          "statement": "In generalized transduction, a phage carries DNA from a donor bacterium. Here the pigment gene belongs to the phage itself.",
           "page": 128
         },
         {
           "part": "wrong.D",
-          "statement": "Transformation refers to uptake of free DNA.",
+          "statement": "Transformation is uptake of free DNA from the surroundings. The defining clue here is the trait expressed by the resident viral genome.",
           "page": 128
         },
         {
           "part": "wrong.E",
-          "statement": "Transposition describes relocation of a mobile genetic element. The term describes DNA movement rather than a trait conferred by a resident prophage.",
-          "page": 128
+          "statement": "Transposition moves a mobile DNA element between genetic locations. It describes the element’s movement, whereas the question asks what accounts for the bacterial color.",
+          "page": 129
         }
       ]
     }

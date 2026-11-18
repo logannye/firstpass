@@ -89,7 +89,7 @@ Also counted: 100 items whose vignette contains a tabular block (laboratory valu
 | The closing question is the last sentence | every item |
 | No negative closing question (EXCEPT / NOT / LEAST) | none |
 | Closed "which of the following" form | 818 of 844 |
-| The key is not cued by length | key is the longest option in 100 items (11.8%) and the shortest in 112 (13.3%); chance is about 20% each for five options. On average the key is 1.02× the length of its item's other options (1.00 would be no cue) |
+| The key is not cued by length | key is the longest option in 101 items (12.0%) and the shortest in 112 (13.3%); chance is about 20% each for five options. On average the key is 1.02× the length of its item's other options (1.00 would be no cue) |
 | Keyed letters are spread | A 149, B 173, C 175, D 170, E 157, F 20 |
 
 Not checkable by machine: cover-the-options and option homogeneity. Those need a reader.
@@ -314,7 +314,6 @@ Closing questions used verbatim more than once:
 - 4× Which of the following is the most appropriate action by the physician?
 - 3× Which of the following best describes the mechanism of action of this drug?
 - 3× This patient most likely has a deficiency of which of the following?
-- 3× Compared with a healthy person, this patient is most likely to have which of the following sets of findings?
 - 3× Which of the following is the most likely cause of this patient's hypercalcemia?
 - 3× The most appropriate pharmacotherapy for this patient has which of the following mechanisms of action?
 - 3× Which of the following is the most appropriate response?
@@ -324,6 +323,7 @@ Closing questions used verbatim more than once:
 - 2× This patient most likely has antibodies against which of the following?
 - 2× Which of the following nerves is most likely injured in this patient?
 - 2× Which of the following is the most likely cause of this patient's hypoxemia?
+- 2× Compared with a healthy person, this patient is most likely to have which of the following sets of findings?
 - 2× Which of the following is the most likely cause of this patient's pain?
 - 2× The most likely cause of these findings is a deficiency of which of the following enzymes?
 - 2× A deficiency of which of the following is the most likely cause of these findings?
@@ -347,7 +347,7 @@ Closing questions used verbatim more than once:
 
 ## 5. Vignettes — descriptive
 
-Stem length in words: minimum 30, lower quartile 82, median 105, upper quartile 121, maximum 185 (mean 102). Option length in words: median 3, upper quartile 5, maximum 33.
+Stem length in words: minimum 30, lower quartile 81, median 106, upper quartile 121, maximum 185 (mean 102). Option length in words: median 3, upper quartile 5, maximum 33.
 
 ### Kind
 
@@ -380,8 +380,8 @@ Stem length in words: minimum 30, lower quartile 82, median 105, upper quartile 
 
 |  | Items | Share |
 |---|---|---|
-| office / clinic | 454 | 59.3% |
-| emergency department | 153 | 20.0% |
+| office / clinic | 453 | 59.2% |
+| emergency department | 154 | 20.1% |
 | not stated / other | 95 | 12.4% |
 | inpatient | 63 | 8.2% |
 
