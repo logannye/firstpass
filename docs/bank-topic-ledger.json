@@ -40638,5 +40638,325 @@
   "diagnosis": "Early fascial dehiscence despite intact postoperative skin closure",
   "concept": "Use the postoperative chronology, new drainage, and dynamic deep protrusion to identify failure of the load-bearing abdominal closure.",
   "asks": "diagnose a postoperative change in an abdominal incision"
+ },
+ {
+  "id": "q5104",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "CD59-mediated inhibition of C9 at the erythrocyte surface",
+  "concept": "Bypass upstream complement steps to identify the red-cell membrane protein that still prevents terminal channel formation.",
+  "asks": "identify the protective red-cell protein"
+ },
+ {
+  "id": "q5105",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of rotator cuff stabilization allowing superior humeral migration",
+  "concept": "Identify the abnormal direction of humeral head translation on an actual shoulder radiograph and relate it to loss of an opposing muscle force.",
+  "asks": "relate radiographic alignment to a muscle force"
+ },
+ {
+  "id": "q5106",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sensory axon reflex in the surrounding histamine flare",
+  "concept": "Distinguish direct local histamine-induced vascular permeability from sensory axon-mediated vasodilation outside the injection site.",
+  "asks": "predict a local anesthetic effect"
+ },
+ {
+  "id": "q5107",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Familial corticosteroid-binding globulin dysfunction",
+  "concept": "Recognize altered cortisol transport from discordant free and total concentrations after stimulation in two relatives.",
+  "asks": "diagnose a binding-protein disorder"
+ },
+ {
+  "id": "q5108",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Maintaining the ability to pause an awake procedure when speech is temporarily impeded",
+  "concept": "Agree on an actionable nonverbal signal before instrumentation in response to a patient's wish to retain control.",
+  "asks": "respond to a concern about ongoing permission"
+ },
+ {
+  "id": "q5109",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Infantile-onset delay in initiation of voluntary horizontal saccades",
+  "concept": "Distinguish failure to initiate a gaze shift from loss of horizontal extraocular movement using compensatory head thrusts and preserved reflex movement.",
+  "asks": "identify the impaired eye movement"
+ },
+ {
+  "id": "q5110",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pericardial decompression syndrome after therapeutic drainage",
+  "concept": "Distinguish new ventricular pump failure after relief of tamponade from recurrent tamponade and persistent constriction.",
+  "asks": "diagnose a postdrainage hemodynamic complication"
+ },
+ {
+  "id": "q5111",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Toluene-associated hypokalemia and acidosis with urinary hippurate",
+  "concept": "Identify an occupational exposure that explains hypokalemic acidosis alongside urinary excretion of an organic anion that limits use of the urine anion gap.",
+  "asks": "diagnose a toxic metabolic disturbance"
+ },
+ {
+  "id": "q5112",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Interpreting a randomized comparison that includes rescue medication",
+  "concept": "Distinguish the effect of assigning treatments under a shared rescue policy from the unobserved effect if rescue had been prohibited.",
+  "asks": "identify the effect a trial can estimate"
+ },
+ {
+  "id": "q5113",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Overly extreme predicted risks despite correct mean risk",
+  "concept": "Use grouped observations to choose a recalibration that corrects opposite errors at the low and high ends while preserving rank order.",
+  "asks": "interpret the direction of model recalibration"
+ },
+ {
+  "id": "q5114",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Esophageal compression upstream of a stenotic mitral valve",
+  "concept": "Use the gross valve lesion and the course of the thoracic esophagus to identify the structure producing extrinsic dysphagia.",
+  "asks": "localize a compressive lesion"
+ },
+ {
+  "id": "q5115",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Split renal filtration after angiotensin-converting enzyme inhibition",
+  "concept": "Infer unequal responses of two kidneys to efferent arteriolar dilation when systemic measurements obscure loss of function on one side.",
+  "asks": "predict a regional hemodynamic change"
+ },
+ {
+  "id": "q5116",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Insulin absorption from repeatedly injected lipohypertrophic tissue",
+  "concept": "Discriminate altered local drug absorption from a change in systemic insulin sensitivity after a change in injection site.",
+  "asks": "explain a site-dependent hypoglycemic response"
+ },
+ {
+  "id": "q5117",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Iron deficiency superimposed on beta-thalassemia trait",
+  "concept": "Use correction of iron stores and a persistent pattern of small cells with increased HbA2 to distinguish two simultaneous causes of microcytosis from either cause alone.",
+  "asks": "diagnose the cause of sequential blood counts"
+ },
+ {
+  "id": "q5118",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Airway smooth muscle reduction after bronchial thermoplasty",
+  "concept": "Differentiate a change in the amount of tissue available to contract from altered sensitivity of that tissue to a single agonist.",
+  "asks": "interpret treatment effects on bronchial contractile force"
+ },
+ {
+  "id": "q5119",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ovarian fluid trapped within postoperative pelvic adhesions",
+  "concept": "Use the relationship between an ovary and a septated collection to distinguish an extraovarian collection from a cyst produced by expansion of ovarian tissue or a fallopian tube.",
+  "asks": "infer the mechanism of a pelvic collection"
+ },
+ {
+  "id": "q5120",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Chronic fetal blood loss to the maternal circulation",
+  "concept": "Distinguish gradual blood loss from an acute delivery accident and antibody-mediated destruction using neonatal compensation, bilirubin and the destination of the lost red cells.",
+  "asks": "identify the cause and tempo of neonatal anemia"
+ },
+ {
+  "id": "q5121",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Airway contamination from a locally invasive esophageal cancer",
+  "concept": "Localize the route of aspiration by following an oral contrast bolus after normal laryngeal protection during the pharyngeal phase.",
+  "asks": "identify the consequence of local tumor invasion"
+ },
+ {
+  "id": "q5122",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mandibular canal injury distal to the origin of the mylohyoid nerve",
+  "concept": "Infer preservation of a specific first-arch muscle after selective injury of the inferior alveolar nerve within the mandibular canal.",
+  "asks": "predict a spared function after nerve injury"
+ },
+ {
+  "id": "q5123",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing cerebral creatine supply from absent transport by serial spectroscopy",
+  "concept": "Interpret tissue-specific response to replacement to determine whether circulating creatine can enter a depleted brain pool.",
+  "asks": "choose a discriminating follow-up measurement"
+ },
+ {
+  "id": "q5124",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Immediate and sustained restoration of coagulation factors during warfarin reversal",
+  "concept": "Discriminate delivery of already functional factors from renewed production of functional proteins by using the timing of recovery.",
+  "asks": "interpret serial coagulation measurements"
+ },
+ {
+  "id": "q5125",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Replacement of ciliated epithelium in a small conducting airway",
+  "concept": "Identify a compartment in a real lung section and infer which local epithelial population can replenish its ciliated lining.",
+  "asks": "identify a local source of epithelial repair"
+ },
+ {
+  "id": "q5126",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of target recognition in B-cell leukemia after CD19-directed therapy",
+  "concept": "Use functional testing and paired lineage markers to distinguish escape by a previously present leukemic clone from absent therapeutic effectors or a second malignancy.",
+  "asks": "explain a selective recurrence"
+ },
+ {
+  "id": "q5127",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Shrinking lung syndrome in systemic lupus erythematosus",
+  "concept": "Use progressive volume loss, transfer coefficient and the absence of interstitial disease on imaging to distinguish extrapulmonary restriction from intrinsic lung fibrosis.",
+  "asks": "diagnose a cause of restrictive physiology"
+ },
+ {
+  "id": "q5128",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Exploding head syndrome at sleep onset",
+  "concept": "Recognize a brief painless sleep-transition sensory phenomenon and distinguish it from pain syndromes, panic and environmental sound.",
+  "asks": "diagnose a recurring sensory experience"
+ },
+ {
+  "id": "q5129",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Structural nailfold microangiopathy in systemic sclerosis–related digital ischemia",
+  "concept": "Use tissue injury in a patient with cold-triggered attacks and a systemic connective-tissue disease to predict a persistent microvascular finding after rewarming.",
+  "asks": "predict a vascular finding between attacks"
+ },
+ {
+  "id": "q5130",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Changes in lithium exposure during pregnancy and after delivery",
+  "concept": "Infer the pharmacokinetic source of a reversible concentration change by relating dose history, kidney markers and time after delivery.",
+  "asks": "interpret serial trough concentrations"
+ },
+ {
+  "id": "q5131",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fetal right ventricular afterload during ductal constriction",
+  "concept": "Identify immediate consequences of loss of a fetal low-resistance outflow path before the lungs inflate or the placenta separates.",
+  "asks": "predict a fetal hemodynamic change"
+ },
+ {
+  "id": "q5132",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Creatinine clearance and serum-based GFR estimation after loss of muscle mass",
+  "concept": "Distinguish a clearance calculated using complete timed urine from an estimate that assumes usual creatinine generation.",
+  "asks": "compare calculated clearance and serum-based filtration estimates"
+ },
+ {
+  "id": "q5133",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Place coding during single-electrode cochlear implant stimulation",
+  "concept": "Infer the more apical stimulation site by comparing perceived pitch at matched stimulation rates, keeping effects of site and rate distinct.",
+  "asks": "interpret a pitch-matching plot"
+ },
+ {
+  "id": "q5134",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hemorrhage into a friction blister",
+  "concept": "Link the lesion's roof and color to a mechanical split with accompanying small-vessel injury at a point of repeated shoe contact.",
+  "asks": "identify the process producing a newly raised lesion"
+ },
+ {
+  "id": "q5135",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating a wrong-patient allergy correction across care settings",
+  "concept": "Resolve reciprocal safety risks after information from a distinct patient has been entered into the wrong record and propagated to a pharmacy.",
+  "asks": "choose a response to a verified patient-identification error"
+ },
+ {
+  "id": "q5136",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Elimination of diastolic mitral regurgitation by shortening AV delay",
+  "concept": "Use forward and reverse flow relative to atrial contraction and ventricular pacing to distinguish elimination of an abnormal diastolic interval from correction of systolic leaflet incompetence.",
+  "asks": "explain why a pacing adjustment eliminates a brief mitral jet"
+ },
+ {
+  "id": "q5137",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of limbal epithelial renewal after ocular surface injury",
+  "concept": "Use conjunctival-type epithelium replacing injured cornea to identify the missing stem-cell population responsible for sustained local repair.",
+  "asks": "identify the tissue whose loss impairs regeneration"
+ },
+ {
+  "id": "q5138",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transection of a disconnected right posterior sectoral bile duct",
+  "concept": "Identify why an endoscopic cholangiogram can miss a persistent hepatic bile leak from a duct excluded from the main tree.",
+  "asks": "localize a persistent postoperative bile leak"
+ },
+ {
+  "id": "q5139",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective removal of circulating donor-reactive antibody by a perfused graft",
+  "concept": "Distinguish rapid binding of preexisting antibody by graft antigen from nonspecific dilution or gradual suppression of antibody synthesis.",
+  "asks": "interpret a change in preformed antibodies after transplantation"
+ },
+ {
+  "id": "q5140",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced reflex venoconstriction during first-dose orthostasis",
+  "concept": "Identify impaired compensation in resistance-free venous measurements during standing despite a preserved increase in heart rate after alpha-1 blockade.",
+  "asks": "explain why a first dose causes orthostatic symptoms"
+ },
+ {
+  "id": "q5141",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Disclosure of a lost diagnostic specimen after a patient's death",
+  "concept": "Acknowledge a confirmed loss and its particular consequence, distinguish it from the still-unknown cause of the loss and arrange a specific follow-up with the family.",
+  "asks": "respond to a bereaved relative's question about a missing result"
+ },
+ {
+  "id": "q5142",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Normal postnatal separation of adherent preputial surfaces",
+  "concept": "Relate partial retractability with a soft unscarred opening in an asymptomatic child to gradual developmental separation rather than an acquired constricting lesion.",
+  "asks": "identify a normal developmental process during childhood"
+ },
+ {
+  "id": "q5143",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selection of a rapidly absorbable carbohydrate during acarbose therapy",
+  "concept": "Choose a rescue carbohydrate that does not rely on the inhibited intestinal digestion step during insulin-associated hypoglycemia.",
+  "asks": "select the carbohydrate whose absorption bypasses the drug effect"
  }
 ]

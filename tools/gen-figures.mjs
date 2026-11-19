@@ -11371,6 +11371,25 @@ function handgripPressure5083() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280"><rect width="420" height="280" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#222">' + tx(101, 28, 'Handgrip') + tx(216, 28, 'Cuff inflated in trial 2') + '<g stroke="#555" stroke-width="1.2"><path d="M66 41v-6h75v6M143 41v-6h148v6" fill="none"/><path d="M66 48v166h305" fill="none"/>' + xt + yt + '</g><g fill="none" stroke="#222" stroke-width="2.2"><polyline points="' + coords(occluded) + '"/><polyline points="' + coords(free) + '" stroke-dasharray="6 4"/></g>' + tx(246, 79, 'Trial 2') + tx(246, 189, 'Trial 1') + tx(216, 266, 'Time relative to release of handgrip (s)') + '<text transform="translate(15 134) rotate(-90)" text-anchor="middle">Mean arterial pressure (mm Hg)</text></g></svg>\n';
 }
 
+function riskGroups5113() {
+  const x = p => 70 + p * 2.4,
+    y = p => 280 - p * 2.4;
+  const tick = t => '<path d="M' + x(t) + ' 280v5M65 ' + y(t) + 'h5"/><text x="' + x(t) + '" y="303" text-anchor="middle">' + t + '</text><text x="58" y="' + (y(t) + 5) + '" text-anchor="end">' + t + '</text>';
+  const points = [[10, 25], [30, 40], [70, 60], [90, 75]];
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 356 347"><rect width="356" height="347" fill="white"/><g font-family="Arial,sans-serif" fill="#222" font-size="15"><g fill="none" stroke="#202124" stroke-width="1.6"><path d="M70 37v243h243"/><path d="M70 280L310 40" stroke-dasharray="6 5" stroke-width="1.2"/></g><g stroke="#222" stroke-width="0.55">' + [0, 25, 50, 75, 100].map(tick).join('') + '</g>' + points.map(([a, b]) => '<circle cx="' + x(a) + '" cy="' + y(b) + '" r="4.5" fill="#222"/>').join('') + '<text x="192" y="333" text-anchor="middle">Predicted risk (%)</text><text transform="translate(20 157) rotate(-90)" text-anchor="middle">Observed risk (%)</text></g></svg>\n';
+}
+
+function build5133() {
+  const x = [83, 211, 339];
+  const y = value => 176 - value * 0.18;
+  function trace(values, label, dashed) {
+    const points = values.map((v, i) => x[i] + ',' + y(v)).join(' ');
+    return '<polyline points="' + points + '" stroke="#202020" stroke-width="2" fill="none" ' + (dashed ? 'stroke-dasharray="6 4"' : '') + '/>' + values.map((v, i) => '<circle cx="' + x[i] + '" cy="' + y(v) + '" r="3.5" fill="' + (dashed ? 'white' : '#202020') + '" stroke="#202020"/>').join('') + '<text x="351" y="' + (y(values[2]) + 5) + '">' + label + '</text>';
+  }
+  const ticks = [0, 200, 400, 600, 800].map(v => '<path d="M70 ' + y(v) + 'h-4" stroke="#222"/><text x="60" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 235"><rect width="410" height="235" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#222"><text x="210" y="16" text-anchor="middle">Single-contact pitch matching</text><path d="M70 27v149h279" fill="none" stroke="#222"/>' + ticks + x.map((coord, i) => '<path d="M' + coord + ' 176v5" stroke="#222"/><text x="' + coord + '" y="199" text-anchor="middle">' + [100, 200, 300][i] + '</text>').join('') + '<text x="207" y="222" text-anchor="middle">Stimulation rate (pulses/s)</text><text transform="translate(16 106) rotate(-90)" text-anchor="middle">Matched tone (Hz)</text>' + trace([250, 330, 420], 'J', false) + trace([530, 640, 740], 'K', true) + '</g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11820,6 +11839,8 @@ export const FIGURES = {
   'q5024-bundles.svg': utricularBundles5024,
   'q5053-flow.svg': build5053,
   'q5083-pressure.svg': handgripPressure5083,
+  'q5113-risk.svg': riskGroups5113,
+  'q5133-pitch.svg': build5133,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

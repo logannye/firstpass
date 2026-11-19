@@ -1,7 +1,7 @@
 {
-  "total": 217,
+  "total": 222,
   "cdc": {
-    "count": 64,
+    "count": 66,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -22,6 +22,7 @@
       "Dr. M.F. Rein",
       "Dr. Mae Melvin",
       "Dr. Martin Hicklin",
+      "Dr. Sellers, Grady Hospital",
       "Dr. Steve Kraus",
       "Edwin P. Ewing",
       "Hilliard F. Hardin",
@@ -53,7 +54,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 14,
+    "count": 16,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -63,16 +64,18 @@
       "Hg6996",
       "James Heilman, MD",
       "JeffyP",
+      "Jpogi",
       "Kilbad",
       "Larsonja",
       "Mynameisderek",
       "Schokohäubchen",
       "Skleeba",
+      "Thepod7",
       "সাজিদ শরীফ"
     ]
   },
   "cc0": {
-    "count": 114,
+    "count": 115,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -81,6 +84,7 @@
       "Lord of Konrad",
       "MAKY.OREL",
       "Makysm",
+      "Micaela E.",
       "Mikael Häggström",
       "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
       "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Written informed consent was obtained from the individual, including online publication.",
