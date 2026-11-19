@@ -33310,5 +33310,325 @@
   "diagnosis": "Nail–patella syndrome nephropathy",
   "concept": "Combine inherited skeletal and nail abnormalities with glomerular basement membrane changes",
   "asks": "identify the syndromic cause of proteinuria"
+ },
+ {
+  "id": "q4187",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary zinc depletion and selective helper T-cell function",
+  "concept": "Use the measured shift in cytokine output to predict relative impairment of macrophage activation versus IL-4-dependent B-cell switching",
+  "asks": "host defense and nutrition"
+ },
+ {
+  "id": "q4188",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Caseous degeneration in mitral annular calcification",
+  "concept": "Predict tissue contents from a nonmobile posterior annular mass with a central avascular cavity and a heavily calcified rim",
+  "asks": "valve pathology"
+ },
+ {
+  "id": "q4189",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulmonary arterial embolization of vertebral augmentation material",
+  "concept": "Combine the appearance of branching radiopaque material along a venous route with the consequence of focal loss of pulmonary perfusion",
+  "asks": "vascular route and gas exchange"
+ },
+ {
+  "id": "q4190",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute liver injury during profound energy deprivation",
+  "concept": "Use timing relative to nutritional rehabilitation, glucose depletion and the course under treatment to differentiate starvation-related hepatocyte injury from hepatic fat accumulation during refeeding",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q4191",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "HTLV-1-associated inflammatory myelopathy",
+  "concept": "Distinguish the chronic spinal inflammatory consequence of HTLV-1 infection from its malignant T-cell complication and unrelated peripheral injury",
+  "asks": "neuroinflammatory mechanism"
+ },
+ {
+  "id": "q4192",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Primary sensory neurons for jaw-closing muscle proprioception",
+  "concept": "Locate the unusual primary afferent cell bodies of a preserved jaw stretch reflex despite loss of adjacent cutaneous trigeminal input",
+  "asks": "brainstem anatomy"
+ },
+ {
+  "id": "q4193",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Plasminogen deficiency with impaired local mucosal fibrin removal",
+  "concept": "Localize a delayed wound-clearance defect from recurrent fibrin-rich conjunctival membranes despite normal initial hemostasis, and predict the substrate of replacement therapy",
+  "asks": "fibrinolysis"
+ },
+ {
+  "id": "q4194",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interference from icodextrin metabolites in peritoneal dialysis",
+  "concept": "Identify the carbohydrate species responsible for falsely high readings by a nonspecific glucose method despite a glucose-specific reference result",
+  "asks": "analytical mechanism"
+ },
+ {
+  "id": "q4195",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Kleine–Levin syndrome",
+  "concept": "Identify a recurrent central hypersomnolence syndrome using multi-day episodes of derealization, altered eating and complete interepisode recovery",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q4196",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of a PKA regulatory subunit in primary pigmented nodular adrenal disease",
+  "concept": "Use an ACTH-independent familial adrenal phenotype to predict basal availability of the PKA catalytic subunit at low cyclic AMP",
+  "asks": "endocrine signaling"
+ },
+ {
+  "id": "q4197",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tracheobronchopathia osteochondroplastica",
+  "concept": "Recognize the relationship of firm airway nodules to the distribution of cartilage in the tracheal wall.",
+  "asks": "diagnose a cause of chronic central airway obstruction"
+ },
+ {
+  "id": "q4198",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Autoantibody-negative ketosis-prone diabetes with preserved beta-cell reserve",
+  "concept": "Integrate a ketoacidotic presentation with recovery of stimulated endogenous insulin secretion after glucotoxicity resolves.",
+  "asks": "classify the cause of a ketoacidotic presentation"
+ },
+ {
+  "id": "q4199",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opposing chest-lead projections of a posterior myocardial injury current",
+  "concept": "Relate the direction of ST displacement during the same ischemic event to the position of the recording electrode.",
+  "asks": "predict a simultaneous electrical measurement"
+ },
+ {
+  "id": "q4200",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tissue-limited mosaic tetrasomy of 12p",
+  "concept": "Reconcile discordant tissue studies by calculating chromosomal arm dosage in the cells that carry a supernumerary isochromosome.",
+  "asks": "identify the cytogenetic disorder"
+ },
+ {
+  "id": "q4201",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Osteonecrosis of the lunate",
+  "concept": "Localize chronic wrist pain to ischemic collapse of the lunate despite preserved carpal alignment and no fracture line.",
+  "asks": "identify the disease underlying a painful wrist"
+ },
+ {
+  "id": "q4202",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transient renal resistance to aldosterone in an infant with pyelonephritis",
+  "concept": "Distinguish failure of renal response from deficient hormone synthesis using the renin–aldosterone response to salt loss and recovery with resolution of infection.",
+  "asks": "diagnose salt wasting and hyperkalemia in an infant"
+ },
+ {
+  "id": "q4203",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cortical action myoclonus after hypoxic injury",
+  "concept": "Locate the probable generator of brief jerks from their dependence on voluntary movement and the sequence of cortical and muscle activity.",
+  "asks": "identify a source of action-induced muscle jerks"
+ },
+ {
+  "id": "q4204",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Blood contamination of a cerebrospinal fluid specimen containing circulating lymphoblasts",
+  "concept": "Use paired blood and cerebrospinal fluid findings to distinguish possible sampling contamination from proof of independent meningeal involvement.",
+  "asks": "interpret lymphoblasts in a cerebrospinal fluid specimen"
+ },
+ {
+  "id": "q4205",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Continuity when a treating physician must leave a practice",
+  "concept": "Respond to perceived abandonment by clarifying a real transition, exploring its meaning and involving the patient in a concrete handoff.",
+  "asks": "respond to a patient's concern about an impending transfer"
+ },
+ {
+  "id": "q4206",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "A prediction interval for an individual response to treatment",
+  "concept": "Separate residual person-to-person variability from uncertainty in a well-estimated mean in an individual-level regression model.",
+  "asks": "interpret a fitted regression model"
+ },
+ {
+  "id": "q4207",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bile acid pool reuse during digestion of dietary fat",
+  "concept": "Separate the number of pool-equivalent passages through the duodenum from the amount of new hepatic synthesis",
+  "asks": "calculate daily cycling and replacement"
+ },
+ {
+  "id": "q4208",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Depressed antigen-presenting cell function after septic shock",
+  "concept": "Localize a defective recall response with HLA-matched crossover cell mixtures rather than presuming the deficient cell type",
+  "asks": "identify the limiting cellular function"
+ },
+ {
+  "id": "q4209",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Survival of a secretory mammary epithelial lineage through involution",
+  "concept": "Interpret a permanent pulse lineage label across two pregnancies without confusing survival with universal multipotency",
+  "asks": "identify the supported conclusion"
+ },
+ {
+  "id": "q4210",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Accommodating a service dog handler and another patient with allergy",
+  "concept": "Arrange a way to meet two patients' access needs during a routine visit without excluding either or sharing personal information",
+  "asks": "choose the team's response"
+ },
+ {
+  "id": "q4211",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Independent UV-mutated epidermal clones in sun-exposed skin",
+  "concept": "Distinguish a mutational field effect from spread of one tumor by comparing passenger substitutions across lesions and intervening normal skin",
+  "asks": "select the genomic pattern favoring independent clonal origins"
+ },
+ {
+  "id": "q4212",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute generalized exanthematous pustulosis after antibiotic exposure",
+  "concept": "Distinguish a rapid nonfollicular sterile pustular drug eruption from its inflammatory and infectious mimics",
+  "asks": "identify the diagnosis"
+ },
+ {
+  "id": "q4213",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mesenteric perfusion after enteral versus parenteral nutrient delivery",
+  "concept": "Determine whether a postprandial increase in intestinal blood flow reflects a greater regional share of cardiac output",
+  "asks": "interpret the paired flow measurements"
+ },
+ {
+  "id": "q4214",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Disambiguation of a new word during early language learning",
+  "concept": "Use choices under known-label, new-label and unlabeled requests to separate word mapping from novelty preference",
+  "asks": "choose the most informative response pattern"
+ },
+ {
+  "id": "q4215",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hair reentry in pseudofolliculitis barbae",
+  "concept": "Use the photographed distribution of the papules to predict the shaft-to-epidermis relationship on magnification",
+  "asks": "identify the explanatory local finding"
+ },
+ {
+  "id": "q4216",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ductal diastolic runoff in a premature infant",
+  "concept": "Predict how closure of a left-to-right ductal shunt changes systemic diastolic flow and pulmonary venous volume return",
+  "asks": "select the paired flow changes"
+ },
+ {
+  "id": "q4217",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Assay sensitivity in a three-arm noninferiority trial",
+  "concept": "Use the performance of an established active control against placebo to decide how much can be inferred from a narrow difference between two active arms.",
+  "asks": "interpret a three-arm trial"
+ },
+ {
+  "id": "q4218",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glycan-specific immune complexes in IgA nephropathy",
+  "concept": "Use a binding comparison that controls for the IgA protein sequence to identify the antigenic target of an antiglycan antibody.",
+  "asks": "interpret a binding study in glomerular disease"
+ },
+ {
+  "id": "q4219",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal position and oxygen delivery to the uterus",
+  "concept": "Combine maternal arterial oxygen content and uterine flow to calculate positional changes in oxygen delivery late in pregnancy.",
+  "asks": "quantify oxygen delivery during a positional change"
+ },
+ {
+  "id": "q4220",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Specifying surrogate discretion during advance care planning",
+  "concept": "Elicit and document the discretion a capable patient wants a surrogate to have when future conditions differ from those anticipated.",
+  "asks": "respond during advance care planning"
+ },
+ {
+  "id": "q4221",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Medication-related osteonecrosis of the jaw after antiresorptive treatment",
+  "concept": "Distinguish persistent necrotic mandibular bone after antiresorptive exposure from short-lived alveolar osteitis, metastasis and radiation injury.",
+  "asks": "diagnose a persistent postextraction lesion"
+ },
+ {
+  "id": "q4222",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retinoid-dependent change in the output of airway progenitor cells",
+  "concept": "Distinguish a shift in epithelial progenitor differentiation during dietary depletion and recovery from direct conversion of mature ciliated cells.",
+  "asks": "interpret lineage labels during nutritional rehabilitation"
+ },
+ {
+  "id": "q4223",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Plantar pseudomonal inflammation after exposure to a contaminated pool",
+  "concept": "Relate lesion distribution to disruption of the plantar barrier and distinguish a localized neutrophilic response from follicular infection or a systemic eruption.",
+  "asks": "identify how the exposure produced painful nodules"
+ },
+ {
+  "id": "q4224",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interoceptive exposure for catastrophic interpretation of bodily sensations",
+  "concept": "Identify the prediction that is tested when safe physical sensations are deliberately induced during therapy for panic.",
+  "asks": "explain the objective of a behavioral exercise"
+ },
+ {
+  "id": "q4225",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Immediate potassium washout after limb revascularization",
+  "concept": "Separate abrupt entry of potassium from a reperfused ischemic limb into the systemic circulation from delayed potassium retention caused by renal injury.",
+  "asks": "explain an electrolyte disturbance during reperfusion"
+ },
+ {
+  "id": "q4226",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "A periappendiceal cecal patch accompanying distal ulcerative colitis",
+  "concept": "Interpret separated periappendiceal inflammation using the distribution and histology of the entire examined bowel.",
+  "asks": "interpret an apparent skip lesion on colonoscopy"
  }
 ]
