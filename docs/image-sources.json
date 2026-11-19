@@ -3319,6 +3319,44 @@
       "contentProvider": "CDC/Robert Sumpter",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4591-pelvic-tissue.jpg",
+      "sha256": "2c8939c73c13870c19c28ee59f4475dba0acf1b4aa16d5df2d5e61ec7ed6f792",
+      "originalSha256": "f9d9fff7fed7ae80bf59c41e78597fcbf92dcfd0836bb92d2e4f0e0eac7bfba6",
+      "bytes": 131461,
+      "width": 700,
+      "height": 467,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. Edwin P. Ewing, Jr.",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 35",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=35",
+      "contentProvider": "CDC/Dr. Edwin P. Ewing, Jr.",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4603-hand.jpg",
+      "sha256": "848ba2dc756648651750cc8f269b96887095de20a194fbbe6d7a0feb709deb0e",
+      "originalSha256": "d1d3f45ab0e98eebbf75ce2d4a656f54f09b6f58722f94021ad52ae6d01f92a7",
+      "bytes": 54258,
+      "width": 700,
+      "height": 460,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. M.F. Rein",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 16973",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=16973",
+      "contentProvider": "CDC/Dr. M.F. Rein",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }

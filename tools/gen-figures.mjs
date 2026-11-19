@@ -10971,6 +10971,31 @@ function build4578() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 280"><rect width="500" height="280" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#222">' + yTicks + xTicks + '<path d="M74 44V211H466" fill="none" stroke="#222" stroke-width="2"/>' + lines + '<text x="265" y="264" text-anchor="middle">Arterial inflow pressure (mm Hg)</text><text transform="translate(21 134) rotate(-90)" text-anchor="middle">Blood flow (mL/min)</text></g></svg>';
 }
 
+function right4604() {
+  const x = t => 72 + 450 * t,
+    y = n => 218 - 5.1 * n;
+  function line(points, attrs) {
+    return '<polyline points="' + points.map(p => x(p[0]) + ',' + y(p[1])).join(' ') + '" fill="none" stroke="#222" stroke-width="2.7" ' + attrs + '/>';
+  }
+  const rv = [[0, 6], [.035, 19], [.08, 26], [.14, 29], [.23, 27], [.29, 23], [.34, 12], [.37, 4], [.42, 3], [.5, 3.3], [.7, 4], [.84, 4.5], [.95, 6], [1, 6]],
+    ra = [[0, 15], [.035, 12], [.08, 11], [.18, 11.4], [.28, 12.4], [.36, 13.5], [.42, 12], [.62, 12], [.81, 12.6], [.92, 15.4], [1, 15]];
+  let ticks = '';
+  for (let n = 0; n <= 30; n += 5) ticks += '<path d="M67 ' + y(n) + 'h5" stroke="#222"/><text x="59" y="' + (y(n) + 6) + '" text-anchor="end">' + n + '</text>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 292"><rect width="700" height="292" fill="white"/><g font-family="Arial,sans-serif" font-size="17" fill="#171717"><path d="M72 47V218H526" stroke="#222" fill="none"/>' + ticks + '<path d="M239 45V218" stroke="#aaa" stroke-dasharray="3 4"/><text x="152" y="37" text-anchor="middle">Ventricular systole</text><text x="380" y="37" text-anchor="middle">Diastole</text>' + line(rv, '') + line(ra, 'stroke-dasharray="8 4"') + '<path d="M535 106h28" stroke="#222" stroke-width="2.7" stroke-dasharray="8 4"/><text x="570" y="111">Right atrium</text><path d="M535 138h28" stroke="#222" stroke-width="2.7"/><text x="570" y="143">Right ventricle</text><text x="298" y="256" text-anchor="middle">Time within one cardiac cycle</text><text x="19" y="138" text-anchor="middle" transform="rotate(-90 19 138)">Pressure (mm Hg)</text></g></svg>';
+}
+
+function build4612() {
+  const left = 115,
+    right = 452,
+    x = t => left + (right - left) * t / 300;
+  const t = [0, 63, 70, 87, 104, 119, 132, 151, 167, 183, 198, 218, 238, 245, 300];
+  const h = [0, 0, 0, 6, -4, 3, -5, 6, -2, 4, -3, 5, -2, 0, 0];
+  const v = [0, 0, 0, -3, 5, -2, 4, -5, 2, -3, 5, -1, 3, 0, 0];
+  const trace = (value, center, label) => '<line x1="' + left + '" x2="' + right + '" y1="' + center + '" y2="' + center + '" stroke="#ccc"/><text x="99" y="' + (center + 5) + '" text-anchor="end">' + label + '</text><polyline fill="none" stroke="#222" stroke-width="2.6" points="' + value.map((a, i) => x(t[i]) + ',' + (center - 4 * a)).join(' ') + '"/>';
+  const ticks = [0, 50, 100, 150, 200, 250, 300].map(t => '<path d="M' + x(t) + ' 193v4" stroke="#222"/><text x="' + x(t) + '" y="214" text-anchor="middle">' + t + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 249"><rect width="490" height="249" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#222"><text x="115" y="22">Eye position</text>' + trace(h, 71, 'Horizontal') + trace(v, 146, 'Vertical') + '<path d="M115 193H452" fill="none" stroke="#222"/>' + ticks + '<text x="285" y="238" text-anchor="middle">Time (ms)</text><path d="M464 134v20m-3 -20h6m-6 20h6" fill="none" stroke="#333"/><text x="463" y="124" text-anchor="middle">5°</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11395,6 +11420,8 @@ export const FIGURES = {
   'q4521-water.svg': water4521,
   'q4569-activation.svg': gastricActivation4569,
   'q4578-limb-flow.svg': build4578,
+  'q4604-right.svg': right4604,
+  'q4612-eye-position.svg': build4612,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
