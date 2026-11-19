@@ -1,0 +1,258 @@
+{
+  "range": [
+    4267,
+    4306
+  ],
+  "reviewedRevision": "ad4c3c51b9682b851e71926b5988fd6f36ad8deb",
+  "reviewedAt": "2026-11-19T07:23:59Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "bee7fea8004a42ad383172d68909fee17e7ccac940c406f1885d1037d2f5dc38",
+  "sourceChecks": {
+    "total": 240,
+    "printedFirstAidPage": 119,
+    "caseOrSupplementalSource": 121
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 55,
+    "quartiles": [
+      75,
+      92,
+      115
+    ],
+    "maximum": 147,
+    "optionMedian": 10.0,
+    "choices": {
+      "5": 38,
+      "4": 1,
+      "6": 1
+    },
+    "figures": 4,
+    "tables": 3,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 27,
+      "practice-based-learning": 2,
+      "patient-care-diagnosis": 8,
+      "communication": 3
+    },
+    "systems": {
+      "msk-skin": 4,
+      "behavioral-nervous": 4,
+      "biostat-epi": 2,
+      "respiratory-renal": 5,
+      "multisystem": 4,
+      "cardiovascular": 4,
+      "blood-immune": 4,
+      "reproductive-endocrine": 6,
+      "social-sciences": 3,
+      "gastrointestinal": 4
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q4267",
+      "selected": "C",
+      "reason": "Between mature adipocytes I see multiple small endothelial channels plugged by pink material. Demonstrating intravascular fibrin would support the microthrombi characteristic of an angiolipoma."
+    },
+    {
+      "id": "q4268",
+      "selected": "B",
+      "reason": "Baseline emissions persist but contralateral suppression is lost with intact hearing and stable impedance, implicating efferent olivocochlear modulation of outer hair cells."
+    },
+    {
+      "id": "q4269",
+      "selected": "D",
+      "reason": "Within each menstrual stratum, hip rises with weight gain. Within each weight stratum spine rises with menses. The crossed observational table supports associations at different sites."
+    },
+    {
+      "id": "q4270",
+      "selected": "C",
+      "reason": "Without treatment 13×12=156 years are lost. With treatment disability costs each person 4×0.50+8×0.25=4 years, or 52 total, leaving 104 DALYs averted."
+    },
+    {
+      "id": "q4271",
+      "selected": "D",
+      "reason": "Eating amid impaired responsiveness shortly after sleep onset, amnesia and recent zolpidem exposure support a sleep-related eating parasomnia rather than conscious night eating."
+    },
+    {
+      "id": "q4272",
+      "selected": "D",
+      "reason": "Both lavage samples show fungi at the airway surface. Only Y has hyphae within the bronchial wall at an ulcer edge, supporting invasive airway disease. That finding does not establish vascular or parenchymal spread, and a negative serum assay does not undo tissue evidence."
+    },
+    {
+      "id": "q4273",
+      "selected": "D",
+      "reason": "Severe maternal carnitine depletion limited the prenatal pool in the cord blood. Normal infant uptake and renal conservation with recovery distinguish primary infant transport deficiency."
+    },
+    {
+      "id": "q4274",
+      "selected": "B",
+      "reason": "Both myeloid and lymphoid populations persistently contain the co-twin’s distinct genotype while hair remains individual. Fetal HSC exchange can repopulate both lineages through placental anastomoses."
+    },
+    {
+      "id": "q4275",
+      "selected": "B",
+      "reason": "The apical absolute magnitude of 14% is below 18–24%, yet 14/(5+7)=1.17, which meets the relative sparing threshold."
+    },
+    {
+      "id": "q4276",
+      "selected": "E",
+      "reason": "Absent positive histamine control after H1 blockade invalidates the negative skin responses. Detectable serum food-specific IgE demonstrates sensitization; symptoms depend on the clinical exposure history."
+    },
+    {
+      "id": "q4277",
+      "selected": "E",
+      "reason": "The same activation defect affects neutrophil and platelet integrins despite normal surface expression, explaining infection without pus and platelet-type bleeding in LAD III."
+    },
+    {
+      "id": "q4278",
+      "selected": "D",
+      "reason": "ER accumulation with reduced urinary secretion points to a trafficking defect in newly synthesized uromodulin in the thick ascending limb."
+    },
+    {
+      "id": "q4279",
+      "selected": "E",
+      "reason": "Truly high free T4 with nonsuppressed TSH, elevated free alpha subunit, peripheral hormone action and a macroadenoma support TSH-secreting pituitary tumor."
+    },
+    {
+      "id": "q4280",
+      "selected": "E",
+      "reason": "The capable patient can prospectively limit a safely deferrable elective extension of surgery; discuss and record the scope and revisit an incidental benign finding after recovery."
+    },
+    {
+      "id": "q4281",
+      "selected": "E",
+      "reason": "Muscle uptake of ammonia plus glutamine release implies ATP-dependent amidation of glutamate by glutamine synthetase."
+    },
+    {
+      "id": "q4282",
+      "selected": "A",
+      "reason": "A normal nonstenotic mitral valve with severe eccentric AR and low apical diastolic rumble supports an Austin Flint-type flow disturbance near the mitral apparatus."
+    },
+    {
+      "id": "q4283",
+      "selected": "C",
+      "reason": "The actual field contains many small acini with bland epithelial nuclei in dense fibrous stroma. Some profiles are compressed but the lower-power finding of preservation around lobules points to sclerosing adenosis. This is proliferative breast disease without atypia, with a modest increase in subsequent risk. There is no uniform cribriform atypical cell population or convincing invasive single-layered tubules."
+    },
+    {
+      "id": "q4284",
+      "selected": "B",
+      "reason": "A higher saturation plateau in washed membranes means greater available binding capacity. The same ligand concentration at half-maximum supports unchanged apparent affinity. Normal direct cyclase response localizes the difference upstream. Increased receptor availability after chronic blockade can amplify endogenous adrenergic responses once propranolol is withdrawn."
+    },
+    {
+      "id": "q4285",
+      "selected": "A",
+      "reason": "The femoral head-neck prominence with a preserved joint and positive flexion-adduction/internal rotation maneuver indicates cam rather than acetabular overcoverage."
+    },
+    {
+      "id": "q4286",
+      "selected": "C",
+      "reason": "Her immediate safety is addressed and the emergency record is available. She specifically seeks help sleeping and does not want to retell the assault. Recognizing that boundary and inviting her to describe her current nights permits an assessment of symptoms and priorities without assuming nightmares or making future discussion contingent on retelling the event."
+    },
+    {
+      "id": "q4287",
+      "selected": "B",
+      "reason": "Native emphysema has the longer expiratory time constant. Shortened exhalation preferentially traps gas in the native right lung, allowing dynamic hyperinflation to compress the graft."
+    },
+    {
+      "id": "q4288",
+      "selected": "D",
+      "reason": "Incorporation of an amino acid first administered after exchange into the clone-specific variable-region peptide requires new synthesis of the disease-associated immunoglobulin. Redistribution of preformed antibody cannot introduce that label into its peptide backbone."
+    },
+    {
+      "id": "q4289",
+      "selected": "D",
+      "reason": "Comparing tracked untraversed cells next to irradiated neighbors with matched sham cells isolates the bystander response from direct nuclear exposure and background foci."
+    },
+    {
+      "id": "q4290",
+      "selected": "D",
+      "reason": "The clonal EBV-positive B cells increase from 1000×0.03 = 30 to 600×0.08 = 48 per square millimeter, a 60% increase. The large T-cell background has diverse rearrangements."
+    },
+    {
+      "id": "q4291",
+      "selected": "D",
+      "reason": "Six of 20 grams reach the colon and 1 gram remains. Five sixths, or about 83%, disappears in the colon; delayed hydrogen supports bacterial fermentation."
+    },
+    {
+      "id": "q4292",
+      "selected": "C",
+      "reason": "Excess anticoagulation, falling hemoglobin, hyperattenuating thick jejunal wall before contrast and preserved enhancement support an intramural hematoma narrowing the lumen."
+    },
+    {
+      "id": "q4293",
+      "selected": "B",
+      "reason": "Gentamicin can produce an acquired Bartter-like loop defect. Hypokalemic alkalosis, renal magnesium loss and hypercalciuria with recovery after withdrawal favor the thick ascending limb."
+    },
+    {
+      "id": "q4294",
+      "selected": "D",
+      "reason": "On the graph, 5% output yields 14 g fecal fat but 10% yields 6 g, below the threshold of 7. With 100 g ingested, apparent absorption is 94%."
+    },
+    {
+      "id": "q4295",
+      "selected": "D",
+      "reason": "The upper-left sputum field has a large parent with multiple smaller peripheral buds. A similarly multibudding yeast in the oral lesion would support disseminated paracoccidioidomycosis."
+    },
+    {
+      "id": "q4296",
+      "selected": "C",
+      "reason": "The patient dates symptoms relative to breakfast and the son dates discovery rather than onset. Identifying both sources, interpreter use and remaining uncertainty is accurate."
+    },
+    {
+      "id": "q4297",
+      "selected": "C",
+      "reason": "Lower threshold harm is 2×20+80=120; higher is 6×20+25=145. Lower limits total weighted harm by 25 false-positive equivalents."
+    },
+    {
+      "id": "q4298",
+      "selected": "C",
+      "reason": "Simple transfusion adds 420 mg iron per visit; the exchange adds a net 950 minus 900 = 50 mg. With other iron inputs and losses comparable, removing preexisting erythrocyte iron markedly reduces the net accumulation despite greater donor exposure."
+    },
+    {
+      "id": "q4299",
+      "selected": "B",
+      "reason": "Abrupt decelerations after ruptured membranes, marked arterial fetal hypercarbia and comparatively normal umbilical venous gas favor abrupt cord-flow disruption impairing fetal CO2 clearance."
+    },
+    {
+      "id": "q4300",
+      "selected": "C",
+      "reason": "The axon diameter is matched, so a higher ratio to total fiber diameter means thinner replacement myelin; shorter internodes also indicate remyelination."
+    },
+    {
+      "id": "q4301",
+      "selected": "A",
+      "reason": "Equal delivery out of the jejunum discounts different initial starch digestion. A colon in continuity can ferment remaining carbohydrate to short-chain fatty acids that are taken up by its epithelium, salvaging energy that would leave directly through an end jejunostomy."
+    },
+    {
+      "id": "q4302",
+      "selected": "E",
+      "reason": "A local drug-responsive epidermal memory CD8 population persisting after a fixed drug eruption explains site-specific early injury in skin studied without circulating leukocytes."
+    },
+    {
+      "id": "q4303",
+      "selected": "D",
+      "reason": "Absorption of cholecalciferol is preserved. Bypass with 25-hydroxyvitamin D restores downstream calcitriol and suppresses PTH, localizing impairment to hepatic first hydroxylation."
+    },
+    {
+      "id": "q4304",
+      "selected": "A",
+      "reason": "Selective loss of voluntary orobuccal movements with an intact spontaneous smile and yawn and preserved written language points to bilateral anterior opercular injury."
+    },
+    {
+      "id": "q4305",
+      "selected": "A",
+      "reason": "Protecting the maximum RR interval prevents the pause-dependent early afterdepolarization trigger of torsades despite the same mean rate."
+    },
+    {
+      "id": "q4306",
+      "selected": "B",
+      "reason": "Post-heparin thrombotic thrombocytopenia followed by abrupt primary adrenal failure and bilateral adrenal hemorrhage favors venous thrombosis with hemorrhagic infarction."
+    }
+  ]
+}
