@@ -10804,6 +10804,13 @@ function cortical4203() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 320" role="img"><rect width="670" height="320" fill="white"/><g font-family="Arial,sans-serif" font-size="17" fill="#222"><text x="18" y="88">EEG</text><text x="18" y="185">EMG</text><path d="M' + X(0) + ' 43V228" stroke="#888" stroke-dasharray="4 5"/><g fill="none" stroke="#222" stroke-width="2"><path d="' + path(eeg, 85) + '"/><path d="' + path(emg, 181) + '"/><path d="M105 238H621"/></g>' + ticks + '<text x="355" y="301" text-anchor="middle">Time relative to onset of muscle activity (ms)</text></g></svg>';
 }
 
+function build4250() {
+  const x = seconds => 140 + seconds * 2.10;
+  const bars = [[75, 15, '#fff'], [103, 75, '#333'], [160, 15, '#fff'], [188, 180, '#333']].map(([y, value, fill]) => '<rect x="140" y="' + y + '" width="' + (x(value) - 140) + '" height="19" fill="' + fill + '" stroke="#222" stroke-width="2"/><text x="' + (x(value) + 7) + '" y="' + (y + 15) + '">' + value + '</text>').join('');
+  const ticks = [0, 30, 60, 90, 120, 150, 180].map(v => '<path d="M' + x(v) + ' 222v6" stroke="#222"/><text x="' + x(v) + '" y="245" text-anchor="middle">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 565 285"><rect width="565" height="285" fill="#fff"/><g font-family="Arial,sans-serif" font-size="14" fill="#111"><rect x="105" y="15" width="15" height="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="128" y="28">Bulk liquid cleared</text><rect x="310" y="15" width="15" height="15" fill="#333"/><text x="334" y="28">Surface pH recovered</text><text x="123" y="102" text-anchor="end">Usual saliva</text><text x="123" y="187" text-anchor="end">Reduced saliva</text><path d="M140 55V222H528" fill="none" stroke="#222" stroke-width="2"/>' + bars + ticks + '<text x="332" y="272" text-anchor="middle">Time after reflux (seconds)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11215,6 +11222,7 @@ export const FIGURES = {
   'q4138-valve.svg': mitral4138,
   'q4178-clot-initiation.svg': build4178,
   'q4203-action.svg': cortical4203,
+  'q4250-esophageal-recovery.svg': build4250,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

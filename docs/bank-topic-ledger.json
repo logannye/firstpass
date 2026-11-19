@@ -33630,5 +33630,325 @@
   "diagnosis": "A periappendiceal cecal patch accompanying distal ulcerative colitis",
   "concept": "Interpret separated periappendiceal inflammation using the distribution and histology of the entire examined bowel.",
   "asks": "interpret an apparent skip lesion on colonoscopy"
+ },
+ {
+  "id": "q4227",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary thiamine retained after milling parboiled rice",
+  "concept": "Separate thiamine lost before milling from additional vitamin retained through milling by comparing the observed parboiled lot with the untreated milling-retention fraction",
+  "asks": "nutrient supply in a staple diet"
+ },
+ {
+  "id": "q4228",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Placental transport of maternal therapeutic antibodies",
+  "concept": "Predict which infant retains appreciable circulating anti-TNF drug after birth from paired maternal concentrations and drug structures",
+  "asks": "placental Fc transport"
+ },
+ {
+  "id": "q4229",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "High-grade squamous intraepithelial lesion involving an endocervical crypt",
+  "concept": "Distinguish replacement of a preexisting gland lining by dysplastic squamous cells from a stromal invasive nest in a cervical cone specimen",
+  "asks": "interpretation of cervical histology"
+ },
+ {
+  "id": "q4230",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional aging of eccrine sweat production",
+  "concept": "Decompose regional sweat losses into number of active glands and secretion per active gland during comparable heating",
+  "asks": "regional functional reserve"
+ },
+ {
+  "id": "q4231",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Terminal-digit preference and threshold classification",
+  "concept": "Determine the direction of an apparent prevalence difference created by rounding recorded blood pressure near an inclusive threshold",
+  "asks": "measurement bias"
+ },
+ {
+  "id": "q4232",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hematogenous renal seeding in Staphylococcus aureus bacteremia",
+  "concept": "Distinguish blood-borne renal cortical infection from ascending pyelonephritis in a patient with community-acquired staphylococcal bacteriuria",
+  "asks": "route of renal infection"
+ },
+ {
+  "id": "q4233",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Unilateral ocular exposure to nebulized ipratropium during treatment of airflow obstruction",
+  "concept": "Predict differential pupillary responses to direct muscarinic stimulation after a leaky bronchodilator mask",
+  "asks": "localizing a respiratory drug effect"
+ },
+ {
+  "id": "q4234",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute hypotensive transfusion reaction",
+  "concept": "Differentiate abrupt isolated reversible hypotension during transfusion from fever-associated, allergic and pulmonary transfusion syndromes",
+  "asks": "transfusion reaction diagnosis"
+ },
+ {
+  "id": "q4235",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nephrotic urinary iron-carrier losses with maintained hepatic synthesis",
+  "concept": "Distinguish low circulating transferrin from low production and infer ongoing loss of iron-binding capacity despite sufficient protein intake",
+  "asks": "glomerular injury and iron transport"
+ },
+ {
+  "id": "q4236",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Benign shuddering attacks of early childhood",
+  "concept": "Predict the ictal recording when rapid brief shivering movements during wakeful interaction preserve responsiveness and have no postictal phase",
+  "asks": "seizure mimic and electrophysiology"
+ },
+ {
+  "id": "q4237",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Planning an A1c draw when a patient associates laboratory visits with fasting",
+  "concept": "Identify and resolve a patient's practical fear of fasting by reviewing the actual ordered test and agreeing on a workable time",
+  "asks": "responding to the patient's reason for delayed follow-up"
+ },
+ {
+  "id": "q4238",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Individual consent within a clinic-randomized study",
+  "concept": "Distinguish gatekeeper agreement to clinic assignment from authority to authorize a separate research-only procedure for a competent patient",
+  "asks": "research participant safeguards"
+ },
+ {
+  "id": "q4239",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Septic arthritis during interleukin-6 receptor blockade",
+  "concept": "Predict independent effects of IL-6 receptor blockade on a new acute-phase protein and complement-directed phagocyte migration",
+  "asks": "systemic markers and joint infection"
+ },
+ {
+  "id": "q4240",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pinguecula confined to the nasal bulbar conjunctiva",
+  "concept": "Use the relation to the corneal margin to distinguish a surface degeneration from corneal extension and its optical consequence",
+  "asks": "anterior ocular anatomy"
+ },
+ {
+  "id": "q4241",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ventricular remodeling during intentional dietary weight loss",
+  "concept": "Distinguish absolute myocardial mass regression during a sustained energy deficit from a stable body-surface-area-indexed mass when the denominator also falls",
+  "asks": "cardiac response to nutritional weight reduction"
+ },
+ {
+  "id": "q4242",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dopamine agonist-associated delusional jealousy in Parkinson disease",
+  "concept": "Distinguish a new medication-associated fixed delusion from a primary delusional disorder using serial exposure and resolution without loss of cognition",
+  "asks": "clinical attribution of a psychotic symptom"
+ },
+ {
+  "id": "q4243",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Position-dependent finger stiffness from intrinsic muscle tightness",
+  "concept": "Use passive PIP motion at two MCP positions to discriminate restricted intrinsic muscle excursion from a fixed proximal interphalangeal contracture",
+  "asks": "functional hand anatomy"
+ },
+ {
+  "id": "q4244",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Insulin secretion and effective clearance after a whey protein preload",
+  "concept": "Use measured secretory output and peripheral exposure to separate responses to a dietary protein preload before a carbohydrate meal",
+  "asks": "postprandial endocrine physiology"
+ },
+ {
+  "id": "q4245",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Livedoid vasculopathy with recurrent painful acral ulcers",
+  "concept": "Distinguish primary small-vessel thrombosis from destructive vasculitis and larger-vessel disease in recurrent perimalleolar ulcers",
+  "asks": "cutaneous microcirculatory diagnosis"
+ },
+ {
+  "id": "q4246",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Spatially discordant ventricular repolarization alternans",
+  "concept": "Infer alternating regional availability for premature excitation from crossing action potential durations despite fixed ventricular activation timing",
+  "asks": "regional ventricular recovery"
+ },
+ {
+  "id": "q4247",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antigen binding and agglutination by separated IgA1 Fab fragments",
+  "concept": "Distinguish single-site recognition from the capacity of a bivalent host antibody to bridge particles",
+  "asks": "predict the two functional readouts"
+ },
+ {
+  "id": "q4248",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal potassium secretion during treatment with a poorly reabsorbed antibiotic anion",
+  "concept": "Predict the effect of distal sodium channel blockade on the electrical driving force that contributes to antibiotic-associated kaliuresis",
+  "asks": "identify coupled changes in voltage and potassium excretion"
+ },
+ {
+  "id": "q4249",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chromosome end fusion and focal amplification in a tumor",
+  "concept": "Infer a dicentric bridge from recurrent inverted duplications near a lost chromosome end",
+  "asks": "predict a finding during chromosome segregation"
+ },
+ {
+  "id": "q4250",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Salivary neutralization of residual acid after esophageal emptying",
+  "concept": "Use separate bulk-clearance and pH curves to predict the effect of changing swallowed buffering capacity",
+  "asks": "predict an intervention effect"
+ },
+ {
+  "id": "q4251",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Multifocal central growth-plate arrest associated with prolonged retinol excess",
+  "concept": "Predict whether local growth resumes after the dietary exposure ends, accounting for residual open peripheral cartilage",
+  "asks": "predict regional growth on follow-up"
+ },
+ {
+  "id": "q4252",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Microscopic fat in rebound thymic enlargement after chemotherapy",
+  "concept": "Interpret phase-dependent signal compared with a muscle reference to distinguish normal thymic repopulation from recurrent lymphoma",
+  "asks": "infer the tissue composition"
+ },
+ {
+  "id": "q4253",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separate scrotal wall and spermatic cord motor responses",
+  "concept": "Use preserved cold-induced skin wrinkling and impaired reflex testicular ascent to distinguish two muscles and their control",
+  "asks": "identify the preserved effector"
+ },
+ {
+  "id": "q4254",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing confirmed fetal death when the monitor detected the maternal pulse",
+  "concept": "Acknowledge why a parent interpreted the display as evidence of life and deliver the ultrasound finding directly and compassionately",
+  "asks": "choose the physician's initial response"
+ },
+ {
+  "id": "q4255",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Indiscriminate approach to unfamiliar adults after early caregiver deprivation",
+  "concept": "Differentiate disinhibited engagement from a generally sociable temperament in a child who has formed a selective attachment",
+  "asks": "identify the most discriminating observation"
+ },
+ {
+  "id": "q4256",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hypernatremic dehydration from inadequate milk transfer",
+  "concept": "Integrate weight trajectory, elimination and renal concentration despite frequent feeds to distinguish deficient intake from excessive renal water loss",
+  "asks": "identify the cause of neonatal hypernatremia"
+ },
+ {
+  "id": "q4257",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Biliary obstruction from portal cavernoma cholangiopathy",
+  "concept": "Identify a delayed biliary complication by matching duct indentations to peribiliary collateral vessels",
+  "asks": "diagnose the mechanism of jaundice"
+ },
+ {
+  "id": "q4258",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Assessing a carbohydrate intervention when dapsone shortens erythrocyte survival",
+  "concept": "Separate a direct measure of meal-related glucose exposure from the altered age distribution underlying a misleading HbA1c",
+  "asks": "select a nutrient-response measurement and its rationale"
+ },
+ {
+  "id": "q4259",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Two herpes simplex virus types in evaluation of a first recognized genital ulcer",
+  "concept": "Integrate lesion typing with paired type-specific antibody results to distinguish the cause of a lesion from evidence of a second infection",
+  "asks": "interpret lesion typing and paired serology"
+ },
+ {
+  "id": "q4260",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Otolith pathway dysfunction and perceived visual vertical after a lateral medullary lesion",
+  "concept": "Predict directional perceptual error from the side of the ocular tilt reaction",
+  "asks": "predict alignment during a test of vertical"
+ },
+ {
+  "id": "q4261",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Invasive-margin tumor budding in submucosally invasive colorectal carcinomas",
+  "concept": "Distinguish high peripheral budding from poor central gland differentiation when comparing nodal risk",
+  "asks": "compare two histologic risk measures"
+ },
+ {
+  "id": "q4262",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dietary folate deficiency in an infant fed predominantly unfortified goat milk",
+  "concept": "Distinguish folate from cobalamin deficiency in a megaloblastic dietary anemia using two metabolite measurements",
+  "asks": "identify the deficiency"
+ },
+ {
+  "id": "q4263",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing a cost-based risk algorithm with a patient who has faced access barriers",
+  "concept": "Explain how a low estimate of spending can diverge from medical need and involve the patient in the immediate care decision",
+  "asks": "choose an explanation of the individual score"
+ },
+ {
+  "id": "q4264",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Exercise-induced electrically silent contractures in Brody myopathy",
+  "concept": "Distinguish delayed calcium clearance after contraction from continuing electrical discharges of myotonia",
+  "asks": "identify the most likely muscle disorder"
+ },
+ {
+  "id": "q4265",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Biological alkalinity in a purulent pleural effusion",
+  "concept": "Use discordance between purulence and pH to predict a specific organism and local nitrogen-metabolite gradient",
+  "asks": "predict paired pleural culture and chemistry"
+ },
+ {
+  "id": "q4266",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Protection of a fibrin clot by retained alpha-2-antiplasmin",
+  "concept": "Distinguish covalent incorporation of plasmin inhibitor into fibrin from its soluble inhibitory activity",
+  "asks": "predict which washed clot will lyse first"
  }
 ]
