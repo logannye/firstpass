@@ -32670,5 +32670,325 @@
   "diagnosis": "Benign epithelial misplacement in a Peutz–Jeghers small-bowel polyp",
   "concept": "Interpret glands below the muscularis mucosae using their architecture and associated stroma rather than depth alone",
   "asks": "interpret deep glands"
+ },
+ {
+  "id": "q4107",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hemodynamic significance of multifocal renal artery fibromuscular dysplasia",
+  "concept": "Use simultaneous pressure measurements across each arterial lesion to distinguish anatomic beading from a functionally important obstruction",
+  "asks": "renal perfusion"
+ },
+ {
+  "id": "q4108",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Artery of Percheron infarction affecting both paramedian thalami",
+  "concept": "Recognize a bilateral paramedian thalamic arterial territory from sudden loss of arousal, impaired vertical gaze and severe new memory impairment",
+  "asks": "clinical localization"
+ },
+ {
+  "id": "q4109",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lateralization of geotropic horizontal-canal positional vertigo",
+  "concept": "Determine the affected labyrinth from the direction and relative intensity of positional horizontal nystagmus on the two sides",
+  "asks": "vestibular physiology"
+ },
+ {
+  "id": "q4110",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining relative survival in comparison with a matched population",
+  "concept": "Translate a published relative survival percentage into its group-level denominator without treating it as an individual absolute probability",
+  "asks": "risk communication"
+ },
+ {
+  "id": "q4111",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Arterial wall seeding during nontyphoidal Salmonella bacteremia",
+  "concept": "Locate a persistent endovascular focus from recurrent same-organism bacteremia and a rapidly evolving focal arterial contour after enteritis",
+  "asks": "infectious mechanism"
+ },
+ {
+  "id": "q4112",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating iron intake inadequacy across different menstrual iron requirements",
+  "concept": "Weight stratum-specific probabilities of physiological inadequacy by the observed habitual iron-intake distribution",
+  "asks": "nutritional requirement"
+ },
+ {
+  "id": "q4113",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fibrosis stage on liver trichrome",
+  "concept": "Use cross-core trichrome architecture to infer the degree of advanced remodeling despite preserved hepatic synthetic function",
+  "asks": "histologic pattern"
+ },
+ {
+  "id": "q4114",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Dissent from a nontherapeutic research activity",
+  "concept": "Respond directly to repeated dissent from optional research in an adult who lacks consent capacity and whose legally authorized representative previously agreed",
+  "asks": "initial response"
+ },
+ {
+  "id": "q4115",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Spatial heterogeneity of pleural infection",
+  "concept": "Use discordant collection chemistry and a concordant positive culture to locate residual pleural infection despite improvement at an existing drain",
+  "asks": "infection mechanism"
+ },
+ {
+  "id": "q4116",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "6q24-related transient neonatal diabetes",
+  "concept": "Recognize the imprinting-related diabetes phenotype from growth-restricted term birth, early hyperglycemia, minor congenital features and sustained infant remission",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q4117",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Less pronounced digital clawing after a more proximal ulnar nerve lesion",
+  "concept": "Use distal joint flexion and resting digit posture to distinguish loss of intrinsic hand muscles alone from additional denervation of a long finger flexor.",
+  "asks": "explain the difference in resting hand posture"
+ },
+ {
+  "id": "q4118",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adaptation of serial sarcomere number to chronic muscle length",
+  "concept": "Infer series versus parallel remodeling from the shift in the optimum length of an entire fiber despite a shared optimum length of its individual sarcomeres.",
+  "asks": "interpret active force and fiber-length curves"
+ },
+ {
+  "id": "q4119",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Perilacunar release and restoration of skeletal mineral during lactation",
+  "concept": "Identify the cell responsible for calcium mobilization at preexisting lacunae remote from bone surfaces and its reversal after weaning.",
+  "asks": "locate a source of calcium during lactation"
+ },
+ {
+  "id": "q4120",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Unwanted appointment reminders after a patient’s death",
+  "concept": "Acknowledge a concrete communication error that has compounded a family’s grief and take responsibility for correcting it.",
+  "asks": "respond to a bereaved family member after a clinic error"
+ },
+ {
+  "id": "q4121",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulmonary blood–gas barrier stress during extreme exertion",
+  "concept": "Relate pulmonary capillary and airspace pressures to mechanical loading of the thin capillary barrier, and predict when erythrocytes will enter airspaces.",
+  "asks": "interpret four pressure measurements in an isolated lung"
+ },
+ {
+  "id": "q4122",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Patchy organ ischemia from intravascular large B-cell lymphoma",
+  "concept": "Use confinement of malignant cells to the microcirculation to explain multisite ischemia and the absence of a discrete nodal or extranodal mass.",
+  "asks": "explain simultaneous neurologic and skin findings"
+ },
+ {
+  "id": "q4123",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Geometric coverage of a cutaneous carcinoma excision margin",
+  "concept": "Explain why a narrow extension of skin carcinoma can be missed on widely spaced perpendicular sections despite touching the excised specimen’s inked edge.",
+  "asks": "interpret a discrepancy between two ways of sampling a specimen"
+ },
+ {
+  "id": "q4124",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Stromal plasma cells in chronic endometritis",
+  "concept": "Use cellular morphology and compartment-specific staining to distinguish a chronic inflammatory infiltrate from normal glandular marker expression.",
+  "asks": "select the biopsy finding that supports persistent inflammation"
+ },
+ {
+  "id": "q4125",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antibody interaction without histologic injury in an accommodated ABO-incompatible renal graft",
+  "concept": "Distinguish graft accommodation from elimination of antibody production and from active antibody-mediated endothelial injury.",
+  "asks": "interpret discordant serologic and allograft biopsy findings"
+ },
+ {
+  "id": "q4126",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary sodium and exposure to renally eliminated lithium",
+  "concept": "Infer a change in net tubular lithium reabsorption from steady-state exposure, measured clearance and filtration during sodium restriction.",
+  "asks": "explain a change in renal drug handling"
+ },
+ {
+  "id": "q4127",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Gastrointestinal intolerance during initiation and maintenance of dietary fiber",
+  "concept": "Combine two conditional adverse-event risks in the population that starts the diet",
+  "asks": "estimate cumulative risk"
+ },
+ {
+  "id": "q4128",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Quantifying confounding from an imbalanced smoking history",
+  "concept": "Estimate how much of an observed absolute risk difference a specified smoking imbalance could explain",
+  "asks": "calculate the remaining difference"
+ },
+ {
+  "id": "q4129",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Family environment and recurrence after remission of schizophrenia",
+  "concept": "Distinguish relapse modification from illness causation or mediation by antipsychotic adherence",
+  "asks": "interpret a controlled family intervention"
+ },
+ {
+  "id": "q4130",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Maternal T-cell engraftment in severe combined immunodeficiency",
+  "concept": "Compare cell-specific HLA types to determine why circulating T-cell counts overstate endogenous immunity",
+  "asks": "identify the source of the circulating lymphocytes"
+ },
+ {
+  "id": "q4131",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mounier–Kuhn syndrome with central airway diverticula",
+  "concept": "Use the distribution of airway enlargement to distinguish tracheobronchomegaly from other causes of recurrent pneumonia and bronchiectasis",
+  "asks": "identify the airway disorder"
+ },
+ {
+  "id": "q4132",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Erythrocyte lipid composition and susceptibility to oxidative hemolysis",
+  "concept": "Predict how acyl-chain replacement changes membrane susceptibility at matched vitamin E concentration",
+  "asks": "identify the membrane modification that accelerates lipid peroxidation"
+ },
+ {
+  "id": "q4133",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Competing-response training for a motor tic",
+  "concept": "Distinguish reduced conversion of a premonitory urge into the movement from reduced frequency of the urge itself",
+  "asks": "select the finding that supports a behavioral mechanism"
+ },
+ {
+  "id": "q4134",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Secondary autoimmune encephalitis after herpes simplex encephalitis",
+  "concept": "Distinguish a new immune-mediated movement and behavioral syndrome from recrudescent viral injury",
+  "asks": "identify the cause of the second illness"
+ },
+ {
+  "id": "q4135",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dexamethasone suppression testing during phenytoin therapy",
+  "concept": "Distinguish insufficient feedback challenge due to altered drug disposition from autonomous cortisol production",
+  "asks": "identify the factor responsible for nonsuppression"
+ },
+ {
+  "id": "q4136",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of resting myocardial blood flow on flow reserve",
+  "concept": "Distinguish a fall in a flow ratio due to increased resting demand from loss of maximal vasodilator capacity",
+  "asks": "interpret the difference between perfusion studies"
+ },
+ {
+  "id": "q4137",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of calcium measurements during daily teriparatide therapy",
+  "concept": "Interpret intermittent PTH receptor activation by comparing the time of a calcium draw with the time of the preceding injection.",
+  "asks": "interpret a discordant follow-up calcium measurement"
+ },
+ {
+  "id": "q4138",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Subvalvular narrowing from a parachute mitral valve",
+  "concept": "Translate unifocal mitral chordal attachment into the expected upstream and downstream pressure relation during the cardiac cycle.",
+  "asks": "predict a chamber pressure gradient from congenital valve anatomy"
+ },
+ {
+  "id": "q4139",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Microbial contribution to the bile acid pool after antibiotic exposure",
+  "concept": "Localize a reduction in secondary bile acid formation using direct colonic delivery of primary and secondary tracers and preserved absorption of the latter.",
+  "asks": "localize a change in enterohepatic bile acid handling"
+ },
+ {
+  "id": "q4140",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Divergence of central and mixed venous oxygen saturation in shock",
+  "concept": "Use sampling site and conservation of oxygen content to identify a regional contribution concealed by an upper-body central venous measurement.",
+  "asks": "interpret a change in two venous measurements"
+ },
+ {
+  "id": "q4141",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Anomalous origin of the left coronary artery from the right aortic sinus",
+  "concept": "Distinguish exertion-related compromise of an anomalous aortic-origin coronary from a pulmonary-artery origin, myocardial hypertrophy and a dynamic outflow obstruction.",
+  "asks": "diagnose a cause of exercise-related myocardial ischemia"
+ },
+ {
+  "id": "q4142",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Plasma volume expansion and apparent anemia in an adolescent athlete",
+  "concept": "Distinguish a change in hemoglobin concentration due to blood volume from loss of iron-containing red cell mass in a growing athlete.",
+  "asks": "identify the cause of a lower measured hemoglobin concentration"
+ },
+ {
+  "id": "q4143",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transit of spermatocytes through the Sertoli cell barrier",
+  "concept": "Infer the sequence of junction assembly and disassembly that allows developing germ cells to move between compartments while a permeability barrier is maintained.",
+  "asks": "identify a temporally ordered change in junctions"
+ },
+ {
+  "id": "q4144",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adenosine-sensitive ventricular triggered activity",
+  "concept": "Use atrioventricular dissociation, catecholamine provocation and adenosine sensitivity to infer the cellular source of a focal ventricular rhythm.",
+  "asks": "infer the underlying electrophysiologic event"
+ },
+ {
+  "id": "q4145",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Placental mesenchymal dysplasia",
+  "concept": "Recognize vascular and stromal enlargement of placental stem villi without trophoblast proliferation in the differential diagnosis of a multicystic placenta.",
+  "asks": "diagnose an abnormal placenta"
+ },
+ {
+  "id": "q4146",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Migration before cell division during epidermal wound closure",
+  "concept": "Infer the basis for early epithelial coverage of a superficial wound using cell tracking and an intervention that selectively inhibits division.",
+  "asks": "identify a cellular mechanism of early re-epithelialization"
  }
 ]
