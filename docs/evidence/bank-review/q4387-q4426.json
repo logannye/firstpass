@@ -1,0 +1,259 @@
+{
+  "range": [
+    4387,
+    4426
+  ],
+  "reviewedRevision": "fb2f24281a1d0fea9b24ba2d8125e5f8bd9f8085",
+  "reviewedAt": "2026-11-19T08:16:11Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "587485732f32a7ef967877d88fb720c370fda778a448dd15cc30e3061b1f728d",
+  "sourceChecks": {
+    "total": 240,
+    "printedFirstAidPage": 126,
+    "caseOrSupplementalSource": 114
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 73,
+    "quartiles": [
+      89,
+      105,
+      120
+    ],
+    "maximum": 138,
+    "optionMedian": 8.0,
+    "choices": {
+      "5": 34,
+      "4": 3,
+      "6": 3
+    },
+    "figures": 4,
+    "tables": 7,
+    "labs": 0,
+    "competencies": {
+      "patient-care-diagnosis": 7,
+      "practice-based-learning": 2,
+      "medical-knowledge": 28,
+      "communication": 3
+    },
+    "systems": {
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "respiratory-renal": 5,
+      "msk-skin": 5,
+      "behavioral-nervous": 5,
+      "social-sciences": 3,
+      "blood-immune": 4,
+      "gastrointestinal": 3,
+      "cardiovascular": 3,
+      "reproductive-endocrine": 5,
+      "human-development": 1
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q4387",
+      "selected": "C",
+      "reason": "Bland single-layer endothelial papillae intermingled with organizing thrombus and confined to an intact vessel support intravascular papillary endothelial hyperplasia; invasive growth and cytologic atypia would favor angiosarcoma."
+    },
+    {
+      "id": "q4388",
+      "selected": "C",
+      "reason": "Underlying categories are disjoint, totaling 310 deaths. The union of mentions is 500+260−140 = 620, so another 310 enter the numerator."
+    },
+    {
+      "id": "q4389",
+      "selected": "C",
+      "reason": "Obstruction isolates the infected left collecting system from the bladder. Blood and renal pelvis agree despite a negative properly collected bladder culture."
+    },
+    {
+      "id": "q4390",
+      "selected": "A",
+      "reason": "At the plateau dietary intake must replace 2300 kcal expenditure plus 65×4=260 kcal in urine, or 2560 kcal/day, 160 above the pretreatment level."
+    },
+    {
+      "id": "q4391",
+      "selected": "B",
+      "reason": "The palpable tophus marks persistent tissue crystal stores after serum urate has fallen. Preexisting monosodium urate can still elicit neutrophilic inflammation."
+    },
+    {
+      "id": "q4392",
+      "selected": "B",
+      "reason": "The field shows the external mental foramen below a premolar. Injury beyond the canal affects lower lip and chin while sparing the incisive branch supplying anterior dental pulp."
+    },
+    {
+      "id": "q4393",
+      "selected": "D",
+      "reason": "A non-treating fitness examiner should clarify the limited evaluation and scope of the report before taking private history or asking for release."
+    },
+    {
+      "id": "q4394",
+      "selected": "A",
+      "reason": "Shifting the entire detectable band with a drug-selective reagent attributes the band to therapeutic antibody. Residual tumor below the assay limit or in marrow is still possible."
+    },
+    {
+      "id": "q4395",
+      "selected": "C",
+      "reason": "The intravenous reference yields 18 units of exposure for 3 mg systemically, or 6 exposure units per mg. Thus the two oral preparations deliver 3 and 12 mg, for a difference of 9 mg."
+    },
+    {
+      "id": "q4396",
+      "selected": "A",
+      "reason": "A new IgG-positive DAT after clearance of blood parasitemia with spherocytes and hemolysis suggests a warm autoantibody. Broad reactivity of an erythrocyte eluate with uninfected reagent cells at body temperature supports that mechanism."
+    },
+    {
+      "id": "q4397",
+      "selected": "C",
+      "reason": "Inulin is a fructan. Giving the purified polymer in rice presents the nonwheat carbohydrate without gluten, isolating the exposure that reproduced symptoms."
+    },
+    {
+      "id": "q4398",
+      "selected": "B",
+      "reason": "The photograph shows discrete coin-shaped scaly plaques with papules and crust throughout their centers. The pruritus, xerosis and negative mycology favor nummular dermatitis."
+    },
+    {
+      "id": "q4399",
+      "selected": "C",
+      "reason": "Two normal nitric oxide readings on different well visits plus coordinated beating of newly formed cilia support a transient effect during rhinovirus illness. Repeat testing on the same symptomatic afternoon does not settle persistence, and a previously normal ultrastructure alone does not exclude intrinsic disease."
+    },
+    {
+      "id": "q4400",
+      "selected": "D",
+      "reason": "Clozapine can reduce motility throughout the colon. Persistent markers distributed across proximal and distal segments support diffuse slow transit despite apparent overflow diarrhea. Normal balloon expulsion makes an isolated outlet disorder less likely."
+    },
+    {
+      "id": "q4401",
+      "selected": "D",
+      "reason": "Asking what she hoped to learn identifies her priority and permits a joint, clinically relevant selection of time intervals."
+    },
+    {
+      "id": "q4402",
+      "selected": "D",
+      "reason": "Dominant familial proteinuria, immunonegative granular deposits and a collagen/fibrin/integrin-binding plasma protein indicate fibronectin deposition."
+    },
+    {
+      "id": "q4403",
+      "selected": "C",
+      "reason": "His teach-back establishes understanding. Asking what the graduation represents can uncover a way to support that particular hope despite limited time."
+    },
+    {
+      "id": "q4404",
+      "selected": "C",
+      "reason": "With outflow stopped, initial volume gain is arterial entry. Multiplying each 10-second measurement by six gives 3.0 and 5.1 mL per minute per 100 mL."
+    },
+    {
+      "id": "q4405",
+      "selected": "A",
+      "reason": "The umbilical inflow bypasses the liver and reaches the IVC via the iliac venous confluence, with no flow at the usual ductus venosus connection. This identifies extrahepatic umbilical–systemic drainage associated with absent ductus venosus."
+    },
+    {
+      "id": "q4406",
+      "selected": "A",
+      "reason": "Ratios are 22/2=11 on salt restriction and 20/0.2=100 after usual intake. Salt restriction can raise renin and conceal autonomous aldosterone on screening."
+    },
+    {
+      "id": "q4407",
+      "selected": "C",
+      "reason": "Removing the yellowed lens allows more short-wavelength light to reach the retina; gradual return of the neutral point with a stable implant supports chromatic adaptation."
+    },
+    {
+      "id": "q4408",
+      "selected": "F",
+      "reason": "An infiltrative, cytokeratin-negative, S100-positive granular cell tumor contains granular secondary lysosomes, consistent with diastase-resistant material."
+    },
+    {
+      "id": "q4409",
+      "selected": "C",
+      "reason": "Mycobacterial spindle-cell pseudotumor consists of infected spindle-shaped histiocytes, which are typically CD68 positive."
+    },
+    {
+      "id": "q4410",
+      "selected": "C",
+      "reason": "The printed trace reaches −9% at closure and −15% later. The postsystolic contribution is (15−9)/15=40%."
+    },
+    {
+      "id": "q4411",
+      "selected": "A",
+      "reason": "Excess monovalent fragment occupies IgE binding sites without cross-linking adjacent receptors, competitively decreasing the response to multivalent scaffold."
+    },
+    {
+      "id": "q4412",
+      "selected": "B",
+      "reason": "Filling compresses vessels in the unventilated lung, raising its resistance and diverting perfusion to the ventilated side, which reduces shunt."
+    },
+    {
+      "id": "q4413",
+      "selected": "C",
+      "reason": "Patch 1 can respond directly despite little axon reflex; patch 2 also loses direct responsiveness, implicating gland-level function there without isolating axonal status."
+    },
+    {
+      "id": "q4414",
+      "selected": "C",
+      "reason": "Sodium per dry mass rises 0.10→0.14 in participant 1 and stays 0.10 in 2; potassium per mass falls 0.10→0.08 in participant 2."
+    },
+    {
+      "id": "q4415",
+      "selected": "A",
+      "reason": "Normal contemporaneous earlobe and venous glucose, plus normalization of the cold finger after warming without carbohydrate, isolate impaired digital perfusion."
+    },
+    {
+      "id": "q4416",
+      "selected": "E",
+      "reason": "Frond-like synovial tissue that has the same high T1 intensity and matching suppression as subcutaneous fat points to mature fat in synovial villi."
+    },
+    {
+      "id": "q4417",
+      "selected": "D",
+      "reason": "Doubly labeled water uncovers underreporting shared across individuals on the two self-reports. Correlated person-specific errors can make the questionnaire appear valid when both methods miss intake in the same people."
+    },
+    {
+      "id": "q4418",
+      "selected": "B",
+      "reason": "The largest bin precedes EMG silence by approximately 25 ms; shuffled pairing destroys that timing. This supports a cortical event associated with brief negative myoclonus."
+    },
+    {
+      "id": "q4419",
+      "selected": "C",
+      "reason": "Of the 90 absorbed units, 90−63=27 fail to appear systemically in intact form on first pass. The fraction is 27/90=30%."
+    },
+    {
+      "id": "q4420",
+      "selected": "E",
+      "reason": "Reversible Coombs-negative hemolysis, transient hyperlipidemia and jaundice after substantial alcohol exposure characterize Zieve syndrome. Preserved synthetic function and absence of marked acanthocytosis argue against spur-cell anemia."
+    },
+    {
+      "id": "q4421",
+      "selected": "D",
+      "reason": "The eightfold dilution gives 50% residual factor activity, equivalent to 1 BU/mL in the dilution. Multiplication by eight gives the original titer."
+    },
+    {
+      "id": "q4422",
+      "selected": "B",
+      "reason": "The older group has (80−48)/80=40% ventilatory reserve, compared with (120−48)/120=60% in the younger group. Capacity differs at the matched exercise ventilation."
+    },
+    {
+      "id": "q4423",
+      "selected": "B",
+      "reason": "A nonunited hook of hamate lies alongside the ulnar-sided flexor tendons and the deep motor branch of the ulnar nerve. Attrition here can interrupt the flexor digitorum profundus tendon to the small finger. Weak interossei and adductor pollicis with spared palmar sensation localize the accompanying nerve injury distal to the superficial sensory branch. The other bony landmarks are on the radial or dorsal side."
+    },
+    {
+      "id": "q4424",
+      "selected": "C",
+      "reason": "Restoring the missing calcium transients rescues maternal meiosis, pronuclear formation and cleavage. Direct sperm injection has already bypassed entry, localizing the missing initiating signal to sperm-dependent oocyte activation."
+    },
+    {
+      "id": "q4425",
+      "selected": "B",
+      "reason": "The conditional reflux frequency is 12/20 and 6/10, both 60%. Half as many independent sphincter relaxations therefore account for half as many reflux episodes."
+    },
+    {
+      "id": "q4426",
+      "selected": "D",
+      "reason": "The intervention prevents 300 units from becoming reverse T3. Additional fetal-side intact output is 200 minus 100 = 100 units, or one third of that 300."
+    }
+  ]
+}
