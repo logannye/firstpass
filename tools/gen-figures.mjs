@@ -11601,6 +11601,15 @@ function fillingRecord5581() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 294"><rect width="500" height="294" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#161616"><path d="M110 67V230H450" fill="none" stroke="#222" stroke-width="2"/><path d="M72 31h28" stroke="#222" stroke-width="2.6"/><circle cx="86" cy="31" r="3" fill="#222"/><text x="106" y="36">Left atrium</text><path d="M250 31h28" stroke="#222" stroke-width="2.6" stroke-dasharray="8 6"/><rect x="261" y="28" width="6" height="6" stroke="#222" fill="white"/><text x="284" y="36">Right atrium</text>' + ticks + series + '<text x="280" y="281" text-anchor="middle">Time after meal (min)</text><text transform="translate(34,149) rotate(-90)" text-anchor="middle">Atrial volume (mL)</text></g></svg>\n';
 }
 
+function wallProfiles() {
+  const x = d => 82 + 125 * d,
+    y = v => 195 - 140 * v;
+  const ticksY = [0, 0.25, 0.5, 0.75, 1].map(v => '<path d="M82 ' + y(v) + ' H355" stroke="#ddd"/><text x="72" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const ticksX = [0, 1, 2].map(d => '<path d="M' + x(d) + ' 195 v5" stroke="#222"/><text x="' + x(d) + '" y="217" text-anchor="middle">' + d + '</text>').join('');
+  const line = (vs, dash) => '<polyline fill="none" stroke="#222" stroke-width="3" ' + (dash ? 'stroke-dasharray="8 5"' : '') + ' points="' + vs.map((v, i) => x(i) + ',' + y(v)).join(' ') + '"/>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 486 260"><rect width="486" height="260" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#222">' + ticksY + ticksX + '<path d="M82 47 V195 H355" fill="none" stroke="#222"/>' + line([0, .50, 1], false) + line([0, .20, .40], true) + '<text x="195" y="246" text-anchor="middle">Distance inward from wall (mm)</text><text x="19" y="125" transform="rotate(-90 19 125)" text-anchor="middle">Axial velocity (m/s)</text><path d="M359 78 h38" stroke="#222" stroke-width="3"/><text x="403" y="84">Site A</text><path d="M359 109 h38" stroke="#222" stroke-width="3" stroke-dasharray="8 5"/><text x="403" y="115">Site B</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12070,6 +12079,7 @@ export const FIGURES = {
   'q5499-upright.svg': uprightPressure5499,
   'q5529-chain-sizes.svg': chainSizes,
   'q5581-filling.svg': fillingRecord5581,
+  'q5651-profiles.svg': wallProfiles,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

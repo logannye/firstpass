@@ -4792,6 +4792,86 @@
       "width": 863,
       "height": 871,
       "bytes": 134766
+    },
+    {
+      "file": "img/q5627-toes.jpg",
+      "group": "pd-author",
+      "author": "Sapp",
+      "commonsTitle": "File:Wintertenen.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Wintertenen.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition, explicitly released by the copyright holder.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Wintertenen.jpg",
+        "basis": "The individual file credits the image to the uploader and documents the copyright holder’s worldwide public-domain dedication and unconditional fallback grant."
+      },
+      "sha256": "7739c982b71ca16bf45c348ab808e61079715755b806cc4016e90e2aa535e1f9",
+      "originalSha256": "e789c8a4c251c437eab63fbf968d14ed097a6b012d46cad135614b641565c9ac",
+      "width": 980,
+      "height": 722,
+      "bytes": 146751
+    },
+    {
+      "file": "img/q5643-node.jpg",
+      "group": "us-government",
+      "author": "Louis M. Staudt",
+      "commonsTitle": "File:Burkitt's lymphoma Histopathology.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Burkitt%27s_lymphoma_Histopathology.jpg",
+      "originUrl": "https://visualsonline.cancer.gov/details.cfm?imageid=4156",
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "origin": "NCI Visuals Online image 4156, credited to Louis M. Staudt of the National Cancer Institute. The individual record identifies the federal creator and a US government public-domain work.",
+      "sha256": "7a816ed690af95489d018d779b466f1d3010e6361ee867670e9954a1058cbfd3",
+      "originalSha256": "0e36caefe51557e3c19b6be3138721d5c5b61edf29cc6d8e98e3cad7a3234c9f",
+      "width": 598,
+      "height": 447,
+      "bytes": 113066
+    },
+    {
+      "file": "img/q5650-chest.jpg",
+      "sha256": "5b2d1f00d56e6feae96b4c9bef6150bfc6ce5a293215482e4f06dc0687d02d1f",
+      "originalSha256": "1ff5dd25b541ba57fc0792b0a149ef2e0441adfae08349b9d8465e7a287b2d25",
+      "bytes": 57292,
+      "width": 700,
+      "height": 905,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. Thomas Hooten",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 15916",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=15916",
+      "contentProvider": "CDC/Dr. Thomas Hooten",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q5662-lumbar.jpg",
+      "group": "pd-author",
+      "author": "Glitzy queen00",
+      "commonsTitle": "File:Ankylosing spondylitis lumbar spine.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Ankylosing_spondylitis_lumbar_spine.jpg",
+      "originUrl": "https://commons.wikimedia.org/wiki/File:Ankylosing_spondylitis_lumbar_spine.jpg",
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Radiograph originally uploaded by the named creator Glitzy queen00. The documented Commons correction explicitly verifies the author’s PD-self release on the original source.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Ankylosing_spondylitis_lumbar_spine.jpg",
+        "basis": "The original English Wikipedia upload log identifies Glitzy queen00, the credited creator. Commons revision 18216070 documents the source’s PD-self dedication by the copyright holder. This dedication grants worldwide public-domain use with an unconditional fallback.",
+        "originalUploadLog": "https://en.wikipedia.org/w/index.php?title=Special:Log&page=File:Ankylosing_spondylitis_lumbar_spine.jpg",
+        "correctingRevision": "https://commons.wikimedia.org/w/index.php?diff=18216070&oldid=18216043"
+      },
+      "sha256": "338da82792b45cc64ec332e540515cc012983179f5a8e68baf2420b2ef8bbdba",
+      "originalSha256": "13f510a122cb6ed0a6bae052c42355522a50aec0b405c13138c39bbbbf7e7480",
+      "width": 490,
+      "height": 980,
+      "bytes": 83032
     }
   ]
 }

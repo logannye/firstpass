@@ -44798,5 +44798,325 @@
   "diagnosis": "A change in type-specific passive protection despite stable total replacement IgG",
   "concept": "Use paired patient antibody results to distinguish selective loss of functional coverage from a general decline in replacement or restoration of endogenous immunity.",
   "asks": "interpret the differing antibody profiles"
+ },
+ {
+  "id": "q5624",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Coronary microvascular resistance when hyperemic pressure and flow change together",
+  "concept": "Combine a change in distal coronary driving pressure with the inverse relation between indicator transit time and flow to compare resistance.",
+  "asks": "compare minimum vascular resistance across two hyperemic measurements"
+ },
+ {
+  "id": "q5625",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tubular precipitation of intravenously administered acyclovir",
+  "concept": "Recognize drug crystal obstruction and explain why a change in urinary flow can alter injury despite identical daily drug delivery.",
+  "asks": "explain acute kidney injury and its dependence on fluid flow"
+ },
+ {
+  "id": "q5626",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different androgen dependence of the prostate and mesonephric duct derivatives",
+  "concept": "Predict which pelvic structures depend on local conversion of testosterone to dihydrotestosterone when testicular testosterone and androgen receptor function are intact.",
+  "asks": "predict the anatomy produced by a selective defect in androgen conversion"
+ },
+ {
+  "id": "q5627",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Perniosis after recurrent nonfreezing cold exposure",
+  "concept": "Combine a photograph of a persistent acral eruption with the temperature and clinical course to distinguish chilblains from freezing injury, vasospasm or infection.",
+  "asks": "diagnose a recurrent cold-associated toe eruption"
+ },
+ {
+  "id": "q5628",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inferring inferior-lead P-wave polarity from altered interatrial activation",
+  "concept": "Use the direction and sequence of right and left atrial activation when the usual superior interatrial connection is unavailable to predict an ECG vector.",
+  "asks": "predict the sequential direction of atrial deflections in an inferior lead"
+ },
+ {
+  "id": "q5629",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Paradoxical interphalangeal extension after distal profundus injury",
+  "concept": "Trace the force of profundus contraction when distal continuity is lost and tension is redirected through the lumbrical to the extensor expansion.",
+  "asks": "identify the tendon connection responsible for extension during an attempted grasp"
+ },
+ {
+  "id": "q5630",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reversible Brugada-pattern ECG during severe hyperkalemia",
+  "concept": "Distinguish a reversible electrolyte-associated Brugada pattern from an inherited channelopathy by integrating the clinical context, serial ECGs and testing after recovery.",
+  "asks": "diagnose the cause of a transient right-precordial ECG pattern"
+ },
+ {
+  "id": "q5631",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tissue-specific protection by mesna during ifosfamide treatment",
+  "concept": "Differentiate prevention of bladder injury from renal tubular toxicity using specific urine findings despite lower urinary tract protection.",
+  "asks": "explain why a preventive drug does not avert a second toxicity during cancer therapy"
+ },
+ {
+  "id": "q5632",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing mechanical chewing efficiency from compensatory chewing time in later life",
+  "concept": "Use a fixed number of chewing strokes and independent particle-size measurements to determine whether a functional intervention improves breakdown per stroke.",
+  "asks": "interpret chewing performance before and after denture stabilization"
+ },
+ {
+  "id": "q5633",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Umbilical metastasis as a presenting sign of intra-abdominal malignancy",
+  "concept": "Use the acquired solid navel lesion, imaging of the abdominal cavity and its tissue pattern to distinguish secondary implantation from common local umbilical disorders.",
+  "asks": "diagnose the origin of a new umbilical nodule in a patient with abdominal symptoms"
+ },
+ {
+  "id": "q5634",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reverse propagation in a surgically isolated Roux limb",
+  "concept": "Use the order of pressure peaks and the location of retained meal tracer to distinguish retrograde jejunal activity from slow emptying of the stomach.",
+  "asks": "identify the motility disturbance preventing effective forward transit"
+ },
+ {
+  "id": "q5635",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Temperature dependence of coagulation in a hypothermic patient",
+  "concept": "Distinguish a change in coagulation reaction speed from depletion of a circulating factor using two temperatures in the same blood specimen.",
+  "asks": "identify why standard laboratory timing can underestimate the hemostatic disturbance"
+ },
+ {
+  "id": "q5636",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Source of increased endogenous glucose production during fasting lactation",
+  "concept": "Partition total endogenous glucose appearance into newly synthesized glucose and release from stored glycogen at a specified fasting interval.",
+  "asks": "identify the source of the additional glucose entering plasma"
+ },
+ {
+  "id": "q5637",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Confirming positional urethrovaginal reflux by a change in voiding posture",
+  "concept": "Predict which two-compartment finding changes with posture when delayed wetting arises from vaginal trapping rather than bladder retention.",
+  "asks": "predict the result supporting the proposed mechanism"
+ },
+ {
+  "id": "q5638",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of the final urea-cycle reaction in childhood hyperargininemia",
+  "concept": "Locate a metabolic block by distinguishing the accumulated amino acid and the missing urea-cycle product in a child with progressive spasticity.",
+  "asks": "identify the hepatic reaction most directly impaired"
+ },
+ {
+  "id": "q5639",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Secondary deviation of the fellow eye during fixation with a paretic eye",
+  "concept": "Explain why switching fixation to an eye with a lateral rectus paresis increases medial deviation of the other eye.",
+  "asks": "identify the paired change in conjugate motor drive"
+ },
+ {
+  "id": "q5640",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Protein-losing enteropathy accompanying severe iron deficiency in a milk-fed toddler",
+  "concept": "Identify the route of albumin loss in a child with edema, profound dietary iron deficiency and documented intestinal protein leakage.",
+  "asks": "identify the condition producing the edema"
+ },
+ {
+  "id": "q5641",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Using a delayed-start comparison to distinguish early symptomatic benefit from durable benefit",
+  "concept": "Compare outcomes after the delayed group receives the same drug and determine whether a persistent advantage from earlier exposure has been demonstrated.",
+  "asks": "interpret the catch-up after delayed initiation"
+ },
+ {
+  "id": "q5642",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "An alkaline vaginal bedside test after recent intercourse",
+  "concept": "Reconcile a positive vaginal pH-based test with absence of pooling and subsequent evidence when assessing symptoms of membrane rupture.",
+  "asks": "identify the immediate source of a misleading pH result"
+ },
+ {
+  "id": "q5643",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Clearance of dying cells within a rapidly proliferating lymphoid tumor",
+  "concept": "Identify the scattered pale cells in a genuine lymphoma section and distinguish their clearance role from the proliferation of adjacent neoplastic cells.",
+  "asks": "select the role of the pale cell population"
+ },
+ {
+  "id": "q5644",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Deformational plagiocephaly associated with restricted neck rotation",
+  "concept": "Distinguish asymmetric molding of a growing infant skull from primary craniosynostosis by integrating the time course, head geometry and neck motion.",
+  "asks": "identify the cause of the infant's asymmetric head shape"
+ },
+ {
+  "id": "q5645",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent unilateral nasal inflammation around retained material",
+  "concept": "Use unilateral recurrent discharge, bleeding and failure of transient antimicrobial improvement to distinguish a local intranasal nidus from diffuse rhinitis.",
+  "asks": "identify the mechanism maintaining inflammation in one nasal passage"
+ },
+ {
+  "id": "q5646",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neonatal hypotonia following maternal magnesium exposure",
+  "concept": "Integrate the timing of obstetric treatment with newborn reflexes and umbilical acid-base status to identify a transient pharmacologic cause of generalized weakness.",
+  "asks": "identify the most likely cause of a newborn's low tone"
+ },
+ {
+  "id": "q5647",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Salivary hyperamylasemia during recurrent binge-purge episodes",
+  "concept": "Distinguish the cause of a serum enzyme elevation in a patient with an eating disorder from pancreatitis and local obstructive salivary disease.",
+  "asks": "identify the cause of the abnormal laboratory result"
+ },
+ {
+  "id": "q5648",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Donor lymphocyte control of residual leukemia despite established marrow engraftment",
+  "concept": "Separate graft-versus-leukemia immunity from replacement of nonengrafted marrow by comparing serial recipient-specific leukemia and donor hematopoiesis measurements after a lymphocyte-only infusion.",
+  "asks": "identify the function responsible for a decline in residual leukemia"
+ },
+ {
+  "id": "q5649",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Salpingitis isthmica nodosa with epithelium-lined intramural diverticula",
+  "concept": "Relate small contrast-filled pockets alongside the proximal tubal lumen to a corresponding microscopic structure in its thickened muscular wall.",
+  "asks": "predict the tissue lining the abnormal channels"
+ },
+ {
+  "id": "q5650",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postoperative lobar atelectasis with a regional shunt",
+  "concept": "Determine which lung has lost volume on a genuine frontal radiograph and predict the change in wasted perfusion if its obstructed airway reopens.",
+  "asks": "predict the response to restoration of airflow"
+ },
+ {
+  "id": "q5651",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional aortic wall shear downstream of a bicuspid valve",
+  "concept": "Use the near-wall velocity gradient to compare tangential forces on the ascending aorta independently of the local static pressure.",
+  "asks": "identify the wall site exposed to greater systolic shear"
+ },
+ {
+  "id": "q5652",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Surveillance of vaccination timeliness despite equal final coverage",
+  "concept": "Compare the burden of a delayed first vaccination across cohorts that achieve the same final coverage.",
+  "asks": "compare the time spent overdue for the scheduled dose"
+ },
+ {
+  "id": "q5653",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed helper T-cell reconstitution after bendamustine",
+  "concept": "Use absolute lymphocyte counts and changing subset proportions to compare helper T-cell recovery and susceptibility to opportunistic infection.",
+  "asks": "interpret recovery of the circulating lymphocyte population"
+ },
+ {
+  "id": "q5654",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Congenital weakness of eye abduction and facial movement",
+  "concept": "Localize two lifelong motor deficits to cranial motor pathways associated with one level of the brainstem.",
+  "asks": "localize the affected motor pathways"
+ },
+ {
+  "id": "q5655",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Work-shift and workweek variation in cotton-dust airway disease",
+  "concept": "Identify byssinosis from serial spirometry during comparable cotton exposures at different points in the week.",
+  "asks": "identify the occupational respiratory disorder"
+ },
+ {
+  "id": "q5656",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Gradual autoimmune beta-cell failure after adult-onset diabetes",
+  "concept": "Recognize loss of endogenous insulin production over years in an adult initially controlled without insulin and distinguish it from worsening insulin resistance.",
+  "asks": "identify the underlying form of diabetes"
+ },
+ {
+  "id": "q5657",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Obtaining a current measured weight with an accessible scale",
+  "concept": "Choose a practical way to obtain a required measurement while respecting the patient’s preferred method of mobility.",
+  "asks": "choose the physician’s response"
+ },
+ {
+  "id": "q5658",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Folate-dependent disposal of formate in toxic optic injury",
+  "concept": "Distinguish the cofactor that permits disposal of an established one-carbon toxic metabolite from the enzyme that forms it from its parent alcohol.",
+  "asks": "identify the vitamin-derived carrier in the disposal pathway"
+ },
+ {
+  "id": "q5659",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Respecting limited disclosure when a patient requests a false description",
+  "concept": "Offer a truthful agreed response to family that protects a capable patient’s chosen limits on sharing treatment information.",
+  "asks": "select the response to the patient"
+ },
+ {
+  "id": "q5660",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Changing extraction of ketones by resting muscle during prolonged food deprivation",
+  "concept": "Use paired arterial and deep venous measurements to distinguish increased ketone delivery from increased use by skeletal muscle.",
+  "asks": "interpret the change in resting muscle fuel use"
+ },
+ {
+  "id": "q5661",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Abduction weakness from extension of middle ear infection into the petrous apex",
+  "concept": "Use the relationship of a cranial nerve to the petrous apex to predict a new selective eye movement deficit.",
+  "asks": "identify the movement impaired by the extension of infection"
+ },
+ {
+  "id": "q5662",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fracture biomechanics after multilevel spinal ankylosis",
+  "concept": "Use a preinjury lateral radiograph to infer why a standing-height fall can disrupt multiple spinal columns.",
+  "asks": "identify the mechanical consequence of the preinjury anatomy"
+ },
+ {
+  "id": "q5663",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing fermentation with a timed substrate and cecal tracer",
+  "concept": "Interpret an early hydrogen rise against directly measured cecal arrival when rapid transit can mimic small-bowel overgrowth.",
+  "asks": "interpret the early breath hydrogen rise"
  }
 ]
