@@ -1,7 +1,7 @@
 {
-  "total": 273,
+  "total": 276,
   "cdc": {
-    "count": 86,
+    "count": 88,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -20,6 +20,7 @@
       "Dr. James H. Nakano",
       "Dr. Leanor Haley",
       "Dr. Libero Ajello",
+      "Dr. Lourdes Fraw; Jim Pledger",
       "Dr. Lucille K. Georg",
       "Dr. Lyle Conrad",
       "Dr. M. F. Rein; Susan Lindsley",
@@ -95,7 +96,7 @@
     ]
   },
   "cc0": {
-    "count": 132,
+    "count": 133,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

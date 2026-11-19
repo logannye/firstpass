@@ -45118,5 +45118,325 @@
   "diagnosis": "Localizing fermentation with a timed substrate and cecal tracer",
   "concept": "Interpret an early hydrogen rise against directly measured cecal arrival when rapid transit can mimic small-bowel overgrowth.",
   "asks": "interpret the early breath hydrogen rise"
+ },
+ {
+  "id": "q5664",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Energy delivered per minute when breathing frequency and work per cycle change in opposite directions",
+  "concept": "Combine integrated inspiratory work per breath with respiratory frequency to compare mechanical energy delivery at equal minute ventilation.",
+  "asks": "compare the mechanical power delivered by two settings"
+ },
+ {
+  "id": "q5665",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Preserving medication access when an insurer changes the available formulation",
+  "concept": "Identify a patient's administration needs before coordinating an affordable substitution with the pharmacy.",
+  "asks": "respond to a request to approve a formulary substitution"
+ },
+ {
+  "id": "q5666",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fractional urate loss in persistent renal hypouricemia after exercise-associated kidney injury",
+  "concept": "Interpret a surprisingly ordinary absolute urate excretion in light of how little urate is being filtered.",
+  "asks": "explain a renal clearance pattern during recovery"
+ },
+ {
+  "id": "q5667",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Feedback to pancreatic alpha cells when the liver cannot respond to glucagon",
+  "concept": "Predict pancreatic alpha-cell activity from the amino acid signal remaining after loss of hepatic glucagon responsiveness.",
+  "asks": "predict a pancreatic response to impaired hepatic hormone signaling"
+ },
+ {
+  "id": "q5668",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iron availability after phlebotomy in a family with hyperferritinemia and cataracts",
+  "concept": "Recognize that inherited overproduction of ferritin protein can obscure true iron depletion after blood removal.",
+  "asks": "explain microcytic anemia in a patient with a persistently high serum ferritin"
+ },
+ {
+  "id": "q5669",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Donor-derived red-cell enzyme deficiency after allogeneic stem-cell transplantation",
+  "concept": "Distinguish a new inherited phenotype of donor-derived erythrocytes from immune hemolysis or transient transfer of abnormal circulating cells.",
+  "asks": "identify the cause of an acquired susceptibility to oxidant hemolysis"
+ },
+ {
+  "id": "q5670",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peritendinous origin of a friction rub in systemic sclerosis",
+  "concept": "Use passive tendon excursion and palpation away from the joint line to localize a mechanical finding.",
+  "asks": "localize a grating palpable during ankle movement"
+ },
+ {
+  "id": "q5671",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Differentiating cutaneous opportunistic infections from a clinical tissue field",
+  "concept": "Use the organism morphology in a tissue section to distinguish opportunistic infections that can produce similar papules in an immunocompromised patient.",
+  "asks": "identify which infection is demonstrated in the sampled papule"
+ },
+ {
+  "id": "q5672",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Flow dependence of fractional exhaled nitric oxide during oral measurement",
+  "concept": "Distinguish a concentration change from a change in the rate at which exhaled nitric oxide leaves the mouth.",
+  "asks": "interpret simultaneous exhaled concentration and gas-flow measurements"
+ },
+ {
+  "id": "q5673",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pulmonary dirofilariasis presenting as a solitary peripheral lung nodule",
+  "concept": "Distinguish an infarct centered on a thrombosed pulmonary artery containing a degenerating nematode from other causes of a solitary nodule.",
+  "asks": "diagnose a parasitic cause of a peripheral pulmonary nodule"
+ },
+ {
+  "id": "q5674",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying a patient's reason for declining evaluation of new bleeding",
+  "concept": "Distinguish symptom-directed testing from routine screening while respecting the patient's ability to decline either.",
+  "asks": "respond when a patient applies an earlier screening decision to new symptoms"
+ },
+ {
+  "id": "q5675",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "An extracellular injury signal promotes maturation of interleukin-1 after sterile necrosis",
+  "concept": "Distinguish precursor production from cytokine maturation when a soluble signal from damaged cells is selectively removed.",
+  "asks": "localize the action of a signal released by injured tissue"
+ },
+ {
+  "id": "q5676",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Familial spontaneous ovarian hyperstimulation during pregnancies with ordinary hCG concentrations",
+  "concept": "Recognize an ovarian receptor with altered ligand specificity from recurrent pregnancy-linked hyperstimulation in the absence of ovulation induction or excess hormone production.",
+  "asks": "diagnose the cause of recurrent ovarian enlargement in early pregnancy"
+ },
+ {
+  "id": "q5677",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nutrient dependence of a variant pantothenate kinase with altered substrate kinetics",
+  "concept": "Infer relative loss of vitamin utilization at physiologic versus saturating substrate concentrations from two kinetic curves with the same maximal rate.",
+  "asks": "predict when a partial defect in vitamin use will be most apparent"
+ },
+ {
+  "id": "q5678",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transverse testicular ectopia with both gonads traversing one inguinal canal",
+  "concept": "Use the course of both spermatic cords and the number of gonads to distinguish crossed testicular descent from a supernumerary testis or hernia.",
+  "asks": "identify a developmental cause of an empty hemiscrotum"
+ },
+ {
+  "id": "q5679",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Manipulation of eligibility scores threatens a cutoff-based causal comparison",
+  "concept": "Identify a change in the density of an assignment score after a threshold becomes known as evidence of sorting near the cutoff.",
+  "asks": "identify the observation that most threatens a cutoff-based causal comparison"
+ },
+ {
+  "id": "q5680",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Different causes of pseudomembranes in paired colonic specimens",
+  "concept": "Use changes beneath the surface exudate to distinguish ischemic pseudomembranous injury from toxin-associated colitis.",
+  "asks": "assign the most likely causes to two colonic biopsy patterns"
+ },
+ {
+  "id": "q5681",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antagonist coactivation changes required quadriceps force at constant net knee-extension torque",
+  "concept": "Calculate how a change in the opposing muscle moment changes agonist force even when the measured external torque is unchanged.",
+  "asks": "compare quadriceps force during two isometric knee-extension trials"
+ },
+ {
+  "id": "q5682",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "External hydrocortisone contamination in paired salivary cortisol and cortisone measurements",
+  "concept": "Use the discordance between paired salivary steroids and collection methods to identify direct specimen contamination.",
+  "asks": "explain an extreme result confined to a patient-handled swab"
+ },
+ {
+  "id": "q5683",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Rabbit syndrome during chronic dopamine receptor-blocking treatment",
+  "concept": "Distinguish a rapid regular vertical jaw and lip movement with tongue sparing from tardive dyskinesia and other extrapyramidal syndromes.",
+  "asks": "diagnose a drug-associated perioral movement from its rhythm and distribution"
+ },
+ {
+  "id": "q5684",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localized mediator release in pediatric cutaneous mastocytosis",
+  "concept": "Distinguish a focal increase in mediator-releasing cells from generalized susceptibility to mechanical whealing by comparing lesional and normal skin responses.",
+  "asks": "predict the finding in a resting skin lesion"
+ },
+ {
+  "id": "q5685",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "An extrathyroidal effect of propranolol in thyrotoxicosis",
+  "concept": "Separate symptomatic cardiac beta blockade from a change in peripheral thyroid hormone conversion by comparing two agents with matched heart-rate effects.",
+  "asks": "identify the process accounting for the difference between treatments"
+ },
+ {
+  "id": "q5686",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intramyocardial dissecting hematoma after infarction",
+  "concept": "Distinguish partial separation of injured ventricular muscle from transmural rupture, intact-wall expansion and intracavitary thrombus using the boundaries of a new blood-filled space.",
+  "asks": "determine which tissue plane contains the collection"
+ },
+ {
+  "id": "q5687",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Symptomatic posterior calcaneal enthesopathy with a separate inferior spur",
+  "concept": "Distinguish two attachment abnormalities on a genuine hindfoot film and identify the one corresponding to the patient's localized load-related pain.",
+  "asks": "localize the symptomatic abnormality"
+ },
+ {
+  "id": "q5688",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed extrahepatic biliary stricture after blunt abdominal injury",
+  "concept": "Use the relative caliber of the upstream intrahepatic, extrahepatic and pancreatic ducts to localize obstruction following an injury.",
+  "asks": "identify the structure responsible for the delayed obstruction"
+ },
+ {
+  "id": "q5689",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Helping a family communicate with a relative who has expressive aphasia",
+  "concept": "Acknowledge distress while addressing a specific barrier without assuming what a patient understands or recognizes.",
+  "asks": "select the physician's initial response"
+ },
+ {
+  "id": "q5690",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Inferior caval streaming alters detection of a patent foramen ovale",
+  "concept": "Use the contrast injection site and sequence of first opacification to identify preferential delivery of inferior caval blood to an interatrial tunnel.",
+  "asks": "explain the different results from two injection sites"
+ },
+ {
+  "id": "q5691",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed primary vaccine response after neonatal thymectomy",
+  "concept": "Distinguish a reduced naive helper T-cell repertoire from a global inability to produce antibody using immune responses to familiar and novel protein antigens.",
+  "asks": "identify the immune limitation underlying a delayed primary response"
+ },
+ {
+  "id": "q5692",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mesenteric venous congestion during an internal hernia after gastric bypass",
+  "concept": "Infer the first vascular bottleneck from a twisted mesenteric pedicle, regional edema and continuing arterial enhancement.",
+  "asks": "explain why the affected bowel is congested before an arterial pulse is lost"
+ },
+ {
+  "id": "q5693",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sleep bruxism with rhythmic activation of masticatory muscles",
+  "concept": "Identify the nocturnal motor activity that links dental wear to recorded jaw movement despite continued airflow and absence of an ictal discharge.",
+  "asks": "identify the source of the nighttime sound"
+ },
+ {
+  "id": "q5694",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Congenital coupling of jaw movement to upper eyelid elevation",
+  "concept": "Identify the motor pathways implicated by transient elevation of a congenitally ptotic eyelid during jaw opening.",
+  "asks": "identify the abnormally coupled efferent pathways"
+ },
+ {
+  "id": "q5695",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Methyldopa-associated red cell coating without active hemolysis",
+  "concept": "Separate direct antiglobulin positivity during antihypertensive treatment from evidence that the coated cells are currently being destroyed.",
+  "asks": "interpret the new laboratory finding"
+ },
+ {
+  "id": "q5696",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Heat-sensitive inhibition of intestinal protein digestion by a legume constituent",
+  "concept": "Use a protein digestion assay with a common substrate and enzyme-free controls to localize a food-processing effect.",
+  "asks": "identify the step altered by heating the extract"
+ },
+ {
+  "id": "q5697",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing a genital tract inflammatory process from speculum examination",
+  "concept": "Use the visible distribution of inflammation to select the tissue and infectious finding that can produce it.",
+  "asks": "match a tissue finding to the visible inflammation"
+ },
+ {
+  "id": "q5698",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing a fixed angular visual field defect from a tubular tangent-screen response",
+  "concept": "Use visual angle and screen distance to decide what a field with a nearly constant physical diameter does and does not establish.",
+  "asks": "interpret the width of the reported visual field"
+ },
+ {
+  "id": "q5699",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Placental uptake of oxidized vitamin C through a shared hexose carrier",
+  "concept": "Use stereoselective competition and sodium substitution to distinguish a facilitated pathway for dehydroascorbate from sodium-coupled uptake of reduced ascorbate.",
+  "asks": "identify the transport mechanism supported by the results"
+ },
+ {
+  "id": "q5700",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Distinguishing interval cancer from an identifiable missed screening lesion",
+  "concept": "Choose the evidence needed to estimate how many cancers diagnosed between screening visits were already visible and actionable on the original images.",
+  "asks": "select the audit that addresses the screening question"
+ },
+ {
+  "id": "q5701",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bacteriuria in a bowel segment used for urinary diversion",
+  "concept": "Integrate serial cultures, anatomic reconstruction and the absence of a new host response to distinguish colonization from upper tract infection.",
+  "asks": "identify the most likely explanation for the urinary findings"
+ },
+ {
+  "id": "q5702",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peripheral blood dilution of a later marrow aspirate during leukemia response assessment",
+  "concept": "Use progressive loss of marrow-specific cell populations with increasing aspirated volume to interpret a falsely reassuring residual blast result.",
+  "asks": "identify the reason for the discordant samples"
+ },
+ {
+  "id": "q5703",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transplacental alloantibody to a fetal podocyte antigen",
+  "concept": "Distinguish a transferred maternal antibody that binds a paternally inherited renal antigen from fetal autoimmunity and deposition of circulating complexes.",
+  "asks": "identify the origin and site of the pathogenic antibody reaction"
  }
 ]

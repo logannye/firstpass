@@ -1,0 +1,1379 @@
+{
+  "range": [
+    5664,
+    5703
+  ],
+  "reviewedRevision": "494b9dd8b86595611015e239fbbee7a527d73c36",
+  "reviewedAt": "2026-11-19T22:39:44Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "b309d3295b590b706fb702f50a94701b54f7f05ee8342371897d3e9c00af15c8",
+  "sourceChecks": {
+    "total": 230,
+    "printedFirstAidPage": 202,
+    "caseOrSupplementalSource": 28
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 52,
+    "quartiles": [
+      86,
+      102,
+      127
+    ],
+    "maximum": 150,
+    "optionMedian": 8.0,
+    "choices": {
+      "4": 13,
+      "5": 25,
+      "7": 1,
+      "6": 1
+    },
+    "figures": 4,
+    "tables": 0,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 25,
+      "communication": 3,
+      "patient-care-diagnosis": 10,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "respiratory-renal": 6,
+      "social-sciences": 3,
+      "reproductive-endocrine": 6,
+      "blood-immune": 4,
+      "msk-skin": 4,
+      "multisystem": 3,
+      "biostat-epi": 2,
+      "gastrointestinal": 4,
+      "behavioral-nervous": 4,
+      "cardiovascular": 4
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q5664",
+      "selected": "B",
+      "reason": "Mechanical power is per-breath inspiratory energy times breath frequency. 0.60×16=9.6 J/min and 0.54×20=10.8 J/min, a 12.5% increase despite equal minute ventilation."
+    },
+    {
+      "id": "q5665",
+      "selected": "A",
+      "reason": "Ask how current tablets are taken and what she can swallow before changing a formulation. An available pharmacist and several days of supply allow informed selection without crushing an unspecified preparation or ignoring cost."
+    },
+    {
+      "id": "q5666",
+      "selected": "E",
+      "reason": "Urate clearance is one half of creatinine clearance, a greatly increased fractional excretion despite the small filtered load at low plasma urate. This reflects diminished net recovery."
+    },
+    {
+      "id": "q5667",
+      "selected": "C",
+      "reason": "Persistent amino acid elevation provides both a secretory and a trophic stimulus to pancreatic alpha cells, producing hyperglucagonemia and alpha-cell expansion despite impaired hepatic receptor action."
+    },
+    {
+      "id": "q5668",
+      "selected": "B",
+      "reason": "Dominantly clustered early cataracts and markedly increased ferritin despite normal baseline saturation and absent hepatic iron suggest hereditary hyperferritinemia-cataract syndrome. Serial blood removal produced true iron-restricted erythropoiesis without suppressing constitutive ferritin synthesis."
+    },
+    {
+      "id": "q5669",
+      "selected": "B",
+      "reason": "The engrafted donor's deficient erythroid lineage accounts for a persistent enzyme deficiency and oxidative Heinz-body/bite-cell hemolysis after a previously tolerated medicine. Long transfusion-free interval and full donor chimerism rule out transient RBC carryover."
+    },
+    {
+      "id": "q5670",
+      "selected": "B",
+      "reason": "Passive movement creates a leathery rub along a proximally traceable moving cord remote from articular surfaces. This is a scleroderma tendon friction rub from adjacent fibrous tissue during gliding, not active muscle contraction."
+    },
+    {
+      "id": "q5671",
+      "selected": "B",
+      "reason": "Actual tissue shows variably sized round yeasts with a strongly stained peripheral rim on the blue-green background, consistent with cryptococcal capsules. There are no large epidermal inclusions, characteristic intracellular tiny yeasts, transverse septa, or clearly broad-based budding."
+    },
+    {
+      "id": "q5672",
+      "selected": "C",
+      "reason": "NO leaving the mouth per second is concentration times flow. The ratio is (25×100)/(40×50)=1.25, so flow-doubling more than offsets concentration decline."
+    },
+    {
+      "id": "q5673",
+      "selected": "E",
+      "reason": "A degenerating nematode in a small pulmonary artery causing a solitary peripheral infarct and granuloma is the characteristic tissue presentation of human pulmonary dirofilariasis."
+    },
+    {
+      "id": "q5674",
+      "selected": "B",
+      "reason": "The prior shared choice properly governs asymptomatic screening. The physician can acknowledge it, explain how bleeding and anemia change the purpose of evaluation, and learn what information and procedures the patient wants."
+    },
+    {
+      "id": "q5675",
+      "selected": "A",
+      "reason": "Unchanged precursor and its RNA with altered caspase-1 activity and mature IL-1 beta implicate ATP-dependent activation of proteolytic precursor processing. Mast-cell or transcript changes do not match the measurements."
+    },
+    {
+      "id": "q5676",
+      "selected": "C",
+      "reason": "Repeated spontaneous pregnancy-limited ovarian hyperstimulation runs in the family despite normal hCG and suppressed FSH. An FSH receptor responsive to usual pregnancy hCG levels explains the cysts and ascites in this context."
+    },
+    {
+      "id": "q5677",
+      "selected": "A",
+      "reason": "With the same maximum velocity, the variant-to-reference rate ratio is (S+2)/(S+20). Its lowest value among the choices is at S=1, and it approaches unity as substrate becomes saturating."
+    },
+    {
+      "id": "q5678",
+      "selected": "E",
+      "reason": "Two testes with separate ductal and vascular pedicles both pass through the left internal ring, including the pedicle crossing from the right. This is transverse testicular ectopia rather than an additional, absent or merely retractile gonad."
+    },
+    {
+      "id": "q5679",
+      "selected": "B",
+      "reason": "Excess exactly at 70 coupled with a deficit just below it, appearing only after eligibility is known, suggests sorting across the cutoff. The groups may differ in prognosis independently of treatment."
+    },
+    {
+      "id": "q5680",
+      "selected": "B",
+      "reason": "Withered crypts plus hemorrhagic hyalinized lamina propria favor ischemic injury in patient 1; eruptive neutrophilic and fibrinous exudates from individual crypts with preserved neighbors favor toxin-related pseudomembranous injury in patient 2."
+    },
+    {
+      "id": "q5681",
+      "selected": "E",
+      "reason": "Increased hamstring flexion torque is (250−100) × 0.04 = 6 N·m. Holding net extension torque fixed requires another 6 N·m from quadriceps, or 6/0.03 = 200 N more force."
+    },
+    {
+      "id": "q5682",
+      "selected": "E",
+      "reason": "An extreme isolated cortisol elevation restricted to the fingers-handled swab supports direct contamination by topical hydrocortisone. The simultaneously collected drool and cortisone remain normal."
+    },
+    {
+      "id": "q5683",
+      "selected": "E",
+      "reason": "Rapid, regular vertical lip and jaw movements with sparing of the tongue during dopamine blockade are characteristic of rabbit syndrome. Tardive dyskinesia is usually less regular and commonly involves the tongue."
+    },
+    {
+      "id": "q5684",
+      "selected": "A",
+      "reason": "Friction causes a strictly local wheal but exogenous histamine acts similarly on both sites. More histamine-releasing mast cells in the involved dermis, which stain for tryptase, explain the local Darier sign."
+    },
+    {
+      "id": "q5685",
+      "selected": "C",
+      "reason": "Similar rate control in both groups dissociates cardiac beta blockade from the hormone change. Lower T3 with higher reverse T3 and stable free T4 during higher-dose propranolol supports decreased peripheral outer-ring deiodination of T4."
+    },
+    {
+      "id": "q5686",
+      "selected": "A",
+      "reason": "The blood-filled cavity lies behind a mobile endocardial flap yet inside a continuous coat of ventricular muscle and intact epicardium. This is hemorrhagic dissection into infarcted myocardium rather than a mural clot, true aneurysm or pericardially contained rupture."
+    },
+    {
+      "id": "q5687",
+      "selected": "B",
+      "reason": "The authentic lateral film shows separate plantar and more cranial posterior calcaneal projections. The tender upper lesion is mineralized at the Achilles insertion; the plantar-fascial attachment lies at the inferior spur."
+    },
+    {
+      "id": "q5688",
+      "selected": "B",
+      "reason": "Both hepatic branches communicate with the gallbladder above the block; below it the ampulla admits contrast into the pancreatic duct and a patent distal bile-duct segment. Only the common bile duct between the cystic duct junction and ampulla fits both studies."
+    },
+    {
+      "id": "q5689",
+      "selected": "B",
+      "reason": "Inability to name a person does not establish loss of recognition. Acknowledge the son's distress and retain the communication board so the patient can take part and express her own response."
+    },
+    {
+      "id": "q5690",
+      "selected": "A",
+      "reason": "Immediate femoral-injection crossing at an atrial septal flap with matched right-side pressure implicates streaming of inferior caval inflow toward the septum by a persistent Eustachian valve. A pulmonary route or abnormal superior venous drainage does not account for the observed route."
+    },
+    {
+      "id": "q5691",
+      "selected": "D",
+      "reason": "Early thymectomy can restrict the repertoire of newly generated helper T cells, slowing priming against a novel protein antigen. Previously established immunologic memory can support a prompt booster response despite this constraint."
+    },
+    {
+      "id": "q5692",
+      "selected": "D",
+      "reason": "Venous obstruction with persistent arterial perfusion raises pressure in the intestinal capillary bed upstream, favoring local filtration and edema. Red congestion and improvement when the narrowed venous outlet is released support this over generalized hypoalbuminemia or primary arterial obstruction."
+    },
+    {
+      "id": "q5693",
+      "selected": "C",
+      "reason": "Temporally matched bilateral masseter bursts during scraping would identify rhythmic or tonic masticatory activity associated with sleep bruxism and tooth wear. Vocal, obstructive or epileptic recordings do not link the noise to grinding."
+    },
+    {
+      "id": "q5694",
+      "selected": "D",
+      "reason": "Jaw movement supplied by V3 rapidly elevates a congenitally ptotic lid innervated by III, without ocular movement. Trigemino-oculomotor synkinesis best explains jaw winking."
+    },
+    {
+      "id": "q5695",
+      "selected": "C",
+      "reason": "A positive DAT establishes IgG attached to signal-bearing RBCs. Stable hemoglobin, normal reticulocytes and unchanged hemolysis markers show no present anemia or compensated destruction despite methyldopa-related seropositivity."
+    },
+    {
+      "id": "q5696",
+      "selected": "C",
+      "reason": "Only the legume extract is heated. Restored fragmentation needs supplied active trypsin, which fits heat inactivation of an endogenous trypsin inhibitor rather than alteration of substrate or host activation/transport."
+    },
+    {
+      "id": "q5697",
+      "selected": "C",
+      "reason": "The actual speculum image localizes the abnormal tissue to the cervix. Chlamydial infection of endocervical columnar cells is the only listed finding that accounts for cervicitis; the other choices affect vaginal squamous epithelium. The image alone does not identify the organism."
+    },
+    {
+      "id": "q5698",
+      "selected": "B",
+      "reason": "The actual horizontal bars are 30 and 31 cm at one and two meters. For the same angle the physical diameter would double, so a 31-cm field is narrower than geometrically expected without establishing intent or a lesion locus."
+    },
+    {
+      "id": "q5699",
+      "selected": "A",
+      "reason": "Saturation and selective D- versus L-glucose competition implicate a stereoselective carrier shared with D-glucose. Persisting initial uptake on sodium substitution excludes obligatory Na cotransport in this membrane preparation."
+    },
+    {
+      "id": "q5700",
+      "selected": "C",
+      "reason": "A blinded mixed set of original images and negative controls estimates actionability without diagnosis-aware hindsight. Site matching to subsequent cancer distinguishes a true previously overlooked lesion from unrelated recalls or new occult lesions."
+    },
+    {
+      "id": "q5701",
+      "selected": "C",
+      "reason": "A bowel-derived conduit can secrete mucus and harbor polymicrobial flora even with a properly collected sample. Absence of systemic symptoms, renal change or obstruction supports colonization rather than pyelonephritis or collection-bag contamination."
+    },
+    {
+      "id": "q5702",
+      "selected": "C",
+      "reason": "The second draw from the same location contains fewer marrow particles and erythroid precursors and looks like the blast-negative peripheral specimen. Blood admixture can dilute the abnormal population below detection."
+    },
+    {
+      "id": "q5703",
+      "selected": "A",
+      "reason": "A mother lacking the target can form allo-IgG to the fetal/paternal podocyte antigen. Matching maternal, cord and deposit specificity with subsequent infant antibody decay fits placental transfer and in-situ binding rather than primary structural nephropathy or infant IgM."
+    }
+  ],
+  "styleComparison": {
+    "packet": 17,
+    "first": "q5664",
+    "last": "q5703",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 7,
+        "77to96": 8,
+        "97to127": 15,
+        "atLeast128": 10
+      },
+      "renderedStemBands": {
+        "atMost76": 10,
+        "77to96": 6,
+        "97to127": 14,
+        "atLeast128": 10
+      },
+      "answerOptions": {
+        "4": 13,
+        "5": 25,
+        "6": 1,
+        "7": 1
+      },
+      "authenticAcquisition": 3,
+      "originalRelationshipFigure": 1,
+      "inlineGraph": 0,
+      "stemResultsPanel": 3,
+      "multiColumnAnswer": 0,
+      "sectionedPatientChart": 1
+    },
+    "commissionedTargets": {
+      "packet": 17,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 31,
+        "6": 5,
+        "7": 0
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 2,
+        "standaloneStudyOrPopulation": 3
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 1
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5664",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "bc9c2e5bd4f55861eb3e75de1f7958166b52aa343cbb638e6365eeecc94c5a81",
+      "explanationDigest": "3bb3296c41851d08cf95342c4085950d0f89f54cd3b2238157db23937b141684",
+      "sourceChecksDigest": "6c931bf353520050d534712d43a09ff1654375bd4903e5bf2e279aa2ea35bacb",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Mechanical power is per-breath inspiratory energy times breath frequency. 0.60×16=9.6 J/min and 0.54×20=10.8 J/min, a 12.5% increase despite equal minute ventilation.",
+          "pick": "B"
+        },
+        {
+          "report": "uncued-eight-report.json",
+          "reason": "Mechanical power is per-breath inspiratory energy times breath frequency. 0.60×16=9.6 J/min and 0.54×20=10.8 J/min, a 12.5% increase despite equal minute ventilation.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        683
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Ventilator power is the pressure–volume work of one breath multiplied by rate: 9.6 versus 10.8 J/min. This is a 12.5% increase even at equal minute ventilation. The primary mechanical power paper supports the work-time relationship rather than identifying volume with mechanical energy."
+    },
+    {
+      "id": "q5665",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "e7ed914f7d0b8cbae6a944de82ef88916c50cb1f20daf9e37125b6ba72d5ef3d",
+      "explanationDigest": "85eef42826eb442378b476f9485049943a7262790249918261eb3f5611014ed5",
+      "sourceChecksDigest": "0ca22b27ee831161cd5639429c584f9fdbc48885f96d27c29759d12ac54611fe",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Ask how current tablets are taken and what she can swallow before changing a formulation. An available pharmacist and several days of supply allow informed selection without crushing an unspecified preparation or ignoring cost.",
+          "pick": "A"
+        },
+        {
+          "report": "uncued-eight-report.json",
+          "reason": "Ask how current tablets are taken and what she can swallow before changing a formulation. An available pharmacist and several days of supply allow informed selection without crushing an unspecified preparation or ignoring cost.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A formulation can be financially accessible and still impossible to take. Interviewing the patient about actual swallowing and consulting the pharmacist precede a change, crushing or a coverage request. The NHS formulation guidance and patient-centered interviewing reference support this ordering."
+    },
+    {
+      "id": "q5666",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "0d2a30a8ba746a2d6ee237eda03667acb71de673386d3e2023266e69045f0abb",
+      "explanationDigest": "c50486073212c4e346dd9a1814b80e94442f7e827fc4ed04975b0ef9f9a0a4f6",
+      "sourceChecksDigest": "8828956fb4abba0355a47176b9ee09c698fd59580538a8e43643d27eb3b50c23",
+      "independentSolves": [
+        {
+          "report": "three-followups-report.json",
+          "reason": "Urate clearance is one half of creatinine clearance, a greatly increased fractional excretion despite the small filtered load at low plasma urate. This reflects diminished net recovery.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        497
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "At a small filtered urate load a small daily urinary mass can still be excessive. The urate-to-creatinine clearance ratio is about 50%, demonstrating reduced net tubular recovery. The patient clearance report supports this distinction from low production or increased reabsorption. The fractional urate clearance is markedly elevated despite low plasma urate; an added intestinal route could lower circulating urate but cannot independently explain this measured fraction."
+    },
+    {
+      "id": "q5667",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "579aeb70eaa98687784afc5919f5e9bb9a0bc7ebcecb40767eb11d5215087a46",
+      "explanationDigest": "9394d7b58e035dfc606f99ce8b62e6c62e0d04f86e4d777f551910f08fbde4ce",
+      "sourceChecksDigest": "a2ac497daa3aecffb658f13820f85faa24a9605af328ffd3c16395eda901f0e6",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Persistent amino acid elevation provides both a secretory and a trophic stimulus to pancreatic alpha cells, producing hyperglucagonemia and alpha-cell expansion despite impaired hepatic receptor action.",
+          "pick": "C"
+        },
+        {
+          "report": "linked-visits-report.json",
+          "reason": "Persistent amino acid elevation provides both a secretory and a trophic stimulus to pancreatic alpha cells, producing hyperglucagonemia and alpha-cell expansion despite impaired hepatic receptor action.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        89
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The receptor-deficiency human case and liver–alpha-cell axis study support sustained hyperaminoacidemia stimulating glucagon release and alpha-cell expansion following loss of hepatic glucagon action. Unchanged glucose does not remove this amino-acid signal. Style6 provided the uninformed student-only solve."
+    },
+    {
+      "id": "q5668",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "3e2bb55fd277f02339371cf366c92e7d0cf8ab3247e0ec2a17123d92a0197294",
+      "explanationDigest": "edce502cba0a9319040ec251c8b306e4f56b5632500bce9f8040f7fff186d6e3",
+      "sourceChecksDigest": "e951da4db33d6373704c4367f67c678c95a2ff7c11fc556e7247d7045609dece",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Dominantly clustered early cataracts and markedly increased ferritin despite normal baseline saturation and absent hepatic iron suggest hereditary hyperferritinemia-cataract syndrome. Serial blood removal produced true iron-restricted erythropoiesis without suppressing constitutive ferritin synthesis.",
+          "pick": "B"
+        },
+        {
+          "report": "linked-visits-report.json",
+          "reason": "Dominantly clustered early cataracts and markedly increased ferritin despite normal baseline saturation and absent hepatic iron suggest hereditary hyperferritinemia-cataract syndrome. Serial blood removal produced true iron-restricted erythropoiesis without suppressing constitutive ferritin synthesis.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        423
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Early familial cataracts and high ferritin without hepatic iron excess support dysregulated ferritin light-chain production. Low saturation, elevated binding capacity and acquired microcytosis following phlebotomy indicate true iron depletion. The kindred study and venesection report support the distinction from iron sequestration. The unprimed original student solve was by style6."
+    },
+    {
+      "id": "q5669",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "a1e746d637dcea18c4572b088f955d89ce6a5ffbf1e131af246a6534346e9e14",
+      "explanationDigest": "b2f089ec9644008690ddb4ed6da6ee39efd4b1bf0dcc9bbcd6d9ab5687e5a929",
+      "sourceChecksDigest": "9eacd7bb7bc6e15d94220716040f89921739d9a48a30917d4e2092cb3896c832",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The engrafted donor's deficient erythroid lineage accounts for a persistent enzyme deficiency and oxidative Heinz-body/bite-cell hemolysis after a previously tolerated medicine. Long transfusion-free interval and full donor chimerism rule out transient RBC carryover.",
+          "pick": "B"
+        },
+        {
+          "report": "uncued-eight-report.json",
+          "reason": "The engrafted donor's deficient erythroid lineage accounts for a persistent enzyme deficiency and oxidative Heinz-body/bite-cell hemolysis after a previously tolerated medicine. Long transfusion-free interval and full donor chimerism rule out transient RBC carryover.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        421
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Red cells produced after donor engraftment can acquire the donor's inherited G6PD deficiency. Matching enzyme activity in stable recovery and the donor distinguish durable erythroid replacement from remote transfusion or immune hemolysis. The original clinical transplant report supports this teaching."
+    },
+    {
+      "id": "q5670",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "bd8bd2885e65f44279cc5a42c35263d9fab2b45415d2c62277ca6e7240a161f4",
+      "explanationDigest": "7c07cd11663e6409e787fa15c0aef656370a89a910b0115d3ae806ed0eaa7c36",
+      "sourceChecksDigest": "0b3f259875f5a248e39bdd8be3121f8acda9c5a0118af70dbb70d7cb757fc3da",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Passive movement creates a leathery rub along a proximally traceable moving cord remote from articular surfaces. This is a scleroderma tendon friction rub from adjacent fibrous tissue during gliding, not active muscle contraction.",
+          "pick": "B"
+        },
+        {
+          "report": "uncued-eight-report.json",
+          "reason": "Passive movement creates a leathery rub along a proximally traceable moving cord remote from articular surfaces. This is a scleroderma tendon friction rub from adjacent fibrous tissue during gliding, not active muscle contraction.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        481
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The vibration follows an extra-articular tendon during passive movement. Thickened peritendinous or retinacular structures can produce this finding in systemic sclerosis without a large effusion. The cited MRI/ultrasound study supports this over articular, muscle or bony processes."
+    },
+    {
+      "id": "q5671",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "f22e29e71b9958e14da16365535fa082482082f8f95cadaf7640cea77f6543f4",
+      "explanationDigest": "fb2d15a50face3d01781da2bb5900cdf487d01b28c759c57b109c1666ffdbc07",
+      "sourceChecksDigest": "c81ef5481ccfae0543df6c21ea37f2c50c9738dc606dc6d49be8bed81402f0ed",
+      "independentSolves": [
+        {
+          "report": "tissue-fields-report.json",
+          "reason": "Actual tissue shows variably sized round yeasts with a strongly stained peripheral rim on the blue-green background, consistent with cryptococcal capsules. There are no large epidermal inclusions, characteristic intracellular tiny yeasts, transverse septa, or clearly broad-based budding.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        150
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Inspected the actual CDC stained skin field and the narrowed final stem. The variably sized yeast with prominent stained capsules localize cryptococcal infection in the sampled lesion. The morphology distinguishes it from intracellular Histoplasma, broad-budding Blastomyces, septate Talaromyces and molluscum inclusions. The source case and First Aid 123/150 support the correlation."
+    },
+    {
+      "id": "q5672",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "cc2d7dd405b78a444c6b8e81df4a88dee3e9c4ab0afd5d807c543fb426f498e0",
+      "explanationDigest": "af96ac5646358a1ba295d5885e024e7c401c0d0b7df1c9b9e2e1e96c08993fef",
+      "sourceChecksDigest": "f485bcb1bf55cada806c5fd7ba053fb7b15c19c5b09bef4ca8dd8557e0cdefba",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "NO leaving the mouth per second is concentration times flow. The ratio is (25×100)/(40×50)=1.25, so flow-doubling more than offsets concentration decline.",
+          "pick": "C"
+        },
+        {
+          "report": "uncued-eight-report.json",
+          "reason": "NO leaving the mouth per second is concentration times flow. The ratio is (25×100)/(40×50)=1.25, so flow-doubling more than offsets concentration decline.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        110
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Exhaled NO output is the concentration-flow product: (25×100)/(40×50)=1.25. A doubling of gas flow can increase total exhaled NO despite a lower fractional concentration. The human flow-dependence study supports why these measurements do not alone establish inflammatory change."
+    },
+    {
+      "id": "q5673",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G"
+      ],
+      "studentPresentationDigest": "919084ba4ed37ec4fbcea9a737519b6db45f6446df8742c7add73e235a4e55d0",
+      "explanationDigest": "446340b2e2e9151143d51aa0b8d0c216379d865ad8c8f18d04cad231035f066d",
+      "sourceChecksDigest": "7806c9615d46420cff50d2d4332026c1bc594aaf48b3964d640482019a94182f",
+      "independentSolves": [
+        {
+          "report": "three-followups-report.json",
+          "reason": "A degenerating nematode in a small pulmonary artery causing a solitary peripheral infarct and granuloma is the characteristic tissue presentation of human pulmonary dirofilariasis.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        156
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "An intravascular degenerating nematode with focal thrombosis and a peripheral infarct nodule fits human pulmonary dirofilariasis. The 39-patient clinicopathological series and CDC diagnostic pathology distinguish it from a larval granuloma, fluke, egg or hydatid cyst. The added lymphatic filarial hypersensitivity alternative gives diffuse eosinophilic respiratory disease, while a solitary thrombosed artery around an immature worm supports dirofilariasis."
+    },
+    {
+      "id": "q5674",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "75e659f02f1b540b258e729479f09d5404c55c0b784b941bf15c19fc6819a560",
+      "explanationDigest": "46bdc1992f384e540d7eddc065d86547c3fddc605a43612d90988689419ad535",
+      "sourceChecksDigest": "59108af263494c9188ce4559f8a55fb42dac550c195097ed22b0031c3252d9f9",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The prior shared choice properly governs asymptomatic screening. The physician can acknowledge it, explain how bleeding and anemia change the purpose of evaluation, and learn what information and procedures the patient wants.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The prior preference concerned asymptomatic screening. Acknowledging it and clarifying the purpose of testing new bleeding and anemia invites a new decision without assuming consent. The scope of the screening recommendation and communication principles support the distinction."
+    },
+    {
+      "id": "q5675",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "afe2a00768ea7ebb1a33fba4c776dcb59d71ef7acd7e29bbf565fcf5b7acb24a",
+      "explanationDigest": "aaa915ff23274f9a62da06ad8ee0e11fe1b50d75d2ba596a08b103fad757e073",
+      "sourceChecksDigest": "13bdc24641761b013f70d658053aeef65c1b0fb6fd862bc7cd78980562eb9520",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Unchanged precursor and its RNA with altered caspase-1 activity and mature IL-1 beta implicate ATP-dependent activation of proteolytic precursor processing. Mast-cell or transcript changes do not match the measurements.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        106
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "ATP removal blunts active caspase-1 and mature interleukin-1 beta without changing message or precursor. The sterile tissue experiment and original NLRP3 study identify post-translational inflammatory precursor processing rather than transcription, message degradation or mast-cell histamine release."
+    },
+    {
+      "id": "q5676",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "516780131ae89e9850156bd890af2f6e1c4e5a86ae412bbdb8b60f088c812d5c",
+      "explanationDigest": "ec49fd15db45b4a2f573644d2f4d25faa768093def87b54b735a31b15b8e70fa",
+      "sourceChecksDigest": "d21d1ad242e24dfa392cbcc6d7bc1f0fd702973303d2d91bc61ccd54d9de9590",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Repeated spontaneous pregnancy-limited ovarian hyperstimulation runs in the family despite normal hCG and suppressed FSH. An FSH receptor responsive to usual pregnancy hCG levels explains the cysts and ascites in this context.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        650
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Familial, early-gestation ovarian hyperstimulation with ordinary hCG and suppressed FSH supports broadened hCG sensitivity of an ovarian FSH receptor. The human receptor studies distinguish it from extreme ligand concentrations, receptor loss or a functioning pituitary tumor."
+    },
+    {
+      "id": "q5677",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "36d7de619f9408d69b70ed3a09965694914092bafb2e8a873e7f7d6ac75ced61",
+      "explanationDigest": "b47be430175ffa18c19ae4438246c0afd2a4cf8347691bf005679c8b4d88a0f9",
+      "sourceChecksDigest": "a5863d201502b4020fe7380dbbe444b4d3824799418ffb84fabcf9ba2f4b4b70",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "With the same maximum velocity, the variant-to-reference rate ratio is (S+2)/(S+20). Its lowest value among the choices is at S=1, and it approaches unity as substrate becomes saturating.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        65
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "With matched Vmax the rate ratio is (2+S)/(20+S), increasing from 3/21 at S=1 toward unity at high substrate. The kinetic example is labeled illustrative and the pantothenate kinase study provides biological context without suggesting a treatment response."
+    },
+    {
+      "id": "q5678",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "c7c8e102f11a2304c194488669ce40f4901a55b891c2b7dccdf67fd670b29fe6",
+      "explanationDigest": "575e835f76a33dcc6e74162257df5937ea5630f0c7196653ed62535426241d69",
+      "sourceChecksDigest": "d6b84b4f3c1a11cbf21830e09cfb8847e404289f60f9288de175546f96e4b1c1",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Two testes with separate ductal and vascular pedicles both pass through the left internal ring, including the pedicle crossing from the right. This is transverse testicular ectopia rather than an additional, absent or merely retractile gonad.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        377
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Two distinct gonads and cords pass through the same inguinal ring, with the contralateral vas and vessels traceable across the pelvis. The operative anomaly is transverse testicular ectopia. The case series supports the difference from supernumerary or retractile testes."
+    },
+    {
+      "id": "q5679",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1672f89c439814f98918f0b7de100c22c9fa86507d9acbe6d2eef6bcfef6ab02",
+      "explanationDigest": "49cee19fb1fb560d318ca837c905d99f3deed79e716bc5faa3ffdd23d53dd7ab",
+      "sourceChecksDigest": "5e28bc79b53534bfee688fe6cd618d405765996ae9c1b8ee73b24e3b3ceef98a",
+      "independentSolves": [
+        {
+          "report": "measured-contrasts-report.json",
+          "reason": "Excess exactly at 70 coupled with a deficit just below it, appearing only after eligibility is known, suggests sorting across the cutoff. The groups may differ in prognosis independently of treatment.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        256
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Postrule loss of scores just below eligibility together with excess just above suggests deliberate sorting. The revised case tests invalidation of near-cutoff exchangeability rather than identifying the local treatment effect. The primary density-discontinuity methods paper supports the rationale."
+    },
+    {
+      "id": "q5680",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "2edb8a9dc8ae05023d0bae2036589c056ad2032bc0bf8a18e503b68f4f6a3d58",
+      "explanationDigest": "a05281283a9e756350b8d7c1d0f99d5af7ccfd69f991f35db03238e578b35e09",
+      "sourceChecksDigest": "e187251dfc169338fe0d8854ea228eb6ab10daa0a048e4b078c843ec14c5801c",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Withered crypts plus hemorrhagic hyalinized lamina propria favor ischemic injury in patient 1; eruptive neutrophilic and fibrinous exudates from individual crypts with preserved neighbors favor toxin-related pseudomembranous injury in patient 2.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        370
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The study comparing ischemic and toxin-associated pseudomembranes directly supports hyalinized hemorrhagic stroma with withered crypts in ischemia and focal eruptive lesions separated by better-preserved mucosa in toxin injury. Shared gross appearances and clinical risk factors cannot establish both causes."
+    },
+    {
+      "id": "q5681",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "fca388fdcb26aa269c4ee065b636e70b28572cf328027cf21fadb524f5beef4e",
+      "explanationDigest": "dac4d21b95dbd9520209f652d0774f94a7c637f7adcd6257967e23cfbb814eb2",
+      "sourceChecksDigest": "d406e3ec580f35854751d41eae6a1bcbc4a4454291228e7706536f156e0dbbc5",
+      "independentSolves": [
+        {
+          "report": "measured-contrasts-report.json",
+          "reason": "Increased hamstring flexion torque is (250−100) × 0.04 = 6 N·m. Holding net extension torque fixed requires another 6 N·m from quadriceps, or 6/0.03 = 200 N more force.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        459
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "At unchanged net torque, 150 additional newtons at the 0.04-m flexor arm requires 6 extra N·m at the extensor side. Division by 0.03 m yields 200 N more quadriceps force. Reviewed the final ordered force scale and the human coactivation paper."
+    },
+    {
+      "id": "q5682",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "fc7714dca464bf34665b22e3ff4b51bab001567635c9fc65ff4b584edf7d626c",
+      "explanationDigest": "13f8c71a7c51fb8309856ae306dc66d7d4c3b7d7c8418ce1ed360289436bd969",
+      "sourceChecksDigest": "58e80124b25c5a60660f6f482ec86a4f7769006caf925a8b9e75f5ab1da204ee",
+      "independentSolves": [
+        {
+          "report": "three-followups-report.json",
+          "reason": "An extreme isolated cortisol elevation restricted to the fingers-handled swab supports direct contamination by topical hydrocortisone. The simultaneously collected drool and cortisone remain normal.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        352
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Exogenous hydrocortisone transferred to the handled swab is measured as true cortisol by mass spectrometry without prior glandular conversion. The paired passive-drool sample and cortisone discriminate this from systemic variation or immunoassay cross-reactivity. The controlled collection study directly tests hand contamination. An increase in circulating binding globulin cannot generate a single handled-swab excess of unbound cortisol when simultaneous passive drool is normal."
+    },
+    {
+      "id": "q5683",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "f300595e29b80d78c54cc68136758dfc8b4ba9eb7d1550a92d54502c2c8c232f",
+      "explanationDigest": "eaeef9007f6ec4cf0b66baf8ce786900397541857f8398d0a7e52d3471bccff0",
+      "sourceChecksDigest": "eb2fcb43c5f555f8f95cb0a08b2025ee212aa37c4e37683aef71e259a30730be",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Rapid, regular vertical lip and jaw movements with sparing of the tongue during dopamine blockade are characteristic of rabbit syndrome. Tardive dyskinesia is usually less regular and commonly involves the tongue.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        591
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Fast regular vertical jaw and lip movement with relative tongue preservation following dopamine blockade supports rabbit syndrome, distinct from less regular buccolingual dyskinesia or sustained dystonia. The original clinical description and later case support the movement phenomenology."
+    },
+    {
+      "id": "q5684",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "f7b531fd8def256da73cd17d339bd09e96cc47f623eff6434b094662e779f383",
+      "explanationDigest": "ae659db9f4e8679d7ed0ac5f1f8102cd261d5bf0ad12f159fa4d6f3d23cbaf61",
+      "sourceChecksDigest": "bad7f9d4b230841ee96712efdf595539f7213a1ecac335fc9a792c2fc5fd951c",
+      "independentSolves": [
+        {
+          "report": "three-boundaries-report.json",
+          "reason": "Friction causes a strictly local wheal but exogenous histamine acts similarly on both sites. More histamine-releasing mast cells in the involved dermis, which stain for tryptase, explain the local Darier sign.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        414
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Reviewed the replacement controlled skin response. Matching direct histamine responses make generalized end-organ hypersensitivity unlikely, while local friction-induced whealing supports excess resident tryptase-positive mast cells. The pediatric clinical observation and mastocytosis guidance support this mechanism, distinct from the prior systemic flushing diagnosis."
+    },
+    {
+      "id": "q5685",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "698d825020855e562eb72e5513951c750f319d72d5cec53a93aa2d2a6d7b75fc",
+      "explanationDigest": "a1e96e7e1bb8e3c3d4626e45aba36964dac6085b5b71b35584da00d5a01ca171",
+      "sourceChecksDigest": "c8792cf9520bf2a63463040dce0d6ed1cef23d45913ca897f27b5e95878b89e3",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Similar rate control in both groups dissociates cardiac beta blockade from the hormone change. Lower T3 with higher reverse T3 and stable free T4 during higher-dose propranolol supports decreased peripheral outer-ring deiodination of T4.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        346
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The controlled propranolol/metoprolol comparison supports a reduction of T3 with increased reverse T3 despite similar peripheral symptom relief. Unchanged T4 and uptake make altered outer-ring deiodination more plausible than a thyroid synthesis, uptake or purely cardiac beta-receptor effect."
+    },
+    {
+      "id": "q5686",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "2aa49610af954cf08e910c238f187d80001c0cfef127d8e634373d7547a63080",
+      "explanationDigest": "b4ca26f98083856a7e0ec8635f79abe5181c2e83b218a112d5a0993492f5a45b",
+      "sourceChecksDigest": "1c744bf232a5daf2d9c90af16593c38b884cd42d60ce2a39b2a02fea15b40d4c",
+      "independentSolves": [
+        {
+          "report": "three-boundaries-report.json",
+          "reason": "The blood-filled cavity lies behind a mobile endocardial flap yet inside a continuous coat of ventricular muscle and intact epicardium. This is hemorrhagic dissection into infarcted myocardium rather than a mural clot, true aneurysm or pericardially contained rupture.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        313
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The mobile endocardium lies inside the collection while continuous myocardium and epicardium lie outside. Both imaging reports document this intramyocardial location and distinguish it from a luminal thrombus, true aneurysm and pericardially contained transmural rupture. Printed p313 provides the competing pseudoaneurysm anatomy."
+    },
+    {
+      "id": "q5687",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "a5f327c69a6470bc1382c5c0e9c953386fd725d0afe97eb7cb4a42c98f601dea",
+      "explanationDigest": "97cb7177a93e784f36c174b4815acca2bca6b5fef8db99aeb2b0eb436a6a6143",
+      "sourceChecksDigest": "b9c0659719518fb562501af9fc4b1b3b53c64dcfd0f898074a26b5cf86a91b17",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The authentic lateral film shows separate plantar and more cranial posterior calcaneal projections. The tender upper lesion is mineralized at the Achilles insertion; the plantar-fascial attachment lies at the inferior spur.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The authentic lateral film shows two lesions, one at the plantar origin and one higher at the posterior calcaneus. The examination selects the latter Achilles attachment. The teaching avoids assuming that either visible enthesophyte must be symptomatic and the imaging cohort supports the differential."
+    },
+    {
+      "id": "q5688",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "4e8b0ecd59ff10b09ea489234e0158033676a9807c7e65bf7158aafe0a112b21",
+      "explanationDigest": "c9742c12fc7bad060a0a65ccf5c0992f86fc30f0b6382b0da0bdc125800927f2",
+      "sourceChecksDigest": "9b974245e9527e3d17cc0de14dae994b067d1d9dbb5bad4e7d1c6aa53d4a984f",
+      "independentSolves": [
+        {
+          "report": "three-boundaries-report.json",
+          "reason": "Both hepatic branches communicate with the gallbladder above the block; below it the ampulla admits contrast into the pancreatic duct and a patent distal bile-duct segment. Only the common bile duct between the cystic duct junction and ampulla fits both studies.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        402
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The upper injection establishes communication among both hepatic systems and gallbladder. The distal injection opacifies the ampulla, pancreatic duct and distal biliary segment. The gap between these observations localizes narrowing to the common bile duct between cystic duct entry and ampulla. The human trauma series supports delayed presentation."
+    },
+    {
+      "id": "q5689",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "0d07ed430d6762e2c7fd33a74438d8d500f69e9166532c7c9ab62c69e81e5718",
+      "explanationDigest": "24fc827486d13de1896cd0872b35d4cea7b1d59008dfcc1198544ebd2832b795",
+      "sourceChecksDigest": "e1c13314437e68a185218bb560c9907bdee6396cafd399af585d16bf98c83185",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Inability to name a person does not establish loss of recognition. Acknowledge the son's distress and retain the communication board so the patient can take part and express her own response.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        529
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Naming and recognition are dissociable. Acknowledge the son's grief, preserve the patient's established response aid and invite her to participate without predicting whether she recognizes him. The clinical supported-conversation trial addresses this access and the alternatives incorrectly presume loss or delay communication."
+    },
+    {
+      "id": "q5690",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "2c8e14204f55e9c4e2930dfc5f08d423d14b3e5d6b7c12d1a18721485e3b46ec",
+      "explanationDigest": "a79246e75f0cf8f3a849429f9230ac57fc93459f1912916cd19461961042581a",
+      "sourceChecksDigest": "49abcb4620060a25a9047dafbe40aef105dd41c1a0831afea3384f0dba7b998b",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Immediate femoral-injection crossing at an atrial septal flap with matched right-side pressure implicates streaming of inferior caval inflow toward the septum by a persistent Eustachian valve. A pulmonary route or abnormal superior venous drainage does not account for the observed route.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        284
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Immediate femoral-injection contrast crosses a visible septal flap with matched pressure maneuvers. The human studies support preferential IVC streaming toward the septum by a Eustachian valve, distinct from an intrapulmonary pathway or a mere patent foramen ovale diagnosis."
+    },
+    {
+      "id": "q5691",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "e09e4781214c29c73953c1a12c305bb62ef7863d238f4e0994a934bade6d08c1",
+      "explanationDigest": "329d5cef39b501d2283c91a24df26a4d56d8818b3c1419ed23eed668841ef5b4",
+      "sourceChecksDigest": "d0791ac9b551ad0407b86e493f8bbc526a9ca543cea1a851518d7fa2e423e5a8",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Early thymectomy can restrict the repertoire of newly generated helper T cells, slowing priming against a novel protein antigen. Previously established immunologic memory can support a prompt booster response despite this constraint.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        96
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "After early thymectomy normal total immunoglobulins and a familiar booster response can coexist with delayed primary responses to a novel T-dependent antigen. The vaccine studies document differential responses, with reduced replenishment of naive helper specificities the best mechanism rather than a global loss of B cells or terminal complement."
+    },
+    {
+      "id": "q5692",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "9c33e514d36f39765909c5a4868ef082f46762c8aec04f37708931a5983a7de1",
+      "explanationDigest": "db46dda49d2d9608fc2e82e7eb0ab1389310721d5638a280ddaf7fcfb785b9c9",
+      "sourceChecksDigest": "6cd6785dc6d0b948020aaf8785d906a92e26ca70d1f7ba6773715b008628fe73",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Venous obstruction with persistent arterial perfusion raises pressure in the intestinal capillary bed upstream, favoring local filtration and edema. Red congestion and improvement when the narrowed venous outlet is released support this over generalized hypoalbuminemia or primary arterial obstruction.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        299
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Local enteric venous outflow obstruction with preserved arterial enhancement raises upstream capillary hydrostatic pressure and increases interstitial filtration. The post-bypass CT/surgery studies support the signs of venous narrowing and a twisted internal hernia; the systemic and oncotic alternatives do not explain regional congestion."
+    },
+    {
+      "id": "q5693",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "01e2914d356e06962c19b789ab10b48c144a906568be629d8f7f4e528e9063db",
+      "explanationDigest": "d2061aa1543e801673a005c31fe42d03ff31304f424af35e37b0c197e5fe6f3c",
+      "sourceChecksDigest": "c6dba3796bc16c69b369da75229760d4ffd2a51bb85dfb4bc19f8a5fb714adbd",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Temporally matched bilateral masseter bursts during scraping would identify rhythmic or tonic masticatory activity associated with sleep bruxism and tooth wear. Vocal, obstructive or epileptic recordings do not link the noise to grinding.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        507
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Facial muscle recordings synchronized with tooth-grinding sounds directly show sleep-related masticatory activity; tooth wear alone is nonspecific. The controlled polysomnographic study supports this over expiratory groaning, obstruction and EEG seizure discharges."
+    },
+    {
+      "id": "q5694",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "0d9ec3a8b6515208fd1e655016b996c9157d6ad398abbdb677159732efbfac5e",
+      "explanationDigest": "06b3bb76b975d009ec54e70891b798e2097555dbb3ae46eddb5fae2497616432",
+      "sourceChecksDigest": "3267836130a6338f4ed17069af11d8204b42842784f7c01193dd80955deb2615",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Jaw movement supplied by V3 rapidly elevates a congenitally ptotic lid innervated by III, without ocular movement. Trigemino-oculomotor synkinesis best explains jaw winking.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        519
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Jaw activity uses motor V3 and elevation of the eyelid uses CN III through the levator. Their synkinetic activation accounts for a congenital jaw-winking movement. The case series and cranial-nerve table distinguish levator from facial-mediated closure or brow movement."
+    },
+    {
+      "id": "q5695",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "82e0304a4261802b8f3e1df2b1f9c4644563280179397d179c73557a0263461d",
+      "explanationDigest": "4eb851bdfc6692d6f20dcee0dd4f0fe34c77061806caa26f4e88741a0f5eb2a9",
+      "sourceChecksDigest": "6a427cf0aedd4baa21736ca17a8ac0f77b88cf320ef9bd1f7ed35dc59b672226",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "A positive DAT establishes IgG attached to signal-bearing RBCs. Stable hemoglobin, normal reticulocytes and unchanged hemolysis markers show no present anemia or compensated destruction despite methyldopa-related seropositivity.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        243
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A positive direct antiglobulin test establishes coating of the patient's red cells. With stable Hb, reticulocytes and hemolysis markers, current accelerated destruction is unsupported. Methyldopa labeling explicitly distinguishes frequent isolated seropositivity from less frequent hemolytic anemia."
+    },
+    {
+      "id": "q5696",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "92d1f30627e90a04b873b26dd2108e9c282ee8a734a52eecfb5bcd5e85933e24",
+      "explanationDigest": "f44a3c64b8b5cee3448a7d8fe0ba87c6d1aee6f961fd4354f2f8c768f8acd916",
+      "sourceChecksDigest": "b4104538f453e0852c8320ee7759e9586e84816bb1ebcf62d1ff5c3f46c4e932",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Only the legume extract is heated. Restored fragmentation needs supplied active trypsin, which fits heat inactivation of an endogenous trypsin inhibitor rather than alteration of substrate or host activation/transport.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        380
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Only the legume extract was heated; the substrate and added active trypsin were identical and extract alone did not generate fragments. Greater activity after heating therefore supports heat inactivation of a protease inhibitor. The primary soy digestibility study supports this experiment."
+    },
+    {
+      "id": "q5697",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "f16b55f8ef00367e31006f6595b59a90065138f1334eaf8d69048cd162fb78f9",
+      "explanationDigest": "d70dec044003203b54739ec0c8115b8e6fcc964a66faf4e781e09496f1d624cc",
+      "sourceChecksDigest": "bf4539919f98474eeaf10bee35713544dcc8690d35eae7135c5da2266fb509eb",
+      "independentSolves": [
+        {
+          "report": "tissue-and-sample-report.json",
+          "reason": "The actual speculum image localizes the abnormal tissue to the cervix. Chlamydial infection of endocervical columnar cells is the only listed finding that accounts for cervicitis; the other choices affect vaginal squamous epithelium. The image alone does not identify the organism.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        644
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Reviewed the actual cervical acquisition. Focal cervical inflammation with relatively preserved vaginal walls supports an endocervical process. Intracellular chlamydial inclusions would fit the question's conditional finding; visualization alone cannot establish the pathogen. The biopsy study supports localization."
+    },
+    {
+      "id": "q5698",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "46d0cdebc16696c7ac79dfa9b5ea45845360d05e9dfe303a99f6d39715171ea2",
+      "explanationDigest": "df31fad532d0b41d233ea04744f04fc9c12be2a2c5f661d99ed36a8c09926fe2",
+      "sourceChecksDigest": "08b4a617dc39228191833cce81ee8ace65bf975bf101eeb33dff687eb3fb17f9",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The actual horizontal bars are 30 and 31 cm at one and two meters. For the same angle the physical diameter would double, so a 31-cm field is narrower than geometrically expected without establishing intent or a lesion locus.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The plotted diameter fails to grow with distance. An angular boundary would project twice as wide on doubling distance. The tangent-screen study supports considering a functional component without inferring intent or excluding simultaneous disease. The original figure and accessible alternative agree."
+    },
+    {
+      "id": "q5699",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "8ecf9221cd424981920a51b6f5f73540bf2e28c2059ce62ea490bca1929e6a97",
+      "explanationDigest": "e59be166551382b31aef28d0bf5048fef92d49fb3a04512a0cfdd152bc75cfaa",
+      "sourceChecksDigest": "1d08d8441185b174ee67e1543a693784bc594ccf7a28c080e4c03cf157e44943",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Saturation and selective D- versus L-glucose competition implicate a stereoselective carrier shared with D-glucose. Persisting initial uptake on sodium substitution excludes obligatory Na cotransport in this membrane preparation.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        67
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Saturation, stereoselective inhibition by D-glucose and retained uptake after sodium replacement support a facilitative hexose carrier for oxidized vitamin C. Both human placental membrane studies address uptake, distinct from transport of reduced ascorbate and from passive diffusion or nonspecific endocytosis."
+    },
+    {
+      "id": "q5700",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "8b206c36a5aaceb57e8df46c2489285cd7d7c2dda9bdf36cac57966e649815cb",
+      "explanationDigest": "75b4c55512ecb514f6172eba589f048c620370977062b7ccbd68682dea8b6d49",
+      "sourceChecksDigest": "adbdd70c987c7dc9603283a7db270f5a74bf0abfcfab4d2ee56dd707ff5eebd3",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "A blinded mixed set of original images and negative controls estimates actionability without diagnosis-aware hindsight. Site matching to subsequent cancer distinguishes a true previously overlooked lesion from unrelated recalls or new occult lesions.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A screen-negative interval cancer need not have been visible in retrospect. Blinded rereading mixed with unrelated negative screens and comparison to the eventual tumor site reduce outcome-informed reinterpretation. Both primary mammographic audit studies distinguish missed from true interval disease."
+    },
+    {
+      "id": "q5701",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "08c07b91c5722bc3b395386a9cf919edae98d163d0e7460305f09be65a4b5e58",
+      "explanationDigest": "ad6b5bae8b2eb22304c935c0772f1136c5cb69e74ad3c2cf165c0e8ce91a81f2",
+      "sourceChecksDigest": "023018b294c8d8aeff4b77efe1098bdd1017679938fd7d89645e0519dc824dd5",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "A bowel-derived conduit can secrete mucus and harbor polymicrobial flora even with a properly collected sample. Absence of systemic symptoms, renal change or obstruction supports colonization rather than pyelonephritis or collection-bag contamination.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "An ileal conduit retains intestinal epithelium that can produce mucus and host chronic bacteriuria. A properly collected specimen reduces external-bag contamination, but symptoms and upper-tract findings are needed to infer infection. The clinical colonization and longitudinal urinalysis studies support this distinction."
+    },
+    {
+      "id": "q5702",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1f53e12af0098997652725a6ce213b3a1497064f3c13d44d40f377a9b91960b8",
+      "explanationDigest": "ae800deea49668f59ce44c0aade70bd6a9b66246faef5b27fa641c210e25df18",
+      "sourceChecksDigest": "00e8accca009ba2467fac7490a9cbe6961a24f0e8e0d17895bfbdcc60cf9268c",
+      "independentSolves": [
+        {
+          "report": "tissue-and-sample-report.json",
+          "reason": "The second draw from the same location contains fewer marrow particles and erythroid precursors and looks like the blast-negative peripheral specimen. Blood admixture can dilute the abnormal population below detection.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A later aspirate loses marrow particles and erythroid precursors while approaching the contemporaneous blood differential, with no circulating blasts. The short same-site interval and comparable viability favor progressive hemodilution rather than biological clearance, antigen loss or sample-specific cell death. The MRD sampling study supports it."
+    },
+    {
+      "id": "q5703",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "22a3c4e694fcc9d92e121ece2ae0294f9efe8d4038dcdcad5adfcb4e5c933166",
+      "explanationDigest": "3fd49f4bb0db7f37cbdcb9a6357a7525ad4d330be8db73c17129dd96fe5b9739",
+      "sourceChecksDigest": "333f714233338eb3829bdd128bb07e8a429530c7388d092a45f20d014fbcd154",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "A mother lacking the target can form allo-IgG to the fetal/paternal podocyte antigen. Matching maternal, cord and deposit specificity with subsequent infant antibody decay fits placental transfer and in-situ binding rather than primary structural nephropathy or infant IgM.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        612
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Maternal lack of a fetal podocyte antigen can induce alloantibody that crosses as IgG. Matching specificity in mother, cord and neonatal deposits, then decline after birth, aligns with the original human anti-neutral endopeptidase report. Maternal IgM, a purely structural defect or a new neonatal response do not fit."
+    }
+  ]
+}
