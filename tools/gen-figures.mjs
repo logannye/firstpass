@@ -10742,6 +10742,51 @@ function build4099() {
   return '<svg viewBox="0 0 655 324" xmlns="http://www.w3.org/2000/svg"><rect width="655" height="324" fill="white"/><g font-family="Arial,sans-serif" fill="#151515"><text x="330" y="23" text-anchor="middle" font-size="16">Range in which moving target is detected</text><path d="M370 35V249" stroke="#999" stroke-dasharray="4 5"/>' + lines + '<path d="M125 250H615" stroke="#222"/>' + ticks + '<text x="370" y="296" text-anchor="middle" font-size="14">Degrees from fixation</text><text x="125" y="315" font-size="13">Patient’s left</text><text x="615" y="315" font-size="13" text-anchor="end">Patient’s right</text></g></svg>';
 }
 
+function fiberLength4118() {
+  const left = 85,
+    right = 620,
+    top = 75,
+    bottom = 325;
+  const x = length => left + (length - 24) * (right - left) / 44;
+  const y = force => bottom - force * (bottom - top) / 100;
+  const text = (cx, cy, value, anchor = "middle") => '<text x="' + cx + '" y="' + cy + '" text-anchor="' + anchor + '">' + value + '</text>';
+  let axes = '';
+  for (const force of [0, 25, 50, 75, 100]) {
+    axes += '<path d="M' + left + ' ' + y(force) + 'H' + right + '" stroke="#d5d5d5"/>' + text(left - 10, y(force) + 5, force, 'end');
+  }
+  for (const length of [24, 32, 40, 48, 56, 64]) {
+    axes += '<path d="M' + x(length) + ' ' + bottom + 'v5" stroke="#333"/>' + text(x(length), bottom + 24, length);
+  }
+  function curve(optimum, dash) {
+    const points = [];
+    for (let length = 24; length <= 68; length += 0.5) {
+      const delta = (length / optimum - 1) / 0.43;
+      const force = 100 * (1 - delta * delta);
+      if (force >= 0) points.push(x(length).toFixed(1) + ',' + y(force).toFixed(1));
+    }
+    return '<polyline points="' + points.join(' ') + '" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="' + dash + '"/>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 405" role="img"><rect width="670" height="405" fill="white"/><g fill="#222" font-family="Arial,sans-serif" font-size="17">' + axes + '<path d="M85 75V325H620" stroke="#222" stroke-width="2" fill="none"/>' + curve(40, 'none') + curve(50, '9 6') + '<path d="M135 31h36 M342 31h36" stroke="#222" stroke-width="3" fill="none"/><path d="M342 31h36" stroke="white" stroke-width="4"/><path d="M342 31h36" stroke="#222" stroke-width="3" stroke-dasharray="9 6"/>' + text(178, 37, 'Control', 'start') + text(385, 37, 'Lengthened position', 'start') + text(355, 385, 'Fiber length (mm)') + '<text transform="translate(25 200) rotate(-90)" text-anchor="middle">Force (% of control maximum)</text></g></svg>';
+}
+
+function build4136() {
+  const baseline = 218;
+  const scale = 56;
+  const ticks = [0, 1, 2, 3].map(value => {
+    const y = baseline - value * scale;
+    return '<path d="M75 ' + y + 'H520" stroke="#cfcfcf"/><text x="65" y="' + (y + 5) + '" text-anchor="end">' + value + '</text>';
+  }).join('');
+  const bars = [[142, 0.8, '#fff'], [204, 2.8, '#333'], [348, 1.4, '#fff'], [410, 2.8, '#333']].map(([x, value, fill]) => {
+    const height = scale * value;
+    return '<rect x="' + x + '" y="' + (baseline - height) + '" width="43" height="' + height + '" fill="' + fill + '" stroke="#222" stroke-width="2"/><text x="' + (x + 21.5) + '" y="' + (baseline - height - 8) + '" text-anchor="middle">' + value.toFixed(1) + '</text>';
+  }).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 555 265"><rect width="555" height="265" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#171717"><rect x="130" y="6" width="14" height="14" fill="#fff" stroke="#222" stroke-width="2"/><text x="151" y="18">At rest</text><rect x="251" y="6" width="14" height="14" fill="#333"/><text x="273" y="18">Maximal vasodilation</text>' + ticks + '<path d="M75 40V218H520" fill="none" stroke="#222" stroke-width="2"/>' + bars + '<text x="194" y="245" text-anchor="middle">Visit 1</text><text x="400" y="245" text-anchor="middle">Visit 2</text><text transform="translate(25 137) rotate(-90)" text-anchor="middle">Myocardial flow (mL/min/g)</text></g></svg>';
+}
+
+function mitral4138() {
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 390" role="img"><rect width="570" height="390" fill="white"/><g stroke="#292929" stroke-linejoin="round" stroke-linecap="round"><path d="M122 145 C74 93 134 35 232 36 C321 29 391 66 386 145" fill="#f5f5f5" stroke-width="5"/><path d="M121 145 C102 190 102 236 145 289 Q217 381 284 350 C336 330 381 230 387 145" fill="#fafafa" stroke-width="6"/><path d="M122 145 Q166 153 219 211 Q162 174 121 156 Z M387 145 Q344 154 272 209 Q350 174 388 154 Z" fill="#9a9a9a" stroke-width="3"/><path d="M219 211 L232 272 M191 185 L228 270 M161 171 L224 271 M272 209 L237 271 M304 187 L241 272 M348 170 L244 273" stroke-width="2.6" fill="none"/><path d="M176 322 Q205 303 217 280 Q232 251 244 272 Q253 291 249 309 L251 353 Q207 351 176 322 Z" fill="#a6a6a6" stroke-width="3"/><path d="M377 100 H424 M365 230 H423" fill="none" stroke-width="1.6"/></g><g font-family="Arial,sans-serif" fill="#222" font-size="17"><text x="430" y="106">Left atrium</text><text x="430" y="235">Left ventricle</text></g></svg>`;
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11148,6 +11193,9 @@ export const FIGURES = {
   'q3911-portal-profiles.svg': portalInsulinProfiles,
   'q4053-recovery.svg': recovery4053,
   'q4099-horizontal-limits.svg': build4099,
+  'q4118-fiber-force.svg': fiberLength4118,
+  'q4136-perfusion-visits.svg': build4136,
+  'q4138-valve.svg': mitral4138,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

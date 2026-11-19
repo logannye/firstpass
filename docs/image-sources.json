@@ -2908,6 +2908,23 @@
       "width": 980,
       "height": 961,
       "bytes": 141814
+    },
+    {
+      "file": "img/q4113-hepatic-section.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Trichrome stain of chronic alcoholic cirrhosis.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Trichrome_stain_of_chronic_alcoholic_cirrhosis.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "8432bef5c21a5d3ec6e084c01a0a3a2543c75d8dc2b16ab03aa6cf45d68b0d22",
+      "originalSha256": "0968c2d4919eb6f58821453a59be54ab7e5407704f60082a88040142adff9f21",
+      "width": 980,
+      "height": 733,
+      "bytes": 270641
     }
   ]
 }
