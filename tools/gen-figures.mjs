@@ -11448,6 +11448,38 @@ function build5246() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 230"><rect width="450" height="230" fill="white"/><g font-family="Arial,sans-serif" fill="#222" font-size="13"><path d="M73 33v137h327" fill="none" stroke="#222"/>' + [0, 25, 50, 75, 100].map(v => '<path d="M73 ' + y(v) + 'h-5" stroke="#222"/><text x="61" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>').join('') + [0, 1, 2, 3, 4, 5].map(i => '<path d="M' + x(i) + ' 170v5" stroke="#222"/><text x="' + x(i) + '" y="191" text-anchor="middle">' + i + '</text>').join('') + '<text x="225" y="17" text-anchor="middle">Washout of initially marked blood</text><text x="241" y="215" text-anchor="middle">Cardiac cycles after marking</text><text transform="translate(18,106) rotate(-90)" text-anchor="middle">Fraction remaining (%)</text>' + line([100, 80, 66, 53, 45, 39], false) + line([100, 28, 9, 3, 1, 0], true) + '<text x="361" y="105">Region P</text><text x="340" y="154">Region Q</text></g></svg>';
 }
 
+function tracerRecovery5268() {
+  const bars = [[85, 3, 'Glycerol', 'to glucose'], [202, 5, 'Glycerol', 'to TG backbone'], [321, 94, 'Alanine', 'to glucose']];
+  const y = v => 210 - 1.55 * v;
+  const ticks = [0, 25, 50, 75, 100].map(v => '<path d="M51 ' + y(v) + 'h6" stroke="#222"/><text x="45" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>').join('');
+  const series = bars.map(([x, v, a, b]) => '<rect x="' + x + '" y="' + y(v) + '" width="43" height="' + (210 - y(v)) + '" fill="#555"/><text x="' + (x + 21) + '" y="232" text-anchor="middle">' + a + '</text><text x="' + (x + 21) + '" y="250" text-anchor="middle">' + b + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 413 270"><rect width="413" height="270" fill="white"/><g font-family="Arial,sans-serif" font-size="14"><path d="M57 34V210H393" stroke="#222" fill="none"/>' + ticks + series + '<text transform="translate(15 134) rotate(-90)" text-anchor="middle">Label recovery (% of control)</text></g></svg>\n';
+}
+
+function macrophageUptake5278() {
+  const bars = [[200, 52], [252, 50], [420, 13], [472, 12]];
+  const baseline = 248;
+  const marks = [];
+  const labels = [];
+  for (const tick of [0, 10, 20, 30, 40, 50, 60]) {
+    const y = baseline - 3.1 * tick;
+    marks.push('<path d="M94 ' + y + 'h6" stroke="#222"/>');
+    labels.push('<text x="86" y="' + (y + 5) + '" text-anchor="end">' + tick + '</text>');
+  }
+  bars.forEach(([x, value], index) => {
+    const height = value * 3.1;
+    marks.push('<rect x="' + x + '" y="' + (baseline - height) + '" width="40" height="' + height + '" fill="' + (index % 2 ? 'white' : '#454545') + '" stroke="#181818" stroke-width="1.8"/>');
+  });
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 320"><rect width="620" height="320" fill="white"/><path d="M100 46V248H565" fill="none" stroke="#222" stroke-width="2"/>' + marks.join('') + '<rect x="112" y="14" width="16" height="14" fill="#454545"/><rect x="343" y="14" width="16" height="14" fill="white" stroke="#222"/><g font-family="Arial,sans-serif" font-size="16" fill="#191919"><text x="135" y="27">Healthy macrophages</text><text x="367" y="27">Patient macrophages</text>' + labels.join('') + '<text x="246" y="277" text-anchor="middle">Healthy serum</text><text x="466" y="277" text-anchor="middle">Patient serum</text><text transform="translate(30,150) rotate(-90)" text-anchor="middle">Macrophages ingesting</text><text transform="translate(52,150) rotate(-90)" text-anchor="middle">apoptotic cells (%)</text></g></svg>\n';
+}
+
+function build5293() {
+  const x = [102, 230, 358],
+    y = v => 171 - (v - 18) * 6.5;
+  const curve = (values, dashed) => '<polyline fill="none" stroke="#222" stroke-width="2.4" ' + (dashed ? 'stroke-dasharray="6 4"' : '') + ' points="' + values.map((v, i) => x[i] + ',' + y(v)).join(' ') + '"/>' + values.map((v, i) => '<circle cx="' + x[i] + '" cy="' + y(v) + '" r="3.3" fill="' + (dashed ? 'white' : '#222') + '" stroke="#222"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455 245"><rect width="455" height="245" fill="white"/><g font-family="Arial,sans-serif" fill="#222" font-size="13"><text x="231" y="19" text-anchor="middle">Pulmonary artery systolic pressure during matched hypoxia</text><path d="M69 33v138h322" fill="none" stroke="#222"/>' + [20, 25, 30, 35, 40].map(v => '<path d="M69 ' + y(v) + 'h-4" stroke="#222"/><text x="59" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>').join('') + x.map((xi, i) => '<text x="' + xi + '" y="194" text-anchor="middle">' + ['Room air', '2 hours', '4 hours'][i] + '</text>').join('') + '<text x="228" y="225" text-anchor="middle">Time during hypoxic exposure</text><text transform="translate(19 99) rotate(-90)" text-anchor="middle">Pressure (mm Hg)</text>' + curve([24, 31, 37], false) + curve([24, 27, 29], true) + '<text x="341" y="39">Visit A</text><text x="345" y="117">Visit B</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11903,6 +11935,9 @@ export const FIGURES = {
   'q5220-pressure.svg': diaphragmPressure5220,
   'q5228-thyroid.svg': thyroidBioassay5228,
   'q5246-washout.svg': build5246,
+  'q5268-tracers.svg': tracerRecovery5268,
+  'q5278-uptake.svg': macrophageUptake5278,
+  'q5293-pressure.svg': build5293,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

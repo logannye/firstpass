@@ -41918,5 +41918,325 @@
   "diagnosis": "Exercise-dependent absorption of subcutaneous mealtime insulin",
   "concept": "Use injection-site tracer disappearance and plasma insulin timing to attribute exercise-related hypoglycemia to a local change in drug delivery.",
   "asks": "diagnose the source of unexpectedly early insulin action"
+ },
+ {
+  "id": "q5264",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "A new leukemia arising in donor-derived hematopoietic cells",
+  "concept": "Compare the genotype of purified blasts with donor and recipient references to determine the origin of a posttransplant leukemia.",
+  "asks": "identify the cellular origin of a second marrow malignancy"
+ },
+ {
+  "id": "q5265",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rapid loss of beta-cell function during immune checkpoint blockade",
+  "concept": "Use the timescale of hyperglycemia and a convalescent C-peptide measurement to separate acquired insulinopenia from transient insulin resistance.",
+  "asks": "identify a lasting endocrine effect of immunotherapy"
+ },
+ {
+  "id": "q5266",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Independent endothelial second hits in familial cerebral cavernous malformations",
+  "concept": "Distinguish independently acquired somatic changes in a susceptible vascular lineage from a single inherited or disseminating clone.",
+  "asks": "interpret lesion-specific genetic findings"
+ },
+ {
+  "id": "q5267",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Proteinase-3 antibody positivity during Bartonella endocarditis",
+  "concept": "Interpret ANCA in a patient with infection-associated glomerular injury and distinguish it from proof of primary vasculitis.",
+  "asks": "interpret a positive autoantibody in sustained infection"
+ },
+ {
+  "id": "q5268",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective loss of glycerol entry into hepatic glucose and triglyceride synthesis",
+  "concept": "Use substrate-specific tracer results to localize a shared block in nutritional glycerol utilization.",
+  "asks": "localize a hepatic metabolic block from tracer fate"
+ },
+ {
+  "id": "q5269",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "A secretin response during profound hypochlorhydria",
+  "concept": "Use gastric acidity to determine whether marked gastrin secretion is appropriate even when a provocative test is positive.",
+  "asks": "interpret gastrin secretion in context"
+ },
+ {
+  "id": "q5270",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of fetal lung fluid egress in congenital high airway obstruction",
+  "concept": "Relate bilateral fetal lung expansion and venous compression to the level of a congenital airway obstruction.",
+  "asks": "explain an abnormal fetal lung volume"
+ },
+ {
+  "id": "q5271",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hypocalcemia during remineralization of phosphate-depleted bone",
+  "concept": "Use urinary calcium and net mineral retention to distinguish skeletal uptake from renal calcium loss after phosphorus supply is restored.",
+  "asks": "localize calcium movement during nutritional rehabilitation"
+ },
+ {
+  "id": "q5272",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Escalating uncertainty about an irreplaceable specimen's identity",
+  "concept": "Preserve an irreplaceable specimen while promptly informing the responsible clinicians that identity has not been established.",
+  "asks": "respond to a specimen identification error"
+ },
+ {
+  "id": "q5273",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Limited protection from late diphtheria antitoxin",
+  "concept": "Distinguish eradication of respiratory bacteria from the time-dependent effect of an antibody on circulating toxin.",
+  "asks": "explain delayed organ injury after improvement in a respiratory infection"
+ },
+ {
+  "id": "q5274",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Birth-cohort coverage of newborn blood spot screening",
+  "concept": "Choose unique eligible infants with timely valid results when some infants have repeat specimens and some samples never yield a result.",
+  "asks": "calculate effective screening coverage"
+ },
+ {
+  "id": "q5275",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Apparent neonatal CMV positivity immediately after a milk feed",
+  "concept": "Interpret transient oral detection of CMV after breast milk exposure with serial negative early urine PCR and a negative prefeed oral specimen.",
+  "asks": "interpret discordant neonatal viral test results"
+ },
+ {
+  "id": "q5276",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Myocardial sleeves at pulmonary venous ostia",
+  "concept": "Use the tissue at the junction between a pulmonary vein and left atrium to explain an independent ectopic source after electrical isolation.",
+  "asks": "identify the tissue generating a local cardiac potential"
+ },
+ {
+  "id": "q5277",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chronotropic incompetence limiting cardiac output during exertion",
+  "concept": "Interpret differences in peak atrial rate and stroke volume with stable one-to-one conduction during adequate effort.",
+  "asks": "localize the component limiting the cardiac output response"
+ },
+ {
+  "id": "q5278",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "C1q and clearance of apoptotic cells in familial lupus",
+  "concept": "Use crossover of serum and macrophages to identify a soluble clearance defect that permits persistence of nuclear autoantigens.",
+  "asks": "interpret the distribution of impaired phagocytosis"
+ },
+ {
+  "id": "q5279",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Metabolizable anion in an oral rehydration solution",
+  "concept": "Compare sodium and fluid replacement with alkali delivery by an ingested organic anion after enteric bicarbonate loss.",
+  "asks": "identify the component that supplies a base equivalent"
+ },
+ {
+  "id": "q5280",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mid-esophageal traction diverticulum adjacent to healed mediastinal disease",
+  "concept": "Use location, shape and tethering to distinguish an externally drawn full-thickness outpouching from a pressure-induced pseudodiverticulum.",
+  "asks": "classify a focal esophageal abnormality"
+ },
+ {
+  "id": "q5281",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed extensor pollicis longus rupture after distal radius fracture",
+  "concept": "Use selective loss of thumb interphalangeal extension to identify the tendon crossing the third dorsal compartment after a healed wrist fracture.",
+  "asks": "localize the injured structure"
+ },
+ {
+  "id": "q5282",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sudden sleep episodes during dopamine agonist therapy",
+  "concept": "Identify a medication-associated sleep episode despite preserved postural tone and absence of a preceding urge to move.",
+  "asks": "identify the drug effect causing episodic unresponsiveness"
+ },
+ {
+  "id": "q5283",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Organized bacterial abscess after lactational mastitis",
+  "concept": "Use local evolution of a persistent mass and its aspirate to discriminate a suppurative collection from persistent diffuse breast inflammation and sterile milk retention.",
+  "asks": "diagnose a focal complication of breast infection"
+ },
+ {
+  "id": "q5284",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Method-dependent elevation of point-of-care INR in a patient with lupus anticoagulant",
+  "concept": "Use a chromogenic factor assay and simultaneous venous testing to distinguish assay interference from unexpectedly high anticoagulant effect.",
+  "asks": "interpret discrepant warfarin monitoring results"
+ },
+ {
+  "id": "q5285",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ciprofloxacin increases tizanidine exposure during urinary infection treatment",
+  "concept": "Localize a time-linked interaction to reduced presystemic metabolism using unchanged renal function and the response to the patient's usual muscle relaxant.",
+  "asks": "predict the pharmacokinetic effect of an antimicrobial"
+ },
+ {
+  "id": "q5286",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pendred syndrome presenting with congenital hearing impairment and goiter",
+  "concept": "Integrate inner-ear anatomy and a thyroid iodide organification defect to distinguish syndromic inherited hearing loss from isolated sensorineural disease.",
+  "asks": "diagnose a syndromic hearing disorder"
+ },
+ {
+  "id": "q5287",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transient hypogammaglobulinemia of infancy established at follow-up",
+  "concept": "Use untreated recovery of age-adjusted IgG and preserved B-cell and vaccine responses to distinguish a temporary maturation delay from a persistent primary antibody deficiency.",
+  "asks": "diagnose a childhood immune disorder retrospectively"
+ },
+ {
+  "id": "q5288",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Different weights for patients and clinics in a network performance measure",
+  "concept": "Distinguish the probability for a randomly chosen eligible patient from the mean completion rate of a randomly chosen clinic when clinic sizes differ.",
+  "asks": "choose a performance measure for a specified population"
+ },
+ {
+  "id": "q5289",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Restoring interpreter role boundaries when a patient requests treatment advice from the interpreter",
+  "concept": "Address a personally endorsed treatment recommendation transparently while ensuring that the patient's underlying decision concerns receive clinical attention.",
+  "asks": "respond to an interpreter offering treatment advice"
+ },
+ {
+  "id": "q5290",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Exploring conflicted feelings about a deceased-donor transplant",
+  "concept": "Respond to a recipient's statement without assuming what she believes, disclosing donor information or making emotional resolution a condition of care.",
+  "asks": "respond to distress after transplant"
+ },
+ {
+  "id": "q5291",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovery of pancreatic enzyme output during rehabilitation from severe childhood malnutrition",
+  "concept": "Distinguish the source of an early weight change from the cellular source of recovery in directly stimulated pancreatic enzyme output.",
+  "asks": "interpret physical and exocrine changes during nutritional treatment"
+ },
+ {
+  "id": "q5292",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antisynthetase syndrome with arthritis and lung-predominant disease",
+  "concept": "Recognize nonerosive arthritis and interstitial lung disease with characteristic digital skin changes as a clue to an aminoacyl-tRNA synthetase autoantibody despite little clinical weakness.",
+  "asks": "identify an immune target shared by joint and pulmonary manifestations"
+ },
+ {
+  "id": "q5293",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute iron availability and the pulmonary vascular response to sustained hypoxia",
+  "concept": "Use matched oxygen tensions and stable hemoglobin and flow to distinguish altered hypoxic pulmonary vasoconstriction from altered oxygen-carrying capacity.",
+  "asks": "interpret pressure responses to hypoxia at two levels of iron availability"
+ },
+ {
+  "id": "q5294",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Developmental Müllerian aplasia with ovarian androgen excess",
+  "concept": "Discriminate loss of ovarian WNT4 signaling from isolated Müllerian agenesis and adrenal androgen excess using paired developmental and endocrine findings.",
+  "asks": "select the unifying developmental defect"
+ },
+ {
+  "id": "q5295",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "BK polyomavirus-associated ureteral stenosis of a renal allograft",
+  "concept": "Distinguish obstructive loss of graft function from parenchymal BK nephropathy when virologic evidence is present in both scenarios.",
+  "asks": "localize the lesion causing renal dysfunction"
+ },
+ {
+  "id": "q5296",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reduced myocardial mass during chronic nutritional restriction",
+  "concept": "Distinguish loss of myocardial mass with reduced metabolic demand from high-output deficiency states in a malnourished adolescent.",
+  "asks": "interpret serial structural and hemodynamic changes"
+ },
+ {
+  "id": "q5297",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional digital arterial spasm during a color change of the hands",
+  "concept": "Use the clinical photograph to distinguish the perfusion of a pale finger from a spared digit during a reversible episode.",
+  "asks": "predict paired changes in fingertip perfusion"
+ },
+ {
+  "id": "q5298",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lower prolactin during adjunctive partial D2 agonism",
+  "concept": "Infer how replacing some antagonist occupancy with a lower-efficacy agonist changes dopaminergic signaling in lactotrophs.",
+  "asks": "predict the receptor effect at the anterior pituitary"
+ },
+ {
+  "id": "q5299",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Silicone-associated foreign-body lymphadenopathy",
+  "concept": "Use nodal architecture, cell lineage and the distribution of abnormal nodes to distinguish lymphatic migration of implant material from a malignant process.",
+  "asks": "identify the process linking a breast implant with axillary lymphadenopathy"
+ },
+ {
+  "id": "q5300",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Incomplete atypical femoral fracture after prolonged antiresorptive exposure",
+  "concept": "Identify a shaft stress lesion by its cortex of origin and transverse orientation after prodromal thigh pain.",
+  "asks": "diagnose a cause of atraumatic thigh pain"
+ },
+ {
+  "id": "q5301",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ascorbate-dependent hydroxylation in catecholamine synthesis",
+  "concept": "Use a labeled precursor to identify an ascorbate-dependent step downstream of dopamine synthesis and upstream of norepinephrine storage.",
+  "asks": "localize a nutrient-dependent catecholamine reaction"
+ },
+ {
+  "id": "q5302",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different sources of the two sugar units of human milk lactose",
+  "concept": "Use within-molecule enrichment after maternal glucose labeling to distinguish unequal contributions of intact circulating glucose to the two hexose pools.",
+  "asks": "interpret carbon tracing in lactating mammary tissue"
+ },
+ {
+  "id": "q5303",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Unresponsive annular eruption treated with topical nystatin",
+  "concept": "Use the distribution of scale to distinguish failure of an agent directed at cutaneous Candida from inadequate delivery to deeper tissues.",
+  "asks": "explain why a correctly applied topical antifungal failed"
  }
 ]
