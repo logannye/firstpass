@@ -1,0 +1,258 @@
+{
+  "range": [
+    4467,
+    4506
+  ],
+  "reviewedRevision": "252996f12eb0554d51233fe699ced909409fe650",
+  "reviewedAt": "2026-11-19T08:41:03Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "a56c4c66f86ffeab4bb0187f3d1211ff9c3ab892f7f48be2d522618cf0dc90ce",
+  "sourceChecks": {
+    "total": 240,
+    "printedFirstAidPage": 155,
+    "caseOrSupplementalSource": 85
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 76,
+    "quartiles": [
+      104,
+      116,
+      127
+    ],
+    "maximum": 138,
+    "optionMedian": 7.0,
+    "choices": {
+      "5": 32,
+      "4": 4,
+      "6": 4
+    },
+    "figures": 3,
+    "tables": 5,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 25,
+      "patient-care-diagnosis": 10,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "respiratory-renal": 4,
+      "behavioral-nervous": 6,
+      "reproductive-endocrine": 6,
+      "gastrointestinal": 3,
+      "multisystem": 5,
+      "blood-immune": 4,
+      "cardiovascular": 3,
+      "biostat-epi": 2,
+      "social-sciences": 3,
+      "msk-skin": 4
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q4467",
+      "selected": "B",
+      "reason": "Delayed renal deterioration and a giant-cell response around arterial clefts after aortic manipulation suggest cholesterol emboli. Frozen tissue preserves birefringent crystals, whereas lipid extraction leaves empty slits."
+    },
+    {
+      "id": "q4468",
+      "selected": "D",
+      "reason": "A displaced light reflex with no refixation indicates pseudostrabismus. Temporal macular dragging in retinopathy of prematurity increases the positive angle between the visual and pupillary axes and can mimic exotropia."
+    },
+    {
+      "id": "q4469",
+      "selected": "E",
+      "reason": "A low-positive HSV-2 enzyme immunoassay can remain falsely positive on a second sample run on the same platform. A type-specific independent Western blot provides orthogonal confirmation. An IgM or HSV-1 result does not confirm HSV-2 IgG."
+    },
+    {
+      "id": "q4470",
+      "selected": "D",
+      "reason": "Hepatopetal flow downstream of the splenic and mesenteric venous confluence identifies portal venous blood. The main portal vein can take an anomalous preduodenal course and compress the duodenum."
+    },
+    {
+      "id": "q4471",
+      "selected": "D",
+      "reason": "The soup contributes 18 × 1.5 = 27 g carbohydrate and the crackers contribute 9 × 2 = 18 g. Sugars are already included. The total 45 g divided by 12 g per unit is exactly 3.75 units, which the specified pump can deliver."
+    },
+    {
+      "id": "q4472",
+      "selected": "A",
+      "reason": "The common drink volume exceeds prior loss by 0.30 L. Subtracting each measured urine output yields −0.35 L and +0.05 L, respectively, relative to preexercise."
+    },
+    {
+      "id": "q4473",
+      "selected": "D",
+      "reason": "Clear urine, stable cell-free hemoglobin and uptake by splenic and hepatic macrophages support extravascular clearance of older autologous cells. Heme breakdown raises indirect bilirubin and rapid iron release increases transferrin saturation."
+    },
+    {
+      "id": "q4474",
+      "selected": "A",
+      "reason": "The original pylorus remains patent but a new tract now connects the previously ulcerated antrum to the duodenal bulb. The earlier single pylorus helps distinguish an acquired ulcer fistula from a congenital opening."
+    },
+    {
+      "id": "q4475",
+      "selected": "C",
+      "reason": "The implanted thymic epithelium comes from the donor. With no marrow graft, recipient progenitors populate the graft and undergo T-cell maturation, consistent with the diverse naive population."
+    },
+    {
+      "id": "q4476",
+      "selected": "C",
+      "reason": "On the actual micrograph the clump contains many narrow dark-purple branching filaments. The second lesion has refractile clubs without demonstrable internal organisms on serial sections; it favors a noninfectious radiate granule."
+    },
+    {
+      "id": "q4477",
+      "selected": "B",
+      "reason": "Within-person increases in food preoccupation during restriction that recede with recovery, without a drive for thinness or prior rituals, support an energy-deficit state effect."
+    },
+    {
+      "id": "q4478",
+      "selected": "D",
+      "reason": "New hypoproliferative anemia, mitochondrial iron accumulation in erythroblasts, several weeks of linezolid, and recovery on withdrawal support reversible drug-induced sideroblastic anemia."
+    },
+    {
+      "id": "q4479",
+      "selected": "B",
+      "reason": "Red cell volume flow is 40 nL/min in the parent. Branch A receives 4 in a total flow of 20, or 20%; B receives the remaining 36 in a total flow of 80, or 45%."
+    },
+    {
+      "id": "q4480",
+      "selected": "C",
+      "reason": "Donor atrial impulses regularly conduct at 96 per minute. The uncoupled slower atrial signals are compatible with residual electrically isolated recipient atrium after a biatrial transplant."
+    },
+    {
+      "id": "q4481",
+      "selected": "C",
+      "reason": "The two standards demonstrate a fixed positive offset of 0.8 mg/dL at the same drug concentration. Adding that offset to both samples preserves the absolute difference (3.8−1.8 = 2.0), but reduces the fold change from 3.0/1.0 = 3 to 3.8/1.8 ≈ 2.11."
+    },
+    {
+      "id": "q4482",
+      "selected": "D",
+      "reason": "A thoracic structure that enhances peripherally and excretes contrast into a branching collecting system and descending ureter, with an empty ipsilateral renal fossa, is an intrathoracic kidney."
+    },
+    {
+      "id": "q4483",
+      "selected": "C",
+      "reason": "The left mass displaces the midbrain rightward, compressing the right cerebral peduncle against the tentorial edge. Its corticospinal fibers have not crossed, explaining left-sided pyramidal weakness."
+    },
+    {
+      "id": "q4484",
+      "selected": "C",
+      "reason": "Thirty positives originally diseased plus six upgrades minus two downgrades equals 34 true positives among 50 positive index tests. PPV is 68%; reassignment of negative tests cannot affect this denominator."
+    },
+    {
+      "id": "q4485",
+      "selected": "D",
+      "reason": "The patient has not identified which cost of relying on others matters most. A neutral reflection and open question clarify her own priorities before selecting a caregiver or service."
+    },
+    {
+      "id": "q4486",
+      "selected": "D",
+      "reason": "Acute urinary retention with saddle symptoms and inflammatory cauda equina enhancement after genital ulcers, lymphocytic CSF and no compression support herpes-associated lumbosacral radiculitis."
+    },
+    {
+      "id": "q4487",
+      "selected": "E",
+      "reason": "At most five events overlap and at least zero do, so 7 to 12 of the 100 observed patients had one or both outcomes. Both limits are below the stated threshold, while the observation cannot guarantee her individual risk."
+    },
+    {
+      "id": "q4488",
+      "selected": "A",
+      "reason": "Subtract S from R to remove the shared full-length signal: 60 units initially and 170 later, an increase of 110 units in material detectable without an intact amino terminus."
+    },
+    {
+      "id": "q4489",
+      "selected": "C",
+      "reason": "At equal flow, resistance is proportional to pelvic minus bladder pressure. The gradients are 10 for M and 24 cm H₂O for N, making N the higher-resistance pathway."
+    },
+    {
+      "id": "q4490",
+      "selected": "A",
+      "reason": "With identical rates of entry into the duodenum, different gastric emptying rates are bypassed, so the excess early peak should largely disappear. Comparing performance at the same stable blood concentration separately removes the difference in exposure; if underlying susceptibility is unchanged, the extra inhibition errors should also largely disappear."
+    },
+    {
+      "id": "q4491",
+      "selected": "B",
+      "reason": "She asks to preserve her account alongside the disputed note after a denied amendment, not to change the accurately recorded refusal. A linked written statement of disagreement meets that request."
+    },
+    {
+      "id": "q4492",
+      "selected": "E",
+      "reason": "Ipsilateral seminal-vesicle cyst, ejaculatory-duct obstruction and absent kidney comprise Zinner syndrome and can reflect a shared mesonephric duct developmental abnormality."
+    },
+    {
+      "id": "q4493",
+      "selected": "D",
+      "reason": "I inspected both bar series. Summing within skin region gives A 3.4, B 3.0, C 4.5 and D 3.8 Gy. C has the highest local cumulative dose."
+    },
+    {
+      "id": "q4494",
+      "selected": "D",
+      "reason": "Preferential shortening of the prolonged morning lysis time after specific PAI-1 blockade would remove the predicted mediator difference. Eliminating lysis in all samples would not establish why the original rates differed."
+    },
+    {
+      "id": "q4495",
+      "selected": "D",
+      "reason": "Cystine concentrations are 150 and 420 mg/L on L and 200 and 210 on M. Only L overnight exceeds the stipulated 250-mg/L solubility limit."
+    },
+    {
+      "id": "q4496",
+      "selected": "B",
+      "reason": "Unchanged muscle size and maximally stimulated force suggest stable peripheral force capacity. Less extra force induced during maximal voluntary effort supports greater voluntary recruitment of that capacity."
+    },
+    {
+      "id": "q4497",
+      "selected": "D",
+      "reason": "Relative displacement of the femoral head within a fixed shell indicates asymmetric liner wear. Particle-laden macrophages and new adjacent lucencies support wear-related osteolysis."
+    },
+    {
+      "id": "q4498",
+      "selected": "B",
+      "reason": "Removing plant sterols lowers bilirubin in the soybean-oil arm and adding them raises bilirubin in the fish-oil arm. The abnormal residual in each low-sterol condition precludes calling them the only cause."
+    },
+    {
+      "id": "q4499",
+      "selected": "B",
+      "reason": "The inserted sequence has an A-rich tail and a duplication of a short target sequence. These are signatures of insertion via a mobile RNA intermediate into the factor VIII exon."
+    },
+    {
+      "id": "q4500",
+      "selected": "C",
+      "reason": "The stimulated peak rises from 8 to 23 as fatty acids fall, but returns to 9 when fatty acids are restored despite continued drug exposure. Matching the control fatty-acid level by infusion removes most of the apparent drug effect. This supports loss of an inhibitory influence of circulating fatty acids."
+    },
+    {
+      "id": "q4501",
+      "selected": "B",
+      "reason": "I inspected the actual long-bone radiograph. There is prominent asymmetric thick, irregular, flowing cortical hyperostosis along the tibial shaft. With longstanding restricted motion this is characteristic of melorheostosis."
+    },
+    {
+      "id": "q4502",
+      "selected": "D",
+      "reason": "At least one detected event has probability 1−0.9⁴ = 0.3439 on four visits and 1−0.9² = 0.19 on two visits. The apparent risk ratio is 1.81 despite equal per-visit probabilities."
+    },
+    {
+      "id": "q4503",
+      "selected": "C",
+      "reason": "Biopsied new sites have sterile nonnecrotizing granulomas while known melanomas regress, followed by regression of the new papules and nodes. This favors checkpoint-associated sarcoid-like inflammation."
+    },
+    {
+      "id": "q4504",
+      "selected": "B",
+      "reason": "The main pulmonary artery supplies only the right side. Loss of unilateral hilar flow with ductal closure fits ductal origin or supply of the distal left pulmonary artery, unlike a direct aortic origin that stays patent."
+    },
+    {
+      "id": "q4505",
+      "selected": "E",
+      "reason": "Jerks localize to adjacent thoracic myotomes, persist in sleep, and show synchronous relatively long EMG discharges without preceding cortical activity or broad propagation. These support a segmental spinal generator."
+    },
+    {
+      "id": "q4506",
+      "selected": "E",
+      "reason": "A chronic draining mass with contiguous lymphadenopathy, necrotizing granulomas and acid-fast organisms after close TB exposure supports tuberculous mastitis even with a normal chest film."
+    }
+  ]
+}

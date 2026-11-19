@@ -10895,6 +10895,34 @@ function pedigree4462() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 638 335" role="img"><rect width="638" height="335" fill="white"/><g font-family="Arial,sans-serif" font-size="17" fill="#222"><text x="26" y="53">I</text><text x="26" y="154">II</text><text x="26" y="247">III</text><g fill="none" stroke="#242424" stroke-width="2"><path d="M244 47H352 M298 47V95 M165 95H423 M165 95V148 M294 95V148 M423 95V148 M423 148H518 M470.5 148V193 M402 193H535 M402 193V241 M535 193V241"/></g>' + sq(244, 47, true) + ci(352, 47, false) + sq(165, 148, false) + sq(294, 148, false) + ci(423, 148, false) + sq(518, 148, false) + sq(402, 241, true) + sq(535, 241, true) + '<text x="243" y="77" text-anchor="middle">1</text><text x="351" y="77" text-anchor="middle">2</text><text x="165" y="177" text-anchor="middle">1</text><text x="294" y="177" text-anchor="middle">2</text><text x="423" y="177" text-anchor="middle">3</text><text x="518" y="177" text-anchor="middle">4</text><text x="401" y="271" text-anchor="middle">1</text><text x="535" y="271" text-anchor="middle">2</text>' + sq(58, 306, true) + '<text x="80" y="312">Persistent microcytosis with increased iron stores</text></g></svg>';
 }
 
+function localSkinDose4493() {
+  const parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 335" width="630" height="335">', '<rect width="630" height="335" fill="white"/>', '<g font-family="Arial, sans-serif" fill="#202020" font-size="15">', '<text x="64" y="24">Absorbed dose at skin (Gy)</text>'];
+  const colors = ['#454545', '#bcbcbc'];
+  for (const [index, x, label] of [[0, 320, 'First procedure'], [1, 468, 'Second procedure']]) {
+    parts.push('<rect x="' + x + '" y="12" width="14" height="14" fill="' + colors[index] + '" stroke="#303030"/>');
+    parts.push('<text x="' + (x + 21) + '" y="25">' + label + '</text>');
+  }
+  for (let level = 0; level <= 4; level++) {
+    const y = 272 - 53 * level;
+    parts.push('<line x1="57" x2="605" y1="' + y + '" y2="' + y + '" stroke="#d0d0d0"/>');
+    parts.push('<text x="48" y="' + (y + 5) + '" text-anchor="end">' + level + '</text>');
+  }
+  const exposures = [[3.1, 0.3], [1, 2], [2.3, 2.2], [0.4, 3.4]];
+  exposures.forEach((pair, region) => {
+    const center = 130 + 133 * region;
+    pair.forEach((dose, procedure) => {
+      const x = center + [-34, 2][procedure];
+      const height = 53 * dose;
+      const y = 272 - height;
+      parts.push('<rect x="' + x + '" y="' + y.toFixed(1) + '" width="31" height="' + height.toFixed(1) + '" fill="' + colors[procedure] + '" stroke="#303030"/>');
+      parts.push('<text x="' + (x + 15.5) + '" y="' + (y - 6).toFixed(1) + '" text-anchor="middle">' + dose.toFixed(1) + '</text>');
+    });
+    parts.push('<text x="' + center + '" y="298" text-anchor="middle">' + 'ABCD'[region] + '</text>');
+  });
+  parts.push('<text x="330" y="325" text-anchor="middle">Skin region</text>', '</g></svg>');
+  return parts.join('\n') + '\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11315,6 +11343,7 @@ export const FIGURES = {
   'q4442-estimates.svg': effect4442,
   'q4453-admission-times.svg': build4453,
   'q4462-family.svg': pedigree4462,
+  'q4493-local-dose.svg': localSkinDose4493,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
