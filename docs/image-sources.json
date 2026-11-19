@@ -3412,6 +3412,25 @@
       "contentProvider": "CDC/Dr. Martin Hicklin",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4716-surface-section.jpg",
+      "sha256": "e574a082c0dc6d9da47c41e214663469145320b64e2fea305a027726e80753c3",
+      "originalSha256": "dba61345cf16f559de2949398577512be1220e4a60c6101c293a5ea0636a38d6",
+      "bytes": 69704,
+      "width": 700,
+      "height": 460,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Susan Lindsley",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 15344",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=15344",
+      "contentProvider": "CDC/Susan Lindsley",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }
