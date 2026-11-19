@@ -1,7 +1,7 @@
 {
-  "total": 222,
+  "total": 226,
   "cdc": {
-    "count": 66,
+    "count": 67,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -41,7 +41,7 @@
     ]
   },
   "usGovernment": {
-    "count": 13,
+    "count": 14,
     "agencies": [
       "Armed Forces Institute of Pathology",
       "Isaac Brownell",
@@ -54,7 +54,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 16,
+    "count": 17,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -68,6 +68,7 @@
       "Kilbad",
       "Larsonja",
       "Mynameisderek",
+      "Papa1234",
       "Schokohäubchen",
       "Skleeba",
       "Thepod7",
@@ -75,7 +76,7 @@
     ]
   },
   "cc0": {
-    "count": 115,
+    "count": 116,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
