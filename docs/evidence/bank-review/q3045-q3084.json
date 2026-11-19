@@ -1,0 +1,258 @@
+{
+  "range": [
+    3045,
+    3084
+  ],
+  "reviewedRevision": "52ae00fdf51a93a62cd4a4c9109e5969e2bb2641",
+  "reviewedAt": "2026-11-19T01:07:18Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "e2efc12f51e5bf4d44e873b4c549406fd130245e9b6e5be982f3bf5e717ede45",
+  "sourceChecks": {
+    "total": 245,
+    "printedFirstAidPage": 199,
+    "caseOrSupplementalSource": 46
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 51,
+    "quartiles": [
+      73,
+      80,
+      93
+    ],
+    "maximum": 145,
+    "optionMedian": 5,
+    "choices": {
+      "6": 8,
+      "5": 29,
+      "4": 3
+    },
+    "figures": 3,
+    "tables": 0,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 25,
+      "patient-care-diagnosis": 10,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "respiratory-renal": 5,
+      "multisystem": 5,
+      "gastrointestinal": 4,
+      "msk-skin": 4,
+      "behavioral-nervous": 4,
+      "social-sciences": 3,
+      "blood-immune": 5,
+      "reproductive-endocrine": 4,
+      "cardiovascular": 4,
+      "biostat-epi": 2
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 0
+  },
+  "blindReview": [
+    {
+      "id": "q3045",
+      "selected": "B",
+      "reason": "Endocardial infection with low C3, erythrocyte casts and granular immunoglobulin/C3 deposits indicates immune-complex glomerulonephritis. Anti-GBM disease produces linear staining and an embolus would cause focal ischemia."
+    },
+    {
+      "id": "q3046",
+      "selected": "B",
+      "reason": "Oxybutynin blocks muscarinic signaling from sympathetic cholinergic fibers at eccrine sweat glands. Reduced evaporation accounts for hot dry skin and severe heat illness."
+    },
+    {
+      "id": "q3047",
+      "selected": "C",
+      "reason": "Biallelic MSH2 loss deprives MSH6 of its heterodimer partner and can destabilize MSH6 protein despite intact coding sequence and detectable transcript. Internal positive nuclei argue against reagent failure."
+    },
+    {
+      "id": "q3048",
+      "selected": "C",
+      "reason": "The actual clinical image shows a rounded, smooth raised rim enclosing a central rough plug. Rapid enlargement and the superficial keratin sample support a keratoacanthoma-like crater with cupped squamous epithelium around keratin. None of the other proposed microscopic architectures accounts for this center and rim."
+    },
+    {
+      "id": "q3049",
+      "selected": "D",
+      "reason": "Bowel function returned before new colic, bilious emesis and obstipation. The transition point with dilated proximal and decompressed distal bowel identifies mechanical obstruction; diffuse postoperative ileus lacks that transition."
+    },
+    {
+      "id": "q3050",
+      "selected": "A",
+      "reason": "Acid activates the proton-pump inhibitor to a reactive intermediate that covalently modifies H+/K+-ATPase. A persistent effect after washing explains why simple proton neutralization or reversible receptor binding cannot fit."
+    },
+    {
+      "id": "q3051",
+      "selected": "B",
+      "reason": "Isolated truncal and appendicular cerebellar dysfunction in an alert child recovering from a varicella-like illness is consistent with acute postinfectious cerebellar ataxia. Preserved strength and reflexes argue against GBS."
+    },
+    {
+      "id": "q3052",
+      "selected": "D",
+      "reason": "Asking for a concrete activity he would like to regain converts a nonspecific wish into a patient-defined functional goal. Similar reported pain scores despite different levels of distress make another numeric target less informative."
+    },
+    {
+      "id": "q3053",
+      "selected": "B",
+      "reason": "Late-onset bradykinin-mediated swelling associated with a new B-cell disorder suggests acquired C1 inhibitor deficiency. Low C1q favors an acquired defect, while low C4 and absence of urticaria are shared with inherited deficiency."
+    },
+    {
+      "id": "q3054",
+      "selected": "E",
+      "reason": "Transferrin is the major plasma carrier delivering ferric iron to maternal-facing placental receptors. Ferritin is primarily an iron storage protein, while haptoglobin and hemopexin scavenge hemoglobin and heme."
+    },
+    {
+      "id": "q3055",
+      "selected": "D",
+      "reason": "Posterior-triangle surgery can injure the spinal accessory nerve after its sternocleidomastoid branch. Weak shoulder elevation and upward rotation with preserved contralateral head turn localize to loss of trapezius innervation."
+    },
+    {
+      "id": "q3056",
+      "selected": "B",
+      "reason": "The second assay detects the normal allele omitted from the first result. A benign flanking variant on that allele supports allele dropout in the original assay, while true deletion or isodisomy would also affect the independent result."
+    },
+    {
+      "id": "q3057",
+      "selected": "D",
+      "reason": "Valsalva release can transiently raise right atrial pressure above left atrial pressure. Early bubbles seen crossing the septum then mark transient right-to-left flow through a patent foramen ovale."
+    },
+    {
+      "id": "q3058",
+      "selected": "C",
+      "reason": "The transudative right pleural effusion in portal hypertension receives tracer from the peritoneum. This documents transdiaphragmatic flow in hepatic hydrothorax even when little ascites remains visible."
+    },
+    {
+      "id": "q3059",
+      "selected": "E",
+      "reason": "Differential monoclonal anti-D reactivity together with an alloantibody reactive against donor cells but not her own cells indicates partial D. She lacks selected epitopes and can become immunized to them after fetal exposure."
+    },
+    {
+      "id": "q3060",
+      "selected": "D",
+      "reason": "Resolvin E1 retains the carbon skeleton of EPA and promotes macrophage efferocytosis. The other listed eicosanoids derive from arachidonic acid rather than EPA."
+    },
+    {
+      "id": "q3061",
+      "selected": "A",
+      "reason": "Amlodipine dilates precapillary arterioles more than postcapillary vessels. This increases local capillary hydrostatic pressure and explains dependent evening edema with normal cardiac, renal and albumin findings."
+    },
+    {
+      "id": "q3062",
+      "selected": "A",
+      "reason": "Daily fever spikes with transient salmon-colored rash, inflammatory arthritis, neutrophilic leukocytosis and hyperferritinemia after unrevealing evaluation for infection or malignancy favor adult-onset Still disease."
+    },
+    {
+      "id": "q3063",
+      "selected": "A",
+      "reason": "The table shows depleted platelet factor 4 and thrombospondin while dense-granule nucleotides and stimulated ATP release are intact. This pattern localizes the platelet storage defect to alpha granules."
+    },
+    {
+      "id": "q3064",
+      "selected": "E",
+      "reason": "Both trials estimate a risk ratio of 0.80. The smaller trial's wider interval spans effects from benefit through harm, so it has less precision; different significance results cannot establish that the underlying effects differ."
+    },
+    {
+      "id": "q3065",
+      "selected": "C",
+      "reason": "The three table values rise from 12 to 15 cm and return to 12 when the legs are lowered. At fixed outflow area this means a reversible 25% increase in stroke volume from increased venous return and ventricular filling."
+    },
+    {
+      "id": "q3066",
+      "selected": "C",
+      "reason": "She understands the regimen and can open the bottles. The barrier is distinguishing containers with low vision. Testing accessible identifiers and coordinating the chosen labeling with the pharmacist preserves safe independent use."
+    },
+    {
+      "id": "q3067",
+      "selected": "A",
+      "reason": "I see a rounded duct bounded by stroma, filled by atypical cells around a central eosinophilic granular zone with nuclear debris. Localized calcium deposition in this necrotic material fits dystrophic calcification with normal systemic calcium and phosphate."
+    },
+    {
+      "id": "q3068",
+      "selected": "D",
+      "reason": "A tender painful thyroid after a viral illness, raised ESR, transient thyrotoxicosis and nearly absent uptake indicate subacute granulomatous thyroiditis. No fluid collection suggests a suppurative abscess is less likely."
+    },
+    {
+      "id": "q3069",
+      "selected": "B",
+      "reason": "A smaller excreted fraction with more uptake in isolated apical membrane vesicles identifies increased proximal reabsorptive sodium–phosphate cotransport after dietary restriction."
+    },
+    {
+      "id": "q3070",
+      "selected": "D",
+      "reason": "Leucovorin is a reduced folate that bypasses dihydrofolate reductase. DNA precursor production can resume in rescued cells despite continuing inhibition of the enzyme."
+    },
+    {
+      "id": "q3071",
+      "selected": "C",
+      "reason": "The numerator is 60 infection deaths and the denominator 120,000 person-years in each interval. Rate remains 50 per 100,000 person-years. The share of all deaths doubled because deaths from other causes declined."
+    },
+    {
+      "id": "q3072",
+      "selected": "B",
+      "reason": "Persistent inability to form new memories and confabulation after Wernicke encephalopathy indicate Korsakoff syndrome. Simple immediate repetition can remain intact while delayed recall fails."
+    },
+    {
+      "id": "q3073",
+      "selected": "C",
+      "reason": "This patient has capacity and distinguishes temporary ventilation from prolonged dependence. Discuss acceptable goals, duration and reassessment with her and then communicate the agreed plan."
+    },
+    {
+      "id": "q3074",
+      "selected": "E",
+      "reason": "The mapped wave front returns to the same site via slowly conducting surviving fibers. Enough time elapses for the initial myocardium to recover excitability, enabling a stable scar-based reentry circuit."
+    },
+    {
+      "id": "q3075",
+      "selected": "D",
+      "reason": "CPPD at this age together with painful second and third MCPs, hooked metacarpal osteophytes and liver enzyme elevation points to iron overload. High transferrin saturation is the expected result."
+    },
+    {
+      "id": "q3076",
+      "selected": "C",
+      "reason": "Mirtazapine-related sedation can precede mood improvement and is chiefly due to histamine H1 receptor antagonism. Its alpha-2 and serotonin effects serve other functions."
+    },
+    {
+      "id": "q3077",
+      "selected": "D",
+      "reason": "The original photograph shows many coalescing pink-tan mottled patches across the chest. In association with positive initial yeast and short hyphae, this supports pityriasis versicolor. Disappearance of scale and negative follow-up microscopy support clearance while visible color differences can persist. A fresh dermatophyte or follicular infection does not fit this course."
+    },
+    {
+      "id": "q3078",
+      "selected": "A",
+      "reason": "Gradual diffuse circumferential narrowing throughout transplanted coronary branches years after transplantation fits cardiac allograft vasculopathy due to concentric intimal proliferation, unlike focal atherosclerosis or acute cellular rejection."
+    },
+    {
+      "id": "q3079",
+      "selected": "A",
+      "reason": "Pneumaturia, recurrent polymicrobial-pattern infections and inflamed ileum adherent to bladder indicate an enterovesical fistula. A deeply fissuring ulcer from transmural Crohn disease can create that tract."
+    },
+    {
+      "id": "q3080",
+      "selected": "C",
+      "reason": "Sepsis plus a blocked collecting system with mobile dependent internal material localizes infected material within the dilated pelvis and calyces. Pyonephrosis distinguishes this from sterile dilation or an extrarenal abscess."
+    },
+    {
+      "id": "q3081",
+      "selected": "B",
+      "reason": "The femoral artery travels posteriorly through the adductor hiatus in adductor magnus to become the popliteal artery. Sartorius and vastus medialis are nearby canal boundaries."
+    },
+    {
+      "id": "q3082",
+      "selected": "C",
+      "reason": "Absent vasa deferentia with normal testicular volume and hormones point to obstructive azoospermia in cystic fibrosis. Mature sperm can still be produced in the seminiferous tubules."
+    },
+    {
+      "id": "q3083",
+      "selected": "C",
+      "reason": "Airway M3 muscarinic receptors couple to Gq and phospholipase C, generating IP3 and DAG. IP3 mobilizes calcium, permitting acetylcholine-induced smooth muscle contraction."
+    },
+    {
+      "id": "q3084",
+      "selected": "C",
+      "reason": "Axillary surgery interrupts lymph transport from the arm. A locally injected macromolecule therefore clears more slowly on the swollen side, leaving more activity near the injection site."
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Approved explanation content
 
+**3,084 of 3,084 approved.** FirstPass editorial review (Codex) reviewed q3045–q3084 under the owner’s unattended release authorization. Each question has a teaching point, a rationale for the key, and an explanation for every distractor. The 245 source checks include 199 printed First Aid pages or page references. The exact reviewed revision and individual blind readings are in [the batch review](evidence/bank-review/q3045-q3084.json).
+
 **3,044 of 3,044 approved.** FirstPass editorial review (Codex) reviewed q3005–q3044 under the owner’s unattended release authorization. Each question has a teaching point, a rationale for the key, and an explanation for every distractor. The 225 source checks include 216 printed First Aid pages or page references. The exact reviewed revision and individual blind readings are in [the batch review](evidence/bank-review/q3005-q3044.json).
 
 The [visual remediation review](evidence/bank-review/visual-remediation.json) covers 208 previously published items. Each entry records the finding, final question and exhibit digests, the independent reader’s observation and answer, and the reviewed explanation digest. All 3,004 questions retain revision-bound explanations.

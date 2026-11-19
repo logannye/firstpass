@@ -1,4 +1,4 @@
-// A 3044-item BANK whose content mix matches the published USMLE Step 1 test
+// A 3084-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        60   1.97%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   330  10.84%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       360  11.83%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              300   9.86%  8-12
-//   Cardiovascular System                                    269   8.84%  7-11
-//   Respiratory & Renal/Urinary Systems                      390  12.81%  11-15
-//   Gastrointestinal System                                  240   7.88%  6-10
-//   Reproductive & Endocrine Systems                         420  13.80%  12-16
-//   Multisystem Processes & Disorders                        300   9.86%  8-12
-//   Biostatistics & Epidemiology/Population Health           150   4.93%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  225   7.39%  6-9
+//   Human Development                                        60   1.95%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   335  10.86%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       364  11.80%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              304   9.86%  8-12
+//   Cardiovascular System                                    273   8.85%  7-11
+//   Respiratory & Renal/Urinary Systems                      395  12.81%  11-15
+//   Gastrointestinal System                                  244   7.91%  6-10
+//   Reproductive & Endocrine Systems                         424  13.75%  12-16
+//   Multisystem Processes & Disorders                        305   9.89%  8-12
+//   Biostatistics & Epidemiology/Population Health           152   4.93%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  228   7.39%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 1983  65.14%  60-70
-//   Patient Care: Diagnosis                                   686  22.54%  20-25
-//   Communication and Interpersonal Skills                     225   7.39%  6-9
-//   Practice-based Learning & Improvement                      150   4.93%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 2008  65.11%  60-70
+//   Patient Care: Diagnosis                                   696  22.57%  20-25
+//   Communication and Interpersonal Skills                     228   7.39%  6-9
+//   Practice-based Learning & Improvement                      152   4.93%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -46721,6 +46721,616 @@ window.STEP1_QUESTIONS = [
       { label: "C", text: "Persistent chin muscle activity during REM sleep" },
       { label: "D", text: "Repeated awakenings from deep slow-wave sleep" },
       { label: "E", text: "Shortened latency to the first REM period" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3045",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology", "immunology"],
+    stem: "A 57-year-old man has five weeks of fatigue, fever and night sweats. On examination he has splinter hemorrhages and a new regurgitant murmur. Several blood cultures grow the same viridans streptococcus. Echocardiography demonstrates a vegetation on the mitral valve. Serum creatinine has doubled, and urine microscopy shows erythrocyte casts. Serum C3 is reduced. A kidney biopsy shows proliferative glomerulonephritis, with irregular granular deposits of immunoglobulin and C3 in glomerular capillary loops. Which process most directly links the valve infection to these renal findings?",
+    options: [
+      { label: "A", text: "Antibody binding to glomerular basement membrane collagen" },
+      { label: "B", text: "Deposition of infection-associated antigen–antibody complexes" },
+      { label: "C", text: "Embolic occlusion of segmental renal arteries" },
+      { label: "D", text: "Infiltration of the renal interstitium by drug-specific lymphocytes" },
+      { label: "E", text: "Mesangial expansion by glycated matrix proteins" },
+      { label: "F", text: "Podocyte foot-process effacement without deposits" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3046",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 74-year-old woman is brought to the emergency department during a summer heat wave because she is confused. A relative found her awake in a warm apartment, unable to say what day it was. Her temperature is 40.5°C (104.9°F), pulse is 126/min, and her skin is hot and dry. Two days ago she began taking oxybutynin for urinary urgency. She has not exercised or taken any other new medication. Which normal process has this medication most directly impaired?",
+    options: [
+      { label: "A", text: "Adrenergic stimulation of cutaneous venules" },
+      { label: "B", text: "Cholinergic stimulation of eccrine sweat glands" },
+      { label: "C", text: "Dopaminergic regulation of voluntary movement" },
+      { label: "D", text: "Nicotinic transmission at the skeletal neuromuscular junction" },
+      { label: "E", text: "Sympathetic stimulation of brown adipose tissue" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3047",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "pathology", "histology-cell-biology"],
+    stem: "A 46-year-old woman undergoes resection of a right-sided colon cancer. Her sister had endometrial cancer before age 50. The resected tumor lacks nuclear staining for both MSH2 and MSH6. Adjacent normal epithelium, lymphocytes and stromal cells stain for both proteins on the same sections. Tumor sequencing detects biallelic inactivation of MSH2, but the MSH6 coding sequence is intact. The laboratory also detects MSH6 messenger RNA. The other two routinely examined mismatch-repair proteins are present in the malignant nuclei. A repeat stain using a separate block gives identical results. Which mechanism best reconciles the MSH6 sequencing and staining results?",
+    options: [
+      { label: "A", text: "Absence of mismatch-repair proteins from all proliferating cells" },
+      { label: "B", text: "Deletion of both MSH6 coding alleles" },
+      { label: "C", text: "Destabilization after loss of a heterodimer partner" },
+      { label: "D", text: "Failure of the antibody reagent to bind MSH6 in this specimen" },
+      { label: "E", text: "Silencing of MSH6 transcription throughout the tumor" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3048",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 69-year-old man notices a rapidly enlarging nodule on a sun-exposed area of skin. Six weeks ago there was only a small papule at the site. A clinical photograph is shown. A tiny superficial sample from the center contains compact keratin but little viable epithelium. A second sample includes the entire lesion and its base. Which histologic arrangement would best correspond to the configuration of the lesion in the photograph?",
+    options: [
+      { label: "A", text: "Anastomosing channels lined by atypical endothelial cells" },
+      { label: "B", text: "Basaloid islands with peripheral palisading and stromal clefts" },
+      { label: "C", text: "Cup-shaped squamous epithelium encircling a keratin plug" },
+      { label: "D", text: "Lobules of capillaries separated by edematous septa" },
+      { label: "E", text: "Nests of melanocytes spreading upward within the epidermis" },
+      { label: "F", text: "Papillomatous epidermis containing numerous small horn cysts" }
+    ],
+    answer: "C",
+    media: { src: "img/q3048-skin-nodule.jpg", alt: "A rounded elevated skin nodule has a smooth raised rim surrounding a dark central depression filled with rough material." }
+  },
+  {
+    id: "q3049",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 54-year-old man is recovering from open abdominal surgery. For the first two days his abdomen is mildly distended, and he does not pass flatus. On day 3 he passes stool and tolerates a meal. On day 6 he develops waves of central abdominal pain, followed by bilious vomiting. He has passed neither flatus nor stool since the pain began. There is no fever, guarding, or rebound tenderness. CT shows dilated small-bowel loops proximal to an abrupt change in caliber, with decompressed bowel beyond that point. Which process best explains the current findings?",
+    options: [
+      { label: "A", text: "Acute colonic pseudo-obstruction" },
+      { label: "B", text: "Diffuse postoperative ileus" },
+      { label: "C", text: "Infectious enterocolitis" },
+      { label: "D", text: "Mechanical small-bowel obstruction" },
+      { label: "E", text: "Mesenteric arterial ischemia without obstruction" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3050",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "Isolated gastric proton pumps are exposed to omeprazole under two experimental conditions. In one preparation the drug remains at neutral pH before exposure. In the other it is first exposed briefly to acidic conditions that mimic the secretory canaliculus of a stimulated parietal cell. After free drug is washed away, pump activity remains strongly suppressed only in the second preparation. Which property of omeprazole best accounts for this result?",
+    options: [
+      { label: "A", text: "Acid-dependent generation of a covalently reactive intermediate" },
+      { label: "B", text: "Binding to an extracellular histamine receptor" },
+      { label: "C", text: "Competitive inhibition of gastrin binding" },
+      { label: "D", text: "Direct neutralization of protons in the surrounding solution" },
+      { label: "E", text: "Formation of a protective polymer over ulcerated mucosa" },
+      { label: "F", text: "Reversible antagonism of muscarinic stimulation" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3051",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 4-year-old girl is brought to the emergency department because she began stumbling yesterday. Ten days ago she had a febrile illness with pruritic vesicles in different stages of healing. She recovered and was playing normally until the new symptoms began. She is alert and interactive. There is a broad-based gait, difficulty sitting unsupported and inaccurate finger-to-target movements on both sides. Strength, tendon reflexes and sensation are normal. There is no meningismus, headache or vomiting. MRI shows no mass or hydrocephalus. Which diagnosis best explains the new neurologic findings?",
+    options: [
+      { label: "A", text: "Acute bacterial meningitis" },
+      { label: "B", text: "Acute postinfectious cerebellar ataxia" },
+      { label: "C", text: "Guillain-Barré syndrome" },
+      { label: "D", text: "Medulloblastoma" },
+      { label: "E", text: "Viral encephalitis with cerebral involvement" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3052",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 58-year-old man comes for follow-up of chronic knee pain due to osteoarthritis. He and his physician have reviewed options that offer different degrees of relief and require different amounts of time away from work. The physician asks what matters most to him. He replies, “I just want my life back. The pain is almost the same number every day, but some days are so much worse than others.” He cannot say which treatment he prefers. Which response best helps the physician clarify a goal for their decision?",
+    options: [
+      { label: "A", text: "“Could we use a pain score of zero as our goal and work backward to select the treatment most likely to achieve it?”" },
+      { label: "B", text: "“Is the time you might need away from work the main thing that makes the treatments difficult to choose between?”" },
+      { label: "C", text: "“Since several treatments could help, would you like me to choose the one I would want if I had your pain?”" },
+      { label: "D", text: "“What is one thing you would like to be able to do again that would tell you the treatment was helping?”" },
+      { label: "E", text: "“Would you keep recording your pain number every day so that we can compare the treatments at your next visit?”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3053",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology"],
+    stem: "A 67-year-old woman is evaluated for recurrent swelling of her lips, tongue or hands that lasts about two days and occurs without pruritus or wheals. She has also had two episodes of severe cramping abdominal pain. Her first episode occurred eight months ago. Before then she had undergone dental procedures and several operations without any history of swelling. Between episodes her airway and abdominal examinations are normal. A trial of antihistamines has not prevented further attacks. There is no consistent relationship to meals, insect stings, or contact with a particular substance. She takes no ACE inhibitor and has no family history of swelling. She was recently diagnosed with a B-cell lymphoproliferative disorder. C4 and functional C1 inhibitor activity are low. Which additional finding most strongly favors an acquired complement disorder over the usual inherited form?",
+    options: [
+      { label: "A", text: "Absent urticaria during facial swelling" },
+      { label: "B", text: "Decreased serum C1q concentration" },
+      { label: "C", text: "Decreased serum C4 between attacks" },
+      { label: "D", text: "Failure of antihistamines to prevent attacks" },
+      { label: "E", text: "Transient bowel-wall edema during abdominal pain" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3054",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "histology-cell-biology"],
+    stem: "Investigators perfuse a human placental lobule with maternal and fetal circuits kept separate. Maternal plasma proteins carrying iron have been labeled so that iron and carrier protein can be tracked independently. Iron is taken up at the maternal-facing surface of the syncytiotrophoblast and later appears in the fetal circuit. The labeled maternal carrier protein is returned predominantly to the maternal side. The investigators find no evidence of mixing between circuits and observe no passage of intact maternal erythrocytes. Which maternal plasma protein normally delivers most of the circulating iron for this uptake step?",
+    options: [
+      { label: "A", text: "Ceruloplasmin" },
+      { label: "B", text: "Ferritin" },
+      { label: "C", text: "Haptoglobin" },
+      { label: "D", text: "Hemopexin" },
+      { label: "E", text: "Transferrin" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3055",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 50-year-old woman has trouble lifting her right arm overhead after removal of a lymph node from the posterior triangle of her neck. The right shoulder droops. She can initiate abduction and raise the arm to shoulder level, but the scapula fails to rotate normally above that level. Resisted elevation of the right shoulder is weak. She turns her head to the left against resistance normally. Sensation over the shoulder and hand is intact. Which structure was most likely injured?",
+    options: [
+      { label: "A", text: "Axillary nerve in the quadrangular space" },
+      { label: "B", text: "Dorsal scapular nerve along the medial scapula" },
+      { label: "C", text: "Long thoracic nerve on the chest wall" },
+      { label: "D", text: "Spinal accessory nerve crossing the posterior triangle" },
+      { label: "E", text: "Spinal accessory nerve proximal to sternocleidomastoid" },
+      { label: "F", text: "Suprascapular nerve at the suprascapular notch" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3056",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["genetics"],
+    stem: "A child with a suspected inherited metabolic disorder is reported to be homozygous for a single variant. One parent carries the variant and the other does not. Neither parent has symptoms. The team considers the possibility that a true homozygous finding might affect counseling in a future pregnancy, but wants to resolve the apparent discrepancy first. The laboratory confirms sample identities and repeats the study on newly collected blood. The original report was based on a single measurement site and did not include an independent check for loss of one parental allele. A second assay that interrogates the same gene using different flanking sites detects both a normal allele and the variant in the child. Analysis of the original assay's target region reveals a benign sequence difference on the normal chromosome at one flanking site. Which explanation best accounts for the original result?",
+    options: [
+      { label: "A", text: "Complete deletion of the normal allele" },
+      { label: "B", text: "Preferential failure to detect the normal allele" },
+      { label: "C", text: "Reduced penetrance of the inherited variant" },
+      { label: "D", text: "Somatic reversion between blood collections" },
+      { label: "E", text: "Uniparental isodisomy of the variant-bearing chromosome" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3057",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 36-year-old man is evaluated after an otherwise unexplained ischemic stroke. He has a calf-vein thrombus but no pulmonary hypertension. Echocardiography at rest shows normal atrial sizes and no sustained shunt. After agitated saline is injected into a peripheral vein, the right atrium opacifies. When he releases a sustained Valsalva maneuver, bubbles are seen crossing the atrial septum and entering the left atrium almost immediately. Which change at that moment best explains their passage?",
+    options: [
+      { label: "A", text: "Decreased pulmonary vascular resistance with pulmonary artery-to-aorta flow" },
+      { label: "B", text: "Increased left atrial pressure relative to right atrial pressure" },
+      { label: "C", text: "Increased left ventricular pressure relative to right ventricular pressure" },
+      { label: "D", text: "Transient elevation of right atrial pressure above left atrial pressure" },
+      { label: "E", text: "Unequal ventilation of the two lungs" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3058",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 56-year-old man with cirrhosis and portal hypertension is evaluated for gradually increasing dyspnea. There is a large right pleural effusion but only a trace of ascites on ultrasonography. Pleural fluid is clear and meets transudate criteria. Echocardiography shows normal filling pressures and normal biventricular function. Serum creatinine is normal, and urinalysis shows no protein. A small amount of tracer instilled into the peritoneal cavity later appears in the right pleural space. Which diagnosis best explains the effusion?",
+    options: [
+      { label: "A", text: "Chylothorax from thoracic duct obstruction" },
+      { label: "B", text: "Complicated parapneumonic effusion" },
+      { label: "C", text: "Hepatic hydrothorax" },
+      { label: "D", text: "Malignant pleural effusion" },
+      { label: "E", text: "Pleural edema from left ventricular failure" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3059",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "genetics"],
+    stem: "A 28-year-old pregnant woman has been typed as RhD-positive on several occasions. She has never received Rh immune globulin or a blood transfusion. Her first child was RhD-positive. At that delivery she was told that her blood and the infant’s blood were both positive for D, so she wonders how she could possibly have antibodies against it. During her second pregnancy, an antibody screen detects anti-D. Testing confirms that the antibody reacts with standard D-positive donor cells but not with her own cells. Review of the chart finds no discrepancy in her name or prior specimen identification. Testing on a new sample gives the same results. Her erythrocytes react strongly with some monoclonal anti-D reagents and do not react with others. Which explanation best accounts for the findings?",
+    options: [
+      { label: "A", text: "Absence of all RhD protein from her erythrocytes" },
+      { label: "B", text: "An autoantibody to D epitopes on her own erythrocytes" },
+      { label: "C", text: "Passive transfer of prophylactic anti-D" },
+      { label: "D", text: "Reduced expression of an otherwise complete D antigen" },
+      { label: "E", text: "Selective absence of D epitopes on her own erythrocytes" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3060",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "immunology", "biochemistry"],
+    stem: "Investigators add isotopically labeled eicosapentaenoic acid to a preparation containing human inflammatory cells. During the resolution phase, an active labeled lipid appears. Adding the purified lipid to a matched preparation promotes macrophage uptake of apoptotic neutrophils. The carbon skeleton of the added fatty acid is retained in the isolated lipid. Which product best fits both the precursor and the cellular response?",
+    options: [
+      { label: "A", text: "Leukotriene B4" },
+      { label: "B", text: "Lipoxin A4" },
+      { label: "C", text: "Prostaglandin E2" },
+      { label: "D", text: "Resolvin E1" },
+      { label: "E", text: "Thromboxane A2" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3061",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 67-year-old woman returns one month after her antihypertensive regimen was changed. Blood pressure has improved, but both ankles swell by evening. The swelling is nearly gone when she wakes in the morning. There is no orthopnea, dyspnea or weight gain. Jugular venous pressure is normal, and the lungs are clear. Creatinine and serum albumin are normal, and urinalysis shows no protein. Her echocardiogram shows normal ventricular function and filling pressures. Which recently added medication most likely explains the edema by dilating precapillary arterioles more than the corresponding venules?",
+    options: [
+      { label: "A", text: "Amlodipine" },
+      { label: "B", text: "Chlorthalidone" },
+      { label: "C", text: "Lisinopril" },
+      { label: "D", text: "Losartan" },
+      { label: "E", text: "Metoprolol" },
+      { label: "F", text: "Spironolactone" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3062",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "immunology"],
+    stem: "A 29-year-old woman has had fever, sore throat and pain in both wrists and knees for three weeks. Her temperature rises abruptly in the late afternoon and returns nearly to normal between episodes. A faint pink rash appears on the trunk during the fever and fades overnight. Both wrists are swollen. The leukocyte count is 21,000/mm³ with 88% neutrophils, and serum ferritin is markedly increased. Antinuclear antibody and rheumatoid factor tests are negative. Repeated blood cultures, viral studies and an evaluation for an occult malignant process have been unrevealing. Which diagnosis is most likely?",
+    options: [
+      { label: "A", text: "Adult-onset Still disease" },
+      { label: "B", text: "Disseminated gonococcal infection" },
+      { label: "C", text: "Hemophagocytic lymphohistiocytosis" },
+      { label: "D", text: "Rheumatoid arthritis" },
+      { label: "E", text: "Systemic lupus erythematosus" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3063",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 15-year-old boy is evaluated for nosebleeds and excessive bleeding after dental work. Other family members have had similar mucosal bleeding after minor procedures. He takes no aspirin or other medications. His hemoglobin and leukocyte count are normal. He has mild thrombocytopenia. Prothrombin time and partial thromboplastin time are normal. A specialized study analyzes platelet contents and measures secretion after a standardized stimulus. Platelet factor 4 and platelet thrombospondin are markedly reduced within his platelets. In contrast, platelet adenine nucleotide content and stimulated ATP release are normal. Platelet-surface GPIb and GPIIb/IIIa are present at normal density. Which platelet abnormality best explains this pattern?",
+    stemBlocks: [{"type": "paragraph", "text": "A 15-year-old boy has recurrent epistaxis and excessive bleeding after dental work. Other family members report similar bleeding. He takes no aspirin or other medications. He has mild thrombocytopenia, with normal hemoglobin, leukocyte count, prothrombin time and partial thromboplastin time. Results of specialized platelet studies are shown."}, {"type": "table", "headers": ["Measurement", "Result"], "rows": [["Platelet factor 4 content", "Markedly reduced"], ["Platelet thrombospondin content", "Markedly reduced"], ["Platelet adenine nucleotide content", "Normal"], ["Stimulated ATP release", "Normal"], ["Surface GPIb and GPIIb/IIIa", "Normal density"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which platelet abnormality best explains this pattern?"}],
+    options: [
+      { label: "A", text: "Deficient alpha-granule storage" },
+      { label: "B", text: "Deficient dense-granule storage" },
+      { label: "C", text: "Deficient GPIb surface expression" },
+      { label: "D", text: "Deficient GPIIb/IIIa surface expression" },
+      { label: "E", text: "Isolated failure of dense-granule secretion" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3064",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "Two independent randomized trials compare the same preventive intervention with usual care for a three-year outcome. Both report a risk ratio of 0.80. The 95% confidence interval is 0.70–0.92 in the larger trial and 0.45–1.42 in the smaller trial. Outcome definitions and follow-up are comparable. Which statement best interprets these findings?",
+    options: [
+      { label: "A", text: "Both trials establish exactly a 20% reduction in risk" },
+      { label: "B", text: "Only the larger trial has data compatible with any benefit" },
+      { label: "C", text: "The intervention has different effects because only one interval excludes 1" },
+      { label: "D", text: "The smaller trial establishes equivalence to usual care" },
+      { label: "E", text: "The smaller trial is less precise and leaves both benefit and harm plausible" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3065",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 68-year-old man is hypotensive after several days of profuse diarrhea. He is breathing spontaneously and has a regular pulse. Before administering fluid, the physician measures the distance traveled by blood through the left ventricular outflow tract during each heartbeat. This increases from 12 cm to 15 cm when the patient's legs are raised and returns to 12 cm when they are lowered. Heart rate and outflow tract area remain constant. Which change best explains the increase in the measured distance?",
+    stemBlocks: [{"type": "paragraph", "text": "A 68-year-old man is hypotensive after several days of profuse diarrhea. He is breathing spontaneously and has a regular pulse. Before administering fluid, the physician measures the distance traveled by blood through the left ventricular outflow tract during each heartbeat."}, {"type": "table", "headers": ["Position", "Distance per heartbeat (cm)"], "rows": [["Before leg raising", "12"], ["Legs raised", "15"], ["Legs lowered again", "12"]], "rowHeaders": true}, {"type": "paragraph", "text": "Heart rate and outflow tract area remain constant. Which change best explains the increase in the measured distance?"}],
+    options: [
+      { label: "A", text: "Decreased end-diastolic ventricular volume" },
+      { label: "B", text: "Increased heart rate" },
+      { label: "C", text: "Increased left ventricular filling" },
+      { label: "D", text: "Increased resistance to ventricular ejection" },
+      { label: "E", text: "Reduced venous return" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3066",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 76-year-old woman with macular degeneration takes two medicines each morning and one at bedtime. She accurately describes why she takes each medicine and when to take it. She keeps her morning and evening medicines on separate shelves and has used the same routine for years. Her daughter checks the list against the clinic record each time a medicine is changed. Her pharmacy recently changed suppliers, and two tablets that used to look different are now nearly identical. When she brings the bottles to the visit, she can open them herself but cannot read the small print on either label. She says, “I keep bringing the bottles into a bright room, but lately I still can't tell which one I'm holding. I don't want my son to have to come over twice a day.” Which response by the physician is most appropriate?",
+    options: [
+      { label: "A", text: "“Could you ask your son to take over the medicines so you do not need to check the bottles?”" },
+      { label: "B", text: "“Could you list the reasons for the medicines again before we decide what needs to change?”" },
+      { label: "C", text: "“Let's see which labels you can reliably use by touch, sight, or sound and arrange them with your pharmacist.”" },
+      { label: "D", text: "“Would a printed timetable with the names and doses give you more confidence about the schedule?”" },
+      { label: "E", text: "“Would you be willing to memorize the new tablets by their shape and color?”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3067",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "Screening mammography in a 56-year-old woman shows a segmental group of fine calcifications in one breast. She has no palpable mass. Her serum calcium and phosphate concentrations are normal. A core specimen from the area is shown. The deposits are found in material like that in the center of the rounded structure. Which process most likely produced the deposits?",
+    options: [
+      { label: "A", text: "Calcium deposition in necrotic cellular debris" },
+      { label: "B", text: "Chondrocyte-mediated mineralization of existing cartilage" },
+      { label: "C", text: "Excess intestinal calcium absorption" },
+      { label: "D", text: "Excess parathyroid hormone secretion" },
+      { label: "E", text: "Metaplastic formation of mature bone" },
+      { label: "F", text: "Renal retention of phosphate" }
+    ],
+    answer: "A",
+    media: { src: "img/q3067-core-section.jpg", alt: "A rounded duct outlined by a pink rim contains densely crowded dark nuclei around a central irregular pink zone with granular nuclear debris." }
+  },
+  {
+    id: "q3068",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 38-year-old woman has fever, pain over the lower front of her neck radiating to both ears, and palpitations. Two weeks ago she had a sore throat that resolved without treatment. The thyroid is diffusely tender. Serum free thyroxine is elevated, thyroid-stimulating hormone is suppressed, and erythrocyte sedimentation rate is 86 mm/h. Radionuclide uptake in the gland is nearly absent. Ultrasonography shows no fluid collection. She takes no medications or supplements. Which diagnosis is most likely?",
+    options: [
+      { label: "A", text: "Acute suppurative thyroiditis" },
+      { label: "B", text: "Graves disease" },
+      { label: "C", text: "Painless lymphocytic thyroiditis" },
+      { label: "D", text: "Subacute granulomatous thyroiditis" },
+      { label: "E", text: "Toxic multinodular goiter" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3069",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "nutrition"],
+    stem: "Investigators compare two groups of healthy animals receiving diets with the same calories, protein and sodium. Only the phosphate content differs. After several days, both groups receive the same small intravenous phosphate load. The group previously given little phosphate excretes a smaller fraction of the filtered load. Vesicles prepared from the luminal membranes of its proximal tubules also take up more phosphate when exposed to identical phosphate concentrations and an inward sodium gradient. Which adaptation best accounts for both observations?",
+    options: [
+      { label: "A", text: "Enhanced calcium entry into distal convoluted tubules" },
+      { label: "B", text: "Enhanced proximal sodium–phosphate cotransport" },
+      { label: "C", text: "Enhanced secretion of phosphate into the proximal lumen" },
+      { label: "D", text: "Increased glomerular permeability to phosphate" },
+      { label: "E", text: "Increased phosphate deposition in bone" },
+      { label: "F", text: "Increased water permeability in collecting ducts" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3070",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "pharmacology"],
+    stem: "A child with acute lymphoblastic leukemia receives high-dose methotrexate followed by leucovorin. In companion studies, normal marrow cells exposed to the same methotrexate concentration incorporate very little labeled precursor into DNA. Adding leucovorin to the medium partially restores DNA synthesis, even while the activity of the enzyme targeted by methotrexate remains suppressed. Which property of leucovorin accounts for the recovery of cell division?",
+    options: [
+      { label: "A", text: "It binds and neutralizes extracellular methotrexate" },
+      { label: "B", text: "It directly repairs DNA strand breaks" },
+      { label: "C", text: "It increases expression of dihydrofolate reductase" },
+      { label: "D", text: "It supplies a reduced folate downstream of the block" },
+      { label: "E", text: "It supplies an oxidized folate requiring dihydrofolate reductase" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3071",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A county health department reports that infections accounted for 5% of all deaths during one year and 10% during the next. The county had 60 deaths from infection in each year. Its population was stable, and follow-up provided 120,000 person-years in each year. During the second year there were fewer deaths from other causes. Case definitions and completeness of reporting did not change. Which statement about these data is correct?",
+    options: [
+      { label: "A", text: "The annual incidence of infection doubled" },
+      { label: "B", text: "The case-fatality proportion of infection was unchanged" },
+      { label: "C", text: "The infection-specific mortality rate was unchanged" },
+      { label: "D", text: "The overall mortality rate doubled" },
+      { label: "E", text: "The prevalence of infection doubled" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3072",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "behavioral-sciences", "nutrition"],
+    stem: "A 53-year-old man with alcohol use disorder is hospitalized after several weeks during which nearly all his calories came from alcohol. He receives parenteral thiamine for confusion, impaired eye movements and an unsteady gait. Two weeks later he is awake, follows multistep commands and converses easily about his childhood. Eye movements have improved. Although a therapist has visited him after breakfast each day, he introduces himself to her as if they have never met and offers plausible but inconsistent accounts of how he spent the morning. Which test result is most likely?",
+    options: [
+      { label: "A", text: "Failure to copy a simple drawing despite normal vision" },
+      { label: "B", text: "Inability to recall a word list after a delay despite accurate immediate repetition" },
+      { label: "C", text: "Inability to repeat a short string of digits at once" },
+      { label: "D", text: "Loss of fluency with preserved memory for recent encounters" },
+      { label: "E", text: "Loss of previously learned skilled hand movements" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3073",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 72-year-old woman with a painful bowel obstruction elects an operation that could allow her to eat again. She describes the likely benefits, risks and alternatives accurately. A directive she signed two years ago declines prolonged mechanical ventilation. She completed it after a relative died in an intensive care unit. The anesthesiologist has explained that general anesthesia for this operation normally requires temporary ventilation and that a complication could make extubation immediately after surgery unsafe. The patient has read the written information and asks about the difference between trying a treatment briefly and continuing it for weeks. During the preoperative visit she says, “I would accept a breathing tube to get through this operation, but I would not want to spend my remaining life on a machine.” Her husband says the written document should settle the matter. Which response by the physician is most appropriate?",
+    options: [
+      { label: "A", text: "“Because you agreed to surgery, the team may continue any life support it considers useful afterward.”" },
+      { label: "B", text: "“Because your husband is present, I will ask him to decide how the directive should apply.”" },
+      { label: "C", text: "“Let's discuss which support you would accept during recovery and when you would want us to reassess it.”" },
+      { label: "D", text: "“The document means we must rule out a breathing tube even for anesthesia.”" },
+      { label: "E", text: "“We should postpone surgery until you remove all limits on resuscitation and ventilation.”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3074",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 63-year-old man has abrupt palpitations and lightheadedness a year after a large myocardial infarction. An ECG during symptoms shows a regular wide-complex tachycardia with the same QRS shape from beat to beat. A stable apical scar is visible on magnetic resonance imaging. During electrophysiologic mapping, a premature ventricular beat initiates the tachycardia. Activation travels slowly along a narrow rim of viable tissue beside the scar before the starting region is activated again. There is no evidence of recurrent ischemia. Which property of the remodeled ventricle best explains persistence of this rhythm?",
+    options: [
+      { label: "A", text: "Abnormally rapid sinus-node discharge" },
+      { label: "B", text: "Complete electrical isolation of every surviving myocyte within the scar" },
+      { label: "C", text: "Increased atrioventricular nodal conduction during atrial fibrillation" },
+      { label: "D", text: "Simultaneous automatic discharge of multiple independent ventricular foci" },
+      { label: "E", text: "Slow conduction that permits reexcitation of recovered myocardium" },
+      { label: "F", text: "Triggered impulses from prolonged repolarization in different ventricular regions" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3075",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "biochemistry"],
+    stem: "A 44-year-old man comes to the office after his second episode of abrupt knee swelling. For several years, opening jars has also caused pain in the knuckles of both index and middle fingers. He has no history of heavy alcohol use. The knee aspirate contains rhomboid crystals with weak positive birefringence. Hand radiographs show hook-shaped osteophytes along the radial side of several metacarpal heads. His serum alanine aminotransferase activity is mildly increased. Which additional laboratory finding is most likely?",
+    options: [
+      { label: "A", text: "Antibodies to centromere proteins" },
+      { label: "B", text: "Antibodies to cyclic citrullinated peptide" },
+      { label: "C", text: "Decreased serum ferritin" },
+      { label: "D", text: "Increased transferrin saturation" },
+      { label: "E", text: "Reduced serum urate during asymptomatic intervals" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3076",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "behavioral-sciences"],
+    stem: "A 69-year-old woman has lost weight since developing major depressive disorder. She wakes before dawn and cannot return to sleep. Her physician prescribes mirtazapine. During the first week she begins sleeping through the night but also feels sleepy at breakfast, several hours before her usual afternoon nap. She takes no other sedating medication. Her depressed mood has changed little. Antagonism of which receptor most directly accounts for this early adverse effect?",
+    options: [
+      { label: "A", text: "Alpha-2 adrenergic" },
+      { label: "B", text: "Dopamine D2" },
+      { label: "C", text: "Histamine H1" },
+      { label: "D", text: "Muscarinic M3" },
+      { label: "E", text: "Serotonin 5-HT3" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3077",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 25-year-old man returns to the clinic after treatment of a rash on his trunk. A photograph from his first visit is shown. At that time, scraping the patches raised fine scale. A skin scraping contained yeast and short hyphal elements. He completed a course of topical ketoconazole. Three weeks later he has no new lesions or scale, and repeat microscopy of the previously affected areas is negative. The borders of several areas are still visible because their color differs from that of adjacent skin. Which interpretation best accounts for the current examination?",
+    options: [
+      { label: "A", text: "Allergic contact dermatitis from ketoconazole" },
+      { label: "B", text: "Autoimmune loss of melanocytes" },
+      { label: "C", text: "Continued infection of hair follicles" },
+      { label: "D", text: "Delayed normalization of pigmentation" },
+      { label: "E", text: "Reinfection with a dermatophyte" }
+    ],
+    answer: "D",
+    media: { src: "img/q3077-chest-view.jpg", alt: "A close view of the chest before treatment shows irregular pink-tan areas with fine surface scale, interspersed with lighter skin." }
+  },
+  {
+    id: "q3078",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology"],
+    stem: "A 56-year-old man who received a heart transplant seven years ago develops declining exercise tolerance. He has taken his immunosuppressive medication regularly. During routine angiography the coronary arteries appear narrower along much of their length than on films obtained after transplantation. Intravascular ultrasonography confirms smooth circumferential thickening extending into several branches. A recent endomyocardial biopsy showed no active myocyte injury. Which structural change most likely accounts for the coronary findings?",
+    options: [
+      { label: "A", text: "Concentric fibromuscular intimal proliferation" },
+      { label: "B", text: "Eccentric lipid-rich plaques with focal cap rupture" },
+      { label: "C", text: "Fibrin thrombi throughout graft microvessels" },
+      { label: "D", text: "Interstitial lymphocytes attacking cardiac myocytes" },
+      { label: "E", text: "Loss of elastic tissue in the arterial media" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3079",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "microbiology"],
+    stem: "A 30-year-old man comes to the office because he has noticed bubbles in his urine. He has had intermittent loose stools and right lower quadrant pain for two years. During the past four months he has had three urinary infections, with different intestinal bacteria recovered on separate occasions. He has had no urinary instrumentation. CT shows adherent loops of thickened terminal ileum at the dome of the bladder and a small amount of gas inside the bladder. Which bowel lesion most directly allowed this urinary complication to develop?",
+    options: [
+      { label: "A", text: "Fissuring ulcer through the muscularis propria" },
+      { label: "B", text: "Hyperplastic crypts beneath flattened villi" },
+      { label: "C", text: "Mucosal ulcer limited to the lamina propria" },
+      { label: "D", text: "Pseudomembrane over injured surface epithelium" },
+      { label: "E", text: "Submucosal venous dilation" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3080",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "microbiology"],
+    stem: "A 63-year-old woman is brought to the emergency department after two days of worsening right flank pain and shaking chills. Her temperature is 39.2°C (102.6°F) and blood pressure is 92/56 mm Hg. She has right costovertebral angle tenderness. Antibiotics and intravenous fluids are started. CT shows a stone wedged in the proximal ureter. Ultrasonography shows marked dilation of the renal pelvis and calyces above the stone. Mobile material layers dependently within the dilated spaces. There is no collection outside the renal capsule. Which diagnosis best accounts for both the systemic illness and the location of the abnormal material?",
+    options: [
+      { label: "A", text: "Acute uncomplicated cystitis" },
+      { label: "B", text: "Perinephric abscess" },
+      { label: "C", text: "Pyonephrosis" },
+      { label: "D", text: "Sterile hydronephrosis" },
+      { label: "E", text: "Wedge-shaped renal infarction" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3081",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A 67-year-old man with a nonhealing toe ulcer undergoes arterial reconstruction. Blood flow is restored by bringing a bypass graft to the native artery just proximal to the knee. The surgeon traces the artery down the medial thigh until it turns posteriorly through a gap in a large muscle. Distal to the gap it enters the fat of the popliteal fossa. Which muscle forms the opening at this transition?",
+    options: [
+      { label: "A", text: "Adductor longus" },
+      { label: "B", text: "Adductor magnus" },
+      { label: "C", text: "Gastrocnemius" },
+      { label: "D", text: "Sartorius" },
+      { label: "E", text: "Vastus medialis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3082",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "genetics"],
+    stem: "A 27-year-old man with cystic fibrosis and his partner seek evaluation for infertility. Two semen samples contain no sperm. He has normal libido and secondary sexual characteristics. Both testes have normal volume, and serum follicle-stimulating hormone and testosterone concentrations are within their reference intervals. Neither vas deferens can be palpated. The couple asks whether sperm might still be recovered for assisted reproduction. Which finding is most likely in tissue obtained directly from his testis?",
+    options: [
+      { label: "A", text: "Absence of germ cells within Sertoli-lined tubules" },
+      { label: "B", text: "Arrest of germ-cell maturation before meiosis" },
+      { label: "C", text: "Mature sperm within seminiferous tubules" },
+      { label: "D", text: "Widespread hyalinization of seminiferous tubules" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3083",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 66-year-old man with chronic obstructive pulmonary disease begins a once-daily inhaled medication. To study its effect, airway smooth muscle is exposed to the same drug before a brief pulse of acetylcholine. Contraction during the pulse is markedly reduced, although the tissue still contracts when its cell membrane is depolarized directly. The medication has little systemic absorption and acts at the same receptor as ipratropium. Formation of which intracellular messenger normally follows stimulation of this receptor?",
+    options: [
+      { label: "A", text: "Cyclic adenosine monophosphate" },
+      { label: "B", text: "Cyclic guanosine monophosphate" },
+      { label: "C", text: "Inositol 1,4,5-trisphosphate" },
+      { label: "D", text: "Phosphatidylinositol 3,4,5-trisphosphate" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3084",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A 58-year-old woman has gradually increasing swelling of the left hand and forearm after left axillary surgery for breast cancer. Doppler ultrasonography shows patent upper-extremity veins. Serum albumin is normal. For a functional imaging study, equal amounts of a labeled macromolecule that normally enters lymphatic capillaries are injected into the skin of both hands. Images are obtained serially with the hands at the same height. Compared with the unaffected side, which change is most likely on the left?",
+    options: [
+      { label: "A", text: "Earlier appearance of activity in draining nodes" },
+      { label: "B", text: "Faster loss of activity from the injection site" },
+      { label: "C", text: "Greater retention of activity near the injection site" },
+      { label: "D", text: "Preferential filtration of circulating tracer into the hand" }
     ],
     answer: "C"
   }
