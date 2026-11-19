@@ -3281,6 +3281,44 @@
       "width": 980,
       "height": 542,
       "bytes": 212004
+    },
+    {
+      "file": "img/q4555-lung-field.jpg",
+      "sha256": "50e8541ca1ef9073e20d338a3bc6bdf43eaf674e68e00e372d0eadd7524dce72",
+      "originalSha256": "84bc395a17e63cf62c25714432189dfb4fa14a0014f666802e349d8661f2c72c",
+      "bytes": 36926,
+      "width": 700,
+      "height": 472,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 488",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=488",
+      "contentProvider": "CDC",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4563-incisors.jpg",
+      "sha256": "107bab5a2cd33f99c6a84038d60902c548260d3d58d77c21c2dcb4a1063f5fb2",
+      "originalSha256": "9ec2426c90090d72a8fd99e312233a098c5f7d332d6162754be4fa0c48c93044",
+      "bytes": 69048,
+      "width": 700,
+      "height": 467,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Robert Sumpter",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 12599",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=12599",
+      "contentProvider": "CDC/Robert Sumpter",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }

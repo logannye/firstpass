@@ -10934,6 +10934,43 @@ function water4521() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 287"><rect width="660" height="287" fill="#fff"/><g font-family="Arial,sans-serif" font-size="17" fill="#111">' + grid + curve + '<path d="M100 ' + y(30) + 'H530" stroke="#555" stroke-dasharray="7 4"/><text x="535" y="' + (y(30) + 5) + '">Intake</text><text x="535" y="' + (y(27) + 22) + '">Urine output</text><text x="315" y="272" text-anchor="middle">Day of infusion</text><text x="32" y="132" transform="rotate(-90 32 132)" text-anchor="middle">Volume (mL/day)</text></g></svg>';
 }
 
+function gastricActivation4569() {
+  const parts = ['<svg viewBox="0 0 685 292" xmlns="http://www.w3.org/2000/svg" width="685" height="292">', '<rect width="685" height="292" fill="white"/>', '<g font-family="Arial, sans-serif" fill="#202124" font-size="16">'];
+  const xAt = time => 127 + 10 * time;
+  for (let time = 0; time <= 50; time += 5) {
+    const x = xAt(time);
+    parts.push('<line x1="' + x + '" x2="' + x + '" y1="36" y2="219" stroke="#dedede"/>');
+    parts.push('<text x="' + x + '" y="244" text-anchor="middle">' + time + '</text>');
+  }
+  const sites = [['Proximal', 8], ['Middle', 5], ['Distal', 2]];
+  sites.forEach(([site, initial], index) => {
+    const y = 62 + 65 * index;
+    parts.push('<text x="109" y="' + (y + 5) + '" text-anchor="end">' + site + '</text>');
+    parts.push('<line x1="127" x2="627" y1="' + y + '" y2="' + y + '" stroke="#949494"/>');
+    for (const time of [initial, initial + 20, initial + 40]) {
+      const x = xAt(time);
+      parts.push('<circle cx="' + x + '" cy="' + y + '" r="6.5" fill="#202124"/>');
+      parts.push('<text x="' + x + '" y="' + (y - 11) + '" font-size="13" text-anchor="middle">' + time + '</text>');
+    }
+  });
+  parts.push('<text x="377" y="278" text-anchor="middle">Time from start of recording (s)</text>', '</g></svg>');
+  return parts.join('\n') + '\n';
+}
+
+function build4578() {
+  const x = p => 74 + p * 4.6;
+  const y = f => 211 - f * 24;
+  const xTicks = [0, 20, 40, 60, 80].map(p => '<path d="M' + x(p) + ' 211v5" stroke="#222"/><text x="' + x(p) + '" y="236" text-anchor="middle">' + p + '</text>').join('');
+  const yTicks = [0, 2, 4, 6].map(f => '<path d="M74 ' + y(f) + 'H466" stroke="#ddd"/><text x="60" y="' + (y(f) + 5) + '" text-anchor="end">' + f + '</text>').join('');
+  const lines = [[20, 6, 'A', false], [40, 4, 'B', true]].map(([start, end, name, dash]) => {
+    const dots = Array.from({
+      length: (80 - start) / 20 + 1
+    }, (_, i) => '<circle cx="' + x(start + 20 * i) + '" cy="' + y(i * 2) + '" r="3.8" fill="#222"/>').join('');
+    return '<path d="M' + x(start) + ' 211L' + x(80) + ' ' + y(end) + '" fill="none" stroke="#222" stroke-width="2.7" ' + (dash ? 'stroke-dasharray="7 4"' : '') + '/>' + dots + '<text x="' + (x(80) + 12) + '" y="' + (y(end) + 4) + '">' + name + '</text>';
+  }).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 280"><rect width="500" height="280" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#222">' + yTicks + xTicks + '<path d="M74 44V211H466" fill="none" stroke="#222" stroke-width="2"/>' + lines + '<text x="265" y="264" text-anchor="middle">Arterial inflow pressure (mm Hg)</text><text transform="translate(21 134) rotate(-90)" text-anchor="middle">Blood flow (mL/min)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11356,6 +11393,8 @@ export const FIGURES = {
   'q4462-family.svg': pedigree4462,
   'q4493-local-dose.svg': localSkinDose4493,
   'q4521-water.svg': water4521,
+  'q4569-activation.svg': gastricActivation4569,
+  'q4578-limb-flow.svg': build4578,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
