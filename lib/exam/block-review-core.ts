@@ -55,9 +55,10 @@ export type Teaching = {
   others: { label: string; why: string }[];
 };
 
-// Stem text, a data table, or a chart given as its numbers.
+// Plain text, clinical record headings, a data table, or a chart given as its numbers.
 export type StemPart =
   | { kind: 'text'; text: string }
+  | { kind: 'heading'; text: string }
   | { kind: 'table'; caption: string; headers: string[]; rows: string[][]; rowHeaders: boolean }
   | { kind: 'chart'; title: string; caption: string; columnHeaders?: [string, string]; points: { label: string; value: number }[] };
 
@@ -125,6 +126,8 @@ export function stemPartsOf(stem: string, blocks: unknown): StemPart[] {
     if (!block || typeof block !== 'object') return plain();
     if (block.type === 'paragraph' && typeof block.text === 'string') {
       parts.push({ kind: 'text', text: block.text });
+    } else if (block.type === 'heading' && typeof block.text === 'string' && block.content == null) {
+      parts.push({ kind: 'heading', text: block.text });
     } else if (block.type === 'table' && Array.isArray(block.headers) && block.headers.length > 0
       && block.headers.length <= 20 && block.headers.every((header) => typeof header === 'string')
       && Array.isArray(block.rows) && block.rows.length > 0 && block.rows.length <= 100

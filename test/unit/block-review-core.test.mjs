@@ -226,6 +226,9 @@ test('a stem in parts is shown in its parts, a chart as its numbers', () => {
       points: [{ label: '80', value: 38 }, { label: '100', value: 54 }, { label: '120', value: 67 }] },
     { kind: 'text', text: 'Which of the following?' },
   ]);
+  assert.deepEqual(parts({ stemBlocks: [
+    { type: 'heading', text: 'Physical examination' }, { type: 'paragraph', text: 'The lungs are clear.' },
+  ] }), [{ kind: 'heading', text: 'Physical examination' }, { kind: 'text', text: 'The lungs are clear.' }]);
   // A point with no label is numbered, as on the exam screen.
   assert.deepEqual(parts({ stemBlocks: [{ type: 'chart', values: [12, 8] }] }), [
     { kind: 'chart', title: '', caption: '', points: [{ label: '1', value: 12 }, { label: '2', value: 8 }] },
@@ -249,7 +252,7 @@ test('a stem in parts is shown in its parts, a chart as its numbers', () => {
   for (const part of [
     { type: 'table', headers: ['a', 'b'], rows: [['1']] },
     { type: 'list', items: ['x'] },
-    { type: 'heading', text: 'x' },
+    { type: 'heading', text: 17 },
     { type: 'paragraph', content: [{ text: 'x', bold: true }] },
     { type: 'chart', values: [] },
     { type: 'chart', values: [1, 'x'] },
