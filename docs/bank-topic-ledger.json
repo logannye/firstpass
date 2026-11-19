@@ -34270,5 +34270,325 @@
   "diagnosis": "Acute primary adrenal failure complicating heparin-induced thrombocytopenia",
   "concept": "Integrate a prothrombotic platelet disorder with imaging and hormonal evidence of bilateral adrenal injury.",
   "asks": "identify the cause of new adrenal failure"
+ },
+ {
+  "id": "q4307",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "NELL1-associated membranous nephropathy during alpha-lipoic acid supplementation",
+  "concept": "Use an unintentional repeated exposure and dechallenge to assess causality against spontaneous remission and antigen-specific disease activity",
+  "asks": "attributing a glomerular exposure"
+ },
+ {
+  "id": "q4308",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent vertical vein after repair of supracardiac total anomalous pulmonary venous return",
+  "concept": "Predict regional venous saturation and relative pulmonary flow after an unobstructed pulmonary venous confluence retains a second outlet to the innominate vein",
+  "asks": "congenital shunt after repair"
+ },
+ {
+  "id": "q4309",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Coexisting crystal and bacterial arthritis",
+  "concept": "Distinguish two concurrent causes of acute synovitis when crystals and repeated concordant cultures are present",
+  "asks": "mechanism of joint injury"
+ },
+ {
+  "id": "q4310",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Embolic material from destructive mitral endocarditis",
+  "concept": "Use the gross valve surface and ventricular wall to infer likely composition and first downstream arterial territory of detached material",
+  "asks": "valvular pathology and embolism"
+ },
+ {
+  "id": "q4311",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pain asymbolia following focal cerebral injury",
+  "concept": "Localize a dissociation between conscious intensity and emotional aversion to a cerebral sensory-limbic connection",
+  "asks": "sensory-limbic functional localization"
+ },
+ {
+  "id": "q4312",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Restoration of a missing primary bile acid in a congenital synthesis defect",
+  "concept": "Separate improved dietary fat absorption from feedback-dependent reduction of atypical intermediates when a downstream bile acid is supplied",
+  "asks": "enterohepatic feedback and nutrition"
+ },
+ {
+  "id": "q4313",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Fragility index of a randomized trial with a binary outcome",
+  "concept": "Identify the minimum event-status changes that remove conventional statistical significance and interpret that count in relation to incomplete follow-up",
+  "asks": "uncertainty in binary endpoints"
+ },
+ {
+  "id": "q4314",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Extrapleural hematoma after rib fracture",
+  "concept": "Explain why a patent intrapleural drain removes a dependent blood layer but leaves a nearby lentiform collection that displaces the extrapleural fat plane",
+  "asks": "chest wall and pleural anatomy"
+ },
+ {
+  "id": "q4315",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Popliteal artery aneurysm with distal embolization",
+  "concept": "Use the relationship of a partly thrombosed popliteal mass to the arterial lumen and distal runoff to distinguish aneurysm from a joint or venous lesion",
+  "asks": "vascular diagnosis"
+ },
+ {
+  "id": "q4316",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selenium repletion and red-cell glutathione peroxidase across erythrocyte ages",
+  "concept": "Predict the early order of enzyme recovery in reticulocytes, older red cells and the unfractionated circulating pool after restoring a dietary trace element",
+  "asks": "nutritional response during erythropoiesis"
+ },
+ {
+  "id": "q4317",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Release of stored phytanic acid during rapid weight loss in adult Refsum disease",
+  "concept": "Distinguish mobilization of stored dietary branched-chain lipid from current intake during an acute catabolic illness",
+  "asks": "source of circulating lipid"
+ },
+ {
+  "id": "q4318",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "External auditory exostoses in a cold-water surfer",
+  "concept": "Distinguish the bilateral distribution and shape of bony canal growths from osteoma, chronic infection and middle-ear disease",
+  "asks": "cause of obstructive hearing symptoms"
+ },
+ {
+  "id": "q4319",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Infiltrative colonic metastasis from lobular breast carcinoma",
+  "concept": "Match an archival breast section to the distribution and phenotype of deep colonic tumor cells when routine mucosal biopsies are negative",
+  "asks": "integrating archived tissue with bowel obstruction"
+ },
+ {
+  "id": "q4320",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Myeloid neoplasm with eosinophilia and a PDGFRA rearrangement",
+  "concept": "Integrate persistent eosinophilia, splenic enlargement and an acquired marrow kinase fusion to distinguish clonal disease from cytokine-driven reactive eosinophilia",
+  "asks": "type of marrow disease"
+ },
+ {
+  "id": "q4321",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gastric juice ascorbate after H pylori eradication",
+  "concept": "Compare oxidized and reduced fractions across compartments to distinguish a gastric luminal change from systemic dietary depletion",
+  "asks": "interpreting a paired nutrient study"
+ },
+ {
+  "id": "q4322",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "External spatial cueing for freezing of gait in Parkinson disease",
+  "concept": "Predict selective improvement in step scaling at a doorway with a visual cue despite unchanged limb strength and no medication change",
+  "asks": "motor response to environmental cues"
+ },
+ {
+  "id": "q4323",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Caffeine intoxication presenting with panic-like symptoms",
+  "concept": "Integrate the exposure timeline and associated autonomic symptoms with preserved functioning under similar stress off caffeine to distinguish intoxication from panic disorder or hypomania",
+  "asks": "cause of episodic anxiety and insomnia"
+ },
+ {
+  "id": "q4324",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Muscle interstitial fibroblasts as the chief source of collagen VI",
+  "concept": "Infer which muscle-resident cell type supplies the pericellular matrix and whether correcting a structural deficiency only in myofibers would restore that matrix",
+  "asks": "cellular source of muscle matrix"
+ },
+ {
+  "id": "q4325",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal handling of lysozyme when an excessive filtered load falls",
+  "concept": "Calculate both net proximal uptake and fraction escaping reabsorption under two filtered protein loads after the monocytic source recedes",
+  "asks": "low-molecular-weight protein mass balance"
+ },
+ {
+  "id": "q4326",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postnatal maternal milk transmission of cytomegalovirus in a very preterm infant",
+  "concept": "Choose a source specimen, sampling time and strain comparison that distinguishes milk-associated postnatal acquisition from perinatal acquisition",
+  "asks": "route of early-life infection"
+ },
+ {
+  "id": "q4327",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Counseling about the nutrient substituted for saturated fat",
+  "concept": "Explain why an oil-for-butter feeding trial cannot estimate the effect of substituting refined carbohydrate instead",
+  "asks": "discuss the applicability of a dietary comparison"
+ },
+ {
+  "id": "q4328",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Developmental distribution of inflammatory papules in lichen striatus",
+  "concept": "Distinguish Blaschko lines from a dermatome, named vessel territory and external contact pattern",
+  "asks": "identify which anatomical map best fits the eruption"
+ },
+ {
+  "id": "q4329",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining pathology terminology after a confirmed early pregnancy loss",
+  "concept": "Communicate the limits of a submitted specimen without casting doubt on an observed pregnancy or inventing an explanation for absent sampled tissue",
+  "asks": "choose the initial response"
+ },
+ {
+  "id": "q4330",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Portion size and preschool children's self-selected bite size",
+  "concept": "Use grams per bite and fixed food energy density to distinguish larger bites from more frequent bites as the proximate cause of greater lunch energy",
+  "asks": "infer how portion size affects meal intake in the observed children"
+ },
+ {
+  "id": "q4331",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Familial nonandrogenic hypertrichosis in a prepubertal child",
+  "concept": "Use hair type and distribution together with growth and sexual maturation to distinguish hypertrichosis from androgen excess",
+  "asks": "identify the explanation for hair growth"
+ },
+ {
+  "id": "q4332",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Isolated corticotropin deficiency during PD-1 inhibitor treatment",
+  "concept": "Localize severe loss of cortisol reserve from the directions of ACTH and mineralocorticoid responses even when pituitary MRI is unremarkable",
+  "asks": "diagnose the endocrine complication"
+ },
+ {
+  "id": "q4333",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Equal proportional underascertainment of true trial outcomes",
+  "concept": "Correct an absolute risk difference for incomplete capture while recognizing the risk ratio is unchanged under perfect specificity and equal sensitivity",
+  "asks": "calculate the two corrected effect estimates"
+ },
+ {
+  "id": "q4334",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contribution of previously activated stellate lineages to a recurrent fibrotic response",
+  "concept": "Adjust a permanent-label count for the fraction of initially active cells marked to estimate the contribution of a returning lineage",
+  "asks": "estimate lineage contribution at reinjury"
+ },
+ {
+  "id": "q4335",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting cross-reactive serology and valve evidence in Bartonella endocarditis",
+  "concept": "Combine two serologic profiles and tissue results with different discriminatory power to determine when species attribution is justified",
+  "asks": "interpret the strongest etiologic evidence for two patients"
+ },
+ {
+  "id": "q4336",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Severe sperm immotility despite preserved membrane viability",
+  "concept": "Integrate vitality and motility measurements to distinguish severely impaired movement from widespread sperm death",
+  "asks": "classify the semen abnormality"
+ },
+ {
+  "id": "q4337",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A deletion in trans with a CTNS sequence variant",
+  "concept": "Reconcile an apparently homozygous exon sequence with parental genotypes and child copy number to identify the second causal allele",
+  "asks": "determine the molecular diagnosis"
+ },
+ {
+  "id": "q4338",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dopaminergic augmentation of restless legs symptoms",
+  "concept": "Use earlier daily onset, shorter latency at rest and anatomical spread to separate augmentation from overnight end-of-dose recurrence",
+  "asks": "identify the change in symptom physiology"
+ },
+ {
+  "id": "q4339",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Endobronchial lipoma causing localized postobstructive disease",
+  "concept": "Use intrinsic fat attenuation within a discrete airway mass to distinguish it from an enhancing carcinoid, central calcification, and diffuse reversible bronchospasm",
+  "asks": "identify the obstructing lesion"
+ },
+ {
+  "id": "q4340",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meal timing of calcium supplements and intestinal absorption of dietary oxalate",
+  "concept": "Compare oral and intravenous tracer behavior to distinguish reduced gut availability from a change in renal clearance",
+  "asks": "predict differential tracer recovery"
+ },
+ {
+  "id": "q4341",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Stimulus fading during behavioral treatment of selective mutism",
+  "concept": "Determine whether progress comes from gradually changing who is present versus changing the speech response that earns reinforcement",
+  "asks": "identify the learning procedure"
+ },
+ {
+  "id": "q4342",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Limit of the alkali denaturation test after neonatal exchange transfusion",
+  "concept": "Use the transfused infant's own control to decide whether an adult hemoglobin pattern can separate neonatal from swallowed maternal blood",
+  "asks": "interpret a failed source discriminator"
+ },
+ {
+  "id": "q4343",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Confidential adolescent testing when a parent can open the patient's portal results",
+  "concept": "Distinguish the right to consent directly from the technical disclosure routes that may expose a result",
+  "asks": "choose the discussion before testing"
+ },
+ {
+  "id": "q4344",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dissociation of polyclonal anticapsular antibodies at matched initial binding",
+  "concept": "Use normalized retention with rebinding prevented to calculate how much initial binding is needed to yield an equal retained signal",
+  "asks": "compare starting signals needed for matched residual binding"
+ },
+ {
+  "id": "q4345",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pneumothorax ex vacuo after drainage of a chronic pleural effusion",
+  "concept": "Distinguish a stable space left by a nonexpanding fibrously restricted lung from an ongoing postprocedural air leak",
+  "asks": "diagnose the post-drainage air collection"
+ },
+ {
+  "id": "q4346",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced apparent sensitivity of antithrombin to its heparin cofactor",
+  "concept": "Use basal activity, intermediate cofactor response and saturating response to distinguish an affinity shift from loss of maximal protease inhibition",
+  "asks": "infer which kinetic property is abnormal"
  }
 ]

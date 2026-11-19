@@ -3086,6 +3086,42 @@
       "contentProvider": "CDC/Dr. Hardin",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4310-valve-section.jpg",
+      "sha256": "dbdf186021fc6cc897f95111f9684efc53b11b75b6feb8ff99a2b843916cdb9b",
+      "originalSha256": "94917b6c9da291bab6e3e046ccbf19a646f1b7a2ee3e746577a488336e4e6186",
+      "bytes": 101641,
+      "width": 700,
+      "height": 466,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. Edwin P. Ewing, Jr.",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 851",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=851",
+      "contentProvider": "CDC/Dr. Edwin P. Ewing, Jr.",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4319-breast-section.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of invasive lobular carcinoma with moderate nuclear pleomorphism.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_invasive_lobular_carcinoma_with_moderate_nuclear_pleomorphism.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "23b5888ec6f87565119d83f8bba0a3381bcd66d0e5d8864e9ca965d1e93a5e23",
+      "originalSha256": "1179248fce49fa89da3847abcd220fd4f89b08f10d45246438773869f60f1f20",
+      "width": 980,
+      "height": 783,
+      "bytes": 227001
     }
   ]
 }

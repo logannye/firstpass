@@ -1,4 +1,4 @@
-// A 4284-item BANK whose content mix matches the published USMLE Step 1 test
+// A 4324-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        84   1.96%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   467  10.90%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       508  11.86%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              424   9.90%  8-12
-//   Cardiovascular System                                    375   8.75%  7-11
-//   Respiratory & Renal/Urinary Systems                      545  12.72%  11-15
-//   Gastrointestinal System                                  340   7.94%  6-10
-//   Reproductive & Endocrine Systems                         587  13.70%  12-16
-//   Multisystem Processes & Disorders                        424   9.90%  8-12
-//   Biostatistics & Epidemiology/Population Health           212   4.95%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  318   7.42%  6-9
+//   Human Development                                        86   1.99%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   471  10.89%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       514  11.89%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              427   9.88%  8-12
+//   Cardiovascular System                                    378   8.74%  7-11
+//   Respiratory & Renal/Urinary Systems                      550  12.72%  11-15
+//   Gastrointestinal System                                  343   7.93%  6-10
+//   Reproductive & Endocrine Systems                         592  13.69%  12-16
+//   Multisystem Processes & Disorders                        428   9.90%  8-12
+//   Biostatistics & Epidemiology/Population Health           214   4.95%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  321   7.42%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 2790  65.13%  60-70
-//   Patient Care: Diagnosis                                   964  22.50%  20-25
-//   Communication and Interpersonal Skills                     318   7.42%  6-9
-//   Practice-based Learning & Improvement                      212   4.95%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 2814  65.08%  60-70
+//   Patient Care: Diagnosis                                   975  22.55%  20-25
+//   Communication and Interpersonal Skills                     321   7.42%  6-9
+//   Practice-based Learning & Improvement                      214   4.95%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -65592,5 +65592,620 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Suppression of aldosterone secretion by heparin without structural gland injury" }
     ],
     answer: "B"
+  },
+  {
+    id: "q4307",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "pharmacology"],
+    stem: "A 61-year-old woman has edema and 6.4 g of urinary protein per day. Kidney biopsy shows subepithelial immune deposits and granular capillary-wall staining for NELL1. Evaluation for hepatitis and malignancy is unrevealing. Ten months before onset she began taking alpha-lipoic acid for neuropathic pain. She stops the supplement but continues the same dose of her antihypertensive drug. Protein excretion falls to 0.4 g/day over the following year without immunosuppression. The nephrologist considers a supplement-associated reaction and an episode of membranous disease that remitted spontaneously. Which additional observation in this patient's records would most strongly favor the former explanation?",
+    options: [
+      { label: "A", text: "A prior biopsy during proteinuria showed NELL1-positive deposits while she was taking no supplements" },
+      { label: "B", text: "A second urine collection obtained before she stopped the supplement contained 6.6 g of protein" },
+      { label: "C", text: "An earlier episode of heavy proteinuria appeared during a previous course of the supplement and resolved after she stopped it" },
+      { label: "D", text: "Her eGFR was similar at the onset of nephrosis and after protein excretion returned to baseline" },
+      { label: "E", text: "Serum albumin increased as urinary protein excretion fell during the year of observation" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4308",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A 6-month-old infant has tachypnea after surgical repair of supracardiac total anomalous pulmonary venous return. The surgeon created a wide connection from the pulmonary venous confluence to the left atrium. The original vertical vein between that confluence and the left innominate vein was left open. There is no atrial septal defect or other connection. Catheterization shows mean pressure of 10 mm Hg in the confluence and 4 mm Hg in the innominate vein. Systemic arterial saturation is 98% and the infant has no cyanosis. A catheter samples the innominate vein immediately before and immediately after the vertical vein joins it, in the direction of systemic venous flow toward the heart. Which downstream saturation change and flow relationship are most likely?",
+    options: [
+      { label: "A", text: "Downstream saturation decreases, pulmonary flow exceeds systemic flow" },
+      { label: "B", text: "Downstream saturation decreases, systemic flow exceeds pulmonary flow" },
+      { label: "C", text: "Downstream saturation increases, pulmonary flow equals systemic flow" },
+      { label: "D", text: "Downstream saturation increases, pulmonary flow exceeds systemic flow" },
+      { label: "E", text: "Downstream saturation is unchanged, systemic flow exceeds pulmonary flow" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4309",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 68-year-old man with a history of podagra develops an acutely painful, swollen knee. A small ulcer near his ankle became erythematous earlier that week. Temperature is 38.7°C (101.7°F). Arthrocentesis yields cloudy synovial fluid with 82,000 leukocytes/mm³, predominantly neutrophils. Polarized microscopy shows abundant needle-shaped, negatively birefringent crystals within leukocytes. Gram stain shows no organisms. Antimicrobial therapy is started after cultures are obtained. The initial synovial fluid, a separately collected operative synovial specimen, and two blood culture sets all grow methicillin-susceptible Staphylococcus aureus. Which interpretation of the joint injury is most appropriate?",
+    options: [
+      { label: "A", text: "Bacterial inflammation alone is supported because neutrophils cannot ingest preexisting urate crystals during infection" },
+      { label: "B", text: "Crystal-associated inflammation and bacterial infection can both contribute at this site" },
+      { label: "C", text: "Reactive synovitis following skin infection accounts for the positive operative joint culture" },
+      { label: "D", text: "Transient bloodstream carriage accounts for serum and joint cultures without synovial infection" },
+      { label: "E", text: "Urate inflammation alone is supported because the initial Gram stain was negative" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4310",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology", "gross-anatomy-embryology"],
+    stem: "A 63-year-old man is hospitalized after 5 weeks of fatigue, poor appetite, low-grade fever, and a 4-kg weight loss. A murmur had been noted at prior visits, but its character was never documented. His history also includes atherosclerosis and a recently resected colonic neoplasm. He dies suddenly. A section through one atrium and the underlying ventricle is shown. Which combination best describes material that could break away from the prominent lesion and a small arterial branch it could reach directly in the direction of blood flow?",
+    optionHeaders: ["Embolic material", "Arterial branch"],
+    options: [
+      { label: "A", text: "Bacterial colonies in platelet-fibrin material, pulmonary arterial branch", cells: ["Bacterial colonies in platelet-fibrin material", "pulmonary arterial branch"] },
+      { label: "B", text: "Bacterial colonies in platelet-fibrin material, renal arterial branch", cells: ["Bacterial colonies in platelet-fibrin material", "renal arterial branch"] },
+      { label: "C", text: "Cholesterol crystal clefts with plaque debris, pulmonary arterial branch", cells: ["Cholesterol crystal clefts with plaque debris", "pulmonary arterial branch"] },
+      { label: "D", text: "Cholesterol crystal clefts with plaque debris, renal arterial branch", cells: ["Cholesterol crystal clefts with plaque debris", "renal arterial branch"] },
+      { label: "E", text: "Sterile platelet-fibrin material, pulmonary arterial branch", cells: ["Sterile platelet-fibrin material", "pulmonary arterial branch"] },
+      { label: "F", text: "Sterile platelet-fibrin material, renal arterial branch", cells: ["Sterile platelet-fibrin material", "renal arterial branch"] }
+    ],
+    answer: "B",
+    media: { src: "img/q4310-valve-section.jpg", alt: "Opened heart with a broad rim of thick ventricular muscle along the right edge of the photograph. Cords connect the papillary muscles to leaflets whose free margins are covered by irregular red and tan lobulated masses." }
+  },
+  {
+    id: "q4311",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 62-year-old woman has a small cerebral infarct. She is alert, understands questions, and has normal strength. With her eyes closed, she reliably distinguishes a sharp stimulus from a blunt one on both arms, identifies which arm was touched, and ranks two sharp stimuli by intensity. She promptly withdraws from a sudden noxious stimulus. She correctly recognizes the same sensations when the examiner uses the other arm, and her family confirms that she remains concerned about unrelated dangers, such as a hot stove. However, when asked whether a sustained painful stimulus is unpleasant, she calmly says, “I can feel that it is sharp, but it doesn't bother me.” Before the stroke she found similar procedures distressing. Her responses to pleasant music and to emotional family news remain appropriate. Which site is most likely involved?",
+    options: [
+      { label: "A", text: "Anterior insular and adjacent opercular cortex" },
+      { label: "B", text: "Calcarine cortex along the parieto-occipital fissure" },
+      { label: "C", text: "Dorsal columns in the upper cervical spinal cord" },
+      { label: "D", text: "Lateral spinothalamic tract in the cervical cord" },
+      { label: "E", text: "Primary motor cortex in the precentral gyrus" },
+      { label: "F", text: "Primary somatosensory hand representation in the postcentral gyrus" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4312",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "biochemistry"],
+    stem: "A 9-month-old girl with poor growth has pale greasy stools, low fat-soluble vitamin concentrations, and conjugated hyperbilirubinemia. Testing identifies a block early in hepatic primary bile acid synthesis. Her urine contains abundant atypical bile acid intermediates, and the concentration of normal primary bile acids in duodenal fluid is very low. Her bile ducts are patent. She receives oral cholic acid, a normal product downstream from the block. Over the next several months, fecal fat loss decreases and urinary concentrations of the atypical intermediates fall. Her genotype and the specific enzyme defect are unchanged. Which pair of mechanisms best accounts for the two responses?",
+    options: [
+      { label: "A", text: "Activated pancreatic lipase synthesis, direct repair of the defective hepatic enzyme" },
+      { label: "B", text: "Enhanced intestinal micelle formation, increased flux into the blocked hepatic pathway" },
+      { label: "C", text: "Enhanced intestinal micelle formation, reduced flux into the blocked hepatic pathway" },
+      { label: "D", text: "Reduced formation of mixed micelles, reduced renal filtration of atypical intermediates" },
+      { label: "E", text: "Reduced intestinal reabsorption of bile salts, increased hepatic cholesterol conversion" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4313",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["behavioral-sciences"],
+    stem: "A trial reports its primary binary outcome in 70 fully observed participants per arm. Six treatment recipients and 18 controls have events. A two-sided Fisher exact test gives P = 0.0125. A sensitivity analysis changes one treatment participant at a time from no event to event, holding all other assignments fixed. With 7, 8, and 9 treatment events, the recalculated P values are 0.0259, 0.0491, and 0.0854. Four additional randomized participants had unknown outcomes and were excluded from these complete-case calculations. The investigators define the fragility index as the smallest number of observed non-events that must become events to make P at least 0.05. Which interpretation is justified?",
+    stemBlocks: [{"type": "paragraph", "text": "A trial reports its primary binary outcome in 70 fully observed participants per arm. Six treatment recipients and 18 controls have events. A sensitivity analysis changes one treatment participant at a time from no event to event, holding all other assignments fixed."}, {"type": "table", "headers": ["Treatment events", "Control events", "Two-sided Fisher exact P"], "rows": [["6", "18", "0.0125"], ["7", "18", "0.0259"], ["8", "18", "0.0491"], ["9", "18", "0.0854"]], "rowHeaders": true}, {"type": "paragraph", "text": "Four additional randomized participants had unknown outcomes and were excluded from these complete-case calculations. The investigators define the fragility index as the smallest number of observed non-events that must become events to make P at least 0.05. Which interpretation is justified?"}],
+    options: [
+      { label: "A", text: "The index is 2 because a P value of 0.0491 should be rounded up before applying the threshold" },
+      { label: "B", text: "The index is 3 and identifies a reason to examine missing outcomes without proving that they reverse the result" },
+      { label: "C", text: "The index is 3 and shows that at least three of the missing participants had an event" },
+      { label: "D", text: "The index is 4 because all patients lost to follow-up are counted as events in this calculation" },
+      { label: "E", text: "The index is 12 because this is the difference in the observed event counts" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4314",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 59-year-old man sustains several lateral rib fractures after falling from a ladder. Initial CT shows a modest layer of blood in the dependent portion of the right hemithorax and a larger lentiform collection deep to the fractured ribs. Between the lentiform collection and the compressed lung is a thin line with the attenuation of fat, displaced toward the center of the chest. A tube placed in the pleural cavity evacuates the dependent blood. The tube is patent and its side holes are within the pleural space; repeat imaging shows near-complete resolution of the dependent layer but little change in the lentiform collection. Which anatomic relationship best accounts for this behavior?",
+    options: [
+      { label: "A", text: "Both collections are within a single freely communicating pleural space" },
+      { label: "B", text: "The larger collection is in alveoli directly beneath the visceral pleura" },
+      { label: "C", text: "The larger collection is in the pericardial cavity and the dependent layer is pleural" },
+      { label: "D", text: "The larger collection lies between the visceral and parietal pleura in an interlobar fissure" },
+      { label: "E", text: "The larger collection lies outside the parietal pleura, separate from the drained hemothorax" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q4315",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 72-year-old man develops new pain and bluish discoloration in two toes after several months of fullness behind his knee. The foot is warm, and an ipsilateral femoral pulse is palpable. There is a broad popliteal mass whose margins expand with each heartbeat. Duplex imaging shows an eccentric flow channel continuous with the popliteal arterial lumen, surrounded by layered material without flow. Distal imaging shows separate occlusions in digital arterial branches; the neighboring popliteal vein is compressible. He has no recent knee surgery or puncture. Which diagnosis best explains the mass and the digital findings?",
+    options: [
+      { label: "A", text: "Adventitial cystic disease of the popliteal artery" },
+      { label: "B", text: "Popliteal artery aneurysm with mural thromboembolism" },
+      { label: "C", text: "Popliteal artery entrapment by the medial gastrocnemius" },
+      { label: "D", text: "Popliteal venous aneurysm with embolization" },
+      { label: "E", text: "Ruptured popliteal synovial cyst" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4316",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "physiology"],
+    stem: "A patient with chronic intestinal failure receives a nutritionally complete replacement for an intravenous formula that had supplied inadequate selenium. Before the change, erythrocyte glutathione peroxidase activity was low. Soon after repletion, plasma selenium increases into the reference range. In marrow precursors, selenocysteine can now be incorporated during translation of new glutathione peroxidase. Circulating erythrocytes present before treatment have been marked with a stable label so that they can be analyzed separately from cells that enter the blood after the change. Her creatinine and inflammatory markers are stable, and analyses are expressed per gram of hemoglobin in each cell fraction. The laboratory also saves an unfractionated red-cell sample from the same draw. There has been no transfusion, bleeding, or hemolysis. One week after repletion, which distribution of enzyme recovery is most likely?",
+    options: [
+      { label: "A", text: "Activity rises first in older labeled erythrocytes and remains low in newly formed cells" },
+      { label: "B", text: "Activity rises most in newly formed cells, with a smaller early rise in the whole red-cell pool" },
+      { label: "C", text: "All mature erythrocytes normalize immediately when plasma selenium enters the reference range" },
+      { label: "D", text: "New cells and old cells remain equally deficient until all labeled cells leave the circulation" },
+      { label: "E", text: "Only plasma glutathione peroxidase can respond because erythroid precursors cannot synthesize selenoproteins" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4317",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "nutrition", "physiology"],
+    stem: "A 28-year-old man with adult Refsum disease follows a diet low in phytanic acid. His plasma concentration falls steadily over 2 years, although it remains above normal. A gastrointestinal illness then prevents him from finishing meals for 9 days, and he loses 4 kg. During those days he consumes mostly water and a glucose-electrolyte solution. His serum creatinine and bilirubin remain near baseline, but plasma phytanic acid is nearly twice its value at his previous visit. Before the illness his weight had been stable, and measurements taken on three consecutive visits had varied little. A second fasting sample near the end of the illness confirms the increase. His dietitian confirms that neither the solution nor his other recent foods contain appreciable phytanic acid. Which process most likely accounts for the increase?",
+    options: [
+      { label: "A", text: "Conversion of additional dietary glucose to phytanic acid in hepatocytes" },
+      { label: "B", text: "Increased delivery of newly absorbed ruminant fat from intestinal lymph" },
+      { label: "C", text: "Increased hydrolysis of fatty acyl stores in adipose tissue" },
+      { label: "D", text: "Reduced glomerular filtration of unbound phytanic acid" },
+      { label: "E", text: "Reduced synthesis of very-low-density lipoprotein from hepatic triglyceride" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4318",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 46-year-old man reports that his ears stay plugged for hours after he swims. In recent summers he has received drops for several episodes of painful external otitis. Hearing improves after an otolaryngologist removes retained water and cerumen but does not fully return to normal. He has surfed in cold coastal water throughout the year since adolescence. He has no otorrhea today. On both sides, several smooth, hard, skin-covered elevations extend into the deeper bony canal from opposite walls. The intact tympanic membranes can be seen through narrow openings. Audiometry shows a small air–bone gap. Which diagnosis most readily explains the recurrent obstruction?",
+    options: [
+      { label: "A", text: "Acquired middle-ear cholesteatoma" },
+      { label: "B", text: "External auditory exostoses" },
+      { label: "C", text: "External auditory osteoma" },
+      { label: "D", text: "Necrotizing external otitis" },
+      { label: "E", text: "Otosclerosis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4319",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 69-year-old woman reports constipation, cramps, and early satiety for 4 months. A colonoscopy 3 years ago removed a small tubular adenoma. Eleven years ago she underwent excision of a breast cancer followed by endocrine therapy. CT now shows a long segment of concentrically thickened descending colon without a discrete intraluminal mass. Her prior surveillance examination found no lesion in this segment, and recent breast examination and mammography were unrevealing. The colonoscope cannot pass the narrowing. The visible surface is smooth, and superficial biopsy samples show viable crypts without dysplasia. A full-thickness biopsy discloses scattered keratin-positive cells within the submucosa and muscle that express estrogen receptor and GATA3 but lack CDX2. A section of the original breast tumor is shown. Which combination identifies the arrangement of cells in the archived specimen and the most likely origin of the colonic lesion?",
+    optionHeaders: ["Archived tumor architecture", "Origin of colonic lesion"],
+    options: [
+      { label: "A", text: "Dispersed individual cells in fibrous stroma, metastatic breast carcinoma", cells: ["Dispersed individual cells in fibrous stroma", "metastatic breast carcinoma"] },
+      { label: "B", text: "Dispersed individual cells in fibrous stroma, primary colonic carcinoma", cells: ["Dispersed individual cells in fibrous stroma", "primary colonic carcinoma"] },
+      { label: "C", text: "Lumen-forming glands in fibrous stroma, metastatic breast carcinoma", cells: ["Lumen-forming glands in fibrous stroma", "metastatic breast carcinoma"] },
+      { label: "D", text: "Lumen-forming glands in fibrous stroma, primary colonic carcinoma", cells: ["Lumen-forming glands in fibrous stroma", "primary colonic carcinoma"] }
+    ],
+    answer: "A",
+    media: { src: "img/q4319-breast-section.jpg", alt: "Pink collagen fills much of the field. Numerous round pale cells with dark nuclei lie among the fibers, mostly singly or in small strands. No open glandular spaces are apparent." }
+  },
+  {
+    id: "q4320",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "genetics"],
+    stem: "A 41-year-old man has fatigue, early satiety, and pruritic plaques for 4 months. He keeps two dogs and returned from a tropical region last year. His absolute eosinophil count is 13,400/mm³ and his serum vitamin B12 and tryptase concentrations are elevated. Stool and exposure-directed serologic studies do not identify a parasite. Symptoms persist after travel ceases. The spleen extends 6 cm below the costal margin. Bone marrow contains abundant eosinophilic precursors at several stages of maturation and less than 2% blasts. The hematopathologist detects a FIP1L1–PDGFRA fusion in marrow myeloid cells. Examination shows no lymphadenopathy; the few mast cells present do not form dense aggregates. Which diagnosis explains the persistent eosinophilia most directly?",
+    options: [
+      { label: "A", text: "Atopic eosinophilia" },
+      { label: "B", text: "Helminth-associated reactive eosinophilia" },
+      { label: "C", text: "Lymphocyte-variant hypereosinophilic syndrome" },
+      { label: "D", text: "Myeloid neoplasm with a constitutively active tyrosine kinase" },
+      { label: "E", text: "Systemic mastocytosis without an associated hematologic neoplasm" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4321",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "microbiology", "physiology"],
+    stem: "An investigator evaluates adults with Helicobacter pylori gastritis before treatment and 3 months after confirmed eradication. The participants eat the same vitamin C–containing meals during each testing period. Measurements are obtained fasting. Mean plasma total vitamin C is 50 µmol/L at both visits. In gastric juice, total vitamin C increases from 20 to 55 µmol/L and the proportion present as dehydroascorbic acid decreases from 60% to 20%. Gastric biopsies at the second visit show less inflammation. Total vitamin C includes reduced ascorbic acid and its oxidized form, dehydroascorbic acid. By what factor did the concentration of reduced ascorbic acid in gastric juice change between these two visits?",
+    stemBlocks: [{"type": "paragraph", "text": "Adults with Helicobacter pylori gastritis consume the same vitamin C–containing meals before treatment and 3 months after confirmed eradication. Fasting measurements are shown."}, {"type": "table", "headers": ["Measurement", "Before", "After"], "rows": [["Plasma total vitamin C (µmol/L)", "50", "50"], ["Gastric total vitamin C (µmol/L)", "20", "55"], ["Dehydroascorbic acid as percentage of gastric total", "60%", "20%"]], "rowHeaders": true}, {"type": "paragraph", "text": "Gastric biopsies at the second visit show less inflammation. Total vitamin C includes reduced ascorbic acid and its oxidized form, dehydroascorbic acid. By what factor did the concentration of reduced ascorbic acid in gastric juice change between these two visits?"}],
+    options: [
+      { label: "A", text: "0.50 times the initial concentration" },
+      { label: "B", text: "1.00 times the initial concentration" },
+      { label: "C", text: "2.00 times the initial concentration" },
+      { label: "D", text: "2.75 times the initial concentration" },
+      { label: "E", text: "5.50 times the initial concentration" },
+      { label: "F", text: "8.25 times the initial concentration" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q4322",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "behavioral-sciences"],
+    stem: "A 72-year-old woman with Parkinson disease walks along a corridor but hesitates when she reaches the doorway. For several seconds her feet make small alternating movements without carrying her across the threshold. She then takes increasingly short steps. This happens in both the morning and afternoon, without a predictable relationship to levodopa dosing. Hip flexion and knee extension are full strength. A physical therapist repeats the walk at the same point in her medication cycle after placing transverse strips on the floor at intervals appropriate for her usual stride. She is asked to step over consecutive strips. Compared with the uncued trial, which change is most likely in the final 3 meters before the threshold?",
+    options: [
+      { label: "A", text: "Greater loss of step length with shorter and shorter strides" },
+      { label: "B", text: "Longer steps with less progressive shortening near the doorway" },
+      { label: "C", text: "More rapid stepping with the same diminishing stride length" },
+      { label: "D", text: "Wider placement of the feet with unchanged forward advancement per step" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4323",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences", "pharmacology"],
+    stem: "A 22-year-old student presents after a night of palpitations, restlessness, nausea, and frequent urination. He had difficulty falling asleep and felt exhausted the next morning. He worries about failing a practical examination but recalls two similar episodes on days spent playing video games. His roommate reports that he paces and speaks quickly during the episodes without expressing expansive plans, unusual confidence, or risky intentions. Between episodes his mood and sleep are usual. He has no history of unexpected attacks during exercise or sleep. In reviewing his purchases he finds that on each affected day he consumed two large cold-brew coffees and two energy shots within a few hours. During last month's equally demanding examinations, he used only decaffeinated drinks and had no symptoms. His rhythm is sinus tachycardia, and his fine outstretched finger tremor subsides with his other symptoms. Which diagnosis best explains this pattern?",
+    options: [
+      { label: "A", text: "Caffeine intoxication" },
+      { label: "B", text: "Generalized anxiety disorder" },
+      { label: "C", text: "Hypomanic episode" },
+      { label: "D", text: "Panic disorder" },
+      { label: "E", text: "Social anxiety disorder" },
+      { label: "F", text: "Thyrotoxicosis" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4324",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["histology-cell-biology", "genetics", "pathology"],
+    stem: "A 9-year-old girl has proximal weakness, elbow contractures, and unusually mobile finger joints. A biopsy shows markedly reduced collagen VI surrounding her muscle fibers. Genetic testing finds that both copies of COL6A2 have loss-of-function variants. A laboratory models two separate corrections. In preparation 1, only the multinucleated muscle fibers regain the ability to produce normal collagen VI. In preparation 2, only the surrounding interstitial fibroblasts regain this ability. In both preparations the corrected cells remain viable and other cell types retain the original defect. Based on the normal cellular source of skeletal muscle collagen VI, which result is most likely?",
+    options: [
+      { label: "A", text: "Both preparations restore equally abundant deposition around fibers" },
+      { label: "B", text: "Neither preparation deposits collagen VI unless both populations are corrected" },
+      { label: "C", text: "Preparation 1 deposits more collagen VI around fibers than preparation 2" },
+      { label: "D", text: "Preparation 2 deposits more collagen VI around fibers than preparation 1" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4325",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology", "histology-cell-biology"],
+    stem: "A 67-year-old man with chronic myelomonocytic leukemia develops nonalbumin proteinuria. Biopsy shows lysozyme-positive droplets in proximal tubular cells. As the monocyte count falls during treatment, a physiologist repeats measurements of filtered and excreted lysozyme. On the first visit 3.0 mg/min enters the tubular fluid by filtration and 0.90 mg/min appears in the final urine. On the second visit the corresponding rates are 0.60 and 0.06 mg/min. Assume no significant tubular secretion of lysozyme. Compared with the first visit, how have the absolute rate of lysozyme uptake from tubular fluid and the percentage of the filtered load appearing in urine changed?",
+    optionHeaders: ["Absolute uptake rate", "Filtered load appearing in urine"],
+    options: [
+      { label: "A", text: "Decreased, decreased", cells: ["Decreased", "decreased"] },
+      { label: "B", text: "Decreased, increased", cells: ["Decreased", "increased"] },
+      { label: "C", text: "Increased, decreased", cells: ["Increased", "decreased"] },
+      { label: "D", text: "Increased, increased", cells: ["Increased", "increased"] }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4326",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "immunology"],
+    stem: "A girl born at 26 weeks of gestation weighs 780 g. Urine collected on day 2 as part of a surveillance study is negative for cytomegalovirus DNA. She is fed her mother's expressed milk and gains weight for the first month. During week 7 of her uninterrupted neonatal intensive care stay she develops apnea, thrombocytopenia, and hepatitis; blood and urine now contain cytomegalovirus. Bacterial cultures are negative. Her mother had virus-specific IgG before pregnancy and has remained well. The infant has received no blood products. The neonatologist considers viral acquisition during delivery and later exposure through maternal milk. Routine infection-control surveillance has detected no linked cases in the neonatal unit, but several possible maternal exposures occurred. The study banked maternal and infant specimens at several visits. Which result would most strongly support transmission through milk?",
+    options: [
+      { label: "A", text: "A cervical swab collected during delivery grows virus matching the infant isolate" },
+      { label: "B", text: "A first sample of maternal milk collected after the infant became ill contains viral DNA" },
+      { label: "C", text: "Maternal plasma at delivery contains high-avidity virus-specific IgG" },
+      { label: "D", text: "Milk collected in week 3 grows the infant strain, and urine collected from the infant that week remains virus-negative" },
+      { label: "E", text: "Urine collected 2 weeks after the infant became ill still contains the initial strain" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4327",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["nutrition", "behavioral-sciences"],
+    stem: "A 56-year-old woman whose LDL cholesterol is elevated brings a report of a controlled feeding study. When unsaturated oils replaced butter, participants had lower LDL concentrations than during a diet containing butter. Calories and body weight were held constant. She says, “I don't like oil. If I leave the butter off my toast and eat more sweetened cereal instead, will my cholesterol fall by the same amount?” She eats breakfast at home and wants to work out a change that fits her routine. Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“Because the calories were matched, the study tells us how much benefit to expect from removing butter regardless of its replacement.”" },
+      { label: "B", text: "“Let's first see how much your weight falls on the cereal. A stable weight would mean the trial result applies to you.”" },
+      { label: "C", text: "“Replacing butter with cereal should give the same LDL change if the amount of total fat you remove matches the study.”" },
+      { label: "D", text: "“The trial compared butter with unsaturated oil. Cereal is a different replacement, so I can't predict the same change from it. What other breakfasts would work for you?”" },
+      { label: "E", text: "“The trial only tested a group average, so there is little point in using it to discuss what you eat.”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4328",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["histology-cell-biology", "gross-anatomy-embryology", "pathology"],
+    stem: "A 6-year-old girl develops small, slightly scaly papules in a narrow streak on one thigh. Over several weeks the streak extends along the length of the leg, remaining less than a centimeter wide. She feels little discomfort and has normal sensation and strength. Clothing changes do not alter the distribution. The eruption followed no scratch and crosses the expected boundary between two neighboring cutaneous sensory territories. Dermatologic evaluation supports lichen striatus. If the physician traces the entire band on a body chart, which map should most closely match it?",
+    options: [
+      { label: "A", text: "A cutaneous arterial watershed" },
+      { label: "B", text: "A developmental line of epidermal cell migration" },
+      { label: "C", text: "A lymphatic drainage pathway toward an inguinal node" },
+      { label: "D", text: "A regional dermatome supplied by one dorsal root ganglion" },
+      { label: "E", text: "A skin crease produced by recurrent flexion" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4329",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A woman and her partner meet with the physician a week after an early pregnancy loss. A prior ultrasound had clearly shown an intrauterine embryo with cardiac activity. A later scan confirmed loss of cardiac activity. Before the uterine aspiration she passed clots and tissue at home. The pathology report on the material collected at aspiration describes chorionic villi and states “no fetal parts identified.” Her partner reads the second phrase aloud and says, “Are you telling us there never was a baby? We saw the heartbeat.” The woman starts to cry. She had given the pregnancy a name and had already told her older child about it. She asks to understand the report before discussing plans for a future pregnancy. Which response by the physician is most appropriate?",
+    options: [
+      { label: "A", text: "“An error in the laboratory is possible. Let me have them recheck the slides before we discuss whether the heartbeat was real.”" },
+      { label: "B", text: "“Chorionic villi confirm that the entire embryo passed at home, so nothing is missing from the sample.”" },
+      { label: "C", text: "“I can see why those words hurt. You did see your baby's heartbeat, and you have had a loss. The report describes only the tissue the laboratory received.”" },
+      { label: "D", text: "“Many early pregnancies end this way. Would you like to talk about when you could try again?”" },
+      { label: "E", text: "“The pathology report should be given more weight than the earlier ultrasound when deciding whether a baby developed.”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4330",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "behavioral-sciences", "physiology"],
+    stem: "An investigator serves 4- to 5-year-old children the same pasta dish on two days in random order. The children receive either 180 g or 300 g and are told they may stop whenever they wish. Each child uses the same spoon and eats after the same morning snack. Observers count bites and weigh the food actually consumed. Pooled across children, 1200 g are eaten in 200 bites after the smaller servings, and 1600 g are eaten in 200 bites after the larger servings. The dish supplies 1.5 kcal/g on both days. Which change most directly accounts for the additional energy consumed at the larger portions?",
+    stemBlocks: [{"type": "paragraph", "text": "An investigator serves 4- to 5-year-old children the same pasta dish on two days in random order. The children receive either 180 g or 300 g and are told they may stop whenever they wish. Each child uses the same spoon and eats after the same morning snack. Observers count bites and weigh the food actually consumed. The pooled observations are shown."}, {"type": "table", "headers": ["Portion served per child", "Total consumed", "Total bites"], "rows": [["180 g", "1200 g", "200"], ["300 g", "1600 g", "200"]], "rowHeaders": true}, {"type": "paragraph", "text": "The dish supplies 1.5 kcal/g on both days. Which change most directly accounts for the additional energy consumed at the larger portions?"}],
+    options: [
+      { label: "A", text: "A 2-kcal increase per bite with unchanged bite number" },
+      { label: "B", text: "A 3-kcal increase per bite with unchanged bite number" },
+      { label: "C", text: "A 3-kcal increase per gram with unchanged bite size" },
+      { label: "D", text: "A one-third increase in the number of bites with unchanged energy per bite" },
+      { label: "E", text: "An increase in subsequent daily energy intake equal to the entire additional lunch energy" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4331",
+    system: "human-development",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 9-year-old girl is brought in because classmates have commented on hair on her arms. Fine, soft hair has been present over both forearms, the back, and the lateral calves since early childhood. Her father has similar hair on his arms. Photographs from kindergarten show much the same distribution, even though the family only recently became concerned about it. During the past 3 years her height has remained near the 40th percentile with an annual growth velocity of 5 cm. Her mother has noticed no sudden increase in hair growth or body odor. Examination shows no coarse pubic, axillary, or upper lip hair, acne, clitoral enlargement, or breast development. Bone age is 9 years, and the age-specific serum testosterone, DHEA sulfate, and 17-hydroxyprogesterone values are normal. She uses no prescription or topical medicines. Which diagnosis best explains the finding?",
+    options: [
+      { label: "A", text: "Androgen-secreting adrenal tumor" },
+      { label: "B", text: "Central precocious puberty" },
+      { label: "C", text: "Congenital adrenal hyperplasia due to 21-hydroxylase deficiency" },
+      { label: "D", text: "Familial prepubertal hypertrichosis" },
+      { label: "E", text: "Premature adrenarche" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4332",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "pharmacology", "immunology"],
+    stem: "A 66-year-old man with lung cancer reports 3 weeks of fatigue, anorexia, and dizziness on standing. Eight months ago he began treatment with a monoclonal antibody directed against PD-1. His most recent scans showed a tumor response. He has received no glucocorticoids or opioids in the past 6 months. Sodium is 127 mEq/L, potassium 4.2 mEq/L, and glucose 62 mg/dL. Before treatment of his symptoms, an 8 am sample shows a cortisol of 1.0 µg/dL and ACTH below the laboratory reference interval. Free thyroxine, thyrotropin, and prolactin are normal. Pituitary MRI shows no mass or gland enlargement. The adrenal glands appear normal on recent abdominal imaging, and prior oncology visits document normal blood pressure and sodium before the onset of the current symptoms. Which diagnosis best explains the presentation?",
+    options: [
+      { label: "A", text: "Bilateral destruction of the adrenal cortex by metastases" },
+      { label: "B", text: "Checkpoint inhibitor-associated isolated corticotropin deficiency" },
+      { label: "C", text: "Ectopic release of ADH by the lung tumor" },
+      { label: "D", text: "Isolated deficiency of adrenal aldosterone synthase" },
+      { label: "E", text: "Primary autoimmune adrenalitis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4333",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A randomized study compares a new preventive treatment with usual care in 800 participants per group. A registry identifies 48 people with the outcome in the treatment group and 96 in the usual-care group. An independent audit establishes that every recorded event is genuine, but the registry captures only 80% of people who experience the event in each group. Follow-up is complete and there is no crossover. Using these audit results, what are the corrected risk ratio for treatment versus usual care and the corrected absolute risk reduction?",
+    optionHeaders: ["Corrected risk ratio", "Corrected absolute risk reduction"],
+    options: [
+      { label: "A", text: "0.40, 4.8 percentage points", cells: ["0.40", "4.8 percentage points"] },
+      { label: "B", text: "0.50, 6 percentage points", cells: ["0.50", "6 percentage points"] },
+      { label: "C", text: "0.50, 7.5 percentage points", cells: ["0.50", "7.5 percentage points"] },
+      { label: "D", text: "0.625, 7.5 percentage points", cells: ["0.625", "7.5 percentage points"] },
+      { label: "E", text: "2.00, 7.5 percentage points", cells: ["2.00", "7.5 percentage points"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4334",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["histology-cell-biology", "pathology"],
+    stem: "An experimental liver injury activates stellate cells to produce collagen. During this first injury, a permanent lineage label marks a random 50% of collagen-producing stellate cells. Cells first activated after that interval cannot acquire the label. After recovery, the liver contains labeled perisinusoidal cells with lipid droplets and little collagen expression. A second injury then produces 400 collagen-producing stellate cells in a defined tissue volume, of which 120 carry the label. Assume the initial labeling did not affect survival or the ability to divide, deactivate, or respond to reinjury. Among the 400 collagen-producing cells at reinjury, what number and fraction are estimated to belong to lineages active during the first injury?",
+    optionHeaders: ["Estimated cells from previously active lineages", "Fraction of the reinjury population"],
+    options: [
+      { label: "A", text: "60 cells, 15%", cells: ["60 cells", "15%"] },
+      { label: "B", text: "120 cells, 30%", cells: ["120 cells", "30%"] },
+      { label: "C", text: "200 cells, 50%", cells: ["200 cells", "50%"] },
+      { label: "D", text: "240 cells, 60%", cells: ["240 cells", "60%"] },
+      { label: "E", text: "280 cells, 70%", cells: ["280 cells", "70%"] }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4335",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "immunology", "pathology"],
+    stem: "Two patients have culture-negative endocarditis with new valve insufficiency and glomerular hematuria. Both have had contact with cats and crowded temporary shelters. Their serum IgG titers against Bartonella henselae and B. quintana and the findings in their excised valves are compared. Patient 1 has titers of 1:4096 against B. henselae and 1:1024 against B. quintana. The sequence detected in the valve occurs in both species. Patient 2 has titers of 1:2048 against B. henselae and 1:512 against B. quintana. The valve contains a sequence found in B. quintana and absent from B. henselae, confirmed in a second specimen. Serum antibodies to the two species can cross-react. What is the most specific etiologic interpretation supported for each patient?",
+    stemBlocks: [{"type": "paragraph", "text": "Two patients have culture-negative endocarditis with new valve insufficiency and glomerular hematuria. Both have had contact with cats and crowded temporary shelters. Their serum IgG titers against Bartonella henselae and B. quintana and the findings in their excised valves are compared."}, {"type": "table", "headers": ["Finding", "Patient 1", "Patient 2"], "rows": [["B. henselae IgG titer", "1:4096", "1:2048"], ["B. quintana IgG titer", "1:1024", "1:512"], ["Sequence in excised valve", "Occurs in both species", "Occurs in B. quintana and is absent from B. henselae; confirmed in a second specimen"]], "rowHeaders": true}, {"type": "paragraph", "text": "Serum antibodies to the two species can cross-react. What is the most specific etiologic interpretation supported for each patient?"}],
+    optionHeaders: ["Patient 1", "Patient 2"],
+    options: [
+      { label: "A", text: "B. henselae, B. henselae", cells: ["B. henselae", "B. henselae"] },
+      { label: "B", text: "B. henselae, B. quintana", cells: ["B. henselae", "B. quintana"] },
+      { label: "C", text: "B. quintana, species unresolved", cells: ["B. quintana", "species unresolved"] },
+      { label: "D", text: "Species unresolved, B. quintana", cells: ["Species unresolved", "B. quintana"] },
+      { label: "E", text: "Species unresolved, species unresolved", cells: ["Species unresolved", "species unresolved"] }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4336",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 31-year-old man is evaluated after 18 months of infertility. Two fresh semen specimens obtained several weeks apart have normal volume and sperm concentrations of 46 and 51 million/mL. Fewer than 1% of sperm move progressively, and only 2% show any movement on either occasion. An independent dye-exclusion test performed promptly on the second specimen indicates that 79% of the cells exclude the dye. In a separate aliquot, 76% show the characteristic tail swelling expected when an intact membrane is exposed to a hypo-osmotic medium. Which diagnosis best describes the principal abnormality demonstrated by these studies?",
+    options: [
+      { label: "A", text: "Complete ejaculatory duct obstruction" },
+      { label: "B", text: "Isolated oligozoospermia" },
+      { label: "C", text: "Predominant necrozoospermia" },
+      { label: "D", text: "Retrograde ejaculation as the principal disorder" },
+      { label: "E", text: "Severe asthenozoospermia with largely preserved vitality" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q4337",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["genetics", "biochemistry"],
+    stem: "A 2-year-old boy has polyuria, renal phosphate wasting, poor growth, and increased cystine in leukocytes. Exon sequencing of CTNS reports a stop variant with no reference sequence detected at that position. His father has one copy of the variant. The same sequence-only analysis calls his mother homozygous for the reference base at that position. Additional testing finds just one copy of the affected exon in the child and in his mother, with two copies in his father. Repeat testing on a second blood sample confirms the dosage results. Markers outside the copy-loss interval are informative in this family. The child carries one maternal marker and one paternal marker on each side of the gene. Which arrangement best explains the child's findings?",
+    options: [
+      { label: "A", text: "A dominant paternal sequence variant with two intact CTNS copies in the child" },
+      { label: "B", text: "A maternal deletion in trans with the paternal stop variant" },
+      { label: "C", text: "A paternal deletion in cis with the paternal stop variant and an intact maternal allele" },
+      { label: "D", text: "A second independent maternal stop substitution at the same nucleotide" },
+      { label: "E", text: "Paternal isodisomy spanning both flanking markers" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4338",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "behavioral-sciences", "physiology"],
+    stem: "A 54-year-old woman with restless legs syndrome has taken a dopamine agonist every evening for 2 years. Before treatment she developed uncomfortable sensations in both calves after sitting for about an hour late in the evening. Walking relieved them. The drug initially allowed her to read or watch television until bedtime. Over the past 4 months, sitting through a midafternoon meeting for only 10 minutes has brought on similar symptoms. On some days she now feels them in her forearms as well. She sleeps after her scheduled dose and does not awaken near dawn with symptoms. On days when she takes the same dose slightly earlier, the symptoms temporarily improve, but she still notices the gradual shift in their usual daily onset. Ferritin and kidney function are stable. Which explanation most specifically fits this change?",
+    options: [
+      { label: "A", text: "Akathisia caused by a dopamine receptor antagonist" },
+      { label: "B", text: "Dopaminergic augmentation of the underlying syndrome" },
+      { label: "C", text: "Isolated early-morning rebound as the evening dose wears off" },
+      { label: "D", text: "Nocturnal leg cramps from sustained focal muscle contraction" },
+      { label: "E", text: "Periodic limb movements confined to sleep" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4339",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 57-year-old man has had three episodes of right middle-lobe pneumonia in 14 months. Between episodes he hears a whistle in his right chest when he climbs stairs. An inhaled bronchodilator has little effect. Examination reveals a persistent monophonic wheeze over the right anterior chest. CT shows a smooth, circumscribed intraluminal mass in the right middle-lobe bronchus, with distal air trapping and a small area of atelectasis. On unenhanced images the mass measures −92 Hounsfield units throughout. It contains no visible soft-tissue nodules or mineral, and its attenuation does not increase after contrast. Which diagnosis is most likely?",
+    options: [
+      { label: "A", text: "Bronchial carcinoid tumor" },
+      { label: "B", text: "Broncholith eroding into the airway" },
+      { label: "C", text: "Endobronchial lipoma" },
+      { label: "D", text: "Inflammatory bronchial stenosis without an endoluminal mass" },
+      { label: "E", text: "Mucus plugging in generalized asthma" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4340",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "pharmacology"],
+    stem: "A 40-year-old man who forms calcium oxalate stones participates in a crossover nutrition study. His food, total elemental calcium dose, and fluid intake are identical during each period. Dietary oxalate is concentrated in the three main meals. During one period he takes his calcium supplement with those meals; during the other he takes the same total daily dose several hours after dinner. Complete 24-hour collections show similar urine volume, pH and calcium excretion in both periods. Urinary oxalate is 25 mg/day during the with-meals period and 41 mg/day during the bedtime period. On separate visits, the investigators compare the fractions of a small labeled oxalate dose recovered in urine after oral administration with a meal or after intravenous administration. Which pair of results for the with-meals schedule versus the bedtime schedule would most strongly support an intestinal binding mechanism?",
+    options: [
+      { label: "A", text: "Lower after both routes, by a similar proportion" },
+      { label: "B", text: "Lower after intravenous dosing, unchanged after oral dosing" },
+      { label: "C", text: "Lower after oral dosing, unchanged after intravenous dosing" },
+      { label: "D", text: "Unchanged after both routes" },
+      { label: "E", text: "Unchanged after oral dosing, higher after intravenous dosing" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4341",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 6-year-old girl converses comfortably with her mother but has never spoken to her teacher. Her language development and hearing are age appropriate. In a school treatment session, she plays a word game aloud with her mother in a quiet room. The teacher starts outside, then stands in the doorway, sits across the room, and eventually joins the game. Her mother gradually moves away. The game, the spoken answers required, and the usual social response to each answer stay the same throughout. The child ultimately plays and speaks with the teacher when her mother is absent. Which procedure most directly accounts for this transfer?",
+    options: [
+      { label: "A", text: "Differential reinforcement of successively closer approximations to the spoken response" },
+      { label: "B", text: "Flooding with the most anxiety-provoking social setting at the outset" },
+      { label: "C", text: "Modeling a new speech sound by having the teacher demonstrate it" },
+      { label: "D", text: "Response cost after each instance of silence" },
+      { label: "E", text: "Stimulus fading from a familiar to a less familiar listener" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q4342",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "physiology"],
+    stem: "A 4-day-old infant recently received a double-volume exchange transfusion with adult donor red cells for severe hemolytic disease. She is now clinically stable and nurses from her mother, whose nipple recently bled. The infant also has a small oral abrasion after removal of an orogastric tube. Shortly after a feed she brings up a small amount of fresh bloody material. The laboratory compares its hemoglobin response to alkali with three controls. Blood from a healthy untransfused newborn remains pink. Both the mother's blood and this infant's post-transfusion peripheral blood turn yellow-brown. The fresh emesis also turns yellow-brown. Which interpretation is most appropriate?",
+    stemBlocks: [{"type": "paragraph", "text": "A 4-day-old infant recently received a double-volume exchange transfusion with adult donor red cells for severe hemolytic disease. She is now clinically stable and nurses from her mother, whose nipple recently bled. The infant also has a small oral abrasion after removal of an orogastric tube. Shortly after a feed she brings up a small amount of fresh bloody material. The laboratory compares its hemoglobin response to alkali with three controls."}, {"type": "table", "headers": ["Specimen", "After alkali is added"], "rows": [["Untransfused newborn blood", "Pink"], ["Mother's blood", "Yellow-brown"], ["Patient's post-transfusion blood", "Yellow-brown"], ["Fresh emesis", "Yellow-brown"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which interpretation is most appropriate?"}],
+    options: [
+      { label: "A", text: "Blood from the infant's oral abrasion is established because she received adult erythrocytes" },
+      { label: "B", text: "Maternal blood is established because the unrelated newborn control stayed pink" },
+      { label: "C", text: "The assay cannot distinguish the two plausible sources in this infant" },
+      { label: "D", text: "The assay establishes equal contributions from mother and infant because their controls match" },
+      { label: "E", text: "The control results indicate that alkali-sensitive hemoglobin was absent from the emesis" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4343",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 16-year-old girl requests a pregnancy test during a private clinic interview. In this jurisdiction she can consent to this service herself. She feels safe at home but does not want her father to receive the result. The clinician knows pregnancy results usually appear automatically in the patient portal. The girl explains that notifications go to an address she shares with her father. She also tells the clinician that her father uses her own login to check appointment times, and she cannot change the password without attracting his attention. She asks, “If I order the test myself, does that mean only you and I will see it?” A confidential testing service is available nearby. Which response should the clinician give before ordering the test?",
+    options: [
+      { label: "A", text: "“Because the law lets you consent, your father's access to your appointments cannot include a pregnancy result.”" },
+      { label: "B", text: "“I can remove your father's proxy access. That will ensure no one else can open your result.”" },
+      { label: "C", text: "“I'll order it under your account and call you before it posts. We can decide whether to release it after that.”" },
+      { label: "D", text: "“Let's ask your father to agree not to read the result. Then you can be confident it will stay private.”" },
+      { label: "E", text: "“You can consent, but someone using your login might see the result. Let's check what this clinic can keep private and talk about the confidential service before you choose.”" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q4344",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "microbiology"],
+    stem: "Two adults received the same pneumococcal vaccine. They have similar concentrations of IgG directed against one capsular polysaccharide. Investigators test the stability of antibody binding using purified polysaccharide on an inert surface. The two serum samples are adjusted to the same initial binding signal. Free antibody is then removed, and loss of bound antibody is recorded while rebinding is prevented. Antigen density, temperature, detection chemistry and the amount of initial binding are identical. The graph is shown. Signals are proportional to the amount bound over the range tested. If the two samples are to have the same bound signal at 6 minutes, how should the starting signal for sample 2 compare with that for sample 1?",
+    options: [
+      { label: "A", text: "0.25 times as large" },
+      { label: "B", text: "0.75 times as large" },
+      { label: "C", text: "1.0 times as large" },
+      { label: "D", text: "2.0 times as large" },
+      { label: "E", text: "4.0 times as large" }
+    ],
+    answer: "E",
+    media: { src: "img/q4344-binding-time.svg", alt: "Both samples start at 100% of their initial signal. Over 6 minutes, sample 1 falls through 80% and 66% to 52%, while sample 2 falls through 50% and 26% to 13%." }
+  },
+  {
+    id: "q4345",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 68-year-old man with remote left-sided pleural infection has had a stable effusion on that side for several years. He has increasing dyspnea on stairs. Previous CT showed a dense visceral pleural rind around the left lower lobe and no central bronchial obstruction. After therapeutic thoracentesis, he breathes more comfortably and has no chest pain. A radiograph shows a small basilar air-fluid level occupying the space from which fluid was removed; the rounded contour of the lower lobe has barely changed. The air space remains the same size at 6 and 24 hours without intervention. On a later radiograph, the effusion has reoccupied part of the space while the lung contour remains similar. Which diagnosis best explains the new pleural air?",
+    options: [
+      { label: "A", text: "A bronchopleural fistula from new cavitating pneumonia" },
+      { label: "B", text: "A giant intraparenchymal bulla newly exposed by fluid removal" },
+      { label: "C", text: "A tension pneumothorax developing after procedural lung injury" },
+      { label: "D", text: "Pneumothorax ex vacuo associated with a nonexpandable lung" },
+      { label: "E", text: "Re-expansion pulmonary edema" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4346",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "physiology", "pharmacology"],
+    stem: "A 34-year-old man with recurrent venous thrombosis has a normal plasma antithrombin concentration. A reference laboratory compares equal amounts of his purified antithrombin and a control preparation. In each, a short heparin sequence accelerates factor Xa inhibition. The laboratory measures the rate of Xa inhibition at four concentrations of this cofactor. At 0, 1, 10 and 100 units of cofactor, the control rates are 1, 50, 91 and 99 arbitrary units. The corresponding rates for the patient's antithrombin are 1, 10, 50 and 98. Further increases in concentration leave both rates close to 100. The Xa preparation and reaction conditions are identical. Which conclusion is best supported by these measurements?",
+    stemBlocks: [{"type": "paragraph", "text": "A 34-year-old man with recurrent venous thrombosis has a normal plasma antithrombin concentration. A reference laboratory compares equal amounts of his purified antithrombin and a control preparation. In each, a short heparin sequence accelerates factor Xa inhibition. The laboratory measures the rate of Xa inhibition at four concentrations of this cofactor."}, {"type": "table", "headers": ["Cofactor concentration (units)", "Control inhibition rate", "Patient inhibition rate"], "rows": [["0", "1", "1"], ["1", "50", "10"], ["10", "91", "50"], ["100", "99", "98"]], "rowHeaders": true}, {"type": "paragraph", "text": "Rates are in arbitrary units. Further increases in concentration leave both rates close to 100. The Xa preparation and reaction conditions are identical. Which conclusion is best supported by these measurements?"}],
+    options: [
+      { label: "A", text: "Decreased basal capacity to inhibit Xa with preserved cofactor sensitivity" },
+      { label: "B", text: "Decreased maximal heparin-accelerated capacity with preserved sensitivity" },
+      { label: "C", text: "Higher cofactor concentration required for a similar fraction of maximal activation" },
+      { label: "D", text: "Increased basal inhibition masking a lower maximal rate" },
+      { label: "E", text: "Reduced plasma antithrombin quantity with otherwise identical activity per molecule" }
+    ],
+    answer: "C"
   }
 ];

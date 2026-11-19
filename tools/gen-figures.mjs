@@ -10819,6 +10819,19 @@ function build4294() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 285"><rect width="510" height="285" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#111">' + ticks + '<path d="M60 36V220H478" fill="none" stroke="#222" stroke-width="2"/>' + points + '<text transform="translate(19 128) rotate(-90)" text-anchor="middle">Fecal fat (g/day)</text><text x="267" y="269" text-anchor="middle">Visit by stimulated lipase output (% of reference)</text></g></svg>';
 }
 
+function build4344() {
+  const x = t => 77 + 60 * t;
+  const y = v => 220 - 1.72 * v;
+  const sets = [[100, 80, 66, 52], [100, 50, 26, 13]];
+  const curves = sets.map((v, k) => {
+    const p = v.map((h, i) => [x(i * 2), y(h)]);
+    return '<polyline fill="none" stroke="#222" stroke-width="2.5" ' + (k ? 'stroke-dasharray="8 5"' : '') + ' points="' + p.map(a => a.join(',')).join(' ') + '"/>' + p.map(([xx, yy], j) => k ? '<rect x="' + (xx - 3.5) + '" y="' + (yy - 3.5) + '" width="7" height="7" fill="#222"/>' : '<circle cx="' + xx + '" cy="' + yy + '" r="4" fill="#fff" stroke="#222" stroke-width="2"/>').join('') + '<text x="449" y="' + (y(v[3]) + 5) + '">' + v[3] + '%</text>';
+  }).join('');
+  const yt = [0, 25, 50, 75, 100].map(v => '<path d="M77 ' + y(v) + 'H441" stroke="#ddd"/><text x="66" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>').join('');
+  const xt = [0, 2, 4, 6].map(t => '<text x="' + x(t) + '" y="241" text-anchor="middle">' + t + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 505 280"><rect width="505" height="280" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#111"><path d="M118 19h30 M278 19h30" stroke="#222" stroke-width="2"/><circle cx="133" cy="19" r="4" fill="white" stroke="#222"/><rect x="290" y="16" width="7" height="7"/><text x="156" y="24">Sample 1</text><text x="315" y="24">Sample 2</text>' + yt + '<path d="M77 43V220H441" fill="none" stroke="#222" stroke-width="2"/>' + curves + xt + '<text x="257" y="266" text-anchor="middle">Time (minutes)</text><text transform="translate(22 140) rotate(-90)" text-anchor="middle">Initial binding remaining (%)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11232,6 +11245,7 @@ export const FIGURES = {
   'q4203-action.svg': cortical4203,
   'q4250-esophageal-recovery.svg': build4250,
   'q4294-fat-balance.svg': build4294,
+  'q4344-binding-time.svg': build4344,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
