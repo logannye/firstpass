@@ -5981,5 +5981,8 @@
    "competency": "patient-care-diagnosis",
    "topicFamily": "Mood, psychosis and anxiety across the lifespan"
   }
- ]
+ ],
+ "supersessions": {
+  "q4126": "q5023"
+ }
 }

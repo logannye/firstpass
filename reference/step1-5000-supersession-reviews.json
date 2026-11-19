@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "base": "e07a8b71fa0f44176d798d1a76ecc7f487a1403b",
+  "reviewedAt": "2026-11-19T07:04:30.763Z",
+  "reviewedBy": "Independent AI clinical editor",
+  "scope": "Independent clinical review tied to each final key-hidden solve, its option rationales, and the recorded native question hashes. The successor has a new identity at its original commissioning position.",
+  "historicalFigures": [],
+  "pairs": [
+    {
+      "original": "q4126",
+      "replacement": "q5023",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "62debac3a8c0472c4dc2c74a891504e2569a48dc472249af4f5322df87f1e1f6",
+      "studentSHA256": "fe465267cd8767c5af9f785451470d46c705ed4cbf2eee46b344f2eb40a344cb",
+      "blindReportSHA256": "8cc0588725151f8fe44c41ff1cd1ec21fd9a20104e4d1a2a9b136b7df88f1f54",
+      "clinicalAuditSHA256": "f5bfe7bf5bf577342d69dc75ef8eb1bbd1a73a10857e1aa598c25327829108be",
+      "reviewedQuestionHash": "80f020e724d1c2a251fec3d647c1d86647a2d1289895a180e039de4b2da6190f",
+      "reboundQuestionHash": "e550a3cb068de3b433f4564fb573cd69ab6687641697354549b273886f92cf60",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "A complete 24-hour sodium balance can hide a large change in the timing of renal excretion. A higher fraction of sodium excreted at night in salt-sensitive hypertension can accompany a reduction in the normal nighttime blood pressure decline.",
+          "page": null,
+          "note": "Human crossover and day–night sodium balance studies: https://pubmed.ncbi.nlm.nih.gov/9323073/ and https://pubmed.ncbi.nlm.nih.gov/9915264/. The teaching data use complete collections and matched inputs."
+        },
+        {
+          "part": "right",
+          "statement": "Of the extra 80 mmol/day taken in, 75 mmol/day is accounted for by increased night excretion and only 5 mmol/day by the daytime increment. Total daily intake and urinary output match on each diet. The comparison links a change in excretory timing with the pressure pattern without establishing a cause from blood pressure measurements alone.",
+          "page": null,
+          "note": "Human crossover and day–night sodium balance studies: https://pubmed.ncbi.nlm.nih.gov/9323073/ and https://pubmed.ncbi.nlm.nih.gov/9915264/. The teaching data use complete collections and matched inputs."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Equal collection duration permits comparisons of rates but does not impose equal sodium excretion. The nocturnal increment is 75 of 80 mmol.",
+          "page": null,
+          "note": "Human crossover and day–night sodium balance studies: https://pubmed.ncbi.nlm.nih.gov/9323073/ and https://pubmed.ncbi.nlm.nih.gov/9915264/. The teaching data use complete collections and matched inputs."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The full day, including the overnight collection, accounts for all 160 mmol on the higher-sodium diet.",
+          "page": null,
+          "note": "Human crossover and day–night sodium balance studies: https://pubmed.ncbi.nlm.nih.gov/9323073/ and https://pubmed.ncbi.nlm.nih.gov/9915264/. The teaching data use complete collections and matched inputs."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Glomerular filtration was not measured. The urine collections do not distinguish a change in filtered load from tubular or hemodynamic responses.",
+          "page": null,
+          "note": "Human crossover and day–night sodium balance studies: https://pubmed.ncbi.nlm.nih.gov/9323073/ and https://pubmed.ncbi.nlm.nih.gov/9915264/. The teaching data use complete collections and matched inputs."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Sodium output shifts substantially toward the overnight period even with similar daytime blood pressure.",
+          "page": null,
+          "note": "Human crossover and day–night sodium balance studies: https://pubmed.ncbi.nlm.nih.gov/9323073/ and https://pubmed.ncbi.nlm.nih.gov/9915264/. The teaching data use complete collections and matched inputs."
+        }
+      ]
+    }
+  ]
+}
