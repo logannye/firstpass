@@ -1,5 +1,5 @@
 {
-  "total": 121,
+  "total": 123,
   "cdc": {
     "count": 32,
     "library": "https://phil.cdc.gov/",
@@ -27,7 +27,7 @@
     ]
   },
   "usGovernment": {
-    "count": 7,
+    "count": 8,
     "agencies": [
       "Armed Forces Institute of Pathology",
       "National Cancer Institute",
@@ -45,7 +45,7 @@
     ]
   },
   "cc0": {
-    "count": 67,
+    "count": 68,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
