@@ -11135,6 +11135,26 @@ function spring4782() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 320"><rect width="584" height="320" fill="white"/><g fill="#161616" font-family="Arial,sans-serif" font-size="17"><path d="M82 37V248H540" fill="none" stroke="#222"/><path d="M82 150H535" stroke="#777" stroke-dasharray="4 4"/>' + ticks + '<polyline points="' + pts.join(' ') + '" fill="none" stroke="#222" stroke-width="2.5"/>' + marks + '<text x="297" y="305" text-anchor="middle">Sarcomere length (μm)</text><text x="25" y="146" transform="rotate(-90 25 146)" text-anchor="middle">Passive force (relative units)</text></g></svg>';
 }
 
+function pullback4822() {
+  const xs = [0, 1, 2, 3, 4, 5, 6, 7, 8],
+    series = [[.70, .71, .72, .73, .93, .95, .97, .98, 1], [.70, .74, .78, .81, .85, .89, .92, .96, 1]];
+  const X = x => 76 + 53 * x,
+    Y = y => 204 - (y - .65) * 450;
+  const parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 291"><rect width="620" height="291" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#181818">'];
+  [.70, .80, .90, 1].forEach(v => parts.push('<path d="M76 ' + Y(v) + 'H500" stroke="#ddd"/><text x="66" y="' + (Y(v) + 5) + '" text-anchor="end">' + v.toFixed(2) + '</text>'));
+  parts.push('<path d="M76 40V204H500" fill="none" stroke="#222"/>');
+  xs.forEach(v => parts.push('<path d="M' + X(v) + ' 204v5" stroke="#222"/><text x="' + X(v) + '" y="226" text-anchor="middle">' + v + '</text>'));
+  series.forEach((s, i) => {
+    const color = i === 0 ? '#222' : '#666',
+      dash = i ? ' stroke-dasharray="8 5"' : '';
+    parts.push('<polyline fill="none" stroke="' + color + '" stroke-width="2.7"' + dash + ' points="' + xs.map((x, k) => X(x) + ',' + Y(s[k])).join(' ') + '"/>');
+    const ly = 89 + i * 29;
+    parts.push('<path d="M514 ' + ly + 'h26" stroke="' + color + '" stroke-width="2.7"' + dash + '/><text x="547" y="' + (ly + 5) + '">Artery ' + (i ? 'B' : 'A') + '</text>');
+  });
+  parts.push('<text x="289" y="258" text-anchor="middle">Distance pulled back toward coronary origin (cm)</text><text x="18" y="121" text-anchor="middle" transform="rotate(-90 18 121)">Coronary / aortic pressure</text></g></svg>');
+  return parts.join('\n') + '\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11569,6 +11589,7 @@ export const FIGURES = {
   'q4765-water.svg': water4765,
   'q4772-regional-velocity.svg': build4772,
   'q4782-restoring.svg': spring4782,
+  'q4822-coronary.svg': pullback4822,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
