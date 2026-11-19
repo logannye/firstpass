@@ -10832,6 +10832,18 @@ function build4344() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 505 280"><rect width="505" height="280" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#111"><path d="M118 19h30 M278 19h30" stroke="#222" stroke-width="2"/><circle cx="133" cy="19" r="4" fill="white" stroke="#222"/><rect x="290" y="16" width="7" height="7"/><text x="156" y="24">Sample 1</text><text x="315" y="24">Sample 2</text>' + yt + '<path d="M77 43V220H441" fill="none" stroke="#222" stroke-width="2"/>' + curves + xt + '<text x="257" y="266" text-anchor="middle">Time (minutes)</text><text transform="translate(22 140) rotate(-90)" text-anchor="middle">Initial binding remaining (%)</text></g></svg>';
 }
 
+function sensing4359() {
+  const x = t => 169 + 184 * t;
+  const event = (t, y, h) => '<path d="M' + x(t).toFixed(1) + ' ' + (y - h) + 'v' + 2 * h + '" stroke="#161616" stroke-width="2"/>';
+  const noise = Array.from({
+    length: 13
+  }, (_, i) => event(.70 + i * .058333, 69, 8)).join('');
+  const pacing = [0, 2.4].map(t => event(t, 123, 10)).join('');
+  const qrs = [0, 2.4].map(t => event(t, 177, 10)).join('');
+  const ticks = [0, .5, 1, 1.5, 2, 2.5].map(t => '<path d="M' + x(t) + ' 213v5" stroke="#191919"/><text x="' + x(t) + '" y="237" text-anchor="middle">' + t.toFixed(1) + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" role="img"><rect width="680" height="290" fill="white"/><g fill="#1a1a1a" font-size="17" font-family="Arial,sans-serif"><text x="12" y="37" font-weight="bold">Event markers</text><text x="12" y="74">Device sensed</text><text x="12" y="128">Device paced</text><text x="12" y="182">External QRS</text><path d="M163 69H639 M163 123H639 M163 177H639" stroke="#999"/>' + noise + pacing + qrs + '<path d="M169 213H629" stroke="#222"/>' + ticks + '<text x="398" y="272" text-anchor="middle">Time (seconds)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11246,6 +11258,7 @@ export const FIGURES = {
   'q4250-esophageal-recovery.svg': build4250,
   'q4294-fat-balance.svg': build4294,
   'q4344-binding-time.svg': build4344,
+  'q4359-sensing-marks.svg': sensing4359,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
