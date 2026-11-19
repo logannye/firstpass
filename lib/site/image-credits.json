@@ -1,5 +1,5 @@
 {
-  "total": 150,
+  "total": 153,
   "cdc": {
     "count": 39,
     "library": "https://phil.cdc.gov/",
@@ -44,20 +44,22 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 8,
+    "count": 10,
     "authors": [
       "Ann McGrath",
       "anonyme973",
       "Bizorsilva",
+      "Crohnie",
       "Displaced",
       "James Heilman, MD",
       "JeffyP",
+      "Kilbad",
       "Schokohäubchen",
       "Skleeba"
     ]
   },
   "cc0": {
-    "count": 82,
+    "count": 83,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

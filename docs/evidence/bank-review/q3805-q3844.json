@@ -1,0 +1,259 @@
+{
+  "range": [
+    3805,
+    3844
+  ],
+  "reviewedRevision": "ed58791d2d0f95f365ce87c6d3d826e87a43e1fe",
+  "reviewedAt": "2026-11-19T04:40:56Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "c53ef3d748c50a269f124882e3b15b7ed31ea04360352254298f0d63e066820a",
+  "sourceChecks": {
+    "total": 240,
+    "printedFirstAidPage": 77,
+    "caseOrSupplementalSource": 163
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 48,
+    "quartiles": [
+      82,
+      98,
+      116
+    ],
+    "maximum": 155,
+    "optionMedian": 8.0,
+    "choices": {
+      "5": 30,
+      "4": 5,
+      "6": 5
+    },
+    "figures": 3,
+    "tables": 8,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "communication": 3,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "gastrointestinal": 4,
+      "msk-skin": 4,
+      "multisystem": 4,
+      "human-development": 1,
+      "behavioral-nervous": 5,
+      "cardiovascular": 3,
+      "social-sciences": 3,
+      "blood-immune": 4,
+      "reproductive-endocrine": 5,
+      "respiratory-renal": 5,
+      "biostat-epi": 2
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 0
+  },
+  "blindReview": [
+    {
+      "id": "q3805",
+      "selected": "A",
+      "reason": "The actual section shows subepithelial clusters of finely vacuolated macrophages beneath a preserved lining, matching a cholesterol polyp."
+    },
+    {
+      "id": "q3806",
+      "selected": "C",
+      "reason": "Early, self-limited oligoarthritis with conjunctivitis favors reactive synovitis. Indolent delayed loosening of a prosthesis can reflect focal seeding; finding the treatment organism in a granulomatous periprosthetic lesion supports direct infection."
+    },
+    {
+      "id": "q3807",
+      "selected": "D",
+      "reason": "The resistant patch suggests a local revertant keratinocyte clone. Adjacent fragile cells and blood would retain the inherited disease alleles without the correcting change."
+    },
+    {
+      "id": "q3808",
+      "selected": "D",
+      "reason": "Gluten withdrawal can make transglutaminase serology negative. Susceptibility HLA persists on any diet; DQ2 permits disease and absence of DQ2/DQ8 makes it very unlikely."
+    },
+    {
+      "id": "q3809",
+      "selected": "C",
+      "reason": "Experience tunes perception to meaningful native contrasts and diminishes sensitivity to distinctions in an unexposed language. Tone controls and the new speaker address general hearing and familiarity."
+    },
+    {
+      "id": "q3810",
+      "selected": "E",
+      "reason": "A silently arising idea is perceived as authored by another person. It is not experienced as one’s own thought overheard or removed by the neighbor."
+    },
+    {
+      "id": "q3811",
+      "selected": "A",
+      "reason": "Inferior wall reperfusion with transient nausea, simultaneous bradycardia and decreased vascular resistance supports a Bezold–Jarisch reflex. Mechanical or ischemic stimuli in the ventricle activate vagal afferents and cause increased cardiac vagal tone and sympathetic withdrawal. A baroreflex response to hypotension should produce the opposite response."
+    },
+    {
+      "id": "q3812",
+      "selected": "E",
+      "reason": "Death is established but the cause is pending. Naming uncertainty and providing a concrete update plan helps her speak to her brother without labeling the cause as infarction."
+    },
+    {
+      "id": "q3813",
+      "selected": "C",
+      "reason": "Specific IgE appeared before recipient reexposure after a graft from a donor with clinical peanut allergy, supporting donor-transferred immediate hypersensitivity."
+    },
+    {
+      "id": "q3814",
+      "selected": "A",
+      "reason": "GH blockade during fasting reduces adipose fatty acid release and fuel available to hepatic ketogenesis, predicting lower free fatty acids and beta-hydroxybutyrate."
+    },
+    {
+      "id": "q3815",
+      "selected": "E",
+      "reason": "Her sedation-related impairment is temporary and the elective choice can safely wait. A prior procedural consent and a proxy signature do not displace her expected opportunity to decide for herself."
+    },
+    {
+      "id": "q3816",
+      "selected": "A",
+      "reason": "Hepatic venous outflow obstruction with a patent portal vein, intrahepatic collaterals, preferential caudate drainage and a prothrombotic marrow disorder support Budd-Chiari syndrome."
+    },
+    {
+      "id": "q3817",
+      "selected": "A",
+      "reason": "The leg image shows a broad irregular ulcer with a dusky undermined-appearing margin and slough rather than an intact tender nodule. Together with minor trauma, sterile cultures and bowel inflammation, this favors pyoderma gangrenosum with a neutrophilic edge infiltrate and possible enlargement after sampling through pathergy."
+    },
+    {
+      "id": "q3818",
+      "selected": "A",
+      "reason": "The subcapsular hematoma lowers perfusion in the compressed left kidney. Ipsilateral renal-vein renin rises, increasing angiotensin II and systemic vascular resistance."
+    },
+    {
+      "id": "q3819",
+      "selected": "E",
+      "reason": "Opening beta-cell ATP-sensitive potassium channels increases outward potassium current. Membrane hyperpolarization limits voltage-gated calcium entry and reduces insulin release."
+    },
+    {
+      "id": "q3820",
+      "selected": "A",
+      "reason": "The same acquired GATA1 insertion and private neutral variant connect the neonatal and later blast populations. Loss of detectable circulating cells does not exclude persistence elsewhere, and the additional cohesin change supports evolution or selection of a related clone."
+    },
+    {
+      "id": "q3821",
+      "selected": "D",
+      "reason": "Enteric inhibitory relaxation of the internal sphincter remains intact, while voluntary external squeeze is weakened by bilateral pudendal motor denervation."
+    },
+    {
+      "id": "q3822",
+      "selected": "C",
+      "reason": "Generalized proximal tubular wasting causes acidosis, phosphaturic rickets, euglycemic glycosuria and aminoaciduria. Photophobic corneal crystals indicate systemic lysosomal cystine storage."
+    },
+    {
+      "id": "q3823",
+      "selected": "C",
+      "reason": "Left hand-to-face motor spread and subsequent transient weakness implicate the contralateral right lateral primary motor homunculus; the leg lies medially."
+    },
+    {
+      "id": "q3824",
+      "selected": "A",
+      "reason": "Focal acromioclavicular step-off after a lateral impact, reduction with supported elbow and pain during cross-body adduction localize to acromioclavicular separation."
+    },
+    {
+      "id": "q3825",
+      "selected": "B",
+      "reason": "Successful events were recorded before the episode and are recognized with the same accuracy as setbacks. Selectively worse unaided retrieval of successes supports mood-congruent access bias."
+    },
+    {
+      "id": "q3826",
+      "selected": "D",
+      "reason": "At high hematocrit a fixed whole-blood volume yields less plasma, making conventional citrate excessive relative to plasma and prolonging coagulation times. Reducing citrate for the full intended draw tests the preanalytic artifact."
+    },
+    {
+      "id": "q3827",
+      "selected": "C",
+      "reason": "Body composition explains 300 of the 500 kcal/day reduction. Measured expenditure is 200 kcal/day below the current prediction, so an intake of 2300 with expenditure of 2100 initially creates a positive energy balance."
+    },
+    {
+      "id": "q3828",
+      "selected": "B",
+      "reason": "Ferric carboxymaltose can produce FGF23-dependent renal phosphate wasting with inappropriate urinary phosphate loss and low calcitriol despite normal 25-hydroxyvitamin D."
+    },
+    {
+      "id": "q3829",
+      "selected": "D",
+      "reason": "He demonstrates the skills and knows the feeding prescription. Covered single-feed containers address the specific cold-storage limitation while preserving safe handling and adequate total nutrition."
+    },
+    {
+      "id": "q3830",
+      "selected": "A",
+      "reason": "Less time in the bladder permits less accumulation of bacterially generated nitrite. Similar numbers of leukocytes leave the leukocyte esterase test much less dependent on that interval."
+    },
+    {
+      "id": "q3831",
+      "selected": "C",
+      "reason": "The high cells are at age 40 in 2000, 50 in 2010 and 60 in 2020; subtracting age in each case identifies the 1960 birth cohort. Other ages within each year are low."
+    },
+    {
+      "id": "q3832",
+      "selected": "A",
+      "reason": "Dectin-1 binds fungal wall beta glucan; the selective loss of a fungal component response with preserved LPS response fits this recognition defect."
+    },
+    {
+      "id": "q3833",
+      "selected": "B",
+      "reason": "The actual section shows lobules of vacuolated sebocytes adjacent to and emptying into an oblique hair follicle. Their terminal disintegration releases sebum by holocrine secretion."
+    },
+    {
+      "id": "q3834",
+      "selected": "C",
+      "reason": "Dorsal ventilation moves from 25% toward 55% of perfusion by rising to 45%; the perfusion share is unchanged. This improves the disproportionate dorsal ventilation without proving shunt elimination."
+    },
+    {
+      "id": "q3835",
+      "selected": "D",
+      "reason": "Bilateral beaded tubes with intrauterine adhesions, infertility and necrotizing granulomas without previous instrumentation fit genital tuberculosis. A normal chest film does not rule out genital involvement."
+    },
+    {
+      "id": "q3836",
+      "selected": "B",
+      "reason": "A low-quality diet and night blindness, with a large relative rise of circulating retinol after oral dosing, support depleted hepatic reserves despite borderline fasting levels."
+    },
+    {
+      "id": "q3837",
+      "selected": "D",
+      "reason": "Each arm needs tablet and injection in matching schedules with one active drug and the other route a placebo. This double-dummy design masks route and visit clues."
+    },
+    {
+      "id": "q3838",
+      "selected": "B",
+      "reason": "Net flow is (12−8) μL per cycle times 6 cycles per minute = 24 μL/min. The first valve does not determine the second segment’s net transport."
+    },
+    {
+      "id": "q3839",
+      "selected": "C",
+      "reason": "With unchanged 4.8 L/min crossing a nonregurgitant mitral valve, mean filling flow increases from 4800/32=150 to 4800/24=200 mL/s despite similar minute output."
+    },
+    {
+      "id": "q3840",
+      "selected": "B",
+      "reason": "Head-motion oscillopsia, gait difficulty when visual and surface cues are poor, and bilaterally low horizontal vestibulo-ocular reflex gains indicate bilateral vestibulopathy."
+    },
+    {
+      "id": "q3841",
+      "selected": "E",
+      "reason": "Latency after starting the job and reproduced bronchoconstriction to relevant flour but not matched nonsensitizing dust support sensitizer-induced occupational asthma rather than purely irritant asthma."
+    },
+    {
+      "id": "q3842",
+      "selected": "C",
+      "reason": "Short-interval blocker-related accumulation is 18 in control but only 3 under stress. The larger untreated stock is therefore accompanied by reduced measurable degradative flux."
+    },
+    {
+      "id": "q3843",
+      "selected": "C",
+      "reason": "Net labeled glutamate production requires hepatic outflow above summed inflow. Three plus two enter and nine leave, giving positive four. The other comparisons show zero or negative net production."
+    },
+    {
+      "id": "q3844",
+      "selected": "C",
+      "reason": "Bilateral cortical visual loss coexists with intact direct and consensual pupillary responses because retinal afferents reach pretectal nuclei and bilateral Edinger–Westphal pathways without routing through visual cortex."
+    }
+  ]
+}

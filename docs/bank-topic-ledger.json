@@ -30430,5 +30430,325 @@
   "diagnosis": "Centripetal deposition of lamellae in a secondary osteon",
   "concept": "Use the architecture of a cortical bone section to locate later versus earlier lamellar deposition in a single remodeling unit.",
   "asks": "interpret tissue architecture"
+ },
+ {
+  "id": "q3805",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gallbladder cholesterol polyp",
+  "concept": "Identify the origin and contents of pale stromal cells in a polyp while distinguishing the separate biliary epithelial lining",
+  "asks": "cellular process"
+ },
+ {
+  "id": "q3806",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Remote prosthetic joint infection after bladder immunotherapy",
+  "concept": "Contrast transient sterile post-treatment synovitis with late progressive monoarthritis and predict the joint finding that separates them",
+  "asks": "pathologic prediction"
+ },
+ {
+  "id": "q3807",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Revertant epidermal mosaicism",
+  "concept": "Predict the distribution of a second-site change that restores adhesion protein in an inherited blistering disorder",
+  "asks": "tissue comparison"
+ },
+ {
+  "id": "q3808",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Diet-dependent celiac testing",
+  "concept": "Interpret contrasting HLA results when dietary gluten withdrawal suppresses the diagnostic antibody response",
+  "asks": "evidence interpretation"
+ },
+ {
+  "id": "q3809",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Experience-dependent infant speech perception",
+  "concept": "Predict how the same two speech sounds will be discriminated by infants with different language exposure over the first year",
+  "asks": "developmental prediction"
+ },
+ {
+  "id": "q3810",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thought insertion",
+  "concept": "Distinguish perceived external authorship of an internal thought from thought broadcasting, intrusive obsessions, and perceptual experiences",
+  "asks": "psychopathology"
+ },
+ {
+  "id": "q3811",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ventricular vagal reflex at reperfusion of an inferior infarction",
+  "concept": "Distinguish a myocardial afferent reflex from arterial baroreflex compensation by the coincident directions of sinus rate and vascular resistance after coronary reperfusion",
+  "asks": "autonomic mechanism"
+ },
+ {
+  "id": "q3812",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating the uncertain cause of a sudden death",
+  "concept": "Distinguish a confirmed event from an unconfirmed cause and give a bereaved relative a concrete route for follow-up",
+  "asks": "initial response"
+ },
+ {
+  "id": "q3813",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Donor-transferred peanut sensitization after liver transplant",
+  "concept": "Use pretransplant tolerance and early recipient–donor allergy results to diagnose the origin of new food-triggered anaphylaxis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3814",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Growth hormone and lipid fuel during fasting",
+  "concept": "Infer how inhibition of pituitary growth hormone signaling affects fatty acid availability and ketogenesis during the transition to fasting",
+  "asks": "paired metabolic response"
+ },
+ {
+  "id": "q3815",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Preserving personal consent when impaired decision-making is expected to resolve",
+  "concept": "Distinguish waiting to restore the patient’s own ability to decide from immediate proxy consent for a separate nonurgent procedure.",
+  "asks": "respond to a family request to sign"
+ },
+ {
+  "id": "q3816",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Budd-Chiari syndrome with relative sparing of caudate venous drainage",
+  "concept": "Diagnose hepatic venous outflow obstruction from syntheses of inflow, hepatic venous flow and caudate enlargement in an acquired thrombotic state.",
+  "asks": "localize a cause of ascites"
+ },
+ {
+  "id": "q3817",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pathergy in ulcerative pyoderma gangrenosum",
+  "concept": "Use the ulcer appearance and pattern of worsening after minor trauma to infer a neutrophilic inflammatory process.",
+  "asks": "explain progression of an ulcer"
+ },
+ {
+  "id": "q3818",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renin release from a kidney compressed by a subcapsular hematoma",
+  "concept": "Predict the relative renal venous renin activities and systemic response when external pressure reduces perfusion of one otherwise patent kidney.",
+  "asks": "predict a renal endocrine response"
+ },
+ {
+  "id": "q3819",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opening of beta-cell ATP-sensitive potassium channels during diazoxide-responsive hyperinsulinism",
+  "concept": "Use channel dependence and matched glucose to predict the membrane and calcium responses that suppress endogenous insulin release.",
+  "asks": "predict beta-cell electrophysiology"
+ },
+ {
+  "id": "q3820",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquired truncated GATA1 in transient abnormal myelopoiesis of trisomy 21",
+  "concept": "Infer shared clonal ancestry across a transient neonatal proliferation and later leukemia from private somatic markers.",
+  "asks": "interpret genetic findings across tissues and time"
+ },
+ {
+  "id": "q3821",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preservation of intrinsic internal anal sphincter relaxation despite loss of voluntary squeeze",
+  "concept": "Separate the inhibitory reflex evoked by rectal distention from pudendal motor control of the external anal sphincter.",
+  "asks": "interpret anorectal physiology"
+ },
+ {
+  "id": "q3822",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nephropathic cystinosis with proximal renal losses and corneal crystals",
+  "concept": "Unify a generalized proximal tubular disorder with childhood photophobia and intracellular cystine accumulation.",
+  "asks": "diagnose a multisystem tubular disorder"
+ },
+ {
+  "id": "q3823",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lateralizing significance of transient postictal paresis",
+  "concept": "Use a witnessed sequence of unilateral motor activity followed by reversible weakness to identify the side of the involved motor cortex.",
+  "asks": "localize a postictal deficit"
+ },
+ {
+  "id": "q3824",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acromioclavicular separation after direct impact to the superior shoulder",
+  "concept": "Distinguish injury of the AC articulation from glenohumeral dislocation or a rotator cuff tear using shoulder contour and focal examination.",
+  "asks": "diagnose a regional joint injury"
+ },
+ {
+  "id": "q3825",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Valence-specific recall during a depressive episode",
+  "concept": "Separate selective loss of access to positive autobiographical material from a global memory deficit by holding original encoding and recognition constant",
+  "asks": "cognitive mechanism"
+ },
+ {
+  "id": "q3826",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Excess citrate relative to plasma in a high-hematocrit coagulation specimen",
+  "concept": "Determine the direction of collection-tube adjustment from the smaller plasma fraction at fixed whole-blood volume and distinguish an in vitro result from hemorrhagic disease",
+  "asks": "laboratory mechanism"
+ },
+ {
+  "id": "q3827",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Energy requirements after weight stabilization at a reduced weight",
+  "concept": "Use post-loss energy expenditure relative to a body-composition-matched prediction to anticipate the initial effect of a maintenance diet",
+  "asks": "energy homeostasis"
+ },
+ {
+  "id": "q3828",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Renal phosphate wasting after intravenous ferric carboxymaltose",
+  "concept": "Distinguish active FGF23-associated phosphate loss during iron repletion from simple phosphate deprivation using renal conservation and calcitriol findings",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3829",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Adapting a home feeding plan when safe storage is unavailable",
+  "concept": "Agree with a patient on an accessible nutritionally equivalent enteral supply when the prescribed container size creates a food-safety and affordability barrier",
+  "asks": "next response"
+ },
+ {
+  "id": "q3830",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Short bladder residence time and a negative nitrite test in bacterial cystitis",
+  "concept": "Distinguish accumulation of a bacterial reaction product from detection of leukocytes by predicting how voiding interval affects paired urine screens",
+  "asks": "clinical microbiology"
+ },
+ {
+  "id": "q3831",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Recognizing a birth-cohort pattern in age-specific surveillance data",
+  "concept": "Locate a moving peak by calendar year minus age and distinguish the observed cohort pattern from a common contemporaneous change",
+  "asks": "population surveillance"
+ },
+ {
+  "id": "q3832",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognition of fungal cell wall beta-glucan in human mucosal defense",
+  "concept": "Identify the fungal carbohydrate ligand of a deficient myeloid lectin response when other pattern-recognition and phagocyte killing functions are retained",
+  "asks": "innate recognition"
+ },
+ {
+  "id": "q3833",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Holocrine secretion in normal glands adjoining a cutaneous lesion",
+  "concept": "Use the maturation pattern and follicular relationship in actual nonneoplastic tissue to predict how its product reaches the follicle",
+  "asks": "histologic mechanism"
+ },
+ {
+  "id": "q3834",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Improved dorsal ventilation-perfusion matching during prone ventilation",
+  "concept": "Use regional fractions of tidal ventilation and perfusion to identify which pulmonary region comes closer to matched ventilation without assuming that blood flow reverses",
+  "asks": "regional respiratory physiology"
+ },
+ {
+  "id": "q3835",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tuberculous endometritis and salpingitis presenting with infertility",
+  "concept": "Integrate acquired scant menstruation and bilateral irregular tubal scarring with the location and appearance of inflammation to distinguish chronic genital disease",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3836",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reduced hepatic vitamin A reserve despite a borderline circulating retinol level",
+  "concept": "Distinguish insufficient body stores from impaired absorption or low carrier synthesis using a functional response to retinol in a clinically stable person with restricted intake",
+  "asks": "nutritional diagnosis"
+ },
+ {
+  "id": "q3837",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Double-dummy masking of treatments with different routes of administration",
+  "concept": "Choose an allocation that preserves one active treatment per group and hides both drug identity and administration route",
+  "asks": "trial design"
+ },
+ {
+  "id": "q3838",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Collecting-lymphatic valve competence during an adverse pressure gradient",
+  "concept": "Separate forward stroke volume from net lymph transport using measured bidirectional movement across a single outflow valve",
+  "asks": "microvascular fluid return"
+ },
+ {
+  "id": "q3839",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Flow acceleration across a fixed stenotic mitral valve during tachycardia",
+  "concept": "Use the filling time available per minute at equal cardiac output to predict the relative mean diastolic flow and transmitral gradient",
+  "asks": "valve hemodynamics"
+ },
+ {
+  "id": "q3840",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bilateral vestibular hypofunction causing movement-dependent loss of vision",
+  "concept": "Use bilateral eye-to-head velocity ratios and preservation of resting acuity to distinguish deficient gaze stabilization from sensory ataxia or episodic vestibular disease",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3841",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "New-onset sensitizer-induced occupational asthma in a baker",
+  "concept": "Distinguish work-associated airway sensitization from preexisting asthma aggravated by irritants or a single high-dose irritant injury using a controlled exposure contrast",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3842",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting autophagic flux during cellular stress",
+  "concept": "Distinguish impaired lysosomal clearance from increased autophagosome formation using accumulation during the same short terminal degradation block",
+  "asks": "cell injury and adaptation"
+ },
+ {
+  "id": "q3843",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fetal hepatic conversion of glutamine carbon to glutamate",
+  "concept": "Distinguish local formation of labeled glutamate from simple passage of labeled glutamate formed elsewhere by accounting for both hepatic inflows",
+  "asks": "maternal-fetal nutrient physiology"
+ },
+ {
+  "id": "q3844",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preserved pupillary light reflex during unrecognized cortical blindness",
+  "concept": "Trace the retinal projection that can preserve both light responses despite loss of conscious visual perception and confabulated descriptions after occipital injury",
+  "asks": "neuroanatomic localization"
  }
 ]
