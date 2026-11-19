@@ -1,0 +1,259 @@
+{
+  "range": [
+    3565,
+    3604
+  ],
+  "reviewedRevision": "b7500a0a04616313b7b515249065d51428424cd4",
+  "reviewedAt": "2026-11-19T03:32:51Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "5d21faebccf5efd8ff5e4792fdfbb28f41035e1acd47df931bcfbb5dbd14312b",
+  "sourceChecks": {
+    "total": 236,
+    "printedFirstAidPage": 141,
+    "caseOrSupplementalSource": 95
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 64,
+    "quartiles": [
+      83,
+      102,
+      124
+    ],
+    "maximum": 138,
+    "optionMedian": 8.0,
+    "choices": {
+      "6": 3,
+      "5": 30,
+      "4": 7
+    },
+    "figures": 3,
+    "tables": 4,
+    "labs": 0,
+    "competencies": {
+      "patient-care-diagnosis": 10,
+      "medical-knowledge": 25,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "msk-skin": 4,
+      "blood-immune": 5,
+      "social-sciences": 3,
+      "reproductive-endocrine": 5,
+      "respiratory-renal": 4,
+      "behavioral-nervous": 5,
+      "biostat-epi": 2,
+      "cardiovascular": 4,
+      "multisystem": 4,
+      "gastrointestinal": 3,
+      "human-development": 1
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 0
+  },
+  "blindReview": [
+    {
+      "id": "q3565",
+      "selected": "C",
+      "reason": "Lime juice in an irregular splash or hand-transfer pattern followed by sunlight, delayed vesiculation, sharply preserved covered skin and lasting pigment fit a phototoxic furocoumarin reaction."
+    },
+    {
+      "id": "q3566",
+      "selected": "B",
+      "reason": "The daughter's extra functioning alpha allele increases the alpha-to-beta imbalance with fixed beta output. Unpaired alpha chains damage precursors, raising ineffective erythropoiesis."
+    },
+    {
+      "id": "q3567",
+      "selected": "C",
+      "reason": "At equal enzyme and substrate concentrations, the between-leg difference is present at low activator, disappears at saturating activator, and also disappears with phosphatase. Prior exercise left a smaller fraction of glycogen synthase inhibited by phosphorylation."
+    },
+    {
+      "id": "q3568",
+      "selected": "B",
+      "reason": "Both offices missed an incomplete scheduling handoff. Correcting the referral directly and confirming an accessible appointment with the patient closes that handoff."
+    },
+    {
+      "id": "q3569",
+      "selected": "D",
+      "reason": "The specimen shows a large clear lipid vacuole rimmed by neutrophils, with larger histiocytes beyond. This is the cystic neutrophilic pattern of granulomatous mastitis in which sparse coryneform organisms can be found in the vacuole."
+    },
+    {
+      "id": "q3570",
+      "selected": "D",
+      "reason": "Estrogen-sensitive prolonged nonurticarial swelling across generations, absent antihistamine benefit and repeatedly preserved C1-inhibitor function/antigen suggest hereditary angioedema with normal C1 inhibitor."
+    },
+    {
+      "id": "q3571",
+      "selected": "B",
+      "reason": "Persistent isolated low C3 and C3-dominant glomerular deposits beyond typical recovery from postinfectious nephritis point to sustained alternative-pathway activation."
+    },
+    {
+      "id": "q3572",
+      "selected": "C",
+      "reason": "Persistent local proliferative synovitis despite complete oral and intravenous treatment can be immune mediated. Persistent IgG alone does not establish active infection or reinfection."
+    },
+    {
+      "id": "q3573",
+      "selected": "E",
+      "reason": "Delayed onset after years of dopamine blockade, with sustained painful neck and trunk postures, fits tardive dystonia. Acute reactions, akathisia, parkinsonism and stereotyped oral movements have distinct features."
+    },
+    {
+      "id": "q3574",
+      "selected": "B",
+      "reason": "Crude rates are 12.5 versus 7.5 per thousand total residents. General fertility is 50 per thousand women of reproductive age in both districts."
+    },
+    {
+      "id": "q3575",
+      "selected": "A",
+      "reason": "Recovery in sustained hypertonicity despite intracellular sodium and potassium normalization requires a compatible organic osmolyte pool, including betaine, that restores volume."
+    },
+    {
+      "id": "q3576",
+      "selected": "A",
+      "reason": "Hydrolyzing the lactose while keeping the same milk, portion and background breakfast isolates the nutrient of interest. Changing the milk volume or giving water changes other nutrients too."
+    },
+    {
+      "id": "q3577",
+      "selected": "A",
+      "reason": "Esmolol is rapidly hydrolyzed at an ester bond. Formation of an acidic product in isolated blood and protection by an esterase inhibitor identify metabolism rather than distribution, filtration or receptor unbinding."
+    },
+    {
+      "id": "q3578",
+      "selected": "C",
+      "reason": "Recall is high in both matched groups (75%, 76%) and low in the two mismatches (48%, 49%). This interaction supports state-dependent retrieval, not an additive drug effect."
+    },
+    {
+      "id": "q3579",
+      "selected": "B",
+      "reason": "Large sensory afferent and dorsal root ganglion pathology interrupts the tendon reflex arc, while corticospinal tract damage produces extensor plantars in Friedreich ataxia."
+    },
+    {
+      "id": "q3580",
+      "selected": "B",
+      "reason": "A patulous auditory tube transmits nasopharyngeal pressure changes to the tympanic membrane, accounting for movement with breathing and respiro-autophony that improves supine."
+    },
+    {
+      "id": "q3581",
+      "selected": "A",
+      "reason": "A qualitative test finds an intact template on the unaffected maternal X. The quantitative result is half normal for the deleted span while neighboring exons retain two-copy dosage, establishing a heterozygous regional loss."
+    },
+    {
+      "id": "q3582",
+      "selected": "C",
+      "reason": "The displayed excretory image shows the opacified slender collecting system beside persistent darker central rounded spaces, supporting parapelvic cysts separate from the contrast column."
+    },
+    {
+      "id": "q3583",
+      "selected": "C",
+      "reason": "The extramedullary mass contains MPO-positive hematopoietic blasts without a B-, T- or muscle-lineage phenotype. A normal presenting marrow is compatible with isolated myeloid sarcoma."
+    },
+    {
+      "id": "q3584",
+      "selected": "B",
+      "reason": "Cell formation, attachment, sealing, acidification and mineral dissolution are retained. The persistence of impaired resorption even on already demineralized matrix isolates extracellular degradation of the organic scaffold by an osteoclastic protease."
+    },
+    {
+      "id": "q3585",
+      "selected": "D",
+      "reason": "Direct plasmin neutralization is intact but clot lysis accelerates with small amounts of tPA. The defect is upstream of plasmin at inhibition of the plasminogen activator."
+    },
+    {
+      "id": "q3586",
+      "selected": "C",
+      "reason": "A less negative resting potential leaves more fast sodium channels inactivated even after a long interval, blunting phase zero in working ventricular muscle."
+    },
+    {
+      "id": "q3587",
+      "selected": "A",
+      "reason": "A matched cell sample with reduced representation of previously expanded unrelated antigen-specific memory clonotypes is directly informative about repertoire loss. Reduced per-cell antibody output among the same lineages would instead favor the secretion hypothesis. Total antibody, cell counts and measles-specific responses do not discriminate the two."
+    },
+    {
+      "id": "q3588",
+      "selected": "D",
+      "reason": "Persistent marked eosinophilia predated restrictive filling and apical endocardial enhancement with superimposed mural thrombus. These findings support eosinophilic endomyocardial disease."
+    },
+    {
+      "id": "q3589",
+      "selected": "A",
+      "reason": "Eight recalls per 100 examinations describes individual rounds. The observed 48 of 100 women with any false-positive recall over ten rounds addresses her time horizon and invites discussion of the effect of further testing."
+    },
+    {
+      "id": "q3590",
+      "selected": "B",
+      "reason": "Severe hypoglycemia and low ketones indicate insulin-like activity, while low C-peptide and proinsulin argue against beta-cell secretion. The difference between assays on the same draw maps to their recognition of administered analogs."
+    },
+    {
+      "id": "q3591",
+      "selected": "B",
+      "reason": "Paucity of interlobular ducts with branch pulmonary arterial stenosis indicates Alagille syndrome. Normal factor V and correction of PT after parenteral vitamin K support inadequate uptake of fat-soluble vitamin K during cholestasis."
+    },
+    {
+      "id": "q3592",
+      "selected": "C",
+      "reason": "The diet, infant heart failure and cofactor-responsive transketolase indicate thiamine deficiency. Providing TPP restores pyruvate dehydrogenase activity and oxidative formation of acetyl-CoA."
+    },
+    {
+      "id": "q3593",
+      "selected": "A",
+      "reason": "The collagen-transcribing cells have smooth muscle actin, lack cytokeratin and lack the glandular tumor's KRAS variant. Activated stromal myofibroblasts account for the desmoplasia."
+    },
+    {
+      "id": "q3594",
+      "selected": "E",
+      "reason": "Distal EPCAM deletion leaves MSH2 coding material intact but causes local, EPCAM-expression-dependent cis silencing of MSH2. Read-through at the deleted transcription terminus explains tissue-dependent promoter methylation."
+    },
+    {
+      "id": "q3595",
+      "selected": "B",
+      "reason": "A persistent circumscribed conviction that a stranger loves him, with preserved working and social function outside that conviction, is an erotomanic delusion. There is no sustained mood episode, disorganization or broader schizophrenia syndrome."
+    },
+    {
+      "id": "q3596",
+      "selected": "D",
+      "reason": "Recurrent genital HSV following sensory prodromes in a sacral distribution is consistent with latency in sensory neuronal cell bodies in sacral dorsal root ganglia."
+    },
+    {
+      "id": "q3597",
+      "selected": "D",
+      "reason": "C3b remains uncleaved despite normal binding of its cofactor factor H. Factor I is the regulatory protease that performs this inactivation."
+    },
+    {
+      "id": "q3598",
+      "selected": "A",
+      "reason": "At one and two hours the older adults have excreted a smaller fraction of the same water load; by four hours the proportions nearly converge and both groups return close to starting mass. This supports slower early excretion with broadly similar eventual recovery."
+    },
+    {
+      "id": "q3599",
+      "selected": "D",
+      "reason": "Postoperative immobility, a segmental perfusion defect with preserved ventilation and pleural-based wedge opacity support pulmonary infarction. A blood-tinged exudate with hematocrit far below the blood level fits a reactive effusion."
+    },
+    {
+      "id": "q3600",
+      "selected": "A",
+      "reason": "Onset and offset are gradual, the narrow QRS matches normal conduction, and atrial electrograms are independent of rate. A faster junctional pacemaker can supersede sinus rhythm during digoxin accumulation."
+    },
+    {
+      "id": "q3601",
+      "selected": "B",
+      "reason": "Rapid recovery with renal potassium conservation indicates redistribution. Compared with an isocaloric lower-carbohydrate meal, the sugar- and starch-rich meal produces a larger insulin rise and greater uptake of potassium from plasma into muscle."
+    },
+    {
+      "id": "q3602",
+      "selected": "B",
+      "reason": "Abrupt PTH-independent hypercalcemia follows deposition of a large absorbable calcium-sulfate load in a surgical cavity, then resolves in parallel with the transitory exposure."
+    },
+    {
+      "id": "q3603",
+      "selected": "B",
+      "reason": "The diagnosis is established but staging is pending. Acknowledge the distress of reading it alone, explain what the biopsy establishes, and invite her priorities."
+    },
+    {
+      "id": "q3604",
+      "selected": "A",
+      "reason": "The actual longitudinal crypt divides toward its base with preserved epithelial polarity. Repeated branching away from lymphoid tissue supports architectural remodeling from chronic mucosal injury beyond the acute neutrophilic activity."
+    }
+  ]
+}
