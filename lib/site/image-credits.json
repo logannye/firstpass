@@ -1,7 +1,7 @@
 {
-  "total": 263,
+  "total": 269,
   "cdc": {
-    "count": 81,
+    "count": 85,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -22,11 +22,13 @@
       "Dr. Libero Ajello",
       "Dr. Lucille K. Georg",
       "Dr. Lyle Conrad",
+      "Dr. M. F. Rein; Susan Lindsley",
       "Dr. M.F. Rein",
       "Dr. Mae Melvin",
       "Dr. Martin Hicklin",
       "Dr. Sellers, Grady Hospital",
       "Dr. Steve Kraus",
+      "Dr. Thomas Hooten",
       "Edwin P. Ewing",
       "George Hermann",
       "Hilliard F. Hardin",
@@ -36,6 +38,7 @@
       "Lucille H. Young",
       "M. Rein",
       "Mr. Gust",
+      "Norman Cole (PHIL 24517) and CDC/Normal Cole (PHIL 24516, as cataloged)",
       "Renelle Woodall",
       "Richard S. Hibbits",
       "Robert Sumpter",
@@ -61,7 +64,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 22,
+    "count": 24,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -69,10 +72,12 @@
       "Crohnie",
       "Displaced",
       "DRPEDS",
+      "Ellisbjohns",
       "Glitzy queen00",
       "Hg6996",
       "James Heilman, MD",
       "JeffyP",
+      "John S. To, MD",
       "Jpogi",
       "Kilbad",
       "Larsonja",
