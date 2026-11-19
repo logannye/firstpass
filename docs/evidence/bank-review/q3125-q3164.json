@@ -1,0 +1,257 @@
+{
+  "range": [
+    3125,
+    3164
+  ],
+  "reviewedRevision": "ec36ff771f00464a3ac3c1b033a272121fe83134",
+  "reviewedAt": "2026-11-19T01:26:25Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "79385b2d0429855c245a4189437a3161e7fa8feded1c7df2a9aa6667cf4eb969",
+  "sourceChecks": {
+    "total": 247,
+    "printedFirstAidPage": 204,
+    "caseOrSupplementalSource": 43
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 51,
+    "quartiles": [
+      69,
+      80,
+      92
+    ],
+    "maximum": 143,
+    "optionMedian": 5,
+    "choices": {
+      "5": 33,
+      "6": 7
+    },
+    "figures": 3,
+    "tables": 1,
+    "labs": 0,
+    "competencies": {
+      "communication": 3,
+      "patient-care-diagnosis": 9,
+      "medical-knowledge": 26,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "social-sciences": 3,
+      "reproductive-endocrine": 6,
+      "cardiovascular": 4,
+      "blood-immune": 5,
+      "respiratory-renal": 5,
+      "biostat-epi": 2,
+      "multisystem": 4,
+      "gastrointestinal": 3,
+      "msk-skin": 4,
+      "behavioral-nervous": 4
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 0
+  },
+  "blindReview": [
+    {
+      "id": "q3125",
+      "selected": "C",
+      "reason": "Shedding light on the long interval before colorectal screening reduces mortality lets him weigh a possible future benefit against immediate preparation and hospitalization burdens."
+    },
+    {
+      "id": "q3126",
+      "selected": "C",
+      "reason": "New sustained bradycardia after membrane rupture with a high fetal head and a pulsating loop below the presenting part identifies overt cord prolapse."
+    },
+    {
+      "id": "q3127",
+      "selected": "B",
+      "reason": "Persistent regular sawtooth atrial activity at 205/min during transient 2:1 ventricular conduction establishes flutter, with 1:1 conduction at the original matching ventricular rate."
+    },
+    {
+      "id": "q3128",
+      "selected": "A",
+      "reason": "The intact genomic exon is shortened in a subset of mature RNAs. A coding substitution that changes an amino acid and activates an upstream cryptic donor accounts for both transcript classes."
+    },
+    {
+      "id": "q3129",
+      "selected": "C",
+      "reason": "At 5 L/min in both patients, the transpulmonary gradients are 10 and 25 mm Hg respectively. The second patient therefore has the higher pulmonary vascular resistance (5 vs 2 Wood units)."
+    },
+    {
+      "id": "q3130",
+      "selected": "D",
+      "reason": "Ketone-rich anion-gap acidosis despite plasma glucose of 171 mg/dL follows insulin omission, low carbohydrate intake and continued empagliflozin-related glucosuria."
+    },
+    {
+      "id": "q3131",
+      "selected": "D",
+      "reason": "Seven direct and two pregnancy-aggravated deaths count, while the three unrelated crashes do not. Nine per 50,000 live births is 18 per 100,000."
+    },
+    {
+      "id": "q3132",
+      "selected": "C",
+      "reason": "Folate reserves last on the order of months, while initially adequate cobalamin stores typically take years to deplete. Four months of restriction, low folate, megaloblastosis and normal methylmalonic acid fit the paired row with the shorter folate and longer cobalamin reserve."
+    },
+    {
+      "id": "q3133",
+      "selected": "E",
+      "reason": "Amiodarone-associated thyrotoxicosis with low Doppler flow in a previously normal gland and little early response to inhibiting synthesis favors destructive release of preformed hormone."
+    },
+    {
+      "id": "q3134",
+      "selected": "E",
+      "reason": "Juvenile-type hamartomatous polyps together with mucosal telangiectasias, recurrent epistaxis and familial pulmonary AVM point to SMAD4-associated juvenile polyposis–HHT overlap."
+    },
+    {
+      "id": "q3135",
+      "selected": "E",
+      "reason": "The delivered photograph shows discrete annular red plaques with relatively pale centers on the chest. Advancing peripheral scale and contact with an affected kitten favor dermatophyte infection of glabrous skin."
+    },
+    {
+      "id": "q3136",
+      "selected": "E",
+      "reason": "Antibody-mediated classical function is intact. Loss of mannose-surface binding before proteolysis and rescue by a purified recognition protein puts the lesion at MBL itself."
+    },
+    {
+      "id": "q3137",
+      "selected": "E",
+      "reason": "Osteocyte-derived sclerostin suppresses osteoblastic Wnt signaling. Neutralizing it explains the rise in Wnt transcription and new type I collagen formation."
+    },
+    {
+      "id": "q3138",
+      "selected": "A",
+      "reason": "ATP-site occupancy alone can detach a myosin head from actin. The immediate fall in stiffness with an analog that cannot be hydrolyzed distinguishes binding from subsequent head recocking."
+    },
+    {
+      "id": "q3139",
+      "selected": "C",
+      "reason": "Nephrotic-range protein loss, subepithelial deposits, full-house immunofluorescence and lupus serology, without endocapillary proliferation, indicate class V membranous lupus nephritis."
+    },
+    {
+      "id": "q3140",
+      "selected": "D",
+      "reason": "Sudden vertigo and sensorineural hearing loss after forced equalization with pressure-dependent symptoms and intralabyrinthine air indicate a perilymphatic leak."
+    },
+    {
+      "id": "q3141",
+      "selected": "C",
+      "reason": "Protein entry is comparable while clearance of an intrapleural macromolecule is slowed. Tumor obstruction of parietal pleural lymphatic stomata selectively impairs removal."
+    },
+    {
+      "id": "q3142",
+      "selected": "C",
+      "reason": "A bedtime doxycycline tablet with little water can lodge in the mid-esophagus and cause acute local injury with opposing ulcers and odynophagia."
+    },
+    {
+      "id": "q3143",
+      "selected": "B",
+      "reason": "An infarct affecting the right posterior internal capsule and adjacent retrolenticular visual fibers causes contralateral motor and sensory loss with homonymous hemianopia, fitting the anterior choroidal territory."
+    },
+    {
+      "id": "q3144",
+      "selected": "E",
+      "reason": "Rapid histamine-driven delivery of both P-selectin and vWF by endothelial cells despite blocking translation identifies release of their stored Weibel–Palade bodies."
+    },
+    {
+      "id": "q3145",
+      "selected": "D",
+      "reason": "The static wet mount shows a larger irregular pear-shaped granular body surrounded by smaller round cells. In the context of cervical punctate hemorrhages and elevated pH, jerky active movement of that body supports a trichomonad; the still frame itself does not demonstrate motility."
+    },
+    {
+      "id": "q3146",
+      "selected": "C",
+      "reason": "IL-5 promotes eosinophil differentiation, survival and activation. Eosinophils are therefore the airway leukocyte population expected to decline directly with mepolizumab."
+    },
+    {
+      "id": "q3147",
+      "selected": "D",
+      "reason": "She wants assessment but previously experienced an unsafe transfer. The accessible equipment is available now. Asking about her own safe transfer technique before setting it up addresses her concern and permits examination with her participation."
+    },
+    {
+      "id": "q3148",
+      "selected": "D",
+      "reason": "Methadone outlasts a bolus of short-acting naloxone. Recurrence of the opioid toxidrome and response to a second antagonist dose fit waning antagonism while agonist remains present."
+    },
+    {
+      "id": "q3149",
+      "selected": "B",
+      "reason": "Fibularis brevis passes behind the lateral malleolus and inserts on the tuberosity of the fifth metatarsal. Resisted eversion tensions this injured attachment."
+    },
+    {
+      "id": "q3150",
+      "selected": "D",
+      "reason": "Profound energy deficiency with marrow hypocellularity, fat atrophy and mucopolysaccharide-rich gelatinous material is starvation-associated gelatinous marrow transformation. Low reticulocytes reflect impaired production."
+    },
+    {
+      "id": "q3151",
+      "selected": "D",
+      "reason": "Ventricular remodeling displaces a papillary muscle and tethers the intact mitral leaflets below the annular plane, preventing coaptation. Rupture or primary prolapse would produce a mobile or flail leaflet."
+    },
+    {
+      "id": "q3152",
+      "selected": "E",
+      "reason": "Loss of acquired purposeful hand use, stereotyped hand-washing, loss of language and decelerating head growth in a young girl indicate Rett syndrome."
+    },
+    {
+      "id": "q3153",
+      "selected": "B",
+      "reason": "The minor ABO mismatch permits group O donor lymphocytes carried by the graft to produce anti-A targeting the recipient's group A erythrocytes. The delayed rising titer supports passenger lymphocyte syndrome."
+    },
+    {
+      "id": "q3154",
+      "selected": "E",
+      "reason": "The later injections are secondary prophylaxis against new group A streptococcal infection that can trigger recurrent rheumatic fever and further valve injury. They do not target persistent organisms in brain or valves."
+    },
+    {
+      "id": "q3155",
+      "selected": "B",
+      "reason": "At 20% pretest risk, odds of 0.25 multiplied by 0.20 produce odds of 0.05 and probability 4.76%, below 5%. At the next choice, 30%, the post-test probability is about 7.9%."
+    },
+    {
+      "id": "q3156",
+      "selected": "D",
+      "reason": "Calcitonin has rapid onset but diminished effect over roughly two days because of tachyphylaxis. Slower sustained calcium lowering is consistent with the bisphosphonate."
+    },
+    {
+      "id": "q3157",
+      "selected": "C",
+      "reason": "Dipyridamole inhibits uptake of adenosine into cells, leaving it available longer to act at AV nodal receptors. Aspirin's cyclooxygenase effect does not prolong transient AV nodal block."
+    },
+    {
+      "id": "q3158",
+      "selected": "D",
+      "reason": "Her stated goal and the referral disagree. Acknowledge the materials and invite her account of the referral and her goals before suggesting surgery or directing her to another office."
+    },
+    {
+      "id": "q3159",
+      "selected": "D",
+      "reason": "Two persistent left-sided jets show some urine still reaches the bladder. Their rarity relative to the right, together with upstream dilation and unilateral pain, favors a partial left-sided obstruction."
+    },
+    {
+      "id": "q3160",
+      "selected": "A",
+      "reason": "Critically low fibrinogen with persistent bleeding requires replacement. Cryoprecipitate supplies concentrated fibrinogen in substantially less volume than fresh frozen plasma, while the other components do not target this deficiency."
+    },
+    {
+      "id": "q3161",
+      "selected": "A",
+      "reason": "Cogwheel rigidity, bradykinesia, hypomimia and bilateral reduced arm swing after a haloperidol increase indicate nigrostriatal D2 blockade rather than a negative symptom or endocrine adverse effect."
+    },
+    {
+      "id": "q3162",
+      "selected": "C",
+      "reason": "At a lower pH the HA:A− ratio rises for a weak acid. More of the same total circulating salicylate is present in the neutral protonated form that can cross lipid membranes into the CNS."
+    },
+    {
+      "id": "q3163",
+      "selected": "A",
+      "reason": "At the lower-left blind end of the crypt I see cells with coarse eosinophilic granules on the luminal side, distinct from the pale mucin-filled cells farther up. These are Paneth cells, whose antimicrobial granules contain alpha-defensins."
+    },
+    {
+      "id": "q3164",
+      "selected": "B",
+      "reason": "Cyclic bilateral breast tenderness with a simple anechoic cyst that resolves on aspiration favors fibrocystic change. Cystic dilation, apocrine metaplasia and stromal fibrosis fit this pattern."
+    }
+  ]
+}
