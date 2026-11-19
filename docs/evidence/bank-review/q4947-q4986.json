@@ -1,0 +1,259 @@
+{
+  "range": [
+    4947,
+    4986
+  ],
+  "reviewedRevision": "540f7a83385cf7b30662619a38d34b6cd8bad34f",
+  "reviewedAt": "2026-11-19T10:41:19Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "bcb95a6b2cd1ed8d2f7650c7209b42221e01111a90344672cbfa857dad0590e4",
+  "sourceChecks": {
+    "total": 241,
+    "printedFirstAidPage": 130,
+    "caseOrSupplementalSource": 111
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 58,
+    "quartiles": [
+      80,
+      91,
+      123
+    ],
+    "maximum": 159,
+    "optionMedian": 9,
+    "choices": {
+      "5": 35,
+      "6": 3,
+      "4": 2
+    },
+    "figures": 4,
+    "tables": 14,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 27,
+      "practice-based-learning": 2,
+      "patient-care-diagnosis": 8,
+      "communication": 3
+    },
+    "systems": {
+      "behavioral-nervous": 5,
+      "gastrointestinal": 3,
+      "biostat-epi": 2,
+      "blood-immune": 4,
+      "respiratory-renal": 6,
+      "reproductive-endocrine": 5,
+      "human-development": 1,
+      "cardiovascular": 4,
+      "social-sciences": 3,
+      "multisystem": 3,
+      "msk-skin": 4
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 3
+  },
+  "blindReview": [
+    {
+      "id": "q4947",
+      "selected": "C",
+      "reason": "The first stimulus lands within the dense superior-left pigmented/pale lesion on the actual photograph. The second tests relatively unaffected retina. A localized deficit can spare the retinal mass response on full-field ERG."
+    },
+    {
+      "id": "q4948",
+      "selected": "B",
+      "reason": "After neoadjuvant treatment viable malignant epithelium reaches the muscularis propria. Exhaustively sampled acellular mucin deeper in the fat or the node is insufficient to establish residual malignancy in those sites."
+    },
+    {
+      "id": "q4949",
+      "selected": "C",
+      "reason": "The central estimate first crosses 0.5 at seven months. The lower survival limit crosses at four months, but the upper survival limit is still 0.64 at the end and supplies no observed upper bound for the median."
+    },
+    {
+      "id": "q4950",
+      "selected": "A",
+      "reason": "An irradiated stored red-cell unit can accumulate extracellular potassium. A rapid large dose in a small infant causes real hyperkalemia with electrical effects without raising hemolysis indices or lowering ionized calcium."
+    },
+    {
+      "id": "q4951",
+      "selected": "C",
+      "reason": "Table: X peaks at 24 mmol/hour and removes 24 mmol during its sole treated hour; Y peaks at 12 mmol/hour but removes 4 times 12 = 48 mmol. The sustained regimen removes 24 mmol more on the stipulated short time horizon."
+    },
+    {
+      "id": "q4952",
+      "selected": "D",
+      "reason": "The 2 mg soluble material contributes 2 units in either model. For accessibility alone, the recovered 8 mg adds 8 more. With half-capacity retained protein it adds 4, giving totals of 10 and 6. The inference is about binding in the assay."
+    },
+    {
+      "id": "q4953",
+      "selected": "C",
+      "reason": "Displaceable T4 binding in X IgG identifies hormone-directed antibody and T4-coated beads should remove that interference. The correction with control animal Ig in Y instead implicates reagent-reactive antibody; T4 beads should leave that activity and its spuriously high reading in place."
+    },
+    {
+      "id": "q4954",
+      "selected": "C",
+      "reason": "The younger child relies on visible height, so the shorter column appears to contain less. The older child uses reversibility and judges the quantity equal."
+    },
+    {
+      "id": "q4955",
+      "selected": "C",
+      "reason": "Eliminating the parallel low-resistance pulmonary runoff lowers total collateral inflow and the pressure drop along the collateral. Pressure in the left arm rises."
+    },
+    {
+      "id": "q4956",
+      "selected": "B",
+      "reason": "The fixed prepyloric aperture followed by a short chamber and functioning pylorus is an antral web. Intake retained is 112−30=82, so it is 13 kcal/kg/day short of requirement."
+    },
+    {
+      "id": "q4957",
+      "selected": "C",
+      "reason": "The solid blast distribution is below threshold, the residual mature neutrophils above it. They explain pooled MPO; aberrant CD13 alone does not establish lineage."
+    },
+    {
+      "id": "q4958",
+      "selected": "C",
+      "reason": "Net known input is 700+300−600=400 mL. To leave +150, 250 mL must transfer out of the cavity into fetal blood."
+    },
+    {
+      "id": "q4959",
+      "selected": "D",
+      "reason": "SVC obstruction lies proximal to the patent azygos arch; systemic blood can travel down proximal esophageal collaterals toward the arch and unobstructed SVC."
+    },
+    {
+      "id": "q4960",
+      "selected": "C",
+      "reason": "Increased exercise flow against the residual iliac outflow resistance increases femoral venous pressure relative to central venous pressure."
+    },
+    {
+      "id": "q4961",
+      "selected": "B",
+      "reason": "Similar molecular prevalence with extra molecular-positive, wet-mount-negative specimens in the delayed clinic suggests loss of microscopic sensitivity."
+    },
+    {
+      "id": "q4962",
+      "selected": "E",
+      "reason": "Normal emission into posterior urethra and bladder-neck closure localize the weak pulsatile expulsion to poor bulbospongiosus contraction."
+    },
+    {
+      "id": "q4963",
+      "selected": "A",
+      "reason": "Both positive and negative cues yield about half as many single-event responses in depressed patients as controls, despite matching emotional tone. A valence-general specificity deficit best distinguishes the competing hypotheses."
+    },
+    {
+      "id": "q4964",
+      "selected": "A",
+      "reason": "The border contains myelin-laden macrophages while the gliotic plaque center lacks active macrophages, indicating chronic active demyelination at the edge."
+    },
+    {
+      "id": "q4965",
+      "selected": "C",
+      "reason": "Infection and renal disease plus soft, laminated, freely mobile ureteral concretions with little CT mineral density support organic matrix calculi. Clot, a solid papillary fragment, tumor and fungal material do not fit the layered stone-like fragments as well."
+    },
+    {
+      "id": "q4966",
+      "selected": "C",
+      "reason": "The stable patient has an unresolved tenfold dosing ambiguity. Verify intent with the available prescriber before administration, replace the ambiguous active order and close the communication loop with nursing and pharmacy."
+    },
+    {
+      "id": "q4967",
+      "selected": "B",
+      "reason": "Despite similar insulin, little equal early urinary potassium loss and comparable baseline concentrations, the treated visit has a selectively larger extracellular rise. Nonselective beta blockade for tremor impairs skeletal muscle uptake."
+    },
+    {
+      "id": "q4968",
+      "selected": "D",
+      "reason": "The photographed bars show that adding agonist increases FEV1 by ten percentage points at either preservative level and the preservative reduces FEV1 by fourteen at either agonist level. Independent narrowing offsets persistent bronchodilation."
+    },
+    {
+      "id": "q4969",
+      "selected": "E",
+      "reason": "Matched intravenous inputs and distribution volumes with slower late disappearance imply lower clearance. Altered oral absorption, distribution or receptor sensitivity does not reproduce the concentration curve."
+    },
+    {
+      "id": "q4970",
+      "selected": "E",
+      "reason": "His own history warrants an evaluation now. Permission or a relative-provided letter can establish the precise familial finding for targeted testing without revealing the other patient’s chart."
+    },
+    {
+      "id": "q4971",
+      "selected": "C",
+      "reason": "Immediate discomfort under a saltwater swimsuit worsened by rubbing and freshwater, followed by a covered-site papular eruption, supports trapped cnidarians discharging nematocysts."
+    },
+    {
+      "id": "q4972",
+      "selected": "C",
+      "reason": "The cord-to-maternal ratio is 12/8 = 1.5 for protein-specific IgG and 2/4 = 0.5 for capsule-specific IgG. At matched maternal concentrations this predicts threefold more of the first antibody in cord blood; infection risks also depend on biological function and cannot be scaled from concentrations alone."
+    },
+    {
+      "id": "q4973",
+      "selected": "E",
+      "reason": "Urinary albumin accounts for 5% versus 70% of total protein. The much larger nonalbumin fraction with monoclonal protein favors light-chain cast nephropathy over glomerular amyloid in the first patient."
+    },
+    {
+      "id": "q4974",
+      "selected": "B",
+      "reason": "Simultaneous activation of opposing horizontal recti retracts the globe on adduction in Duane syndrome and narrows the palpebral fissure; an isolated sixth-nerve palsy does not cause this co-contraction."
+    },
+    {
+      "id": "q4975",
+      "selected": "A",
+      "reason": "A previously reducing disk caused opening and closing clicks. Loss of the click with restricted assisted opening and ipsilateral deviation indicates an anterior disk that no longer reduces on opening."
+    },
+    {
+      "id": "q4976",
+      "selected": "B",
+      "reason": "Absolute disparity drops from 50 to 30 per 100,000, while the ratio rises from 2 to 3."
+    },
+    {
+      "id": "q4977",
+      "selected": "B",
+      "reason": "K-cell GIP augments insulin secretion at elevated glucose, whereas glucagon can increase under hypoglycemic conditions."
+    },
+    {
+      "id": "q4978",
+      "selected": "D",
+      "reason": "Let the patient describe the episode in sequence and explain her own word before restricting history to one cause."
+    },
+    {
+      "id": "q4979",
+      "selected": "E",
+      "reason": "Closely apposed reticulin with absent mature elastin in the bands after acute hepatocyte loss supports recent architectural collapse."
+    },
+    {
+      "id": "q4980",
+      "selected": "D",
+      "reason": "Irreversible ischemic injury begins in the vulnerable inner myocardium, and delayed reperfusion allows it to progress outward. Only D retains greater inner injury at each interval while increasing both inner and outer necrosis with later reperfusion."
+    },
+    {
+      "id": "q4981",
+      "selected": "A",
+      "reason": "Temporal activity begins first, then bradycardia/asystole, then diffuse slowing and loss of tone from secondary hypoperfusion."
+    },
+    {
+      "id": "q4982",
+      "selected": "B",
+      "reason": "The relatively desialylated beta-2 transferrin found in CSF and the pleural sample, absent in serum, identifies a CSF contribution. Fasting can lower chyle triglycerides but does not account for that CSF marker; the shunt supplies a route."
+    },
+    {
+      "id": "q4983",
+      "selected": "A",
+      "reason": "A high patella engages the trochlear walls later in flexion; the greater passive restraint once seated does not require quadriceps activation."
+    },
+    {
+      "id": "q4984",
+      "selected": "B",
+      "reason": "The figure shows total limb volume rising 1.2 mL/100 mL after the intravascular compartment has plateaued, compatible with net capillary filtration into tissue."
+    },
+    {
+      "id": "q4985",
+      "selected": "A",
+      "reason": "The intact granular layer permits a valid minimum thickness of 1.1 mm, where tumor reaches the transected deep edge. The separately oriented residual 0.4-mm focus cannot be added when the original surface and a continuous perpendicular axis are unavailable."
+    },
+    {
+      "id": "q4986",
+      "selected": "A",
+      "reason": "Correcting the regional hypocapnia relaxes the local airways and increases the share of fixed tidal volume entering the underperfused lobe."
+    }
+  ]
+}

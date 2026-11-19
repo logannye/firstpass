@@ -11276,6 +11276,50 @@ function spectralPower4941() {
   return parts.join('\n') + '\n';
 }
 
+function marrow4957() {
+  const X = i => 85 + i * 41,
+    y0 = 204,
+    Y = v => y0 - 2.5 * v;
+  const curves = [[0, 4, 20, 50, 30, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 12, 39, 48, 12]];
+  const parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 274"><rect width="590" height="274" fill="white"/><g fill="#161616" font-family="Arial,sans-serif" font-size="14">'];
+  parts.push('<path d="M85 55V204H514" stroke="#333" fill="none"/><path d="M316 57V204" stroke="#666" stroke-dasharray="4 5"/><text x="316" y="48" text-anchor="middle">Positive threshold</text>');
+  curves.forEach((v, j) => parts.push('<polyline fill="none" stroke="' + (j ? '#646464' : '#172832') + '" stroke-width="3" ' + (j ? 'stroke-dasharray="9 4"' : '') + ' points="' + v.map((n, i) => X(i) + ',' + Y(n)).join(' ') + '"/>'));
+  parts.push('<path d="M78 18h24" stroke="#172832" stroke-width="3"/><text x="108" y="23">Abnormal blasts</text><path d="M350 18h24" stroke="#646464" stroke-width="3" stroke-dasharray="9 4"/><text x="382" y="23">Mature neutrophils</text><text x="85" y="224">Low</text><text x="508" y="224" text-anchor="end">High</text><text x="296" y="250" text-anchor="middle">Intracellular myeloperoxidase fluorescence</text><text x="26" y="133" text-anchor="middle" transform="rotate(-90 26 133)">Relative cell count</text></g></svg>');
+  return parts.join('\n') + '\n';
+}
+
+function build4968() {
+  const xs = [143, 290],
+    y = v => 116 - 4.4 * v;
+  let art = '';
+  [[0, 10], [-14, -4]].forEach((group, j) => group.forEach((v, k) => {
+    const x = xs[j] + k * 38;
+    art += '<rect x="' + (x - 14) + '" y="' + Math.min(y(v), y(0)) + '" width="28" height="' + Math.max(1, Math.abs(y(v) - y(0))) + '" stroke="#222" fill="' + (k ? '#555' : 'white') + '"/><text x="' + x + '" y="' + (v >= 0 ? y(v) - 6 : y(v) + 15) + '" text-anchor="middle">' + (v > 0 ? '+' : '') + v + '</text>';
+  }));
+  let ticks = '';
+  [-15, -10, -5, 0, 5, 10].forEach(n => {
+    ticks += '<path d="M65 ' + y(n) + 'h6" stroke="#333"/><text x="58" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text>';
+  });
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 240"><rect width="430" height="240" fill="white"/><g fill="#222" font-family="Arial,sans-serif" font-size="13"><rect x="74" y="10" width="14" height="12" fill="white" stroke="#222"/><text x="94" y="21">Vehicle only</text><rect x="220" y="10" width="14" height="12" fill="#555"/><text x="240" y="21">Vehicle + agonist</text><path d="M70 45v159M70 116h320" fill="none" stroke="#333"/>' + ticks + art + '<text transform="translate(21 124) rotate(-90)" text-anchor="middle">Change in FEV1 (%)</text><text x="161" y="227" text-anchor="middle">No preservative</text><text x="309" y="227" text-anchor="middle">With preservative</text></g></svg>';
+}
+
+function congestion4984() {
+  const x = t => 78 + 65 * t,
+    y = v => 213 - 45 * v;
+  const parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 285"><rect width="620" height="285" fill="white"/><g font-family="Arial,sans-serif" fill="#202020" font-size="14">'];
+  for (const v of [0, 1, 2, 3, 4]) parts.push('<path d="M78 ' + y(v) + 'H476" stroke="#ddd"/><text x="67" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>');
+  parts.push('<path d="M78 28V213H476" stroke="#333" fill="none"/>');
+  for (let t = 0; t <= 6; t++) parts.push('<path d="M' + x(t) + ' 213v5" stroke="#222"/><text x="' + x(t) + '" y="237" text-anchor="middle">' + t + '</text>');
+  for (const [series, style, legend] of [[[0, 1.7, 2, 2.3, 2.6, 2.9, 3.2], '', 'Total limb'], [[0, 1.7, 2, 2, 2, 2, 2], 'stroke-dasharray="7 4"', 'Intravascular']]) {
+    const c = style ? '#666' : '#141414',
+      last = y(series[6]);
+    parts.push('<polyline points="' + series.map((v, i) => x(i) + ',' + y(v)).join(' ') + '" fill="none" stroke="' + c + '" stroke-width="3" ' + style + '/>');
+    parts.push('<text x="484" y="' + (last + 5) + '">' + legend + '</text>');
+  }
+  parts.push('<text x="275" y="267" text-anchor="middle">Time after cuff inflation (min)</text><text x="21" y="119" text-anchor="middle" transform="rotate(-90 21 119)">Volume change (mL/100 mL)</text></g></svg>');
+  return parts.join('\n') + '\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11717,6 +11761,9 @@ export const FIGURES = {
   'q4902-intervals.svg': rehabilitationIntervals4902,
   'q4927-thrombin-response.svg': build4927,
   'q4941-accelerometry.svg': spectralPower4941,
+  'q4957-marrow.svg': marrow4957,
+  'q4968-airway-response.svg': build4968,
+  'q4984-congestion.svg': congestion4984,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
