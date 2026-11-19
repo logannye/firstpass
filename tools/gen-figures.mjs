@@ -11639,6 +11639,14 @@ function retinal5819() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 265"><rect width="440" height="265" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#141414"><text x="18" y="23">Amplitude magnitude (μV)</text><path d="M80 42v148h300" fill="none" stroke="#222"/>' + ticks + bars + '<text x="163" y="214" text-anchor="middle">a-wave</text><text x="322" y="214" text-anchor="middle">b-wave</text><rect x="65" y="235" width="15" height="15" fill="#aaa"/><text x="87" y="248">Unaffected brother</text><rect x="259" y="235" width="15" height="15" fill="#222"/><text x="281" y="248">Affected boy</text></g></svg>\n';
 }
 
+function assay5856() {
+  const x = n => 69 + n * 1.42,
+    y = n => 264 - n * .92;
+  const marks = [0, 50, 100, 150, 200].map(n => '<path d="M' + x(n) + ' 264v5M64 ' + y(n) + 'h5" stroke="#222"/><text x="' + x(n) + '" y="287" text-anchor="middle">' + n + '</text><text x="55" y="' + (y(n) + 5) + '" text-anchor="end">' + n + '</text>').join('');
+  const pts = [[50, 55], [100, 110], [200, 220]].map(([a, b]) => '<circle cx="' + x(a) + '" cy="' + y(b) + '" r="5" fill="#171717"/><text x="' + (x(a) - 8) + '" y="' + (y(b) - 8) + '" text-anchor="end">' + b + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 331"><rect width="430" height="331" fill="white"/><g fill="#151515" font-family="Arial,sans-serif" font-size="16"><text x="17" y="24">Mean analyzer reading (units/L)</text><path d="M69 42v222h318" stroke="#222" fill="none"/><path d="M69 264L374.3 66.2" stroke="#777" stroke-width="2" stroke-dasharray="7 4"/>' + marks + pts + '<text x="220" y="315" text-anchor="middle">Reference concentration (units/L)</text></g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12113,6 +12121,7 @@ export const FIGURES = {
   'q5780-coronary.svg': coronary5780,
   'q5788-pressure.svg': coronaryPullback5788,
   'q5819-retinal.svg': retinal5819,
+  'q5856-assay.svg': assay5856,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
