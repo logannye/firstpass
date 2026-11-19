@@ -4503,6 +4503,25 @@
       "width": 980,
       "height": 980,
       "bytes": 145150
+    },
+    {
+      "file": "img/q5531-throat.jpg",
+      "sha256": "05431e4380448649e9bd12efdcccedf403cce2c99e58368063dca62b25c3e8fb",
+      "originalSha256": "9151eaf67f6753f82eac6a6bc51421ab7863dd7e674eec20e479d6a60665149f",
+      "bytes": 28226,
+      "width": 700,
+      "height": 460,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Carl Flint",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 23429",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=23429",
+      "contentProvider": "CDC/Carl Flint",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }

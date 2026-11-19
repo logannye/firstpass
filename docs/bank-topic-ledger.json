@@ -43838,5 +43838,325 @@
   "diagnosis": "Linking a superior tympanic lesion to progressive conductive hearing loss",
   "concept": "Use the location and appearance of material in an ear photograph to predict an erosive middle-ear mechanism rather than isolated middle-ear fluid or cochlear injury.",
   "asks": "identify the process most likely to impair sound transmission"
+ },
+ {
+  "id": "q5504",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Assessing pain when an older adult cannot provide a reliable number",
+  "concept": "Distinguish inability to report a numerical score from absence of pain and propose an observable reassessment at rest and during movement.",
+  "asks": "respond to a bedside team's interpretation of a missing pain rating"
+ },
+ {
+  "id": "q5505",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinct levodopa effects on initial writing amplitude and within-line decrement",
+  "concept": "Separate an improvement in the initial size of handwriting from a persistent proportional reduction as a line continues.",
+  "asks": "compare medication response of two components of parkinsonian handwriting"
+ },
+ {
+  "id": "q5506",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localization of a non-length-dependent sensory neuronopathy during pyridoxine exposure",
+  "concept": "Distinguish injury to sensory neuronal cell bodies from a purely central proprioceptive lesion or the usual distal length-dependent polyneuropathy.",
+  "asks": "localize the lesion from sensory nerve conduction and its distribution"
+ },
+ {
+  "id": "q5507",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing a cochlear microphonic from an electrical stimulus artifact",
+  "concept": "Use selective acoustic blockade and an independently measured acoustic travel delay to predict which early response will shift in time.",
+  "asks": "predict the new latency of two signals after changing the acoustic path"
+ },
+ {
+  "id": "q5508",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Quantifying intestinal first-pass availability of oral felodipine",
+  "concept": "Use independent information about absorption and hepatic extraction to estimate how much of an oral dose survives passage through the gut wall.",
+  "asks": "calculate the fraction of absorbed drug reaching portal blood during a food–drug interaction"
+ },
+ {
+  "id": "q5509",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing the defect in two children with persistent Müllerian ducts",
+  "concept": "Use functional hormone secretion rather than external genital appearance to distinguish loss of ligand from failure of its action in the target tissue.",
+  "asks": "localize fetal signaling defects in two families"
+ },
+ {
+  "id": "q5510",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "A congenital cortical malformation dates injury before postnatal CMV exposure",
+  "concept": "Use cortical organization on early imaging to identify a developmental consequence that a later-acquired infection cannot explain.",
+  "asks": "distinguish a prenatal structural injury from a postnatal infection effect"
+ },
+ {
+  "id": "q5511",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Bounding how many distinct patients appear across two unlinked eligibility lists",
+  "concept": "Identify the minimum and maximum possible union when only the sizes of two overlapping patient groups are available.",
+  "asks": "estimate the possible number of distinct patients eligible for a clinic study"
+ },
+ {
+  "id": "q5512",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Residual parathyroid secretion estimated from a postoperative PTH plateau",
+  "concept": "Relate hormone concentration at a new steady state to secretion with unchanged clearance rather than to the early decay after tissue removal.",
+  "asks": "infer the contribution of remaining tissue to circulating hormone after excision"
+ },
+ {
+  "id": "q5513",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Effect of equal-volume pooling on detection near a clinical assay threshold",
+  "concept": "Use the volume fractions and the individual measurement cutoff to distinguish dilutional loss from changes in assay specificity.",
+  "asks": "predict which pair of screening specimens will be missed if the same cutoff is applied after pooling"
+ },
+ {
+  "id": "q5514",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Variation in surgical bleeding in factor XI deficiency",
+  "concept": "Explain why an oral wound can rebleed after initially adequate hemostasis despite an unchanged inherited factor deficiency.",
+  "asks": "identify the local process most likely to account for site-dependent bleeding"
+ },
+ {
+  "id": "q5515",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of shared breathing-circuit volume on alveolar ventilation",
+  "concept": "Account for an arterial carbon dioxide change using the gas rebreathed per minute when tidal volume and frequency remain fixed.",
+  "asks": "calculate the change in fresh gas reaching gas-exchanging units"
+ },
+ {
+  "id": "q5516",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Common prenatal origin of independently progressing leukemias in twins",
+  "concept": "Infer the timing of an acquired hematopoietic event from paired neonatal records, nonhematopoietic tissue, and discordant later blast changes.",
+  "asks": "identify the sequence of events best supported by the patient records"
+ },
+ {
+  "id": "q5517",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Adipose tissue mimicking the onset of breast development",
+  "concept": "Distinguish a change in body composition from activation of puberty by careful examination and growth history.",
+  "asks": "identify the finding responsible for the apparent change"
+ },
+ {
+  "id": "q5518",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing a suppurative lesion in the male retrovesical space",
+  "concept": "Use the relation of a collection to the bladder, rectum and prostate to identify the infected accessory reproductive structure.",
+  "asks": "localize the origin of the abscess"
+ },
+ {
+  "id": "q5519",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fetal thyroid inhibition during maternal block-and-replace therapy",
+  "concept": "Explain why a normal maternal free thyroxine does not ensure normal fetal thyroid hormone production during high-dose thionamide and replacement therapy.",
+  "asks": "infer the opposing changes in the fetal thyroid axis"
+ },
+ {
+  "id": "q5520",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Within-feed variation in the delivery of milk fat",
+  "concept": "Calculate energy missed by extrapolating an early low-fat milk sample to a complete feed when different volumes are consumed.",
+  "asks": "quantify the nutritional consequence of the sampling choice"
+ },
+ {
+  "id": "q5521",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating maternal platelets from pathogenic maternal plasma in neonatal alloimmunity",
+  "concept": "Use maternal platelet compatibility and the origin of circulating antibody to explain the additional processing of a directed donation.",
+  "asks": "identify what platelet washing is intended to remove"
+ },
+ {
+  "id": "q5522",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent blood-streaked vaginal discharge in a prepubertal child",
+  "concept": "Locate a persistent source of local irritation after systemic illness and reproducible urinary or microbiological explanations have been excluded.",
+  "asks": "identify the most likely underlying lesion"
+ },
+ {
+  "id": "q5523",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Topography of Helicobacter-associated gastritis and the acid secretory response",
+  "concept": "Explain a weak acid response to direct gland stimulation when biopsy localizes chronic mucosal loss to the stomach body.",
+  "asks": "identify the lesion limiting maximal acid output"
+ },
+ {
+  "id": "q5524",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nonhepatic hyperammonemia during obstructed urinary infection",
+  "concept": "Identify the source and venous route of ammonia in a patient with retention, alkaline infected urine and preserved hepatic synthetic function.",
+  "asks": "connect the neurologic presentation with urinary findings"
+ },
+ {
+  "id": "q5525",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Posterior laryngeal cleft causing aspiration during swallowing",
+  "concept": "Localize an abnormal route of food entry using the level of contrast crossing and motion of the laryngeal structures.",
+  "asks": "identify an anatomic cause of thin-liquid aspiration"
+ },
+ {
+  "id": "q5526",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Immediate versus healing-related contraction of a skin graft",
+  "concept": "Distinguish rapid elastic recoil at harvest from later wound contraction when comparing the behavior of grafts over time.",
+  "asks": "identify the origin of two separate size changes"
+ },
+ {
+  "id": "q5527",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Low neorectal compliance after sphincter-preserving rectal resection",
+  "concept": "Separate reduced storage compliance from sphincter weakness using paired pressure-volume measurements and preserved closure pressures.",
+  "asks": "interpret bowel urgency after rectal surgery"
+ },
+ {
+  "id": "q5528",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Impairment of proline recovery during peptide breakdown in prolidase deficiency",
+  "concept": "Use a child's ulcer history and the difference between free and peptide-bound urinary amino acids to locate a collagen-recycling defect.",
+  "asks": "identify the abnormality explaining peptide-bound amino acid loss"
+ },
+ {
+  "id": "q5529",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Changes in synovial hyaluronan chain number at equal polymer mass",
+  "concept": "Use the size distribution of hyaluronan in paired knee aspirates to determine which one contains more independent polymer chains at a matched mass.",
+  "asks": "interpret a molecular-size profile of paired synovial samples"
+ },
+ {
+  "id": "q5530",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mucosal prolapse causing solitary rectal ulcer syndrome",
+  "concept": "Distinguish repetitive mechanical mucosal injury from inflammatory bowel disease and an incidental hemorrhoid using symptoms and biopsy architecture.",
+  "asks": "identify the cause of persistent localized rectal inflammation"
+ },
+ {
+  "id": "q5531",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Palatal neuropathy following pharyngeal diphtheria",
+  "concept": "Combine the morphology of a prior pharyngeal lesion with the physiology of new nasal regurgitation to explain a delayed change in swallowing.",
+  "asks": "identify the original lesion and the new swallowing deficit"
+ },
+ {
+  "id": "q5532",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced cardiac performance and impaired oxygen unloading during severe refeeding hypophosphatemia",
+  "concept": "Distinguish an effect on blood flow from an independent effect on the oxygen released by hemoglobin at a fixed tissue oxygen tension.",
+  "asks": "predict circulatory and blood oxygen changes after phosphate depletion"
+ },
+ {
+  "id": "q5533",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Shared receptor-chain deficiency impairing IL-12 and IL-23 responses",
+  "concept": "Use residual cytokine responsiveness and the inheritance pattern to choose the signaling component linking two susceptibility patterns.",
+  "asks": "identify a shared immune signaling defect"
+ },
+ {
+  "id": "q5534",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Continuing comfort care when circulatory death does not occur in the planned donation window",
+  "concept": "Address a surrogate's fear that her relative will be left without care if organ recovery becomes impossible.",
+  "asks": "select the explanation that preserves the established care plan"
+ },
+ {
+  "id": "q5535",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Familial pulmonary fibrosis with signs of impaired telomere maintenance",
+  "concept": "Combine restrictive lung physiology with abnormalities of blood-cell production and early graying to identify the inherited disease family.",
+  "asks": "select the disorder that best unifies the family history"
+ },
+ {
+  "id": "q5536",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Non-24-hour sleep-wake rhythm in the absence of light perception",
+  "concept": "Distinguish recurring circadian drift from a stable delayed phase using serial sleep and physiologic timing.",
+  "asks": "identify the disorder causing recurrent daytime sleepiness"
+ },
+ {
+  "id": "q5537",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ossification at tendon and ligament attachments during prolonged systemic retinoid exposure",
+  "concept": "Distinguish a retinoid-associated bony proliferation from abnormalities of mineralization, joint cartilage and inflammatory sacroiliitis.",
+  "asks": "identify the tissue change accounting for radiographic stiffness"
+ },
+ {
+  "id": "q5538",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Documenting individual choices about intraoperative blood recovery",
+  "concept": "Reconcile a patient's broad refusal of donated blood with a separate, conditional choice about returning the patient's own shed blood.",
+  "asks": "select the communication that permits an accurate team plan"
+ },
+ {
+  "id": "q5539",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hepatosplenic cat-scratch disease without prominent superficial adenopathy",
+  "concept": "Unify fever, focal lesions in two reticuloendothelial organs and an exposure history in an otherwise healthy child.",
+  "asks": "select the cause of the prolonged systemic illness"
+ },
+ {
+  "id": "q5540",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Monoclonal immunoglobulin in parallel glomerular microtubular deposits",
+  "concept": "Distinguish the cause of proteinuria in a patient with a small B-cell clone from incidental monoclonal gammopathy or renal infiltration.",
+  "asks": "identify the renal diagnosis linking the tissue to the circulating clone"
+ },
+ {
+  "id": "q5541",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating hemodynamic and tubular effects of amphotericin B",
+  "concept": "Use differing responses of filtration and electrolyte loss to distinguish two components of antifungal nephrotoxicity.",
+  "asks": "identify the renal lesion persisting after partial recovery of filtration"
+ },
+ {
+  "id": "q5542",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partition of dietary fat absorption after reinfusion into downstream intestine",
+  "concept": "Use oral intake, recovered proximal effluent and final stool to compute the share of actual fat absorption occurring in the distal segment.",
+  "asks": "calculate the downstream share of absorbed nutrient"
+ },
+ {
+  "id": "q5543",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dose-associated emergence of obsessive-compulsive symptoms during clozapine therapy",
+  "concept": "Distinguish a likely treatment-emergent syndrome from worsening psychosis by tracking intrusive rituals and psychotic symptoms separately across dose changes.",
+  "asks": "identify the explanation most strongly supported by the longitudinal record"
  }
 ]
