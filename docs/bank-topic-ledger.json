@@ -40318,5 +40318,325 @@
   "diagnosis": "Drug-associated ischemic priapism with a competing history of perineal trauma",
   "concept": "Distinguish impaired adrenergic detumescence from an arterial fistula using local gas exchange, examination and medication history.",
   "asks": "identify the mechanism of a new medication adverse effect"
+ },
+ {
+  "id": "q5064",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distal tubular obstruction by monoclonal light chain–uromodulin complexes",
+  "concept": "Localize the interaction responsible for obstructing casts despite equal delivery of monoclonal light chains to the distal nephron.",
+  "asks": "localize an extracellular protein interaction"
+ },
+ {
+  "id": "q5065",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Misdirected regeneration of the oculomotor nerve",
+  "concept": "Use pupil constriction during unilateral adduction on distant lateral gaze to identify anatomically inappropriate activation during nerve recovery.",
+  "asks": "explain coupled eye and pupil movements"
+ },
+ {
+  "id": "q5066",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovery interval and conduction velocity in reentry",
+  "concept": "Compare two opposing drug effects on the time available for each segment to recover before a circulating wavefront returns.",
+  "asks": "predict suppression of reentry"
+ },
+ {
+  "id": "q5067",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Myelodysplastic neoplasm with increased blasts",
+  "concept": "Integrate abnormal megakaryocyte nuclear morphology on a marrow aspirate with blast percentage to classify a persistent clonal cytopenia.",
+  "asks": "diagnose from marrow morphology and blast fraction"
+ },
+ {
+  "id": "q5068",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "ATP cost of greater flux through the erythrocyte 2,3-bisphosphoglycerate shunt",
+  "concept": "Infer a change in glycolytic ATP yield when the proportion of 1,3-bisphosphoglycerate bypassing phosphoglycerate kinase increases.",
+  "asks": "quantify the cost of an erythrocyte adaptation"
+ },
+ {
+  "id": "q5069",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lateral ankle instability with combined ligament disruption",
+  "concept": "Use anterior displacement and additional neutral-position inversion laxity to identify the second component of a lateral ankle ligament injury.",
+  "asks": "identify the injured attachment"
+ },
+ {
+  "id": "q5070",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Coexisting moisture-associated dermatitis and pressure injury",
+  "concept": "Distinguish an exposure-related superficial erosion from a persistent focal pressure lesion in the same immobile patient.",
+  "asks": "explain divergent responses of two cutaneous lesions"
+ },
+ {
+  "id": "q5071",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Aortic cusp prolapse into a subarterial ventricular septal defect",
+  "concept": "Relate a decreasing ventricular-level shunt with new aortic regurgitation to displacement of an unsupported cusp.",
+  "asks": "identify a structural cause of two flow changes"
+ },
+ {
+  "id": "q5072",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Perichondrial contribution to appositional cartilage growth",
+  "concept": "Predict the location of descendants of labeled inner perichondrial cells in growing cartilage.",
+  "asks": "predict a developmental lineage pattern"
+ },
+ {
+  "id": "q5073",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opposite effects of tricyclic uptake inhibition on exogenous norepinephrine and tyramine",
+  "concept": "Use altered direct and indirect sympathomimetic responses to identify blockade of the neuronal transporter serving as both a clearance route and a route of entry.",
+  "asks": "localize an antidepressant action using two responses"
+ },
+ {
+  "id": "q5074",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Sample-to-sample carryover on an automated analyzer",
+  "concept": "Identify an analytical error that depends on the preceding specimen rather than the sample's true concentration or time on the instrument.",
+  "asks": "interpret a laboratory quality-control sequence"
+ },
+ {
+  "id": "q5075",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Permission and secure handling before clinical wound photography",
+  "concept": "Respond directly when a patient limits a photograph and a colleague is about to capture it on an unapproved device.",
+  "asks": "choose the clinician's immediate response"
+ },
+ {
+  "id": "q5076",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Release of the contralateral palmar grasp reflex after medial frontal injury",
+  "concept": "Recognize stimulus-bound grasping and failure of release despite preserved voluntary control between trials.",
+  "asks": "localize loss of inhibition of a primitive motor response"
+ },
+ {
+  "id": "q5077",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Increased intestinal availability of manganese with depleted iron stores",
+  "concept": "Use matched oral and intravenous tracer data to localize the association of low iron stores with greater manganese availability to the gut.",
+  "asks": "locate a nutritional interaction"
+ },
+ {
+  "id": "q5078",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Position-dependent obstruction associated with renal descent",
+  "concept": "Use paired upright and supine imaging to identify reversible outflow impairment instead of incidental positional displacement alone.",
+  "asks": "explain position-dependent urinary tract obstruction"
+ },
+ {
+  "id": "q5079",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Previously unreached people in consecutive annual vaccine programs",
+  "concept": "Use linked individual records to distinguish cumulative reach from the number of vaccine doses administered.",
+  "asks": "calculate the fraction still unreached"
+ },
+ {
+  "id": "q5080",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inactivation of daptomycin in alveolar surfactant",
+  "concept": "Distinguish site-specific loss of antibacterial activity from acquired resistance in interpreting antibiotic susceptibility for bloodstream and alveolar infections.",
+  "asks": "explain a tissue-specific drug limitation"
+ },
+ {
+  "id": "q5081",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transmural pressure and inspiratory narrowing of the nasal valve",
+  "concept": "Separate the pressure difference driving axial airflow from the transmural pressure determining the caliber of a compliant upper-airway segment.",
+  "asks": "predict a response to a matched driving pressure"
+ },
+ {
+  "id": "q5082",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Developmental scale errors in planning action on familiar objects",
+  "concept": "Use a toddler's different responses to the same size information during selection and full-body action to interpret a scale error.",
+  "asks": "interpret a developmental observation"
+ },
+ {
+  "id": "q5083",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Muscle metaboreflex during postexercise circulatory occlusion",
+  "concept": "Use the divergence of systemic pressure after identical exercise with and without continued perfusion to infer a persistent afferent muscle stimulus.",
+  "asks": "identify the input sustaining the exercise pressor response"
+ },
+ {
+  "id": "q5084",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent narrowing after treatment of eosinophilic esophagitis",
+  "concept": "Distinguish remodeling of the esophageal wall from an ongoing mucosal inflammatory response or a failure of swallow-induced relaxation.",
+  "asks": "identify a tissue change"
+ },
+ {
+  "id": "q5085",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pulmonary edema during swimming",
+  "concept": "Use the timing of a recurrent exercise-associated illness, lung findings and resolution to distinguish immersion pulmonary edema from aspiration, airway narrowing and vascular obstruction.",
+  "asks": "diagnose recurrent acute respiratory distress"
+ },
+ {
+  "id": "q5086",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Residual enzymatic activity on an existing thrombus during heparin treatment",
+  "concept": "Use location and substrate cleavage to select an inhibitor that can act on thrombin generated before upstream coagulation was blocked.",
+  "asks": "predict which agent will reduce fibrinopeptide release"
+ },
+ {
+  "id": "q5087",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Neutrophil migration during inhibition of the C5a receptor",
+  "concept": "Discriminate blockade of leukocyte sensing of complement from inhibition of complement cleavage or assembly of the membrane attack complex.",
+  "asks": "predict a paired functional response"
+ },
+ {
+  "id": "q5088",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Re-expansion pulmonary edema after tube thoracostomy",
+  "concept": "Use the original side of pleural disease and sequential imaging to identify the cause of new air-space opacities within an hour of drainage.",
+  "asks": "recognize a complication of rapid lung re-expansion"
+ },
+ {
+  "id": "q5089",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antiandrogen withdrawal response in prostate cancer",
+  "concept": "Interpret an androgen-response reporter using the behavior of a treated tumor after selective withdrawal of a receptor antagonist.",
+  "asks": "infer the molecular basis for a paradoxical drug response"
+ },
+ {
+  "id": "q5090",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Advance care preferences without a chosen proxy",
+  "concept": "Identify an approach to documenting the wishes of a patient who wants to communicate treatment preferences but prefers not to name a surrogate.",
+  "asks": "select the physician response"
+ },
+ {
+  "id": "q5091",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hypnic headache presenting with recurrent nighttime awakening",
+  "concept": "Distinguish a headache that repeatedly awakens an older adult from daytime migraine, trigeminal autonomic cephalalgia and headache attributable to sleep apnea.",
+  "asks": "identify a sleep-related primary headache"
+ },
+ {
+  "id": "q5092",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital thyroid hemiagenesis",
+  "concept": "Combine anatomic and functional imaging to distinguish absence of a thyroid lobe from unilateral suppression of uptake.",
+  "asks": "diagnose a cause of asymmetrical thyroid imaging"
+ },
+ {
+  "id": "q5093",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Eliciting a patient's explanatory model through a qualified interpreter",
+  "concept": "Clarify a culturally framed account in the patient's own terms before assigning a psychiatric label or involving other people.",
+  "asks": "select the physician's next statement"
+ },
+ {
+  "id": "q5094",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Apparent urinary sugar in alkaptonuria",
+  "concept": "Reconcile an abnormal nonspecific reduction assay with normal quantitative glucose by identifying an oxidizable intermediate of tyrosine degradation.",
+  "asks": "interpret discrepant urine assays in an inherited metabolic disorder"
+ },
+ {
+  "id": "q5095",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Underestimation of infiltrative breast carcinoma extent on conventional imaging",
+  "concept": "Predict the relation of viable dispersed tumor cells to an apparent breast mass boundary using an adhesion-protein stain with an internal control.",
+  "asks": "predict the growth pattern accounting for underestimated lesion extent"
+ },
+ {
+  "id": "q5096",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Abrupt change in maternal insulin sensitivity at placental delivery",
+  "concept": "Use exogenous insulin delivery and absence of C-peptide to separate withdrawal of gestational insulin resistance from recovery of pancreatic secretion.",
+  "asks": "explain a change in insulin needs across delivery"
+ },
+ {
+  "id": "q5097",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separate arterial supply in a mesodiverticular band",
+  "concept": "Use the attachments of two ileal bands and a change in regional perfusion to identify a persistent vessel distinct from the duct joining ileum to umbilicus.",
+  "asks": "identify a vessel supplying an obstructing ileal pouch"
+ },
+ {
+  "id": "q5098",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reduced lingual strength reserve with preserved swallowing in healthy aging",
+  "concept": "Distinguish preserved submaximal performance from a fall in maximal pressure reserve when interpreting tongue pressures in an asymptomatic older adult.",
+  "asks": "interpret swallowing measurements across the adult life span"
+ },
+ {
+  "id": "q5099",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ruptured sinus of Valsalva aneurysm into the right atrium",
+  "concept": "Localize a continuous high-pressure shunt by integrating the first oxygen saturation step-up with the timing and origin of Doppler flow.",
+  "asks": "diagnose the cause of a new continuous cardiac murmur"
+ },
+ {
+  "id": "q5100",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Asymmetric duct development in mixed gonadal dysgenesis",
+  "concept": "Infer a local difference in fetal Sertoli-cell signaling from paired duct anatomy in a child with asymmetric gonads.",
+  "asks": "explain an asymmetry in fetal duct regression"
+ },
+ {
+  "id": "q5101",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dynamic cervical cord compression in longstanding inflammatory polyarthritis",
+  "concept": "Combine the joint pattern in an authentic photograph with upper motor neuron signs and positional symptoms to identify a cervical complication rather than peripheral entrapment.",
+  "asks": "diagnose new gait and hand dysfunction accompanying a chronic arthropathy"
+ },
+ {
+  "id": "q5102",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dissociation of peak furosemide toxicity from cumulative natriuresis",
+  "concept": "Use drug concentration, total sodium output and equal exposure to distinguish an early auditory adverse effect from delayed electrolyte loss.",
+  "asks": "interpret hearing threshold changes with two intravenous dosing schedules"
+ },
+ {
+  "id": "q5103",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Early fascial dehiscence despite intact postoperative skin closure",
+  "concept": "Use the postoperative chronology, new drainage, and dynamic deep protrusion to identify failure of the load-bearing abdominal closure.",
+  "asks": "diagnose a postoperative change in an abdominal incision"
  }
 ]

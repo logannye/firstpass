@@ -3720,6 +3720,76 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q5067-marrow.jpg",
+      "group": "us-government",
+      "author": "Armed Forces Institute of Pathology",
+      "commonsTitle": "File:Megakaryocytes in MDS (RAEB and 5q-chromosome abnormality).jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Megakaryocytes_in_MDS_(RAEB_and_5q-chromosome_abnormality).jpg",
+      "originUrl": "https://commons.wikimedia.org/wiki/File:Megakaryocytes_in_MDS_(RAEB_and_5q-chromosome_abnormality).jpg",
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "origin": "Armed Forces Institute of Pathology, Atlas of Tumor Pathology, PEIR plate 404740. The individual record identifies AFIP as the source and author; its license identifies a United States federal government work.",
+      "sha256": "80ea7b1850295cfda6597dfd57f18dc79b570398c23d924c7e90dfd8d01bf43a",
+      "originalSha256": "3a90492549c413d267f18b0372792e9fd538275a59efdffaf8cce293da7699af",
+      "width": 739,
+      "height": 512,
+      "bytes": 77210
+    },
+    {
+      "file": "img/q5088-chest.jpg",
+      "group": "pd-author",
+      "author": "Mynameisderek",
+      "commonsTitle": "File:Expiration-left-side-pneumo.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Expiration-left-side-pneumo.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition, explicitly released by the copyright holder.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Expiration-left-side-pneumo.jpg",
+        "basis": "The individual file credits the image to the uploader and documents the copyright holder’s worldwide public-domain dedication and unconditional fallback grant."
+      },
+      "sha256": "ee8fd5615f430ba216f1edd401a33bf399db3641da335fe5cef61b03cf81fa17",
+      "originalSha256": "db3d8d000bc8320b3f8f2d5c3110dd830da587bc22731714a31343ba070d60fa",
+      "width": 800,
+      "height": 680,
+      "bytes": 112091
+    },
+    {
+      "file": "img/q5095-breast.jpg",
+      "sha256": "19d55b6ef9e7de5fb5484f8dd8ed91096985d207370ecbeb01336007ac5759cc",
+      "bytes": 100174,
+      "width": 980,
+      "height": 733,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, M.D.",
+      "commonsTitle": "File:Chromogenic immunohistochemistry for E-cadherin in invasive lobular carcinoma.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Chromogenic_immunohistochemistry_for_E-cadherin_in_invasive_lobular_carcinoma.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q5101-hands.jpg",
+      "sha256": "bac318f81617c7ee7c0db3ce735b77da4b24053d4e7ee1ce1b593741a56b5139",
+      "bytes": 232299,
+      "width": 978,
+      "height": 980,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "డా. గన్నవరపు నరసింహమూర్తి",
+      "commonsTitle": "File:Severely deformed hands from Rheumatoid Arthritis.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Severely_deformed_hands_from_Rheumatoid_Arthritis.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }
