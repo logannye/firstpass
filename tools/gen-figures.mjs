@@ -11544,6 +11544,44 @@ function cancellationRecord5460() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 273"><rect width="496" height="273" fill="white"/><g fill="none" stroke="#202020" stroke-width="3" stroke-linecap="round">' + shapes.join('') + '</g></svg>\n';
 }
 
+function seleniumResponse() {
+  const x = v => 77 + (v - 15) * 5.4,
+    y = v => 231 - v * 1.77;
+  const doses = [15, 35, 50, 75],
+    gpx = [50, 97, 99, 100],
+    sep = [36, 68, 97, 100];
+  const points = a => doses.map((v, i) => x(v) + ',' + y(a[i])).join(' ');
+  let svg = '<svg xmlns="http://www.w3.org/2000/svg" width="500" height="302" viewBox="0 0 500 302"><rect width="500" height="302" fill="white"/><g font-family="Arial, sans-serif" fill="#222" font-size="13">';
+  svg += '<path d="M77 43V231H415" fill="none" stroke="#292929" stroke-width="1.5"/>';
+  for (const v of [0, 25, 50, 75, 100]) svg += '<path d="M72 ' + y(v) + 'h5" stroke="#333"/><text x="66" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>';
+  for (const v of doses) svg += '<path d="M' + x(v) + ' 231v5" stroke="#333"/><text x="' + x(v) + '" y="252" text-anchor="middle">' + v + '</text>';
+  svg += '<path d="M77 ' + y(95) + 'H415" stroke="#999" stroke-dasharray="3 4"/><text x="421" y="' + (y(95) + 4) + '">95%</text>';
+  svg += '<polyline points="' + points(gpx) + '" fill="none" stroke="#111" stroke-width="2"/><polyline points="' + points(sep) + '" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="5 3"/>';
+  doses.forEach((d, i) => {
+    svg += '<circle cx="' + x(d) + '" cy="' + y(gpx[i]) + '" r="4.3" fill="#111"/><rect x="' + (x(d) - 3.3) + '" y="' + (y(sep[i]) - 3.3) + '" width="6.6" height="6.6" fill="white" stroke="#333" stroke-width="1.6"/>';
+  });
+  svg += '<line x1="77" y1="20" x2="106" y2="20" stroke="#111" stroke-width="2"/><circle cx="92" cy="20" r="3.6"/><text x="113" y="25">Glutathione peroxidase</text><line x1="281" y1="20" x2="309" y2="20" stroke="#333" stroke-dasharray="5 3"/><rect x="292" y="17" width="6" height="6" fill="white" stroke="#333"/><text x="315" y="25">Selenoprotein P</text><text x="242" y="283" text-anchor="middle">Dietary selenium (µg/day)</text><text transform="translate(21 139) rotate(-90)" text-anchor="middle">Highest-intake value (%)</text></g></svg>';
+  return svg;
+}
+
+function build5474() {
+  const marks = [[65, 85, 'Clock'], [65, 160, 'Fountain'], [333, 85, 'Arch'], [333, 160, 'Kiosk']];
+  const labels = marks.map(([x, y, n]) => '<rect x="' + (x - 4) + '" y="' + (y - 4) + '" width="8" height="8" fill="#222"/><text x="' + x + '" y="' + (y + 20) + '" text-anchor="middle">' + n + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="400" height="259" viewBox="0 0 400 259"><rect width="400" height="259" fill="white"/><g font-family="Arial,sans-serif" fill="#222" font-size="15"><rect x="27" y="42" width="346" height="161" fill="none" stroke="#555" stroke-width="2"/><text x="200" y="24" text-anchor="middle">North entrance</text><path d="M 200 31 V 61 l -5 -8 M 200 61 l 5 -8" stroke="#333" fill="none" stroke-width="2"/>' + labels + '<path d="M 200 216 V 184 l -5 8 M 200 184 l 5 8" stroke="#333" fill="none" stroke-width="2"/><text x="200" y="240" text-anchor="middle">South entrance</text></g></svg>';
+}
+
+function uprightPressure5499() {
+  const times = [-2, 0, 1, 2, 3, 4, 5, 6, 7, 8];
+  const y = n => 218 - (n - 60) * 2;
+  const x = n => 176 + n * 42;
+  const series = [[128, 128, 126, 124, 122, 117, 107, 99, 96, 96], [78, 78, 77, 76, 76, 73, 66, 63, 62, 62]];
+  const ticks = [];
+  for (let i = 60; i <= 140; i += 20) ticks.push('<path d="M87 ' + y(i) + 'h7" stroke="#222"/><text x="81" y="' + (y(i) + 5) + '" text-anchor="end">' + i + '</text>');
+  for (let i = -2; i <= 8; i += 1) ticks.push('<path d="M' + x(i) + ' 219v5" stroke="#222"/><text x="' + x(i) + '" y="244" text-anchor="middle">' + i + '</text>');
+  const curves = series.map((values, n) => '<polyline points="' + values.map((v, i) => x(times[i]) + ',' + y(v)).join(' ') + '" fill="none" stroke="#252525" stroke-width="2.5" ' + (n ? 'stroke-dasharray="7 5"' : '') + '/>' + values.map((v, i) => n ? '<rect x="' + (x(times[i]) - 3) + '" y="' + (y(v) - 3) + '" width="6" height="6" fill="white" stroke="#222"/>' : '<circle cx="' + x(times[i]) + '" cy="' + y(v) + '" r="3.4" fill="#222"/>').join('')).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 290"><rect width="570" height="290" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#171717"><path d="M92 44V219H526" stroke="#222" stroke-width="2" fill="none"/><path d="M176 49V218" stroke="#777" stroke-dasharray="2 4"/><text x="174" y="40" text-anchor="middle">Stand</text><path d="M285 32h29" stroke="#222" stroke-width="2.5"/><text x="320" y="37">Systolic</text><path d="M400 32h28" stroke="#222" stroke-width="2.5" stroke-dasharray="7 5"/><text x="433" y="37">Diastolic</text>' + ticks.join('') + curves + '<text x="308" y="273" text-anchor="middle">Time relative to standing (min)</text><text transform="translate(27,134) rotate(-90)" text-anchor="middle">Pressure (mm Hg)</text></g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12008,6 +12046,9 @@ export const FIGURES = {
   'q5387-caliber.svg': airwayCaliber5387,
   'q5407-levels.svg': build5407,
   'q5460-record.svg': cancellationRecord5460,
+  'q5468-plasma-response.svg': seleniumResponse,
+  'q5474-courtyard.svg': build5474,
+  'q5499-upright.svg': uprightPressure5499,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
