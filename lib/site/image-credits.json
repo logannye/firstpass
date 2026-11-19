@@ -1,5 +1,5 @@
 {
-  "total": 247,
+  "total": 250,
   "cdc": {
     "count": 77,
     "library": "https://phil.cdc.gov/",
@@ -59,7 +59,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 19,
+    "count": 20,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -75,6 +75,7 @@
       "Larsonja",
       "Mynameisderek",
       "Papa1234",
+      "Patho",
       "Schokohäubchen",
       "Skleeba",
       "Thepod7",
@@ -83,7 +84,7 @@
     ]
   },
   "cc0": {
-    "count": 124,
+    "count": 126,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -105,6 +106,7 @@
       "Narraburra",
       "SB Lucas",
       "Stillwaterising",
+      "Themium",
       "డా. గన్నవరపు నరసింహమూర్తి"
     ]
   },

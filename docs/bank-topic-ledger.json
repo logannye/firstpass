@@ -42878,5 +42878,325 @@
   "diagnosis": "Interpreting the cellular context of organisms in an expectorated respiratory specimen",
   "concept": "Use the inflammatory and epithelial cells accompanying bacteria to distinguish evidence for a lower-respiratory source from oral contamination.",
   "asks": "select the specimen that more directly supports bacterial pneumonia"
+ },
+ {
+  "id": "q5384",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Adult-onset myelopathy in a woman with ABCD1-related disease",
+  "concept": "Recognize a variable X-linked phenotype from an adult woman's spinal cord syndrome and an affected maternal pedigree.",
+  "asks": "diagnose a slowly progressive inherited myelopathy"
+ },
+ {
+  "id": "q5385",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Attributing a rise in influenza antibody binding to a cross-reactive fraction",
+  "concept": "Use paired serum adsorption before and after vaccination to distinguish cross-reactive from new-strain-only binding.",
+  "asks": "quantify cross-recognition in a vaccine response"
+ },
+ {
+  "id": "q5386",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rhodococcus equi cavitary pneumonia in a transplant recipient",
+  "concept": "Combine cellular morphology, a weakly acid-fast stain and pigment to distinguish a true pathogen from other causes of cavitary disease.",
+  "asks": "identify the organism from its clinical and morphologic profile"
+ },
+ {
+  "id": "q5387",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fractional narrowing of a small pediatric airway by mucosal edema",
+  "concept": "Compare absolute loss in luminal area with proportional narrowing after inward swelling of the same thickness.",
+  "asks": "interpret airway geometry during mucosal inflammation"
+ },
+ {
+  "id": "q5388",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Riboflavin transporter deficiency with auditory and bulbar neuropathy",
+  "concept": "Distinguish impaired flavin supply to tissues from an isolated fatty acid oxidation defect using the neurologic phenotype and nutrient response.",
+  "asks": "diagnose a disorder of nutrient transport"
+ },
+ {
+  "id": "q5389",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Residence at diagnosis as a surrogate for residence during a causal exposure window",
+  "concept": "Choose population data that preserve historical exposure and subsequent case ascertainment despite migration.",
+  "asks": "interpret a geographic cancer surveillance signal"
+ },
+ {
+  "id": "q5390",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Presystemic handling of dietary tyramine during transdermal antidepressant treatment",
+  "concept": "Interpret a route-specific change in tyramine sensitivity separately from vascular adrenergic responsiveness.",
+  "asks": "localize a drug effect from oral and intravenous challenge responses"
+ },
+ {
+  "id": "q5391",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatitis B reactivation after B-cell-depleting treatment in a previously surface-antigen-negative patient",
+  "concept": "Use serial serology and viral DNA to distinguish renewed activity of prior infection from passive antibody or vaccine effects.",
+  "asks": "interpret serial markers of hepatitis during immunosuppression"
+ },
+ {
+  "id": "q5392",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Fibrosing colonopathy during high-dose pancreatic enzyme replacement",
+  "concept": "Distinguish a structural complication of excessive replacement from persistent maldigestion and inspissated bowel contents.",
+  "asks": "diagnose a complication of therapy for nutrient malabsorption"
+ },
+ {
+  "id": "q5393",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of an endogenous inhibitor of interleukin-1 signaling",
+  "concept": "Distinguish lack of extracellular receptor antagonism from overproduction of ligand using the response of healthy reporter cells.",
+  "asks": "localize a defect responsible for sterile neonatal inflammation"
+ },
+ {
+  "id": "q5394",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing a fixed left ventricular outflow obstruction before secondary cusp injury",
+  "concept": "Infer why diastolic regurgitation can develop despite mobile aortic leaflets when systolic flow first accelerates below the annulus.",
+  "asks": "identify the origin of two murmurs"
+ },
+ {
+  "id": "q5395",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sex-dependent gonadal manifestations of an autosomal developmental variant",
+  "concept": "Recognize that an autosomal gonadal developmental variant expressed differently in 46,XY and 46,XX relatives can be transmitted by a parent who experienced spontaneous puberty.",
+  "asks": "explain transmission of different gonadal phenotypes"
+ },
+ {
+  "id": "q5396",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of tolerance to clozapine-associated orthostasis after an interruption",
+  "concept": "Distinguish renewed exposure at a previously tolerated dose from reduced clearance or interactions when the maintenance regimen has been interrupted.",
+  "asks": "explain the significance of a medication gap"
+ },
+ {
+  "id": "q5397",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Investigating a falling insulin requirement in autoimmune diabetes",
+  "concept": "Identify coexisting primary adrenal autoimmunity from impaired counterregulation with mineralocorticoid loss despite preserved renal filtration.",
+  "asks": "select a corroborating immune marker"
+ },
+ {
+  "id": "q5398",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mobilization of existing hematopoietic progenitors from a marrow niche",
+  "concept": "Use the timing and identity of circulating cells to separate rapid release from production or maturation during stem-cell mobilization.",
+  "asks": "identify the effect of blocking a chemokine receptor"
+ },
+ {
+  "id": "q5399",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute hemorrhagic cystitis in an immunocompetent child after a mucosal infection",
+  "concept": "Use the order of urinary symptoms, clot formation and lack of glomerular findings to distinguish adenoviral cystitis from nephritic hematuria accompanying a respiratory illness.",
+  "asks": "identify the source of gross hematuria"
+ },
+ {
+  "id": "q5400",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Evaluating gestational glucose exposure after gastric bypass",
+  "concept": "Recognize that an isolated two-hour glucose can miss an early peak after altered nutrient transit, and select timed measures that characterize excursions around ordinary meals.",
+  "asks": "choose the most informative glucose assessment"
+ },
+ {
+  "id": "q5401",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redistribution of abdominal adipose tissue with aging at similar body weight",
+  "concept": "Distinguish a change in regional fat deposition from a change in total abdominal fat or body mass index using paired compartment measurements.",
+  "asks": "interpret changes in abdominal fat"
+ },
+ {
+  "id": "q5402",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cold-induced progression from repeated muscle firing to electrical inexcitability",
+  "concept": "Infer how a persistent inward sodium current can produce early stiffness and subsequent weakness in the same skeletal muscle.",
+  "asks": "explain the transition following cold exposure"
+ },
+ {
+  "id": "q5403",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recurrence of a vestibular gland collection after apparent clearance of infection",
+  "concept": "Distinguish persistent duct obstruction and secretion retention from persistent bacterial infection when a previously suppurative cavity refills with clear mucus.",
+  "asks": "explain a change in the contents of a recurrent vestibular mass"
+ },
+ {
+  "id": "q5404",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anterior superior vermis injury in chronic alcohol-related cerebellar degeneration",
+  "concept": "Localize a predominantly axial cerebellar syndrome on an actual midline section and distinguish it from limb-predominant and sensory ataxia.",
+  "asks": "select a region on a sagittal brain section"
+ },
+ {
+  "id": "q5405",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pancreatic enzyme replacement and the intestinal response to a mixed meal in cystic fibrosis",
+  "concept": "Predict the direction of gastric emptying and GLP-1 release when improved intraluminal fat digestion reduces the early glucose excursion after a fixed meal.",
+  "asks": "interpret a feeding study in pancreatic insufficiency"
+ },
+ {
+  "id": "q5406",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Motor impersistence in Sydenham chorea after streptococcal infection",
+  "concept": "Use the character of involuntary movements and interrupted maintenance of a grip to identify a basal ganglia target in a postinfectious syndrome.",
+  "asks": "localize a postinfectious movement disorder"
+ },
+ {
+  "id": "q5407",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Direction of esophageal air movement during supragastric belching",
+  "concept": "Read the order of onset and recovery across recording sites to distinguish esophageal air entry and immediate expulsion from gastric venting.",
+  "asks": "interpret a sequence of esophageal signals"
+ },
+ {
+  "id": "q5408",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Atrial admixture after acute right ventricular infarction",
+  "concept": "Localize the source of refractory hypoxemia from an oxygen step-down between pulmonary veins and left atrium in a patient with acutely elevated right atrial pressure.",
+  "asks": "locate an oxygen step-down after myocardial infarction"
+ },
+ {
+  "id": "q5409",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Giant cell myocarditis with rapid pump and conduction failure",
+  "concept": "Distinguish destructive giant cell myocarditis from granulomatous myocardial inflammation using the tempo, myocyte necrosis and organization of the infiltrate.",
+  "asks": "interpret myocardial tissue in a rapidly progressive cardiomyopathy"
+ },
+ {
+  "id": "q5410",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Supporting grief for a deceased twin during care of the surviving infant",
+  "concept": "Acknowledge simultaneous attachment and grief, ask how the parent wants both children recognized, and continue support during visits with the surviving twin.",
+  "asks": "respond to a bereaved parent's concern"
+ },
+ {
+  "id": "q5411",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lipodermatosclerosis associated with chronic venous insufficiency and a colonized surface ulcer",
+  "concept": "Use deep fat and vascular findings to separate venous panniculitis from infection suggested by a superficial swab.",
+  "asks": "interpret inflammation around a chronic ankle ulcer"
+ },
+ {
+  "id": "q5412",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Decrease in passive upper airway closing pressure after dietary weight loss",
+  "concept": "Estimate the shift in the zero-flow intercept after weight loss at a fixed pressure–flow slope and interpret its effect on pharyngeal stability.",
+  "asks": "interpret pressure and airflow measurements during sleep"
+ },
+ {
+  "id": "q5413",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Making a usable home sharps disposal plan before discharge",
+  "concept": "Recognize the patient's specific barrier to safe disposal and identify an accessible container and local route for its eventual collection.",
+  "asks": "respond to a patient's home safety concern"
+ },
+ {
+  "id": "q5414",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Optical failure to detect a fibrin endpoint in a lipemic specimen",
+  "concept": "Use measurements from the same plasma by two methods to separate failure of optical detection from failure of clot formation.",
+  "asks": "identify the cause of an unreportable clotting time"
+ },
+ {
+  "id": "q5415",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulmonary microvascular obstruction in critical infant pertussis",
+  "concept": "Separate lung injury that compromises ventilation from a vascular lesion that supports a contribution of leukocytosis to increased pulmonary vascular resistance.",
+  "asks": "select the finding that links leukocytosis to right-sided pressure overload"
+ },
+ {
+  "id": "q5416",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing inherited hypouricemia in a patient with a purine stone",
+  "concept": "Separate deficient urate formation from renal urate wasting using fractional excretion and the accumulated purine precursor in the urine.",
+  "asks": "identify the affected process"
+ },
+ {
+  "id": "q5417",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cerebellar toxicity during prolonged anaerobic antimicrobial treatment",
+  "concept": "Distinguish reversible drug-associated cerebellar injury from progression of the treated infection using symmetry, compartment and clinical time course.",
+  "asks": "identify the cause of new cerebellar findings"
+ },
+ {
+  "id": "q5418",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Digitalis-related repolarization changes during atrial fibrillation",
+  "concept": "Recognize a cardiac glycoside's expected repolarization effect in an authentic tracing and separate it from a rhythm diagnosis requiring additional evidence of toxicity.",
+  "asks": "interpret the tracing in the clinical context"
+ },
+ {
+  "id": "q5419",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting the first radiocarpal wear after positional separation of proximal carpals",
+  "concept": "Identify the dynamically unstable pair in genuine wrist films and predict the radial surface most vulnerable to degeneration if malalignment persists.",
+  "asks": "predict an early site of cartilage loss"
+ },
+ {
+  "id": "q5420",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cyclic sequestration of blood in a uterine cornu after endometrial ablation",
+  "concept": "Use serial imaging in relation to cyclic pain to identify residual hormone-responsive endometrium isolated by scarring.",
+  "asks": "explain recurrent symptoms despite little external bleeding"
+ },
+ {
+  "id": "q5421",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Recalibration of patient-reported symptom severity over time",
+  "concept": "Use repeated ratings of unchanged reference scenarios to identify a changing internal standard for reporting symptoms during longitudinal follow-up.",
+  "asks": "identify the limitation of comparing two self-ratings"
+ },
+ {
+  "id": "q5422",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing inflammatory limb overgrowth in young-onset oligoarticular arthritis",
+  "concept": "Identify chronic childhood synovitis as a cause of true lengthening beside an open growth plate, distinct from apparent inequality due to a flexion contracture.",
+  "asks": "identify the diagnosis underlying an acquired limb-length difference"
+ },
+ {
+  "id": "q5423",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Visceral sensitivity after resolved Campylobacter enteritis",
+  "concept": "Interpret a lower pain threshold at matched colonic distension in a patient with chronic bowel symptoms after a cleared enteric infection.",
+  "asks": "identify the finding that supports altered visceral sensation"
  }
 ]

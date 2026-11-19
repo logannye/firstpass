@@ -4345,6 +4345,61 @@
       "contentProvider": "CDC/Steven Glenn",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q5404-brain.jpg",
+      "group": "cc0",
+      "author": "Themium",
+      "commonsTitle": "File:Human brain, sagittal section 1.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Human_brain,_sagittal_section_1.jpg",
+      "originUrl": null,
+      "changes": "Added five numbered-region pointers labeled A through E to the original intact sagittal section; proportionally resized and re-encoded as JPEG.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "7ba3d97bb4cb940bf95209c275364211d756a612691251e51860a2cda2d64a36",
+      "originalSha256": "063b039f15779c12e660a731e07b706986fc4fe5bcac6f5d97e335944d9bf4b8",
+      "width": 980,
+      "height": 911,
+      "bytes": 142321
+    },
+    {
+      "file": "img/q5418-surface.jpg",
+      "group": "pd-author",
+      "author": "Patho",
+      "commonsTitle": "File:ECG 005 a.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:ECG_005_a.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition, explicitly released by the copyright holder.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:ECG_005_a.jpg",
+        "basis": "The individual file credits the image to the uploader and documents the copyright holder’s worldwide public-domain dedication and unconditional fallback grant."
+      },
+      "sha256": "f5dd2ffe36f163d52606a8d67a9db26176b31708b7b4a4f0999749bf82ca2143",
+      "originalSha256": "a6272e6501a28a2fb069aca3316ea270a41abaffcdc105cda959667aea8c678d",
+      "width": 980,
+      "height": 692,
+      "bytes": 278704
+    },
+    {
+      "file": "img/q5419-wrist.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:X-ray of dynamic scapholunate instability.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:X-ray_of_dynamic_scapholunate_instability.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "ccb777539ddeb0b3a00ca0926d6aab355ef1a9faa2ad83b4313da58e1ed7f8dd",
+      "originalSha256": "61e4ed9f3d822ea9b7babecf5b580baf96b7bb8006c52a4d94b50438bfc30a67",
+      "width": 847,
+      "height": 690,
+      "bytes": 172815
     }
   ]
 }

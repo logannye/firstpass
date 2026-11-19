@@ -11512,6 +11512,23 @@ function build5372() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 171"><rect width="464" height="171" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#222"><text x="232" y="18" text-anchor="middle">Paired eye results in disease-free participants</text>' + patients.map(i => '<text x="' + x(i) + '" y="39" text-anchor="middle">' + i + '</text>').join('') + marks + '<circle cx="129" cy="147" r="4.4" fill="#222"/><text x="139" y="152">Positive eye</text><circle cx="255" cy="147" r="4.4" stroke="#222" fill="white"/><text x="265" y="152">Negative eye</text></g></svg>';
 }
 
+function airwayCaliber5387() {
+  const circle = (cx, cy, r, panel, mm) => '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="#fff" stroke="#333" stroke-width="2.7"/><circle cx="' + cx + '" cy="' + cy + '" r="2.2" fill="#333"/><path d="M' + cx + ' ' + cy + 'h' + (r - 2) + 'm-7 -4l7 4 -7 4" fill="none" stroke="#333" stroke-width="1.5"/><text x="' + (cx + r / 2 - 7) + '" y="' + (cy - 11) + '" text-anchor="middle">' + mm + ' mm</text><text x="' + cx + '" y="199" text-anchor="middle">Airway ' + panel + '</text>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 398 218"><rect width="398" height="218" fill="white"/><g font-family="Arial,sans-serif" fill="#222" font-size="15">' + circle(92, 102, 36, 'A', 3) + circle(280, 102, 72, 'B', 6) + '</g></svg>\n';
+}
+
+function build5407() {
+  const rows = [['Upper esophagus', 0.4, 1.8], ['Middle esophagus', 0.7, 1.6], ['Lower esophagus', 1.0, 1.3], ['Upper stomach', null, null]];
+  const x = t => 141 + 112 * t;
+  const body = rows.map(([name, start, end], i) => {
+    const b = 61 + 39 * i;
+    const path = start === null ? 'M 141 ' + b + ' H ' + x(2.5) : 'M 141 ' + b + ' H ' + x(start) + ' V ' + (b - 20) + ' H ' + x(end) + ' V ' + b + ' H ' + x(2.5);
+    return '<text x="130" y="' + (b + 2) + '" text-anchor="end">' + name + '</text><path d="' + path + '" fill="none" stroke="#202020" stroke-width="2.6"/>';
+  }).join('');
+  const ticks = [0, 0.5, 1, 1.5, 2, 2.5].map(t => '<path d="M ' + x(t) + ' 194 v5" stroke="#333"/><text x="' + x(t) + '" y="214" text-anchor="middle">' + t + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="470" height="243" viewBox="0 0 470 243"><rect width="470" height="243" fill="white"/><g font-family="Arial, sans-serif" font-size="13" fill="#222"><text x="235" y="18" text-anchor="middle">Change in impedance during one episode</text>' + body + '<path d="M 141 194 H 421" fill="none" stroke="#333"/>' + ticks + '<text x="281" y="236" text-anchor="middle">Time (seconds)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11973,6 +11990,8 @@ export const FIGURES = {
   'q5323-balance.svg': calciumBalance5323,
   'q5329-rate.svg': build5329,
   'q5372-paired.svg': build5372,
+  'q5387-caliber.svg': airwayCaliber5387,
+  'q5407-levels.svg': build5407,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
