@@ -44478,5 +44478,325 @@
   "diagnosis": "Bypassing a congenital obstruction of the cerebral aqueduct",
   "concept": "Trace how fluid can return to the subarachnoid space after an opening is made in the third ventricular floor despite persistent aqueductal stenosis.",
   "asks": "predict the new route of cerebrospinal fluid passage"
+ },
+ {
+  "id": "q5584",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional arterial oxygenation during recovery of native ejection on femoral venoarterial support",
+  "concept": "Trace two opposing aortic blood streams to explain which organs receive pulmonary venous blood as native cardiac ejection improves.",
+  "asks": "predict how a stronger native ventricle can change upper-body oxygenation"
+ },
+ {
+  "id": "q5585",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting an unaffected proximal pressure after subclavian flap repair of coarctation",
+  "concept": "Determine which pair of limb pressures still brackets the repaired aortic segment when one arm is supplied by collaterals.",
+  "asks": "identify the useful pressure comparison after a specific aortic repair"
+ },
+ {
+  "id": "q5586",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Measles recognized from an early buccal enanthem",
+  "concept": "Use the appearance and location of an oral lesion before the generalized rash to distinguish a systemic childhood exanthem from other febrile mucosal infections.",
+  "asks": "diagnose the cause of fever using a photograph before the skin eruption"
+ },
+ {
+  "id": "q5587",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining the scope of local palliative radiation after pain improves",
+  "concept": "Separate a successful local outcome from the patient's interpretation of what it establishes about disease at other sites.",
+  "asks": "respond to an apparent disagreement about the meaning of treatment success"
+ },
+ {
+  "id": "q5588",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preexisting glycan-specific IgE in first-infusion cetuximab anaphylaxis",
+  "concept": "Use binding before first exposure and selective removal of a glycan to distinguish antigen specificity from an antibody-protein or drug-target reaction.",
+  "asks": "infer why an immediate allergic reaction can occur during a first infusion"
+ },
+ {
+  "id": "q5589",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining what a positive addendum to an existing biopsy reports",
+  "concept": "Clarify which specimen and which question a new pathology result addresses when a patient interprets the result as evidence of a new metastasis.",
+  "asks": "respond to a patient distressed by a second positive result in the portal"
+ },
+ {
+  "id": "q5590",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Inappropriate sinus tachycardia with symptoms during standing and rest",
+  "concept": "Distinguish persistent excessive sinus rate from tachycardia confined to orthostatic stress or abrupt reentry using ambulatory recordings and a standing test.",
+  "asks": "diagnose a persistent symptomatic sinus tachycardia after excluding secondary causes"
+ },
+ {
+  "id": "q5591",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced clearance of the active carbamazepine epoxide during valproate treatment",
+  "concept": "Separate production of an active metabolite from its subsequent breakdown when parent drug levels remain similar.",
+  "asks": "interpret dizziness and diplopia after addition of a second mood stabilizer"
+ },
+ {
+  "id": "q5592",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Age-dependent contributions to neonatal caffeine elimination",
+  "concept": "Use the fraction excreted unchanged to predict how a selective decrease in renal clearance affects total clearance before and after metabolic maturation.",
+  "asks": "predict the effect of reduced renal clearance from the measured routes of caffeine elimination"
+ },
+ {
+  "id": "q5593",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nonbronchial systemic arterial collaterals in hemoptysis from bronchiectasis",
+  "concept": "Pair the structural airway finding on a real chest CT with the systemic route by which an infradiaphragmatic collateral can supply chronically inflamed lung.",
+  "asks": "identify the structural lesion and a plausible bleeding vessel"
+ },
+ {
+  "id": "q5594",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Time-dependent cerebral arterial narrowing during a cluster of thunderclap headaches",
+  "concept": "Distinguish transient dysregulation of cerebral arterial tone from fixed structural disease using the evolving distribution and subsequent resolution of arterial narrowing.",
+  "asks": "interpret the changing arterial pattern"
+ },
+ {
+  "id": "q5595",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cutaneous herpes associated with direct contact during wrestling",
+  "concept": "Combine the morphology of an early eruption with exposure patterns among teammates to distinguish the likely agent and route.",
+  "asks": "identify the agent and exposure accounting for an outbreak"
+ },
+ {
+  "id": "q5596",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of exposure to intravenous valproate during carbapenem treatment",
+  "concept": "Use exposure and dosing records to distinguish a pharmacokinetic cause of a breakthrough seizure from a drug that merely lowers the seizure threshold.",
+  "asks": "identify evidence for a drug interaction that reduces antiseizure exposure"
+ },
+ {
+  "id": "q5597",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Amino acid depletion and the skin eruption of glucagonoma",
+  "concept": "Use serial nutrient, hormone and skin observations to distinguish improvement with substrate repletion from removal of the endocrine source.",
+  "asks": "interpret improvement in a nutritional skin manifestation"
+ },
+ {
+  "id": "q5598",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Patient-clustered uncertainty for sensitivity measured across nodules",
+  "concept": "Choose a resampling unit that retains within-patient imaging correlations while keeping lesion-level sensitivity as the target.",
+  "asks": "select an appropriate uncertainty estimate"
+ },
+ {
+  "id": "q5599",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Honoring distinct disclosure preferences in prenatal screening",
+  "concept": "Explain a laboratory’s optional reporting of fetal sex while preserving the patient's access to the autosomal results she requested.",
+  "asks": "respond to different information preferences before a prenatal test"
+ },
+ {
+  "id": "q5600",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Neoplasia at a childhood ureterosigmoid anastomosis",
+  "concept": "Use anatomic continuity and a preinvasive lesion to determine the epithelial origin of an obstructing mass at a urinary diversion.",
+  "asks": "identify the finding that best localizes the origin of an anastomotic tumor"
+ },
+ {
+  "id": "q5601",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute delirium after a long-acting olanzapine injection",
+  "concept": "Use the timing and shape of the concentration change to distinguish rapid systemic delivery of a depot dose from sustained impairment of drug clearance.",
+  "asks": "infer the cause of a short-lived postinjection toxicity"
+ },
+ {
+  "id": "q5602",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatic LDL receptor activity after transplantation in familial hypercholesterolemia",
+  "concept": "Separate clearance from production of circulating LDL using a tracer and receptor measurements in recipient versus donor-derived tissue.",
+  "asks": "interpret the lower LDL concentration after liver transplantation"
+ },
+ {
+  "id": "q5603",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Clostridioides difficile enteritis after complete removal of the colon",
+  "concept": "Use the altered anatomy and effluent testing to localize active antibiotic-associated mucosal injury to the remaining small bowel.",
+  "asks": "identify the site and cause of an acute change in ostomy output"
+ },
+ {
+  "id": "q5604",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Delayed multifocal corneal infiltrates after adenoviral conjunctivitis",
+  "concept": "Distinguish a residual corneal manifestation of epidemic keratoconjunctivitis from persistent bacterial conjunctivitis, epithelial herpes or a primary intraocular process.",
+  "asks": "diagnose a delayed cause of glare after a contagious eye illness"
+ },
+ {
+  "id": "q5605",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pleural leakage of parenteral nutrition after central catheter migration",
+  "concept": "Use radiographic location and paired fluid chemistry to distinguish leakage of lipid-containing nutrition from a lymphatic or infected collection.",
+  "asks": "localize the collection and identify the most likely source"
+ },
+ {
+  "id": "q5606",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Period prevalence of a recurrent symptomatic condition",
+  "concept": "Distinguish the number of people with any symptomatic time in a fixed month from people symptomatic at month's end and the total count of episodes.",
+  "asks": "calculate a one-month period prevalence"
+ },
+ {
+  "id": "q5607",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inflammation of established lesions and nerves during treatment for borderline Hansen disease",
+  "concept": "Use paired clinical appearances and the microbiologic response to distinguish inflammation of existing lesions from relapse or a new crop of type 2 reactional nodules.",
+  "asks": "explain the new nerve and skin findings"
+ },
+ {
+  "id": "q5608",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Thiamine transporter deficiency presenting as childhood diabetes, hearing loss and megaloblastic anemia",
+  "concept": "Distinguish an inherited nutrient-transport cause of nonautoimmune diabetes from mitochondrial diabetes and ordinary vitamin B12 deficiency using the phenotype and a cell uptake comparison.",
+  "asks": "diagnose the disorder underlying childhood diabetes"
+ },
+ {
+  "id": "q5609",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Therapy-related acute leukemia associated with topoisomerase II exposure",
+  "concept": "Distinguish a short-latency rearranged acute leukemia after cytotoxic therapy from the longer dysplastic course associated with alkylator-related disease.",
+  "asks": "identify the drug action most closely associated with the new neoplasm"
+ },
+ {
+  "id": "q5610",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distal clavicular osteolysis associated with repetitive bench pressing",
+  "concept": "Distinguish focal load-related bone resorption from acute ligament disruption and systemic bone disease using localization, chronology and selectivity of the imaging findings.",
+  "asks": "diagnose chronic superior shoulder pain in a weight lifter"
+ },
+ {
+  "id": "q5611",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of fetal androgen exposure and external genital differentiation",
+  "concept": "Use the difference between an early patterning event and later tissue growth to infer when an external genital finding could have developed.",
+  "asks": "identify the feature that distinguishes early from late androgen exposure"
+ },
+ {
+  "id": "q5612",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contribution of an unossified cartilage hinge to stability of a pediatric lateral humeral condyle fracture",
+  "concept": "Use the course of a fracture through cartilage to predict stability when the ossified gap on plain films is equal.",
+  "asks": "predict which pediatric fracture is mechanically less stable"
+ },
+ {
+  "id": "q5613",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Positive stool magnesium loss during intestinal potassium-binding therapy",
+  "concept": "Use measured gastrointestinal and renal magnesium handling to distinguish unintended ion binding in the gut from a tubular loss during treatment of hyperkalemia.",
+  "asks": "predict a balance finding when serum magnesium falls on a potassium binder"
+ },
+ {
+  "id": "q5614",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transient neonatal functional obstruction confined to the left colon",
+  "concept": "Use the caliber transition, ganglion cells and resolution after contrast enema to identify a cause of early obstruction in an infant of a diabetic mother.",
+  "asks": "identify the condition causing the newborn's obstruction"
+ },
+ {
+  "id": "q5615",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reversible acquired deficiency of von Willebrand factor during overt hypothyroidism",
+  "concept": "Interpret proportional antigen and activity changes and documented recovery to distinguish a quantitative acquired disorder from inherited structural or factor-specific disease.",
+  "asks": "identify the explanation for the change in mucosal hemostasis"
+ },
+ {
+  "id": "q5616",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying an unmeasured osmotic cation in chronic watery diarrhea",
+  "concept": "Use fecal electrolytes, magnesium concentration and dietary exposure to distinguish supplement-induced diarrhea from carbohydrate malabsorption or active secretion.",
+  "asks": "identify the agent responsible for the water loss"
+ },
+ {
+  "id": "q5617",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Concealed postpartum bleeding into the supralevator paravaginal space",
+  "concept": "Use the position of a pelvic collection relative to the vagina and levator to explain marked blood loss without a visible vulvar swelling.",
+  "asks": "identify the compartment into which the blood has tracked"
+ },
+ {
+  "id": "q5618",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Systolic coronary compression can intensify after nitrate administration",
+  "concept": "Contrast the nitrate response of a tunneled coronary segment with the response expected for a reversible vasospasm.",
+  "asks": "interpret a phase-specific change in the apparent coronary narrowing"
+ },
+ {
+  "id": "q5619",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective beta-cell loss in a genetically identical pancreatic graft",
+  "concept": "Use the distribution of graft injury and tight donor–recipient genetic matching to distinguish recurrent autoimmunity from allograft rejection or insulin resistance.",
+  "asks": "identify the process responsible for recurrent insulin deficiency"
+ },
+ {
+  "id": "q5620",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Two genetically distinct cell lineages in ovotesticular development",
+  "concept": "Use four parental alleles across nonhematopoietic tissues to distinguish fusion of two fertilization products from a chromosomal change within one zygote.",
+  "asks": "identify the origin of the two cell populations"
+ },
+ {
+  "id": "q5621",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "A lateral tibial rim avulsion as a marker of associated ligament injury",
+  "concept": "Identify the location of a small fracture fragment and infer the movement most likely to become excessive with its commonly associated central ligament tear.",
+  "asks": "predict the abnormal knee motion indicated by the radiograph"
+ },
+ {
+  "id": "q5622",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Congenital bony narrowing at the anterior nasal inlet",
+  "concept": "Localize neonatal airflow resistance using where a small catheter stops, patency of the posterior choanae and an anterior bony finding on CT.",
+  "asks": "identify the structure responsible for recurrent obstruction during feeding"
+ },
+ {
+  "id": "q5623",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "A change in type-specific passive protection despite stable total replacement IgG",
+  "concept": "Use paired patient antibody results to distinguish selective loss of functional coverage from a general decline in replacement or restoration of endogenous immunity.",
+  "asks": "interpret the differing antibody profiles"
  }
 ]

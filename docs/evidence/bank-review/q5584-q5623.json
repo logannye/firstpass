@@ -1,0 +1,1340 @@
+{
+  "range": [
+    5584,
+    5623
+  ],
+  "reviewedRevision": "ff69fd763cf6a6fb3df5fcbd946099a54e01df94",
+  "reviewedAt": "2026-11-19T22:08:01Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "4aae8344e49c8ed2fdabee33729c8259468a7ddfb355e3761622887e72c3ad4c",
+  "sourceChecks": {
+    "total": 241,
+    "printedFirstAidPage": 167,
+    "caseOrSupplementalSource": 74
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 59,
+    "quartiles": [
+      88,
+      112,
+      129
+    ],
+    "maximum": 151,
+    "optionMedian": 9,
+    "choices": {
+      "4": 5,
+      "5": 29,
+      "6": 6
+    },
+    "figures": 6,
+    "tables": 0,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "cardiovascular": 4,
+      "multisystem": 4,
+      "social-sciences": 3,
+      "behavioral-nervous": 4,
+      "reproductive-endocrine": 6,
+      "respiratory-renal": 5,
+      "msk-skin": 5,
+      "biostat-epi": 2,
+      "gastrointestinal": 3,
+      "blood-immune": 4
+    },
+    "licensedClinicalImages": 6,
+    "originalDrawings": 0
+  },
+  "blindReview": [
+    {
+      "id": "q5584",
+      "selected": "A",
+      "reason": "Increased native LV ejection delivers relatively desaturated pulmonary venous blood to the arch, pushing the mixing interface distally while femoral retrograde oxygenator flow supplies the lower aorta. Unchanged pump output explains preserved femoral saturation."
+    },
+    {
+      "id": "q5585",
+      "selected": "E",
+      "reason": "The right arm has intact antegrade supply above the isthmus, and the right leg is downstream. Left arm pressure reflects its collateral inflow."
+    },
+    {
+      "id": "q5586",
+      "selected": "A",
+      "reason": "The actual buccal image shows small pale specks on reddened mucosa by the molars, consistent with Koplik spots. Prodromal measles predicts a confluent face-first exanthem spreading downward."
+    },
+    {
+      "id": "q5587",
+      "selected": "B",
+      "reason": "Acknowledge the restored mobility, distinguish pelvic palliation from treatment of distant sites and ask the patient how that understanding informs his choice about oncology follow-up."
+    },
+    {
+      "id": "q5588",
+      "selected": "C",
+      "reason": "First infusion plus preexisting serum IgE, preserved protein shape and loss of binding after carbohydrate removal favor a carbohydrate epitope on cetuximab, consistent with alpha-gal sensitization rather than antibody newly generated during infusion."
+    },
+    {
+      "id": "q5589",
+      "selected": "C",
+      "reason": "The specimen identifiers and collection sites establish that both entries describe the same breast sample. The receptor result informs treatment choice and supplies no new staging information; directly explaining both facts addresses the concern."
+    },
+    {
+      "id": "q5590",
+      "selected": "B",
+      "reason": "Unexplained sustained resting and 24-hour sinus tachycardia with symptoms even supine and only a 12/min standing rise fit inappropriate sinus tachycardia, not POTS or sudden reentry."
+    },
+    {
+      "id": "q5591",
+      "selected": "E",
+      "reason": "Slower disappearance of separately administered epoxide and slower appearance of its diol identify inhibition of epoxide hydrolysis."
+    },
+    {
+      "id": "q5592",
+      "selected": "E",
+      "reason": "Early total clearance is 0.5(80%)+20%=60% of baseline. Later it is 0.5(20%)+80%=90%."
+    },
+    {
+      "id": "q5593",
+      "selected": "A",
+      "reason": "The actual axial CT shows thick-walled large tubular/ring bronchi relative to accompanying small vessels. A systemic vessel originating in abdominal aorta and crossing inferior diaphragm/pleura fits the inferior phrenic artery."
+    },
+    {
+      "id": "q5594",
+      "selected": "E",
+      "reason": "Recurrent thunderclap headache with early normal angiography, later segmental beading, normal CSF and spontaneous arterial normalization identifies reversible cerebral vasoconstriction from dysregulated tone."
+    },
+    {
+      "id": "q5595",
+      "selected": "D",
+      "reason": "The actual photograph shows a grouped, nonfollicular vesicular array, unlike a ring or scattered follicular lesions. Cases track direct skin partners across mats, consistent with herpes gladiatorum spread skin-to-skin."
+    },
+    {
+      "id": "q5596",
+      "selected": "A",
+      "reason": "A concordant fall of both unbound and total predose exposure on verified IV valproate, reversing after meropenem ends at unchanged dose, distinguishes a pharmacokinetic interaction from a direct seizure-threshold effect."
+    },
+    {
+      "id": "q5597",
+      "selected": "A",
+      "reason": "Only the amino-acid supply changed at fixed calories and measured zinc, while hyperglucagonemia and glucose persisted. Recovery supports a substrate contribution to epidermal repair, without identifying one particular amino acid."
+    },
+    {
+      "id": "q5598",
+      "selected": "D",
+      "reason": "Resample patients as the independent clusters and include all their nodules when recalculating total true-positive nodules divided by total malignant nodules. Independent lesions lose clustering; any-lesion patient detection changes the estimand."
+    },
+    {
+      "id": "q5599",
+      "selected": "A",
+      "reason": "Discuss omission of the optional fetal-sex result before ordering and ask the patient what disclosure she authorizes to her partner. Her desired trisomy screening can proceed without forcing an unwanted portal result."
+    },
+    {
+      "id": "q5600",
+      "selected": "A",
+      "reason": "A mucosal precursor in direct histologic continuity with the invasive glands localizes origin to sigmoid epithelium. Regional lymphatic spread, an obstructed ureter and surface ulceration can occur with either primary. Urothelial dysplasia continuous with the mass favors a urinary primary."
+    },
+    {
+      "id": "q5601",
+      "selected": "C",
+      "reason": "Sudden sedation/ataxia and a much higher early parent concentration after a witnessed depot dose point to accelerated systemic delivery, the postinjection delirium/sedation syndrome, without evidence of changed chronic elimination or isolated sensitivity."
+    },
+    {
+      "id": "q5602",
+      "selected": "B",
+      "reason": "An increased fractional catabolic rate of directly injected labeled LDL with unchanged recipient fibroblasts selectively supports restored hepatic receptor-mediated removal. Reduced endogenous particle production alone would not accelerate tracer disappearance."
+    },
+    {
+      "id": "q5603",
+      "selected": "A",
+      "reason": "After complete colectomy, acute postantibiotic febrile high-output ileostomy with distal ileal inflammation and free toxin supports C difficile enteritis. Chronic colon absence is unchanged and obstruction, incidental carriage and a noninjurious secretagogue fit poorly."
+    },
+    {
+      "id": "q5604",
+      "selected": "A",
+      "reason": "Recent contagious watery conjunctivitis followed by bilateral glare and delayed intact-epithelium subepithelial infiltrates fits adenoviral keratoconjunctivitis, rather than HSV dendrites, an ulcer or uveitis."
+    },
+    {
+      "id": "q5605",
+      "selected": "A",
+      "reason": "The actual oblique film shows a dependent pleural collection on the gastric-bubble side, left in usual situs. Fluid glucose far above serum and lipid-rich appearance with retracted nutrition catheter favor infusate rather than chyle or empyema."
+    },
+    {
+      "id": "q5606",
+      "selected": "D",
+      "reason": "Twelve affected at the start plus eighteen different initially unaffected employees =30 unique people ever affected in the month; 30/200=15%. Recurrent attacks in five and final-day frequency do not add people."
+    },
+    {
+      "id": "q5607",
+      "selected": "A",
+      "reason": "The two actual photographs demonstrate marked swelling and elevation precisely at previously flat plaques, with adjacent lip swelling. Along with focal neuritis during treatment and falling bacillary index, a type 1 reversal reaction fits better than ENL or resistance."
+    },
+    {
+      "id": "q5608",
+      "selected": "A",
+      "reason": "Hearing loss, nonautoimmune diabetes and megaloblastic marrow fit a shared thiamine-delivery defect. Low accumulation in intact cells localizes the defect to uptake, whereas normal diphosphate formation with vitamin supplied directly excludes an activation defect."
+    },
+    {
+      "id": "q5609",
+      "selected": "E",
+      "reason": "Short latency, monocytic AML and balanced 11q23/KMT2A rearrangement after germ-cell therapy suggest topoisomerase II poison-stabilized DNA cleavage complexes, unlike alkylator-related prodromal dysplasia with chromosome losses."
+    },
+    {
+      "id": "q5610",
+      "selected": "C",
+      "reason": "AC-localized pain, isolated distal clavicular bone loss and reproducible worsening with bench-press loading fit distal clavicular osteolysis. Preserved strength and alignment argue against cuff failure or acute AC separation."
+    },
+    {
+      "id": "q5611",
+      "selected": "D",
+      "reason": "Labioscrotal/urogenital fusion requires early organizational androgen exposure. Later androgen exposure can enlarge the clitoris but does not reconstruct already separated folds and outlets; uterus and postexposure levels do not date the exposure."
+    },
+    {
+      "id": "q5612",
+      "selected": "C",
+      "reason": "The second fracture breaches the entire cartilaginous hinge and articular surface, allowing tendon pull on an untethered fragment. Equal visible bony gaps cannot demonstrate equal stability in a cartilage-rich pediatric elbow."
+    },
+    {
+      "id": "q5613",
+      "selected": "B",
+      "reason": "At equal dietary intake increased fecal Mg and renal conservation indicate poor net intestinal absorption associated with the binder. Renal tubular wasting instead predicts inappropriate urinary losses during depletion."
+    },
+    {
+      "id": "q5614",
+      "selected": "E",
+      "reason": "Transient obstruction centered on a small descending/sigmoid segment in an infant of a diabetic mother, resolution with enema and ganglionated rectum favor small left colon syndrome."
+    },
+    {
+      "id": "q5615",
+      "selected": "B",
+      "reason": "Proportional reversible loss of antigen and platelet-binding activity with all multimer sizes preserved and newly acquired mucosal bleeding supports a quantitative thyroid-related vWF defect."
+    },
+    {
+      "id": "q5616",
+      "selected": "C",
+      "reason": "The osmotic gap is approximately 186 and fecal magnesium exceeds the lab cutoff. An evening supplement supplies a poorly absorbed osmole."
+    },
+    {
+      "id": "q5617",
+      "selected": "D",
+      "reason": "Concealed blood between upper vagina and pelvic sidewall above levator can expand toward the retroperitoneum without the external swelling expected from a superficial hematoma."
+    },
+    {
+      "id": "q5618",
+      "selected": "A",
+      "reason": "Systolic diameter actually falls in a segment coursing under myocardium while its diastolic caliber grows. Vasodilation makes external squeezing of the tunneled vessel more pronounced."
+    },
+    {
+      "id": "q5619",
+      "selected": "D",
+      "reason": "Genetically identical graft and recipient exclude usual alloimmunity; lymphocytes and selective destruction of insulin-positive islet cells with intact acini indicate recurrent autoimmunity."
+    },
+    {
+      "id": "q5620",
+      "selected": "A",
+      "reason": "Two distinct maternal alleles and two paternal alleles in both tissues require contributions from separate fertilizations, with embryonic fusion producing tetragametic chimerism."
+    },
+    {
+      "id": "q5621",
+      "selected": "A",
+      "reason": "On the actual frontal film the small lateral proximal tibial avulsion above the fibular head is a Segond lesion, strongly associated with ACL disruption. This allows excessive anterior tibial movement on a fixed femur."
+    },
+    {
+      "id": "q5622",
+      "selected": "B",
+      "reason": "Immediate anterior resistance, maxillary nasal-process overgrowth and open choanae localize obstruction to the anterior bony pyriform aperture."
+    },
+    {
+      "id": "q5623",
+      "selected": "C",
+      "reason": "At matched trough sampling, total IgG and the reference-type titer are similar, while neutralization of the patient’s type falls from 1:160 to 1:10. Only a type-specific loss of measured functional coverage is supported; the two measured types do not justify generalizing to all enteroviruses."
+    }
+  ],
+  "styleComparison": {
+    "packet": 15,
+    "first": "q5584",
+    "last": "q5623",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 3,
+        "77to96": 13,
+        "97to127": 13,
+        "atLeast128": 11
+      },
+      "renderedStemBands": {
+        "atMost76": 4,
+        "77to96": 13,
+        "97to127": 14,
+        "atLeast128": 9
+      },
+      "answerOptions": {
+        "4": 5,
+        "5": 29,
+        "6": 6,
+        "7": 0
+      },
+      "authenticAcquisition": 6,
+      "originalRelationshipFigure": 0,
+      "inlineGraph": 0,
+      "stemResultsPanel": 6,
+      "multiColumnAnswer": 0,
+      "sectionedPatientChart": 5
+    },
+    "commissionedTargets": {
+      "packet": 15,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 30,
+        "6": 5,
+        "7": 1
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 2,
+        "standaloneStudyOrPopulation": 3
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 1
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5584",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "335969c443dd93c24ab61571d3dd0ebeaf253580b247a9af4bd23f66918ae65d",
+      "explanationDigest": "4548d24832a6f04b3d73a749e2b6a03d22166aa7db067dd3fef7ce670a0697c3",
+      "sourceChecksDigest": "bca4c216969de977deb9e0b3765abff5e25adea2d82130cb2edf3cf7df9ff784",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Increased native LV ejection delivers relatively desaturated pulmonary venous blood to the arch, pushing the mixing interface distally while femoral retrograde oxygenator flow supplies the lower aorta. Unchanged pump output explains preserved femoral saturation.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        289
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The ascending-aortic oxygenation can worsen as a stronger native ventricle ejects hypoxemic pulmonary venous blood, even when distal retrograde femoral VA-ECMO perfusate is well oxygenated. The circuit and sampling positions exclude global oxygenator failure. Both human reports support this differential."
+    },
+    {
+      "id": "q5585",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "68f4429a5e540b31babc8388904393f026d4796be0eeb916f2d7e2d00296962f",
+      "explanationDigest": "171aa9b9740409a324557e1be568264f1427a8e66d3bfbc15d07f2259b437f05",
+      "sourceChecksDigest": "5e7e2989fd7910e7d285e618248497872f5e07f4e9e5896e4a8243bbac4dbfea",
+      "independentSolves": [
+        {
+          "report": "three-followups-report.json",
+          "reason": "The right arm has intact antegrade supply above the isthmus, and the right leg is downstream. Left arm pressure reflects its collateral inflow.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        302
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The flap takes the proximal subclavian origin from the arm circulation, so its pressure cannot stand in for proximal aortic pressure. The right-arm minus leg gradient is 24 mm Hg. The anatomic operation and postoperative series support the choice and the separately explained distractors. New left-arm/right-leg alternative uses collateral perfusion as the proximal surrogate. The directly supplied right arm and indicated distal leg give the supported 24-mm gradient."
+    },
+    {
+      "id": "q5586",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "892c7847c0fadf4f1c8b5bc855f53baf95c227d3f474bf7e55f788f00e8de912",
+      "explanationDigest": "3efd95dc9404db7013fcdec2e64b6adc0f6fec2b062ff9f0250b2781ec638fb5",
+      "sourceChecksDigest": "fd02be054a96063c45719ecf40bb2f0038b74bb9e86fbd85bd9ea90e8159b799",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The actual buccal image shows small pale specks on reddened mucosa by the molars, consistent with Koplik spots. Prodromal measles predicts a confluent face-first exanthem spreading downward.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        167
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The buccal field shows punctate pale lesions on erythematous mucosa. Their appearance before the evolving head-down eruption identifies measles. The other viral eruption and oral findings are discriminated by timing and morphology. The authentic CDC exhibit is consistent with the printed virology entry."
+    },
+    {
+      "id": "q5587",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "c0f468351fa81ae5faeabb7f7319d095d12cca071f02082e0c8adb61c1483be5",
+      "explanationDigest": "383aeab2975d81c5000119092b7952bacdab4bf11f1b0da2600547e91df62fe7",
+      "sourceChecksDigest": "286f784b73afcc511cdbe80ac4714225f12defcb0870dc698e20d5c68b84cc13",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Acknowledge the restored mobility, distinguish pelvic palliation from treatment of distant sites and ask the patient how that understanding informs his choice about oncology follow-up.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        278
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A symptomatic benefit confined to an irradiated painful site can matter to the patient without establishing systemic tumor response. The best response acknowledges that benefit and elicits priorities before reassessing burdens. The cited clinical communication study and printed communication section fit."
+    },
+    {
+      "id": "q5588",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "07a4b35e54a66f440e2f17abd9074165c71e934db66fda51996e1e7e930a0bd4",
+      "explanationDigest": "bbfce7e2e60784200ea235866a237f61b3337b1f3c95d99d46b77a73d1b1f239",
+      "sourceChecksDigest": "288ef063a36196f977cc6d75cf35bc0b21d5d376ba2297059b5660b95eb39dde",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "First infusion plus preexisting serum IgE, preserved protein shape and loss of binding after carbohydrate removal favor a carbohydrate epitope on cetuximab, consistent with alpha-gal sensitization rather than antibody newly generated during infusion.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        110
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "With molecular folding and Fab binding preserved after deglycosylation, lost binding supports an IgE epitope in the carbohydrate portion. Existing reactivity to the alpha-gal mammalian epitope accounts for the first infusion and meat history. The original cetuximab report supports the inference."
+    },
+    {
+      "id": "q5589",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "df58f7e7168e4aaac60460f23f9d983493923791a97bcdfef58dd5228b84fa59",
+      "explanationDigest": "97ffca1009aa6f60ec6fde78c3f121910d4fd714f857c21453889debeb85ffd7",
+      "sourceChecksDigest": "b3346de928758c2d12238ee484e7d26a068db884d3e9fe6722c489a6fdce1fd4",
+      "independentSolves": [
+        {
+          "report": "report-details-report.json",
+          "reason": "The specimen identifiers and collection sites establish that both entries describe the same breast sample. The receptor result informs treatment choice and supplies no new staging information; directly explaining both facts addresses the concern.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        269
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The receptor testing addendum pertains to the same sampled lesion. The document changes the molecular information available, while additional locations would require separate evidence. The NCI reporting guidance and First Aid communication anchor support the final response without offering false reassurance."
+    },
+    {
+      "id": "q5590",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "b1587bee3dbe28cfb6a05e635007daa0a000cd567a98a235ce10b90a5bf11080",
+      "explanationDigest": "32a67cef9ab5de71e6a1810f8c69fdf5e15ddde13f0f5b716cdbec4f66a395e4",
+      "sourceChecksDigest": "9a678f27a50b692830e6e2f5c7d7dc3315504d03d97aaf916d0a7a23be026d62",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Unexplained sustained resting and 24-hour sinus tachycardia with symptoms even supine and only a 12/min standing rise fit inappropriate sinus tachycardia, not POTS or sudden reentry.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        297
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Repeated resting tachycardia and 24-hour mean above 90 with a small positional increment discriminate inappropriate sinus tachycardia from postural tachycardia and episodic reentry. The Heart Rhythm Society thresholds support all three comparisons."
+    },
+    {
+      "id": "q5591",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "b0b3d9e594907c66f51a50f32fca243f60748a88f778f71cba48f6e731d0f0b2",
+      "explanationDigest": "7ae98c45e9eb1ff78a38090f96c1d62c8f59ca25e11346126a1fa3530b5deff0",
+      "sourceChecksDigest": "31ed952021d35634b7862c5e12f8de3c35845e5ff31c2ed11353018046ecbb5f",
+      "independentSolves": [
+        {
+          "report": "three-followups-report.json",
+          "reason": "Slower disappearance of separately administered epoxide and slower appearance of its diol identify inhibition of epoxide hydrolysis.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        560
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The administered labeled epoxide bypasses its formation from carbamazepine. Slower diol appearance and epoxide clearance therefore localize the interaction downstream. The human disposition studies and pharmacology anchor support that distinction even with stable parent levels. Slower epoxide disappearance means slower hydrolysis. Accelerating epoxide-to-diol conversion would shorten labeled residence, and changing parent conversion cannot explain the labeled bolus clearance."
+    },
+    {
+      "id": "q5592",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "f7b68c6ec1ce5a960252e062214ca5ffed3964d579166f27cc267e37d1449ed5",
+      "explanationDigest": "fccdc0b4ad9851477470afa0ac5a46583270041c5d0471cf83a06e545c9c0df5",
+      "sourceChecksDigest": "f7a3f935554fe58ba00b2be92715047646fa281b0eab8ccda8711d15432e4527",
+      "independentSolves": [
+        {
+          "report": "three-followups-report.json",
+          "reason": "Early total clearance is 0.5(80%)+20%=60% of baseline. Later it is 0.5(20%)+80%=90%.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        229
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Halving only the renal-clearance component leaves different fractions of early and late total clearance. The 60% and 90% results follow from the reported relative pathway contributions. Human age-related caffeine disposition studies support mechanistic direction, with the exact proportions supplied by the vignette. The added 40%/90% pair omits the preserved 20% nonrenal early contribution, whereas the late sum is correct. The only fully correct pair remains 60% and 90%."
+    },
+    {
+      "id": "q5593",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "e5296f3d04229ffe17fcb1d10cce6933e8b24750f9d36f10f60731378506a320",
+      "explanationDigest": "c3c903d6e7ceeac6e8c8061d6a47fe716f094e74f2a591584cb0f14d4656dbc8",
+      "sourceChecksDigest": "2ceca03edea8bf733a0fa066b9ecc39900f4448d20c43e548c4b53dc952e1fdf",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The actual axial CT shows thick-walled large tubular/ring bronchi relative to accompanying small vessels. A systemic vessel originating in abdominal aorta and crossing inferior diaphragm/pleura fits the inferior phrenic artery.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        58
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Reviewed the chest CT and route of the collateral. Enlarged bronchi and bronchial wall thickening support bronchiectasis. Its inferior diaphragmatic course and abdominal aortic origin distinguish the inferior phrenic vessel from the internal thoracic and a purely bronchial branch. The angiographic studies support this route."
+    },
+    {
+      "id": "q5594",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "93f5e9acd8fe15a7f807e3cc4136910c3addf65d24fa80a9819f562d7f7082a1",
+      "explanationDigest": "48d126f80de874183df1ab98626c2e3b4a2fd09160d217aa804b6c5b35c7430e",
+      "sourceChecksDigest": "3eeea568f97beb0b50a238a248ebf3500653fc7ebcd9d4773d274018df81a401",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Recurrent thunderclap headache with early normal angiography, later segmental beading, normal CSF and spontaneous arterial normalization identifies reversible cerebral vasoconstriction from dysregulated tone.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Sudden recurrent trigger-associated attacks followed by normalization of the initially evolving arterial abnormality favor reversible cerebral vasoconstriction. Normal early imaging is compatible with the serial cohort observations. The time course also addresses fixed vessel disease and inflammatory mimics."
+    },
+    {
+      "id": "q5595",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "6dbd437b7e48e2b14e65f0652eecfc68b8b87fc36bd080c98b05b315bf561dd5",
+      "explanationDigest": "6f48222e4317326763fd6885fa0ce427d98584179143db50019f631283e2966a",
+      "sourceChecksDigest": "9178d0ddacdcef5efe2894f329b4d666d95dbcb9db8c6ae0fdb0062b7efffaa7",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The actual photograph shows a grouped, nonfollicular vesicular array, unlike a ring or scattered follicular lesions. Cases track direct skin partners across mats, consistent with herpes gladiatorum spread skin-to-skin.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        180
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "CDC skin photograph and sport exposure support grouped cutaneous herpes transmitted by direct contact with an affected wrestler. Tinea, bacterial folliculitis and fomite-driven reasoning fail on morphology, contact distribution or both."
+    },
+    {
+      "id": "q5596",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "2927b988fb1c30972316d67f64664fe55ee77a920e7b41306019abec959d0fbc",
+      "explanationDigest": "7777fcfa8ef4b54b753bff28f90212761b74be10b6566ec7e1aae40cc52b14a8",
+      "sourceChecksDigest": "77b5e97fb540a803eea98a61ff69648b51f118543aab0f223099e1115695dd5d",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "A concordant fall of both unbound and total predose exposure on verified IV valproate, reversing after meropenem ends at unchanged dose, distinguishes a pharmacokinetic interaction from a direct seizure-threshold effect.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        186
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Intravenous dosing excludes a simple oral absorption problem. Reduced free and total valproate with improvement after meropenem withdrawal support their known interaction rather than a mere displacement shift or intrinsic seizure-threshold effect. The original human evidence supports the temporal relationship."
+    },
+    {
+      "id": "q5597",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "110589fd7f77364151aaae31dc0f27283c9efc1a967c7a183e6c89db9f351a56",
+      "explanationDigest": "46b6a232502f91d1a9268376912d194e2250d7b2d9266d2b82d1c12760d70852",
+      "sourceChecksDigest": "b55a38fc5216bc32d089c6ec5a702a94940668b7b2b18cb7fdf422298fafc166",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Only the amino-acid supply changed at fixed calories and measured zinc, while hyperglucagonemia and glucose persisted. Recovery supports a substrate contribution to epidermal repair, without identifying one particular amino acid.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        357
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Amino acid repletion improves the eruption under conditions where glucagon and zinc stay unchanged and carbohydrate repletion fails. This isolates a contribution of amino acid deficiency without establishing a single deficient amino acid or a complete mechanism of glucagonoma dermatitis."
+    },
+    {
+      "id": "q5598",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "4a1792874cc2328f218b18bb0c7772d1dfefdc4524d2c148c146d23b7ba644c1",
+      "explanationDigest": "c92a8e1eab32b61970da296098df530094974959c5bd033781ea64d9c56447cf",
+      "sourceChecksDigest": "5b0bf5868a1d80186016916b50c63037f486c1df99eb90b30c2896f6f84a8be9",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Resample patients as the independent clusters and include all their nodules when recalculating total true-positive nodules divided by total malignant nodules. Independent lesions lose clustering; any-lesion patient detection changes the estimand.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        261
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Sensitivity is defined per lesion, but lesions share patient-level features. Resampling entire patients with all lesions preserves that estimand and the dependence structure. The paired explanation distinguishes changing the estimand from incorrectly imposing independence. The clustered data paper supports the method."
+    },
+    {
+      "id": "q5599",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "ad27f85d795818e9631724bcb30c9f1237b0d2e7513a3aa132493afcae91ba65",
+      "explanationDigest": "2314cb9f340450cd1d54cd3aad075b4230bbb052798b49fcb3e902c7c581f039",
+      "sourceChecksDigest": "b638bb32b2649cb874705ab91a48c8114c2d6e0de43cb00a4415028121a10d1c",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Discuss omission of the optional fetal-sex result before ordering and ask the patient what disclosure she authorizes to her partner. Her desired trisomy screening can proceed without forcing an unwanted portal result.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        274
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Optional fetal-sex reporting can be handled separately from aneuploidy screening. Asking about disclosure preferences and describing the actual report or portal pathway addresses the clinical concern. California screening and professional guidance support these distinctions."
+    },
+    {
+      "id": "q5600",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1a63d01fed2578dc800161db4a6bd53d95b36e94d6d15c97291dacf454d2c6d1",
+      "explanationDigest": "de64e5c3e9870953ed33b0e9e74191c9cc5889e2c680078325c26cc54907a86b",
+      "sourceChecksDigest": "8a0f07f5ff44abf7ba018975d451727a239c32196ffc734ddc725cf6d88ada01",
+      "independentSolves": [
+        {
+          "report": "junction-biopsy-report.json",
+          "reason": "A mucosal precursor in direct histologic continuity with the invasive glands localizes origin to sigmoid epithelium. Regional lymphatic spread, an obstructed ureter and surface ulceration can occur with either primary. Urothelial dysplasia continuous with the mass favors a urinary primary.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Examined the revised ureterosigmoidostomy item. Direct continuity of dysplastic colonic mucosa with the glands at the anastomosis supports colonic epithelial origin, beyond anatomy alone. The postoperative cohorts document this malignancy association and the distractors distinguish lineage and location."
+    },
+    {
+      "id": "q5601",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "0fdd04a22d41b96b77d807a99204af2f1fffb22abd39da4c28f6b41122115f59",
+      "explanationDigest": "f2c7c429532517f56ba5883442530b02408a73f4956276896d6b6b6c996ec779",
+      "sourceChecksDigest": "7f7e710665eee538b610cd63b050f7355ad6a4219d2ecd40b5e0b8ef60f9a4f0",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Sudden sedation/ataxia and a much higher early parent concentration after a witnessed depot dose point to accelerated systemic delivery, the postinjection delirium/sedation syndrome, without evidence of changed chronic elimination or isolated sensitivity.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        591
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A brief abrupt postinjection toxicity peak following olanzapine depot is compatible with unintended exposure of the depot to the vascular compartment. Chronic slowed clearance or a first-pass change does not generate that profile. The original surveillance study and product data support it."
+    },
+    {
+      "id": "q5602",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "a7248112e840612a8787542438229bd2bc8931f0f98dfcf263694dc6a2ae98e4",
+      "explanationDigest": "88e00b9a7f331c2ffb0bf4dc2c36c97f9c65290773478e0633157f5c9df24948",
+      "sourceChecksDigest": "47fabeb4ee216e07143f8efbb8a9c44d2b83089b9749b2799a8f382ea7aeba0e",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "An increased fractional catabolic rate of directly injected labeled LDL with unchanged recipient fibroblasts selectively supports restored hepatic receptor-mediated removal. Reduced endogenous particle production alone would not accelerate tracer disappearance.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        92
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "After orthotopic liver transplantation, fractional clearance of the injected LDL tracer can increase despite the recipient's unchanged fibroblast LDLR defect. This experiment distinguishes hepatic removal from altered LDL production or dietary input. The original transplant kinetics report is directly applicable."
+    },
+    {
+      "id": "q5603",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "43827fad173dc5df118794ce9eab02aa04a901d6e6354c0f7ac239524e0f675a",
+      "explanationDigest": "0a3574acb911bc2f9f65cae6519c200db421dcf57de0ea3be3884de02eda0ca0",
+      "sourceChecksDigest": "1e874c9a94a3fd4ccb8e3f53c45609bd23d6f9d5438680dfc29aa95fd21bb4c9",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "After complete colectomy, acute postantibiotic febrile high-output ileostomy with distal ileal inflammation and free toxin supports C difficile enteritis. Chronic colon absence is unchanged and obstruction, incidental carriage and a noninjurious secretagogue fit poorly.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        136
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Fever, ileitis, increased output and toxin positivity after colectomy support small-bowel C difficile disease. The imaging and symptoms argue against mechanical obstruction; the cited postcolectomy cohorts establish the clinical entity."
+    },
+    {
+      "id": "q5604",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "9d3cca00af42ace4f3199940eb2c2201e839c75d9e1cdea2d639adb9d3f12a2f",
+      "explanationDigest": "2ab11090e260f4543f1ea68907be80105880a6885d3e0d9c36d8c64358f189ad",
+      "sourceChecksDigest": "fe3e46781d47c5d7dbdd62380082cf78df84b91a73a5df3ee69a2596a629c4e9",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Recent contagious watery conjunctivitis followed by bilateral glare and delayed intact-epithelium subepithelial infiltrates fits adenoviral keratoconjunctivitis, rather than HSV dendrites, an ulcer or uveitis.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        549
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A quiet anterior chamber, intact epithelium and delayed subepithelial infiltrates following conjunctivitis favor the immune stage of adenoviral keratitis. An active ulcer, herpes dendrites or anterior uveitis requires findings absent here. The clinical series distinguish these phases."
+    },
+    {
+      "id": "q5605",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "7190c145ea5e5b025d48a447153288ee9b6a9a5b79ec325a57d1fbab1806073a",
+      "explanationDigest": "152861bad5ab1cab87c33cb65779e9adf96c21f58f698b3008981ce06bf3404c",
+      "sourceChecksDigest": "eaccba50c0c3a8b2e08264cf608b5e45d205ef9d3fc2e3e7783297907a2ebe13",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The actual oblique film shows a dependent pleural collection on the gastric-bubble side, left in usual situs. Fluid glucose far above serum and lipid-rich appearance with retracted nutrition catheter favor infusate rather than chyle or empyema.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Reviewed the representative chest film, sidedness and pleural/serum chemistries. A large ipsilateral effusion containing very high glucose and triglycerides during parenteral nutrition supports infusate leakage. The chemistry supplies etiology while the film determines anatomy."
+    },
+    {
+      "id": "q5606",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "a4b3cdab60682fbe3e77c4cdc511fa5431c442b6f3a404a17452d1894e99292a",
+      "explanationDigest": "a0a612921a9be5f7f673fed057071643d65b93bdf9fa411e33f5a7840ed9d035",
+      "sourceChecksDigest": "19413a9e084ccc76460d8445f847ad372e6ec506dff6b3aa022de507afb8069e",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Twelve affected at the start plus eighteen different initially unaffected employees =30 unique people ever affected in the month; 30/200=15%. Recurrent attacks in five and final-day frequency do not add people.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        262
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The numerator is 30 different affected individuals rather than their visits. Dividing by 200 yields a 15% interval proportion. CDC measures and the epidemiology entry support distinguishing interval prevalence from point prevalence and episode rate."
+    },
+    {
+      "id": "q5607",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "92856babf8d8dd5080bfadbf1a4d6dcc523871f3d5470ccecc28de95e51564de",
+      "explanationDigest": "d19380cfc329e4ef93e01386c1c856ad61f4dcb6bb242da8b5172e9c1a157733",
+      "sourceChecksDigest": "1ab73805409c3c6533bbb1d447c19101445df22f070981d71bac1e452b3d66f5",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The two actual photographs demonstrate marked swelling and elevation precisely at previously flat plaques, with adjacent lip swelling. Along with focal neuritis during treatment and falling bacillary index, a type 1 reversal reaction fits better than ENL or resistance.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        139
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Examined the two verified clinical photographs. Inflammation of established lesions as organism burden falls with focal painful neuritis supports type 1 reaction. Type 2 generally produces crops of new nodules and systemic inflammation. This differs from the bank's previous ENL diagnosis."
+    },
+    {
+      "id": "q5608",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "9a1a40d03fda9553f682fb71cf0f0eb916995b5240c7957e786b9e585dfb8291",
+      "explanationDigest": "a03abf8aa5cf45adb5bacf4d7d9b1652f5033d3a2977f7c68c8c6e9a499f6164",
+      "sourceChecksDigest": "4e6262e003e35c039bc087fa271f96534114d6eeff90835670f2908f52347df7",
+      "independentSolves": [
+        {
+          "report": "cellular-panel-report.json",
+          "reason": "Hearing loss, nonautoimmune diabetes and megaloblastic marrow fit a shared thiamine-delivery defect. Low accumulation in intact cells localizes the defect to uptake, whereas normal diphosphate formation with vitamin supplied directly excludes an activation defect.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        64
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The triad of nonimmune diabetes, sensorineural loss and megaloblastic anemia corresponds to cases in the SLC19A2 discovery and family cohort reports, PMIDs 10391221 and 16373304. The intact cell versus extract experiment separates defective transport from phosphorylation and mitochondrial diabetes. Normal vitamin B12, methylmalonate and folate oppose the common nutrient-deficiency alternatives. Printed page 64 supports the thiamine cofactor background."
+    },
+    {
+      "id": "q5609",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "e29794af88e22f19cb9e5e454a7d992b54359343ae3e6200552943f5919141de",
+      "explanationDigest": "f4b30af9bd7d1b4a9440b375554e7a0bc459d2381e824b0a92c0eba7456dda88",
+      "sourceChecksDigest": "bc92bc551a216ff7ad0484be2fc0fc41f4f57993fe7003f68d3a2d4edd00907d",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Short latency, monocytic AML and balanced 11q23/KMT2A rearrangement after germ-cell therapy suggest topoisomerase II poison-stabilized DNA cleavage complexes, unlike alkylator-related prodromal dysplasia with chromosome losses.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        445
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Short latency, a balanced rearrangement involving KMT2A and lack of preceding myelodysplasia characterize the topoisomerase II–associated pattern of therapy-related leukemia. The human clinical and cytogenetic series contrast it with the delayed chromosome 5/7 alkylator pattern."
+    },
+    {
+      "id": "q5610",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "f93225cedbf962ace0d3e0e76d8f00433382ccc18a31722a8fec35e93ccb110b",
+      "explanationDigest": "c53a9bbab59abeb0e0a50e93e899521d087ac425c19d3b2479455c42d4987f8e",
+      "sourceChecksDigest": "442b73110088e8c0a1f2f5c954436f1a79b49defc8e86551d41f598a24ddc7b9",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "AC-localized pain, isolated distal clavicular bone loss and reproducible worsening with bench-press loading fit distal clavicular osteolysis. Preserved strength and alignment argue against cuff failure or acute AC separation.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Repetitive load at the distal clavicle, good recovery with unloading and focal findings after resumed bench work favor mechanically induced distal clavicular osteolysis. The normal parathyroid findings and joint distribution address systemic causes. The radiologic series supports the diagnosis."
+    },
+    {
+      "id": "q5611",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "d1b622bea98b0f39dc6af29a612b44ae02fcdae81b42ff129435ffa8641c107c",
+      "explanationDigest": "407fd846fb42e3d0553a3912a007749cc9a044b91ad5f0eaf27f53d4098d9297",
+      "sourceChecksDigest": "82e209065ab7e1cb2ca5abad02446e08434c968ccc06ed52c40752dcb62e82e6",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Labioscrotal/urogenital fusion requires early organizational androgen exposure. Later androgen exposure can enlarge the clitoris but does not reconstruct already separated folds and outlets; uterus and postexposure levels do not date the exposure.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        641
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Early gestational androgen exposure can produce posterior labioscrotal fusion, whereas later exposure preferentially enlarges the clitoris. Presence of the uterus reflects absent anti-Müllerian action rather than the time of androgen exposure. The developmental distinction is present in the rationale."
+    },
+    {
+      "id": "q5612",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "4f21a41cdd1d495f71285864a89a5c7f0759546904cc3f3d5c32ca67898dc4bb",
+      "explanationDigest": "fe83029d803a54667dea0d2af18563e3efce82f9d2390b8142fc6d699d28e649",
+      "sourceChecksDigest": "45ca5e9ca0a97174b3320a071238c362b8756bffc13474ae1831df9a86bf2a5e",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The second fracture breaches the entire cartilaginous hinge and articular surface, allowing tendon pull on an untethered fragment. Equal visible bony gaps cannot demonstrate equal stability in a cartilage-rich pediatric elbow.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The MR demonstration of disruption of the cartilaginous hinge determines instability when plain-film displacement is comparable in two children. The cited pediatric studies directly support the importance of the nonossified hinge."
+    },
+    {
+      "id": "q5613",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "7f6b3cb617a1ff9e1606da0f716dcbd4122f119960d71725b99be35a540dcc5a",
+      "explanationDigest": "e768169af7baf1d53cf8742d44813f1ede91c0d0cea95adb0c008d80d195167e",
+      "sourceChecksDigest": "da28e3abf8cb328f24dafdac8b472768e65c9dac6c63d5353c291a5e2c81a9cd",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "At equal dietary intake increased fecal Mg and renal conservation indicate poor net intestinal absorption associated with the binder. Renal tubular wasting instead predicts inappropriate urinary losses during depletion.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Increased stool magnesium alongside conservation of urinary magnesium supports gastrointestinal binding and loss during patiromer therapy. The balance studies endorse this interpretation; a primary renal wasting process would produce inappropriate urinary loss."
+    },
+    {
+      "id": "q5614",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "e7010eef449ad5b275af5fad591dea8c909382f58278827f446dc555e8b39296",
+      "explanationDigest": "ace81e41bf3e137a7ea669449bae5af453973b0d162a6ab969e9bfbb1bcdd390",
+      "sourceChecksDigest": "ae0e9b2d867b275574066a0c972bbcbe62176ca81c169bba628e54e6f7705972",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Transient obstruction centered on a small descending/sigmoid segment in an infant of a diabetic mother, resolution with enema and ganglionated rectum favor small left colon syndrome.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Transient neonatal small left colon has a splenic-flexure transition, preserved ganglion cells and frequent relief following contrast examination. These findings with maternal diabetes discriminate the syndrome from aganglionosis and mechanical distal obstruction. The neonatal series supports it."
+    },
+    {
+      "id": "q5615",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "15e3a32a57e6b4ad908a17aaa78b06e8595e3d2fe0eb807d7bb2ac82bedebc1c",
+      "explanationDigest": "39091f2362a4e7c21497751be8cc5bb661ac2aa93bf2efd6313ec271344a5215",
+      "sourceChecksDigest": "f8ac3d56e0d99b475997cb153ab4236a7412654ddd9d1c69495ab584a418a8aa",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Proportional reversible loss of antigen and platelet-binding activity with all multimer sizes preserved and newly acquired mucosal bleeding supports a quantitative thyroid-related vWF defect.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        417
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The acquired quantitative VWF decrease resolves with thyroid replacement and lacks hereditary bleeding history or a persistent qualitative multimer defect. The original hypothyroid cohorts directly support reversible acquired von Willebrand syndrome. Printed page 417 provides related VWF-dependent platelet adhesion physiology."
+    },
+    {
+      "id": "q5616",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "d3531d5da3b65bd1310ad05763a40a9f93aabfc3c77195ebe1450e4210af36f1",
+      "explanationDigest": "5ff7154809eeb83a30ec558527e519cd4594a6b76f91b7ebf18271026f96daeb",
+      "sourceChecksDigest": "81546608ff0b7c8a1ec39cc00634661acf4d4792e7961cc107a71129b4f1f4ad",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The osmotic gap is approximately 186 and fecal magnesium exceeds the lab cutoff. An evening supplement supplies a poorly absorbed osmole.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        388
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The electrolyte measurements yield a stool osmotic gap of 186. A markedly increased stool magnesium while taking an unreported supplement identifies the osmotic solute. This separates magnesium-induced diarrhea from secretory and other osmotic mechanisms. The human stool study validates the marker."
+    },
+    {
+      "id": "q5617",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "625892c1f4cc8e7f92203575ba53b1b370f84c84ae959a6dc6e4aa3d08608b4b",
+      "explanationDigest": "b60b2d45aebc80dfc52bc633693315d291ddef447e0c9b76848dc6d5cd011cff",
+      "sourceChecksDigest": "4c8e6ce6d23e588d0fa3b67823e73bb2492db8cf20ebdab01561cb3b66b4abb2",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Concealed blood between upper vagina and pelvic sidewall above levator can expand toward the retroperitoneum without the external swelling expected from a superficial hematoma.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Postpartum deterioration despite a firm uterus and scant external blood suggests concealed bleeding, and the described location above the levator identifies a supralevator paravaginal collection. The compartment and clinical series support the distinctions from superficial lesions and unrelated causes of shock."
+    },
+    {
+      "id": "q5618",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "40f46d6fb6f920cf81d99c5ff5fda8886e8ebc5ffd71056198129eddc5d88923",
+      "explanationDigest": "fb76d19dde92adf45e2587f4daf2966f188d9cbccc93f9aef9dc8816e4e063bb",
+      "sourceChecksDigest": "2a746225740801d15ee0566ac8580c42abbbb70d9d5313052a6bfe8c28b78f8f",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Systolic diameter actually falls in a segment coursing under myocardium while its diastolic caliber grows. Vasodilation makes external squeezing of the tunneled vessel more pronounced.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Nitroglycerin can intensify systolic compression at a myocardial bridge despite increasing diastolic diameter. The original intravascular ultrasound/angiographic human study supports the phasic effect; a uniform fixed obstruction or vasospasm does not explain it."
+    },
+    {
+      "id": "q5619",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "c6263c62d4d5efaf135624eb92f359074069d6a3ac02baec5be3b1e2a36db94f",
+      "explanationDigest": "47815c2da2473e805e991547e17f722b0234609386fd9f4c6d83af1b191eaf60",
+      "sourceChecksDigest": "0a2f05334149ff31d8f04e8d5f03c09c933fa5269512ce61387307423d9b86f4",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Genetically identical graft and recipient exclude usual alloimmunity; lymphocytes and selective destruction of insulin-positive islet cells with intact acini indicate recurrent autoimmunity.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        117
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Loss of islet beta cells with preservation of glucagon staining and exocrine tissue in an identical-twin pancreatic graft supports recurrence of the recipient's autoimmune diabetes. The cited biopsy report distinguishes this pattern from global graft dysfunction or conventional alloimmunity."
+    },
+    {
+      "id": "q5620",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "7bc02f062d2e4a4fc80707427545da8aa3e1f3e142daba2de02e31477c994107",
+      "explanationDigest": "0e20e5437ea69a39f000ea8cabc6646f61949268b49782dcdaa7b6f013bbbbd7",
+      "sourceChecksDigest": "4704d17f875c5c0f3bebcd2b444ffd7cdeacbf722eaf3ccae4857739c799c37c",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Two distinct maternal alleles and two paternal alleles in both tissues require contributions from separate fertilizations, with embryonic fusion producing tetragametic chimerism.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Two different maternal and two different paternal alleles at informative autosomal loci in multiple tissues support tetragametic chimerism. Nondisjunction of a single zygote does not supply both additional parental contributions. The source case supports the molecular distinction."
+    },
+    {
+      "id": "q5621",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "68e54d3f602512a378b092746f0b48d81ec03a297900caedaf4c309370c5d007",
+      "explanationDigest": "ac643049641b7131517071c0a11b787a2c1e60366c963dcd5b99e536f7fca9dd",
+      "sourceChecksDigest": "b1f8d0206860d07ffa0f98e1d28f8fc1b5c73ebad73c1b17138a54edc24d9c3a",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "On the actual frontal film the small lateral proximal tibial avulsion above the fibular head is a Segond lesion, strongly associated with ACL disruption. This allows excessive anterior tibial movement on a fixed femur.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The actual individual-author public-domain radiograph shows an avulsion at the lateral tibial margin rather than the fibular head. A Segond fracture raises concern for an ACL tear, tested by increased anterior tibial translation. The clinical imaging study supports the association without claiming perfect specificity."
+    },
+    {
+      "id": "q5622",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "4ec569a52c28b2ceda611b28dd2625b048a3dc1b52fff406f364c3bb11e94f79",
+      "explanationDigest": "a52fda70e9c5d6af7880f9373b839390bfc558bde8eb59b70a000bb3e58bcf90",
+      "sourceChecksDigest": "fd88bbde16d5b446616b7f2ca1475ed302ea4ea9c9e881b17cce0ae690a33e0b",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Immediate anterior resistance, maxillary nasal-process overgrowth and open choanae localize obstruction to the anterior bony pyriform aperture.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Difficulty advancing a catheter within 1 cm and a small bony anterior inlet in the presence of patent posterior choanae identify congenital pyriform aperture stenosis. The radiological series supports the anterior maxillary anatomy, and posterior obstruction does not fit."
+    },
+    {
+      "id": "q5623",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "939b99350d75988401d4f04c086a741e7b6c720d09b2dee7a43166f27ad76ed5",
+      "explanationDigest": "43b44b32ba503566d3801fb3f4bb560de92ad4d35c093bfb4b8aee124f501570",
+      "sourceChecksDigest": "cfe61221cf5ed14de99429368065e23df0a03254b481799301db1225b046b1ca",
+      "independentSolves": [
+        {
+          "report": "paired-sera-report.json",
+          "reason": "At matched trough sampling, total IgG and the reference-type titer are similar, while neutralization of the patient’s type falls from 1:160 to 1:10. Only a type-specific loss of measured functional coverage is supported; the two measured types do not justify generalizing to all enteroviruses.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        115
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A sixteenfold loss of activity against the candidate virus with preserved activity against the comparison virus and stable total antibody supports a virus-selective antibody effect. The paired specimen and native table distinguish selective depletion from global immunoglobulin loss without establishing sole causation."
+    }
+  ]
+}
