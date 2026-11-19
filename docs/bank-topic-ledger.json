@@ -46398,5 +46398,325 @@
   "diagnosis": "Reconditioning the association between bed and wakefulness in chronic insomnia",
   "concept": "Differentiate the behavioral intervention that changes a learned environmental cue from adjustments to sleep pressure, circadian timing or daytime habits.",
   "asks": "select the instruction that targets the conditioned arousal"
+ },
+ {
+  "id": "q5824",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Removal of circulating theophylline by trapping drug in the gastrointestinal lumen",
+  "concept": "Distinguish accelerated elimination after absorption from reduced absorption of an oral dose.",
+  "asks": "explain altered systemic clearance after oral charcoal is given following intravenous drug"
+ },
+ {
+  "id": "q5825",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating rate-dependent changes in ventricular performance from direct negative inotropy",
+  "concept": "Use atrial pacing to compare ventricular performance at matched rate, preload and afterload following a sinus-node intervention.",
+  "asks": "choose the observation supporting a rate-mediated drug effect"
+ },
+ {
+  "id": "q5826",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing renal arterial bleeding using sequential selective occlusion",
+  "concept": "Use selective changes in tissue perfusion and filling of an abnormal vascular cavity to identify its arterial origin relative to a branch point.",
+  "asks": "localize the feeding artery of a renal postoperative lesion"
+ },
+ {
+  "id": "q5827",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulmonary inflation feedback controlling inspiratory timing",
+  "concept": "Distinguish an immediate afferent response to lung inflation from a chemoreceptor response to altered blood gases.",
+  "asks": "identify the afferent pathway that delays the next inspiration"
+ },
+ {
+  "id": "q5828",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Verifying actual medication administration across an electronic record downtime",
+  "concept": "Communicate across a shift change to reconcile a documented order with the original bedside record of administration before repeating a dose.",
+  "asks": "respond to uncertainty about whether a scheduled dose has already been given"
+ },
+ {
+  "id": "q5829",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Secondary syphilis presenting with patchy nonscarring alopecia",
+  "concept": "Integrate newly acquired irregular hair loss with a systemic illness and supporting serology to distinguish an infectious alopecia from other nonscarring patterns.",
+  "asks": "diagnose a systemic process associated with the photographed scalp change"
+ },
+ {
+  "id": "q5830",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Quantifying regional contributions to long-bone growth from paired treatment markers",
+  "concept": "Use the spacing of time-matched metaphyseal bands at both ends of a long bone to estimate the relative contribution of its two physes to interval elongation.",
+  "asks": "calculate the proportion of measured longitudinal growth occurring at the distal femur"
+ },
+ {
+  "id": "q5831",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dependent expiratory behavior of a lung distal to a partially obstructed bronchus",
+  "concept": "Predict the position-dependent behavior of trapped gas relative to the normal dependent lung when expiratory cooperation is limited.",
+  "asks": "predict the finding from a right lateral decubitus image"
+ },
+ {
+  "id": "q5832",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Returning externally diverted bile to the intestine to study fat absorption",
+  "concept": "Separate bile-dependent delivery of long-chain lipid to the mucosa from lipase secretion and absorption of more water-soluble medium-chain lipid.",
+  "asks": "identify the paired absorption response when bile returns to the duodenum"
+ },
+ {
+  "id": "q5833",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent isolated hypermethioninemia from reduced conversion of methionine to S-adenosylmethionine",
+  "concept": "Distinguish reduced methionine adenosyltransferase activity from defects of transsulfuration and remethylation using the homocysteine pattern and a direct activity measurement.",
+  "asks": "diagnose an inherited cause of persistent hypermethioninemia"
+ },
+ {
+  "id": "q5834",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Positional obstruction of mitral inflow by a left atrial mass",
+  "concept": "Distinguish intermittent obstruction upstream of the left ventricle from regurgitation or outflow obstruction using beat-matched pressure tracings and posture.",
+  "asks": "identify the cause of a position-dependent inflow gradient"
+ },
+ {
+  "id": "q5835",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent vascular synovitis in clinically quiet rheumatoid arthritis",
+  "concept": "Use Doppler evidence of residual inflammatory activity to distinguish future structural risk in two joints with similar pain, examination and baseline radiographs.",
+  "asks": "predict a difference in subsequent joint damage"
+ },
+ {
+  "id": "q5836",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "An acquired inhibitor of fibrin assembly after thrombin cleavage",
+  "concept": "Distinguish an antibody acting on fibrin monomers from an antithrombin effect or structurally abnormal patient fibrinogen by selecting a discriminating transfer experiment.",
+  "asks": "select a test that separates interference with polymerization from other causes of slow clot formation"
+ },
+ {
+  "id": "q5837",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Clonal expansion of mature neutrophils from activating CSF3R signaling",
+  "concept": "Recognize chronic neutrophilic leukemia using the differential count, marrow maturation, molecular findings and exclusion of reactive neutrophilia.",
+  "asks": "identify the clonal disorder underlying persistent mature neutrophilia"
+ },
+ {
+  "id": "q5838",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Progressive enophthalmos and hypoglobus from maxillary sinus atelectasis",
+  "concept": "Use structural changes in a paranasal sinus to predict the effect on the volume of the adjacent orbit and the position of the globe.",
+  "asks": "explain slowly progressive ocular displacement without orbital trauma"
+ },
+ {
+  "id": "q5839",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Benign fallopian-type epithelium in pelvic peritoneal inclusions",
+  "concept": "Distinguish endosalpingiosis from endometriosis and malignant serous implantation by identifying the differentiated lining and the accompanying stromal reaction.",
+  "asks": "identify the tissue represented in the pelvic implants"
+ },
+ {
+  "id": "q5840",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cutaneous diphtheria after immunization with toxoid",
+  "concept": "Distinguish prevention of toxin-mediated organ injury from eradication of organisms at a skin lesion in a vaccinated patient.",
+  "asks": "explain why the vaccine history is compatible with recovery of the organism"
+ },
+ {
+  "id": "q5841",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ear extinction during competing verbal input after callosal disconnection",
+  "concept": "Distinguish an interhemispheric transfer deficit during dichotic listening from ordinary hearing loss by comparing single-ear and simultaneous reports in a left-language-dominant patient.",
+  "asks": "predict the ear-specific deficit when two syllables compete"
+ },
+ {
+  "id": "q5842",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing posthumous use of a couple's stored embryos when the prior authorization is uncertain",
+  "concept": "Acknowledge bereavement and identify the deceased partner's documented reproductive choices before representing that a requested embryo transfer is authorized.",
+  "asks": "respond to a request for use of jointly stored embryos after a partner's death"
+ },
+ {
+  "id": "q5843",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "An unfused acromial ossification center mistaken for a recent fracture",
+  "concept": "Use the position of a marked scapular structure and the morphology of a longstanding ossification interface to distinguish a developmental variant from competing injuries.",
+  "asks": "identify the longstanding finding at the corresponding site"
+ },
+ {
+  "id": "q5844",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of glucocorticoid feedback in congenital adrenal hyperplasia",
+  "concept": "Distinguish average daily cortisol exposure from its timing relative to the predawn ACTH drive when interpreting delay-release replacement.",
+  "asks": "predict when the two hormone replacement schedules will differ most"
+ },
+ {
+  "id": "q5845",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Systemic absorption of oral vancomycin through severely inflamed bowel",
+  "concept": "Use route-specific exposure, renal function and mucosal disease to distinguish altered absorption from a change in elimination.",
+  "asks": "explain measurable systemic exposure after a normally gut-restricted treatment"
+ },
+ {
+  "id": "q5846",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing local progression of chronic cavitary aspergillosis from a stable intracavitary fungus ball",
+  "concept": "Use a genuine baseline chest radiograph and serial structural changes to recognize extension of disease beyond a preexisting fungal cavity.",
+  "asks": "identify follow-up evidence of progressive disease at the original site"
+ },
+ {
+  "id": "q5847",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucagon maintains endogenous glucose output after a protein-dominant meal",
+  "concept": "Use contrasting hormonal responses to amino acids and carbohydrate to predict glucose balance when few meal-derived glucose molecules enter blood.",
+  "asks": "identify the flux that prevents a fall during amino-acid-induced insulin release"
+ },
+ {
+  "id": "q5848",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Potassium-rich secretory diarrhea during colonic pseudo-obstruction",
+  "concept": "Compare daily urinary and fecal potassium losses to determine whether the kidney is conserving potassium appropriately during profound hypokalemia.",
+  "asks": "identify the dominant mechanism of potassium loss"
+ },
+ {
+  "id": "q5849",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different effects of oral and injected polio immunization on intestinal shedding",
+  "concept": "Separate systemic protection from mucosal control when similar serum antibody levels accompany different patterns of stool shedding.",
+  "asks": "identify the immune measurement most closely related to intestinal shedding"
+ },
+ {
+  "id": "q5850",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting positive avian antigen IgG in a shared household with respiratory symptoms",
+  "concept": "Distinguish sensitization from physiologically active hypersensitivity pneumonitis by comparing symptoms, gas transfer and exposure history in two exposed adults.",
+  "asks": "decide which interpretation fits the paired pulmonary observations"
+ },
+ {
+  "id": "q5851",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute neonatal hyponatremia after maternal water intoxication in labor",
+  "concept": "Distinguish a transplacental peripartum water load from a salt-wasting disorder that develops after birth.",
+  "asks": "identify the cause of a newborn's very early hypotonic hyponatremia"
+ },
+ {
+  "id": "q5852",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "A neural antigen source within a mature ovarian teratoma in autoimmune encephalitis",
+  "concept": "Relate the differentiated components of an ovarian germ-cell tumor to an antibody directed at a neuronal surface antigen.",
+  "asks": "identify the tissue focus most closely linked to the autoimmune presentation"
+ },
+ {
+  "id": "q5853",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing benign neonatal sleep myoclonus from epileptic seizures",
+  "concept": "Use state dependence and simultaneous cortical activity to choose a bedside observation that separates a benign neonatal movement disorder from epilepsy.",
+  "asks": "select the most discriminating observation during another spell"
+ },
+ {
+  "id": "q5854",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Access of joint fluid to periprosthetic bone and the distribution of osteolysis",
+  "concept": "Use the location of wear particles and two comparable bony interfaces to explain why inflammatory osteolysis can occur away from the bearing surface.",
+  "asks": "identify the mechanism determining where bone is lost"
+ },
+ {
+  "id": "q5855",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing a coronary arterial fistula by the first oxygenated venous sample",
+  "concept": "Use selective vessel occlusion and oximetry to distinguish arterial runoff into the coronary venous system from other sources of a right atrial step-up.",
+  "asks": "identify the vessel receiving abnormal arterial flow"
+ },
+ {
+  "id": "q5856",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Distinguishing proportional calibration error from a fixed offset or imprecision",
+  "concept": "Use an independently assigned reference panel to identify a systematic measurement error that remains after averaging replicate results.",
+  "asks": "predict the effect of increasing the number of replicates"
+ },
+ {
+  "id": "q5857",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining an imaging result described as probably benign",
+  "concept": "Answer a patient's interpretation of a low-risk imaging result and explain the reason for a short-interval examination.",
+  "asks": "select the most appropriate response"
+ },
+ {
+  "id": "q5858",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Local vaccination coverage in schools with the same district-wide average",
+  "concept": "Distinguish equal overall vaccination coverage from equal distribution of susceptible contacts within a school network.",
+  "asks": "identify the feature explaining the difference between two districts"
+ },
+ {
+  "id": "q5859",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting fetal and pubertal androgen production from ligand-selective receptor responses",
+  "concept": "Integrate a receptor experiment with the change in the predominant Leydig-cell stimulus between early gestation and puberty.",
+  "asks": "predict the combined birth phenotype and pubertal hormone pattern"
+ },
+ {
+  "id": "q5860",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing isolated pancreatic lipase deficiency from a cofactor or intestinal transport defect",
+  "concept": "Use preserved nonlipid digestion and hydrolysis under conditions that bypass cofactor dependence to diagnose the limiting defect.",
+  "asks": "identify the most likely cause of steatorrhea"
+ },
+ {
+  "id": "q5861",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating a luminal pinworm finding from acute suppurative appendicitis",
+  "concept": "Interpret a genuine appendiceal parasite specimen while independently assessing whether acute bacterial inflammation has entered the muscular wall.",
+  "asks": "interpret the gross and microscopic findings together"
+ },
+ {
+  "id": "q5862",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Respiratory exchange and the alveolar oxygen gradient after a dietary change",
+  "concept": "Relate measured oxygen consumption and carbon dioxide output to the expected alveolar oxygen tension before attributing a change in arterial oxygen to gas exchange.",
+  "asks": "compare the alveolar–arterial oxygen difference on the two diets"
+ },
+ {
+  "id": "q5863",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neuropsychiatric toxicity of cycloserine during impaired renal clearance",
+  "concept": "Integrate the exposure chronology, kidney function and clinical syndrome to separate treatment toxicity from a primary psychiatric illness or infection of the nervous system.",
+  "asks": "identify the most likely cause of the behavioral change"
  }
 ]

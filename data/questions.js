@@ -1,4 +1,4 @@
-// A 5800-item BANK whose content mix matches the published USMLE Step 1 test
+// A 5840-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        115   1.98%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   629  10.84%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       686  11.83%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              572   9.86%  8-12
-//   Cardiovascular System                                    513   8.84%  7-11
-//   Respiratory & Renal/Urinary Systems                      742  12.79%  11-15
-//   Gastrointestinal System                                  458   7.90%  6-10
-//   Reproductive & Endocrine Systems                         799  13.78%  12-16
-//   Multisystem Processes & Disorders                        571   9.84%  8-12
-//   Biostatistics & Epidemiology/Population Health           286   4.93%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  429   7.40%  6-9
+//   Human Development                                        115   1.97%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   633  10.84%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       690  11.82%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              576   9.86%  8-12
+//   Cardiovascular System                                    516   8.84%  7-11
+//   Respiratory & Renal/Urinary Systems                      748  12.81%  11-15
+//   Gastrointestinal System                                  461   7.89%  6-10
+//   Reproductive & Endocrine Systems                         805  13.78%  12-16
+//   Multisystem Processes & Disorders                        576   9.86%  8-12
+//   Biostatistics & Epidemiology/Population Health           288   4.93%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  432   7.40%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 3780  65.17%  60-70
-//   Patient Care: Diagnosis                                   1305  22.50%  20-25
-//   Communication and Interpersonal Skills                     429   7.40%  6-9
-//   Practice-based Learning & Improvement                      286   4.93%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 3806  65.17%  60-70
+//   Patient Care: Diagnosis                                   1314  22.50%  20-25
+//   Communication and Interpersonal Skills                     432   7.40%  6-9
+//   Practice-based Learning & Improvement                      288   4.93%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -88791,5 +88791,615 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Schedule a fixed shorter sleep window based on average sleep duration" }
     ],
     answer: "C"
+  },
+  {
+    id: "q5824",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "In a crossover study, volunteers receive the same intravenous dose of theophylline on two days. After distribution is complete, oral activated charcoal or a control preparation is given. Serum theophylline falls faster with charcoal. More unchanged theophylline is recovered in stool on that day. Renal clearance, production of hepatic metabolites and blood volume are unchanged. Which process best accounts for the change?",
+    options: [
+      { label: "A", text: "Decreased initial uptake of the dose through the intestinal wall" },
+      { label: "B", text: "Enhanced metabolic conversion of theophylline to inactive products" },
+      { label: "C", text: "Increased net transfer of circulating drug into the gastrointestinal lumen" },
+      { label: "D", text: "Increased urinary secretion of the parent compound" },
+      { label: "E", text: "Redistribution of the drug to an enlarged tissue compartment without additional elimination" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5825",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "An investigator administers ivabradine to an isolated mammalian heart. With spontaneous sinus rhythm, both heart rate and developed ventricular pressure fall. The investigator suspects that the pressure change follows the change in pacing frequency. Alternatively, the drug could directly depress ventricular contraction. The preparation can be paced through the atrium without changing ventricular activation sequence. The same ventricular pressure is measured before each intervention, and there is no ischemia or change in chamber filling. A control heart receives vehicle, and the experimental heart can be studied before and after drug exposure. The investigator can reproduce either heart’s spontaneous rate using atrial pacing while holding preload, afterload and coronary perfusion constant. The drug remains at the same measured concentration throughout each comparison. Which finding would most directly support the first explanation at this concentration?",
+    options: [
+      { label: "A", text: "Developed pressure is lower with drug than without it at the same atrial pacing rate" },
+      { label: "B", text: "Developed pressure is the same with and without drug over paired measurements at matched pacing rates" },
+      { label: "C", text: "Developed pressure rises after increasing preload while the heart remains in spontaneous rhythm" },
+      { label: "D", text: "Drug and vehicle hearts have equal spontaneous rates only after their bath temperatures are made different" },
+      { label: "E", text: "The drug prolongs the interval between consecutive spontaneous atrial depolarizations" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q5826",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A patient has recurrent hematuria after removal of a small renal mass. An angiogram shows a contained arterial outpouching and two nearby renal arterial branches. The projected vessels overlap on the only view that shows the outpouching. One parent vessel divides into branches M and L. A brief occlusion of M abolishes contrast enhancement in one wedge of tissue, but leaves both the outpouching and a second wedge opacified. After M is reopened, temporary occlusion of L eliminates filling of the outpouching and the second wedge while preserving the first. In both studies, contrast is injected upstream of the bifurcation and the parent artery remains open. There is no early filling of a vein or contribution from another arterial system. Which arrangement best fits these observations?",
+    options: [
+      { label: "A", text: "The outpouching arises from L beyond the site of its temporary occlusion" },
+      { label: "B", text: "The outpouching arises from M beyond the site of its temporary occlusion" },
+      { label: "C", text: "The outpouching arises from the parent artery proximal to both occlusion sites" },
+      { label: "D", text: "The outpouching receives independent inflow from both M and L beyond the occlusion sites" },
+      { label: "E", text: "The outpouching receives its only inflow through the renal vein after contrast traverses either wedge" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q5827",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "In a sleeping preterm infant, a brief increase in lung volume late in inspiration is followed by a longer pause before the next inspiratory effort. The response begins within the same breath; oxygen saturation and carbon dioxide are unchanged. Which afferent pathway most directly accounts for this response?",
+    options: [
+      { label: "A", text: "Carotid body afferents traveling in the glossopharyngeal nerve" },
+      { label: "B", text: "Chest-wall pain afferents traveling in intercostal nerves" },
+      { label: "C", text: "Pulmonary capillary C fibers accompanying the vagus nerve" },
+      { label: "D", text: "Pulmonary stretch afferents traveling in the vagus nerve" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5828",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A hospital's electronic record was unavailable during a morning shift. Paper orders and a separate bedside administration sheet were used. When the record returns, an anticoagulant dose appears overdue. The current nurse points out that an order was transcribed electronically but there is no electronic administration time. The patient recalls receiving one injection and can describe where it was given but does not know its name. Two injectable medications were scheduled that morning. The outgoing nurse is still on the unit and the signed paper administration sheets can be retrieved. The patient is stable, the next scheduled dose is hours away, and there is time to verify which drug was actually given. Pharmacy can confirm that both drugs were supplied to the unit but cannot tell which one was administered at the bedside. Which response from the covering physician best resolves the immediate uncertainty?",
+    options: [
+      { label: "A", text: "“Ask the patient whether the injection stung, then use that to identify the medication.”" },
+      { label: "B", text: "“Enter the electronic order's time as the administration time so that both records agree.”" },
+      { label: "C", text: "“Give the dose now, then ask the outgoing nurse to document a correction if it was repeated.”" },
+      { label: "D", text: "“Let's review the signed bedside sheet with the outgoing nurse before we give or document another dose.”" },
+      { label: "E", text: "“Mark the anticoagulant as given because the patient remembers one injection.”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5829",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "microbiology"],
+    stem: "A 29-year-old patient reports several weeks of new hair loss after a brief febrile illness. There has been no change in grooming practices or medications. The scalp is shown. There is no scale, pustulation, atrophy or visible scarring. At the time of the fever he had been diagnosed with early syphilis, which was treated. Because both an acute febrile illness and that infection can be followed by hair loss, the clinician uses the appearance of the scalp to distinguish them. Which process best explains the photographed change?",
+    options: [
+      { label: "A", text: "Androgenetic alopecia" },
+      { label: "B", text: "Scalp dermatophyte infection" },
+      { label: "C", text: "Secondary syphilis" },
+      { label: "D", text: "Telogen effluvium after fever" },
+      { label: "E", text: "Traction alopecia" }
+    ],
+    answer: "C",
+    media: { src: "img/q5829-scalp.jpg", alt: "Over the side and crown of the scalp, small irregular areas with markedly fewer hairs are interspersed among fuller strands. Hair remains within some of the pale areas." }
+  },
+  {
+    id: "q5830",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "gross-anatomy-embryology"],
+    stem: "A child receives two courses of an antiresorptive medication six months apart. Each course leaves a narrow transverse band just beyond each femoral growth plate. Calibrated follow-up films of the same femur show that the centers of the two bands are 4 mm apart in the proximal metaphysis and 9 mm apart in the distal metaphysis. The bands at the two sites correspond to the same two treatment dates. Neither growth plate is injured. During this interval, assume all femoral length gain reflects longitudinal growth at the two physes and that remodeling does not change the distances being measured. Approximately what percentage of the femur's interval length gain was contributed by the distal physis?",
+    options: [
+      { label: "A", text: "25%" },
+      { label: "B", text: "31%" },
+      { label: "C", text: "50%" },
+      { label: "D", text: "69%" },
+      { label: "E", text: "75%" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5831",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A toddler started coughing abruptly while eating and now has intermittent right-sided wheezing. Frontal chest radiography during quiet inspiration shows no radiopaque object. On bronchoscopy, a mobile fragment is seen in a right main bronchus, with air passing around it more readily during inspiration than expiration. The child could not cooperate with a forced expiratory radiograph. If the obstruction caused substantial right-sided air trapping, which finding would have been expected with the right side dependent?",
+    options: [
+      { label: "A", text: "The dependent right lung becomes denser and smaller than usual because all inspired gas is absorbed" },
+      { label: "B", text: "The dependent right lung remains relatively expanded and lucent" },
+      { label: "C", text: "The left lung remains fixed at maximal volume because its bronchus is obstructed during expiration" },
+      { label: "D", text: "The right pleural space develops a peripheral air stripe with no vascular markings beyond it" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q5832",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A patient has an external drain that diverts most hepatic bile away from the intestine after a biliary procedure. The pancreas and terminal ileum are intact. While bile is diverted, an oral test meal contains separate tracers for a long-chain fatty acid and a medium-chain fatty acid; equal amounts of pancreatic enzymes are supplied on each study day. The same test is repeated with the patient's bile delivered into the duodenum during the meal. The tracers themselves do not require hydrolysis from triglycerides. Which change is expected during bile return?",
+    options: [
+      { label: "A", text: "Greater improvement in long-chain than medium-chain fatty acid absorption" },
+      { label: "B", text: "Greater improvement in medium-chain than long-chain fatty acid absorption" },
+      { label: "C", text: "Reduced absorption of both tracers because bile salts inhibit pancreatic lipase" },
+      { label: "D", text: "Similar large improvements in both tracers because each must enter a bile salt micelle before uptake" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q5833",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["genetics", "nutrition", "biochemistry"],
+    stem: "Newborn screening detects increased methionine in an infant. The sample was collected after ordinary feeds, and a repeat specimen obtained several weeks later remains abnormal. The infant was born at term, has never received parenteral nutrition and feeds and grows appropriately. Liver examination, aminotransferases and coagulation studies are normal. Total plasma homocysteine is repeatedly within the reference range, and there is no abnormal urinary homocystine. The father, who is clinically well, also has isolated elevation of plasma methionine. Neither parent nor infant has an unusual protein intake. In the infant, a labeled methionine tracer enters cells normally but appears unusually slowly in the S-adenosylmethionine pool. Intracellular folate and cobalamin measurements are within reference limits. Which diagnosis best accounts for this familial biochemical pattern?",
+    options: [
+      { label: "A", text: "Cobalamin-dependent methionine synthase deficiency" },
+      { label: "B", text: "Cystathionine beta-synthase deficiency" },
+      { label: "C", text: "Hepatic methionine adenosyltransferase deficiency" },
+      { label: "D", text: "Isolated methylmalonyl-CoA mutase deficiency" },
+      { label: "E", text: "Severe methylenetetrahydrofolate reductase deficiency" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5834",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 51-year-old woman has three episodes of near-syncope after rolling onto her left side. She has no symptoms reclining on her right. No arrhythmia occurs during a monitored episode. Her pulse pressure narrows and a low-pitched diastolic sound appears at the apex. When asymptomatic, left atrial and left ventricular pressures nearly equalize during diastole. In the provoking position, atrial pressure remains considerably higher than ventricular pressure through the middle of diastole, and forward stroke volume falls. There is no large systolic pressure wave in the atrium and no systolic gradient between the left ventricle and aorta. Imaging obtained between spells shows thin, mobile mitral leaflets without commissural fusion. Returning her to the original position restores forward flow during the next several beats. Which finding would most directly account for the position-dependent disturbance?",
+    options: [
+      { label: "A", text: "A flail posterior mitral leaflet displaced into the atrium during systole" },
+      { label: "B", text: "A hypertrophied septum narrowing the left ventricular outflow tract" },
+      { label: "C", text: "A mobile mass attached to the interatrial septum prolapsing toward the mitral orifice" },
+      { label: "D", text: "Concentric calcification restricting both mitral leaflets" },
+      { label: "E", text: "Tethering of the aortic cusps with severe aortic regurgitation" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5835",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "immunology"],
+    stem: "A woman with rheumatoid arthritis has no swollen joints, little morning stiffness and normal inflammatory markers after a year of therapy. Her second and third metacarpophalangeal joints have the same degree of synovial thickening and no erosions on baseline films. Repeated ultrasound examinations, performed with identical settings and without pressing hard enough to restrict flow, show persistent power Doppler signal within thickened synovium at the second joint but not the third. She has no pain or tenderness in either joint. What difference is most likely during follow-up?",
+    options: [
+      { label: "A", text: "Greater likelihood of marginal erosion at the second joint" },
+      { label: "B", text: "Greater likelihood of marginal erosion at the third joint because absent Doppler signal indicates ischemic destruction" },
+      { label: "C", text: "Higher risk of articular infection at the third joint because avascular synovial thickening blocks circulating antibody" },
+      { label: "D", text: "Lower risk of erosion at the second joint because vascularity identifies healed fibrous scar" },
+      { label: "E", text: "Similar low structural risk solely because both joints are painless and the inflammatory markers are normal" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q5836",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology", "immunology"],
+    stem: "A 65-year-old woman develops new postoperative bleeding despite a history of uncomplicated operations. Her platelet count and fibrinogen antigen concentration are normal. Thrombin time is prolonged. In mixtures of patient and control plasma, clotting is slower than predicted from dilution alone. Protein purified from the patient's plasma after removal of immunoglobulins releases fibrinopeptide A and forms fibers normally. Two explanations are considered: a circulating antibody that inhibits thrombin itself, or one that prevents fibrin molecules from assembling after thrombin has done its work. Which observation would most specifically support the second explanation?",
+    options: [
+      { label: "A", text: "Adding patient IgG prolongs the clotting time of normal plasma after thrombin is added" },
+      { label: "B", text: "Adding patient IgG reduces the activity of thrombin against a short soluble peptide substrate" },
+      { label: "C", text: "Control IgG has no effect on the clotting time of patient plasma after thrombin is added" },
+      { label: "D", text: "Patient IgG inhibits fiber formation by precleaved normal fibrin monomers in a preparation free of thrombin" },
+      { label: "E", text: "Purified patient fibrinogen performs normally with an excess of healthy plasma" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5837",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "genetics"],
+    stem: "A 68-year-old man has early satiety and an enlarged spleen. Over four months his leukocyte count remains between 38,000 and 53,000/mm³. Segmented neutrophils and bands consistently make up more than 85% of leukocytes. Monocytes account for less than 5%, basophils are rare and blasts are absent from peripheral blood. Multiple cultures are negative, chest and abdominal imaging show no infectious focus or solid tumor, and he takes neither glucocorticoids nor a colony-stimulating factor. Marrow examination shows granulocytic hyperplasia with orderly maturation, without significant dysgranulopoiesis. Testing for BCR::ABL1 is negative. An activating mutation encoding the membrane-proximal T618I substitution in the receptor for granulocyte colony-stimulating factor is detected in marrow myeloid cells but not in cultured skin fibroblasts. The platelet count is near normal and the marrow contains no increase in monocytes. Which diagnosis best fits the combined findings?",
+    options: [
+      { label: "A", text: "Acute myeloid leukemia with maturation arrest" },
+      { label: "B", text: "BCR::ABL1-positive chronic myeloid leukemia" },
+      { label: "C", text: "Chronic myelomonocytic leukemia" },
+      { label: "D", text: "Chronic neutrophilic leukemia" },
+      { label: "E", text: "Myelodysplastic/myeloproliferative neoplasm with neutrophilia and marked dysgranulopoiesis" },
+      { label: "F", text: "Reactive leukemoid response to an occult infection" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5838",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A man has a gradually deepening right upper lid sulcus and sees double when he looks upward. He has no history of facial trauma or orbital surgery. His vision and pupillary responses are normal. CT shows that the right maxillary sinus is smaller than its counterpart. Its walls bow inward, its opening into the nose is occluded, and its roof now lies several millimeters lower than on a scan obtained four years earlier. The extraocular muscles are not enlarged, and there is no orbital mass. Which paired change in the right orbit and globe best explains the new appearance?",
+    optionHeaders: ["Bony orbital volume", "Globe displacement"],
+    options: [
+      { label: "A", text: "Decreased, Anterior and inferior", cells: ["Decreased", "Anterior and inferior"] },
+      { label: "B", text: "Decreased, Posterior and superior", cells: ["Decreased", "Posterior and superior"] },
+      { label: "C", text: "Increased, Anterior and superior", cells: ["Increased", "Anterior and superior"] },
+      { label: "D", text: "Increased, Posterior and inferior", cells: ["Increased", "Posterior and inferior"] },
+      { label: "E", text: "Unchanged, Inferior only", cells: ["Unchanged", "Inferior only"] }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5839",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "An incidental cluster of tiny translucent cysts is removed from the pelvic peritoneum during surgery for a benign ovarian mass. Each cyst has a single layer of bland ciliated columnar cells. There are no endometrial stromal cells, hemosiderin-laden macrophages, epithelial stratification or invasive growth. Which tissue most closely resembles the lining of these cysts?",
+    options: [
+      { label: "A", text: "Ectocervical squamous epithelium" },
+      { label: "B", text: "Endocervical mucinous epithelium" },
+      { label: "C", text: "Fallopian tube mucosal epithelium" },
+      { label: "D", text: "Mesothelial lining of a simple peritoneal inclusion cyst" },
+      { label: "E", text: "Urinary tract transitional epithelium" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5840",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "immunology"],
+    stem: "A fully vaccinated traveler develops a persistent shallow skin ulcer. Public health testing identifies toxigenic Corynebacterium diphtheriae in the lesion. His circulating antitoxin concentration is protective. He has no myocarditis or neuropathy. Which action of his vaccine-induced immunity best reconciles these findings?",
+    options: [
+      { label: "A", text: "Antibody prevents toxin production by excluding the toxin gene from the bacterium" },
+      { label: "B", text: "Antibody reverses toxin already acting inside cardiac myocytes" },
+      { label: "C", text: "Antibody selectively eliminates organisms in the bloodstream after toxin has entered nerves" },
+      { label: "D", text: "Cytotoxic lymphocytes remove infected dermal cells before bacteria can grow in the ulcer" },
+      { label: "E", text: "Neutralizing antibody limits systemic action of released toxin without sterilizing the ulcer" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q5841",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A patient undergoes complete section of the corpus callosum for severe refractory seizures. Preoperative testing localized language to the left hemisphere. After surgery he accurately repeats single spoken syllables delivered to either ear alone, and pure-tone thresholds are unchanged. The examiner now presents a different spoken syllable to each ear simultaneously. During this task the stronger contralateral auditory projections dominate over the ipsilateral inputs. Which new difficulty is most likely?",
+    options: [
+      { label: "A", text: "Failure to detect a pure tone delivered to either ear at a previously audible threshold" },
+      { label: "B", text: "Failure to report either competing syllable despite normal recognition of both in isolation" },
+      { label: "C", text: "Loss of spoken syllable recognition from the right ear both alone and during competition" },
+      { label: "D", text: "Preferential omission of the left-ear syllable during simultaneous presentation" },
+      { label: "E", text: "Preferential omission of the right-ear syllable during simultaneous presentation" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5842",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A woman contacts a fertility clinic several months after her wife dies. They created embryos together using her wife's oocytes and donor sperm. She says, “We talked about raising a child, and I want to carry one of our embryos now.” She asks the clinician to schedule a transfer. Both signed storage documents years ago, but neither the available chart summary nor the surviving partner identifies what they selected for use after death. The embryos remain safely stored, and there is time to obtain the original forms. Her wife received fertility treatment at a different office within the same network. The clinician has not previously met the patient and does not know whether the couple discussed this particular situation. Which response best supports her while respecting both partners' reproductive choices?",
+    options: [
+      { label: "A", text: "“Because you both signed the storage agreement, we can begin preparing for transfer now and verify the selections before implantation.”" },
+      { label: "B", text: "“Children were part of your shared plans, so your account is enough for me to promise that you can use the embryos.”" },
+      { label: "C", text: "“Let's ask the person who handled your wife's estate to decide; that is the quickest way to find out what the clinic should do.”" },
+      { label: "D", text: "“Several months may be too soon to know how you feel. We should postpone even reviewing the paperwork until you have finished grieving.”" },
+      { label: "E", text: "“Tell me what you and your wife discussed. Let's review the original forms together so we can understand her wishes and talk about what choices are open to you.”" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q5843",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 31-year-old cyclist falls onto his shoulder. A comparison shoulder radiograph is shown. MRI of his shoulder shows a narrow interface with smooth corticated margins and no marrow edema at the corresponding site marked X. The interface was already present there on an image obtained four years before the fall. Which finding is this most likely to represent?",
+    options: [
+      { label: "A", text: "A chronic nonunion of the coracoid tip" },
+      { label: "B", text: "A developmental cleft through the distal clavicle" },
+      { label: "C", text: "A healed avulsion fragment along the anteroinferior glenoid rim" },
+      { label: "D", text: "Acute avulsion of the acromial deltoid attachment" },
+      { label: "E", text: "An unfused acromial ossification center" }
+    ],
+    answer: "E",
+    media: { src: "img/q5843-shoulder.jpg", alt: "Oblique shoulder film with ribs at the right and the scapular blade descending centrally. X points to the broad leftward-projecting limb of the scapular Y above the humeral head, near its articulation with the end of the clavicle." }
+  },
+  {
+    id: "q5844",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pharmacology"],
+    stem: "An adolescent with 21-hydroxylase deficiency undergoes a crossover study of two hydrocortisone preparations. The same total dose and nearly identical 24-hour cortisol exposure are achieved on both regimens. With the first, immediate-release medication taken in the morning and afternoon provides little circulating cortisol from 2 AM until the next morning dose. The other includes a bedtime capsule that releases its drug several hours later, increasing cortisol from about 3 AM through early morning. A previous untreated profile showed that the patient's ACTH and adrenal androgen precursors rise rapidly over those hours. Samples are collected before food or morning medication, and the patient is free of infection during both sampling periods. Neither preparation replaces mineralocorticoid, and that part of the regimen is unchanged. Which difference is most likely with the second regimen?",
+    options: [
+      { label: "A", text: "A greater predawn rise in 17-hydroxyprogesterone from increased hypothalamic CRH" },
+      { label: "B", text: "A higher peak in morning testosterone from increased adrenal precursor delivery" },
+      { label: "C", text: "A later peak in plasma renin despite unchanged mineralocorticoid treatment" },
+      { label: "D", text: "Lower morning 17-hydroxyprogesterone before the first daytime dose" },
+      { label: "E", text: "No difference in morning adrenal precursors because total daily cortisol exposure is the same" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5845",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "microbiology"],
+    stem: "A woman with chronic kidney disease receives oral vancomycin for Clostridioides difficile colitis. During a severe episode with extensive mucosal ulceration, vancomycin is measurable in blood despite no intravenous treatment. Months later the same oral dose during a mild recurrence produces no measurable serum concentration. Measured renal clearance is similar during both courses. Which explanation best accounts for the difference?",
+    options: [
+      { label: "A", text: "Enhanced filtration of circulating drug during the severe episode" },
+      { label: "B", text: "Greater delivery from the bowel lumen into blood through damaged mucosa" },
+      { label: "C", text: "Increased hepatic conversion of the oral preparation into a systemically available metabolite" },
+      { label: "D", text: "Reduced binding to a bacterial target because toxin production ceased" },
+      { label: "E", text: "Reduced renal clearance confined to the severe episode" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q5846",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "microbiology", "pathology"],
+    stem: "A man with STAT3 hyper-IgE syndrome has had recurrent bacterial pneumonias and a residual pulmonary cavity. Aspergillus is isolated from his sputum. His baseline radiograph is shown. Six months later he has lost weight and his cough has become more persistent. The clinician must determine whether disease is advancing into the tissue around the original cavity. Which follow-up finding would provide the strongest evidence?",
+    options: [
+      { label: "A", text: "A freely mobile rounded opacity within the left upper cavity whose walls and neighboring lung remain unchanged" },
+      { label: "B", text: "A rise in serum Aspergillus IgG without change in either upper lung" },
+      { label: "C", text: "Growth of the same fungal species in two additional sputum samples" },
+      { label: "D", text: "Progressive thickening of a right upper cavity wall with new immediately adjoining cavitation and infiltrate" },
+      { label: "E", text: "Progressive thickening of the left upper cavity wall with new immediately adjoining cavitation and infiltrate" }
+    ],
+    answer: "E",
+    media: { src: "img/q5846-film.jpg", alt: "Frontal chest radiograph. On the viewer's right above the gastric air bubble, a rounded opacity occupies the lower portion of a large lucent space in the upper lung. Air remains above its convex upper margin. No comparable opacity is present on the other side." }
+  },
+  {
+    id: "q5847",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "nutrition", "biochemistry"],
+    stem: "Healthy adults consume a meal of lean protein with very little carbohydrate. Plasma amino acids rise, and both insulin and glucagon increase. Glucose remains near baseline. In a comparison study with matched insulin, amino acid delivery and peripheral glucose use, the glucagon rise is suppressed. What change would require intravenous glucose to keep plasma glucose at its original concentration?",
+    options: [
+      { label: "A", text: "A decrease in glucose released by the liver into the circulation" },
+      { label: "B", text: "A decrease in glucose use by skeletal muscle" },
+      { label: "C", text: "A fall in the renal filtration of glucose at the same plasma concentration" },
+      { label: "D", text: "An increase in glucose released from hepatic glycogen" },
+      { label: "E", text: "An increase in the appearance of glucose absorbed directly from the meal" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q5848",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A hospitalized man has large-bowel dilation without a mechanical transition and passes watery stool even while fasting. Serum potassium falls to 2.7 mEq/L despite replacement. There is no diuretic use. Complete 24-hour collections yield 1.4 L of stool at 120 mEq/L of potassium and 1.2 L of urine at 7 mEq/L of potassium. Stool sodium is 11 mEq/L. Which interpretation best accounts for the deficit?",
+    options: [
+      { label: "A", text: "Increased aldosterone-dependent renal potassium secretion as the principal route" },
+      { label: "B", text: "Intracellular potassium shift during beta-adrenergic stimulation without a net external loss" },
+      { label: "C", text: "Loss of potassium mainly by passive dilution into a large volume of potassium-poor stool" },
+      { label: "D", text: "Ongoing colonic potassium secretion with appropriate renal potassium conservation" },
+      { label: "E", text: "Osmotic water loss from unabsorbed dietary sugar with little electrolyte excretion" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5849",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "microbiology"],
+    stem: "Two cohorts immunized against the same poliovirus serotype have comparable serum neutralizing antibody levels. One received injected inactivated vaccine; the other also received oral vaccine. After intestinal exposure, the oral-vaccine cohort sheds virus in stool for a shorter period. Both cohorts remain protected against paralysis. Which pre-exposure finding best explains the difference in shedding?",
+    options: [
+      { label: "A", text: "Greater activity of circulating complement against unrelated intestinal bacteria" },
+      { label: "B", text: "Higher concentrations of neutralizing poliovirus-specific secretory IgA in intestinal fluid" },
+      { label: "C", text: "Higher serum IgG affinity for a different, non-cross-reacting poliovirus serotype" },
+      { label: "D", text: "Lower activity of neutralizing antibody in intestinal fluid" },
+      { label: "E", text: "Lower neutralizing activity in serum against the study serotype" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q5850",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "pathology", "physiology"],
+    stem: "Two adults have kept pigeons in the same enclosed loft for years. Both have circulating IgG that precipitates proteins from pigeon droppings. The first has no cough, normal pulmonary function and a normal high-resolution chest CT. The second develops cough and dyspnea hours after cleaning the loft. His diffusing capacity falls, and CT shows scattered ground-glass nodules and air trapping. After spending six weeks away, his oxygen saturation during walking improves and his cough diminishes. Symptoms return after he helps clean the loft again. Neither has elevated eosinophils, and repeated respiratory cultures identify no pathogen. Both remain positive for the specific circulating IgG when tested during the time away. Which interpretation best explains why the two antibody results accompany such different pulmonary courses?",
+    options: [
+      { label: "A", text: "Both adults have an IgE-mediated immediate bronchospastic disease because IgG persists after avoidance" },
+      { label: "B", text: "Both adults have ongoing avian infection despite negative cultures because precipitating antibody requires microbial invasion" },
+      { label: "C", text: "Both adults have the same degree of active interstitial injury because their precipitin tests are positive" },
+      { label: "D", text: "Only the first adult has mounted a protective response because the second has lost antibody binding to avian antigen" },
+      { label: "E", text: "The IgG documents sensitization in both; clinical and functional evidence supports active pneumonitis in the second" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q5851",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "nutrition", "pathology"],
+    stem: "A term infant becomes lethargic and has a brief seizure 40 minutes after birth. His glucose and calcium are normal. He has not yet been fed and has received no intravenous fluid. The delivery was preceded by prolonged labor during which his mother drank several liters of water and received a low-sodium dextrose infusion. Near delivery she reported headache and nausea. Her sodium was 138 mEq/L two days before labor. Simultaneous samples at birth show maternal sodium 119 mEq/L and cord sodium 120 mEq/L, with low measured serum osmolality in both. Repeat neonatal sampling confirms the cord result. The infant has lost no appreciable weight, has passed no stool and has normal external genitalia. His potassium and creatinine are appropriate for age. Which process most directly accounts for the timing and paired results?",
+    options: [
+      { label: "A", text: "Congenital adrenal salt wasting causing a postnatal fall in circulating volume" },
+      { label: "B", text: "Dilution of fetal extracellular fluid during maternal hypotonic water loading" },
+      { label: "C", text: "Excess water added during preparation of the first formula feed" },
+      { label: "D", text: "Osmotic displacement of water into plasma by fetal hyperglycemia" },
+      { label: "E", text: "Secretory intestinal sodium loss after delivery" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q5852",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology", "gross-anatomy-embryology"],
+    stem: "A woman with new seizures, abnormal mouth movements and fluctuating behavior has antibody to the GluN1 subunit of the NMDA receptor in cerebrospinal fluid. A 4-cm ovarian mass is removed. Several sections show bland mature tissues, and no immature neuroepithelium or malignant germ cells are found. Separate sections contain epidermis and hair follicles, cartilage, respiratory epithelium and a cluster of mature neurons in glial tissue surrounded by lymphoid aggregates. Which tumor component provides the most direct local source of the antigen recognized in this illness?",
+    options: [
+      { label: "A", text: "Ciliated cells lining respiratory-type spaces" },
+      { label: "B", text: "Keratinizing squamous epithelium surrounding hair follicles" },
+      { label: "C", text: "Mature chondrocytes in islands of hyaline cartilage" },
+      { label: "D", text: "Neurons within the glial tissue adjacent to lymphoid aggregates" },
+      { label: "E", text: "Plasma cells in the lymphoid aggregates" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5853",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A healthy 12-day-old infant has recurrent episodes of rhythmic jerking involving either arm and sometimes both legs. The events are first noticed while he is drowsy after feeding. Glucose, calcium and temperature are normal. His neurologic examination between episodes is normal. One spell continues while a parent lightly holds his forearm. A routine EEG recorded between spells was normal. Which observation during a typical event would most strongly favor benign neonatal sleep myoclonus over an epileptic seizure?",
+    options: [
+      { label: "A", text: "Both arms move at once during several episodes" },
+      { label: "B", text: "Gentle restraint of one forearm fails to stop a prolonged series" },
+      { label: "C", text: "Jerks continue after the infant becomes alert, with a repeatedly evolving electrographic discharge" },
+      { label: "D", text: "The jerks consistently stop when he is awakened, without an ictal EEG change during the movements" },
+      { label: "E", text: "The neurologic examination remains normal an hour after the event" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5854",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "immunology", "histology-cell-biology"],
+    stem: "A patient undergoing revision of a hip replacement has two recesses behind a well-fixed acetabular shell. One recess communicates with the joint through an unused screw hole. The other has an intact seal separating it from the joint cavity. Both lie at similar distances from the bearing surface and are subjected to comparable mechanical loading. CT shows a growing lytic defect around the communicating recess with preservation of the sealed recess. Tissue from the defect contains numerous particle-laden macrophages and osteoclasts at the bone margin. Multiple deep cultures are negative. The bearing surface is the only site at which polyethylene wear is generated. Which process best explains the different tissue responses at these nearby sites?",
+    options: [
+      { label: "A", text: "Delivery of circulating parathyroid hormone preferentially to surfaces open to the joint" },
+      { label: "B", text: "Direct abrasion of the bone in the recess by the articulating femoral head" },
+      { label: "C", text: "Movement of suspended particles in joint fluid into the open recess" },
+      { label: "D", text: "Reduced loading of the communicating recess causing osteocyte-mediated stress shielding" },
+      { label: "E", text: "Systemic sensitization to implant material with equal delivery to both recesses" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5855",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A young adult with exertional chest pressure has a continuous precordial murmur. Echocardiography shows mild right atrial enlargement and no septal defect. The circumflex coronary artery is dilated without obstruction. During catheterization a small balloon briefly occludes an anomalous side branch of this artery while flow to its ordinary myocardial branches is maintained. Before and during occlusion, blood is sampled at several sites. Oxygen saturation in the aorta stays at 98%. The operator wants to identify the first receiving vessel, before its contents mix with general systemic venous return. Open/occluded oxygen saturations (%) are superior vena cava 68/68, inferior vena cava 72/71, coronary sinus 89/38 and right atrium 77/70. Which connection best explains the change in saturations?",
+    stemBlocks: [{"type": "paragraph", "text": "A young adult with exertional chest pressure has a continuous precordial murmur. Echocardiography shows mild right atrial enlargement and no septal defect. The circumflex coronary artery is dilated without obstruction. During catheterization a small balloon briefly occludes an anomalous side branch of this artery while flow to its ordinary myocardial branches is maintained. Before and during occlusion, blood is sampled at several sites. Oxygen saturation in the aorta stays at 98%. The operator wants to identify the first receiving vessel, before its contents mix with general systemic venous return."}, {"type": "table", "caption": "Oxygen saturation (%)", "headers": ["Sampling site", "Branch open", "Branch occluded"], "rows": [["Superior vena cava", "68", "68"], ["Inferior vena cava", "72", "71"], ["Coronary sinus", "89", "38"], ["Right atrium", "77", "70"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which connection best explains the change in saturations?"}],
+    options: [
+      { label: "A", text: "Circumflex artery to coronary sinus" },
+      { label: "B", text: "Circumflex artery to left atrium" },
+      { label: "C", text: "Circumflex artery to pulmonary artery" },
+      { label: "D", text: "Circumflex artery to right atrial free wall" },
+      { label: "E", text: "Circumflex artery to right ventricle" },
+      { label: "F", text: "Circumflex artery to superior vena cava" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q5856",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["behavioral-sciences"],
+    stem: "A laboratory compares its new chemistry method with concentrations independently assigned by a reference laboratory. Three patient-serum pools are measured ten times each on the new analyzer. The measurements are tightly clustered within each pool. The means are shown in the figure. The laboratory proposes averaging 100 readings per pool with the same calibration and stable samples. Which pattern should persist?",
+    options: [
+      { label: "A", text: "A fixed excess of 5 units/L at each concentration" },
+      { label: "B", text: "A progressively lower mean than the reference value at higher concentrations" },
+      { label: "C", text: "An approximately 10% excess in each mean despite narrower random uncertainty" },
+      { label: "D", text: "An equal number of results above and below each reference value as the average becomes more precise" },
+      { label: "E", text: "No difference between the methods after sufficient replicate measurements" }
+    ],
+    answer: "C",
+    media: { src: "img/q5856-assay.svg", alt: "Reference concentrations 50, 100 and 200 units/L have corresponding mean analyzer readings of 55, 110 and 220 units/L. The dashed identity line has slope 1." }
+  },
+  {
+    id: "q5857",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A woman reads “probably benign” in her diagnostic mammography report. The radiologist recommends imaging in six months. She says, “I'm relieved that it's normal. I can skip that appointment, right?” Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“An immediate biopsy is the only way to make a six-month visit unnecessary. We should arrange one before you decide.”" },
+      { label: "B", text: "“I'm glad the report brought some relief. The spot looks unlikely to be cancer. The six-month image checks that it stays stable.”" },
+      { label: "C", text: "“It's a normal result, but our radiology department repeats the imaging whenever a prior study is available.”" },
+      { label: "D", text: "“Six months was selected because the radiologist expects the abnormality to become cancer by then.”" },
+      { label: "E", text: "“Your routine mammograms can take the place of this examination if you keep getting them each year.”" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q5858",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["behavioral-sciences"],
+    stem: "Two equally large districts have identical overall two-dose measles vaccine coverage. Each has ten equally sized schools. In District A coverage is 94% in every school. In District B it is 100% in nine schools and 40% in the tenth. Children mix mainly within their own schools. Vaccine performance and the rate of introductions per pupil are the same. Which feature increases the potential for a larger chain of transmission in District B?",
+    options: [
+      { label: "A", text: "A greater number of susceptible pupils within the district as a whole" },
+      { label: "B", text: "A higher frequency of contacts between susceptible pupils in the same school" },
+      { label: "C", text: "A lower probability of immune protection after two doses" },
+      { label: "D", text: "A lower rate of infectious introductions into highly vaccinated schools" },
+      { label: "E", text: "More schools available to report a case" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q5859",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "physiology", "gross-anatomy-embryology"],
+    stem: "A family is evaluated after a relative is found to carry a rare alteration in the receptor shared by LH and hCG. Cells bearing the altered receptor express the same amount of surface protein as control cells. In controls, both hormones strongly increase cyclic AMP. In cells with the altered receptor, the response to standard hCG is nearly preserved, while the response to a saturating concentration of standard LH is markedly diminished. The steroidogenic enzymes downstream of cyclic AMP and the androgen receptor function normally. An affected 46,XY relative has normal testis determination and placental hormone production. Without treatment, which combination of external genital appearance at birth and pubertal hormone concentrations is most consistent with the experiment?",
+    optionHeaders: ["External genitalia at birth", "Pubertal LH", "Pubertal testosterone"],
+    options: [
+      { label: "A", text: "Typical male, High, High", cells: ["Typical male", "High", "High"] },
+      { label: "B", text: "Typical male, High, Low", cells: ["Typical male", "High", "Low"] },
+      { label: "C", text: "Typical male, Low, Low", cells: ["Typical male", "Low", "Low"] },
+      { label: "D", text: "Undervirilized, High, High", cells: ["Undervirilized", "High", "High"] },
+      { label: "E", text: "Undervirilized, High, Low", cells: ["Undervirilized", "High", "Low"] },
+      { label: "F", text: "Undervirilized, Low, Low", cells: ["Undervirilized", "Low", "Low"] }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q5860",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "physiology", "biochemistry"],
+    stem: "Two brothers have had oily stools since childhood that become more noticeable with fat-rich meals. They have preserved growth in height and no recurrent lung infections. Both have normal sweat chloride, normal fecal elastase and normal concentrations of fat-soluble vitamins while receiving supplements. In the older brother, a duodenal biopsy shows normal villous architecture. He absorbs an oral mixture of free long-chain fatty acids and monoglycerides much better than an equal amount of fat supplied as intact triglyceride. Bile enters the duodenum normally. Stimulated pancreatic samples from both brothers contain adequate bicarbonate, amylase, protease precursors and colipase. Assays of their duodenal fluid, including one performed without bile salts under conditions in which colipase is unnecessary, show little triglyceride hydrolysis. Which diagnosis best explains the familial disorder?",
+    options: [
+      { label: "A", text: "Congenital deficiency of pancreatic colipase" },
+      { label: "B", text: "Defective assembly of intestinal chylomicrons" },
+      { label: "C", text: "Generalized pancreatic exocrine insufficiency" },
+      { label: "D", text: "Inadequate delivery of bile salts to the intestine" },
+      { label: "E", text: "Isolated pancreatic triglyceride lipase deficiency" },
+      { label: "F", text: "Loss of small-intestinal villous absorptive surface" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q5861",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology", "gross-anatomy-embryology"],
+    stem: "An 11-year-old boy undergoes appendectomy for right lower quadrant pain. A micrograph of structures within a worm from the appendiceal lumen is shown. Sections throughout the appendix show preserved mucosa and no neutrophils in the muscularis propria. Which interpretation best integrates these findings?",
+    options: [
+      { label: "A", text: "Acute appendicitis with a coexisting pinworm infestation" },
+      { label: "B", text: "Acute appendicitis with secondary eosinophilic response to hookworm" },
+      { label: "C", text: "Luminal pinworm infestation without histologic acute suppurative appendicitis" },
+      { label: "D", text: "Luminal tapeworm infection without histologic acute suppurative appendicitis" },
+      { label: "E", text: "Schistosomal granulomatous appendicitis" }
+    ],
+    answer: "C",
+    media: { src: "img/q5861-appendix.jpg", alt: "Pink-purple microscopic field containing numerous elongated oval bodies with a defined shell, one side flatter than the other, and internal granular material." }
+  },
+  {
+    id: "q5862",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "In a metabolic unit a volunteer receives two isocaloric diets with different carbohydrate fractions. Measurements on each diet are obtained after a stable respiratory exchange ratio has been maintained. Body position, barometric pressure and inspired oxygen fraction are the same. The investigator notices a higher arterial oxygen tension on the carbohydrate-rich regimen and asks whether oxygen transfer from the alveoli to arterial blood has improved. Use the simplified room-air alveolar gas equation, a humidified inspired oxygen tension of 150 mm Hg, and the measured respiratory exchange ratio as the respiratory quotient. Assume that alveolar carbon dioxide tension equals arterial carbon dioxide tension. The gas measurements are listed below. Mixed/carbohydrate-rich results: oxygen consumption 250/250 mL/min, CO₂ production 200/250 mL/min, arterial PCO₂ 40/40 mm Hg and arterial PO₂ 90/100 mm Hg. Which comparison of the calculated alveolar–arterial oxygen differences is correct?",
+    stemBlocks: [{"type": "paragraph", "text": "In a metabolic unit a volunteer receives two isocaloric diets with different carbohydrate fractions. Measurements on each diet are obtained after a stable respiratory exchange ratio has been maintained. Body position, barometric pressure and inspired oxygen fraction are the same. The investigator notices a higher arterial oxygen tension on the carbohydrate-rich regimen and asks whether oxygen transfer from the alveoli to arterial blood has improved. Use the simplified room-air alveolar gas equation, a humidified inspired oxygen tension of 150 mm Hg, and the measured respiratory exchange ratio as the respiratory quotient. Assume that alveolar carbon dioxide tension equals arterial carbon dioxide tension. The gas measurements are listed below."}, {"type": "table", "caption": "Steady-state gas measurements", "headers": ["Measurement", "Mixed diet", "Carbohydrate-rich diet"], "rows": [["O₂ consumption (mL/min)", "250", "250"], ["CO₂ production (mL/min)", "200", "250"], ["Arterial PCO₂ (mm Hg)", "40", "40"], ["Arterial PO₂ (mm Hg)", "90", "100"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which comparison of the calculated alveolar–arterial oxygen differences is correct?"}],
+    options: [
+      { label: "A", text: "The difference decreased from 10 to 0 mm Hg" },
+      { label: "B", text: "The difference decreased from 20 to 10 mm Hg" },
+      { label: "C", text: "The difference increased from 0 to 10 mm Hg" },
+      { label: "D", text: "The difference increased from 10 to 20 mm Hg" },
+      { label: "E", text: "The difference remained 10 mm Hg on both diets" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q5863",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pharmacology", "microbiology", "behavioral-sciences"],
+    stem: "A 38-year-old man with drug-resistant tuberculosis has improving respiratory symptoms on a multidrug regimen that includes cycloserine. After a dehydrating illness his kidney function deteriorates. His usual doses are continued. A week later he develops irritability, insomnia and persecutory beliefs. He remains oriented with sustained attention. He has no headache, fever, neck stiffness or focal deficit. MRI and cerebrospinal fluid examination are unrevealing. He has no previous psychiatric episodes or substance use. Which explanation is most likely?",
+    options: [
+      { label: "A", text: "Accumulation of cycloserine during renal impairment" },
+      { label: "B", text: "Bipolar I disorder with a manic episode" },
+      { label: "C", text: "Delirium due to severe systemic tuberculosis" },
+      { label: "D", text: "Primary schizophrenia-spectrum illness" },
+      { label: "E", text: "Tuberculous meningoencephalitis" }
+    ],
+    answer: "A"
   }
 ];
