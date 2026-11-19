@@ -45758,5 +45758,325 @@
   "diagnosis": "Normal lumbar opening pressure in a patient with imaging evidence of spinal CSF loss",
   "concept": "Distinguish one recumbent pressure measurement from a persistent deficit in CSF volume producing postural neurologic symptoms.",
   "asks": "explain why the recorded pressure does not settle the diagnosis"
+ },
+ {
+  "id": "q5744",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partitioning a rise in fecal energy during pancreatic lipase inhibition",
+  "concept": "Compare the additional energy attributed to undigested fat with the independently measured change in total fecal energy.",
+  "asks": "quantify the fraction of an additional fecal energy loss accounted for by fat"
+ },
+ {
+  "id": "q5745",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing energy delivered by two stimulation pulses that both capture the myocardium",
+  "concept": "Distinguish the energy and charge of effective pacing pulses when voltage and duration change in opposite directions.",
+  "asks": "compare the energy delivered by effective pacing stimuli"
+ },
+ {
+  "id": "q5746",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prevertebral crystal inflammation mimicking a retropharyngeal infection",
+  "concept": "Localize a sterile inflammatory effusion using upper cervical tendon calcification and the distribution of prevertebral fluid.",
+  "asks": "identify the origin of acute neck stiffness and painful swallowing"
+ },
+ {
+  "id": "q5747",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Simultaneous maternal and fetal output distinguishes placental lactate production from transfer",
+  "concept": "Apply a two-circuit mass balance to distinguish lactate made by placental tissue from lactate simply redistributed from one side to the other.",
+  "asks": "calculate the net placental lactate production rate"
+ },
+ {
+  "id": "q5748",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Left-hand agraphia from disconnection of dominant-hemisphere language output",
+  "concept": "Use writing with each hand and preserved nonlinguistic hand control to distinguish loss of language representations from failure to transfer them between hemispheres.",
+  "asks": "localize a selective inability to write with one hand"
+ },
+ {
+  "id": "q5749",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A mobile fenestrated remnant at the caval entrance to the right atrium",
+  "concept": "Distinguish a persistent right atrial embryonic network from thrombus or a valve-associated vegetation using its attachments, structure and time course.",
+  "asks": "identify an incidental right atrial structure on echocardiography"
+ },
+ {
+  "id": "q5750",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mobile spleen and venous congestion after rotation on an elongated pedicle",
+  "concept": "Identify the supporting structures whose laxity permits splenic displacement and hilar vascular torsion.",
+  "asks": "identify the anatomic abnormality permitting a mobile abdominal mass to twist"
+ },
+ {
+  "id": "q5751",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dating the emergence and duration of a transverse interruption in nail plate formation",
+  "concept": "Distinguish a moving structural mark in the nail plate from a nail-bed change, then use its distal position and width to reconstruct its timeline.",
+  "asks": "estimate when an abnormal segment began to emerge and how long it took to pass the proximal nail fold"
+ },
+ {
+  "id": "q5752",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced gas-exchange area when alveolar subdivision is impaired",
+  "concept": "Relate alveolar number and individual radius to total surface at matched air volume in a model of arrested septation.",
+  "asks": "compare exchange surface in normally subdivided and simplified airspaces"
+ },
+ {
+  "id": "q5753",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure to cleave surface-bound factor B in alternative complement activation",
+  "concept": "Localize deficient protease activity during construction of the alternative-pathway C3 convertase, distinguishing initial assembly from later stabilization.",
+  "asks": "identify the missing catalytic activity in an alternative-pathway defect"
+ },
+ {
+  "id": "q5754",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cholinergic urticaria with generalized warming",
+  "concept": "Use lesion morphology and responses to exertion, passive warming and cool water to distinguish inducible urticarias.",
+  "asks": "identify the cause of the eruption"
+ },
+ {
+  "id": "q5755",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Precursor replacement in an inherited molybdenum cofactor synthesis defect",
+  "concept": "Determine which block in a multistep cofactor synthesis pathway can be bypassed by giving a usable intermediate.",
+  "asks": "localize the defect responsive to precursor replacement"
+ },
+ {
+  "id": "q5756",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Painful instability of the extensor carpi ulnaris tendon during forearm rotation",
+  "concept": "Localize a dynamic ulnar-sided wrist injury by distinguishing a displaced tendon from motion of the distal radioulnar joint.",
+  "asks": "identify the injured structure"
+ },
+ {
+  "id": "q5757",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endogenous insulin rebound after removal of a catecholamine-secreting tumor",
+  "concept": "Use C-peptide during postoperative hypoglycemia to distinguish release of beta-cell inhibition from loss of cortisol or administration of insulin.",
+  "asks": "explain the postoperative glucose change"
+ },
+ {
+  "id": "q5758",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cyclic variation in lamotrigine exposure during combined oral contraception",
+  "concept": "Use drug and conjugated metabolite trends over active and hormone-free intervals to identify a reversible interaction affecting maintenance treatment.",
+  "asks": "explain variation in lamotrigine concentration"
+ },
+ {
+  "id": "q5759",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transcript-specific molecular surveillance in a leukemia with an atypical fusion junction",
+  "concept": "Distinguish successful amplification of a control transcript from validation that the leukemia-specific target is detectable in that patient.",
+  "asks": "interpret an undetectable fusion transcript after treatment"
+ },
+ {
+  "id": "q5760",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mitochondrial protein synthesis during prolonged linezolid exposure",
+  "concept": "Distinguish impaired cellular oxygen utilization from reduced oxygen delivery during antimicrobial therapy.",
+  "asks": "identify the host effect causing lactate accumulation"
+ },
+ {
+  "id": "q5761",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Persistent clinician learning in a cluster crossover trial",
+  "concept": "Distinguish carryover at the level receiving the intervention from repeated participation by individual patients.",
+  "asks": "choose a design that preserves an untrained contemporaneous comparison"
+ },
+ {
+  "id": "q5762",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Melanosis coli from accumulation of pigment in lamina propria macrophages",
+  "concept": "Identify an acquired benign colonic pigmentation from its distribution, cell compartment and association with epithelial turnover.",
+  "asks": "identify the mucosal disorder"
+ },
+ {
+  "id": "q5763",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meal-dependent skeletal muscle uptake of a glucose tracer in cancer imaging",
+  "concept": "Differentiate changes in tracer distribution due to nutritional preparation from an apparent change in tumor metabolism.",
+  "asks": "identify the mechanism of increased skeletal muscle tracer uptake"
+ },
+ {
+  "id": "q5764",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Intra-abdominal fetal umbilical vein varix",
+  "concept": "Distinguish an enlarged fetal venous channel from a urachal, biliary or arterial structure using flow direction and continuity.",
+  "asks": "identify the fetal structure containing the focal enlargement"
+ },
+ {
+  "id": "q5765",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Granulomatous lymphocytic interstitial lung disease complicating common variable immunodeficiency",
+  "concept": "Distinguish a noninfectious lymphoid and granulomatous lung complication from continued bacterial infection after effective immunoglobulin replacement.",
+  "asks": "explain persistent lung disease despite a successful reduction in infections"
+ },
+ {
+  "id": "q5766",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressor effect of norepinephrine transporter blockade depends on residual sympathetic transmitter release",
+  "concept": "Distinguish impaired central autonomic drive with surviving postganglionic terminals from loss of the terminals using contrasting responses to a direct agonist and a reuptake blocker.",
+  "asks": "predict the differential pressor effect of transporter blockade"
+ },
+ {
+  "id": "q5767",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing a genetic finding reclassified as benign after years of follow-up",
+  "concept": "Acknowledge the effect of an amended result, distinguish a changed interpretation from a changed genome, and revisit which ongoing care is justified by family history.",
+  "asks": "respond to a patient distressed by a newly amended report"
+ },
+ {
+  "id": "q5768",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intraluminal growth of a nephroblastoma toward the renal drainage system",
+  "concept": "Use the relationship of a marked tumor lobule to the hilar collecting structures on an actual specimen to predict the direction and compartment of obstruction.",
+  "asks": "identify the earliest consequence of growth at the marked site"
+ },
+ {
+  "id": "q5769",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localization of focal central visual distortion on the posterior pole",
+  "concept": "Map a small central distortion with preserved surrounding vision to the corresponding region of a genuine fundus photograph.",
+  "asks": "identify the retinal location of the focal visual disturbance"
+ },
+ {
+  "id": "q5770",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Entry of hepatic gluconeogenic precursors at different points after glycogen depletion",
+  "concept": "Use selective failure of the oxaloacetate-to-phosphoenolpyruvate step to predict which fasting carbon source can still supply newly made glucose.",
+  "asks": "identify the precursor that can bypass the impaired step"
+ },
+ {
+  "id": "q5771",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Maintaining insulin access when a patient must leave without refrigeration",
+  "concept": "Elicit the product and storage conditions, verify the labeled interval and arrange continued safe access with the patient and pharmacy.",
+  "asks": "respond to the barrier to maintaining the patient's medication supply"
+ },
+ {
+  "id": "q5772",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Axial sleep-onset myoclonus with sequential spread along the trunk",
+  "concept": "Use the order and site of muscle recruitment on polysomnography to distinguish an axial sleep-onset movement pattern from periodic leg movements or a generalized jerk.",
+  "asks": "identify the motor pattern underlying prolonged difficulty initiating sleep"
+ },
+ {
+  "id": "q5773",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different onset of factor XI inhibition after suppressing synthesis versus neutralizing circulating protein",
+  "concept": "Compare the early change in factor XI antigen and activity after agents acting in different compartments.",
+  "asks": "predict the early laboratory effect of blocking the existing factor"
+ },
+ {
+  "id": "q5774",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing a beverage-associated change in sodium handling using a filtered marker",
+  "concept": "Use marker clearance together with unchanged GFR to distinguish delivery out of the proximal nephron from final sodium excretion.",
+  "asks": "identify the transport change supported by the clearance measurements"
+ },
+ {
+  "id": "q5775",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pulmonary arterial embolization by daughter cysts from a hepatic venous communication",
+  "concept": "Link gross cyst morphology and the distribution of cystic intravascular filling defects to a source in the systemic venous circulation.",
+  "asks": "identify the cause of the pulmonary vascular obstruction"
+ },
+ {
+  "id": "q5776",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing the cation load from the accompanying anion in diet-associated calciuria",
+  "concept": "Interpret controlled salt substitutions to determine which comparison argues against sodium intake alone accounting for urinary calcium.",
+  "asks": "interpret the contribution of the salt formulation to calcium excretion"
+ },
+ {
+  "id": "q5777",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Superficial dorsal penile vein thrombosis presenting as a painful linear cord",
+  "concept": "Distinguish superficial venous occlusion from a thickened lymphatic vessel or a plaque of the tunica albuginea.",
+  "asks": "identify the cause of the dorsal cord"
+ },
+ {
+  "id": "q5778",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "The origin of a Y-chromosome signal on prenatal plasma screening after a marrow transplant",
+  "concept": "Distinguish Y-containing circulating maternal DNA of donor origin from the fetal and placental contributions to a prenatal screen.",
+  "asks": "identify the source of the discordant plasma finding"
+ },
+ {
+  "id": "q5779",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Consent to blinded placebo periods in an individual therapeutic trial",
+  "concept": "Explain the information an adult must receive before agreeing to a clinical comparison in which the timing of a placebo is concealed.",
+  "asks": "select the most appropriate response"
+ },
+ {
+  "id": "q5780",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endothelial dysfunction in an angiographically regressed coronary aneurysm",
+  "concept": "Differentiate loss of endothelial vasodilator signaling from loss of smooth-muscle responsiveness after childhood coronary arteritis.",
+  "asks": "identify the mechanism accounting for the response to acetylcholine"
+ },
+ {
+  "id": "q5781",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tendon force on the displaced shaft in an intra-articular thumb-base fracture",
+  "concept": "Distinguish extrinsic thumb muscles by their distal attachment when a small articular fragment remains seated at the trapezium.",
+  "asks": "identify the tendon pulling directly on the displaced metacarpal"
+ },
+ {
+  "id": "q5782",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mandibular growth, tongue position and development of the secondary palate",
+  "concept": "Connect a neonatal retrolingual airway obstruction with the developmental cause of an associated U-shaped cleft.",
+  "asks": "identify the embryonic event that produced the palatal defect"
+ },
+ {
+  "id": "q5783",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Short-term displacement of mortality following extreme heat",
+  "concept": "Interpret an excess of deaths followed by a deficit against the same counterfactual and distinguish a net population count from individual event attribution.",
+  "asks": "interpret the number and timing of excess deaths"
  }
 ]
