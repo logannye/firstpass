@@ -1,7 +1,7 @@
 {
-  "total": 269,
+  "total": 273,
   "cdc": {
-    "count": 85,
+    "count": 86,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -49,11 +49,12 @@
     ]
   },
   "usGovernment": {
-    "count": 16,
+    "count": 17,
     "agencies": [
       "Armed Forces Institute of Pathology",
       "CDC/Nutrition Program",
       "Isaac Brownell",
+      "Louis M. Staudt",
       "National Cancer Institute",
       "National Cancer Institute, NIH",
       "National Eye Institute",
@@ -64,7 +65,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 24,
+    "count": 26,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -84,6 +85,7 @@
       "Mynameisderek",
       "Papa1234",
       "Patho",
+      "Sapp",
       "Schokohäubchen",
       "Skleeba",
       "Themeparkphoto",
