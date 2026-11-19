@@ -11501,6 +11501,17 @@ function build5329() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 445 245"><rect width="445" height="245" fill="white"/><g fill="#222" font-family="Arial,sans-serif" font-size="13"><text x="222" y="17" text-anchor="middle">Replicate performance of a clinical assay</text><path d="M67 32v154h331" fill="none" stroke="#222"/>' + [0, 20, 40, 60, 80, 100].map(v => '<path d="M67 ' + y(v) + 'h-4" stroke="#222"/><text x="57" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('') + xs.map((x, i) => '<path d="M' + x + ' 186v4" stroke="#222"/><text x="' + x + '" y="205" text-anchor="middle">' + [0.5, 1, 2, 4][i] + '</text>').join('') + '<text x="235" y="234" text-anchor="middle">Known concentration (units/mL, logarithmic scale)</text><text transform="translate(17 111) rotate(-90)" text-anchor="middle">Percent</text>' + line(det, false) + line(cv, true) + '<text x="226" y="37">Replicates detected</text><text x="211" y="128">Coefficient of variation</text></g></svg>';
 }
 
+function build5372() {
+  const patients = Array.from({
+    length: 12
+  }, (_, i) => i + 1);
+  const sections = [['A', 1], ['B', 2]];
+  const x = i => 88 + (i - 1) * 31;
+  const fill = (method, i, side) => method === 'A' ? i <= 3 : i <= 6 && side === i % 2;
+  const marks = sections.map(([m, j]) => '<text x="22" y="' + (j * 48 + 17) + '">Test ' + m + '</text>' + patients.map(i => [0, 1].map(side => '<circle cx="' + (x(i) + (side ? 5 : -5)) + '" cy="' + (j * 48 + 12) + '" r="4.4" stroke="#222" stroke-width="1.2" fill="' + (fill(m, i, side) ? '#222' : 'white') + '"/>').join('')).join('')).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 171"><rect width="464" height="171" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#222"><text x="232" y="18" text-anchor="middle">Paired eye results in disease-free participants</text>' + patients.map(i => '<text x="' + x(i) + '" y="39" text-anchor="middle">' + i + '</text>').join('') + marks + '<circle cx="129" cy="147" r="4.4" fill="#222"/><text x="139" y="152">Positive eye</text><circle cx="255" cy="147" r="4.4" stroke="#222" fill="white"/><text x="265" y="152">Negative eye</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11961,6 +11972,7 @@ export const FIGURES = {
   'q5293-pressure.svg': build5293,
   'q5323-balance.svg': calciumBalance5323,
   'q5329-rate.svg': build5329,
+  'q5372-paired.svg': build5372,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

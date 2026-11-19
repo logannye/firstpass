@@ -42558,5 +42558,325 @@
   "diagnosis": "Sodium supplied by effervescent medication during dietary sodium restriction",
   "concept": "Reconcile a stable meal plan with new sodium excretion and blood pressure during a switch between equivalent active-drug formulations.",
   "asks": "estimate sodium exposure attributable to a formulation"
+ },
+ {
+  "id": "q5344",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nutrient-responsive insulin release after closure of mutant beta-cell potassium channels",
+  "concept": "Use matched oral and intravenous glycemia to separate restoration of a permissive membrane signal from additional meal-dependent amplification.",
+  "asks": "interpret an insulin response to food during targeted diabetes therapy"
+ },
+ {
+  "id": "q5345",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional pulmonary edema caused by an eccentric mitral regurgitant jet",
+  "concept": "Use pulmonary vein location and regional filling pressure to explain asymmetric alveolar flooding.",
+  "asks": "explain a localized lung opacity in acute valve disease"
+ },
+ {
+  "id": "q5346",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Treatment-emergent central apnea during relief of upper airway obstruction",
+  "concept": "Use respiratory effort and the relation of carbon dioxide to the sleeping apnea threshold to explain new pauses during positive airway pressure.",
+  "asks": "interpret sleep-study changes after an intervention"
+ },
+ {
+  "id": "q5347",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identification of the prostatic reservoir in recurrent lower urinary infection",
+  "concept": "Use sample timing, organism identity and the change in bacterial count to localize recurrent infection.",
+  "asks": "identify a source of intermittent bacterial shedding"
+ },
+ {
+  "id": "q5348",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "An occult immune enteropathy alters an established thyroid replacement dose",
+  "concept": "Predict the consequence of recovery of intestinal absorption while a previously escalated replacement dose is continued.",
+  "asks": "predict a change in thyroid feedback after a second autoimmune disorder improves"
+ },
+ {
+  "id": "q5349",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "ACE-independent conversion of angiotensin I within human arterial tissue",
+  "concept": "Distinguish a second route of local hormone formation from direct activation of the smooth muscle receptor.",
+  "asks": "identify where a protease acts in a vascular response"
+ },
+ {
+  "id": "q5350",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Feedback suppression of abnormal sterol production by chenodeoxycholic acid",
+  "concept": "Distinguish a reduction in upstream synthesis from correction of an inherited enzyme defect during bile acid replacement.",
+  "asks": "explain the metabolic response to a supplemental bile acid"
+ },
+ {
+  "id": "q5351",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "SRY-positive 46,XX testicular development without Yq spermatogenesis regions",
+  "concept": "Use chromosome-specific findings to explain male sexual differentiation and absent sperm production in the same person.",
+  "asks": "diagnose a chromosomal cause of testicular development and infertility"
+ },
+ {
+  "id": "q5352",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cross-reactivity of an Aspergillus galactomannan assay in talaromycosis",
+  "concept": "Reconcile tissue morphology with a positive antigen test that recognizes shared fungal material.",
+  "asks": "interpret discordant fungal morphology and antigen testing"
+ },
+ {
+  "id": "q5353",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing evidence of current urinary schistosome infection from persisting tissue injury",
+  "concept": "Interpret antigen production and viability alongside calcified eggs and residual urinary tract fibrosis following treatment.",
+  "asks": "identify evidence for viable adult worms"
+ },
+ {
+  "id": "q5354",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vascular granulation tissue lining a localized subacute osteomyelitis cavity",
+  "concept": "Use contrasting tissue signals and a localized culture-positive bone cavity to distinguish the enhancing host response from pus, sequestrum and surrounding sclerosis.",
+  "asks": "identify the tissue compartment of an osteomyelitic lesion"
+ },
+ {
+  "id": "q5355",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Iron deficiency despite a serum iron sample obtained soon after supplementation",
+  "concept": "Separate recent absorption of a dose from replenishment of stores in a patient with chronic blood loss and a misleading transferrin saturation.",
+  "asks": "diagnose the cause of discordant iron studies"
+ },
+ {
+  "id": "q5356",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distal progression of a clear proximal plate after treatment of nail infection",
+  "concept": "Interpret the movement of a boundary on a previously infected nail in light of its site and direction of growth.",
+  "asks": "interpret an anatomic sign of response to antifungal treatment"
+ },
+ {
+  "id": "q5357",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Abnormal crossing of cerebellar output pathways in Joubert syndrome",
+  "concept": "Use a congenital hindbrain pattern and tractography to distinguish abnormal cerebellar efferent routing from demyelination or loss of a sensory input.",
+  "asks": "localize a developmental cerebellar tract defect"
+ },
+ {
+  "id": "q5358",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postpneumonectomy syndrome from extrinsic compression of the remaining main bronchus",
+  "concept": "Integrate the position and motion of the mediastinum with a newly focal airway narrowing long after removal of a lung.",
+  "asks": "diagnose late unilateral central airway obstruction"
+ },
+ {
+  "id": "q5359",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Sleep-onset association difficulty in a healthy toddler",
+  "concept": "Distinguish prolonged caregiver-dependent settling after brief arousals from a primary disorder that causes abnormally frequent physiologic arousals.",
+  "asks": "diagnose a childhood sleep problem"
+ },
+ {
+  "id": "q5360",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cerebral venous thrombosis during asparaginase treatment despite a low fibrinogen concentration",
+  "concept": "Explain why a treatment that lowers hepatic production of coagulation proteins can produce thrombosis even while fibrinogen falls.",
+  "asks": "interpret simultaneous loss of procoagulant and anticoagulant activity"
+ },
+ {
+  "id": "q5361",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Aripiprazole-associated compulsive gambling without a manic episode",
+  "concept": "Use a new selective reward-seeking behavior, preserved mood and sleep, and a reversible exposure relationship to distinguish an adverse effect from hypomania or a primary gambling disorder.",
+  "asks": "diagnose a new behavioral change during treatment"
+ },
+ {
+  "id": "q5362",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Periarticular predominance of ankle inflammation in acute sarcoidosis",
+  "concept": "Use ultrasound distribution to explain striking bilateral ankle swelling despite a relatively unrevealing synovial aspiration.",
+  "asks": "predict pain with loading of the involved structure"
+ },
+ {
+  "id": "q5363",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing lower urinary cystine excretion from dilution during a change in dietary sodium",
+  "concept": "Compare cystine clearance under two controlled diets to determine whether a measured change reflects net renal handling or a simple change in urine volume.",
+  "asks": "interpret a change in cystine handling"
+ },
+ {
+  "id": "q5364",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acarbose reduces postprandial blood pressure loss by altering the intestinal response to carbohydrate",
+  "concept": "Predict the early mesenteric blood flow and plasma glucose responses when an alpha-glucosidase inhibitor blunts hypotension after intraduodenal sucrose.",
+  "asks": "connect a digestive drug to postprandial perfusion"
+ },
+ {
+  "id": "q5365",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cytokine release syndrome at initiation of a bispecific T-cell engager",
+  "concept": "Distinguish inflammatory activation after immune-cell engagement from immediate allergy, tumor lysis or isolated neurologic toxicity.",
+  "asks": "diagnose an acute systemic treatment complication"
+ },
+ {
+  "id": "q5366",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Independence from bacterial antigen in a fusion-positive gastric MALT lymphoma",
+  "concept": "Compare antigen removal and clonal persistence with a constitutive B-cell survival signal to explain different responses of two gastric lymphomas.",
+  "asks": "interpret a persistent clonal gastric lymphoid lesion"
+ },
+ {
+  "id": "q5367",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Respecting a dying patient's preference about recorded messages for family",
+  "concept": "Explore whether a proposed legacy activity matches the patient's own wishes while acknowledging a family member's hopes.",
+  "asks": "respond to a request for a recorded family message"
+ },
+ {
+  "id": "q5368",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pregnancy- and lactation-associated osteoporosis presenting with vertebral compression fractures",
+  "concept": "Combine the bony pattern on a reference radiograph with timing, low bone mass and a normal mineralization workup to distinguish postpartum skeletal fragility from axial soft-tissue pain.",
+  "asks": "diagnose a postpartum cause of back pain"
+ },
+ {
+  "id": "q5369",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Congenital cone dysfunction with preserved rod-mediated vision",
+  "concept": "Interpret paired light- and dark-adapted electroretinographic responses to localize congenital loss of color discrimination despite a nearly normal-appearing fundus.",
+  "asks": "localize an inherited visual defect"
+ },
+ {
+  "id": "q5370",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Inverted Meckel diverticulum forming an ileal intussusception lead point",
+  "concept": "Use the configuration of mucosa, smooth muscle, serosa and dragged-in fat to distinguish an inverted true diverticulum from an ordinary submucosal polyp.",
+  "asks": "diagnose an intraluminal ileal lead point"
+ },
+ {
+  "id": "q5371",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pulmonary echinococcal cyst rupturing into a bronchus",
+  "concept": "Connect a microscopic structure from expectorated cyst contents to a changing intrapulmonary cavity and its route of decompression.",
+  "asks": "diagnose a changing pulmonary cyst"
+ },
+ {
+  "id": "q5372",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Different patient-level specificities despite equal eye-level false-positive rates",
+  "concept": "Calculate the number of unnecessary referrals from the clustering of false-positive eye readings within disease-free individuals.",
+  "asks": "interpret a bilateral screening study"
+ },
+ {
+  "id": "q5373",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redistribution of colonic nitrogen between fecal bacteria and urinary excretion during carbohydrate fermentation",
+  "concept": "Distinguish a change in the recovery of colon-delivered nitrogen from altered glomerular handling of circulating urea.",
+  "asks": "interpret a crossover study of colonic nitrogen"
+ },
+ {
+  "id": "q5374",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed serologic alloimmunization without clinical hemolysis",
+  "concept": "Distinguish newly detectable red-cell alloantibody binding after transfusion from demonstrated destruction of the transfused cells.",
+  "asks": "interpret a new positive antiglobulin test"
+ },
+ {
+  "id": "q5375",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Adapting a diagnostic discussion to a patient's own written notes",
+  "concept": "Agree on a pace that lets the patient produce a usable account and verify it without taking over the conversation.",
+  "asks": "respond to a request about how information is discussed"
+ },
+ {
+  "id": "q5376",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Predominant atrial shunting in a partial atrioventricular septal defect",
+  "concept": "Combine an oxygen saturation step-up with atrioventricular valve geometry to distinguish the major communication from an isolated mitral cleft or an inlet ventricular defect.",
+  "asks": "localize the principal intracardiac shunt"
+ },
+ {
+  "id": "q5377",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of splenic clearance during intraerythrocytic parasitemia",
+  "concept": "Use the morphology of the host cell containing an organism to distinguish failed clearance of infected red cells from other immune deficits.",
+  "asks": "identify which missing host function most directly increases risk"
+ },
+ {
+  "id": "q5378",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Availability of predictor information at a clinical decision time",
+  "concept": "Distinguish a specimen drawn before the prediction time from a result unavailable until after it when estimating real-time performance.",
+  "asks": "choose a valid retrospective assessment of a triage rule"
+ },
+ {
+  "id": "q5379",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fetal allocation of iron to erythropoiesis during maternal diabetes",
+  "concept": "Explain how a neonate can have increased red-cell mass and depleted storage iron at the same time.",
+  "asks": "interpret discordant neonatal iron and hematocrit findings"
+ },
+ {
+  "id": "q5380",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Leydig cell hypoplasia from loss of LH receptor signaling",
+  "concept": "Distinguish LH/hCG receptor resistance from later steroidogenic defects using paired responses of testosterone and androstenedione in a 46,XY patient.",
+  "asks": "identify the defect in gonadal hormone responsiveness"
+ },
+ {
+  "id": "q5381",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible hypogonadotropic hypogonadism in a male endurance athlete with an energy deficit",
+  "concept": "Use serial gonadotropin and testosterone findings around nutritional intervention to locate a reversible reproductive suppression.",
+  "asks": "identify the change most likely to accompany restoration of energy availability"
+ },
+ {
+  "id": "q5382",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reconciling a patient-administered pump bolus with inpatient insulin orders",
+  "concept": "Elicit the insulin already delivered by the patient, reconcile overlapping orders and agree how patient and nurse will communicate subsequent doses.",
+  "asks": "respond to a possible duplicate mealtime insulin dose"
+ },
+ {
+  "id": "q5383",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting the cellular context of organisms in an expectorated respiratory specimen",
+  "concept": "Use the inflammatory and epithelial cells accompanying bacteria to distinguish evidence for a lower-respiratory source from oral contamination.",
+  "asks": "select the specimen that more directly supports bacterial pneumonia"
  }
 ]
