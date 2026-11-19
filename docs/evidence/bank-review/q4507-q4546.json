@@ -1,0 +1,258 @@
+{
+  "range": [
+    4507,
+    4546
+  ],
+  "reviewedRevision": "44ba709329280ec88be19973b4c28ec81d6dfaea",
+  "reviewedAt": "2026-11-19T08:50:04Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "63cf917fa5f9493c89f528848e58fc9a1259b18518225fa24f95ad491c77c2fa",
+  "sourceChecks": {
+    "total": 236,
+    "printedFirstAidPage": 77,
+    "caseOrSupplementalSource": 159
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 45,
+    "quartiles": [
+      66,
+      75,
+      94
+    ],
+    "maximum": 138,
+    "optionMedian": 9.0,
+    "choices": {
+      "4": 4,
+      "5": 36
+    },
+    "figures": 2,
+    "tables": 5,
+    "labs": 0,
+    "competencies": {
+      "patient-care-diagnosis": 8,
+      "medical-knowledge": 27,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "blood-immune": 4,
+      "multisystem": 4,
+      "reproductive-endocrine": 5,
+      "respiratory-renal": 5,
+      "biostat-epi": 2,
+      "gastrointestinal": 4,
+      "behavioral-nervous": 4,
+      "cardiovascular": 4,
+      "msk-skin": 3,
+      "human-development": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q4507",
+      "selected": "B",
+      "reason": "The mu-heavy-chain reagent measures IgM. X has repeated selective reduction with preserved quantitative IgG/IgA and a strong polysaccharide-specific IgG response. Y has preserved quantitative immunoglobulins and protein-antigen response but fails the polysaccharide challenge, indicating specific antibody deficiency."
+    },
+    {
+      "id": "q4508",
+      "selected": "D",
+      "reason": "A duplicated ring segment in a dicentric chromosome and descendants with no ring require mitotic sister exchange and abnormal ring segregation, with the normal homolog intact."
+    },
+    {
+      "id": "q4509",
+      "selected": "D",
+      "reason": "The avascular suprarenal lesion after difficult delivery becomes cystic and involutes in parallel with resolving blood; renal position and perfusion are preserved."
+    },
+    {
+      "id": "q4510",
+      "selected": "B",
+      "reason": "Methacholine shifts eightfold while the histamine shift is only 1.5-fold. Selective blockade of the muscarinic pathway best fits the two direct challenges."
+    },
+    {
+      "id": "q4511",
+      "selected": "D",
+      "reason": "The average cuts independent error variance to 8. Stable variance is 36/(36+8), approximately 82 percent."
+    },
+    {
+      "id": "q4512",
+      "selected": "D",
+      "reason": "I inspected the actual section. The left field has dense inflammatory/lymphoid cells adjacent to darker glandular epithelium, with retained goblet cells and preserved outlines. There is no convincing cribriform fusion, desmoplastic invasion or uniform loss of differentiation; the right contains less-inflamed rounded glands."
+    },
+    {
+      "id": "q4513",
+      "selected": "C",
+      "reason": "Expression in glands, material along their luminal path and vesicles at the trophoblastic apical surface support maternal gland secretion and uptake."
+    },
+    {
+      "id": "q4514",
+      "selected": "D",
+      "reason": "High biologically available cortisol without a Cushing phenotype, excess ACTH and a right-shifted target-cell concentration response indicate glucocorticoid resistance."
+    },
+    {
+      "id": "q4515",
+      "selected": "D",
+      "reason": "With preserved primary motor output and corticospinal tract, loss of supplementary motor area function can disproportionately impair self-initiation. Improved recruitment with a timed external cue distinguishes this from fixed paralysis, cerebellar dysmetria or sensory-association cortex injury."
+    },
+    {
+      "id": "q4516",
+      "selected": "C",
+      "reason": "Expected outputs per starting unit are 0.50×0.36 and 0.25×0.40. Dividing gives 1.80."
+    },
+    {
+      "id": "q4517",
+      "selected": "E",
+      "reason": "Painful concurrent edematous plaques with a dense neutrophilic dermal infiltrate, absent vasculitis and fever after a granulocyte growth factor support acute febrile neutrophilic dermatosis."
+    },
+    {
+      "id": "q4518",
+      "selected": "D",
+      "reason": "Dividing labeled product fractions by precursor enrichment gives ketone contributions of 0.04/0.20 = 0.20 in control and 0.03/0.10 = 0.30 in failing muscle. At 40 micromoles of total acetyl units per minute, the ketone-derived rates are 8 and 12."
+    },
+    {
+      "id": "q4519",
+      "selected": "C",
+      "reason": "Central flushing and lid-margin telangiectasias with thick expressed material support rosacea-associated meibomian dysfunction. A deficient tear-surface lipid layer permits evaporation and premature breakup despite preserved aqueous production on Schirmer testing."
+    },
+    {
+      "id": "q4520",
+      "selected": "B",
+      "reason": "Inspiratory right heart filling can partly dome the stenotic pulmonary valve before systole, leaving less sudden systolic excursion to generate the ejection click."
+    },
+    {
+      "id": "q4521",
+      "selected": "A",
+      "reason": "The visible series rises from about 10 to 27 mL/day toward fixed 30 mL intake while agonist and GFR are maintained. Reduced collecting duct AQP2 abundance attenuates water permeability and permits vasopressin escape."
+    },
+    {
+      "id": "q4522",
+      "selected": "E",
+      "reason": "Granulomas with central necrosis, necrotic regional nodes and transverse ileocecal ulceration in a compatible clinical context support intestinal TB."
+    },
+    {
+      "id": "q4523",
+      "selected": "B",
+      "reason": "Acidic endosomes unload iron from transferrin; the remaining receptor–apotransferrin complex recycles to the neutral cell surface, where intact carrier dissociates."
+    },
+    {
+      "id": "q4524",
+      "selected": "C",
+      "reason": "With age fixed at 10, calendar time changes in lockstep with birth cohort. The contrast cannot separate a pure period effect from different cohorts."
+    },
+    {
+      "id": "q4525",
+      "selected": "D",
+      "reason": "Recovery of tracer originally on urate in the nitrogen-containing product allantoin demonstrates enzymatic conversion in the specimen by an independent method. Cooling or assay reproducibility alone do not establish conversion."
+    },
+    {
+      "id": "q4526",
+      "selected": "E",
+      "reason": "Filaggrin breakdown contributes water-soluble natural moisturizing factor, including pyrrolidone carboxylic acid and histidine-derived urocanic acid."
+    },
+    {
+      "id": "q4527",
+      "selected": "E",
+      "reason": "Compared recumbent to recumbent, 85.8 minus 85.4 gives a 0.4-cm gain. The same-day positional gap is 85.8 minus 85.1, or 0.7 cm."
+    },
+    {
+      "id": "q4528",
+      "selected": "B",
+      "reason": "2.50×0.50×0.16 = 0.20 mg active material reaches the chamber. At 25% delivery, Y requires 0.80 mg."
+    },
+    {
+      "id": "q4529",
+      "selected": "E",
+      "reason": "Crescentic necrotizing GN without detectable immunoglobulin, complement or dense deposits is pauci-immune even if standard serum ANCA is negative."
+    },
+    {
+      "id": "q4530",
+      "selected": "A",
+      "reason": "Linked, but not freely admixed, C3d can coligate the cognate B-cell receptor and complement coreceptor on the same reacting cell."
+    },
+    {
+      "id": "q4531",
+      "selected": "C",
+      "reason": "Unbraced and X each sum to 2.4 body weights, while X shifts 0.4 from the medial to the lateral compartment. Y reduces both loads and totals 2.0."
+    },
+    {
+      "id": "q4532",
+      "selected": "B",
+      "reason": "The regular ectopic atrial rhythm persists while fewer atrial signals reach the narrow ventricular complexes, indicating a focal atrial tachycardia with variable AV block."
+    },
+    {
+      "id": "q4533",
+      "selected": "C",
+      "reason": "Comparable postdrainage weight fell from 68 to 65 kg despite the increase in predainage weight. This warrants assessment of tissue loss, but scale measurements cannot allocate the 3 kg among muscle, fat, or other compartments."
+    },
+    {
+      "id": "q4534",
+      "selected": "C",
+      "reason": "Two hours of reserve cannot cover six hours. Agree in advance how to secure oxygen at the prescribed flow and arrange an alternative location if needed."
+    },
+    {
+      "id": "q4535",
+      "selected": "C",
+      "reason": "With less conversion on passage through fetal liver, less hydroxylated H is released and more M remains unmodified for return to blood at steady state. Preserved placental responses and fixed competing disposal separate this from placental failure."
+    },
+    {
+      "id": "q4536",
+      "selected": "D",
+      "reason": "Bland CD34-positive and CD31-negative stromal linings differ from true vessels in the same field. These slitlike spaces fit myofibroblastic pseudoangiomatous stromal hyperplasia."
+    },
+    {
+      "id": "q4537",
+      "selected": "B",
+      "reason": "Before the mother enters, ask privately about the name, pronouns and disclosures this patient wants for the shared visit. Inviting a relative to discuss the wrist does not settle those preferences."
+    },
+    {
+      "id": "q4538",
+      "selected": "B",
+      "reason": "Rapid extravascular appearance of a separate plasma tracer supports increased local permeability to already formed circulating complexes. Specific venular antigen binding would not explain the co-leak."
+    },
+    {
+      "id": "q4539",
+      "selected": "D",
+      "reason": "PVR falls from (15−7)/4=2 to (24−12)/12=1 Wood unit despite higher flow, consistent with capillary recruitment and vessel distension."
+    },
+    {
+      "id": "q4540",
+      "selected": "D",
+      "reason": "Impaired age-appropriate social uses of intact language, without historical or current restricted/repetitive features, support social pragmatic communication disorder."
+    },
+    {
+      "id": "q4541",
+      "selected": "C",
+      "reason": "The software's denominator is the best measured region, 1.40, giving 1.12/1.40 = 80% in the anterior wall. All three actual flow values are below the laboratory threshold of 2.0, including the wall displayed at 100%."
+    },
+    {
+      "id": "q4542",
+      "selected": "B",
+      "reason": "A concrete explanation of death as irreversible cessation of bodily functions distinguishes death from ordinary sleep and directly addresses the child’s newly acquired fear."
+    },
+    {
+      "id": "q4543",
+      "selected": "B",
+      "reason": "After a lucid interval following CO exposure, executive, gait and bladder changes with diffuse deep white-matter abnormalities fit delayed posthypoxic leukoencephalopathy and myelin loss."
+    },
+    {
+      "id": "q4544",
+      "selected": "D",
+      "reason": "Abrupt left hand weakness spans radial-, median- and ulnar-innervated functions while sensory and proximal functions are preserved. A small right primary motor hand-area stroke accounts for this pattern."
+    },
+    {
+      "id": "q4545",
+      "selected": "D",
+      "reason": "Predominantly conjugated hyperbilirubinemia with slight enzyme elevations during bacteremia and no visible obstruction, hemolysis or sustained shock supports reduced canalicular conjugated bilirubin export."
+    },
+    {
+      "id": "q4546",
+      "selected": "D",
+      "reason": "Autonomic symptoms and anticipatory avoidance arise only when evaluated by others. The feared outcome is visible poor performance and adverse judgment."
+    }
+  ]
+}
