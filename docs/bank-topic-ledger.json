@@ -33950,5 +33950,325 @@
   "diagnosis": "Protection of a fibrin clot by retained alpha-2-antiplasmin",
   "concept": "Distinguish covalent incorporation of plasmin inhibitor into fibrin from its soluble inhibitory activity",
   "asks": "predict which washed clot will lyse first"
+ },
+ {
+  "id": "q4267",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Capillary microthrombi in a subcutaneous angiolipoma",
+  "concept": "Use both components of a tender adipocytic nodule to identify the nature of the eosinophilic material lodged within its small channels",
+  "asks": "interpretation of a soft-tissue section"
+ },
+ {
+  "id": "q4268",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of contralateral suppression of otoacoustic emissions",
+  "concept": "Distinguish preserved cochlear amplification at baseline from loss of brainstem efferent modulation in response to noise in the opposite ear",
+  "asks": "auditory feedback"
+ },
+ {
+  "id": "q4269",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Site-specific skeletal recovery during nutritional rehabilitation of anorexia nervosa",
+  "concept": "Compare weight recovery at fixed menstrual status and menstrual recovery at fixed weight status to distinguish two regional bone responses",
+  "asks": "nutrition and bone remodeling"
+ },
+ {
+  "id": "q4270",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Population burden including nonfatal disability",
+  "concept": "Calculate total years of healthy life gained when prevention of premature death also creates a period lived with residual impairment",
+  "asks": "population health measurement"
+ },
+ {
+  "id": "q4271",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Zolpidem-associated sleep-related eating",
+  "concept": "Distinguish amnestic food preparation while incompletely awake after a hypnotic exposure from conscious night eating and daytime binge eating",
+  "asks": "parasomnia diagnosis"
+ },
+ {
+  "id": "q4272",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting concordant lavage results in colonization and Aspergillus tracheobronchitis",
+  "concept": "Classify two transplant recipients with identical fungal airway and serum markers using the anatomic distribution of organisms and adjacent tissue injury",
+  "asks": "clinical interpretation of airway and tissue findings"
+ },
+ {
+  "id": "q4273",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Low neonatal free carnitine from maternal primary carnitine deficiency",
+  "concept": "Use discordant mother-infant carnitine trajectories and normal infant transport to localize a low newborn screening signal to prenatal supply",
+  "asks": "maternal-fetal nutrient transfer"
+ },
+ {
+  "id": "q4274",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reciprocal hematopoietic chimerism in dizygotic twins",
+  "concept": "Infer prenatal transfer of long-lived blood precursors from reciprocal mixtures of two sibling genotypes in blood but distinct nonmixed profiles outside blood",
+  "asks": "tissue-specific genetic relationships"
+ },
+ {
+  "id": "q4275",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relative apical sparing despite abnormal absolute apical shortening",
+  "concept": "Use signed regional longitudinal strain and a local healthy reference to distinguish relative preservation from a normally functioning apex in infiltrative ventricular disease",
+  "asks": "regional ventricular function"
+ },
+ {
+  "id": "q4276",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpretation of an absent histamine control in immediate allergy testing",
+  "concept": "Separate an uninterpretable negative skin result during H1 receptor blockade from a separately measured allergen-specific IgE signal",
+  "asks": "hypersensitivity test controls"
+ },
+ {
+  "id": "q4277",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Leukocyte adhesion deficiency type III",
+  "concept": "Locate a shared integrin activation defect in leukocytes and platelets when normal receptor expression coexists with impaired adhesion and mucosal bleeding.",
+  "asks": "diagnose an inherited immune and platelet disorder"
+ },
+ {
+  "id": "q4278",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Abnormal uromodulin trafficking in inherited tubulointerstitial kidney disease",
+  "concept": "Explain high intracellular abundance but low urinary excretion of a tubular secretory protein, using its location within the producing cell.",
+  "asks": "localize a defect in tubular protein handling"
+ },
+ {
+  "id": "q4279",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Thyrotropin-secreting pituitary adenoma",
+  "concept": "Distinguish autonomous pituitary thyrotropin secretion from thyroid hormone resistance and assay interference using the pattern of hormone action and tumor secretion.",
+  "asks": "diagnose inappropriate thyrotropin secretion"
+ },
+ {
+  "id": "q4280",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Limits of permission for an additional operation discovered during anesthesia",
+  "concept": "Explain how the scope of consent and urgency govern decisions about an unrelated, deferrable intraoperative finding.",
+  "asks": "respond to a question about permission for surgery"
+ },
+ {
+  "id": "q4281",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Extrahepatic nitrogen disposal by skeletal muscle in cirrhosis",
+  "concept": "Use regional amino nitrogen measurements to explain how loss of muscle mass reduces an extrahepatic route of ammonia handling.",
+  "asks": "identify the biochemical reaction occurring in skeletal muscle"
+ },
+ {
+  "id": "q4282",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Apical diastolic rumble in severe aortic regurgitation",
+  "concept": "Attribute an apical rumble to a regurgitant aortic jet when mitral orifice area and the atrioventricular gradient exclude fixed mitral stenosis.",
+  "asks": "explain an additional murmur in a patient with valve disease"
+ },
+ {
+  "id": "q4283",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sclerosing adenosis and subsequent breast cancer risk",
+  "concept": "Classify a lobule-centered proliferation of compressed, bland acini and distinguish the subsequent cancer risk of benign proliferative disease from a diagnosis of malignancy.",
+  "asks": "classify a breast biopsy and its long-term association"
+ },
+ {
+  "id": "q4284",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Beta-adrenergic receptor upregulation after interruption of chronic antagonism",
+  "concept": "Distinguish receptor number, receptor affinity and downstream signaling as potential causes of rebound adrenergic symptoms using saturation binding data.",
+  "asks": "identify the cause of recurrent adrenergic symptoms"
+ },
+ {
+  "id": "q4285",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Symptomatic cam-type femoroacetabular impingement",
+  "concept": "Use the site of a bony contour abnormality and the movement that reproduces pain to distinguish femoral from acetabular contributions to impingement.",
+  "asks": "diagnose the source of motion-related hip pain"
+ },
+ {
+  "id": "q4286",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Eliciting an assault survivor's immediate goal without requiring a retelling",
+  "concept": "Ask about the current impact and the help a patient seeks while respecting a stated boundary on recounting a traumatic event.",
+  "asks": "respond to a patient who wants help with sleep after an assault"
+ },
+ {
+  "id": "q4287",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Native lung hyperinflation after single-lung transplantation for emphysema",
+  "concept": "Use separate expiratory time constants to predict how shortening the expiratory interval affects the native lung and the graft",
+  "asks": "predict paired changes during faster breathing"
+ },
+ {
+  "id": "q4288",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ongoing production of cryoglobulin after hepatitis C clearance",
+  "concept": "Distinguish newly synthesized monoclonal IgM from redistribution of preexisting antibody by evaluating a label first available after exchange",
+  "asks": "select evidence of synthesis of the pathogenic immunoglobulin"
+ },
+ {
+  "id": "q4289",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bystander DNA damage after irradiation of neighboring cells",
+  "concept": "Distinguish a transferred damage signal from direct nuclear exposure using the cell histories and a comparison with nonirradiated neighbors",
+  "asks": "identify which comparison isolates an indirect response"
+ },
+ {
+  "id": "q4290",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Angiocentric EBV-positive B-cell proliferation with abundant reactive T cells",
+  "concept": "Calculate the absolute change in atypical cells per unit area despite a large reactive infiltrate and changing tissue cellularity",
+  "asks": "compare estimated tissue clone burdens"
+ },
+ {
+  "id": "q4291",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Colonic disappearance of an incompletely absorbed dietary polyol",
+  "concept": "Use measured ileal recovery and stool recovery to distinguish colonic disappearance from small-bowel absorption or oxidation of the absorbed fraction",
+  "asks": "estimate the postileal disappearance of dietary sorbitol"
+ },
+ {
+  "id": "q4292",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Anticoagulation-associated intramural jejunal hemorrhage",
+  "concept": "Use attenuation before contrast, preserved mural perfusion and focal obstruction to distinguish blood in the bowel wall from arterial infarction",
+  "asks": "identify the principal cause of obstruction"
+ },
+ {
+  "id": "q4293",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acquired Bartter-like tubular salt wasting during aminoglycoside treatment",
+  "concept": "Distinguish aminoglycoside-associated thick ascending limb dysfunction from proximal loss, distal convoluted tubular disease and mineralocorticoid excess",
+  "asks": "identify the acquired tubulopathy"
+ },
+ {
+  "id": "q4294",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pancreatic functional reserve during absorption of dietary fat",
+  "concept": "Separate the fall in digestive enzyme output from the fall in apparent fat absorption using an original patient data plot",
+  "asks": "quantify retained fat absorption at reduced enzyme output"
+ },
+ {
+  "id": "q4295",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "A multibudding yeast in respiratory secretions and a persistent oral ulcer",
+  "concept": "Use the observed sputum morphology to choose concordant tissue evidence of involvement at a second site",
+  "asks": "predict the diagnostic finding in the oral biopsy"
+ },
+ {
+  "id": "q4296",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating the source of a disputed detail in a clinical handoff",
+  "concept": "Distinguish the reported time of symptoms from a separate witness time of discovery and identify what can safely be communicated at handoff",
+  "asks": "choose the most informative written handoff"
+ },
+ {
+  "id": "q4297",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Selecting a diagnostic threshold using weighted classification errors",
+  "concept": "Combine the changes in false positives and false negatives with an explicitly stated relative harm rather than maximizing a single accuracy measure.",
+  "asks": "select the less harmful diagnostic threshold"
+ },
+ {
+  "id": "q4298",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iron balance during simple and exchange transfusion for sickle cell disease",
+  "concept": "Distinguish total donor iron delivered from net iron retained when a procedure simultaneously removes iron contained in the patient's own red cells.",
+  "asks": "explain differing iron loading during transfusion"
+ },
+ {
+  "id": "q4299",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Paired cord blood gases after interruption of umbilical blood flow",
+  "concept": "Distinguish acutely impaired fetal return of carbon dioxide to the placenta from a sustained global disturbance affecting both sides of the placental circulation.",
+  "asks": "localize an intrapartum gas-exchange disturbance"
+ },
+ {
+  "id": "q4300",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thin myelin sheaths in partially remyelinated central axons",
+  "concept": "Relate paired axon and fiber dimensions in a recovering central lesion to replacement myelin rather than a change in caliber of surviving axons.",
+  "asks": "interpret a change in an axon-to-fiber diameter ratio"
+ },
+ {
+  "id": "q4301",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovery of dietary energy by the retained colon after small bowel resection",
+  "concept": "Compare energy balances at matched intakes to identify how a retained colon changes the nutritional value of carbohydrate that escapes the small intestine.",
+  "asks": "explain the interaction between diet and residual bowel anatomy"
+ },
+ {
+  "id": "q4302",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Site-specific immune memory in a fixed drug eruption",
+  "concept": "Use tissue from clinically healed skin to distinguish persistent local immune memory from recruitment of circulating cells during each recurrence.",
+  "asks": "identify the observation supporting local immune memory"
+ },
+ {
+  "id": "q4303",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impaired hepatic 25-hydroxylation of dietary vitamin D",
+  "concept": "Use distinct responses to a parent nutrient and its preformed metabolite to separate failed absorption from failed metabolic activation.",
+  "asks": "identify which vitamin D conversion is impaired"
+ },
+ {
+  "id": "q4304",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of voluntary orofacial movement after bilateral opercular injury",
+  "concept": "Localize weakness by comparing deliberate and spontaneous activation of the same muscles when language is intact.",
+  "asks": "localize a dissociation between commanded and spontaneous movement"
+ },
+ {
+  "id": "q4305",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pause-dependent ventricular arrhythmia despite a normal average paced rate",
+  "concept": "Compare pacing patterns with the same average rate to identify the interval most likely to provoke an early afterdepolarization during impaired repolarization.",
+  "asks": "select the pacing change that addresses the triggering sequence"
+ },
+ {
+  "id": "q4306",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute primary adrenal failure complicating heparin-induced thrombocytopenia",
+  "concept": "Integrate a prothrombotic platelet disorder with imaging and hormonal evidence of bilateral adrenal injury.",
+  "asks": "identify the cause of new adrenal failure"
  }
 ]

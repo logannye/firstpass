@@ -1,7 +1,7 @@
 {
-  "total": 175,
+  "total": 178,
   "cdc": {
-    "count": 44,
+    "count": 45,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "CDC",
@@ -13,6 +13,7 @@
       "Dr. George Healy",
       "Dr. George R. Healy",
       "Dr. H.G. Scott",
+      "Dr. Hardin",
       "Dr. James H. Nakano",
       "Dr. Leanor Haley",
       "Dr. Libero Ajello",
@@ -62,7 +63,7 @@
     ]
   },
   "cc0": {
-    "count": 97,
+    "count": 99,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
