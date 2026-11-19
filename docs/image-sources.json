@@ -2641,6 +2641,40 @@
       "width": 980,
       "height": 735,
       "bytes": 299620
+    },
+    {
+      "file": "img/q3847-cervical-section.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histology of nabothian cysts on cervical biopsy.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histology_of_nabothian_cysts_on_cervical_biopsy.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "24e9733b14ec850a492c85bb74f8aa1b563c6352032ada127546df4522158cf9",
+      "originalSha256": "b5ccb0201095eec11ca7ae3b16c95cb0eba740657141a20ce2a7a655e36ec9e8",
+      "width": 980,
+      "height": 733,
+      "bytes": 168750
+    },
+    {
+      "file": "img/q3884-acute-cell-field.jpg",
+      "group": "us-government",
+      "author": "Armed Forces Institute of Pathology",
+      "commonsTitle": "File:AML-M5A.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:AML-M5A.jpg",
+      "originUrl": "https://commons.wikimedia.org/wiki/File:AML-M5A.jpg",
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "origin": "Armed Forces Institute of Pathology, Atlas of Tumor Pathology, PEIR plate 404591. The individual record credits the federal agency and documents its government-work status.",
+      "sha256": "5420483215e7f3475817ba016815e3cf1d35ff6166723ec71e26d2bd75ff3bf5",
+      "originalSha256": "1bac463ce5d69865a4f3bf40d7721b83cce3d19dd349c96c1e2a0c9c00f9e98f",
+      "width": 745,
+      "height": 512,
+      "bytes": 132684
     }
   ]
 }

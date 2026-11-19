@@ -1,5 +1,5 @@
 {
-  "total": 153,
+  "total": 155,
   "cdc": {
     "count": 39,
     "library": "https://phil.cdc.gov/",
@@ -33,7 +33,7 @@
     ]
   },
   "usGovernment": {
-    "count": 9,
+    "count": 10,
     "agencies": [
       "Armed Forces Institute of Pathology",
       "Isaac Brownell",
@@ -59,7 +59,7 @@
     ]
   },
   "cc0": {
-    "count": 83,
+    "count": 84,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
