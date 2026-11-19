@@ -1,0 +1,259 @@
+{
+  "range": [
+    4547,
+    4586
+  ],
+  "reviewedRevision": "08da9b15811c5d7a9d02d86158d938a61228d517",
+  "reviewedAt": "2026-11-19T08:59:10Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "b355333d011b3bd0e0e0099b88399e2d8c23a21936add31a8a26bff176e4f7fc",
+  "sourceChecks": {
+    "total": 241,
+    "printedFirstAidPage": 122,
+    "caseOrSupplementalSource": 119
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 72,
+    "quartiles": [
+      99,
+      114,
+      128
+    ],
+    "maximum": 147,
+    "optionMedian": 9,
+    "choices": {
+      "5": 37,
+      "4": 1,
+      "6": 2
+    },
+    "figures": 4,
+    "tables": 8,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 25,
+      "patient-care-diagnosis": 10,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "multisystem": 4,
+      "blood-immune": 5,
+      "social-sciences": 3,
+      "biostat-epi": 2,
+      "cardiovascular": 2,
+      "msk-skin": 4,
+      "respiratory-renal": 6,
+      "human-development": 1,
+      "reproductive-endocrine": 5,
+      "gastrointestinal": 3,
+      "behavioral-nervous": 5
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q4547",
+      "selected": "C",
+      "reason": "Well-perfused low-extraction channels dominate the mixed venous sample while adjacent poorly perfused beds remain hypoxic. High global venous saturation therefore fits heterogeneous delivery."
+    },
+    {
+      "id": "q4548",
+      "selected": "C",
+      "reason": "The E allele is maternal and the beta-zero allele paternal. No normal beta chain is made, so HbA is absent while HbE and HbF remain, with greater anemia after the fetal switch."
+    },
+    {
+      "id": "q4549",
+      "selected": "C",
+      "reason": "Glycine supplies the carbon skeleton retained in guanidinoacetate and then creatine. The methyl group from methionine via SAM enters only when guanidinoacetate becomes creatine."
+    },
+    {
+      "id": "q4550",
+      "selected": "C",
+      "reason": "For 100 treated, A adds 2 disabling strokes and avoids 10 repeat procedures. That is five avoided procedures per additional stroke, below the patient's stated threshold of eight. Confirming whether B fits respects his priorities without inferring patient-level overlap from marginal event rates."
+    },
+    {
+      "id": "q4551",
+      "selected": "D",
+      "reason": "She can refuse public directory listing while expressly identifying her sister for a separate verified disclosure within the scope she chooses."
+    },
+    {
+      "id": "q4552",
+      "selected": "C",
+      "reason": "LR− during symptoms is (1−0.90)/0.80=0.125. Between attacks it is (1−0.50)/0.95=0.526. Equal prior odds fall more with the smaller factor."
+    },
+    {
+      "id": "q4553",
+      "selected": "C",
+      "reason": "An anomalous left brachiocephalic vein collects blood from the left arm before it reaches the right SVC. Right-arm contrast should first enter the right brachiocephalic vein."
+    },
+    {
+      "id": "q4554",
+      "selected": "C",
+      "reason": "The low-frequency torque falls disproportionately despite stable compound potentials and the same defect with direct stimulation. The findings localize beyond membrane excitation to excitation-contraction coupling."
+    },
+    {
+      "id": "q4555",
+      "selected": "C",
+      "reason": "I inspected the lung tissue fluorescence image with clustered round bodies in a disrupted larger structure. The prior subpleural cavity, endemic residence and new fistula with pleural air and fluid favor ruptured coccidioidal cavitary disease."
+    },
+    {
+      "id": "q4556",
+      "selected": "A",
+      "reason": "Timely stable iodide limits subsequent thyroid uptake of radioactive iodide. It cannot undo a preexisting external radiation dose."
+    },
+    {
+      "id": "q4557",
+      "selected": "A",
+      "reason": "Dental cleaning uses preventive services and plausibly tracks care-seeking without being downstream of blood pressure measurements or medication changes. Appendectomy is less related to the proposed shared cause; the other outcomes can be affected by the intervention."
+    },
+    {
+      "id": "q4558",
+      "selected": "A",
+      "reason": "One hundred newtons is 25% of the younger mean maximum and 40% of the older. Matching relative intensity removes the observed endurance difference."
+    },
+    {
+      "id": "q4559",
+      "selected": "B",
+      "reason": "Rescue bronchodilation changes by only one percentage point while the fall after challenge is eleven percentage points greater with prior regular agonist. Functional loss of protection predominates."
+    },
+    {
+      "id": "q4560",
+      "selected": "B",
+      "reason": "A separate capsulated structure has testicular parenchyma, the internal mediastinum, vascular architecture and an epididymal drainage component. This is an additional testis; none of the focal tumors or ectopic tissues forms an entire differentiated gonad."
+    },
+    {
+      "id": "q4561",
+      "selected": "D",
+      "reason": "Raising urine pH decreases the undissociated acid fraction. More citrate can bind calcium, lowering free calcium activity at the same measured total calcium."
+    },
+    {
+      "id": "q4562",
+      "selected": "A",
+      "reason": "Capillary refill and bleeding document graft perfusion. Regeneration of recipient sensory axons into graft targets takes longer; the later shrinking area of sensory loss fits that course."
+    },
+    {
+      "id": "q4563",
+      "selected": "C",
+      "reason": "The inspected photograph shows bilateral narrowing and notching of permanent incisors. With saber-like tibial bowing this supports late congenital syphilis, rather than a disorder of mineralization alone."
+    },
+    {
+      "id": "q4564",
+      "selected": "C",
+      "reason": "A mobile echogenic air-containing gastric mass in a stable preterm infant after feed concentration, shrinking after feeds are stopped, favors a milk-curd bezoar. Wall-based lesions and NEC do not explain it."
+    },
+    {
+      "id": "q4565",
+      "selected": "C",
+      "reason": "The initial reading of 100 matches control assembly, while 70% of activity persists after ten minutes without new formation compared with 20% in the control. Option E also retains 70% but doubles the initial level."
+    },
+    {
+      "id": "q4566",
+      "selected": "C",
+      "reason": "The prespecified eye signal and subsequent accurate recall while EEG and chin EMG remain consistent with REM support lucid dreaming with deliberate signaling despite generalized atonia."
+    },
+    {
+      "id": "q4567",
+      "selected": "B",
+      "reason": "Having her touch the symptomatic lesion in a wide, landmarked view and confirm the physician's description resolves ambiguity about both mirrored laterality and which adjacent lesion matters."
+    },
+    {
+      "id": "q4568",
+      "selected": "E",
+      "reason": "A renewed rise versus uninterrupted treatment at matching final hormone concentrations differs by transition history. Different final concentrations cannot separate a change effect from a level effect."
+    },
+    {
+      "id": "q4569",
+      "selected": "B",
+      "reason": "I inspected the activation diagram. Each site's events recur every 20 seconds, giving three cycles a minute. Within each triplet the distal site activates first, then middle, then proximal."
+    },
+    {
+      "id": "q4570",
+      "selected": "B",
+      "reason": "Severe recurrent term neonatal disease with deficient mature hydrophobic partner and abnormal extracellular precursor SP-C supports SP-B deficiency with impaired SP-C processing. Presence of ABCA3 protein alone does not establish its function."
+    },
+    {
+      "id": "q4571",
+      "selected": "C",
+      "reason": "At least 8 ms of interhemispheric transit plus 21 ms down from the opposite cortex would yield at least 29 ms, too late for the observed 22 ms. An ipsilateral descending response bypassing that relay fits."
+    },
+    {
+      "id": "q4572",
+      "selected": "C",
+      "reason": "DTT makes the K control nonreactive while preserving the Jk-a control. A negative screen therefore loses sensitivity to anti-K but can reduce concern about detectable anti-Jk-a. Patient genotype predicts possible sensitization, not current alloantibody status."
+    },
+    {
+      "id": "q4573",
+      "selected": "C",
+      "reason": "Tryptophan entering the pathway rises from 48 to 60 mg per day. Free indoxyl sulfate falls from 5.0 to 3.2 micromol/L; with a solute-free dialysate and identical membrane conditions, initial transfer falls."
+    },
+    {
+      "id": "q4574",
+      "selected": "B",
+      "reason": "Matching-phase binaural input lowers threshold from 48 to 45 dB, a 3-dB advantage. Phase inversion gives another 12 dB, from 45 to 33."
+    },
+    {
+      "id": "q4575",
+      "selected": "C",
+      "reason": "A rise in fractional phosphate excretion when PTH is selectively restored at matched calcium, GFR and filtered load supports PTH-dependent renal phosphate wasting."
+    },
+    {
+      "id": "q4576",
+      "selected": "D",
+      "reason": "Comparable inputs yield 80 total units immediately in megakaryocyte granules and 73 in their subsequently released platelets, but only 4 after pulsing already released platelets. The 5 to 55 rise in cleaved label with a drop in intact label, in an intact-only medium and after washing, places most processing within the lineage after uptake."
+    },
+    {
+      "id": "q4577",
+      "selected": "D",
+      "reason": "Multiplying the measured activities by the dilution factors yields 78 × 4 = 312 and 40 × 8 = 320 U/L. The reproducible estimates exceed the neat measurement. Persistence of suppression after clearing gross lipemia shows that removal of the visible lipid fraction is insufficient; it does not identify the interfering substance."
+    },
+    {
+      "id": "q4578",
+      "selected": "B",
+      "reason": "I inspected the pressure-flow graph. At 50 mm Hg, A and B give 3 and 1 mL/min, hence 1/4. At 80 the flows are 6 and 4, hence 4/10."
+    },
+    {
+      "id": "q4579",
+      "selected": "C",
+      "reason": "The soft, nonmineralized, laminated bodies in chronic inflammatory tenosynovitis favor fibrin-rich rice bodies. Plasmin would digest much of that matrix."
+    },
+    {
+      "id": "q4580",
+      "selected": "C",
+      "reason": "Symptoms and local neutrophil density fall in both women though fungal burden falls in only one. This permits an association with neutrophils, not a causal or necessary fall in fungal load."
+    },
+    {
+      "id": "q4581",
+      "selected": "C",
+      "reason": "A clonal mature gamma-delta T-cell population in sinusoids, hepatosplenomegaly and cytopenias without nodal disease in a thiopurine-exposed man support hepatosplenic T-cell lymphoma."
+    },
+    {
+      "id": "q4582",
+      "selected": "E",
+      "reason": "Involvement of a deep posterior calf muscle and a plantar intrinsic muscle requires a tibial lesion proximal to the ankle. Sparing of gastrocnemius and a focal provocation below the popliteal space fit the soleal sling."
+    },
+    {
+      "id": "q4583",
+      "selected": "B",
+      "reason": "Dominant exocrine pancreatic dysfunction in childhood, pancreatic fatty replacement and diabetes later in life fit carboxyl ester lipase–related diabetes better than isolated glucose sensing or recessive cystic fibrosis."
+    },
+    {
+      "id": "q4584",
+      "selected": "E",
+      "reason": "Direct basophil activation is comparable, but appreciable functional activation from the tissue-facing fluid follows only lipid-linked alpha-gal. This locates the difference at passage or retention of reactivity in this model."
+    },
+    {
+      "id": "q4585",
+      "selected": "A",
+      "reason": "Reversing the change in maternal-fetal glucose difference while insulin remains elevated should restore transfer toward 18 mg/min if the gradient accounts for the previous increase."
+    },
+    {
+      "id": "q4586",
+      "selected": "C",
+      "reason": "Late local giant-cell nodules around Alcian-blue-positive material that loses stain after hyaluronidase favor a hyaluronic acid filler. Mineral, silicone and poly-L-lactic acid deposits have other tissue appearances."
+    }
+  ]
+}
