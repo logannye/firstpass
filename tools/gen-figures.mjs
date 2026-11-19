@@ -11236,6 +11236,46 @@ function rehabilitationIntervals4902() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 603 274"><rect width="603" height="274" fill="white"/><g fill="#192a3b" font-family="Arial,sans-serif" font-size="15">' + '<path d="M' + x(2) + ' 29v176" stroke="#7b7371" stroke-dasharray="5 4"/><text x="' + x(2) + '" y="19" text-anchor="middle">Clinical minimum</text>' + intervals + '<path d="M' + left + ' 212H580" stroke="#334355"/>' + axis + '<text x="380" y="264" text-anchor="middle">Improvement over usual care (walking-score points)</text></g></svg>';
 }
 
+function build4927() {
+  const vals = [[1600, 800], [1100, 820]],
+    x = n => 111 + n * .185;
+  let out = '';
+  vals.forEach((v, j) => {
+    let y = 77 + 76 * j;
+    out += '<text x="100" y="' + (y + 15) + '" text-anchor="end">' + (j ? 'Patient' : 'Control') + '</text>';
+    v.forEach((n, k) => {
+      out += '<rect x="111" y="' + (y - 12 + 24 * k) + '" width="' + .185 * n + '" height="17" stroke="#222" fill="' + (k ? '#555' : 'white') + '"/><text x="' + (x(n) + 6) + '" y="' + (y + 2 + 24 * k) + '">' + n + '</text>';
+    });
+  });
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 245"><rect width="470" height="245" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#222"><rect x="54" y="14" width="16" height="12" fill="white" stroke="#222"/><text x="79" y="25">Without thrombomodulin</text><rect x="275" y="14" width="16" height="12" fill="#555"/><text x="299" y="25">With thrombomodulin</text>' + out + '<path d="M111 53V190h299" fill="none" stroke="#222"/><text x="111" y="209" text-anchor="middle">0</text><text x="259" y="209" text-anchor="middle">800</text><text x="407" y="209" text-anchor="middle">1600</text><text x="260" y="236" text-anchor="middle">Integrated thrombin generation (arbitrary units)</text></g></svg>';
+}
+
+function spectralPower4941() {
+  const xs = [3, 4, 5, 6, 7, 8, 9],
+    powers = [[3, 10, 89, 12, 4, 2, 1], [3, 4, 5, 4, 2, 3, 2], [2, 9, 82, 12, 4, 2, 1]];
+  const panels = ['Hand supported at rest', 'Arm extended, first 3 seconds', 'Arm extended, seconds 12–15'];
+  const parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 269"><rect width="650" height="269" fill="#fff"/><g font-family="Arial,sans-serif" fill="#191919">'];
+  panels.forEach((label, p) => {
+    const left = 65 + 195 * p,
+      right = left + 155,
+      base = 190;
+    parts.push('<text x="' + (left + 76) + '" y="25" text-anchor="middle" font-size="12" font-weight="bold">' + label + '</text>');
+    [0, 50, 100].forEach(v => {
+      const y = base - 1.36 * v;
+      parts.push('<path d="M' + left + ' ' + y + 'H' + right + '" stroke="#ddd"/>');
+      if (p === 0) parts.push('<text x="' + (left - 7) + '" y="' + (y + 4) + '" text-anchor="end" font-size="12">' + v + '</text>');
+    });
+    parts.push('<path d="M' + left + ' 54V' + base + 'H' + right + '" fill="none" stroke="#222"/>');
+    xs.forEach((f, i) => {
+      const x = left + 12 + i * 21,
+        h = 1.36 * powers[p][i];
+      parts.push('<rect x="' + (x - 5) + '" y="' + (base - h) + '" width="10" height="' + h + '" fill="#464646"/><text x="' + x + '" y="209" font-size="12" text-anchor="middle">' + f + '</text>');
+    });
+  });
+  parts.push('<text x="334" y="243" text-anchor="middle" font-size="14">Frequency (Hz)</text><text x="17" y="128" text-anchor="middle" transform="rotate(-90 17 128)" font-size="13">Spectral power (relative units)</text></g></svg>');
+  return parts.join('\n') + '\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11675,6 +11715,8 @@ export const FIGURES = {
   'q4855-oxygen-binding.svg': build4855,
   'q4890-saccades.svg': saccades4890,
   'q4902-intervals.svg': rehabilitationIntervals4902,
+  'q4927-thrombin-response.svg': build4927,
+  'q4941-accelerometry.svg': spectralPower4941,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

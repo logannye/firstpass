@@ -1,0 +1,259 @@
+{
+  "range": [
+    4907,
+    4946
+  ],
+  "reviewedRevision": "458ccd29fbce8d05ccae403437f2efd76d7f6e29",
+  "reviewedAt": "2026-11-19T10:29:53Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "944b7d5c78da86d7f245fd6a60db77e31c99a5e5579aae16aef19bea5a0f3ac3",
+  "sourceChecks": {
+    "total": 234,
+    "printedFirstAidPage": 117,
+    "caseOrSupplementalSource": 117
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 48,
+    "quartiles": [
+      68,
+      87,
+      112
+    ],
+    "maximum": 142,
+    "optionMedian": 9.0,
+    "choices": {
+      "5": 32,
+      "4": 7,
+      "6": 1
+    },
+    "figures": 3,
+    "tables": 4,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "respiratory-renal": 5,
+      "blood-immune": 5,
+      "reproductive-endocrine": 6,
+      "msk-skin": 3,
+      "multisystem": 4,
+      "behavioral-nervous": 4,
+      "cardiovascular": 3,
+      "human-development": 2,
+      "gastrointestinal": 3,
+      "social-sciences": 3,
+      "biostat-epi": 2
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q4907",
+      "selected": "B",
+      "reason": "The reproducible acute eosinophilic pulmonary illness with more rapid recurrence indicates a sensitized hypersensitivity response rather than cumulative fibrosis."
+    },
+    {
+      "id": "q4908",
+      "selected": "B",
+      "reason": "Mature macrocytes and hypersegmented neutrophils emerge as iron supply improves; raised homocysteine with normal methylmalonate favors folate-limited DNA synthesis."
+    },
+    {
+      "id": "q4909",
+      "selected": "D",
+      "reason": "The pale lobules adjacent to the hair unit in the supplied tissue are sebaceous glands. Invasion, intercellular bridges and keratin pearls identify squamous carcinoma in the separate nodule."
+    },
+    {
+      "id": "q4910",
+      "selected": "E",
+      "reason": "Label accumulates in phosphatidic acid despite normal upstream esterification and distal formation of triacylglycerol when DAG is given. Removal of phosphate produces DAG."
+    },
+    {
+      "id": "q4911",
+      "selected": "D",
+      "reason": "Different fractions across oocytes reflect the germline bottleneck; comparable fractions but different energy deficits across tissues reflect tissue-specific functional thresholds."
+    },
+    {
+      "id": "q4912",
+      "selected": "D",
+      "reason": "Banded collagen concentrated inside the lamina densa with lucent segments is the stronger reason to examine the second patient for an LMX1B skeletal phenotype."
+    },
+    {
+      "id": "q4913",
+      "selected": "E",
+      "reason": "Repetitive sleep-linked movements are clinically disordered because the child now sustains injury and disrupted sleep."
+    },
+    {
+      "id": "q4914",
+      "selected": "D",
+      "reason": "Compared with the loop-agent reference rise from 1% to 14%, Y rises only to 2% while retaining a thiazide response. Reduced NKCC2 activity diminishes the lumen-positive potential supporting paracellular calcium recovery, predicting increased urinary calcium."
+    },
+    {
+      "id": "q4915",
+      "selected": "A",
+      "reason": "New superficial, bland lymphatic dilation after pelvic lymphatic injury with clear drainage supports acquired cutaneous lymphangiectasia."
+    },
+    {
+      "id": "q4916",
+      "selected": "B",
+      "reason": "Insulin removes nearly all X binding and essentially none of Y binding; protamine does the reverse. This distinguishes the component-associated concerns even though both initially recognized the mixture. It does not by itself establish a clinical reaction to every subsequent exposure."
+    },
+    {
+      "id": "q4917",
+      "selected": "C",
+      "reason": "An inflammatory cytokine can be elevated in both pathogen-positive and double-negative amniotic fluid, with histologic inflammation in either group. Proven microbial presence and mediator elevation answer different questions."
+    },
+    {
+      "id": "q4918",
+      "selected": "C",
+      "reason": "Energy stores contribute 14,000/70 = 200 kcal/day. Estimated intake is 2,300 − 200 = 2,100 kcal/day, 330 above the diary entry."
+    },
+    {
+      "id": "q4919",
+      "selected": "A",
+      "reason": "The serum spares the patient’s cells and the unrelated null donors while reacting selectively with cells carrying the corresponding surface protein. A high-prevalence alloantigen can be present on every routine panel cell despite the patient lacking it. Negative autocontrol and direct testing weigh against a broad autoantibody."
+    },
+    {
+      "id": "q4920",
+      "selected": "A",
+      "reason": "Liquid crosses the vocal folds before the pharyngeal response starts; the inlet then closes completely and stays closed through clearance."
+    },
+    {
+      "id": "q4921",
+      "selected": "B",
+      "reason": "Higher incorporation of precursor into collagen at matched enrichment directly supports greater new synthesis per cell. Unchanged disappearance of previously labeled collagen argues against slower breakdown as the source of the increase."
+    },
+    {
+      "id": "q4922",
+      "selected": "D",
+      "reason": "Compared with saline, GLP-1 prolongs gastric half-emptying by 45 minutes on the first meal and 10 on the second. Stable peptide exposure and retained endocrine potentiation make attenuation of the sustained gastric response the best fit."
+    },
+    {
+      "id": "q4923",
+      "selected": "B",
+      "reason": "The separated medial forearm sensory territory with normal ulnar hand sensation and intrinsic hand strength localizes to the medial antebrachial cutaneous nerve."
+    },
+    {
+      "id": "q4924",
+      "selected": "A",
+      "reason": "The net delivery in the initial period is .9 × 20 = 18 mL. The second returns a net .3 × 10 = 3 mL to the placenta, leaving 15 mL gained."
+    },
+    {
+      "id": "q4925",
+      "selected": "B",
+      "reason": "Flow with no measurable bulk bending distinguishes the candidate stimuli. Simultaneous increases of flow and bending cannot assign the calcium response to either."
+    },
+    {
+      "id": "q4926",
+      "selected": "D",
+      "reason": "Matching recipient-genotype epidermal clones across the transplant persist locally despite donor replacement of circulating T cells. Receptor specificity by itself would not explain the recipient genotype."
+    },
+    {
+      "id": "q4927",
+      "selected": "B",
+      "reason": "On the plotted data thrombin generation falls 800/1600 in control and 280/1100 in cirrhotic plasma. The smaller response offsets lower generation before cofactor addition."
+    },
+    {
+      "id": "q4928",
+      "selected": "D",
+      "reason": "She can stop future visits and request destruction of the identifiable remaining tube. Materials with irreversibly destroyed links and published pooled results cannot be retrospectively separated."
+    },
+    {
+      "id": "q4929",
+      "selected": "E",
+      "reason": "Duodenal activity proves distal duct patency, and later gallbladder entry proves cystic patency despite delayed initial filling."
+    },
+    {
+      "id": "q4930",
+      "selected": "E",
+      "reason": "Six-month outcomes do not establish a persistent benefit after stopping, as the later separation came under ongoing support. Ask which changes can be sustained."
+    },
+    {
+      "id": "q4931",
+      "selected": "A",
+      "reason": "Alpha hemolysis with negative catalase and PYR in clustered/tetrad cocci, with urinary infection and endocarditis in an older man, favors Aerococcus urinae."
+    },
+    {
+      "id": "q4932",
+      "selected": "C",
+      "reason": "Both sums are 300 at equal potency while parent proportion rises. This cannot by itself guarantee clinical equivalence."
+    },
+    {
+      "id": "q4933",
+      "selected": "D",
+      "reason": "The driving source is fixed at 160 Hz, so fundamental frequency stays fixed while a longer resonant tract decreases formant spacing."
+    },
+    {
+      "id": "q4934",
+      "selected": "D",
+      "reason": "In both arms the era-specific risks are 1% and 6%; weighting both eras equally gives 3.5% each."
+    },
+    {
+      "id": "q4935",
+      "selected": "B",
+      "reason": "Food-specific IgG alone does not diagnose clinical allergy. Own the error and jointly plan safe dietary expansion and growth review."
+    },
+    {
+      "id": "q4936",
+      "selected": "C",
+      "reason": "The two jets independently carry similar volumes, yet the wall-hugging one appears smaller under the same settings. The centrally calibrated scale will assign that smaller area too little regurgitant volume."
+    },
+    {
+      "id": "q4937",
+      "selected": "E",
+      "reason": "H. pylori occupies the superficial mucus associated with gastric-type epithelium. In the duodenal bulb the gastric foveolar islands provide that niche, unlike normal intestinal villi, crypt bases or Brunner glands."
+    },
+    {
+      "id": "q4938",
+      "selected": "C",
+      "reason": "Only the zone of stasis is alive yet underperfused initially; the coagulated center is dead and the hyperemic skin is perfused."
+    },
+    {
+      "id": "q4939",
+      "selected": "A",
+      "reason": "A focal airway lesion after pill aspiration with extracellular ferric crystalline material on iron stain supports chemical bronchial injury despite later disappearance of the tablet."
+    },
+    {
+      "id": "q4940",
+      "selected": "B",
+      "reason": "Familial diffuse thyrotoxicosis with elevated basal cAMP at matched receptor expression in ligand-free cells indicates constitutive signaling. The low TSH, negative antibodies and distribution disfavor feedback resistance, Graves disease and a single autonomous nodule."
+    },
+    {
+      "id": "q4941",
+      "selected": "D",
+      "reason": "The actual spectra show a strong 5-Hz peak at rest, little signal immediately after extension and a returning peak at 5 Hz during sustained posture. This is delayed re-emergence of the original frequency."
+    },
+    {
+      "id": "q4942",
+      "selected": "E",
+      "reason": "The sinus beat consistently activates the His bundle but not the ventricles after a pause in a patient with bifascicular disease. The block is distal to the recording, and the escape beat resets it."
+    },
+    {
+      "id": "q4943",
+      "selected": "C",
+      "reason": "Fixed red cells occupy 2 L; at 44.4% hematocrit final blood volume is about 4.5 L. External removal would have reduced it to 3.5 L, requiring 1 L of refill."
+    },
+    {
+      "id": "q4944",
+      "selected": "B",
+      "reason": "Only the re-expanded upper region brings the parietal and visceral pleura into contact. Talc can provoke organization and a fibrous union there. A permeability or lymph flow change could reduce fluid but would preserve the actual cavity."
+    },
+    {
+      "id": "q4945",
+      "selected": "E",
+      "reason": "Changing early outcomes while holding allocation totals and baseline covariates fixed changes the next assignment probability. Response-adaptive randomization intentionally uses interim outcomes and can still allow both arms."
+    },
+    {
+      "id": "q4946",
+      "selected": "E",
+      "reason": "Purified phosphate-free patient IgG alone makes the acidic assay turbid. Light scattering can therefore produce a concentration-like signal without phosphate and explains the normal result by a separate method."
+    }
+  ]
+}

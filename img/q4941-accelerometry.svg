@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 269"><rect width="650" height="269" fill="#fff"/><g font-family="Arial,sans-serif" fill="#191919">
+<text x="141" y="25" text-anchor="middle" font-size="12" font-weight="bold">Hand supported at rest</text>
+<path d="M65 190H220" stroke="#ddd"/>
+<text x="58" y="194" text-anchor="end" font-size="12">0</text>
+<path d="M65 122H220" stroke="#ddd"/>
+<text x="58" y="126" text-anchor="end" font-size="12">50</text>
+<path d="M65 54H220" stroke="#ddd"/>
+<text x="58" y="58" text-anchor="end" font-size="12">100</text>
+<path d="M65 54V190H220" fill="none" stroke="#222"/>
+<rect x="72" y="185.92" width="10" height="4.08" fill="#464646"/><text x="77" y="209" font-size="12" text-anchor="middle">3</text>
+<rect x="93" y="176.4" width="10" height="13.600000000000001" fill="#464646"/><text x="98" y="209" font-size="12" text-anchor="middle">4</text>
+<rect x="114" y="68.96" width="10" height="121.04" fill="#464646"/><text x="119" y="209" font-size="12" text-anchor="middle">5</text>
+<rect x="135" y="173.68" width="10" height="16.32" fill="#464646"/><text x="140" y="209" font-size="12" text-anchor="middle">6</text>
+<rect x="156" y="184.56" width="10" height="5.44" fill="#464646"/><text x="161" y="209" font-size="12" text-anchor="middle">7</text>
+<rect x="177" y="187.28" width="10" height="2.72" fill="#464646"/><text x="182" y="209" font-size="12" text-anchor="middle">8</text>
+<rect x="198" y="188.64" width="10" height="1.36" fill="#464646"/><text x="203" y="209" font-size="12" text-anchor="middle">9</text>
+<text x="336" y="25" text-anchor="middle" font-size="12" font-weight="bold">Arm extended, first 3 seconds</text>
+<path d="M260 190H415" stroke="#ddd"/>
+<path d="M260 122H415" stroke="#ddd"/>
+<path d="M260 54H415" stroke="#ddd"/>
+<path d="M260 54V190H415" fill="none" stroke="#222"/>
+<rect x="267" y="185.92" width="10" height="4.08" fill="#464646"/><text x="272" y="209" font-size="12" text-anchor="middle">3</text>
+<rect x="288" y="184.56" width="10" height="5.44" fill="#464646"/><text x="293" y="209" font-size="12" text-anchor="middle">4</text>
+<rect x="309" y="183.2" width="10" height="6.800000000000001" fill="#464646"/><text x="314" y="209" font-size="12" text-anchor="middle">5</text>
+<rect x="330" y="184.56" width="10" height="5.44" fill="#464646"/><text x="335" y="209" font-size="12" text-anchor="middle">6</text>
+<rect x="351" y="187.28" width="10" height="2.72" fill="#464646"/><text x="356" y="209" font-size="12" text-anchor="middle">7</text>
+<rect x="372" y="185.92" width="10" height="4.08" fill="#464646"/><text x="377" y="209" font-size="12" text-anchor="middle">8</text>
+<rect x="393" y="187.28" width="10" height="2.72" fill="#464646"/><text x="398" y="209" font-size="12" text-anchor="middle">9</text>
+<text x="531" y="25" text-anchor="middle" font-size="12" font-weight="bold">Arm extended, seconds 12–15</text>
+<path d="M455 190H610" stroke="#ddd"/>
+<path d="M455 122H610" stroke="#ddd"/>
+<path d="M455 54H610" stroke="#ddd"/>
+<path d="M455 54V190H610" fill="none" stroke="#222"/>
+<rect x="462" y="187.28" width="10" height="2.72" fill="#464646"/><text x="467" y="209" font-size="12" text-anchor="middle">3</text>
+<rect x="483" y="177.76" width="10" height="12.24" fill="#464646"/><text x="488" y="209" font-size="12" text-anchor="middle">4</text>
+<rect x="504" y="78.47999999999999" width="10" height="111.52000000000001" fill="#464646"/><text x="509" y="209" font-size="12" text-anchor="middle">5</text>
+<rect x="525" y="173.68" width="10" height="16.32" fill="#464646"/><text x="530" y="209" font-size="12" text-anchor="middle">6</text>
+<rect x="546" y="184.56" width="10" height="5.44" fill="#464646"/><text x="551" y="209" font-size="12" text-anchor="middle">7</text>
+<rect x="567" y="187.28" width="10" height="2.72" fill="#464646"/><text x="572" y="209" font-size="12" text-anchor="middle">8</text>
+<rect x="588" y="188.64" width="10" height="1.36" fill="#464646"/><text x="593" y="209" font-size="12" text-anchor="middle">9</text>
+<text x="334" y="243" text-anchor="middle" font-size="14">Frequency (Hz)</text><text x="17" y="128" text-anchor="middle" transform="rotate(-90 17 128)" font-size="13">Spectral power (relative units)</text></g></svg>

@@ -3579,6 +3579,23 @@
       "contentProvider": "CDC/Dr. Mae Melvin",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4909-cyst-wall.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Epidermis and epidermal appendages a mature cystic teratoma.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Epidermis_and_epidermal_appendages_a_mature_cystic_teratoma.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "305258b7bc9e9e6772115dfdf7aea87d8352b2a83634339ab38bdaf178596922",
+      "originalSha256": "893875a956fe36ba9ec10cc676b5ed6e86d8acb6b35afc8e621ab51005c9d0a6",
+      "width": 724,
+      "height": 980,
+      "bytes": 265426
     }
   ]
 }
