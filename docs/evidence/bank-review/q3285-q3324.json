@@ -1,0 +1,260 @@
+{
+  "range": [
+    3285,
+    3324
+  ],
+  "reviewedRevision": "b1172e95efaa67af0bfcdf863e88a8e2870610ed",
+  "reviewedAt": "2026-11-19T02:03:49Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "0576b3c8cc0c4155d62cba6a670a18e353c388436160a5409875f5f151ae2bbe",
+  "sourceChecks": {
+    "total": 244,
+    "printedFirstAidPage": 149,
+    "caseOrSupplementalSource": 95
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 50,
+    "quartiles": [
+      86,
+      95,
+      128
+    ],
+    "maximum": 144,
+    "optionMedian": 7.0,
+    "choices": {
+      "4": 3,
+      "5": 31,
+      "6": 5,
+      "7": 1
+    },
+    "figures": 5,
+    "tables": 0,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 25,
+      "patient-care-diagnosis": 10,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 2,
+      "reproductive-endocrine": 5,
+      "biostat-epi": 2,
+      "gastrointestinal": 4,
+      "respiratory-renal": 5,
+      "msk-skin": 4,
+      "social-sciences": 3,
+      "behavioral-nervous": 4,
+      "blood-immune": 4,
+      "cardiovascular": 3,
+      "multisystem": 4
+    },
+    "licensedClinicalImages": 4,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q3285",
+      "selected": "B",
+      "reason": "A primary incisor socket overlies a developing permanent successor that could be damaged by replantation."
+    },
+    {
+      "id": "q3286",
+      "selected": "D",
+      "reason": "The midline cavity fills from the verumontanum and stays below the top of the prostate. Prostatic utricle enlargement is associated with proximal hypospadias and can retain urine after an otherwise complete void."
+    },
+    {
+      "id": "q3287",
+      "selected": "D",
+      "reason": "Prescribing preference also alters blood pressure management and hence strokes independently of the chosen anticoagulant. That alternate pathway violates exclusion restriction despite balanced assignment and a relevant instrument."
+    },
+    {
+      "id": "q3288",
+      "selected": "A",
+      "reason": "Azathioprine exposure, preserved synthesis, patent large vessels and regenerative nodules without fibrous septa support nodular regenerative hyperplasia with noncirrhotic portal hypertension."
+    },
+    {
+      "id": "q3289",
+      "selected": "D",
+      "reason": "The high value consistently comes from the graft-bearing arm before its secretion has fully mixed. Systemic PTH effects or circulating assay interference would not repeatedly spare simultaneous blood from the other arm."
+    },
+    {
+      "id": "q3290",
+      "selected": "C",
+      "reason": "The maximal absolute increases implied by RR 1.12 are 1.2 percentage points for X and 4.8 for Y. Only X excludes 3 additional events per 100."
+    },
+    {
+      "id": "q3291",
+      "selected": "D",
+      "reason": "A Fontan patient expectorates a rubbery branching airway cast composed of fibrin and mucin, the defining obstructive material of plastic bronchitis."
+    },
+    {
+      "id": "q3292",
+      "selected": "B",
+      "reason": "I see a tapered, banded spiny larval form in the supplied specimen. It was extracted intact from a furuncle with a central breathing pore after tropical exposure, supporting cutaneous myiasis."
+    },
+    {
+      "id": "q3293",
+      "selected": "C",
+      "reason": "The patient has revoked permission, can decide and plans to inform relatives. Acknowledge her current choice and offer supported family communication."
+    },
+    {
+      "id": "q3294",
+      "selected": "B",
+      "reason": "Antibody-positive hypervascular thyrotoxicosis began before contrast, supporting Graves disease. The recent stable iodide load confounds the subsequent radioiodine measurement and can make trapping appear low."
+    },
+    {
+      "id": "q3295",
+      "selected": "B",
+      "reason": "New distress, sadness and anxiety after a specific occupational loss impair functioning without a full depressive or other anxiety syndrome."
+    },
+    {
+      "id": "q3296",
+      "selected": "B",
+      "reason": "The broad, grasping six-legged louse is morphologically compatible with the pubic louse. Eggs are cemented to coarse hairs."
+    },
+    {
+      "id": "q3297",
+      "selected": "D",
+      "reason": "Acknowledging fear from his sister's delayed results, explaining current uncertainty and fixing a biopsy and follow-up date best address this patient's concern."
+    },
+    {
+      "id": "q3298",
+      "selected": "B",
+      "reason": "FVIIIa is the cofactor for IXa in intrinsic tenase, accelerating factor X activation on platelet phospholipid to restore thrombin amplification."
+    },
+    {
+      "id": "q3299",
+      "selected": "A",
+      "reason": "Concentrated urine despite hypotonic plasma and undetectable vasopressin, with maternal male relatives affected, supports constitutive renal V2 receptor signaling."
+    },
+    {
+      "id": "q3300",
+      "selected": "D",
+      "reason": "Abrupt transition from nucleated squamous cells to dense keratin without granular epithelium is trichilemmal keratinization characteristic of the outer hair root sheath."
+    },
+    {
+      "id": "q3301",
+      "selected": "A",
+      "reason": "Hypersomnia, hyperphagia and dysphoria after a wakeful anorectic stimulant binge indicate amphetamine-type withdrawal."
+    },
+    {
+      "id": "q3302",
+      "selected": "D",
+      "reason": "The increased minor adult fraction after iron repletion is HbA2, which contains two alpha and two delta chains and supports beta-thalassemia trait."
+    },
+    {
+      "id": "q3303",
+      "selected": "A",
+      "reason": "Antral resection reduces peptide-responsive G-cell mass, explaining reduced meal-induced gastrin despite intact histamine-responsive parietal acid secretion."
+    },
+    {
+      "id": "q3304",
+      "selected": "E",
+      "reason": "The left subclavian artery and descending aorta are downstream of the interruption. Closing the ductus therefore weakens the left arm and both legs."
+    },
+    {
+      "id": "q3305",
+      "selected": "A",
+      "reason": "Brief generalized convulsive muscle activity rapidly raises glycolytic lactate, and normal circulation allows that load to clear quickly."
+    },
+    {
+      "id": "q3306",
+      "selected": "E",
+      "reason": "A patent hymen and distal canal below an obstructing midvaginal plane localize the retained menstrual blood to a transverse septum."
+    },
+    {
+      "id": "q3307",
+      "selected": "E",
+      "reason": "With excess solid present, the stable dissolved concentration is the equilibrium solubility. A lower endpoint at the lower temperature distinguishes a solubility change from faster nucleation or crystal growth."
+    },
+    {
+      "id": "q3308",
+      "selected": "C",
+      "reason": "The arrow points to a budding yeast within a multilobed phagocyte, consistent with preserved uptake. Normal superoxide with impaired fungal killing and systemic candidiasis in a patient with diabetes favors myeloperoxidase deficiency."
+    },
+    {
+      "id": "q3309",
+      "selected": "E",
+      "reason": "An arborizing smooth-muscle hamartoma in the small bowel causes intussusception, and early pancreatic cancer in the affected mother supports Peutz–Jeghers syndrome."
+    },
+    {
+      "id": "q3310",
+      "selected": "A",
+      "reason": "The estimates are complementary outcomes for the same population and time horizon. Expressing both with the same natural-frequency denominator answers her question and invites discussion of her concerns."
+    },
+    {
+      "id": "q3311",
+      "selected": "B",
+      "reason": "Pulmonary arterial pressure exceeds alveolar pressure, which exceeds venous pressure. Effective downstream pressure is alveolar, giving 22 − 14 = 8 cm H2O."
+    },
+    {
+      "id": "q3312",
+      "selected": "D",
+      "reason": "New medium-chain acyl label appears in milk without an arterial source, pointing to local fatty-acid synthesis. Dietary long-chain fat follows the plasma route."
+    },
+    {
+      "id": "q3313",
+      "selected": "B",
+      "reason": "Anatomic contact and rigid compression support primary cortical healing by cutting cones and osteons traversing the interface with little periosteal callus."
+    },
+    {
+      "id": "q3314",
+      "selected": "F",
+      "reason": "Dentate output enters the ipsilateral superior peduncle and crosses higher in the midbrain. The right-sided precrossing lesion therefore causes right limb dysmetria."
+    },
+    {
+      "id": "q3315",
+      "selected": "D",
+      "reason": "Chronic thalassemia drives compensatory extramedullary hematopoiesis. Longstanding bilateral paravertebral masses can contain maturing trilineage hematopoietic tissue."
+    },
+    {
+      "id": "q3316",
+      "selected": "E",
+      "reason": "Postpartum shock, an unpalpable fundus and a smooth vaginal mass bearing attached placenta identify uterine inversion."
+    },
+    {
+      "id": "q3317",
+      "selected": "B",
+      "reason": "Shared rare adjacent alleles surrounding the familial variant suggest inheritance of the same ancestral haplotype. Recombination through subsequent generations permits farther markers to differ."
+    },
+    {
+      "id": "q3318",
+      "selected": "D",
+      "reason": "The actual plot shows an immediate unilateral fall in ankle–brachial index following exercise, with recovery, in an athlete with positional symptoms provoked by forceful plantar flexion and normal resting arterial findings. This supports dynamic popliteal arterial compression."
+    },
+    {
+      "id": "q3319",
+      "selected": "C",
+      "reason": "Intermittent blood emerging from the major papilla, a splenic artery pseudoaneurysm beside the pancreas and dense material in the pancreatic duct fit hemosuccus pancreaticus."
+    },
+    {
+      "id": "q3320",
+      "selected": "A",
+      "reason": "APC-associated polyposis plus a mesenteric infiltrative but low-grade spindle lesion with nuclear beta-catenin fits desmoid-type fibromatosis."
+    },
+    {
+      "id": "q3321",
+      "selected": "E",
+      "reason": "Post-emetic severe chest pain plus a left pleural air-fluid level, food particles and salivary amylase imply distal transmural esophageal perforation."
+    },
+    {
+      "id": "q3322",
+      "selected": "D",
+      "reason": "The paravalvular jet can fragment erythrocytes in circulation. Low haptoglobin and high LDH improve as hemoglobin rises after closing the jet, supporting removal of a mechanical source of intravascular hemolysis."
+    },
+    {
+      "id": "q3323",
+      "selected": "B",
+      "reason": "New malignant hypertension and rapid renal dysfunction in diffuse systemic sclerosis with microangiopathic changes indicate scleroderma renal crisis. Myxoid or concentric intimal proliferation narrows small arteries."
+    },
+    {
+      "id": "q3324",
+      "selected": "B",
+      "reason": "The oral and genital ulceration plus uveitis support Behçet disease. Sterile pustules developing after needle trauma over the next day or two are consistent with pathergy and disproportionate recruitment of inflammatory cells."
+    }
+  ]
+}
