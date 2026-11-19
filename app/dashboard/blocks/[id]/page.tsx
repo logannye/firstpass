@@ -144,6 +144,7 @@ function Question({ q, of }: { q: BlockQuestion; of: number }) {
       <div className="mt-6 max-w-[70ch] space-y-3 leading-relaxed text-ink">
         {q.parts.map((part, index) => part.kind === 'text'
           ? <p key={index} className="whitespace-pre-line">{part.text}</p>
+          : part.kind === 'heading' ? <h3 key={index} className="font-semibold">{part.text}</h3>
           : part.kind === 'table' ? (
             <div key={index} className="overflow-x-auto">
               <table className="text-left tabular-nums">

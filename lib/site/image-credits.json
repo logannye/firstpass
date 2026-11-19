@@ -1,7 +1,7 @@
 {
-  "total": 79,
+  "total": 84,
   "cdc": {
-    "count": 18,
+    "count": 19,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "CDC",
@@ -14,7 +14,8 @@
       "Dr. Mae Melvin",
       "James Gathany",
       "Joe Millar",
-      "M. Rein"
+      "M. Rein",
+      "Renelle Woodall"
     ]
   },
   "usGovernment": {
@@ -27,18 +28,21 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 2,
+    "count": 3,
     "authors": [
       "Displaced",
-      "James Heilman, MD"
+      "James Heilman, MD",
+      "Schokohäubchen"
     ]
   },
   "cc0": {
-    "count": 43,
+    "count": 46,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
       "Makysm",
+      "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
+      "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Written informed consent was obtained from the individual, including online publication.",
       "Mikael Häggström, M.D.",
       "Mikael Häggström, MD",
       "Narraburra",

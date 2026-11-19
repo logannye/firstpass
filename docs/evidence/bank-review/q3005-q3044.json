@@ -1,0 +1,258 @@
+{
+  "range": [
+    3005,
+    3044
+  ],
+  "reviewedRevision": "cebfc91e7f9437d1dd4095c14dfacc57d4f8aadd",
+  "reviewedAt": "2026-11-19T00:57:24Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "f775fa606c13749e53f4088086bc9605ed7f43452df4ca043a9587d051e40e6f",
+  "sourceChecks": {
+    "total": 225,
+    "printedFirstAidPage": 216,
+    "caseOrSupplementalSource": 9
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 58,
+    "quartiles": [
+      68,
+      80,
+      98
+    ],
+    "maximum": 142,
+    "optionMedian": 5,
+    "choices": {
+      "4": 15,
+      "5": 25
+    },
+    "figures": 5,
+    "tables": 0,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "msk-skin": 4,
+      "reproductive-endocrine": 6,
+      "cardiovascular": 3,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "gastrointestinal": 3,
+      "respiratory-renal": 5,
+      "biostat-epi": 2,
+      "social-sciences": 3,
+      "human-development": 1,
+      "multisystem": 4
+    },
+    "licensedClinicalImages": 5,
+    "originalDrawings": 0
+  },
+  "blindReview": [
+    {
+      "id": "q3005",
+      "selected": "D",
+      "reason": "The photograph shows multiple sharply outlined round plaques with thick pale scale on the extensor arm. Improvement of psoriasis together with oral candidiasis under a single antibody points to IL-17A, which contributes to psoriatic inflammation and mucosal antifungal defense."
+    },
+    {
+      "id": "q3006",
+      "selected": "B",
+      "reason": "A medial bony bridge tethers only one edge of the right physis. Continued growth at the lateral edge progressively angulates the bone, whereas a bridge spanning the entire physis would cause more uniform arrest."
+    },
+    {
+      "id": "q3007",
+      "selected": "B",
+      "reason": "Early low free insulin relative to glucose and late high free insulin as C-peptide falls point to delayed release from a bound pool. Removal of immunoglobulins depleting most total insulin identifies that pool."
+    },
+    {
+      "id": "q3008",
+      "selected": "D",
+      "reason": "The monitor description shows atrial fibrillation terminating in a symptomatic seven-second pause without P waves or QRS complexes, followed by slow sinus rhythm. Failure of sinus recovery distinguishes tachycardia-bradycardia syndrome from AV block, in which atrial depolarizations continue."
+    },
+    {
+      "id": "q3009",
+      "selected": "C",
+      "reason": "Wall stress is proportional to pressure times radius divided by wall thickness. At the same pressure, both chamber dilation and postinfarction thinning raise stress."
+    },
+    {
+      "id": "q3010",
+      "selected": "D",
+      "reason": "Initially free hemoglobin passed the glomerulus after plasma haptoglobin was exhausted. Iron reclaimed and retained in proximal tubular cells can be excreted with the cells after free hemoglobin clears."
+    },
+    {
+      "id": "q3011",
+      "selected": "C",
+      "reason": "Multifocal giant-cell-rich brown tumors with old hemorrhage, high PTH, elevated calcium and low phosphate identify osteitis fibrosa cystica."
+    },
+    {
+      "id": "q3012",
+      "selected": "B",
+      "reason": "At higher power I see scattered round nucleated cells and short files between thick pink collagen bundles. The low-power field shows subtle infiltration instead of cohesive glands. In epithelial cells this pattern suggests lobular carcinoma with loss of E-cadherin adhesion."
+    },
+    {
+      "id": "q3013",
+      "selected": "B",
+      "reason": "Preserved copying and matching indicate intact construction of the visual percept. Its failure to evoke meaning or use, despite prompt tactile recognition and intact language, identifies associative visual agnosia."
+    },
+    {
+      "id": "q3014",
+      "selected": "B",
+      "reason": "The fixed higher intake initially expands extracellular volume, then pressure natriuresis permits the kidneys to excrete the new intake despite persistent autonomous aldosterone. Persistent hypertension, suppressed renin and continued potassium loss argue against cessation of hormone production."
+    },
+    {
+      "id": "q3015",
+      "selected": "D",
+      "reason": "The photograph shows a boundary between folded tan mucosa and extensive red injured mucosa with many irregular raised islands. Nondysplastic regenerative epithelium in continuous ulcerative colitis identifies inflammatory pseudopolyps of surviving mucosa. Dysplastic clonal adenomas would not explain the material examined."
+    },
+    {
+      "id": "q3016",
+      "selected": "C",
+      "reason": "Cytokeratin-positive gland-forming clusters identify epithelial tumor in marrow. Displacement of hematopoietic tissue accounts for a dry tap, multilineage cytopenia, teardrops and circulating immature myeloid and erythroid cells."
+    },
+    {
+      "id": "q3017",
+      "selected": "A",
+      "reason": "During ongoing symptoms without interfering treatment, a reproducible fall of only 3% on maximal methacholine exposure fails to demonstrate bronchial hyperresponsiveness. That lowers the likelihood that active asthma accounts for the symptoms."
+    },
+    {
+      "id": "q3018",
+      "selected": "B",
+      "reason": "Loss of terminal collecting duct urea transport limits urea recycling into the inner medullary interstitium. The smaller osmotic gradient reduces maximal urine concentration despite intact vasopressin-dependent water channels."
+    },
+    {
+      "id": "q3019",
+      "selected": "D",
+      "reason": "Of 2,000 patients, 240 are expected to have disease. Six false negatives permit a false-negative fraction of 6/240 = 0.025. The minimum sensitivity is 97.5%."
+    },
+    {
+      "id": "q3020",
+      "selected": "A",
+      "reason": "The event rate falls from 12 to 9 per 100 over five years, a three-per-100 absolute benefit. Presenting this and eliciting her view of the daily treatment burden answers her question and invites shared decision-making."
+    },
+    {
+      "id": "q3021",
+      "selected": "A",
+      "reason": "Low local alveolar oxygen triggers constriction of pulmonary resistance vessels in the obstructed lobe. This diverts blood toward ventilated lung and limits admixture with poorly oxygenated blood."
+    },
+    {
+      "id": "q3022",
+      "selected": "A",
+      "reason": "Long-term intrauterine device use, an infiltrating fibrotic pelvic mass and sulfur granules containing gram-positive branching filaments identify pelvic actinomycosis. The process spreads contiguously across tissue planes."
+    },
+    {
+      "id": "q3023",
+      "selected": "C",
+      "reason": "Reflecting her fear and asking what she thinks is happening elicits its specific meaning. Reviewing the tracing again or proposing anxiety treatment would move past the concern before clarifying it."
+    },
+    {
+      "id": "q3024",
+      "selected": "D",
+      "reason": "The infant changes her approach to the same uncertain stimulus according to her father's facial reaction. This use of another person's affect to guide behavior is social referencing."
+    },
+    {
+      "id": "q3025",
+      "selected": "C",
+      "reason": "The scan shows dependent granular material and bright discrete foci with shadowing below the brightest cluster. Back-radiating pain and markedly elevated lipase indicate a migrating gallstone briefly blocked the shared biliary and main pancreatic outlet. Cystic duct obstruction alone would spare pancreatic outflow."
+    },
+    {
+      "id": "q3026",
+      "selected": "D",
+      "reason": "Selective slowing of marginal bone loss despite persistent synovitis and joint-space narrowing fits interference with RANKL-dependent osteoclast maturation. Osteoblasts form bone and chondrocytes maintain cartilage."
+    },
+    {
+      "id": "q3027",
+      "selected": "B",
+      "reason": "The peripheral iris bows into the angle when pressure is higher behind than in front of the iris. An iridotomy connects the chambers and relieves this gradient immediately."
+    },
+    {
+      "id": "q3028",
+      "selected": "D",
+      "reason": "The stronger, less vascular late scar has remodeled its early type III collagen-rich matrix with type I collagen. Neutrophils, fibrin and capillary sprouts predominate at earlier stages."
+    },
+    {
+      "id": "q3029",
+      "selected": "E",
+      "reason": "The serum-to-ascites albumin gradient is 1.7 g/dL, indicating portal hypertension. Protein-rich ascites, an elevated JVP and a plethoric IVC favor hepatic congestion from right heart failure over cirrhosis."
+    },
+    {
+      "id": "q3030",
+      "selected": "E",
+      "reason": "Huntington chorea improved at the cost of medication-associated parkinsonism. Inhibiting VMAT2 reduces vesicular packaging of cytosolic dopamine, unlike dopamine reuptake at the cell surface."
+    },
+    {
+      "id": "q3031",
+      "selected": "B",
+      "reason": "Acute obstruction transmits hydrostatic pressure to Bowman space. This pressure opposes movement out of the glomerular capillaries and reduces net filtration."
+    },
+    {
+      "id": "q3032",
+      "selected": "A",
+      "reason": "Dressing and infection-prevention program changed simultaneously. The two exposures cannot be separated by comparing these time periods, even with the same definitions and a blinded reviewer."
+    },
+    {
+      "id": "q3033",
+      "selected": "A",
+      "reason": "The large dark vessel leaves the left-hand cord insertion, runs visibly across translucent membranes, and reaches the placental disk without remaining enclosed in the cord. Rupture of such a fetal vessel at membrane rupture explains fetal bradycardia and a pale newborn despite stable maternal vital signs."
+    },
+    {
+      "id": "q3034",
+      "selected": "E",
+      "reason": "Breaks in glomerular capillaries and fibrin in Bowman space point to crescents. Their proliferating epithelial component arises principally from the parietal lining of Bowman capsule."
+    },
+    {
+      "id": "q3035",
+      "selected": "D",
+      "reason": "Asymmetric lower-limb oligoarthritis, Achilles enthesitis and conjunctivitis after resolved Campylobacter enteritis fit reactive arthritis. Inflammatory but culture-negative synovial fluid supports a postinfectious immune process."
+    },
+    {
+      "id": "q3036",
+      "selected": "C",
+      "reason": "IgG is present before feeding after maternal immunization and fades prior to infant dosing, supporting passive placental transfer, with no infant IgM response."
+    },
+    {
+      "id": "q3037",
+      "selected": "C",
+      "reason": "Tranexamic acid impairs fibrinolysis by competing for lysine-binding sites on plasminogen, limiting its attachment to fibrin. This explains delayed lysis with essentially unchanged initial clot formation."
+    },
+    {
+      "id": "q3038",
+      "selected": "C",
+      "reason": "The chart links pancreatic adenocarcinoma, emboli in several territories, sterile pretreatment cultures and closure-line vegetations on a structurally intact valve. Nonbacterial thrombotic vegetations consist mainly of platelets and fibrin, with little inflammation."
+    },
+    {
+      "id": "q3039",
+      "selected": "C",
+      "reason": "Clozapine started for treatment-resistant psychosis can cause early myocarditis. Troponin elevation and new diffuse LV dysfunction support myocardial injury beyond uncomplicated medication-related tachycardia."
+    },
+    {
+      "id": "q3040",
+      "selected": "C",
+      "reason": "Recurrent stroke-like deficits with migratory lesions crossing arterial territories, persistent lactate elevation and maternal transmission of deafness and diabetes fit mitochondrial MELAS syndrome."
+    },
+    {
+      "id": "q3041",
+      "selected": "B",
+      "reason": "Asymmetric scapular winging and facial weakness with sparing of ocular movements and sensation, plus an affected father, favor facioscapulohumeral dystrophy. Isolated long thoracic injury cannot explain the face or inheritance."
+    },
+    {
+      "id": "q3042",
+      "selected": "C",
+      "reason": "The liver disposes of alanine nitrogen through the urea cycle and converts the pyruvate carbon skeleton to glucose. This is the glucose-alanine cycle between skeletal muscle and liver."
+    },
+    {
+      "id": "q3043",
+      "selected": "C",
+      "reason": "He understands the prognosis and is describing the meaning of a specific anticipated loss. Naming that loss and inviting his account acknowledges his grief before proposing logistical solutions."
+    },
+    {
+      "id": "q3044",
+      "selected": "C",
+      "reason": "Late-night dream enactment with prompt recall suggests REM sleep behavior disorder. Persistent submental activity during REM documents the failure of normal skeletal-muscle atonia."
+    }
+  ]
+}

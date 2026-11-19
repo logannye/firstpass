@@ -1,22 +1,10 @@
 // Gates data/questions.js's content mix against the published USMLE Step 1
 // test specifications in reference/step1-specifications.json.
 //
-// The expected counts are RECOMPUTED here from the JSON's percentage ranges
-// rather than typed in, for the same reason test/geometry.test.mjs reads
-// itd-measure.json instead of hand-typed constants: a hand-typed count cannot
-// drift from the question file without someone noticing, but it can drift
-// from the specification it is supposed to encode, silently, forever.
-//
-// Two independent checks run against every cell, and they fail differently:
-//
-//   1. IN RANGE — each system's and competency's share of the set falls
-//      inside its own published min/max. This is the claim that actually
-//      matters, and it is the one a reader of the README is being told.
-//   2. MATCHES THE APPORTIONMENT — the counts equal a largest-remainder
-//      apportionment over the range midpoints, respecting the bank's two
-//      fixed system/competency pairs when rounding would split them. This is
-//      stricter than (1) and exists to catch a set that drifts to the edge of
-//      every range while still technically qualifying.
+// The first 3,004 items use Hamilton apportionment over published midpoints.
+// The subsequent 1,000 assignments follow a prospectively approved plan for
+// underrepresented topics and reasoning tasks. Every released assignment is
+// checked by ID as well as against the published whole-bank ranges.
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -86,7 +74,7 @@ function bankApportionment(n) {
   };
 }
 
-const countBy = (field) => QUESTIONS.reduce((acc, q) => {
+const countBy = (field, items = QUESTIONS) => items.reduce((acc, q) => {
   acc[q[field]] = (acc[q[field]] || 0) + 1;
   return acc;
 }, {});
@@ -94,8 +82,8 @@ const countBy = (field) => QUESTIONS.reduce((acc, q) => {
 // The bank, not a block. js/blockplan.js draws blocks of 10/20/30/40 from it;
 // what is asserted here is that the BANK itself is proportioned, so that every
 // draw starts from a conformant population.
-test('the bank is 3004 items', () => {
-  assert.equal(QUESTIONS.length, 3004);
+test('the bank is 3044 items', () => {
+  assert.equal(QUESTIONS.length, 3044);
 });
 
 // Every system must hold enough items to fill its seats in the largest block,
@@ -202,7 +190,26 @@ test('every item carries a system and competency key the specification defines',
   }
 });
 
-const bankTargets = bankApportionment(QUESTIONS.length);
+const expansion = JSON.parse(readFileSync(join(root, 'reference/step1-expansion-4004.json'), 'utf8'));
+const baselineQuestions = QUESTIONS.slice(0, expansion.baseline);
+const baselineTargets = bankApportionment(expansion.baseline);
+
+test('every released expansion item follows its commissioned system and competency', () => {
+  assert.equal(expansion.baseline, 3004);
+  assert.equal(expansion.assignments.length, 1000);
+  assert.equal(expansion.packetSize, 40);
+  for (const [i, slot] of expansion.assignments.entries()) {
+    assert.equal(slot.id, 'q' + (expansion.baseline + i + 1));
+    assert.ok(SPEC.systems[slot.system] && SPEC.competencies[slot.competency] && slot.topicFamily);
+  }
+  const released = QUESTIONS.slice(expansion.baseline);
+  assert.equal(released.length % expansion.packetSize, 0);
+  assert.ok(released.length <= expansion.assignments.length);
+  for (const [i, q] of released.entries()) {
+    const slot = expansion.assignments[i];
+    assert.deepEqual([q.id, q.system, q.competency], [slot.id, slot.system, slot.competency], q.id);
+  }
+});
 for (const [dimension, table, field] of [
   ['system', SPEC.systems, 'system'],
   ['competency', SPEC.competencies, 'competency'],
@@ -221,9 +228,9 @@ for (const [dimension, table, field] of [
     assert.deepEqual(failures, [], `out of range:\n  ${failures.join('\n  ')}`);
   });
 
-  test(`every ${dimension} count equals the apportionment of ${QUESTIONS.length} over the published midpoints`, () => {
-    const counts = countBy(field);
-    const want = bankTargets[dimension];
+  test(`the baseline ${dimension} counts equal the apportionment of ${expansion.baseline} over the published midpoints`, () => {
+    const counts = countBy(field, baselineQuestions);
+    const want = baselineTargets[dimension];
     for (const k of keysOf(table)) {
       assert.equal(counts[k] || 0, want[k],
         `${k}: file has ${counts[k] || 0}, apportionment of the published range says ${want[k]}`);
