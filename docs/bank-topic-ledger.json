@@ -31390,5 +31390,325 @@
   "diagnosis": "Sulfite-sensitive bronchospasm triggered by preserved foods",
   "concept": "Compare objective airway responses after matched preparations of the same food and other tolerated exposures to distinguish preservative sensitivity from fruit-protein allergy",
   "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3925",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cytomegalovirus polyradiculomyelopathy",
+  "concept": "Distinguish a rapidly evolving cauda equina infection from spinal cord disease or postinfectious demyelination using reflexes, sphincter symptoms and cerebrospinal fluid",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3926",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Circumstantial thought process",
+  "concept": "Differentiate an overinclusive but ultimately goal-directed spoken narrative from derailment, tangentiality and pressured shifts of topic",
+  "asks": "mental status examination"
+ },
+ {
+  "id": "q3927",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Higher oral food-reaction thresholds during anti-IgE treatment",
+  "concept": "Distinguish an on-treatment shift in tolerated dietary dose from disappearance of the underlying allergy using paired challenge endpoints",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3928",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Azygos malposition of an implanted venous port",
+  "concept": "Use the direction and level of the catheter tip on an authentic lateral radiograph to identify a posterior tributary of the superior vena cava",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3929",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Copper-responsive marrow dysplasia with coincident clonal hematopoiesis",
+  "concept": "Distinguish a persistent small hematopoietic clone from the cause of reversible cytopenias using the discordant hematologic and molecular responses to nutritional repletion",
+  "asks": "causal interpretation"
+ },
+ {
+  "id": "q3930",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Occult intramucosal gastric cancer in hereditary diffuse gastric cancer",
+  "concept": "Relate negative random biopsies to the size and patchy distribution of early signet ring cell foci in a pathogenic CDH1 carrier",
+  "asks": "sampling inference"
+ },
+ {
+  "id": "q3931",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Eliciting a personally meaningful functional outcome",
+  "concept": "Respond to disagreement between objective gains and the patient's assessment by clarifying the activity against which the patient judges recovery",
+  "asks": "initial response"
+ },
+ {
+  "id": "q3932",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anomalous origin of one pulmonary artery from the ascending aorta",
+  "concept": "Use separate great-vessel origins to trace differential oxygen content of blood entering the two lungs before gas exchange",
+  "asks": "flow tracing"
+ },
+ {
+  "id": "q3933",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Passively detected anti-D after antenatal Rh immune globulin",
+  "concept": "Interpret serial maternal antibody screens relative to a documented exposure and antibody administration when an isolated positive result cannot distinguish origin",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3934",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tattoo pigment transported to a regional lymph node",
+  "concept": "Interpret pigment within nodal sinus macrophages in the drainage territory of a tattoo and distinguish transported material from metastatic melanocytes",
+  "asks": "pigment origin"
+ },
+ {
+  "id": "q3935",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lateral antebrachial cutaneous neuropathy after distal biceps repair",
+  "concept": "Localize an isolated forearm sensory deficit distal to the motor branches of the musculocutaneous nerve",
+  "asks": "anatomic localization"
+ },
+ {
+  "id": "q3936",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Geometric isomerization of a dietary carotenoid",
+  "concept": "Distinguish conversion of an absorbed tomato pigment from preferential absorption and retention of a preexisting isomer using a labeled meal",
+  "asks": "nutrient fate"
+ },
+ {
+  "id": "q3937",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "A designated health care agent declines to serve",
+  "concept": "Respond to a designated relative's distress and involve the alternate named by the incapable patient for this circumstance",
+  "asks": "initial response"
+ },
+ {
+  "id": "q3938",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pyocystis in a defunctionalized urinary bladder",
+  "concept": "Locate an occult bacterial reservoir in an anuric dialysis patient with pelvic pressure and intermittent discharge despite absent urine flow",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3939",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressure-related ulceration of the helical rim",
+  "concept": "Use the ulcer and its underlying tissue response in an ear specimen to distinguish repeated focal pressure injury from invasive epidermal neoplasia",
+  "asks": "tissue mechanism"
+ },
+ {
+  "id": "q3940",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nifedipine-associated gingival enlargement",
+  "concept": "Distinguish a chronic medication-related overgrowth of interdental papillae from gingivitis, deficiency, or leukemic infiltration in an adult receiving antihypertensives",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3941",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Subclinical ventricular dysfunction assessed by longitudinal strain",
+  "concept": "Calculate a relative decline in the magnitude of systolic longitudinal shortening despite an ejection fraction that remains preserved",
+  "asks": "strain interpretation"
+ },
+ {
+  "id": "q3942",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transient neonatal hypothyroidism from maternal TSH receptor-blocking antibodies",
+  "concept": "Separate suppression by transferred maternal antibody from impaired maternal delivery of thyroid hormone and permanent fetal thyroid defects",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3943",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Blood-to-interstitial glucose lag during a meal excursion",
+  "concept": "Predict the sign of a temporary compartment difference on both limbs of a glucose excursion when a sensor samples interstitial fluid",
+  "asks": "paired observation"
+ },
+ {
+  "id": "q3944",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Aquaporin-1 deficiency and maximum urinary concentration",
+  "concept": "Explain residual concentrating impairment despite collecting-duct responsiveness by locating a water channel in the descending limb and proximal tubule",
+  "asks": "segment localization"
+ },
+ {
+  "id": "q3945",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Finite population correction in a chart audit",
+  "concept": "Adjust uncertainty about a closed registry mean for simple random sampling without replacement and distinguish it from inference about future patients",
+  "asks": "statistical uncertainty"
+ },
+ {
+  "id": "q3946",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interference by passive maternal antibody with the infant's new humoral response",
+  "concept": "Distinguish a high early total antibody titer from active infant antibody production using a maternal–infant comparison at a matched age",
+  "asks": "host defense"
+ },
+ {
+  "id": "q3947",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relative placental transfer of maternal dietary long-chain fatty acids",
+  "concept": "Normalize cord tracer enrichment to simultaneous maternal enrichment before comparing delivery of DHA and linoleic acid",
+  "asks": "perinatal nutrition"
+ },
+ {
+  "id": "q3948",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localized oral lichenoid reaction to a dental restoration",
+  "concept": "Identify the affected mucosal surface in relation to a restoration on an actual dental image and pair the mapped surface with the longitudinal response expected after replacement",
+  "asks": "mucosal inflammation"
+ },
+ {
+  "id": "q3949",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Evaporative efficiency in humid heat despite unchanged sweat production",
+  "concept": "Distinguish sweat secreted from sweat evaporated when estimating cooling and predicting the response to a humidity change",
+  "asks": "whole-body heat balance"
+ },
+ {
+  "id": "q3950",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Osteitis condensans ilii causing sacroiliac-region pain",
+  "concept": "Distinguish mechanical iliac-sided sclerosis with preserved sacroiliac joint architecture from erosive axial inflammatory disease or a sacral stress injury",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3951",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tolerance to sustained histamine H2 receptor antagonism",
+  "concept": "Distinguish reduced antisecretory response at matched drug exposure from a change in absorption or elimination using repeated overnight gastric acidity measurements",
+  "asks": "gastric acid regulation"
+ },
+ {
+  "id": "q3952",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Muscarinic nasal secretion during food-triggered rhinitis",
+  "concept": "Use a dissociation between preserved oral sensation and reduced nasal secretion to localize a pharmacologic interruption of an autonomic reflex",
+  "asks": "respiratory pharmacology"
+ },
+ {
+  "id": "q3953",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Systemic cobalt toxicity from a failing joint prosthesis",
+  "concept": "Recognize a single exposure linking progressive sensory, thyroid and cardiac abnormalities with wear at a previously revised prosthetic hip",
+  "asks": "environmental illness"
+ },
+ {
+  "id": "q3954",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reconciling preformed vitamin A across overlapping pregnancy supplements",
+  "concept": "Elicit the exact preparations and labeled nutrient forms when a patient's use of an oil as food makes a standard medication list incomplete",
+  "asks": "communication"
+ },
+ {
+  "id": "q3955",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Immunologic remission before clinical remission in PLA2R-associated membranous nephropathy",
+  "concept": "Distinguish a decline in pathogenic antibody production from slower recovery of a previously injured filtration barrier.",
+  "asks": "interpret serial serologic and renal findings"
+ },
+ {
+  "id": "q3956",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Central sleep apnea during chronic opioid therapy",
+  "concept": "Distinguish inability to sustain central ventilatory drive from upper airway obstruction using synchronized airflow and thoracoabdominal effort.",
+  "asks": "identify a sleep-related breathing disorder"
+ },
+ {
+  "id": "q3957",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of CatSper-dependent sperm hyperactivation despite preserved basal motility",
+  "concept": "Distinguish failure to traverse an intact egg coat from failure of zona binding, sperm–oocyte fusion or egg activation using paired functional results.",
+  "asks": "predict the results of staged fertilization assessments"
+ },
+ {
+  "id": "q3958",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Apple-peel jejunal atresia with distal bowel dependent on a retrograde vascular supply",
+  "concept": "Integrate discontinuity, mesenteric loss and the surviving distal vascular arrangement to distinguish an intestinal atresia from malrotation or simple stenosis.",
+  "asks": "identify a neonatal obstruction at surgery"
+ },
+ {
+  "id": "q3959",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different meanings of a toxigenic C difficile molecular test and a fecal toxin assay",
+  "concept": "Distinguish the presence of a toxin-capable organism from detection of its free product and the clinical attribution of diarrhea.",
+  "asks": "interpret discordant microbial assays"
+ },
+ {
+  "id": "q3960",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Adjusting a recent surveillance count for different reporting delays",
+  "concept": "Estimate the eventual count from two regions with disjoint events and known historical completeness at the same lag.",
+  "asks": "interpret a provisional population count"
+ },
+ {
+  "id": "q3961",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sensory nerve at risk beside a percutaneous Achilles tendon repair",
+  "concept": "Use the operative puncture path and preserved motor function to localize a sensory injury at the lateral border of the tendon.",
+  "asks": "localize a postoperative sensory deficit"
+ },
+ {
+  "id": "q3962",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local attenuation of sympathetic vasoconstriction in contracting skeletal muscle",
+  "concept": "Distinguish the effect of contraction-related local factors from simple elevation of baseline blood flow in an exercising limb.",
+  "asks": "interpret a vascular response in exercising muscle"
+ },
+ {
+  "id": "q3963",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preserved macular inner retina through a cilioretinal arterial supply",
+  "concept": "Use paired angiographic timing and depth of preserved retinal tissue to distinguish separate arterial supply from ordinary choroidal diffusion.",
+  "asks": "predict how a focal macular island would remain viable"
+ },
+ {
+  "id": "q3964",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting mineralizing surface and mineral apposition during nutritional osteomalacia recovery",
+  "concept": "Separate the rate of mineral deposition at active sites from the extent of surface engaged in mineralization.",
+  "asks": "interpret dynamic bone histomorphometry"
  }
 ]
