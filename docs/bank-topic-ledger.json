@@ -41598,5 +41598,325 @@
   "diagnosis": "Complement activation within an inflamed rheumatoid joint",
   "concept": "Interpret paired intact-protein and cleavage-product measurements to distinguish intrajoint activation from nonspecific entry from plasma or reduced hepatic synthesis.",
   "asks": "localize complement activation"
+ },
+ {
+  "id": "q5224",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Agonistic receptor autoantibody after kidney transplantation",
+  "concept": "Predict the differential effects of ligand depletion and receptor blockade on an agonistic antibody.",
+  "asks": "distinguish receptor activation from increased ligand generation"
+ },
+ {
+  "id": "q5225",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Functional diarrhea of early childhood",
+  "concept": "Distinguish a diet-associated functional stool pattern from intestinal disease in a thriving toddler.",
+  "asks": "diagnose chronic loose stools from the developmental and dietary history"
+ },
+ {
+  "id": "q5226",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Biphasic course of erythema infectiosum",
+  "concept": "Distinguish erythroid precursor injury during the prodrome from the immune-associated rash during recovery.",
+  "asks": "relate the timing of an exanthem to the host response"
+ },
+ {
+  "id": "q5227",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Placental activation of maternal 25-hydroxyvitamin D",
+  "concept": "Use maternal tracer and fetal circuit measurements to localize production of an active vitamin D metabolite.",
+  "asks": "identify a placental nutrient-processing reaction"
+ },
+ {
+  "id": "q5228",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Changing functional activity of TSH receptor autoantibodies",
+  "concept": "Interpret serum IgG bioassays with and without added TSH to explain a change in thyroid function.",
+  "asks": "interpret a thyroid receptor bioassay"
+ },
+ {
+  "id": "q5229",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Residual vasodepression in mixed carotid sinus syndrome",
+  "concept": "Interpret restored heart rate with persistent hypotension to identify the mechanism of residual reflex symptoms.",
+  "asks": "diagnose the component of a reflex that persists during pacing"
+ },
+ {
+  "id": "q5230",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iron-dependent expression of autosomal dominant hypophosphatemia",
+  "concept": "Explain why repleting iron can lower biologically active FGF23 in a person whose FGF23 remains resistant to cleavage.",
+  "asks": "connect nutritional iron status to renal phosphate handling"
+ },
+ {
+  "id": "q5231",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucose consumption and lactate production by an aggressive lymphoma",
+  "concept": "Interpret concurrent hypoglycemia and rising lactate in the setting of preserved systemic oxygen delivery.",
+  "asks": "identify the metabolic response of a rapidly growing tumor"
+ },
+ {
+  "id": "q5232",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chemical pneumonitis followed by secondary bacterial pneumonia",
+  "concept": "Separate immediate inflammatory consequences of gastric aspiration from a later microbiologically documented infection.",
+  "asks": "distinguish sequential lung injuries following a witnessed aspiration"
+ },
+ {
+  "id": "q5233",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Fall in systemic oxygen delivery during recruitment with positive pressure",
+  "concept": "Distinguish pulmonary oxygenation from the rate at which oxygen is delivered to systemic tissues.",
+  "asks": "identify the limiting component of oxygen transport"
+ },
+ {
+  "id": "q5234",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anabolic resistance to an amino acid supply after unilateral disuse",
+  "concept": "Use a paired-leg tracer study to distinguish an impaired synthetic response to feeding from reduced systemic amino acid availability or increased breakdown.",
+  "asks": "interpret a local response to nutritional repletion"
+ },
+ {
+  "id": "q5235",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "PMP22 haploinsufficiency in recurrent pressure-sensitive peripheral neuropathy",
+  "concept": "Use copy number, inheritance and anatomic distribution to distinguish recurrent entrapment neuropathies from a uniform length-dependent demyelinating disorder.",
+  "asks": "interpret a familial gene dosage result"
+ },
+ {
+  "id": "q5236",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Direction of error from assuming oxygen consumption in a Fick cardiac output estimate",
+  "concept": "Hold the measured arteriovenous content difference fixed to distinguish the effect of a metabolic assumption from a real change in output.",
+  "asks": "interpret paired cardiac output calculations"
+ },
+ {
+  "id": "q5237",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to divergent emotional meanings of a stable cancer scan",
+  "concept": "When a clinician's positive framing clashes with the patient's continuing symptoms, acknowledge the discrepancy and elicit the concern before returning to interpretation or treatment.",
+  "asks": "select the next physician response"
+ },
+ {
+  "id": "q5238",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Obstructive azoospermia after bilateral infectious epididymitis",
+  "concept": "Localize sperm outflow obstruction upstream of functioning seminal vesicles while distinguishing duct scarring from failure of germ cell production.",
+  "asks": "identify the anatomic consequence of a previous infection"
+ },
+ {
+  "id": "q5239",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pulmonary artery intimal sarcoma mimicking embolic obstruction",
+  "concept": "Interpret progressive unilateral vascular expansion and enhancement during verified anticoagulation to distinguish intravascular growth from thromboembolic obstruction.",
+  "asks": "diagnose a progressive intravascular obstruction"
+ },
+ {
+  "id": "q5240",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ovotesticular difference of sex development",
+  "concept": "Use tissue composition rather than phenotype or karyotype alone to distinguish the presence of both ovarian and testicular differentiation.",
+  "asks": "diagnose a difference of sex development"
+ },
+ {
+  "id": "q5241",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reconciling a patient's preference about an inactive medication ingredient",
+  "concept": "Clarify a specific excipient concern and work with the pharmacist to identify an acceptable formulation without assuming which restrictions an individual follows.",
+  "asks": "address an obstacle to taking a prescribed medication"
+ },
+ {
+  "id": "q5242",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Immune-complex glomerular injury in hepatosplenic schistosomiasis",
+  "concept": "Distinguish parasite exposure and liver disease from tissue evidence specifically linking a concurrent glomerular lesion to parasite antigens.",
+  "asks": "identify evidence for an infection-associated renal mechanism"
+ },
+ {
+  "id": "q5243",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Marchiafava-Bignami disease in severe malnutrition",
+  "concept": "Combine an interhemispheric disconnection syndrome and the callosal distribution of symmetric injury with a nutritional risk history.",
+  "asks": "diagnose a toxic-nutritional white matter disorder"
+ },
+ {
+  "id": "q5244",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ulcerative cutaneous diphtheria after travel",
+  "concept": "Use lesion depth and microbiologic findings to distinguish a chronic ulcerative infection from an intact bulla, superficial crust or a different inoculation disease.",
+  "asks": "pair a cutaneous lesion with a diagnosis"
+ },
+ {
+  "id": "q5245",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective disruption of an intestinal lymphatic tributary after abdominal surgery",
+  "concept": "Use distinct tracers from lower limbs and dietary fat to localize a selective leak before lymphatic streams join.",
+  "asks": "localize an abdominal lymph leak"
+ },
+ {
+  "id": "q5246",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Coronary thrombosis in a persistent aneurysm after childhood Kawasaki disease",
+  "concept": "Use modeled residence time to identify the region at risk for local thrombosis despite washout in the adjacent central flow stream.",
+  "asks": "interpret a coronary flow measurement"
+ },
+ {
+  "id": "q5247",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Loss of adrenal replacement effect during rifampin treatment",
+  "concept": "Recognize an endocrine cause of deterioration during effective tuberculosis treatment by integrating systemic findings with the time course of an antimicrobial interaction.",
+  "asks": "diagnose a complication of antimicrobial treatment"
+ },
+ {
+  "id": "q5248",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Negotiating privacy about a relative employed in the operating room",
+  "concept": "Respond to a specific privacy concern by clarifying the patient's preference and verifying feasible staffing before consent proceeds.",
+  "asks": "address a concern about the surgical team"
+ },
+ {
+  "id": "q5249",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Inherited RUNX1-associated platelet disorder with myeloid malignancy",
+  "concept": "Recognize a familial disorder linking a lifelong quantitative and qualitative platelet defect to subsequent acute myeloid leukemia.",
+  "asks": "diagnose an inherited predisposition to myeloid malignancy"
+ },
+ {
+  "id": "q5250",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Clonal progression from refractory celiac enteropathy to intestinal T-cell lymphoma",
+  "concept": "Determine which molecular comparison connects a prior abnormal intraepithelial T-cell population with a new T-cell malignancy.",
+  "asks": "interpret paired lymphocyte findings"
+ },
+ {
+  "id": "q5251",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Assay-dependent false-positive amphetamine screen during bupropion treatment",
+  "concept": "Resolve a discordant presumptive drug screen without inferring undisclosed stimulant exposure from an immunoassay alone.",
+  "asks": "interpret an unexpected drug screen"
+ },
+ {
+  "id": "q5252",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "A change in continuous enteral feeding alters phenytoin exposure",
+  "concept": "Use the sequence of measured free drug concentrations during feeding and fasting to predict the direction of a new toxicity risk after a dose adjustment.",
+  "asks": "predict a nutritional medication interaction"
+ },
+ {
+  "id": "q5253",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Obstructive sleep apnea presenting with dream-enactment-like movements",
+  "concept": "Distinguish behavior during respiratory arousals from true loss of REM atonia by relating the event timing and electromyography findings to effective airway treatment.",
+  "asks": "interpret polysomnography before and during airway therapy"
+ },
+ {
+  "id": "q5254",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relapsing staphylococcal osteomyelitis",
+  "concept": "Separate the poorly perfused nidus from the viable host response in chronic pyogenic bone infection.",
+  "asks": "localize the persistent infection"
+ },
+ {
+  "id": "q5255",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Passive alloimmune thrombocytopenia following plasma transfusion",
+  "concept": "Infer the direction of platelet alloantibody transfer from an immediate isolated platelet fall and donor-recipient antigen incompatibility.",
+  "asks": "infer the source and target of an antibody"
+ },
+ {
+  "id": "q5256",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Infective dehiscence of a prosthetic mitral valve",
+  "concept": "Locate the regurgitant orifice from motion of the sewing ring independent of normally moving prosthetic leaflets during bacteremia.",
+  "asks": "predict the origin and direction of abnormal flow"
+ },
+ {
+  "id": "q5257",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Older avulsion at the tibial tuberosity",
+  "concept": "Use a lateral film to locate a prior traction injury within the knee extensor chain.",
+  "asks": "identify the direct soft-tissue attachment to the displaced fragment"
+ },
+ {
+  "id": "q5258",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Encrusted ureteropyelitis after urinary instrumentation",
+  "concept": "Link urease-related crystal chemistry to a continuous urothelial coating rather than a free stone or parenchymal mineral deposition.",
+  "asks": "identify the material deposited on the urinary tract wall"
+ },
+ {
+  "id": "q5259",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Time-stratified case-crossover matching",
+  "concept": "Select referent dates that control for short-term calendar context without conditioning on measured exposure.",
+  "asks": "select control days for an acute environmental exposure"
+ },
+ {
+  "id": "q5260",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Solubility of an iron fortificant and iron availability",
+  "concept": "Use a pre-dissolution comparison to localize the limitation on delivery of equal amounts of different fortificant forms.",
+  "asks": "infer the limiting step in nutritional iron delivery"
+ },
+ {
+  "id": "q5261",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inherited ovarian resistance to follicle-stimulating hormone",
+  "concept": "Distinguish failure to sustain follicular growth from depletion of the primordial follicle pool in familial hypergonadotropic amenorrhea.",
+  "asks": "infer the follicular pattern from inherited receptor dysfunction"
+ },
+ {
+  "id": "q5262",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Body composition and measured resting energy expenditure with age",
+  "concept": "Interpret measured energy expenditure against fat-free mass in a weight-stable older adult using paired data.",
+  "asks": "interpret a change in resting energy expenditure"
+ },
+ {
+  "id": "q5263",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Exercise-dependent absorption of subcutaneous mealtime insulin",
+  "concept": "Use injection-site tracer disappearance and plasma insulin timing to attribute exercise-related hypoglycemia to a local change in drug delivery.",
+  "asks": "diagnose the source of unexpectedly early insulin action"
  }
 ]

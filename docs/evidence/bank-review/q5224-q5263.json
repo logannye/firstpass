@@ -1,0 +1,1343 @@
+{
+  "range": [
+    5224,
+    5263
+  ],
+  "reviewedRevision": "7f12f97ba4e0f0d504505956362c93e1f0b7665f",
+  "reviewedAt": "2026-11-19T19:34:58Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "97c4d7b2469de382c2815d373a709196ead714dc855a4b4af3e5db27bce7d04f",
+  "sourceChecks": {
+    "total": 243,
+    "printedFirstAidPage": 176,
+    "caseOrSupplementalSource": 67
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 49,
+    "quartiles": [
+      76,
+      101,
+      126
+    ],
+    "maximum": 147,
+    "optionMedian": 7,
+    "choices": {
+      "6": 4,
+      "5": 35,
+      "4": 1
+    },
+    "figures": 5,
+    "tables": 3,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 10,
+      "communication": 3,
+      "practice-based-learning": 1
+    },
+    "systems": {
+      "blood-immune": 4,
+      "human-development": 2,
+      "msk-skin": 4,
+      "reproductive-endocrine": 6,
+      "cardiovascular": 4,
+      "respiratory-renal": 6,
+      "multisystem": 3,
+      "behavioral-nervous": 4,
+      "social-sciences": 3,
+      "gastrointestinal": 3,
+      "biostat-epi": 1
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q5224",
+      "selected": "D",
+      "reason": "Contraction persists without free angiotensin but disappears when AT1 is absent; losartan blocks the receptor directly without reliance on reducing ligand synthesis."
+    },
+    {
+      "id": "q5225",
+      "selected": "C",
+      "reason": "Normal growth with painless chronic loose stools, juice-heavy low-fat diet and resolution after adjusting both despite unchanged milk and gluten supports toddler’s functional diarrhea."
+    },
+    {
+      "id": "q5226",
+      "selected": "C",
+      "reason": "During high viral load B19 suppresses erythroid precursors, then recovery and new antibodies coincide with the characteristic immune-associated reticular exanthem."
+    },
+    {
+      "id": "q5227",
+      "selected": "A",
+      "reason": "A new hydroxyl at carbon 1 of labeled calcidiol yields calcitriol in isolated placenta; no renal or hepatic contribution or label breakdown is necessary."
+    },
+    {
+      "id": "q5228",
+      "selected": "C",
+      "reason": "The rendered graph shows IgG alone strongly raises cAMP at visit one; later IgG fails to stimulate and inhibits the response to fixed TSH relative to control."
+    },
+    {
+      "id": "q5229",
+      "selected": "E",
+      "reason": "Hypotension with effective dual-chamber capture, sharply falling systemic resistance and a collar trigger reflects a vasodepressor carotid sinus response despite fixed heart rate."
+    },
+    {
+      "id": "q5230",
+      "selected": "A",
+      "reason": "Iron repletion reverses increased FGF23 production but cannot repair the cleavage-site variant; lower intact FGF23 relieves inhibition of proximal phosphate reclamation."
+    },
+    {
+      "id": "q5231",
+      "selected": "D",
+      "reason": "The tumor consumes glucose while generating lactate despite preserved systemic oxygen delivery. Suppressed insulin, worsening lactate after glucose, and resolution with reduction of tumor burden support high glycolytic flux to lactate in malignant cells. The competing processes either consume lactate or fail to account for glucose removal and lactate production together."
+    },
+    {
+      "id": "q5232",
+      "selected": "C",
+      "reason": "Witnessed aspiration produces immediate sterile chemical injury with spontaneous improvement; a later new lobar pneumonia with concordant blood and sputum isolates supports secondary infection."
+    },
+    {
+      "id": "q5233",
+      "selected": "B",
+      "reason": "Delivery falls from 875 to 592 mL/min despite higher arterial content. Unchanged consumption then requires greater fractional extraction and lower mixed venous saturation."
+    },
+    {
+      "id": "q5234",
+      "selected": "C",
+      "reason": "The fed-minus-fasting increments are 0.03 versus 0.01 percentage points per hour; immobilization reduced the incremental response by 0.02."
+    },
+    {
+      "id": "q5235",
+      "selected": "A",
+      "reason": "Substantial focal slowing and recurrent pressure palsies plus familial deletion at 17p12 indicate reduced Schwann-cell PMP22 dosage."
+    },
+    {
+      "id": "q5236",
+      "selected": "C",
+      "reason": "The measured arteriovenous gradient is 50 mL per liter. The monitor reports 250/50 or 5 L/min compared with 350/50 or 7 L/min."
+    },
+    {
+      "id": "q5237",
+      "selected": "D",
+      "reason": "The physician should acknowledge the patient’s functional loss and invite her own account before deciding on treatment or seeking a relative’s perspective."
+    },
+    {
+      "id": "q5238",
+      "selected": "A",
+      "reason": "Sperm production is demonstrable, seminal fluid remains normal and the proximal epididymal lumens are dilated after bilateral inflammation, localizing outflow obstruction to the epididymides."
+    },
+    {
+      "id": "q5239",
+      "selected": "C",
+      "reason": "A lobulated expanding mass distends the pulmonary artery and takes up contrast despite adequate anticoagulation. That pattern favors a tumor from the arterial intima over either repeated thromboembolism or a distal microvascular process."
+    },
+    {
+      "id": "q5240",
+      "selected": "C",
+      "reason": "Demonstrating true ovarian follicles with an oocyte plus organized granulosa tissue in a gonad already containing testicular tubules establishes both tissue types."
+    },
+    {
+      "id": "q5241",
+      "selected": "E",
+      "reason": "Ask about her actual ingredient limits and verify the particular preparation with a pharmacist; she wants effective treatment and is not declining the active drug."
+    },
+    {
+      "id": "q5242",
+      "selected": "D",
+      "reason": "Finding the parasite antigen together with antibody in the glomerular deposits links the material actually present in the injured glomeruli to the infection. Stool ova, serum antibody and portal disease document infection or its hepatic effects without connecting it to those deposits. Albumin loss localizes injury but does not identify an antigen."
+    },
+    {
+      "id": "q5243",
+      "selected": "D",
+      "reason": "The arrow in the viewed normal sagittal MRI localizes the corpus callosum; symmetric central callosal injury with nutritional risk and left tactile anomia favors Marchiafava-Bignami disease."
+    },
+    {
+      "id": "q5244",
+      "selected": "C",
+      "reason": "The photograph shows an open ulcer with tissue loss. Repeated isolation of angled gram-positive rods from a chronic postabrasion ulcer supports evaluation for cutaneous diphtheria. Staphylococci can coexist."
+    },
+    {
+      "id": "q5245",
+      "selected": "A",
+      "reason": "Postprandial long-chain fat enters intestinal lymph; both groin-injected lumbar channels and the downstream shared reservoir drain normally, isolating the intestinal tributary."
+    },
+    {
+      "id": "q5246",
+      "selected": "B",
+      "reason": "Region P retains roughly 40% of marked blood over five cycles, whereas Q loses nearly all of it. Slower exchange increases residence time and reduces washout of locally activated coagulation factors."
+    },
+    {
+      "id": "q5247",
+      "selected": "A",
+      "reason": "New hypotension, hypoglycemia and hyponatremia after rifampin in a person with fixed adrenal replacement implicate enhanced steroid clearance despite observed adherence."
+    },
+    {
+      "id": "q5248",
+      "selected": "C",
+      "reason": "A capacitated patient has a specific personnel privacy concern but wants care; clarify the scope privately, check feasible staffing and allow an informed decision."
+    },
+    {
+      "id": "q5249",
+      "selected": "C",
+      "reason": "Dominant inherited platelet secretion disorder, lifelong mild thrombocytopenia and later myeloid leukemia with constitutional transcription-factor variation favor RUNX1-related familial platelet disorder."
+    },
+    {
+      "id": "q5250",
+      "selected": "C",
+      "reason": "An identical dominant rearranged T-cell receptor junction is a clone-specific acquired marker; matching inherited HLA, broad phenotype or proliferation is nonspecific."
+    },
+    {
+      "id": "q5251",
+      "selected": "B",
+      "reason": "A cross-reactive screening antibody explains the bupropion-associated positive with negative specific mass spectrometric confirmation on the same validated specimen."
+    },
+    {
+      "id": "q5252",
+      "selected": "B",
+      "reason": "Continuous feeding previously lowered the free concentration at a given dose. Stopping it while retaining the increased dose should raise exposure, producing nystagmus and ataxia."
+    },
+    {
+      "id": "q5253",
+      "selected": "A",
+      "reason": "Movements track obstructive respiratory arousals in REM and non-REM, disappear with effective PAP, and occur with preserved REM atonia during uninterrupted sleep."
+    },
+    {
+      "id": "q5254",
+      "selected": "D",
+      "reason": "The dense fragment detached from living cortex is a sequestrum. Poor blood supply aids persistence despite adequate circulating drug."
+    },
+    {
+      "id": "q5255",
+      "selected": "A",
+      "reason": "Profound thrombocytopenia within 90 minutes of plasma implicates preformed donor anti-HPA-1a binding recipient platelets, before a new immune response could arise."
+    },
+    {
+      "id": "q5256",
+      "selected": "D",
+      "reason": "The rocking dehisced sewing ring creates a paravalvular channel; systolic pressure drives blood from the left ventricle into the atrium outside the ring."
+    },
+    {
+      "id": "q5257",
+      "selected": "D",
+      "reason": "The radiograph shows a separate ossific fragment at the tibial tubercle below the joint. Its location in the nonvisual description localizes the patellar ligament insertion without naming the ligament."
+    },
+    {
+      "id": "q5258",
+      "selected": "C",
+      "reason": "Urease liberates ammonia in alkaline urine, favoring precipitation of magnesium ammonium phosphate on the urothelial surface."
+    },
+    {
+      "id": "q5259",
+      "selected": "C",
+      "reason": "Using other Wednesdays within the same July matches weekly traffic and restricts seasonal variation without selecting days based on their exposure level."
+    },
+    {
+      "id": "q5260",
+      "selected": "D",
+      "reason": "The discrepancy vanishes once equal dissolved ferrous concentrations are supplied to cells, localizing the original loss to solubilization of the fortificant."
+    },
+    {
+      "id": "q5261",
+      "selected": "D",
+      "reason": "Severe loss of FSH signaling impedes maturation of recruited follicles, with small follicles persisting despite inadequate estradiol and elevated FSH."
+    },
+    {
+      "id": "q5262",
+      "selected": "A",
+      "reason": "Energy expenditure per kilogram fat-free mass is exactly 30 at both visits; total falls in the same proportion as lean mass in this participant."
+    },
+    {
+      "id": "q5263",
+      "selected": "C",
+      "reason": "Active thigh exercise can accelerate absorption of insulin from the overlying subcutaneous depot. Faster disappearance of labeled drug from that site during cycling than at rest supports the local contribution to early hypoglycemia."
+    }
+  ],
+  "styleComparison": {
+    "packet": 6,
+    "first": "q5224",
+    "last": "q5263",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 11,
+        "77to96": 6,
+        "97to127": 13,
+        "atLeast128": 10
+      },
+      "renderedStemBands": {
+        "atMost76": 13,
+        "77to96": 5,
+        "97to127": 13,
+        "atLeast128": 9
+      },
+      "answerOptions": {
+        "4": 1,
+        "5": 35,
+        "6": 4,
+        "7": 0
+      },
+      "authenticAcquisition": 3,
+      "originalRelationshipFigure": 2,
+      "inlineGraph": 0,
+      "stemResultsPanel": 3,
+      "multiColumnAnswer": 3,
+      "sectionedPatientChart": 1
+    },
+    "commissionedTargets": {
+      "packet": 6,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 31,
+        "6": 5,
+        "7": 0
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 1,
+        "standaloneStudyOrPopulation": 4
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 2
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5224",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "db1a2126d6f52c43ae36fb6b6b57b404176a38221829b3c63c9e9c6ba9eea08b",
+      "explanationDigest": "9b059b2199364d416415d0314c30d5cc46155e8b242ea261d9de3db3aa91fa27",
+      "sourceChecksDigest": "fa4b424acba07ca1573a8362cfe3dc680fa445f6a7423c213304766aee941ac0",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Contraction persists without free angiotensin but disappears when AT1 is absent; losartan blocks the receptor directly without reliance on reducing ligand synthesis.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        628
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The AT1-activating antibody study and First Aid p. 628 support losartan. Removal of free angiotensin and the receptor-negative contraction control rule out upstream synthesis inhibitors and unrelated vascular receptor effects."
+    },
+    {
+      "id": "q5225",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1fe4d74d12228fdc6769fb1d87669942ca6702404759ab3ea993cf9e1285986d",
+      "explanationDigest": "6b6e727c0c93e99011a1cb5c10ed2714051d7696ce6791d27438d429b9373d6c",
+      "sourceChecksDigest": "8cff3a46be79589433df0becf3a7b233d5810b609739b36cab38f7eda55995ce",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Normal growth with painless chronic loose stools, juice-heavy low-fat diet and resolution after adjusting both despite unchanged milk and gluten supports toddler’s functional diarrhea.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The Rome criteria and AAP juice guidance support functional toddler diarrhea with normal growth; the course improves despite continued dairy and wheat, with no IBS pain or steatorrhea."
+    },
+    {
+      "id": "q5226",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "5a3c4096f4925de1b5fb44f673af7c5fedf34710a4584299ec45209658e4837b",
+      "explanationDigest": "99284906a85985303eea11ed71f439978aacfbe90de7c048f07ab6b4d8bc778f",
+      "sourceChecksDigest": "5a7b04b1b89d6bc3ff57dcc31eeb6c7df0d5adb054b9feca034c00a4ce03541b",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "During high viral load B19 suppresses erythroid precursors, then recovery and new antibodies coincide with the characteristic immune-associated reticular exanthem.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        177
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The B19 course and First Aid p. 177 support early erythroid precursor injury and later antibody-associated rash as viral burden falls. That second temporal distinction adds to q999’s isolated marrow target."
+    },
+    {
+      "id": "q5227",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "03353a85f92a987d415cc87ecc1d516091a5c6f26ba500dcf489c9d912281002",
+      "explanationDigest": "bcbd1d4881986dcf24f8236dd5636d21a382a5fc810981707b6c131a6afdf892",
+      "sourceChecksDigest": "2c544bf7d8a64de7278f0e0e7a4c95b9b79ceefd14c806d3f7b411dca626e05d",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "A new hydroxyl at carbon 1 of labeled calcidiol yields calcitriol in isolated placenta; no renal or hepatic contribution or label breakdown is necessary.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        68
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The human placental perfusion paper (PMID 35256050) directly supports local conversion of calcidiol. The labeled product picks carbon 1; binding and preceding hydroxylation steps cannot supply it."
+    },
+    {
+      "id": "q5228",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "2d2248d0d0e248d1df7cc7e3562858c24d6734af433f08252c76bac03c7edadf",
+      "explanationDigest": "f8814907d1b35e1becb6b38578afb59f07a2c2343f21a7ad790b69ba6813f047",
+      "sourceChecksDigest": "2e78b228970380e519f16c7dadbeaa0297d8a5250e19d2924ba64372247e9c3e",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The rendered graph shows IgG alone strongly raises cAMP at visit one; later IgG fails to stimulate and inhibits the response to fixed TSH relative to control.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        346
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Measured basal and fixed-TSH bars independently distinguish stimulation from blockade, matching the serial patient antibody observations and First Aid p. 346. Equal binding alone cannot distinguish function."
+    },
+    {
+      "id": "q5229",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "9d53e6954e6298509ec6b14cf669ae147a8b9ab8cf5fa142b0dfb89e04de1b41",
+      "explanationDigest": "1bb0300dc6b1d099b176b241d51249de044265e878fcc9c05c5a2d43b53f547c",
+      "sourceChecksDigest": "65444277ab5d34839c6c0bb24cc540e4766da9e511f0fc26e301421e40c1197b",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Hypotension with effective dual-chamber capture, sharply falling systemic resistance and a collar trigger reflects a vasodepressor carotid sinus response despite fixed heart rate.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        318
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The pacing series supports persistent vasodepression after cardioinhibition is corrected. Capture is maintained during the characteristic trigger; a measured resistance decrease and normal standing pressures distinguish the alternatives."
+    },
+    {
+      "id": "q5230",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "7ab41ce13111287b4b3d85305d0c116b3f8ae64e0be48a0968af19162d5d760e",
+      "explanationDigest": "f1a483794e297e1857dc0007649801549add9afd041b71418d3c6c74c7c7af89",
+      "sourceChecksDigest": "ac2d62fbbc41b44602a5f07365565986879e826142bcbe12c16a63ee429b54d8",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Iron repletion reverses increased FGF23 production but cannot repair the cleavage-site variant; lower intact FGF23 relieves inhibition of proximal phosphate reclamation.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        621
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Oral iron data in ADHR connect synthesis of intact FGF23 with phosphate handling (PMID 31652009). Repletion cannot change the inherited cleavage site; the mechanism differs from intravenous iron-related phosphaturia."
+    },
+    {
+      "id": "q5231",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "56f28321c1f57325dee77b928f0c6dae6a645648625adfe905f256727fdf0543",
+      "explanationDigest": "0e4943d5df50211b503f698d37bbb8796075e20272653ae06ac5e8ace8459ffb",
+      "sourceChecksDigest": "50ad0dd94598c0c92002aa966e4646c02e2c998c068dabebeecb07d9b8e6650b",
+      "independentSolves": [
+        {
+          "report": "lab-response-report.json",
+          "reason": "The tumor consumes glucose while generating lactate despite preserved systemic oxygen delivery. Suppressed insulin, worsening lactate after glucose, and resolution with reduction of tumor burden support high glycolytic flux to lactate in malignant cells. The competing processes either consume lactate or fail to account for glucose removal and lactate production together.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        217
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The replacement asks about aerobic glycolysis, also documented on First Aid p. 217 and in the lymphoma case (PMID 23055548). Suppressed insulin and preserved systemic delivery distinguish type B hyperlactatemia; the revised fatty-acid distractor now describes a plausible alternative tumor fuel."
+    },
+    {
+      "id": "q5232",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "891b75a3bc6c794e7fc5851e32fa62383efa134f1c0004526869aceaaee07ef9",
+      "explanationDigest": "b57becde3c6c85add6fa0d0db54d993a19c28bfaf7c0e7c31b2e4f8da3023a5f",
+      "sourceChecksDigest": "d69ac271e7286bff431f5d1a69a834c3243c5e81c995b01850f9791e8e4075b1",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Witnessed aspiration produces immediate sterile chemical injury with spontaneous improvement; a later new lobar pneumonia with concordant blood and sputum isolates supports secondary infection.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        701
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Witnessed aspiration followed by immediate recovery and then a distinct blood-culture-positive lobar process requires both chemical and infectious phases. The native q4798 ends at resolution of the first phase."
+    },
+    {
+      "id": "q5233",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "a1cdc90086998ab86723813b250b04413e199399b606f9f1f84055752f1c88ee",
+      "explanationDigest": "dca7a20ab2147577a7dbf812ea29114fcb39371f74b47649b360d33b55226c27",
+      "sourceChecksDigest": "99de5e3a0a900858108bb8eff6c91776e35a41cdc0710dada5aa7eb97d2144c5",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Delivery falls from 875 to 592 mL/min despite higher arterial content. Unchanged consumption then requires greater fractional extraction and lower mixed venous saturation.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        687
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I verified 17.5×50=875 and 18.5×32=592 mL oxygen/min. First Aid p. 687 and the PEEP physiology study support increased extraction for unchanged consumption."
+    },
+    {
+      "id": "q5234",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "6e7f63f2a7787f6a7b1d73c3679868956baa4708e0afa6e75895fdd3343f4e5c",
+      "explanationDigest": "daa06aa81ce50b4d4032228054ba89c0e66e5f79e1161221925ceb7a623b6469",
+      "sourceChecksDigest": "a63a0b6313ada4aa805499f2efc3258ce952acb0f61dc6cd9d3e2cf50c0889ca",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The fed-minus-fasting increments are 0.03 versus 0.01 percentage points per hour; immobilization reduced the incremental response by 0.02.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Independent double subtraction gives 0.02 percentage points/h. The unilateral immobilization studies support impaired fed increments; absolute fed values, fasting values and relative percent change are distinct."
+    },
+    {
+      "id": "q5235",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "9dd4b823f0df1b4250713fb2eaf1cab3a72ce18b5d8df3a2d220c6dc93693a2e",
+      "explanationDigest": "bea03df97ebb2fd6c907ea129c2e96bd4905a099efbd4e881c4deab1f3ea740c",
+      "sourceChecksDigest": "b5347381f01fe5ab62d06e3eeb07cf032ce47156aad4b1fb94a645bde2f0acd6",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Substantial focal slowing and recurrent pressure palsies plus familial deletion at 17p12 indicate reduced Schwann-cell PMP22 dosage.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        538
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Gene-specific evidence supports 17p12 deletion as a cause of pressure palsies; First Aid p. 538 covers the reciprocal duplication. Focal peripheral sensory plus motor findings disfavor muscle, end-plate or CNS disease."
+    },
+    {
+      "id": "q5236",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "595bee9846b1d216e25b11c9b950b7a915f9c7f8be748382242e1cda3a9d8f6d",
+      "explanationDigest": "6066bcc9b8a1b41e39d04c10370485d548326ba487b450c688e82fd4533ec273",
+      "sourceChecksDigest": "2bf094475c9e5aaa3325d89681a8808071a1b2ecfd0c9cb808dcb9a47f287230",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The measured arteriovenous gradient is 50 mL per liter. The monitor reports 250/50 or 5 L/min compared with 350/50 or 7 L/min.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        289
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Two Fick calculations using a 50 mL/L extraction difference give 5 and 7 L/min. The clinical comparison and First Aid p. 289 support underestimation when assumed oxygen uptake is too low."
+    },
+    {
+      "id": "q5237",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "533c22c182e04718dc1f60e4c9da15dbd80083497da8e95790e3aa44c3652385",
+      "explanationDigest": "4f8f1d2cb367b9cb469cda4e6040efd6d4716aa2533bd1e772e1501a33591851",
+      "sourceChecksDigest": "d9088c6e709d28a83e73ce81bd6bdfb7ae28dcf2171a031edad4bc4408c4209f",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The physician should acknowledge the patient’s functional loss and invite her own account before deciding on treatment or seeking a relative’s perspective.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The patient explicitly prioritizes loss of function over stable imaging. ASCO communication guidance supports listening and eliciting her account before discussing rehabilitation or asking the sister."
+    },
+    {
+      "id": "q5238",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c6da9c405e19e58321b391bfcb780dcb5fa24aeb5bc65ff62bdbd78babf2bc01",
+      "explanationDigest": "97c5fe72a1174f7cf19159aa3e577862e79ee9d501ddcced558d77e570fbc69a",
+      "sourceChecksDigest": "339acae428a368031af0cae3286da138cd87b900516bc66cd20ad3da51a16f6b",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Sperm production is demonstrable, seminal fluid remains normal and the proximal epididymal lumens are dilated after bilateral inflammation, localizing outflow obstruction to the epididymides.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Normal-volume fructose-positive semen, documented intratesticular sperm and proximal epididymal dilation point to a proximal outflow block. The postinfectious series supports epididymal fibrosis over distal duct or testicular failure."
+    },
+    {
+      "id": "q5239",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "f936adb47ec1f0dfaa65dc6ac2397594fcd72b6d2a55753570dc4eb2ae5ba767",
+      "explanationDigest": "0107d6097e0ef86e6a29321af8c728ac84cd6785621f3b77bee5d361b612cf1d",
+      "sourceChecksDigest": "cbde69026569ea3ac7a851c369d48b213c12acdd5aef4b0cf4305cec0e151d2e",
+      "independentSolves": [
+        {
+          "report": "followup-visit-report.json",
+          "reason": "A lobulated expanding mass distends the pulmonary artery and takes up contrast despite adequate anticoagulation. That pattern favors a tumor from the arterial intima over either repeated thromboembolism or a distal microvascular process.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Comparative imaging series support the replacement case’s enlarging, enhancing vessel-expanding pulmonary artery mass despite anticoagulation. Its objective differs from diagnostic cement casts in the rejected form."
+    },
+    {
+      "id": "q5240",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "f074a34d346eb69a4171744c46192909eb1acc548173b91d5363812cef809cfc",
+      "explanationDigest": "f5c0872dde51c00d5acb40a4206e2a87d44e042302165b70971f376deb24d289",
+      "sourceChecksDigest": "3930c0f15e2a7b4096bddf037ab146dec0a6f5977a65ba739b30c81227c6bebf",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Demonstrating true ovarian follicles with an oocyte plus organized granulosa tissue in a gonad already containing testicular tubules establishes both tissue types.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        655
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "First Aid p. 655 and the histologic series support both ovarian and testicular tissue within the same gonad. True follicles with oocytes are more specific than immature cells, fibrosis or steroidogenic stroma."
+    },
+    {
+      "id": "q5241",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "5d03fe5f310ddbe2a332103f3b7d64511431c9d331e94b063b755782eeeae9be",
+      "explanationDigest": "c7bca3865eb96d9776a272d7755403d5e6c04d8c7d950fd791d939972b27fb45",
+      "sourceChecksDigest": "073255d3bd7e1d99f008b6b2bb450f890da1d56f7d357a4f1ceea854ba109cca",
+      "independentSolves": [
+        {
+          "report": "followup-visit-report.json",
+          "reason": "Ask about her actual ingredient limits and verify the particular preparation with a pharmacist; she wants effective treatment and is not declining the active drug.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The primary reports document nonadherence over ingredients of animal origin. Asking the patient's own boundaries is needed before verifying a formulation; the known-allergy scenario in q2803 starts after that preference is established."
+    },
+    {
+      "id": "q5242",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "a342b14ca8eba8038e962f02bf54e3dbd27ad3198a242366919e6b30ed9998c9",
+      "explanationDigest": "e78202d751b10709fb2c54497aea9e8c2bea62b077864df728053500b903b923",
+      "sourceChecksDigest": "730bddeeef46b45a9d0588e08c8f78809c87105048df262b99df03bd98522650",
+      "independentSolves": [
+        {
+          "report": "linkage-report.json",
+          "reason": "Finding the parasite antigen together with antibody in the glomerular deposits links the material actually present in the injured glomeruli to the infection. Stool ova, serum antibody and portal disease document infection or its hepatic effects without connecting it to those deposits. Albumin loss localizes injury but does not identify an antigen.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        157
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I checked the latest fresh form against native renal items and the human glomerular antigen study (PMID 65811). Local parasite antigen colocalizing with immune deposits distinguishes causation better than intestinal eggs, serum serology or nonspecific albumin leak."
+    },
+    {
+      "id": "q5243",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "197e6b4744c843a3faf9af810f1558da7a297067ac0c30b530b82ae226611ac2",
+      "explanationDigest": "bfc289d5443c99aa9df774c73d8177dfbf9764aaba05c52914d585d43fa3081c",
+      "sourceChecksDigest": "e9179c1a113a8bd6d90f774d636e7328aed28836aad1c10a8c194882ba91c361",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The arrow in the viewed normal sagittal MRI localizes the corpus callosum; symmetric central callosal injury with nutritional risk and left tactile anomia favors Marchiafava-Bignami disease.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the midline scan and its arrow at the corpus callosum. The callosal MRI reports support a nutritional, symmetric, nonexpansile injury and left-hand tactile anomia; other options conflict with anatomy or course."
+    },
+    {
+      "id": "q5244",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "21220cea349e6631071dd2066d1acc9c771d59ab9b2daa53da0d862d3ef46057",
+      "explanationDigest": "f5c8b840edeefff7a56821fcc9e1115bfc8bf37c4ad31f3c1b0b8694381f64df",
+      "sourceChecksDigest": "14217862f57019f394c945a7e458f3fdb88ca072f498de6c61680b9d80e87069",
+      "independentSolves": [
+        {
+          "report": "paired-views-report.json",
+          "reason": "The photograph shows an open ulcer with tissue loss. Repeated isolation of angled gram-positive rods from a chronic postabrasion ulcer supports evaluation for cutaneous diphtheria. Staphylococci can coexist.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        109
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I examined the replacement clinical photograph of an open leg ulcer. The CDC travel-associated cases support evaluating chronic polymicrobial ulcers with coryneform rods; the image and microbial data resolve different columns."
+    },
+    {
+      "id": "q5245",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "d1009160301b5f9bae07fe19bb348ef74e1bc96ed2b98de45b6912b3a93fd33b",
+      "explanationDigest": "34e6a102e2fad2c59450420c49ca491db7197327190f1b7d1de215600b14a5ee",
+      "sourceChecksDigest": "6f449e75e0510cafd82cfd4cb3562ef0c12e272bc8419743a807e8194263e08b",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Postprandial long-chain fat enters intestinal lymph; both groin-injected lumbar channels and the downstream shared reservoir drain normally, isolating the intestinal tributary.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        90
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "First Aid p. 90 and the clinical lymphangiography series support intestinal chyle entry separately from bilateral lumbar trunks. A downstream leak would opacify with the successfully delivered groin contrast."
+    },
+    {
+      "id": "q5246",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c3a0313bef6b5ad2ffce2d82ef9a7dfbed9e5aea4d60e309bd30ede4c74a5ca2",
+      "explanationDigest": "b29fa8840ee914f4ca605a62cdd1c911e9b34c9e3c6687e05dbbd8da8c1d3da3",
+      "sourceChecksDigest": "0a86ca0ae39a3a357e3df5e3d513798405322ee40372ddd020cb55659ff891b7",
+      "independentSolves": [
+        {
+          "report": "paired-views-report.json",
+          "reason": "Region P retains roughly 40% of marked blood over five cycles, whereas Q loses nearly all of it. Slower exchange increases residence time and reduces washout of locally activated coagulation factors.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        478
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The rendered washout curves show much longer residence in P. The revised Q choices now offer distinct local properties. First Aid p. 478 and Kawasaki aneurysm flow models support impaired washout as a thrombotic mechanism."
+    },
+    {
+      "id": "q5247",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "4f5e0aef9dbcb39ba50cd03f589c427ebe1ee15a66e75bec548ddf8e5a07c39f",
+      "explanationDigest": "f49aed5ce085b4bfd7e11771fb315dfbe1bd9169cb9f3492fc985ee1328cfa31",
+      "sourceChecksDigest": "0e9d65ac4acbc91aec3ceddc349361b9f1d253b6dc2cb7ae63eaf6eb4f6f4997",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "New hypotension, hypoglycemia and hyponatremia after rifampin in a person with fixed adrenal replacement implicate enhanced steroid clearance despite observed adherence.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        192
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The primary Addison disease studies support rifampin-induced loss of effective replacement. First Aid p. 192 supports enzyme induction; observed dosing, hypotension and hypoglycemia weigh against SIADH and hepatitis."
+    },
+    {
+      "id": "q5248",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "cc693ffa568d851ec2f4b872a9b22e3405554756ff606b3d01b9c9ba1b1521ff",
+      "explanationDigest": "4d2e9924accf00bcbbf626f22399bd55aa50f8203dc7c8b0397841478f7ebe4d",
+      "sourceChecksDigest": "bbe94f61a376dfeddce3db03e746fb6d8e3c6f54bbac88c4c8d400482182d011",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "A capacitated patient has a specific personnel privacy concern but wants care; clarify the scope privately, check feasible staffing and allow an informed decision.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        270
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The privacy and consent sources support clarifying the patient’s staffing concern privately while preserving feasible access to surgery. Each alternative prematurely discloses, minimizes or forecloses options."
+    },
+    {
+      "id": "q5249",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "9b854b7e9d45d8604acbc9ebffe93f1227410dd64a02748f0a4d15c64db10d42",
+      "explanationDigest": "011e74aeb5f7e136f00de16e1898c0607174fbfa4b67529f18d5040d34f29da6",
+      "sourceChecksDigest": "06bee01d9676e2756e30a4304de3c07bb76a3e38df90b7e872c88019dd0e6676",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Dominant inherited platelet secretion disorder, lifelong mild thrombocytopenia and later myeloid leukemia with constitutional transcription-factor variation favor RUNX1-related familial platelet disorder.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        432
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The germline RUNX1 cohorts support autosomal dominant platelet secretion impairment plus myeloid leukemia risk. Fibroblast findings differentiate a constitutional variant from acquired leukemia-only clones."
+    },
+    {
+      "id": "q5250",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "7e1ac375b62211c864d9b5bbbabbad85a2e4a870cd4ec73598ccf3c3ddf9c0f6",
+      "explanationDigest": "2ed0ef4207059d311286a4c69a31a2a27ab07b4906216830228f3f6281918608",
+      "sourceChecksDigest": "034f1c32d683c5a1bc3c15bb84539efe9d7ddb411f6c2dda21ba97eba5513c09",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "An identical dominant rearranged T-cell receptor junction is a clone-specific acquired marker; matching inherited HLA, broad phenotype or proliferation is nonspecific.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        388
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The celiac disease sources distinguish serial T-cell clonality from nonspecific lineage and compartment markers. Identity of a dominant junction is stronger evidence than HLA, CD3 or epithelial localization alone."
+    },
+    {
+      "id": "q5251",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "b982cf1b09cb0fcfe8bbaf54f3077a95dc22337aa91e1733debbdb41a2d0952f",
+      "explanationDigest": "d49162b4bdb6265e683d9c5db5d888f1833d0ebcf92185c520cfb6bbebc427bb",
+      "sourceChecksDigest": "4d27435572afd2543ebad84e92c46a12b17245d9bb0821cc883dc1f4a009d577",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "A cross-reactive screening antibody explains the bupropion-associated positive with negative specific mass spectrometric confirmation on the same validated specimen.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        594
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The bupropion confirmation series documents cross-reactivity of some urine immunoassays with negative amphetamine confirmation. Both tests used the same specimen, excluding time-dependent dilution or clearance explanations."
+    },
+    {
+      "id": "q5252",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "2453dba55f24df6d256f1a3487e6385439e4c4c10247def3a9f8684b3bea12f1",
+      "explanationDigest": "1e62e0b6c3e7eef95fe9a4350f6a17bc8483d17c27209b735791c665a569717d",
+      "sourceChecksDigest": "a8b0974c549ca75500cecd51fee16ad469608b25596470b40cb66ba47354cdfb",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Continuous feeding previously lowered the free concentration at a given dose. Stopping it while retaining the increased dose should raise exposure, producing nystagmus and ataxia.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        230
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Continuous enteral feeding studies document diminished phenytoin exposure in susceptible patients. The measured free levels and changed feeding status here support toxicity at the raised dose without an albumin effect."
+    },
+    {
+      "id": "q5253",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "af8bb204e66fe7829fd17bb2dccbd748826ce39a48e9aaf1781a0a3c92f1cc99",
+      "explanationDigest": "a5ecf52f78a80164aa25416aee558634da33dd7ab5d5ba142c7725469119d0b3",
+      "sourceChecksDigest": "a2e747ec31c5ffd490dc8cb9616fb8c9fe333df95326cf6e811728f0d4608708",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Movements track obstructive respiratory arousals in REM and non-REM, disappear with effective PAP, and occur with preserved REM atonia during uninterrupted sleep.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        507
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The video-polysomnography series documents obstructive apnea mimicking REM behavior disorder. Preserved REM atonia, movements across stages and disappearance on PAP support respiratory arousals."
+    },
+    {
+      "id": "q5254",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "654a5273b3fa7e2829b6fb2d99194c6a095f4e9d7e62986528f77d1202276126",
+      "explanationDigest": "a20c9d6aab5a039f82cedb22c8a439730554470ee9ec6a7695c0bbbdb36ed094",
+      "sourceChecksDigest": "84ef2f6d05680a3859765d984e33004881cd480376faa079e5189f3c219a510a",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The dense fragment detached from living cortex is a sequestrum. Poor blood supply aids persistence despite adequate circulating drug.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        176
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The chronic osteomyelitis review depicts an avascular sequestrum with surrounding viable new bone. Relative vascular access distinguishes the bacterial reservoir from the draining tract and periosteal repair."
+    },
+    {
+      "id": "q5255",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "0b45432d73132dc6ebe852a5f4ca90ffebe454efafbd787d16d03b0a4d500e35",
+      "explanationDigest": "48930468d658f6c18c28ef14d1f277f4a9002e463b29eb33abba819ecd0c6ab8",
+      "sourceChecksDigest": "0a12ded7140eb875aeff379cd56ea991c36cd6f1e76d6cb6a1d3b00b8f8d5f93",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Profound thrombocytopenia within 90 minutes of plasma implicates preformed donor anti-HPA-1a binding recipient platelets, before a new immune response could arise.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The reported passive anti-HPA transfusion case confirms donor-plasma antibody can rapidly clear the recipient’s platelets. The direction of transfer and 90-minute interval distinguish this from alloimmunization after transfusion."
+    },
+    {
+      "id": "q5256",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "5b4d405cd76cfeba8ee45e39c7fb04ecd8e23847bb5661928cbda71363044fe6",
+      "explanationDigest": "19e6094dfab7423e8209b7b9da4175e5539c9fb42d73061e8b993bd708677d8a",
+      "sourceChecksDigest": "fcac5135ecb7077a46bb89f3f719283168d03b10e349d64f80a86d350ef34fa4",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The rocking dehisced sewing ring creates a paravalvular channel; systolic pressure drives blood from the left ventricle into the atrium outside the ring.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        318
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The prosthetic valve reference supports rocking/dehiscence. A gap beside normally moving leaflets creates systolic LV-to-LA flow outside the sewing ring, not normal forward or central flow."
+    },
+    {
+      "id": "q5257",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "80b51624866e1e6e80d0cfaf04c660d5a29af27fc4ce6a56778b62d2dc37a39c",
+      "explanationDigest": "7eaef644b889154e9ef25ed0033728b7e126840e3e053ba93755e69f283883d7",
+      "sourceChecksDigest": "b17aeb5c6ed54b152ab0e082bff2ca7cb4b0caab1f81785eb413d56a9e945494",
+      "independentSolves": [
+        {
+          "report": "knee-access-report.json",
+          "reason": "The radiograph shows a separate ossific fragment at the tibial tubercle below the joint. Its location in the nonvisual description localizes the patellar ligament insertion without naming the ligament.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        466
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the radiographic ossicle below the patella next to the anterior tibial tubercle. The revised accessible description supplies the same location without naming the tendon, preserving the anatomy problem. The image author describes an older avulsion, and only the patellar ligament inserts on the shown tibial prominence."
+    },
+    {
+      "id": "q5258",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ced3c23cd0c91332569121e84b389ce3626594a9d237b5c013b4387ec210aa66",
+      "explanationDigest": "99277857135661d0c382798aec27e00131b703db338a5690a213c5d725602606",
+      "sourceChecksDigest": "a0c04252b9f257721da7c1068467471f0cc767d07e83ac90a3de816db75115c7",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Urease liberates ammonia in alkaline urine, favoring precipitation of magnesium ammonium phosphate on the urothelial surface.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        617
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "First Aid p. 617 and the encrusted urinary infection series support struvite in alkaline urease-generated deposits. The item asks for the mineral; q3623 asks students to identify the organism."
+    },
+    {
+      "id": "q5259",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "78847cd23dd0236e1a12ba23d7bc35cfc171163ce9955999118e14a7816e4156",
+      "explanationDigest": "6bbced32b1c5033302aebaad5748d384d41d72f8ac1585940b46f65ba46eba75",
+      "sourceChecksDigest": "3ca2e576082cd82e61fac29e91970d0d61152fd660c106819dc991f3c4c91ea8",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Using other Wednesdays within the same July matches weekly traffic and restricts seasonal variation without selecting days based on their exposure level.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The case-crossover methods paper supports time-stratified sampling by weekday and month without considering the exposure values. Unlike the trend-direction problem q3767, students choose a control sampling design here."
+    },
+    {
+      "id": "q5260",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "10c4db59d6507c639f2292e83a4d585002dc1df923dac67ebc1e9e16fd05cd42",
+      "explanationDigest": "5e0dd5776331e6c64ad46e19924e021a12cf5ccab8851f4e707b9063d5f1e92e",
+      "sourceChecksDigest": "ce08f2b7a9f69a513a856ef0713a47d3c33af496eb1df3a035c446942051a7f8",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The discrepancy vanishes once equal dissolved ferrous concentrations are supplied to cells, localizing the original loss to solubilization of the fortificant.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Primary bread bioavailability data and the fortificant guidance support poor solubilization. Equal cell uptake after complete dissolution excludes the brush-border transporter itself as the original between-preparation difference."
+    },
+    {
+      "id": "q5261",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "ded915f2def25126596eae2ad46f7f043c9702ec99b0b3c844832748069915d9",
+      "explanationDigest": "96dd1516377da656de3151a97c8ec9727f1e2e6fa46b42d31045e5a18f8e1e8a",
+      "sourceChecksDigest": "f742caf806effcb2682970e95f25a5ed1130010216477906ae56ddc1fef48ae8",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Severe loss of FSH signaling impedes maturation of recruited follicles, with small follicles persisting despite inadequate estradiol and elevated FSH.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        648
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The FSH-receptor family study supports retention of small follicles with impaired advanced maturation. High FSH and low estradiol distinguish receptor resistance from competent ovulation or complete depletion."
+    },
+    {
+      "id": "q5262",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1dde3330ac7e2473c55d89127470dc32323e713b0280cfb13ac9e4be64d2d7bb",
+      "explanationDigest": "c15bfb63506d4e297b6d2d0bf77c87972bf3e0a65a8dc3f7b8c8a729d5bd6129",
+      "sourceChecksDigest": "13c43c510e5f3709da072d38e91a176581d99ab572b94a6850e995d038025c04",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Energy expenditure per kilogram fat-free mass is exactly 30 at both visits; total falls in the same proportion as lean mass in this participant.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Both measurements equal 30 kcal/kg fat-free mass/day. The inference is limited to this participant’s paired resting values; there are no organ-specific or activity expenditure measurements."
+    },
+    {
+      "id": "q5263",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "326025e24b0914d77c241929ef3128f79a92da9beb397009136c0c559df6b28b",
+      "explanationDigest": "7027e7fe4c267b643c0eec37b1151a990402277338846f9a71c2cfa41a6182e4",
+      "sourceChecksDigest": "d44fc1a6bd955f3c382a2263d512e8633f6f636a033c5ce27d47265e621f3484",
+      "independentSolves": [
+        {
+          "report": "local-effect-report.json",
+          "reason": "Active thigh exercise can accelerate absorption of insulin from the overlying subcutaneous depot. Faster disappearance of labeled drug from that site during cycling than at rest supports the local contribution to early hypoglycemia.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The exercise tracer study directly measured disappearance of insulin from regional injection depots. The revised question asks which evidence would support a local effect in this patient; it avoids a universal claim about site-specific kinetics."
+    }
+  ]
+}

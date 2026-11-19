@@ -11432,6 +11432,22 @@ function diaphragmPressure5220() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + width + ' ' + height + '"><rect width="100%" height="100%" fill="white"/>' + strokes.join('') + '<g fill="#181818" font-family="Arial,sans-serif" font-size="16">' + labels.join('') + '</g></svg>\n';
 }
 
+function thyroidBioassay5228() {
+  const y = v => 203 - v * 1.72;
+  const groups = [[112, 10, 62, 'Control'], [248, 50, 78, 'First visit'], [384, 10, 22, 'Later visit']];
+  const axes = '<path d="M63 35V203H454" stroke="#222" fill="none"/>';
+  const ticks = [0, 20, 40, 60, 80].map(v => '<path d="M58 ' + y(v) + 'h5" stroke="#222"/><text x="50" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>').join('');
+  const bars = groups.map(([x, a, b, name]) => '<rect x="' + (x - 19) + '" y="' + y(a) + '" width="19" height="' + (203 - y(a)) + '" fill="#555"/><rect x="' + (x + 2) + '" y="' + y(b) + '" width="19" height="' + (203 - y(b)) + '" fill="white" stroke="#222"/><text x="' + x + '" y="226" text-anchor="middle">' + name + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 476 280"><rect width="476" height="280" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#222">' + axes + ticks + bars + '<text transform="translate(19 126) rotate(-90)" text-anchor="middle">cAMP (relative units)</text><rect x="93" y="249" width="15" height="15" fill="#555"/><text x="116" y="262">IgG alone</text><rect x="238" y="249" width="15" height="15" fill="white" stroke="#222"/><text x="261" y="262">IgG + fixed TSH</text></g></svg>\n';
+}
+
+function build5246() {
+  const x = i => 73 + i * 64,
+    y = v => 170 - v * 1.28;
+  const line = (vs, dashed) => '<polyline fill="none" stroke="#222" stroke-width="2.4" ' + (dashed ? 'stroke-dasharray="6 4"' : '') + ' points="' + vs.map((v, i) => x(i) + ',' + y(v)).join(' ') + '"/>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 230"><rect width="450" height="230" fill="white"/><g font-family="Arial,sans-serif" fill="#222" font-size="13"><path d="M73 33v137h327" fill="none" stroke="#222"/>' + [0, 25, 50, 75, 100].map(v => '<path d="M73 ' + y(v) + 'h-5" stroke="#222"/><text x="61" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>').join('') + [0, 1, 2, 3, 4, 5].map(i => '<path d="M' + x(i) + ' 170v5" stroke="#222"/><text x="' + x(i) + '" y="191" text-anchor="middle">' + i + '</text>').join('') + '<text x="225" y="17" text-anchor="middle">Washout of initially marked blood</text><text x="241" y="215" text-anchor="middle">Cardiac cycles after marking</text><text transform="translate(18,106) rotate(-90)" text-anchor="middle">Fraction remaining (%)</text>' + line([100, 80, 66, 53, 45, 39], false) + line([100, 28, 9, 3, 1, 0], true) + '<text x="361" y="105">Region P</text><text x="340" y="154">Region Q</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11885,6 +11901,8 @@ export const FIGURES = {
   'q5133-pitch.svg': build5133,
   'q5168-shear.svg': build5168,
   'q5220-pressure.svg': diaphragmPressure5220,
+  'q5228-thyroid.svg': thyroidBioassay5228,
+  'q5246-washout.svg': build5246,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
