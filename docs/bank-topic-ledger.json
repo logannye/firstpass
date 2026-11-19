@@ -43198,5 +43198,325 @@
   "diagnosis": "Visceral sensitivity after resolved Campylobacter enteritis",
   "concept": "Interpret a lower pain threshold at matched colonic distension in a patient with chronic bowel symptoms after a cleared enteric infection.",
   "asks": "identify the finding that supports altered visceral sensation"
+ },
+ {
+  "id": "q5424",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Compensatory extraction after oxidative hemolysis outlasts methemoglobinemia",
+  "concept": "Calculate the relative change in systemic oxygen extraction needed to sustain consumption when a corrected dyshemoglobin fraction leaves anemia behind.",
+  "asks": "relate cellular oxygen demand to the remaining circulating oxygen capacity"
+ },
+ {
+  "id": "q5425",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recurrence risk in familial male-limited precocious puberty",
+  "concept": "Combine two transmissions through a clinically unaffected woman when expression of a dominant allele depends on sex.",
+  "asks": "calculate the probability that a grandson develops the familial phenotype"
+ },
+ {
+  "id": "q5426",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Free and esterified carnitine during valproate-associated hyperammonemia",
+  "concept": "Distinguish a low available carnitine pool from a near-normal total carnitine measurement in a patient taking valproate.",
+  "asks": "calculate the metabolically available fraction of carnitine"
+ },
+ {
+  "id": "q5427",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Atrial mechanical stunning after restoration of sinus rhythm",
+  "concept": "Use atrial electrical activity and appendage flow across serial examinations to localize a transient thrombotic risk.",
+  "asks": "explain persistent atrial stasis after cardioversion"
+ },
+ {
+  "id": "q5428",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Injuries per athlete and injuries per exposure-hour answer different surveillance questions",
+  "concept": "Use distinct denominators to compare the absolute seasonal burden with the rate during participation.",
+  "asks": "interpret two sports injury denominators"
+ },
+ {
+  "id": "q5429",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bystander effect of a CD30-directed antibody–drug conjugate",
+  "concept": "Infer a membrane-permeable released payload from differential killing of antigen-negative cells during exposure near treated antigen-positive cells.",
+  "asks": "explain loss of antigen-negative tumor cells in a mixed population"
+ },
+ {
+  "id": "q5430",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Spontaneous regression of a hormonally stimulated fetal ovarian follicle",
+  "concept": "Distinguish loss of transient developmental stimulation from tissue destruction in the course of a simple neonatal ovarian cyst.",
+  "asks": "predict the mechanism of a developmental ovarian finding"
+ },
+ {
+  "id": "q5431",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Time course of serotonin transporter occupancy versus improvement in depression",
+  "concept": "Use serial target-occupancy and symptom data to distinguish rapid initial target binding from later clinical response.",
+  "asks": "interpret a dissociation between receptor-level exposure and treatment effect"
+ },
+ {
+  "id": "q5432",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fibroinflammatory encasement of hilar structures after pulmonary histoplasmosis",
+  "concept": "Distinguish fibrosing mediastinitis from active tissue invasion and healed localized nodal granulomas by integrating the timing and distribution of obstruction.",
+  "asks": "predict the tissue surrounding several narrowed hilar structures"
+ },
+ {
+  "id": "q5433",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hypertriglyceridemia-associated acute pancreatitis during late pregnancy",
+  "concept": "Recognize pancreatic inflammation in late pregnancy and identify a lipid-associated cause despite an unrevealing biliary study and a mildly elevated enzyme level.",
+  "asks": "diagnose a pregnancy-associated cause of acute upper abdominal pain"
+ },
+ {
+  "id": "q5434",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Macrophage iron trapping in classical ferroportin disease",
+  "concept": "Recognize the effect of impaired cellular iron export on the response to phlebotomy despite persistent storage iron.",
+  "asks": "explain why iron stores fail to support new erythropoiesis"
+ },
+ {
+  "id": "q5435",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preserved active knee extension across a transverse patellar fracture",
+  "concept": "Identify the route of quadriceps force around the patella when a gap interrupts the central bony pathway.",
+  "asks": "explain residual active extension across an injured patella"
+ },
+ {
+  "id": "q5436",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gallbladder mucin and the onset of cholesterol crystallization",
+  "concept": "Compare seeded and unseeded supersaturated bile to distinguish a shorter nucleation lag from a change in equilibrium cholesterol solubility.",
+  "asks": "predict what changes when an existing cholesterol crystal supplies the initial surface"
+ },
+ {
+  "id": "q5437",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retrograde urinary flow to the epididymis in recurrent inflammatory episodes",
+  "concept": "Trace the route by which lower urinary tract contents reach the epididymis when contrast outlines a reproductive duct during voiding.",
+  "asks": "locate the duct involved in retrograde access to the epididymis"
+ },
+ {
+  "id": "q5438",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Sterile osteitis and hyperostosis associated with palmoplantar pustulosis",
+  "concept": "Recognize a recurring inflammatory bone and skin syndrome when asynchronous flares mimic infection of the anterior chest wall.",
+  "asks": "diagnose recurrent sternoclavicular bone inflammation"
+ },
+ {
+  "id": "q5439",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peak-to-peak and instantaneous systolic gradients across the aortic valve",
+  "concept": "Use the timing of chamber and arterial pressure peaks to distinguish two summaries of a stenotic-valve pressure recording.",
+  "asks": "compare gradients calculated at matched and unmatched times"
+ },
+ {
+  "id": "q5440",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Developmental selection of mature B cells in carriers of X-linked agammaglobulinemia",
+  "concept": "Distinguish selective survival of a B-cell lineage from chromosome-wide skewing or permanent loss of one inherited allele.",
+  "asks": "predict the active X pattern in mature B cells of a clinically unaffected carrier"
+ },
+ {
+  "id": "q5441",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Protecting sensitive information during bedside handoff in a shared room",
+  "concept": "Address the patient's privacy concern while preserving both a safe handoff and the bedside participation the patient wants.",
+  "asks": "respond to a request about where a sensitive handoff occurs"
+ },
+ {
+  "id": "q5442",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delivered riboflavin in light-exposed expressed human milk",
+  "concept": "Use measured riboflavin at the inlet of a feeding tube to distinguish losses during handling from maternal secretion or changes in the volume delivered.",
+  "asks": "quantify the nutrient available from two feeding setups"
+ },
+ {
+  "id": "q5443",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Poststreptococcal guttate psoriasis",
+  "concept": "Connect a prior pharyngeal infection to a sterile inflammatory papulosquamous eruption by using its timing and the architecture of the skin lesions.",
+  "asks": "explain a widespread eruption after resolution of pharyngitis"
+ },
+ {
+  "id": "q5444",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Apparent diagnostic performance from different age composition of cases and controls",
+  "concept": "Compare positivity within age groups with pooled sensitivity and specificity to determine whether the assay adds discrimination beyond age.",
+  "asks": "interpret a stratified diagnostic study"
+ },
+ {
+  "id": "q5445",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying the meaning of a blood thinner after a deep vein thrombosis",
+  "concept": "Correct confusion between anticoagulation and immediate clot dissolution while exploring the patient's reason for planning to stop treatment.",
+  "asks": "explain the purpose of a prescribed anticoagulant"
+ },
+ {
+  "id": "q5446",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Combined ocular and coagulation manifestations of fat-soluble vitamin deficiency",
+  "concept": "Integrate the visible superficial conjunctival lesion with a correctable isolated coagulation-factor abnormality in chronic fat malabsorption.",
+  "asks": "identify a combined nutritional complication"
+ },
+ {
+  "id": "q5447",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inherited GM-CSF receptor alpha-chain deficiency in pulmonary alveolar proteinosis",
+  "concept": "Use differential cytokine responses requiring the same common beta subunit to localize a receptor-specific barrier to normal alveolar macrophage function.",
+  "asks": "identify a defect in cytokine signaling in a pulmonary disease"
+ },
+ {
+  "id": "q5448",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intracranial hypertension during Lyme meningitis",
+  "concept": "Distinguish raised pressure accompanying a lymphocytic meningitis from idiopathic intracranial hypertension in a child with headache, transient visual dimming and impaired abduction.",
+  "asks": "interpret an examination and fluid study in a child with headache"
+ },
+ {
+  "id": "q5449",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chagasic esophageal dysmotility with reduced basal sphincter tone",
+  "concept": "Explain an aperistaltic esophagus and imperfect sphincter relaxation despite relatively low resting pressure in acquired enteric denervation.",
+  "asks": "explain dysphagia in a patient with chronic enteric neuropathy"
+ },
+ {
+  "id": "q5450",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Infection of an isolated urachal cyst in a child",
+  "concept": "Localize a walled-off midline supravesical abscess to the central remnant of the bladder-umbilicus tract despite sterile urine and a dry umbilicus.",
+  "asks": "identify an infected embryonic remnant"
+ },
+ {
+  "id": "q5451",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Spurious hyperglycemia from sampling blood admixed with parenteral nutrition",
+  "concept": "Use paired laboratory specimens and the measured glucose concentration of a nutritional infusion to distinguish sampling admixture from systemic hyperglycemia.",
+  "asks": "interpret an apparent acute glucose excursion during parenteral feeding"
+ },
+ {
+  "id": "q5452",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Comparing likely functional outcomes for an older adult facing high-risk surgery",
+  "concept": "Translate a request for decision support into realistic daily-life trajectories with and without surgery, then use the patient's priorities to guide a recommendation.",
+  "asks": "help a patient compare urgent treatment options"
+ },
+ {
+  "id": "q5453",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute drug-dependent immune thrombocytopenia after eptifibatide",
+  "concept": "Use rapid profound loss of circulating platelets and drug-dependent IgG binding to distinguish immune clearance from ordinary receptor blockade and heparin-induced thrombocytopenia.",
+  "asks": "diagnose abrupt thrombocytopenia after coronary intervention"
+ },
+ {
+  "id": "q5454",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Correcting breath recovery of dietary carbon for bicarbonate retention",
+  "concept": "Compare estimated oxidation of the same labeled nutrient after accounting for the measured fraction of generated carbon dioxide appearing in breath in each nutritional state.",
+  "asks": "interpret a corrected dietary tracer measurement"
+ },
+ {
+  "id": "q5455",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Traumatic loss of tricuspid leaflet support",
+  "concept": "Distinguish acute failure of leaflet support from secondary annular regurgitation using leaflet motion, annular size and right-sided pressures.",
+  "asks": "identify the structural lesion"
+ },
+ {
+  "id": "q5456",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Delayed macrophage activation during recovery from early T-cell therapy toxicity",
+  "concept": "Use the trajectory of resolved initial hypotension followed by rising ferritin, new cytopenias and falling fibrinogen to recognize a second hyperinflammatory syndrome.",
+  "asks": "diagnose the new phase of illness"
+ },
+ {
+  "id": "q5457",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nuclear inheritance in familial mitochondrial optic atrophy",
+  "concept": "Use childhood onset, papillomacular involvement and affected father-to-son transmission to distinguish nuclear dominant optic atrophy from a mitochondrial DNA optic neuropathy.",
+  "asks": "identify the diagnosis"
+ },
+ {
+  "id": "q5458",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partitioning postmeal creatinine excretion into filtration and tubular secretion",
+  "concept": "Use measured filtration, plasma creatinine and total excretion to determine whether increased postmeal urinary output can be explained by filtration alone.",
+  "asks": "calculate the change in net tubular secretion"
+ },
+ {
+  "id": "q5459",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Locating proximal femoral stress shielding after unilateral arthroplasty",
+  "concept": "Use an actual radiograph to identify the femur containing a load-bearing stem and predict the distribution of adaptive bone loss beside it.",
+  "asks": "predict a site of decreased bone strain"
+ },
+ {
+  "id": "q5460",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying the frame of reference for a spatial attention error",
+  "concept": "Use an original record of marked targets at multiple positions to separate neglect of one side of individual objects from neglect of one side of the page.",
+  "asks": "interpret the patient's response pattern"
+ },
+ {
+  "id": "q5461",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hyperglycemia as a clue to the cause of bradycardic shock",
+  "concept": "Identify a cardiovascular drug exposure from combined depression of nodal conduction and the normal insulin response to hyperglycemia.",
+  "asks": "identify the likely drug"
+ },
+ {
+  "id": "q5462",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating acquisition of influenza from duration of illness at matched surveillance",
+  "concept": "Use distinct denominators for infection after exposure and prolonged illness after infection to interpret an association with preseason cellular immune memory.",
+  "asks": "compare two conditional outcomes"
+ },
+ {
+  "id": "q5463",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interdigital barrier disruption as a portal for recurrent bacterial cellulitis",
+  "concept": "Use the visible site and depth of a cutaneous lesion to explain susceptibility to recurrent streptococcal infection of the same leg.",
+  "asks": "identify how a local finding increases the risk of recurrent cellulitis"
  }
 ]
