@@ -1,0 +1,238 @@
+{
+  "range": [
+    4987,
+    5022
+  ],
+  "reviewedRevision": "4514d2164576ed40d8f457d75712d3c9f3fb080d",
+  "reviewedAt": "2026-11-19T10:52:03Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "1fc4c7339ab9995f0c30206588641916189bdafc3c33abbd5302b889167c262c",
+  "sourceChecks": {
+    "total": 213,
+    "printedFirstAidPage": 135,
+    "caseOrSupplementalSource": 78
+  },
+  "profile": {
+    "count": 36,
+    "minimum": 63,
+    "quartiles": [
+      77,
+      84,
+      100
+    ],
+    "maximum": 137,
+    "optionMedian": 8,
+    "choices": {
+      "5": 31,
+      "4": 4,
+      "6": 1
+    },
+    "figures": 3,
+    "tables": 7,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 22,
+      "practice-based-learning": 2,
+      "patient-care-diagnosis": 9,
+      "communication": 3
+    },
+    "systems": {
+      "respiratory-renal": 4,
+      "biostat-epi": 2,
+      "blood-immune": 4,
+      "social-sciences": 3,
+      "cardiovascular": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "msk-skin": 4,
+      "gastrointestinal": 3,
+      "behavioral-nervous": 4
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q4987",
+      "selected": "C",
+      "reason": "The regional scar rates are 2% and 20%. Random sampling averages 3.8%, whereas sampling half from each region averages 11%. The chance of finding at least one also rises with increased sampling of the scar-rich region (about 32% versus 71% using sampling without replacement)."
+    },
+    {
+      "id": "q4988",
+      "selected": "D",
+      "reason": "For one affected child the family enters half the time. For two, the probability of at least one referral is one minus 0.5 squared, producing expected counts of 50 and 75."
+    },
+    {
+      "id": "q4989",
+      "selected": "A",
+      "reason": "The defect is upstream of intracellular activation but downstream of delivery of the intact complex to the tubular lumen. Loss of apical uptake explains intact carrier in outflow and poor substrate availability, while intracellular delivery rescues the conversion."
+    },
+    {
+      "id": "q4990",
+      "selected": "B",
+      "reason": "Repeated, spontaneously regressing crops with small scars and scattered CD30-positive atypical cells in a mixed wedge-shaped infiltrate favor lymphomatoid papulosis. The clinical course and pathologic pattern jointly differentiate the cutaneous lymphomas."
+    },
+    {
+      "id": "q4991",
+      "selected": "C",
+      "reason": "The neurologist knows neither what happened nor what accommodation the patient wants. Asking about her experience and desired changes permits planning without assuming hair modification, another facility or more education would solve it."
+    },
+    {
+      "id": "q4992",
+      "selected": "D",
+      "reason": "Normal pressure waves and pulse continue at the rate of the underlying narrow QRS complexes while only one lead shows rapid irregular interference. Shivering artifact fits the electrical and mechanical evidence."
+    },
+    {
+      "id": "q4993",
+      "selected": "C",
+      "reason": "The physician can report her own earlier presence and invite the bedside nurse to share exactly what she saw. Being present at pronouncement does not establish who was present at death."
+    },
+    {
+      "id": "q4994",
+      "selected": "C",
+      "reason": "Normal clearance of administered labeled DHEAS argues against accelerated disappearance. The DHEA tracer bypasses upstream production, yet less reaches the sulfated pool and more is available to androgen pathways, localizing the abnormality to sulfation of DHEA."
+    },
+    {
+      "id": "q4995",
+      "selected": "E",
+      "reason": "The actual liver field shows the central large round body with small structures arranged around it, fitting multiple peripheral buds. The oral lesions and remote rural Brazilian exposure reinforce paracoccidioidomycosis."
+    },
+    {
+      "id": "q4996",
+      "selected": "C",
+      "reason": "A smaller chorionic plate with inward membrane insertion and reflected raised ring supports circumvallate placenta. Circummarginate insertion lacks the raised folded rim, and the cord inserts normally."
+    },
+    {
+      "id": "q4997",
+      "selected": "A",
+      "reason": "Only the abnormal procollagen substrate resists amino-terminal processing even by donor enzyme; patient enzyme processes donor collagen. This localizes the defect to the cleavage region on a chain."
+    },
+    {
+      "id": "q4998",
+      "selected": "C",
+      "reason": "With the cavity-to-tissue gradient reversed, a passive permeability increase raises outward initial flux as well as inward flux in the first experiment. Unchanged measured lymphatic clearance separates this from the second explanation."
+    },
+    {
+      "id": "q4999",
+      "selected": "C",
+      "reason": "At unchanged site count, clustering allows one intact divalent IgG molecule to engage adjacent band-3 molecules, increasing avidity; monovalent Fab lacks that cooperative retention."
+    },
+    {
+      "id": "q5000",
+      "selected": "D",
+      "reason": "Three shared rare neutral variants restricted to adjacent full epithelial crypts favor a proliferating stem-cell clone extending via crypt fission. Mature cells and stromal infiltration do not give this lineage distribution."
+    },
+    {
+      "id": "q5001",
+      "selected": "C",
+      "reason": "Intercostal afferents still convey the local chest percept, while anesthesia interrupts signals from skin through the reinnervating median axons that the patient maps to the missing index finger."
+    },
+    {
+      "id": "q5002",
+      "selected": "D",
+      "reason": "In the actual branching diagram site D drains both II and III before IV joins. More distal B would include IV; E would involve III alone."
+    },
+    {
+      "id": "q5003",
+      "selected": "A",
+      "reason": "Reversible loss of milk transfer when the negative pressure gradient is abolished despite the same tongue movement directly tests the vacuum mechanism after maternal letdown."
+    },
+    {
+      "id": "q5004",
+      "selected": "B",
+      "reason": "Only the 42+18 heterozygous transmissions are informative, with 60/2 = 30 expected. Reproducible excess supports a within-family marker association and does not establish that the marker itself alters insulin biology."
+    },
+    {
+      "id": "q5005",
+      "selected": "A",
+      "reason": "At matched glucose the noninsulin contribution is smaller in Y and incremental insulin responsiveness is matched. At equal steady secretion, lower clearance raises circulating insulin, offsetting the reduced glucose response. Greater first-pass extraction would have the opposite effect."
+    },
+    {
+      "id": "q5006",
+      "selected": "C",
+      "reason": "Both regurgitant opening and the time gap change immediately and reversibly at a matched rate, annulus and pressure gradient, supporting improved coordination of subpapillary contraction."
+    },
+    {
+      "id": "q5007",
+      "selected": "C",
+      "reason": "The fecal predominance of coproporphyrin III with neurovisceral attacks and blistering favors hereditary coproporphyria. Calorie deprivation can increase hepatic ALAS1 and precursor flux."
+    },
+    {
+      "id": "q5008",
+      "selected": "A",
+      "reason": "Focal stimulation of the posterior external auditory canal reproducibly induces cough. The auricular vagal branch carries this afferent limb, unlike the internal laryngeal branch supplying laryngeal mucosa."
+    },
+    {
+      "id": "q5009",
+      "selected": "D",
+      "reason": "Both sets start at 3 cm average error and worsen. The replayed set increases only to 3.3, compared with 5.2 for the comparison. Replay during sleep selectively preserves an already learned association without playing the cue at test."
+    },
+    {
+      "id": "q5010",
+      "selected": "C",
+      "reason": "The independent image shows little urine around the catheter, and removal of ascites reduces the scanner volume by 535 mL despite only 5 mL of urinary drainage. The original scanner read includes fluid outside the bladder."
+    },
+    {
+      "id": "q5011",
+      "selected": "D",
+      "reason": "Recurrent eosinophilic cellulitis with material coating intact collagen in older lesions suggests flame figures, formed by deposition of eosinophil granule products including major basic protein."
+    },
+    {
+      "id": "q5012",
+      "selected": "D",
+      "reason": "The expected timely yield is 92×0.60 =55.2 versus 80×0.90=72 per 100 infected, a difference of 16.8 favoring Y."
+    },
+    {
+      "id": "q5013",
+      "selected": "C",
+      "reason": "The antibody leaves reference-film shortening almost normal, preserving active contractility. Adding that alternative attachment to the posts bypasses defective collagen coupling. Myosin-inhibited cells cannot develop force even through the new attachment."
+    },
+    {
+      "id": "q5014",
+      "selected": "C",
+      "reason": "In a dilute assay the reversible inhibitor–decoy complex dissociates and released apixaban can inhibit added active factor Xa. The apixaban-only control removes simple dilution from the explanation."
+    },
+    {
+      "id": "q5015",
+      "selected": "E",
+      "reason": "A near-normal directly measured unbound concentration despite very low total vitamin D and normal mineral homeostasis points to a small circulating carrier pool, rather than poor supply, absorption or hydroxylation."
+    },
+    {
+      "id": "q5016",
+      "selected": "E",
+      "reason": "Only paternal P separates infant-derived IgA from the maternal contribution. The product must also bind the target and be detected in the intestinal compartment, not merely in plasma."
+    },
+    {
+      "id": "q5017",
+      "selected": "D",
+      "reason": "High femoral venous oxygen despite an appropriate delivery response indicates impaired muscle oxygen extraction; lactate rises prematurely as oxidative capacity is reached. With ptosis and progressive myopathy, this supports mitochondrial respiratory dysfunction. McArdle disease tends to blunt the exercise lactate rise."
+    },
+    {
+      "id": "q5018",
+      "selected": "A",
+      "reason": "Active shortening contributes positive work equal to force times shortening distance, whereas forced lengthening absorbs work. Since equal distances occur with greater force during lengthening, net work by the segment is negative."
+    },
+    {
+      "id": "q5019",
+      "selected": "D",
+      "reason": "Daily losses are 4.2 + 0.1 = 4.3 mmol/kg. Achieving +0.4 requires intake of 4.7, an increase of 1.7 above the existing 3.0. Normal serum concentration does not quantify total-body sodium balance."
+    },
+    {
+      "id": "q5020",
+      "selected": "D",
+      "reason": "With one eye and a lateral translation, a closer target changes visual angle more than a distant one for the same head displacement. Binocular disparity cannot explain an effect under monocular viewing."
+    },
+    {
+      "id": "q5021",
+      "selected": "D",
+      "reason": "An outcome-specific forum selects its participants by persistent pain; extra posts or balanced anecdotes do not recover the denominator. Validating their experiences while discussing outcome frequencies among comparable patients and the patient's values supports an elective decision."
+    },
+    {
+      "id": "q5022",
+      "selected": "B",
+      "reason": "Only three symptom-free weeks separate the two full-symptom periods. A separate major depressive episode requires a minimum two-month interval without full episode criteria. The brief interval therefore belongs to the course of one episode, and there is no hypomania history."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 614 280"><rect width="614" height="280" fill="white"/><g font-family="Arial,sans-serif" fill="#171717" text-anchor="middle">
+<text x="46" y="38" font-size="14">Right posterior</text>
+<text x="173" y="38" font-size="14">Right anterior</text>
+<text x="334" y="38" font-size="14">IV</text>
+<text x="474" y="38" font-size="14">II</text>
+<text x="552" y="62" font-size="14">III</text>
+<g fill="none" stroke="#36454d" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"><path d="M56 52L144 132L260 208V254 M170 52L144 132 M335 52L400 133L260 208 M473 52L466 100L400 133 M550 74L466 100"/></g>
+<line x1="189" y1="163" x2="211" y2="143" stroke="#222" stroke-width="1.4"/>
+<circle cx="189" cy="163" r="3" fill="white" stroke="#111"/><circle cx="211" cy="143" r="10" fill="white" stroke="#333"/><text x="211" y="147.5" font-size="13">A</text>
+<line x1="329" y1="168" x2="330" y2="196" stroke="#222" stroke-width="1.4"/>
+<circle cx="329" cy="168" r="3" fill="white" stroke="#111"/><circle cx="330" cy="196" r="10" fill="white" stroke="#333"/><text x="330" y="200.5" font-size="13">B</text>
+<line x1="373" y1="103" x2="346" y2="109" stroke="#222" stroke-width="1.4"/>
+<circle cx="373" cy="103" r="3" fill="white" stroke="#111"/><circle cx="346" cy="109" r="10" fill="white" stroke="#333"/><text x="346" y="113.5" font-size="13">C</text>
+<line x1="435" y1="116" x2="436" y2="150" stroke="#222" stroke-width="1.4"/>
+<circle cx="435" cy="116" r="3" fill="white" stroke="#111"/><circle cx="436" cy="150" r="10" fill="white" stroke="#333"/><text x="436" y="154.5" font-size="13">D</text>
+<line x1="506" y1="87" x2="510" y2="113" stroke="#222" stroke-width="1.4"/>
+<circle cx="506" cy="87" r="3" fill="white" stroke="#111"/><circle cx="510" cy="113" r="10" fill="white" stroke="#333"/><text x="510" y="117.5" font-size="13">E</text>
+<text x="298" y="257" font-size="13" text-anchor="start">To duodenum</text></g></svg>

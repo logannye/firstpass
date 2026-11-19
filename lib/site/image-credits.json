@@ -1,9 +1,10 @@
 {
-  "total": 207,
+  "total": 208,
   "cdc": {
-    "count": 63,
+    "count": 64,
     "library": "https://phil.cdc.gov/",
     "contributors": [
+      "Armed Forces Institute of Pathology (AFIP)",
       "CDC",
       "Dr. Brinkman",
       "Dr. D.S. Martin",
