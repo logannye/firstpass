@@ -25310,5 +25310,325 @@
   "diagnosis": "Nonproliferative fibrocystic change of the breast",
   "concept": "Infer benign cystic and stromal changes from cyclic nodularity, a simple cyst and nonbloody fluid that completely resolves a palpable focus.",
   "asks": "expected tissue findings"
+ },
+ {
+  "id": "q3165",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Scope of a randomized withdrawal trial",
+  "concept": "Distinguish maintenance of benefit in eligible initial responders from the effect of starting therapy in all patients with the illness",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3166",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Active antibody-mediated renal allograft rejection",
+  "concept": "Recognize antibody-associated injury to the graft microcirculation through concurrent tissue and serologic findings",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3167",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recurrent respiratory papillomatosis in a child",
+  "concept": "Distinguish HPV-associated benign papillary growths from other causes of progressive hoarseness and childhood upper-airway obstruction",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3168",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early disruption of the indirect basal ganglia pathway",
+  "concept": "Predict external pallidal and subthalamic firing when inhibitory striatal projection neurons are selectively lost",
+  "asks": "finding"
+ },
+ {
+  "id": "q3169",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Chronic passive congestion of the liver",
+  "concept": "Distinguish diffuse lobular venous congestion from focal infarction, biliary disease and regenerative nodules using a genuine cut liver specimen",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3170",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Luminal pH and delivery of pancreatic enzyme replacement",
+  "concept": "Distinguish late release of ingested enzymes from low intrinsic lipase activity using the coating properties and serial intestinal samples during a fatty meal",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3171",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antigen-specific cellular immunity in chronic beryllium lung disease",
+  "concept": "Connect granulomatous lung pathology and an exposure-specific lymphocyte response to the adaptive mechanism responsible for inflammation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3172",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Reversing the reference group in a ratio estimate",
+  "concept": "Preserve both limits of an asymmetric confidence interval when re-expressing a fitted rate ratio with the reference group reversed",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3173",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Adynamic bone disease in a patient receiving dialysis",
+  "concept": "Diagnose suppressed bone turnover after sustained calcium and active vitamin D treatment from bone-formation markers and histomorphometry",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3174",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Incomplete duodenal recanalization producing a web",
+  "concept": "Distinguish a fenestrated intrinsic duodenal diaphragm from causes of extrinsic or complete intestinal obstruction",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3175",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Urea-driven water loss during high-protein feeding",
+  "concept": "Identify a nonelectrolyte osmotic diuresis in a hypernatremic patient despite urine more concentrated than plasma.",
+  "asks": "interpret a urine solute profile"
+ },
+ {
+  "id": "q3176",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "A capable patient elects to limit receipt of numerical prognostic information",
+  "concept": "Respect an adult’s stated preference about which information to receive and who may receive additional detail without transferring decision-making authority.",
+  "asks": "respond to an information preference"
+ },
+ {
+  "id": "q3177",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Familial Mediterranean fever presenting with recurrent serositis",
+  "concept": "Recognize brief stereotyped febrile attacks separated by complete recovery in a family with renal amyloidosis.",
+  "asks": "diagnosis from longitudinal pattern"
+ },
+ {
+  "id": "q3178",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Saphenous nerve injury during vein harvest",
+  "concept": "Use cutaneous loss in the medial lower leg with motor sparing to localize a nerve close to the great saphenous vein.",
+  "asks": "localize a surgical sensory injury"
+ },
+ {
+  "id": "q3179",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reducible hand deformities in lupus arthropathy",
+  "concept": "Use reducibility and preserved bony margins to distinguish periarticular soft-tissue injury from destructive synovial erosion.",
+  "asks": "predict structural change"
+ },
+ {
+  "id": "q3180",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Common atrioventricular junction in a complete septal defect",
+  "concept": "Relate a common atrioventricular valve and adjacent septal gaps to the embryonic partition of the atrioventricular canal.",
+  "asks": "embryologic origin"
+ },
+ {
+  "id": "q3181",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Placental access to maternal triglyceride fatty acids",
+  "concept": "Distinguish transfer of liberated fatty acids from intact passage of maternal triglyceride-rich lipoproteins through the placenta.",
+  "asks": "mechanism of nutrient delivery"
+ },
+ {
+  "id": "q3182",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing light exposure for a circadian phase advance",
+  "concept": "Read an illustrative phase-response curve in biological time and translate a desired advance to a clock time for a given individual.",
+  "asks": "interpret a phase-response curve"
+ },
+ {
+  "id": "q3183",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meiotic crossover within a pericentric inversion",
+  "concept": "Read the centromere position relative to reversed segment order and infer the balance and centromere count of one recombinant chromatid.",
+  "asks": "predict product of meiotic recombination"
+ },
+ {
+  "id": "q3184",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Primary lateral sclerosis",
+  "concept": "Distinguish a slowly progressive adult-onset pure upper motor neuron syndrome from combined motor neuron degeneration and structural myelopathies.",
+  "asks": "diagnosis from serial examination"
+ },
+ {
+  "id": "q3185",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Diabetic neuropathic arthropathy",
+  "concept": "Explain continued midfoot destruction despite preserved perfusion and limited discomfort",
+  "asks": "mechanism of joint injury"
+ },
+ {
+  "id": "q3186",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iron depletion during phlebotomy for polycythemia vera",
+  "concept": "Interpret discordant serial hematocrit, cell volume and red cell count during repeated blood removal",
+  "asks": "mechanism of laboratory change"
+ },
+ {
+  "id": "q3187",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Familial glomerular hematuria with a heterozygous type IV collagen variant",
+  "concept": "Predict ultrastructure from a glomerular source of isolated familial hematuria associated with a single altered collagen allele",
+  "asks": "ultrastructural finding"
+ },
+ {
+  "id": "q3188",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cutaneous orf",
+  "concept": "Interpret the morphology and course of a localized crusted nodule after handling affected sheep",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3189",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Silence immediately after disclosure of a death",
+  "concept": "Recognize an expressed need for time to absorb news and remain available before giving more information",
+  "asks": "next physician action"
+ },
+ {
+  "id": "q3190",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cystic fibrosis-related diabetes",
+  "concept": "Recognize diabetes from repeatedly abnormal glucose challenges during stable cystic fibrosis despite preserved fasting glucose",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3191",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interstitial refill after acute whole-blood loss",
+  "concept": "Distinguish early recovery of plasma volume from replacement of lost red cell mass",
+  "asks": "direction of fluid movement"
+ },
+ {
+  "id": "q3192",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mucosal host defense during interleukin-17 inhibition",
+  "concept": "Explain a compartment-specific deficiency in granulocyte recruitment despite a normal circulating count during IL-17A blockade",
+  "asks": "immune mechanism"
+ },
+ {
+  "id": "q3193",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Initiation of joint attention",
+  "concept": "Identify a toddler directing another person's gaze to share interest in an object",
+  "asks": "developmental behavior"
+ },
+ {
+  "id": "q3194",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquired cystic kidney disease during dialysis",
+  "concept": "Identify the renal malignancy risk signaled by development of multiple bilateral cysts in small chronically diseased kidneys",
+  "asks": "associated complication"
+ },
+ {
+  "id": "q3195",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gastric acid suppression and the intestinal entry of dietary iron",
+  "concept": "Identify the luminal transporter affected first when reduced gastric solubilization limits delivery of nonheme iron from a meal",
+  "asks": "affected transport step"
+ },
+ {
+  "id": "q3196",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peripartum intrusive obsessions",
+  "concept": "Distinguish an unwanted resisted image from a hallucination or fixed delusional conviction",
+  "asks": "classification of thought content"
+ },
+ {
+  "id": "q3197",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying a medical student's role before a procedure",
+  "concept": "Disclose the planned level of trainee participation and supervision after a patient consents only to observation",
+  "asks": "next physician statement"
+ },
+ {
+  "id": "q3198",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Complementary beta-lactam targets in enterococcal endocarditis",
+  "concept": "Explain the complementary cell-wall targets of ampicillin plus ceftriaxone during treatment of enterococcal endocarditis",
+  "asks": "drug action"
+ },
+ {
+  "id": "q3199",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Calcium overload at myocardial reperfusion",
+  "concept": "Predict the structural correlate of excessive calcium and renewed contraction in recently ischemic muscle",
+  "asks": "predicted tissue response"
+ },
+ {
+  "id": "q3200",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lipofuscin in aging myocardium",
+  "concept": "Infer the lysosomal origin of age-associated pigment beside cardiomyocyte nuclei",
+  "asks": "cellular origin of tissue finding"
+ },
+ {
+  "id": "q3201",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Borderline and invasive serous ovarian neoplasia",
+  "concept": "Distinguish destructive stromal invasion from atypical surface proliferation in a papillary ovarian lesion",
+  "asks": "histologic criterion"
+ },
+ {
+  "id": "q3202",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Subclinical extension of dermatofibrosarcoma protuberans",
+  "concept": "Predict why gross excision can leave residual cells in a slowly growing dermal spindle-cell tumor",
+  "asks": "growth pattern"
+ },
+ {
+  "id": "q3203",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thrombomodulin-dependent anticoagulant activity",
+  "concept": "Predict paired changes in protein C activation and survival of factor Va when thrombin cannot bind endothelial thrombomodulin",
+  "asks": "paired effects"
+ },
+ {
+  "id": "q3204",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early secondary adrenal insufficiency after pituitary injury",
+  "concept": "Predict the evolution of adrenal responsiveness to injected ACTH after abrupt loss of pituitary stimulation",
+  "asks": "longitudinal test interpretation"
  }
 ]
