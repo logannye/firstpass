@@ -1,0 +1,258 @@
+{
+  "range": [
+    3525,
+    3564
+  ],
+  "reviewedRevision": "31997ee37a759da9a612775d7fccd7fdf86b010f",
+  "reviewedAt": "2026-11-19T03:16:40Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "9e106f440c348095981cea256dabb4070cdcde05ced4e6d5173bf0148dcb0446",
+  "sourceChecks": {
+    "total": 233,
+    "printedFirstAidPage": 136,
+    "caseOrSupplementalSource": 97
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 56,
+    "quartiles": [
+      90,
+      105,
+      127
+    ],
+    "maximum": 142,
+    "optionMedian": 8,
+    "choices": {
+      "5": 27,
+      "6": 3,
+      "4": 10
+    },
+    "figures": 4,
+    "tables": 4,
+    "labs": 0,
+    "competencies": {
+      "patient-care-diagnosis": 10,
+      "practice-based-learning": 2,
+      "medical-knowledge": 25,
+      "communication": 3
+    },
+    "systems": {
+      "respiratory-renal": 6,
+      "biostat-epi": 2,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "blood-immune": 4,
+      "multisystem": 4,
+      "reproductive-endocrine": 6,
+      "gastrointestinal": 3,
+      "cardiovascular": 3,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q3525",
+      "selected": "C",
+      "reason": "An exposure-linked waxing and waning syndrome with bronchiolocentric noncaseating granulomas, BAL lymphocytes, air trapping and MAC isolated in a whirlpool user supports hot-tub-associated granulomatous pneumonitis."
+    },
+    {
+      "id": "q3526",
+      "selected": "B",
+      "reason": "The index infarction is downstream of both smoking and inherited lipid risk. Restricting the recurrence sample to index cases can make these exposure distributions dependent even though they were independent at baseline."
+    },
+    {
+      "id": "q3527",
+      "selected": "B",
+      "reason": "An abduction palsy with preserved contralateral adduction localizes to left abducens fascicular fibers; contralateral loss of joint position localizes to adjacent left medial lemniscus in the caudal paramedian pons."
+    },
+    {
+      "id": "q3528",
+      "selected": "D",
+      "reason": "At the chronic stage of glucocorticoid exposure, low osteocalcin and reduced osteoblast coverage without defective mineralization support reduced osteoblastogenesis and survival."
+    },
+    {
+      "id": "q3529",
+      "selected": "B",
+      "reason": "Delayed cefaclor-associated rash and arthralgia with preserved complement, bland urine and no immediate reaction fit a serum sickness-like response; normal complement does not rule it out."
+    },
+    {
+      "id": "q3530",
+      "selected": "D",
+      "reason": "A short donor-like sequence embedded in an intact recipient gene with unaltered flanks and donor is nonreciprocal gene conversion."
+    },
+    {
+      "id": "q3531",
+      "selected": "A",
+      "reason": "Transient substantial mood lifting in response to a positive experience is mood reactivity, the defining feature in context of hypersomnia, increased appetite, leaden paralysis and rejection sensitivity."
+    },
+    {
+      "id": "q3532",
+      "selected": "D",
+      "reason": "Across the original series the large exophytic component is lost and the final surface appears nearly smooth. Its disappearance cannot determine the histology of the tissue at the base of the original lesion."
+    },
+    {
+      "id": "q3533",
+      "selected": "C",
+      "reason": "Sensorineural hearing loss, low insulin secretion and diabetes tracking through maternal relatives with no paternal transmission favor mitochondrial maternally inherited diabetes and deafness."
+    },
+    {
+      "id": "q3534",
+      "selected": "D",
+      "reason": "The shared work-related flu-like illness after heating galvanized metal, hours of latency, normal oxygenation and rapid resolution away from work fit metal fume fever."
+    },
+    {
+      "id": "q3535",
+      "selected": "C",
+      "reason": "The actual field shows orderly, basally nucleated foveolar epithelium with apical mucin around inflamed edematous vascular stroma. Branching elongated antral glands in chronic gastritis support a hyperplastic polyp rather than adenomatous dysplasia or fundic cysts."
+    },
+    {
+      "id": "q3536",
+      "selected": "E",
+      "reason": "Lost palmar abduction and opposition with intact sensation, IP flexion and ulnar-innervated movements isolate the recurrent thenar motor branch after tunnel surgery."
+    },
+    {
+      "id": "q3537",
+      "selected": "D",
+      "reason": "The same susceptible organism was demonstrated in the struvite stone before transient urine sterilization; residual infected stone material can seed relapse even if a free urine specimen was initially negative."
+    },
+    {
+      "id": "q3538",
+      "selected": "B",
+      "reason": "Volume replacement reverses the post-bed-rest preload deficit during tilt. Greater filling raises stroke volume without an acute red-cell or muscle-strength increase."
+    },
+    {
+      "id": "q3539",
+      "selected": "C",
+      "reason": "Familial hypocalciuric hypercalcemia raises the threshold for PTH suppression and increases renal calcium retention, so a gland excision does not correct the inherited sensing change."
+    },
+    {
+      "id": "q3540",
+      "selected": "B",
+      "reason": "Asthma, nasal polyposis and cross-reactions to structurally different COX-1 inhibitors with tolerance of selective COX-2 blockade indicate NSAID-exacerbated respiratory disease."
+    },
+    {
+      "id": "q3541",
+      "selected": "B",
+      "reason": "The regular atrial cycle of 205 ms and ventricular cycles of two, three and two times that interval imply changing atrioventricular conduction during a regular flutter rhythm, consistent with continuous negative inferior-lead waves."
+    },
+    {
+      "id": "q3542",
+      "selected": "B",
+      "reason": "The infant has a salt-wasting hypokalemic alkalosis with secondary renin and aldosterone elevation and sensorineural deafness. Shared inner-ear and renal chloride-channel accessory protein loss points to barttin, supporting ClC-K-mediated basolateral chloride exit from thick ascending limb cells. The apical NKCC2 transporter and ROMK channel perform different steps."
+    },
+    {
+      "id": "q3543",
+      "selected": "A",
+      "reason": "Placental insufficiency limits fetal oxygen delivery and stimulates endogenous fetal erythropoietin; increased nucleated erythrocytes support active production. Maternal values and delivery history disfavor passive transfer."
+    },
+    {
+      "id": "q3544",
+      "selected": "C",
+      "reason": "Under-carboxylated prothrombin remains measurable as protein but binds calcium-dependent phospholipid poorly. Fat-soluble vitamin K deficiency from cholestasis accounts for recovery with newly synthesized factors."
+    },
+    {
+      "id": "q3545",
+      "selected": "A",
+      "reason": "Gas-containing biliary-source infection, anaerobic gram-positive rods and fulminant DAT-negative hemolysis with ghost cells favor Clostridium perfringens sepsis."
+    },
+    {
+      "id": "q3546",
+      "selected": "B",
+      "reason": "New transient biliary echogenic material during ceftriaxone therapy with spontaneous disappearance after discontinuation is calcium-ceftriaxone pseudolithiasis."
+    },
+    {
+      "id": "q3547",
+      "selected": "B",
+      "reason": "A discrete adrenal-origin mass with macroscopic fat and normal trilineage hematopoiesis including megakaryocytes is a myelolipoma."
+    },
+    {
+      "id": "q3548",
+      "selected": "A",
+      "reason": "A stable delayed schedule with normal consolidated sleep when unrestricted and delayed dim-light melatonin onset indicates delayed circadian phase, not a free-running rhythm."
+    },
+    {
+      "id": "q3549",
+      "selected": "E",
+      "reason": "Slow growth of thick yellow nails, bilateral lymphedema and recurrent lymphocyte-predominant exudative effusions form the characteristic syndrome. Normal albumin and cardiac studies undermine the edematous alternatives."
+    },
+    {
+      "id": "q3550",
+      "selected": "B",
+      "reason": "Worst case all eight unreadable diseased patients are test-negative: 56/80 = 70%. Best case all are test-positive: 64/80 = 80%. Nondiseased results do not enter sensitivity."
+    },
+    {
+      "id": "q3551",
+      "selected": "B",
+      "reason": "The actual cytology shows enlarged epithelial cells with several closely apposed and molded dark nuclei, compatible with herpesvirus cytopathic change. Morphology alone neither establishes HSV type nor distinguishes a first clinical episode from reactivation."
+    },
+    {
+      "id": "q3552",
+      "selected": "D",
+      "reason": "Spontaneous episodes last 40 minutes to hours, with photophobia and phonophobia in at least half, a migraine history and no auditory or positional features. This fits vestibular migraine."
+    },
+    {
+      "id": "q3553",
+      "selected": "B",
+      "reason": "At comparable milk volumes, a higher thiamine concentration supplies more vitamin per day. The other mechanisms alter absorption, metabolism or loss at the same delivered dose and would not demonstrate higher intake."
+    },
+    {
+      "id": "q3554",
+      "selected": "C",
+      "reason": "Dysfunction tracks with the donor kidney genotype in recipients lacking risk variants despite similar measured confounders. Overlapping outcomes support an association with kidney-intrinsic risk rather than sufficient causation."
+    },
+    {
+      "id": "q3555",
+      "selected": "B",
+      "reason": "The isthmus just distal to the left subclavian origin is attached to the left pulmonary arterial circulation by the ligamentum arteriosum."
+    },
+    {
+      "id": "q3556",
+      "selected": "D",
+      "reason": "The VPL receives body somatosensory information and VPM face/oral sensory information. Their adjacent representations explain contralateral fingertip and perioral sensory loss."
+    },
+    {
+      "id": "q3557",
+      "selected": "B",
+      "reason": "A first name and neutral callback number honor the patient’s specified limits. Verify the number and document the plan for communicating this nonurgent result."
+    },
+    {
+      "id": "q3558",
+      "selected": "B",
+      "reason": "Circulating daratumumab reacts with low-level CD38 on screening cells. Neutralization by soluble target abolishes panreactivity despite unchanged ABO typing."
+    },
+    {
+      "id": "q3559",
+      "selected": "D",
+      "reason": "An open question about what the words meant to her elicits the impact and her agenda before assuming she wanted a definition or reassurance."
+    },
+    {
+      "id": "q3560",
+      "selected": "A",
+      "reason": "The distal coronary beds fill via channels from the hypertensive RV beyond severe proximal coronary narrowing. Lowering the RV driving pressure jeopardizes their coronary perfusion."
+    },
+    {
+      "id": "q3561",
+      "selected": "B",
+      "reason": "Low responses to direct muscle stimulation, intact sensory responses, absence of decrement and preferential thick-filament loss in an ICU survivor localize the disorder to muscle."
+    },
+    {
+      "id": "q3562",
+      "selected": "B",
+      "reason": "Apical proton secretion by epididymal clear cells normally acidifies the lumen. Inhibiting it increases luminal pH, and the preliminary pH response predicts more flagellar activity."
+    },
+    {
+      "id": "q3563",
+      "selected": "B",
+      "reason": "Five additional independent walkers per hundred is the best estimate; possible benefits on each side of his threshold leave room for his judgment about a year of visits."
+    },
+    {
+      "id": "q3564",
+      "selected": "C",
+      "reason": "The rendered schematic shows one row of arterial arcades followed by visibly longer straight branches in A; B shows multiple arcades and short final branches near bowel. A corresponds to proximal jejunum with longer vasa recta."
+    }
+  ]
+}
