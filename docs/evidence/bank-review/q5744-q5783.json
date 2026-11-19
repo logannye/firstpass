@@ -1,0 +1,1323 @@
+{
+  "range": [
+    5744,
+    5783
+  ],
+  "reviewedRevision": "a3183e78968b7ed9ae608f4835017e0a81aed047",
+  "reviewedAt": "2026-11-19T23:12:45Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "244af54bc2d321fbb971a9132cba5f702081b8c9bc9028130044f3a685252681",
+  "sourceChecks": {
+    "total": 224,
+    "printedFirstAidPage": 157,
+    "caseOrSupplementalSource": 67
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 42,
+    "quartiles": [
+      56,
+      82,
+      127
+    ],
+    "maximum": 151,
+    "optionMedian": 8.0,
+    "choices": {
+      "4": 18,
+      "5": 20,
+      "6": 2
+    },
+    "figures": 6,
+    "tables": 1,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "gastrointestinal": 3,
+      "cardiovascular": 4,
+      "msk-skin": 4,
+      "reproductive-endocrine": 6,
+      "behavioral-nervous": 4,
+      "respiratory-renal": 6,
+      "blood-immune": 4,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 5,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q5744",
+      "selected": "D",
+      "reason": "Fat energy increases by (18−6) × 9 = 108 kcal/day. Of the 150 kcal/day increase in total fecal energy this accounts for 108/150, or 72%."
+    },
+    {
+      "id": "q5745",
+      "selected": "C",
+      "reason": "With unchanging resistance, energy scales as V squared times pulse duration. The ratio is (4/2)² × (0.20/0.50) = 1.6, regardless of whether both pulses capture."
+    },
+    {
+      "id": "q5746",
+      "selected": "A",
+      "reason": "Amorphous calcium anterior to the upper cervical spine with smooth nonenhancing prevertebral fluid and acute painful neck movement favors calcific longus colli tendinitis rather than pus, fracture or hemorrhage."
+    },
+    {
+      "id": "q5747",
+      "selected": "D",
+      "reason": "The maternal circuit exports (1.2−1.0)×0.100 = 0.020 mmol/min and the fetal circuit (1.5−1.3)×0.050 = 0.010 mmol/min. These add to 30 micromol/min of net tissue production at steady state."
+    },
+    {
+      "id": "q5748",
+      "selected": "A",
+      "reason": "Normal speech, spelling, right-hand writing and left-hand nonlinguistic movement isolate a disconnection of dominant language representations from right-hemisphere regions directing the left hand. The corpus callosum links these regions."
+    },
+    {
+      "id": "q5749",
+      "selected": "B",
+      "reason": "A longstanding, mobile fenestrated web near the right atrial inferior caval orifice without obstruction or a valve attachment is a Chiari network. Thrombus, a myxoma, a restrictive membrane and vegetation do not fit the anatomy and stability."
+    },
+    {
+      "id": "q5750",
+      "selected": "B",
+      "reason": "A pelvic wandering spleen with a twisted pedicle suggests deficient fixation by the gastrosplenic and splenorenal ligaments. The alternatives attach to liver or bladder rather than suspending the spleen."
+    },
+    {
+      "id": "q5751",
+      "selected": "C",
+      "reason": "The photograph shows a transverse defect of the advancing nail plate. The distal edge of its first-emerging portion is 3.5 mm from emergence, or 35 days at 0.10 mm/day; the 0.8-mm width represents eight days of emergence."
+    },
+    {
+      "id": "q5752",
+      "selected": "B",
+      "reason": "One spherical space of volume 8V has double the radius and four times the surface area of one original space. The eight separate spaces together have eight times one area, so the single space has half their total area."
+    },
+    {
+      "id": "q5753",
+      "selected": "C",
+      "reason": "The missing protease must cleave factor B already attached to C3b to form Bb. Factor D supplies this step of alternative-pathway C3 convertase formation. Properdin stabilizes the complex and factor H/I regulate it."
+    },
+    {
+      "id": "q5754",
+      "selected": "B",
+      "reason": "The patient photograph shows many discrete punctate pink wheals. In the exercise context, their morphology and short duration suggest cholinergic urticaria, also inducible by sufficient passive warming independently of exercise."
+    },
+    {
+      "id": "q5755",
+      "selected": "A",
+      "reason": "Providing an intermediate can restore activity only if its utilization downstream remains intact. Correction indicates a block before formation of cyclic pyranopterin monophosphate, not loss of subsequent cofactor steps or of the final sulfite oxidase protein."
+    },
+    {
+      "id": "q5756",
+      "selected": "A",
+      "reason": "A dorsoulnar tendon dislocating out of its groove during supination localizes to the ECU subsheath. The positional snapping and stable distal radioulnar joint discriminate it from a TFCC injury."
+    },
+    {
+      "id": "q5757",
+      "selected": "A",
+      "reason": "After removal of a catecholamine source, release of alpha2-mediated beta-cell inhibition permits inappropriately high endogenous insulin, supported by concurrent C-peptide. Reduced hepatic glucose output alone cannot account for this secretory response."
+    },
+    {
+      "id": "q5758",
+      "selected": "A",
+      "reason": "Higher metabolite-to-parent and lower parent concentrations during estrogen exposure, with reciprocal scheduled changes off estrogen despite fixed dosing, support induced glucuronidation during active-pill days rather than reduced absorption while off hormones."
+    },
+    {
+      "id": "q5759",
+      "selected": "A",
+      "reason": "Amplification of a control transcript confirms recoverable RNA but does not establish detection of an atypical junction. A junction-validated assay applied to archived diagnostic and current specimens can test the response relative to its own recognizable baseline."
+    },
+    {
+      "id": "q5760",
+      "selected": "B",
+      "reason": "Selective loss of mitochondrially encoded proteins despite preserved mtDNA and RNA localizes the process to mitochondrial translation. Impaired respiratory-chain function can raise lactate without systemic tissue hypoxia."
+    },
+    {
+      "id": "q5761",
+      "selected": "D",
+      "reason": "Learned clinician behavior carries into a later control period even for new patients. Parallel clinic allocation preserves concurrent, genuinely untrained controls over both periods."
+    },
+    {
+      "id": "q5762",
+      "selected": "C",
+      "reason": "Chronic anthraquinone laxative exposure and dark pigment in lamina propria macrophages without iron or neoplastic melanocytes identify melanosis coli. The pale islands and intact crypts are also consistent."
+    },
+    {
+      "id": "q5763",
+      "selected": "C",
+      "reason": "The carbohydrate exposure raised insulin, which rapidly recruits GLUT4-containing vesicles to skeletal muscle plasma membranes. Increased transporter availability raises glucose-analogue uptake and can lower tumor-to-muscle contrast even with unchanged tumor dimensions."
+    },
+    {
+      "id": "q5764",
+      "selected": "E",
+      "reason": "A nonpulsatile channel from cord to left portal system is the intra-abdominal umbilical vein."
+    },
+    {
+      "id": "q5765",
+      "selected": "E",
+      "reason": "Effective IgG replacement limits infections but polyclonal interstitial lymphoid follicles and nonnecrotizing granulomas support granulomatous-lymphocytic inflammation complicating CVID."
+    },
+    {
+      "id": "q5766",
+      "selected": "C",
+      "reason": "Blocking uptake can prolong synaptic norepinephrine action only when transmitter is available to release. A has more preserved release, whereas both already respond to direct agonist."
+    },
+    {
+      "id": "q5767",
+      "selected": "C",
+      "reason": "Updated evidence makes this one variant benign. It does not resolve the family history or vindicate using this variant to alter relatives' surveillance. Acknowledge worry and revisit pedigree recommendations separately."
+    },
+    {
+      "id": "q5768",
+      "selected": "B",
+      "reason": "The arrowed lobule projects into the hilar collecting space at the narrow exit into the ureter. Obstruction here would dilate the upstream pelvis and calyces; distal ureteral or vascular distention would not be the direct result. I inspected both gross sections."
+    },
+    {
+      "id": "q5769",
+      "selected": "C",
+      "reason": "The grid is distorted at fixation, a macular symptom. Arrow C identifies the central darker avascular macula between the vascular arcades, separate from the disc marked A."
+    },
+    {
+      "id": "q5770",
+      "selected": "B",
+      "reason": "Glycerol enters the triose phosphate pool as DHAP downstream of the oxaloacetate–PEP block. The other three precursors enter via pyruvate and oxaloacetate."
+    },
+    {
+      "id": "q5771",
+      "selected": "E",
+      "reason": "The confirmed product-specific in-use interval accommodates an accessible lockbox. Marking the end date and arranging reserve storage permit appropriate dose timing."
+    },
+    {
+      "id": "q5772",
+      "selected": "E",
+      "reason": "Abdominal onset followed by slow sequential spread up and down the trunk around sleep onset fits a propriospinal-pattern myoclonus."
+    },
+    {
+      "id": "q5773",
+      "selected": "B",
+      "reason": "Inhibiting activation of existing factor can acutely reduce activity while a total antigen assay continues detecting bound molecules. Slower synthesis suppression cannot immediately remove existing antigen."
+    },
+    {
+      "id": "q5774",
+      "selected": "B",
+      "reason": "Under the stipulated tracer transport, higher lithium clearance at fixed GFR means more of the filtered load escapes proximal reabsorption, so fractional proximal sodium reabsorption falls. Downstream handling was not independently measured."
+    },
+    {
+      "id": "q5775",
+      "selected": "A",
+      "reason": "The specimen contains multiple rounded, partly translucent, folded structures rather than ordinary layered thrombus or solid tumor. A hepatic lesion communicating with a hepatic vein gives daughter cysts a direct venous route to the right heart and pulmonary arteries. The original acquisition was inspected."
+    },
+    {
+      "id": "q5776",
+      "selected": "B",
+      "reason": "Equal sodium with different accompanying ions gives 300 versus 240 mg/day calcium, whereas the two chloride conditions are similar despite markedly different urinary sodium. The data exclude sodium alone without identifying a precise transporter."
+    },
+    {
+      "id": "q5777",
+      "selected": "D",
+      "reason": "A tender dorsal cord containing echogenic material in a noncompressible vessel with no flow indicates superficial dorsal venous thrombosis. This vascular finding distinguishes it from focal tunical plaque, corporal rupture or a lymphatic cord."
+    },
+    {
+      "id": "q5778",
+      "selected": "B",
+      "reason": "Most of the Y fragments exceed what the measured placental fraction could supply, and repeated fetal karyotypes show XX. The mother's normal blood-forming cells derive from her male marrow donor and release DNA into her plasma."
+    },
+    {
+      "id": "q5779",
+      "selected": "C",
+      "reason": "The patient can prospectively consent to periods with an inactive tablet while remaining blinded to their allocation. Explain how consent and masking coexist before treatment rather than withholding the possibility of placebo or seeking retrospective permission."
+    },
+    {
+      "id": "q5780",
+      "selected": "C",
+      "reason": "The original graph shows paradoxical constriction to acetylcholine at the former aneurysm, while nitrate still causes dilation. A reduced endothelial NO response with relatively preserved smooth-muscle response explains this dissociation."
+    },
+    {
+      "id": "q5781",
+      "selected": "B",
+      "reason": "Abductor pollicis longus inserts at the radial base of the first metacarpal and can proximally and radially displace the shaft after this intra-articular fracture. The other listed muscles insert farther along the thumb."
+    },
+    {
+      "id": "q5782",
+      "selected": "D",
+      "reason": "A small mandible leaves the tongue positioned between elevating palatal shelves, preventing fusion and producing the U-shaped secondary palatal cleft. Reversible tongue-base airway obstruction supports the same sequence; intact lip opposes a primary facial fusion defect."
+    },
+    {
+      "id": "q5783",
+      "selected": "B",
+      "reason": "The event excess is 80 and the following deficits are 25 and 15, giving 40 net excess deaths over four weeks. The offset is compatible with some mortality displacement but does not identify any particular person's counterfactual survival."
+    }
+  ],
+  "styleComparison": {
+    "packet": 19,
+    "first": "q5744",
+    "last": "q5783",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 20,
+        "77to96": 2,
+        "97to127": 8,
+        "atLeast128": 10
+      },
+      "renderedStemBands": {
+        "atMost76": 21,
+        "77to96": 1,
+        "97to127": 10,
+        "atLeast128": 8
+      },
+      "answerOptions": {
+        "4": 18,
+        "5": 20,
+        "6": 2,
+        "7": 0
+      },
+      "authenticAcquisition": 5,
+      "originalRelationshipFigure": 1,
+      "inlineGraph": 0,
+      "stemResultsPanel": 3,
+      "multiColumnAnswer": 1,
+      "sectionedPatientChart": 0
+    },
+    "commissionedTargets": {
+      "packet": 19,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 31,
+        "6": 5,
+        "7": 0
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 1,
+        "standaloneStudyOrPopulation": 4
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 1
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5744",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "fca85d239cb89ae141348a41f12fe87745befd304229c6f3a5ed001065189e93",
+      "explanationDigest": "49eabe6640991b51f644197721cde66e58a098af2a3f868283471293465d72ec",
+      "sourceChecksDigest": "43b9c624366d07a912f59a5f58dd6898fab883315223ca0ad6085f3789a144e9",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Fat energy increases by (18−6) × 9 = 108 kcal/day. Of the 150 kcal/day increase in total fecal energy this accounts for 108/150, or 72%.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        407
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Difference in fecal fat 12 g adds 108 kcal to the 150-kcal total difference, yielding 72%. The orlistat and fecal-energy balance reports support treating fat and total energy as separate measurements; the other denominators do not answer the estimand."
+    },
+    {
+      "id": "q5745",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "10ed2e84bcf07a2ca99cf12c825a07bff9aa0bbc3e49caaed45c3c3be0d646cc",
+      "explanationDigest": "87209dc91ad43af22942ce631088f45317f9a6014082db4a1911ea8dd273f920",
+      "sourceChecksDigest": "46de9d81075e61ecf6a53e917a61a71df75b4e02bbcdb44d081d215db0646bbd",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "With unchanging resistance, energy scales as V squared times pulse duration. The ratio is (4/2)² × (0.20/0.50) = 1.6, regardless of whether both pulses capture.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        296
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "For the stated rectangular resistive pulses, V squared times duration gives ratio 1.6. The pacing energy paper supports distinction between charge, instantaneous power, duration and total energy in the competing answers."
+    },
+    {
+      "id": "q5746",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "440c40a58291124b9cb00caa42af0dd975cd320b8f1e6fcef3e07830cbc7c189",
+      "explanationDigest": "0b1d362e73fc396b992ff3ec51b6057dbf21ba66399d6dc4e822fa7060a61750",
+      "sourceChecksDigest": "f07a2ba0611716c15b82d96155ed79b037d725d28fb0fc30423972a8673538f5",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Amorphous calcium anterior to the upper cervical spine with smooth nonenhancing prevertebral fluid and acute painful neck movement favors calcific longus colli tendinitis rather than pus, fracture or hemorrhage.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        48
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A focal upper longus colli tendon calcium deposit plus smooth prevertebral inflammatory fluid and painful swallowing match human CT reports. Abscess, bone injury/infection and hemorrhage would require additional findings."
+    },
+    {
+      "id": "q5747",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "dd367296dcd530353776529f427e8be32c5c912d9fecebe3ee5e5205aeaa8276",
+      "explanationDigest": "975cd2fe00f7038c9006a98d2263fd6de9034bf5fe2e5d8cb6d211ce22c512e2",
+      "sourceChecksDigest": "26a8e50dfd88f2caa6d27d5c5d2fc80f905df1a22f9eb86dfde186b5014e1009",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The maternal circuit exports (1.2−1.0)×0.100 = 0.020 mmol/min and the fetal circuit (1.5−1.3)×0.050 = 0.010 mmol/min. These add to 30 micromol/min of net tissue production at steady state.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        634
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Placental mass balance adds net lactate leaving both the maternal and fetal circuits: 20 plus 10 micromoles per minute. A simple exchange would redistribute rather than increase total outward flux."
+    },
+    {
+      "id": "q5748",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "f02a34a6be12059428b7a7a5401b98cf3e7626d4556e543674fe0796c56a9bb0",
+      "explanationDigest": "6690e7bcb72f5987acd53cb532b6ebe0d42266a4a1df337f2beba982fa235879",
+      "sourceChecksDigest": "6f83302b8827e13480ec8d4c073805677f0697030192efce3e3341dba957ad2a",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Normal speech, spelling, right-hand writing and left-hand nonlinguistic movement isolate a disconnection of dominant language representations from right-hemisphere regions directing the left hand. The corpus callosum links these regions.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        524
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Independent verbal spelling, intact right-hand writing and spared other left-hand movements favor a callosal disconnection of dominant language from right-sided motor circuitry. The unilateral apraxic agraphia case supports the distinction."
+    },
+    {
+      "id": "q5749",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "efcefcc9fb11f69af2492286e81b42d8c56f776a635273c580990702b04bb18b",
+      "explanationDigest": "daf1fe00b4ef794586d3c8fa528168734cc9a076931b68487c586bfb6570434d",
+      "sourceChecksDigest": "3175879d2c6231d4956a36e55322a16dea6f40bda3c87cf1111b5eb197a2d09c",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "A longstanding, mobile fenestrated web near the right atrial inferior caval orifice without obstruction or a valve attachment is a Chiari network. Thrombus, a myxoma, a restrictive membrane and vegetation do not fit the anatomy and stability.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        285
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Longstanding thin mobile strands with characteristic caval right-atrial attachments fit a Chiari network. Echocardiographic cases and the cohort distinguish a stable developmental structure from an invasive, solid, occlusive or newly mobile mass."
+    },
+    {
+      "id": "q5750",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "31933d21e229820c0bc5c6bae592dfd58a376359ed2eea8545477cba086ea960",
+      "explanationDigest": "f623b0bc0732dd4fc03f5df045538d3cd3ed9de2c5193957e1b47138bb6e9af1",
+      "sourceChecksDigest": "1f67e70d26b613769f574be1f3a9a68433b7d006cbd6d282cd13da10940ebcb9",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "A pelvic wandering spleen with a twisted pedicle suggests deficient fixation by the gastrosplenic and splenorenal ligaments. The alternatives attach to liver or bladder rather than suspending the spleen.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        368
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A displaced spleen and twisted pedicle with greater venous compromise fit absent or lax gastrosplenic/splenorenal supports. The other pairings attach the liver or anterior wall and would not allow this splenic mobility."
+    },
+    {
+      "id": "q5751",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "2c35bc6d583a9b58f3ef11856fa2f74873e662ab6ec87bfc79ccf4b7c30c5796",
+      "explanationDigest": "736b9f5707b20b8624cfe18b190de38925749710c80205cd2ac31a99b1156a71",
+      "sourceChecksDigest": "5e4bb6ca779abec7e191b6183aa7919bd2a8b332359139b33a23350e51de5ad8",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The photograph shows a transverse defect of the advancing nail plate. The distal edge of its first-emerging portion is 3.5 mm from emergence, or 35 days at 0.10 mm/day; the 0.8-mm width represents eight days of emergence.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        481
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Genuine photograph identifies a transverse plate groove. Calculations date emergence at the fold to 35 and 27 days earlier, an eight-day span. The caveat about the hidden proximal matrix prevents false precision about illness onset."
+    },
+    {
+      "id": "q5752",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "eae442a8ed38d31529b2aa13bf9491780fe8634199a37903649919fbc36236be",
+      "explanationDigest": "486e87dbd51cb864835077615218f0bcc567bd90521004fb42aacefb1a0d3e95",
+      "sourceChecksDigest": "56ed20653fd17972eb5d79181beaf653b4df156cdb94de506c7a3565fbc97ceb",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "One spherical space of volume 8V has double the radius and four times the surface area of one original space. The eight separate spaces together have eight times one area, so the single space has half their total area.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        678
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "At fixed gas volume one sphere has twice the individual radius and four times one sphere's area, half the area of eight smaller spheres. The explicit geometry models septation rather than claiming a literal alveolar shape."
+    },
+    {
+      "id": "q5753",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "14876c7a50fbac190830f707e91f62905341b013672f87c1a0ef74d0edb67010",
+      "explanationDigest": "11f77e6c8a039cbe223391f732e359b3904b79645219de0413d15afb24d85fc0",
+      "sourceChecksDigest": "005e3959db76fec6b73ad16ace6130d8b5458742d2879db9aed929812d1919b1",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The missing protease must cleave factor B already attached to C3b to form Bb. Factor D supplies this step of alternative-pathway C3 convertase formation. Properdin stabilizes the complex and factor H/I regulate it.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        104
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "C3b binding of B followed by failure to produce Bb specifically implicates alternative-pathway factor D. Human deficiency and depletion studies support this selected stage. Native q2169/q3597 test stabilization/inactivation, respectively."
+    },
+    {
+      "id": "q5754",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c86711ce996acd9e6660638e6ae13d92038f67ba9cb6303e14d4bfb5fc6fcd03",
+      "explanationDigest": "20439fd94b8098a22cd485490b3750c2172f77b0dc0404d464a30a01ecd825f3",
+      "sourceChecksDigest": "fd3a5ac24c7bd434812d75761c014a8a5bb7e44998b541e05e81b35c2999f5b2",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The patient photograph shows many discrete punctate pink wheals. In the exercise context, their morphology and short duration suggest cholinergic urticaria, also inducible by sufficient passive warming independently of exercise.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        485
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the small distinct wheals. Their appearance plus reproducibility with passive core warming distinguishes cholinergic urticaria from exercise-only anaphylaxis, cold contact, water contact and delayed pressure effects."
+    },
+    {
+      "id": "q5755",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "7a9a3973ea4eb337d89c225d24e510249a24c2917895449374942485f64e40df",
+      "explanationDigest": "d614b0a5db0918dcbee14f2d9aa57826e692472beb9a901653da0065619c1cb7",
+      "sourceChecksDigest": "3414ed37bbdcdebe16ff8da6e2d027e4f5eef5249d16af46f94ae080cf920d3a",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Providing an intermediate can restore activity only if its utilization downstream remains intact. Correction indicates a block before formation of cyclic pyranopterin monophosphate, not loss of subsequent cofactor steps or of the final sulfite oxidase protein.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Providing cyclic pyranopterin monophosphate can bypass its upstream synthetic block only if downstream reactions and sulfite oxidase remain intact. The FDA label supports the bounded complementation reasoning and the three downstream distractors."
+    },
+    {
+      "id": "q5756",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "6ff9d96dc6c5d5bb4cdc34642913c5cebacbac1beadb9d015e066d21d2f6fc16",
+      "explanationDigest": "f334ef1416c276c34088b170e29e0b5fa0b66fa3dd89d65b2de0635bb29ca031",
+      "sourceChecksDigest": "4d6c9c6c650ddf5e3b2f86a6fb7b7c7178f299abfecda3a2eed2821de6286b0c",
+      "independentSolves": [
+        {
+          "report": "revised-g2-three-report.json",
+          "reason": "A dorsoulnar tendon dislocating out of its groove during supination localizes to the ECU subsheath. The positional snapping and stable distal radioulnar joint discriminate it from a TFCC injury.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Dynamic displacement of the symptomatic dorsoulnar tendon during rotation implicates ECU subsheath instability. The clinical ultrasound series distinguishes it from flexor injury, intra-articular fibrocartilage, carpal instability or distal radioulnar pathology."
+    },
+    {
+      "id": "q5757",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "a850c93599a22228635aef18d2ff1d68d3fa73588a4b0b0717effa26598843c4",
+      "explanationDigest": "b712627e8886bed02c89a29282828b48948df93151da6c37166311692baa2486",
+      "sourceChecksDigest": "2134ebc1e42e5f1048c9a62a76d0fd22a268198d59cbcce76b03f060e5f3adf2",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "After removal of a catecholamine source, release of alpha2-mediated beta-cell inhibition permits inappropriately high endogenous insulin, supported by concurrent C-peptide. Reduced hepatic glucose output alone cannot account for this secretory response.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        236
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Elevated endogenous C-peptide during postoperative hypoglycemia argues for release from previous catecholamine-mediated inhibition, documented after pheochromocytoma removal. Injected insulin, adrenal insufficiency and increased uptake do not produce this combination."
+    },
+    {
+      "id": "q5758",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "52ee9c6e058892f73339e246d999180e09e84de12b40728482521738e4e3b308",
+      "explanationDigest": "10c7dec10c154579801f2561cd23f2f7c1a4e44eefcdfea5a60af5bf18569f09",
+      "sourceChecksDigest": "8abea32acb1c0aff025b3c8bd5754b6cd85a74dcfc032d7118fbc755de11cabb",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Higher metabolite-to-parent and lower parent concentrations during estrogen exposure, with reciprocal scheduled changes off estrogen despite fixed dosing, support induced glucuronidation during active-pill days rather than reduced absorption while off hormones.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The direction of the paired metabolite-to-parent change and withdrawal-week rise match reversible estrogen-associated increases in lamotrigine glucuronidation. Controlled interaction studies support the direction; proposed reduced active-week clearance predicts the reverse."
+    },
+    {
+      "id": "q5759",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "6017c7cb1618bac4a81846c3b138fc0777f245398a565f11cd21e84fe8be9bcc",
+      "explanationDigest": "139b8d13b0a07e79ea4ef12989c980af726bbd313799c280a6723af61b6ba913",
+      "sourceChecksDigest": "2682a7d863bf9bdc6e9dcfbc43a700b1187f20479cc9e5ae7df3933372cdbad9",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Amplification of a control transcript confirms recoverable RNA but does not establish detection of an atypical junction. A junction-validated assay applied to archived diagnostic and current specimens can test the response relative to its own recognizable baseline.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        220
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A negative assay targeting the usual fusion junction says little about this individual's previously identified atypical transcript. A known-junction-validated paired baseline/current result is required before assigning molecular response, as supported by EUTOS."
+    },
+    {
+      "id": "q5760",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ca6f8f55075c0480e10cae04a0766a6bbf8464516d49d46eafa345adab7551cb",
+      "explanationDigest": "63962e02522f1a6f750f733300f6125fe08f47a933faba769a0e142ce2d5552a",
+      "sourceChecksDigest": "6c4c155baf97e944db981ce8c6e079403bd3e901f8021fc2b46d25e0bb05dd88",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Selective loss of mitochondrially encoded proteins despite preserved mtDNA and RNA localizes the process to mitochondrial translation. Impaired respiratory-chain function can raise lactate without systemic tissue hypoxia.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        187
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Preserved mtDNA and transcripts despite selective loss of encoded respiratory-chain proteins argues for mitochondrial translational inhibition with linezolid. The human hyperlactatemia study is directly relevant; hypoxia and cytosolic translation do not fit this pattern."
+    },
+    {
+      "id": "q5761",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "377dbca089b53dd63c98424bd7ab6b34213d600314ae8f98f0202edd98941fcb",
+      "explanationDigest": "ed20ddf3fef2da6ddf531ef6768229f0b0d4f9248840fae430bc5007c5a930a4",
+      "sourceChecksDigest": "03f52e2dafbd009067426fd44f41edd93941d67d58009e7a6c1ea39998e9e183",
+      "independentSolves": [
+        {
+          "report": "revised-g2-three-report.json",
+          "reason": "Learned clinician behavior carries into a later control period even for new patients. Parallel clinic allocation preserves concurrent, genuinely untrained controls over both periods.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "In cluster crossover work, staff can retain a trained behavior through a nominal control period. Concurrent untrained sites in a parallel randomized design address it; replacing patients or materials, masking outcomes and modeling calendar time cannot remove retained training."
+    },
+    {
+      "id": "q5762",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "4e2878445868535e6d059647344503621cfedd9de5e93e32cc63ea999a8aff01",
+      "explanationDigest": "757e289ae9d4247f12cad8d7efd8cb4bf79fda0b74a4b0c1a11ddb8a1a1abc72",
+      "sourceChecksDigest": "85f06db2747a6ccd01d65806017c4e8065eb7ed57af4deb18a6e3f3e69f4504a",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Chronic anthraquinone laxative exposure and dark pigment in lamina propria macrophages without iron or neoplastic melanocytes identify melanosis coli. The pale islands and intact crypts are also consistent.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Lamina propria macrophage pigment, preserved architecture and a negative iron stain favor melanosis coli. Biopsy studies identify lipofuscin-like pigment and epithelial apoptosis. Neither neoplastic melanocytes, ischemia nor iron deposition matches."
+    },
+    {
+      "id": "q5763",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "68fd8803d2554b798f0744d85593d7f42a7aec03d281c1e55b54fcb5922e6474",
+      "explanationDigest": "7261547adde30c1b9bd440a4400a0b535a1109f087094245c764dc3976b8d279",
+      "sourceChecksDigest": "07c6d896115b671283c22ce88a9be8bd613b40e6dcfd825201fe83e646b82f26",
+      "independentSolves": [
+        {
+          "report": "updated-muscle-report.json",
+          "reason": "The carbohydrate exposure raised insulin, which rapidly recruits GLUT4-containing vesicles to skeletal muscle plasma membranes. Increased transporter availability raises glucose-analogue uptake and can lower tumor-to-muscle contrast even with unchanged tumor dimensions.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        338
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "An insulin rise can increase GLUT4-mediated skeletal muscle uptake of FDG and lower a tumor-to-muscle ratio even with stable tumor behavior. Human PET work supports the denominator effect. Hypoxia, sodium cotransport and impaired trapping do not give this pattern."
+    },
+    {
+      "id": "q5764",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "fea3f193e5932f01ad221452e3f5acbebb6aac8d71f8fd1b3f2c52dd3d8161d3",
+      "explanationDigest": "5c35f58fef6fe01673f3f1a2bf159e5a38b88a514a2c67b597b00648a0334345",
+      "sourceChecksDigest": "952f24203ea3ba6b422a66c16bfd27c7333e9039672b140f6cd088a4d5f18dbe",
+      "independentSolves": [
+        {
+          "report": "changed-four-report.json",
+          "reason": "A nonpulsatile channel from cord to left portal system is the intra-abdominal umbilical vein.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        636
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Fetal vein returns blood from the cord to the left-sided fetal hepatic circulation, matching the focal varix on Doppler. Paired outward-flowing umbilical arteries and nonvascular biliary/urachal structures cannot reproduce that continuity. The added ductus venosus drains the portal sinus toward the inferior cava; the abnormal Doppler segment is explicitly upstream between umbilicus and portal circulation."
+    },
+    {
+      "id": "q5765",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "4bb67f3e1ac3d3459babfe8260499330580bb9c502e35f7f456b8eb28e5dc8a9",
+      "explanationDigest": "472f0eea1d7c1c0ecd07a794ad84c485c59db93153fe30c67350f0bdadb299ce",
+      "sourceChecksDigest": "d496caa8e38f99e42d1c7c0ed81291de3f953438dcedbc0eb22ae05bc83c2568",
+      "independentSolves": [
+        {
+          "report": "changed-four-report.json",
+          "reason": "Effective IgG replacement limits infections but polyclonal interstitial lymphoid follicles and nonnecrotizing granulomas support granulomatous-lymphocytic inflammation complicating CVID.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        114
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Improved infection control with optimized IgG does not prevent CVID-associated interstitial lymphoid and granulomatous lung disease. Histologic distribution, polyclonality and sterile cultures argue against lymphoma, routine infection, edema and aspiration. The rationale now correctly identifies the sampled pulmonary nodules. The updated immune dysregulation wording remains consistent with documented polyclonal follicles and nonnecrotizing granulomas."
+    },
+    {
+      "id": "q5766",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "4184283c548fb4ea9e85979c15778b13327c521c681d199a1cb4f5bbf52bfd91",
+      "explanationDigest": "f1b751de4f5eb031b06d01b114369ee9dbd3899094b80bcd1af82d09bfc22449",
+      "sourceChecksDigest": "515c897b9ed506c066ff60a55029f72902cd488e7544bbc51bbfe7a94c086511",
+      "independentSolves": [
+        {
+          "report": "comparative-course-report.json",
+          "reason": "Blocking uptake can prolong synaptic norepinephrine action only when transmitter is available to release. A has more preserved release, whereas both already respond to direct agonist.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        238
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Matched direct-agonist measurements establish vascular responsiveness. Uptake blockade relies on available NE, unlike ephedrine release in q3328. The revised distractors sensibly test alpha-2 feedback, denervation supersensitivity, receptor versus transmitter availability and acute versus chronic uptake effects."
+    },
+    {
+      "id": "q5767",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "afaa54b2249369a73043bf5248dfcb28101e819c3aefa3e7298e9045ecc7c4ff",
+      "explanationDigest": "b18321d2391a1b2b869170a69e43a0d9c6c07302431e7a1005e308c313610af0",
+      "sourceChecksDigest": "f0796ab8f4dec1f60ffce0ae3a11de2d11ae560129ce864318e6c4d319c4b9d1",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Updated evidence makes this one variant benign. It does not resolve the family history or vindicate using this variant to alter relatives' surveillance. Acknowledge worry and revisit pedigree recommendations separately.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Reclassification of a VUS to benign appropriately changes variant interpretation without clearing the independent cardiomyopathy pedigree. The ACMG recontact statement and the original counseling plan support explaining both issues with acknowledgement of fear."
+    },
+    {
+      "id": "q5768",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "291b07ea7fa990a9145a485c6541d8dbced8ef5c4c35e8245f34c02245c13784",
+      "explanationDigest": "3dc658b53ffd2146a037fef6abf762af30ca540654c32d78443a62ab256fd740",
+      "sourceChecksDigest": "2469a93b7c2ebd95df3362647bfd310b11c15b85958ee28b741db672639699e2",
+      "independentSolves": [
+        {
+          "report": "comparative-course-report.json",
+          "reason": "The arrowed lobule projects into the hilar collecting space at the narrow exit into the ureter. Obstruction here would dilate the upstream pelvis and calyces; distal ureteral or vascular distention would not be the direct result. I inspected both gross sections.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        624
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I examined the marked gross lobule in the common renal collecting outlet. It predicts ipsilateral upstream hydronephrosis. The revised alternatives specify isolated calyceal, distal ureteral, venous and segmental arterial consequences, requiring actual localization."
+    },
+    {
+      "id": "q5769",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "4c997632fc18d6c0589de05d064237726174319037c0972fbc57514d8c699f45",
+      "explanationDigest": "21e0c3de5b0de54eeb2cd68763bddef56339819949dd440480f1b289b8dee03f",
+      "sourceChecksDigest": "8f37647ee94e3f3905f7380715d434200e3d694bc85556e9c96cbca06545f517",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The grid is distorted at fixation, a macular symptom. Arrow C identifies the central darker avascular macula between the vascular arcades, separate from the disc marked A.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        549
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The actual fundus shows the dark avascular central macular point at C where fixation falls. The disc and two peripheral sites do not map to an isolated central metamorphopsia. The primary maculopathy study supports the clinical sign."
+    },
+    {
+      "id": "q5770",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "00744d4654e05225d542a95d1023716bbd65b54f622f751abf1dfb2e6cb224c3",
+      "explanationDigest": "648d8dba70aa643412600d0bd37bb6fa1c1137dab9be47fb8f34b5931174dedc",
+      "sourceChecksDigest": "aec34d08b9e3fe43ad80288b411ba7e3480eaa85cadd3a84a0249d5fc34a5605",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Glycerol enters the triose phosphate pool as DHAP downstream of the oxaloacetate–PEP block. The other three precursors enter via pyruvate and oxaloacetate.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        70
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Glycerol enters via triose phosphate downstream of PEPCK, unlike alanine, lactate and pyruvate. Isotope data and the printed gluconeogenesis pathway support the prediction; the closest prior glycerol questions ask about its initial phosphorylation or its adipose supply."
+    },
+    {
+      "id": "q5771",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "a9178adece9a964bcaa987692d0c92e2e9463871a202bd72f6defe1c7c98c339",
+      "explanationDigest": "5a536cadb154e9965865424d6503f749548fcb3bc51b1aac919ac267ff66fcb2",
+      "sourceChecksDigest": "1db1ee692c53c029b80f6901521ea57eaa290ad46a604365d21a46b9dbbf7752",
+      "independentSolves": [
+        {
+          "report": "changed-four-report.json",
+          "reason": "The confirmed product-specific in-use interval accommodates an accessible lockbox. Marking the end date and arranging reserve storage permit appropriate dose timing.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Product-specific in-use temperature and time limits have been verified for this pen. A lockbox available when doses are due preserves safe insulin access; indiscriminate expiration assumptions, moving doses or dose reduction are inappropriate. A proposed staff delivery cannot resolve the established inability to access medication when it is due; an in-use product whose verified storage interval permits individual access addresses tonight's dose."
+    },
+    {
+      "id": "q5772",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "e5eee1a3781dea09fd695fb8375df3a4142f52f84bf9d307e20feb3c353a4b1e",
+      "explanationDigest": "df5464f2950b5a6c81212a7cad99993bb9b095ff0b49b46144ac83203458c395",
+      "sourceChecksDigest": "c29ea106e0536fb013a71ec3071f77ae951ecdc97af81e90994866b40d46f561",
+      "independentSolves": [
+        {
+          "report": "changed-four-report.json",
+          "reason": "Abdominal onset followed by slow sequential spread up and down the trunk around sleep onset fits a propriospinal-pattern myoclonus.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Multichannel recordings show slow axial onset with bidirectional spread during presleep wakefulness, the propriospinal pattern documented in clinical studies. The wording avoids assuming an organic cause merely from the electromyographic appearance. The revised alternatives now separate focal cortical seizures and ordinary sudden sleep starts from the distinctive slow reproducible axial propagation on multichannel polysomnography."
+    },
+    {
+      "id": "q5773",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "f098b54532c7a35716cf1d889b9bfb4ffaf236b16ef33ca9a4fc8ddd9cf9fc7b",
+      "explanationDigest": "4c0d23523f882088079dde98a93945f585800752c55765faa0a2d528a75d11a6",
+      "sourceChecksDigest": "d8e6fab7faf35053b88b166614e0847a153abf0155ed255165de219283766a67",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Inhibiting activation of existing factor can acutely reduce activity while a total antigen assay continues detecting bound molecules. Slower synthesis suppression cannot immediately remove existing antigen.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        418
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The antigen assay explicitly retains antibody-bound protein. Rapid loss of functional activity with preserved mass distinguishes neutralization from turnover-dependent loss after decreased synthesis. The FXI trials support those pharmacologic classes."
+    },
+    {
+      "id": "q5774",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "16f47967bcc8c8eceb099a967e1476511ee45dad2719b0986ad0030025c327bd",
+      "explanationDigest": "f604cc54d9a86254f48d64e9d830516316e25afcb8916e4ad327e085f0af92f5",
+      "sourceChecksDigest": "b0645c478ceb9e2c01e76aa446fdbafd37f6294b0a25ced02ea0e0773ac6e9fd",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Under the stipulated tracer transport, higher lithium clearance at fixed GFR means more of the filtered load escapes proximal reabsorption, so fractional proximal sodium reabsorption falls. Downstream handling was not independently measured.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        600
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Higher lithium clearance with matched filtration and the stated segmental handling supports reduced proximal net Na reabsorption. The human caffeine study supports the experiment; unlike q2821, this marker alone does not evaluate a specific distal segment."
+    },
+    {
+      "id": "q5775",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "faf67c3318e88abf04e2506e2c3c054c690053c7fa5766631adcd55a169cef1a",
+      "explanationDigest": "8b15a5f2929f912b167878f272d15b072c9f97fee2627bedc1fd7e11642c695d",
+      "sourceChecksDigest": "4c80c6eee1874f6e275355eb58401430112b3a9af7c36fb270c93124df64901e",
+      "independentSolves": [
+        {
+          "report": "revised-pulmonary-report.json",
+          "reason": "The specimen contains multiple rounded, partly translucent, folded structures rather than ordinary layered thrombus or solid tumor. A hepatic lesion communicating with a hepatic vein gives daughter cysts a direct venous route to the right heart and pulmonary arteries. The original acquisition was inspected.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        157
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The actual gross specimen contains daughter cysts, now necessary to distinguish tumor, bland clot and septic emboli. A hepatic-to-caval communication can deliver them through the right heart to the pulmonary arteries as in the clinical report."
+    },
+    {
+      "id": "q5776",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "4b784e5cb9597aa4f9f025958cd83f6d79b883edbe7960fe4cafd877ab4a0d80",
+      "explanationDigest": "aacdd678193ad7d09c5d81421455910ec292c7d9f9c011e53635c08440328ea6",
+      "sourceChecksDigest": "1ae77a37851d0bf1af6054327cdedfadd4f54a96ac3985981b6737c608c15e19",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Equal sodium with different accompanying ions gives 300 versus 240 mg/day calcium, whereas the two chloride conditions are similar despite markedly different urinary sodium. The data exclude sodium alone without identifying a precise transporter.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Within-participant calcium changes despite comparable sodium invalidate the sodium-only explanation. Substituting bicarbonate for chloride simultaneously changes both anions, as the teaching explicitly notes. Two native stone questions test different exposures and endpoints."
+    },
+    {
+      "id": "q5777",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "f6bec80c8141fb2fe5dfdfbe7b4ce46227b9376f8415cef319ca96ef1aabde38",
+      "explanationDigest": "8d5de31db8e0f7a0867db267a3bd27e261e0d68196b7ec3c722741d07aa219a4",
+      "sourceChecksDigest": "8a9dd3ff74f39fbcc1a89858f8bd9428398fca2c0db413788b35f8da5d67e8f5",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "A tender dorsal cord containing echogenic material in a noncompressible vessel with no flow indicates superficial dorsal venous thrombosis. This vascular finding distinguishes it from focal tunical plaque, corporal rupture or a lymphatic cord.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A noncompressible thrombosed superficial dorsal vein on duplex identifies penile Mondor disease. A corporal tear, tunical plaque and cordlike sclerosing lymphangitis have different locations and vascular findings, supported by clinical imaging reports."
+    },
+    {
+      "id": "q5778",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "e036cf6ced3f3c6157e5212bc6a1d6a52ebf25461c997bc0c30c0d5c6e0aac58",
+      "explanationDigest": "f492a0d3232c85fbb67b275a25d15c87e8c4269bc03ca483ac670c6eacad4e8e",
+      "sourceChecksDigest": "42aad63c5cfc87b8a06816652880af900608649fda1112457d1ad0e27c540c08",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Most of the Y fragments exceed what the measured placental fraction could supply, and repeated fetal karyotypes show XX. The mother's normal blood-forming cells derive from her male marrow donor and release DNA into her plasma.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A male hematopoietic donor can supply abundant Y-derived cell-free DNA in maternal plasma, whereas direct fetal cells are XX. The measured placental fraction excludes it as the whole source. The cited clinical transplant case demonstrates this pitfall."
+    },
+    {
+      "id": "q5779",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "9f16dc341c62e69df053d207e4792e7cebd752d627f24dde7ce12de584f70612",
+      "explanationDigest": "caccc006f06405891352d6a7a3bae7eaa540cf78adfc239bdd7d9f31c9c05ec7",
+      "sourceChecksDigest": "c7cc705dd70b4c440554df6f9973d1c9b1b0ea0e1c8ebe8137229c69308b66df",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The patient can prospectively consent to periods with an inactive tablet while remaining blinded to their allocation. Explain how consent and masking coexist before treatment rather than withholding the possibility of placebo or seeking retrospective permission.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        269
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Prospective informed consent to placebo can coexist with a preference not to know exactly which period contains it. The AMA guidance supports that limited concealment; a retrospective explanation or clinician blinding cannot replace permission."
+    },
+    {
+      "id": "q5780",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "bf2d7344a2f5434a02688581f5eb706e38cc37065578d32c6f6e974fc478a930",
+      "explanationDigest": "d96cdb419da26bb05cd20ecc8f5d91faacdf596803c48793c8ab57f6ca4d9adb",
+      "sourceChecksDigest": "8d95b129762ef021d9edc5964ce24ff54daf40a908359995543a03dedff58f1d",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The original graph shows paradoxical constriction to acetylcholine at the former aneurysm, while nitrate still causes dilation. A reduced endothelial NO response with relatively preserved smooth-muscle response explains this dissociation.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        478
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Measured acetylcholine-induced local constriction with retained nitrate dilation separates endothelial dysfunction from loss of smooth-muscle relaxant capacity. The human study of resolved Kawasaki aneurysms supports the distinction, and the actual graph displays the vasomotor responses."
+    },
+    {
+      "id": "q5781",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "592b7ee22f869506e8056c152659e6e2a8f343b7aff29aa09a1771218ef58006",
+      "explanationDigest": "2bcecbe76235f1d1f47753d11b124950d7a86ce05c073dc68b59b42f5c5bfb04",
+      "sourceChecksDigest": "b25ef76b9fe87a3167dfc46b3ed3ecfce88c02d7391037d8b4633fab13a2431e",
+      "independentSolves": [
+        {
+          "report": "final-thumb-report.json",
+          "reason": "Abductor pollicis longus inserts at the radial base of the first metacarpal and can proximally and radially displace the shaft after this intra-articular fracture. The other listed muscles insert farther along the thumb.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "At the thumb base the principal displaced metacarpal fragment retains the APL insertion. The palmar-ulnar fragment remains ligamentously attached. Biomechanical work distinguishes APL from the other muscles that attach to phalanges instead."
+    },
+    {
+      "id": "q5782",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "bc688ed6691365ef9c932aec53711f217de25ad41de89fb7af2cfb50aa3a07ea",
+      "explanationDigest": "f4cc250fc869ed0de402015309dddd03b1709b1850f20c9f911d32245d7044d8",
+      "sourceChecksDigest": "e0e2c70a68aec15fad16fbe4d771ed60f0f935ddada837875f6f6ef6ec80801e",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "A small mandible leaves the tongue positioned between elevating palatal shelves, preventing fusion and producing the U-shaped secondary palatal cleft. Reversible tongue-base airway obstruction supports the same sequence; intact lip opposes a primary facial fusion defect.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        638
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The small mandible and tongue position explain the broad secondary palatal cleft and positional airway obstruction of Robin sequence. Imaging data support the developmental cascade and alternatives do not explain all three findings."
+    },
+    {
+      "id": "q5783",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "f8d9a754cf8f843940f59ecfa8160ca0632d6ca8e95236e8471b4968cd864010",
+      "explanationDigest": "73f18ab461acae24f8fdf3dc21c781349ac989eabbfee2281e73a731c8214572",
+      "sourceChecksDigest": "babb39fd517c06d06caa443da8f4b648129ac01eaafead572a6398d56a76fb7d",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The event excess is 80 and the following deficits are 25 and 15, giving 40 net excess deaths over four weeks. The offset is compatible with some mortality displacement but does not identify any particular person's counterfactual survival.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Adding observed deviations across the full prespecified window yields forty excess deaths rather than eighty. The heat-related mortality study supports short-term displacement as a population hypothesis; individual counterfactual timing remains unobserved."
+    }
+  ]
+}
