@@ -1,0 +1,1374 @@
+{
+  "range": [
+    5544,
+    5583
+  ],
+  "reviewedRevision": "f1b6fd8688c6124d444688ca96d385455c911cd7",
+  "reviewedAt": "2026-11-19T21:47:57Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "287331ccd2e5e8de5de7b58e048e40ffe7afd514a179bd6f65839c1f25c3afae",
+  "sourceChecks": {
+    "total": 238,
+    "printedFirstAidPage": 227,
+    "caseOrSupplementalSource": 11
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 54,
+    "quartiles": [
+      92,
+      112,
+      136
+    ],
+    "maximum": 163,
+    "optionMedian": 9.0,
+    "choices": {
+      "6": 7,
+      "4": 11,
+      "5": 21,
+      "7": 1
+    },
+    "figures": 7,
+    "tables": 0,
+    "labs": 0,
+    "competencies": {
+      "patient-care-diagnosis": 8,
+      "medical-knowledge": 27,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "biostat-epi": 2,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "behavioral-nervous": 5,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "social-sciences": 3,
+      "blood-immune": 4,
+      "human-development": 1
+    },
+    "licensedClinicalImages": 6,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q5544",
+      "selected": "F",
+      "reason": "The photo localizes the collection to the posterior point of the elbow. Intact resisted extension and nearly full passive motion locate the purulent collection in the superficial olecranon bursa rather than the joint or tendon."
+    },
+    {
+      "id": "q5545",
+      "selected": "C",
+      "reason": "Direct myocardial capture bypasses distal conduction, whereas selective His capture still requires the His-to-ventricular interval, which increased from 45 to 88 ms despite compensating shortening of the atrial-to-His interval."
+    },
+    {
+      "id": "q5546",
+      "selected": "D",
+      "reason": "The same atrial rate can cause pain or no pain depending on whether bundle activation is wide or synchronized. This isolates painful rate-related LBBB from rate alone and fixed coronary disease."
+    },
+    {
+      "id": "q5547",
+      "selected": "A",
+      "reason": "I inspected the authentic monochrome image: confluent fold plaques have separate satellite lesions. Candida in a moist fold predicts budding yeast and pseudohyphae in an active peripheral scraping."
+    },
+    {
+      "id": "q5548",
+      "selected": "C",
+      "reason": "For stable episodes, starts per week equal prevalence divided by duration. A and B each contribute 20 starts/week, so B supplies half of all new episodes."
+    },
+    {
+      "id": "q5549",
+      "selected": "D",
+      "reason": "For a base, B/BH+ equals 10^(pH−pKa). Raising pH two units increases that ratio a hundredfold and favors passive epithelial uptake at matched filtration and flow."
+    },
+    {
+      "id": "q5550",
+      "selected": "B",
+      "reason": "The actual photograph shows a broadened distal wrist rather than enlarged finger joints. Persistent loss of fat-soluble vitamins with low usual bile acids but accumulated intermediates supports defective synthesis rather than pancreatic failure or simple downstream obstruction."
+    },
+    {
+      "id": "q5551",
+      "selected": "C",
+      "reason": "Reactive CSF VDRL and progressive psychiatric/cognitive dysfunction with dysarthria, tongue tremor and pyramidal signs fit paretic neurosyphilis rather than tabes or a discrete meningovascular attack."
+    },
+    {
+      "id": "q5552",
+      "selected": "C",
+      "reason": "A local cis regulatory deletion reduces stable transcript only on its own chromosome, while the other missense allele still transcribes. A defect affecting only a separate protein would leave both GJB2 transcript quantities intact."
+    },
+    {
+      "id": "q5553",
+      "selected": "C",
+      "reason": "Within-person randomized diet order, matched calories and activity, and washout isolate diet from stable between-person factors, order and carryover. All-same-order or selection on an abnormal result cannot isolate these effects."
+    },
+    {
+      "id": "q5554",
+      "selected": "D",
+      "reason": "Lipid-laden myopathy with elevation across short, medium and long acylcarnitines and a riboflavin response fits impaired electron transfer across multiple acyl-CoA dehydrogenations, rather than a single chain-specific block."
+    },
+    {
+      "id": "q5555",
+      "selected": "B",
+      "reason": "Cool sweat loses 40 mmol with 120 urinary =160 total. Warm sweat loses 80 with 90 urinary =170, so equal intake yields 10 mmol lower net balance."
+    },
+    {
+      "id": "q5556",
+      "selected": "B",
+      "reason": "Take preceding P at zero and QRS at 500 ms. The next atrial contraction is at 640 ms, within the 500–800-ms period of tricuspid closure, causing a cannon a wave."
+    },
+    {
+      "id": "q5557",
+      "selected": "E",
+      "reason": "Fever and seizures in a previously well neonate with nearly acellular CSF, frontoparietal/callosal white-matter restriction, negative HSV/enterovirus and a cluster of similar infants favor parechovirus encephalitis."
+    },
+    {
+      "id": "q5558",
+      "selected": "C",
+      "reason": "RV pressure at peak jet flow is LV pressure minus 4v²: 110−64=46 initially and 96−36=60 subsequently, hence a rise of 14 despite the softer murmur."
+    },
+    {
+      "id": "q5559",
+      "selected": "C",
+      "reason": "The available private room allows the consenting patient to preserve individualized counseling without collecting another patient's intelligible conversation. Editing after recording would already expose it."
+    },
+    {
+      "id": "q5560",
+      "selected": "C",
+      "reason": "Resisting a fixed plate while seated evokes and releasing it abolishes the rhythm at unchanged orientation, directly demonstrating sufficiency of loading. Standing-only and unloaded-supine recordings do not isolate that hypothesis."
+    },
+    {
+      "id": "q5561",
+      "selected": "C",
+      "reason": "Clinic B has the same two-point monthly decrease and a constant eight-point offset. Pretrend on the intended absolute scale is more informative than matching one preintervention level."
+    },
+    {
+      "id": "q5562",
+      "selected": "D",
+      "reason": "A reading-frame rescue limited to one blood-cell clone should lower cross-link-induced breaks in corrected lymphocytes, while unreverted fibroblasts remain sensitive. Constitutional biallelic disease remains detectable in skin."
+    },
+    {
+      "id": "q5563",
+      "selected": "C",
+      "reason": "The previously DAT-negative group A child shows new IgG hemolysis with anti-A in both cell eluate and administered immunoglobulin. This identifies passively transferred isoagglutinin rather than an autoantibody, fragmentation or transfused red-cell antigen."
+    },
+    {
+      "id": "q5564",
+      "selected": "B",
+      "reason": "Both parents explicitly decline incisions and accept placental analysis and imaging. Offer those routes with realistic limits on findings and recurrence estimates while respecting the established boundary."
+    },
+    {
+      "id": "q5565",
+      "selected": "E",
+      "reason": "The path along the hindgut and dorsal mesentery to the genital ridges identifies primordial germ cells. Their lineage supplies the oocyte, while granulosa precursors and stromal, surface and vascular cells come from somatic lineages."
+    },
+    {
+      "id": "q5566",
+      "selected": "B",
+      "reason": "The actual film shows linear intracartilage/meniscal mineral with marginal osteophytes, preceding a sterile acute neutrophilic effusion after parathyroid surgery. Preexisting CPP crystal deposition can become acutely inflammatory with calcium changes."
+    },
+    {
+      "id": "q5567",
+      "selected": "D",
+      "reason": "Regular transfusion lowers EPO and ineffective erythroid expansion despite iron overload. Reduced stimulation of receptor-rich precursors lowers circulating soluble receptor without chelating liver iron or creating a new iron deficiency."
+    },
+    {
+      "id": "q5568",
+      "selected": "D",
+      "reason": "Finding organism-specific DNA in separately obtained inflamed graft-region specimens with processing controls directly localizes the chronic focal infection; serum, blood PCR and PET do not independently establish an infected graft."
+    },
+    {
+      "id": "q5569",
+      "selected": "D",
+      "reason": "The recipient epithelium has A*02 but not B*08. Only the second population can recognize its CMV peptide–HLA complex despite fewer total shared alleles; infected-target recognition requires cognate restriction."
+    },
+    {
+      "id": "q5570",
+      "selected": "A",
+      "reason": "The true tissue field shows a single pigmented shaft with longitudinal internal lines and abutting multinucleated cells, fitting an implanted cut hair/foreign-body granuloma rather than plant wall, hyphae, suture or shed keratin lamellae."
+    },
+    {
+      "id": "q5571",
+      "selected": "B",
+      "reason": "Normal closure force, intact incisors and persistent anterior separation during posterior occlusion indicate an open bite. Prolonged nonnutritive sucking is a modifiable developmental influence; discontinuing it addresses the exposure."
+    },
+    {
+      "id": "q5572",
+      "selected": "B",
+      "reason": "The ileocecal junction and true appendiceal base under the liver with a very short ascending colon require high cecal position. Failed normal descent fits better than a long appendix, Meckel remnant or acute mobility."
+    },
+    {
+      "id": "q5573",
+      "selected": "A",
+      "reason": "Reconstruct work and nonwork days with actual sleep, collection and pill timing before interpreting ambiguous labels. A premature dosing change, retrospective convention or ignoring workdays could confound the pattern."
+    },
+    {
+      "id": "q5574",
+      "selected": "E",
+      "reason": "The pulmonary impression shows the small rounded and crescentic forms of Pneumocystis. The oxygen gradient is 110 minus 72, or 38 mm Hg, enough to add glucocorticoids to TMP-SMX."
+    },
+    {
+      "id": "q5575",
+      "selected": "A",
+      "reason": "Scar-localized blue-black pigment containing iron in dermal macrophages after prolonged minocycline fits type I minocycline pigmentation."
+    },
+    {
+      "id": "q5576",
+      "selected": "E",
+      "reason": "Recurrent crescents with scant staining and persistent anti-MPO support an ANCA-associated neutrophilic capillaritis, in contrast to the original linear IgG pattern."
+    },
+    {
+      "id": "q5577",
+      "selected": "C",
+      "reason": "Degenerative osteophytes and sclerosis add projected mineral on AP DXA precisely at the affected L3–4 levels, raising the lumbar estimate despite lower femoral-neck density."
+    },
+    {
+      "id": "q5578",
+      "selected": "B",
+      "reason": "A wheal to cell-free seminal plasma with negative washed sperm and exposure-dependent symptoms implicates a soluble seminal plasma allergen."
+    },
+    {
+      "id": "q5579",
+      "selected": "E",
+      "reason": "The palmar cutaneous branch supplies the skin over the thenar eminence separately from the median digital sensory fibers and recurrent motor branch."
+    },
+    {
+      "id": "q5580",
+      "selected": "A",
+      "reason": "A large hard object just beyond the pylorus with isolated gastric distension plus air in a gallbladder adherent to the duodenal bulb identifies proximal gallstone obstruction after entry through a cholecystoduodenal fistula."
+    },
+    {
+      "id": "q5581",
+      "selected": "B",
+      "reason": "The plotted left atrial volume falls from 32 to 20 mL and recovers; the right atrial volume remains almost constant. Meal expansion of a posterior intrathoracic stomach selectively compresses the adjacent left atrium."
+    },
+    {
+      "id": "q5582",
+      "selected": "B",
+      "reason": "Matched unbound exposure and vitamin K, with shortened factor II half-life, show more rapid loss of functional vitamin K–dependent coagulation factors during thyrotoxicosis; warfarin limits replacement."
+    },
+    {
+      "id": "q5583",
+      "selected": "A",
+      "reason": "A third ventricular floor fenestration carries CSF directly into the basal cisternal subarachnoid space, bypassing the obstructed aqueduct. Later flow into other subarachnoid spaces and venous absorption is downstream."
+    }
+  ],
+  "styleComparison": {
+    "packet": 14,
+    "first": "q5544",
+    "last": "q5583",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 4,
+        "77to96": 11,
+        "97to127": 10,
+        "atLeast128": 15
+      },
+      "renderedStemBands": {
+        "atMost76": 6,
+        "77to96": 12,
+        "97to127": 9,
+        "atLeast128": 13
+      },
+      "answerOptions": {
+        "4": 11,
+        "5": 21,
+        "6": 7,
+        "7": 1
+      },
+      "authenticAcquisition": 6,
+      "originalRelationshipFigure": 1,
+      "inlineGraph": 0,
+      "stemResultsPanel": 7,
+      "multiColumnAnswer": 0,
+      "sectionedPatientChart": 4
+    },
+    "commissionedTargets": {
+      "packet": 14,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 31,
+        "6": 5,
+        "7": 0
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 1,
+        "standaloneStudyOrPopulation": 4
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 1
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5544",
+      "group": 1,
+      "finalKey": "F",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "520de44b2b9cdc0904e1ad6b292373c8170c23497a8845450c85113b7df5671f",
+      "explanationDigest": "e9b5e48e73b604cb84bf9a9509faade435710f2f6f0a782f990d145bfef40f41",
+      "sourceChecksDigest": "e96b1fa6b274943f00464999ef81331604421777e3b9e218c633c42f6cf97ba3",
+      "independentSolves": [
+        {
+          "report": "functional-exams-report.json",
+          "reason": "The photo localizes the collection to the posterior point of the elbow. Intact resisted extension and nearly full passive motion locate the purulent collection in the superficial olecranon bursa rather than the joint or tendon.",
+          "pick": "F"
+        }
+      ],
+      "firstAidPrintedPages": [
+        133
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the reference elbow photograph. On the revised form septic bicipitoradial bursa is a clinically plausible alternative with an anterior rather than posterior location; purulence and preserved motion are not alone enough to distinguish the two. The two clinical septic-bursitis sources support aspiration and joint-motion distinction."
+    },
+    {
+      "id": "q5545",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "5f46acdebde2d4c3f30ce3eb58b120e0efd8d7a4fb08cd06d1f1657343133f72",
+      "explanationDigest": "b69b5fa4544a0295c39a5db95dac952f56fa096909fe088ab3afb24e832a3e09",
+      "sourceChecksDigest": "9f0bd08def4b13732ba44793a04acff456a2550b0db5fe155daa059b46075939",
+      "independentSolves": [
+        {
+          "report": "functional-exams-report.json",
+          "reason": "Direct myocardial capture bypasses distal conduction, whereas selective His capture still requires the His-to-ventricular interval, which increased from 45 to 88 ms despite compensating shortening of the atrial-to-His interval.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        297
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The revised pacing prediction requires using the unchanged sum of shortening AH and prolonging HV. Selective His capture still traverses the abnormal segment; direct muscle capture bypasses it. The checkpoint myocarditis report provides clinical context and the intervals are explicitly illustrative."
+    },
+    {
+      "id": "q5546",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "b7f60dc78dde4a91954719567253254bbc1e38ea31a6cbcca2bd8a4e7787abc7",
+      "explanationDigest": "e99b130b7d0114b14ea0f4329c467606cbea80b7246209f56c2d7a48fe9e53b5",
+      "sourceChecksDigest": "fc5929c0335d53f12d7ed45bf2d1f07e379da44d518f42c7db83e834a84f020b",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The same atrial rate can cause pain or no pain depending on whether bundle activation is wide or synchronized. This isolates painful rate-related LBBB from rate alone and fixed coronary disease.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        312
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The conduction-system pacing report supports same-rate reversal of pain with resynchronization in painful LBBB. The explanation correctly avoids claiming a proven sensory mechanism and distinguishes obstructive or purely rate-related ischemia."
+    },
+    {
+      "id": "q5547",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "eef6f7f389e048b2b7b29e564f0a9da60b7429421911a4cd3be7eef5303b49c6",
+      "explanationDigest": "bc205e997bef64dde88e7bb71063cc0d45251a6a285a949f3a803992aa886c0a",
+      "sourceChecksDigest": "ed6a8ef0fc7201cd26ca85b050a732e07ad68ede2dfdf961f3a56a30b8a51156",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "I inspected the authentic monochrome image: confluent fold plaques have separate satellite lesions. Candida in a moist fold predicts budding yeast and pseudohyphae in an active peripheral scraping.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        150
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The source CDC clinical photo supplies fold distribution and peripheral satellites; the Candida morphology page supports pseudohyphae and buds. I checked the visual/microscopy pairings independently; neither smooth plaques nor annular clearing is seen."
+    },
+    {
+      "id": "q5548",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "2f3ef41525ead125578ebd80af9ceeba91c2d74210c225be9483e017d304297d",
+      "explanationDigest": "9d1403be775f25e5593075fdfa3522ffed741e946cc58eb31da4119b06150847",
+      "sourceChecksDigest": "200f77ab134f0ab7fa9ced4af905534cf4527518a28dcc36c50bb1368b74cdcd",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "For stable episodes, starts per week equal prevalence divided by duration. A and B each contribute 20 starts/week, so B supplies half of all new episodes.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        256
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Steady state and defined nonoverlapping episodes permit census divided by mean duration. Twenty new cases per week arise from each category; I checked the duration and cross-sectional prevalence distractors against the IARC framework."
+    },
+    {
+      "id": "q5549",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "5c7dc1fa0c65b8e6579c61ce18584f22574f9c3428f848c35d68310e11cbc85d",
+      "explanationDigest": "c12543f56f1111faad5a5b890c31e0e83530b10ad641c9e97bfd47f50efc4367",
+      "sourceChecksDigest": "5e639229f75fc289395839081c0abcab02eb08af6660ecdd901ac1f000445f8c",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "For a base, B/BH+ equals 10^(pH−pKa). Raising pH two units increases that ratio a hundredfold and favors passive epithelial uptake at matched filtration and flow.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        231
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The human urine pH and memantine crossover supports the reabsorption direction. Henderson–Hasselbalch predicts a hundredfold ratio, not a hundredfold change in clearance; directions for all six answers were compared."
+    },
+    {
+      "id": "q5550",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "443d7c739db59fa608094ae3822c7f47e1ef966e256367bbc638dac53a17a202",
+      "explanationDigest": "8e19632f82997f6c24d6ef75de23f4e63a690a76915b32dd9426839d92c143e9",
+      "sourceChecksDigest": "9913163d7d616597a6ab08f489cf4426daa33c6ee29c0c588df18ca147c8e84a",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The actual photograph shows a broadened distal wrist rather than enlarged finger joints. Persistent loss of fat-soluble vitamins with low usual bile acids but accumulated intermediates supports defective synthesis rather than pancreatic failure or simple downstream obstruction.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        382
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I examined distal wrist widening, and the two primary human rickets reports support bile acid synthesis failure despite possible absence of jaundice. The final form asks to localize illness from both photo and urine intermediates, distinct from q4312's downstream cholic acid response."
+    },
+    {
+      "id": "q5551",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "89bae41b9e47c1b217604420d7974e6e40ba66071719cd4f40e3abe30a3e50d8",
+      "explanationDigest": "e8bc009abc66e962e0ba5508e3d7cfeaa08e49eddf8ae125221f88709720ce8a",
+      "sourceChecksDigest": "1db34f1f6473205fa83f933a8e0f8aad0608fefa33de357022a1881ed88a7924",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Reactive CSF VDRL and progressive psychiatric/cognitive dysfunction with dysarthria, tongue tremor and pyramidal signs fit paretic neurosyphilis rather than tabes or a discrete meningovascular attack.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        145
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Clinical paresis cohorts and the syphilis chapter support progressive cognitive/psychiatric deterioration with neurologic abnormalities and a reactive CSF VDRL. Preserved proprioception and gradual time course distinguish tabes and meningovascular infarction."
+    },
+    {
+      "id": "q5552",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "1a13980e5317ee0becdd952b12c640a3fb8797157362abe7946371707c98608a",
+      "explanationDigest": "b4c1fef0a47947618502114a08d8dc21e3de7aaee56de540c64c6c5e9845bd3e",
+      "sourceChecksDigest": "dae4a135d2b925c62a95cc1db9846142e902574281b38d4448a500286afbc91d",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "A local cis regulatory deletion reduces stable transcript only on its own chromosome, while the other missense allele still transcribes. A defect affecting only a separate protein would leave both GJB2 transcript quantities intact.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        40
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The human DFNB1 pedigree/transcription studies directly document deletion-linked loss of GJB2 expression. Within-cell allele-specific loss distinguishes a local cis effect from a second separate hearing gene or a trans effect."
+    },
+    {
+      "id": "q5553",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "f727b7f05d6eb481c091e31bb8e06dbad4682a471e94dcf4c99bd7d94d11b7cf",
+      "explanationDigest": "3dfb4129a71997976da0ed0235e30a2e5ff912ad5da44d6c4b91b4f24ff11fd7",
+      "sourceChecksDigest": "ee4471d1fbe93d104dd9d4d5d411d1ced54a8314a76c10cf08c680a2f2ddc45d",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Within-person randomized diet order, matched calories and activity, and washout isolate diet from stable between-person factors, order and carryover. All-same-order or selection on an abnormal result cannot isolate these effects.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        350
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The dietary OGTT study supports influence of recent carbohydrate intake. Randomizing diet order within the same individual, with matched calories/activity and washout, removes the fixed order confound while controlling stable traits; a second single-diet test cannot measure the contrast."
+    },
+    {
+      "id": "q5554",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "9575c4cc56e81589988f663121e28128ae925fb3bb21b4bf0ef4f07248db35af",
+      "explanationDigest": "ddf69d6cb2cd5704c0de3e79966c028ae758b37b770af1dafccd55733c8ff1ea",
+      "sourceChecksDigest": "338ba3a7d7e7da996b0f221ae2d7bfac1b1ed0114ee6c480dfdaa4164982c37e",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Lipid-laden myopathy with elevation across short, medium and long acylcarnitines and a riboflavin response fits impaired electron transfer across multiple acyl-CoA dehydrogenations, rather than a single chain-specific block.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        65
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The clinical adult MADD series supports the triad of lipid myopathy, acylcarnitines across chain lengths, and riboflavin response. Glycogenoses and isolated pathway defects do not explain the full muscle and plasma findings."
+    },
+    {
+      "id": "q5555",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "024e52f4ed8167adf3ccc97b16d1aaec825874e6b8a1cf88f54d1c9305e040d8",
+      "explanationDigest": "de5af786c858907abcae3898cad07f8fac0d4afe9b1f663b2f6262366accfd28",
+      "sourceChecksDigest": "66542c6e8f3234850c3d10bec0bc3b681fd3510b78c5aefd8fba604b9b505a82",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Cool sweat loses 40 mmol with 120 urinary =160 total. Warm sweat loses 80 with 90 urinary =170, so equal intake yields 10 mmol lower net balance.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        600
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I independently calculated 40/80 mmol sweat losses and 120/90 mmol urinary losses. With intake and fecal excretion fixed, total loss rises by 10 mmol. The human heat/sweat study anchors this sodium measure, distinct from q4472 fluid volume after a drink."
+    },
+    {
+      "id": "q5556",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "28dba4d652bf062ae0a34320412a829ab163f998d11954bf0463e9593ffb5d83",
+      "explanationDigest": "5f9ae0d8e451f03915ddde5ca76eef7b1dd11d7e6ad9ef027a4e137e570526ce",
+      "sourceChecksDigest": "1a86f00fb625069c2a942f37860258997d4becff4168a9d52055f44cd61a2347",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Take preceding P at zero and QRS at 500 ms. The next atrial contraction is at 640 ms, within the 500–800-ms period of tricuspid closure, causing a cannon a wave.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        291
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Pseudo-pacemaker clinical observations support jugular a waves with marked first-degree delay. In the model atrial contraction starts 140 ms after the preceding QRS, before tricuspid opening at 300 ms; there is no backflow-induced v wave."
+    },
+    {
+      "id": "q5557",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "118bea9dd481df4223464c9bde591d988aa941f2752fe72c5299cc4bdc945ee5",
+      "explanationDigest": "d67423b01309fadec42949774d12854976827e401fdd536ab89fbb6db25a1bc5",
+      "sourceChecksDigest": "53c8395db8cd381d174a233a0839df5277b9e2f3e7df50e52edfba5ea09d701a",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Fever and seizures in a previously well neonate with nearly acellular CSF, frontoparietal/callosal white-matter restriction, negative HSV/enterovirus and a cluster of similar infants favor parechovirus encephalitis.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        143
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The neonatal parechovirus surveillance report supports severe neurologic illness, scant CSF leukocytes and characteristic bilateral white-matter injury. The alternatives are compared appropriately without treating a single negative HSV result as universal exclusion."
+    },
+    {
+      "id": "q5558",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "e3c4024188e507ebbbdccef954f70db166dcc0c8a9fc1d6079956ada0319d9af",
+      "explanationDigest": "d8515c713d36099c8635bf0ed57b0d18db5be490340974202b72c06c52d974d3",
+      "sourceChecksDigest": "c63b4b71464eb0bb40a3ec4b5cf35288ced5583dd315564881600242bb1f9609",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "RV pressure at peak jet flow is LV pressure minus 4v²: 110−64=46 initially and 96−36=60 subsequently, hence a rise of 14 despite the softer murmur.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        308
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The postinfarction VSD Doppler series (PMID 2803871) supports the clinical setting. I recalculated each simultaneous gradient: RV goes 46→60 despite a falling LV value and jet speed. q4679 instead calculates LV dP/dt across a nearly fixed LA pressure."
+    },
+    {
+      "id": "q5559",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "57c5bdeb9b5ca3db3fe196768706de8f09dbcb61bed8d309413a3efa5b632669",
+      "explanationDigest": "5e940e4aaeb9e24628d2565bbb644a61c86197cab17103b6107d27c1643b0245",
+      "sourceChecksDigest": "444b72d811f9e81bd3edf50110c6fc74fd84b38dde41df5c6d6dad4ff258e88b",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The available private room allows the consenting patient to preserve individualized counseling without collecting another patient's intelligible conversation. Editing after recording would already expose it.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        270
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "BMA third-party privacy guidance and the audio-consultation study support permitting the desired recording in the private location already available. Unlike q1403, agreement from everyone audibly present is absent in the original shared space."
+    },
+    {
+      "id": "q5560",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1b17cafe0a51c6baa4b19bcd5ba8c37031e1eb31a6a17033a609dbedeee1edea",
+      "explanationDigest": "14fe7a277688b652bcda7242b6e9c0ce1192213bac824fcec5748a12bda3d204",
+      "sourceChecksDigest": "96b2e22907791b7fdbfd377b05ee8fad353a0eb45512de7c9539ae611882e03a",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Resisting a fixed plate while seated evokes and releasing it abolishes the rhythm at unchanged orientation, directly demonstrating sufficiency of loading. Standing-only and unloaded-supine recordings do not isolate that hypothesis.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        533
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The human weight-load studies specifically document induction without standing. Seated concurrent load-on/off at fixed posture tests sufficiency, whereas the standing and supine comparisons leave load/posture confounded. q2252 instead asks to recognize the syndrome."
+    },
+    {
+      "id": "q5561",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "34c45aad82eba62b227ce8d647583cfbdc61c631712173e838432e8a062c8938",
+      "explanationDigest": "109ee661356fc9b4e5716a7c5aed05a62e90e4d1ca794fc39f379ee82bc16b6e",
+      "sourceChecksDigest": "2ac8a973062b807075707860a991cb1d1d682dc8e053bec672ae0c2f5b1b5076",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Clinic B has the same two-point monthly decrease and a constant eight-point offset. Pretrend on the intended absolute scale is more informative than matching one preintervention level.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        256
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The quasi-experimental comparison study (PMID 37023467) supports comparing pretrends on the analysis scale. B maintains an absolute gap of eight at every month. This tests comparator selection, while q4648 supplies the comparator and asks for the counterfactual difference."
+    },
+    {
+      "id": "q5562",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "228c847c2e7e093416d0b1507430b58a824efb752ee2c9c199967c560cad95a2",
+      "explanationDigest": "d0c10274b627ff4407141fd9659d0ea714655676de387a8b07d55b83cca46e21",
+      "sourceChecksDigest": "b4b83d0dd2e0bbdd1df198d5cd5d1b27c4dbbbd5c8c516082ef27dfd378fa883",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "A reading-frame rescue limited to one blood-cell clone should lower cross-link-induced breaks in corrected lymphocytes, while unreverted fibroblasts remain sensitive. Constitutional biallelic disease remains detectable in skin.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        37
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The Fanconi reversion cohort and molecular study support blood-restricted restoration with uncorrected fibroblasts. Counterfactual repair assays distinguish constitutional disease from functional recovery of one lineage, rather than recapping blood counts alone."
+    },
+    {
+      "id": "q5563",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1c75d03c1239e2636725887a473b2c593793d7a44c9c593029d89960119235da",
+      "explanationDigest": "e0bf58e0439afb643569add93c47ba4c5953d736c6a1dff2e180961e90af46fb",
+      "sourceChecksDigest": "637f6590ff78baa428cc3878bb27fdd32ecad0abb9a09eaca6492ed8ee73892f",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The previously DAT-negative group A child shows new IgG hemolysis with anti-A in both cell eluate and administered immunoglobulin. This identifies passively transferred isoagglutinin rather than an autoantibody, fragmentation or transfused red-cell antigen.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        112
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The IVIG Kawasaki investigation directly connects lot isoagglutinins with postinfusion hemolysis. A-reactive IgG in the lot and RBC eluate separates passive injury of the recipient's own A cells from warm pan-agglutination, MAHA or delayed donor-cell hemolysis."
+    },
+    {
+      "id": "q5564",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "ecae743a312aed2cf6b7e3255427554ca1bf8aa2787da56f18c6cbe5b7f56e3b",
+      "explanationDigest": "7238b8b919b8bfafa4bb22a8d37d30a2859faee4f95a9ac95844175f8a9fe030",
+      "sourceChecksDigest": "27cd975f4af5f8a45f0263373f0669299342687869e0b368197d7dcd838794d9",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Both parents explicitly decline incisions and accept placental analysis and imaging. Offer those routes with realistic limits on findings and recurrence estimates while respecting the established boundary.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "ACOG perinatal evaluation and postmortem MRI studies support discussing scope and limits of consent. The explicit settled boundary and request for imaging differ from q963's unresolved fear and need for open exploration."
+    },
+    {
+      "id": "q5565",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "928ecd40ae28280b00b945af977b78d00a09e60f7afcfb328aad0217115125dc",
+      "explanationDigest": "b5b0145587d5ccceec853561f93e274e1b40e3d95435b7cf0fe7a55a874f3dae",
+      "sourceChecksDigest": "fcb3a34137d25ab6058e87c98ddfcf64696c15e70d5254d741c7f42e008b0fef",
+      "independentSolves": [
+        {
+          "report": "traced-field-report.json",
+          "reason": "The path along the hindgut and dorsal mesentery to the genital ridges identifies primordial germ cells. Their lineage supplies the oocyte, while granulosa precursors and stromal, surface and vascular cells come from somatic lineages.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        630
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The final germ-cell lineage case replaces the repeated cis-regulation task. The migration route into genital ridges and primordial follicle anatomy distinguish the oocyte from pregranulosa, surface, endothelial and stromal cells. The directly mapped human embryo findings support the lineage interpretation."
+    },
+    {
+      "id": "q5566",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "e0b53f676f2564240e5882e77972c923485793b20467d985b93abbf4dea179ab",
+      "explanationDigest": "fd5b3a6a9fe5051cec81de7c6534f24f1a6b862adeda9f7954f4c317675dce82",
+      "sourceChecksDigest": "3940fa3141645ed84810faabe75ed0280c2177cd55782a4b3341685321a88db5",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The actual film shows linear intracartilage/meniscal mineral with marginal osteophytes, preceding a sterile acute neutrophilic effusion after parathyroid surgery. Preexisting CPP crystal deposition can become acutely inflammatory with calcium changes.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        473
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The original frontal film shows thin lines in the meniscal region, rather than vascular bands or a subchondral collapse. Two surgical series link preexisting CPP deposits to acute postoperative flares; the rationale distinguishes prior deposition from newly developed synovitis."
+    },
+    {
+      "id": "q5567",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "348125f6b8310720ac020ce656eca0a39c5b3249aaa64e4c2b84d33f30541366",
+      "explanationDigest": "b9a6dff50114be1a861c1bc6b546f67be9c5174175b46711df6273b2b003becd",
+      "sourceChecksDigest": "396af18f995c8d04d2584e57820a6762cfb1e05ce9ea501694047563f38bbec5",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Regular transfusion lowers EPO and ineffective erythroid expansion despite iron overload. Reduced stimulation of receptor-rich precursors lowers circulating soluble receptor without chelating liver iron or creating a new iron deficiency.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        402
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Both transfusion/thalassemia cohorts document suppressed erythropoiesis and falling soluble receptor with regular transfusion. The marker follows precursor drive when hepatic iron remains high; receptor shedding is distinct from transferrin cleavage and iron removal."
+    },
+    {
+      "id": "q5568",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "fac044614710ced8db3e8ddae35d89155ebab9c4bb8445787c454d49a67f92e6",
+      "explanationDigest": "e5cd8712ac52a19a081f9e1b4a496a3db520569dd123d38cb7e7ffccf90a7638",
+      "sourceChecksDigest": "68ce38a64786b6343126ed523c7c2bfa1d6ddcb4c596cc9540cf929a05521796",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Finding organism-specific DNA in separately obtained inflamed graft-region specimens with processing controls directly localizes the chronic focal infection; serum, blood PCR and PET do not independently establish an infected graft.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        148
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Vascular Q fever case studies support localization by independent affected-tissue samples. Blood or persistent serology alone cannot localize the graft, PET identifies inflammation without specificity, and culture negativity does not separate alternative explanations."
+    },
+    {
+      "id": "q5569",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "f6cf18a90c3e0eebc29c658b06ccfd21c69e2fa08b16e77a12400c4166c85bdd",
+      "explanationDigest": "962777825814685eb98b8c1879cc62216c3c0be14ecdf96879b182d373300be7",
+      "sourceChecksDigest": "c0ece27bdd8f6fbb8bd2e656e57e3389948f53dcfbe128214cf475d83189cd04",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The recipient epithelium has A*02 but not B*08. Only the second population can recognize its CMV peptide–HLA complex despite fewer total shared alleles; infected-target recognition requires cognate restriction.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        98
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The third-party CMV cellular-immunity studies support cognate peptide/HLA class I restriction. Recipient A*02 permits the second population despite fewer shared alleles; B*08 is absent so the first cannot recognize these infected epithelial cells."
+    },
+    {
+      "id": "q5570",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "107d0355412312d6dd0cd4079b4b8a6f74c6eadf2cc72298c75c59f04456b601",
+      "explanationDigest": "a85583da7a208ead6e7586427cbd0cb74f1cc75b8a24598cd3930d95dc5e6476",
+      "sourceChecksDigest": "fe6f0cfba5cb0e7cde0749c2525018349c921ea7662a89d21e53cbb3e3a95b66",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The true tissue field shows a single pigmented shaft with longitudinal internal lines and abutting multinucleated cells, fitting an implanted cut hair/foreign-body granuloma rather than plant wall, hyphae, suture or shed keratin lamellae.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        212
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the CC0 reference field of a single pigmented hair and adjacent large multinucleated cells. The source note identifies its actual folliculitis origin accurately; the interdigital-sinus studies independently support the occupational implantation mechanism."
+    },
+    {
+      "id": "q5571",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "3a8b3b03d44e14745e16878e2fa3333e1dc89e0cce3f294efc798a3c2885b49f",
+      "explanationDigest": "0929a870667c0970305caccdc6732916a80006cbb70b5f482932f2e6ade7ebf8",
+      "sourceChecksDigest": "dcd3dd37bde4d08b592a6394feb007e8ff40a0d4fd0b81832c7aa30af84c5bed",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Normal closure force, intact incisors and persistent anterior separation during posterior occlusion indicate an open bite. Prolonged nonnutritive sucking is a modifiable developmental influence; discontinuing it addresses the exposure.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The primary longitudinal oral-dentition studies and pediatric dentistry guidance support prolonged sucking and anterior open bite with preserved molar contact. Naming discontinuation as the relevant influence does not guarantee total correction."
+    },
+    {
+      "id": "q5572",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "419073d7d342d3867e022a421fdd8cb66d4eebb1f99c5f3170660392712c70eb",
+      "explanationDigest": "188d630a9322827f4412989d86078cd1e09071cbbe6f726eb3280bf8d286c703",
+      "sourceChecksDigest": "4926b6fba182d3b102571d5bf9ee6e072348817c11ed6d0aed849684e009fd7d",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The ileocecal junction and true appendiceal base under the liver with a very short ascending colon require high cecal position. Failed normal descent fits better than a long appendix, Meckel remnant or acute mobility.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        392
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The anatomical case reports support subhepatic cecum. The true base and ileocecal junction—not only a long appendiceal tip—are high with a short ascending colon; normal proximal rotation and absent torsion constrain the alternative embryological explanations."
+    },
+    {
+      "id": "q5573",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "3102028846708397ebd0da6784bec8cc77ff5a0b76c36ecd83d8a3289d047709",
+      "explanationDigest": "5aed7fba669186b00bc996e2d242731a9d29018433d32856a1dde10ffee6d266",
+      "sourceChecksDigest": "3f1d26e08bb32e69f2d6fdc357f45c5ec8290efa259c817d94eedb6adaadd033",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Reconstruct work and nonwork days with actual sleep, collection and pill timing before interpreting ambiguous labels. A premature dosing change, retrospective convention or ignoring workdays could confound the pattern.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        274
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The verified device and inconsistent shift-dependent labels favor reconstructing two actual days before any dose decision. Shared-understanding guidance supports clarifying what entries mean; q1564 primarily checks technique and device validity."
+    },
+    {
+      "id": "q5574",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "a626a286e79d2fada5e26708e1fb5b10cc0e3522967bb368f7e03de65fb57226",
+      "explanationDigest": "0009b2ae0dcc07a85919b4666f05409d262e667b455ac84285c7f62f999c8cde",
+      "sourceChecksDigest": "528eb63fb4e1e25a946655190c0f4dc2873a991201a64baf43e1d231a8f6df84",
+      "independentSolves": [
+        {
+          "report": "options-clinical-report.json",
+          "reason": "The pulmonary impression shows the small rounded and crescentic forms of Pneumocystis. The oxygen gradient is 110 minus 72, or 38 mm Hg, enough to add glucocorticoids to TMP-SMX.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        151
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the authentic CDC lung smear. NIH guidance qualifies the patient for adjunctive glucocorticoids at A−a 38 mm Hg even though PaO2 is 72. Preferred TMP-SMX and organism-specific rejected treatments match the microscopy and severity. On revised options, atovaquone monotherapy would be a mild–moderate alternative, while the pictured cysts and 38 mm Hg gradient require preferred treatment plus steroids; ganciclovir and voriconazole target other agents."
+    },
+    {
+      "id": "q5575",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "b36e0b07cd037ed544197d1dfbc9eea6eb70ede71324dcc080d0f0d8a61bd5bc",
+      "explanationDigest": "69b0d5d289f3af36841e58baa33d67eaec95362b856b38d1c982016dd28a4711",
+      "sourceChecksDigest": "5e2af676a42b80a0d4b29fe633861ffea5204b5426a4f22832086d3f03b07b81",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Prolonged minocycline, blue-black change confined to old inflammation and iron-positive pigment in dermal macrophages fit type I minocycline pigmentation, not increased systemic iron stores.",
+          "pick": "A"
+        },
+        {
+          "report": "options-clinical-report.json",
+          "reason": "Scar-localized blue-black pigment containing iron in dermal macrophages after prolonged minocycline fits type I minocycline pigmentation.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        188
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The minocycline tissue study supports iron-containing pigmentation in old inflammatory scars. Distribution, normal iron studies and Prussian-blue positivity distinguish generalized hemochromatosis, deposited silver, epidermal melanin and postinflammatory pigment alone."
+    },
+    {
+      "id": "q5576",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "b54554a83ac615d8af76eb81d93ecc73fe6efb348eeb8579d0fcd4c0262223fc",
+      "explanationDigest": "974e2d9d77e31cdfe34582d8497d3d977973033fb9ff8ca2dffc9f654be1ad26",
+      "sourceChecksDigest": "fac093ee671727e3d84f61f8f7ce2699971747e7be4b1618994673b605f9ae04",
+      "independentSolves": [
+        {
+          "report": "options-clinical-report.json",
+          "reason": "Recurrent crescents with scant staining and persistent anti-MPO support an ANCA-associated neutrophilic capillaritis, in contrast to the original linear IgG pattern.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        113
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The double-seropositive cohort documents subsequent ANCA relapse. The later pauci-immune biopsy and recurrent nephritic injury fit neutrophil-mediated vasculitis despite prior true anti-GBM presentation; proposed immune-deposit mechanisms predict staining that is absent. The added fibrillary GN possibility would show fibrillar immunoglobulin deposits. The new pauci-immune biopsy and MPO antibodies favor neutrophil-mediated injury."
+    },
+    {
+      "id": "q5577",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "4d408ba58255df28e40e6f95c85c229e22497da9d27dd18a75d1d6dff16f5c2a",
+      "explanationDigest": "cd4649ab5c4df56c6f86cab9eb71c5b7046fdb5db20310d03260271234b6c0bd",
+      "sourceChecksDigest": "9f284d21e6bfaa93aa13c4d0581febacca177a2e05774497f79b0da69bc2feb0",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Degenerative osteophytes and sclerosis add projected mineral on AP DXA precisely at the affected L3–4 levels, raising the lumbar estimate despite lower femoral-neck density.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        467
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The longitudinal lumbar DXA study supports upward artifact from degenerative mineral in the projection. New osteophytes with rising lumbar but falling hip density do not imply uniform bone strength, calibration drift or compression fracture."
+    },
+    {
+      "id": "q5578",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "191088f4754335d1675b15d104e9f7469658a3b3234e80f34b3f3332f2a9999d",
+      "explanationDigest": "21e47106195d3aa0700e249c0a5f12ef2947dc6d6111a11ee7d8b7cfb4e3cad7",
+      "sourceChecksDigest": "0ae19fb348ccb1a472b139347691037376ac006178632d341d5881fbd9727c0b",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "An immediate response to the cell-free fraction, absent to washed sperm or vehicle and preventable by a nonlatex barrier, identifies seminal plasma protein hypersensitivity.",
+          "pick": "B"
+        },
+        {
+          "report": "options-clinical-report.json",
+          "reason": "A wheal to cell-free seminal plasma with negative washed sperm and exposure-dependent symptoms implicates a soluble seminal plasma allergen.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        485
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The clinical seminal plasma hypersensitivity paper supports immediate reaction to the plasma fraction with preserved tolerance of washed cells. Nonlatex barrier and unchanged lubricant provide meaningful controls against the contact-allergen alternatives."
+    },
+    {
+      "id": "q5579",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G"
+      ],
+      "studentPresentationDigest": "ef165fc27199e51fa42e0ee760994111e6362b0964fdfee16b8f705873ea7e2f",
+      "explanationDigest": "7e75dd4879c302b64d1e07d203727f8d8c722f67d94b2c11cd42f30c0f6a3771",
+      "sourceChecksDigest": "e345c1f999315976de5873ce9b0c93969c48502f5b9ac7bc1c46ed6ecb52f704",
+      "independentSolves": [
+        {
+          "report": "options-clinical-report.json",
+          "reason": "The palmar cutaneous branch supplies the skin over the thenar eminence separately from the median digital sensory fibers and recurrent motor branch.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        450
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The wrist dissection study supports an independent palmar cutaneous branch superficial to the retinaculum. New isolated thenar-skin loss with recovering digits and intact opposition separates it from injury to trunk, recurrent motor branch or superficial radial territory. The added lateral antebrachial cutaneous alternative supplies lateral forearm sensory skin; the separate palmar median branch remains the only source of the proximal thenar patch."
+    },
+    {
+      "id": "q5580",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "e24ec7bc41bdd83c45e5fbb3d2f6cf5e96457a55d9dc47c0893e05df2db9e49f",
+      "explanationDigest": "a55907762543e3a83b94ad33f79450d4cb56bd83c6218a93d46c6f704b4505ae",
+      "sourceChecksDigest": "1da041c9fcf03d429a16bcac72b130456f00d0651d74af1659bdb26ea62868b2",
+      "independentSolves": [
+        {
+          "report": "route-record-report.json",
+          "reason": "A large hard object just beyond the pylorus with isolated gastric distension plus air in a gallbladder adherent to the duodenal bulb identifies proximal gallstone obstruction after entry through a cholecystoduodenal fistula.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        403
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The independent revised question and the clinical Bouveret case fit a fistulous route to an impacted proximal duodenal stone. Size, pneumobilia and stomach-only dilation separate distal gallstone ileus, papillary/bile-duct obstruction and volvulus."
+    },
+    {
+      "id": "q5581",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "0a796e42eb7a1e6cf69e834e1074dae3abd0dd981dcc1ffd4795243930cac398",
+      "explanationDigest": "7032f08c69caa034bb2946580610169410f194827cd3b56615eab1f87eade692",
+      "sourceChecksDigest": "390e5da50cd91ab612aaeb8208e643047b862ad37bad3f52c9a11f8467d75665",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The actual graph shows a selective meal-associated fall in LA volume with stable RA volume. A postprandially distending intrathoracic stomach behind the heart can compress the LA, limit filling and cause exertional symptoms.",
+          "pick": "B"
+        },
+        {
+          "report": "options-clinical-report.json",
+          "reason": "The plotted left atrial volume falls from 32 to 20 mL and recovers; the right atrial volume remains almost constant. Meal expansion of a posterior intrathoracic stomach selectively compresses the adjacent left atrium.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        377
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I reviewed the original atrial-volume graph. The meal study supports selective LA compression from a filling intrathoracic stomach. Stable right-sided volume, normal valvular motion and normal pulmonary mechanics exclude the alternate locations and generalized pressure increases."
+    },
+    {
+      "id": "q5582",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1c605f05dc188c7e60c388907ba0cb6a760f5cfedd8fe114435fd6c8efc41e38",
+      "explanationDigest": "1f9f1676b3ca2f2ad307969979dc164fadb13638a963583d924b08cb090e3d6f",
+      "sourceChecksDigest": "c64f353e2bffb7765f08f3a3441d0179f79dc1a4a4df5a74115b030dc84a0660",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Matched unbound exposure and vitamin K, with shortened factor II half-life, show more rapid loss of functional vitamin K–dependent coagulation factors during thyrotoxicosis; warfarin limits replacement.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        346
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The within-patient thyroid/warfarin investigation supports accelerated functional factor turnover during hyperthyroidism. Matched free warfarin with faster loss of already formed factor distinguishes pharmacodynamics from salt intake, drug exposure and clot lysis."
+    },
+    {
+      "id": "q5583",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "0960b67132c37af89c8151105318598d3f7bcbfb76ae5796cf856e6d9dbf6dfd",
+      "explanationDigest": "a11e3353d58a7aafd522b722a232518ad98225b90822c0e865da81a960d29e59",
+      "sourceChecksDigest": "d36e3985df9275c80ad9d61cf5fbaadab5242dbaafd24a491998f255b113db92",
+      "independentSolves": [
+        {
+          "report": "route-record-report.json",
+          "reason": "A third ventricular floor fenestration carries CSF directly into the basal cisternal subarachnoid space, bypassing the obstructed aqueduct. Later flow into other subarachnoid spaces and venous absorption is downstream.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        515
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Third ventriculostomy anatomy and the L1 clinical reference support leaving the third ventricular floor into basal subarachnoid cisterns. The aqueduct and fourth ventricle are bypassed; interventricular foramina and arachnoid granulations are not the first target."
+    }
+  ]
+}

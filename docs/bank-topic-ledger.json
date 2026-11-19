@@ -44158,5 +44158,325 @@
   "diagnosis": "Dose-associated emergence of obsessive-compulsive symptoms during clozapine therapy",
   "concept": "Distinguish a likely treatment-emergent syndrome from worsening psychosis by tracking intrusive rituals and psychotic symptoms separately across dose changes.",
   "asks": "identify the explanation most strongly supported by the longitudinal record"
+ },
+ {
+  "id": "q5544",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Septic olecranon bursitis with accessible elbow motion",
+  "concept": "Distinguish a superficial infected bursal collection from an infected elbow joint using local anatomy and the response to passive movement.",
+  "asks": "diagnose the compartment producing painful posterior elbow swelling"
+ },
+ {
+  "id": "q5545",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opposing changes in proximal and distal conduction during myocarditis",
+  "concept": "Use intracardiac intervals to explain how an unchanged total conduction time can conceal progressive distal conduction disease.",
+  "asks": "predict whether separately pacing the His bundle or ventricular myocardium would bypass the newly delayed segment"
+ },
+ {
+  "id": "q5546",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Chest pain linked directly to a rate-related left bundle branch block",
+  "concept": "Diagnose painful bundle branch block from repeated changes in symptoms when ventricular activation changes at a fixed atrial rate and myocardial perfusion remains adequate.",
+  "asks": "diagnose exertional pain that follows activation sequence at the same heart rate"
+ },
+ {
+  "id": "q5547",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Morphology and microscopy of candidal intertrigo",
+  "concept": "Pair the distribution of peripheral lesions in a genuine reference photograph with the expected fungal form in a superficial scraping.",
+  "asks": "interpret a photographed eruption in a moist skin fold"
+ },
+ {
+  "id": "q5548",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Inferring the mix of incident episodes from a cross-sectional count and their durations",
+  "concept": "Recover the relative rate of new episodes by accounting for how long each remains eligible to appear at a snapshot.",
+  "asks": "estimate the proportion of new episodes from a repeated point-prevalence survey"
+ },
+ {
+  "id": "q5549",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Memantine partitioning between tubular fluid and blood at two urine pH values",
+  "concept": "Use the pH dependence of a weak base to predict the change in its neutral-to-charged ratio and the direction of passive tubular reabsorption.",
+  "asks": "predict two linked effects of changing urinary pH on a weak base"
+ },
+ {
+  "id": "q5550",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A primary bile acid synthesis defect presenting with rickets from fat malabsorption",
+  "concept": "Identify a skeletal manifestation of nutrient malabsorption and distinguish inadequate primary bile acid formation from pancreatic or canalicular disease using the sterol profile.",
+  "asks": "diagnose the process linking a photographed skeletal sign to fat malabsorption"
+ },
+ {
+  "id": "q5551",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "General paresis presenting with progressive cognitive and behavioral impairment",
+  "concept": "Differentiate chronic parenchymal neurosyphilis from an isolated mood syndrome and other neurologic forms of syphilis using the course and examination.",
+  "asks": "diagnose the syndrome responsible for gradual behavioral deterioration"
+ },
+ {
+  "id": "q5552",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cis-regulatory loss of connexin 26 expression in recessive hearing loss",
+  "concept": "Use phased parental variants and allele-specific transcripts to distinguish loss of a regulatory element from loss of two unrelated protein functions.",
+  "asks": "predict the allele-specific expression pattern in a child with congenital hearing loss"
+ },
+ {
+  "id": "q5553",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oral glucose tolerance after short-term carbohydrate restriction",
+  "concept": "Interpret discordant glucose challenge results using the diets preceding the tests and choose a controlled comparison that separates dietary preparation from time and other confounders.",
+  "asks": "choose the comparison that isolates dietary preparation as a determinant of postchallenge glucose"
+ },
+ {
+  "id": "q5554",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Riboflavin-responsive multiple acyl-CoA dehydrogenase deficiency presenting as a lipid storage myopathy",
+  "concept": "Distinguish a defect affecting several fatty acid dehydrogenation pathways from a single-chain defect or a glycogen storage myopathy.",
+  "asks": "diagnose a proximal myopathy from the distribution of accumulated substrates and response to a vitamin"
+ },
+ {
+  "id": "q5555",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting urinary sodium when whole-body sweat losses change",
+  "concept": "Integrate sweat volume and sodium concentration with complete urinary sodium excretion to compare net daily sodium balance on a matched diet.",
+  "asks": "calculate how much sodium balance changes despite a lower sweat sodium concentration"
+ },
+ {
+  "id": "q5556",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Atrial contraction in the preceding ventricular systole during severe first-degree atrioventricular block",
+  "concept": "Place mechanical atrial contraction relative to the preceding QRS using both cycle length and PR interval to predict a venous pulse.",
+  "asks": "predict the venous event from the timing of conduction and valve opening"
+ },
+ {
+  "id": "q5557",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neonatal parechovirus encephalitis despite a low cerebrospinal-fluid white cell count",
+  "concept": "Integrate a sepsis-like acute illness after normal neonatal transition with seizures, a white-matter MRI pattern and a paucicellular spinal fluid specimen.",
+  "asks": "identify the most likely overlooked neonatal central nervous system infection"
+ },
+ {
+  "id": "q5558",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Right ventricular systolic pressure inferred from a septal shunt jet after infarction",
+  "concept": "Use simultaneous ventricular driving pressure and a transseptal jet velocity to identify which ventricle explains a falling shunt gradient.",
+  "asks": "compare right ventricular pressures during two examinations of a left-to-right septal jet"
+ },
+ {
+  "id": "q5559",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Protecting a third patient's privacy during a requested consultation recording",
+  "concept": "Accommodate a patient's request to record their own counseling while preventing another patient's conversation from being captured in a shared clinical space.",
+  "asks": "respond to a recording request while a neighbor's consultation is audible"
+ },
+ {
+  "id": "q5560",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing weight loading from upright posture as the trigger for orthostatic tremor",
+  "concept": "Select the controlled recording that separates dependence on leg muscle load from dependence on the upright position.",
+  "asks": "choose the comparison that isolates the trigger of a rapid leg tremor"
+ },
+ {
+  "id": "q5561",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Assessing candidate comparison groups from preintervention trajectories",
+  "concept": "Recognize that agreement at the last baseline time can conceal diverging trends while a stable difference in levels permits parallel changes.",
+  "asks": "select the comparison clinic with the strongest pretreatment evidence for a common trend"
+ },
+ {
+  "id": "q5562",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hematopoietic reversion in constitutional Fanconi anemia",
+  "concept": "Predict tissue-specific behavior after an acquired correction appears in one hematopoietic progenitor in a child with inherited DNA repair disease.",
+  "asks": "infer the consequence of a corrected blood-cell lineage for an independent tissue"
+ },
+ {
+  "id": "q5563",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Passive anti-A hemolysis after intravenous immunoglobulin",
+  "concept": "Distinguish passively transferred ABO-specific antibody from a newly formed warm autoantibody using timing, erythrocyte reactivity and the infused product.",
+  "asks": "diagnose the cause of new anemia after immunoglobulin therapy"
+ },
+ {
+  "id": "q5564",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing limited postmortem investigation after stillbirth",
+  "concept": "Respond to a specific limit on postmortem examination while addressing a parent's goal of learning about recurrence.",
+  "asks": "respond to a parent's preference for an examination without incisions"
+ },
+ {
+  "id": "q5565",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Migration of the future ovarian germ-cell population",
+  "concept": "Identify the ovarian lineage reached by tracing cells from the hindgut region through the dorsal mesentery and into the genital ridge.",
+  "asks": "predict the later location of a traced cell lineage"
+ },
+ {
+  "id": "q5566",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute inflammation of previously mineralized knee cartilage after correction of hyperparathyroidism",
+  "concept": "Use a preoperative radiograph to differentiate pre-existing cartilage deposition from a new inflammatory event during the postoperative calcium decline.",
+  "asks": "identify the relationship between a chronic joint finding and an acute effusion"
+ },
+ {
+  "id": "q5567",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Soluble transferrin receptor as an index of erythroid expansion despite excess iron stores",
+  "concept": "Distinguish iron depletion from increased erythroid precursor mass by comparing receptor levels before and during suppression of ineffective erythropoiesis.",
+  "asks": "explain the change in an erythroid iron marker"
+ },
+ {
+  "id": "q5568",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing persistent focal Q fever to infected vascular prosthetic tissue",
+  "concept": "Differentiate serologic evidence of persistent infection from evidence locating it within a vascular prosthesis.",
+  "asks": "identify the finding that most directly localizes persistent infection"
+ },
+ {
+  "id": "q5569",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "HLA restriction of donor antiviral cytotoxic lymphocytes",
+  "concept": "Use the restricting allele and recipient epithelial HLA type to predict recognition when an alternative donor shares more total HLA alleles.",
+  "asks": "predict recognition by donor antiviral T cells"
+ },
+ {
+  "id": "q5570",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interdigital hair implantation with macrophage-rich inflammation",
+  "concept": "Use the material present in an actual tissue field to distinguish an implanted hair shaft from plant matter, suture and infection in a chronic hand lesion.",
+  "asks": "identify the initiating material in an occupational tissue reaction"
+ },
+ {
+  "id": "q5571",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anterior open bite with prolonged nonnutritive sucking",
+  "concept": "Distinguish a mechanical change in developing dental occlusion from impaired nutrition, tongue mobility or weakness in a preschool child.",
+  "asks": "identify the modifiable influence on a child's ability to bite food"
+ },
+ {
+  "id": "q5572",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Subhepatic appendicitis from arrest of cecal descent",
+  "concept": "Localize a developmental abnormality from the position of the appendiceal base, cecum and length of the ascending colon rather than the position of the inflamed tip alone.",
+  "asks": "identify the developmental event underlying an unusual appendiceal location"
+ },
+ {
+  "id": "q5573",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reconciling a home monitoring log with an overnight worker’s schedule",
+  "concept": "Clarify the patient's meaning of time labels before using a home trend to alter treatment.",
+  "asks": "clarify what the patient's records represent"
+ },
+ {
+  "id": "q5574",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Integrating lung morphology and gas exchange in the treatment of HIV-associated pneumonia",
+  "concept": "Use the lung specimen to select organism-directed therapy and the room-air oxygen gradient to decide whether adjunctive anti-inflammatory treatment is indicated.",
+  "asks": "select the initial treatment combination supported by both findings"
+ },
+ {
+  "id": "q5575",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Blue-black pigmentation of acne scars during minocycline exposure",
+  "concept": "Use lesion distribution and tissue staining to distinguish deposition of drug-associated pigment from increased epidermal melanin or systemic iron overload.",
+  "asks": "select the material most likely accumulated in the lesions"
+ },
+ {
+  "id": "q5576",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pauci-immune renal relapse after initially double-positive pulmonary–renal disease",
+  "concept": "Use changes in immunofluorescence and circulating antibody specificity across episodes to identify which immune process is active at relapse.",
+  "asks": "select the mechanism responsible for the second episode of kidney injury"
+ },
+ {
+  "id": "q5577",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Degenerative lumbar change and discordant bone-density measurements",
+  "concept": "Use region-specific density trends and degenerative anatomy to distinguish a measurement artifact from generalized improvement in bone strength.",
+  "asks": "identify the explanation for an apparent lumbar density gain"
+ },
+ {
+  "id": "q5578",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying the allergen-containing fraction in an intercourse-associated immediate reaction",
+  "concept": "Interpret controlled exposure to the cell-free and cellular fractions of semen while accounting for barrier and contact exposures.",
+  "asks": "identify the triggering material"
+ },
+ {
+  "id": "q5579",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "A new sensory deficit over the thenar eminence after wrist surgery",
+  "concept": "Distinguish injury to a branch that bypasses the carpal tunnel from persistent compression within it or injury to the motor branch.",
+  "asks": "locate the newly injured nerve branch"
+ },
+ {
+  "id": "q5580",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "A proximal gallstone obstruction causing isolated gastric dilation",
+  "concept": "Use the relationship of a displaced stone to the gallbladder and duodenum to explain persistent vomiting in the absence of distal small-bowel dilation.",
+  "asks": "identify the route and level of mechanical obstruction"
+ },
+ {
+  "id": "q5581",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Anatomic cause of meal-dependent cardiac filling limitation and breathlessness",
+  "concept": "Integrate postprandial atrial volume changes with a posterior mediastinal finding and preserved pulmonary function to determine the origin of exertional symptoms.",
+  "asks": "select the anatomical diagnosis that explains the plotted response"
+ },
+ {
+  "id": "q5582",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Change in sensitivity to warfarin during thyrotoxicosis",
+  "concept": "Use matched unbound drug exposure and factor turnover to distinguish a thyroid-state effect on functional clotting proteins from altered warfarin clearance.",
+  "asks": "explain the change in anticoagulant response"
+ },
+ {
+  "id": "q5583",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bypassing a congenital obstruction of the cerebral aqueduct",
+  "concept": "Trace how fluid can return to the subarachnoid space after an opening is made in the third ventricular floor despite persistent aqueductal stenosis.",
+  "asks": "predict the new route of cerebrospinal fluid passage"
  }
 ]
