@@ -4454,6 +4454,55 @@
       "contentProvider": "CDC/Dr. Lucille K. Georg",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q5483-joint.jpg",
+      "sha256": "1d6dd1c83278ea27441566d6c349f59a7e011f18f3cf4c83656d72541dc226a7",
+      "bytes": 77150,
+      "width": 591,
+      "height": 980,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Written informed consent was obtained from the individual, including online publication.",
+      "commonsTitle": "File:Shoulder dislocation, anteroposterior after reduction, with Bankart and Hill-Sachs lesions, without labels.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Shoulder_dislocation,_anteroposterior_after_reduction,_with_Bankart_and_Hill-Sachs_lesions,_without_labels.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q5485-tracing.jpg",
+      "sha256": "8855b11020591d685ff00105e951e494e5fb55f01b63aa6aee6366b26b5f7ae4",
+      "bytes": 124506,
+      "width": 532,
+      "height": 920,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Jmarchn",
+      "commonsTitle": "File:FirstAVBlockAll.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:FirstAVBlockAll.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q5503-ear.jpg",
+      "group": "cc0",
+      "author": "Fulvio314",
+      "commonsTitle": "File:Colesteatoma (visione otoscopica).jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Colesteatoma_(visione_otoscopica).jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "51678105393d512a248c281a9326424f92f7afdf57f5a8c52af12dd106215249",
+      "originalSha256": "e8816e732e5de313929edc7829da7b159834933ad4e01ef33a6a98c9f35b2ad4",
+      "width": 980,
+      "height": 980,
+      "bytes": 145150
     }
   ]
 }

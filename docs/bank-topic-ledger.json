@@ -43518,5 +43518,325 @@
   "diagnosis": "Interdigital barrier disruption as a portal for recurrent bacterial cellulitis",
   "concept": "Use the visible site and depth of a cutaneous lesion to explain susceptibility to recurrent streptococcal infection of the same leg.",
   "asks": "identify how a local finding increases the risk of recurrent cellulitis"
+ },
+ {
+  "id": "q5464",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Transporting specificity across different mixtures of disease mimics",
+  "concept": "Standardize false-positive rates to the distribution of conditions among patients who do not have the target disease.",
+  "asks": "estimate specificity for a target clinic from its mix of reference-negative patients"
+ },
+ {
+  "id": "q5465",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Complementation groups in inherited MHC class II deficiency",
+  "concept": "Use restoration of class II expression in combined patient B cells to distinguish different recessive regulator defects from defects at the same locus.",
+  "asks": "identify which patients most likely lack the same regulatory function"
+ },
+ {
+  "id": "q5466",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Functional pulmonary atresia during neonatal circulatory transition",
+  "concept": "Distinguish a reversible failure of right ventricular forward ejection from an anatomic interruption of the outflow tract by comparing flow direction and pressure over time.",
+  "asks": "diagnose the cause of initially absent forward pulmonary flow in a newborn"
+ },
+ {
+  "id": "q5467",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute decrease in ionized calcium during foscarnet infusion",
+  "concept": "Distinguish rapid redistribution between free and complexed calcium from a decrease in total-body calcium during antiviral therapy.",
+  "asks": "identify the immediate cause of perioral tingling during antiviral infusion"
+ },
+ {
+  "id": "q5468",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different selenium intakes can maximize different plasma selenoprotein markers",
+  "concept": "Compare dose responses for plasma glutathione peroxidase and selenoprotein P to determine whether the chosen nutritional endpoint changes the inferred adequate intake.",
+  "asks": "estimate how dose selection depends on which selenium-dependent endpoint is used"
+ },
+ {
+  "id": "q5469",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localized pressure alopecia following a prolonged operation",
+  "concept": "Distinguish focal pressure-related follicular injury from diffuse shedding after a systemic illness using the sequence and distribution of scalp findings.",
+  "asks": "explain a newly visible postoperative patch of hair loss"
+ },
+ {
+  "id": "q5470",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying whose experience underlies a medication allergy concern",
+  "concept": "Invite a patient to describe personal exposure and a family member's experience before using an ambiguous allergy history in treatment planning.",
+  "asks": "respond to uncertainty about the source of an allergy label"
+ },
+ {
+  "id": "q5471",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of splenic lymphocytes through apoptosis during sepsis",
+  "concept": "Distinguish destruction of lymphocytes within a lymphoid organ from movement of intact cells between the circulation and tissues.",
+  "asks": "identify tissue evidence for the mechanism of falling lymphocyte counts"
+ },
+ {
+  "id": "q5472",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Emergence of oral manipulation for lumpy complementary foods",
+  "concept": "Distinguish the ability to position and process soft pieces within the mouth from recognition of a food's flavor or swallowing of puree.",
+  "asks": "identify the developing motor behavior that explains a texture-specific feeding change"
+ },
+ {
+  "id": "q5473",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Quantifying collateral inflow below an aortic coarctation",
+  "concept": "Apply conservation of flow to sequential aortic measurement planes while accounting for intervening branch outflow.",
+  "asks": "calculate the collateral flow entering a measured segment of the descending aorta"
+ },
+ {
+  "id": "q5474",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Representational hemispatial neglect after a right parietal stroke",
+  "concept": "Predict a viewpoint-dependent change in recalled landmarks when a patient imagines looking across a familiar space from the adjoining side.",
+  "asks": "predict a change in spatial recall"
+ },
+ {
+  "id": "q5475",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early aminotransferase spike during transient common bile duct obstruction",
+  "concept": "Interpret serial liver chemistry and interval duct imaging when a postmeal obstruction has resolved before definitive duct imaging.",
+  "asks": "explain contrasting early and late hepatobiliary findings"
+ },
+ {
+  "id": "q5476",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Donor class II HLA recognition in a predominantly B-cell crossmatch",
+  "concept": "Use donor lymphocyte lineage and independent class I reactivity testing to identify which target can bind recipient antibodies before kidney transplantation.",
+  "asks": "interpret lineage-specific pretransplant antibody binding"
+ },
+ {
+  "id": "q5477",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective 17,20-lyase impairment with preserved 17-alpha hydroxylase activity",
+  "concept": "Localize a steroidogenic block using an adequate cortisol response, abundant 17-hydroxypregnenolone and failure of adrenal androgen synthesis.",
+  "asks": "identify a selective steroidogenic defect"
+ },
+ {
+  "id": "q5478",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Selective cobalamin malabsorption with persistent tubular proteinuria",
+  "concept": "Connect an inherited cobalamin-responsive megaloblastic anemia to a second, persistent failure of proximal tubular protein reclamation.",
+  "asks": "identify a common cause of two findings in siblings"
+ },
+ {
+  "id": "q5479",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent norovirus detection during a new episode of gastrointestinal graft-versus-host injury",
+  "concept": "Use the change from surface-predominant enteritis to deep crypt injury to interpret persistent positive stool results after an earlier viral episode.",
+  "asks": "explain recurrent diarrhea after an allogeneic transplant"
+ },
+ {
+  "id": "q5480",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Frequency-dependent loss of dynamic compliance from unequal filling of small airway units",
+  "concept": "Use the change in delivered volume during fast and slow oscillations alongside preserved static compliance to distinguish uneven filling from fixed parenchymal stiffening.",
+  "asks": "interpret a rate-dependent lung measurement"
+ },
+ {
+  "id": "q5481",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partitioning an oral potassium load between urine and sampled cell pools",
+  "concept": "Infer net retention in unmeasured compartments from differing renal excretion and erythrocyte uptake after equimolar potassium salt loads.",
+  "asks": "account for potassium after two dietary supplementation protocols"
+ },
+ {
+  "id": "q5482",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dose-associated emotional blunting during serotonergic antidepressant treatment",
+  "concept": "Distinguish dampening of both positive and negative emotions after a dose change from recurring depression or a change to hypomania.",
+  "asks": "identify the cause of a new emotional change"
+ },
+ {
+  "id": "q5483",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Coexisting glenoid rim and humeral head defects after anterior shoulder dislocation",
+  "concept": "Interpret the restored joint alignment and identify the two persistent bony injuries produced during the dislocation.",
+  "asks": "identify residual injury on a post-reduction shoulder film"
+ },
+ {
+  "id": "q5484",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Preserving personally meaningful speech before progressive loss of intelligibility",
+  "concept": "Address anticipatory grief by exploring which messages matter and discussing the opportunity to record them while speech is still clear.",
+  "asks": "respond to a patient's worry about future communication"
+ },
+ {
+  "id": "q5485",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovery of conduction ratio before normalization of AV delay in Lyme carditis",
+  "concept": "Use a genuine tracing to distinguish restoration of one-to-one AV conduction from complete normalization of conduction time after an infection.",
+  "asks": "compare present conduction with a previous period of bradycardia"
+ },
+ {
+  "id": "q5486",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Lymphatic urinary fistula causing apparent nephrotic-range protein loss",
+  "concept": "Distinguish postrenal entry of fat-rich lymph from glomerular proteinuria in a patient with prior lymphatic filariasis.",
+  "asks": "identify the source of intermittent urinary protein and fat"
+ },
+ {
+  "id": "q5487",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Incretin-dependent insulin release during post-bypass hypoglycemia",
+  "concept": "Use tracer and endogenous secretion data to distinguish reduced beta-cell stimulation from slower arrival of meal-derived glucose during receptor blockade.",
+  "asks": "interpret the mechanism of a change in postmeal glucose"
+ },
+ {
+  "id": "q5488",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cystic cervical nodal metastasis from an occult HPV-related oropharyngeal carcinoma",
+  "concept": "Localize a clinically occult primary tumor from the nodal region, metastatic lineage and viral findings.",
+  "asks": "identify the primary site of a cervical nodal metastasis"
+ },
+ {
+  "id": "q5489",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Apparent steatorrhea during consumption of a nonabsorbed fat substitute",
+  "concept": "Discriminate a rise in chemically measured stool fat from a defect in absorption of ordinary triglyceride when the diet includes a nondigestible lipid.",
+  "asks": "explain the divergence of stool fat and a nutrient-specific tracer"
+ },
+ {
+  "id": "q5490",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Disease of the proximal aorta in families with bicuspid aortic valve",
+  "concept": "Distinguish an abnormal property of the aortic wall in a relative with a normal tricuspid valve from dilation that requires a stenotic transvalvular jet.",
+  "asks": "interpret aortic mechanics in a relative of a patient with valve disease"
+ },
+ {
+  "id": "q5491",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Sharing ostomy care with an adolescent who wants more independence",
+  "concept": "Negotiate a staged trial of a specific self-care task while preserving caregiver backup and the young person's role in planning.",
+  "asks": "respond to competing preferences about self-care"
+ },
+ {
+  "id": "q5492",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating ex vivo oxalate formation from a dietary change in urinary oxalate",
+  "concept": "Use split urine specimens to estimate how much of a reported rise in oxalate can be attributed to handling after collection.",
+  "asks": "estimate the contribution of sample handling to a diet-related urinary change"
+ },
+ {
+  "id": "q5493",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing cellular effectors from antibodies marking an acquired pituitary lineage injury",
+  "concept": "Interpret independent cell and immunoglobulin effects on living pituitary targets after identifying a lineage-restricted antibody in fixed tissue.",
+  "asks": "interpret independent immune findings in selective pituitary injury"
+ },
+ {
+  "id": "q5494",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Crossed elevation weakness accompanying an oculomotor nuclear lesion",
+  "concept": "Use the extraocular movement of the opposite eye and bilateral lid elevation to localize a focal third-nerve pattern before the fibers form the peripheral nerve.",
+  "asks": "select the site of injury"
+ },
+ {
+  "id": "q5495",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Restoring cyclical airway humidification after total laryngectomy",
+  "concept": "Determine how a passive device with no external water supply can reduce secretion drying after loss of nasal airflow.",
+  "asks": "identify the direction of water exchange over consecutive breaths"
+ },
+ {
+  "id": "q5496",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced glucuronidation and marrow injury during irinotecan treatment",
+  "concept": "Distinguish the pharmacogenetic basis of delayed severe toxicity from the early cholinergic symptoms of the parent drug.",
+  "asks": "predict the altered disposition of the active metabolite"
+ },
+ {
+  "id": "q5497",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulmonary involvement in an amyopathic dermatomyositis phenotype",
+  "concept": "Recognize that normal muscle strength and enzymes do not exclude serious immune-mediated interstitial lung injury in a characteristic cutaneous phenotype.",
+  "asks": "identify the tissue process behind declining gas transfer"
+ },
+ {
+  "id": "q5498",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing food craving during the migraine prodrome from a dietary trigger",
+  "concept": "Use the ordering of premonitory symptoms, food intake and head pain across diary entries to interpret a suspected dietary exposure.",
+  "asks": "interpret a temporal association with food"
+ },
+ {
+  "id": "q5499",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Delayed orthostatic hypotension during prolonged upright observation",
+  "concept": "Use the time at which a sustained pressure decrease crosses diagnostic thresholds to distinguish delayed orthostatic hypotension from initial or classic orthostatic hypotension and postural tachycardia.",
+  "asks": "identify the hemodynamic pattern"
+ },
+ {
+  "id": "q5500",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reading short-term changes in bone formation and resorption during low energy availability",
+  "concept": "Distinguish changes in two measured bone turnover processes during controlled energy restriction from inference of a precise bone mass loss over days.",
+  "asks": "interpret responses to reduced dietary energy"
+ },
+ {
+  "id": "q5501",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recurrent streptococcal vulvovaginitis after apparent clearance of an earlier episode",
+  "concept": "Compare strain identity across episodes and sites to distinguish recurrence from persistence of the original local isolate.",
+  "asks": "identify the mechanism best supported by the clinical microbiology"
+ },
+ {
+  "id": "q5502",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Interpreting imported cases during verification of regional measles elimination",
+  "concept": "Use the length and linkage of transmission chains to distinguish repeated importation with short local clusters from sustained endemic circulation in a defined area.",
+  "asks": "interpret surveillance evidence"
+ },
+ {
+  "id": "q5503",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Linking a superior tympanic lesion to progressive conductive hearing loss",
+  "concept": "Use the location and appearance of material in an ear photograph to predict an erosive middle-ear mechanism rather than isolated middle-ear fluid or cochlear injury.",
+  "asks": "identify the process most likely to impair sound transmission"
  }
 ]

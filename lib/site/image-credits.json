@@ -1,5 +1,5 @@
 {
-  "total": 253,
+  "total": 256,
   "cdc": {
     "count": 78,
     "library": "https://phil.cdc.gov/",
@@ -85,13 +85,14 @@
     ]
   },
   "cc0": {
-    "count": 127,
+    "count": 130,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
       "Banane.c.l",
       "Catherine A. Bautista, Hee Jun Park, Courtney M. Mazur, Roy K. Aaron, Bahar Bilgen",
       "Daniel J. Drew",
+      "Fulvio314",
       "Jmarchn",
       "Lord of Konrad",
       "MAKY.OREL",
