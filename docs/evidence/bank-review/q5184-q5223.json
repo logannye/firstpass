@@ -1,0 +1,1305 @@
+{
+  "range": [
+    5184,
+    5223
+  ],
+  "reviewedRevision": "9d4a4ec38e6dc3f15096e7474e85ab7d4f06248c",
+  "reviewedAt": "2026-11-19T19:22:14Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "76d414708aa355d400a96529a2761b99108fdbf19524fd510744bf01ecd90f0a",
+  "sourceChecks": {
+    "total": 236,
+    "printedFirstAidPage": 78,
+    "caseOrSupplementalSource": 158
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 65,
+    "quartiles": [
+      79,
+      86,
+      107
+    ],
+    "maximum": 151,
+    "optionMedian": 7.0,
+    "choices": {
+      "5": 32,
+      "4": 6,
+      "6": 2
+    },
+    "figures": 6,
+    "tables": 4,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "cardiovascular": 3,
+      "gastrointestinal": 3,
+      "respiratory-renal": 5,
+      "behavioral-nervous": 6,
+      "blood-immune": 4,
+      "multisystem": 4,
+      "reproductive-endocrine": 6,
+      "msk-skin": 4,
+      "social-sciences": 3,
+      "biostat-epi": 2
+    },
+    "licensedClinicalImages": 5,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q5184",
+      "selected": "C",
+      "reason": "Removing proximal resistance increases series flow under fixed driving pressure and microvascular resistance, raising the pressure gradient across the unchanged distal narrowing."
+    },
+    {
+      "id": "q5185",
+      "selected": "A",
+      "reason": "Equal bile-salt dispersion and preferential free-retinol uptake isolate hydrolysis of luminal dietary retinyl ester as the enzyme-dependent step."
+    },
+    {
+      "id": "q5186",
+      "selected": "C",
+      "reason": "Per-cell uptake and local opsonins are preserved while macrophage numbers fall fivefold before neutrophil recruitment; total airspace phagocytic coverage falls."
+    },
+    {
+      "id": "q5187",
+      "selected": "C",
+      "reason": "Distinct medication-days are 7 plus 8 minus 3 overlapping days, or 12 each month for 5 months; this reaches the supplied combined-use threshold."
+    },
+    {
+      "id": "q5188",
+      "selected": "D",
+      "reason": "The viewed photograph shows swollen dark interdental papillae in someone eating virtually no produce; scurvy can accompany reversible precapillary pulmonary hypertension."
+    },
+    {
+      "id": "q5189",
+      "selected": "A",
+      "reason": "Purified patient IgG alone transfers marked selective loss of XIII activity, establishing acquired neutralization of the clot-crosslinking factor."
+    },
+    {
+      "id": "q5190",
+      "selected": "C",
+      "reason": "Fungal cytosine deaminase converts flucytosine to fluorouracil; falling filtration with the same schedule raises its trough and risk of marrow toxicity."
+    },
+    {
+      "id": "q5191",
+      "selected": "B",
+      "reason": "Neonatal breast-milk intolerance with intact mucosa and tolerance of each constituent monosaccharide isolates a congenital defect of lactose hydrolysis."
+    },
+    {
+      "id": "q5192",
+      "selected": "A",
+      "reason": "A homoplasmic woman transmits variant mitochondrial DNA to both sexes; unaffected carriers in the pedigree already demonstrate incomplete penetrance."
+    },
+    {
+      "id": "q5193",
+      "selected": "C",
+      "reason": "Prior L2 lymphogranuloma venereum with inguinopelvic adenopathy can leave fibrotic lymphatic obstruction even after successful treatment. Bilateral chronic firm external genital swelling without inflammation or a mass fits secondary lymphedema."
+    },
+    {
+      "id": "q5194",
+      "selected": "B",
+      "reason": "Bladder-wall gas with cystitis in diabetes and no recent instrumentation, adjacent bowel tract or renal involvement supports emphysematous cystitis."
+    },
+    {
+      "id": "q5195",
+      "selected": "A",
+      "reason": "Reduced corrected labeled carbon dioxide means less leucine oxidation; identical intake and lower excretion mean more net nitrogen retention."
+    },
+    {
+      "id": "q5196",
+      "selected": "A",
+      "reason": "Prompt expiratory airflow with no pressure-building interval despite normal pressure against an external seal points to missing vocal fold adduction before release."
+    },
+    {
+      "id": "q5197",
+      "selected": "A",
+      "reason": "Malonylcarnitine plus malonic acid without methylmalonic acid and an infantile cardiomyopathy are characteristic of malonyl-CoA decarboxylase deficiency."
+    },
+    {
+      "id": "q5198",
+      "selected": "A",
+      "reason": "Diminished CaSR activation at a given calcium shifts PTH suppression to the right, requiring greater extracellular calcium for equal inhibition."
+    },
+    {
+      "id": "q5199",
+      "selected": "D",
+      "reason": "Brief involuntary emotional expression discordant with subjective mood and a normal interepisode state in multiple sclerosis indicate pseudobulbar affect."
+    },
+    {
+      "id": "q5200",
+      "selected": "C",
+      "reason": "The actual photograph shows lighter, slightly elevated lesions with distinct borders and residual pigment. Local temperature discrimination is impaired while distal sensation away from the lesions is preserved. Involvement of small cutaneous sensory nerves fits that distribution. The other option involving those nerves describes red subcutaneous nodules that are absent from the image."
+    },
+    {
+      "id": "q5201",
+      "selected": "C",
+      "reason": "Verify identity and clinical facts with the patient and laboratory now while the specialized team reconciles possible duplicate records."
+    },
+    {
+      "id": "q5202",
+      "selected": "A",
+      "reason": "Prolyl hydroxylation is an ascorbate-dependent posttranslational modification of proline residues already in collagen, so free hydroxyproline cannot substitute."
+    },
+    {
+      "id": "q5203",
+      "selected": "A",
+      "reason": "A host mitochondrial nucleic acid fraction has nuclease-sensitive TLR9 activity while formyl-peptide signal remains; mitochondrial DNA is the identified danger signal."
+    },
+    {
+      "id": "q5204",
+      "selected": "A",
+      "reason": "A, B and C signal two hours sooner with the new method in every paired comparison. Three new later positives enter its median, whose center is (18 + 30)/2; the old positive-only median is the middle of the first three."
+    },
+    {
+      "id": "q5205",
+      "selected": "A",
+      "reason": "Neonatal primary adrenal insufficiency plus later hypogonadotropic hypogonadism and affected maternal uncles identify X-linked NR0B1 adrenal hypoplasia."
+    },
+    {
+      "id": "q5206",
+      "selected": "C",
+      "reason": "Inviting the patient to demonstrate choosing between actual labels tests application while placing responsibility for clarity on the clinician."
+    },
+    {
+      "id": "q5207",
+      "selected": "A",
+      "reason": "Bilateral contrast spill excludes complete obstruction; loculated spill implies peritubal adhesions that mechanically restrict fimbrial pickup."
+    },
+    {
+      "id": "q5208",
+      "selected": "D",
+      "reason": "Persistent ingestion of nonfood paper and ice beyond the appropriate age and outside cultural practice describes pica in iron deficiency."
+    },
+    {
+      "id": "q5209",
+      "selected": "C",
+      "reason": "Opsoclonus, myoclonus and ataxia outlast a small resected adrenal tumor, with CSF-restricted immune activity and no structural dissemination."
+    },
+    {
+      "id": "q5210",
+      "selected": "E",
+      "reason": "The viewed stain contains purple short rods; illness present at birth with maternal bacteremia, intact membranes and villous microabscesses supports transplacental Listeria."
+    },
+    {
+      "id": "q5211",
+      "selected": "C",
+      "reason": "Two portions add 1560 mg or 40 mmol potassium; excretion rose by 24 mmol, leaving an additional 16 mmol after one day."
+    },
+    {
+      "id": "q5212",
+      "selected": "C",
+      "reason": "The viewed film shows a transverse lateral lucency distal to the fourth–fifth intermetatarsal joint in region III; loading pain favors a diaphyseal stress injury."
+    },
+    {
+      "id": "q5213",
+      "selected": "B",
+      "reason": "Low sural sensory potentials localize peripheral to the ganglion, supporting sensory axonal neuropathy superimposed on combined cord degeneration."
+    },
+    {
+      "id": "q5214",
+      "selected": "C",
+      "reason": "Waning transplacental maternal IgG explains declining HIV serology despite negative infant nucleic acid tests; infant vaccination induces a separate antibody response."
+    },
+    {
+      "id": "q5215",
+      "selected": "C",
+      "reason": "Adjacent perfused limbs in the same adequately nourished person differ in luminal nutrient contact, which supplies local mucosal trophic signals."
+    },
+    {
+      "id": "q5216",
+      "selected": "C",
+      "reason": "Early-stage survival rises from 57/70 to 45/50 and late-stage survival rises from 10/50 to 22/70 despite unchanged patient outcomes."
+    },
+    {
+      "id": "q5217",
+      "selected": "B",
+      "reason": "The capable patient accepts the pendant but has a distinct privacy preference regarding video; explain each device and recipient and elicit consent separately."
+    },
+    {
+      "id": "q5218",
+      "selected": "B",
+      "reason": "Unchanged miniature amplitude and response to applied transmitter with fewer evoked quanta place the defect in presynaptic calcium-dependent acetylcholine release."
+    },
+    {
+      "id": "q5219",
+      "selected": "A",
+      "reason": "Locally injected phentolamine antagonizes pressor stimulation of vascular alpha receptors, relieving the focal constriction around the infiltration."
+    },
+    {
+      "id": "q5220",
+      "selected": "B",
+      "reason": "At the same evoked electrical activation, the pressure before repletion is half the subsequent pressure. The figures in the neutral description match all plotted points, supporting reduced force generation independent of central drive."
+    },
+    {
+      "id": "q5221",
+      "selected": "B",
+      "reason": "Ghost outlines of hematopoietic cells with viable osteocytes indicate necrosis of marrow tissue with relative preservation of the surrounding bony framework."
+    },
+    {
+      "id": "q5222",
+      "selected": "A",
+      "reason": "The image shows grouped unilateral lower facial and neck lesions in the setting of painful vesicles, consistent with localized zoster. Recombinant adjuvanted VZV glycoprotein E can generate active immune memory without a replicating vaccine virus. Passive immune globulin is temporary, and neither unrelated subunit targets zoster."
+    },
+    {
+      "id": "q5223",
+      "selected": "B",
+      "reason": "Depletion of intact joint C3 together with accumulation of C3dg and low blood fragment concentration points to local cleavage."
+    }
+  ],
+  "styleComparison": {
+    "packet": 5,
+    "first": "q5184",
+    "last": "q5223",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 8,
+        "77to96": 19,
+        "97to127": 7,
+        "atLeast128": 6
+      },
+      "renderedStemBands": {
+        "atMost76": 11,
+        "77to96": 17,
+        "97to127": 6,
+        "atLeast128": 6
+      },
+      "answerOptions": {
+        "4": 6,
+        "5": 32,
+        "6": 2,
+        "7": 0
+      },
+      "authenticAcquisition": 5,
+      "originalRelationshipFigure": 1,
+      "inlineGraph": 0,
+      "stemResultsPanel": 3,
+      "multiColumnAnswer": 4,
+      "sectionedPatientChart": 1
+    },
+    "commissionedTargets": {
+      "packet": 5,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 30,
+        "6": 5,
+        "7": 1
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 2,
+        "standaloneStudyOrPopulation": 3
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 1
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5184",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "d80e4593bf24f47085c3e6634f56378b2c496a6de15e9ea25f7bd6c19966b266",
+      "explanationDigest": "a62096eb37b287a511119508aa8b710325fde79c1d881d69bb7f65c910b79861",
+      "sourceChecksDigest": "4ab1bf0bd1510d54949523c2aff629409b8329f29869c9f2f40cecbc780e1637",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Removing proximal resistance increases series flow under fixed driving pressure and microvascular resistance, raising the pressure gradient across the unchanged distal narrowing.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "In 32 human cases the gradient across the remaining lesion rose after the other was treated (PMID 11067791). Both direction choices follow series flow during fixed hyperemia."
+    },
+    {
+      "id": "q5185",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "d7a7d77a77f4fa47f464b07e5b01a28f96051683d4b3b2e5f7790022176074c7",
+      "explanationDigest": "813abb669cd272eabef99c4153cabba9a8002f0e28c928b30a354e4d859703a9",
+      "sourceChecksDigest": "aefe593c571bb38dd40ff013bbd0a666986696ee7c97f4c42a6949f88f2067ce",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Equal bile-salt dispersion and preferential free-retinol uptake isolate hydrolysis of luminal dietary retinyl ester as the enzyme-dependent step.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The two pancreatic lipase investigations support luminal retinyl ester cleavage. First Aid p. 64 supports vitamin A forms; hepatic release and intestinal re-esterification occur at later steps."
+    },
+    {
+      "id": "q5186",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "4553a23ec22532d6d2e6433384de7291131b1a49bb418f3046fc8ef203c120bc",
+      "explanationDigest": "e51a13f0bcc8ff3bb25f96e965ef7037ad75fd9393169acf8c0d3ae60df07bf5",
+      "sourceChecksDigest": "681acd0b801ac8e508eaffd2aae79beede4b9229dd529e5541a90f5beced257d",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Per-cell uptake and local opsonins are preserved while macrophage numbers fall fivefold before neutrophil recruitment; total airspace phagocytic coverage falls.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The macrophage study is experimental, and the numerical per-cell control is illustrative. The explanation confines its inference to early resident-cell abundance and recognizes that ciliary or later neutrophil effects can coexist."
+    },
+    {
+      "id": "q5187",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "6ada7be4110b8de4f410f090c0cc56f0dd1873766af15a39e6665044b67082c0",
+      "explanationDigest": "cefb704b975a87f02f246bed1cad17d53534aa7f86392241a2db495abf2a0abb",
+      "sourceChecksDigest": "46f19040f83386e428d5a2e2e794a7d12e18ef764d1f2f680754bd3f6df2f43c",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Distinct medication-days are 7 plus 8 minus 3 overlapping days, or 12 each month for 5 months; this reaches the supplied combined-use threshold.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I recalculated 12 unique days over five months. The ICHD-3 combined-class criterion supports this classification; double-counting days or substituting all headache days does not."
+    },
+    {
+      "id": "q5188",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "e36f4cd17401324c3f79141d9c5b1fe2e1176030b8459afbcd77c1cfe4f5eacf",
+      "explanationDigest": "469b493a3ee3088d8fa01a1f033677601f8dfbfaf5b2b791de2ef03081a64c2b",
+      "sourceChecksDigest": "26f6ae7d65fb5b49f20c1ec29d03f6f7bc1229b54f3b7481dfee6172fcacad1c",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The viewed photograph shows swollen dark interdental papillae in someone eating virtually no produce; scurvy can accompany reversible precapillary pulmonary hypertension.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        67
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I examined the CDC photograph and checked First Aid p. 67. The primary adult reports support reversible pulmonary hypertension as a rare reported complication, distinct from high-output thiamine deficiency."
+    },
+    {
+      "id": "q5189",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "8a07669ba7afaab164e4f554d97901b282716147678bfff01a017050924711e6",
+      "explanationDigest": "9b5c17300247c892c4af832870e6178942ae065e8851636a3a37b21dab7fa150",
+      "sourceChecksDigest": "e908bba3170101483d543f6dad32ab823a44bec285d87b8174d1f1d6b6166d0c",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Purified patient IgG alone transfers marked selective loss of XIII activity, establishing acquired neutralization of the clot-crosslinking factor.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The purified-IgG transfer and isolated FXIII suppression establish acquired neutralization. Both primary inhibitor reports support it; carrier deficiency cannot transfer with patient IgG."
+    },
+    {
+      "id": "q5190",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "6741b0f68557c4f3c74bd21cc435f3821610c045d981b4c77bc78b499e780244",
+      "explanationDigest": "73ca119204dd1fc0ad134fb3b7e14c2675578b4696193c41f0866c5d886a4c2b",
+      "sourceChecksDigest": "66b92fb1850a43dcdcd3639fde6da1516bb784aeba5d3764e016735541e50820",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Fungal cytosine deaminase converts flucytosine to fluorouracil; falling filtration with the same schedule raises its trough and risk of marrow toxicity.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        194
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "First Aid p. 194 and the drug label support fungal deamination; unchanged dosing with falling renal clearance increases trough and marrow exposure. Alternative ergosterol and glucan targets belong to other drugs."
+    },
+    {
+      "id": "q5191",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "2ee8a92a0667730233641a1f8daa380b3d1e9240633fcec0e017e4a17d950a34",
+      "explanationDigest": "82b76f672f71f7085ae0306648b92607e4625cc9edca5237ea078e08144f890e",
+      "sourceChecksDigest": "f132d8e2de415ebf6535bef99ae0e8496722df1f7897eff3068479d8b62630b6",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Neonatal breast-milk intolerance with intact mucosa and tolerance of each constituent monosaccharide isolates a congenital defect of lactose hydrolysis.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        79
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Neonatal familial symptoms with separately tolerated glucose and galactose fit the genetic LCT studies. First Aid pp. 79 and 388 support the enzyme and normal-villus teaching; acquired postinfectious disease differs in timing."
+    },
+    {
+      "id": "q5192",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "59e7302fa6ee047a78091d820c9276609af7e4e963930c95627cbf7e3793ffae",
+      "explanationDigest": "8bf26f13d5c61d8b8045a1508b4dd5c896945b1d1cf1f30f16eda5fb7f17c6a3",
+      "sourceChecksDigest": "5aefffdf1f7ad77dd8ea768959df90667545b32a9036ad09b85903a25aaf5d38",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "A homoplasmic woman transmits variant mitochondrial DNA to both sexes; unaffected carriers in the pedigree already demonstrate incomplete penetrance.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        55
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Checked First Aid pp. 55 and 60 and the LHON cohort. Homoplasmy and maternal transmission are independent of incomplete clinical penetrance in either sex; all alternatives collapse those distinctions."
+    },
+    {
+      "id": "q5193",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "f3e9fbac12d2cd2ad5cc57ad04a2fd3d678d49fccaabda21269d86cd3baf5a94",
+      "explanationDigest": "b309ed04590bc44b5151b58fb829b02a96a4e2d2e9a6fdaef70279d18904590a",
+      "sourceChecksDigest": "c6b3aa499287ab903d9d874c2091a747f2e2d36405fb73d088052f6077b9572b",
+      "independentSolves": [
+        {
+          "report": "territory-report.json",
+          "reason": "Prior L2 lymphogranuloma venereum with inguinopelvic adenopathy can leave fibrotic lymphatic obstruction even after successful treatment. Bilateral chronic firm external genital swelling without inflammation or a mass fits secondary lymphedema.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        146
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The fresh case asks about lymphatic obstruction after invasive LGV. First Aid p. 146 and CDC support the preceding lymphatic illness; persistent localized swelling is distinct from the primary diagnostic presentation in q2488."
+    },
+    {
+      "id": "q5194",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1f4074e2b3b4af5b1bcc99af25517790fd715219a1c10647ea9e0cbeb3908c71",
+      "explanationDigest": "30feac349c211bea353a92bb17f6627614e1718eab632cef4533f95a652aff05",
+      "sourceChecksDigest": "14442713cf57e75525698f946813fb7b9dc29c2f7a9de504c9bf97728cfd5095",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Bladder-wall gas with cystitis in diabetes and no recent instrumentation, adjacent bowel tract or renal involvement supports emphysematous cystitis.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Intramural circumferential gas localizes infection to the bladder. Primary imaging supports this distinction from fistulous or iatrogenic intraluminal air and from renal involvement."
+    },
+    {
+      "id": "q5195",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "b6751fc1dfead01e365c689f4960bf18c2d79635b367353ea6135147385096f2",
+      "explanationDigest": "e1e58b1569e1b7e8a21c5556e7642730e358b41c1f43852f4434311a81edbc40",
+      "sourceChecksDigest": "beb67e4bac989edf588f84962e3ce1b77515ebb87b31d464aa9c5ab6f93ce896",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Reduced corrected labeled carbon dioxide means less leucine oxidation; identical intake and lower excretion mean more net nitrogen retention.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Matched calories and nitrogen intake with lower tracer oxidation and excretion support relative protein sparing. The human metabolic study supports composition effects; q918 instead changes total energy intake."
+    },
+    {
+      "id": "q5196",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "3cf6aa63acdc5e9f833f8f19ec06e7d7c7342d25024434357c411cb79e5d84ad",
+      "explanationDigest": "319cd760b5eea5f50de10b479de3fac50a3a392d0b0ec9ad1a5115b41960a2a5",
+      "sourceChecksDigest": "e722e25fd3d4a27c5064d8b61df2b21dda51517d02e738fde8c371d9dc85471b",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Prompt expiratory airflow with no pressure-building interval despite normal pressure against an external seal points to missing vocal fold adduction before release.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The external occlusion control documents expiratory pressure. The cough study describes multilevel upper airway constriction; the keyed glottic event is a component of the failed compression interval."
+    },
+    {
+      "id": "q5197",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "2cb5bd3a120b275cdbbee7c2ed4693adac5ef8ce1c7bad2d04911be1238eb7d5",
+      "explanationDigest": "0ccd322fb853911680fa400f3d7a48e843369a2923b1e7ce3ab92935e1c37ac1",
+      "sourceChecksDigest": "2e0c40e1e7acb1bf554fe2ffb8243ef3fc840a90c8be59911963d1f48bf08d3f",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Malonylcarnitine plus malonic acid without methylmalonic acid and an infantile cardiomyopathy are characteristic of malonyl-CoA decarboxylase deficiency.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The malonic acid and malonylcarnitine combination plus cardiomyopathy separates this disorder from methylmalonate and chain-length-specific oxidation disorders in the cited cases."
+    },
+    {
+      "id": "q5198",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "633247737adcbc57456869cab68de341736c4f532d08cb1236e0db82c3147339",
+      "explanationDigest": "92a359a175b5ad37b743b26ce52ec3326c26220056bdd73107c979d106ae7a6e",
+      "sourceChecksDigest": "fe6215bae4fa6a288275c9d2defefca749db1add11d7ba3a8ea83135358d80bc",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Diminished CaSR activation at a given calcium shifts PTH suppression to the right, requiring greater extracellular calcium for equal inhibition.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        349
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Primary blocking-autoantibody reports support lower calcium responsiveness. First Aid p. 349 supplies the inherited CaSR comparison; none of the alternatives accounts for loss of signaling in the IgG transfer."
+    },
+    {
+      "id": "q5199",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "1f3b671dc557bd85527a2b1230cb291658f2987b54d125be979bb0b0a6ecddef",
+      "explanationDigest": "a1d357d5ec60d4f7e34b0efaf5babd49073650273a4fa77ae7aefe3eb8d735bc",
+      "sourceChecksDigest": "431f519afa1fda5420378d11604f8f613c0d7faad68871f694abfb654f99af53",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Brief involuntary emotional expression discordant with subjective mood and a normal interepisode state in multiple sclerosis indicate pseudobulbar affect.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Pathological laughter and crying in multiple sclerosis was documented in the cited clinical series. The affective episodes and normal interval favor this over sustained mood syndromes or surges of fear."
+    },
+    {
+      "id": "q5200",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "6c4b28aaace9044aa87947bd224dc1259f7b67b979abd933006a46bc48807f19",
+      "explanationDigest": "b6ee20bbd7968cb456e9cb53cb4d67921e16cb4efe36c93351cf37c81826fdbb",
+      "sourceChecksDigest": "ede801dc6b17aa9dfe02e803466d6bfc72e4d56c19be361e1a7bec8069a18a66",
+      "independentSolves": [
+        {
+          "report": "visible-lesion-independent-report.json",
+          "reason": "The actual photograph shows lighter, slightly elevated lesions with distinct borders and residual pigment. Local temperature discrimination is impaired while distal sensation away from the lesions is preserved. Involvement of small cutaneous sensory nerves fits that distribution. The other option involving those nerves describes red subcutaneous nodules that are absent from the image.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        139
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the authentic photograph, First Aid p. 139, the clinical sensory study and each revised matrix row. With the added same-nerve alternative, the paler plaques are now necessary to select C. The initially informed reviewer’s separate report is preserved in nonblind-review/visible-lesion-report.json (SHA256 878966961a6a6ac7ebf45a5da9423c47330b1dae697a2be110a29a4d312e6c03). Only the new independent report from the reader who received no hint counts as blind evidence for the final version."
+    },
+    {
+      "id": "q5201",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "5ce0662da80f8e223cb1d4bc397aaaa511b4ec1bae6d9e3d9d4fbb8c4e7c8603",
+      "explanationDigest": "b70646807af2d5e61d666eda8744637fb62da20c14af4b3344a3ef09845facd1",
+      "sourceChecksDigest": "24e8a3fb028a012c34df1272405ebd5557d2a36128dbff4443e6d14a46f59ae4",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Verify identity and clinical facts with the patient and laboratory now while the specialized team reconciles possible duplicate records.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "SAFER patient-identification guidance supports formal record reconciliation. The keyed response verifies the urgent laboratory result while protecting against propagating conflicting allergies."
+    },
+    {
+      "id": "q5202",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "5e8a60aded5e6b59ad35cec26eea592d7c00abe019584eab941e93b5a0e80512",
+      "explanationDigest": "e383f923e637115914ab03d006894a66915b06caf59b229be1c6c1f6cb67ea07",
+      "sourceChecksDigest": "b8c0455ca4ab4c645e9be3954fd06df5b66c4b138c57f1d272b1d48c9e2dd863",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Prolyl hydroxylation is an ascorbate-dependent posttranslational modification of proline residues already in collagen, so free hydroxyproline cannot substitute.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        48
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "First Aid pp. 48 and 67 and the human fibroblast experiments support ascorbate-dependent intracellular chain hydroxylation. Extracellular lysyl oxidase uses copper; imported free hydroxyproline does not supply a translated codon."
+    },
+    {
+      "id": "q5203",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "6d670b0b5de103e76821bd934e0036ef7bee0ab5bec7eafc857fc8d0f4a6a1b6",
+      "explanationDigest": "8111437b3f75e89f6a6a0dac4b9b537263c1eaef9a6396497cf6b0436332e63e",
+      "sourceChecksDigest": "6ba732b975a8fe2c4b57912391d59b4d950a31e65a7fad718cb25b9d53c7ff42",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "A host mitochondrial nucleic acid fraction has nuclease-sensitive TLR9 activity while formyl-peptide signal remains; mitochondrial DNA is the identified danger signal.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Human trauma data distinguish mitochondrial DNA–TLR9 from formyl peptide activity. Nuclease susceptibility and the TLR4 control separate the other damage or microbial signals."
+    },
+    {
+      "id": "q5204",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "38a6454bcde7c529cd16c313659b216084d9dbff7735a1cfd963581d5eb18155",
+      "explanationDigest": "5fd8cd0cc0db7e62856b84c5d9a8962d8214e9fc738ce5da5d3fd1029633959c",
+      "sourceChecksDigest": "545a9c7437d78f45f2d535778f405ffceb845625ae6b499460b4741f28deee2e",
+      "independentSolves": [
+        {
+          "report": "timing-samples-report.json",
+          "reason": "A, B and C signal two hours sooner with the new method in every paired comparison. Three new later positives enter its median, whose center is (18 + 30)/2; the old positive-only median is the middle of the first three.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "In the replacement panel the old positives have median 16, the six new positives have median 24, and every shared signal is two hours earlier. I checked the denominators and the observation window against every timing interpretation."
+    },
+    {
+      "id": "q5205",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "32b09de56095538d2818b993818e87120e0af4203537ec04802585294f92c971",
+      "explanationDigest": "322727e2a73fc17e6ff0f151834905778142bb3de7db6a87c3cab694a6dba060",
+      "sourceChecksDigest": "0cc24c1a044853918e343e493c15f487d2667013dca8ed3e5746fcd1c444534a",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Neonatal primary adrenal insufficiency plus later hypogonadotropic hypogonadism and affected maternal uncles identify X-linked NR0B1 adrenal hypoplasia.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The two kindred and gene-specific sources confirm paired adrenal failure and hypogonadotropic hypogonadism in NR0B1 deficiency; the family pattern and normal pretreatment 17-hydroxyprogesterone narrow the alternatives."
+    },
+    {
+      "id": "q5206",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "e5047adcd202ebddd2a37e6b4f56f774ee4fda3dd2a90d0549e064823785d3e0",
+      "explanationDigest": "49d358a7ca20af01c89b040959af81f04d14d11c47bd56ad3cea4546eadf6ae7",
+      "sourceChecksDigest": "20030002a2a5d19be6f2aa7ecd2cefc3cc3f992859017acfef313672ba5b7ff1",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Inviting the patient to demonstrate choosing between actual labels tests application while placing responsibility for clarity on the clinician.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "AHRQ teach-back supports demonstration on actual labels with blame-free framing. Other options test recall, assert confidence or make a decision for the patient."
+    },
+    {
+      "id": "q5207",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "62c913de66c6959656d34d337e99429604720cc2f5e2e3fea1b4909a20af6242",
+      "explanationDigest": "a1dc36fc49fdf3bbfc1a85a41aacc6018e46f07ce7349e081ca75077e52c5fc5",
+      "sourceChecksDigest": "2f77cb44e151e97aefa6da4b89fa72caf926d3af8920c993c96f1fc98637ea3f",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Bilateral contrast spill excludes complete obstruction; loculated spill implies peritubal adhesions that mechanically restrict fimbrial pickup.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The clinical HSG/laparoscopy comparisons list loculated spill as a sign of peritubal adhesions. Spill distinguishes patent tubes from obstruction, while pure ciliary injury does not cause dye loculation."
+    },
+    {
+      "id": "q5208",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "71a65a43538e6983040e81871b5a2e56d8d0e57d737a27ff57986247b273b23f",
+      "explanationDigest": "1d39d0022993cce4e4fa2bff045e938447f400e20ee3824815f0d3e01e79c770",
+      "sourceChecksDigest": "0f4e08883319a83dba08de5a1b59009f722de50b32b394e086d9a9c1f0c656f1",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Persistent ingestion of nonfood paper and ice beyond the appropriate age and outside cultural practice describes pica in iron deficiency.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The donor cohort and First Aid p. 424 support pica with iron deficiency. The persistent, noncultural paper and ice ingestion meets the behavior described; binge quantity, belief and restrictive intake are absent."
+    },
+    {
+      "id": "q5209",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "2dcb7207c2da394d976549d809cf1b5286032fb0c9c2f12e583608ba61499e66",
+      "explanationDigest": "e27841871b8c98e1d161587f7135a6323b2c737e9afc665811e2ca5203596bb0",
+      "sourceChecksDigest": "50386982db93a17c89f17a9e26966b429956be791f9850757570d63bb1300df8",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Opsoclonus, myoclonus and ataxia outlast a small resected adrenal tumor, with CSF-restricted immune activity and no structural dissemination.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        224
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "First Aid pp. 224 and 354 and the immunotherapy trial support the paraneoplastic syndrome; opsoclonus and persistent immune findings outweigh the structurally excluded local tumor or metastatic explanations."
+    },
+    {
+      "id": "q5210",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "5661819d628d0358fb9685c558b4d7ceb6a3a6336b9ae53c396da7c7fd450118",
+      "explanationDigest": "e5cd3ae7c0736ac13f2a080487f54988d20719899acd8aabbc0dcce075a06ba3",
+      "sourceChecksDigest": "1541aa16d959fc20aaa09254613f9fb34d6d1c3e1f4968d945b22eee5fd7d6f7",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The viewed stain contains purple short rods; illness present at birth with maternal bacteremia, intact membranes and villous microabscesses supports transplacental Listeria.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        137
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "First Aid p. 137 and the prospective cohort support maternal and fetal listeriosis; the viewed stain shows short purple rods. The distractors separately test Gram morphology and prenatal versus delivery timing."
+    },
+    {
+      "id": "q5211",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "32f4b84928302ed47a93a4a80db7a879d9015bf5be9350c2f127980d06e64f77",
+      "explanationDigest": "ff2de82d199fb782d5afab9446eecb16da915cad2fd226aee12c588fa37dadf2",
+      "sourceChecksDigest": "5896c94c8c4371aca6649365aaba76829d1de42d87e7d2c28e6e1ac341ac8527",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Two portions add 1560 mg or 40 mmol potassium; excretion rose by 24 mmol, leaving an additional 16 mmol after one day.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I independently converted 1,560 mg to 40 mmol, then subtracted the incremental urine loss of 24, obtaining 16 retained. Intake and excretion distractors are labeled as different quantities."
+    },
+    {
+      "id": "q5212",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "db1f2ed2278a26ce468e03f2fab67a4055b615d85b037fc2041aaac6ec0418ab",
+      "explanationDigest": "47cfca9231683e49ec04f1d156a2a4d83cc308e1b284778362289172fc269f10",
+      "sourceChecksDigest": "7ff20058b66b1f37b74e52ccc341b7cba6a78ff486b5536bebbae837ff369a02",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The viewed film shows a transverse lateral lucency distal to the fourth–fifth intermetatarsal joint in region III; loading pain favors a diaphyseal stress injury.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the intact tuberosity and transverse zone III lucency against the source classification. The clinical loading history and fracture location separate articular and apophyseal alternatives."
+    },
+    {
+      "id": "q5213",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "f274969df2514fc6688a89d967e9e397636cf19d0bb2681fb498bd68b43ad04e",
+      "explanationDigest": "c68db81ac1fb47055f72be7b19637076fad7bc37391d9f0c7db7f5a494438291",
+      "sourceChecksDigest": "79a09aa1fa435c69d2704eba1f7fdd662d50fcd9d7b58c624b1d42ce397a4059",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Low sural sensory potentials localize peripheral to the ganglion, supporting sensory axonal neuropathy superimposed on combined cord degeneration.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        67
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "First Aid p. 67 and peripheral conduction observations support combined cord and peripheral disease. A small distal sensory potential requires an additional distal lesion rather than upper motor or preganglionic root disease."
+    },
+    {
+      "id": "q5214",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "08c52ef9ea99fe2abf356a25a19889c6201a702e7726e8ed6821eae1f588abf3",
+      "explanationDigest": "3542fc07a39370b21ab4a2c8a6f3436b5923079d7817d3b9501683d2153d0633",
+      "sourceChecksDigest": "ca151b790f1c079762c89335462485627a435d3abd74ddb5eb879660ca70b961",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Waning transplacental maternal IgG explains declining HIV serology despite negative infant nucleic acid tests; infant vaccination induces a separate antibody response.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "NIH perinatal testing guidance and First Aid p. 103 support persistence of maternal IgG after birth. The infant has two appropriately timed negative nucleic acid results and an independent rising vaccine response."
+    },
+    {
+      "id": "q5215",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "dd68af2557a2f0d493eafbe36f6896263f857634bcc8d32488a10d976d7d4eaf",
+      "explanationDigest": "94aeca9b822d8bb67551337fc06be20bae578ac8ffe9f88a250c0fd82777a71f",
+      "sourceChecksDigest": "46b03019390da1a52030f519e63c8e1ca77abd18651312ad4dbda62ae1c4c28a",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Adjacent perfused limbs in the same adequately nourished person differ in luminal nutrient contact, which supplies local mucosal trophic signals.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Primary paired ileal biopsy studies document defunctioned distal atrophy. Local enteral exposure distinguishes the two perfused segments; mechanism remains appropriately broad across nutrients, microbes and secretions."
+    },
+    {
+      "id": "q5216",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "28426bd234a7bbbd1ea55359e5015175360ffabae67f8f7c5e29a6d9a5963f3b",
+      "explanationDigest": "902c67fa64deb67597d7ba9a58e1044a69854c055d26c00a30b1eecf4174f416",
+      "sourceChecksDigest": "4e9250eef1c3cc69d4bd9490e2efce1ac8a2bbe86e8b4283cd4f7d5ff76e8d5d",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Early-stage survival rises from 57/70 to 45/50 and late-stage survival rises from 10/50 to 22/70 despite unchanged patient outcomes.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Recomputed 57/70 to 45/50 and 10/50 to 22/70, with 67/120 unchanged overall. The Feinstein stage migration report supports this change in denominators without an individual survival benefit."
+    },
+    {
+      "id": "q5217",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "2a1f378929b0359429885161e112b2155aab21d47cda8a960917a88e3b8217cb",
+      "explanationDigest": "cf4190d2d238794979dca167380485115c1cbb6c48850c4b9cf8c5631bf5c5f3",
+      "sourceChecksDigest": "a496d06400edcc6b7bc5a4c51f1409a29dcfd80e2f050b2766b0a7080c614df4",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The capable patient accepts the pendant but has a distinct privacy preference regarding video; explain each device and recipient and elicit consent separately.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The AMA guidance supports specific informed consent for remote sensing. The patient expresses distinct choices for pendant and camera and retains capacity, including control of recipients."
+    },
+    {
+      "id": "q5218",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "cbd8373f8273c0400c2b356afd2e485fa0664214e858e8fa86ee00a7c923ddf6",
+      "explanationDigest": "90b6450177c4d1e30c6732981f93f0963aff4e5177b56139c107cd3a1b55a6d7",
+      "sourceChecksDigest": "0e54a0c391302ab95383d8356c412d05d1125877408dbe2b85be25c054e18653",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Unchanged miniature amplitude and response to applied transmitter with fewer evoked quanta place the defect in presynaptic calcium-dependent acetylcholine release.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        187
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "First Aid p. 187 and the quantal release investigation support a presynaptic aminoglycoside action at the stated exposure. Preserved miniature amplitude and direct response exclude the most plausible postsynaptic alternative."
+    },
+    {
+      "id": "q5219",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c060c6d5f0161a7fbd6a89b02e1933e6d3d47a8a0640469e966811ba57862677",
+      "explanationDigest": "fd3ea497a71542f0c594daed34ffd225ea4b8147932b2804c6587ca527e475cb",
+      "sourceChecksDigest": "7ac07df91ed6f23f725a039edf4c0e28f97c106888419d8c8ba4a6af5e13aa8d",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Locally injected phentolamine antagonizes pressor stimulation of vascular alpha receptors, relieving the focal constriction around the infiltration.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        243
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "First Aid p. 243 and FDA epinephrine labeling support local reversible alpha blockade by phentolamine. Extravasated drug acts directly even if nerve release or catecholamine synthesis changes."
+    },
+    {
+      "id": "q5220",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "d16fe7223d26607c00baa556b947260bfffa18cf06bf9c0229cf648e5f87f1b9",
+      "explanationDigest": "87ac0bb7666b33cba653009b2dc4e1aca986f2d19240e308c4cfd7dee36d1771",
+      "sourceChecksDigest": "d7dd638a03e567973cd7be591825602a70dc9f22e01571e58c5c6d0e83732777",
+      "independentSolves": [
+        {
+          "report": "pressure-values-report.json",
+          "reason": "At the same evoked electrical activation, the pressure before repletion is half the subsequent pressure. The figures in the neutral description match all plotted points, supporting reduced force generation independent of central drive.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The graph label was repositioned and the final accessible text supplies paired pressures at matched electrical responses (0/3/6/9 before, 0/6/12/18 after). I verified those against the rendered curves. The study supports higher evoked diaphragm pressure after repletion; the schematic controls for isolated muscle activation."
+    },
+    {
+      "id": "q5221",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "e118307e79e81014afa8de2a1dc9ae7793c639c73b4e8637fbb4493e6d9d1c8c",
+      "explanationDigest": "98f64fcc2b1dfe33691118cfa449491913f7e774b4771f7bf6fab1a7517973f3",
+      "sourceChecksDigest": "28531b85dcdc42e1e62ef1d70989f33a883d1d012c38d48c44b42e6cff9a301d",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Ghost outlines of hematopoietic cells with viable osteocytes indicate necrosis of marrow tissue with relative preservation of the surrounding bony framework.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The adult biopsy series supports necrosis of hematopoietic tissue with relative sparing of mineralized bone. Viable osteocytes and ghost cells distinguish this from bone osteonecrosis, simple aplasia and fibrosis."
+    },
+    {
+      "id": "q5222",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "3bdf621085186eb8b444e6f7293199f20b5e0aea7d3e0ecc76656b9e1c10ef1e",
+      "explanationDigest": "571f702a1237c8b71787d9fa2cab95663d2f367dea0f25683fcfee867626fa32",
+      "sourceChecksDigest": "bbc88e800292e0e1638bcd0703e6fce95178f402286bed9c842230ff3e245362",
+      "independentSolves": [
+        {
+          "report": "season-report.json",
+          "reason": "The image shows grouped unilateral lower facial and neck lesions in the setting of painful vesicles, consistent with localized zoster. Recombinant adjuvanted VZV glycoprotein E can generate active immune memory without a replicating vaccine virus. Passive immune globulin is temporary, and neither unrelated subunit targets zoster.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Reviewed the actual unilateral grouped eruption, FDA vaccine labeling and the randomized renal-transplant immunogenicity trial. The replacement asks for active nonlive glycoprotein E immunization, distinct from q244 and passive immune globulin."
+    },
+    {
+      "id": "q5223",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "e83cdfcd91c6e743101ef7c9b62e2b09e96187ddb64aac2f2408e1106d33b500",
+      "explanationDigest": "5bf9c1f8d033a9648e6cb169c2081a011941750d11555c2f7a49a809c34d3f14",
+      "sourceChecksDigest": "f35976c46d4895670aa8de947b74874dc3ac1ff0b5f58877c989ffacce88efbd",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Depletion of intact joint C3 together with accumulation of C3dg and low blood fragment concentration points to local cleavage.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The paired rheumatoid plasma and synovial study supports local activation measured by C3dg. Matched albumin exposure and little plasma fragment distinguish local cleavage from altered bulk influx."
+    }
+  ]
+}

@@ -41278,5 +41278,325 @@
   "diagnosis": "Reporting delays in a registry with provisional onset-week counts",
   "concept": "Use historical counts compared at the same time since onset to distinguish recent incomplete reporting from a change in disease occurrence.",
   "asks": "interpret the most recent weeks of surveillance"
+ },
+ {
+  "id": "q5184",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hemodynamic interaction of two coronary stenoses in series",
+  "concept": "Predict how restoring flow across a proximal lesion changes the pressure loss across an unchanged distal lesion in the same artery.",
+  "asks": "predict coronary pressure changes after revascularization"
+ },
+ {
+  "id": "q5185",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pancreatic hydrolysis of dietary retinyl ester before intestinal absorption",
+  "concept": "Use a crossover comparison of free and esterified retinoid at matched micellar delivery to identify the limiting digestive step.",
+  "asks": "localize a nutrient processing defect"
+ },
+ {
+  "id": "q5186",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of resident alveolar macrophage coverage during susceptibility to bacterial pneumonia after influenza",
+  "concept": "Compare per-cell and whole-compartment defense to identify what reduces early clearance of pneumococci after influenza.",
+  "asks": "interpret a host defense change after infection"
+ },
+ {
+  "id": "q5187",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Combined-day medication overuse in a patient using more than one acute headache drug class",
+  "concept": "Count unique use-days across different acute drug classes and interpret the combined frequency in a patient with chronic headache.",
+  "asks": "calculate a qualifying exposure pattern"
+ },
+ {
+  "id": "q5188",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Scurvy-associated pulmonary arterial hypertension",
+  "concept": "Integrate a nutritional gingival finding with otherwise unexplained precapillary pulmonary hypertension and a restrictive diet.",
+  "asks": "diagnose a reversible nutritional vascular disorder"
+ },
+ {
+  "id": "q5189",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquired neutralizing factor XIII antibody in delayed hemorrhage",
+  "concept": "Use factor XIII activity after incubation with patient immunoglobulin to distinguish neutralization from a simple factor deficiency despite normal clotting times.",
+  "asks": "identify an acquired hemostatic mechanism"
+ },
+ {
+  "id": "q5190",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fungal activation and renal clearance of flucytosine",
+  "concept": "Separate the microbial source of a drug's selective activation from the host route that determines systemic exposure during treatment for cryptococcal meningitis.",
+  "asks": "identify a pathogen process and a host concentration change"
+ },
+ {
+  "id": "q5191",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital lactase deficiency with intact glucose and galactose transport",
+  "concept": "Distinguish a congenital disaccharidase defect from a monosaccharide transporter defect using age at onset and preserved tolerance of both lactose constituents.",
+  "asks": "diagnose a neonatal carbohydrate absorption disorder"
+ },
+ {
+  "id": "q5192",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced penetrance of maternally inherited Leber hereditary optic neuropathy",
+  "concept": "Distinguish transmission of a homoplasmic mitochondrial variant from the probability of developing optic neuropathy.",
+  "asks": "compare transmission and expression of an optic neuropathy"
+ },
+ {
+  "id": "q5193",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent vulvar lymphedema after invasive lymphogranuloma venereum",
+  "concept": "Use the invasive lymphatic course of an established genital infection to explain persistent swelling after microbiologic and clinical resolution.",
+  "asks": "identify an anatomical sequel of a genital infection"
+ },
+ {
+  "id": "q5194",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Emphysematous cystitis confined to the bladder",
+  "concept": "Distinguish intramural gas produced during urinary infection from luminal air introduced by instrumentation or a bowel fistula.",
+  "asks": "diagnose a gas-forming urinary infection"
+ },
+ {
+  "id": "q5195",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Carbohydrate sparing of amino acid oxidation during short-term energy restriction",
+  "concept": "Link carbon dioxide from labeled leucine and measured nitrogen losses to the fate of amino acids on two diets with matched energy and protein.",
+  "asks": "interpret dietary effects on an amino acid tracer"
+ },
+ {
+  "id": "q5196",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of the glottic compression phase of cough",
+  "concept": "Use preserved expiratory pressure against external occlusion and impaired pressure buildup before cough to localize an upper-airway valve defect.",
+  "asks": "localize a cough-phase defect"
+ },
+ {
+  "id": "q5197",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Malonyl-CoA decarboxylase deficiency with impaired long-chain fatty acid oxidation",
+  "concept": "Distinguish a malonyl metabolite disorder from methylmalonic and primary fatty acid oxidation disorders using targeted measurements and the clinical phenotype.",
+  "asks": "diagnose an inherited fuel-use disorder"
+ },
+ {
+  "id": "q5198",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquired change in parathyroid calcium sensing induced by patient IgG",
+  "concept": "Predict the direction of a calcium–PTH suppression curve after transfer of IgG that reduces calcium-sensing receptor responsiveness.",
+  "asks": "predict a change in a feedback curve"
+ },
+ {
+  "id": "q5199",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pseudobulbar affect in a patient with multiple sclerosis",
+  "concept": "Distinguish brief involuntary emotional expression dissociated from subjective mood from a sustained mood episode.",
+  "asks": "diagnose an episodic behavioral change"
+ },
+ {
+  "id": "q5200",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Small sensory fiber injury within a cutaneous Hansen disease plaque",
+  "concept": "Combine a hypopigmented plaque with loss of thermal discrimination in the same patch to identify the target of local tissue injury.",
+  "asks": "infer the tissue affected within a lesion"
+ },
+ {
+  "id": "q5201",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Maintaining care while resolving a possible duplicate patient record",
+  "concept": "Confirm identity and arrange review of both records while preserving the integrity of information awaiting reconciliation.",
+  "asks": "choose a response to a patient-record discrepancy"
+ },
+ {
+  "id": "q5202",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of free hydroxyproline to bypass a collagen hydroxylation defect",
+  "concept": "Distinguish posttranslational hydroxylation of peptide-bound proline from direct ribosomal incorporation of free hydroxyproline.",
+  "asks": "explain a nutritional rescue experiment"
+ },
+ {
+  "id": "q5203",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mitochondrial DNA as a danger signal in sterile tissue injury",
+  "concept": "Use selective depletion and pathway-specific reporter responses to distinguish endogenous mitochondrial nucleic acid signaling from bacterial endotoxin.",
+  "asks": "identify a mediator of sterile systemic inflammation"
+ },
+ {
+  "id": "q5204",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Selection of different detected cases in comparing time to a diagnostic signal",
+  "concept": "Separate within-episode time differences from a median calculated among different sets of detected bloodstream infections.",
+  "asks": "interpret a change in the time summary of two diagnostic methods"
+ },
+ {
+  "id": "q5205",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "X-linked adrenal hypoplasia with deficient pubertal gonadotropin production",
+  "concept": "Use combined adrenal and reproductive findings and the maternal pedigree to distinguish an X-linked developmental disorder from an enzymatic block associated with excess androgen production.",
+  "asks": "identify the developmental disorder"
+ },
+ {
+  "id": "q5206",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Checking shared understanding of gluten labeling without testing a patient's memory",
+  "concept": "Use practical teach-back to discover how a patient will apply new diet instructions when package terminology varies.",
+  "asks": "select a response that checks shared understanding"
+ },
+ {
+  "id": "q5207",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peritubal adhesions despite patent tubes after pelvic inflammatory disease",
+  "concept": "Infer how prior ascending infection can impair oocyte capture even when contrast traverses the full tubal lumen.",
+  "asks": "identify a mechanism of postinfectious infertility"
+ },
+ {
+  "id": "q5208",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pica with pagophagia and paper ingestion in an iron-deficient adult",
+  "concept": "Distinguish persistent nonfood ingestion from restrictive eating or bingeing by asking about the substance, duration, beliefs and associated nutritional findings.",
+  "asks": "diagnose an eating disturbance"
+ },
+ {
+  "id": "q5209",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Paraneoplastic immune-mediated opsoclonus-myoclonus associated with neuroblastoma",
+  "concept": "Distinguish a remote neurological effect of a small tumor from invasion or compression using movement phenomenology, anatomic staging and the clinical course.",
+  "asks": "explain a movement disorder in a young child"
+ },
+ {
+  "id": "q5210",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital listeriosis with maternal bloodstream and placental involvement",
+  "concept": "Use the onset of fetal illness before labor, placental findings and actual bacterial morphology to distinguish maternal bloodstream spread from disease acquired at delivery.",
+  "asks": "diagnose neonatal infection and its route"
+ },
+ {
+  "id": "q5211",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Change in potassium balance after replacing a sodium-based seasoning",
+  "concept": "Translate a food label into added daily potassium and subtract the measured change in renal excretion before the new intake has reached equilibrium.",
+  "asks": "calculate a change in mineral retention"
+ },
+ {
+  "id": "q5212",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Proximal diaphyseal stress injury of the fifth metatarsal",
+  "concept": "Discriminate a shaft stress fracture from an avulsion at the tuberosity and an acute fracture at the intermetatarsal joint using its actual position and the course of pain.",
+  "asks": "localize a proximal fifth metatarsal fracture"
+ },
+ {
+  "id": "q5213",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Combined myelopathy and peripheral sensory neuropathy in cobalamin deficiency",
+  "concept": "Use distal sensory action potentials and segmental reflexes to identify a second lesion beyond the tracts responsible for an extensor plantar response.",
+  "asks": "explain discordant neurologic findings"
+ },
+ {
+  "id": "q5214",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistence of passive HIV antibody in a virologically negative infant",
+  "concept": "Reconcile a declining HIV-specific antibody signal with properly timed negative virologic tests and preserved active responses to an unrelated infant vaccine.",
+  "asks": "interpret different antibody trajectories after perinatal exposure"
+ },
+ {
+  "id": "q5215",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mucosal effects of excluding one ileal segment from the enteral stream",
+  "concept": "Use an intrapatient comparison to separate local luminal exposure from inadequate systemic energy or protein supply in villus maintenance.",
+  "asks": "explain a regional difference in intestinal mucosa"
+ },
+ {
+  "id": "q5216",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Stage migration and apparent survival gains within both cancer stages",
+  "concept": "Identify why reassigning intermediate-prognosis patients to a later stage can improve the survival statistics of both groups despite unchanged individual outcomes.",
+  "asks": "interpret a change in stage-specific survival"
+ },
+ {
+  "id": "q5217",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Consent to separate components of home fall monitoring",
+  "concept": "Distinguish agreement to summon emergency help from permission for continuous observation and data sharing with relatives.",
+  "asks": "respond to a proposed home-monitoring arrangement"
+ },
+ {
+  "id": "q5218",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Aminoglycoside impairment of neuromuscular transmission",
+  "concept": "Use a fall in evoked quantal content with preserved postsynaptic response to identify the early component of an antimicrobial adverse effect.",
+  "asks": "identify the site of a new weakness during antimicrobial therapy"
+ },
+ {
+  "id": "q5219",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local reversal of catecholamine-induced vasoconstriction after extravasation",
+  "concept": "Distinguish direct blockade of vascular alpha receptors from changes in catecholamine synthesis, neuronal release or cardiac output when an infused pressor contacts tissue.",
+  "asks": "identify the local mechanism restoring skin perfusion"
+ },
+ {
+  "id": "q5220",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Diaphragmatic force recovery after correction of refeeding hypophosphatemia",
+  "concept": "Use involuntary pressure generation during a matched phrenic stimulus to separate reduced muscle force from reduced respiratory drive or impaired gas exchange.",
+  "asks": "identify the ventilatory defect associated with a nutritional electrolyte shift"
+ },
+ {
+  "id": "q5221",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Extensive marrow necrosis in a patient with acute leukemia",
+  "concept": "Distinguish death of marrow cells from uncomplicated aplasia or an infarct centered on the bony trabeculae using the distribution of injury.",
+  "asks": "diagnose a painful marrow complication"
+ },
+ {
+  "id": "q5222",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nonlive immunization after a painful cutaneous eruption in a transplant recipient",
+  "concept": "Recognize the prior eruption from the clinical photograph and distinguish an active nonreplicating vaccine from live, passive and therapeutic alternatives for future protection.",
+  "asks": "select an antigen preparation appropriate to the illness pictured"
+ },
+ {
+  "id": "q5223",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Complement activation within an inflamed rheumatoid joint",
+  "concept": "Interpret paired intact-protein and cleavage-product measurements to distinguish intrajoint activation from nonspecific entry from plasma or reduced hepatic synthesis.",
+  "asks": "localize complement activation"
  }
 ]

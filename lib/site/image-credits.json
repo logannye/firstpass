@@ -1,11 +1,12 @@
 {
-  "total": 226,
+  "total": 231,
   "cdc": {
-    "count": 67,
+    "count": 70,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
       "CDC",
+      "Dr. Andre J. Lebrun",
       "Dr. Brinkman",
       "Dr. D.S. Martin",
       "Dr. Daniel P. Perl",
@@ -25,6 +26,7 @@
       "Dr. Sellers, Grady Hospital",
       "Dr. Steve Kraus",
       "Edwin P. Ewing",
+      "George Hermann",
       "Hilliard F. Hardin",
       "James Gathany",
       "Joe Millar",
@@ -41,7 +43,7 @@
     ]
   },
   "usGovernment": {
-    "count": 14,
+    "count": 15,
     "agencies": [
       "Armed Forces Institute of Pathology",
       "Isaac Brownell",
@@ -50,6 +52,7 @@
       "National Eye Institute",
       "National Eye Institute, National Institutes of Health",
       "National Institutes of Health",
+      "NIAID",
       "U.S. Department of Energy Human Genome Program"
     ]
   },
@@ -76,7 +79,7 @@
     ]
   },
   "cc0": {
-    "count": 116,
+    "count": 117,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -85,6 +88,7 @@
       "Lord of Konrad",
       "MAKY.OREL",
       "Makysm",
+      "Mdscottis",
       "Micaela E.",
       "Mikael Häggström",
       "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
