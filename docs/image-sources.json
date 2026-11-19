@@ -2997,6 +2997,42 @@
       "contentProvider": "CDC/Renelle Woodall",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4229-cervical-section.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of CIN 3 with endocervical gland invasion (original).jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_CIN_3_with_endocervical_gland_invasion_(original).jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "e68a7a164dc9d2de4b981ff39c6ad2025961ebb5890262dec4c646ad44fdf8d6",
+      "originalSha256": "fce357f195215c0e7413644c7209cb426952ca670a012b937820d501f20fae04",
+      "width": 735,
+      "height": 980,
+      "bytes": 221709
+    },
+    {
+      "file": "img/q4240-eye-surface.jpg",
+      "sha256": "168553fcc680dc64b86ff57bc3c50fde551872038acd448a5abbef0ce6c1e09f",
+      "originalSha256": "0250fdb90b34701cd3352035d5d824fab2a04f03c4ae6fb4496df924e2fcdceb",
+      "bytes": 50769,
+      "width": 700,
+      "height": 460,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 15694",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=15694",
+      "contentProvider": "CDC",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }
