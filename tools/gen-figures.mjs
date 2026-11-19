@@ -11390,6 +11390,15 @@ function build5133() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 235"><rect width="410" height="235" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#222"><text x="210" y="16" text-anchor="middle">Single-contact pitch matching</text><path d="M70 27v149h279" fill="none" stroke="#222"/>' + ticks + x.map((coord, i) => '<path d="M' + coord + ' 176v5" stroke="#222"/><text x="' + coord + '" y="199" text-anchor="middle">' + [100, 200, 300][i] + '</text>').join('') + '<text x="207" y="222" text-anchor="middle">Stimulation rate (pulses/s)</text><text transform="translate(16 106) rotate(-90)" text-anchor="middle">Matched tone (Hz)</text>' + trace([250, 330, 420], 'J', false) + trace([530, 640, 740], 'K', true) + '</g></svg>';
 }
 
+function build5168() {
+  const x = [76, 155, 234, 313, 392];
+  const y = v => 183 - v * 22;
+  function curve(values, label, dash, dy) {
+    return '<polyline points="' + values.map((v, i) => x[i] + ',' + y(v)).join(' ') + '" fill="none" stroke="#222" stroke-width="2" ' + (dash ? 'stroke-dasharray="6 4"' : '') + '/>' + values.map((v, i) => '<circle cx="' + x[i] + '" cy="' + y(v) + '" r="3" stroke="#222" fill="' + (dash ? 'white' : '#222') + '"/>').join('') + '<text x="92" y="' + dy + '">' + label + '</text>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 249"><rect width="440" height="249" fill="white"/><g fill="#222" font-family="Arial,sans-serif" font-size="13"><text x="220" y="17" text-anchor="middle">Red-cell suspensions at equal hematocrit</text><path d="M65 25v158h334" fill="none" stroke="#222"/>' + [0, 2, 4, 6].map(v => '<path d="M65 ' + y(v) + 'h-4" stroke="#222"/><text x="55" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>').join('') + x.map((v, i) => '<path d="M' + v + ' 183v5" stroke="#222"/><text x="' + v + '" y="204" text-anchor="middle">' + [1, 2, 4, 8, 16][i] + '</text>').join('') + '<text x="227" y="231" text-anchor="middle">Shear rate (s⁻¹, logarithmic scale)</text><text transform="translate(17 108) rotate(-90)" text-anchor="middle">Apparent viscosity (mPa·s)</text>' + curve([6.9, 5.2, 4, 3.35, 3.1], 'Patient plasma', false, 31) + curve([4.15, 3.75, 3.4, 3.15, 3.05], 'Control plasma', true, 119) + '</g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11841,6 +11850,7 @@ export const FIGURES = {
   'q5083-pressure.svg': handgripPressure5083,
   'q5113-risk.svg': riskGroups5113,
   'q5133-pitch.svg': build5133,
+  'q5168-shear.svg': build5168,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

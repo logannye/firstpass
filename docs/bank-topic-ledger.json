@@ -40958,5 +40958,325 @@
   "diagnosis": "Selection of a rapidly absorbable carbohydrate during acarbose therapy",
   "concept": "Choose a rescue carbohydrate that does not rely on the inhibited intestinal digestion step during insulin-associated hypoglycemia.",
   "asks": "select the carbohydrate whose absorption bypasses the drug effect"
+ },
+ {
+  "id": "q5144",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Disseminated histoplasmosis causing bilateral adrenal failure",
+  "concept": "Combine a macrophage-rich hepatic tissue field with bilateral adrenal enlargement and biochemical evidence of adrenal failure to identify a systemic infection.",
+  "asks": "diagnose an infection involving two organs"
+ },
+ {
+  "id": "q5145",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Short-lasting unilateral neuralgiform headache attacks with conjunctival injection and tearing",
+  "concept": "Distinguish very frequent brief trigeminal autonomic attacks from trigeminal neuralgia and longer primary headache syndromes.",
+  "asks": "diagnose attacks using timing and autonomic features"
+ },
+ {
+  "id": "q5146",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient neonatal neuromuscular weakness from maternal anti-receptor antibody",
+  "concept": "Use spontaneous loss of neonatal autoreactivity while the mother's antibody persists to distinguish passive transfer from a constitutive neuromuscular junction disorder.",
+  "asks": "explain divergent maternal and neonatal courses"
+ },
+ {
+  "id": "q5147",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital cirsoid renal arteriovenous malformation",
+  "concept": "Use a compact vascular nidus, multiple arterial feeders and early venous filling to distinguish a renal vascular malformation from a single acquired fistula or tumor.",
+  "asks": "diagnose a renal source of recurrent bleeding"
+ },
+ {
+  "id": "q5148",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ketone production limited by adipose fatty acid supply",
+  "concept": "Use restoration of ketone production during fatty acid replacement to localize a drug effect on fasting ketogenesis to precursor provision.",
+  "asks": "identify the limiting step in a fasting response"
+ },
+ {
+  "id": "q5149",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retrograde intussusception of an efferent jejunal limb into the stomach",
+  "concept": "Use the anatomy of two postoperative bowel limbs to infer the direction of telescoping from endoscopic and CT findings.",
+  "asks": "identify a postoperative movement of bowel"
+ },
+ {
+  "id": "q5150",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Infant sensitivity to social contingency during face-to-face interaction",
+  "concept": "Use replayed positive maternal behavior as a control that preserves the caregiver's identity and expressions while disrupting timing relative to infant signals.",
+  "asks": "identify the interaction feature isolated by a comparison"
+ },
+ {
+  "id": "q5151",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of intrinsic toe muscle balance in clawing of the lesser toes",
+  "concept": "Predict opposing metatarsophalangeal and interphalangeal effects of intrinsic muscle weakness when long flexor and extensor tendons remain intact.",
+  "asks": "predict the resting joint pattern"
+ },
+ {
+  "id": "q5152",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Different preferred languages for conversation and written medication instructions",
+  "concept": "Accommodate the patient's distinct spoken and written language preferences and verify understanding of a new regimen.",
+  "asks": "respond to a request about written instructions"
+ },
+ {
+  "id": "q5153",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing enhanced experience-dependent learning from generalized fear reduction after D-cycloserine",
+  "concept": "Predict opposite delayed effects when the same NMDA-active adjunct follows sessions that teach different cue–outcome relationships.",
+  "asks": "select a discriminating experimental result"
+ },
+ {
+  "id": "q5154",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Encysted hydrocele of the canal of Nuck",
+  "concept": "Use the course, contents and dynamic behavior of a groin mass to distinguish a fluid-filled remnant from a hernia containing an ovary.",
+  "asks": "diagnose an inguinolabial mass"
+ },
+ {
+  "id": "q5155",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Repair at the border of femoral head osteonecrosis",
+  "concept": "Distinguish attempted repair around ischemically dead trabeculae from inflammatory erosion or primary cartilage disease using two fields from the same femoral head.",
+  "asks": "interpret the tissue response at an interface in a femoral head"
+ },
+ {
+  "id": "q5156",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of a loop diuretic exposure and the urine chloride in contraction alkalosis",
+  "concept": "Explain a high then low urine chloride at a persistently high serum bicarbonate concentration by separating active salt loss from compensatory chloride conservation.",
+  "asks": "interpret serial urine electrolytes"
+ },
+ {
+  "id": "q5157",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Abundant callus with persistent movement at a tibial nonunion",
+  "concept": "Identify excessive local mechanical strain as the obstacle to bridging when the fracture ends remain biologically active.",
+  "asks": "identify the limiting factor in bone healing"
+ },
+ {
+  "id": "q5158",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquired obstruction of an aortic prosthesis on serial Doppler examination",
+  "concept": "Distinguish new impairment of prosthetic opening from fixed mismatch or a transient high-flow gradient using the early postoperative comparison and flow indices.",
+  "asks": "interpret a rising gradient across an aortic valve prosthesis"
+ },
+ {
+  "id": "q5159",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neuropathic pressure injury of the hallux",
+  "concept": "Combine a callused load-bearing ulcer with independent sensory and arterial measurements to distinguish repetitive unperceived pressure from primary ischemic or venous ulceration.",
+  "asks": "diagnose the predominant mechanism of a foot lesion"
+ },
+ {
+  "id": "q5160",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ventricular volume adjustment at matched cardiac output during beta blockade",
+  "concept": "Use measured exercise output, rate and ejection fraction to determine how both ventricular end volumes change as stroke volume compensates.",
+  "asks": "derive a ventricular volume from hemodynamic data"
+ },
+ {
+  "id": "q5161",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cefepime accumulation presenting with myoclonus and encephalopathy",
+  "concept": "Distinguish drug accumulation from progression of infection, uremia or focal injury using drug timing and the neurologic response at comparable renal function.",
+  "asks": "diagnose a new neurologic complication during antibiotic treatment"
+ },
+ {
+  "id": "q5162",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Organization of persistent fibrinous pericardial exudate",
+  "concept": "Distinguish removal of an acute exudate from progression to a vascularized bridge and mature pericardial adhesion.",
+  "asks": "predict the fate of a fibrin layer between two serosal surfaces"
+ },
+ {
+  "id": "q5163",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Decline of circulating alkaline phosphatase after biliary drainage",
+  "concept": "Use the half-life of enzyme activity above the baseline and direct evidence of duct patency to distinguish expected delayed normalization from recurrent obstruction.",
+  "asks": "interpret biochemical recovery after a ductal stone is removed"
+ },
+ {
+  "id": "q5164",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fc receptor blockade and the disposition of a second therapeutic antibody",
+  "concept": "Use the properties of a separately administered therapeutic drug to predict a specific pharmacokinetic interaction during antibody-lowering therapy.",
+  "asks": "predict a change in exposure to a second medication"
+ },
+ {
+  "id": "q5165",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating glandular efferent loss from unilateral taste loss after middle-ear surgery",
+  "concept": "Use stimulation of the healthy side and separate collection from different glands to localize a secretomotor deficit independently of loss of taste at the surgical side.",
+  "asks": "select the most discriminating physiological comparison"
+ },
+ {
+  "id": "q5166",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bundle branch reentrant ventricular tachycardia in dilated cardiomyopathy",
+  "concept": "Use the timing of His-Purkinje and ventricular signals during rate changes to distinguish a circuit using both bundle branches from myocardial scar reentry.",
+  "asks": "diagnose the origin of a sustained wide-complex rhythm"
+ },
+ {
+  "id": "q5167",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Small-intestinal diaphragm disease from chronic NSAID exposure",
+  "concept": "Distinguish medication-associated submucosal scars from transmural inflammation or an external adhesive obstruction using gross distribution and depth of injury.",
+  "asks": "identify the cause of recurrent partial obstruction"
+ },
+ {
+  "id": "q5168",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dependence of the rheologic effect of erythrocyte aggregation on shear",
+  "concept": "Predict the appearance of cells at two different flow conditions from a paired viscosity plot and crossover of cell and plasma samples.",
+  "asks": "infer a reversible change in red-cell organization"
+ },
+ {
+  "id": "q5169",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pure red-cell aplasia after major ABO-incompatible hematopoietic transplantation",
+  "concept": "Use lineage-specific marrow recovery, persistent recipient isohemagglutinins and the mismatch direction to distinguish selective erythroid failure from hemolysis or global graft failure.",
+  "asks": "diagnose persistent post-transplant anemia"
+ },
+ {
+  "id": "q5170",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "High calcitriol and urinary calcium in hereditary renal phosphate wasting",
+  "concept": "Trace elevated urinary calcium to an intestinal response downstream of a primary renal phosphate transport defect.",
+  "asks": "explain a paired mineral phenotype"
+ },
+ {
+  "id": "q5171",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Immune recovery uveitis after treated cytomegalovirus retinitis",
+  "concept": "Use baseline retinal morphology and the reversal of infection and inflammatory activity to distinguish immune recovery from active retinal necrosis.",
+  "asks": "infer the cause of new vitreous inflammation"
+ },
+ {
+  "id": "q5172",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Direct sensing of extracellular potassium by adrenal zona glomerulosa cells",
+  "concept": "Use a redistribution of potassium without loss from the body to distinguish changes in glomerulosa membrane potential from renal renin signaling.",
+  "asks": "predict an adrenal cellular response"
+ },
+ {
+  "id": "q5173",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effects of posture and exercise on pulmonary diffusion capacity",
+  "concept": "Relate changes in central blood distribution to diffusion reserve using within-subject upright and supine observations.",
+  "asks": "interpret a posture-by-exercise comparison"
+ },
+ {
+  "id": "q5174",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Concealed penis with normal corporal length",
+  "concept": "Interpret an apparently small phallus by distinguishing exposed length from stretched length measured from the pubic bone.",
+  "asks": "diagnose a difference in external genital appearance"
+ },
+ {
+  "id": "q5175",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to a family member concerned about a silenced monitor during comfort care",
+  "concept": "Distinguish reassurance by monitor readings from the family's need to understand how clinicians assess and respond to distress at the bedside.",
+  "asks": "respond to concern during the last hours of life"
+ },
+ {
+  "id": "q5176",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endogenous leucine appearance as a measure of whole-body proteolysis during insulin exposure",
+  "concept": "Separate amino acid release from body protein from synthesis, dietary entry and clearance using tracer appearance during a protein-free observation.",
+  "asks": "interpret a change in essential amino acid flux"
+ },
+ {
+  "id": "q5177",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "A hidden cervical transformation zone after menopause",
+  "concept": "Use a prior and current cervical examination to identify which tissue could still contain an HPV-associated squamous lesion after a benign ectocervical biopsy.",
+  "asks": "localize an unsampled site in a discordant cervical evaluation"
+ },
+ {
+  "id": "q5178",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Potentiation of vincristine neurotoxicity by an antifungal drug",
+  "concept": "Use the antifungal's drug interaction and a new combination of ileus and peripheral neuropathy to distinguish impaired clearance from fungal invasion or marrow toxicity.",
+  "asks": "identify a mechanism of interacting treatments for leukemia and fungal disease"
+ },
+ {
+  "id": "q5179",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Household spillover in an individually randomized preventive counseling trial",
+  "concept": "Identify an effect of one person's assignment on another person's outcome and distinguish it from confounding, attrition and errors in outcome classification.",
+  "asks": "interpret unexpectedly high preventive uptake among untreated participants"
+ },
+ {
+  "id": "q5180",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antigen-specific serum protection and residual respiratory Haemophilus disease after Hib vaccination",
+  "concept": "Predict a comparative antibody profile when a child with a documented conjugate vaccine response develops infection with a nontypeable respiratory isolate.",
+  "asks": "interpret the specificity of a childhood vaccine response"
+ },
+ {
+  "id": "q5181",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Embolic coronary occlusion from left-sided infective endocarditis",
+  "concept": "Infer the route of an abrupt coronary obstruction using the underlying artery, pathology of the aspirate, and a simultaneous second arterial embolus.",
+  "asks": "explain the mechanism of myocardial injury during bacteremia"
+ },
+ {
+  "id": "q5182",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early bone scan flare during response of metastatic prostate cancer",
+  "concept": "Interpret increased bone-seeking tracer uptake in the setting of concordant symptomatic and serologic improvement and later regression on unchanged therapy.",
+  "asks": "explain discordant bone imaging during systemic therapy"
+ },
+ {
+  "id": "q5183",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Reporting delays in a registry with provisional onset-week counts",
+  "concept": "Use historical counts compared at the same time since onset to distinguish recent incomplete reporting from a change in disease occurrence.",
+  "asks": "interpret the most recent weeks of surveillance"
  }
 ]
