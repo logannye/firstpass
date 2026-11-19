@@ -10705,6 +10705,19 @@ function monitor3767() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 398" role="img"><rect width="670" height="398" fill="white"/><g font-family="Arial,sans-serif" font-size="17" fill="#222">' + ticks + '<path d="M88 46V326H613" fill="none" stroke="#222" stroke-width="2"/><polyline points="' + values + '" fill="none" stroke="#222" stroke-width="2.5"/>' + points + '<text x="350" y="386" text-anchor="middle">Calendar week</text><text transform="translate(28 188) rotate(-90)" text-anchor="middle">Mean concentration (µg/m³)</text></g></svg>';
 }
 
+function portalInsulinProfiles() {
+  const x = t => 93 + 15 * t;
+  const y = c => 225 - 1.45 * c;
+  const pt = (t, c) => x(t) + ',' + y(c);
+  let pulses = 'M' + pt(0, 0);
+  for (let t = 0; t < 24; t += 6) {
+    pulses += ' L' + pt(t + 1, 0) + ' L' + pt(t + 1, 90) + ' L' + pt(t + 3, 90) + ' L' + pt(t + 3, 0) + ' L' + pt(t + 6, 0);
+  }
+  const ticks = [0, 6, 12, 18, 24].map(t => '<path d="M' + x(t) + ' 225 v5" stroke="#252525"/><text x="' + x(t) + '" y="247" text-anchor="middle">' + t + '</text>').join('');
+  const grid = [0, 30, 60, 90].map(c => '<path d="M93 ' + y(c) + ' H453" stroke="#d0d0d0"/><text x="82" y="' + (y(c) + 5) + '" text-anchor="end">' + c + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="500" height="282" viewBox="0 0 500 282"><rect width="500" height="282" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#252525"><text x="16" y="22">Portal insulin concentration (arbitrary units)</text><path d="M94 52 h34" stroke="#202020" stroke-width="3"/><text x="138" y="57">Protocol A</text><path d="M262 52 h34" stroke="#303030" stroke-width="3" stroke-dasharray="7 4"/><text x="305" y="57">Protocol B</text>' + grid + '<path d="M93 82 V225 H453" fill="none" stroke="#252525" stroke-width="1.5"/><path d="' + pulses + '" fill="none" stroke="#202020" stroke-width="3"/><path d="M93 ' + y(30) + ' H453" fill="none" stroke="#303030" stroke-width="3" stroke-dasharray="7 4"/>' + ticks + '<text x="273" y="270" text-anchor="middle">Time (min)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11108,6 +11121,7 @@ export const FIGURES = {
   'q3523-rate-response.svg': ventricularFrequencyResponse,
   'q3564-mesenteric-vessels.svg': mesentericArches3564,
   'q3767-monitor.svg': monitor3767,
+  'q3911-portal-profiles.svg': portalInsulinProfiles,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

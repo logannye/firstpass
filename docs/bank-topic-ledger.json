@@ -31070,5 +31070,325 @@
   "diagnosis": "Cell physical properties and microvascular obstruction in acute leukemic hyperleukocytosis",
   "concept": "Use the size and maturity of cells in an actual marrow specimen to explain symptoms at a lower circulating count than in a chronic lymphoid process.",
   "asks": "interpret an authentic marrow field"
+ },
+ {
+  "id": "q3885",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Concentration of stored gallbladder bile",
+  "concept": "Use solute mass and volume to distinguish water removal from addition of bile acids during storage",
+  "asks": "mass balance"
+ },
+ {
+  "id": "q3886",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary creatine availability and muscle storage",
+  "concept": "Distinguish a larger increase from a higher final store when comparing muscle creatine before and after equal dietary supplementation",
+  "asks": "nutrient storage"
+ },
+ {
+  "id": "q3887",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Periodic fever with incidental streptococcal carriage",
+  "concept": "Interpret a positive organism test obtained both in and between stereotyped fever episodes that also recur with negative cultures",
+  "asks": "evidence interpretation"
+ },
+ {
+  "id": "q3888",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Laterality of a thoracic duct leak",
+  "concept": "Use the usual mediastinal crossover of the thoracic duct to predict the ipsilateral pleural spaces at two different sites of localized lymph leakage",
+  "asks": "anatomic route"
+ },
+ {
+  "id": "q3889",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Event-dependent delay of exposure",
+  "concept": "Use the scheduling rule of a self-controlled safety study to predict where an artifactual event deficit will appear around actual vaccination dates",
+  "asks": "bias direction"
+ },
+ {
+  "id": "q3890",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "High-output heart failure in extensive Paget disease of bone",
+  "concept": "Recognize hypervascular polyostotic remodeling as a cause of congestion with unusually high systemic flow and low resistance",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3891",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Low-flow venous malformation of an extremity",
+  "concept": "Distinguish a slow-flow channel malformation from a vascular tumor or arteriovenous shunt using growth trajectory, dependency and calcified intralesional thrombi",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3892",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Linked antigen recognition by carrier-primed helper T cells",
+  "concept": "Predict when a sugar-specific B cell can present an already recognized helper epitope by comparing physically paired versus admixed antigens",
+  "asks": "cellular mechanism"
+ },
+ {
+  "id": "q3893",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vitamin B6 availability and aminotransferase activity in alcohol-associated liver disease",
+  "concept": "Distinguish limited cofactor occupancy from low enzyme abundance or irreversible inactivation by comparing normalized rates after two additions",
+  "asks": "enzyme interpretation"
+ },
+ {
+  "id": "q3894",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accelerated clearance of von Willebrand factor",
+  "concept": "Use peak and late responses after desmopressin to separate release of stored factor from its persistence in circulation",
+  "asks": "laboratory interpretation"
+ },
+ {
+  "id": "q3895",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Median-to-ulnar crossover of motor fibers within the forearm",
+  "concept": "Localize the direction of a communicating motor branch by accounting for reciprocal proximal and distal responses in the same hand muscle.",
+  "asks": "interpret nerve conduction measurements"
+ },
+ {
+  "id": "q3896",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "A long-latency cortical component of a stimulus-sensitive hand jerk",
+  "concept": "Use independently measured afferent and efferent intervals to compare possible reflex responses and test cortical dependence.",
+  "asks": "interpret two components of a stretch response"
+ },
+ {
+  "id": "q3897",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Competitive impairment of thyroidal iodide trapping",
+  "concept": "Use preserved iodination downstream and dependence on extracellular iodide to locate a thyroid effect of a competing environmental anion.",
+  "asks": "identify an impaired thyroid transport step"
+ },
+ {
+  "id": "q3898",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Water delivery by concentrated enteral feeding during increased respiratory losses",
+  "concept": "Account separately for formula water and insensible respiratory losses when dietary energy and prescribed flushes are unchanged.",
+  "asks": "estimate a change in daily water balance"
+ },
+ {
+  "id": "q3899",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mosaic analysis of epithelial barrier preservation during cell extrusion",
+  "concept": "Distinguish contributions of the dying and surviving cells to prompt barrier closure from cell-specific perturbations.",
+  "asks": "interpret an epithelial barrier experiment"
+ },
+ {
+  "id": "q3900",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of interventricular septal flattening with different right ventricular loads",
+  "concept": "Use phase-specific septal shape change to distinguish an isolated right ventricular volume load from pressure loading.",
+  "asks": "interpret ventricular geometry during a cardiac cycle"
+ },
+ {
+  "id": "q3901",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Activation of an endometrial matrix metalloproteinase after progesterone withdrawal",
+  "concept": "Locate the effect of a selective inhibitor within a protease cascade from precursor, processed enzyme and a functional rescue.",
+  "asks": "interpret a downstream protease rescue"
+ },
+ {
+  "id": "q3902",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cold contact urticaria with rapid wheal formation during rewarming",
+  "concept": "Distinguish transient temperature-induced wheals from cold-mediated vascular occlusion and cold-associated autoinflammation.",
+  "asks": "identify a trigger-dependent skin disorder"
+ },
+ {
+  "id": "q3903",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Anemia of prematurity despite adequate iron availability",
+  "concept": "Identify a developmentally attenuated erythropoietin response as the cause of hyporegenerative anemia during early growth in a very preterm infant with available iron.",
+  "asks": "diagnose the cause of anemia in a premature infant"
+ },
+ {
+  "id": "q3904",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Epidermal localization of atypical T cells in cutaneous mycosis fungoides",
+  "concept": "Use a chronic eruption and its lesion morphology to predict the pattern and lineage of an associated cutaneous neoplasm.",
+  "asks": "predict skin biopsy findings"
+ },
+ {
+  "id": "q3905",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Grief and relief after prolonged caregiving",
+  "concept": "Explore what a bereaved caregiver's relief means to her while acknowledging that relief and grief can coexist",
+  "asks": "communication"
+ },
+ {
+  "id": "q3906",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prevention of recurrent urinary infection through a change in vaginal colonization",
+  "concept": "Distinguish reduced acquisition of an enteric urinary pathogen near the urethra from direct antibacterial activity of a locally administered hormone",
+  "asks": "host and microbial ecology"
+ },
+ {
+  "id": "q3907",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discordant marrow flow cytometry and a paratrabecular lymphoid infiltrate",
+  "concept": "Use marrow sampling and architectural distribution to explain an aspirate that underestimates focal lymphomatous involvement",
+  "asks": "marrow pathology"
+ },
+ {
+  "id": "q3908",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Decision-specific consent during involuntary psychiatric hospitalization",
+  "concept": "Distinguish authority to keep a patient safe during a psychiatric hold from capacity and permission for an unrelated nonemergency procedure",
+  "asks": "communication"
+ },
+ {
+  "id": "q3909",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Maternal-cell admixture in a prenatal molecular specimen",
+  "concept": "Use extra maternal alleles at multiple unlinked loci and a separate fetal specimen to distinguish admixture from a placental chromosome abnormality",
+  "asks": "genetic diagnosis"
+ },
+ {
+  "id": "q3910",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Atypical anorexia nervosa at an age-appropriate current body mass index",
+  "concept": "Recognize medical instability and weight-driven restriction after major weight loss from a higher premorbid weight",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3911",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Temporal pattern of portal insulin delivery and hepatic signaling",
+  "concept": "Use the portal exposure curves to predict the combination of downstream insulin action and hepatic glucose release at equivalent delivered insulin doses",
+  "asks": "endocrine physiology"
+ },
+ {
+  "id": "q3912",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tumor thrombotic microangiopathy causing rapidly progressive pulmonary hypertension",
+  "concept": "Use the size and pulmonary position of tumor-associated vascular lesions to explain a rising resistance with no central pulmonary arterial filling defect",
+  "asks": "pulmonary vascular pathology"
+ },
+ {
+  "id": "q3913",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Age-associated meal suppression and circulating cholecystokinin exposure",
+  "concept": "Distinguish a larger circulating peptide response at a fixed administered dose from increased food-intake suppression at a matched circulating concentration",
+  "asks": "appetite physiology"
+ },
+ {
+  "id": "q3914",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mosaic basement-membrane collagen staining in X-linked Alport syndrome",
+  "concept": "Use a stable control stain and a patchwork of alpha5-positive and alpha5-negative basement membrane to infer clonal expression of one X chromosome",
+  "asks": "renal pathology"
+ },
+ {
+  "id": "q3915",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure to brake a limb movement after cerebellar injury",
+  "concept": "Predict abnormal timing of the antagonist burst after a load is released rather than an inability to generate flexor force",
+  "asks": "motor physiology"
+ },
+ {
+  "id": "q3916",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Interpreting a responder endpoint when considering a ketogenic diet for epilepsy",
+  "concept": "Explain the distinction between a meaningful reduction in seizure frequency and seizure freedom while helping a family weigh dietary demands",
+  "asks": "communication"
+ },
+ {
+  "id": "q3917",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Subacute granulomatous encephalitis with a preceding cutaneous amebic lesion",
+  "concept": "Integrate illness tempo, the extracranial lesion and tissue forms to distinguish granulomatous infection by a free-living ameba from primary amebic meningoencephalitis",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3918",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Distinguishing expectation from caffeine ingestion in a balanced placebo trial",
+  "concept": "Calculate an information effect at a fixed beverage content and distinguish it from the effect of caffeine within a fixed message",
+  "asks": "trial appraisal"
+ },
+ {
+  "id": "q3919",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local renal dopamine promotes sodium excretion during a high-salt diet",
+  "concept": "Infer the contribution of intrarenal dopamine to dietary salt handling from a selective proximal-tubule defect despite preserved circulating catecholamines",
+  "asks": "renal adaptation"
+ },
+ {
+  "id": "q3920",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cardiac memory after intermittent ventricular pacing",
+  "concept": "Predict the lead-by-lead polarity of sinus T waves from the preceding abnormal activation vector when ventricular repolarization temporarily retains that history",
+  "asks": "electrophysiology"
+ },
+ {
+  "id": "q3921",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Antenatal liver injury with extrahepatic siderosis",
+  "concept": "Distinguish the neonatal hemochromatosis phenotype from simple hyperferritinemia in an infant with liver failure already present at birth",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3922",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Indirect transfer of a plant contact allergen after an initial eruption",
+  "concept": "Use the morphology and distribution of a pruritic blistering eruption to identify which secondary contact could deliver the initiating agent to intact skin",
+  "asks": "cutaneous immune response"
+ },
+ {
+  "id": "q3923",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Demarcating distinct mood episodes when assessing rapid cycling",
+  "concept": "Count changes to the opposite mood polarity and sustained recovery while distinguishing a brief improvement within a prolonged depressive episode",
+  "asks": "mood course"
+ },
+ {
+  "id": "q3924",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Sulfite-sensitive bronchospasm triggered by preserved foods",
+  "concept": "Compare objective airway responses after matched preparations of the same food and other tolerated exposures to distinguish preservative sensitivity from fruit-protein allergy",
+  "asks": "clinical diagnosis"
  }
 ]
