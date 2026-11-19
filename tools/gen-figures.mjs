@@ -11184,6 +11184,58 @@ function build4855() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 503 291"><rect width="503" height="291" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#222">' + ticks + '<path d="M65 53V234h405" fill="none" stroke="#222"/><path d="M' + x(30) + ' 55V234" stroke="#999" stroke-dasharray="3 5"/>' + curves + '<path d="M89 27h36" stroke="#111" stroke-width="2.8"/><text x="134" y="32">Before</text><path d="M265 27h36" stroke="#444" stroke-width="2.8" stroke-dasharray="6 4"/><text x="310" y="32">After</text><text x="268" y="280" text-anchor="middle">Oxygen tension (mm Hg)</text><text transform="translate(20 143) rotate(-90)" text-anchor="middle">Oxygen saturation (%)</text></g></svg>';
 }
 
+function saccades4890() {
+  const xs = [92, 234, 376, 518];
+  const y = value => 210 - (value - 9) * 70;
+  const a = [10, 11, 10.8, 10.1],
+    b = [10, 9.2, 9.3, 9.9];
+  const series = (values, dashed) => {
+    const points = values.map((value, index) => xs[index] + ',' + y(value)).join(' ');
+    const line = '<polyline points="' + points + '" fill="none" stroke="' + (dashed ? '#586577' : '#172c47') + '" stroke-width="3"' + (dashed ? ' stroke-dasharray="7 4"' : '') + '/>';
+    return line + values.map((v, i) => dashed ? '<rect x="' + (xs[i] - 4) + '" y="' + (y(v) - 4) + '" width="8" height="8" fill="white" stroke="#586577" stroke-width="2"/>' : '<circle cx="' + xs[i] + '" cy="' + y(v) + '" r="4.5" fill="#172c47"/>').join('');
+  };
+  const grid = [9, 9.5, 10, 10.5, 11].map(value => '<path d="M70 ' + y(value) + ' H544" stroke="#d8dde1"/><text x="61" y="' + (y(value) + 5) + '" text-anchor="end">' + value.toFixed(1) + '</text>').join('');
+  const labels = [['Baseline', ''], ['Lenses on', 'late'], ['Lenses off', 'monocular'], ['Lenses off', 'after recovery']];
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 300"><rect width="590" height="300" fill="white"/><g fill="#182434" font-family="Arial,sans-serif" font-size="14">' + grid + '<path d="M70 55 V212 H545" fill="none" stroke="#273a4e"/><text x="19" y="132" text-anchor="middle" transform="rotate(-90 19 132)">Saccade amplitude (degrees)</text>' + series(a, false) + series(b, true) + labels.map((a, i) => '<text x="' + xs[i] + '" y="235" text-anchor="middle">' + a[0] + '<tspan x="' + xs[i] + '" dy="17">' + a[1] + '</tspan></text>').join('') + '<path d="M193 28 h29" stroke="#172c47" stroke-width="3"/><circle cx="208" cy="28" r="4" fill="#172c47"/><text x="230" y="33">Eye 1</text><path d="M313 28 h29" stroke="#586577" stroke-width="3" stroke-dasharray="7 4"/><rect x="324" y="24" width="8" height="8" fill="white" stroke="#586577"/><text x="350" y="33">Eye 2</text></g></svg>';
+}
+
+function rehabilitationIntervals4902() {
+  const left = 183;
+  const x = value => left + 18 * (value + 5);
+  const rows = [{
+    name: 'A · Mean effect',
+    low: 5,
+    high: 7,
+    y: 57
+  }, {
+    name: 'A · New clinic',
+    low: -4,
+    high: 16,
+    y: 96
+  }, {
+    name: 'B · Mean effect',
+    low: 4,
+    high: 8,
+    y: 149
+  }, {
+    name: 'B · New clinic',
+    low: 3,
+    high: 9,
+    y: 188
+  }];
+  const intervals = rows.map(row => {
+    const {
+      name,
+      low,
+      high,
+      y
+    } = row;
+    return '<text x="11" y="' + (y + 5) + '">' + name + '</text>' + '<path d="M' + x(low) + ' ' + (y - 7) + 'v14m0 -7H' + x(high) + 'm0 -7v14" fill="none" stroke="#234b6c" stroke-width="3"/>' + '<circle cx="' + x(6) + '" cy="' + y + '" r="4.5" fill="#192a3b"/>';
+  }).join('');
+  const axis = [-4, -2, 0, 2, 4, 6, 8, 10, 12, 14, 16].map(value => '<path d="M' + x(value) + ' 212v6" stroke="#334355"/><text x="' + x(value) + '" y="236" text-anchor="middle">' + value + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 603 274"><rect width="603" height="274" fill="white"/><g fill="#192a3b" font-family="Arial,sans-serif" font-size="15">' + '<path d="M' + x(2) + ' 29v176" stroke="#7b7371" stroke-dasharray="5 4"/><text x="' + x(2) + '" y="19" text-anchor="middle">Clinical minimum</text>' + intervals + '<path d="M' + left + ' 212H580" stroke="#334355"/>' + axis + '<text x="380" y="264" text-anchor="middle">Improvement over usual care (walking-score points)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11621,6 +11673,8 @@ export const FIGURES = {
   'q4822-coronary.svg': pullback4822,
   'q4843-release.svg': release4843,
   'q4855-oxygen-binding.svg': build4855,
+  'q4890-saccades.svg': saccades4890,
+  'q4902-intervals.svg': rehabilitationIntervals4902,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
