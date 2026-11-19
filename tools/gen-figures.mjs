@@ -10923,6 +10923,17 @@ function localSkinDose4493() {
   return parts.join('\n') + '\n';
 }
 
+function water4521() {
+  const x = d => 100 + (d - 1) * 104,
+    y = v => 213 - 5.5 * v;
+  let grid = '<path d="M100 31V213H543" fill="none" stroke="#222"/>';
+  for (const n of [0, 10, 20, 30]) grid += '<text x="82" y="' + (y(n) + 6) + '" text-anchor="end">' + n + '</text><path d="M95 ' + y(n) + 'h5" stroke="#111"/>';
+  for (const d of [1, 2, 3, 4, 5]) grid += '<text x="' + x(d) + '" y="238" text-anchor="middle">' + d + '</text><path d="M' + x(d) + ' 213v6" stroke="#111"/>';
+  const pts = [10, 12, 19, 24, 27].map((v, i) => [x(i + 1), y(v)]),
+    curve = '<polyline points="' + pts.map(p => p.join(',')).join(' ') + '" fill="none" stroke="#111" stroke-width="2.6"/>' + pts.map(p => '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="4.5"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 287"><rect width="660" height="287" fill="#fff"/><g font-family="Arial,sans-serif" font-size="17" fill="#111">' + grid + curve + '<path d="M100 ' + y(30) + 'H530" stroke="#555" stroke-dasharray="7 4"/><text x="535" y="' + (y(30) + 5) + '">Intake</text><text x="535" y="' + (y(27) + 22) + '">Urine output</text><text x="315" y="272" text-anchor="middle">Day of infusion</text><text x="32" y="132" transform="rotate(-90 32 132)" text-anchor="middle">Volume (mL/day)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11344,6 +11355,7 @@ export const FIGURES = {
   'q4453-admission-times.svg': build4453,
   'q4462-family.svg': pedigree4462,
   'q4493-local-dose.svg': localSkinDose4493,
+  'q4521-water.svg': water4521,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
