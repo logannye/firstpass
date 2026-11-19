@@ -39390,5 +39390,325 @@
   "diagnosis": "Paraprotein interference causing an apparent phosphate elevation",
   "concept": "Use a phosphate-free protein control to distinguish in-assay turbidity from true phosphate binding or release.",
   "asks": "diagnose an unexpected serum phosphate result"
+ },
+ {
+  "id": "q4947",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local and whole-retina responses to a focal chorioretinal lesion",
+  "concept": "Use fundus position to identify which of two tested regions has a sensitivity defect, then predict whether a mass electrical response can remain normal",
+  "asks": "regional and generalized functional findings"
+ },
+ {
+  "id": "q4948",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Viable rectal carcinoma and acellular mucin after neoadjuvant therapy",
+  "concept": "Distinguish residual viable tumor in the wall from acellular mucin extending into mesorectal fat and a node when assigning posttreatment local extent and nodal status",
+  "asks": "interpretation of local and nodal pathologic response"
+ },
+ {
+  "id": "q4949",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Estimating a median from a survival curve and its confidence limits",
+  "concept": "Distinguish a finite Kaplan–Meier median from an unestimable upper confidence bound when only some survival curves cross one-half before follow-up ends",
+  "asks": "interpretation of median survival and its uncertainty"
+ },
+ {
+  "id": "q4950",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute potassium load from rapid red-cell transfusion in a small infant",
+  "concept": "Diagnose a transient potentially arrhythmogenic transfusion complication using preinfusion potassium, component irradiation and storage and a clean confirmatory patient sample",
+  "asks": "cause of abrupt ECG and electrolyte changes during transfusion"
+ },
+ {
+  "id": "q4951",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Natriuretic efficiency of different furosemide delivery rates",
+  "concept": "Apply an empiric nonlinear luminal drug delivery versus natriuresis relationship to two schedules with identical drug recovery, distinguishing changes in peak effect and integrated sodium loss",
+  "asks": "incremental sodium excretion with two delivery schedules"
+ },
+ {
+  "id": "q4952",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Food matrix versus epitope changes in a baked egg allergen",
+  "concept": "Predict binding from a complete serving under alternative assumptions about the initially inaccessible allergen, using the amount of protein in separately extracted dietary fractions",
+  "asks": "IgE binding predicted after recovery of the retained fraction"
+ },
+ {
+  "id": "q4953",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing antibodies to a thyroid-hormone tracer from antibodies to assay proteins",
+  "concept": "Predict which patient's discordant immunoassay will normalize after selective removal of hormone-binding immunoglobulin while animal antibody reagents stay the same",
+  "asks": "result after selectively removing hormone-binding antibody"
+ },
+ {
+  "id": "q4954",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Conservation of liquid quantity in childhood",
+  "concept": "Distinguish reversible reasoning about quantity from recall of an observed transfer by predicting choices after height and width change in opposite directions",
+  "asks": "developmental response to an altered vessel"
+ },
+ {
+  "id": "q4955",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulmonary steal through an isolated left subclavian artery",
+  "concept": "Predict how removal of low-pressure pulmonary runoff from a collateral-supplied isolated subclavian circulation changes left arm pressure and total vertebral collateral inflow",
+  "asks": "hemodynamic effect of temporarily occluding a ductal connection"
+ },
+ {
+  "id": "q4956",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Partial gastric outlet obstruction from a prepyloric antral web",
+  "concept": "Trace nonbilious loss of offered dietary energy to a fixed prepyloric obstruction with preserved true pyloric contraction beyond it, distinguishing the site from primary pyloric or duodenal disease",
+  "asks": "cause of feeding-related loss of energy and slowed growth"
+ },
+ {
+  "id": "q4957",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Assigning an antigen to leukemic blasts rather than residual marrow cells",
+  "concept": "Determine whether a positive pooled marrow result supplies evidence for a second lineage when gated blast and normal cell populations are examined separately.",
+  "asks": "interpret a lineage marker in mixed marrow"
+ },
+ {
+  "id": "q4958",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Net intramembranous clearance of amniotic fluid into fetal vessels",
+  "concept": "Infer absorption across the fetal placental surface from the residual in a complete amniotic fluid balance rather than attributing volume changes solely to swallowing or urine.",
+  "asks": "identify a fetal fluid flux from compartment balance"
+ },
+ {
+  "id": "q4959",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Proximal esophageal collateral flow around superior vena cava obstruction",
+  "concept": "Trace blood from the head and upper limbs through proximal esophageal collaterals into a patent azygos arch, distinguishing this route from diversion of portal blood.",
+  "asks": "identify the venous route underlying a segmental endoscopic finding"
+ },
+ {
+  "id": "q4960",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Exercise-induced venous hypertension from fixed iliofemoral outflow obstruction",
+  "concept": "Apply the effect of increased limb inflow across a fixed venous resistance to explain exertional bursting pain with normal arterial pressures.",
+  "asks": "predict a vascular pressure gradient during exercise"
+ },
+ {
+  "id": "q4961",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "False-negative bedside microscopy when the diagnostic motility cue is lost",
+  "concept": "Use paired samples and a molecular comparator to distinguish reduced sensitivity from contamination or newly acquired infection in testing symptomatic vaginitis.",
+  "asks": "interpret discordant results of two diagnostic methods"
+ },
+ {
+  "id": "q4962",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing somatic expulsion from sympathetic seminal emission",
+  "concept": "Localize weak semen expulsion despite demonstrable passage of secretions into the posterior urethra and preserved closure of the bladder neck.",
+  "asks": "identify a muscle action responsible for a reduced ejaculatory stream"
+ },
+ {
+  "id": "q4963",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing affective valence from specificity of autobiographical retrieval in depression",
+  "concept": "Interpret response distributions to pleasant and unpleasant cues when the ability to retrieve a particular occasion is measured independently of emotional tone.",
+  "asks": "interpret two competing accounts of autobiographical recall"
+ },
+ {
+  "id": "q4964",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing active myelin breakdown to the rim of a chronic demyelinating plaque",
+  "concept": "Integrate an inactive scarred center and spatially restricted myelin-laden phagocytes to identify where demyelination is still occurring.",
+  "asks": "identify activity within a chronic central nervous system lesion"
+ },
+ {
+  "id": "q4965",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Obstructing urinary matrix calculus with little detectable mineral",
+  "concept": "Distinguish a radiolucent predominantly organic calculus from a blood clot, sloughed papilla, fungus ball and urothelial lesion using its imaging and retrieved structure.",
+  "asks": "diagnose a cause of obstruction with a negative noncontrast stone scan"
+ },
+ {
+  "id": "q4966",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying an ambiguous decimal dose across a care transition",
+  "concept": "Resolve uncertainty about intent before creating one unambiguous active medication order, distinguishing notation repair from dose verification.",
+  "asks": "communicate about a potential tenfold medication discrepancy"
+ },
+ {
+  "id": "q4967",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Impaired extrarenal potassium disposal during nonselective beta blockade",
+  "concept": "Use early postprandial potassium handling to identify the medication blunting cellular entry, accounting for unchanged renal output",
+  "asks": "diagnose the cause of a larger transient rise after a potassium-rich meal"
+ },
+ {
+  "id": "q4968",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bronchoconstriction attributable to an excipient in an inhaled formulation",
+  "concept": "Separate active drug and preservative effects using a crossed airway response exhibit",
+  "asks": "infer how two components contribute to the observed early change in airflow"
+ },
+ {
+  "id": "q4969",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced clearance of dietary caffeine during fluvoxamine exposure",
+  "concept": "Use period-specific elimination and route of delivery to distinguish a metabolic effect from gastric absorption",
+  "asks": "identify how a dietary stimulant accumulates at an unchanged intake"
+ },
+ {
+  "id": "q4970",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Independent risk counseling for a relative when another patient's genetic report is confidential",
+  "concept": "Help the person seeking advice pursue a documented family result without accessing a second patient's record on the basis of relationship alone",
+  "asks": "respond to a relative who wishes to undergo familial genetic testing"
+ },
+ {
+  "id": "q4971",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "A marine eruption concentrated beneath a swimsuit",
+  "concept": "Use distribution and exposure to distinguish toxin delivery by trapped marine stinging structures from skin penetration in exposed areas",
+  "asks": "identify the mechanism of a localized eruption after an ocean swim"
+ },
+ {
+  "id": "q4972",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Variation in maternal transfer of antibacterial IgG subclasses",
+  "concept": "Normalize cord antibody to maternal concentration to distinguish a subclass-specific transfer gradient from differing maternal production",
+  "asks": "interpret paired maternal and infant antibody measurements"
+ },
+ {
+  "id": "q4973",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Urinary albumin fraction in monoclonal gammopathy-associated kidney injury",
+  "concept": "Distinguish a predominantly tubular light-chain pattern from a predominantly glomerular protein leak using the composition of proteinuria",
+  "asks": "predict which renal biopsy among two patients is more likely to show casts in distal tubules"
+ },
+ {
+  "id": "q4974",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital horizontal rectus co-contraction in Duane retraction syndrome",
+  "concept": "Distinguish congenital dysinnervation from isolated lateral rectus weakness using globe retraction and a matched pair of gaze-dependent EMG recordings",
+  "asks": "localize restricted abduction with retraction on attempted adduction"
+ },
+ {
+  "id": "q4975",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent anterior temporomandibular disk displacement in closed lock",
+  "concept": "Use disappearance of prior reciprocal clicking and new restricted opening to predict disk position at two stages of jaw movement",
+  "asks": "diagnose which open and closed mouth MRI appearances accompany the new mechanical limitation"
+ },
+ {
+  "id": "q4976",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Opposite changes in the absolute and relative size of a population incidence disparity",
+  "concept": "Compare fixed-duration surveillance rates on additive and multiplicative scales to interpret improving incidence in two populations",
+  "asks": "determine how the incidence gap changes on each scale"
+ },
+ {
+  "id": "q4977",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glycemia-dependent effects of glucose-dependent insulinotropic polypeptide on islet hormones",
+  "concept": "Use glucose clamping and comparison with saline to distinguish counterregulatory glucagon release from incretin-stimulated insulin secretion.",
+  "asks": "predict how an intestinal peptide acts at two glucose concentrations"
+ },
+ {
+  "id": "q4978",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying a patient's term before accepting a diagnostic label in a referral",
+  "concept": "Elicit the patient's own sequence of observations and separate those from witness reports when a referral presumes loss of consciousness.",
+  "asks": "choose the opening response to a discrepancy in the history"
+ },
+ {
+  "id": "q4979",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recent hepatic parenchymal collapse versus mature bridging fibrosis",
+  "concept": "Interpret silver and elastic stains together to distinguish a condensed preexisting scaffold after acute necrosis from longstanding scar.",
+  "asks": "interpret a bridging band in severely injured liver"
+ },
+ {
+  "id": "q4980",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Outward progression of irreversible injury during coronary occlusion",
+  "concept": "Infer preferential epicardial salvage from layer-specific irreversible injury following early versus delayed restoration of flow.",
+  "asks": "interpret transmural injury in two matched coronary territories"
+ },
+ {
+  "id": "q4981",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Seizure-related asystole causing a secondary syncopal fall",
+  "concept": "Use synchronized cerebral and cardiac recordings to distinguish a focal seizure that triggers a pause from an arrhythmia that first causes cerebral hypoperfusion.",
+  "asks": "identify the sequence causing an episodic collapse"
+ },
+ {
+  "id": "q4982",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying cerebrospinal fluid in a recurrent pleural effusion by parallel fluid testing",
+  "concept": "Distinguish shunt-related hydrothorax from chyle or systemic transudate when a fasting patient has clear, low-protein pleural fluid.",
+  "asks": "diagnose the source of a postoperative pleural effusion"
+ },
+ {
+  "id": "q4983",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed trochlear engagement in a high-riding patella",
+  "concept": "Separate loss of early bony restraint from injury of a medial ligament or the knee extensor mechanism using flexion-dependent instability.",
+  "asks": "explain a flexion-dependent change in patellar stability"
+ },
+ {
+  "id": "q4984",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing rapid venous filling from net interstitial accumulation during congestion",
+  "concept": "Use independent intravascular and total limb volume traces to identify the phase of net extravascular retention at elevated venous pressure.",
+  "asks": "interpret compartmental volume changes during venous congestion"
+ },
+ {
+  "id": "q4985",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting melanoma thickness across separate biopsy and excision specimens",
+  "concept": "Identify a defensible lower bound on vertical invasion after a deep-margin transection without adding measurements taken from different tissue planes.",
+  "asks": "interpret measurements of vertical tumor extent"
+ },
+ {
+  "id": "q4986",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local airway response to alveolar hypocapnia after focal pulmonary vascular obstruction",
+  "concept": "Distinguish the regional effect of loss of carbon dioxide delivery from a systemic ventilatory drive or a response of pulmonary arteries to low oxygen.",
+  "asks": "predict regional ventilation when carbon dioxide is restored to an underperfused lobe"
  }
 ]

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 285"><rect width="620" height="285" fill="white"/><g font-family="Arial,sans-serif" fill="#202020" font-size="14">
+<path d="M78 213H476" stroke="#ddd"/><text x="67" y="218" text-anchor="end">0</text>
+<path d="M78 168H476" stroke="#ddd"/><text x="67" y="173" text-anchor="end">1</text>
+<path d="M78 123H476" stroke="#ddd"/><text x="67" y="128" text-anchor="end">2</text>
+<path d="M78 78H476" stroke="#ddd"/><text x="67" y="83" text-anchor="end">3</text>
+<path d="M78 33H476" stroke="#ddd"/><text x="67" y="38" text-anchor="end">4</text>
+<path d="M78 28V213H476" stroke="#333" fill="none"/>
+<path d="M78 213v5" stroke="#222"/><text x="78" y="237" text-anchor="middle">0</text>
+<path d="M143 213v5" stroke="#222"/><text x="143" y="237" text-anchor="middle">1</text>
+<path d="M208 213v5" stroke="#222"/><text x="208" y="237" text-anchor="middle">2</text>
+<path d="M273 213v5" stroke="#222"/><text x="273" y="237" text-anchor="middle">3</text>
+<path d="M338 213v5" stroke="#222"/><text x="338" y="237" text-anchor="middle">4</text>
+<path d="M403 213v5" stroke="#222"/><text x="403" y="237" text-anchor="middle">5</text>
+<path d="M468 213v5" stroke="#222"/><text x="468" y="237" text-anchor="middle">6</text>
+<polyline points="78,213 143,136.5 208,123 273,109.50000000000001 338,96 403,82.5 468,69" fill="none" stroke="#141414" stroke-width="3" />
+<text x="484" y="74">Total limb</text>
+<polyline points="78,213 143,136.5 208,123 273,123 338,123 403,123 468,123" fill="none" stroke="#666" stroke-width="3" stroke-dasharray="7 4"/>
+<text x="484" y="128">Intravascular</text>
+<text x="275" y="267" text-anchor="middle">Time after cuff inflation (min)</text><text x="21" y="119" text-anchor="middle" transform="rotate(-90 21 119)">Volume change (mL/100 mL)</text></g></svg>

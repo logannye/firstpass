@@ -3596,6 +3596,25 @@
       "width": 724,
       "height": 980,
       "bytes": 265426
+    },
+    {
+      "file": "img/q4947-fundus-field.jpg",
+      "sha256": "a076379d75148e8f4c1a286f9004d492010a7ce3fed4d7cfa369c1738084bf4f",
+      "originalSha256": "e7c91e1225aa27e7da752a40a151df25f96677d2a5db5f9dbbc96ebe46306c41",
+      "bytes": 28377,
+      "width": 700,
+      "height": 571,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Lucille H. Young",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 20480",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=20480",
+      "contentProvider": "CDC/Lucille H. Young",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }
