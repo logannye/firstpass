@@ -30750,5 +30750,325 @@
   "diagnosis": "Preserved pupillary light reflex during unrecognized cortical blindness",
   "concept": "Trace the retinal projection that can preserve both light responses despite loss of conscious visual perception and confabulated descriptions after occipital injury",
   "asks": "neuroanatomic localization"
+ },
+ {
+  "id": "q3845",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nitrate tolerance during continuous transdermal delivery",
+  "concept": "Distinguish reduced response at comparable circulating drug exposure from impaired delivery by comparing continuous and interrupted patch regimens",
+  "asks": "antianginal pharmacology"
+ },
+ {
+  "id": "q3846",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dissociation of perceived body vertical from visual vertical after stroke",
+  "concept": "Use preserved orientation of an external line to predict a distinct deficit in awareness of body orientation after a thalamic infarct",
+  "asks": "sensory dissociation"
+ },
+ {
+  "id": "q3847",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nabothian retention cysts",
+  "concept": "Use the epithelial architecture and lumen contents of a cervical biopsy to infer how a benign glandular retention cyst forms",
+  "asks": "tissue mechanism"
+ },
+ {
+  "id": "q3848",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient nail matrix arrest following hand-foot-and-mouth disease",
+  "concept": "Use nail growth direction and interval from enteroviral illness to localize the injury producing proximal shedding across several nails",
+  "asks": "pathogenesis"
+ },
+ {
+  "id": "q3849",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Late glycemic effect of dietary fat in type 1 diabetes",
+  "concept": "Distinguish a delayed meal-fat effect from insufficient basal insulin or carbohydrate miscount by comparing matched meals across early and late periods",
+  "asks": "nutrient response"
+ },
+ {
+  "id": "q3850",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nonimmune red-cell damage in a transfusion line",
+  "concept": "Localize hemolysis using the spatial distribution of free hemoglobin in a retained unit, in the line, and in the recipient",
+  "asks": "transfusion mechanism"
+ },
+ {
+  "id": "q3851",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Spermatocele",
+  "concept": "Use localization and contents of a cyst arising from the epididymal head to distinguish it from fluid around the testis and other scrotal masses",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3852",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Direct and indirect airway challenge responses",
+  "concept": "Locate a preventive airway effect upstream of smooth-muscle receptor activation using matched bronchial responses to direct and indirect challenges",
+  "asks": "mechanism localization"
+ },
+ {
+  "id": "q3853",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "GATA2 deficiency",
+  "concept": "Recognize a shared hematopoietic lineage disorder from disseminated mycobacterial infection, warts, and selective loss of monocytes, natural killer cells and B cells",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3854",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Calcium load size and absorption efficiency",
+  "concept": "Calculate daily absorbed calcium under two dosing schedules and distinguish a higher fraction from a higher single-dose amount",
+  "asks": "absorption calculation"
+ },
+ {
+  "id": "q3855",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "An optical correction for irregular anterior corneal curvature",
+  "concept": "Use immediate changes with a rigid versus soft contact lens to identify the refracting surface responsible for visual distortion.",
+  "asks": "explain a change in monocular vision"
+ },
+ {
+  "id": "q3856",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying what a patient wants to avoid during a clinically indicated weight measurement",
+  "concept": "Distinguish declining a measurement from declining to hear or see its result.",
+  "asks": "respond to a concern about being weighed"
+ },
+ {
+  "id": "q3857",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preanalytical distortion of pleural fluid pH in suspected infection",
+  "concept": "Distinguish opposing effects of residual room air and acidic local anesthetic in otherwise matched pleural samples.",
+  "asks": "interpret discordant pleural fluid measurements"
+ },
+ {
+  "id": "q3858",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Congenital cytomegalovirus infection despite preconception immunity",
+  "concept": "Use antibody specificity and neonatal findings to distinguish a maternal reinfection from a first infection or a reactivation alone.",
+  "asks": "interpret strain-specific serology during pregnancy"
+ },
+ {
+  "id": "q3859",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of the carrier subunits of circulating factor XIII",
+  "concept": "Separate extracellular carrier-dependent stability of a coagulation enzyme from its production and activity within platelets.",
+  "asks": "interpret discordant platelet and plasma results"
+ },
+ {
+  "id": "q3860",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A silent spinal muscular atrophy carrier with two SMN1 copies on one chromosome",
+  "concept": "Infer a hidden carrier genotype when total copy number and transmission to two relatives appear discordant.",
+  "asks": "interpret a familial carrier result"
+ },
+ {
+  "id": "q3861",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Somatostatin receptor imaging in a well-differentiated intestinal neuroendocrine tumor",
+  "concept": "Distinguish uptake of a receptor-targeted imaging ligand from glucose uptake and proliferation.",
+  "asks": "infer the basis of a positive tracer study"
+ },
+ {
+  "id": "q3862",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different intestinal effects of free fructose and inulin in symptomatic quiescent bowel disease",
+  "concept": "Distinguish early osmotic water retention from delayed colonic fermentation using regional imaging and hydrogen responses to two dietary carbohydrates.",
+  "asks": "interpret a dietary intervention in quiescent bowel disease"
+ },
+ {
+  "id": "q3863",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Lipoprotein glomerulopathy causing proteinuria and glomerular capillary pseudothrombi",
+  "concept": "Distinguish intraglomerular lipoprotein aggregates from endothelial microthrombi, cryoglobulin or amyloid.",
+  "asks": "diagnose a glomerular deposition disorder"
+ },
+ {
+  "id": "q3864",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meal distribution of dietary protein and daily muscle protein synthesis",
+  "concept": "Interpret a 24-hour muscle tracer measure at equal total protein intake without assuming measured net accretion.",
+  "asks": "interpret feeding and muscle synthesis data"
+ },
+ {
+  "id": "q3865",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Size dependence of areal bone density after growth faltering",
+  "concept": "Distinguish low mineral per projected area from low volumetric mineralization when comparing geometrically similar vertebrae in a short adolescent",
+  "asks": "bone and nutritional assessment"
+ },
+ {
+  "id": "q3866",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Continued generation of carboxyhemoglobin after methylene chloride exposure ends",
+  "concept": "Contrast postexposure carboxyhemoglobin clearance after direct gas inhalation and exposure to a solvent that forms carbon monoxide in vivo",
+  "asks": "toxicological mechanism"
+ },
+ {
+  "id": "q3867",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Helping a patient compare sodium information on packaged foods",
+  "concept": "Respond to an apparently contradictory reduced-sodium label by explaining its comparison with the original product and comparing the portions the patient eats",
+  "asks": "communication"
+ },
+ {
+  "id": "q3868",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Occult loss of erythrocyte iron after early introduction of whole cow's milk",
+  "concept": "Separate loss of previously absorbed iron in the infant's own erythrocytes from unabsorbed iron in food by comparing stool hemoglobin and fractional meal iron absorption",
+  "asks": "iron balance"
+ },
+ {
+  "id": "q3869",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Decision value of a confirmatory test at unequal consequences of treatment",
+  "concept": "Derive a treatment threshold from patient-valued benefit and harm and identify when either of two test outcomes could cross it",
+  "asks": "diagnostic decision analysis"
+ },
+ {
+  "id": "q3870",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Uncertainty from multiple plausible imputations of missing outcomes",
+  "concept": "Distinguish variation within a completed dataset from variation between completed estimates and recover the total standard error",
+  "asks": "statistical uncertainty"
+ },
+ {
+  "id": "q3871",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anticipatory and consummatory pleasure during schizophrenia recovery",
+  "concept": "Predict the dissociation between effort to obtain a future reward and enjoyment of a reward delivered without a work requirement",
+  "asks": "psychopathology"
+ },
+ {
+  "id": "q3872",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting paired flavivirus neutralizing antibodies after an encephalitic illness",
+  "concept": "Separate a selective rise in the West Nile neutralizing titer from remote exposure or parallel cross-reactive increases",
+  "asks": "clinical serologic interpretation"
+ },
+ {
+  "id": "q3873",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recurrent isolated sleep paralysis with a sensed presence",
+  "concept": "Localize brief immobility with intact awareness to the transition between REM sleep and wakefulness and distinguish it from nocturnal panic or an epilepsy syndrome",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3874",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Atrial fibrillation conducted over an accessory atrioventricular pathway",
+  "concept": "Distinguish beat-to-beat variation in ventricular preexcitation during an irregular atrial rhythm from fixed aberrancy or a regular reentrant tachycardia",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3875",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Polymyalgia rheumatica with periarticular inflammation and preserved strength",
+  "concept": "Distinguish pain-limited movement of both limb girdles from primary myofiber weakness using examination, creatine kinase and ultrasonography.",
+  "asks": "diagnose proximal pain and stiffness"
+ },
+ {
+  "id": "q3876",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Using trial evidence when a patient proposes an untested dosing schedule",
+  "concept": "Explain why an average assigned-treatment benefit cannot be prorated to an intermittent personal schedule, and explore what makes the recommended schedule difficult.",
+  "asks": "respond to a request for an individualized risk estimate"
+ },
+ {
+  "id": "q3877",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Systemic venous collateral bypass after a superior cavopulmonary connection",
+  "concept": "Infer the path of desaturating systemic venous blood from tracer timing after a Glenn connection.",
+  "asks": "trace an unexpected venous route"
+ },
+ {
+  "id": "q3878",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Gastric antral vascular ectasia versus portal hypertensive gastropathy",
+  "concept": "Recognize a bleeding antral vascular lesion from its distribution and intravascular fibrin in a patient who also has portal hypertension.",
+  "asks": "diagnose a source of chronic blood loss"
+ },
+ {
+  "id": "q3879",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient inhibition of adrenal 11-beta-hydroxylation after etomidate",
+  "concept": "Predict the paired steroid changes when the last hydroxylation step of human cortisol synthesis is impaired after anesthetic exposure.",
+  "asks": "predict a steroid precursor pattern"
+ },
+ {
+  "id": "q3880",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "High-altitude pulmonary edema with elevated pulmonary capillary pressure and preserved left atrial pressure",
+  "concept": "Distinguish pressure-driven lung edema caused by an exaggerated uneven pulmonary vascular response to hypoxia from left-sided congestive or primary inflammatory edema.",
+  "asks": "explain edema at altitude"
+ },
+ {
+  "id": "q3881",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Myocardial no-reflow after successful epicardial reperfusion",
+  "concept": "Use tissue tracer delivery to separate microvascular obstruction from stunned contraction after reopening an infarct-related artery.",
+  "asks": "predict findings after reperfusion"
+ },
+ {
+  "id": "q3882",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anatomic drug exposure in lower versus upper urinary tract infection",
+  "concept": "Compare site-specific free concentrations with a common inhibitory threshold to predict where antimicrobial regimens differ.",
+  "asks": "interpret compartment-specific pharmacology"
+ },
+ {
+  "id": "q3883",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Twin reversed arterial perfusion sequence",
+  "concept": "Differentiate a perfused acardiac twin from early fetal demise using direction of umbilical arterial flow and the other twin’s volume burden.",
+  "asks": "diagnose an abnormal monochorionic twin circulation"
+ },
+ {
+  "id": "q3884",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cell physical properties and microvascular obstruction in acute leukemic hyperleukocytosis",
+  "concept": "Use the size and maturity of cells in an actual marrow specimen to explain symptoms at a lower circulating count than in a chronic lymphoid process.",
+  "asks": "interpret an authentic marrow field"
  }
 ]
