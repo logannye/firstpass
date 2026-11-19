@@ -1,10 +1,11 @@
 {
-  "total": 256,
+  "total": 257,
   "cdc": {
-    "count": 78,
+    "count": 79,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
+      "Carl Flint",
       "CDC",
       "Dr. Andre J. Lebrun",
       "Dr. Brinkman",

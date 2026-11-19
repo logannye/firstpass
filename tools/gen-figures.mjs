@@ -11582,6 +11582,15 @@ function uprightPressure5499() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 290"><rect width="570" height="290" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#171717"><path d="M92 44V219H526" stroke="#222" stroke-width="2" fill="none"/><path d="M176 49V218" stroke="#777" stroke-dasharray="2 4"/><text x="174" y="40" text-anchor="middle">Stand</text><path d="M285 32h29" stroke="#222" stroke-width="2.5"/><text x="320" y="37">Systolic</text><path d="M400 32h28" stroke="#222" stroke-width="2.5" stroke-dasharray="7 5"/><text x="433" y="37">Diastolic</text>' + ticks.join('') + curves + '<text x="308" y="273" text-anchor="middle">Time relative to standing (min)</text><text transform="translate(27,134) rotate(-90)" text-anchor="middle">Pressure (mm Hg)</text></g></svg>\n';
 }
 
+function chainSizes() {
+  const x0 = 73,
+    y0 = 171,
+    y = v => 171 - 1.5 * v;
+  const chart = [[113, 70, 0], [148, 20, 1], [254, 30, 0], [289, 80, 1]].map(([x, v, s]) => '<rect x="' + x + '" y="' + y(v) + '" width="31" height="' + (y0 - y(v)) + '" fill="' + (s ? 'white' : '#424242') + '" stroke="#222"/>').join('');
+  const ticks = [0, 20, 40, 60, 80].map(v => '<line x1="72" y1="' + y(v) + '" x2="350" y2="' + y(v) + '" stroke="#ddd"/><text x="65" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 476 235"><rect width="476" height="235" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#222">' + ticks + '<path d="M 73 36 V 171 H 351" fill="none" stroke="#222" stroke-width="1.5"/>' + chart + '<text x="146" y="193" text-anchor="middle">1</text><text x="286" y="193" text-anchor="middle">4</text><text x="219" y="221" text-anchor="middle">Chain mass (millions of daltons)</text><text x="19" y="107" transform="rotate(-90 19 107)" text-anchor="middle">Polymer mass (%)</text><rect x="353" y="58" width="14" height="14" fill="#424242" stroke="#222"/><text x="374" y="70">Flare</text><rect x="353" y="87" width="14" height="14" fill="white" stroke="#222"/><text x="374" y="99">Recovery</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12049,6 +12058,7 @@ export const FIGURES = {
   'q5468-plasma-response.svg': seleniumResponse,
   'q5474-courtyard.svg': build5474,
   'q5499-upright.svg': uprightPressure5499,
+  'q5529-chain-sizes.svg': chainSizes,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
