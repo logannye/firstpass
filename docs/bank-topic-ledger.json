@@ -27550,5 +27550,325 @@
   "diagnosis": "Disruptive mood dysregulation disorder",
   "concept": "Distinguish chronic irritable mood with recurrent outbursts across settings from discrete mood episodes and isolated impulsive aggression",
   "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3445",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Supporting a patient's customary means of communication for consent",
+  "concept": "Use the patient's communication board and assess her own decision-specific understanding before assigning decision-making authority to a companion",
+  "asks": "response"
+ },
+ {
+  "id": "q3446",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alcohol-related blackout with retained immediate behavior",
+  "concept": "Distinguish transient failure of new episodic memory formation from loss of consciousness or loss of established memories during drinking",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3447",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Protection of bile duct epithelium by phosphatidylcholine",
+  "concept": "Use the selective composition of canalicular bile to infer why reduced phospholipid secretion exposes duct epithelium to detergent injury",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3448",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed transmission of an erythrocytic parasite by transfusion",
+  "concept": "Use a blood film and the interval from transfusion to identify how a febrile nonimmune hemolytic illness was acquired",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3449",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Diagnostic thresholds above an assay reporting limit",
+  "concept": "Identify when the sensitivity of a proposed quantitative cutoff can be determined exactly from archived results censored at their upper limit",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3450",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Phasing two recessive variants in an affected child's workup",
+  "concept": "Use parental segregation to determine whether two pathogenic changes constitute two affected alleles or reside together on one inherited copy",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3451",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early areflexic bladder after suprasacral cord injury",
+  "concept": "Distinguish transient loss of detrusor reflex activity during spinal shock from later uncoordinated reflex voiding after the sacral arc recovers",
+  "asks": "finding"
+ },
+ {
+  "id": "q3452",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mixed features during a major depressive episode",
+  "concept": "Identify concurrent subthreshold manic symptoms within a sustained depressive episode and distinguish them from a separate hypomanic episode",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3453",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Superficial fungal otitis externa",
+  "concept": "Distinguish fungal canal disease from bacterial otitis externa and invasive skull-base infection using pruritus, local findings and microscopy",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3454",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Skeletal fluorosis from chronic high fluoride intake",
+  "concept": "Distinguish chronic fluoride excess from causes of low bone density using diffuse osteosclerosis, ligament mineralization and a long-standing dietary exposure",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3455",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Secretory carcinoma of the breast",
+  "concept": "Recognize a low-grade mammary carcinoma from the morphology of its cells and their luminal contents in an original clinical section",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3456",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Primary maternal genital herpes near delivery",
+  "concept": "Predict the newborn's relative antibody protection after late maternal primary infection versus a recurrence of established infection",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3457",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Spontaneous bacterial infection of hepatic hydrothorax",
+  "concept": "Recognize bacterial infection of a pre-existing cirrhotic pleural effusion in the absence of pneumonia or concurrent ascitic infection",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3458",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Uromodulin-dependent protection of the urinary tract",
+  "concept": "Infer the protective role of a normal tubular glycoprotein from impaired trapping of urinary bacteria and preserved conventional immune function",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3459",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mucolytic activity of inhaled acetylcysteine",
+  "concept": "Identify the structural bond responsible for reduced sputum elasticity after exposure to a free sulfhydryl-containing mucolytic",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3460",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maximal tubular bicarbonate reclamation",
+  "concept": "Use measured filtered and excreted bicarbonate loads at several steady states to determine when reabsorption reaches a plateau",
+  "asks": "calculation"
+ },
+ {
+  "id": "q3461",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Shared blood supply of an ileal duplication cyst",
+  "concept": "Predict why separating a congenital enteric cyst can threaten adjacent bowel using its mesenteric location and shared muscular wall",
+  "asks": "finding"
+ },
+ {
+  "id": "q3462",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hypomania persisting beyond antidepressant exposure",
+  "concept": "Use a full, independently sustained hypomanic syndrome to distinguish bipolar II disorder from a transient adverse medication effect",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3463",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distribution of retained isotonic fluid after resuscitation",
+  "concept": "Subtract measured intravascular expansion and urine losses from an isotonic load to estimate new extravascular fluid accumulation",
+  "asks": "calculation"
+ },
+ {
+  "id": "q3464",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Spur-cell anemia of advanced cirrhosis",
+  "concept": "Distinguish acquired membrane lipid–mediated hemolysis from hypersplenism or antibody injury using abnormal survival of previously normal donor erythrocytes",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3465",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local androgen production during gonadotropin suppression",
+  "concept": "Explain preservation of testicular testosterone by added hCG despite similarly suppressed pituitary gonadotropins and similar circulating testosterone",
+  "asks": "gonadal physiology"
+ },
+ {
+  "id": "q3466",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Scombroid food poisoning in a cluster of diners",
+  "concept": "Distinguish preformed dietary histamine exposure from fish allergy, enterotoxin illness and marine neurotoxicity by comparing diners and symptom timing",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3467",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital pituitary stalk interruption syndrome",
+  "concept": "Localize combined anterior pituitary deficiencies to a developmental stalk anomaly using ectopic posterior tissue and deficient anterior growth",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3468",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced early polysaccharide antibody response after splenectomy",
+  "concept": "Use different responses to protein recall and unconjugated capsular polysaccharide to identify the missing early splenic B-cell response",
+  "asks": "host defense"
+ },
+ {
+  "id": "q3469",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cellular distribution of a checkpoint ligand in a skin tumor",
+  "concept": "Use two fluorescence channels from an authentic tumor specimen to localize the cellular contact most consistent with an inhibitory ligand's tissue distribution",
+  "asks": "tissue interpretation"
+ },
+ {
+  "id": "q3470",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cutaneous arteriovenous shunts during heat dissipation",
+  "concept": "Infer the route responsible for marked fingertip flow and reduced oxygen extraction without increased tissue oxygen demand",
+  "asks": "microcirculatory physiology"
+ },
+ {
+  "id": "q3471",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Indirect presentation of donor antigens after transplantation",
+  "concept": "Identify recipient HLA displaying a processed donor HLA peptide to a recipient CD4 T cell using presentation and blockade data",
+  "asks": "transplant immunology"
+ },
+ {
+  "id": "q3472",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Overmatching on the source of exposure",
+  "concept": "Explain loss of information when cases and controls are deliberately paired within a unit that largely determines the exposure under study",
+  "asks": "study design"
+ },
+ {
+  "id": "q3473",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Response of renal phosphate handling to FGF23 neutralization",
+  "concept": "Predict paired changes in tubular phosphate threshold and fasting serum phosphate during neutralization of excess FGF23",
+  "asks": "drug mechanism"
+ },
+ {
+  "id": "q3474",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ashman aberrancy during atrial fibrillation",
+  "concept": "Recognize cycle-dependent aberrant intraventricular conduction from reproducible long-short sequences and identical conducted short intervals after shorter preceding cycles",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3475",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Patient-generated recording of an intermittent symptom",
+  "concept": "Invite a patient to identify the aspect of a personal symptom recording that prompted the visit.",
+  "asks": "choose an opening response"
+ },
+ {
+  "id": "q3476",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alloimmune basement membrane nephritis after transplantation in Alport syndrome",
+  "concept": "Relate exposure to normal donor basement-membrane collagen to a new linear antibody pattern after transplantation.",
+  "asks": "infer the target of a graft-directed response"
+ },
+ {
+  "id": "q3477",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Azygos continuation of an interrupted inferior vena cava",
+  "concept": "Trace the upper thoracic drainage of a collateral channel carrying lower-body venous blood.",
+  "asks": "trace a catheter course"
+ },
+ {
+  "id": "q3478",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating uncertainty when an older adult was excluded from a trial",
+  "concept": "Explain limited applicability of a trial without making age exclusion stand in for individual benefit or harm.",
+  "asks": "choose a response about trial eligibility"
+ },
+ {
+  "id": "q3479",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isolated thoracodorsal nerve injury after axillary dissection",
+  "concept": "Identify the motor branch to latissimus dorsi using resisted shoulder movement and spared neighboring muscles.",
+  "asks": "localize a motor deficit"
+ },
+ {
+  "id": "q3480",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identification of fetal arterial outflow in a paired cord gas",
+  "concept": "Use paired cord blood gases and fetal vessel direction to identify the best sample of fetal acid–base status at birth.",
+  "asks": "interpret paired vessel measurements"
+ },
+ {
+  "id": "q3481",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Heterotopic gastric mucosa of the proximal esophagus",
+  "concept": "Combine the mucosal architecture in a true tissue section with an isolated upper-esophageal location.",
+  "asks": "diagnose an endoscopic incidental finding"
+ },
+ {
+  "id": "q3482",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Muscle membrane injury during daptomycin therapy",
+  "concept": "Identify the compartment whose disruption permits simultaneous creatine kinase and myoglobin leakage into the circulation.",
+  "asks": "identify a tissue injury"
+ },
+ {
+  "id": "q3483",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Residual platelet factor V activity in severe congenital factor V deficiency",
+  "concept": "Identify functional factor V in platelets as the source of thrombin generation despite very low activity in plasma.",
+  "asks": "interpret a controlled ex vivo comparison"
+ },
+ {
+  "id": "q3484",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pulmonary veno-occlusive disease with vasodilator-associated edema",
+  "concept": "Unify a normal wedge pressure, severely reduced diffusion capacity and edema after increasing pulmonary arterial inflow.",
+  "asks": "diagnose a pulmonary vascular disorder"
  }
 ]
