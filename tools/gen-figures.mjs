@@ -10869,6 +10869,32 @@ function latency4418() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 308"><rect width="570" height="308" fill="white"/><g fill="#191919" font-family="Arial,sans-serif" font-size="17"><path d="M92 39V237H475" stroke="#222" fill="none"/>' + ticks + bars + '<path d="M' + x(0) + ' 43V237" stroke="#555" stroke-dasharray="5 4"/><text x="281" y="293" text-anchor="middle">Cortical discharge relative to EMG pause onset (ms)</text><text x="28" y="144" transform="rotate(-90 28 144)" text-anchor="middle">Number of events</text></g></svg>';
 }
 
+function effect4442() {
+  const x = t => 132 + (t + 20) * 17,
+    y1 = 80,
+    y2 = 149;
+  const ci = (lo, mid, hi, y) => '<path d="M' + x(lo) + ' ' + y + 'H' + x(hi) + ' M' + x(lo) + ' ' + (y - 6) + 'v12 M' + x(hi) + ' ' + (y - 6) + 'v12" fill="none" stroke="#222" stroke-width="2.6"/><rect x="' + (x(mid) - 5) + '" y="' + (y - 5) + '" width="10" height="10" fill="#222"/>';
+  const ticks = [-20, -15, -10, -5, 0, 5, 10].map(t => '<path d="M' + x(t) + ' 196v6" stroke="#222"/><text x="' + x(t) + '" y="225" text-anchor="middle">' + (t < 0 ? '−' + Math.abs(t) : t) + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 285" role="img"><rect width="664" height="285" fill="#fff"/><g fill="#222" font-family="Arial,sans-serif" font-size="17"><text x="15" y="85">Younger group</text><text x="15" y="154">Older group</text><path d="M' + x(0) + ' 38V190" stroke="#888" stroke-dasharray="5 4"/>' + ci(-12, -8, -4, y1) + ci(-17, -7, 3, y2) + '<path d="M132 196H642" stroke="#222"/>' + ticks + '<text x="371" y="258" text-anchor="middle">Treatment − control risk difference (percentage points)</text></g></svg>';
+}
+
+function build4453() {
+  const x = t => 100 + t * 32;
+  const groups = [[3, 7, 10], [6, 11], [], [], [3], [6], [], []];
+  const lines = groups.map((events, i) => {
+    const y = 46 + i * 27 + (i >= 4 ? 11 : 0);
+    return '<text x="83" y="' + (y + 4) + '" text-anchor="end">' + (i < 4 ? 'A' : 'B') + (i % 4 + 1) + '</text><path d="M100 ' + y + 'H484" stroke="#a5a5a5"/>' + events.map(t => '<circle cx="' + x(t) + '" cy="' + y + '" r="4.5" fill="#202020"/>').join('');
+  }).join('');
+  const ticks = [0, 3, 6, 9, 12].map(t => '<text x="' + x(t) + '" y="284" text-anchor="middle">' + t + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 320"><rect width="550" height="320" fill="white"/><g font-size="14" fill="#151515" font-family="Arial,sans-serif"><text x="83" y="22" text-anchor="end">Patient</text><circle cx="298" cy="18" r="4.5"/><text x="310" y="23">Hospital admission</text>' + lines + '<path d="M100 260H484" stroke="#333" stroke-width="1.5"/>' + ticks + '<text x="292" y="307" text-anchor="middle">Months after randomization</text></g></svg>';
+}
+
+function pedigree4462() {
+  const sq = (x, y, on) => '<rect x="' + (x - 12) + '" y="' + (y - 12) + '" width="24" height="24" fill="' + (on ? '#252525' : 'white') + '" stroke="#202020" stroke-width="2"/>';
+  const ci = (x, y, on) => '<circle cx="' + x + '" cy="' + y + '" r="12" fill="' + (on ? '#252525' : 'white') + '" stroke="#202020" stroke-width="2"/>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 638 335" role="img"><rect width="638" height="335" fill="white"/><g font-family="Arial,sans-serif" font-size="17" fill="#222"><text x="26" y="53">I</text><text x="26" y="154">II</text><text x="26" y="247">III</text><g fill="none" stroke="#242424" stroke-width="2"><path d="M244 47H352 M298 47V95 M165 95H423 M165 95V148 M294 95V148 M423 95V148 M423 148H518 M470.5 148V193 M402 193H535 M402 193V241 M535 193V241"/></g>' + sq(244, 47, true) + ci(352, 47, false) + sq(165, 148, false) + sq(294, 148, false) + ci(423, 148, false) + sq(518, 148, false) + sq(402, 241, true) + sq(535, 241, true) + '<text x="243" y="77" text-anchor="middle">1</text><text x="351" y="77" text-anchor="middle">2</text><text x="165" y="177" text-anchor="middle">1</text><text x="294" y="177" text-anchor="middle">2</text><text x="423" y="177" text-anchor="middle">3</text><text x="518" y="177" text-anchor="middle">4</text><text x="401" y="271" text-anchor="middle">1</text><text x="535" y="271" text-anchor="middle">2</text>' + sq(58, 306, true) + '<text x="80" y="312">Persistent microcytosis with increased iron stores</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11286,6 +11312,9 @@ export const FIGURES = {
   'q4359-sensing-marks.svg': sensing4359,
   'q4410-regional-motion.svg': build4410,
   'q4418-latency.svg': latency4418,
+  'q4442-estimates.svg': effect4442,
+  'q4453-admission-times.svg': build4453,
+  'q4462-family.svg': pedigree4462,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

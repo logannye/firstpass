@@ -35230,5 +35230,325 @@
   "diagnosis": "Placental inactivation versus transfer of maternal thyroxine",
   "concept": "Use complete tracer accounting to calculate which share of T4 spared from conversion to reverse T3 reaches the fetal side as intact hormone.",
   "asks": "interpret a two-sided placental perfusion"
+ },
+ {
+  "id": "q4427",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Lymphoid interstitial pneumonia in Sjögren syndrome",
+  "concept": "Distinguish a diffuse polyclonal interstitial infiltrate from pulmonary lymphoma, amyloidosis and smoking-related cystic lung disease",
+  "asks": "cause of diffuse cystic interstitial lung disease"
+ },
+ {
+  "id": "q4428",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Immediate hypersensitivity after leakage of a hydatid cyst",
+  "concept": "Identify a hooked larval structure in cyst fluid and use the timing of systemic symptoms to distinguish acute mediator release from pressure, bleeding or delayed inflammation",
+  "asks": "parasitic tissue and host response"
+ },
+ {
+  "id": "q4429",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Balanced parental rearrangement after complementary fetal copy-number findings",
+  "concept": "Use differing dosage patterns in lost pregnancies to explain why parental copy-number arrays alone cannot determine the arrangement of chromosome segments",
+  "asks": "molecular test limit and follow-up"
+ },
+ {
+  "id": "q4430",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Teres minor contribution to external rotation of the abducted shoulder",
+  "concept": "Use selective small-branch denervation in the posterior shoulder and arm position to distinguish loss of teres minor function from infraspinatus or deltoid weakness",
+  "asks": "regional motor function"
+ },
+ {
+  "id": "q4431",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Chronic alcohol-associated skeletal myopathy",
+  "concept": "Distinguish a slowly progressive proximal myopathy with variable serum CK from peripheral neuropathy or an acute alcohol-related episode of muscle necrosis",
+  "asks": "cause of gradual proximal weakness"
+ },
+ {
+  "id": "q4432",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Limiting digestible indispensable amino acid in two complementary foods",
+  "concept": "Compare amino-acid-specific intake and digestibility against an age-specific reference pattern to identify the most limiting component",
+  "asks": "protein quality in early childhood"
+ },
+ {
+  "id": "q4433",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of surface porphyrin fluorescence immediately after washing erythrasma",
+  "concept": "Use a paired wash-fluid and bacterial viability experiment to separate removal of soluble fluorescent material from removal of intact organisms",
+  "asks": "location of a microbial product"
+ },
+ {
+  "id": "q4434",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary adaptation of renal taurine transport capacity",
+  "concept": "Infer the kinetic change in tubular membrane uptake after a low-sulfur-amino-acid diet from matched substrate concentrations and proportional saturation",
+  "asks": "renal response to a change in nutrient availability"
+ },
+ {
+  "id": "q4435",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Extent-based reclassification of low-grade intraductal breast proliferation",
+  "concept": "Distinguish increased sampled extent of low-grade in situ disease from progression in grade or evidence of stromal invasion",
+  "asks": "interpretation of core and excision specimens"
+ },
+ {
+  "id": "q4436",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Correlated fetal heart rate decelerations with entangled umbilical cords in a shared amniotic sac",
+  "concept": "Distinguish acute cord compression from chronic unequal placental transfusion by integrating membrane anatomy, Doppler signals and the timing of distress",
+  "asks": "mechanism of paired fetal heart changes"
+ },
+ {
+  "id": "q4437",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Plaque stabilization despite little change in coronary lumen diameter",
+  "concept": "Use serial measurements of the same plaque to distinguish a change in rupture susceptibility from a change in the ability to carry resting coronary flow.",
+  "asks": "interpret a change in coronary plaque structure"
+ },
+ {
+  "id": "q4438",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Changing ventilatory sensitivity to an opioid after abstinence",
+  "concept": "Distinguish altered drug exposure from diminished respiratory tolerance by relating the ventilatory response to measured unbound drug concentration.",
+  "asks": "identify evidence for loss of pharmacodynamic tolerance"
+ },
+ {
+  "id": "q4439",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Desquamative inflammatory vaginitis",
+  "concept": "Integrate an inflammatory vaginal smear and epithelial immaturity with repeatedly negative testing for common pathogens instead of treating an elevated vaginal pH as sufficient evidence for bacterial vaginosis.",
+  "asks": "identify the cause of persistent inflammatory discharge"
+ },
+ {
+  "id": "q4440",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to a family's distress about noisy breathing during dying",
+  "concept": "Acknowledge a distressing sound, assess observable comfort, and explain its common cause without assuming that loudness proves the patient is consciously choking.",
+  "asks": "choose a response to a relative worried about breathing sounds"
+ },
+ {
+  "id": "q4441",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bilateral nutritional optic neuropathy from dietary cobalamin deficiency",
+  "concept": "Localize a subacute symmetric loss of central acuity and color vision from both eyes and integrate biochemical evidence of cobalamin depletion with normal macular anatomy.",
+  "asks": "diagnose the cause of a progressive visual deficit"
+ },
+ {
+  "id": "q4442",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Uncertainty of the difference between treatment effects in independent subgroups",
+  "concept": "Use the uncertainty of the direct subgroup contrast rather than comparing the significance labels of the two effects separately.",
+  "asks": "interpret evidence that the treatment effect differs by age"
+ },
+ {
+  "id": "q4443",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating ventricular activation from repolarization in a widened QRS",
+  "concept": "Subtract ventricular depolarization time from QT at a matched heart rate to determine whether the increase in total QT largely reflects new conduction delay.",
+  "asks": "interpret a change in QT after bundle branch block"
+ },
+ {
+  "id": "q4444",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A subphrenic abscess producing a reactive basal pleural effusion",
+  "concept": "Localize persistent postoperative infection beneath the diaphragm when pleural findings and referred pain accompany an extrathoracic collection.",
+  "asks": "diagnose the source of fever and pleuritic shoulder pain"
+ },
+ {
+  "id": "q4445",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "An intrinsic B-cell defect affecting both class switching and somatic hypermutation",
+  "concept": "Localize a defect after initial antigen-receptor assembly using preserved naive B-cell diversity but absent diversification of activated germinal-center descendants.",
+  "asks": "identify the failed B-cell process"
+ },
+ {
+  "id": "q4446",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interference by rivaroxaban in clot-based testing for protein S deficiency",
+  "concept": "Use drug removal and matched antigen measurements to distinguish artificial prolongation of a functional assay from an actual change in free anticoagulant protein.",
+  "asks": "explain a discordant protein S test on anticoagulation"
+ },
+ {
+  "id": "q4447",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intestinal lymph flow during nutritional treatment of lymphangiectasia",
+  "concept": "Use the handling of different dietary triglycerides to predict the change in lymph protein leakage after replacing long-chain fat",
+  "asks": "predict differential effects on enteral protein loss and fat transport"
+ },
+ {
+  "id": "q4448",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Age-selective red-cell clearance after descent from altitude",
+  "concept": "Normalize separate existing red-cell cohorts to their own baselines to distinguish reduced production from preferential removal of recently formed cells",
+  "asks": "interpret red-cell survival data"
+ },
+ {
+  "id": "q4449",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nephrin-directed antibody in a subset of patients with minimal change disease",
+  "concept": "Separate target-specific podocyte antibody binding from nonspecific protein movement through an injured filtration barrier",
+  "asks": "choose a comparison supporting nephrin as the bound protein"
+ },
+ {
+  "id": "q4450",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neutralizing anti-interleukin-6 autoantibodies in recurrent staphylococcal infection",
+  "concept": "Localize an absent inflammatory response to a transferable IgG inhibitor of interleukin-6 rather than intrinsic failure of the patient's cells",
+  "asks": "identify the disorder explaining the cytokine assays"
+ },
+ {
+  "id": "q4451",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Influence of albumin turnover on a urea-derived modification",
+  "concept": "Calculate how replacement of differing fractions of an albumin pool changes a cumulative carbamylation marker despite identical new exposure",
+  "asks": "predict final modified fractions from turnover data"
+ },
+ {
+  "id": "q4452",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient phosphate partitioning following dietary fructose",
+  "concept": "Distinguish renal phosphate loss from redistribution into hepatic phosphorylated compounds using paired serum, urinary, and liver results",
+  "asks": "infer the acute source of reduced circulating phosphate"
+ },
+ {
+  "id": "q4453",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "First and recurrent admissions in a randomized trial",
+  "concept": "Read individual event timelines to distinguish identical first-event experience from a difference in the total number of admissions",
+  "asks": "compare first-event timing with the recurrent admission rate"
+ },
+ {
+  "id": "q4454",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective suppression of an acquired ligand response in a bone receptor disorder",
+  "concept": "Predict whether an activin-binding agent preserves the canonical BMP response compared with a receptor kinase inhibitor",
+  "asks": "compare two interventions in patient-derived cells"
+ },
+ {
+  "id": "q4455",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Changing diffusion in an established progressive multifocal leukoencephalopathy lesion",
+  "concept": "Compare the same white-matter region as it goes from an advancing edge to an old center and predict the corresponding shift in tissue structure",
+  "asks": "interpret changes in diffusion across lesion age"
+ },
+ {
+  "id": "q4456",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Using an established telecommunications relay for a patient's return call",
+  "concept": "Distinguish a qualified communication intermediary from a proxy who is requesting independent access to clinical information",
+  "asks": "choose how to verify and discuss a result through the patient’s preferred relay service"
+ },
+ {
+  "id": "q4457",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Afternoon-predominant hyperglycemia after morning prednisone",
+  "concept": "Interpret the timing of meal-related glucose elevations relative to a morning glucocorticoid dose despite repeatedly normal fasting measurements.",
+  "asks": "identify the cause of new, time-dependent hyperglycemia"
+ },
+ {
+  "id": "q4458",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Aortic valve sclerosis without hemodynamically important stenosis",
+  "concept": "Integrate valve appearance with velocity, orifice area, and normal forward flow to determine whether a systolic murmur represents substantial outflow obstruction.",
+  "asks": "diagnose a systolic ejection murmur"
+ },
+ {
+  "id": "q4459",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Counseling on a new pregnancy and the carrier status of an unaffected sibling",
+  "concept": "Explain independent recessive inheritance for a future pregnancy and distinguish that risk from the conditional carrier chance for an already unaffected child.",
+  "asks": "respond to parents' two different inheritance questions"
+ },
+ {
+  "id": "q4460",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing a mucinous cystic neoplasm of the pancreas from an intraductal mucin-producing tumor",
+  "concept": "Use the architecture beneath a mucinous epithelial lining to classify a noncommunicating pancreatic tail cyst when cyst-fluid mucin does not distinguish the competing neoplasms.",
+  "asks": "identify the feature that establishes the type of pancreatic cystic neoplasm"
+ },
+ {
+  "id": "q4461",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient interpersonal stress-related suspiciousness in borderline personality disorder",
+  "concept": "Use the duration and context of recurrent paranoid ideation within a long-standing pattern to distinguish brief stress-related symptoms from a persistent independent psychotic disorder.",
+  "asks": "explain episodic paranoid thinking"
+ },
+ {
+  "id": "q4462",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Inherited pyridoxine-responsive sideroblastic anemia",
+  "concept": "Interpret lifelong microcytosis and B6 responsiveness in a family with iron loading to separate an inherited heme-synthesis defect from an acquired clonal marrow disease.",
+  "asks": "diagnose a familial anemia from its marrow and pedigree"
+ },
+ {
+  "id": "q4463",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opposite effects of autonomic ganglion blockade on resting heart rate and vascular tone",
+  "concept": "Use the dominant resting autonomic input in two organs to predict how complete ganglion blockade can simultaneously increase heart rate and reduce vascular resistance.",
+  "asks": "predict an acute cardiovascular response to ganglion blockade"
+ },
+ {
+  "id": "q4464",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inspiratory duty cycle and the inhalable portion of nebulizer output",
+  "concept": "Distinguish the total emitted mass from the part available during inspiration and from the mass ultimately deposited in small airways.",
+  "asks": "estimate the amount of emitted medication available for inhalation"
+ },
+ {
+  "id": "q4465",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Catch-up in height after nutritional rehabilitation at different stages of puberty",
+  "concept": "Compare each adolescent's measured height gain against the change in the appropriate reference over the same interval to distinguish rapid absolute growth from narrowing of a height deficit.",
+  "asks": "identify which adolescent narrowed his height deficit"
+ },
+ {
+  "id": "q4466",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Small-duct primary sclerosing cholangitis with normal cholangiography",
+  "concept": "Distinguish injury to ducts below cholangiographic resolution from the absence of cholangiopathy by integrating liver histology and large-duct imaging.",
+  "asks": "diagnose persistent cholestasis despite a normal cholangiogram"
  }
 ]

@@ -1,0 +1,259 @@
+{
+  "range": [
+    4427,
+    4466
+  ],
+  "reviewedRevision": "b7b2bb5cf3ddd3d96d9be5020560f3ccfd083ee8",
+  "reviewedAt": "2026-11-19T08:29:17Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "0d7fbd1d17a041b8d03dedd8e47f0a1124346c003a7346513550d5517368f41f",
+  "sourceChecks": {
+    "total": 233,
+    "printedFirstAidPage": 129,
+    "caseOrSupplementalSource": 104
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 57,
+    "quartiles": [
+      80,
+      96,
+      115
+    ],
+    "maximum": 136,
+    "optionMedian": 8,
+    "choices": {
+      "5": 29,
+      "4": 9,
+      "6": 2
+    },
+    "figures": 4,
+    "tables": 9,
+    "labs": 0,
+    "competencies": {
+      "patient-care-diagnosis": 10,
+      "medical-knowledge": 25,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "respiratory-renal": 6,
+      "multisystem": 3,
+      "msk-skin": 4,
+      "reproductive-endocrine": 5,
+      "cardiovascular": 4,
+      "behavioral-nervous": 4,
+      "social-sciences": 3,
+      "biostat-epi": 2,
+      "blood-immune": 5,
+      "gastrointestinal": 3,
+      "human-development": 1
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 3
+  },
+  "blindReview": [
+    {
+      "id": "q4427",
+      "selected": "C",
+      "reason": "Sjögren disease, cysts with interstitial opacities, and a mixed polytypic reactive lymphoplasmacytic infiltrate support lymphoid interstitial pneumonia."
+    },
+    {
+      "id": "q4428",
+      "selected": "C",
+      "reason": "The pictured oval body contains an organized array of curved hooks, fitting a hydatid protoscolex. Urticaria, hypotension and wheeze immediately after rupture indicate mast-cell mediator release."
+    },
+    {
+      "id": "q4429",
+      "selected": "B",
+      "reason": "The reciprocal terminal imbalance in the two miscarriages fits unbalanced segregation of a copy-neutral translocation. Metaphase probes located on the other chromosomes would demonstrate it in a parent."
+    },
+    {
+      "id": "q4430",
+      "selected": "A",
+      "reason": "Selective teres minor wasting below infraspinatus and weak externally rotated abduction localize a focal terminal axillary motor branch even when the deltoid is spared."
+    },
+    {
+      "id": "q4431",
+      "selected": "B",
+      "reason": "Slow, painless proximal weakness with type II atrophy and preserved sensation supports chronic alcohol-associated myopathy rather than acute myonecrosis or neuropathy."
+    },
+    {
+      "id": "q4432",
+      "selected": "B",
+      "reason": "Scores are 42/50 and 27/25 for X versus 49.5/50 and 21.6/25 for Y. Lysine limits X; sulfur amino acids limit Y."
+    },
+    {
+      "id": "q4433",
+      "selected": "B",
+      "reason": "A soluble fluorescent product should traverse the bacteria-retaining membrane into the filtrate. Similar recoverable viable counts on the two plaques then argue that the loss of surface fluorescence was mostly loss of product, rather than physical removal of the organisms; neither measurement alone establishes both components."
+    },
+    {
+      "id": "q4434",
+      "selected": "C",
+      "reason": "Uptake at saturating substrate doubles from 8 to 16 units per minute. Both preparations reach half their own maximal rate at 0.06 mmol/L, indicating unchanged apparent half-saturation concentration under the matched sodium gradient."
+    },
+    {
+      "id": "q4435",
+      "selected": "A",
+      "reason": "A larger excision reveals greater extent of the same intraductal low-grade proliferation. Preserved myoepithelial borders and absent stromal cells support in-situ disease."
+    },
+    {
+      "id": "q4436",
+      "selected": "C",
+      "reason": "Monochorionic monoamniotic twins share freely mobile cords. Both heart rates within one vessel bundle and synchronous motion-linked variables indicate intermittent cord entanglement/compression."
+    },
+    {
+      "id": "q4437",
+      "selected": "C",
+      "reason": "Same lumen size with thicker fibrous cap and smaller lipid arc favors reduction in rupture susceptibility, without implying zero thrombosis risk."
+    },
+    {
+      "id": "q4438",
+      "selected": "B",
+      "reason": "A greater ventilatory depression at matched free drug concentration and comparable baseline respiratory conditions is a changed concentration–response relationship. Peak concentration and half-life characterize exposure, and craving does not measure respiratory sensitivity."
+    },
+    {
+      "id": "q4439",
+      "selected": "B",
+      "reason": "Purulent inflammatory discharge, elevated pH, parabasal cells and neutrophils with loss of lactobacilli after exclusion of common infections point to desquamative inflammatory vaginitis. Regular cycles and preserved rugation lower the likelihood of estrogen-deficient atrophy, which otherwise can overlap."
+    },
+    {
+      "id": "q4440",
+      "selected": "B",
+      "reason": "Explain pooling of secretions as swallowing weakens, acknowledge the frightening noise, and assess the patient for observable distress."
+    },
+    {
+      "id": "q4441",
+      "selected": "D",
+      "reason": "Gradual painless bilateral cecocentral scotomas, loss of color vision, temporal pallor, normal macula and confirmed cobalamin deficiency fit nutritional optic neuropathy."
+    },
+    {
+      "id": "q4442",
+      "selected": "C",
+      "reason": "The graph centers are −8 and −7; the independent contrast is −1 with SE sqrt(2²+5²)=5.39. Using twice this SE gives approximately −12 to +10 points."
+    },
+    {
+      "id": "q4443",
+      "selected": "C",
+      "reason": "Subtracting QRS duration from QT gives JT=320 ms on both tracings; the extra 60 ms in QT is ventricular activation."
+    },
+    {
+      "id": "q4444",
+      "selected": "C",
+      "reason": "An infected gas-containing collection beneath the diaphragm after abdominal surgery explains both phrenic referred pain and a reactive sterile effusion."
+    },
+    {
+      "id": "q4445",
+      "selected": "B",
+      "reason": "Preserved V(D)J diversity and CD40L with loss of both germinal-center point mutations and class switch localize to AID."
+    },
+    {
+      "id": "q4446",
+      "selected": "A",
+      "reason": "Removing rivaroxaban selectively reduces the clot-based value, while the immunologic free antigen is unchanged and the procedure has no effect in drug-free samples. Factor Xa inhibition had prolonged time to clot, which the functional assay falsely translated into higher protein S activity."
+    },
+    {
+      "id": "q4447",
+      "selected": "A",
+      "reason": "Octanoate and decanoate can reach portal blood with reduced reliance on intestinal chylomicrons, lowering lymph flow and associated protein leakage."
+    },
+    {
+      "id": "q4448",
+      "selected": "B",
+      "reason": "27/30 and 81/90 both equal 90% survival. Reduced reticulocytes support reduced production; the counts do not support disproportionate clearance of young cells."
+    },
+    {
+      "id": "q4449",
+      "selected": "C",
+      "reason": "Serum A preferentially binds displayed nephrin, and soluble nephrin competes it to near background while albumin does not. B has high background and nonspecific inhibition."
+    },
+    {
+      "id": "q4450",
+      "selected": "D",
+      "reason": "Washed patient cells respond normally until exposed to the IgG fraction. Only ligand-coated support removes that inhibition, favoring anti-IL-6 autoantibody."
+    },
+    {
+      "id": "q4451",
+      "selected": "B",
+      "reason": "A has 0.3 × 24% + 0.7 × 4% = 10%; B has 0.7 × 24% + 0.3 × 4% = 18%. Equal site modification in each age pool permits weighting by the original protein fractions."
+    },
+    {
+      "id": "q4452",
+      "selected": "D",
+      "reason": "The phosphate decline tracks accumulation of hepatic phosphate esters after fructose, not an increase in urinary phosphate or a change in plasma volume. Reversal over two hours fits redistribution within the phosphate pool."
+    },
+    {
+      "id": "q4453",
+      "selected": "B",
+      "reason": "Both groups have first events in the same two of four patients at months 3 and 6. Five versus two admissions per four person-years gives 2/5=0.4 for B/A."
+    },
+    {
+      "id": "q4454",
+      "selected": "C",
+      "reason": "The anti-activin antibody neutralizes the alternative ligand only, leaving separately administered BMP available. Blocking kinase activity in the shared receptor eliminates the BMP response as well."
+    },
+    {
+      "id": "q4455",
+      "selected": "C",
+      "reason": "Relative to contralateral normal, ADC is initially low at the active margin and later high in that voxel. Cell swelling followed by tissue loss and greater extracellular water mobility fits."
+    },
+    {
+      "id": "q4456",
+      "selected": "C",
+      "reason": "The relay assistant transmits the conversation. Verify the patient as usual through the relay, check privacy and communicate the result to the patient herself."
+    },
+    {
+      "id": "q4457",
+      "selected": "B",
+      "reason": "New daytime postprandial hyperglycemia tracks morning prednisone and reverses on taper, even while prebreakfast glucose remains near normal."
+    },
+    {
+      "id": "q4458",
+      "selected": "A",
+      "reason": "Calcific leaflet thickening with preserved opening, normal flow and only 1.8 m/s represents sclerosis without hemodynamically significant stenosis."
+    },
+    {
+      "id": "q4459",
+      "selected": "B",
+      "reason": "Each future pregnancy is an independent 1/4 risk for two carrier parents. Among the three unaffected genotypic outcomes, two are carriers."
+    },
+    {
+      "id": "q4460",
+      "selected": "C",
+      "reason": "Both cysts produce mucin. The isolated tail cyst in a woman supports MCN, and the ovarian-type stromal layer immediately beneath the epithelium distinguishes it histologically from IPMN. A pseudocyst lacks epithelial lining; duct-contiguous papillae support IPMN."
+    },
+    {
+      "id": "q4461",
+      "selected": "D",
+      "reason": "The brief, reactive paranoid interpretations resolve between interpersonal crises within a persistent pattern of fear of abandonment, labile identity and impulsivity."
+    },
+    {
+      "id": "q4462",
+      "selected": "E",
+      "reason": "Lifelong microcytosis with iron overload, ring sideroblasts, pyridoxine responsiveness and affected males traced through an unaffected daughter support X-linked sideroblastic anemia. The drawn affected grandfather I-1 gives his X to daughter II-3, not to either son. II-3 can pass it to the proband. The text alternative and diagram agree."
+    },
+    {
+      "id": "q4463",
+      "selected": "C",
+      "reason": "Loss of resting vagal slowing moves sinus rate up toward 92/min. Loss of the stated resting sympathetic vasoconstrictor tone reduces systemic vascular resistance."
+    },
+    {
+      "id": "q4464",
+      "selected": "B",
+      "reason": "Output totals 0.9 mg; one third of the time is inspiratory, delivering 0.30 mg to the mouth, only a fraction of which may reach the lung."
+    },
+    {
+      "id": "q4465",
+      "selected": "B",
+      "reason": "A gains 2 cm relative to his changing median and ends 8 cm below it. B loses 1 cm relative to his faster-growing median and ends 11 cm below it."
+    },
+    {
+      "id": "q4466",
+      "selected": "E",
+      "reason": "Persistent cholestasis and concentric small-duct obliteration with normal cholangiography in ulcerative colitis indicate small-duct PSC."
+    }
+  ]
+}
