@@ -1,0 +1,258 @@
+{
+  "range": [
+    4667,
+    4706
+  ],
+  "reviewedRevision": "5e1b5a4b0615f475663945114464f91a2bc79507",
+  "reviewedAt": "2026-11-19T09:27:31Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "ee52d650deeb8a4e33aa1f16fe5e9a2b5db9c67b33c23aa62563ddac80e248b7",
+  "sourceChecks": {
+    "total": 239,
+    "printedFirstAidPage": 118,
+    "caseOrSupplementalSource": 121
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 48,
+    "quartiles": [
+      78,
+      95,
+      110
+    ],
+    "maximum": 141,
+    "optionMedian": 7,
+    "choices": {
+      "5": 35,
+      "6": 2,
+      "4": 3
+    },
+    "figures": 4,
+    "tables": 8,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "respiratory-renal": 6,
+      "behavioral-nervous": 6,
+      "cardiovascular": 3,
+      "msk-skin": 4,
+      "social-sciences": 3,
+      "multisystem": 5,
+      "reproductive-endocrine": 5,
+      "biostat-epi": 2,
+      "blood-immune": 4,
+      "gastrointestinal": 2
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 3
+  },
+  "blindReview": [
+    {
+      "id": "q4667",
+      "selected": "A",
+      "reason": "Tubular injury with strongly birefringent intratubular crystals after unusually large dietary star-fruit intake fits absorbed oxalate with calcium oxalate precipitation."
+    },
+    {
+      "id": "q4668",
+      "selected": "E",
+      "reason": "Bitemporal field loss localizes to chiasmal crossing fibers and desmopressin-responsive hypotonic polyuria to the central vasopressin pathway, next to the stalk."
+    },
+    {
+      "id": "q4669",
+      "selected": "C",
+      "reason": "Absence of atrial electrical and mechanical activity together with inability to capture atrial myocardium distinguishes atrial standstill from a silent sinus node or AV block with viable atria."
+    },
+    {
+      "id": "q4670",
+      "selected": "E",
+      "reason": "The bypass half reaches systemic blood in full; another .50 × .40 escapes hepatic extraction, giving .70."
+    },
+    {
+      "id": "q4671",
+      "selected": "E",
+      "reason": "A fixed infestation belief without insight during stimulant exposure repeatedly appears after dose escalation and remits on withdrawal. That exceeds isolated hallucinosis and tracks the drug."
+    },
+    {
+      "id": "q4672",
+      "selected": "B",
+      "reason": "High-molecular-weight CK activity removed with IgG supports macro-CK with slower clearance. Free muscle enzyme is not depleted by the same procedure in controls."
+    },
+    {
+      "id": "q4673",
+      "selected": "D",
+      "reason": "Acknowledge the real cessation of cigarette use and separately elicit the reason for switching and goals around current nicotine. Neither insist that he has failed nor assume he wants a quit date."
+    },
+    {
+      "id": "q4674",
+      "selected": "C",
+      "reason": "Systemic delivery is 20 + .10 × 70 = 27 without the spacer and 35 + .10 × 25 = 37.5 with it, an increase of 10.5 micrograms."
+    },
+    {
+      "id": "q4675",
+      "selected": "D",
+      "reason": "The actual nasal section shows disparate sizes of thick-outlined round structures, with numerous small internal elements at later stages. These are maturing sporangia rather than vessels, bacterial colonies or keratin pearls."
+    },
+    {
+      "id": "q4676",
+      "selected": "D",
+      "reason": "Nonoverlapping first-detected tracer products supply a lower bound of 10+30+15=55%; unmeasured absorption cannot be excluded."
+    },
+    {
+      "id": "q4677",
+      "selected": "C",
+      "reason": "The variance ratio is (1/90 + 1/30)/(1/60 + 1/60) = 4/3. Random assignment remains unbiased for the mean treatment contrast."
+    },
+    {
+      "id": "q4678",
+      "selected": "A",
+      "reason": "The free tryptophan-to-competitor ratios are 0.020 and 0.0125. The higher absolute tryptophan after protein does not offset the greater competition at a nearly saturated carrier."
+    },
+    {
+      "id": "q4679",
+      "selected": "C",
+      "reason": "The pressure gradient rises from 4 to 36 mm Hg in 0.040 s. With atrial pressure nearly fixed, the LV pressure slope is 32/0.040 = 800 mm Hg/s."
+    },
+    {
+      "id": "q4680",
+      "selected": "C",
+      "reason": "Chronic blood products, endometrial-type glands, stroma and siderophages identify a preexisting ovarian endometrioma. A culture-positive purulent cavity represents its subsequent infection."
+    },
+    {
+      "id": "q4681",
+      "selected": "D",
+      "reason": "An intact preassembled peptide–donor-HLA complex transferred onto the recipient cell can still activate X. Recipient proteases are needed to generate the fragment to load into recipient class II for Y, so Y activation decreases."
+    },
+    {
+      "id": "q4682",
+      "selected": "B",
+      "reason": "Polyposis, atopy, eosinophilic mucin and fungi without invasion support allergic fungal rhinosinusitis; a fungal ball lacks this characteristic eosinophilic inflammatory syndrome."
+    },
+    {
+      "id": "q4683",
+      "selected": "B",
+      "reason": "Rivaroxaban inhibits added Xa independently of endogenous antithrombin. Less residual Xa is then misread as greater antithrombin activity and can mask deficiency. It has no direct inhibitory action on the added thrombin in the parallel assay."
+    },
+    {
+      "id": "q4684",
+      "selected": "A",
+      "reason": "Accumulation of two hormone precursors despite transcription, reduced mature products, early malabsorptive diarrhea and subsequent hyperphagia point to deficient secretory prohormone processing."
+    },
+    {
+      "id": "q4685",
+      "selected": "C",
+      "reason": "A day-seven reference can label interval incident thromboses as missed prevalent clots. A blinded reference near the index time aligns both tests with the immediate postoperative target."
+    },
+    {
+      "id": "q4686",
+      "selected": "B",
+      "reason": "P lies on the rising uptake-versus-delivery segment; oxygen extraction cannot maintain uptake after another fall in supply. Q lies at the observed plateau."
+    },
+    {
+      "id": "q4687",
+      "selected": "B",
+      "reason": "Forward tests indicate group A with no A1 lectin binding; plasma reacts with A1 but not A2, O or self cells. This pairs A2 phenotype with anti-A1."
+    },
+    {
+      "id": "q4688",
+      "selected": "C",
+      "reason": "In the actual plot mesenteric conductance falls from 600/60=10 to 400/80=5, while forearm values are 60/60 and 80/80, unchanged."
+    },
+    {
+      "id": "q4689",
+      "selected": "D",
+      "reason": "A high fraction of ultraviolet-pattern mutations among many substitutions plus absent T antigen distinguishes UV-associated Merkel cell carcinoma from the low-burden virus-positive comparison."
+    },
+    {
+      "id": "q4690",
+      "selected": "E",
+      "reason": "Delayed progressive violaceous disease in the radiation field with infiltrative atypical endothelial channels, CD31/ERG and MYC amplification supports secondary angiosarcoma."
+    },
+    {
+      "id": "q4691",
+      "selected": "A",
+      "reason": "Before sharing sensitive results, agree on a current private callback number, method of reconnecting and permission for voicemail. Neither the old home number nor a former emergency contact is an established safe route."
+    },
+    {
+      "id": "q4692",
+      "selected": "B",
+      "reason": "Stable opposite inactive-X identities exclude a common immediate clonal founder for nodule 3 and either of the first two. A binary marker can coincide independently in nodules 1 and 2, so their match does not establish a common progenitor. Both X copies persist."
+    },
+    {
+      "id": "q4693",
+      "selected": "B",
+      "reason": "X consumes .30 × 180 + .50 × 80 = 94 micrograms/day and Y .70 × 130 + .10 × 80 = 99, making Y higher by 5."
+    },
+    {
+      "id": "q4694",
+      "selected": "E",
+      "reason": "Suppression normalizes in 13 of 16 initial positives, showing state-associated change in some, yet 7 of 40 psychiatric controls also test positive, excluding diagnostic specificity."
+    },
+    {
+      "id": "q4695",
+      "selected": "B",
+      "reason": "Acid suppression increases recovery of the proxy marker while the independent gastric albumin loss remains the same. This separates loss of marker integrity in the acid lumen from a larger true protein leak."
+    },
+    {
+      "id": "q4696",
+      "selected": "D",
+      "reason": "Direction is correct on 74% of no-awareness trials with balanced directions and stable gaze. This demonstrates residual visual discrimination without reported conscious perception, not the exclusive anatomical route."
+    },
+    {
+      "id": "q4697",
+      "selected": "B",
+      "reason": "The multinucleated cells in scalloped resorption surfaces are hematopoietic-lineage osteoclasts and retain the marker. The osteoblasts depositing new osteoid derive from unlabeled mesenchymal progenitors."
+    },
+    {
+      "id": "q4698",
+      "selected": "E",
+      "reason": "A folded foreign epitope returning after extracellular stripping without fresh antigen is consistent with protected native immune complexes cycling to the follicular dendritic cell surface."
+    },
+    {
+      "id": "q4699",
+      "selected": "D",
+      "reason": "Each half-second interval adds 0.25 L. The added pressure doubles from 3 to 6 cm H2O at constant resistive pressure, so incremental compliance falls by half."
+    },
+    {
+      "id": "q4700",
+      "selected": "D",
+      "reason": "Recovery falls only after passage through tubing in either fluid and the missing drug is recovered from that tubing. Greater delivery after reducing surface binding, with formula and flow held fixed, independently tests that mechanism."
+    },
+    {
+      "id": "q4701",
+      "selected": "E",
+      "reason": "A fraction of 0.40 of the original cone response requires 1/0.40 = 2.50 times the incident photons to compensate. Rod trials require 1/0.80 = 1.25 times as many."
+    },
+    {
+      "id": "q4702",
+      "selected": "E",
+      "reason": "Agreement on absolute benefits and harms can coexist with different value judgments. Explaining the two outcomes on a common scale allows the patient to state her priorities."
+    },
+    {
+      "id": "q4703",
+      "selected": "A",
+      "reason": "A normal early pressure–volume slope followed by sharply increased pleural elastance with active malignant pleural disease fits lung entrapment. A mature remote peel more often limits expansion from the outset."
+    },
+    {
+      "id": "q4704",
+      "selected": "D",
+      "reason": "Objective cognitive decline with compensation but preserved independent instrumental activities meets mild neurocognitive impairment. Stable attention and mood oppose delirium or depression."
+    },
+    {
+      "id": "q4705",
+      "selected": "B",
+      "reason": "The future remnant grew in absolute volume from 350 to 510 mL while the embolized lobe shrank. Diverting portal inflow to the patent left branch promotes compensatory growth before resection, rather than merely increasing the left lobe's fraction through right-sided atrophy."
+    },
+    {
+      "id": "q4706",
+      "selected": "A",
+      "reason": "Transepidermal elimination of dermal collagen through a keratotic papule with end-stage renal disease and diabetes supports acquired perforating dermatosis."
+    }
+  ]
+}
