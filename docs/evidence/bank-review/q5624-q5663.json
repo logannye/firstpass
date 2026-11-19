@@ -1,0 +1,1343 @@
+{
+  "range": [
+    5624,
+    5663
+  ],
+  "reviewedRevision": "8b2a51878474329cd2ee214cab5837e587a1990d",
+  "reviewedAt": "2026-11-19T22:22:54Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "93abd177b2baaf558594961d18e6f594966801dfee36b37496cb42c05d57aa56",
+  "sourceChecks": {
+    "total": 226,
+    "printedFirstAidPage": 164,
+    "caseOrSupplementalSource": 62
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 44,
+    "quartiles": [
+      69,
+      96,
+      136
+    ],
+    "maximum": 160,
+    "optionMedian": 9.0,
+    "choices": {
+      "5": 20,
+      "4": 17,
+      "6": 3
+    },
+    "figures": 5,
+    "tables": 0,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 27,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 2
+    },
+    "systems": {
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "reproductive-endocrine": 6,
+      "msk-skin": 4,
+      "multisystem": 4,
+      "human-development": 2,
+      "gastrointestinal": 2,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "biostat-epi": 2,
+      "social-sciences": 2
+    },
+    "licensedClinicalImages": 4,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q5624",
+      "selected": "C",
+      "reason": "With unobstructed outflow, resistance scales with distal pressure divided by flow, and flow is inverse transit time. The indices are 80×0.25=20 and 64×0.375=24, an increase of 20%."
+    },
+    {
+      "id": "q5625",
+      "selected": "A",
+      "reason": "With the rate of drug delivery fixed, increasing tubular water flow lowers the luminal concentration of acyclovir and reduces crystal precipitation. The needles, rapid timing and their disappearance on dilution support intratubular drug precipitation."
+    },
+    {
+      "id": "q5626",
+      "selected": "D",
+      "reason": "Intact testosterone maintains the mesonephric vas deferens, whereas prostatic differentiation requires DHT and is impaired. AMH acts on the paramesonephric structures separately."
+    },
+    {
+      "id": "q5627",
+      "selected": "E",
+      "reason": "The original image shows smooth edematous red-purple acral lesions over multiple toes rather than wheals or black eschars. Persistence after nonfreezing damp exposure and winter recurrence fit perniosis."
+    },
+    {
+      "id": "q5628",
+      "selected": "C",
+      "reason": "Inferior right atrial activation moves toward the foot-directed positive electrode and generates an early positive signal. Left atrial activation then moves superiorly away, giving a late negative deflection."
+    },
+    {
+      "id": "q5629",
+      "selected": "A",
+      "reason": "A proximally pulled cut FDP can tension its attached lumbrical, which transmits force into the extensor expansion, flexing MCP but straightening interphalangeal joints during attempted grasp."
+    },
+    {
+      "id": "q5630",
+      "selected": "C",
+      "reason": "Marked verified hyperkalemia accompanies a new Brugada-like ECG, which fully resolves on correction. Previous normal ECGs and negative blocker challenge favor a reversible phenocopy over congenital channelopathy or persistent infarction."
+    },
+    {
+      "id": "q5631",
+      "selected": "B",
+      "reason": "Mesna binds urotoxic metabolites in urine, reducing bladder injury. Normoglycemic glucosuria, aminoaciduria, phosphate loss and acidosis reflect separate proximal tubular dysfunction that can occur despite uroprotection."
+    },
+    {
+      "id": "q5632",
+      "selected": "A",
+      "reason": "Smaller particles after the same 30 strokes demonstrate better breakdown per stroke. Before stabilization she achieved the same final size by taking more strokes, a behavioral compensation."
+    },
+    {
+      "id": "q5633",
+      "selected": "B",
+      "reason": "Dermal nests of adenocarcinoma, omental deposits, ascites and adnexal mass imply an umbilical metastasis from visceral cancer. A reducible hernia, opening of unsupported urachus, endometriosis and epidermal SCC do not fit histology and distribution."
+    },
+    {
+      "id": "q5634",
+      "selected": "C",
+      "reason": "Distal pressure peaks before middle and then proximal, an orad wave in the Roux limb against normal forward transit. Patent outlet, prompt gastric emptying and absent fixed stenosis localize limb dysmotility."
+    },
+    {
+      "id": "q5635",
+      "selected": "C",
+      "reason": "The same platelet-poor plasma clots more slowly when cooled; changing enzyme kinetics can account for the within-sample difference without changing factor concentration or restoring a missing factor."
+    },
+    {
+      "id": "q5636",
+      "selected": "B",
+      "reason": "Total appearance minus gluconeogenesis gives 1.2 vs 0.8 mg/kg/min glucose from glycogen; blood concentration alone cannot separate appearance from utilization."
+    },
+    {
+      "id": "q5637",
+      "selected": "B",
+      "reason": "With equally low residual bladder volume, reduced transient vaginal pooling specifically links the positional intervention to less leakage after standing. This distinguishes reflux during micturition from incomplete bladder emptying."
+    },
+    {
+      "id": "q5638",
+      "selected": "E",
+      "reason": "Marked persistent arginine elevation with progressive spasticity and modest ammonia elevation indicates loss of the arginase reaction."
+    },
+    {
+      "id": "q5639",
+      "selected": "B",
+      "reason": "To fixate with the weak right lateral rectus requires extra abducting innervation, also sent to the yoked left medial rectus by Hering's law. The fellow eye adducts farther during affected-eye fixation."
+    },
+    {
+      "id": "q5640",
+      "selected": "E",
+      "reason": "Increased stool alpha-1-antitrypsin clearance indicates enteric protein loss in severe nutritional iron deficiency; urine and hepatic synthetic markers provide competing controls."
+    },
+    {
+      "id": "q5641",
+      "selected": "C",
+      "reason": "Early treatment improved function before crossover, but the delayed starters caught up. Narrow final confidence bounds exclude the prespecified lasting difference, not all possible effects on disease progression."
+    },
+    {
+      "id": "q5642",
+      "selected": "B",
+      "reason": "Transient alkalinity immediately after intercourse, no blood or bacterial vaginosis and multiple concordant findings against continuing membrane rupture make semen the coherent cause of this isolated pH result."
+    },
+    {
+      "id": "q5643",
+      "selected": "C",
+      "reason": "The larger pale cells in the actual tissue field contain dark basophilic fragments. These are tingible-body macrophages clearing apoptotic remnants from the densely cellular B-cell population."
+    },
+    {
+      "id": "q5644",
+      "selected": "A",
+      "reason": "Acquired occipital flattening on the favored side, ipsilateral anterior shift of the ear and frontal bossing with limited contralateral rotation support positional plagiocephaly. Suture fusion would have a different geometric pattern."
+    },
+    {
+      "id": "q5645",
+      "selected": "A",
+      "reason": "Weeks of unilateral malodorous blood-streaked discharge in a young child, with transient response to antibiotics, suggests secondary inflammation around a retained object. A radiolucent object can be missed on plain films."
+    },
+    {
+      "id": "q5646",
+      "selected": "E",
+      "reason": "A peripartum magnesium infusion for severe preeclampsia accounts for transient neuromuscular depression with poor suck and hyporeflexia. Normal heart rate and glucose argue against beta blockade and the pH and rapid recovery do not suggest global hypoxic injury."
+    },
+    {
+      "id": "q5647",
+      "selected": "C",
+      "reason": "Recurrent self-induced emesis, bilateral painless parotid enlargement, elevated salivary isoamylase, and normal pancreatic enzymes support eating-disorder-associated sialadenosis without pancreatic inflammation, focal duct obstruction or purulent parotitis."
+    },
+    {
+      "id": "q5648",
+      "selected": "B",
+      "reason": "The fusion marker belongs to the recipient clone. Its fall after donor lymphocytes alone with stable normal granulocyte chimerism indicates graft-versus-leukemia activity against residual recipient cells rather than new myeloid engraftment or dilution."
+    },
+    {
+      "id": "q5649",
+      "selected": "C",
+      "reason": "Communicating tiny diverticular outpouchings from the isthmic lumen in salpingitis isthmica nodosa correspond to benign tubal epithelium extending into the surrounding muscle. Endometriosis and lymphatic lesions do not form this characteristic luminal pattern."
+    },
+    {
+      "id": "q5650",
+      "selected": "B",
+      "reason": "The acquired film shows retrocardiac lower-zone volume loss on the marked left. When perfusion persists, restoration of ventilation reduces the fraction of blood traversing unventilated alveoli in that lobe, thereby reducing its shunt."
+    },
+    {
+      "id": "q5651",
+      "selected": "B",
+      "reason": "The original graph shows near-wall slopes of 0.50 and 0.20 m/s per mm, a ratio of 2.5. Equal viscosity makes the ratio of tangential shear stresses 2.5 despite equal static pressure and a no-slip wall."
+    },
+    {
+      "id": "q5652",
+      "selected": "C",
+      "reason": "Clinic B accumulates 10 × 90 = 900 infant-days overdue, versus 20 × 30 = 600 in A. The difference is 300 infant-days despite identical final coverage."
+    },
+    {
+      "id": "q5653",
+      "selected": "C",
+      "reason": "At each time the absolute CD4 count is 150 per cubic millimeter. Recovery in the total lymphocyte count therefore came from other populations and helper-cell deficiency persists."
+    },
+    {
+      "id": "q5654",
+      "selected": "C",
+      "reason": "The abducens and facial motor nuclei both lie in the caudal pons, localizing the congenital paired deficits."
+    },
+    {
+      "id": "q5655",
+      "selected": "B",
+      "reason": "Cotton exposure gives first-day-back bronchoconstriction with a substantially greater matched cross-shift FEV1 loss after a break and attenuation later in the week, characteristic of byssinosis."
+    },
+    {
+      "id": "q5656",
+      "selected": "E",
+      "reason": "Persistent multiple islet antibodies and declining stimulated C-peptide indicate slowly progressive autoimmune beta-cell loss."
+    },
+    {
+      "id": "q5657",
+      "selected": "B",
+      "reason": "With consent and an accessible calibrated roll-on scale, remove the added bag to match the known current-day empty chair configuration, weigh both, then subtract that tare. No unsafe transfer or recall is needed."
+    },
+    {
+      "id": "q5658",
+      "selected": "C",
+      "reason": "Formate enters the tetrahydrofolate one-carbon pool as formyl-THF before oxidation to carbon dioxide. Biotin instead transfers activated carbon dioxide in carboxylation reactions."
+    },
+    {
+      "id": "q5659",
+      "selected": "C",
+      "reason": "Respect his control over disclosure and avoid giving a false treatment purpose. Ask permission to use an honest statement that he wants details kept private, without disclosing metastatic disease or excluding the sister."
+    },
+    {
+      "id": "q5660",
+      "selected": "A",
+      "reason": "With fixed forearm blood flow, net uptake follows the arteriovenous difference. The ketone difference falls from 0.8 to 0.2 mmol/L while the fatty acid difference increases."
+    },
+    {
+      "id": "q5661",
+      "selected": "A",
+      "reason": "Dorello canal transmits the abducens nerve near the petrous apex. Petrous apicitis can cause trigeminal pain and ipsilateral failure of lateral rectus abduction."
+    },
+    {
+      "id": "q5662",
+      "selected": "C",
+      "reason": "Actual lateral film shows thin bony bridges spanning several disc levels. A rigid fused segment creates a longer bending lever, explaining failure across columns after a modest fall."
+    },
+    {
+      "id": "q5663",
+      "selected": "A",
+      "reason": "Tracer reached the cecum at 42 minutes before the first sustained hydrogen increase at 55. An early timed rise is therefore compatible with colonic fermentation in this woman regardless of the other subject's transit."
+    }
+  ],
+  "styleComparison": {
+    "packet": 16,
+    "first": "q5624",
+    "last": "q5663",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 12,
+        "77to96": 8,
+        "97to127": 6,
+        "atLeast128": 14
+      },
+      "renderedStemBands": {
+        "atMost76": 12,
+        "77to96": 9,
+        "97to127": 9,
+        "atLeast128": 10
+      },
+      "answerOptions": {
+        "4": 17,
+        "5": 20,
+        "6": 3,
+        "7": 0
+      },
+      "authenticAcquisition": 4,
+      "originalRelationshipFigure": 1,
+      "inlineGraph": 0,
+      "stemResultsPanel": 6,
+      "multiColumnAnswer": 0,
+      "sectionedPatientChart": 1
+    },
+    "commissionedTargets": {
+      "packet": 16,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 31,
+        "6": 5,
+        "7": 0
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 1,
+        "standaloneStudyOrPopulation": 4
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 2
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5624",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "0719379c3438ae795f15f0ead45a823b06134ae0221c5fee1c96552cf1d0331e",
+      "explanationDigest": "c373a62db1c65ca695be0fd6907373d355f4750fcd49a87129987101c7eb7f9e",
+      "sourceChecksDigest": "0247edaf21aedda399dad0206fe1b1849a2a0562db1508fec0ef5182b68af8fa",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "With unobstructed outflow, resistance scales with distal pressure divided by flow, and flow is inverse transit time. The indices are 80×0.25=20 and 64×0.375=24, an increase of 20%.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        289
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "For a fixed transit volume and negligible venous pressure, resistance varies with pressure times indicator transit time. The two products are 20 and 24, a 20% increase. The thermodilution-index studies support the method; the actual numbers are explicitly educational."
+    },
+    {
+      "id": "q5625",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "078bd4c5e42a9d611ccde745c5cfaed08446955dbe908e1a44507e139cf03497",
+      "explanationDigest": "18394b44f8862a1b2b4e4d9fbe11b68567abfee24141b5209a88c18cbbe3a9ce",
+      "sourceChecksDigest": "54b6138a03e2138b37cc06073ed38a62c5ac838f71204d3ad83db5afbe7c3385",
+      "independentSolves": [
+        {
+          "report": "paired-aliquots-report.json",
+          "reason": "With the rate of drug delivery fixed, increasing tubular water flow lowers the luminal concentration of acyclovir and reduces crystal precipitation. The needles, rapid timing and their disappearance on dilution support intratubular drug precipitation.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        196
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Acute kidney injury and urine needles that disappear with dilution implicate a concentration-sensitive crystalline drug precipitate after IV acyclovir. Increasing tubular water lowers concentration at fixed delivery. First Aid 196 and documented patient specimens support this mechanism over allergic, pigment or ureteral causes."
+    },
+    {
+      "id": "q5626",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "6330bc8dbe9d86b10122895a56f2e2b0f3f30e22e6968787da5ed616c54f16e1",
+      "explanationDigest": "dfa317d0fad5fef7cd459b35c4d0ee174fb1c97969d85da709a913131838a81b",
+      "sourceChecksDigest": "f6e8126bd51ffa75c56378ace6655806a6ffdce95cb0fab2be0f06c77054aa5d",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Intact testosterone maintains the mesonephric vas deferens, whereas prostatic differentiation requires DHT and is impaired. AMH acts on the paramesonephric structures separately.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        639
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "In 5-alpha-reductase deficiency testosterone can preserve the Wolffian vas deferens while lack of dihydrotestosterone impairs prostatic development. The human kindred and prostate imaging findings support that combination rather than global androgen resistance."
+    },
+    {
+      "id": "q5627",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "51695b17d7b5d60c995fee4677b595bc27883c14aec41e33b0d30998044dec8e",
+      "explanationDigest": "7bf526fa399c7dfbe7ba43abe0def6c138ccaeb31e7e9b0c9f86d3f6848fed78",
+      "sourceChecksDigest": "37268b10ce958ac47095b0331a0c3f2324542de58a74cc382af3751381cf4680",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The original image shows smooth edematous red-purple acral lesions over multiple toes rather than wheals or black eschars. Persistence after nonfreezing damp exposure and winter recurrence fit perniosis.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        323
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Viewed the authentic acral photograph. Recurrent localized swollen red-purple lesions persisting for days after nonfreezing cold distinguish perniosis from transient vasospasm, cold urticaria, frostbite and thigh panniculitis. Mayo's 104-patient pernio series directly supports the clinical distinctions."
+    },
+    {
+      "id": "q5628",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "1dad96a326e4cbab63d09718543c108c2f7fac2ecc96f672ca00c80771bf0248",
+      "explanationDigest": "f09e1743a7cece5b2dc13ab524079a1838049e34b5c377465240775368a07fcc",
+      "sourceChecksDigest": "d18a7b4690f3a130cd81b4b15183199c52aaf494f851a5957f72feae5e2d9c63",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Inferior right atrial activation moves toward the foot-directed positive electrode and generates an early positive signal. Left atrial activation then moves superiorly away, giving a late negative deflection.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        297
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Inferiorly directed right atrial depolarization produces a positive initial P deflection; superiorly directed late left atrial depolarization produces a negative terminal component. Human mapping supports the altered sequence. The other patterns reverse one vector or incorrectly align both."
+    },
+    {
+      "id": "q5629",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "92d2479984239a99d8dabdde21bf674ed17e32be91860088446b434a7e6dbce5",
+      "explanationDigest": "1626f88c62fe6d267b83706c9f974e017833e90dbc02f668936a7fe14d70803b",
+      "sourceChecksDigest": "86f037ea10c4d0680a1bf7c615301a9cb08b4da7fc0b1391f968a7117afbb2ba",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "A proximally pulled cut FDP can tension its attached lumbrical, which transmits force into the extensor expansion, flexing MCP but straightening interphalangeal joints during attempted grasp.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        453
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "With distal profundus continuity interrupted, excursion at the lumbrical origin can recruit its insertion into the extensor expansion, producing paradoxical active IP extension. The human EMG study directly supports this route. Preserved interossei or an intact pulley cannot supply the same force path."
+    },
+    {
+      "id": "q5630",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "68dc8592981d9ec69a5f28cb1b82f0cfb73fc3c7bfc6a6eab1f51fa1b5851914",
+      "explanationDigest": "796c8ff1275f4e6b8b4096d43de7cac797d0904d5b4c70f29222157cd3344bda",
+      "sourceChecksDigest": "8caa202a49f094c61523723573eed73182f2dab32608b2c9d2c0a645c85e52e8",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Marked verified hyperkalemia accompanies a new Brugada-like ECG, which fully resolves on correction. Previous normal ECGs and negative blocker challenge favor a reversible phenocopy over congenital channelopathy or persistent infarction.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        311
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Coved ST changes track severe hyperkalemia and disappear following correction. The clinical history and later negative challenge favor a phenocopy without treating the challenge as absolute exclusion of inherited disease. The registry and case-mechanism studies explicitly examine this combination."
+    },
+    {
+      "id": "q5631",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "537eff912d102c208e8d69935846a69e3aa85384ed30ecc7ca75bcfd66daeeaa",
+      "explanationDigest": "6746903faded4df43e0239e029fbcb893ae25108f39d1b7cd0d051eaf0fc3dee",
+      "sourceChecksDigest": "b4c177423535f855653648a571f2e96ae578cba38be07f08596f864271705160",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Mesna binds urotoxic metabolites in urine, reducing bladder injury. Normoglycemic glucosuria, aminoaciduria, phosphate loss and acidosis reflect separate proximal tubular dysfunction that can occur despite uroprotection.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        447
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Glucosuria with normal plasma glucose plus phosphate and amino acid wasting locates the defect in the proximal tubule. Mesna's urinary binding of acrolein protects the bladder from a distinct mechanism. First Aid 447/604 and the prospective ifosfamide study support the paired organ distinction."
+    },
+    {
+      "id": "q5632",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "c51260a2c7b50fd7667cb94d16e7ff9b37eee41a995b15c7ae27f0447fa1ad95",
+      "explanationDigest": "8a41572f3c6526f49435a5370b6473f9bf21bf3fa4aad1f95f32fd87b4bb3383",
+      "sourceChecksDigest": "7d28b38f4a7cd1d25ee56417b010a8659956755f23dec6cfae3d4b21bd522c86",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Smaller particles after the same 30 strokes demonstrate better breakdown per stroke. Before stabilization she achieved the same final size by taking more strokes, a behavioral compensation.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        225
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A higher fraction passing the same mesh after fixed strokes measures comminution per stroke. Matching final size after differing numbers of self-selected strokes can conceal the earlier lower efficiency. The clinical denture study does not establish anything about downstream absorption."
+    },
+    {
+      "id": "q5633",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "9c1bfecbdbc900f93f2ac6e7bdef807620a9ea44a9b97e9f3390283551f200de",
+      "explanationDigest": "e91800c7203c881b154aa75018cea7d6e2b5fd49a2bdad1c264599d80beb8210",
+      "sourceChecksDigest": "1108f19f9af7f9d9d070db327b02af3ad119602b1c87e21969c6f429e337fd93",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Dermal nests of adenocarcinoma, omental deposits, ascites and adnexal mass imply an umbilical metastasis from visceral cancer. A reducible hernia, opening of unsupported urachus, endometriosis and epidermal SCC do not fit histology and distribution.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        95
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Papillary carcinoma in the dermis with an adnexal mass and omental involvement supports umbilical metastasis. Its appearance alone cannot identify its primary. The comparative ovarian report and larger cytology series support that distinction from hernia, a urachal tract or epidermal primary."
+    },
+    {
+      "id": "q5634",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "4fd4119458aa0ec5a9935f1207e80f455c5628bd9c915308dd49dc40f5b5f195",
+      "explanationDigest": "46330c82eb956b0dceaad5b8b6683aa5b4f9c03eff3abd4fe7c693d9a1e51a14",
+      "sourceChecksDigest": "ada35be623b2da8b4759180c8970249862f8965e67633e8ed87fa610f0c75362",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Distal pressure peaks before middle and then proximal, an orad wave in the Roux limb against normal forward transit. Patent outlet, prompt gastric emptying and absent fixed stenosis localize limb dysmotility.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Tracer has already passed the gastric anastomosis and the distal recording precedes the proximal one. Abnormal retrograde jejunal activity therefore explains Roux limb retention more directly than gastric delay, fixed outlet narrowing or pyloric dysfunction. The clinical manometry/scintigraphy study supports this localization."
+    },
+    {
+      "id": "q5635",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "64112015492d7e1c88327d4368019719f05d1a4e4fcfe3aba217c30c889941fd",
+      "explanationDigest": "787f96784ae0036eb2bbeb325ec34b5aa3127fa6eecab7ed57738e44158c490d",
+      "sourceChecksDigest": "73f0331d6f78db4e470e59c61c4e9abdf3880a79d71f752e8186359173c6ef04",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The same platelet-poor plasma clots more slowly when cooled; changing enzyme kinetics can account for the within-sample difference without changing factor concentration or restoring a missing factor.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        418
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Identical platelet-poor plasma aliquots at two temperatures isolate reversible coagulation kinetics. The patient might have other causes of bleeding, but the in vitro difference does not add factors or test platelet activity. PMID 2253317 specifically separates temperature-dependent activity from factor levels."
+    },
+    {
+      "id": "q5636",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "bf81736549c154109707eb227c87ba63775a77d1c217ac72e597046a0d9dc5d1",
+      "explanationDigest": "8cee866655bf9a54dabcca33a4a53bd62a4441ef19abd5309fe9b300789dc294",
+      "sourceChecksDigest": "86b70063c2106fb9ef2a58110a945158423e3d16b8349d1da283bf2313516e42",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Total appearance minus gluconeogenesis gives 1.2 vs 0.8 mg/kg/min glucose from glycogen; blood concentration alone cannot separate appearance from utilization.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        89
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Subtracting measured gluconeogenesis from endogenous appearance yields 1.2 versus 0.8 mg/kg/min residual glycogenolysis. The fasting lactation tracer study directly identifies glycogen-derived production; equal blood concentrations alone cannot distinguish turnover rates."
+    },
+    {
+      "id": "q5637",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "462922c0afd07912c4723ca8ad2ece1459df2fe65b6e0a6fd5873f72343f49f1",
+      "explanationDigest": "d2d3c9c8cbb69f4863711d1c118520ac7411e6b1050b15858632eb48c6ab44b9",
+      "sourceChecksDigest": "13f449ac9013b3919d9d706def495d817ba1ef3843250a39f54c211a591a2fe2",
+      "independentSolves": [
+        {
+          "report": "options-clinical-report.json",
+          "reason": "Eliminating vaginal pooling and delayed wetting by posture despite the same low bladder residual directly tests trapping outside the bladder.",
+          "pick": "B"
+        },
+        {
+          "report": "three-discriminators-report.json",
+          "reason": "With equally low residual bladder volume, reduced transient vaginal pooling specifically links the positional intervention to less leakage after standing. This distinguishes reflux during micturition from incomplete bladder emptying.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Less transient vaginal collection and less postvoid leakage after changing posture, despite consistently efficient bladder emptying, specifically supports vaginal trapping. The ultrasound and pediatric incontinence series address this physiology. The alternatives change the wrong compartment or timing."
+    },
+    {
+      "id": "q5638",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "5f3a6dabc5e3e3329ac78c968c1a58b0f061130ffefb9bc5efe5326dfe5de903",
+      "explanationDigest": "bbe0ed30de54e22aa7d15304461a1dc5056b5f9684efdb70136d5ab2c3b8667d",
+      "sourceChecksDigest": "3faa1dd7ecb2be843ff4f6c971bcf2ba6a0839ae07312664748b334abdfc85aa",
+      "independentSolves": [
+        {
+          "report": "options-clinical-report.json",
+          "reason": "Marked persistent arginine elevation with progressive spasticity and modest ammonia elevation indicates loss of the arginase reaction.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        80
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Marked isolated hyperargininemia and spasticity implicate impaired cleavage of arginine to urea and ornithine. The other urea-cycle choices predict different accumulated intermediates. GeneReviews supports the clinical pattern and the cycle diagram supports the reaction. N-acetylglutamate deficiency reduces the first mitochondrial reaction and cannot explain predominant arginine excess. Reworded hydrolysis remains the arginase reaction."
+    },
+    {
+      "id": "q5639",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "037e28c1e29e6b336b1d1e5e8a4cdd4511242d02ba98aaf9fed2ff8989a785ba",
+      "explanationDigest": "34fed7e172a388c23a9da2aa02c6510fe756b5dbf3fbeb3ac78ed1f6b7dd9318",
+      "sourceChecksDigest": "cec5eb6f797cdb38a44bd21355a48bf57233bcbec15f40751758bf2fca1e11d4",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "To fixate with the weak right lateral rectus requires extra abducting innervation, also sent to the yoked left medial rectus by Hering's law. The fellow eye adducts farther during affected-eye fixation.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        558
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "With a weak right abductor fixing, increased innervation to its normal left medial rectus yoke causes excessive left-eye adduction. The gaze circuitry and AAO primary versus secondary deviation discussion distinguish conjugate drive from convergence and the opposite gaze pair."
+    },
+    {
+      "id": "q5640",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "d2bc9f89461da00b84841cda8133850ad287a50d53d8ed0249e222167a97a3f3",
+      "explanationDigest": "0f0bf74d321eb73a59bddbd4ac9916a4211b58843029b663bda94925692b8473",
+      "sourceChecksDigest": "7bf28645d9f3f12ebcc747db6ca8c1bf28eed6e4096d0fd7dcb30a9be545903f",
+      "independentSolves": [
+        {
+          "report": "options-clinical-report.json",
+          "reason": "Increased stool alpha-1-antitrypsin clearance indicates enteric protein loss in severe nutritional iron deficiency; urine and hepatic synthetic markers provide competing controls.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        424
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Severe iron deficiency with high milk intake and high fecal alpha-1-antitrypsin clearance identifies gastrointestinal protein loss despite adequate milk protein intake and absent proteinuria. The seven-patient pediatric series corroborates this association; the rationale appropriately avoids assuming a unique mucosal cause. The new erythropoiesis alternative would not raise stool alpha-1 antitrypsin; low red cell production does not directly synthesize albumin. Enteric protein loss remains supported."
+    },
+    {
+      "id": "q5641",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "0fe109c3a02cbcf182fc8dc52717e7917d0ad4829934b1346671bab6bdca5f29",
+      "explanationDigest": "5d433cfded4e7bd96ca033ea9f56da37b5e170f67004c89a84cc074721a1842b",
+      "sourceChecksDigest": "91a6796e4a583600a453ac09458e650d030beb71c46b545bda9567bec3bba0f1",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Early treatment improved function before crossover, but the delayed starters caught up. Narrow final confidence bounds exclude the prespecified lasting difference, not all possible effects on disease progression.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        257
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The immediate randomized advantage indicates symptomatic benefit. Catch-up after the delayed-start switch and an interval excluding the stipulated lasting advantage constrain effects on this outcome, without excluding every smaller effect or biological action. The delayed-start design reference supports that interpretation."
+    },
+    {
+      "id": "q5642",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "e43737bf7fd85fe2c9015975ba12f7ec84f458ec0c0f5a027cb144d591a9adf2",
+      "explanationDigest": "70c3280e9131aeb01cd00ae1f9b25b35cac0b39dabf7ac3a7bc59923d5181ee5",
+      "sourceChecksDigest": "0dcbae4f8fa77c1439f1713db33a212e31cee1ee353f7eb5cea644afb8cb77b0",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Transient alkalinity immediately after intercourse, no blood or bacterial vaginosis and multiple concordant findings against continuing membrane rupture make semen the coherent cause of this isolated pH result.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Semen can yield an alkaline nitrazine result after intercourse even in the absence of membrane rupture. The original clinical report supports this preanalytic error. The case appropriately acknowledges that an isolated bedside result cannot rule in or rule out a very small leak."
+    },
+    {
+      "id": "q5643",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "4f61f257c021dacdd151d07cdc837c4dddfb54f1e3407c71a915ed54be19a896",
+      "explanationDigest": "8c8778dcbc748e378b46805738962c31f268c7464f7eee98c75d84784075bb2f",
+      "sourceChecksDigest": "5cfa4a46ed1879aff2806fadb744d52a9b6d35ff77726d1cf4cf0bef4318f46d",
+      "independentSolves": [
+        {
+          "report": "three-discriminators-report.json",
+          "reason": "The larger pale cells in the actual tissue field contain dark basophilic fragments. These are tingible-body macrophages clearing apoptotic remnants from the densely cellular B-cell population.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        204
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Viewed the authentic NCI slide. The large pale cells containing dark fragments differ from the surrounding neoplastic cells and from isolated tumor mitoses; they are phagocytes clearing apoptotic material. The starry-sky lymphoma study and printed apoptosis entry support the distinction."
+    },
+    {
+      "id": "q5644",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "195f091c0a8389a7d024dea2fcd9d9b2221f1ea57b33522fd9fa9a0e5e2754b7",
+      "explanationDigest": "53f03d0b94141fb44d3d6274453696532e6b0e5e2a5f0c83717790bedc8c4774",
+      "sourceChecksDigest": "4233ffc96cb4575cedda4c7409128346e0dfe6b6c13c82239501bcd636946dd8",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Acquired occipital flattening on the favored side, ipsilateral anterior shift of the ear and frontal bossing with limited contralateral rotation support positional plagiocephaly. Suture fusion would have a different geometric pattern.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Acquired asymmetric flattening on the favored side plus anterior ear displacement and ipsilateral frontal prominence favor molding over lambdoid synostosis. The AAP guidance and synostotic clinical series support the geometric and temporal clues that also distinguish coronal and sagittal fusion."
+    },
+    {
+      "id": "q5645",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "e80feb65ec5bbe55cdfc0b65a18e6cf49e43729622b86961320c6f694635e1a4",
+      "explanationDigest": "c9b59100030a41338e63e1daae6de9e4d9fd787e80728e751f29f2bf715d6016",
+      "sourceChecksDigest": "5664ad2cee30d2575c68300431e33290cd1520ceeb7d338944d0ce70cd2207f6",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Weeks of unilateral malodorous blood-streaked discharge in a young child, with transient response to antibiotics, suggests secondary inflammation around a retained object. A radiolucent object can be missed on plain films.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Persistent unilateral fetid, intermittently bloody discharge in a young child with transient antibiotic response suggests a focal retained object; negative plain films do not rule out organic or plastic material. Pediatric series support this pattern over bilateral allergy, ciliary disease or adenoid obstruction."
+    },
+    {
+      "id": "q5646",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "e4b3bdebe1541d8baaef6c64e0040187d7d84a41b40785af98c0c5fe6d52ac57",
+      "explanationDigest": "9dffebadb4bdb3902616cdc6a1315fd2ad3d2fd61c4b12e4a2ecabe68860fe4e",
+      "sourceChecksDigest": "0a62785205672f9f40f404eb3fa00ac047ff62dd463f067cad692fd417944750",
+      "independentSolves": [
+        {
+          "report": "interval-observations-report.json",
+          "reason": "A peripartum magnesium infusion for severe preeclampsia accounts for transient neuromuscular depression with poor suck and hyporeflexia. Normal heart rate and glucose argue against beta blockade and the pH and rapid recovery do not suggest global hypoxic injury.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        660
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Reviewed the final maternal magnesium exposure item, distinct from the earlier sulfonylurea mechanism. Normal glucose and pulse, acceptable cord pH and reversible neonatal hyporeflexia and weak suck after maternal seizure prophylaxis favor transplacental magnesium over beta blockade, hypoxia, neonatal myasthenia or hypocalcemia. The prospective controlled study and larger neonatal observational series support this association."
+    },
+    {
+      "id": "q5647",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "f9af21373a4ca0f73d3a60230cc8a7d23d741c2d2d471868125ec6088d6602e2",
+      "explanationDigest": "4a37803a87e5b8576773ce699275a087b3aedcde0e83543a92453fa942cfbd6a",
+      "sourceChecksDigest": "237df877c5d441726307105b905cf4a4a7098ad19d2e5a23c7571b6185de6364",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Recurrent self-induced emesis, bilateral painless parotid enlargement, elevated salivary isoamylase, and normal pancreatic enzymes support eating-disorder-associated sialadenosis without pancreatic inflammation, focal duct obstruction or purulent parotitis.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        584
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Selective salivary hyperamylasemia during purge episodes with bilateral painless parotid enlargement and preserved lipase supports eating-disorder sialadenosis. The two human isoenzyme studies and printed p584 identify the salivary source; renal retention and suppurative or obstructive disease fit poorly."
+    },
+    {
+      "id": "q5648",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "5409b223bb4c71de0487e14d4e584b3cc4ee921dc8e0bcfea7b61fefc04c779b",
+      "explanationDigest": "3858044be683dad73c92421ea1789959ac23c987c357bf51221e190dff4e979f",
+      "sourceChecksDigest": "2f655fba43469c1c7bb6985156d41104a141da8de52572d0b50f636aa433f489",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The fusion marker belongs to the recipient clone. Its fall after donor lymphocytes alone with stable normal granulocyte chimerism indicates graft-versus-leukemia activity against residual recipient cells rather than new myeloid engraftment or dilution.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        117
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A fall in recipient-derived leukemia transcript after mature donor lymphocytes despite already stable normal donor granulocyte production supports graft-versus-leukemia activity. The clinical DLI treatment study supports this and the monitoring data distinguish it from dilution, engraftment or rejection."
+    },
+    {
+      "id": "q5649",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "a735309384be8182a4c96468250a3e2c68ede1a5ed48ab1ec1b021b600f86e1e",
+      "explanationDigest": "e3072bbd752dc5b4f883e159bb09ff88c8640d79c4aa187fc60e6612cfcf3b19",
+      "sourceChecksDigest": "fb0c8cc14e41f81f4bcabda31e7a5c486944bc6aa5076f142a784d9304cead1e",
+      "independentSolves": [
+        {
+          "report": "paired-tissues-report.json",
+          "reason": "Communicating tiny diverticular outpouchings from the isthmic lumen in salpingitis isthmica nodosa correspond to benign tubal epithelium extending into the surrounding muscle. Endometriosis and lymphatic lesions do not form this characteristic luminal pattern.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        658
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A short isthmic segment studded with pockets filling directly from its patent lumen corresponds to salpingitis isthmica nodosa and tubal epithelium extending into the muscular wall. Both HSG series support this finding. Endometriosis, lymphatic channels and tubal implantation have different relationships to the lumen."
+    },
+    {
+      "id": "q5650",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "2951cd242063bbc17ae1e519d0e9c5a2a862eb8c583bd1d9f44af4049303fbc5",
+      "explanationDigest": "4c6ecf84bb2331e5c37d509097fa67f372a9f0c4062fd3499b6c01d457c9f1d1",
+      "sourceChecksDigest": "23c9694871c7702f12af143f46b0584e0adf472d7e89dd27695e67740b143b6c",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The acquired film shows retrocardiac lower-zone volume loss on the marked left. When perfusion persists, restoration of ventilation reduces the fraction of blood traversing unventilated alveoli in that lobe, thereby reducing its shunt.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        685
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The CDC radiograph localizes collapse behind the heart on the marked left. When persistent flow subsequently reaches reventilated alveoli the regional shunt fraction falls. Printed page 685 explicitly covers V/Q=0 with obstruction, and the corrected CT/inert-gas human study, PMID 3085429, directly links atelectasis and shunting."
+    },
+    {
+      "id": "q5651",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "eebf339e0674379c25074d5543a81c1dc5b080c48fb9bfa8ad570d7273370dbd",
+      "explanationDigest": "6e889b224610220156e5270bea1b17fdeb73371af2d768c3c537b472ff27131d",
+      "sourceChecksDigest": "088319c4193e5192ee7b2fc246d4ee2f0175c3f3bb0825fe0be53eb9899dadb8",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The original graph shows near-wall slopes of 0.50 and 0.20 m/s per mm, a ratio of 2.5. Equal viscosity makes the ratio of tangential shear stresses 2.5 despite equal static pressure and a no-slip wall.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Examined the original velocity graph. Slopes of 0.50 and 0.20 at fixed viscosity imply a shear stress ratio of 2.5. No-slip fixes wall velocity but not its derivative. Two human bicuspid flow-imaging studies support regional shear variation; the plotted values are illustrative."
+    },
+    {
+      "id": "q5652",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ee389270082206cda0a1f5017da6b39531edcd2bfa67d98889f827066c026c21",
+      "explanationDigest": "a18f94e04d966a00f4a39cd6b8d18390ae87797f118a80f7553cf93959cac51a",
+      "sourceChecksDigest": "382043ec7401eaf4ee8e08af716f7393a2c89f8b8664d648de73f7b257913def",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Clinic B accumulates 10 × 90 = 900 infant-days overdue, versus 20 × 30 = 600 in A. The difference is 300 infant-days despite identical final coverage.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Cumulative overdue time differs by (10×90)−(20×30) = 300 infant-days despite equal final coverage. The Vaccine Safety Datalink study supports the distinct days-undervaccinated construct, while the numeric distractors reflect the common subtotal and individual-delay errors."
+    },
+    {
+      "id": "q5653",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "4bfd7eea2fc1a9310d722ac54e58bcc0caf2c942059adcd155ed4146dd1e580e",
+      "explanationDigest": "f5d6e8844ea9ed3567a9a85cec172ec09fb04c9446f21dca0bca6fa34941fe22",
+      "sourceChecksDigest": "c1460611c2ace28c07436d966783b08057b8b67cb1f4b01bd39cd4c5c1294454",
+      "independentSolves": [
+        {
+          "report": "interval-observations-report.json",
+          "reason": "At each time the absolute CD4 count is 150 per cubic millimeter. Recovery in the total lymphocyte count therefore came from other populations and helper-cell deficiency persists.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        151
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The two visits each have 150 CD4-positive lymphocytes/mm³ despite total lymphocyte recovery. The revised case separates subset percentages from absolute depletion and its clinical significance. Human bendamustine cohorts document delayed CD4 reconstitution despite less informative total counts; First Aid 151 supplies the Pneumocystis cellular-immunity association."
+    },
+    {
+      "id": "q5654",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "9289f7ba6b518323637feebbbca500d202ba1e0b68345852dde88c94f75ba0fb",
+      "explanationDigest": "2a75b0cdeae798b0bb6a5650e8cdd6e2a51a63c7705ef58cd48418db0dc4db87",
+      "sourceChecksDigest": "eeb210e51bb8d5ab72155e26dbf1dee2c8417f1ed8b25d3f9a32d32de216adcf",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Bilateral VI and lower motor neuron VII dysfunction localize congenitally to caudal pons where the facial fascicle loops around abducens nucleus; vertical movements, tongue and hearing remain intact.",
+          "pick": "C"
+        },
+        {
+          "report": "options-clinical-report.json",
+          "reason": "The abducens and facial motor nuclei both lie in the caudal pons, localizing the congenital paired deficits.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        516
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Congenital nonprogressive abduction and facial weakness localize to abducens and facial pathways, both originating in the caudal pons. The Moebius phenotype cohort and printed nuclei map support the anatomy, which preserves the other movements in the options."
+    },
+    {
+      "id": "q5655",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "b7e972270253c19e0873bebf8360072278f25d3a46a773538195e970061fecb2",
+      "explanationDigest": "792cd2565311c0ad62f96b255e22e5498c870d2cd0c0eec77f6e8792c7df8563",
+      "sourceChecksDigest": "df811f70294130b671303721ac3845455404ceb1c0545f85c6eb516f1f46eb4d",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Cotton exposure gives first-day-back bronchoconstriction with a substantially greater matched cross-shift FEV1 loss after a break and attenuation later in the week, characteristic of byssinosis.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "An obstructive first-day-back fall in FEV1 that attenuates over equal-exposure shifts supports byssinosis in a worker exposed to cotton. Human shift studies directly support this temporal pattern. The restrictive and febrile dust syndromes in the options do not."
+    },
+    {
+      "id": "q5656",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "5ae76e66a967314874c5a70162b972f2f9318b4dbbce01fef9959bcf0ec0401d",
+      "explanationDigest": "51b28439a43ad6877696775ed632bb1cc76bdead3cf754b58dfe8dc57fc99dae",
+      "sourceChecksDigest": "d5a27b4209baa41a62438262bbe3ee6681010ff99b4b6876139ef18db531db27",
+      "independentSolves": [
+        {
+          "report": "options-clinical-report.json",
+          "reason": "Persistent multiple islet antibodies and declining stimulated C-peptide indicate slowly progressive autoimmune beta-cell loss.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        113
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Antibodies already present at initial diagnosis and a subsequent fall in C-peptide despite hyperglycemia favor slowly progressive adult-onset autoimmune diabetes. A higher BMI and initial insulin independence are compatible, as the cited clinical cohort illustrates. Pancreatic iron deposition can cause beta-cell injury, but does not explain two islet autoantibodies present from the outset, the decisive observation for slow autoimmune progression."
+    },
+    {
+      "id": "q5657",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "72708abb1f53f50b5c51c1a662a3fbea6b828e27d13e40e7d69a67262a53a650",
+      "explanationDigest": "5dd931bc450a23a7a949e05219bcd9f59ee8401b6f029972dcf5a811bb59aaaf",
+      "sourceChecksDigest": "3f03c615270405f80f3b07e112f3a352531c0c71dc6c95453f0133ca30d231a2",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "With consent and an accessible calibrated roll-on scale, remove the added bag to match the known current-day empty chair configuration, weigh both, then subtract that tare. No unsafe transfer or recall is needed.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The old weight and the nominal chair model do not account for the actual configuration required for current dosing. Using the accessible platform and the verified identical tare after removing the bag with permission provides a current measurement. The DOJ mobility guidance supports seated weighing."
+    },
+    {
+      "id": "q5658",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "8191b2a922d2ffb6d05cd96e52e452fadb1a15b64c410a71e48a118f13f93634",
+      "explanationDigest": "e5bbc6e0d3c930b610dcecb7f60e8ce0abac430b437cdb45ba4762b2fe11ff4a",
+      "sourceChecksDigest": "441c57482708bfa1b2a1611f892f1fc9d4085255ed96b0208b59b4c591d1f61f",
+      "independentSolves": [
+        {
+          "report": "revised-four-final-report.json",
+          "reason": "Formate enters the tetrahydrofolate one-carbon pool as formyl-THF before oxidation to carbon dioxide. Biotin instead transfers activated carbon dioxide in carboxylation reactions.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        70
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Formate can enter the folate pool as 10-formyl-THF before oxidation to carbon dioxide. The human liver biochemistry study directly demonstrates the pathway and separates formate handling from upstream alcohol dehydrogenase or the alternative vitamin cofactors."
+    },
+    {
+      "id": "q5659",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "dd56d1d1fe3b8da0a332db7e6c8e3a67a2d13fe19c0e5fbe794f749fb7a62bb2",
+      "explanationDigest": "92201bdc26ce1a349411bdc0eddffcad4448a3abc7f59b3c879c89fed30bd354",
+      "sourceChecksDigest": "32ea5c5cca0d0a25649391f0200c99a1bcd589d29bd2d3d2c0e9cd4d88709dbd",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Respect his control over disclosure and avoid giving a false treatment purpose. Ask permission to use an honest statement that he wants details kept private, without disclosing metastatic disease or excluding the sister.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        270
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A capable patient may permit a visit while limiting sharing of treatment goals. Agreeing on an honest redirection respects that limit without deception. The AMA opinion and printed confidentiality section support the responses concerning family questions and ongoing access to visitors."
+    },
+    {
+      "id": "q5660",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "98653035f3039857a21d498c94b368081d913b2282753fdb50c8a99754440dc8",
+      "explanationDigest": "1ac706fe65ea5ed7b54f3435713b8338bc49539e234b59765c894d346d6a914f",
+      "sourceChecksDigest": "332e7b9837b357eb3f10db4de4ac5f628cbe9b34bdc0d44d011d6881a254cc40",
+      "independentSolves": [
+        {
+          "report": "options-clinical-report.json",
+          "reason": "At fixed flow the ketone A–V gradient declines from 0.8 to 0.2, while the fatty acid gradient increases.",
+          "pick": "A"
+        },
+        {
+          "report": "revised-four-final-report.json",
+          "reason": "With fixed forearm blood flow, net uptake follows the arteriovenous difference. The ketone difference falls from 0.8 to 0.2 mmol/L while the fatty acid difference increases.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        89
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "With unchanged perfusion a fall in the positive arterial-venous ketone gradient from 0.8 to 0.2 indicates smaller uptake despite higher delivered concentration. The human forearm study supports reduced ketone use and greater fatty-acid use by resting muscle during prolonged starvation."
+    },
+    {
+      "id": "q5661",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "999230e1e40819a5e5745a594aa7f549fbb10e2de7e25a06e61ad793fc699f00",
+      "explanationDigest": "21b6c81e0ae3459fb1f3ba5c7d22e97074da68ff9a9172cb09f4ea6e501011f3",
+      "sourceChecksDigest": "a4b0aa141f1e9e40d2cf905d578b2117366b451d1380bfb6c881ffdc68d519d2",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Dorello canal transmits the abducens nerve near the petrous apex. Petrous apicitis can cause trigeminal pain and ipsilateral failure of lateral rectus abduction.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        555
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Infection at the petrous apex puts VI in Dorello canal at risk, producing lateral rectus weakness with horizontal diplopia. Middle-ear disease and ipsilateral pain fit Gradenigo syndrome; the clinical MRI series distinguishes the local anatomy from the neighboring distractor nerves."
+    },
+    {
+      "id": "q5662",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ca355c7c1c3df4f6eb4850eb84af94bc74816bcf042d38f5a7952be9241d3a18",
+      "explanationDigest": "26c4e53ad6ebd6495d11fb53ce7f0408fd2d49f69776533785feaec5ba3310f4",
+      "sourceChecksDigest": "9551c11746853bbad1c6feaf7d0d868da4096c330351433ebe8733da773723b1",
+      "independentSolves": [
+        {
+          "report": "revised-four-final-report.json",
+          "reason": "Actual lateral film shows thin bony bridges spanning several disc levels. A rigid fused segment creates a longer bending lever, explaining failure across columns after a modest fall.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Examined the true preinjury spinal radiograph. Multilevel bony bridging extends the lever arm over which a modest load acts; the resultant fracture can cross anterior and posterior structures. Both fracture cohorts support this mechanism, distinct from an isolated anterior osteoporotic wedge."
+    },
+    {
+      "id": "q5663",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "4b133dcbc4b4b27065e4de3fbf174c9c6264f988c0811ec6b04841e469baf594",
+      "explanationDigest": "0b94d587d13a89130e65ef554c568bd8795edc13d75b1d688c76ac0913117e57",
+      "sourceChecksDigest": "f01be13e5e26e85a2f3d70226bd7f4a4b2bea5226a93ebbf7d3d661a7ea489b9",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Tracer reached the cecum at 42 minutes before the first sustained hydrogen increase at 55. An early timed rise is therefore compatible with colonic fermentation in this woman regardless of the other subject's transit.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The individual's own scintigraphic cecal arrival precedes the hydrogen rise. Colonic fermentation can therefore explain even a rise before 90 minutes. The paired scintigraphy and breath-test study directly demonstrates the limits of time cutoffs and another individual's transit time."
+    }
+  ]
+}
