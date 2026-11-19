@@ -2,5 +2,2044 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q5784",
+      "questionHash": "4b902c5decb25ea509f1c9905624cfd22432242368e1237aeb4b53dcae1faa5d",
+      "parts": {
+        "point": "Prolonged bismuth exposure can cause a reversible encephalopathy with behavioral or cognitive change, ataxia and myoclonus. The source may be absent from a prescription-only drug history.",
+        "right": "The course, triad of encephalopathy, gait dysfunction and myoclonus, and recovery after stopping chronic bismuth favor bismuth neurotoxicity. Acute salicylate toxicity from the same preparation has a different prominent physiologic pattern.",
+        "wrong": {
+          "A": "Salicylate toxicity commonly produces hyperventilation, tinnitus and characteristic acid-base changes; the progressive myoclonic encephalopathy and recovery over weeks favor the metal component.",
+          "C": "Rapid cognitive decline and myoclonus can occur, but sustained recovery after withdrawal of the product would be unexpected.",
+          "D": "The recording shows diffuse background slowing without seizure activity, and the prolonged exposure history better accounts for the course.",
+          "E": "Gait and cognition can decline, but myoclonus and the exposure-related recovery are poorly explained, and hydrocephalus should appear on imaging."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Prolonged bismuth exposure can cause a reversible encephalopathy with behavioral or cognitive change, ataxia and myoclonus. The source may be absent from a prescription-only drug history.",
+          "page": 406,
+          "note": "First Aid 2026 p. 406, gastrointestinal use of bismuth. Primary cases: https://pubmed.ncbi.nlm.nih.gov/31464594/ and https://pubmed.ncbi.nlm.nih.gov/7753066/."
+        },
+        {
+          "part": "right",
+          "statement": "The course, triad of encephalopathy, gait dysfunction and myoclonus, and recovery after stopping chronic bismuth favor bismuth neurotoxicity. Acute salicylate toxicity from the same preparation has a different prominent physiologic pattern.",
+          "page": 406,
+          "note": "First Aid 2026 p. 406, gastrointestinal use of bismuth. Primary cases: https://pubmed.ncbi.nlm.nih.gov/31464594/ and https://pubmed.ncbi.nlm.nih.gov/7753066/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Salicylate toxicity commonly produces hyperventilation, tinnitus and characteristic acid-base changes; the progressive myoclonic encephalopathy and recovery over weeks favor the metal component.",
+          "page": 406,
+          "note": "First Aid 2026 p. 406, gastrointestinal use of bismuth. Primary cases: https://pubmed.ncbi.nlm.nih.gov/31464594/ and https://pubmed.ncbi.nlm.nih.gov/7753066/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Rapid cognitive decline and myoclonus can occur, but sustained recovery after withdrawal of the product would be unexpected.",
+          "page": 406,
+          "note": "First Aid 2026 p. 406, gastrointestinal use of bismuth. Primary cases: https://pubmed.ncbi.nlm.nih.gov/31464594/ and https://pubmed.ncbi.nlm.nih.gov/7753066/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The recording shows diffuse background slowing without seizure activity, and the prolonged exposure history better accounts for the course.",
+          "page": 406,
+          "note": "First Aid 2026 p. 406, gastrointestinal use of bismuth. Primary cases: https://pubmed.ncbi.nlm.nih.gov/31464594/ and https://pubmed.ncbi.nlm.nih.gov/7753066/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Gait and cognition can decline, but myoclonus and the exposure-related recovery are poorly explained, and hydrocephalus should appear on imaging.",
+          "page": 406,
+          "note": "First Aid 2026 p. 406, gastrointestinal use of bismuth. Primary cases: https://pubmed.ncbi.nlm.nih.gov/31464594/ and https://pubmed.ncbi.nlm.nih.gov/7753066/."
+        }
+      ]
+    },
+    {
+      "id": "q5785",
+      "questionHash": "a5d84e05443ede8e8423f23c04d6d8d03cc327ba2aec52f1bea15f71b64c5314",
+      "parts": {
+        "point": "The concentric lamellae of a cortical osteon surround a central vascular canal. With force and external dimensions held constant, enlargement of the pores reduces the solid load-bearing area, increasing average stress in the remaining material.",
+        "right": "The round central openings surrounded by concentric rings are osteonal canals. The smaller dark lacunae lie between lamellae. Stress averaged over the solid area equals applied force divided by that area.",
+        "wrong": {
+          "A": "The structures are correctly identified, but a fixed load spread across less solid material increases rather than lowers its average stress.",
+          "C": "Lacunae are the smaller spaces within the lamellae, not the large central openings. Reduced solid area also raises average stress.",
+          "D": "The mechanical direction is correct, but osteocyte lacunae are small ovoid spaces between rings."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The concentric lamellae of a cortical osteon surround a central vascular canal. With force and external dimensions held constant, enlargement of the pores reduces the solid load-bearing area, increasing average stress in the remaining material.",
+          "page": 467,
+          "note": "First Aid 2026 p. 467, loss of cortical bone. Primary human cortical porosity measurements: https://pubmed.ncbi.nlm.nih.gov/16879600/. Primary bone field: https://commons.wikimedia.org/wiki/File:Connective_Tissue_Compact_Bone_(39978305360).jpg."
+        },
+        {
+          "part": "right",
+          "statement": "The round central openings surrounded by concentric rings are osteonal canals. The smaller dark lacunae lie between lamellae. Stress averaged over the solid area equals applied force divided by that area.",
+          "page": 467,
+          "note": "First Aid 2026 p. 467, loss of cortical bone. Primary human cortical porosity measurements: https://pubmed.ncbi.nlm.nih.gov/16879600/. Primary bone field: https://commons.wikimedia.org/wiki/File:Connective_Tissue_Compact_Bone_(39978305360).jpg."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The structures are correctly identified, but a fixed load spread across less solid material increases rather than lowers its average stress.",
+          "page": 467,
+          "note": "First Aid 2026 p. 467, loss of cortical bone. Primary human cortical porosity measurements: https://pubmed.ncbi.nlm.nih.gov/16879600/. Primary bone field: https://commons.wikimedia.org/wiki/File:Connective_Tissue_Compact_Bone_(39978305360).jpg."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Lacunae are the smaller spaces within the lamellae, not the large central openings. Reduced solid area also raises average stress.",
+          "page": 467,
+          "note": "First Aid 2026 p. 467, loss of cortical bone. Primary human cortical porosity measurements: https://pubmed.ncbi.nlm.nih.gov/16879600/. Primary bone field: https://commons.wikimedia.org/wiki/File:Connective_Tissue_Compact_Bone_(39978305360).jpg."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The mechanical direction is correct, but osteocyte lacunae are small ovoid spaces between rings.",
+          "page": 467,
+          "note": "First Aid 2026 p. 467, loss of cortical bone. Primary human cortical porosity measurements: https://pubmed.ncbi.nlm.nih.gov/16879600/. Primary bone field: https://commons.wikimedia.org/wiki/File:Connective_Tissue_Compact_Bone_(39978305360).jpg."
+        }
+      ]
+    },
+    {
+      "id": "q5786",
+      "questionHash": "e192d533b8350ece542dead7edda1688421096d3db5d30e59189abda6de77bd1",
+      "parts": {
+        "point": "When a patient seeks a precise date that the evidence cannot supply, explain the actual bounds and address the clinical and emotional concern. A remote nonspecific symptom cannot establish when an incidental old lesion occurred.",
+        "right": "The two scans constrain the interval but cannot tie the lesion to the wedding. Acknowledging the uncertainty allows discussion of the dizzy spell and prevention without implying that the patient missed a recognizable stroke.",
+        "wrong": {
+          "A": "The earlier normal study narrows the interval to three years, not to the day of the symptom.",
+          "B": "A nonspecific symptom does not establish or exclude a link. The certainty expressed is unsupported.",
+          "D": "The history and risk assessment remain worthwhile, and the reply dismisses the patient's concern."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When a patient seeks a precise date that the evidence cannot supply, explain the actual bounds and address the clinical and emotional concern. A remote nonspecific symptom cannot establish when an incidental old lesion occurred.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, validation and patient-centered communication. American College of Radiology guidance on communicating diagnostic imaging findings: https://www.acr.org/-/media/acr/files/practice-parameters/communicationdiag.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The two scans constrain the interval but cannot tie the lesion to the wedding. Acknowledging the uncertainty allows discussion of the dizzy spell and prevention without implying that the patient missed a recognizable stroke.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, validation and patient-centered communication. American College of Radiology guidance on communicating diagnostic imaging findings: https://www.acr.org/-/media/acr/files/practice-parameters/communicationdiag.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The earlier normal study narrows the interval to three years, not to the day of the symptom.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, validation and patient-centered communication. American College of Radiology guidance on communicating diagnostic imaging findings: https://www.acr.org/-/media/acr/files/practice-parameters/communicationdiag.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A nonspecific symptom does not establish or exclude a link. The certainty expressed is unsupported.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, validation and patient-centered communication. American College of Radiology guidance on communicating diagnostic imaging findings: https://www.acr.org/-/media/acr/files/practice-parameters/communicationdiag.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The history and risk assessment remain worthwhile, and the reply dismisses the patient's concern.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, validation and patient-centered communication. American College of Radiology guidance on communicating diagnostic imaging findings: https://www.acr.org/-/media/acr/files/practice-parameters/communicationdiag.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q5787",
+      "questionHash": "33c668872fd6e9947c980b9005c627354cc0db94d86cea0e4a64e47bed3ed269",
+      "parts": {
+        "point": "Loss of a normal termination codon can allow translation into what is ordinarily the 3′ untranslated region. In hemoglobin Constant Spring, this abnormal translation is associated with instability of the alpha-globin messenger RNA.",
+        "right": "Full preservation of the normal chain followed by an in-frame extension points to failure to stop at its normal end. Reduced mature RNA abundance despite preserved precursor production helps explain why the extended chain is scarce.",
+        "wrong": {
+          "A": "Premature termination would truncate the normal amino acid sequence rather than retain it and add a C-terminal extension.",
+          "B": "Intron retention would contribute intron-derived sequence. The observed additional peptide matches the region downstream of the normal coding end.",
+          "C": "Downstream initiation would delete N-terminal residues, not preserve the full chain with an additional C-terminal segment.",
+          "E": "An isolated missense substitution would change an internal residue without adding the downstream in-frame peptide."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Loss of a normal termination codon can allow translation into what is ordinarily the 3′ untranslated region. In hemoglobin Constant Spring, this abnormal translation is associated with instability of the alpha-globin messenger RNA.",
+          "page": 42,
+          "note": "First Aid 2026 p. 42, translation and termination codons. Primary patient molecular study: https://pubmed.ncbi.nlm.nih.gov/7104225/. Primary erythroid stability study: https://pubmed.ncbi.nlm.nih.gov/9045690/."
+        },
+        {
+          "part": "right",
+          "statement": "Full preservation of the normal chain followed by an in-frame extension points to failure to stop at its normal end. Reduced mature RNA abundance despite preserved precursor production helps explain why the extended chain is scarce.",
+          "page": 42,
+          "note": "First Aid 2026 p. 42, translation and termination codons. Primary patient molecular study: https://pubmed.ncbi.nlm.nih.gov/7104225/. Primary erythroid stability study: https://pubmed.ncbi.nlm.nih.gov/9045690/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Premature termination would truncate the normal amino acid sequence rather than retain it and add a C-terminal extension.",
+          "page": 42,
+          "note": "First Aid 2026 p. 42, translation and termination codons. Primary patient molecular study: https://pubmed.ncbi.nlm.nih.gov/7104225/. Primary erythroid stability study: https://pubmed.ncbi.nlm.nih.gov/9045690/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Intron retention would contribute intron-derived sequence. The observed additional peptide matches the region downstream of the normal coding end.",
+          "page": 42,
+          "note": "First Aid 2026 p. 42, translation and termination codons. Primary patient molecular study: https://pubmed.ncbi.nlm.nih.gov/7104225/. Primary erythroid stability study: https://pubmed.ncbi.nlm.nih.gov/9045690/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Downstream initiation would delete N-terminal residues, not preserve the full chain with an additional C-terminal segment.",
+          "page": 42,
+          "note": "First Aid 2026 p. 42, translation and termination codons. Primary patient molecular study: https://pubmed.ncbi.nlm.nih.gov/7104225/. Primary erythroid stability study: https://pubmed.ncbi.nlm.nih.gov/9045690/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An isolated missense substitution would change an internal residue without adding the downstream in-frame peptide.",
+          "page": 42,
+          "note": "First Aid 2026 p. 42, translation and termination codons. Primary patient molecular study: https://pubmed.ncbi.nlm.nih.gov/7104225/. Primary erythroid stability study: https://pubmed.ncbi.nlm.nih.gov/9045690/."
+        }
+      ]
+    },
+    {
+      "id": "q5788",
+      "questionHash": "400a6a9c211c9b7d0b240c066e7f5cbcbb90711152b2b24f1144dff6af30bcfd",
+      "parts": {
+        "point": "With sensors at the same site, their difference reveals the additive error of the wire relative to the reference. Correction of a small pressure offset can change the interpretation of a ratio near a threshold.",
+        "right": "The wire displays 97 mm Hg where the reference reads 100 mm Hg, so it underreads by 3 mm Hg. The corrected distal pressure is 79 + 3 = 82 mm Hg, giving a ratio of 0.82. This is above the study threshold even though the displayed 0.79 was below it.",
+        "wrong": {
+          "A": "Subtracting 3 mm Hg from the distal reading moves in the wrong direction because the wire underreads when directly compared.",
+          "B": "This is the uncorrected ratio and ignores the independently established offset.",
+          "D": "This uses the wire reading obtained beside the reference instead of its corrected distal reading."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "With sensors at the same site, their difference reveals the additive error of the wire relative to the reference. Correction of a small pressure offset can change the interpretation of a ratio near a threshold.",
+          "page": 289,
+          "note": "First Aid 2026 p. 289, pressure and vascular resistance. Primary intracoronary pressure-offset classification study: https://pubmed.ncbi.nlm.nih.gov/27076571/. Educational values assume the constant offset specified in the case."
+        },
+        {
+          "part": "right",
+          "statement": "The wire displays 97 mm Hg where the reference reads 100 mm Hg, so it underreads by 3 mm Hg. The corrected distal pressure is 79 + 3 = 82 mm Hg, giving a ratio of 0.82. This is above the study threshold even though the displayed 0.79 was below it.",
+          "page": 289,
+          "note": "First Aid 2026 p. 289, pressure and vascular resistance. Primary intracoronary pressure-offset classification study: https://pubmed.ncbi.nlm.nih.gov/27076571/. Educational values assume the constant offset specified in the case."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Subtracting 3 mm Hg from the distal reading moves in the wrong direction because the wire underreads when directly compared.",
+          "page": 289,
+          "note": "First Aid 2026 p. 289, pressure and vascular resistance. Primary intracoronary pressure-offset classification study: https://pubmed.ncbi.nlm.nih.gov/27076571/. Educational values assume the constant offset specified in the case."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This is the uncorrected ratio and ignores the independently established offset.",
+          "page": 289,
+          "note": "First Aid 2026 p. 289, pressure and vascular resistance. Primary intracoronary pressure-offset classification study: https://pubmed.ncbi.nlm.nih.gov/27076571/. Educational values assume the constant offset specified in the case."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This uses the wire reading obtained beside the reference instead of its corrected distal reading.",
+          "page": 289,
+          "note": "First Aid 2026 p. 289, pressure and vascular resistance. Primary intracoronary pressure-offset classification study: https://pubmed.ncbi.nlm.nih.gov/27076571/. Educational values assume the constant offset specified in the case."
+        }
+      ]
+    },
+    {
+      "id": "q5789",
+      "questionHash": "75acbc8f8f8c27d6339eaeee56f56b322d7702374b4e2e1e42bbdad562148c41",
+      "parts": {
+        "point": "An ectopic testis can traverse the normal inguinal canal but then follow an abnormal extrascrotal route. This differs from arrest along the normal path, later ascent or cremasteric retraction of a normally descended gonad.",
+        "right": "The directly observed cord confirms passage through the appropriate canal and superficial ring. The testis deviated afterward into the perineum instead of reaching the ipsilateral scrotum.",
+        "wrong": {
+          "A": "The demonstrated cord course through the left canal and beyond the superficial ring establishes that inguinal passage occurred.",
+          "C": "The cord passes through the left canal; the ectopic destination is perineal rather than contralateral.",
+          "D": "A retractile testis can generally be positioned in the scrotum without tension. Its cord does not maintain this perineal trajectory."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An ectopic testis can traverse the normal inguinal canal but then follow an abnormal extrascrotal route. This differs from arrest along the normal path, later ascent or cremasteric retraction of a normally descended gonad.",
+          "page": 377,
+          "note": "First Aid 2026 p. 377, inguinal route of descent. Primary clinical series: https://pubmed.ncbi.nlm.nih.gov/21267828/. Primary operative case: https://pubmed.ncbi.nlm.nih.gov/36386015/."
+        },
+        {
+          "part": "right",
+          "statement": "The directly observed cord confirms passage through the appropriate canal and superficial ring. The testis deviated afterward into the perineum instead of reaching the ipsilateral scrotum.",
+          "page": 377,
+          "note": "First Aid 2026 p. 377, inguinal route of descent. Primary clinical series: https://pubmed.ncbi.nlm.nih.gov/21267828/. Primary operative case: https://pubmed.ncbi.nlm.nih.gov/36386015/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The demonstrated cord course through the left canal and beyond the superficial ring establishes that inguinal passage occurred.",
+          "page": 377,
+          "note": "First Aid 2026 p. 377, inguinal route of descent. Primary clinical series: https://pubmed.ncbi.nlm.nih.gov/21267828/. Primary operative case: https://pubmed.ncbi.nlm.nih.gov/36386015/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The cord passes through the left canal; the ectopic destination is perineal rather than contralateral.",
+          "page": 377,
+          "note": "First Aid 2026 p. 377, inguinal route of descent. Primary clinical series: https://pubmed.ncbi.nlm.nih.gov/21267828/. Primary operative case: https://pubmed.ncbi.nlm.nih.gov/36386015/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A retractile testis can generally be positioned in the scrotum without tension. Its cord does not maintain this perineal trajectory.",
+          "page": 377,
+          "note": "First Aid 2026 p. 377, inguinal route of descent. Primary clinical series: https://pubmed.ncbi.nlm.nih.gov/21267828/. Primary operative case: https://pubmed.ncbi.nlm.nih.gov/36386015/."
+        }
+      ]
+    },
+    {
+      "id": "q5790",
+      "questionHash": "451cbf8c777b0e8ba35cbdee9a3b605fe6c8897ac481d83496e4ef1c7524dcf1",
+      "parts": {
+        "point": "A patient may read a common clinical abbreviation as a different word or phrase. Acknowledging the impact and giving its exact intended meaning can restore shared understanding of the clinical record.",
+        "right": "The patient's interpretation is understandable. Plain language resolves the ambiguity and checking the underlying description gives him an opportunity to correct the record if needed.",
+        "wrong": {
+          "A": "He wants to continue using the portal. Changing notifications neither explains the phrase nor fixes its ambiguity.",
+          "C": "Explaining the professional convention alone fails to state the intended words or address the patient's experience.",
+          "D": "A glossary may later help, but this shifts the burden onto the patient and leaves this specific concern unanswered."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A patient may read a common clinical abbreviation as a different word or phrase. Acknowledging the impact and giving its exact intended meaning can restore shared understanding of the clinical record.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, acknowledging concerns and establishing partnership. Primary qualitative study on patient-centered documentation in open notes: https://pmc.ncbi.nlm.nih.gov/articles/PMC11791454/."
+        },
+        {
+          "part": "right",
+          "statement": "The patient's interpretation is understandable. Plain language resolves the ambiguity and checking the underlying description gives him an opportunity to correct the record if needed.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, acknowledging concerns and establishing partnership. Primary qualitative study on patient-centered documentation in open notes: https://pmc.ncbi.nlm.nih.gov/articles/PMC11791454/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "He wants to continue using the portal. Changing notifications neither explains the phrase nor fixes its ambiguity.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, acknowledging concerns and establishing partnership. Primary qualitative study on patient-centered documentation in open notes: https://pmc.ncbi.nlm.nih.gov/articles/PMC11791454/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Explaining the professional convention alone fails to state the intended words or address the patient's experience.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, acknowledging concerns and establishing partnership. Primary qualitative study on patient-centered documentation in open notes: https://pmc.ncbi.nlm.nih.gov/articles/PMC11791454/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A glossary may later help, but this shifts the burden onto the patient and leaves this specific concern unanswered.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, acknowledging concerns and establishing partnership. Primary qualitative study on patient-centered documentation in open notes: https://pmc.ncbi.nlm.nih.gov/articles/PMC11791454/."
+        }
+      ]
+    },
+    {
+      "id": "q5791",
+      "questionHash": "d048e30f8c7f9a1f786d1530dc81564b502c38eb366d702140e0f003f0f0fc6c",
+      "parts": {
+        "point": "A leukocyte antibody can contribute to antibody-mediated transfusion-related lung injury only if its cognate antigen is available on the relevant recipient cells. Positive donor testing alone is not sufficient to establish a match.",
+        "right": "Reactivity to the X-only reference cells identifies anti-X in donors 1 and 3. Donor 1 also recognizes Y, which does not negate X recognition. Donor 2 recognizes only Y, which the recipient lacks. A compatible in vitro match supports a possible mechanism without establishing a particular unit as the cause.",
+        "wrong": {
+          "A": "Donor 1 recognizes X, but donor 3 also binds X-only cells.",
+          "B": "Donor 2 binds only cells bearing Y, which the recipient lacks.",
+          "C": "Donor 3 recognizes X, but donor 1 can recognize X as well as Y.",
+          "D": "Donor 2 lacks demonstrated X binding, and donor 3 has it.",
+          "F": "This misses donor 1's X reactivity and includes donor 2's noncognate Y reactivity."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A leukocyte antibody can contribute to antibody-mediated transfusion-related lung injury only if its cognate antigen is available on the relevant recipient cells. Positive donor testing alone is not sufficient to establish a match.",
+          "page": 104,
+          "note": "First Aid 2026 p. 104, inflammatory leukocyte recruitment. Primary lookback study of implicated donor antibodies and recipient antigens: https://pubmed.ncbi.nlm.nih.gov/15584980/. Reference patterns are illustrative."
+        },
+        {
+          "part": "right",
+          "statement": "Reactivity to the X-only reference cells identifies anti-X in donors 1 and 3. Donor 1 also recognizes Y, which does not negate X recognition. Donor 2 recognizes only Y, which the recipient lacks. A compatible in vitro match supports a possible mechanism without establishing a particular unit as the cause.",
+          "page": 104,
+          "note": "First Aid 2026 p. 104, inflammatory leukocyte recruitment. Primary lookback study of implicated donor antibodies and recipient antigens: https://pubmed.ncbi.nlm.nih.gov/15584980/. Reference patterns are illustrative."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Donor 1 recognizes X, but donor 3 also binds X-only cells.",
+          "page": 104,
+          "note": "First Aid 2026 p. 104, inflammatory leukocyte recruitment. Primary lookback study of implicated donor antibodies and recipient antigens: https://pubmed.ncbi.nlm.nih.gov/15584980/. Reference patterns are illustrative."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Donor 2 binds only cells bearing Y, which the recipient lacks.",
+          "page": 104,
+          "note": "First Aid 2026 p. 104, inflammatory leukocyte recruitment. Primary lookback study of implicated donor antibodies and recipient antigens: https://pubmed.ncbi.nlm.nih.gov/15584980/. Reference patterns are illustrative."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Donor 3 recognizes X, but donor 1 can recognize X as well as Y.",
+          "page": 104,
+          "note": "First Aid 2026 p. 104, inflammatory leukocyte recruitment. Primary lookback study of implicated donor antibodies and recipient antigens: https://pubmed.ncbi.nlm.nih.gov/15584980/. Reference patterns are illustrative."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Donor 2 lacks demonstrated X binding, and donor 3 has it.",
+          "page": 104,
+          "note": "First Aid 2026 p. 104, inflammatory leukocyte recruitment. Primary lookback study of implicated donor antibodies and recipient antigens: https://pubmed.ncbi.nlm.nih.gov/15584980/. Reference patterns are illustrative."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "This misses donor 1's X reactivity and includes donor 2's noncognate Y reactivity.",
+          "page": 104,
+          "note": "First Aid 2026 p. 104, inflammatory leukocyte recruitment. Primary lookback study of implicated donor antibodies and recipient antigens: https://pubmed.ncbi.nlm.nih.gov/15584980/. Reference patterns are illustrative."
+        }
+      ]
+    },
+    {
+      "id": "q5792",
+      "questionHash": "d33296a3fac3c86eb9e22592f6a324e4b9069d278e3e97da66818e833cec02b1",
+      "parts": {
+        "point": "Small coal macules consist of dust-laden macrophages around respiratory bronchioles. In advanced disease, nodular lesions may coalesce into broad pigmented, collagen-rich areas of progressive massive fibrosis.",
+        "right": "The left field contains numerous discrete small dark foci with substantial intervening lung. The right shows extensive confluent dark areas. This change in architecture supports expansion and coalescence of fibrotic dust lesions rather than isolated pigment deposition, pleural plaques or diffuse airspace filling.",
+        "wrong": {
+          "A": "Hemorrhage is an airspace process and does not explain evolution from multiple peribronchiolar spots to confluent coal-black fibrotic lesions.",
+          "C": "Both fields show abnormalities distributed throughout the cut lung, not plaques restricted to the pleural surface.",
+          "D": "The right lung contains even larger confluent dark abnormalities, and the left lesions do not have the gross appearance of central caseation.",
+          "E": "This assigns plausible coal-dust lesions to the wrong specimens; the greater confluence is on the right."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Small coal macules consist of dust-laden macrophages around respiratory bronchioles. In advanced disease, nodular lesions may coalesce into broad pigmented, collagen-rich areas of progressive massive fibrosis.",
+          "page": 696,
+          "note": "First Aid 2026 p. 696, coal workers’ pneumoconiosis and progressive massive fibrosis. Primary radiographic-pathologic correlation: https://stacks.cdc.gov/view/cdc/197757/cdc_197757_DS1.pdf. Individual CDC specimens: https://phil.cdc.gov/Details.aspx?pid=2458."
+        },
+        {
+          "part": "right",
+          "statement": "The left field contains numerous discrete small dark foci with substantial intervening lung. The right shows extensive confluent dark areas. This change in architecture supports expansion and coalescence of fibrotic dust lesions rather than isolated pigment deposition, pleural plaques or diffuse airspace filling.",
+          "page": 696,
+          "note": "First Aid 2026 p. 696, coal workers’ pneumoconiosis and progressive massive fibrosis. Primary radiographic-pathologic correlation: https://stacks.cdc.gov/view/cdc/197757/cdc_197757_DS1.pdf. Individual CDC specimens: https://phil.cdc.gov/Details.aspx?pid=2458."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Hemorrhage is an airspace process and does not explain evolution from multiple peribronchiolar spots to confluent coal-black fibrotic lesions.",
+          "page": 696,
+          "note": "First Aid 2026 p. 696, coal workers’ pneumoconiosis and progressive massive fibrosis. Primary radiographic-pathologic correlation: https://stacks.cdc.gov/view/cdc/197757/cdc_197757_DS1.pdf. Individual CDC specimens: https://phil.cdc.gov/Details.aspx?pid=2458."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Both fields show abnormalities distributed throughout the cut lung, not plaques restricted to the pleural surface.",
+          "page": 696,
+          "note": "First Aid 2026 p. 696, coal workers’ pneumoconiosis and progressive massive fibrosis. Primary radiographic-pathologic correlation: https://stacks.cdc.gov/view/cdc/197757/cdc_197757_DS1.pdf. Individual CDC specimens: https://phil.cdc.gov/Details.aspx?pid=2458."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The right lung contains even larger confluent dark abnormalities, and the left lesions do not have the gross appearance of central caseation.",
+          "page": 696,
+          "note": "First Aid 2026 p. 696, coal workers’ pneumoconiosis and progressive massive fibrosis. Primary radiographic-pathologic correlation: https://stacks.cdc.gov/view/cdc/197757/cdc_197757_DS1.pdf. Individual CDC specimens: https://phil.cdc.gov/Details.aspx?pid=2458."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This assigns plausible coal-dust lesions to the wrong specimens; the greater confluence is on the right.",
+          "page": 696,
+          "note": "First Aid 2026 p. 696, coal workers’ pneumoconiosis and progressive massive fibrosis. Primary radiographic-pathologic correlation: https://stacks.cdc.gov/view/cdc/197757/cdc_197757_DS1.pdf. Individual CDC specimens: https://phil.cdc.gov/Details.aspx?pid=2458."
+        }
+      ]
+    },
+    {
+      "id": "q5793",
+      "questionHash": "6244dfccb8f74192f9f044879ab0e2b6647f9e5e616d57f2e12c22fcb5f2f81b",
+      "parts": {
+        "point": "The early distal convoluted tubule normally reabsorbs sodium chloride without proportional water movement. Thiazide inhibition of its cotransporter removes part of the nephron's diluting capacity even with appropriately suppressed vasopressin.",
+        "right": "At matched distal delivery, more sodium chloride remains in tubular fluid when the thiazide-sensitive cotransporter is blocked. A low collecting-duct water permeability cannot undo this upstream loss of solute removal.",
+        "wrong": {
+          "B": "Collecting-duct water permeability and vasopressin activity were directly matched.",
+          "C": "This would make the remaining tubular fluid more dilute, giving a lower minimum urine osmolality.",
+          "D": "Filtration and early distal sodium chloride delivery are matched, and the diuretic acts on the distal cotransporter."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The early distal convoluted tubule normally reabsorbs sodium chloride without proportional water movement. Thiazide inhibition of its cotransporter removes part of the nephron's diluting capacity even with appropriately suppressed vasopressin.",
+          "page": 603,
+          "note": "First Aid 2026 p. 603, thiazide-sensitive distal NaCl transport. Primary human water-loading comparison: https://pubmed.ncbi.nlm.nih.gov/7849250/."
+        },
+        {
+          "part": "right",
+          "statement": "At matched distal delivery, more sodium chloride remains in tubular fluid when the thiazide-sensitive cotransporter is blocked. A low collecting-duct water permeability cannot undo this upstream loss of solute removal.",
+          "page": 603,
+          "note": "First Aid 2026 p. 603, thiazide-sensitive distal NaCl transport. Primary human water-loading comparison: https://pubmed.ncbi.nlm.nih.gov/7849250/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Collecting-duct water permeability and vasopressin activity were directly matched.",
+          "page": 603,
+          "note": "First Aid 2026 p. 603, thiazide-sensitive distal NaCl transport. Primary human water-loading comparison: https://pubmed.ncbi.nlm.nih.gov/7849250/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This would make the remaining tubular fluid more dilute, giving a lower minimum urine osmolality.",
+          "page": 603,
+          "note": "First Aid 2026 p. 603, thiazide-sensitive distal NaCl transport. Primary human water-loading comparison: https://pubmed.ncbi.nlm.nih.gov/7849250/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Filtration and early distal sodium chloride delivery are matched, and the diuretic acts on the distal cotransporter.",
+          "page": 603,
+          "note": "First Aid 2026 p. 603, thiazide-sensitive distal NaCl transport. Primary human water-loading comparison: https://pubmed.ncbi.nlm.nih.gov/7849250/."
+        }
+      ]
+    },
+    {
+      "id": "q5794",
+      "questionHash": "0c153b3ebfdf50e34534ad9a22516eb62647ad23ce18cde8417d73691647a1e6",
+      "parts": {
+        "point": "Histamine receptors can contribute to sustained vasodilation in skeletal muscle after exercise. A local intervention with comparable systemic pressure helps separate regional vascular control from a change in driving pressure.",
+        "right": "At matched arterial pressure, the reduction in flow with local receptor blockade indicates greater resistance in the treated bed. A histamine-dependent component of postexercise conductance is supported without implying that histamine explains the entire flow response.",
+        "wrong": {
+          "B": "The intervention examines the recovery period and attenuates rather than necessarily abolishes the excess flow.",
+          "C": "Mean arterial pressure is matched and the contralateral flow does not show the treated leg's change.",
+          "D": "The observed effect is a local reduction in flow. No systemic rise is demonstrated."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Histamine receptors can contribute to sustained vasodilation in skeletal muscle after exercise. A local intervention with comparable systemic pressure helps separate regional vascular control from a change in driving pressure.",
+          "page": 704,
+          "note": "First Aid 2026 p. 704, histamine receptors. Primary human local exercise and receptor-blockade study: https://pubmed.ncbi.nlm.nih.gov/22848080/. Primary local histamine source study: https://pubmed.ncbi.nlm.nih.gov/27562843/."
+        },
+        {
+          "part": "right",
+          "statement": "At matched arterial pressure, the reduction in flow with local receptor blockade indicates greater resistance in the treated bed. A histamine-dependent component of postexercise conductance is supported without implying that histamine explains the entire flow response.",
+          "page": 704,
+          "note": "First Aid 2026 p. 704, histamine receptors. Primary human local exercise and receptor-blockade study: https://pubmed.ncbi.nlm.nih.gov/22848080/. Primary local histamine source study: https://pubmed.ncbi.nlm.nih.gov/27562843/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The intervention examines the recovery period and attenuates rather than necessarily abolishes the excess flow.",
+          "page": 704,
+          "note": "First Aid 2026 p. 704, histamine receptors. Primary human local exercise and receptor-blockade study: https://pubmed.ncbi.nlm.nih.gov/22848080/. Primary local histamine source study: https://pubmed.ncbi.nlm.nih.gov/27562843/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Mean arterial pressure is matched and the contralateral flow does not show the treated leg's change.",
+          "page": 704,
+          "note": "First Aid 2026 p. 704, histamine receptors. Primary human local exercise and receptor-blockade study: https://pubmed.ncbi.nlm.nih.gov/22848080/. Primary local histamine source study: https://pubmed.ncbi.nlm.nih.gov/27562843/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The observed effect is a local reduction in flow. No systemic rise is demonstrated.",
+          "page": 704,
+          "note": "First Aid 2026 p. 704, histamine receptors. Primary human local exercise and receptor-blockade study: https://pubmed.ncbi.nlm.nih.gov/22848080/. Primary local histamine source study: https://pubmed.ncbi.nlm.nih.gov/27562843/."
+        }
+      ]
+    },
+    {
+      "id": "q5795",
+      "questionHash": "e93651d9c47a1f6a809cf5745e319090966dd256acd6ad689bb7651ff0b3bf79",
+      "parts": {
+        "point": "Consistent unilateral hand preference in infancy together with asymmetric spasticity or brisk reflexes suggests a unilateral cerebral motor disorder. A child can have preserved language and social engagement while developing a focal motor impairment.",
+        "right": "The left arm and leg share a stable upper-motor-neuron pattern. This favors unilateral spastic cerebral palsy, often related to an early focal brain injury, over ordinary handedness, a single peripheral nerve lesion or a progressive generalized disorder.",
+        "wrong": {
+          "A": "A single plexus lesion does not account for left-leg involvement and brisk ipsilateral reflexes.",
+          "B": "Normal preference does not cause persistent unilateral fisting, leg stiffness and asymmetric hyperreflexia.",
+          "C": "A primary myopathy produces predominantly symmetric weakness and would not explain this unilateral spastic pattern.",
+          "D": "Social communication and development outside the unilateral motor problem are relatively preserved, and global delay does not specify this focal neurologic pattern."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Consistent unilateral hand preference in infancy together with asymmetric spasticity or brisk reflexes suggests a unilateral cerebral motor disorder. A child can have preserved language and social engagement while developing a focal motor impairment.",
+          "page": 499,
+          "note": "First Aid 2026 p. 499, upper motor neuron localization. AACPDM early detection pathway: https://www.aacpdm.org/publications/care-pathways/early-detection-of-cerebral-palsy. Primary infant hand-asymmetry study: https://pmc.ncbi.nlm.nih.gov/articles/PMC9413503/."
+        },
+        {
+          "part": "right",
+          "statement": "The left arm and leg share a stable upper-motor-neuron pattern. This favors unilateral spastic cerebral palsy, often related to an early focal brain injury, over ordinary handedness, a single peripheral nerve lesion or a progressive generalized disorder.",
+          "page": 499,
+          "note": "First Aid 2026 p. 499, upper motor neuron localization. AACPDM early detection pathway: https://www.aacpdm.org/publications/care-pathways/early-detection-of-cerebral-palsy. Primary infant hand-asymmetry study: https://pmc.ncbi.nlm.nih.gov/articles/PMC9413503/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A single plexus lesion does not account for left-leg involvement and brisk ipsilateral reflexes.",
+          "page": 499,
+          "note": "First Aid 2026 p. 499, upper motor neuron localization. AACPDM early detection pathway: https://www.aacpdm.org/publications/care-pathways/early-detection-of-cerebral-palsy. Primary infant hand-asymmetry study: https://pmc.ncbi.nlm.nih.gov/articles/PMC9413503/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Normal preference does not cause persistent unilateral fisting, leg stiffness and asymmetric hyperreflexia.",
+          "page": 499,
+          "note": "First Aid 2026 p. 499, upper motor neuron localization. AACPDM early detection pathway: https://www.aacpdm.org/publications/care-pathways/early-detection-of-cerebral-palsy. Primary infant hand-asymmetry study: https://pmc.ncbi.nlm.nih.gov/articles/PMC9413503/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A primary myopathy produces predominantly symmetric weakness and would not explain this unilateral spastic pattern.",
+          "page": 499,
+          "note": "First Aid 2026 p. 499, upper motor neuron localization. AACPDM early detection pathway: https://www.aacpdm.org/publications/care-pathways/early-detection-of-cerebral-palsy. Primary infant hand-asymmetry study: https://pmc.ncbi.nlm.nih.gov/articles/PMC9413503/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Social communication and development outside the unilateral motor problem are relatively preserved, and global delay does not specify this focal neurologic pattern.",
+          "page": 499,
+          "note": "First Aid 2026 p. 499, upper motor neuron localization. AACPDM early detection pathway: https://www.aacpdm.org/publications/care-pathways/early-detection-of-cerebral-palsy. Primary infant hand-asymmetry study: https://pmc.ncbi.nlm.nih.gov/articles/PMC9413503/."
+        }
+      ]
+    },
+    {
+      "id": "q5796",
+      "questionHash": "ff3ea42c4b107b7ea32a66180228c011c6dbda7226cec95a2f55e9c42dfd313a",
+      "parts": {
+        "point": "A persistent left superior vena cava can deliver left-arm venous blood into the coronary sinus. If the wall separating that sinus from the left atrium is incomplete, flow can enter the left atrium as well as the usual right atrial ostium.",
+        "right": "Left-arm contrast first localizes the anomalous venous inflow to the coronary sinus. Direct passage from its midportion into the left atrium requires an unroofed segment; a normally roofed sinus would empty into the right atrium alone.",
+        "wrong": {
+          "A": "A patent foramen would pass bubbles across the interatrial septum after right atrial opacification, not directly from the mid-coronary sinus.",
+          "B": "This would route contrast through the pulmonary arterial and venous circulation, without the observed direct coronary-sinus entry into the left atrium.",
+          "C": "This routes pulmonary venous blood toward the right heart and does not cause left-arm contrast to enter a coronary-sinus communication.",
+          "D": "This accounts for early coronary sinus contrast but not the separate mid-sinus passage into the left atrium."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A persistent left superior vena cava can deliver left-arm venous blood into the coronary sinus. If the wall separating that sinus from the left atrium is incomplete, flow can enter the left atrium as well as the usual right atrial ostium.",
+          "page": 285,
+          "note": "First Aid 2026 p. 285, coronary sinus embryology. Primary clinical cases: https://pubmed.ncbi.nlm.nih.gov/16837247/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10954671/."
+        },
+        {
+          "part": "right",
+          "statement": "Left-arm contrast first localizes the anomalous venous inflow to the coronary sinus. Direct passage from its midportion into the left atrium requires an unroofed segment; a normally roofed sinus would empty into the right atrium alone.",
+          "page": 285,
+          "note": "First Aid 2026 p. 285, coronary sinus embryology. Primary clinical cases: https://pubmed.ncbi.nlm.nih.gov/16837247/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10954671/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A patent foramen would pass bubbles across the interatrial septum after right atrial opacification, not directly from the mid-coronary sinus.",
+          "page": 285,
+          "note": "First Aid 2026 p. 285, coronary sinus embryology. Primary clinical cases: https://pubmed.ncbi.nlm.nih.gov/16837247/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10954671/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This would route contrast through the pulmonary arterial and venous circulation, without the observed direct coronary-sinus entry into the left atrium.",
+          "page": 285,
+          "note": "First Aid 2026 p. 285, coronary sinus embryology. Primary clinical cases: https://pubmed.ncbi.nlm.nih.gov/16837247/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10954671/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This routes pulmonary venous blood toward the right heart and does not cause left-arm contrast to enter a coronary-sinus communication.",
+          "page": 285,
+          "note": "First Aid 2026 p. 285, coronary sinus embryology. Primary clinical cases: https://pubmed.ncbi.nlm.nih.gov/16837247/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10954671/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This accounts for early coronary sinus contrast but not the separate mid-sinus passage into the left atrium.",
+          "page": 285,
+          "note": "First Aid 2026 p. 285, coronary sinus embryology. Primary clinical cases: https://pubmed.ncbi.nlm.nih.gov/16837247/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10954671/."
+        }
+      ]
+    },
+    {
+      "id": "q5797",
+      "questionHash": "348e573321e35446efc6a03c5b60a3ba4d4c8a5aefa5d4889572bdf06519bcc2",
+      "parts": {
+        "point": "The ligaments of Humphrey and Wrisberg pass in front of and behind the posterior cruciate ligament, respectively. Both connect the posterior horn of the lateral meniscus to the medial femoral condyle.",
+        "right": "The two positions around the posterior cruciate ligament identify the meniscofemoral ligaments. They cross from lateral meniscus to medial femur. A tibial posterior root attachment or a femur-to-tibia cruciate reconstruction would restore a different connection.",
+        "wrong": {
+          "A": "The posterior meniscal horn is correct, but both described bands cross toward the medial femoral condyle.",
+          "C": "This reverses the side of each native endpoint.",
+          "D": "The femoral side is correct, but these two bands arise from the lateral meniscus."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The ligaments of Humphrey and Wrisberg pass in front of and behind the posterior cruciate ligament, respectively. Both connect the posterior horn of the lateral meniscus to the medial femoral condyle.",
+          "page": 454,
+          "note": "First Aid 2026 p. 454, knee ligaments and femoral condyles. Human anatomy and biomechanical series: https://pubmed.ncbi.nlm.nih.gov/12892207/."
+        },
+        {
+          "part": "right",
+          "statement": "The two positions around the posterior cruciate ligament identify the meniscofemoral ligaments. They cross from lateral meniscus to medial femur. A tibial posterior root attachment or a femur-to-tibia cruciate reconstruction would restore a different connection.",
+          "page": 454,
+          "note": "First Aid 2026 p. 454, knee ligaments and femoral condyles. Human anatomy and biomechanical series: https://pubmed.ncbi.nlm.nih.gov/12892207/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The posterior meniscal horn is correct, but both described bands cross toward the medial femoral condyle.",
+          "page": 454,
+          "note": "First Aid 2026 p. 454, knee ligaments and femoral condyles. Human anatomy and biomechanical series: https://pubmed.ncbi.nlm.nih.gov/12892207/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This reverses the side of each native endpoint.",
+          "page": 454,
+          "note": "First Aid 2026 p. 454, knee ligaments and femoral condyles. Human anatomy and biomechanical series: https://pubmed.ncbi.nlm.nih.gov/12892207/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The femoral side is correct, but these two bands arise from the lateral meniscus.",
+          "page": 454,
+          "note": "First Aid 2026 p. 454, knee ligaments and femoral condyles. Human anatomy and biomechanical series: https://pubmed.ncbi.nlm.nih.gov/12892207/."
+        }
+      ]
+    },
+    {
+      "id": "q5798",
+      "questionHash": "d8fb002ae29a2f9824f66872dce51a86d7270458c1f373762fd1b96890962d85",
+      "parts": {
+        "point": "Geographic tongue produces irregular smooth red areas because filiform papillae are diminished or absent in those areas. The edge may retain pale keratin and inflammatory cells, giving the surface an irregular outline.",
+        "right": "The photograph shows sharply uneven, smooth erythematous zones next to a more textured surface with lighter edges. Loss of filiform papillae in the smooth center explains this appearance. Elongated papillae and thickened keratin would instead accentuate surface texture.",
+        "wrong": {
+          "A": "This would favor a fixed white, thickened plaque rather than these smooth red areas.",
+          "B": "Prominent elongated papillae produce a shaggy or hairlike surface.",
+          "D": "Invasive carcinoma more commonly produces a persistent indurated mass or ulcer, neither seen here.",
+          "E": "This produces a blister and may leave an erosion when the roof breaks. The photo shows a pattern of smooth mucosa bounded by retained texture."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Geographic tongue produces irregular smooth red areas because filiform papillae are diminished or absent in those areas. The edge may retain pale keratin and inflammatory cells, giving the surface an irregular outline.",
+          "page": 65,
+          "note": "First Aid 2026 p. 65, nutritional glossitis as comparator. Primary scanning electron microscopy and clinical morphology: https://pubmed.ncbi.nlm.nih.gov/3722522/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC8443279/. Individual public-domain acquisition: https://commons.wikimedia.org/wiki/File:Karttakieli.jpg."
+        },
+        {
+          "part": "right",
+          "statement": "The photograph shows sharply uneven, smooth erythematous zones next to a more textured surface with lighter edges. Loss of filiform papillae in the smooth center explains this appearance. Elongated papillae and thickened keratin would instead accentuate surface texture.",
+          "page": 65,
+          "note": "First Aid 2026 p. 65, nutritional glossitis as comparator. Primary scanning electron microscopy and clinical morphology: https://pubmed.ncbi.nlm.nih.gov/3722522/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC8443279/. Individual public-domain acquisition: https://commons.wikimedia.org/wiki/File:Karttakieli.jpg."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This would favor a fixed white, thickened plaque rather than these smooth red areas.",
+          "page": 65,
+          "note": "First Aid 2026 p. 65, nutritional glossitis as comparator. Primary scanning electron microscopy and clinical morphology: https://pubmed.ncbi.nlm.nih.gov/3722522/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC8443279/. Individual public-domain acquisition: https://commons.wikimedia.org/wiki/File:Karttakieli.jpg."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Prominent elongated papillae produce a shaggy or hairlike surface.",
+          "page": 65,
+          "note": "First Aid 2026 p. 65, nutritional glossitis as comparator. Primary scanning electron microscopy and clinical morphology: https://pubmed.ncbi.nlm.nih.gov/3722522/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC8443279/. Individual public-domain acquisition: https://commons.wikimedia.org/wiki/File:Karttakieli.jpg."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Invasive carcinoma more commonly produces a persistent indurated mass or ulcer, neither seen here.",
+          "page": 65,
+          "note": "First Aid 2026 p. 65, nutritional glossitis as comparator. Primary scanning electron microscopy and clinical morphology: https://pubmed.ncbi.nlm.nih.gov/3722522/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC8443279/. Individual public-domain acquisition: https://commons.wikimedia.org/wiki/File:Karttakieli.jpg."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This produces a blister and may leave an erosion when the roof breaks. The photo shows a pattern of smooth mucosa bounded by retained texture.",
+          "page": 65,
+          "note": "First Aid 2026 p. 65, nutritional glossitis as comparator. Primary scanning electron microscopy and clinical morphology: https://pubmed.ncbi.nlm.nih.gov/3722522/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC8443279/. Individual public-domain acquisition: https://commons.wikimedia.org/wiki/File:Karttakieli.jpg."
+        }
+      ]
+    },
+    {
+      "id": "q5799",
+      "questionHash": "2fb7d8864136313485acda77475c914ab2be74566b82e6514f2b3d7e6d6e7bea",
+      "parts": {
+        "point": "Time spent in REM sleep and rapid eye movements per minute of REM measure different aspects of sleep architecture. The first uses total sleep time as its denominator and the second uses the time spent in REM.",
+        "right": "REM sleep increases from 15% to 20% of total sleep time. The eye-movement count rises less quickly than the time spent in REM, reducing the within-stage density from 6 to 5 movements per minute.",
+        "wrong": {
+          "A": "The eye-movement density falls, but stage REM occupies more of the unchanged total sleep time.",
+          "B": "The REM fraction rises. Dividing the eye-movement count by REM time yields a lower density on the second night.",
+          "D": "Although both absolute counts rise, the number of eye movements per minute of REM falls."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Time spent in REM sleep and rapid eye movements per minute of REM measure different aspects of sleep architecture. The first uses total sleep time as its denominator and the second uses the time spent in REM.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, REM sleep and polysomnography. Primary study specifying the stage-specific density denominator: https://pmc.ncbi.nlm.nih.gov/articles/PMC6828645/. Values are original instructional examples."
+        },
+        {
+          "part": "right",
+          "statement": "REM sleep increases from 15% to 20% of total sleep time. The eye-movement count rises less quickly than the time spent in REM, reducing the within-stage density from 6 to 5 movements per minute.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, REM sleep and polysomnography. Primary study specifying the stage-specific density denominator: https://pmc.ncbi.nlm.nih.gov/articles/PMC6828645/. Values are original instructional examples."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The eye-movement density falls, but stage REM occupies more of the unchanged total sleep time.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, REM sleep and polysomnography. Primary study specifying the stage-specific density denominator: https://pmc.ncbi.nlm.nih.gov/articles/PMC6828645/. Values are original instructional examples."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The REM fraction rises. Dividing the eye-movement count by REM time yields a lower density on the second night.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, REM sleep and polysomnography. Primary study specifying the stage-specific density denominator: https://pmc.ncbi.nlm.nih.gov/articles/PMC6828645/. Values are original instructional examples."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Although both absolute counts rise, the number of eye movements per minute of REM falls.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, REM sleep and polysomnography. Primary study specifying the stage-specific density denominator: https://pmc.ncbi.nlm.nih.gov/articles/PMC6828645/. Values are original instructional examples."
+        }
+      ]
+    },
+    {
+      "id": "q5800",
+      "questionHash": "1ee121e27ed7d5ebfb693f34496d30a5d0bf157c20fa05c753e2fa619cba86dd",
+      "parts": {
+        "point": "Crystal-storing histiocytosis can accompany a monoclonal gammopathy when immunoglobulin material accumulates as intralysosomal crystals in macrophages. The storage cells and the antibody-producing clone are different cell populations.",
+        "right": "CD68 identifies the large cells as histiocytes, while kappa restriction connects their intracellular crystals to the plasma-cell product. This differs from extracellular light-chain amyloid, Gaucher glucolipid storage and crystals confined to plasma cells.",
+        "wrong": {
+          "A": "AL fibrils are extracellular and usually Congo red-positive, unlike the sharply geometric intrahistiocytic inclusions.",
+          "C": "Gaucher macrophages store glucosylceramide and have fibrillary cytoplasm. Their storage material does not share the light-chain restriction of a plasma-cell clone.",
+          "D": "Auer rods occur in immature myeloid cells and contain myeloperoxidase, not monoclonal immunoglobulin in macrophage lysosomes.",
+          "E": "Russell bodies are immunoglobulin retained in plasma-cell rough endoplasmic reticulum. The cells containing these angular deposits are CD68-positive histiocytes."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Crystal-storing histiocytosis can accompany a monoclonal gammopathy when immunoglobulin material accumulates as intralysosomal crystals in macrophages. The storage cells and the antibody-producing clone are different cell populations.",
+          "page": 208,
+          "note": "First Aid 2026 p. 208, monoclonal light-chain deposition and amyloid as comparator. Primary eight-case marrow series: https://pubmed.ncbi.nlm.nih.gov/29385417/."
+        },
+        {
+          "part": "right",
+          "statement": "CD68 identifies the large cells as histiocytes, while kappa restriction connects their intracellular crystals to the plasma-cell product. This differs from extracellular light-chain amyloid, Gaucher glucolipid storage and crystals confined to plasma cells.",
+          "page": 208,
+          "note": "First Aid 2026 p. 208, monoclonal light-chain deposition and amyloid as comparator. Primary eight-case marrow series: https://pubmed.ncbi.nlm.nih.gov/29385417/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "AL fibrils are extracellular and usually Congo red-positive, unlike the sharply geometric intrahistiocytic inclusions.",
+          "page": 208,
+          "note": "First Aid 2026 p. 208, monoclonal light-chain deposition and amyloid as comparator. Primary eight-case marrow series: https://pubmed.ncbi.nlm.nih.gov/29385417/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Gaucher macrophages store glucosylceramide and have fibrillary cytoplasm. Their storage material does not share the light-chain restriction of a plasma-cell clone.",
+          "page": 208,
+          "note": "First Aid 2026 p. 208, monoclonal light-chain deposition and amyloid as comparator. Primary eight-case marrow series: https://pubmed.ncbi.nlm.nih.gov/29385417/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Auer rods occur in immature myeloid cells and contain myeloperoxidase, not monoclonal immunoglobulin in macrophage lysosomes.",
+          "page": 208,
+          "note": "First Aid 2026 p. 208, monoclonal light-chain deposition and amyloid as comparator. Primary eight-case marrow series: https://pubmed.ncbi.nlm.nih.gov/29385417/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Russell bodies are immunoglobulin retained in plasma-cell rough endoplasmic reticulum. The cells containing these angular deposits are CD68-positive histiocytes.",
+          "page": 208,
+          "note": "First Aid 2026 p. 208, monoclonal light-chain deposition and amyloid as comparator. Primary eight-case marrow series: https://pubmed.ncbi.nlm.nih.gov/29385417/."
+        }
+      ]
+    },
+    {
+      "id": "q5801",
+      "questionHash": "a2793042e8e909b618fe7929f0dfa6dd8512f154b3d621991794216ebe27e64b",
+      "parts": {
+        "point": "Heat carried away by blood is proportional to flow multiplied by its temperature difference and heat capacity. Placental circulation provides a major route for dissipation of fetal metabolic heat.",
+        "right": "The placenta initially removes heat, as blood returns cooler. At an unchanged temperature difference, halving flow halves this route of heat loss. With production and other losses fixed, heat accumulation becomes positive and fetal temperature initially rises.",
+        "wrong": {
+          "A": "This would require total heat loss to increase or heat generation to fall. The specified change reduces heat removal.",
+          "C": "A temperature difference alone does not determine heat transfer; less blood carries heat across the placenta per unit time.",
+          "D": "The direction is reversed: blood returning to the fetus is cooler than the blood reaching the placenta from the fetus."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Heat carried away by blood is proportional to flow multiplied by its temperature difference and heat capacity. Placental circulation provides a major route for dissipation of fetal metabolic heat.",
+          "page": 634,
+          "note": "First Aid 2026 p. 634, fetal placental blood supply. Primary fetal heat-transfer studies: https://pubmed.ncbi.nlm.nih.gov/4030617/ and https://pubmed.ncbi.nlm.nih.gov/8058472/."
+        },
+        {
+          "part": "right",
+          "statement": "The placenta initially removes heat, as blood returns cooler. At an unchanged temperature difference, halving flow halves this route of heat loss. With production and other losses fixed, heat accumulation becomes positive and fetal temperature initially rises.",
+          "page": 634,
+          "note": "First Aid 2026 p. 634, fetal placental blood supply. Primary fetal heat-transfer studies: https://pubmed.ncbi.nlm.nih.gov/4030617/ and https://pubmed.ncbi.nlm.nih.gov/8058472/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This would require total heat loss to increase or heat generation to fall. The specified change reduces heat removal.",
+          "page": 634,
+          "note": "First Aid 2026 p. 634, fetal placental blood supply. Primary fetal heat-transfer studies: https://pubmed.ncbi.nlm.nih.gov/4030617/ and https://pubmed.ncbi.nlm.nih.gov/8058472/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A temperature difference alone does not determine heat transfer; less blood carries heat across the placenta per unit time.",
+          "page": 634,
+          "note": "First Aid 2026 p. 634, fetal placental blood supply. Primary fetal heat-transfer studies: https://pubmed.ncbi.nlm.nih.gov/4030617/ and https://pubmed.ncbi.nlm.nih.gov/8058472/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The direction is reversed: blood returning to the fetus is cooler than the blood reaching the placenta from the fetus.",
+          "page": 634,
+          "note": "First Aid 2026 p. 634, fetal placental blood supply. Primary fetal heat-transfer studies: https://pubmed.ncbi.nlm.nih.gov/4030617/ and https://pubmed.ncbi.nlm.nih.gov/8058472/."
+        }
+      ]
+    },
+    {
+      "id": "q5802",
+      "questionHash": "33025f5e86097402ca2f239acbf1a6a069f692e70fffdc4746e875b311846472",
+      "parts": {
+        "point": "Landmark agnosia impairs visual recognition of familiar environmental landmarks while other visual recognition and stored route information may remain available. This can cause topographical disorientation without global amnesia.",
+        "right": "The patient can see and match the buildings but cannot recognize familiar ones from vision. Verbal identification restores access to their location and use along his route, favoring impaired landmark recognition rather than loss of the route itself.",
+        "wrong": {
+          "A": "Stored information about familiar buildings and routes remains accessible when their names are supplied.",
+          "B": "He reads normally and uses written directions successfully.",
+          "C": "Field loss can interfere with navigation but does not specifically erase recognition of familiar buildings with intact visual fields.",
+          "E": "Prosopagnosia selectively affects facial identity, which is preserved here."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Landmark agnosia impairs visual recognition of familiar environmental landmarks while other visual recognition and stored route information may remain available. This can cause topographical disorientation without global amnesia.",
+          "page": 512,
+          "note": "First Aid 2026 p. 512, visual association anatomy. Primary clinical study of landmark agnosia: https://pubmed.ncbi.nlm.nih.gov/12507041/. Primary wayfinding study: https://pubmed.ncbi.nlm.nih.gov/16251131/."
+        },
+        {
+          "part": "right",
+          "statement": "The patient can see and match the buildings but cannot recognize familiar ones from vision. Verbal identification restores access to their location and use along his route, favoring impaired landmark recognition rather than loss of the route itself.",
+          "page": 512,
+          "note": "First Aid 2026 p. 512, visual association anatomy. Primary clinical study of landmark agnosia: https://pubmed.ncbi.nlm.nih.gov/12507041/. Primary wayfinding study: https://pubmed.ncbi.nlm.nih.gov/16251131/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Stored information about familiar buildings and routes remains accessible when their names are supplied.",
+          "page": 512,
+          "note": "First Aid 2026 p. 512, visual association anatomy. Primary clinical study of landmark agnosia: https://pubmed.ncbi.nlm.nih.gov/12507041/. Primary wayfinding study: https://pubmed.ncbi.nlm.nih.gov/16251131/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "He reads normally and uses written directions successfully.",
+          "page": 512,
+          "note": "First Aid 2026 p. 512, visual association anatomy. Primary clinical study of landmark agnosia: https://pubmed.ncbi.nlm.nih.gov/12507041/. Primary wayfinding study: https://pubmed.ncbi.nlm.nih.gov/16251131/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Field loss can interfere with navigation but does not specifically erase recognition of familiar buildings with intact visual fields.",
+          "page": 512,
+          "note": "First Aid 2026 p. 512, visual association anatomy. Primary clinical study of landmark agnosia: https://pubmed.ncbi.nlm.nih.gov/12507041/. Primary wayfinding study: https://pubmed.ncbi.nlm.nih.gov/16251131/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Prosopagnosia selectively affects facial identity, which is preserved here.",
+          "page": 512,
+          "note": "First Aid 2026 p. 512, visual association anatomy. Primary clinical study of landmark agnosia: https://pubmed.ncbi.nlm.nih.gov/12507041/. Primary wayfinding study: https://pubmed.ncbi.nlm.nih.gov/16251131/."
+        }
+      ]
+    },
+    {
+      "id": "q5803",
+      "questionHash": "28b4757b0061a5d35c5088fc05bc80ed67bc420d9113fb1208f3c72f14756ebf",
+      "parts": {
+        "point": "Activated thrombin-activatable fibrinolysis inhibitor removes terminal lysines from partially degraded fibrin. These lysines help recruit plasminogen, promoting its activation at a site of ongoing fibrin breakdown.",
+        "right": "The treated surface retains fewer plasminogen docking sites. Local amplification of plasmin generation declines and the clot dissolves more slowly despite preserved activity of free plasmin and unchanged initial cross-linking.",
+        "wrong": {
+          "B": "Recruitment does fall, but that slows local plasmin generation and prolongs dissolution.",
+          "C": "Removing the exposed lysine docking sites reduces local binding.",
+          "D": "More local binding could promote fibrinolysis, but removing the binding residues has the opposite effect.",
+          "E": "The carboxypeptidase affects the clot surface even after it has been washed away. Equal activity of free plasmin does not guarantee equal local production."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Activated thrombin-activatable fibrinolysis inhibitor removes terminal lysines from partially degraded fibrin. These lysines help recruit plasminogen, promoting its activation at a site of ongoing fibrin breakdown.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418, coagulation and fibrinolysis. Direct biochemical measurements: https://pubmed.ncbi.nlm.nih.gov/21467042/ and https://pubmed.ncbi.nlm.nih.gov/9162090/."
+        },
+        {
+          "part": "right",
+          "statement": "The treated surface retains fewer plasminogen docking sites. Local amplification of plasmin generation declines and the clot dissolves more slowly despite preserved activity of free plasmin and unchanged initial cross-linking.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418, coagulation and fibrinolysis. Direct biochemical measurements: https://pubmed.ncbi.nlm.nih.gov/21467042/ and https://pubmed.ncbi.nlm.nih.gov/9162090/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Recruitment does fall, but that slows local plasmin generation and prolongs dissolution.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418, coagulation and fibrinolysis. Direct biochemical measurements: https://pubmed.ncbi.nlm.nih.gov/21467042/ and https://pubmed.ncbi.nlm.nih.gov/9162090/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Removing the exposed lysine docking sites reduces local binding.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418, coagulation and fibrinolysis. Direct biochemical measurements: https://pubmed.ncbi.nlm.nih.gov/21467042/ and https://pubmed.ncbi.nlm.nih.gov/9162090/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "More local binding could promote fibrinolysis, but removing the binding residues has the opposite effect.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418, coagulation and fibrinolysis. Direct biochemical measurements: https://pubmed.ncbi.nlm.nih.gov/21467042/ and https://pubmed.ncbi.nlm.nih.gov/9162090/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The carboxypeptidase affects the clot surface even after it has been washed away. Equal activity of free plasmin does not guarantee equal local production.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418, coagulation and fibrinolysis. Direct biochemical measurements: https://pubmed.ncbi.nlm.nih.gov/21467042/ and https://pubmed.ncbi.nlm.nih.gov/9162090/."
+        }
+      ]
+    },
+    {
+      "id": "q5804",
+      "questionHash": "af3ab0f38e26f4d5ea6a13d0d74003da7c76f14375fce3f1b2198bf86688f7c9",
+      "parts": {
+        "point": "A large effusion can distort the diaphragm and impair its inspiratory action. Restoring a domed shape and coordinated descent improves the mechanical effectiveness of inspiratory effort despite little change in measured lung volume or oxygenation.",
+        "right": "Inspiration previously drew the affected diaphragm up rather than down. Normal excursion now increases thoracic volume when the inspiratory muscles contract. This can improve breathlessness without a large rise in vital capacity.",
+        "wrong": {
+          "A": "Hemoglobin binding capacity is unrelated to the observed reversal of diaphragmatic motion and does not change directly with pleural drainage.",
+          "B": "No bronchospasm or intervention on smooth muscle is described. The major change concerns inspiratory motion.",
+          "C": "Pleural drainage does not reverse interstitial scarring, and measured oxygen saturation was stable.",
+          "E": "The intervention changed the position and excursion of the right diaphragm without supplying an inotrope."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A large effusion can distort the diaphragm and impair its inspiratory action. Restoring a domed shape and coordinated descent improves the mechanical effectiveness of inspiratory effort despite little change in measured lung volume or oxygenation.",
+          "page": 698,
+          "note": "First Aid 2026 p. 698, pleural effusion. Prospective PLEASE study: https://pubmed.ncbi.nlm.nih.gov/32079642/."
+        },
+        {
+          "part": "right",
+          "statement": "Inspiration previously drew the affected diaphragm up rather than down. Normal excursion now increases thoracic volume when the inspiratory muscles contract. This can improve breathlessness without a large rise in vital capacity.",
+          "page": 698,
+          "note": "First Aid 2026 p. 698, pleural effusion. Prospective PLEASE study: https://pubmed.ncbi.nlm.nih.gov/32079642/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Hemoglobin binding capacity is unrelated to the observed reversal of diaphragmatic motion and does not change directly with pleural drainage.",
+          "page": 698,
+          "note": "First Aid 2026 p. 698, pleural effusion. Prospective PLEASE study: https://pubmed.ncbi.nlm.nih.gov/32079642/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "No bronchospasm or intervention on smooth muscle is described. The major change concerns inspiratory motion.",
+          "page": 698,
+          "note": "First Aid 2026 p. 698, pleural effusion. Prospective PLEASE study: https://pubmed.ncbi.nlm.nih.gov/32079642/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Pleural drainage does not reverse interstitial scarring, and measured oxygen saturation was stable.",
+          "page": 698,
+          "note": "First Aid 2026 p. 698, pleural effusion. Prospective PLEASE study: https://pubmed.ncbi.nlm.nih.gov/32079642/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The intervention changed the position and excursion of the right diaphragm without supplying an inotrope.",
+          "page": 698,
+          "note": "First Aid 2026 p. 698, pleural effusion. Prospective PLEASE study: https://pubmed.ncbi.nlm.nih.gov/32079642/."
+        }
+      ]
+    },
+    {
+      "id": "q5805",
+      "questionHash": "632c0c87ea29877e6fb58b701be29f6d0565f1f57a12a54f7d77574e698ccca9",
+      "parts": {
+        "point": "The barrel-shaped brown egg with a plug at each pole identifies Trichuris trichiura. Adult whipworms occupy the large intestine, especially the cecum and ascending colon, with their slender anterior portions threaded into the mucosa.",
+        "right": "The polar plugs distinguish the egg from the thinner-shelled segmented egg of hookworm. Its adult form lies partly embedded in colonic mucosa, where a heavy burden can produce inflammation and blood loss.",
+        "wrong": {
+          "A": "Biliary flukes inhabit these ducts and generally produce operculated eggs rather than an egg with a plug at each end.",
+          "C": "Hookworms can cause iron deficiency, but their eggs are thin-shelled and commonly contain a segmented embryo.",
+          "D": "Intestinal schistosomes occupy venules and produce eggs with a characteristic spine rather than two pale plugs.",
+          "E": "An adult intestinal tapeworm has this structure; the pictured egg is from a nematode."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The barrel-shaped brown egg with a plug at each pole identifies Trichuris trichiura. Adult whipworms occupy the large intestine, especially the cecum and ascending colon, with their slender anterior portions threaded into the mucosa.",
+          "page": 156,
+          "note": "First Aid 2026 p. 156, intestinal nematodes. CDC DPDx species description, human tissue and stool specimens: https://www.cdc.gov/dpdx/trichuriasis/index.html. CDC PHIL 652."
+        },
+        {
+          "part": "right",
+          "statement": "The polar plugs distinguish the egg from the thinner-shelled segmented egg of hookworm. Its adult form lies partly embedded in colonic mucosa, where a heavy burden can produce inflammation and blood loss.",
+          "page": 156,
+          "note": "First Aid 2026 p. 156, intestinal nematodes. CDC DPDx species description, human tissue and stool specimens: https://www.cdc.gov/dpdx/trichuriasis/index.html. CDC PHIL 652."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Biliary flukes inhabit these ducts and generally produce operculated eggs rather than an egg with a plug at each end.",
+          "page": 156,
+          "note": "First Aid 2026 p. 156, intestinal nematodes. CDC DPDx species description, human tissue and stool specimens: https://www.cdc.gov/dpdx/trichuriasis/index.html. CDC PHIL 652."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hookworms can cause iron deficiency, but their eggs are thin-shelled and commonly contain a segmented embryo.",
+          "page": 156,
+          "note": "First Aid 2026 p. 156, intestinal nematodes. CDC DPDx species description, human tissue and stool specimens: https://www.cdc.gov/dpdx/trichuriasis/index.html. CDC PHIL 652."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Intestinal schistosomes occupy venules and produce eggs with a characteristic spine rather than two pale plugs.",
+          "page": 156,
+          "note": "First Aid 2026 p. 156, intestinal nematodes. CDC DPDx species description, human tissue and stool specimens: https://www.cdc.gov/dpdx/trichuriasis/index.html. CDC PHIL 652."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An adult intestinal tapeworm has this structure; the pictured egg is from a nematode.",
+          "page": 156,
+          "note": "First Aid 2026 p. 156, intestinal nematodes. CDC DPDx species description, human tissue and stool specimens: https://www.cdc.gov/dpdx/trichuriasis/index.html. CDC PHIL 652."
+        }
+      ]
+    },
+    {
+      "id": "q5806",
+      "questionHash": "97c56c58368054259e8690407e614c170de93986a8efdba1e2716d980578b2ad",
+      "parts": {
+        "point": "Irradiation of a portion of a kidney can cause delayed dose-dependent loss of regional cortical function and tissue volume. The distribution follows exposure and can cross anatomic arterial territories.",
+        "right": "The oblique boundary matches the region of greatest exposure and crosses two patent arterial distributions. A blood-borne nephrotoxin would generally reach the rest of the renal cortex, while a focal infarct would more closely follow an arterial territory.",
+        "wrong": {
+          "A": "A segmental infarct ordinarily conforms to a vascular territory. The defect crosses territories with persistent blood supply.",
+          "B": "Circulating chemotherapy would affect exposed proximal tubules in both kidneys rather than a bounded region on the side nearest the radiation target.",
+          "C": "Reflux scars typically involve the cortex over abnormal calyces. No infection or calyceal abnormality explains the treatment-field boundary.",
+          "D": "There is no recurrent mass or dilation, and upstream obstruction would change the particular collecting territory rather than reproduce this exposed region.",
+          "F": "Renal vein obstruction would impair outflow from its drainage territory rather than create delayed cortical thinning along this oblique treatment boundary."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Irradiation of a portion of a kidney can cause delayed dose-dependent loss of regional cortical function and tissue volume. The distribution follows exposure and can cross anatomic arterial territories.",
+          "page": 598,
+          "note": "First Aid 2026 p. 598, renal vascular anatomy. Regional human functional imaging and longitudinal loss of parenchymal volume following irradiation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4251855/ and https://pubmed.ncbi.nlm.nih.gov/27372224/."
+        },
+        {
+          "part": "right",
+          "statement": "The oblique boundary matches the region of greatest exposure and crosses two patent arterial distributions. A blood-borne nephrotoxin would generally reach the rest of the renal cortex, while a focal infarct would more closely follow an arterial territory.",
+          "page": 598,
+          "note": "First Aid 2026 p. 598, renal vascular anatomy. Regional human functional imaging and longitudinal loss of parenchymal volume following irradiation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4251855/ and https://pubmed.ncbi.nlm.nih.gov/27372224/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A segmental infarct ordinarily conforms to a vascular territory. The defect crosses territories with persistent blood supply.",
+          "page": 598,
+          "note": "First Aid 2026 p. 598, renal vascular anatomy. Regional human functional imaging and longitudinal loss of parenchymal volume following irradiation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4251855/ and https://pubmed.ncbi.nlm.nih.gov/27372224/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Circulating chemotherapy would affect exposed proximal tubules in both kidneys rather than a bounded region on the side nearest the radiation target.",
+          "page": 598,
+          "note": "First Aid 2026 p. 598, renal vascular anatomy. Regional human functional imaging and longitudinal loss of parenchymal volume following irradiation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4251855/ and https://pubmed.ncbi.nlm.nih.gov/27372224/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Reflux scars typically involve the cortex over abnormal calyces. No infection or calyceal abnormality explains the treatment-field boundary.",
+          "page": 598,
+          "note": "First Aid 2026 p. 598, renal vascular anatomy. Regional human functional imaging and longitudinal loss of parenchymal volume following irradiation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4251855/ and https://pubmed.ncbi.nlm.nih.gov/27372224/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "There is no recurrent mass or dilation, and upstream obstruction would change the particular collecting territory rather than reproduce this exposed region.",
+          "page": 598,
+          "note": "First Aid 2026 p. 598, renal vascular anatomy. Regional human functional imaging and longitudinal loss of parenchymal volume following irradiation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4251855/ and https://pubmed.ncbi.nlm.nih.gov/27372224/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Renal vein obstruction would impair outflow from its drainage territory rather than create delayed cortical thinning along this oblique treatment boundary.",
+          "page": 598,
+          "note": "First Aid 2026 p. 598, renal vascular anatomy. Regional human functional imaging and longitudinal loss of parenchymal volume following irradiation: https://pmc.ncbi.nlm.nih.gov/articles/PMC4251855/ and https://pubmed.ncbi.nlm.nih.gov/27372224/."
+        }
+      ]
+    },
+    {
+      "id": "q5807",
+      "questionHash": "2541d41adaa02701d581d4d78636da62fabc88ca2c7240ef3622825fd6e1b3d4",
+      "parts": {
+        "point": "A congenital portosystemic shunt allows nutrient-rich splanchnic blood to bypass first-pass hepatic handling. Glucose and insulin excursions can cause postprandial hypoglycemia, while abnormal handling of ammonia, bile acids and galactose provides evidence beyond the glucose abnormality.",
+        "right": "A vascular connection that diverts portal flow can alter meal-derived glucose delivery and insulin clearance while allowing other portal constituents to reach the systemic circulation. This unifies the observations in a child with preserved hepatic synthetic function.",
+        "wrong": {
+          "B": "The enzyme studies were normal. This single substrate defect would not explain the bile acid pattern or persistent insulin during hypoglycemia.",
+          "C": "Excess insulin could cause the low glucose but does not explain elevated bile acids and ammonia with preserved liver tests.",
+          "D": "The gastric emptying study is normal and there is no gastric surgical history. Dumping would not explain the other findings.",
+          "E": "A partial defect can cause hyperammonemia but does not unify meal-related hyperinsulinemia with abnormal handling of bile acids and galactose."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A congenital portosystemic shunt allows nutrient-rich splanchnic blood to bypass first-pass hepatic handling. Glucose and insulin excursions can cause postprandial hypoglycemia, while abnormal handling of ammonia, bile acids and galactose provides evidence beyond the glucose abnormality.",
+          "page": 368,
+          "note": "First Aid 2026 p. 368, portal anatomy. Clinical observations of postprandial hypoglycemia in congenital portosystemic shunting: https://pubmed.ncbi.nlm.nih.gov/25613828/ and https://pubmed.ncbi.nlm.nih.gov/37664849/."
+        },
+        {
+          "part": "right",
+          "statement": "A vascular connection that diverts portal flow can alter meal-derived glucose delivery and insulin clearance while allowing other portal constituents to reach the systemic circulation. This unifies the observations in a child with preserved hepatic synthetic function.",
+          "page": 368,
+          "note": "First Aid 2026 p. 368, portal anatomy. Clinical observations of postprandial hypoglycemia in congenital portosystemic shunting: https://pubmed.ncbi.nlm.nih.gov/25613828/ and https://pubmed.ncbi.nlm.nih.gov/37664849/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The enzyme studies were normal. This single substrate defect would not explain the bile acid pattern or persistent insulin during hypoglycemia.",
+          "page": 368,
+          "note": "First Aid 2026 p. 368, portal anatomy. Clinical observations of postprandial hypoglycemia in congenital portosystemic shunting: https://pubmed.ncbi.nlm.nih.gov/25613828/ and https://pubmed.ncbi.nlm.nih.gov/37664849/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Excess insulin could cause the low glucose but does not explain elevated bile acids and ammonia with preserved liver tests.",
+          "page": 368,
+          "note": "First Aid 2026 p. 368, portal anatomy. Clinical observations of postprandial hypoglycemia in congenital portosystemic shunting: https://pubmed.ncbi.nlm.nih.gov/25613828/ and https://pubmed.ncbi.nlm.nih.gov/37664849/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The gastric emptying study is normal and there is no gastric surgical history. Dumping would not explain the other findings.",
+          "page": 368,
+          "note": "First Aid 2026 p. 368, portal anatomy. Clinical observations of postprandial hypoglycemia in congenital portosystemic shunting: https://pubmed.ncbi.nlm.nih.gov/25613828/ and https://pubmed.ncbi.nlm.nih.gov/37664849/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A partial defect can cause hyperammonemia but does not unify meal-related hyperinsulinemia with abnormal handling of bile acids and galactose.",
+          "page": 368,
+          "note": "First Aid 2026 p. 368, portal anatomy. Clinical observations of postprandial hypoglycemia in congenital portosystemic shunting: https://pubmed.ncbi.nlm.nih.gov/25613828/ and https://pubmed.ncbi.nlm.nih.gov/37664849/."
+        }
+      ]
+    },
+    {
+      "id": "q5808",
+      "questionHash": "4f08197bb0dc06c95bdc47499ddb502f51be92b18d2b2d65763b3300a1614209",
+      "parts": {
+        "point": "When the ileocecal valve prevents reflux, a distal obstruction can close off the colon at both ends. At a given transmural pressure, the segment with the largest radius experiences the greatest circumferential wall tension.",
+        "right": "The narrow ileum in the second patient indicates little retrograde decompression. The cecum is that patient's widest segment and is consequently at risk of pressure injury or perforation even though the obstructing lesion lies distally.",
+        "wrong": {
+          "A": "The first patient's colon can decompress toward the small bowel, unlike the colon with a competent ileocecal valve.",
+          "C": "This is neither the widest segment identified nor part of a colon explicitly trapped at both ends.",
+          "D": "Although the distal colon also experiences raised pressure, its smaller radius results in less wall tension than at the cecum for the same pressure.",
+          "E": "The ileum may distend with reflux, but this is not the largest-radius segment of a trapped colon.",
+          "F": "The ileum remains narrow and lies proximal to the valve that isolates the distended colon."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When the ileocecal valve prevents reflux, a distal obstruction can close off the colon at both ends. At a given transmural pressure, the segment with the largest radius experiences the greatest circumferential wall tension.",
+          "page": 391,
+          "note": "First Aid 2026 p. 391, ileocecal anatomy and obstruction. CT study in patients with obstructing colon cancer: https://pubmed.ncbi.nlm.nih.gov/30656481/."
+        },
+        {
+          "part": "right",
+          "statement": "The narrow ileum in the second patient indicates little retrograde decompression. The cecum is that patient's widest segment and is consequently at risk of pressure injury or perforation even though the obstructing lesion lies distally.",
+          "page": 391,
+          "note": "First Aid 2026 p. 391, ileocecal anatomy and obstruction. CT study in patients with obstructing colon cancer: https://pubmed.ncbi.nlm.nih.gov/30656481/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The first patient's colon can decompress toward the small bowel, unlike the colon with a competent ileocecal valve.",
+          "page": 391,
+          "note": "First Aid 2026 p. 391, ileocecal anatomy and obstruction. CT study in patients with obstructing colon cancer: https://pubmed.ncbi.nlm.nih.gov/30656481/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This is neither the widest segment identified nor part of a colon explicitly trapped at both ends.",
+          "page": 391,
+          "note": "First Aid 2026 p. 391, ileocecal anatomy and obstruction. CT study in patients with obstructing colon cancer: https://pubmed.ncbi.nlm.nih.gov/30656481/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Although the distal colon also experiences raised pressure, its smaller radius results in less wall tension than at the cecum for the same pressure.",
+          "page": 391,
+          "note": "First Aid 2026 p. 391, ileocecal anatomy and obstruction. CT study in patients with obstructing colon cancer: https://pubmed.ncbi.nlm.nih.gov/30656481/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The ileum may distend with reflux, but this is not the largest-radius segment of a trapped colon.",
+          "page": 391,
+          "note": "First Aid 2026 p. 391, ileocecal anatomy and obstruction. CT study in patients with obstructing colon cancer: https://pubmed.ncbi.nlm.nih.gov/30656481/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "The ileum remains narrow and lies proximal to the valve that isolates the distended colon.",
+          "page": 391,
+          "note": "First Aid 2026 p. 391, ileocecal anatomy and obstruction. CT study in patients with obstructing colon cancer: https://pubmed.ncbi.nlm.nih.gov/30656481/."
+        }
+      ]
+    },
+    {
+      "id": "q5809",
+      "questionHash": "e3323dc5ce52462ba8232deb843350f18d3b6327b589ecd978b4e4bd5f1e84c2",
+      "parts": {
+        "point": "A substernal goiter can narrow venous drainage across the thoracic inlet during arm elevation. The resulting transient facial plethora and distention of neck veins constitute a positive Pemberton sign.",
+        "right": "The head and neck drain through the brachiocephalic veins into the superior vena cava. Further narrowing of this route with the arms overhead impedes venous return from above the thorax while leaving arterial pulses and lower-body venous drainage intact.",
+        "wrong": {
+          "B": "Aortic obstruction would preferentially reduce pressure and flow below the obstruction. It would not cause rapidly reversible neck-vein distention.",
+          "C": "An obstruction here would congest the abdomen and lower extremities, not selectively produce facial plethora.",
+          "D": "Arterial compression could impair cerebral perfusion but would not raise pressure in the neck veins.",
+          "E": "Significant arterial obstruction would affect upper-limb perfusion or pulses rather than produce this bilateral venous congestion.",
+          "F": "Lymphatic obstruction does not fill the jugular veins or resolve visible congestion within seconds of returning the arms to rest."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A substernal goiter can narrow venous drainage across the thoracic inlet during arm elevation. The resulting transient facial plethora and distention of neck veins constitute a positive Pemberton sign.",
+          "page": 346,
+          "note": "First Aid 2026 p. 346, goiter and thyroid disease. Position-dependent venous compression demonstrated with magnetic resonance angiography: https://pubmed.ncbi.nlm.nih.gov/24646105/."
+        },
+        {
+          "part": "right",
+          "statement": "The head and neck drain through the brachiocephalic veins into the superior vena cava. Further narrowing of this route with the arms overhead impedes venous return from above the thorax while leaving arterial pulses and lower-body venous drainage intact.",
+          "page": 346,
+          "note": "First Aid 2026 p. 346, goiter and thyroid disease. Position-dependent venous compression demonstrated with magnetic resonance angiography: https://pubmed.ncbi.nlm.nih.gov/24646105/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Aortic obstruction would preferentially reduce pressure and flow below the obstruction. It would not cause rapidly reversible neck-vein distention.",
+          "page": 346,
+          "note": "First Aid 2026 p. 346, goiter and thyroid disease. Position-dependent venous compression demonstrated with magnetic resonance angiography: https://pubmed.ncbi.nlm.nih.gov/24646105/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "An obstruction here would congest the abdomen and lower extremities, not selectively produce facial plethora.",
+          "page": 346,
+          "note": "First Aid 2026 p. 346, goiter and thyroid disease. Position-dependent venous compression demonstrated with magnetic resonance angiography: https://pubmed.ncbi.nlm.nih.gov/24646105/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Arterial compression could impair cerebral perfusion but would not raise pressure in the neck veins.",
+          "page": 346,
+          "note": "First Aid 2026 p. 346, goiter and thyroid disease. Position-dependent venous compression demonstrated with magnetic resonance angiography: https://pubmed.ncbi.nlm.nih.gov/24646105/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Significant arterial obstruction would affect upper-limb perfusion or pulses rather than produce this bilateral venous congestion.",
+          "page": 346,
+          "note": "First Aid 2026 p. 346, goiter and thyroid disease. Position-dependent venous compression demonstrated with magnetic resonance angiography: https://pubmed.ncbi.nlm.nih.gov/24646105/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Lymphatic obstruction does not fill the jugular veins or resolve visible congestion within seconds of returning the arms to rest.",
+          "page": 346,
+          "note": "First Aid 2026 p. 346, goiter and thyroid disease. Position-dependent venous compression demonstrated with magnetic resonance angiography: https://pubmed.ncbi.nlm.nih.gov/24646105/."
+        }
+      ]
+    },
+    {
+      "id": "q5810",
+      "questionHash": "1995f58f0b952ca314eab0cbc49fdb42803b3415ebb85304cb48bfc9fd4e64c3",
+      "parts": {
+        "point": "Doxorubicin is a vesicant that can persist in extravasated tissue after systemic concentrations fall. Local cytotoxic exposure may continue and produce delayed ulceration or necrosis.",
+        "right": "The time course, tissue localization and preserved perfusion support a continuing tissue depot rather than infection, systemic marrow suppression or occlusion of an artery.",
+        "wrong": {
+          "A": "A neutrophil deficit increases infection risk but does not explain progressive contiguous tissue destruction or sterile injury as counts recover.",
+          "B": "Contact dermatitis preferentially follows the contact surface and is typically eczematous. Progressive deep ulceration after extravasation better fits a vesicant injury.",
+          "C": "A septic focus would be expected to show evidence of infection and track a vessel rather than persist across the documented extravasation field.",
+          "D": "The infusion was venous, hand perfusion is preserved and the lesion follows the site of extravasation rather than an arterial distribution."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Doxorubicin is a vesicant that can persist in extravasated tissue after systemic concentrations fall. Local cytotoxic exposure may continue and produce delayed ulceration or necrosis.",
+          "page": 444,
+          "note": "First Aid 2026 p. 444, anthracycline cytotoxic effects. Direct human measurements of prolonged tissue persistence: https://pubmed.ncbi.nlm.nih.gov/6733702/ and https://pubmed.ncbi.nlm.nih.gov/2819656/."
+        },
+        {
+          "part": "right",
+          "statement": "The time course, tissue localization and preserved perfusion support a continuing tissue depot rather than infection, systemic marrow suppression or occlusion of an artery.",
+          "page": 444,
+          "note": "First Aid 2026 p. 444, anthracycline cytotoxic effects. Direct human measurements of prolonged tissue persistence: https://pubmed.ncbi.nlm.nih.gov/6733702/ and https://pubmed.ncbi.nlm.nih.gov/2819656/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A neutrophil deficit increases infection risk but does not explain progressive contiguous tissue destruction or sterile injury as counts recover.",
+          "page": 444,
+          "note": "First Aid 2026 p. 444, anthracycline cytotoxic effects. Direct human measurements of prolonged tissue persistence: https://pubmed.ncbi.nlm.nih.gov/6733702/ and https://pubmed.ncbi.nlm.nih.gov/2819656/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Contact dermatitis preferentially follows the contact surface and is typically eczematous. Progressive deep ulceration after extravasation better fits a vesicant injury.",
+          "page": 444,
+          "note": "First Aid 2026 p. 444, anthracycline cytotoxic effects. Direct human measurements of prolonged tissue persistence: https://pubmed.ncbi.nlm.nih.gov/6733702/ and https://pubmed.ncbi.nlm.nih.gov/2819656/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A septic focus would be expected to show evidence of infection and track a vessel rather than persist across the documented extravasation field.",
+          "page": 444,
+          "note": "First Aid 2026 p. 444, anthracycline cytotoxic effects. Direct human measurements of prolonged tissue persistence: https://pubmed.ncbi.nlm.nih.gov/6733702/ and https://pubmed.ncbi.nlm.nih.gov/2819656/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The infusion was venous, hand perfusion is preserved and the lesion follows the site of extravasation rather than an arterial distribution.",
+          "page": 444,
+          "note": "First Aid 2026 p. 444, anthracycline cytotoxic effects. Direct human measurements of prolonged tissue persistence: https://pubmed.ncbi.nlm.nih.gov/6733702/ and https://pubmed.ncbi.nlm.nih.gov/2819656/."
+        }
+      ]
+    },
+    {
+      "id": "q5811",
+      "questionHash": "1d7d5e5409465a823785d701317d49c28fec4bfa5ab6d9ee3660a754ffc60c00",
+      "parts": {
+        "point": "A recipient's preexisting anti-PLA2R can bind target antigen in donor podocytes after transplantation. Characteristic deposits may appear before substantial proteinuria or light-microscopic changes develop.",
+        "right": "The graft was deposit-free on implantation. The early subepithelial deposits, recipient antibody and matching native lesion identify recurrent membranous nephropathy. Alloantibody-mediated rejection usually injures the microvasculature and does not selectively recreate these podocyte-associated deposits.",
+        "wrong": {
+          "A": "The glomerular and peritubular capillaries lack the described microvascular injury pattern. Recipient antibody instead matches the antigen in the native podocyte-associated deposits.",
+          "B": "Anti-GBM disease produces linear capillary staining and commonly crescents, rather than granular subepithelial deposits.",
+          "C": "The implantation biopsy was normal. The recipient has the corresponding circulating antibody and matching native disease.",
+          "D": "Recurrent IgA nephropathy produces predominantly mesangial IgA deposits, a different location and immunoglobulin pattern.",
+          "F": "Chronic glomerular endothelial injury produces remodeling and duplicated basement membranes over time rather than these early subepithelial deposits."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A recipient's preexisting anti-PLA2R can bind target antigen in donor podocytes after transplantation. Characteristic deposits may appear before substantial proteinuria or light-microscopic changes develop.",
+          "page": 613,
+          "note": "First Aid 2026 p. 613, membranous nephropathy and subepithelial deposits. Early graft recurrence documented by biopsy: https://pmc.ncbi.nlm.nih.gov/articles/PMC6375011/."
+        },
+        {
+          "part": "right",
+          "statement": "The graft was deposit-free on implantation. The early subepithelial deposits, recipient antibody and matching native lesion identify recurrent membranous nephropathy. Alloantibody-mediated rejection usually injures the microvasculature and does not selectively recreate these podocyte-associated deposits.",
+          "page": 613,
+          "note": "First Aid 2026 p. 613, membranous nephropathy and subepithelial deposits. Early graft recurrence documented by biopsy: https://pmc.ncbi.nlm.nih.gov/articles/PMC6375011/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The glomerular and peritubular capillaries lack the described microvascular injury pattern. Recipient antibody instead matches the antigen in the native podocyte-associated deposits.",
+          "page": 613,
+          "note": "First Aid 2026 p. 613, membranous nephropathy and subepithelial deposits. Early graft recurrence documented by biopsy: https://pmc.ncbi.nlm.nih.gov/articles/PMC6375011/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Anti-GBM disease produces linear capillary staining and commonly crescents, rather than granular subepithelial deposits.",
+          "page": 613,
+          "note": "First Aid 2026 p. 613, membranous nephropathy and subepithelial deposits. Early graft recurrence documented by biopsy: https://pmc.ncbi.nlm.nih.gov/articles/PMC6375011/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The implantation biopsy was normal. The recipient has the corresponding circulating antibody and matching native disease.",
+          "page": 613,
+          "note": "First Aid 2026 p. 613, membranous nephropathy and subepithelial deposits. Early graft recurrence documented by biopsy: https://pmc.ncbi.nlm.nih.gov/articles/PMC6375011/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Recurrent IgA nephropathy produces predominantly mesangial IgA deposits, a different location and immunoglobulin pattern.",
+          "page": 613,
+          "note": "First Aid 2026 p. 613, membranous nephropathy and subepithelial deposits. Early graft recurrence documented by biopsy: https://pmc.ncbi.nlm.nih.gov/articles/PMC6375011/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Chronic glomerular endothelial injury produces remodeling and duplicated basement membranes over time rather than these early subepithelial deposits.",
+          "page": 613,
+          "note": "First Aid 2026 p. 613, membranous nephropathy and subepithelial deposits. Early graft recurrence documented by biopsy: https://pmc.ncbi.nlm.nih.gov/articles/PMC6375011/."
+        }
+      ]
+    },
+    {
+      "id": "q5812",
+      "questionHash": "6770bb3e3e30faddff315c3de8ca0707c4ebe2846896badfa101dc474b75bd80",
+      "parts": {
+        "point": "Vasovagal syncope can occur during injections, particularly in adolescents. Discuss the observed signs, document the event accurately and offer seated or supine administration and observation to reduce injury risk during future vaccinations.",
+        "right": "The prodrome, bradycardia, pallor and rapid recovery when supine support fainting. Recognizing the mother's concern and recording what occurred preserves an accurate history and makes the next visit safer.",
+        "wrong": {
+          "A": "The event can be documented now on its observable features. An allergy test is not required to document an injection-related faint.",
+          "B": "A relative's experience does not establish an allergic reaction in this patient. This plan gives undue weight to family experience over his observed signs.",
+          "C": "Omitting the event loses history that can help prevent a fall. Seated or supine vaccination is appropriate.",
+          "D": "Changing brands or premedicating does not address a vasovagal response to injection and would reinforce an unsupported allergic mechanism."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Vasovagal syncope can occur during injections, particularly in adolescents. Discuss the observed signs, document the event accurately and offer seated or supine administration and observation to reduce injury risk during future vaccinations.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, acknowledgment of concerns and shared planning. CDC immunization best practices and postvaccination observation: https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html."
+        },
+        {
+          "part": "right",
+          "statement": "The prodrome, bradycardia, pallor and rapid recovery when supine support fainting. Recognizing the mother's concern and recording what occurred preserves an accurate history and makes the next visit safer.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, acknowledgment of concerns and shared planning. CDC immunization best practices and postvaccination observation: https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The event can be documented now on its observable features. An allergy test is not required to document an injection-related faint.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, acknowledgment of concerns and shared planning. CDC immunization best practices and postvaccination observation: https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A relative's experience does not establish an allergic reaction in this patient. This plan gives undue weight to family experience over his observed signs.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, acknowledgment of concerns and shared planning. CDC immunization best practices and postvaccination observation: https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Omitting the event loses history that can help prevent a fall. Seated or supine vaccination is appropriate.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, acknowledgment of concerns and shared planning. CDC immunization best practices and postvaccination observation: https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Changing brands or premedicating does not address a vasovagal response to injection and would reinforce an unsupported allergic mechanism.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, acknowledgment of concerns and shared planning. CDC immunization best practices and postvaccination observation: https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html."
+        }
+      ]
+    },
+    {
+      "id": "q5813",
+      "questionHash": "1104ada8104af2342f048b34684b901be812f768a609b5ef47506853221791b3",
+      "parts": {
+        "point": "In many healthy young children the medial longitudinal arch appears low during weight bearing and becomes more evident with growth. A painless flexible foot differs from a rigid deformity and commonly develops without corrective footwear.",
+        "right": "The return of the arch off load and on tiptoe shows flexibility, and full painless motion argues against a coalition. Longitudinal comparisons have found improvement with maturation even among children assigned ordinary shoes.",
+        "wrong": {
+          "A": "The normal flexible arch does not depend on a transition through fixed hindfoot stiffness.",
+          "C": "A painless, bilateral, age-appropriate flexible foot with a normal heel rise does not suggest acquired tendon failure.",
+          "D": "Tarsal coalition limits flexibility, usually with restricted subtalar motion; fusion is not the normal developmental mechanism.",
+          "E": "A fixed Achilles contracture can aggravate foot deformity. It does not account for the expected development of an asymptomatic flexible foot."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In many healthy young children the medial longitudinal arch appears low during weight bearing and becomes more evident with growth. A painless flexible foot differs from a rigid deformity and commonly develops without corrective footwear.",
+          "page": null,
+          "note": "Primary studies of foot development and corrective footwear in children: https://pubmed.ncbi.nlm.nih.gov/3818704/ and https://pubmed.ncbi.nlm.nih.gov/2663868/."
+        },
+        {
+          "part": "right",
+          "statement": "The return of the arch off load and on tiptoe shows flexibility, and full painless motion argues against a coalition. Longitudinal comparisons have found improvement with maturation even among children assigned ordinary shoes.",
+          "page": null,
+          "note": "Primary studies of foot development and corrective footwear in children: https://pubmed.ncbi.nlm.nih.gov/3818704/ and https://pubmed.ncbi.nlm.nih.gov/2663868/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The normal flexible arch does not depend on a transition through fixed hindfoot stiffness.",
+          "page": null,
+          "note": "Primary studies of foot development and corrective footwear in children: https://pubmed.ncbi.nlm.nih.gov/3818704/ and https://pubmed.ncbi.nlm.nih.gov/2663868/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A painless, bilateral, age-appropriate flexible foot with a normal heel rise does not suggest acquired tendon failure.",
+          "page": null,
+          "note": "Primary studies of foot development and corrective footwear in children: https://pubmed.ncbi.nlm.nih.gov/3818704/ and https://pubmed.ncbi.nlm.nih.gov/2663868/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Tarsal coalition limits flexibility, usually with restricted subtalar motion; fusion is not the normal developmental mechanism.",
+          "page": null,
+          "note": "Primary studies of foot development and corrective footwear in children: https://pubmed.ncbi.nlm.nih.gov/3818704/ and https://pubmed.ncbi.nlm.nih.gov/2663868/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A fixed Achilles contracture can aggravate foot deformity. It does not account for the expected development of an asymptomatic flexible foot.",
+          "page": null,
+          "note": "Primary studies of foot development and corrective footwear in children: https://pubmed.ncbi.nlm.nih.gov/3818704/ and https://pubmed.ncbi.nlm.nih.gov/2663868/."
+        }
+      ]
+    },
+    {
+      "id": "q5814",
+      "questionHash": "d832f948704573b9c3f050a8d5837605fd4f7f1a99becb2ecf06149d9e48f50c",
+      "parts": {
+        "point": "A comparison within monozygotic twin pairs controls differences shared by the pair but permits confounding by exposures or behaviors that differ between twins. An individual habit linked to both occupation and cumulative hearing injury can remain influential after matching.",
+        "right": "The habit preceded job selection and can continue to damage hearing after employment begins. Normal baseline hearing does not establish equal subsequent recreational noise exposure. Pair-level characteristics do not explain which twin experiences more nonwork noise.",
+        "wrong": {
+          "A": "The twins share these parents and ancestry. This information varies mainly between pairs.",
+          "B": "Each pair shares birth date and calendar period. Knowing the cohort does not identify which twin had greater unprotected exposure.",
+          "D": "The equipment and testing conditions are already standardized. Its manufacturer is not an individual common cause of job selection and hearing loss.",
+          "E": "This describes a characteristic of their shared childhood home, not a differing exposure between the siblings."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A comparison within monozygotic twin pairs controls differences shared by the pair but permits confounding by exposures or behaviors that differ between twins. An individual habit linked to both occupation and cumulative hearing injury can remain influential after matching.",
+          "page": 264,
+          "note": "First Aid 2026 p. 264, confounding. Methodological account of co-twin control comparisons: https://www.cambridge.org/core/journals/twin-research-and-human-genetics/article/cotwin-control-design-implementation-and-methodological-considerations/E76B9E3EA2CC5D7E5AC803169256EEEF."
+        },
+        {
+          "part": "right",
+          "statement": "The habit preceded job selection and can continue to damage hearing after employment begins. Normal baseline hearing does not establish equal subsequent recreational noise exposure. Pair-level characteristics do not explain which twin experiences more nonwork noise.",
+          "page": 264,
+          "note": "First Aid 2026 p. 264, confounding. Methodological account of co-twin control comparisons: https://www.cambridge.org/core/journals/twin-research-and-human-genetics/article/cotwin-control-design-implementation-and-methodological-considerations/E76B9E3EA2CC5D7E5AC803169256EEEF."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The twins share these parents and ancestry. This information varies mainly between pairs.",
+          "page": 264,
+          "note": "First Aid 2026 p. 264, confounding. Methodological account of co-twin control comparisons: https://www.cambridge.org/core/journals/twin-research-and-human-genetics/article/cotwin-control-design-implementation-and-methodological-considerations/E76B9E3EA2CC5D7E5AC803169256EEEF."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Each pair shares birth date and calendar period. Knowing the cohort does not identify which twin had greater unprotected exposure.",
+          "page": 264,
+          "note": "First Aid 2026 p. 264, confounding. Methodological account of co-twin control comparisons: https://www.cambridge.org/core/journals/twin-research-and-human-genetics/article/cotwin-control-design-implementation-and-methodological-considerations/E76B9E3EA2CC5D7E5AC803169256EEEF."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The equipment and testing conditions are already standardized. Its manufacturer is not an individual common cause of job selection and hearing loss.",
+          "page": 264,
+          "note": "First Aid 2026 p. 264, confounding. Methodological account of co-twin control comparisons: https://www.cambridge.org/core/journals/twin-research-and-human-genetics/article/cotwin-control-design-implementation-and-methodological-considerations/E76B9E3EA2CC5D7E5AC803169256EEEF."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This describes a characteristic of their shared childhood home, not a differing exposure between the siblings.",
+          "page": 264,
+          "note": "First Aid 2026 p. 264, confounding. Methodological account of co-twin control comparisons: https://www.cambridge.org/core/journals/twin-research-and-human-genetics/article/cotwin-control-design-implementation-and-methodological-considerations/E76B9E3EA2CC5D7E5AC803169256EEEF."
+        }
+      ]
+    },
+    {
+      "id": "q5815",
+      "questionHash": "a6bc949aedf7e67b545d92b9013d2970fe8c7ee2c5266d1b1125d5f90d67ef32",
+      "parts": {
+        "point": "Low-grade HPV-related squamous abnormalities can show enlarged, irregular nuclei in mature squamous cells with abundant cytoplasm and perinuclear clearing. Corresponding CIN 1 usually retains superficial maturation with atypical proliferating cells mainly in the lower third.",
+        "right": "The pictured cells retain substantial mature cytoplasm despite their enlarged nuclei. A low-grade tissue counterpart has limited basal atypia and maturation toward the surface. A smear alone does not demonstrate the depth of invasion.",
+        "wrong": {
+          "A": "This is a glandular precursor pattern. The pictured cells have abundant mature squamous cytoplasm.",
+          "C": "This is a high-grade pattern typically associated with numerous immature cells with high nuclear-to-cytoplasmic ratios.",
+          "D": "This constitutes invasive carcinoma. It is not the expected tissue counterpart of the low-grade squamous changes here.",
+          "E": "Normal squamous epithelium has orderly maturation, but cannot explain the atypical nuclear changes in the pictured cells."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Low-grade HPV-related squamous abnormalities can show enlarged, irregular nuclei in mature squamous cells with abundant cytoplasm and perinuclear clearing. Corresponding CIN 1 usually retains superficial maturation with atypical proliferating cells mainly in the lower third.",
+          "page": 663,
+          "note": "First Aid 2026 p. 663, HPV-associated squamous changes and grading of cervical dysplasia. Individual CDC cytology record: https://phil.cdc.gov/Details.aspx?pid=19478. IARC Bethesda atlas: https://screening.iarc.fr/atlasclassifbethesda.php."
+        },
+        {
+          "part": "right",
+          "statement": "The pictured cells retain substantial mature cytoplasm despite their enlarged nuclei. A low-grade tissue counterpart has limited basal atypia and maturation toward the surface. A smear alone does not demonstrate the depth of invasion.",
+          "page": 663,
+          "note": "First Aid 2026 p. 663, HPV-associated squamous changes and grading of cervical dysplasia. Individual CDC cytology record: https://phil.cdc.gov/Details.aspx?pid=19478. IARC Bethesda atlas: https://screening.iarc.fr/atlasclassifbethesda.php."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This is a glandular precursor pattern. The pictured cells have abundant mature squamous cytoplasm.",
+          "page": 663,
+          "note": "First Aid 2026 p. 663, HPV-associated squamous changes and grading of cervical dysplasia. Individual CDC cytology record: https://phil.cdc.gov/Details.aspx?pid=19478. IARC Bethesda atlas: https://screening.iarc.fr/atlasclassifbethesda.php."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This is a high-grade pattern typically associated with numerous immature cells with high nuclear-to-cytoplasmic ratios.",
+          "page": 663,
+          "note": "First Aid 2026 p. 663, HPV-associated squamous changes and grading of cervical dysplasia. Individual CDC cytology record: https://phil.cdc.gov/Details.aspx?pid=19478. IARC Bethesda atlas: https://screening.iarc.fr/atlasclassifbethesda.php."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This constitutes invasive carcinoma. It is not the expected tissue counterpart of the low-grade squamous changes here.",
+          "page": 663,
+          "note": "First Aid 2026 p. 663, HPV-associated squamous changes and grading of cervical dysplasia. Individual CDC cytology record: https://phil.cdc.gov/Details.aspx?pid=19478. IARC Bethesda atlas: https://screening.iarc.fr/atlasclassifbethesda.php."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Normal squamous epithelium has orderly maturation, but cannot explain the atypical nuclear changes in the pictured cells.",
+          "page": 663,
+          "note": "First Aid 2026 p. 663, HPV-associated squamous changes and grading of cervical dysplasia. Individual CDC cytology record: https://phil.cdc.gov/Details.aspx?pid=19478. IARC Bethesda atlas: https://screening.iarc.fr/atlasclassifbethesda.php."
+        }
+      ]
+    },
+    {
+      "id": "q5816",
+      "questionHash": "f5b02eca32ddc92d84a2c30157b0c69d4e1a961513501b332d1cacc341a2b8cf",
+      "parts": {
+        "point": "Medium-chain triglycerides provide calories despite impaired bile delivery, but they do not supply the essential omega-6 and omega-3 fatty acids. Those essential substrates must be supplied, with their absorption monitored in cholestasis.",
+        "right": "Humans cannot introduce the double bonds necessary to synthesize linoleic and alpha-linolenic acids from medium-chain substrates. Better weight gain and adequate vitamin concentrations therefore can coexist with essential fatty acid deficiency.",
+        "wrong": {
+          "B": "These provide more energy but still omit the two essential fatty acids.",
+          "C": "Cholesterol supplies sterol, which cannot be converted into the missing essential fatty acids.",
+          "D": "Oleic acid belongs to the omega-9 series. Humans cannot convert it to either missing series.",
+          "E": "Additional glucose can help total energy intake but cannot supply the missing double-bond patterns. Energy intake already supports improved weight gain."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Medium-chain triglycerides provide calories despite impaired bile delivery, but they do not supply the essential omega-6 and omega-3 fatty acids. Those essential substrates must be supplied, with their absorption monitored in cholestasis.",
+          "page": 63,
+          "note": "First Aid 2026 p. 63, essential fatty acids. Primary clinical series of essential fatty acid deficiency during MCT formula use in pediatric hepatobiliary disease: https://pubmed.ncbi.nlm.nih.gov/2021130/."
+        },
+        {
+          "part": "right",
+          "statement": "Humans cannot introduce the double bonds necessary to synthesize linoleic and alpha-linolenic acids from medium-chain substrates. Better weight gain and adequate vitamin concentrations therefore can coexist with essential fatty acid deficiency.",
+          "page": 63,
+          "note": "First Aid 2026 p. 63, essential fatty acids. Primary clinical series of essential fatty acid deficiency during MCT formula use in pediatric hepatobiliary disease: https://pubmed.ncbi.nlm.nih.gov/2021130/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "These provide more energy but still omit the two essential fatty acids.",
+          "page": 63,
+          "note": "First Aid 2026 p. 63, essential fatty acids. Primary clinical series of essential fatty acid deficiency during MCT formula use in pediatric hepatobiliary disease: https://pubmed.ncbi.nlm.nih.gov/2021130/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Cholesterol supplies sterol, which cannot be converted into the missing essential fatty acids.",
+          "page": 63,
+          "note": "First Aid 2026 p. 63, essential fatty acids. Primary clinical series of essential fatty acid deficiency during MCT formula use in pediatric hepatobiliary disease: https://pubmed.ncbi.nlm.nih.gov/2021130/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Oleic acid belongs to the omega-9 series. Humans cannot convert it to either missing series.",
+          "page": 63,
+          "note": "First Aid 2026 p. 63, essential fatty acids. Primary clinical series of essential fatty acid deficiency during MCT formula use in pediatric hepatobiliary disease: https://pubmed.ncbi.nlm.nih.gov/2021130/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Additional glucose can help total energy intake but cannot supply the missing double-bond patterns. Energy intake already supports improved weight gain.",
+          "page": 63,
+          "note": "First Aid 2026 p. 63, essential fatty acids. Primary clinical series of essential fatty acid deficiency during MCT formula use in pediatric hepatobiliary disease: https://pubmed.ncbi.nlm.nih.gov/2021130/."
+        }
+      ]
+    },
+    {
+      "id": "q5817",
+      "questionHash": "c304d0e60daf02a40a3cb117190bfeaddb8dda4b298fa578f023e4d43a5de2a1",
+      "parts": {
+        "point": "Interstitial edema can transiently thicken ventricular walls during acute myocarditis. Rapid regression as inflammation resolves favors increased tissue water rather than sarcomere accumulation, fibrosis or storage material.",
+        "right": "Compared with the patient's recent baseline, wall thickness rose during acute inflammation and returned close to baseline on follow-up. Widened interstitial spaces separating myocytes would account for this reversible change without requiring a change in myocyte dimensions.",
+        "wrong": {
+          "A": "Amyloid can increase wall thickness, but deposited fibrils do not ordinarily appear and clear over the observed interval.",
+          "B": "Mature fibrosis represents structural repair and would not account for a rapidly reversible increase in wall thickness.",
+          "C": "This is true concentric hypertrophy. It typically reflects sustained load or another growth stimulus, which the timeline and pressure measurements do not support.",
+          "E": "A storage cardiomyopathy causes persistent intracellular accumulation rather than a transient increase limited to an inflammatory episode."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Interstitial edema can transiently thicken ventricular walls during acute myocarditis. Rapid regression as inflammation resolves favors increased tissue water rather than sarcomere accumulation, fibrosis or storage material.",
+          "page": 320,
+          "note": "First Aid 2026 p. 320, myocardial inflammation and lymphocytic infiltrates. Primary serial echocardiographic and histopathologic study of transient wall thickening in acute myocarditis: https://pubmed.ncbi.nlm.nih.gov/11665789/."
+        },
+        {
+          "part": "right",
+          "statement": "Compared with the patient's recent baseline, wall thickness rose during acute inflammation and returned close to baseline on follow-up. Widened interstitial spaces separating myocytes would account for this reversible change without requiring a change in myocyte dimensions.",
+          "page": 320,
+          "note": "First Aid 2026 p. 320, myocardial inflammation and lymphocytic infiltrates. Primary serial echocardiographic and histopathologic study of transient wall thickening in acute myocarditis: https://pubmed.ncbi.nlm.nih.gov/11665789/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Amyloid can increase wall thickness, but deposited fibrils do not ordinarily appear and clear over the observed interval.",
+          "page": 320,
+          "note": "First Aid 2026 p. 320, myocardial inflammation and lymphocytic infiltrates. Primary serial echocardiographic and histopathologic study of transient wall thickening in acute myocarditis: https://pubmed.ncbi.nlm.nih.gov/11665789/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Mature fibrosis represents structural repair and would not account for a rapidly reversible increase in wall thickness.",
+          "page": 320,
+          "note": "First Aid 2026 p. 320, myocardial inflammation and lymphocytic infiltrates. Primary serial echocardiographic and histopathologic study of transient wall thickening in acute myocarditis: https://pubmed.ncbi.nlm.nih.gov/11665789/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This is true concentric hypertrophy. It typically reflects sustained load or another growth stimulus, which the timeline and pressure measurements do not support.",
+          "page": 320,
+          "note": "First Aid 2026 p. 320, myocardial inflammation and lymphocytic infiltrates. Primary serial echocardiographic and histopathologic study of transient wall thickening in acute myocarditis: https://pubmed.ncbi.nlm.nih.gov/11665789/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A storage cardiomyopathy causes persistent intracellular accumulation rather than a transient increase limited to an inflammatory episode.",
+          "page": 320,
+          "note": "First Aid 2026 p. 320, myocardial inflammation and lymphocytic infiltrates. Primary serial echocardiographic and histopathologic study of transient wall thickening in acute myocarditis: https://pubmed.ncbi.nlm.nih.gov/11665789/."
+        }
+      ]
+    },
+    {
+      "id": "q5818",
+      "questionHash": "740c423357373fa1d5ab50a61675756e1ccb6dfc509aeb4dba1af4c13445d17c",
+      "parts": {
+        "point": "A persistent urogenital sinus has a common distal channel for the urethra and vagina while the rectum opens separately. A persistent cloaca also includes communication with the anorectal tract.",
+        "right": "The two lumens reached from the anterior opening account for urine and vaginal mucus at the same site. Passage of meconium through a separate normal anus and absence of rectal communication distinguish the defect from a cloaca.",
+        "wrong": {
+          "A": "A septum can distend the upper vagina but does not join it to the urethra.",
+          "B": "An ectopic ureter can drain urine vaginally, but it does not produce the demonstrated common distal urethral and vaginal channel.",
+          "C": "An imperforate hymen obstructs vaginal drainage while leaving a separate urethral opening intact.",
+          "D": "A cloaca also receives the anorectal tract. The anus and rectal drainage are separate here."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A persistent urogenital sinus has a common distal channel for the urethra and vagina while the rectum opens separately. A persistent cloaca also includes communication with the anorectal tract.",
+          "page": 639,
+          "note": "First Aid 2026 p. 639, contributions of the urogenital sinus to lower tract anatomy. Primary clinical report showing distal urethrovaginal confluence: https://pmc.ncbi.nlm.nih.gov/articles/PMC5766303/."
+        },
+        {
+          "part": "right",
+          "statement": "The two lumens reached from the anterior opening account for urine and vaginal mucus at the same site. Passage of meconium through a separate normal anus and absence of rectal communication distinguish the defect from a cloaca.",
+          "page": 639,
+          "note": "First Aid 2026 p. 639, contributions of the urogenital sinus to lower tract anatomy. Primary clinical report showing distal urethrovaginal confluence: https://pmc.ncbi.nlm.nih.gov/articles/PMC5766303/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A septum can distend the upper vagina but does not join it to the urethra.",
+          "page": 639,
+          "note": "First Aid 2026 p. 639, contributions of the urogenital sinus to lower tract anatomy. Primary clinical report showing distal urethrovaginal confluence: https://pmc.ncbi.nlm.nih.gov/articles/PMC5766303/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "An ectopic ureter can drain urine vaginally, but it does not produce the demonstrated common distal urethral and vaginal channel.",
+          "page": 639,
+          "note": "First Aid 2026 p. 639, contributions of the urogenital sinus to lower tract anatomy. Primary clinical report showing distal urethrovaginal confluence: https://pmc.ncbi.nlm.nih.gov/articles/PMC5766303/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "An imperforate hymen obstructs vaginal drainage while leaving a separate urethral opening intact.",
+          "page": 639,
+          "note": "First Aid 2026 p. 639, contributions of the urogenital sinus to lower tract anatomy. Primary clinical report showing distal urethrovaginal confluence: https://pmc.ncbi.nlm.nih.gov/articles/PMC5766303/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A cloaca also receives the anorectal tract. The anus and rectal drainage are separate here.",
+          "page": 639,
+          "note": "First Aid 2026 p. 639, contributions of the urogenital sinus to lower tract anatomy. Primary clinical report showing distal urethrovaginal confluence: https://pmc.ncbi.nlm.nih.gov/articles/PMC5766303/."
+        }
+      ]
+    },
+    {
+      "id": "q5819",
+      "questionHash": "a761e9598d35e70d5e28e1988798317264c51290e4032d33667dcee4ab2dbc0d",
+      "parts": {
+        "point": "In a dark-adapted bright-flash electroretinogram the initial a-wave predominantly reflects photoreceptor activity. The subsequent b-wave reflects downstream activity, particularly of ON bipolar cells. X-linked retinoschisis can disproportionately attenuate the b-wave.",
+        "right": "The a-wave is similar in the brothers while the b-wave is markedly smaller in the affected boy. This pattern favors dysfunction of signaling downstream of photoreceptor activation rather than a comparable global loss of the photoreceptor response.",
+        "wrong": {
+          "A": "This is too distal to explain a selectively small retinal b-wave measured at the cornea.",
+          "B": "Cortical pathways affect visual perception and visual evoked potentials. They are downstream of the retinal b-wave.",
+          "C": "A major loss of this response should substantially reduce the a-wave, which is relatively preserved.",
+          "E": "A major optical attenuation would reduce the effective stimulus reaching photoreceptors and would not selectively spare their initial response."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In a dark-adapted bright-flash electroretinogram the initial a-wave predominantly reflects photoreceptor activity. The subsequent b-wave reflects downstream activity, particularly of ON bipolar cells. X-linked retinoschisis can disproportionately attenuate the b-wave.",
+          "page": null,
+          "note": "Primary electrophysiologic study of photoreceptor and postreceptoral function in X-linked retinoschisis: https://pubmed.ncbi.nlm.nih.gov/31747688/."
+        },
+        {
+          "part": "right",
+          "statement": "The a-wave is similar in the brothers while the b-wave is markedly smaller in the affected boy. This pattern favors dysfunction of signaling downstream of photoreceptor activation rather than a comparable global loss of the photoreceptor response.",
+          "page": null,
+          "note": "Primary electrophysiologic study of photoreceptor and postreceptoral function in X-linked retinoschisis: https://pubmed.ncbi.nlm.nih.gov/31747688/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This is too distal to explain a selectively small retinal b-wave measured at the cornea.",
+          "page": null,
+          "note": "Primary electrophysiologic study of photoreceptor and postreceptoral function in X-linked retinoschisis: https://pubmed.ncbi.nlm.nih.gov/31747688/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Cortical pathways affect visual perception and visual evoked potentials. They are downstream of the retinal b-wave.",
+          "page": null,
+          "note": "Primary electrophysiologic study of photoreceptor and postreceptoral function in X-linked retinoschisis: https://pubmed.ncbi.nlm.nih.gov/31747688/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A major loss of this response should substantially reduce the a-wave, which is relatively preserved.",
+          "page": null,
+          "note": "Primary electrophysiologic study of photoreceptor and postreceptoral function in X-linked retinoschisis: https://pubmed.ncbi.nlm.nih.gov/31747688/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A major optical attenuation would reduce the effective stimulus reaching photoreceptors and would not selectively spare their initial response.",
+          "page": null,
+          "note": "Primary electrophysiologic study of photoreceptor and postreceptoral function in X-linked retinoschisis: https://pubmed.ncbi.nlm.nih.gov/31747688/."
+        }
+      ]
+    },
+    {
+      "id": "q5820",
+      "questionHash": "3af915dbfde65f5b7c4de3fa7f8305c280bcc8564e32a9c224c9f4385d7239e1",
+      "parts": {
+        "point": "HSV can trigger delayed, cell-mediated epidermal injury in erythema multiforme. Suppressing recurrent HSV activity reduces exposure to the upstream trigger.",
+        "right": "The photograph shows multiple acral targets with concentric zones. These favor erythema multiforme over grouped herpetic vesicles, transient wheals or purpuric lesions from inflamed vessels. In herpes-associated erythema multiforme, lymphocytes and keratinocyte injury are found in the involved skin.",
+        "wrong": {
+          "A": "A remote infection can trigger immune-complex vasculitis, but its typical raised nonblanching purpura differs from the concentric acral targets in the photograph.",
+          "C": "This produces transient wheals. Individual lesions here remain fixed for days and show central color change.",
+          "D": "Herpetic whitlow typically gives painful clusters of vesicles in a localized distribution. It does not account for symmetric fixed targets on both hands.",
+          "E": "Autoinoculated impetigo produces pustules or crusted erosions rather than multiple concentrically marked targets."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "HSV can trigger delayed, cell-mediated epidermal injury in erythema multiforme. Suppressing recurrent HSV activity reduces exposure to the upstream trigger.",
+          "page": 490,
+          "note": "First Aid 2026 p. 490, association of erythema multiforme with HSV. Randomized trial of continuous antiviral suppression for recurrent erythema multiforme: https://pubmed.ncbi.nlm.nih.gov/7888365/. Immunopathology of HSV-associated lesions: https://pubmed.ncbi.nlm.nih.gov/3316328/."
+        },
+        {
+          "part": "right",
+          "statement": "The photograph shows multiple acral targets with concentric zones. These favor erythema multiforme over grouped herpetic vesicles, transient wheals or purpuric lesions from inflamed vessels. In herpes-associated erythema multiforme, lymphocytes and keratinocyte injury are found in the involved skin.",
+          "page": 490,
+          "note": "First Aid 2026 p. 490, association of erythema multiforme with HSV. Randomized trial of continuous antiviral suppression for recurrent erythema multiforme: https://pubmed.ncbi.nlm.nih.gov/7888365/. Immunopathology of HSV-associated lesions: https://pubmed.ncbi.nlm.nih.gov/3316328/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A remote infection can trigger immune-complex vasculitis, but its typical raised nonblanching purpura differs from the concentric acral targets in the photograph.",
+          "page": 490,
+          "note": "First Aid 2026 p. 490, association of erythema multiforme with HSV. Randomized trial of continuous antiviral suppression for recurrent erythema multiforme: https://pubmed.ncbi.nlm.nih.gov/7888365/. Immunopathology of HSV-associated lesions: https://pubmed.ncbi.nlm.nih.gov/3316328/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This produces transient wheals. Individual lesions here remain fixed for days and show central color change.",
+          "page": 490,
+          "note": "First Aid 2026 p. 490, association of erythema multiforme with HSV. Randomized trial of continuous antiviral suppression for recurrent erythema multiforme: https://pubmed.ncbi.nlm.nih.gov/7888365/. Immunopathology of HSV-associated lesions: https://pubmed.ncbi.nlm.nih.gov/3316328/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Herpetic whitlow typically gives painful clusters of vesicles in a localized distribution. It does not account for symmetric fixed targets on both hands.",
+          "page": 490,
+          "note": "First Aid 2026 p. 490, association of erythema multiforme with HSV. Randomized trial of continuous antiviral suppression for recurrent erythema multiforme: https://pubmed.ncbi.nlm.nih.gov/7888365/. Immunopathology of HSV-associated lesions: https://pubmed.ncbi.nlm.nih.gov/3316328/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Autoinoculated impetigo produces pustules or crusted erosions rather than multiple concentrically marked targets.",
+          "page": 490,
+          "note": "First Aid 2026 p. 490, association of erythema multiforme with HSV. Randomized trial of continuous antiviral suppression for recurrent erythema multiforme: https://pubmed.ncbi.nlm.nih.gov/7888365/. Immunopathology of HSV-associated lesions: https://pubmed.ncbi.nlm.nih.gov/3316328/."
+        }
+      ]
+    },
+    {
+      "id": "q5821",
+      "questionHash": "5e771dd843f2bad0114baea9d230e7290adc1e0853b9ea94b69f5d979478f30a",
+      "parts": {
+        "point": "A large loss of activity after removal of free FAD, followed by restoration when FAD is resupplied, supports a reversible defect in retaining the active flavin-associated state. A major irreversible catalytic defect would persist despite readdition.",
+        "right": "The difference between proteins is small with abundant flavin, becomes large after removal and warming, then nearly disappears after readdition to the same preparations. This identifies cofactor availability as the important variable and helps explain why riboflavin status can affect this variant.",
+        "wrong": {
+          "B": "Fresh cofactor would not restore near-original activity in the same preparation if most of the catalytic protein had been irreversibly lost.",
+          "C": "The assay supplies saturating folate substrate at every step. Only the flavin concentration changes in the rescue condition.",
+          "D": "Activity is near that of the usual protein both initially and after flavin readdition.",
+          "E": "This should depress activity under otherwise comparable substrate and product conditions even when flavin is restored. Rescue specifically follows flavin readdition."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A large loss of activity after removal of free FAD, followed by restoration when FAD is resupplied, supports a reversible defect in retaining the active flavin-associated state. A major irreversible catalytic defect would persist despite readdition.",
+          "page": 65,
+          "note": "First Aid 2026 p. 65, riboflavin as a source of FAD. Primary biochemical analysis: https://pubmed.ncbi.nlm.nih.gov/11742092/. Human intervention: https://pubmed.ncbi.nlm.nih.gov/16380544/."
+        },
+        {
+          "part": "right",
+          "statement": "The difference between proteins is small with abundant flavin, becomes large after removal and warming, then nearly disappears after readdition to the same preparations. This identifies cofactor availability as the important variable and helps explain why riboflavin status can affect this variant.",
+          "page": 65,
+          "note": "First Aid 2026 p. 65, riboflavin as a source of FAD. Primary biochemical analysis: https://pubmed.ncbi.nlm.nih.gov/11742092/. Human intervention: https://pubmed.ncbi.nlm.nih.gov/16380544/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Fresh cofactor would not restore near-original activity in the same preparation if most of the catalytic protein had been irreversibly lost.",
+          "page": 65,
+          "note": "First Aid 2026 p. 65, riboflavin as a source of FAD. Primary biochemical analysis: https://pubmed.ncbi.nlm.nih.gov/11742092/. Human intervention: https://pubmed.ncbi.nlm.nih.gov/16380544/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The assay supplies saturating folate substrate at every step. Only the flavin concentration changes in the rescue condition.",
+          "page": 65,
+          "note": "First Aid 2026 p. 65, riboflavin as a source of FAD. Primary biochemical analysis: https://pubmed.ncbi.nlm.nih.gov/11742092/. Human intervention: https://pubmed.ncbi.nlm.nih.gov/16380544/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Activity is near that of the usual protein both initially and after flavin readdition.",
+          "page": 65,
+          "note": "First Aid 2026 p. 65, riboflavin as a source of FAD. Primary biochemical analysis: https://pubmed.ncbi.nlm.nih.gov/11742092/. Human intervention: https://pubmed.ncbi.nlm.nih.gov/16380544/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This should depress activity under otherwise comparable substrate and product conditions even when flavin is restored. Rescue specifically follows flavin readdition.",
+          "page": 65,
+          "note": "First Aid 2026 p. 65, riboflavin as a source of FAD. Primary biochemical analysis: https://pubmed.ncbi.nlm.nih.gov/11742092/. Human intervention: https://pubmed.ncbi.nlm.nih.gov/16380544/."
+        }
+      ]
+    },
+    {
+      "id": "q5822",
+      "questionHash": "a99350354a95531eeeed476e56e1de8b2b1e8a97252c7a227b0e31caa41339d0",
+      "parts": {
+        "point": "Hypnic jerks are brief motor starts near sleep onset. Attenuation of waking alpha activity with slow rolling eye movements and low-amplitude mixed-frequency EEG is typical of transition into stage N1.",
+        "right": "The single jerk coincides with initial drowsiness and the EEG transition to the first non-REM stage. There is no evidence of a later REM period, deep slow-wave arousal or series of repetitive limb movements.",
+        "wrong": {
+          "A": "This would be preceded by prominent high-amplitude slow waves.",
+          "B": "REM sleep features rapid eye movements and generalized muscle atonia. The transition recorded here begins from relaxed wakefulness.",
+          "D": "Stage N2 is identified by sleep spindles or K complexes; neither is seen before the event."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Hypnic jerks are brief motor starts near sleep onset. Attenuation of waking alpha activity with slow rolling eye movements and low-amplitude mixed-frequency EEG is typical of transition into stage N1.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, electroencephalographic sleep stages. Primary polysomnography of hypnic jerks: https://pubmed.ncbi.nlm.nih.gov/23912581/."
+        },
+        {
+          "part": "right",
+          "statement": "The single jerk coincides with initial drowsiness and the EEG transition to the first non-REM stage. There is no evidence of a later REM period, deep slow-wave arousal or series of repetitive limb movements.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, electroencephalographic sleep stages. Primary polysomnography of hypnic jerks: https://pubmed.ncbi.nlm.nih.gov/23912581/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This would be preceded by prominent high-amplitude slow waves.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, electroencephalographic sleep stages. Primary polysomnography of hypnic jerks: https://pubmed.ncbi.nlm.nih.gov/23912581/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "REM sleep features rapid eye movements and generalized muscle atonia. The transition recorded here begins from relaxed wakefulness.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, electroencephalographic sleep stages. Primary polysomnography of hypnic jerks: https://pubmed.ncbi.nlm.nih.gov/23912581/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Stage N2 is identified by sleep spindles or K complexes; neither is seen before the event.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, electroencephalographic sleep stages. Primary polysomnography of hypnic jerks: https://pubmed.ncbi.nlm.nih.gov/23912581/."
+        }
+      ]
+    },
+    {
+      "id": "q5823",
+      "questionHash": "aec5e000991b6b3bba498cc6f6d55e7034bafd42bf002e8dc51a8fd4de7ebde1",
+      "parts": {
+        "point": "Stimulus control seeks to reassociate the bed with sleep. Going to bed when sleepy, leaving it for a quiet activity when unable to sleep and returning when sleepy changes the relationship between the cue and wakeful behavior.",
+        "right": "The striking difference between the armchair and the bed points to conditioned arousal. The intervention specifically reduces the time spent awake and frustrated in bed and avoids using it as a setting for other activities.",
+        "wrong": {
+          "A": "Caffeine can delay sleep, but changing it does not directly retrain the bed as a sleep cue.",
+          "B": "Morning light primarily helps align circadian timing. The context-specific arousal still needs to be addressed.",
+          "D": "Relaxation may reduce arousal, but remaining in bed throughout prolonged wakefulness does not directly undo the learned setting–wakefulness association.",
+          "E": "Restricting time in bed increases sleep pressure and can complement stimulus control, but it targets a different mechanism."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Stimulus control seeks to reassociate the bed with sleep. Going to bed when sleepy, leaving it for a quiet activity when unable to sleep and returning when sleepy changes the relationship between the cue and wakeful behavior.",
+          "page": null,
+          "note": "Randomized component trial of stimulus control and sleep restriction in insomnia: https://pubmed.ncbi.nlm.nih.gov/22654199/."
+        },
+        {
+          "part": "right",
+          "statement": "The striking difference between the armchair and the bed points to conditioned arousal. The intervention specifically reduces the time spent awake and frustrated in bed and avoids using it as a setting for other activities.",
+          "page": null,
+          "note": "Randomized component trial of stimulus control and sleep restriction in insomnia: https://pubmed.ncbi.nlm.nih.gov/22654199/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Caffeine can delay sleep, but changing it does not directly retrain the bed as a sleep cue.",
+          "page": null,
+          "note": "Randomized component trial of stimulus control and sleep restriction in insomnia: https://pubmed.ncbi.nlm.nih.gov/22654199/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Morning light primarily helps align circadian timing. The context-specific arousal still needs to be addressed.",
+          "page": null,
+          "note": "Randomized component trial of stimulus control and sleep restriction in insomnia: https://pubmed.ncbi.nlm.nih.gov/22654199/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Relaxation may reduce arousal, but remaining in bed throughout prolonged wakefulness does not directly undo the learned setting–wakefulness association.",
+          "page": null,
+          "note": "Randomized component trial of stimulus control and sleep restriction in insomnia: https://pubmed.ncbi.nlm.nih.gov/22654199/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Restricting time in bed increases sleep pressure and can complement stimulus control, but it targets a different mechanism.",
+          "page": null,
+          "note": "Randomized component trial of stimulus control and sleep restriction in insomnia: https://pubmed.ncbi.nlm.nih.gov/22654199/."
+        }
+      ]
+    }
+  ]
 }

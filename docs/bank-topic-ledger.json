@@ -46078,5 +46078,325 @@
   "diagnosis": "Short-term displacement of mortality following extreme heat",
   "concept": "Interpret an excess of deaths followed by a deficit against the same counterfactual and distinguish a net population count from individual event attribution.",
   "asks": "interpret the number and timing of excess deaths"
+ },
+ {
+  "id": "q5784",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Subacute encephalopathy from chronic bismuth exposure",
+  "concept": "Identify a reversible medication toxicity from the time course, movement disorder and complete over-the-counter exposure history.",
+  "asks": "diagnose a cognitive and movement disorder after prolonged use of an over-the-counter preparation"
+ },
+ {
+  "id": "q5785",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Porosity of cortical bone and stress in the remaining mineralized tissue",
+  "concept": "Use the orientation and organization of a ground section to identify the pores whose enlargement reduces the solid area bearing an axial load.",
+  "asks": "identify the structure at the center of repeated units and predict the mechanical consequence of wider spaces"
+ },
+ {
+  "id": "q5786",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing uncertainty about when a clinically silent infarct occurred",
+  "concept": "Separate an imaging-supported time interval from an unsupported attribution to one remembered event while addressing the patient's concern.",
+  "asks": "reply when a patient asks whether a remote event was the day an old imaging lesion occurred"
+ },
+ {
+  "id": "q5787",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "An elongated alpha-globin chain accompanied by reduced abundance of its messenger RNA",
+  "concept": "Distinguish loss of a translation stop signal from premature termination, altered initiation and abnormal splicing in a nondeletional alpha-thalassemia.",
+  "asks": "infer the molecular event responsible for both the elongated chain and its scarcity"
+ },
+ {
+  "id": "q5788",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Measurement offset and classification of a near-threshold coronary pressure ratio",
+  "concept": "Use two sensors recording at the same site to infer the sign of a constant pressure-wire offset before calculating distal-to-aortic pressure ratio.",
+  "asks": "interpret a coronary pressure ratio after identifying a measurement offset"
+ },
+ {
+  "id": "q5789",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Perineal testicular ectopia after passage through the inguinal canal",
+  "concept": "Relate a testis located outside the normal route beyond the superficial ring to a deviation in its final course.",
+  "asks": "identify the part of descent that differed from normal"
+ },
+ {
+  "id": "q5790",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying an ambiguous abbreviation in an open clinical note",
+  "concept": "Explain the intended medical meaning of an abbreviation the patient found upsetting and invite correction of the underlying symptom history.",
+  "asks": "respond to a patient who believes a note contains a personal insult"
+ },
+ {
+  "id": "q5791",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Matching component-donor neutrophil antibody patterns to recipient antigen expression",
+  "concept": "Infer which donor plasmas can recognize a particular recipient using reference-cell binding patterns rather than treating every positive donor antibody as relevant.",
+  "asks": "select donor samples with antibodies capable of binding this recipient’s neutrophils"
+ },
+ {
+  "id": "q5792",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Evolution from scattered dust macules to confluent fibrotic lesions in a pneumoconiosis",
+  "concept": "Compare the distribution of lesions in two gross lung fields to predict the microscopic change accompanying coalescence.",
+  "asks": "identify the histologic difference that accounts for the contrasting lung fields"
+ },
+ {
+  "id": "q5793",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impaired excretion of a water load during selective distal tubular sodium chloride blockade",
+  "concept": "Distinguish reduced generation of hypotonic tubular fluid from persistent water permeability caused by vasopressin.",
+  "asks": "identify the tubular change that limits the response to water loading"
+ },
+ {
+  "id": "q5794",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local histamine signaling during sustained postexercise muscle vasodilation",
+  "concept": "Use a one-leg exercise study with local receptor blockade to distinguish a regional recovery response from persistent systemic hypotension.",
+  "asks": "identify the contribution of a local mediator to blood flow after exercise"
+ },
+ {
+  "id": "q5795",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Early unilateral motor asymmetry as a presentation of unilateral cerebral palsy",
+  "concept": "Integrate unusually early hand preference with ipsilateral upper-motor-neuron findings and preserved social development to distinguish a focal developmental motor disorder.",
+  "asks": "diagnose a persistent unilateral motor pattern in an infant"
+ },
+ {
+  "id": "q5796",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent left superior vena cava with a communication from coronary sinus to left atrium",
+  "concept": "Trace side-specific venous contrast through the coronary sinus to distinguish a wall defect there from conventional venous drainage or an atrial septal defect.",
+  "asks": "identify the lesion producing early left atrial contrast after a left-arm injection"
+ },
+ {
+  "id": "q5797",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anatomic reconstruction of the meniscofemoral attachments of the knee",
+  "concept": "Trace the normal endpoints of the meniscofemoral ligaments to plan reconstruction separately from meniscal root or cruciate reconstruction.",
+  "asks": "identify the correct endpoints for a native meniscofemoral reconstruction"
+ },
+ {
+  "id": "q5798",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Focal loss of filiform papillae in benign geographic tongue",
+  "concept": "Identify the surface change underlying irregular smooth erythematous patches on the tongue and distinguish papillary loss from keratin overgrowth or invasive disease.",
+  "asks": "predict an epithelial finding in an abnormal area in the clinical photograph"
+ },
+ {
+  "id": "q5799",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing REM duration from the density of phasic eye movements within REM sleep",
+  "concept": "Use stage-specific time and eye-movement counts to distinguish changes in stage allocation from changes in activity within that stage.",
+  "asks": "compare two features of sleep architecture across nights"
+ },
+ {
+  "id": "q5800",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Light-chain crystal storage in marrow histiocytes associated with a monoclonal plasma-cell population",
+  "concept": "Distinguish storage of clonally restricted immunoglobulin within macrophages from other marrow inclusions and extracellular amyloid.",
+  "asks": "diagnose a marrow storage lesion associated with a monoclonal gammopathy"
+ },
+ {
+  "id": "q5801",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Placental heat transfer and the direction of fetal temperature change when umbilical flow falls",
+  "concept": "Infer the sign of the short-term change in fetal heat storage from the competing terms in a heat balance.",
+  "asks": "predict fetal temperature when placental heat removal temporarily falls"
+ },
+ {
+  "id": "q5802",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Landmark agnosia despite preserved general object recognition and route knowledge",
+  "concept": "Use recognition across sensory and verbal modes to distinguish failure to identify familiar places visually from a general memory, perceptual or directional deficit.",
+  "asks": "diagnose a selective cause of loss of wayfinding after a focal brain injury"
+ },
+ {
+  "id": "q5803",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Terminal lysines on partially degraded fibrin recruit plasminogen during clot breakdown",
+  "concept": "Predict how removing exposed binding residues will change local plasminogen recruitment and the amplification of fibrinolysis.",
+  "asks": "predict a surface-dependent effect of a thrombin-activated carboxypeptidase"
+ },
+ {
+  "id": "q5804",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovery of diaphragm mechanics after drainage of a large pleural effusion",
+  "concept": "Distinguish improvement in inspiratory mechanics from changes in oxygen delivery or airway caliber after pleural drainage.",
+  "asks": "explain the immediate change in breathlessness"
+ },
+ {
+  "id": "q5805",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Colonic mucosal attachment of a helminth identified from a stool specimen",
+  "concept": "Use the morphology of a stool egg to predict the tissue site occupied by the parasite's adult stage.",
+  "asks": "localize the source of the intestinal mucosal injury"
+ },
+ {
+  "id": "q5806",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Regional loss of renal cortical function following therapeutic irradiation",
+  "concept": "Distinguish regional radiation nephropathy from vascular occlusion or systemic toxic injury by mapping the change in cortical function against the treatment field.",
+  "asks": "identify the most likely cause of delayed regional renal dysfunction"
+ },
+ {
+  "id": "q5807",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital portosystemic shunting associated with postprandial hypoglycemia",
+  "concept": "Recognize a vascular cause of meal-related hyperinsulinemia when intestinal substrates also bypass normal hepatic handling and the pancreas appears normal.",
+  "asks": "identify the condition unifying the meal response and abnormal metabolite handling"
+ },
+ {
+  "id": "q5808",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ileocecal valve competence in distal colonic obstruction",
+  "concept": "Use the distribution of dilation to identify a closed colonic segment and predict where increasing wall tension threatens viability.",
+  "asks": "identify the patient and segment at greatest risk of pressure injury"
+ },
+ {
+  "id": "q5809",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Positional venous obstruction from a substernal goiter",
+  "concept": "Use the distribution and reversibility of venous congestion with arm elevation to identify the compressed circulation at the thoracic inlet.",
+  "asks": "locate the outflow obstruction provoked during examination"
+ },
+ {
+  "id": "q5810",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed expansion of anthracycline extravasation injury",
+  "concept": "Distinguish persistent local drug exposure from infection or systemic marrow injury when necrosis progresses after a documented extravasation.",
+  "asks": "explain progressive injury at a prior infusion site"
+ },
+ {
+  "id": "q5811",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Early recurrence of PLA2R-associated membranous nephropathy in a kidney allograft",
+  "concept": "Use paired donor and recipient findings and deposit location to recognize reappearance of an antibody-mediated native glomerular disease.",
+  "asks": "identify the process responsible for the early deposits"
+ },
+ {
+  "id": "q5812",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing a postvaccination faint and avoiding an inaccurate allergy label",
+  "concept": "Use the observed physiology and patient concerns to document a reaction accurately and plan a safer subsequent vaccination visit.",
+  "asks": "respond to a family concerned about future vaccination"
+ },
+ {
+  "id": "q5813",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Development of the flexible medial longitudinal arch in childhood",
+  "concept": "Distinguish an age-appropriate flexible foot from a rigid or painful structural deformity using stance, tiptoe and passive mobility.",
+  "asks": "predict the natural course of an asymptomatic flexible foot"
+ },
+ {
+  "id": "q5814",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Residual confounding in a study of exposure-discordant identical twins",
+  "concept": "Use the unit of matching and the timing of an exposure to identify a cause of bias that can survive a within-pair comparison.",
+  "asks": "select the most relevant additional data to collect"
+ },
+ {
+  "id": "q5815",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relating low-grade cervical cytology to the epithelial architecture expected on biopsy",
+  "concept": "Use a genuine cervical smear to predict the vertical extent of atypia in a corresponding HPV-associated squamous lesion.",
+  "asks": "identify the expected histologic pattern"
+ },
+ {
+  "id": "q5816",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Essential fatty acid requirements during use of medium-chain fat in cholestasis",
+  "concept": "Distinguish a source of absorbable calories from a source of essential polyunsaturated fatty acids in an infant with limited bile delivery.",
+  "asks": "select the change that addresses the new nutrient deficit"
+ },
+ {
+  "id": "q5817",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient ventricular wall thickening during acute myocarditis",
+  "concept": "Use serial structural measurements during a short inflammatory illness to distinguish a change in interstitial volume from true myocyte hypertrophy.",
+  "asks": "identify the tissue change most likely at peak wall thickness"
+ },
+ {
+  "id": "q5818",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent common urogenital channel with separate anorectal drainage",
+  "concept": "Distinguish a distal vaginal and urinary confluence from persistence of a cloaca or an isolated vaginal outflow obstruction.",
+  "asks": "identify the congenital anomaly"
+ },
+ {
+  "id": "q5819",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preserved photoreceptor response with impaired postreceptoral signaling in X-linked retinoschisis",
+  "concept": "Use the components of a full-field electroretinogram to identify which retinal signal is disproportionately impaired.",
+  "asks": "localize the dominant functional abnormality"
+ },
+ {
+  "id": "q5820",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preventing herpes-associated erythema multiforme by suppressing the upstream trigger",
+  "concept": "Combine the morphology of a recurrent eruption with the timing of labial disease to explain how antiviral prophylaxis can prevent a distant mucocutaneous reaction.",
+  "asks": "identify the cutaneous process most directly reduced by suppressing HSV recurrences"
+ },
+ {
+  "id": "q5821",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "A reversible flavin-dependent loss of activity in a human folate-pathway enzyme",
+  "concept": "Distinguish a loss of functional flavin association from irreversible loss of catalytic protein by comparing removal and readdition after identical preparation.",
+  "asks": "identify the protein property best supported by the measurements"
+ },
+ {
+  "id": "q5822",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "A sleep-onset motor start at the transition into light non-REM sleep",
+  "concept": "Use the timing and electroencephalographic background of a single jerk to distinguish a normal sleep transition from repetitive nocturnal movements.",
+  "asks": "identify the state in which the event occurred"
+ },
+ {
+  "id": "q5823",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconditioning the association between bed and wakefulness in chronic insomnia",
+  "concept": "Differentiate the behavioral intervention that changes a learned environmental cue from adjustments to sleep pressure, circadian timing or daytime habits.",
+  "asks": "select the instruction that targets the conditioned arousal"
  }
 ]

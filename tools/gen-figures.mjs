@@ -11624,6 +11624,21 @@ function coronary5780() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 285"><rect width="480" height="285" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#161616"><text x="14" y="35" font-weight="bold">Acetylcholine</text><text x="14" y="134" font-weight="bold">Nitrate</text><path d="M314 43v177M216.5 220H444" stroke="#303030" fill="none"/>' + bars + ticks + '<text x="292" y="274" text-anchor="middle">Change in coronary diameter (%)</text></g></svg>\n';
 }
 
+function coronaryPullback5788() {
+  const y = p => 212 - (p - 75) * 4.6;
+  const tx = (x, yy, v, anchor = 'middle') => '<text x="' + x + '" y="' + yy + '" text-anchor="' + anchor + '">' + v + '</text>';
+  const grid = [75, 80, 85, 90, 95, 100].map(v => '<path d="M64 ' + y(v) + 'H396" stroke="#dedede"/>' + tx(55, y(v) + 4, v, 'end')).join('');
+  const readout = (x, p, delta) => '<circle cx="' + x + '" cy="' + y(p) + '" r="3.6"/>' + tx(x, y(p) + delta, p);
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455 265"><rect width="455" height="265" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#222">' + grid + '<path d="M64 73V213H399" stroke="#222" fill="none"/><path d="M70 ' + y(100) + 'H390" stroke="#555" stroke-width="2.5" stroke-dasharray="8 5"/><path d="M70 ' + y(79) + 'H175L288 ' + y(97) + 'H390" fill="none" stroke="#222" stroke-width="2.8"/>' + readout(115, 79, -8) + readout(345, 97, 20) + tx(345, y(100) - 9, 100) + tx(117, 238, 'Wire distal') + tx(335, 238, 'Wire beside reference') + '<path d="M79 25h25" stroke="#222" stroke-width="2.8"/>' + tx(109, 29, 'Wire', 'start') + '<path d="M193 25h25" stroke="#555" stroke-width="2.5" stroke-dasharray="7 4"/>' + tx(224, 29, 'Aortic reference', 'start') + '<text transform="translate(15 145) rotate(-90)" text-anchor="middle">Pressure (mm Hg)</text></g></svg>\n';
+}
+
+function retinal5819() {
+  const y = v => 190 - v * .46;
+  const ticks = [0, 100, 200, 300].map(n => '<path d="M73 ' + y(n) + 'h7" stroke="#222"/><text x="65" y="' + (y(n) + 5) + '" text-anchor="end">' + n + '</text>').join('');
+  const bars = [[130, 150], [170, 145], [287, 300], [327, 70]].map(([x, v], i) => '<rect x="' + x + '" y="' + y(v) + '" width="28" height="' + v * .46 + '" fill="' + (i % 2 ? '#222' : '#aaa') + '"/><text x="' + (x + 14) + '" y="' + (y(v) - 6) + '" text-anchor="middle">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 265"><rect width="440" height="265" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#141414"><text x="18" y="23">Amplitude magnitude (μV)</text><path d="M80 42v148h300" fill="none" stroke="#222"/>' + ticks + bars + '<text x="163" y="214" text-anchor="middle">a-wave</text><text x="322" y="214" text-anchor="middle">b-wave</text><rect x="65" y="235" width="15" height="15" fill="#aaa"/><text x="87" y="248">Unaffected brother</text><rect x="259" y="235" width="15" height="15" fill="#222"/><text x="281" y="248">Affected boy</text></g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12096,6 +12111,8 @@ export const FIGURES = {
   'q5651-profiles.svg': wallProfiles,
   'q5698-field.svg': field5698,
   'q5780-coronary.svg': coronary5780,
+  'q5788-pressure.svg': coronaryPullback5788,
+  'q5819-retinal.svg': retinal5819,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
