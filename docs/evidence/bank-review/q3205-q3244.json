@@ -1,0 +1,258 @@
+{
+  "range": [
+    3205,
+    3244
+  ],
+  "reviewedRevision": "3ab60e33acb48884f203978a57bfc004399a140f",
+  "reviewedAt": "2026-11-19T01:50:15Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "0966b67cd9099225df275e22caf9efa1ce31746b79c95c6d21ee9fe0c49fb919",
+  "sourceChecks": {
+    "total": 242,
+    "printedFirstAidPage": 167,
+    "caseOrSupplementalSource": 75
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 51,
+    "quartiles": [
+      84,
+      91,
+      99
+    ],
+    "maximum": 137,
+    "optionMedian": 7.0,
+    "choices": {
+      "5": 38,
+      "6": 2
+    },
+    "figures": 7,
+    "tables": 2,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "respiratory-renal": 5,
+      "social-sciences": 3,
+      "behavioral-nervous": 4,
+      "blood-immune": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 5,
+      "biostat-epi": 2,
+      "msk-skin": 4,
+      "human-development": 1,
+      "cardiovascular": 3
+    },
+    "licensedClinicalImages": 6,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q3205",
+      "selected": "E",
+      "reason": "At six hours presynaptic M2 agonist effects have recovered but M3-induced contraction remains blocked. Following washout, slower dissociation from M3 gives this kinetic selectivity."
+    },
+    {
+      "id": "q3206",
+      "selected": "A",
+      "reason": "Monoclonal linear kappa on multiple basement membranes, nodular glomeruli, negative Congo red and fine powdery rather than fibrillar deposits indicate light-chain deposition disease."
+    },
+    {
+      "id": "q3207",
+      "selected": "E",
+      "reason": "A poorly functioning enlarged kidney with staghorn obstruction, recurrent Proteus infection and grossly yellow histiocyte-rich inflammation fits xanthogranulomatous pyelonephritis."
+    },
+    {
+      "id": "q3208",
+      "selected": "C",
+      "reason": "The surgeon can now confirm the original invasive diagnosis was inaccurate. Acknowledging what was communicated, explaining the corrected result and its impact, and inviting dialogue address her specific question."
+    },
+    {
+      "id": "q3209",
+      "selected": "D",
+      "reason": "Chronic alcohol exposure elicits compensatory increased excitatory NMDA signaling; abrupt withdrawal unmasks this and contributes to tremor and seizures."
+    },
+    {
+      "id": "q3210",
+      "selected": "B",
+      "reason": "The photograph shows a denser population of CD10-stained germinal center cells on the lower left, corresponding to the proliferative dark zone. Mitotic B-cell blasts concentrate there. Antigen display and T-cell selection predominate in the more open light zone."
+    },
+    {
+      "id": "q3211",
+      "selected": "D",
+      "reason": "The delayed, scheduled non-sedating treatment without GABA-A activity fits buspirone, which acts as a partial 5-HT1A receptor agonist."
+    },
+    {
+      "id": "q3212",
+      "selected": "A",
+      "reason": "Branching and irregular crypt spacing reflect prior mucosal damage and repair, which can persist after active colitis subsides. Crypt neutrophils or surface ulceration would indicate ongoing activity. Well-formed noncryptolytic granulomas instead favor Crohn disease."
+    },
+    {
+      "id": "q3213",
+      "selected": "C",
+      "reason": "The delivered tissue shows a large cell containing many tiny intracellular rod-like inclusions beside a segmented white cell. In a painless, friable genital ulcer, these are compatible with Donovan bodies of granuloma inguinale."
+    },
+    {
+      "id": "q3214",
+      "selected": "D",
+      "reason": "Recurrent profound hypotension, hemoconcentration, low albumin and peripheral edema with subsequent diuresis indicate a reversible capillary leak of plasma protein and water."
+    },
+    {
+      "id": "q3215",
+      "selected": "D",
+      "reason": "A change in a surrogate serum marker does not establish the future ability to walk. Discuss that uncertainty in terms of her personal goal."
+    },
+    {
+      "id": "q3216",
+      "selected": "A",
+      "reason": "The iron-positive blue granules in the sinusoidal cell serve as a stain control. The adjacent hepatocyte instead shows yellow-brown perinuclear pigment without blue staining. In an elderly person with preserved liver architecture and bilirubin this is lipofuscin, retained oxidized membrane material in residual bodies."
+    },
+    {
+      "id": "q3217",
+      "selected": "E",
+      "reason": "Tumor-selective MLH1 promoter methylation explains the deficient partner pair in the sporadic BRAF-mutant cancer."
+    },
+    {
+      "id": "q3218",
+      "selected": "B",
+      "reason": "A newly substantiated potentially irreversible hearing risk could change her willingness to continue and must be discussed before renewed participation."
+    },
+    {
+      "id": "q3219",
+      "selected": "A",
+      "reason": "Warm-up and repetitive muscle action potentials with normal calcium clearance indicate muscle membrane hyperexcitability from reduced stabilizing chloride current."
+    },
+    {
+      "id": "q3220",
+      "selected": "A",
+      "reason": "Warming alone normalizes red-cell number and calculated indices while lysis-based hemoglobin stays 13. Clumps were initially counted as fewer, larger objects."
+    },
+    {
+      "id": "q3221",
+      "selected": "D",
+      "reason": "Intact perilesional skin near a fresh bulla retains bound basement-membrane immunoreactants and avoids the tissue disruption of an erosion."
+    },
+    {
+      "id": "q3222",
+      "selected": "A",
+      "reason": "Losartan increases urate clearance at unchanged filtration and turnover by inhibiting proximal apical reabsorption of filtered urate."
+    },
+    {
+      "id": "q3223",
+      "selected": "C",
+      "reason": "The intracellular phosphorylated substrate accumulates while the active oxidized cofactor fails to form, localizing the defect to pyridoxine-5′-phosphate oxidase."
+    },
+    {
+      "id": "q3224",
+      "selected": "E",
+      "reason": "Within two hours of plasma, new bilateral noncardiogenic edema, severe hypoxemia, and hypotension fit transfusion-related acute lung injury."
+    },
+    {
+      "id": "q3225",
+      "selected": "C",
+      "reason": "Failure of resisted lift-off from behind the back indicates subscapularis weakness. Abduction, external rotation and lateral-shoulder sensation are intact."
+    },
+    {
+      "id": "q3226",
+      "selected": "B",
+      "reason": "A left horizontal gaze palsy plus left adduction failure on right gaze and preserved convergence is left one-and-a-half syndrome, involving the left pontine horizontal gaze center or abducens nucleus and left MLF."
+    },
+    {
+      "id": "q3227",
+      "selected": "B",
+      "reason": "The rendered tissue has an extremely thick muscular wall around a small folded central lumen. The vas deferens contracts during emission to propel sperm toward the ejaculatory duct."
+    },
+    {
+      "id": "q3228",
+      "selected": "C",
+      "reason": "At intermediate doses the older group has a smaller increment, but both curves reach the same high-dose plateau. With similar circulating amino acid increments, the graph supports reduced muscle dose sensitivity and a preserved maximal response."
+    },
+    {
+      "id": "q3229",
+      "selected": "D",
+      "reason": "Asking why she chose five instead of a lower number elicits resources and reasons she already sees. Asking how to move to six instead elicits additional support or strategies."
+    },
+    {
+      "id": "q3230",
+      "selected": "B",
+      "reason": "RV infarction makes forward output highly dependent on filling. Nitrate venodilation reduces right-sided output, decreasing LV preload and systemic arterial pressure despite preserved LV contractility."
+    },
+    {
+      "id": "q3231",
+      "selected": "A",
+      "reason": "Reversible ischemic ATP depletion impairs the sodium-potassium pump, causing intracellular sodium and water accumulation. Dye exclusion and isotonic extracellular fluid argue against rupture and extracellular hypotonicity."
+    },
+    {
+      "id": "q3232",
+      "selected": "E",
+      "reason": "Prematurity, extensive bowel resection and nearly exclusive parenteral nutrition precede cholestatic jaundice. Pigmented output and excreted tracer support patent ducts; hemolysis and conjugation defects cause predominantly indirect bilirubin."
+    },
+    {
+      "id": "q3233",
+      "selected": "E",
+      "reason": "During fasting, dilution of infused labeled glucose with unchanged clearance implies increased endogenous glucose appearance. Stable insulin, an uninterrupted rise before breakfast and the absence of a preceding low favor a dawn-associated increase in hepatic glucose production."
+    },
+    {
+      "id": "q3234",
+      "selected": "A",
+      "reason": "Alteplase binds fibrin and preferentially activates plasminogen assembled on the clot. Generated plasmin cleaves fibrin, accounting for increased activity compared with soluble fibrinogen."
+    },
+    {
+      "id": "q3235",
+      "selected": "E",
+      "reason": "Urinary binding-protein loss reduces total T4, but a compensated euthyroid steady state maintains normal free hormone and normal pituitary feedback."
+    },
+    {
+      "id": "q3236",
+      "selected": "A",
+      "reason": "Progressive unilateral proximal tibial varus after the other side straightens, with obesity, lateral thrust and medial metaphyseal beaking, indicates Blount disease."
+    },
+    {
+      "id": "q3237",
+      "selected": "E",
+      "reason": "Distal arterial occlusion together with migratory superficial thrombophlebitis, digital vasospasm and heavy smoking in a young adult supports thromboangiitis obliterans."
+    },
+    {
+      "id": "q3238",
+      "selected": "D",
+      "reason": "Differential surveillance captures asymptomatic clots preferentially in A. Applying identical testing rules to both cohorts directly equalizes ascertainment."
+    },
+    {
+      "id": "q3239",
+      "selected": "D",
+      "reason": "A single surface-bound pentameric IgM can display several Fc regions in a geometry accessible to C1q. Several neighboring IgGs must supply Fc sites to engage it comparably. The result concerns efficient initiation, not affinity or later amplification."
+    },
+    {
+      "id": "q3240",
+      "selected": "D",
+      "reason": "Bismuth in the medicine reacts locally with sulfur compounds to form dark bismuth sulfide. This explains the simultaneous tongue coating and black formed stool and their resolution after the liquid is stopped."
+    },
+    {
+      "id": "q3241",
+      "selected": "A",
+      "reason": "The field shows predominantly smooth epithelial–stromal contours in branching spaces, and additional sampling found no destructive invasion. The borderline serous precursor and later low-grade serous carcinoma are compatible with a shared early MAPK pathway driver such as activating KRAS."
+    },
+    {
+      "id": "q3242",
+      "selected": "C",
+      "reason": "The shown posterior pole has a marked circinate ring of deposits with small hemorrhagic spots temporal to the disc. Central OCT fluid and near-vision loss fit vascular leakage producing diabetic macular edema."
+    },
+    {
+      "id": "q3243",
+      "selected": "C",
+      "reason": "In the main costal groove bundle the superior-to-inferior order is vein, artery, nerve, placing vein above and nerve below the injured artery."
+    },
+    {
+      "id": "q3244",
+      "selected": "B",
+      "reason": "Disopyramide has a negative inotropic effect that reduces the force of ejection, systolic anterior leaflet contact and dynamic outflow obstruction at comparable loading conditions."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "total": 98,
+  "total": 104,
   "cdc": {
-    "count": 23,
+    "count": 24,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "CDC",
@@ -17,11 +17,12 @@
       "James Gathany",
       "Joe Millar",
       "M. Rein",
-      "Renelle Woodall"
+      "Renelle Woodall",
+      "Susan Lindsley"
     ]
   },
   "usGovernment": {
-    "count": 6,
+    "count": 7,
     "agencies": [
       "Armed Forces Institute of Pathology",
       "National Cancer Institute",
@@ -39,7 +40,7 @@
     ]
   },
   "cc0": {
-    "count": 54,
+    "count": 58,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

@@ -10540,6 +10540,14 @@ function reoxygenationCalciumCourse() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240"><rect width="440" height="240" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#171717"><text x="22" y="118" text-anchor="middle" transform="rotate(-90 22 118)">Cytosolic Ca²⁺ (relative units)</text><text x="240" y="227" text-anchor="middle">Time (min)</text><path d="M75 40v138h334" fill="none" stroke="#333" stroke-width="1.5"/>' + timeLabels + yLabels + '<path d="M207 42v136" stroke="#666" stroke-dasharray="4 4"/><text x="211" y="23" text-anchor="middle">Flow restored</text><path d="M207 27v9m-3-4 3 4 3-4" stroke="#555" fill="none"/><path d="M75 154 C105 153 124 150 142 147 S186 141 207 136 C211 128 214 97 222 62 S234 44 245 65 S264 104 279 117 S309 137 338 144 S384 151 405 153" fill="none" stroke="#191919" stroke-width="2.7" stroke-linecap="round"/></g></svg>';
 }
 
+function muscleProteinDoseResponse() {
+  const x = [86, 151, 216, 281, 346, 411];
+  const xt = x.map((a, i) => '<path d="M' + a + ' 181v5" stroke="#252525"/><text x="' + a + '" y="201" text-anchor="middle">' + [0, 10, 20, 30, 40, 50][i] + '</text>').join('');
+  const ys = [[171, '0'], [135, '25'], [99, '50'], [63, '75'], [27, '100']];
+  const yt = ys.map(([a, label]) => '<path d="M80 ' + a + 'h6" stroke="#333"/><text x="73" y="' + (a + 4) + '" text-anchor="end">' + label + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 245" width="460" height="245"><rect width="460" height="245" fill="#fff"/><g font-family="Arial,sans-serif" font-size="13" fill="#171717"><text x="23" y="104" text-anchor="middle" transform="rotate(-90 23 104)">Change in muscle protein</text><text x="42" y="104" text-anchor="middle" transform="rotate(-90 42 104)">synthesis (relative units)</text><text x="247" y="230" text-anchor="middle">Protein dose (g)</text><path d="M86 22v159h335" fill="none" stroke="#252525" stroke-width="1.4"/>' + xt + yt + '<path d="M86 171L151 93L216 45L281 31L346 31L411 31" fill="none" stroke="#222" stroke-width="2.4"/><path d="M86 171L151 143L216 90L281 45L346 31L411 31" fill="none" stroke="#555" stroke-width="2.4" stroke-dasharray="7 4"/><rect x="285" y="101" width="154" height="51" fill="white"/><path d="M291 112h32" stroke="#222" stroke-width="2.4"/><text x="330" y="116">Younger adults</text><path d="M291 136h32" stroke="#555" stroke-width="2.4" stroke-dasharray="7 4"/><text x="330" y="140">Older adults</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -10932,6 +10940,7 @@ export const FIGURES = {
   'q3182-light-response.svg': lightTiming3182,
   'q3183-segment-order.svg': segments3183,
   'q3199-calcium-course.svg': reoxygenationCalciumCourse,
+  'q3228-protein-response.svg': muscleProteinDoseResponse,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
