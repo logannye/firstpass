@@ -1,0 +1,258 @@
+{
+  "range": [
+    3845,
+    3884
+  ],
+  "reviewedRevision": "92f9c0131e530f2bcfefb00a9345b95916e18912",
+  "reviewedAt": "2026-11-19T04:48:01Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "63c48c765129ff63e14806852be095dc59c87145a474ede96d745ea85e1964ed",
+  "sourceChecks": {
+    "total": 226,
+    "printedFirstAidPage": 62,
+    "caseOrSupplementalSource": 164
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 44,
+    "quartiles": [
+      81,
+      96,
+      119
+    ],
+    "maximum": 153,
+    "optionMedian": 7.0,
+    "choices": {
+      "6": 6,
+      "4": 20,
+      "5": 14
+    },
+    "figures": 2,
+    "tables": 7,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "cardiovascular": 4,
+      "behavioral-nervous": 4,
+      "reproductive-endocrine": 6,
+      "msk-skin": 4,
+      "multisystem": 4,
+      "blood-immune": 5,
+      "respiratory-renal": 5,
+      "social-sciences": 3,
+      "gastrointestinal": 3,
+      "biostat-epi": 2
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 0
+  },
+  "blindReview": [
+    {
+      "id": "q3845",
+      "selected": "E",
+      "reason": "Continuous exposure loses its exercise benefit at similar midday drug levels, whereas a daily nitrate-free interval preserves the pharmacodynamic response."
+    },
+    {
+      "id": "q3846",
+      "selected": "A",
+      "reason": "Active pushing toward the paretic side and resistance to realignment despite preserved visual vertical support an altered sense of trunk vertical."
+    },
+    {
+      "id": "q3847",
+      "selected": "D",
+      "reason": "The actual photograph shows material in bland, epithelial-lined cervical retention spaces with flattening in the larger cyst. Obstructed endocervical glands fit Nabothian cysts."
+    },
+    {
+      "id": "q3848",
+      "selected": "E",
+      "reason": "Synchronized, delayed proximal nail separation with fresh smooth growth and a sibling’s transverse groove are consistent with temporary matrix growth arrest during the prior illness."
+    },
+    {
+      "id": "q3849",
+      "selected": "B",
+      "reason": "Dinner Y produces a smaller 1-hour and larger 4-hour rise at matched carbohydrate, protein and insulin. A higher-fat meal can shift the glucose excursion later."
+    },
+    {
+      "id": "q3850",
+      "selected": "D",
+      "reason": "Normal retained unit and marked hemolysis downstream of the infusion connection localize nonimmune damage to the tubing. An incompatible hypotonic fluid would lyse red cells at that site."
+    },
+    {
+      "id": "q3851",
+      "selected": "C",
+      "reason": "A cyst localized above and behind the testis at the epididymal head, with mobile internal echoes and transillumination, fits a spermatocele."
+    },
+    {
+      "id": "q3852",
+      "selected": "D",
+      "reason": "Mannitol triggers indirect mediator release, whereas methacholine directly acts on airway smooth muscle. Preservation of the latter response argues against blockade of the common contraction machinery."
+    },
+    {
+      "id": "q3853",
+      "selected": "D",
+      "reason": "Profound monocytopenia with B-cell/NK depletion, warts, disseminated atypical mycobacterial disease and familial myelodysplasia indicate GATA2 haploinsufficiency."
+    },
+    {
+      "id": "q3854",
+      "selected": "B",
+      "reason": "Two 300 mg doses yield 2×120 = 240 mg absorbed; one 600 mg dose yields 180 mg. The daily increase is 60 mg."
+    },
+    {
+      "id": "q3855",
+      "selected": "A",
+      "reason": "A rigid lens supplies a regular air-facing optical surface; the intervening tear lens masks irregular corneal power when fitted, improving monocular acuity during wear."
+    },
+    {
+      "id": "q3856",
+      "selected": "A",
+      "reason": "Explain the clinical purpose and invite the patient to describe the distress and her preferences before deciding how to obtain a weight."
+    },
+    {
+      "id": "q3857",
+      "selected": "A",
+      "reason": "Gas exchange with room air allows CO2 to escape from pleural fluid, reducing carbonic acid and increasing measured pH."
+    },
+    {
+      "id": "q3858",
+      "selected": "B",
+      "reason": "Preconception strain-A IgG indicates prior infection. New maternal strain-B-specific reactivity and the matching neonatal isolate support reinfection despite prior immunity."
+    },
+    {
+      "id": "q3859",
+      "selected": "C",
+      "reason": "Near-normal platelet activity and disproportionately short plasma survival after infusion localize the B subunit role to protection of circulating catalytic A."
+    },
+    {
+      "id": "q3860",
+      "selected": "A",
+      "reason": "An unaffected 2+0 carrier has both intact SMN1 copies on one paternal homolog. Transmitting the other, zero-copy homolog to each affected child reconciles their deletions with his total copy count."
+    },
+    {
+      "id": "q3861",
+      "selected": "A",
+      "reason": "Homologous unlabeled ligand competitively displaces the labeled peptide, supporting specific detection of available somatostatin receptors, independent of glucose tracer uptake."
+    },
+    {
+      "id": "q3862",
+      "selected": "B",
+      "reason": "An early increase in small-intestinal water indicates osmosis from unabsorbed free fructose. Later colonic gas and breath hydrogen after fructan indicate bacterial fermentation of carbohydrate that passed into the colon."
+    },
+    {
+      "id": "q3863",
+      "selected": "E",
+      "reason": "Familial proteinuria with ApoE-rich laminated capillary lipid thrombi points to lipoprotein glomerulopathy. Fibrin, immune deposits and amyloid do not account for the chemical composition and location."
+    },
+    {
+      "id": "q3864",
+      "selected": "A",
+      "reason": "Daily protein totals match at 90 g. Even distribution yields the higher measured fractional synthesis rate; breakdown and muscle size were not measured, so net gain is undetermined."
+    },
+    {
+      "id": "q3865",
+      "selected": "C",
+      "reason": "Mass scales with the cube of 0.7 and projected area with its square. The smaller model has 70% of the areal mineral density, despite identical volumetric density."
+    },
+    {
+      "id": "q3866",
+      "selected": "C",
+      "reason": "Residual absorbed methylene chloride can be metabolized to carbon monoxide after exposure has ceased. Equal starting fractions and oxygen delivery do not eliminate this ongoing input."
+    },
+    {
+      "id": "q3867",
+      "selected": "C",
+      "reason": "The actual lunches supply 560 mg versus 390 mg. The relative claim compares the first soup with its own reference product, not with the second meal. The response teaches both the reference and serving count."
+    },
+    {
+      "id": "q3868",
+      "selected": "C",
+      "reason": "More human hemoglobin in the stool supports occult loss of circulating red-cell iron. Normal fractional uptake of the matched test meal separates this from impaired intestinal absorption."
+    },
+    {
+      "id": "q3869",
+      "selected": "C",
+      "reason": "The expected value of treating is 8p−2(1−p), positive at p>0.20. Only 15% and 35% lie on opposite sides of the threshold."
+    },
+    {
+      "id": "q3870",
+      "selected": "D",
+      "reason": "Pooled variance is 4 + (1 + 1/4)×3 = 7.75 mm Hg squared. Taking its square root gives 2.78 mm Hg."
+    },
+    {
+      "id": "q3871",
+      "selected": "B",
+      "reason": "His low predicted pleasure can reduce willingness to work toward a future reward, while enjoyment is high when the activity is actually available. The neutral task argues against motor slowing."
+    },
+    {
+      "id": "q3872",
+      "selected": "C",
+      "reason": "Only this row has a large new West Nile neutralizing-antibody rise (16-fold) with stable pre-existing dengue titers. A similar rise for both would preserve cross-reactivity uncertainty."
+    },
+    {
+      "id": "q3873",
+      "selected": "D",
+      "reason": "Brief REM atonia upon awakening, clear awareness, vivid sensed presence and no persistent daytime sleepiness or cataplexy fit recurrent isolated sleep paralysis."
+    },
+    {
+      "id": "q3874",
+      "selected": "C",
+      "reason": "Irregular rhythm with variable width of slurred QRS complexes is consistent with atrial fibrillation conducted variably through an accessory pathway. The short baseline PR and slurred onset support preexcitation."
+    },
+    {
+      "id": "q3875",
+      "selected": "E",
+      "reason": "Prolonged girdle stiffness with bursitis, raised ESR, preserved isometric force and normal creatine kinase favors polymyalgia rheumatica. Its pain and stiffness limit movement despite preserved muscle strength."
+    },
+    {
+      "id": "q3876",
+      "selected": "C",
+      "reason": "The trial estimates assignment to a daily regimen. It gives no measured outcome for alternate-day assignment. Exploring the work schedule addresses feasibility."
+    },
+    {
+      "id": "q3877",
+      "selected": "B",
+      "reason": "The unexpected arm-injected tracer passes directly into the lower systemic venous return. An upper-to-lower venous collateral bypasses the superior caval pulmonary circuit, delivering desaturated blood to the common atrium."
+    },
+    {
+      "id": "q3878",
+      "selected": "C",
+      "reason": "Radiating vascular streaks in the antrum with ectatic capillaries, thrombi and fibromuscular hyperplasia identify bleeding gastric antral vascular ectasia."
+    },
+    {
+      "id": "q3879",
+      "selected": "C",
+      "reason": "Etomidate blocks the final conversion of 11-deoxycortisol to cortisol, so substrate rises and product falls despite equal ACTH."
+    },
+    {
+      "id": "q3880",
+      "selected": "C",
+      "reason": "Uneven hypoxic constriction diverts flow toward less constricted regions, raising their capillary pressure despite a normal wedge pressure."
+    },
+    {
+      "id": "q3881",
+      "selected": "B",
+      "reason": "Prompt epicardial arrival shows the upstream supply is open, whereas slow or absent myocardial bubble replenishment localizes downstream microvascular no-reflow. Stunning alone permits reperfusion of the segment."
+    },
+    {
+      "id": "q3882",
+      "selected": "C",
+      "reason": "Both regimens exceed the stated inhibitory target in urine, but X remains below target in renal interstitium while Y exceeds it. Only tissue gains target attainment with Y."
+    },
+    {
+      "id": "q3883",
+      "selected": "E",
+      "reason": "An acardiac twin perfused retrogradely through its umbilical artery across a shared arterial connection depends on the pump twin, whose heart shows volume load. This is twin reversed arterial perfusion sequence."
+    },
+    {
+      "id": "q3884",
+      "selected": "A",
+      "reason": "The marrow shows mononuclear cells several red-cell diameters across. Large, poorly deformable circulating blasts can compromise distal flow at a lower count than small mature CLL cells."
+    }
+  ]
+}
