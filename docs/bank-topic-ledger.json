@@ -34590,5 +34590,325 @@
   "diagnosis": "Reduced apparent sensitivity of antithrombin to its heparin cofactor",
   "concept": "Use basal activity, intermediate cofactor response and saturating response to distinguish an affinity shift from loss of maximal protease inhibition",
   "asks": "infer which kinetic property is abnormal"
+ },
+ {
+  "id": "q4347",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Compartment-specific effect of intravenous alpha-1 antitrypsin augmentation",
+  "concept": "Contrast immediate change in airway antiprotease activity with the intracellular fate of the patient's variant hepatic protein",
+  "asks": "a respiratory biologic's biochemical effect"
+ },
+ {
+  "id": "q4348",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal energy balance during a short dietary intervention in established lactation",
+  "concept": "Compare measured milk energy output and maternal energy use with dietary intake to estimate the contribution from maternal tissue reserves",
+  "asks": "partition of energy during lactation"
+ },
+ {
+  "id": "q4349",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Vitamin D deficiency confounding hypocalciuria in primary hyperparathyroidism",
+  "concept": "Weigh calcium, PTH, preillness values and paired clearance ratios after nutritional repletion when distinguishing acquired autonomy from familial hypocalciuric hypercalcemia",
+  "asks": "cause of persistent PTH-dependent hypercalcemia"
+ },
+ {
+  "id": "q4350",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "A-to-I RNA editing in a neuronal glutamate receptor transcript",
+  "concept": "Distinguish an RNA-specific codon change from genomic mosaicism, alternative splicing and posttranslational modification using matched genomic and cDNA reads",
+  "asks": "molecular origin of a tissue-specific sequence difference"
+ },
+ {
+  "id": "q4351",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lipoblast-like histiocytes in healing fat necrosis",
+  "concept": "Pair the shape of the central cell with its lineage in a healing lesion and distinguish a scavenger of disrupted adipocytes from a neoplastic fat cell",
+  "asks": "cellular response to tissue injury"
+ },
+ {
+  "id": "q4352",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital transmesenteric internal hernia causing a closed small-bowel loop",
+  "concept": "Distinguish a focally trapped bowel segment in an unoperated child from rotation of the entire midgut or an intraluminal lead point",
+  "asks": "anatomic cause of intermittent obstruction"
+ },
+ {
+  "id": "q4353",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional iron deposition as a late marker of hemorrhage into a reperfused myocardial infarct",
+  "concept": "Integrate an infarct-limited susceptibility signal months after reperfusion with compartment-specific iron staining to identify a local source of blood breakdown products",
+  "asks": "late tissue finding after reperfusion injury"
+ },
+ {
+  "id": "q4354",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute reactive genital ulceration associated with primary Epstein–Barr virus infection",
+  "concept": "Integrate lesion pattern, acute systemic serology and recurrence history to distinguish a reactive vulvar eruption from herpes and relapsing inflammatory disease",
+  "asks": "cause of acute painful vulvar ulcers"
+ },
+ {
+  "id": "q4355",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining conditional outcome probabilities after an event-free landmark",
+  "concept": "Use both the appropriate risk set and remaining observation period to answer a survivor's individual question without implying certainty",
+  "asks": "response to a question about remaining risk"
+ },
+ {
+  "id": "q4356",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Shared epithelial transport of polymeric IgM and IgA",
+  "concept": "Compare luminal antibody delivery after a defect in epithelial polymeric immunoglobulin receptor with selective loss of IgA class switching",
+  "asks": "mucosal antibody transport"
+ },
+ {
+  "id": "q4357",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peripheral conversion of droxidopa during treatment of neurogenic orthostatic hypotension",
+  "concept": "Use loss of a pressor response after a peripheral enzyme inhibitor to distinguish precursor conversion from a direct action on vascular receptors.",
+  "asks": "identify the process required for a pressor response"
+ },
+ {
+  "id": "q4358",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Shared controls in a three-arm randomized trial included in a meta-analysis",
+  "concept": "Construct the prespecified combined treatment contrast from unique participants without counting the same comparator patients twice.",
+  "asks": "select the correct input for a pooled two-group comparison"
+ },
+ {
+  "id": "q4359",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Intermittent pacing inhibition by a damaged ventricular sensing lead",
+  "concept": "Distinguish falsely sensed electrical events from failed myocardial capture by comparing device markers, independent ventricular recordings, and lead impedance during symptoms.",
+  "asks": "diagnose the cause of a symptomatic ventricular pause"
+ },
+ {
+  "id": "q4360",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Optimism from choosing and evaluating a diagnostic cutoff in the same cohort",
+  "concept": "Separate uncertainty from the extra optimism caused by maximizing an accuracy criterion on the observations used to report performance.",
+  "asks": "choose how to assess a data-selected diagnostic cutoff"
+ },
+ {
+  "id": "q4361",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ciguatera after a shared meal of reef fish",
+  "concept": "Use the sequence of gastrointestinal illness and persistent sensory abnormalities to distinguish marine intoxication from allergy and infectious gastroenteritis.",
+  "asks": "identify the cause of a shared foodborne illness"
+ },
+ {
+  "id": "q4362",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Donor-specific B-cell tolerance after ABO-incompatible heart transplantation in infancy",
+  "concept": "Use preserved antibody responses to an unrelated blood group to distinguish donor-specific tolerance from global immaturity and graft accommodation.",
+  "asks": "interpret a selective antibody deficit after infant transplantation"
+ },
+ {
+  "id": "q4363",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transfer of selective P2Y12 blockade to previously unexposed platelets",
+  "concept": "Localize an ADP-signaling defect by combining plasma transfer with preserved calcium-mediated shape change and loss of ADP-dependent inhibition of adenylyl cyclase.",
+  "asks": "identify the action of a postdose plasma constituent"
+ },
+ {
+  "id": "q4364",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "A recipient-dependent permeability defect in recurrent focal segmental glomerulosclerosis",
+  "concept": "Use reversal of proteinuria in the same kidney under a different recipient environment to distinguish reversible podocyte injury from an intrinsic donor defect.",
+  "asks": "identify the inference supported by a kidney's course in two recipients"
+ },
+ {
+  "id": "q4365",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Deconjugation of bilirubin in infected bile ducts",
+  "concept": "Distinguish a locally generated pigment precipitate in stagnant infected bile from increased bilirubin delivery due to hemolysis.",
+  "asks": "identify the reaction producing pigment in an infected bile duct"
+ },
+ {
+  "id": "q4366",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fraction of alveolar fluid clearance sensitive to sodium-channel inhibition",
+  "concept": "Infer airspace volume from an impermeant marker and estimate the fraction of normal water clearance lost after inhibiting epithelial sodium entry.",
+  "asks": "estimate the inhibitor-sensitive fraction of alveolar fluid clearance"
+ },
+ {
+  "id": "q4367",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nonmalignant asbestos-related pleural effusion",
+  "concept": "Use documented exposure, exclusion of other causes, pleural histology and a prolonged stable course to distinguish a benign pleural response from a progressive malignancy",
+  "asks": "identify the most likely cause of the prior effusion"
+ },
+ {
+  "id": "q4368",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discordant intraductal apatite and free uric acid stones after ileostomy",
+  "concept": "Predict relative local pH and the response of a free uric acid stone to alkalinization from discordant renal deposits",
+  "asks": "predict the chemistry of each renal site"
+ },
+ {
+  "id": "q4369",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A shared Rh epitope mimicking two red-cell alloantibodies",
+  "concept": "Interpret reciprocal antigen-cell testing when an antibody recognizes cells expressing either D or C",
+  "asks": "identify a shared alloantibody"
+ },
+ {
+  "id": "q4370",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Psychosis emerging after a lucid interval following a seizure cluster",
+  "concept": "Use the time course and preserved intercurrent function to separate postictal psychosis from continuous delirium and ongoing seizure activity",
+  "asks": "identify the most likely psychiatric syndrome"
+ },
+ {
+  "id": "q4371",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary iron and the thyroid response to iodine",
+  "concept": "Interpret pair-fed groups to distinguish reduced energy intake from an effect of iron status on hormone synthesis",
+  "asks": "locate the iron-associated change using thyroid uptake and incorporation data"
+ },
+ {
+  "id": "q4372",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Infantile cortical hyperostosis",
+  "concept": "Distinguish inflammatory new subperiosteal bone involving the mandible and long-bone shafts in a young infant from marrow infection and bone fragility",
+  "asks": "identify the disorder accounting for the distribution and course"
+ },
+ {
+  "id": "q4373",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Upper cervical cutaneous innervation at the mandibular angle",
+  "concept": "Localize a patch of preserved facial sensation after a proximal mandibular-division block to the superficial cervical plexus",
+  "asks": "identify the nerve supplying two adjacent spared sites"
+ },
+ {
+  "id": "q4374",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Eliciting the sequence of a remembered anesthetic experience",
+  "concept": "Use neutral questions about the boundaries and content of recollection to understand a patient's report before classifying it or planning future anesthesia",
+  "asks": "choose the initial response to a patient's concern about being awake"
+ },
+ {
+  "id": "q4375",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partition of ketone carbon between fetal brain sterol and fatty acids",
+  "concept": "Use tracer total and component fractions after ester hydrolysis to distinguish labeling of cholesterol from labeling of its attached fatty acids",
+  "asks": "compare recovered ketone-derived carbon in the two components"
+ },
+ {
+  "id": "q4376",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Traumatic perichondrial infection of the pinna",
+  "concept": "Combine the photographed distribution of inflammation with the bacterial Gram stain to identify the organism and tissue vulnerable to loss of its blood supply",
+  "asks": "select a paired organism and threatened tissue"
+ },
+ {
+  "id": "q4377",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selection of germinal-center descendants into the memory pool",
+  "concept": "Use longitudinal counts and affinities of the same B-cell lineages to separate altered survival of low-affinity descendants from altered antibody diversification.",
+  "asks": "identify the altered step in memory B-cell selection"
+ },
+ {
+  "id": "q4378",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mechanical power during shortening of skeletal muscle",
+  "concept": "Use force and shortening speed together to distinguish the load supporting peak measured external power from the load producing maximal force.",
+  "asks": "identify the contraction generating the most power"
+ },
+ {
+  "id": "q4379",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Sharing only the part of a nutrition plan a patient requests",
+  "concept": "Translate a capable patient's limited permission into practical help for a chosen support person while preserving privacy about diagnosis and test results.",
+  "asks": "choose the response to a specific limited sharing request"
+ },
+ {
+  "id": "q4380",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of person-specific semantic knowledge across different sensory cues",
+  "concept": "Distinguish loss of knowledge about a person from impaired visual face processing by testing recognition from a name and voice as well as a photograph.",
+  "asks": "identify the cognitive function that is impaired"
+ },
+ {
+  "id": "q4381",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Perineural spread from a cutaneous squamous carcinoma",
+  "concept": "Combine the histology of a prior skin tumor with progressive symptoms in one sensory territory to identify how the tumor can extend beyond the original site.",
+  "asks": "identify the route of tumor spread"
+ },
+ {
+  "id": "q4382",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prosthesis-patient mismatch after aortic valve replacement",
+  "concept": "Use the initial postoperative measurement, normal leaflet movement, and effective orifice area relative to body size to distinguish a small functional orifice from acquired obstruction.",
+  "asks": "explain a persistently high prosthetic valve gradient"
+ },
+ {
+  "id": "q4383",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partial remission of newly diagnosed type 1 diabetes",
+  "concept": "Use stimulated C-peptide and insulin requirements together to distinguish recovery of residual endogenous secretion from a change in exogenous insulin dose alone.",
+  "asks": "explain reduced insulin needs after initial treatment"
+ },
+ {
+  "id": "q4384",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ambient temperature and energy requirements after loss of the skin barrier",
+  "concept": "Use repeated whole-body calorimetry to identify the portion of postburn energy expenditure attributable to environmental heat loss and distinguish it from persistent injury-related demands.",
+  "asks": "interpret the temperature-dependent component of postburn energy expenditure"
+ },
+ {
+  "id": "q4385",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of ileal uptake of the intrinsic factor-cobalamin complex in Crohn disease",
+  "concept": "Use a physiologic oral dose with and without prebound intrinsic factor to localize impaired cobalamin absorption beyond release from food or binding in the stomach.",
+  "asks": "identify the step limiting uptake of dietary cobalamin"
+ },
+ {
+  "id": "q4386",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lag between changing plasma glucose and cerebrospinal fluid glucose",
+  "concept": "Interpret an apparently high cerebrospinal fluid-to-plasma glucose ratio during evaluation for meningitis by incorporating the hours preceding lumbar puncture.",
+  "asks": "explain a discordant cerebrospinal fluid glucose ratio"
  }
 ]

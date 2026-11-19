@@ -3122,6 +3122,57 @@
       "width": 980,
       "height": 783,
       "bytes": 227001
+    },
+    {
+      "file": "img/q4351-soft-tissue.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histology of a lipoblast-like histiocyte in fat necrosis.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histology_of_a_lipoblast-like_histiocyte_in_fat_necrosis.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "1c94e4de7b9b3b27c9ca5859685e4f904a49af7c49025a7748bb9a0287039a5a",
+      "originalSha256": "29c8918816b60eb3a01cf6b232489509d236fcf331917e4ab51babad337ce4d0",
+      "width": 980,
+      "height": 733,
+      "bytes": 127793
+    },
+    {
+      "file": "img/q4376-ear-examination.jpg",
+      "group": "cc0",
+      "author": "డా. గన్నవరపు నరసింహమూర్తి",
+      "commonsTitle": "File:Pinna Perichondritis.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Pinna_Perichondritis.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "a304af83b1cea7f01266ccaadccdb67580220c24ed01ad58fab95a58be2f6765",
+      "originalSha256": "bdbb24fcf170a25ccdd110c755e93d7299d7a91ddbb4e8bfcd1a8891be3b23bc",
+      "width": 640,
+      "height": 980,
+      "bytes": 162147
+    },
+    {
+      "file": "img/q4381-dermis.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of invasive squamous cell carcinoma.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_invasive_squamous_cell_carcinoma.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "28a2dfb746565aaa71abe3f5d6d1a78435023467ebbbe1ce20d538d46c32e57b",
+      "originalSha256": "3095a63d629cea19d1a726c995234d3038f634f4ceaca28c2afa75f78024f660",
+      "width": 737,
+      "height": 565,
+      "bytes": 218304
     }
   ]
 }

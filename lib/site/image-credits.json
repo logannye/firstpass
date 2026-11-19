@@ -1,5 +1,5 @@
 {
-  "total": 180,
+  "total": 183,
   "cdc": {
     "count": 46,
     "library": "https://phil.cdc.gov/",
@@ -63,7 +63,7 @@
     ]
   },
   "cc0": {
-    "count": 100,
+    "count": 103,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -77,7 +77,8 @@
       "Mikael Häggström, MD",
       "Narraburra",
       "SB Lucas",
-      "Stillwaterising"
+      "Stillwaterising",
+      "డా. గన్నవరపు నరసింహమూర్తి"
     ]
   },
   "ccBy": [
