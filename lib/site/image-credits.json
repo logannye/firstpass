@@ -1,7 +1,7 @@
 {
-  "total": 287,
+  "total": 293,
   "cdc": {
-    "count": 90,
+    "count": 94,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -28,6 +28,7 @@
       "Dr. M.F. Rein",
       "Dr. Mae Melvin",
       "Dr. Martin Hicklin",
+      "Dr. N.J. Fiumara",
       "Dr. Sellers, Grady Hospital",
       "Dr. Steve Kraus",
       "Dr. Thomas Hooten",
@@ -67,7 +68,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 28,
+    "count": 29,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -81,6 +82,7 @@
       "Glitzy queen00",
       "Hg6996",
       "James Heilman, MD",
+      "Jari Keinänen",
       "JeffyP",
       "John S. To, MD",
       "Jpogi",
@@ -99,11 +101,12 @@
     ]
   },
   "cc0": {
-    "count": 139,
+    "count": 140,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
       "Banane.c.l",
+      "Berkshire Community College Bioscience Image Library",
       "Catherine A. Bautista, Hee Jun Park, Courtney M. Mazur, Roy K. Aaron, Bahar Bilgen",
       "Daniel J. Drew",
       "Elipongo",
