@@ -36190,5 +36190,325 @@
   "diagnosis": "The feared consequence underlying performance-limited social anxiety",
   "concept": "Distinguish fear of social evaluation from fear of a panic sensation itself, inability to escape, or illness using a matched private and public task.",
   "asks": "identify the belief that best explains situation-specific anxiety"
+ },
+ {
+  "id": "q4547",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Microvascular flow heterogeneity during sepsis",
+  "concept": "Infer how preserved or increased mixed venous oxygen content can coexist with inadequate local delivery using contrasting capillary flow paths",
+  "asks": "oxygen extraction during septic shock"
+ },
+ {
+  "id": "q4548",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hemoglobin E with a beta-zero thalassemia allele",
+  "concept": "Reconstruct a child's hemoglobin pattern from two different parental beta-globin alleles and determine why no adult hemoglobin A is present",
+  "asks": "cause of childhood microcytic anemia"
+ },
+ {
+  "id": "q4549",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Amino acid contributions to synthesis of the creatine pool",
+  "concept": "Compare dietary precursor labels in guanidinoacetate and creatine to distinguish retained glycine carbon from a methyl group added after precursor formation",
+  "asks": "nutrient routing into an interorgan energy carrier"
+ },
+ {
+  "id": "q4550",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Applying an individual risk threshold to a tradeoff between two procedures",
+  "concept": "Relate absolute stroke and repeat-procedure risk differences to a patient's explicitly stated minimum acceptable benefit",
+  "asks": "risk communication during shared decision-making"
+ },
+ {
+  "id": "q4551",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Honoring a patient's hospital-directory opt-out while allowing a named contact",
+  "concept": "Distinguish a public-facing facility listing from a patient's separate permission for a specific support person to receive information",
+  "asks": "respecting a patient's disclosure preference"
+ },
+ {
+  "id": "q4552",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Timing of a negative assay during an intermittent clinical syndrome",
+  "concept": "Compare negative likelihood ratios across two independently confirmed symptom states rather than ranking tests by specificity alone",
+  "asks": "effect of specimen timing on probability after a negative result"
+ },
+ {
+  "id": "q4553",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Subaortic course of an anomalous left brachiocephalic vein",
+  "concept": "Identify a posterior mediastinal vessel from contrast transit and determine which peripheral venous access would opacify it first",
+  "asks": "anatomic prediction during vascular imaging"
+ },
+ {
+  "id": "q4554",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prolonged low-frequency force depression after eccentric exercise",
+  "concept": "Use evoked force ratios and preserved muscle electrical responses to distinguish impaired excitation-contraction coupling from reduced voluntary activation",
+  "asks": "site of persistent weakness after exercise"
+ },
+ {
+  "id": "q4555",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Rupture of a peripheral coccidioidal cavity into the pleural space",
+  "concept": "Pair morphology in a sampled pulmonary cavity with abrupt hydropneumothorax to identify the pleural complication of a fungal infection",
+  "asks": "cause of an acute pleural air-fluid collection"
+ },
+ {
+  "id": "q4556",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thyroid-specific protection from stable iodide in a child with low dietary iodine",
+  "concept": "Distinguish the distribution of an internal radioiodine exposure from external radiation and apply the role of thyroid iodide avidity",
+  "asks": "organ-specific effect of stable iodide"
+ },
+ {
+  "id": "q4557",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Designing a negative-control outcome for a claims comparison",
+  "concept": "Select an outcome sharing confounding by preventive-care use without lying downstream of the intervention under study",
+  "asks": "selection of a bias-control comparison"
+ },
+ {
+  "id": "q4558",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Absolute versus relative muscular demands in healthy aging",
+  "concept": "Use strength-normalized loads to distinguish reduced maximal capacity from increased fatigability at the same fraction of maximum",
+  "asks": "interpretation of an age-related functional difference"
+ },
+ {
+  "id": "q4559",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different tolerance to an agonist's protective and restorative airway effects",
+  "concept": "Distinguish rescue bronchodilation at rest from protection against a standardized subsequent bronchoconstrictor stimulus after scheduled agonist exposure",
+  "asks": "interpretation of repeated airway-drug measurements"
+ },
+ {
+  "id": "q4560",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Supernumerary testis with scrotal polyorchidism",
+  "concept": "Use intrinsic testicular architecture and continuity with the epididymal system to distinguish an accessory gonad from a solid paratesticular neoplasm or a benign remnant",
+  "asks": "diagnosis of a longstanding scrotal finding"
+ },
+ {
+  "id": "q4561",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Potassium-matched supplement composition and urinary stone chemistry",
+  "concept": "Predict the combined effect of higher urine pH and additional citrate on the form of uric acid and activity of uncomplexed calcium",
+  "asks": "urinary effects of supplement composition"
+ },
+ {
+  "id": "q4562",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vascular recovery and sensory reinnervation of a cutaneous graft",
+  "concept": "Distinguish rapid restoration of graft perfusion from the slower recovery of afferent nerve connections using paired bedside findings",
+  "asks": "interpretation of a healing skin graft"
+ },
+ {
+  "id": "q4563",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Late congenital syphilis affecting bone and permanent dentition",
+  "concept": "Use permanent incisor morphology to distinguish a childhood periosteal injury from inherited mineralization and dentin disorders",
+  "asks": "cause of combined skeletal and dental changes"
+ },
+ {
+  "id": "q4564",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Gastric lactobezoar in a premature infant",
+  "concept": "Identify compacted milk solids as the cause of feeding intolerance by distinguishing a freely mobile intragastric mass from fixed pyloric or duodenal obstruction",
+  "asks": "diagnosis of a postfeeding gastric mass"
+ },
+ {
+  "id": "q4565",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing assembly from delayed decay of the alternative complement convertase in glomerular disease",
+  "concept": "Use independent IgG transfer and two kinetic measurements to identify a circulating antibody that preserves an already assembled complex",
+  "asks": "mechanism of abnormal complement activity in a kidney transplant recipient"
+ },
+ {
+  "id": "q4566",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recording voluntary eye-movement signals during a lucid REM dream",
+  "concept": "Use a learned eye-signal sequence, muscle atonia and the absence of EEG arousal to distinguish awareness of dreaming from awakening or dream enactment",
+  "asks": "interpretation of awareness during polysomnographic sleep"
+ },
+ {
+  "id": "q4567",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Agreeing on which lesion prompted a remote visit",
+  "concept": "Establish a shared anatomical reference before interpreting a patient’s symptom report",
+  "asks": "clarify whether a referral describes the patient's actual concern"
+ },
+ {
+  "id": "q4568",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sensitivity to changes in ovarian steroids in premenstrual dysphoric disorder",
+  "concept": "Determine which comparison distinguishes transition sensitivity from a sustained concentration effect",
+  "asks": "select a rechallenge that separates the two hypotheses"
+ },
+ {
+  "id": "q4569",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gastric slow-wave propagation at a normal local rate",
+  "concept": "Use spatially ordered activation times to distinguish conduction direction from frequency",
+  "asks": "interpret the rate and direction of the observed gastric electrical sequence"
+ },
+ {
+  "id": "q4570",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hereditary surfactant protein B deficiency in a term infant",
+  "concept": "Distinguish an inherited surfactant processing defect from immaturity and defective alveolar clearance",
+  "asks": "identify the condition that best explains a sibling recurrence and abnormal precursor handling"
+ },
+ {
+  "id": "q4571",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Congenital mirror movements and bilateral corticospinal output",
+  "concept": "Use conduction-time constraints to evaluate the pathway for involuntary contralateral movements",
+  "asks": "determine whether a second cortical relay is required to explain the recorded movement"
+ },
+ {
+  "id": "q4572",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a treated red-cell antibody screen during anti-CD38 therapy",
+  "concept": "Identify the clinically significant alloantibody that a drug-interference removal method can conceal",
+  "asks": "choose how to resolve residual blood-group compatibility uncertainty after a negative treated panel"
+ },
+ {
+  "id": "q4573",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary tryptophan and dialytic transfer of a gut-derived solute",
+  "concept": "Distinguish production from dietary precursor from membrane transfer of a protein-bound solute",
+  "asks": "compare absolute entry into microbial metabolism with the initial gradient for dialysis"
+ },
+ {
+  "id": "q4574",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Binaural unmasking of a tone in identical masking noise",
+  "concept": "Separate a benefit of using two ears from an additional interaural phase-dependent benefit",
+  "asks": "calculate how much sensitivity is gained specifically by reversing the tone at one ear"
+ },
+ {
+  "id": "q4575",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Correcting hypocalcemia despite a persistent vitamin D receptor defect",
+  "concept": "Test whether elevated PTH mediates renal phosphate loss during ineffective dietary calcium absorption",
+  "asks": "predict the effect of restoring PTH while bypassing intestinal calcium transport"
+ },
+ {
+  "id": "q4576",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquisition and processing of plasma factor V by the platelet lineage",
+  "concept": "Use separate exposures of progenitors and mature platelets to localize factor V uptake and subsequent modification",
+  "asks": "identify the major uptake stage and whether proteolysis precedes or follows uptake"
+ },
+ {
+  "id": "q4577",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dilution-dependent suppression of serum amylase activity in acute pancreatitis",
+  "concept": "Use corrected activities from serial dilutions and a lipid-clearing control to distinguish suppression of the assay signal from absent enzyme release",
+  "asks": "interpret a near-reference amylase in a patient with hypertriglyceridemic pancreatitis"
+ },
+ {
+  "id": "q4578",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional distribution of flow between parallel beds with different opening pressures",
+  "concept": "Combine two separate regional pressure-flow relations to determine the share reaching an externally compressed tissue bed as arterial pressure rises",
+  "asks": "predict the redistribution of total flow using each region's measured curve"
+ },
+ {
+  "id": "q4579",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fibrin-rich loose bodies in chronic inflammatory synovitis",
+  "concept": "Connect grossly soft nonmineralized rice-like synovial bodies with fibrin organization and fibrinolytic susceptibility",
+  "asks": "predict the laboratory finding in tissue recovered from a chronically swollen wrist"
+ },
+ {
+  "id": "q4580",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inflammation versus organism detection in vulvovaginal candidiasis",
+  "concept": "Stratify longitudinal clinical observations by comparable organism burden and identify the finding that tracks mucosal symptoms",
+  "asks": "interpret discordant symptoms and yeast detection at repeat visits"
+ },
+ {
+  "id": "q4581",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hepatosplenic T-cell lymphoma in an immunosuppressed adult",
+  "concept": "Integrate sinusoidal infiltration by an aberrant gamma-delta T-cell population with organ distribution and cytopenias",
+  "asks": "identify the malignant cause of nonnodal hepatosplenomegaly"
+ },
+ {
+  "id": "q4582",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Proximal tibial neuropathy beneath the soleal arch",
+  "concept": "Use weakness of a long toe flexor and the level of the sensory trigger to distinguish proximal from ankle entrapment",
+  "asks": "localize the lesion in a runner with plantar sensory loss"
+ },
+ {
+  "id": "q4583",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Inherited pancreatic exocrine dysfunction preceding adult diabetes",
+  "concept": "Identify autosomal dominant combined exocrine and endocrine pancreatic disease by abnormalities that antedate hyperglycemia in unaffected relatives",
+  "asks": "identify a familial cause of steatorrhea and adult-onset diabetes"
+ },
+ {
+  "id": "q4584",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Epithelial delivery of a food allergen in different molecular forms",
+  "concept": "Interpret prebarrier versus postbarrier basophil responses to lipid- and protein-bound alpha-gal at equal starting epitope abundance",
+  "asks": "locate the step that accounts for differential allergenic activity in an intestinal model"
+ },
+ {
+  "id": "q4585",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fetal glucose use as a determinant of placental nutrient transfer",
+  "concept": "Separate an insulin-driven fetal glucose gradient from a change in intrinsic placental glucose conductance using a paired fetal glucose clamp",
+  "asks": "predict tracer transfer when fetal glycemia is restored at fixed maternal concentration"
+ },
+ {
+  "id": "q4586",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Delayed granulomatous reaction to a hyaluronic acid cosmetic filler",
+  "concept": "Combine a localized distribution with extracellular mucin and its digestion profile to identify material provoking a foreign-body reaction",
+  "asks": "diagnose the cause of submucosal nodules after a remote cosmetic procedure"
  }
 ]

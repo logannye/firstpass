@@ -2,5 +2,2068 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q4547",
+      "questionHash": "7bba04e4635b3f211f77996a27320715935647db210b165d22ca34b9dff8652c",
+      "parts": {
+        "point": "In sepsis, heterogeneous capillary perfusion can reduce effective tissue extraction despite adequate global flow. Mixed venous blood is a flow-weighted return from multiple regions and can mask local oxygen deficits.",
+        "right": "Fast-flow channels contribute heavily to the venous sample and may return oxygen that poorly perfused neighboring regions could use. Low-flow regions add little venous blood. Thus normal global delivery and high mixed venous saturation do not show that each capillary bed is adequately supplied.",
+        "wrong": {
+          "A": "Arterial saturation is preserved. A uniform fall in input oxygen would not explain the juxtaposition of brisk and intermittently absent microvascular flow.",
+          "B": "At unchanged arterial content, greater extraction from every channel would lower the oxygen content of returning blood.",
+          "D": "More uniform transit does not explain the documented neighboring regions with markedly different flow. The redistribution is the central observation.",
+          "E": "A nearly stagnant territory contributes little flow to a mixed sample, even when its local tissue oxygen tension is low."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In sepsis, heterogeneous capillary perfusion can reduce effective tissue extraction despite adequate global flow. Mixed venous blood is a flow-weighted return from multiple regions and can mask local oxygen deficits.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/12091178/ https://pubmed.ncbi.nlm.nih.gov/11748059/"
+        },
+        {
+          "part": "right",
+          "statement": "Fast-flow channels contribute heavily to the venous sample and may return oxygen that poorly perfused neighboring regions could use. Low-flow regions add little venous blood. Thus normal global delivery and high mixed venous saturation do not show that each capillary bed is adequately supplied.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/11748059/ https://pubmed.ncbi.nlm.nih.gov/17095120/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Arterial saturation is preserved. A uniform fall in input oxygen would not explain the juxtaposition of brisk and intermittently absent microvascular flow.",
+          "page": 687,
+          "note": "Case-specific comparison"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "At unchanged arterial content, greater extraction from every channel would lower the oxygen content of returning blood.",
+          "page": 687
+        },
+        {
+          "part": "wrong.D",
+          "statement": "More uniform transit does not explain the documented neighboring regions with markedly different flow. The redistribution is the central observation.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/11748059/"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A nearly stagnant territory contributes little flow to a mixed sample, even when its local tissue oxygen tension is low.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/11748059/ Flow weighting"
+        }
+      ]
+    },
+    {
+      "id": "q4548",
+      "questionHash": "d9a85be8c0f25b2dac3d58cf40c072a247414f5b6cb58b6559ac6c7a197f4b83",
+      "parts": {
+        "point": "Co-inheritance of hemoglobin E and a beta-zero thalassemia allele can produce a clinically significant anemia with hemoglobin E and F but no hemoglobin A. Neither inherited beta locus supplies a normally synthesized beta-A chain.",
+        "right": "The mother can transmit the structural E allele and the father a nonproducing allele. The child can therefore make hemoglobin E and gamma-chain-containing hemoglobin F, but cannot assemble normal adult hemoglobin A. This compound genotype also explains why the parents' mild carrier states do not predict her severity.",
+        "wrong": {
+          "A": "An individual with one normal beta allele makes substantial hemoglobin A, as the father does. Trait alone cannot produce hemoglobin E.",
+          "B": "The mother demonstrates the usual coexistence of hemoglobins A and E when a normal allele is present. The child's lack of A requires another explanation.",
+          "D": "Two nonproducing alleles explain absent A and increased F but cannot produce a beta-E chain. The child has directly identified hemoglobin E.",
+          "E": "This would require an E allele from each parent. No E is detected in the father, who carries a beta-zero allele."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Co-inheritance of hemoglobin E and a beta-zero thalassemia allele can produce a clinically significant anemia with hemoglobin E and F but no hemoglobin A. Neither inherited beta locus supplies a normally synthesized beta-A chain.",
+          "page": 425,
+          "note": "https://www.ncbi.nlm.nih.gov/books/NBK614253/"
+        },
+        {
+          "part": "right",
+          "statement": "The mother can transmit the structural E allele and the father a nonproducing allele. The child can therefore make hemoglobin E and gamma-chain-containing hemoglobin F, but cannot assemble normal adult hemoglobin A. This compound genotype also explains why the parents' mild carrier states do not predict her severity.",
+          "page": 425,
+          "note": "https://www.ncbi.nlm.nih.gov/books/NBK614253/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An individual with one normal beta allele makes substantial hemoglobin A, as the father does. Trait alone cannot produce hemoglobin E.",
+          "page": 425
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The mother demonstrates the usual coexistence of hemoglobins A and E when a normal allele is present. The child's lack of A requires another explanation.",
+          "page": null,
+          "note": "https://www.ncbi.nlm.nih.gov/books/NBK614253/"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Two nonproducing alleles explain absent A and increased F but cannot produce a beta-E chain. The child has directly identified hemoglobin E.",
+          "page": 425
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This would require an E allele from each parent. No E is detected in the father, who carries a beta-zero allele.",
+          "page": null,
+          "note": "https://www.ncbi.nlm.nih.gov/books/NBK614253/ Parental segregation"
+        }
+      ]
+    },
+    {
+      "id": "q4549",
+      "questionHash": "e62ae362c86042ef9da4de2b897776aa8acd1d1234001d12879774f22db6fe01",
+      "parts": {
+        "point": "Creatine synthesis joins the amidino group of arginine to glycine, forming guanidinoacetate. A methyl group from S-adenosylmethionine is added in the subsequent reaction. Glycine carbon therefore persists in precursor and product, whereas the transferred dietary methionine methyl carbon first appears in creatine.",
+        "right": "Glycine supplies the carboxyl-bearing backbone already present in guanidinoacetate; that carbon remains after methylation. Methionine supplies the methyl group via S-adenosylmethionine in the next step. Thus its labeled methyl carbon enters newly synthesized creatine but is absent from guanidinoacetate by the direct pathway.",
+        "wrong": {
+          "A": "Glycine carbon can label both. The methionine-derived methyl group is added to preformed guanidinoacetate and is absent from that precursor.",
+          "B": "Glycine is a substrate for forming guanidinoacetate and contributes its carboxyl carbon before methylation.",
+          "D": "This reverses the order of the two contributions. The creatine precursor already contains the glycine backbone at the time the methyl group is donated.",
+          "E": "Addition of a methyl group does not remove the glycine carboxyl group. Its labeled carbon remains in creatine."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Creatine synthesis joins the amidino group of arginine to glycine, forming guanidinoacetate. A methyl group from S-adenosylmethionine is added in the subsequent reaction. Glycine carbon therefore persists in precursor and product, whereas the transferred dietary methionine methyl carbon first appears in creatine.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/17928413/ https://pubmed.ncbi.nlm.nih.gov/19017728/ https://pmc.ncbi.nlm.nih.gov/articles/PMC4754151/"
+        },
+        {
+          "part": "right",
+          "statement": "Glycine supplies the carboxyl-bearing backbone already present in guanidinoacetate; that carbon remains after methylation. Methionine supplies the methyl group via S-adenosylmethionine in the next step. Thus its labeled methyl carbon enters newly synthesized creatine but is absent from guanidinoacetate by the direct pathway.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4754151/ Direct positional tracer reasoning"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Glycine carbon can label both. The methionine-derived methyl group is added to preformed guanidinoacetate and is absent from that precursor.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/19017728/"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Glycine is a substrate for forming guanidinoacetate and contributes its carboxyl carbon before methylation.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/17928413/"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This reverses the order of the two contributions. The creatine precursor already contains the glycine backbone at the time the methyl group is donated.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/19017728/"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Addition of a methyl group does not remove the glycine carboxyl group. Its labeled carbon remains in creatine.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/19017728/"
+        }
+      ]
+    },
+    {
+      "id": "q4550",
+      "questionHash": "98cc7f1fb80729dc9401aceafea867ccb8df42af986d8b4d86c0a5641114a45b",
+      "parts": {
+        "point": "A tradeoff can be framed by the absolute changes in both outcomes among otherwise comparable groups over the same interval. The patient's own threshold helps him interpret those changes.",
+        "right": "Moving from B to A is associated with 10 fewer repeat interventions and 2 additional disabling strokes per 100 people. That is about five people spared another intervention per extra disabling stroke. A falls short of his stated threshold of eight. The clinician can reflect that comparison back and confirm whether B fits his preference.",
+        "wrong": {
+          "A": "The totals describe two groups. They cannot identify which individuals would have had another intervention on the alternative procedure or link those individual outcomes.",
+          "B": "He identified avoiding disabling strokes and repeat interventions as distinct priorities even when survival is similar.",
+          "D": "Ten fewer interventions occur alongside two additional strokes in each group of 100. Ten is the unscaled intervention difference, not the number per additional stroke.",
+          "E": "The relative intervention risk ignores the absolute increase in disabling strokes and the tradeoff he explicitly specified."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A tradeoff can be framed by the absolute changes in both outcomes among otherwise comparable groups over the same interval. The patient's own threshold helps him interpret those changes.",
+          "page": 271,
+          "note": "https://doi.org/10.1161/CIR.0000000000001038"
+        },
+        {
+          "part": "right",
+          "statement": "Moving from B to A is associated with 10 fewer repeat interventions and 2 additional disabling strokes per 100 people. That is about five people spared another intervention per extra disabling stroke. A falls short of his stated threshold of eight. The clinician can reflect that comparison back and confirm whether B fits his preference.",
+          "page": 271,
+          "note": "Patient-specific calculation from the two equal-denominator five-year estimates; https://doi.org/10.1161/CIR.0000000000001038"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The totals describe two groups. They cannot identify which individuals would have had another intervention on the alternative procedure or link those individual outcomes.",
+          "page": null,
+          "note": "Case-level interpretation of marginal event frequencies."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "He identified avoiding disabling strokes and repeat interventions as distinct priorities even when survival is similar.",
+          "page": 271
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Ten fewer interventions occur alongside two additional strokes in each group of 100. Ten is the unscaled intervention difference, not the number per additional stroke.",
+          "page": null,
+          "note": "Given absolute differences: 16 − 6 and 3 − 1."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The relative intervention risk ignores the absolute increase in disabling strokes and the tradeoff he explicitly specified.",
+          "page": 271,
+          "note": "Two-outcome comparison in the case."
+        }
+      ]
+    },
+    {
+      "id": "q4551",
+      "questionHash": "61e8c25a54a97529de146c8131c4a6e73cce8be07a822ed46367d9cfef6bda25",
+      "parts": {
+        "point": "A patient can object to inclusion in a facility directory. This general listing is separate from permission to involve selected people in care. Clarifying and documenting both preferences helps staff avoid disclosure to general callers while allowing agreed communication.",
+        "right": "Her two preferences are compatible. Staff can suppress routine directory information and use an agreed method to contact or identify the authorized sister. The scope of the sister's involvement should reflect what the patient wishes to share.",
+        "wrong": {
+          "A": "A general directory choice does not prevent a patient from separately inviting a named person into a discussion of her care.",
+          "B": "Confirming her presence to general callers would still disclose information she specifically wishes to withhold.",
+          "C": "This leaves the patient publicly locatable and makes the sister responsible for a privacy choice the hospital can record directly.",
+          "E": "A patient with capacity can authorize a support person to participate without transferring decision-making authority."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A patient can object to inclusion in a facility directory. This general listing is separate from permission to involve selected people in care. Clarifying and documenting both preferences helps staff avoid disclosure to general callers while allowing agreed communication.",
+          "page": 270,
+          "note": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html"
+        },
+        {
+          "part": "right",
+          "statement": "Her two preferences are compatible. Staff can suppress routine directory information and use an agreed method to contact or identify the authorized sister. The scope of the sister's involvement should reflect what the patient wishes to share.",
+          "page": 270,
+          "note": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-part164.pdf"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A general directory choice does not prevent a patient from separately inviting a named person into a discussion of her care.",
+          "page": 270,
+          "note": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Confirming her presence to general callers would still disclose information she specifically wishes to withhold.",
+          "page": 270,
+          "note": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This leaves the patient publicly locatable and makes the sister responsible for a privacy choice the hospital can record directly.",
+          "page": 270
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A patient with capacity can authorize a support person to participate without transferring decision-making authority.",
+          "page": 269
+        }
+      ]
+    },
+    {
+      "id": "q4552",
+      "questionHash": "d260a81202ebd57607808722f0e918ff725c333df416229db0e97a7ef6d45a93",
+      "parts": {
+        "point": "For a negative result, multiply pretest odds by the negative likelihood ratio, (1 − sensitivity)/specificity. Timing may affect both sensitivity and specificity. The lower negative likelihood ratio provides the greater reduction from the same pretest odds.",
+        "right": "During attacks the ratio is 0.10/0.80 = 0.125. Between attacks it is 0.50/0.95 ≈ 0.53. A negative result is more informative during an attack because the much lower false-negative proportion outweighs the modest reduction in specificity.",
+        "wrong": {
+          "A": "Higher specificity alone does not identify the stronger negative result. Between attacks half of confirmed cases also test negative.",
+          "B": "The between-attack positive result does have a larger positive likelihood ratio, but that ratio does not update odds after a negative result.",
+          "D": "The 90% and 50% figures are sensitivities. The conclusion about timing is right, but its stated reason and designation of the measured rates are wrong.",
+          "E": "The chosen study counts permit direct estimation of sensitivity and specificity. They do not make likelihood ratios equal."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "For a negative result, multiply pretest odds by the negative likelihood ratio, (1 − sensitivity)/specificity. Timing may affect both sensitivity and specificity. The lower negative likelihood ratio provides the greater reduction from the same pretest odds.",
+          "page": 260
+        },
+        {
+          "part": "right",
+          "statement": "During attacks the ratio is 0.10/0.80 = 0.125. Between attacks it is 0.50/0.95 ≈ 0.53. A negative result is more informative during an attack because the much lower false-negative proportion outweighs the modest reduction in specificity.",
+          "page": 260,
+          "note": "Case-specific counts"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Higher specificity alone does not identify the stronger negative result. Between attacks half of confirmed cases also test negative.",
+          "page": 260
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The between-attack positive result does have a larger positive likelihood ratio, but that ratio does not update odds after a negative result.",
+          "page": 260
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The 90% and 50% figures are sensitivities. The conclusion about timing is right, but its stated reason and designation of the measured rates are wrong.",
+          "page": 260
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The chosen study counts permit direct estimation of sensitivity and specificity. They do not make likelihood ratios equal.",
+          "page": 260
+        }
+      ]
+    },
+    {
+      "id": "q4553",
+      "questionHash": "cfc54b47d91db7ae138205dedc1e9bcfdb20fb9ed58f93822ea5034f0e4f60c6",
+      "parts": {
+        "point": "An anomalous left brachiocephalic vein may pass beneath the aortic arch and behind the ascending aorta before reaching the right superior vena cava. Its earliest contrast enhancement depends on which upper limb supplies the injected venous blood.",
+        "right": "Left-arm contrast enters the left subclavian vein and then the anomalously positioned left brachiocephalic vein before reaching the right SVC. Right-arm contrast enters the right brachiocephalic vein and SVC without traversing the anomalous left-sided channel on its first pass.",
+        "wrong": {
+          "A": "That order would favor a vessel reached after pulmonary transit. The suspected channel drains systemic venous blood to the SVC before the right heart.",
+          "B": "This would suggest a common return channel for both arms. A variant left brachiocephalic vein carries the left arm's first-pass return.",
+          "D": "That would be expected for certain arterial structures. A venous channel draining the left arm should opacify before arterial recirculation.",
+          "E": "This reverses the predicted order for a vein carrying left upper-limb blood across the midline to the SVC."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An anomalous left brachiocephalic vein may pass beneath the aortic arch and behind the ascending aorta before reaching the right superior vena cava. Its earliest contrast enhancement depends on which upper limb supplies the injected venous blood.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/10210491/ https://pmc.ncbi.nlm.nih.gov/articles/PMC3634262/"
+        },
+        {
+          "part": "right",
+          "statement": "Left-arm contrast enters the left subclavian vein and then the anomalously positioned left brachiocephalic vein before reaching the right SVC. Right-arm contrast enters the right brachiocephalic vein and SVC without traversing the anomalous left-sided channel on its first pass.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3634262/ Venous flow reconstruction"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "That order would favor a vessel reached after pulmonary transit. The suspected channel drains systemic venous blood to the SVC before the right heart.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3634262/"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This would suggest a common return channel for both arms. A variant left brachiocephalic vein carries the left arm's first-pass return.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3634262/"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "That would be expected for certain arterial structures. A venous channel draining the left arm should opacify before arterial recirculation.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3634262/"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This reverses the predicted order for a vein carrying left upper-limb blood across the midline to the SVC.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/10210491/"
+        }
+      ]
+    },
+    {
+      "id": "q4554",
+      "questionHash": "390822c282f1ceeb29ca0e0250308c2380817444be61d2832ae0ac7f0c59e365",
+      "parts": {
+        "point": "A disproportionately large loss of low-frequency evoked force after exercise can reflect impaired excitation-contraction coupling. Higher-frequency stimulation can partly offset a smaller contractile activation per action potential. Preserved electrical responses distinguish this pattern from failure to propagate the stimulus.",
+        "right": "The low-to-high frequency force ratio falls from 100/160 to 55/150 although the muscle electrical response is retained. Direct stimulation reproduces the pattern, placing the main functional change downstream of nerve and neuromuscular junction. The data support impaired activation of force after excitation; they do not uniquely identify a particular molecular lesion.",
+        "wrong": {
+          "A": "The evoked tests are conducted with relaxed volunteers, and electrical stimulation bypasses voluntary drive.",
+          "B": "That would usually reduce the compound muscle response. Direct muscle stimulation should also improve force if axonal conduction is the main limitation.",
+          "D": "The low-frequency force drops about 45%, while high-frequency force falls only about 6%. This is not a proportional loss across frequencies.",
+          "E": "A presynaptic defect would be bypassed by direct muscle stimulation. Here the low-frequency force deficit persists with that method."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A disproportionately large loss of low-frequency evoked force after exercise can reflect impaired excitation-contraction coupling. Higher-frequency stimulation can partly offset a smaller contractile activation per action potential. Preserved electrical responses distinguish this pattern from failure to propagate the stimulus.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/31908058/ https://pmc.ncbi.nlm.nih.gov/articles/PMC2963071/"
+        },
+        {
+          "part": "right",
+          "statement": "The low-to-high frequency force ratio falls from 100/160 to 55/150 although the muscle electrical response is retained. Direct stimulation reproduces the pattern, placing the main functional change downstream of nerve and neuromuscular junction. The data support impaired activation of force after excitation; they do not uniquely identify a particular molecular lesion.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/31908058/ https://pubmed.ncbi.nlm.nih.gov/37916271/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The evoked tests are conducted with relaxed volunteers, and electrical stimulation bypasses voluntary drive.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2963071/ Experimental comparison"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "That would usually reduce the compound muscle response. Direct muscle stimulation should also improve force if axonal conduction is the main limitation.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2963071/ Experimental comparison"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The low-frequency force drops about 45%, while high-frequency force falls only about 6%. This is not a proportional loss across frequencies.",
+          "page": null,
+          "note": "Case-specific comparison"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A presynaptic defect would be bypassed by direct muscle stimulation. Here the low-frequency force deficit persists with that method.",
+          "page": 480
+        }
+      ]
+    },
+    {
+      "id": "q4555",
+      "questionHash": "84886cc3c3f143633ebeb756a2a1d98b56badea07c7419f12d8ef90c0e7a67bc",
+      "parts": {
+        "point": "A residual peripheral coccidioidal cavity can rupture into the pleural space and cause pneumothorax or infected hydropneumothorax. Tissue spherules containing numerous endospores identify the underlying fungal infection.",
+        "right": "There are crowded groups of similarly sized round bodies within larger structures; the fluorescent stain highlights the endospores. These support Coccidioides in the old cavity. New pleural air and fluid plus a defect directly communicating with the subpleural lesion indicate cavity rupture into the pleura.",
+        "wrong": {
+          "A": "An aspergilloma may occupy an old cavity, but branching septate hyphae are expected. Endospores in spherules and a communicating pleural collection favor a different process.",
+          "B": "Blastomyces forms broad-based budding yeast. The crowded internal round bodies in larger structures on the image support Coccidioides instead.",
+          "D": "Hydatid rupture can introduce cyst contents into the pleura, but tissue typically shows a laminated wall or larval structures with hooklets rather than these endospore-filled forms.",
+          "E": "Tuberculosis can produce a pleural fistula, but the represented organisms are grouped within larger rounded structures rather than acid-fast bacilli."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A residual peripheral coccidioidal cavity can rupture into the pleural space and cause pneumothorax or infected hydropneumothorax. Tissue spherules containing numerous endospores identify the underlying fungal infection.",
+          "page": 149,
+          "note": "https://www.idsociety.org/globalassets/idsa/practice-guidelines/2016-infectious-diseases-society-of-america-idsa-clinical-practice-guideline-for-the-treatment-of-coccidioidomycosis.pdf"
+        },
+        {
+          "part": "right",
+          "statement": "There are crowded groups of similarly sized round bodies within larger structures; the fluorescent stain highlights the endospores. These support Coccidioides in the old cavity. New pleural air and fluid plus a defect directly communicating with the subpleural lesion indicate cavity rupture into the pleura.",
+          "page": 149,
+          "note": "https://phil.cdc.gov/Details.aspx?pid=488 https://www.idsociety.org/globalassets/idsa/practice-guidelines/2016-infectious-diseases-society-of-america-idsa-clinical-practice-guideline-for-the-treatment-of-coccidioidomycosis.pdf"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An aspergilloma may occupy an old cavity, but branching septate hyphae are expected. Endospores in spherules and a communicating pleural collection favor a different process.",
+          "page": 150
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Blastomyces forms broad-based budding yeast. The crowded internal round bodies in larger structures on the image support Coccidioides instead.",
+          "page": 149
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Hydatid rupture can introduce cyst contents into the pleura, but tissue typically shows a laminated wall or larval structures with hooklets rather than these endospore-filled forms.",
+          "page": 157
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Tuberculosis can produce a pleural fistula, but the represented organisms are grouped within larger rounded structures rather than acid-fast bacilli.",
+          "page": 138
+        }
+      ]
+    },
+    {
+      "id": "q4556",
+      "questionHash": "7867fb8010b9a554c160b5349e7d546ecd2821dd12d261a1e8aacf41b915ea92",
+      "parts": {
+        "point": "A thyroid seeking iodine can concentrate radioiodine from the circulation. Timely stable potassium iodide can reduce thyroid uptake of radioactive iodine. Its action is directed at this internal thyroid exposure and does not remove a previously delivered external dose.",
+        "right": "Stable iodide supplies the gland with nonradioactive iodide and reduces the fraction of internal radioiodine that the thyroid will accumulate. Inadequate iodine intake can increase thyroid avidity, making the baseline nutritional state relevant. Stable iodide cannot reverse the energy already deposited by an external exposure.",
+        "wrong": {
+          "B": "The thyroid effect fits, but chemical competition for iodide cannot reverse an external dose already delivered to tissue.",
+          "C": "The preparation does not prevent the environmental intake in this scenario. It acts after entry, at the thyroid's uptake of iodide.",
+          "D": "Low iodine stores can increase baseline avidity. Giving stable iodide at the relevant time reduces the thyroid fraction from the radioactive load.",
+          "E": "An emergency dose reduces present thyroid uptake for a limited time. It does not provide a permanent correction for an iodine-deficient diet."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A thyroid seeking iodine can concentrate radioiodine from the circulation. Timely stable potassium iodide can reduce thyroid uptake of radioactive iodine. Its action is directed at this internal thyroid exposure and does not remove a previously delivered external dose.",
+          "page": null,
+          "note": "https://www.cdc.gov/radiation-emergencies/treatment/potassium-iodide.html https://doi.org/10.1093/ije/dyg205"
+        },
+        {
+          "part": "right",
+          "statement": "Stable iodide supplies the gland with nonradioactive iodide and reduces the fraction of internal radioiodine that the thyroid will accumulate. Inadequate iodine intake can increase thyroid avidity, making the baseline nutritional state relevant. Stable iodide cannot reverse the energy already deposited by an external exposure.",
+          "page": null,
+          "note": "https://www.who.int/news-room/questions-and-answers/item/use-of-potassium-iodine-for-thyroid-protection-during-nuclear-or-radiological-emergencies https://doi.org/10.1093/ije/dyg205"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The thyroid effect fits, but chemical competition for iodide cannot reverse an external dose already delivered to tissue.",
+          "page": null,
+          "note": "https://www.cdc.gov/radiation-emergencies/treatment/potassium-iodide.html"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The preparation does not prevent the environmental intake in this scenario. It acts after entry, at the thyroid's uptake of iodide.",
+          "page": null,
+          "note": "https://www.cdc.gov/radiation-emergencies/treatment/potassium-iodide.html"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Low iodine stores can increase baseline avidity. Giving stable iodide at the relevant time reduces the thyroid fraction from the radioactive load.",
+          "page": null,
+          "note": "https://www.who.int/news-room/questions-and-answers/item/use-of-potassium-iodine-for-thyroid-protection-during-nuclear-or-radiological-emergencies"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An emergency dose reduces present thyroid uptake for a limited time. It does not provide a permanent correction for an iodine-deficient diet.",
+          "page": null,
+          "note": "https://www.cdc.gov/radiation-emergencies/treatment/potassium-iodide.html"
+        }
+      ]
+    },
+    {
+      "id": "q4557",
+      "questionHash": "0a9cd6916aa9885268f940c1c50ba639fda51cf8e6271f5bb1118fe503f8de9d",
+      "parts": {
+        "point": "A useful negative-control outcome should share the suspected source of confounding with the target outcome and have no plausible causal pathway from the intervention in the study setting. It can help detect residual bias.",
+        "right": "Use of a routine dental cleaning is expected to vary with engagement in preventive care. The hypertension-monitoring program has no dental component or route for prompting a dental encounter. Thus dental claims can test for differences in preventive-care behavior independently of the physiological or clinical effects of monitoring.",
+        "wrong": {
+          "B": "Monitoring can lead to medication changes and subsequent safety testing. This outcome can be caused by the program even if the groups initially sought care equally.",
+          "C": "Home readings can lead clinicians to adjust therapy, potentially changing hypotension risk. An association would have a plausible causal interpretation.",
+          "D": "Urgent surgery for acute appendicitis has little expected dependence on routine preventive-service use among continuously insured adults. This would be less sensitive to the particular bias being tested.",
+          "E": "Home-monitor results can themselves trigger a confirmatory measurement. This encounter belongs on a causal pathway from the exposure."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A useful negative-control outcome should share the suspected source of confounding with the target outcome and have no plausible causal pathway from the intervention in the study setting. It can help detect residual bias.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3053408/"
+        },
+        {
+          "part": "right",
+          "statement": "Use of a routine dental cleaning is expected to vary with engagement in preventive care. The hypertension-monitoring program has no dental component or route for prompting a dental encounter. Thus dental claims can test for differences in preventive-care behavior independently of the physiological or clinical effects of monitoring.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3053408/ Application to the distinct service pathways in this vignette."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Monitoring can lead to medication changes and subsequent safety testing. This outcome can be caused by the program even if the groups initially sought care equally.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3053408/ Medication-adjustment pathway specified in the study."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Home readings can lead clinicians to adjust therapy, potentially changing hypotension risk. An association would have a plausible causal interpretation.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3053408/ Study design inference."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Urgent surgery for acute appendicitis has little expected dependence on routine preventive-service use among continuously insured adults. This would be less sensitive to the particular bias being tested.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3053408/ Comparison of urgent versus elective preventive utilization."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Home-monitor results can themselves trigger a confirmatory measurement. This encounter belongs on a causal pathway from the exposure.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3053408/ Program-specific follow-up pathway."
+        }
+      ]
+    },
+    {
+      "id": "q4558",
+      "questionHash": "6bc697935cd07246981c01b52f2736d4a9581c75c3b03805390b3ff2ab9ec4f6",
+      "parts": {
+        "point": "The same absolute task can consume a larger fraction of available strength in an older adult. Endurance at a matched relative intensity addresses a different question from time to failure with the same external load.",
+        "right": "One hundred newtons is 25% of the younger group's maximum but 40% of the older group's. When the older group instead holds 62.5 N, also 25% of its maximum, the endurance difference disappears. The original result establishes reduced reserve for this absolute task but does not establish greater fatigability at matched intensity.",
+        "wrong": {
+          "B": "The relative-load experiment directly tests that claim and finds similar time to failure.",
+          "C": "The older group's maximum is smaller, so 100 N accounts for a larger fraction, 40% rather than 25%.",
+          "D": "Measured peak force differs substantially. The study does not measure the speed of initial recruitment."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The same absolute task can consume a larger fraction of available strength in an older adult. Endurance at a matched relative intensity addresses a different question from time to failure with the same external load.",
+          "page": null,
+          "note": "https://journals.physiology.org/doi/full/10.1152/japplphysiol.00243.2005 https://pubmed.ncbi.nlm.nih.gov/19347926/"
+        },
+        {
+          "part": "right",
+          "statement": "One hundred newtons is 25% of the younger group's maximum but 40% of the older group's. When the older group instead holds 62.5 N, also 25% of its maximum, the endurance difference disappears. The original result establishes reduced reserve for this absolute task but does not establish greater fatigability at matched intensity.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/19347926/ Interpretation of specified data"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The relative-load experiment directly tests that claim and finds similar time to failure.",
+          "page": null,
+          "note": "Specified paired comparisons"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The older group's maximum is smaller, so 100 N accounts for a larger fraction, 40% rather than 25%.",
+          "page": null,
+          "note": "Specified force calculation"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Measured peak force differs substantially. The study does not measure the speed of initial recruitment.",
+          "page": null,
+          "note": "Specified protocol and results"
+        }
+      ]
+    },
+    {
+      "id": "q4559",
+      "questionHash": "6ab6f56b83a82a8240f3801d7b57369a3e997795d135b6836d388e98713768e2",
+      "parts": {
+        "point": "The bronchodilator response measured before provocation and protection against subsequent bronchoconstriction are distinct effects. Repeated beta-agonist exposure can reduce bronchoprotection; its extent must be assessed from the challenge response under comparable conditions.",
+        "right": "The immediate FEV1 gain is similar after the two pretreatment periods, whereas the same challenge causes considerably more narrowing after regular exposure. The data therefore show a larger loss of protection against challenge than of measured resting bronchodilation, without establishing complete loss of receptor function.",
+        "wrong": {
+          "A": "Resting postdose FEV1 rises almost equally in the two conditions. It is the later challenge response that diverges.",
+          "C": "A larger postchallenge fall means less protection, and both rescue doses raise FEV1 before challenge.",
+          "D": "The 11% FEV1 improvement after the rescue dose demonstrates a measurable remaining effect.",
+          "E": "The comparison begins at matched postdose caliber, so a baseline caliber difference cannot account for the result."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The bronchodilator response measured before provocation and protection against subsequent bronchoconstriction are distinct effects. Repeated beta-agonist exposure can reduce bronchoprotection; its extent must be assessed from the challenge response under comparable conditions.",
+          "page": 705,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/10515402/"
+        },
+        {
+          "part": "right",
+          "statement": "The immediate FEV1 gain is similar after the two pretreatment periods, whereas the same challenge causes considerably more narrowing after regular exposure. The data therefore show a larger loss of protection against challenge than of measured resting bronchodilation, without establishing complete loss of receptor function.",
+          "page": 705,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/10515402/ Comparison of specified responses"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Resting postdose FEV1 rises almost equally in the two conditions. It is the later challenge response that diverges.",
+          "page": null,
+          "note": "Specified serial observations"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A larger postchallenge fall means less protection, and both rescue doses raise FEV1 before challenge.",
+          "page": null,
+          "note": "Specified serial observations"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The 11% FEV1 improvement after the rescue dose demonstrates a measurable remaining effect.",
+          "page": 705
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The comparison begins at matched postdose caliber, so a baseline caliber difference cannot account for the result.",
+          "page": null,
+          "note": "Specified experimental controls"
+        }
+      ]
+    },
+    {
+      "id": "q4560",
+      "questionHash": "3b9258c914ae1fa2fcd2fd48efa5869dc384a63cb8c2d823571170527aea5993",
+      "parts": {
+        "point": "A supernumerary testis may share an epididymis or vas with an adjacent testis. Reproduction of normal testicular internal architecture, perfusion and capsule in a discrete accessory scrotal structure supports polyorchidism.",
+        "right": "The extra structure has its own testis-like parenchyma, mediastinum, capsule and epididymal connection, while both usual testes are also identified. A solid paratesticular tumor may have internal blood flow but should not reproduce the architecture and drainage system of an entire gonad.",
+        "wrong": {
+          "A": "This benign solid tumor can form beside the testis and may be asymptomatic, but an internal mediastinum and its own epididymal component favor a distinct testis.",
+          "C": "Accessory splenic tissue can form a left-sided mass but would have splenic tissue characteristics. It would not contain a testicular mediastinum or drain through an epididymal unit.",
+          "D": "A spermatocele is an epididymal cyst filled with fluid and sperm. It does not have vascular testicular parenchyma or a central echogenic ridge.",
+          "E": "Adrenal rest lesions usually occur within the testis, often near its mediastinum in patients with excess ACTH. They do not form a separately encapsulated testis with its own epididymal component."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A supernumerary testis may share an epididymis or vas with an adjacent testis. Reproduction of normal testicular internal architecture, perfusion and capsule in a discrete accessory scrotal structure supports polyorchidism.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3191193/ https://pubmed.ncbi.nlm.nih.gov/11857517/"
+        },
+        {
+          "part": "right",
+          "statement": "The extra structure has its own testis-like parenchyma, mediastinum, capsule and epididymal connection, while both usual testes are also identified. A solid paratesticular tumor may have internal blood flow but should not reproduce the architecture and drainage system of an entire gonad.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3191193/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This benign solid tumor can form beside the testis and may be asymptomatic, but an internal mediastinum and its own epididymal component favor a distinct testis.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3191193/ Imaging comparison"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Accessory splenic tissue can form a left-sided mass but would have splenic tissue characteristics. It would not contain a testicular mediastinum or drain through an epididymal unit.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3191193/ Imaging comparison"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A spermatocele is an epididymal cyst filled with fluid and sperm. It does not have vascular testicular parenchyma or a central echogenic ridge.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3191193/ Imaging comparison"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Adrenal rest lesions usually occur within the testis, often near its mediastinum in patients with excess ACTH. They do not form a separately encapsulated testis with its own epididymal component.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3191193/ Anatomic comparison"
+        }
+      ]
+    },
+    {
+      "id": "q4561",
+      "questionHash": "49d3361e1bf75170170eb18d79660d03b69207a2fac6c179a621056a5be252d1",
+      "parts": {
+        "point": "Urinary alkalinization shifts uric acid toward its dissociated form. Citrate complexes some urinary calcium, lowering uncomplexed calcium activity at a given total calcium concentration. Equal potassium content in two supplements does not make their effects on stone chemistry identical.",
+        "right": "At a higher pH, a smaller fraction of uric acid remains protonated and undissociated. At the same total calcium concentration, additional citrate supplies more ligand to bind calcium, lowering the uncomplexed fraction. The predicted paired changes therefore concern chemical form rather than a reduction in total solute excretion.",
+        "wrong": {
+          "A": "Higher pH promotes uric acid dissociation, and citrate complexes rather than releases calcium. Both directions are reversed.",
+          "B": "The calcium prediction fits added citrate. Raising pH, however, shifts uric acid away from the undissociated form.",
+          "C": "The acid-base prediction is correct, but complex formation with more citrate lowers free calcium activity at matched total calcium.",
+          "E": "Equal total calcium and uric acid do not imply equal free or protonated fractions. The pH and binding ligand have both changed."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Urinary alkalinization shifts uric acid toward its dissociated form. Citrate complexes some urinary calcium, lowering uncomplexed calcium activity at a given total calcium concentration. Equal potassium content in two supplements does not make their effects on stone chemistry identical.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/6699979/ https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Medical-Management-of-Kidney-Stones.pdf"
+        },
+        {
+          "part": "right",
+          "statement": "At a higher pH, a smaller fraction of uric acid remains protonated and undissociated. At the same total calcium concentration, additional citrate supplies more ligand to bind calcium, lowering the uncomplexed fraction. The predicted paired changes therefore concern chemical form rather than a reduction in total solute excretion.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/6699979/ Stated constant total concentrations"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Higher pH promotes uric acid dissociation, and citrate complexes rather than releases calcium. Both directions are reversed.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/6699979/ Chemical speciation"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The calcium prediction fits added citrate. Raising pH, however, shifts uric acid away from the undissociated form.",
+          "page": null,
+          "note": "https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Medical-Management-of-Kidney-Stones.pdf"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The acid-base prediction is correct, but complex formation with more citrate lowers free calcium activity at matched total calcium.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/6699979/"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Equal total calcium and uric acid do not imply equal free or protonated fractions. The pH and binding ligand have both changed.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/6699979/ Chemical speciation"
+        }
+      ]
+    },
+    {
+      "id": "q4562",
+      "questionHash": "5dc85a6010b6c009d5ea0c40a0e832178771f1da2c4d5a45eb2136b6e2714d3c",
+      "parts": {
+        "point": "Skin graft take and cutaneous reinnervation have different time courses. Vessels in the graft establish perfusion from its bed before regenerating sensory axons have reached and functionally reinnervated the entire graft.",
+        "right": "Prompt color return and capillary bleeding show that blood reaches the graft. Restricted tactile localization and subsequent contraction of the insensitive area fit slower sensory ingrowth. A viable graft need not immediately recover afferent connections transected during harvesting.",
+        "wrong": {
+          "B": "Harvesting disconnects those afferents from the patient's sensory pathways. The observed perfusion and poor localization show the opposite functional sequence.",
+          "C": "Initial plasmatic imbibition can support a graft briefly. Prompt localized refill and capillary bleeding indicate actual perfusion at this examination.",
+          "D": "Normal sensation in adjacent skin and improvement confined to the graft favor a local process. A proximal lesion would follow a peripheral nerve territory rather than the graft outline.",
+          "E": "Cutaneous sensation requires functional nervous connections, and vascularized graft tissue can survive without being entirely replaced. Epidermal replacement alone cannot transmit a tactile signal."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Skin graft take and cutaneous reinnervation have different time courses. Vessels in the graft establish perfusion from its bed before regenerating sensory axons have reached and functionally reinnervated the entire graft.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11195523/ https://pubmed.ncbi.nlm.nih.gov/9801683/"
+        },
+        {
+          "part": "right",
+          "statement": "Prompt color return and capillary bleeding show that blood reaches the graft. Restricted tactile localization and subsequent contraction of the insensitive area fit slower sensory ingrowth. A viable graft need not immediately recover afferent connections transected during harvesting.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11195523/ https://pubmed.ncbi.nlm.nih.gov/9801683/"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Harvesting disconnects those afferents from the patient's sensory pathways. The observed perfusion and poor localization show the opposite functional sequence.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/9801683/"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Initial plasmatic imbibition can support a graft briefly. Prompt localized refill and capillary bleeding indicate actual perfusion at this examination.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11195523/"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Normal sensation in adjacent skin and improvement confined to the graft favor a local process. A proximal lesion would follow a peripheral nerve territory rather than the graft outline.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/9801683/ Clinical localization"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Cutaneous sensation requires functional nervous connections, and vascularized graft tissue can survive without being entirely replaced. Epidermal replacement alone cannot transmit a tactile signal.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/9801683/"
+        }
+      ]
+    },
+    {
+      "id": "q4563",
+      "questionHash": "64e08ed35bc5f4cf9b5e0c93971f238a37f60dcee4a957c54cd31f1341a50114",
+      "parts": {
+        "point": "Late sequelae of congenital syphilis can include anterior tibial bowing from periosteal bone injury and characteristic notching and altered shape of the permanent incisors. The dental morphology helps distinguish this history from metabolic rickets and inherited dentin defects.",
+        "right": "The central incisors are separated and have conspicuously notched incisal edges, consistent with Hutchinson incisors. Their conjunction with anteriorly bowed tibiae and normal current mineral studies favors late congenital syphilis. Rickets can deform legs and affect dentition but does not produce this characteristic incisor shape.",
+        "wrong": {
+          "A": "Rickets can cause limb bowing and enamel abnormalities. Typical metaphyseal changes are absent and the distinct patterned incisal notches favor a different early insult.",
+          "B": "Fluorosis causes mottling and sometimes pitting of enamel. This proposal does not account for the specific incisor shape together with anterior cortical remodeling.",
+          "D": "Dentinogenesis imperfecta may produce opalescent, discolored teeth. The observed incisal contour and absence of recurrent fractures favor congenital syphilis.",
+          "E": "Hypophosphatemic rickets can cause bowing and dental disease, including abscesses. Normal current phosphate and lack of rachitic metaphyseal changes, coupled with the photographed incisors, argue against it."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Late sequelae of congenital syphilis can include anterior tibial bowing from periosteal bone injury and characteristic notching and altered shape of the permanent incisors. The dental morphology helps distinguish this history from metabolic rickets and inherited dentin defects.",
+          "page": 145,
+          "note": "https://archive.cdc.gov/www_cdc_gov/ncbddd/birthdefects/surveillancemanual/chapters/chapter5-2.html"
+        },
+        {
+          "part": "right",
+          "statement": "The central incisors are separated and have conspicuously notched incisal edges, consistent with Hutchinson incisors. Their conjunction with anteriorly bowed tibiae and normal current mineral studies favors late congenital syphilis. Rickets can deform legs and affect dentition but does not produce this characteristic incisor shape.",
+          "page": 145,
+          "note": "https://phil.cdc.gov/Details.aspx?pid=12599"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Rickets can cause limb bowing and enamel abnormalities. Typical metaphyseal changes are absent and the distinct patterned incisal notches favor a different early insult.",
+          "page": 68
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Fluorosis causes mottling and sometimes pitting of enamel. This proposal does not account for the specific incisor shape together with anterior cortical remodeling.",
+          "page": null,
+          "note": "https://www.cdc.gov/fluoridation/about/about-dental-fluorosis.html Image-specific differential."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Dentinogenesis imperfecta may produce opalescent, discolored teeth. The observed incisal contour and absence of recurrent fractures favor congenital syphilis.",
+          "page": 48
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Hypophosphatemic rickets can cause bowing and dental disease, including abscesses. Normal current phosphate and lack of rachitic metaphyseal changes, coupled with the photographed incisors, argue against it.",
+          "page": 468
+        }
+      ]
+    },
+    {
+      "id": "q4564",
+      "questionHash": "30c24440effd1f315e298306c4b44dfb8aeca80bfd561f3d38d369a0f78f4bac",
+      "parts": {
+        "point": "A gastric lactobezoar is a concretion of milk constituents that can form in susceptible infants, including premature infants receiving concentrated feeds. A mobile intraluminal mass and normal pyloric anatomy distinguish it from fixed outlet obstruction.",
+        "right": "The changing position and subsequent reduction in size show that the lesion is gastric contents rather than a mural tumor or a thickened pylorus. Timing after concentrated feeds in a premature infant favors a milk-curd lactobezoar. Lack of intramural gas and the location of the trapped gas within an intraluminal mass argue against necrotizing enterocolitis.",
+        "wrong": {
+          "A": "An incomplete web can allow some feeds to pass, but it produces a fixed narrowing beyond the stomach. It would not move freely through the stomach when the infant changes position.",
+          "B": "A duplication cyst is associated with the gastric wall. It should not shift freely with luminal contents or shrink after feeds are withheld.",
+          "D": "This typically produces thickened pyloric muscle and impaired opening. It does not form a separate mobile intragastric mass.",
+          "E": "Prematurity and feeding intolerance raise concern, but gas is within a mobile gastric mass; no pneumatosis, portal venous gas or systemic deterioration is demonstrated.",
+          "F": "Pylorospasm can cause intermittent nonbilious emesis but would not form a discrete intraluminal object with internal gas that moves when the infant is repositioned."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A gastric lactobezoar is a concretion of milk constituents that can form in susceptible infants, including premature infants receiving concentrated feeds. A mobile intraluminal mass and normal pyloric anatomy distinguish it from fixed outlet obstruction.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4399510/ https://pubmed.ncbi.nlm.nih.gov/22216886/"
+        },
+        {
+          "part": "right",
+          "statement": "The changing position and subsequent reduction in size show that the lesion is gastric contents rather than a mural tumor or a thickened pylorus. Timing after concentrated feeds in a premature infant favors a milk-curd lactobezoar. Lack of intramural gas and the location of the trapped gas within an intraluminal mass argue against necrotizing enterocolitis.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4399510/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An incomplete web can allow some feeds to pass, but it produces a fixed narrowing beyond the stomach. It would not move freely through the stomach when the infant changes position.",
+          "page": 366
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A duplication cyst is associated with the gastric wall. It should not shift freely with luminal contents or shrink after feeds are withheld.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/22216886/ Imaging comparison"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This typically produces thickened pyloric muscle and impaired opening. It does not form a separate mobile intragastric mass.",
+          "page": 366
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Prematurity and feeding intolerance raise concern, but gas is within a mobile gastric mass; no pneumatosis, portal venous gas or systemic deterioration is demonstrated.",
+          "page": 391
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Pylorospasm can cause intermittent nonbilious emesis but would not form a discrete intraluminal object with internal gas that moves when the infant is repositioned.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4399510/ Differential interpretation"
+        }
+      ]
+    },
+    {
+      "id": "q4565",
+      "questionHash": "f0612f784b574dca2371f1b6d520412fd025baf18c113b45f31f002979c40728",
+      "parts": {
+        "point": "Some antibodies in C3 glomerulopathy stabilize alternative-pathway convertase. To distinguish this from enhanced initial assembly, compare the initial amount of activity and the fraction of that activity remaining after additional assembly is stopped.",
+        "right": "The stabilizing profile begins at the control value of 100 units and retains more than the control fraction of 20%. Retaining 70 units after ten minutes specifically supports slower decay at unchanged starting activity. Purified patient IgG and normal complement components make a plasma antibody effect transferable without recipient kidney tissue.",
+        "wrong": {
+          "A": "The starting activity is lower and 20% remains, the same fraction as control. This indicates reduced initial activity with an unchanged fractional decline.",
+          "B": "The initial activity matches control but only 5% remains. This is faster, not slower, loss of activity.",
+          "D": "Although more activity remains in absolute units, starting activity doubled and the remaining fraction is still 20%. This fits increased initial assembly without slower fractional decay.",
+          "E": "Seventy percent remains, consistent with slower loss, but the initial activity is also doubled. That does not isolate a decay effect without an assembly change."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Some antibodies in C3 glomerulopathy stabilize alternative-pathway convertase. To distinguish this from enhanced initial assembly, compare the initial amount of activity and the fraction of that activity remaining after additional assembly is stopped.",
+          "page": 104,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/22854646/"
+        },
+        {
+          "part": "right",
+          "statement": "The stabilizing profile begins at the control value of 100 units and retains more than the control fraction of 20%. Retaining 70 units after ten minutes specifically supports slower decay at unchanged starting activity. Purified patient IgG and normal complement components make a plasma antibody effect transferable without recipient kidney tissue.",
+          "page": 104,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/22854646/ Case-specific kinetic comparison"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The starting activity is lower and 20% remains, the same fraction as control. This indicates reduced initial activity with an unchanged fractional decline.",
+          "page": null,
+          "note": "Case-specific kinetic comparison"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The initial activity matches control but only 5% remains. This is faster, not slower, loss of activity.",
+          "page": null,
+          "note": "Case-specific kinetic comparison"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Although more activity remains in absolute units, starting activity doubled and the remaining fraction is still 20%. This fits increased initial assembly without slower fractional decay.",
+          "page": null,
+          "note": "Case-specific kinetic comparison"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Seventy percent remains, consistent with slower loss, but the initial activity is also doubled. That does not isolate a decay effect without an assembly change.",
+          "page": null,
+          "note": "Case-specific kinetic comparison"
+        }
+      ]
+    },
+    {
+      "id": "q4566",
+      "questionHash": "b8ba1ca2573315779528fbe23034f0abc9abbdd9d56d14f05c704fa0163dcbf1",
+      "parts": {
+        "point": "Lucid dreaming includes awareness that an ongoing experience is a dream. Predetermined eye movements can provide an external time marker during verified REM sleep, when most skeletal muscles remain atonic but eye movements persist.",
+        "right": "The learned sequence occurs during sustained REM physiology and the immediate report matches its timing and number. This supports volitional signaling within a lucid dream. There is neither the EEG transition expected for sustained awakening nor the REM motor disinhibition characteristic of dream-enactment behavior.",
+        "wrong": {
+          "A": "Both signals occur during uninterrupted REM physiology with pronounced chin atonia, not during a documented waking interval.",
+          "B": "The recording has REM physiology rather than high-amplitude slow waves, and the volunteer immediately gives a coherent account of deliberate signaling.",
+          "D": "Chin atonia is maintained, and only the extraocular signal occurs. REM behavior disorder typically involves abnormal motor activity when atonia is lost.",
+          "E": "Individual REM eye movements can be spontaneous, but the repeated instructed sequence and its concordance with the immediate report support intentional signaling in this trial."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Lucid dreaming includes awareness that an ongoing experience is a dream. Predetermined eye movements can provide an external time marker during verified REM sleep, when most skeletal muscles remain atonic but eye movements persist.",
+          "page": 507,
+          "note": "https://doi.org/10.2466/pms.1981.52.3.727 https://academic.oup.com/sleep/article/45/4/zsab294/6528977"
+        },
+        {
+          "part": "right",
+          "statement": "The learned sequence occurs during sustained REM physiology and the immediate report matches its timing and number. This supports volitional signaling within a lucid dream. There is neither the EEG transition expected for sustained awakening nor the REM motor disinhibition characteristic of dream-enactment behavior.",
+          "page": 507,
+          "note": "https://doi.org/10.2466/pms.1981.52.3.727"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Both signals occur during uninterrupted REM physiology with pronounced chin atonia, not during a documented waking interval.",
+          "page": null,
+          "note": "https://academic.oup.com/sleep/article/45/4/zsab294/6528977"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The recording has REM physiology rather than high-amplitude slow waves, and the volunteer immediately gives a coherent account of deliberate signaling.",
+          "page": 507
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Chin atonia is maintained, and only the extraocular signal occurs. REM behavior disorder typically involves abnormal motor activity when atonia is lost.",
+          "page": 507
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Individual REM eye movements can be spontaneous, but the repeated instructed sequence and its concordance with the immediate report support intentional signaling in this trial.",
+          "page": null,
+          "note": "https://doi.org/10.2466/pms.1981.52.3.727"
+        }
+      ]
+    },
+    {
+      "id": "q4567",
+      "questionHash": "bd9c87bc0809dc241c11ea545298723675b827d030ef34fc76697bad6609471e",
+      "parts": {
+        "point": "A close-up without a landmark can leave the target of a consultation uncertain. In a remote examination, a patient and clinician can establish a shared reference by pointing to the physical location in a wider view and confirming which lesion has the reported symptom.",
+        "right": "Have the patient touch the actual spot that bled while the nearby ear remains visible, then describe the spot being indicated and ask her to confirm. This establishes the lesion that prompted her question. A separate examination or new image may still be needed to determine what it is or whether it matches the referral.",
+        "wrong": {
+          "A": "This assumes the picture shows the issue she wanted assessed and separates two concerns that may actually refer to the same site.",
+          "C": "The displays may disagree about left and right. Asking about discomfort also does not identify which lesion bled.",
+          "D": "The appearance suggests a possibility but cannot establish that this was the spot she had noticed.",
+          "E": "Enlarge the target after identifying it. Another close-up alone can again omit the landmark linking the image to the reported symptom."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A close-up without a landmark can leave the target of a consultation uncertain. In a remote examination, a patient and clinician can establish a shared reference by pointing to the physical location in a wider view and confirming which lesion has the reported symptom.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271 for establishing the patient's concern. British Association of Dermatologists teledermatology standards on anatomical context https://cdn.bad.org.uk/uploads/2022/02/29200021/Teledermatology-Quality-Standards.pdf and prospective study of lesion-site identification https://pubmed.ncbi.nlm.nih.gov/29524583/."
+        },
+        {
+          "part": "right",
+          "statement": "Have the patient touch the actual spot that bled while the nearby ear remains visible, then describe the spot being indicated and ask her to confirm. This establishes the lesion that prompted her question. A separate examination or new image may still be needed to determine what it is or whether it matches the referral.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271 for establishing the patient's concern. British Association of Dermatologists teledermatology standards on anatomical context https://cdn.bad.org.uk/uploads/2022/02/29200021/Teledermatology-Quality-Standards.pdf and prospective study of lesion-site identification https://pubmed.ncbi.nlm.nih.gov/29524583/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This assumes the picture shows the issue she wanted assessed and separates two concerns that may actually refer to the same site.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271 for establishing the patient's concern. British Association of Dermatologists teledermatology standards on anatomical context https://cdn.bad.org.uk/uploads/2022/02/29200021/Teledermatology-Quality-Standards.pdf and prospective study of lesion-site identification https://pubmed.ncbi.nlm.nih.gov/29524583/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The displays may disagree about left and right. Asking about discomfort also does not identify which lesion bled.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271 for establishing the patient's concern. British Association of Dermatologists teledermatology standards on anatomical context https://cdn.bad.org.uk/uploads/2022/02/29200021/Teledermatology-Quality-Standards.pdf and prospective study of lesion-site identification https://pubmed.ncbi.nlm.nih.gov/29524583/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The appearance suggests a possibility but cannot establish that this was the spot she had noticed.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271 for establishing the patient's concern. British Association of Dermatologists teledermatology standards on anatomical context https://cdn.bad.org.uk/uploads/2022/02/29200021/Teledermatology-Quality-Standards.pdf and prospective study of lesion-site identification https://pubmed.ncbi.nlm.nih.gov/29524583/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Enlarge the target after identifying it. Another close-up alone can again omit the landmark linking the image to the reported symptom.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271 for establishing the patient's concern. British Association of Dermatologists teledermatology standards on anatomical context https://cdn.bad.org.uk/uploads/2022/02/29200021/Teledermatology-Quality-Standards.pdf and prospective study of lesion-site identification https://pubmed.ncbi.nlm.nih.gov/29524583/."
+        }
+      ]
+    },
+    {
+      "id": "q4568",
+      "questionHash": "5c0aea79e22e87cc72046725638a5de8fc6bc8aec6a8bc7e3b70850183468acb",
+      "parts": {
+        "point": "In some patients with premenstrual dysphoric disorder, a change in exposure to ovarian steroids evokes symptoms that abate during continued stable exposure. A comparison that matches final concentrations while varying the preceding trajectory can test that relation.",
+        "right": "Compare a second rise after a suppressed interval with uninterrupted replacement, sampling when measured concentrations are again matched. More irritability in the re-exposed group under those conditions would support transition sensitivity beyond an effect of the concurrent level.",
+        "wrong": {
+          "A": "Both the transition and the absolute concentrations differ, so a group difference could reflect either.",
+          "B": "A steady-state comparison can test sustained level effects, but it contains no renewed rise at a matched endpoint.",
+          "C": "Both observations have the same recent trajectory. This tests repeatability without challenging the proposed trigger.",
+          "D": "This tests a downward transition. It does not directly test whether the renewed rise, rather than the achieved high level, explains recurrence."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In some patients with premenstrual dysphoric disorder, a change in exposure to ovarian steroids evokes symptoms that abate during continued stable exposure. A comparison that matches final concentrations while varying the preceding trajectory can test that relation.",
+          "page": null,
+          "note": "Primary controlled ovarian suppression and add-back study in responders: https://pmc.ncbi.nlm.nih.gov/articles/PMC5624833/. The proposed controlled rechallenge extends the inference; it was not a reported arm of that study."
+        },
+        {
+          "part": "right",
+          "statement": "Compare a second rise after a suppressed interval with uninterrupted replacement, sampling when measured concentrations are again matched. More irritability in the re-exposed group under those conditions would support transition sensitivity beyond an effect of the concurrent level.",
+          "page": null,
+          "note": "Primary controlled ovarian suppression and add-back study in responders: https://pmc.ncbi.nlm.nih.gov/articles/PMC5624833/. The proposed controlled rechallenge extends the inference; it was not a reported arm of that study."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Both the transition and the absolute concentrations differ, so a group difference could reflect either.",
+          "page": null,
+          "note": "Primary controlled ovarian suppression and add-back study in responders: https://pmc.ncbi.nlm.nih.gov/articles/PMC5624833/. The proposed controlled rechallenge extends the inference; it was not a reported arm of that study."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A steady-state comparison can test sustained level effects, but it contains no renewed rise at a matched endpoint.",
+          "page": null,
+          "note": "Primary controlled ovarian suppression and add-back study in responders: https://pmc.ncbi.nlm.nih.gov/articles/PMC5624833/. The proposed controlled rechallenge extends the inference; it was not a reported arm of that study."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Both observations have the same recent trajectory. This tests repeatability without challenging the proposed trigger.",
+          "page": null,
+          "note": "Primary controlled ovarian suppression and add-back study in responders: https://pmc.ncbi.nlm.nih.gov/articles/PMC5624833/. The proposed controlled rechallenge extends the inference; it was not a reported arm of that study."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This tests a downward transition. It does not directly test whether the renewed rise, rather than the achieved high level, explains recurrence.",
+          "page": null,
+          "note": "Primary controlled ovarian suppression and add-back study in responders: https://pmc.ncbi.nlm.nih.gov/articles/PMC5624833/. The proposed controlled rechallenge extends the inference; it was not a reported arm of that study."
+        }
+      ]
+    },
+    {
+      "id": "q4569",
+      "questionHash": "f2dcab7979731adc1b2900d7f5f54ad9c727de02deb02af22ae5f67b639a246e",
+      "parts": {
+        "point": "A recording at one point measures the interval between successive gastric slow waves. Identifying their direction of travel requires comparing activation times at different locations.",
+        "right": "Successive marks in any single row are 20 seconds apart, or 3 cycles per minute. In each cycle the distal site activates before the middle and proximal sites. The rate is within the stated reference range despite reversed propagation among the sampled locations.",
+        "wrong": {
+          "A": "A single electrode records three events separated by 20 seconds, rather than one event in a full minute.",
+          "C": "The repetition interval is correct, but the distal site consistently activates first.",
+          "D": "Combining the three locations counts each wave three times. The frequency must be measured within a single row.",
+          "E": "This counts each wave at three sites and reverses the observed order of activation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A recording at one point measures the interval between successive gastric slow waves. Identifying their direction of travel requires comparing activation times at different locations.",
+          "page": 369,
+          "note": "First Aid 2026 p. 369 for gastric pacemaker physiology. Primary high-resolution human gastric mapping, including propagation defects at normal frequency: https://pmc.ncbi.nlm.nih.gov/articles/PMC3429650/. The plotted times are an original teaching example."
+        },
+        {
+          "part": "right",
+          "statement": "Successive marks in any single row are 20 seconds apart, or 3 cycles per minute. In each cycle the distal site activates before the middle and proximal sites. The rate is within the stated reference range despite reversed propagation among the sampled locations.",
+          "page": 369,
+          "note": "First Aid 2026 p. 369 for gastric pacemaker physiology. Primary high-resolution human gastric mapping, including propagation defects at normal frequency: https://pmc.ncbi.nlm.nih.gov/articles/PMC3429650/. The plotted times are an original teaching example."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A single electrode records three events separated by 20 seconds, rather than one event in a full minute.",
+          "page": 369,
+          "note": "First Aid 2026 p. 369 for gastric pacemaker physiology. Primary high-resolution human gastric mapping, including propagation defects at normal frequency: https://pmc.ncbi.nlm.nih.gov/articles/PMC3429650/. The plotted times are an original teaching example."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The repetition interval is correct, but the distal site consistently activates first.",
+          "page": 369,
+          "note": "First Aid 2026 p. 369 for gastric pacemaker physiology. Primary high-resolution human gastric mapping, including propagation defects at normal frequency: https://pmc.ncbi.nlm.nih.gov/articles/PMC3429650/. The plotted times are an original teaching example."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Combining the three locations counts each wave three times. The frequency must be measured within a single row.",
+          "page": 369,
+          "note": "First Aid 2026 p. 369 for gastric pacemaker physiology. Primary high-resolution human gastric mapping, including propagation defects at normal frequency: https://pmc.ncbi.nlm.nih.gov/articles/PMC3429650/. The plotted times are an original teaching example."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This counts each wave at three sites and reverses the observed order of activation.",
+          "page": 369,
+          "note": "First Aid 2026 p. 369 for gastric pacemaker physiology. Primary high-resolution human gastric mapping, including propagation defects at normal frequency: https://pmc.ncbi.nlm.nih.gov/articles/PMC3429650/. The plotted times are an original teaching example."
+        }
+      ]
+    },
+    {
+      "id": "q4570",
+      "questionHash": "51b11340e0f8420f9d2df5709addd16499db3097e374dbdc15a1e5845ac4e22c",
+      "parts": {
+        "point": "Surfactant protein B deficiency can cause severe respiratory disease from birth in full-term infants. The disorder can also impair processing of the surfactant protein C precursor, so extracellular precursor accumulation does not by itself identify the primary gene defect.",
+        "right": "The combination of recessive sibling recurrence, loss of the mature partner and abnormal extracellular surfactant protein C precursor supports SFTPB-related disease. Alveolar macrophage disorders impair clearance but do not normally abolish the mature epithelial protein required for precursor processing.",
+        "wrong": {
+          "A": "ABCA3 loss can cause similar early distress. Characteristic extracellular unprocessed SP-C with absent mature partner protein favors SP-B deficiency. Normal transporter staining alone would not exclude every ABCA3 variant.",
+          "C": "This can cause alveolar proteinosis through impaired surfactant clearance, but is less consistent with selective loss of an epithelial processing partner.",
+          "D": "Its pulmonary effect reflects protease-mediated destruction of alveolar walls, typically later in life, rather than aberrant neonatal surfactant processing.",
+          "E": "It can cause interstitial lung disease and abnormal proSP-C. The absence of a second mature protein, recessive family pattern and extracellular accumulation together favor a defect in the partner protein."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Surfactant protein B deficiency can cause severe respiratory disease from birth in full-term infants. The disorder can also impair processing of the surfactant protein C precursor, so extracellular precursor accumulation does not by itself identify the primary gene defect.",
+          "page": 679,
+          "note": "First Aid 2026 p. 679 for neonatal respiratory distress and surfactant background. Human SP-B deficiency https://www.nejm.org/doi/full/10.1056/NEJM199302113280606, inherited SFTPB disease https://pubmed.ncbi.nlm.nih.gov/8163685/, and direct ABCA3 neonatal tissue comparator https://pmc.ncbi.nlm.nih.gov/articles/PMC7304364/."
+        },
+        {
+          "part": "right",
+          "statement": "The combination of recessive sibling recurrence, loss of the mature partner and abnormal extracellular surfactant protein C precursor supports SFTPB-related disease. Alveolar macrophage disorders impair clearance but do not normally abolish the mature epithelial protein required for precursor processing.",
+          "page": 679,
+          "note": "First Aid 2026 p. 679 for neonatal respiratory distress and surfactant background. Human SP-B deficiency https://www.nejm.org/doi/full/10.1056/NEJM199302113280606, inherited SFTPB disease https://pubmed.ncbi.nlm.nih.gov/8163685/, and direct ABCA3 neonatal tissue comparator https://pmc.ncbi.nlm.nih.gov/articles/PMC7304364/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "ABCA3 loss can cause similar early distress. Characteristic extracellular unprocessed SP-C with absent mature partner protein favors SP-B deficiency. Normal transporter staining alone would not exclude every ABCA3 variant.",
+          "page": 679,
+          "note": "First Aid 2026 p. 679 for neonatal respiratory distress and surfactant background. Human SP-B deficiency https://www.nejm.org/doi/full/10.1056/NEJM199302113280606, inherited SFTPB disease https://pubmed.ncbi.nlm.nih.gov/8163685/, and direct ABCA3 neonatal tissue comparator https://pmc.ncbi.nlm.nih.gov/articles/PMC7304364/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This can cause alveolar proteinosis through impaired surfactant clearance, but is less consistent with selective loss of an epithelial processing partner.",
+          "page": null,
+          "note": "Primary human hereditary receptor series https://pubmed.ncbi.nlm.nih.gov/20622029/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Its pulmonary effect reflects protease-mediated destruction of alveolar walls, typically later in life, rather than aberrant neonatal surfactant processing.",
+          "page": 693,
+          "note": "First Aid 2026 p. 693 for alpha-1 antitrypsin deficiency and emphysema."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "It can cause interstitial lung disease and abnormal proSP-C. The absence of a second mature protein, recessive family pattern and extracellular accumulation together favor a defect in the partner protein.",
+          "page": 679,
+          "note": "First Aid 2026 p. 679 for neonatal respiratory distress and surfactant background. Human SP-B deficiency https://www.nejm.org/doi/full/10.1056/NEJM199302113280606, inherited SFTPB disease https://pubmed.ncbi.nlm.nih.gov/8163685/, and direct ABCA3 neonatal tissue comparator https://pmc.ncbi.nlm.nih.gov/articles/PMC7304364/."
+        }
+      ]
+    },
+    {
+      "id": "q4571",
+      "questionHash": "fb1d02b85d045e3201673c8592ca6263ec03ec924bef83dabed7710c588130b1",
+      "parts": {
+        "point": "Some patients with congenital mirror movements have a fast functional projection from one motor cortex to both hands. A response arriving sooner than a measured interhemispheric relay would permit supports an ipsilateral descending contribution.",
+        "right": "A left-to-right cortical relay followed by the measured crossed projection requires at least 8 + 21 = 29 ms. The measured ipsilateral response at 22 ms is compatible with a fast descending output reaching the left hand without first relaying through the right motor cortex. Timing alone does not establish its exact branching point.",
+        "wrong": {
+          "A": "This route has a measured minimum latency of 29 ms, seven milliseconds later than the observed response.",
+          "B": "Only 1 ms separates the two electrical responses. Conscious perception and initiation of a new voluntary contraction cannot occur in that interval.",
+          "D": "This adds peripheral sensory transmission and cortical processing after right-hand motor activation at 21 ms. Those extra stages cannot be completed in 1 ms.",
+          "E": "The right-hand response is the earlier one. A later contraction on the left cannot cause an earlier response on the right."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Some patients with congenital mirror movements have a fast functional projection from one motor cortex to both hands. A response arriving sooner than a measured interhemispheric relay would permit supports an ipsilateral descending contribution.",
+          "page": 522,
+          "note": "First Aid 2026 p. 522 for usual corticospinal anatomy. Direct motor mapping in congenital mirror movements: https://pubmed.ncbi.nlm.nih.gov/2004248/ and https://pubmed.ncbi.nlm.nih.gov/15654052/. Latencies in this example are constructed."
+        },
+        {
+          "part": "right",
+          "statement": "A left-to-right cortical relay followed by the measured crossed projection requires at least 8 + 21 = 29 ms. The measured ipsilateral response at 22 ms is compatible with a fast descending output reaching the left hand without first relaying through the right motor cortex. Timing alone does not establish its exact branching point.",
+          "page": 522,
+          "note": "First Aid 2026 p. 522 for usual corticospinal anatomy. Direct motor mapping in congenital mirror movements: https://pubmed.ncbi.nlm.nih.gov/2004248/ and https://pubmed.ncbi.nlm.nih.gov/15654052/. Latencies in this example are constructed."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This route has a measured minimum latency of 29 ms, seven milliseconds later than the observed response.",
+          "page": 522,
+          "note": "First Aid 2026 p. 522 for usual corticospinal anatomy. Direct motor mapping in congenital mirror movements: https://pubmed.ncbi.nlm.nih.gov/2004248/ and https://pubmed.ncbi.nlm.nih.gov/15654052/. Latencies in this example are constructed."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Only 1 ms separates the two electrical responses. Conscious perception and initiation of a new voluntary contraction cannot occur in that interval.",
+          "page": 522,
+          "note": "First Aid 2026 p. 522 for usual corticospinal anatomy. Direct motor mapping in congenital mirror movements: https://pubmed.ncbi.nlm.nih.gov/2004248/ and https://pubmed.ncbi.nlm.nih.gov/15654052/. Latencies in this example are constructed."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This adds peripheral sensory transmission and cortical processing after right-hand motor activation at 21 ms. Those extra stages cannot be completed in 1 ms.",
+          "page": 522,
+          "note": "First Aid 2026 p. 522 for usual corticospinal anatomy. Direct motor mapping in congenital mirror movements: https://pubmed.ncbi.nlm.nih.gov/2004248/ and https://pubmed.ncbi.nlm.nih.gov/15654052/. Latencies in this example are constructed."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The right-hand response is the earlier one. A later contraction on the left cannot cause an earlier response on the right.",
+          "page": 522,
+          "note": "First Aid 2026 p. 522 for usual corticospinal anatomy. Direct motor mapping in congenital mirror movements: https://pubmed.ncbi.nlm.nih.gov/2004248/ and https://pubmed.ncbi.nlm.nih.gov/15654052/. Latencies in this example are constructed."
+        }
+      ]
+    },
+    {
+      "id": "q4572",
+      "questionHash": "0e292fbdc5be16ade825e9367ddcac08297104c2bce8745a2b044d8ec74ac713",
+      "parts": {
+        "point": "Removing CD38 interference by treating reagent erythrocytes with dithiothreitol can also remove reactivity of Kell-system antigens. Negative results must be interpreted according to which determinants remain detectable on the treated cells.",
+        "right": "The anti-Jkᵃ control verifies that this specificity could still be detected in the treated panel, within the assay's sensitivity. The anti-K control fails after treatment, leaving a clinically meaningful blind spot for anti-K in a K-negative recipient. A negative panel is therefore more informative for anti-Jkᵃ than for anti-K.",
+        "wrong": {
+          "A": "Even a validated assay has a detection limit. K-negative recipients are able to form anti-K after antigen exposure.",
+          "B": "The antigen on the reagent cells, not the recipient cells, determines whether the plasma antibody can be detected. The Jkᵃ control remains reactive.",
+          "D": "The preserved response of control anti-Jkᵃ directly demonstrates remaining antigen recognition after treatment.",
+          "E": "Initial panel composition does not guarantee that a determinant survives treatment. The anti-K control identifies the loss."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Removing CD38 interference by treating reagent erythrocytes with dithiothreitol can also remove reactivity of Kell-system antigens. Negative results must be interpreted according to which determinants remain detectable on the treated cells.",
+          "page": null,
+          "note": "Validated red-cell compatibility investigation https://pubmed.ncbi.nlm.nih.gov/25764134/ and multicenter validation https://doi.org/10.1111/trf.13789. The individual control reactions are supplied in the case; sensitivity limits apply."
+        },
+        {
+          "part": "right",
+          "statement": "The anti-Jkᵃ control verifies that this specificity could still be detected in the treated panel, within the assay's sensitivity. The anti-K control fails after treatment, leaving a clinically meaningful blind spot for anti-K in a K-negative recipient. A negative panel is therefore more informative for anti-Jkᵃ than for anti-K.",
+          "page": null,
+          "note": "Validated red-cell compatibility investigation https://pubmed.ncbi.nlm.nih.gov/25764134/ and multicenter validation https://doi.org/10.1111/trf.13789. The individual control reactions are supplied in the case; sensitivity limits apply."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Even a validated assay has a detection limit. K-negative recipients are able to form anti-K after antigen exposure.",
+          "page": null,
+          "note": "Validated red-cell compatibility investigation https://pubmed.ncbi.nlm.nih.gov/25764134/ and multicenter validation https://doi.org/10.1111/trf.13789. The individual control reactions are supplied in the case; sensitivity limits apply."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The antigen on the reagent cells, not the recipient cells, determines whether the plasma antibody can be detected. The Jkᵃ control remains reactive.",
+          "page": null,
+          "note": "Validated red-cell compatibility investigation https://pubmed.ncbi.nlm.nih.gov/25764134/ and multicenter validation https://doi.org/10.1111/trf.13789. The individual control reactions are supplied in the case; sensitivity limits apply."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The preserved response of control anti-Jkᵃ directly demonstrates remaining antigen recognition after treatment.",
+          "page": null,
+          "note": "Validated red-cell compatibility investigation https://pubmed.ncbi.nlm.nih.gov/25764134/ and multicenter validation https://doi.org/10.1111/trf.13789. The individual control reactions are supplied in the case; sensitivity limits apply."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Initial panel composition does not guarantee that a determinant survives treatment. The anti-K control identifies the loss.",
+          "page": null,
+          "note": "Validated red-cell compatibility investigation https://pubmed.ncbi.nlm.nih.gov/25764134/ and multicenter validation https://doi.org/10.1111/trf.13789. The individual control reactions are supplied in the case; sensitivity limits apply."
+        }
+      ]
+    },
+    {
+      "id": "q4573",
+      "questionHash": "e55bca3da5de23924c20c9b026fbed710a0e05abec78569c276065084739fd9a",
+      "parts": {
+        "point": "Dietary precursor delivery to a microbial pathway depends on both the amount ingested and the fraction entering the pathway. Initial diffusion of a protein-bound uremic solute into fresh dialysate depends on its unbound plasma concentration.",
+        "right": "The pathway receives 48 mg/day of the dietary tryptophan on A and 60 mg/day on B. In contrast, unbound indoxyl sulfate falls from 5 to 3.2 µmol/L. Thus the larger nutrient contribution coexists with a smaller initial dialysis gradient. The measurements do not establish total solute removal over a complete dialysis session.",
+        "wrong": {
+          "A": "The smaller percentage on B applies to a larger intake. The daily amount of dietary tryptophan entering the pathway rises.",
+          "B": "This compares percentages alone for the dietary input and total concentrations alone for membrane transfer. Neither is the determining quantity.",
+          "D": "Precursor delivery rises, but unbound solute falls from 5 to 3.2 µmol/L in the samples used to test membrane transfer.",
+          "E": "The intake and binding differences do not cancel the other changes. Both the absolute dietary precursor input and free solute concentration differ."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Dietary precursor delivery to a microbial pathway depends on both the amount ingested and the fraction entering the pathway. Initial diffusion of a protein-bound uremic solute into fresh dialysate depends on its unbound plasma concentration.",
+          "page": null,
+          "note": "Primary comparison of hemodialysis patients with and without a colon https://pubmed.ncbi.nlm.nih.gov/21784895/; human indoxyl-sulfate protein binding and dialysis measurements https://pubmed.ncbi.nlm.nih.gov/19833905/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC3942743/. The percentage of dietary tracer entering the pathway and individual concentrations are teaching values."
+        },
+        {
+          "part": "right",
+          "statement": "The pathway receives 48 mg/day of the dietary tryptophan on A and 60 mg/day on B. In contrast, unbound indoxyl sulfate falls from 5 to 3.2 µmol/L. Thus the larger nutrient contribution coexists with a smaller initial dialysis gradient. The measurements do not establish total solute removal over a complete dialysis session.",
+          "page": null,
+          "note": "Primary comparison of hemodialysis patients with and without a colon https://pubmed.ncbi.nlm.nih.gov/21784895/; human indoxyl-sulfate protein binding and dialysis measurements https://pubmed.ncbi.nlm.nih.gov/19833905/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC3942743/. The percentage of dietary tracer entering the pathway and individual concentrations are teaching values."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The smaller percentage on B applies to a larger intake. The daily amount of dietary tryptophan entering the pathway rises.",
+          "page": null,
+          "note": "Primary comparison of hemodialysis patients with and without a colon https://pubmed.ncbi.nlm.nih.gov/21784895/; human indoxyl-sulfate protein binding and dialysis measurements https://pubmed.ncbi.nlm.nih.gov/19833905/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC3942743/. The percentage of dietary tracer entering the pathway and individual concentrations are teaching values."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This compares percentages alone for the dietary input and total concentrations alone for membrane transfer. Neither is the determining quantity.",
+          "page": null,
+          "note": "Primary comparison of hemodialysis patients with and without a colon https://pubmed.ncbi.nlm.nih.gov/21784895/; human indoxyl-sulfate protein binding and dialysis measurements https://pubmed.ncbi.nlm.nih.gov/19833905/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC3942743/. The percentage of dietary tracer entering the pathway and individual concentrations are teaching values."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Precursor delivery rises, but unbound solute falls from 5 to 3.2 µmol/L in the samples used to test membrane transfer.",
+          "page": null,
+          "note": "Primary comparison of hemodialysis patients with and without a colon https://pubmed.ncbi.nlm.nih.gov/21784895/; human indoxyl-sulfate protein binding and dialysis measurements https://pubmed.ncbi.nlm.nih.gov/19833905/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC3942743/. The percentage of dietary tracer entering the pathway and individual concentrations are teaching values."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The intake and binding differences do not cancel the other changes. Both the absolute dietary precursor input and free solute concentration differ.",
+          "page": null,
+          "note": "Primary comparison of hemodialysis patients with and without a colon https://pubmed.ncbi.nlm.nih.gov/21784895/; human indoxyl-sulfate protein binding and dialysis measurements https://pubmed.ncbi.nlm.nih.gov/19833905/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC3942743/. The percentage of dietary tracer entering the pathway and individual concentrations are teaching values."
+        }
+      ]
+    },
+    {
+      "id": "q4574",
+      "questionHash": "54df930c532b3de448c73dc1e66d52995906ccd4855b5d194e826ca512b16c1c",
+      "parts": {
+        "point": "Using both ears can improve tone detection even when the tone and masking noise have matching interaural phases. Changing the relative interaural phase of the signal while leaving the noise and ear-specific intensities unchanged can confer further benefit.",
+        "right": "The first comparison gives an improvement of 48 − 45 = 3 dB from adding the second ear with matching phase. The second gives 45 − 33 = 12 dB specific to the phase manipulation under the tested conditions. The full 15 dB includes both effects.",
+        "wrong": {
+          "A": "This attributes the full change to phase despite a measurable two-ear improvement before the waveform was reversed.",
+          "C": "Fifteen is the total improvement from the first condition, so adding it to the initial gain counts those 3 dB twice.",
+          "D": "This interchanges the change at constant phase and the later change with both ears already stimulated.",
+          "E": "The two binaural conditions have different thresholds despite identical per-ear intensity calibration. Adding a second ear alone cannot account for both comparisons."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Using both ears can improve tone detection even when the tone and masking noise have matching interaural phases. Changing the relative interaural phase of the signal while leaving the noise and ear-specific intensities unchanged can confer further benefit.",
+          "page": null,
+          "note": "Human listening experiments comparing in-phase and phase-reversed tone and noise at several frequencies https://pubmed.ncbi.nlm.nih.gov/10530018/ and human recordings https://pubmed.ncbi.nlm.nih.gov/15844743/. All displayed thresholds are illustrative; differences are in dB."
+        },
+        {
+          "part": "right",
+          "statement": "The first comparison gives an improvement of 48 − 45 = 3 dB from adding the second ear with matching phase. The second gives 45 − 33 = 12 dB specific to the phase manipulation under the tested conditions. The full 15 dB includes both effects.",
+          "page": null,
+          "note": "Human listening experiments comparing in-phase and phase-reversed tone and noise at several frequencies https://pubmed.ncbi.nlm.nih.gov/10530018/ and human recordings https://pubmed.ncbi.nlm.nih.gov/15844743/. All displayed thresholds are illustrative; differences are in dB."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This attributes the full change to phase despite a measurable two-ear improvement before the waveform was reversed.",
+          "page": null,
+          "note": "Human listening experiments comparing in-phase and phase-reversed tone and noise at several frequencies https://pubmed.ncbi.nlm.nih.gov/10530018/ and human recordings https://pubmed.ncbi.nlm.nih.gov/15844743/. All displayed thresholds are illustrative; differences are in dB."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Fifteen is the total improvement from the first condition, so adding it to the initial gain counts those 3 dB twice.",
+          "page": null,
+          "note": "Human listening experiments comparing in-phase and phase-reversed tone and noise at several frequencies https://pubmed.ncbi.nlm.nih.gov/10530018/ and human recordings https://pubmed.ncbi.nlm.nih.gov/15844743/. All displayed thresholds are illustrative; differences are in dB."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This interchanges the change at constant phase and the later change with both ears already stimulated.",
+          "page": null,
+          "note": "Human listening experiments comparing in-phase and phase-reversed tone and noise at several frequencies https://pubmed.ncbi.nlm.nih.gov/10530018/ and human recordings https://pubmed.ncbi.nlm.nih.gov/15844743/. All displayed thresholds are illustrative; differences are in dB."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The two binaural conditions have different thresholds despite identical per-ear intensity calibration. Adding a second ear alone cannot account for both comparisons.",
+          "page": null,
+          "note": "Human listening experiments comparing in-phase and phase-reversed tone and noise at several frequencies https://pubmed.ncbi.nlm.nih.gov/10530018/ and human recordings https://pubmed.ncbi.nlm.nih.gov/15844743/. All displayed thresholds are illustrative; differences are in dB."
+        }
+      ]
+    },
+    {
+      "id": "q4575",
+      "questionHash": "525b14e85f618b7ef4c48556094c7a91f47655dbb33ceacd968c2003fd84116e",
+      "parts": {
+        "point": "In vitamin D receptor resistance, calcium supplied by the gut may be inadequate despite an adequate diet. Bypassing absorption can lower secondary hyperparathyroidism. PTH can reduce proximal tubular phosphate reabsorption.",
+        "right": "At constant ionized calcium and filtered phosphate load, restoring PTH should raise fractional phosphate excretion if its prior fall contributed to renal conservation. The paired experiment tests a renal mechanism without implying that improved phosphate concentration requires PTH normalization in every patient.",
+        "wrong": {
+          "A": "Extra substrate changes intestinal supply and may change filtered load, so this would not isolate the contribution of the PTH signal.",
+          "B": "This would imply that the restored PTH favors phosphate conservation, opposite to the proposed phosphaturic action.",
+          "D": "This would support an additional pathway that can improve phosphate without a fall in PTH. It would not show that the PTH fall mediated renal conservation in the original observation.",
+          "E": "The persistent intestinal defect is expected regardless of whether decreased PTH explains the renal phosphate response."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In vitamin D receptor resistance, calcium supplied by the gut may be inadequate despite an adequate diet. Bypassing absorption can lower secondary hyperparathyroidism. PTH can reduce proximal tubular phosphate reabsorption.",
+          "page": 336,
+          "note": "First Aid 2026 p. 336 for PTH-related phosphate handling and First Aid 2026 p. 68 for vitamin D and rickets. Human calcium-treatment/PTH challenge study https://pubmed.ncbi.nlm.nih.gov/8768839/ and clinical treatment series https://pubmed.ncbi.nlm.nih.gov/32049653/. The matched-load comparison is hypothetical."
+        },
+        {
+          "part": "right",
+          "statement": "At constant ionized calcium and filtered phosphate load, restoring PTH should raise fractional phosphate excretion if its prior fall contributed to renal conservation. The paired experiment tests a renal mechanism without implying that improved phosphate concentration requires PTH normalization in every patient.",
+          "page": 336,
+          "note": "First Aid 2026 p. 336 for PTH-related phosphate handling and First Aid 2026 p. 68 for vitamin D and rickets. Human calcium-treatment/PTH challenge study https://pubmed.ncbi.nlm.nih.gov/8768839/ and clinical treatment series https://pubmed.ncbi.nlm.nih.gov/32049653/. The matched-load comparison is hypothetical."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Extra substrate changes intestinal supply and may change filtered load, so this would not isolate the contribution of the PTH signal.",
+          "page": 336,
+          "note": "First Aid 2026 p. 336 for PTH-related phosphate handling and First Aid 2026 p. 68 for vitamin D and rickets. Human calcium-treatment/PTH challenge study https://pubmed.ncbi.nlm.nih.gov/8768839/ and clinical treatment series https://pubmed.ncbi.nlm.nih.gov/32049653/. The matched-load comparison is hypothetical."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This would imply that the restored PTH favors phosphate conservation, opposite to the proposed phosphaturic action.",
+          "page": 336,
+          "note": "First Aid 2026 p. 336 for PTH-related phosphate handling and First Aid 2026 p. 68 for vitamin D and rickets. Human calcium-treatment/PTH challenge study https://pubmed.ncbi.nlm.nih.gov/8768839/ and clinical treatment series https://pubmed.ncbi.nlm.nih.gov/32049653/. The matched-load comparison is hypothetical."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This would support an additional pathway that can improve phosphate without a fall in PTH. It would not show that the PTH fall mediated renal conservation in the original observation.",
+          "page": 336,
+          "note": "First Aid 2026 p. 336 for PTH-related phosphate handling and First Aid 2026 p. 68 for vitamin D and rickets. Human calcium-treatment/PTH challenge study https://pubmed.ncbi.nlm.nih.gov/8768839/ and clinical treatment series https://pubmed.ncbi.nlm.nih.gov/32049653/. The matched-load comparison is hypothetical."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The persistent intestinal defect is expected regardless of whether decreased PTH explains the renal phosphate response.",
+          "page": 336,
+          "note": "First Aid 2026 p. 336 for PTH-related phosphate handling and First Aid 2026 p. 68 for vitamin D and rickets. Human calcium-treatment/PTH challenge study https://pubmed.ncbi.nlm.nih.gov/8768839/ and clinical treatment series https://pubmed.ncbi.nlm.nih.gov/32049653/. The matched-load comparison is hypothetical."
+        }
+      ]
+    },
+    {
+      "id": "q4576",
+      "questionHash": "4f6affbcaf52dcece5078a19a593b0ecb26f2f8c6300e63001897e0839c0b47a",
+      "parts": {
+        "point": "Human platelet factor V can originate as circulating protein taken up by megakaryocytes. Intracellular modification can make the stored platelet form distinct from intact plasma factor V. A stage-specific pulse and chase can separate the timing of uptake from that of proteolysis.",
+        "right": "Granules contain 73 labeled units in new platelets after exposure only of their progenitors, versus 4 units after exposing already released platelets. During the progenitor experiment, intact label predominates immediately after uptake but cleaved label predominates after the wash and chase. Cleaved tracer was absent from the medium. Together these data favor acquisition mainly in megakaryocytes, followed by processing within that lineage.",
+        "wrong": {
+          "A": "The released-platelet pulse leaves little granule label, and the tracer outside cells remains intact.",
+          "B": "The evolving intact and cleaved proportions fit internal processing, but the mature-platelet pulse supplies little of the retained label compared with the progenitor pulse.",
+          "C": "The high recovery after progenitor exposure fits acquisition before release. Cleaved tracer is absent from the medium and increases in relative abundance during the label-free chase.",
+          "E": "Both preparations contain some label, but 73 versus 4 standardized units after matched follow-up argues against comparable contributions under these conditions."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Human platelet factor V can originate as circulating protein taken up by megakaryocytes. Intracellular modification can make the stored platelet form distinct from intact plasma factor V. A stage-specific pulse and chase can separate the timing of uptake from that of proteolysis.",
+          "page": 413,
+          "note": "First Aid 2026 p. 413 for megakaryocytes and platelet granules. Primary human in vivo provenance and factor V modification study https://doi.org/10.1111/j.1538-7836.2005.01157.x. The stage-selective pulse and chase and standardized amounts are a constructed test of the inference."
+        },
+        {
+          "part": "right",
+          "statement": "Granules contain 73 labeled units in new platelets after exposure only of their progenitors, versus 4 units after exposing already released platelets. During the progenitor experiment, intact label predominates immediately after uptake but cleaved label predominates after the wash and chase. Cleaved tracer was absent from the medium. Together these data favor acquisition mainly in megakaryocytes, followed by processing within that lineage.",
+          "page": 413,
+          "note": "First Aid 2026 p. 413 for megakaryocytes and platelet granules. Primary human in vivo provenance and factor V modification study https://doi.org/10.1111/j.1538-7836.2005.01157.x. The stage-selective pulse and chase and standardized amounts are a constructed test of the inference."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The released-platelet pulse leaves little granule label, and the tracer outside cells remains intact.",
+          "page": 413,
+          "note": "First Aid 2026 p. 413 for megakaryocytes and platelet granules. Primary human in vivo provenance and factor V modification study https://doi.org/10.1111/j.1538-7836.2005.01157.x. The stage-selective pulse and chase and standardized amounts are a constructed test of the inference."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The evolving intact and cleaved proportions fit internal processing, but the mature-platelet pulse supplies little of the retained label compared with the progenitor pulse.",
+          "page": 413,
+          "note": "First Aid 2026 p. 413 for megakaryocytes and platelet granules. Primary human in vivo provenance and factor V modification study https://doi.org/10.1111/j.1538-7836.2005.01157.x. The stage-selective pulse and chase and standardized amounts are a constructed test of the inference."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The high recovery after progenitor exposure fits acquisition before release. Cleaved tracer is absent from the medium and increases in relative abundance during the label-free chase.",
+          "page": 413,
+          "note": "First Aid 2026 p. 413 for megakaryocytes and platelet granules. Primary human in vivo provenance and factor V modification study https://doi.org/10.1111/j.1538-7836.2005.01157.x. The stage-selective pulse and chase and standardized amounts are a constructed test of the inference."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Both preparations contain some label, but 73 versus 4 standardized units after matched follow-up argues against comparable contributions under these conditions.",
+          "page": 413,
+          "note": "First Aid 2026 p. 413 for megakaryocytes and platelet granules. Primary human in vivo provenance and factor V modification study https://doi.org/10.1111/j.1538-7836.2005.01157.x. The stage-selective pulse and chase and standardized amounts are a constructed test of the inference."
+        }
+      ]
+    },
+    {
+      "id": "q4577",
+      "questionHash": "53898e8242323ec10d6d91ca782c00c516084d68f441fda04d0ae5c824017da0",
+      "parts": {
+        "point": "Dilution can uncover suppressed amylase activity in a serum specimen from a patient with hypertriglyceridemic pancreatitis. The results should be corrected for dilution before they are compared with the neat sample.",
+        "right": "The corrected results are 78 × 4 = 312 U/L and 40 × 8 = 320 U/L, both well above the original 85. The sample behaves as if something in the undiluted serum suppressed the measured activity. Lipid clearing alone does not reverse the effect, and the experiment does not identify the responsible molecule.",
+        "wrong": {
+          "A": "These are the raw activities of the diluted aliquots, measured at different fractions of the original concentration. Their numerical range is not an estimate for the neat sample.",
+          "B": "The neat value is the measurement that diverges from the others. Each dilution-corrected estimate exceeds 300 U/L.",
+          "C": "There is evidence for suppression, but these estimates use half the applicable dilution factors. The laboratory specifies 1:4 and 1:8 dilutions.",
+          "E": "The dilution-corrected activity range is right. Persistence of a low undiluted result after visible lipid removal argues against correction by that step alone."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Dilution can uncover suppressed amylase activity in a serum specimen from a patient with hypertriglyceridemic pancreatitis. The results should be corrected for dilution before they are compared with the neat sample.",
+          "page": null,
+          "note": "Primary human study of dilution-dependent amylase inhibition in hyperlipemic pancreatitis https://pubmed.ncbi.nlm.nih.gov/1147712/; actual patient values are illustrative. The experiment demonstrates a suppressive sample effect and does not identify its molecular cause."
+        },
+        {
+          "part": "right",
+          "statement": "The corrected results are 78 × 4 = 312 U/L and 40 × 8 = 320 U/L, both well above the original 85. The sample behaves as if something in the undiluted serum suppressed the measured activity. Lipid clearing alone does not reverse the effect, and the experiment does not identify the responsible molecule.",
+          "page": null,
+          "note": "Primary human study of dilution-dependent amylase inhibition in hyperlipemic pancreatitis https://pubmed.ncbi.nlm.nih.gov/1147712/; actual patient values are illustrative. The experiment demonstrates a suppressive sample effect and does not identify its molecular cause."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "These are the raw activities of the diluted aliquots, measured at different fractions of the original concentration. Their numerical range is not an estimate for the neat sample.",
+          "page": null,
+          "note": "Primary human study of dilution-dependent amylase inhibition in hyperlipemic pancreatitis https://pubmed.ncbi.nlm.nih.gov/1147712/; actual patient values are illustrative. The experiment demonstrates a suppressive sample effect and does not identify its molecular cause."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The neat value is the measurement that diverges from the others. Each dilution-corrected estimate exceeds 300 U/L.",
+          "page": null,
+          "note": "Primary human study of dilution-dependent amylase inhibition in hyperlipemic pancreatitis https://pubmed.ncbi.nlm.nih.gov/1147712/; actual patient values are illustrative. The experiment demonstrates a suppressive sample effect and does not identify its molecular cause."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "There is evidence for suppression, but these estimates use half the applicable dilution factors. The laboratory specifies 1:4 and 1:8 dilutions.",
+          "page": null,
+          "note": "Primary human study of dilution-dependent amylase inhibition in hyperlipemic pancreatitis https://pubmed.ncbi.nlm.nih.gov/1147712/; actual patient values are illustrative. The experiment demonstrates a suppressive sample effect and does not identify its molecular cause."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The dilution-corrected activity range is right. Persistence of a low undiluted result after visible lipid removal argues against correction by that step alone.",
+          "page": null,
+          "note": "Primary human study of dilution-dependent amylase inhibition in hyperlipemic pancreatitis https://pubmed.ncbi.nlm.nih.gov/1147712/; actual patient values are illustrative. The experiment demonstrates a suppressive sample effect and does not identify its molecular cause."
+        }
+      ]
+    },
+    {
+      "id": "q4578",
+      "questionHash": "3a573eae59039f27a6661f64588346af9c03c9915e729de67f0eff92a924cbe9",
+      "parts": {
+        "point": "Flow through parallel regions adds at each shared arterial pressure. Different opening pressures can change the distribution of flow between regions even when the slope above threshold is identical.",
+        "right": "At 50 mm Hg, A carries 3 mL/min and B carries 1 mL/min, so B's share is 1/(3 + 1) = 25%. At 80 mm Hg, A carries 6 and B carries 4, making B's share 4/(6 + 4) = 40%. B gains a larger fraction as both beds move farther above their opening pressures.",
+        "wrong": {
+          "A": "The initial share is correct. Equal incremental flow into each region does not preserve an initially unequal share.",
+          "C": "Those are B-to-A flow ratios, 1/3 and 4/6. The requested denominator includes blood going to both regions.",
+          "D": "These fractions are in reverse order. The compressed region receives a smaller share near its opening threshold.",
+          "E": "These are region A's fractions, calculated as 3/4 and 6/10."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Flow through parallel regions adds at each shared arterial pressure. Different opening pressures can change the distribution of flow between regions even when the slope above threshold is identical.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 for pressure, flow and parallel beds. Original human regional pressure-flow study https://pubmed.ncbi.nlm.nih.gov/14938261/. The calculated regional shares are direct inferences from the idealized measurements."
+        },
+        {
+          "part": "right",
+          "statement": "At 50 mm Hg, A carries 3 mL/min and B carries 1 mL/min, so B's share is 1/(3 + 1) = 25%. At 80 mm Hg, A carries 6 and B carries 4, making B's share 4/(6 + 4) = 40%. B gains a larger fraction as both beds move farther above their opening pressures.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 for pressure, flow and parallel beds. Original human regional pressure-flow study https://pubmed.ncbi.nlm.nih.gov/14938261/. The calculated regional shares are direct inferences from the idealized measurements."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The initial share is correct. Equal incremental flow into each region does not preserve an initially unequal share.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 for pressure, flow and parallel beds. Original human regional pressure-flow study https://pubmed.ncbi.nlm.nih.gov/14938261/. The calculated regional shares are direct inferences from the idealized measurements."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Those are B-to-A flow ratios, 1/3 and 4/6. The requested denominator includes blood going to both regions.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 for pressure, flow and parallel beds. Original human regional pressure-flow study https://pubmed.ncbi.nlm.nih.gov/14938261/. The calculated regional shares are direct inferences from the idealized measurements."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "These fractions are in reverse order. The compressed region receives a smaller share near its opening threshold.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 for pressure, flow and parallel beds. Original human regional pressure-flow study https://pubmed.ncbi.nlm.nih.gov/14938261/. The calculated regional shares are direct inferences from the idealized measurements."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "These are region A's fractions, calculated as 3/4 and 6/10.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 for pressure, flow and parallel beds. Original human regional pressure-flow study https://pubmed.ncbi.nlm.nih.gov/14938261/. The calculated regional shares are direct inferences from the idealized measurements."
+        }
+      ]
+    },
+    {
+      "id": "q4579",
+      "questionHash": "375b194916a324f4ff4c05044c4ecaff4afc14104dc1d0c996a23d7e47c6a9c9",
+      "parts": {
+        "point": "Rice bodies in chronic synovitis consist predominantly of organized fibrin. Their composition distinguishes them from cartilaginous nodules and osteochondral fragments.",
+        "right": "Plasmin degrades fibrin. The numerous soft bodies in this inflamed tendon sheath should therefore lose much of their laminated material in the plasmin solution. Some collagen or cellular tissue can persist after digestion.",
+        "wrong": {
+          "A": "Plasmin is a protease, not a decalcifying agent. Mineralized bodies would also be less consistent with the radiographs and gross consistency.",
+          "B": "This would suggest synovial chondromatosis. The soft laminated bodies lack the cartilage matrix and cellular lacunae expected in those nodules.",
+          "D": "Fatty villous proliferation has a core of mature adipose tissue, which would be apparent on the original sections and would not give fibrin-like laminated particles.",
+          "E": "An osteochondral fragment contains cartilage and bone. Multiple soft nonmineralized bodies from a tendon sheath lack an osteochondral donor surface."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Rice bodies in chronic synovitis consist predominantly of organized fibrin. Their composition distinguishes them from cartilaginous nodules and osteochondral fragments.",
+          "page": 472,
+          "note": "First Aid 2026 p. 472 for rheumatoid synovitis; primary biopsy study of rheumatoid rice bodies https://pubmed.ncbi.nlm.nih.gov/334184/ and synovial fluid microscopy https://pubmed.ncbi.nlm.nih.gov/1338213/."
+        },
+        {
+          "part": "right",
+          "statement": "Plasmin degrades fibrin. The numerous soft bodies in this inflamed tendon sheath should therefore lose much of their laminated material in the plasmin solution. Some collagen or cellular tissue can persist after digestion.",
+          "page": 472,
+          "note": "First Aid 2026 p. 472 for rheumatoid synovitis; primary biopsy study of rheumatoid rice bodies https://pubmed.ncbi.nlm.nih.gov/334184/ and synovial fluid microscopy https://pubmed.ncbi.nlm.nih.gov/1338213/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Plasmin is a protease, not a decalcifying agent. Mineralized bodies would also be less consistent with the radiographs and gross consistency.",
+          "page": 207,
+          "note": "First Aid 2026 p. 207 for tissue calcification; the rice body study https://pubmed.ncbi.nlm.nih.gov/334184/ establishes the case comparator."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This would suggest synovial chondromatosis. The soft laminated bodies lack the cartilage matrix and cellular lacunae expected in those nodules.",
+          "page": 472,
+          "note": "First Aid 2026 p. 472 for rheumatoid synovitis; primary biopsy study of rheumatoid rice bodies https://pubmed.ncbi.nlm.nih.gov/334184/ and synovial fluid microscopy https://pubmed.ncbi.nlm.nih.gov/1338213/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Fatty villous proliferation has a core of mature adipose tissue, which would be apparent on the original sections and would not give fibrin-like laminated particles.",
+          "page": 472,
+          "note": "First Aid 2026 p. 472 for rheumatoid synovitis; primary biopsy study of rheumatoid rice bodies https://pubmed.ncbi.nlm.nih.gov/334184/ and synovial fluid microscopy https://pubmed.ncbi.nlm.nih.gov/1338213/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An osteochondral fragment contains cartilage and bone. Multiple soft nonmineralized bodies from a tendon sheath lack an osteochondral donor surface.",
+          "page": 472,
+          "note": "First Aid 2026 p. 472 for rheumatoid synovitis; primary biopsy study of rheumatoid rice bodies https://pubmed.ncbi.nlm.nih.gov/334184/ and synovial fluid microscopy https://pubmed.ncbi.nlm.nih.gov/1338213/."
+        }
+      ]
+    },
+    {
+      "id": "q4580",
+      "questionHash": "c1b809ee0724f4228878647a18d41271bc899e511b85c248190c7e5f7726a1af",
+      "parts": {
+        "point": "Candida can persist at a mucosal surface after symptoms resolve. Local inflammatory findings help distinguish symptomatic vaginitis from detection of the organism during asymptomatic carriage.",
+        "right": "Neutrophils fall with symptom resolution in both women. The second woman becomes asymptomatic even though her measured burden is essentially unchanged. These observations link symptoms more closely to local inflammation than to a particular burden cutoff in these two patients.",
+        "wrong": {
+          "A": "The organism measurement in the second woman remains comparable across visits, even though symptoms resolve.",
+          "B": "The second woman has a similar high count both when symptomatic and after recovery.",
+          "D": "The second woman's burden does not fall, whereas the first woman's does. Recruitment and organism clearance are separate outcomes.",
+          "E": "The patients no longer have symptoms or erythema. Detection alone does not establish active symptomatic disease."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Candida can persist at a mucosal surface after symptoms resolve. Local inflammatory findings help distinguish symptomatic vaginitis from detection of the organism during asymptomatic carriage.",
+          "page": 150,
+          "note": "First Aid 2026 p. 150 for Candida morphology and vaginitis. Direct observational human vaginal studies https://pmc.ncbi.nlm.nih.gov/articles/PMC5736597/ and https://academic.oup.com/jid/article/220/10/1645/5531890. The patient pairs are hypothetical and are not evidence that neutrophils independently cause symptoms."
+        },
+        {
+          "part": "right",
+          "statement": "Neutrophils fall with symptom resolution in both women. The second woman becomes asymptomatic even though her measured burden is essentially unchanged. These observations link symptoms more closely to local inflammation than to a particular burden cutoff in these two patients.",
+          "page": 150,
+          "note": "First Aid 2026 p. 150 for Candida morphology and vaginitis. Direct observational human vaginal studies https://pmc.ncbi.nlm.nih.gov/articles/PMC5736597/ and https://academic.oup.com/jid/article/220/10/1645/5531890. The patient pairs are hypothetical and are not evidence that neutrophils independently cause symptoms."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The organism measurement in the second woman remains comparable across visits, even though symptoms resolve.",
+          "page": 150,
+          "note": "First Aid 2026 p. 150 for Candida morphology and vaginitis. Direct observational human vaginal studies https://pmc.ncbi.nlm.nih.gov/articles/PMC5736597/ and https://academic.oup.com/jid/article/220/10/1645/5531890. The patient pairs are hypothetical and are not evidence that neutrophils independently cause symptoms."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The second woman has a similar high count both when symptomatic and after recovery.",
+          "page": 150,
+          "note": "First Aid 2026 p. 150 for Candida morphology and vaginitis. Direct observational human vaginal studies https://pmc.ncbi.nlm.nih.gov/articles/PMC5736597/ and https://academic.oup.com/jid/article/220/10/1645/5531890. The patient pairs are hypothetical and are not evidence that neutrophils independently cause symptoms."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The second woman's burden does not fall, whereas the first woman's does. Recruitment and organism clearance are separate outcomes.",
+          "page": 150,
+          "note": "First Aid 2026 p. 150 for Candida morphology and vaginitis. Direct observational human vaginal studies https://pmc.ncbi.nlm.nih.gov/articles/PMC5736597/ and https://academic.oup.com/jid/article/220/10/1645/5531890. The patient pairs are hypothetical and are not evidence that neutrophils independently cause symptoms."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The patients no longer have symptoms or erythema. Detection alone does not establish active symptomatic disease.",
+          "page": 150,
+          "note": "First Aid 2026 p. 150 for Candida morphology and vaginitis. Direct observational human vaginal studies https://pmc.ncbi.nlm.nih.gov/articles/PMC5736597/ and https://academic.oup.com/jid/article/220/10/1645/5531890. The patient pairs are hypothetical and are not evidence that neutrophils independently cause symptoms."
+        }
+      ]
+    },
+    {
+      "id": "q4581",
+      "questionHash": "954aa7383e01d3c1e4a09a6b406faafb477d1d9d26adf5172ccb7fc5d54967c2",
+      "parts": {
+        "point": "Hepatosplenic T-cell lymphoma typically infiltrates the sinusoids of the spleen, liver and marrow. Cytopenias and major organ enlargement can occur with little or no lymphadenopathy.",
+        "right": "The combination of a clonal mature γδ T-cell population, marrow sinusoidal infiltration and prominent hepatosplenomegaly supports hepatosplenic T-cell lymphoma. Long-term immunosuppression is a recognized association in young people with inflammatory bowel disease.",
+        "wrong": {
+          "A": "True NK cells lack rearranged T-cell receptors and do not express surface CD3. Both findings here establish T-cell lineage.",
+          "B": "This mature B-cell leukemia can cause pancytopenia and pronounced splenomegaly. Its cells would express B-lineage markers, not a clonal γδ T-cell receptor.",
+          "D": "Nodal follicular helper lymphomas typically involve lymph nodes and express a helper T-cell phenotype. The distribution and sinusoidal γδ population favor a different T-cell malignancy.",
+          "E": "Splenic and marrow disease without major lymphadenopathy is compatible, but this lymphoma comprises clonal B cells. The receptor and surface CD3 in this patient identify mature T cells.",
+          "F": "T lymphoblasts generally express immature markers such as TdT and can present with a mediastinal mass. The cells described here are mature surface γδ T cells in sinusoids."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Hepatosplenic T-cell lymphoma typically infiltrates the sinusoids of the spleen, liver and marrow. Cytopenias and major organ enlargement can occur with little or no lymphadenopathy.",
+          "page": null,
+          "note": "Human clinicopathologic series https://pubmed.ncbi.nlm.nih.gov/12907441/ and documented Crohn disease case https://pmc.ncbi.nlm.nih.gov/articles/PMC5175260/. These define a characteristic distribution and T-cell phenotype; drug exposure alone does not establish causation."
+        },
+        {
+          "part": "right",
+          "statement": "The combination of a clonal mature γδ T-cell population, marrow sinusoidal infiltration and prominent hepatosplenomegaly supports hepatosplenic T-cell lymphoma. Long-term immunosuppression is a recognized association in young people with inflammatory bowel disease.",
+          "page": null,
+          "note": "Human clinicopathologic series https://pubmed.ncbi.nlm.nih.gov/12907441/ and documented Crohn disease case https://pmc.ncbi.nlm.nih.gov/articles/PMC5175260/. These define a characteristic distribution and T-cell phenotype; drug exposure alone does not establish causation."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "True NK cells lack rearranged T-cell receptors and do not express surface CD3. Both findings here establish T-cell lineage.",
+          "page": null,
+          "note": "Human clinicopathologic comparison https://pubmed.ncbi.nlm.nih.gov/12907441/; WHO classification https://doi.org/10.1038/s41375-022-01620-2."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This mature B-cell leukemia can cause pancytopenia and pronounced splenomegaly. Its cells would express B-lineage markers, not a clonal γδ T-cell receptor.",
+          "page": 437,
+          "note": "First Aid 2026 p. 437 for hairy cell leukemia, plus https://pubmed.ncbi.nlm.nih.gov/12907441/ for the case phenotype."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Nodal follicular helper lymphomas typically involve lymph nodes and express a helper T-cell phenotype. The distribution and sinusoidal γδ population favor a different T-cell malignancy.",
+          "page": null,
+          "note": "WHO classification https://doi.org/10.1038/s41375-022-01620-2 and primary HSTCL series https://pubmed.ncbi.nlm.nih.gov/12907441/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Splenic and marrow disease without major lymphadenopathy is compatible, but this lymphoma comprises clonal B cells. The receptor and surface CD3 in this patient identify mature T cells.",
+          "page": null,
+          "note": "WHO classification https://doi.org/10.1038/s41375-022-01620-2 and primary HSTCL series https://pubmed.ncbi.nlm.nih.gov/12907441/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "T lymphoblasts generally express immature markers such as TdT and can present with a mediastinal mass. The cells described here are mature surface γδ T cells in sinusoids.",
+          "page": 437,
+          "note": "First Aid 2026 p. 437 for acute lymphoblastic leukemia, primary HSTCL series https://pubmed.ncbi.nlm.nih.gov/12907441/."
+        }
+      ]
+    },
+    {
+      "id": "q4582",
+      "questionHash": "4923921a104e945a73d22a6f1433da4fa66b34ce519bb2706f7966c497f8627f",
+      "parts": {
+        "point": "Weakness of flexor hallucis longus localizes a tibial lesion proximal to the ankle. Sparing of gastrocnemius with focal symptoms in the proximal calf supports compression as the tibial nerve passes under the soleal arch.",
+        "right": "The tibial nerve supplies the long toe flexors before it enters the tarsal tunnel, then supplies intrinsic plantar muscles through its distal branches. Involvement of both levels with gastrocnemius sparing and a focal proximal trigger fits entrapment beneath the soleal arch.",
+        "wrong": {
+          "A": "Fibular neuropathy weakens dorsiflexion and eversion and affects dorsal foot sensation. It spares both the long great-toe flexor and medial plantar innervation.",
+          "B": "The medial plantar nerve supplies abductor hallucis and part of the sole. Compression here spares flexor hallucis longus, whose motor branch arose in the calf.",
+          "C": "A root lesion could affect plantar flexion, but would not selectively follow distal tibial branches as neatly. Gastrocnemius, the Achilles reflex and sampled paraspinals are preserved; pressure over the proximal calf reproduces the symptoms.",
+          "D": "Tarsal tunnel entrapment can impair plantar sensation and intrinsic foot muscles. The motor supply to flexor hallucis longus leaves the tibial nerve above the ankle."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Weakness of flexor hallucis longus localizes a tibial lesion proximal to the ankle. Sparing of gastrocnemius with focal symptoms in the proximal calf supports compression as the tibial nerve passes under the soleal arch.",
+          "page": 457,
+          "note": "First Aid 2026 p. 457 for tibial and fibular nerve distributions. Human proximal compression series https://pubmed.ncbi.nlm.nih.gov/21987046/ and imaging correlation https://pubmed.ncbi.nlm.nih.gov/21343477/."
+        },
+        {
+          "part": "right",
+          "statement": "The tibial nerve supplies the long toe flexors before it enters the tarsal tunnel, then supplies intrinsic plantar muscles through its distal branches. Involvement of both levels with gastrocnemius sparing and a focal proximal trigger fits entrapment beneath the soleal arch.",
+          "page": 457,
+          "note": "First Aid 2026 p. 457 for tibial and fibular nerve distributions. Human proximal compression series https://pubmed.ncbi.nlm.nih.gov/21987046/ and imaging correlation https://pubmed.ncbi.nlm.nih.gov/21343477/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Fibular neuropathy weakens dorsiflexion and eversion and affects dorsal foot sensation. It spares both the long great-toe flexor and medial plantar innervation.",
+          "page": 457,
+          "note": "First Aid 2026 p. 457 for tibial and fibular nerve distributions. Human proximal compression series https://pubmed.ncbi.nlm.nih.gov/21987046/ and imaging correlation https://pubmed.ncbi.nlm.nih.gov/21343477/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The medial plantar nerve supplies abductor hallucis and part of the sole. Compression here spares flexor hallucis longus, whose motor branch arose in the calf.",
+          "page": 457,
+          "note": "First Aid 2026 p. 457 for tibial and fibular nerve distributions. Human proximal compression series https://pubmed.ncbi.nlm.nih.gov/21987046/ and imaging correlation https://pubmed.ncbi.nlm.nih.gov/21343477/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A root lesion could affect plantar flexion, but would not selectively follow distal tibial branches as neatly. Gastrocnemius, the Achilles reflex and sampled paraspinals are preserved; pressure over the proximal calf reproduces the symptoms.",
+          "page": 457,
+          "note": "First Aid 2026 p. 457 for tibial and fibular nerve distributions. Human proximal compression series https://pubmed.ncbi.nlm.nih.gov/21987046/ and imaging correlation https://pubmed.ncbi.nlm.nih.gov/21343477/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Tarsal tunnel entrapment can impair plantar sensation and intrinsic foot muscles. The motor supply to flexor hallucis longus leaves the tibial nerve above the ankle.",
+          "page": 457,
+          "note": "First Aid 2026 p. 457 for tibial and fibular nerve distributions. Human proximal compression series https://pubmed.ncbi.nlm.nih.gov/21987046/ and imaging correlation https://pubmed.ncbi.nlm.nih.gov/21343477/."
+        }
+      ]
+    },
+    {
+      "id": "q4583",
+      "questionHash": "58b99287fedbf0f95eb4e3d0d93107f4f5fe0c686e7e412c81a107157fbbdb93",
+      "parts": {
+        "point": "Carboxyl ester lipase–related monogenic diabetes can present with exocrine dysfunction years before hyperglycemia. Low fecal elastase and early pancreatic lipomatosis in a nondiabetic child help establish the sequence.",
+        "right": "Exocrine failure explains maldigestion of dietary fat and fat-soluble vitamins during childhood. Its occurrence across successive generations before adult-onset diabetes, together with early pancreatic lipomatosis, fits autosomal dominant disease caused by a CEL variant.",
+        "wrong": {
+          "A": "Autoimmune diabetes can be associated with a small exocrine pancreas. It does not readily explain childhood steatorrhea and exocrine abnormalities in a nondiabetic child across this pedigree.",
+          "C": "Cystic fibrosis can produce exocrine insufficiency and later diabetes, but usually follows an autosomal recessive pattern. The multigenerational transmission and early pancreatic lipomatosis favor the dominant syndrome in this case.",
+          "D": "A heterozygous glucokinase defect usually causes mild stable fasting hyperglycemia from early life. It does not account for exocrine fat maldigestion before the development of diabetes.",
+          "E": "Iron overload can impair insulin secretion. Classic HFE disease is recessive and does not characteristically cause childhood pancreatic lipomatosis with early nutrient maldigestion across generations."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Carboxyl ester lipase–related monogenic diabetes can present with exocrine dysfunction years before hyperglycemia. Low fecal elastase and early pancreatic lipomatosis in a nondiabetic child help establish the sequence.",
+          "page": null,
+          "note": "Human families with carboxyl ester lipase variants and imaging of nondiabetic children with low fecal elastase https://pubmed.ncbi.nlm.nih.gov/17259390/. The childhood nutrient maldigestion is attributable to exocrine dysfunction, not to unusually low insulin levels."
+        },
+        {
+          "part": "right",
+          "statement": "Exocrine failure explains maldigestion of dietary fat and fat-soluble vitamins during childhood. Its occurrence across successive generations before adult-onset diabetes, together with early pancreatic lipomatosis, fits autosomal dominant disease caused by a CEL variant.",
+          "page": null,
+          "note": "Human families with carboxyl ester lipase variants and imaging of nondiabetic children with low fecal elastase https://pubmed.ncbi.nlm.nih.gov/17259390/. The childhood nutrient maldigestion is attributable to exocrine dysfunction, not to unusually low insulin levels."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Autoimmune diabetes can be associated with a small exocrine pancreas. It does not readily explain childhood steatorrhea and exocrine abnormalities in a nondiabetic child across this pedigree.",
+          "page": 351,
+          "note": "First Aid 2026 p. 351 for autoimmune diabetes; clinical prediabetic pancreatic phenotype https://pubmed.ncbi.nlm.nih.gov/17259390/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Cystic fibrosis can produce exocrine insufficiency and later diabetes, but usually follows an autosomal recessive pattern. The multigenerational transmission and early pancreatic lipomatosis favor the dominant syndrome in this case.",
+          "page": 58,
+          "note": "First Aid 2026 p. 58 for cystic fibrosis; human CEL families https://pubmed.ncbi.nlm.nih.gov/17259390/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A heterozygous glucokinase defect usually causes mild stable fasting hyperglycemia from early life. It does not account for exocrine fat maldigestion before the development of diabetes.",
+          "page": null,
+          "note": "Clinical GeneReviews MODY overview https://www.ncbi.nlm.nih.gov/books/NBK500456/ and CEL cohort https://pubmed.ncbi.nlm.nih.gov/17259390/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Iron overload can impair insulin secretion. Classic HFE disease is recessive and does not characteristically cause childhood pancreatic lipomatosis with early nutrient maldigestion across generations.",
+          "page": 402,
+          "note": "First Aid 2026 p. 402 for hemochromatosis."
+        }
+      ]
+    },
+    {
+      "id": "q4584",
+      "questionHash": "cc535b6782d4f5b9b795c13d2a3dc163e1a54cb7d88c53fab53a8ab324f1a62e",
+      "parts": {
+        "point": "The carrier of a food allergen can influence how much IgE-reactive material reaches the tissue side of the intestinal epithelium. Direct basophil activation alone cannot predict that delivery.",
+        "right": "Both input fractions activate the same patient's basophils to a similar degree when the epithelial layer is bypassed. After epithelial handling, the lipid-derived sample retains substantial activating activity while the protein-derived sample is near background. The difference therefore arises during passage or processing at the barrier in this model.",
+        "wrong": {
+          "A": "The original lipid fraction activates 62% of the basophils when presented directly, showing that epithelial processing is unnecessary for recognition in that assay.",
+          "B": "Tissue-side activity is substantial only with the lipid fraction. The control for nonspecific suppression makes generalized inhibition by the protein-derived fluid unlikely.",
+          "C": "The digestion precedes both tests. The digested protein fraction activates 60% of the basophils in the direct test.",
+          "D": "Comparable direct responses do not support a much greater intrinsic effect of the protein-bound material at the tested input."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The carrier of a food allergen can influence how much IgE-reactive material reaches the tissue side of the intestinal epithelium. Direct basophil activation alone cannot predict that delivery.",
+          "page": 110,
+          "note": "First Aid 2026 p. 110 for IgE-mediated immediate reactions. Epithelial model and patient basophils https://pubmed.ncbi.nlm.nih.gov/31102539/ and protein transcytosis experiments https://pubmed.ncbi.nlm.nih.gov/32796496/. Numerical results are illustrative. These model data do not prove the route or timing of every clinical reaction."
+        },
+        {
+          "part": "right",
+          "statement": "Both input fractions activate the same patient's basophils to a similar degree when the epithelial layer is bypassed. After epithelial handling, the lipid-derived sample retains substantial activating activity while the protein-derived sample is near background. The difference therefore arises during passage or processing at the barrier in this model.",
+          "page": 110,
+          "note": "First Aid 2026 p. 110 for IgE-mediated immediate reactions. Epithelial model and patient basophils https://pubmed.ncbi.nlm.nih.gov/31102539/ and protein transcytosis experiments https://pubmed.ncbi.nlm.nih.gov/32796496/. Numerical results are illustrative. These model data do not prove the route or timing of every clinical reaction."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The original lipid fraction activates 62% of the basophils when presented directly, showing that epithelial processing is unnecessary for recognition in that assay.",
+          "page": 110,
+          "note": "First Aid 2026 p. 110 for IgE-mediated immediate reactions. Epithelial model and patient basophils https://pubmed.ncbi.nlm.nih.gov/31102539/ and protein transcytosis experiments https://pubmed.ncbi.nlm.nih.gov/32796496/. Numerical results are illustrative. These model data do not prove the route or timing of every clinical reaction."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Tissue-side activity is substantial only with the lipid fraction. The control for nonspecific suppression makes generalized inhibition by the protein-derived fluid unlikely.",
+          "page": 110,
+          "note": "First Aid 2026 p. 110 for IgE-mediated immediate reactions. Epithelial model and patient basophils https://pubmed.ncbi.nlm.nih.gov/31102539/ and protein transcytosis experiments https://pubmed.ncbi.nlm.nih.gov/32796496/. Numerical results are illustrative. These model data do not prove the route or timing of every clinical reaction."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The digestion precedes both tests. The digested protein fraction activates 60% of the basophils in the direct test.",
+          "page": 110,
+          "note": "First Aid 2026 p. 110 for IgE-mediated immediate reactions. Epithelial model and patient basophils https://pubmed.ncbi.nlm.nih.gov/31102539/ and protein transcytosis experiments https://pubmed.ncbi.nlm.nih.gov/32796496/. Numerical results are illustrative. These model data do not prove the route or timing of every clinical reaction."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Comparable direct responses do not support a much greater intrinsic effect of the protein-bound material at the tested input.",
+          "page": 110,
+          "note": "First Aid 2026 p. 110 for IgE-mediated immediate reactions. Epithelial model and patient basophils https://pubmed.ncbi.nlm.nih.gov/31102539/ and protein transcytosis experiments https://pubmed.ncbi.nlm.nih.gov/32796496/. Numerical results are illustrative. These model data do not prove the route or timing of every clinical reaction."
+        }
+      ]
+    },
+    {
+      "id": "q4585",
+      "questionHash": "9888852e2f9376b04c839b641072d581b8e00dd5187b40d6b6f434827ee61556",
+      "parts": {
+        "point": "The fetal concentration of glucose affects the gradient for facilitated maternal-to-fetal transfer. Restoring that concentration during fetal hyperinsulinemia separates a gradient effect from a persistent increase in placental transport at a matched gradient.",
+        "right": "With maternal and fetal glucose restored to the original 90 and 45 mg/dL, respectively, a gradient-only mechanism predicts approximately the original transfer of 18 mg/min. The tracer measures glucose of maternal origin, so glucose infused into the fetus does not itself count as maternal delivery.",
+        "wrong": {
+          "B": "Higher transfer at the restored gradient would require an additional change beyond the wider gradient observed in the preceding period.",
+          "C": "Persistently greater transfer at matched concentrations would support a change in placental transport or handling independent of the gradient.",
+          "D": "Maternal glucose remains higher than fetal glucose, and the fetal concentration returns to its baseline value. The gradient-only proposal does not predict reversal.",
+          "E": "The glucose infusion corrects fetal glucose to its original level, leaving the same maternal-to-fetal difference that supported substantial transfer initially."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The fetal concentration of glucose affects the gradient for facilitated maternal-to-fetal transfer. Restoring that concentration during fetal hyperinsulinemia separates a gradient effect from a persistent increase in placental transport at a matched gradient.",
+          "page": 652,
+          "note": "First Aid 2026 p. 652 for maternal glucose availability in pregnancy. Original fetal sheep kinetic study https://pubmed.ncbi.nlm.nih.gov/3532820/; clamp and numerical values in this teaching comparison are hypothetical."
+        },
+        {
+          "part": "right",
+          "statement": "With maternal and fetal glucose restored to the original 90 and 45 mg/dL, respectively, a gradient-only mechanism predicts approximately the original transfer of 18 mg/min. The tracer measures glucose of maternal origin, so glucose infused into the fetus does not itself count as maternal delivery.",
+          "page": 652,
+          "note": "First Aid 2026 p. 652 for maternal glucose availability in pregnancy. Original fetal sheep kinetic study https://pubmed.ncbi.nlm.nih.gov/3532820/; clamp and numerical values in this teaching comparison are hypothetical."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Higher transfer at the restored gradient would require an additional change beyond the wider gradient observed in the preceding period.",
+          "page": 652,
+          "note": "First Aid 2026 p. 652 for maternal glucose availability in pregnancy. Original fetal sheep kinetic study https://pubmed.ncbi.nlm.nih.gov/3532820/; clamp and numerical values in this teaching comparison are hypothetical."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Persistently greater transfer at matched concentrations would support a change in placental transport or handling independent of the gradient.",
+          "page": 652,
+          "note": "First Aid 2026 p. 652 for maternal glucose availability in pregnancy. Original fetal sheep kinetic study https://pubmed.ncbi.nlm.nih.gov/3532820/; clamp and numerical values in this teaching comparison are hypothetical."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Maternal glucose remains higher than fetal glucose, and the fetal concentration returns to its baseline value. The gradient-only proposal does not predict reversal.",
+          "page": 652,
+          "note": "First Aid 2026 p. 652 for maternal glucose availability in pregnancy. Original fetal sheep kinetic study https://pubmed.ncbi.nlm.nih.gov/3532820/; clamp and numerical values in this teaching comparison are hypothetical."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The glucose infusion corrects fetal glucose to its original level, leaving the same maternal-to-fetal difference that supported substantial transfer initially.",
+          "page": 652,
+          "note": "First Aid 2026 p. 652 for maternal glucose availability in pregnancy. Original fetal sheep kinetic study https://pubmed.ncbi.nlm.nih.gov/3532820/; clamp and numerical values in this teaching comparison are hypothetical."
+        }
+      ]
+    },
+    {
+      "id": "q4586",
+      "questionHash": "be18e9763bbac9e7443ed8f4dd263f605abc038acbe51fa81befccd0c253f793",
+      "parts": {
+        "point": "Hyaluronic acid–based fillers can provoke a delayed foreign-body granulomatous reaction. Pools of extracellular mucin that stain with Alcian blue and diminish after hyaluronidase digestion help identify the implanted material.",
+        "right": "The nodules arise at treated sites and contain giant cells surrounding the material that elicited the response. Its staining and enzyme sensitivity favor a hyaluronic acid–based implant. Other fillers can produce the same host response, so the material within the granulomas matters.",
+        "wrong": {
+          "A": "Calcium hydroxyapatite typically forms granular or spherical mineral deposits. It would not account for large pools of enzyme-sensitive mucin.",
+          "B": "Silicone commonly leaves empty-appearing vacuoles or droplets with histiocytes and giant cells. It does not produce the hyaluronidase-sensitive extracellular mucin seen here.",
+          "D": "Poly-L-lactic acid can elicit granulomas around refractile particles. Its particles differ from the nonrefractile, enzyme-sensitive pools present here.",
+          "E": "Sarcoidosis can cause nonnecrotizing granulomas, but localized granulomas centered on identifiable implanted mucin account better for these postprocedure nodules."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Hyaluronic acid–based fillers can provoke a delayed foreign-body granulomatous reaction. Pools of extracellular mucin that stain with Alcian blue and diminish after hyaluronidase digestion help identify the implanted material.",
+          "page": null,
+          "note": "Human oral biopsy series comparing morphology and stains in soft-tissue filler reactions https://pmc.ncbi.nlm.nih.gov/articles/PMC3738755/ and delayed multifocal presentation https://pubmed.ncbi.nlm.nih.gov/32979892/."
+        },
+        {
+          "part": "right",
+          "statement": "The nodules arise at treated sites and contain giant cells surrounding the material that elicited the response. Its staining and enzyme sensitivity favor a hyaluronic acid–based implant. Other fillers can produce the same host response, so the material within the granulomas matters.",
+          "page": null,
+          "note": "Human oral biopsy series comparing morphology and stains in soft-tissue filler reactions https://pmc.ncbi.nlm.nih.gov/articles/PMC3738755/ and delayed multifocal presentation https://pubmed.ncbi.nlm.nih.gov/32979892/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Calcium hydroxyapatite typically forms granular or spherical mineral deposits. It would not account for large pools of enzyme-sensitive mucin.",
+          "page": null,
+          "note": "Human oral biopsy series comparing morphology and stains in soft-tissue filler reactions https://pmc.ncbi.nlm.nih.gov/articles/PMC3738755/ and delayed multifocal presentation https://pubmed.ncbi.nlm.nih.gov/32979892/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Silicone commonly leaves empty-appearing vacuoles or droplets with histiocytes and giant cells. It does not produce the hyaluronidase-sensitive extracellular mucin seen here.",
+          "page": null,
+          "note": "Human oral biopsy series comparing morphology and stains in soft-tissue filler reactions https://pmc.ncbi.nlm.nih.gov/articles/PMC3738755/ and delayed multifocal presentation https://pubmed.ncbi.nlm.nih.gov/32979892/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Poly-L-lactic acid can elicit granulomas around refractile particles. Its particles differ from the nonrefractile, enzyme-sensitive pools present here.",
+          "page": null,
+          "note": "Human oral biopsy series comparing morphology and stains in soft-tissue filler reactions https://pmc.ncbi.nlm.nih.gov/articles/PMC3738755/ and delayed multifocal presentation https://pubmed.ncbi.nlm.nih.gov/32979892/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Sarcoidosis can cause nonnecrotizing granulomas, but localized granulomas centered on identifiable implanted mucin account better for these postprocedure nodules.",
+          "page": null,
+          "note": "Human oral biopsy series comparing morphology and stains in soft-tissue filler reactions https://pmc.ncbi.nlm.nih.gov/articles/PMC3738755/ and delayed multifocal presentation https://pubmed.ncbi.nlm.nih.gov/32979892/."
+        }
+      ]
+    }
+  ]
 }
