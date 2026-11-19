@@ -39998,5 +39998,325 @@
   "diagnosis": "Distinguishing fluctuation within one major depressive episode from a separate recurrent episode",
   "concept": "Use the interval below the diagnostic threshold to distinguish a recurrence from renewed symptoms during the same episode.",
   "asks": "classify the longitudinal course of major depression"
+ },
+ {
+  "id": "q5024",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opposed hair-bundle polarity within the utricular macula",
+  "concept": "Predict opposite changes in two vestibular afferents during a single displacement from the orientation of each hair bundle.",
+  "asks": "predict a paired afferent response"
+ },
+ {
+  "id": "q5025",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "REM-related hypoventilation with diaphragmatic weakness",
+  "concept": "Link the relative loss of accessory inspiratory muscle activity during REM sleep to reduced ventilation when diaphragm reserve is limited.",
+  "asks": "explain a stage-dependent ventilatory deficit"
+ },
+ {
+  "id": "q5026",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Therapeutic anti-CD20 interference in a donor B-cell crossmatch",
+  "concept": "Interpret selective donor-cell antibody binding after neutralization of a therapeutic anti-CD20 antibody while control alloantibody binding is preserved.",
+  "asks": "explain a transplant laboratory discrepancy"
+ },
+ {
+  "id": "q5027",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible ventricular dysfunction from frequent premature ventricular contractions",
+  "concept": "Use a change in ectopic burden independent of average ventricular rate to identify the likely driver of reversible ventricular remodeling.",
+  "asks": "interpret recovery after selective suppression of an ectopic focus"
+ },
+ {
+  "id": "q5028",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Treatment effect on survival with independence when functional outcomes cannot be measured after death",
+  "concept": "Calculate the randomized absolute effect on being both alive and independent using complete arm denominators rather than the selected survivors.",
+  "asks": "estimate an effect for a prespecified patient-relevant composite outcome"
+ },
+ {
+  "id": "q5029",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Unilateral absence of the vas deferens associated with a same-side renal anomaly",
+  "concept": "Distinguish an early unilateral mesonephric developmental defect from causes of testicular injury or downstream acquired obstruction.",
+  "asks": "diagnose a congenital reproductive duct abnormality"
+ },
+ {
+  "id": "q5030",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Coupled resorption at a mineral-forming prostate metastasis",
+  "concept": "Explain why inhibition of osteoclasts can reduce a collagen breakdown marker even when the imaged bone lesion shows net mineral deposition.",
+  "asks": "predict a biochemical response to treatment of skeletal metastases"
+ },
+ {
+  "id": "q5031",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Delayed postoperative cerebellar mutism syndrome",
+  "concept": "Differentiate delayed speech loss and emotional dysregulation after childhood posterior fossa surgery from an immediate bulbar injury, impaired consciousness or a language deficit.",
+  "asks": "identify a complication of posterior fossa tumor resection"
+ },
+ {
+  "id": "q5032",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible albumin association of acylated basal insulin",
+  "concept": "Distinguish circulating protein binding of a basal insulin analog from slow release confined to a subcutaneous injection site.",
+  "asks": "identify a mechanism prolonging systemic availability of an insulin analog"
+ },
+ {
+  "id": "q5033",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Inferring cumulative infection from two antigen-specific serologic markers after vaccination",
+  "concept": "Estimate infection prevalence in a closed cohort after correcting an infection-specific marker for its measured sensitivity, while distinguishing antibody to a vaccine antigen.",
+  "asks": "estimate cumulative infection in a serosurvey"
+ },
+ {
+  "id": "q5034",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital afibrinogenemia as a combined defect of primary and secondary hemostasis",
+  "concept": "Use platelet-plasma exchange and clotting results to distinguish loss of a circulating platelet bridge from loss of its platelet receptor.",
+  "asks": "diagnose an inherited bleeding disorder"
+ },
+ {
+  "id": "q5035",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Concealed retroperitoneal bleeding after high arterial access",
+  "concept": "Relate the arterial transition at the inguinal ligament and compressibility against the femoral head to occult blood loss.",
+  "asks": "localize an arterial puncture from its complication"
+ },
+ {
+  "id": "q5036",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Benign vaginal adenosis after fetal estrogen exposure",
+  "concept": "Distinguish ectopic benign glandular epithelium of the vagina from invasive clear cell carcinoma using the actual mucosal architecture.",
+  "asks": "diagnose an abnormal vaginal biopsy"
+ },
+ {
+  "id": "q5037",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute descending aortic intramural hematoma",
+  "concept": "Combine symptom onset with the different appearances of a mural collection before and after contrast to separate wall hemorrhage from plaque or a perfused false lumen.",
+  "asks": "distinguish causes of acute aortic pain"
+ },
+ {
+  "id": "q5038",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intact urinary sucrose as a marker of gastric mucosal injury after aspirin",
+  "concept": "Localize a transient barrier defect using a disaccharide's preintestinal residence and its distinct fate after absorption into blood.",
+  "asks": "identify where an orally administered permeability marker entered the circulation"
+ },
+ {
+  "id": "q5039",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Drug-associated vanishing bile duct syndrome",
+  "concept": "Identify persistent small-duct loss as the explanation for prolonged cholestasis following a drug-associated hepatic injury.",
+  "asks": "diagnose a cause of prolonged direct hyperbilirubinemia"
+ },
+ {
+  "id": "q5040",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible heparin suppression of aldosterone synthesis",
+  "concept": "Distinguish reduced glomerulosa response from reduced renin or renal resistance during new hyperkalemia.",
+  "asks": "localize a drug-induced electrolyte disturbance"
+ },
+ {
+  "id": "q5041",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Parallel emergency transfusion and resolution of an ABO discrepancy",
+  "concept": "Coordinate immediate safe red-cell support and independent specimen verification when two blood groups conflict during active hemorrhage.",
+  "asks": "choose a response to the transfusion team"
+ },
+ {
+  "id": "q5042",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Silent neutralization of therapeutic asparaginase in leukemia",
+  "concept": "Use catalytic activity per recovered enzyme and a serum-transfer control to distinguish neutralization from altered clearance or tumor-intrinsic resistance.",
+  "asks": "explain an acquired loss of antileukemic enzyme activity"
+ },
+ {
+  "id": "q5043",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining competing benefits and harms with a common population and time horizon",
+  "concept": "Respond to a patient's interpretation of relative benefits and harms using comparable absolute frequencies and eliciting what matters to the patient.",
+  "asks": "communicate a quantitative treatment tradeoff"
+ },
+ {
+  "id": "q5044",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced influence of reinforcement during chronic serotonin reuptake inhibition",
+  "concept": "Use changes in subsequent choices following favorable and unfavorable outcomes to distinguish diminished reinforcement sensitivity from impaired recall or motor slowing.",
+  "asks": "interpret a change in choice after prior outcomes"
+ },
+ {
+  "id": "q5045",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Secretion of epidermal lamellar body lipids after superficial barrier injury",
+  "concept": "Discriminate a defect in delivering extracellular barrier lipids from a defect in synthesizing them by following label across the upper epidermis.",
+  "asks": "localize impaired barrier repair"
+ },
+ {
+  "id": "q5046",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Posterior ischemic optic neuropathy after prolonged prone surgery",
+  "concept": "Localize abrupt postoperative vision loss using the pupil, fundus, time of onset and an ischemic perioperative exposure.",
+  "asks": "diagnose a complication of major surgery"
+ },
+ {
+  "id": "q5047",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Source of left heart preload during separation from the placenta",
+  "concept": "Distinguish loss of placental venous return from the change in systemic afterload by comparing different sequences of cord clamping and ventilation.",
+  "asks": "predict the short-term change in a newborn circulation"
+ },
+ {
+  "id": "q5048",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying a shortcut into the gastric remnant after divided gastric bypass",
+  "concept": "Predict the dynamic contrast sequence that distinguishes a gastrogastric fistula from retrograde filling through the biliopancreatic limb.",
+  "asks": "interpret a postoperative fluoroscopic contrast sequence"
+ },
+ {
+  "id": "q5049",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mesenchymal mediation of anti-Müllerian hormone action",
+  "concept": "Interpret reciprocal recombinations of duct epithelium and mesenchyme to identify which compartment must respond to the hormone initiating duct regression.",
+  "asks": "localize a developmental hormone response"
+ },
+ {
+  "id": "q5050",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Separating a caregiver's private diagnosis from a patient's safe discharge plan",
+  "concept": "Negotiate permission to discuss the practical limit on caregiving without disclosing private medical information about the caregiver.",
+  "asks": "reply to a caregiver about a change in household support"
+ },
+ {
+  "id": "q5051",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing maintenance-dependent food desensitization from a persisting effect",
+  "concept": "Choose contrasts that separate the benefit of previous immunotherapy after withdrawal from the additional protection provided by continued dosing.",
+  "asks": "interpret blinded food challenges following maintenance and withdrawal"
+ },
+ {
+  "id": "q5052",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pachydermodactyly as a periarticular mimic of inflammatory arthritis",
+  "concept": "Localize painless finger enlargement to the lateral dermis rather than synovium, tendon sheath or bone.",
+  "asks": "diagnose apparent inflammatory polyarthritis in an adolescent"
+ },
+ {
+  "id": "q5053",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interlobar collateral ventilation and response to endobronchial isolation",
+  "concept": "Use the time course of expired flow after bronchial occlusion to infer whether adjacent lung can continue supplying gas to a treated lobe.",
+  "asks": "interpret lobar flow after temporary bronchial occlusion"
+ },
+ {
+  "id": "q5054",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Traction across a symptomatic accessory navicular synchondrosis",
+  "concept": "Identify the tendon whose pull is transmitted across the accessory bone's cartilaginous junction using the bilateral film for localization.",
+  "asks": "identify the tendon loading a painful medial foot interface"
+ },
+ {
+  "id": "q5055",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intrinsic sympathomimetic activity during low and high adrenergic tone",
+  "concept": "Infer partial agonism by comparing resting and exercise heart rates with the effects of a pure beta antagonist.",
+  "asks": "identify a property of a cardiovascular drug"
+ },
+ {
+  "id": "q5056",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different immediate ventilatory drives at matched arterial oxygen contents",
+  "concept": "Separate arterial oxygen tension sensed by peripheral chemoreceptors from the amount of oxygen carried in blood.",
+  "asks": "predict an acute respiratory response"
+ },
+ {
+  "id": "q5057",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Airway narrowing on expiration distal to an aspirated object",
+  "concept": "Use the changing volume of each lung during tidal breathing to distinguish partial bronchial obstruction from changes in pleural pressure or complete obstruction.",
+  "asks": "identify the mechanism of unilateral air retention"
+ },
+ {
+  "id": "q5058",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fibrocartilaginous repair of a talar articular defect after marrow stimulation",
+  "concept": "Combine localization on ankle imaging with the tissue response to opening the subchondral marrow.",
+  "asks": "identify the injured bone and likely repair tissue"
+ },
+ {
+  "id": "q5059",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partitioning a clamp response in generalized lipodystrophy",
+  "concept": "Use infused and endogenously produced glucose together to determine how liver output and whole-body disposal contribute to the response to leptin replacement.",
+  "asks": "interpret a tracer study during a controlled feeding period"
+ },
+ {
+  "id": "q5060",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local inactivation and tissue susceptibility to bleomycin injury",
+  "concept": "Distinguish metabolism of an active drug into a less toxic product from preferential initial uptake or enhanced DNA repair.",
+  "asks": "explain the relative susceptibility of lung tissue to an antineoplastic drug"
+ },
+ {
+  "id": "q5061",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A calyceal diverticulum resembling a cystic renal lesion",
+  "concept": "Use movement of intracavitary calcium and delayed filling from the collecting system to distinguish a communicating cavity from a closed renal cyst.",
+  "asks": "identify the cause of an upper-pole fluid collection"
+ },
+ {
+  "id": "q5062",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opposite C-cell and parathyroid responses to an acute calcium load",
+  "concept": "Use preoperative and postoperative peptide responses to identify the endocrine tissue responsible for one lost response despite preserved calcium homeostasis.",
+  "asks": "identify the cell population removed during neck surgery"
+ },
+ {
+  "id": "q5063",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Drug-associated ischemic priapism with a competing history of perineal trauma",
+  "concept": "Distinguish impaired adrenergic detumescence from an arterial fistula using local gas exchange, examination and medication history.",
+  "asks": "identify the mechanism of a new medication adverse effect"
  }
 ]

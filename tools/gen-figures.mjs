@@ -11344,6 +11344,20 @@ function build5009() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 238"><rect width="430" height="238" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#222"><path d="M84 18h30" stroke="#222" stroke-width="2"/><text x="121" y="23">Replayed sounds</text><path d="M255 18h30" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/><text x="291" y="23">Unreplayed</text>' + frame + tick + '<path d="M116 121L270 114.4" fill="none" stroke="#222" stroke-width="2"/><path d="M116 121L270 72.6" fill="none" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/><circle cx="116" cy="121" r="3.5"/><circle cx="270" cy="114.4" r="3.5"/><rect x="267" y="69.6" width="6" height="6" fill="#222"/><text x="95" y="115">3.0</text><text x="280" y="78">5.2</text><text x="280" y="120">3.3</text><text x="116" y="213" text-anchor="middle">Before nap</text><text x="270" y="213" text-anchor="middle">After nap</text><text transform="translate(25 118) rotate(-90)" text-anchor="middle">Mean placement error (cm)</text></g></svg>';
 }
 
+function utricularBundles5024() {
+  const labels = '<g font-family="Arial,sans-serif" text-anchor="middle" fill="#202124"><text x="120" y="31" font-size="19">Site P</text><text x="365" y="31" font-size="19">Site Q</text><text x="240" y="229" font-size="14">Direction of imposed bundle displacement</text></g>';
+  const bases = '<g fill="#f3f3f3" stroke="#242424" stroke-width="2"><path d="M63 153h114v14q0 31-57 31t-57-31z"/><path d="M308 153h114v14q0 31-57 31t-57-31z"/></g>';
+  const bundles = [[77, 122], [90, 115], [103, 106], [116, 97], [129, 88], [142, 77], [155, 61], [330, 61], [343, 77], [356, 88], [369, 97], [382, 106], [395, 115], [408, 122]];
+  const hairs = bundles.map(([x, y]) => '<path d="M' + x + ' 151V' + y + '" fill="none" stroke="#252525" stroke-width="6" stroke-linecap="round"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 486 257"><rect width="486" height="257" fill="white"/>' + labels + bases + hairs + '<path d="M132 246h207m-14-7 14 7-14 7" fill="none" stroke="#252525" stroke-width="2.7" stroke-linejoin="round"/></svg>\n';
+}
+
+function build5053() {
+  const pointsJ = '75,53 115,90 155,118 195,135 235,147 275,158 315,164 355,167 395,168';
+  const pointsK = '75,53 115,77 155,91 195,99 235,103 275,105 315,106 355,106 395,106';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 465 222"><rect width="465" height="222" fill="white"/><g fill="#222" font-family="Arial,sans-serif" font-size="13"><text x="236" y="20" text-anchor="middle">Temporary lobar bronchial occlusion</text><path d="M75 46v124h325 M70 53h5 M70 112h5 M70 170h5 M75 170v5 M235 170v5 M395 170v5" fill="none" stroke="#222"/><text x="63" y="58" text-anchor="end">100</text><text x="63" y="116" text-anchor="end">50</text><text x="63" y="174" text-anchor="end">0</text><text x="75" y="191" text-anchor="middle">0</text><text x="235" y="191" text-anchor="middle">45</text><text x="395" y="191" text-anchor="middle">90</text><text x="232" y="214" text-anchor="middle">Time after occlusion (s)</text><text transform="translate(23 114) rotate(-90)" text-anchor="middle">Outflow (mL/min)</text><polyline points="' + pointsJ + '" fill="none" stroke="#222" stroke-width="2.3"/><polyline points="' + pointsK + '" fill="none" stroke="#222" stroke-width="2.3" stroke-dasharray="7 4"/><text x="403" y="108">K</text><text x="403" y="169">J</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11790,6 +11804,8 @@ export const FIGURES = {
   'q4984-congestion.svg': congestion4984,
   'q5002-ducts.svg': segmentalDucts5002,
   'q5009-location-error.svg': build5009,
+  'q5024-bundles.svg': utricularBundles5024,
+  'q5053-flow.svg': build5053,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
