@@ -1,0 +1,260 @@
+{
+  "range": [
+    3365,
+    3404
+  ],
+  "reviewedRevision": "2c7a08de72e8a8e268cf1b3e4d8e5cc87a1bed38",
+  "reviewedAt": "2026-11-19T02:32:13Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "31d0c8dfd635be0b2338009f43220276ebf10ce38cab51b468fc791e440f584e",
+  "sourceChecks": {
+    "total": 243,
+    "printedFirstAidPage": 148,
+    "caseOrSupplementalSource": 95
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 58,
+    "quartiles": [
+      87,
+      97,
+      126
+    ],
+    "maximum": 148,
+    "optionMedian": 8,
+    "choices": {
+      "5": 27,
+      "6": 5,
+      "4": 6,
+      "7": 2
+    },
+    "figures": 5,
+    "tables": 1,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 28,
+      "communication": 3,
+      "patient-care-diagnosis": 7,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "social-sciences": 3,
+      "respiratory-renal": 5,
+      "cardiovascular": 3,
+      "behavioral-nervous": 5,
+      "multisystem": 4,
+      "blood-immune": 5,
+      "msk-skin": 4,
+      "biostat-epi": 2,
+      "human-development": 1
+    },
+    "licensedClinicalImages": 4,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q3365",
+      "selected": "B",
+      "reason": "Corpus gland atrophy causes loss of acid, impairing solubilization of the nonheme iron in legumes and grains. Body stores and intrinsic factor explain why overt cobalamin deficiency need not already be present."
+    },
+    {
+      "id": "q3366",
+      "selected": "B",
+      "reason": "Preserved 24-hour exposure, circadian amplitude and stimulated adrenal reserve allow a low concentration at the former awakening time if the rhythm has shifted toward the new wake time."
+    },
+    {
+      "id": "q3367",
+      "selected": "C",
+      "reason": "The competent patient freely chooses involvement of her sister for this decision. Ask her preferred sharing limits and how they would like to make this particular choice."
+    },
+    {
+      "id": "q3368",
+      "selected": "B",
+      "reason": "The surgeon has confirmed personally making the unauthorized disclosure. A direct acknowledgement, apology for the specific harm, and invitation to express remaining concern address the breach."
+    },
+    {
+      "id": "q3369",
+      "selected": "D",
+      "reason": "High plasma but low urinary furosemide at the same GFR suggests reduced proximal secretion of this highly protein-bound organic anion, decreasing delivery to its luminal thick ascending limb target."
+    },
+    {
+      "id": "q3370",
+      "selected": "C",
+      "reason": "The actual magnified colonic surface shows a dark fringe composed of slender wavy structures. Intestinal spirochetes attach end-on to the apical cells, accounting for the false brush border."
+    },
+    {
+      "id": "q3371",
+      "selected": "B",
+      "reason": "Severe conjugated hyperbilirubinemia, pigmented casts and directly documented tubular damage fit bile cast nephropathy. Glomeruli, muscle markers and the urinary collecting system do not suggest the alternatives."
+    },
+    {
+      "id": "q3372",
+      "selected": "A",
+      "reason": "Separate semilunar valves with direct flow from the ascending aorta to proximal main pulmonary artery above them identify an aortopulmonary window. The usual ductal insertion is separately closed."
+    },
+    {
+      "id": "q3373",
+      "selected": "B",
+      "reason": "A confusional arousal early in the night with amnesia and sleep-restriction sensitivity arises from slow-wave N3, characterized by high-amplitude delta waves."
+    },
+    {
+      "id": "q3374",
+      "selected": "C",
+      "reason": "The pressure ratio of 0.94 argues against flow-limiting epicardial stenosis. The abnormal flow reserve of 1.4 with normal resting flow implies failure to sufficiently decrease arteriolar resistance."
+    },
+    {
+      "id": "q3375",
+      "selected": "B",
+      "reason": "Imprinting is reset during spermatogenesis. Half of children inherit the defective allele now expressed as paternal, independently of child sex."
+    },
+    {
+      "id": "q3376",
+      "selected": "C",
+      "reason": "The maneuver preceded methacholine and reduced later resistance only substantially in controls. The experiment measures bronchoprotection, not reversal of established constriction."
+    },
+    {
+      "id": "q3377",
+      "selected": "B",
+      "reason": "Emicizumab approximates activated IX and X to mimic the cofactor function of VIIIa in the aPTT assay. The bovine assay remains sensitive to the underlying severe human VIII deficiency."
+    },
+    {
+      "id": "q3378",
+      "selected": "C",
+      "reason": "The affected interphalangeal joints have both osteophytes and central loss of articular surface in the enlarged view. With preserved MCP joints and hard distal nodes, this favors erosive osteoarthritis over simple nodal disease or a marginal erosive arthritis."
+    },
+    {
+      "id": "q3379",
+      "selected": "D",
+      "reason": "A broad invitation to explain what changed and what outcome he wants avoids presuming appearance, cost or a side effect."
+    },
+    {
+      "id": "q3380",
+      "selected": "D",
+      "reason": "The early threshold improves similarly in each participant. Only the normally larger fall in the threshold after the rod-cone break is absent, localizing dysfunction to the late rod response."
+    },
+    {
+      "id": "q3381",
+      "selected": "C",
+      "reason": "With equivalent delivery and precursor enrichment the measured synthesis rises 38% vs 9% at small dose but 53% vs 50% at large dose: loss of responsiveness at small dose rather than inability to synthesize."
+    },
+    {
+      "id": "q3382",
+      "selected": "B",
+      "reason": "Death prevents a later first fracture. Treating it as a routine censoring event estimates a different probability from the observed-world cumulative incidence in the presence of death."
+    },
+    {
+      "id": "q3383",
+      "selected": "B",
+      "reason": "As the physis adds longitudinal bone the old metaphyseal recovery line remains on the shaft side and lies progressively farther from the active growth plate."
+    },
+    {
+      "id": "q3384",
+      "selected": "C",
+      "reason": "Total flow is 3.40 dL/min; fetal venous input exceeds arterial output by 5.8 mL/dL, giving 19.72 mL/min. Dividing by 3.2 kg gives 6.16 ≈ 6.2 mL/kg/min."
+    },
+    {
+      "id": "q3385",
+      "selected": "B",
+      "reason": "Matching the administered water volume abolishes the age difference, while measured water losses and renal concentration are similar. The older participants therefore most likely drank less in response to the same osmotic stimulus."
+    },
+    {
+      "id": "q3386",
+      "selected": "A",
+      "reason": "At fixed hydraulic conductivity and hydrostatic gradient, increased albumin passage lowers its reflection coefficient and attenuates its effective oncotic gradient."
+    },
+    {
+      "id": "q3387",
+      "selected": "C",
+      "reason": "A seropositive donor can harbor latent CMV in the graft. A previously seronegative recipient has no serologic evidence of prior infection to reactivate, so this pairing most strongly supports primary donor-derived infection."
+    },
+    {
+      "id": "q3388",
+      "selected": "C",
+      "reason": "The actual section shows numerous thin red acid-fast rods packed in pale mononuclear cells. Mycobacterial disease and recurrent invasive Salmonella suggest impaired IL-12–IFN-γ coordination. The macrophages react normally to exogenous IFN-γ, implicating upstream IFN-γ production by lymphocytes."
+    },
+    {
+      "id": "q3389",
+      "selected": "A",
+      "reason": "Blood extending from a torn corpus cavernosum into the scrotum and superficial perineum indicates disruption of deep penile (Buck) fascia."
+    },
+    {
+      "id": "q3390",
+      "selected": "E",
+      "reason": "Abrupt hypoxemia and RV gas echoes immediately after neck catheter removal, with a fall in end-tidal CO2 and no contrast injection, support venous air embolism."
+    },
+    {
+      "id": "q3391",
+      "selected": "B",
+      "reason": "Fear returns only in the test context and subsides promptly on reentering the therapy room, showing context-sensitive expression of extinction."
+    },
+    {
+      "id": "q3392",
+      "selected": "A",
+      "reason": "Correcting luminal acidity restores downstream activity of an unchanged delivered amount of active pancreatic lipase, showing less acid-induced inactivation."
+    },
+    {
+      "id": "q3393",
+      "selected": "C",
+      "reason": "Natriuresis continues after volume excess and retained urea have cleared, despite hypotension and sodium deficit. Persistent obstructive tubular injury impairs sodium conservation."
+    },
+    {
+      "id": "q3394",
+      "selected": "C",
+      "reason": "Complement-positive acute intravascular hemolysis with serum reactivity only when ceftriaxone is present establishes drug-dependent immune hemolysis."
+    },
+    {
+      "id": "q3395",
+      "selected": "B",
+      "reason": "The field-shaped, fissure-crossing opacity seven weeks after radiation fits alveolar–capillary injury and inflammatory pneumonitis."
+    },
+    {
+      "id": "q3396",
+      "selected": "C",
+      "reason": "Identical actor histories with altered interviewer prompts isolate differential ascertainment of exposure by interviewers."
+    },
+    {
+      "id": "q3397",
+      "selected": "D",
+      "reason": "Brief posture- or exercise-induced unilateral shaking with preserved awareness, low perfusion reserve and contralateral carotid disease indicates a hemodynamic TIA."
+    },
+    {
+      "id": "q3398",
+      "selected": "C",
+      "reason": "High levels of PD-1 ligands permit tumor cells to inhibit signaling in neighboring activated T cells."
+    },
+    {
+      "id": "q3399",
+      "selected": "A",
+      "reason": "The specimen shows variably shaped ducts retaining lumens in a dense pink fibrous focus, including several elongated and angulated structures. Bland cells and a retained peripheral myoepithelial layer support benign fibrous distortion rather than tubular carcinoma."
+    },
+    {
+      "id": "q3400",
+      "selected": "D",
+      "reason": "Left oculomotor fascicles and the left cerebral peduncle corticospinal tract account for the ipsilateral ocular signs and contralateral pyramidal weakness."
+    },
+    {
+      "id": "q3401",
+      "selected": "C",
+      "reason": "A deep sample through the clinically changing raised edge includes viable epithelium and its interface with dermis, allowing a pathologist to assess invasion in a longstanding scar."
+    },
+    {
+      "id": "q3402",
+      "selected": "B",
+      "reason": "Restoring adhesion rescues cells with the soluble environment unchanged, indicating anoikis due to loss of integrin-mediated survival signals."
+    },
+    {
+      "id": "q3403",
+      "selected": "D",
+      "reason": "Diabetes before six months with growth restriction, insulinopenia and persistence beyond illness warrants evaluation for monogenic neonatal diabetes."
+    },
+    {
+      "id": "q3404",
+      "selected": "D",
+      "reason": "A glucocorticoid suppresses the host inflammatory response and itching without treating dermatophytes. The enlarging plaque with hyphae in scrapings of its advancing edge is consistent with steroid-modified tinea."
+    }
+  ]
+}

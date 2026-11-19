@@ -26910,5 +26910,325 @@
   "diagnosis": "Central vestibular compensation after unilateral peripheral loss",
   "concept": "Explain improving static symptoms despite persistent dynamic loss from an interrupted unilateral vestibular input",
   "asks": "physiologic adaptation"
+ },
+ {
+  "id": "q3365",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iron deficiency preceding cobalamin depletion in autoimmune gastritis",
+  "concept": "Identify loss of gastric acid as the reason for poor utilization of dietary nonheme iron despite preserved cobalamin stores",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3366",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Circadian timing of cortisol secretion after a sleep schedule shift",
+  "concept": "Distinguish a displaced cortisol rhythm from increased or reduced daily secretion using time-labeled serial results and a preserved stimulation response",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3367",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Voluntary choice of a family member's role in decisions",
+  "concept": "Clarify a capable patient's requested delegation for a specific decision while preserving her control over information and future participation",
+  "asks": "response"
+ },
+ {
+  "id": "q3368",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to anger after an acknowledged breach of confidentiality",
+  "concept": "Acknowledge a known unauthorized disclosure and its impact before exploring the patient's immediate concerns and next steps",
+  "asks": "response"
+ },
+ {
+  "id": "q3369",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Proximal tubular secretion delivers furosemide to its luminal target",
+  "concept": "Infer the delivery pathway of a highly albumin-bound loop diuretic from preserved plasma exposure with diminished early urinary delivery during probenecid exposure",
+  "asks": "localization"
+ },
+ {
+  "id": "q3370",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Colonic epithelial adherence in intestinal spirochetosis",
+  "concept": "Interpret a genuine colonic mucosal section to identify the ultrastructural relationship between organisms and the epithelium",
+  "asks": "finding"
+ },
+ {
+  "id": "q3371",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bile cast nephropathy in severe cholestasis",
+  "concept": "Distinguish structural acute tubular injury due to intraluminal bile from functional renal vasoconstriction during marked conjugated hyperbilirubinemia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3372",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Aortopulmonary window",
+  "concept": "Distinguish a connection between the proximal great arteries from a common trunk, septal defect or persistent ductal channel",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3373",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Confusional arousal from deep non-REM sleep",
+  "concept": "Infer the underlying sleep state from transient disorientation without terror or dream enactment during partial awakening in the first sleep cycle",
+  "asks": "finding"
+ },
+ {
+  "id": "q3374",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Microvascular limitation of coronary flow reserve",
+  "concept": "Localize an abnormal hyperemic flow response when epicardial perfusion pressure is preserved and microvascular resistance remains elevated",
+  "asks": "localization"
+ },
+ {
+  "id": "q3375",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Germline resetting of a parent-of-origin effect",
+  "concept": "Predict recurrence when an unaffected man transmits a pathogenic allele that was silent after maternal inheritance",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3376",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bronchoprotective effect of deep inspiration",
+  "concept": "Separate prevention of airway narrowing from reversal after narrowing by interpreting a prechallenge maneuver in healthy adults and adults with asthma",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3377",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Assay interference during emicizumab prophylaxis",
+  "concept": "Explain how a normal intrinsic-pathway clotting interval can coexist with persistent severe deficiency of endogenous factor VIII",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3378",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Erosive osteoarthritis of the hand",
+  "concept": "Use a genuine hand radiograph to discriminate central interphalangeal erosions and marginal osteophytes from a marginal inflammatory erosive pattern",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3379",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying the concern behind a request to stop treatment",
+  "concept": "Elicit the patient's observed change and agenda before assuming that unfamiliar medication appearance explains the request",
+  "asks": "response"
+ },
+ {
+  "id": "q3380",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rod-mediated recovery after photopigment bleaching",
+  "concept": "Infer which retinal system fails to recover sensitivity from the missing late phase of an experimentally measured dark-adaptation curve",
+  "asks": "localization"
+ },
+ {
+  "id": "q3381",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Age-related difference in the anabolic response to meal amino acids",
+  "concept": "Interpret amino acid delivery and muscle tracer incorporation at two controlled doses without assuming a change in protein breakdown",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3382",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Mortality as a competing event in fracture risk",
+  "concept": "Distinguish the actual cumulative probability of fracture from an estimate that censors deaths which preclude the outcome",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3383",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Growth at the physis after nutritional rickets recovers",
+  "concept": "Locate new bone relative to an old transverse metaphyseal recovery line using the mechanism of longitudinal bone growth",
+  "asks": "finding"
+ },
+ {
+  "id": "q3384",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fetal oxygen uptake by the umbilical circulation",
+  "concept": "Calculate weight-specific fetal oxygen uptake from paired umbilical vessel oxygen contents and total umbilical blood flow",
+  "asks": "calculation"
+ },
+ {
+  "id": "q3385",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Age-related attenuation of osmotic thirst",
+  "concept": "Separate voluntary water replacement from renal and hormonal conservation after a matched osmotic challenge in older adults",
+  "asks": "physiologic interpretation"
+ },
+ {
+  "id": "q3386",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced protein reflection across an injured microvascular barrier",
+  "concept": "Relate the effect of an isolated oncotic pressure step on filtration to loss of albumin exclusion by the endothelial barrier",
+  "asks": "capillary exchange"
+ },
+ {
+  "id": "q3387",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Primary donor-associated cytomegalovirus infection after kidney transplant",
+  "concept": "Choose the pretransplant donor-recipient immune profile that favors primary acquisition from the graft over reactivation of the recipient's own latent virus",
+  "asks": "paired serologic interpretation"
+ },
+ {
+  "id": "q3388",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Defective interleukin-12 signaling in susceptibility to disseminated mycobacterial disease",
+  "concept": "Combine an intracellular organism pattern and preserved interferon-gamma responsiveness to localize a defect in the upstream T-cell signal",
+  "asks": "cytokine response"
+ },
+ {
+  "id": "q3389",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Spread of blood beyond the penile shaft after corporal injury",
+  "concept": "Identify the fascial layer disrupted when blood from a cavernosal tear extends into the superficial perineal space",
+  "asks": "anatomic localization"
+ },
+ {
+  "id": "q3390",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Venous air embolism after removal of a central venous catheter",
+  "concept": "Diagnose abruptly impaired pulmonary perfusion from intracardiac gas, a fall in end-tidal carbon dioxide and preserved lung sliding",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3391",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Context-dependent renewal of a fear response",
+  "concept": "Distinguish return of conditioned fear in a new context from passage of time or a newly aversive encounter",
+  "asks": "learning mechanism"
+ },
+ {
+  "id": "q3392",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acid inactivation of pancreatic lipase during gastric hypersecretion",
+  "concept": "Separate intraluminal loss of lipase activity from a pancreatic production defect in an adult with fat maldigestion",
+  "asks": "nutrient digestion"
+ },
+ {
+  "id": "q3393",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent tubular salt wasting after relief of bilateral obstruction",
+  "concept": "Interpret sustained natriuresis after the retained-solute load and extracellular volume excess have resolved",
+  "asks": "renal tubular mechanism"
+ },
+ {
+  "id": "q3394",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ceftriaxone-dependent immune hemolytic anemia",
+  "concept": "Distinguish drug-dependent antibody binding from an independent warm autoantibody during rapid hemolysis after re-exposure",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3395",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alveolar and interstitial injury during radiation pneumonitis",
+  "concept": "Explain a subacute decline in lung gas transfer when opacities conform to a treated field rather than a vascular or bronchial distribution.",
+  "asks": "connect spatial distribution to injury"
+ },
+ {
+  "id": "q3396",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Differential prompting during a case-control exposure interview",
+  "concept": "Use a standardized interview audit to distinguish interviewer-related exposure ascertainment from differences in participants’ recall.",
+  "asks": "identify a source of bias"
+ },
+ {
+  "id": "q3397",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Limb-shaking transient ischemic attacks from cerebral hypoperfusion",
+  "concept": "Distinguish transient hemodynamic motor symptoms from a focal seizure using the trigger, time course and cerebrovascular reserve.",
+  "asks": "diagnose transient involuntary movements"
+ },
+ {
+  "id": "q3398",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inhibitory checkpoint signaling in classical Hodgkin lymphoma",
+  "concept": "Connect increased checkpoint ligand abundance in Reed–Sternberg cells with a specific inhibitory response in neighboring T cells.",
+  "asks": "infer the effect of a tumor alteration"
+ },
+ {
+  "id": "q3399",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Architectural distortion in a radial sclerosing breast lesion",
+  "concept": "Interpret the tissue process creating mammographic distortion by relating gland shapes to the surrounding stroma and preserved epithelial boundary.",
+  "asks": "interpret an excised tissue section"
+ },
+ {
+  "id": "q3400",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Crossed oculomotor and corticospinal findings in midbrain infarction",
+  "concept": "Locate a lesion affecting ipsilateral oculomotor fascicles and descending motor axons before their medullary decussation.",
+  "asks": "localize a crossed motor syndrome"
+ },
+ {
+  "id": "q3401",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sampling a changing ulcer in an old burn scar",
+  "concept": "Distinguish an informative deep sample of a lesion edge from nonspecific tissue at the center of a chronic ulcer.",
+  "asks": "apply histopathology to tissue sampling"
+ },
+ {
+  "id": "q3402",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Detachment-induced apoptosis in anchorage-dependent epithelial cells",
+  "concept": "Distinguish loss of matrix-dependent survival signaling from nutrient depletion or mechanical destruction in suspended cells.",
+  "asks": "infer a cell survival mechanism"
+ },
+ {
+  "id": "q3403",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neonatal monogenic diabetes presenting during early infancy",
+  "concept": "Recognize persistent primary insulin deficiency presenting before six months rather than transient stress hyperglycemia or early autoimmune disease.",
+  "asks": "diagnose hyperglycemia in an infant"
+ },
+ {
+  "id": "q3404",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced inflammation with extension of a dermatophyte infection during glucocorticoid treatment",
+  "concept": "Distinguish local suppression of the host response from clearance of organisms when an enlarging eruption changes morphology during treatment.",
+  "asks": "explain a discordant clinical response"
  }
 ]

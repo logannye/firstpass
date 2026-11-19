@@ -10587,6 +10587,22 @@ function respiratoryVentricularPressures() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="680" height="235" viewBox="0 0 680 235"><rect width="680" height="235" fill="white"/><g fill="#202020" font-family="Arial, sans-serif" font-size="13"><text x="24" y="19">Change in peak systolic pressure from initial expiration (mm Hg)</text><path d="M140 42 h28" stroke="#202020" stroke-width="2.5"/><circle cx="154" cy="42" r="4" fill="#202020"/><text x="174" y="47">Right ventricle</text><path d="M368 42 h30" stroke="#5f5f5f" stroke-width="2.5" stroke-dasharray="6 4"/><rect x="379" y="38.5" width="7" height="7" fill="white" stroke="#5f5f5f" stroke-width="2"/><text x="405" y="47">Left ventricle</text>' + ticks + '<polyline fill="none" stroke="#202020" stroke-width="2.5" points="' + lines(rv) + '"/><polyline fill="none" stroke="#5f5f5f" stroke-width="2.5" stroke-dasharray="6 4" points="' + lines(lv) + '"/>' + rvMarkers + lvMarkers + phases + '</g></svg>';
 }
 
+function postBleachThresholds() {
+  const x = value => 66 + 9.2 * value;
+  const y = value => 36 + (0.3 - value) * 37;
+  const ticks = [];
+  for (const time of [0, 5, 10, 15, 20, 25, 30, 35]) {
+    ticks.push('<path d="M' + x(time) + ' 216v5"/><text x="' + x(time) + '" y="238" text-anchor="middle">' + time + '</text>');
+  }
+  for (const level of [0, -1, -2, -3, -4]) {
+    ticks.push('<path d="M61 ' + y(level) + 'h5"/><text x="55" y="' + (y(level) + 5) + '" text-anchor="end">' + level + '</text>');
+  }
+  const series = (pairs, dash) => '<polyline fill="none" stroke="#222" stroke-width="2.6" ' + (dash ? 'stroke-dasharray="7 4"' : '') + ' points="' + pairs.map(([t, v]) => x(t) + ',' + y(v)).join(' ') + '"/>';
+  const normal = [[0, 0], [1, -.56], [3, -1.12], [5, -1.49], [7, -1.65], [8.5, -1.72], [11, -2.28], [14, -2.95], [17, -3.48], [21, -3.88], [25, -4.09], [30, -4.19], [35, -4.2]];
+  const patient = [[0, 0], [1, -.53], [3, -1.1], [5, -1.49], [7, -1.65], [9, -1.7], [12, -1.73], [18, -1.75], [25, -1.76], [35, -1.76]];
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 280" width="448" height="280"><rect width="448" height="280" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#111"><path d="M66 31v185h336" fill="none" stroke="#333" stroke-width="1.3"/><g stroke="#555">' + ticks.join('').replaceAll('<text ', '<text stroke="none" ') + '</g>' + series(normal, false) + series(patient, true) + '<path d="M246 21h26" stroke="#222" stroke-width="2.6"/><text x="278" y="26">Control</text><path d="M334 21h26" stroke="#222" stroke-width="2.6" stroke-dasharray="7 4"/><text x="365" y="26">Patient</text><text x="235" y="263" text-anchor="middle">Minutes in darkness</text><text x="19" y="127" transform="rotate(-90 19 127)" text-anchor="middle">Log detection threshold</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -10983,6 +10999,7 @@ export const FIGURES = {
   'q3248-meal-profile.svg': solidBreakfastGlucoseProfile,
   'q3318-exercise-response.svg': anklePressures3318,
   'q3355-respiratory-pressure.svg': respiratoryVentricularPressures,
+  'q3380-adaptation.svg': postBleachThresholds,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
