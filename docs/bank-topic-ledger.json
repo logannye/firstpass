@@ -31710,5 +31710,325 @@
   "diagnosis": "Interpreting mineralizing surface and mineral apposition during nutritional osteomalacia recovery",
   "concept": "Separate the rate of mineral deposition at active sites from the extent of surface engaged in mineralization.",
   "asks": "interpret dynamic bone histomorphometry"
+ },
+ {
+  "id": "q3965",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Expressive vocabulary across two home languages",
+  "concept": "Distinguish the number of spoken word forms learned across two languages from the number of distinct concepts represented",
+  "asks": "developmental measurement"
+ },
+ {
+  "id": "q3966",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining individual uncertainty after a preventive treatment",
+  "concept": "Distinguish a group difference in event frequency from identifying the particular treated individuals whose outcomes changed",
+  "asks": "risk communication"
+ },
+ {
+  "id": "q3967",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Spot albumin-to-creatinine ratio after substantial loss of muscle mass",
+  "concept": "Explain divergent albumin measurements from loss of urinary creatinine production during undernutrition and muscle wasting",
+  "asks": "renal measurement"
+ },
+ {
+  "id": "q3968",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tubular potassium wasting in severe leptospirosis",
+  "concept": "Recognize an infection-associated nonoliguric tubular injury from the mismatch between the circulating potassium concentration and daily urine potassium loss",
+  "asks": "renal consequence of systemic infection"
+ },
+ {
+  "id": "q3969",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "WAGR spectrum from a contiguous 11p13 deletion",
+  "concept": "Recognize a contiguous gene deletion from congenital iris hypoplasia and nephroblastoma in one child",
+  "asks": "syndromic diagnosis"
+ },
+ {
+  "id": "q3970",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Metal-free erythrocyte protoporphyrin in light-triggered skin pain",
+  "concept": "Distinguish failure of the final iron insertion step in erythroid heme synthesis from iron-restricted production of zinc protoporphyrin",
+  "asks": "heme synthesis"
+ },
+ {
+  "id": "q3971",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucagon-dependent redistribution of hepatic glucokinase",
+  "concept": "Predict compartment-specific glucose phosphorylation after a rapid change in glucagon signaling without a change in total enzyme content",
+  "asks": "endocrine regulation"
+ },
+ {
+  "id": "q3972",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of coingested glucose on fructose malabsorption",
+  "concept": "Use a controlled carbohydrate crossover to distinguish improved net small-bowel fructose absorption from altered colonic gas production",
+  "asks": "nutrient handling"
+ },
+ {
+  "id": "q3973",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dialysis access-induced distal hand ischemia",
+  "concept": "Use a selective compression response to distinguish a low-resistance vascular diversion from a fixed inflow lesion or peripheral nerve entrapment",
+  "asks": "hemodynamic inference"
+ },
+ {
+  "id": "q3974",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sonographic appearance of sludge filling the gallbladder",
+  "concept": "Distinguish echoes from suspended material in bile from a discrete obstructing calculus or diffuse wall calcification",
+  "asks": "imaging mechanism"
+ },
+ {
+  "id": "q3975",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "DOCK8 deficiency with severe atopy and persistent cutaneous viral disease",
+  "concept": "Distinguish forms of hyper-IgE immunodeficiency using the distribution of infections, allergic disease and skeletal findings.",
+  "asks": "identify a combined immune defect"
+ },
+ {
+  "id": "q3976",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thrombopoietin clearance by the marrow megakaryocyte pool",
+  "concept": "Use matched platelet counts to isolate the effect of megakaryocyte mass on the concentration of thrombopoietin.",
+  "asks": "explain paired marrow and hormone findings"
+ },
+ {
+  "id": "q3977",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fetal macrophage participation in cytomegalovirus placentitis",
+  "concept": "Localize the macrophage response to the fetal villous compartment using lineage, position and paternal markers.",
+  "asks": "identify a placental cell population"
+ },
+ {
+  "id": "q3978",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Extracellular mucin production in a primary breast carcinoma",
+  "concept": "Relate the appearance of a breast core and separated epithelial clusters to the tumor product accumulating between them.",
+  "asks": "identify the tumor product seen in tissue"
+ },
+ {
+  "id": "q3979",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Corneal biomechanics and underestimation of intraocular pressure by applanation after refractive surgery",
+  "concept": "Distinguish a change in the relation between flattening force and pressure from a change in aqueous flow.",
+  "asks": "interpret divergent tonometry readings"
+ },
+ {
+  "id": "q3980",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Geometric expansion of an infarct without extension of necrosis",
+  "concept": "Distinguish early infarct expansion from extension by relating wall thickness and segment length to cellular and tissue measurements.",
+  "asks": "explain a change in ventricular geometry"
+ },
+ {
+  "id": "q3981",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bartonella-associated bacillary peliosis of the liver",
+  "concept": "Identify a hepatic vascular lesion using its parenchymal architecture and the microorganisms demonstrated within the lesion.",
+  "asks": "identify the cause of a febrile hepatic illness"
+ },
+ {
+  "id": "q3982",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of cartilage fixed charge in early osteoarthritis",
+  "concept": "Predict the mechanical effect of selective glycosaminoglycan depletion while holding the collagen network and bathing solution constant.",
+  "asks": "predict cartilage matrix behavior"
+ },
+ {
+  "id": "q3983",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of caffeine exposure and inertial loading on components of postural tremor",
+  "concept": "Use paired frequency and amplitude measurements to separate a dietary stimulant effect in one participant from a mechanical resonance.",
+  "asks": "interpret changes in postural tremor"
+ },
+ {
+  "id": "q3984",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Carbohydrate recognition by soluble collectins in alveolar lining fluid",
+  "concept": "Interpret a selective change in uptake of sterile carbohydrate-coated particles in the presence of normal surface-film mechanics.",
+  "asks": "identify an alveolar defense function"
+ },
+ {
+  "id": "q3985",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Olfactory reference disorder causing social withdrawal",
+  "concept": "Identify a preoccupation with emitting an unconfirmed odor through referential interpretations and repeated checking or camouflage",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3986",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Functioning parathyroid carcinoma with unequivocal vascular and local invasion",
+  "concept": "Distinguish a malignant parathyroid neoplasm from an atypical tumor or adenoma by tissue invasion rather than hormone concentration or nuclear atypia alone",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3987",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Osteopoikilosis presenting as incidental familial periarticular sclerosis",
+  "concept": "Separate numerous stable, symmetrical cancellous bone islands from marrow metastases and other generalized disorders of mineralization",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3988",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary nitrate and the energy cost of muscle work",
+  "concept": "Normalize substrate use to differing measured external work and separately compare ATP turnover per oxygen consumed to distinguish contractile efficiency from oxidative yield",
+  "asks": "muscle energetics"
+ },
+ {
+  "id": "q3989",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Eliciting reproductive goals when a form permits only one answer",
+  "concept": "Explore pregnancy preferences and desired counseling separately rather than assuming no definite intention implies a request for contraception",
+  "asks": "communication"
+ },
+ {
+  "id": "q3990",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Swyer-James-MacLeod syndrome after severe childhood bronchiolitis",
+  "concept": "Distinguish acquired unilateral small-airway obliteration and vascular underdevelopment from an isolated proximal arterial interruption or an obstructing central airway lesion",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3991",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting celiac serology for mucosal recovery during dietary follow-up",
+  "concept": "Use a biopsy-verified follow-up cohort to estimate residual injury after negative serology and integrate the result with persistent iron deficiency",
+  "asks": "intestinal nutritional response"
+ },
+ {
+  "id": "q3992",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible slowing of peripheral nerve conduction in a cool limb",
+  "concept": "Use distal latency and segmental conduction velocity before and after temperature matching to separate a thermal measurement effect from a persistent neuropathy",
+  "asks": "neurophysiology"
+ },
+ {
+  "id": "q3993",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inferring clonal ancestry of HTLV-1-positive lymphocytes",
+  "concept": "Use the distribution of naturally acquired viral insertion sites in archived blood to distinguish expansion of one infected T cell from unrelated infected cells accumulating independently",
+  "asks": "lymphoid cell biology"
+ },
+ {
+  "id": "q3994",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing distal proton secretion in bicarbonate-rich urine",
+  "concept": "Use the carbon dioxide gradient between alkaline urine and blood to distinguish a collecting-duct proton secretory defect from preserved distal acidification after proximal bicarbonate loss",
+  "asks": "renal tubular physiology"
+ },
+ {
+  "id": "q3995",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fibroblast entry into a provisional wound matrix",
+  "concept": "Identify the matrix protein that supports fibroblast entry into a fresh fibrin clot based on a difference between surface migration and penetration",
+  "asks": "predict the matrix component"
+ },
+ {
+  "id": "q3996",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dual atrioventricular nodal nonreentrant tachycardia",
+  "concept": "Infer parallel forward conduction of a single atrial impulse from linked His deflections preceding two narrow QRS complexes",
+  "asks": "identify the rhythm mechanism"
+ },
+ {
+  "id": "q3997",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Maternal mirror syndrome accompanying infection-related fetal hydrops",
+  "concept": "Recognize a maternal edematous illness associated with hydrops from fetal parvovirus anemia and its resolution after fetal transfusion",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q3998",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Physiologic washing flow in a bileaflet mechanical valve",
+  "concept": "Predict a local consequence of prolonging blood residence in a prosthetic hinge recess after eliminating a normal small transvalvular jet",
+  "asks": "predict a flow-related consequence"
+ },
+ {
+  "id": "q3999",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute evening alcohol exposure and the two halves of sleep",
+  "concept": "Predict first-half REM suppression and second-half fragmentation after an evening alcoholic beverage in young adult social drinkers",
+  "asks": "predict polysomnographic changes"
+ },
+ {
+  "id": "q4000",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Supporting a school-aged sibling before a possible final ICU visit",
+  "concept": "Offer age-appropriate preparation and a voluntary supported choice when parents disagree about a sibling visiting a dying child",
+  "asks": "best physician response"
+ },
+ {
+  "id": "q4001",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary catecholamines confound selected plasma metabolites",
+  "concept": "Use a paired dietary challenge to decide which features of a multi-analyte adrenal result are plausibly explained by the recent meal",
+  "asks": "interpret a biochemical evaluation"
+ },
+ {
+  "id": "q4002",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Confounding of a biomarker comparison by laboratory batch",
+  "concept": "Balance case and control specimens within each assay run to separate a biological difference from systematic analytical variation",
+  "asks": "choose the sampling layout"
+ },
+ {
+  "id": "q4003",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Reference change value in a serial laboratory assessment",
+  "concept": "Distinguish a change beyond within-person variability from crossing a population reference limit",
+  "asks": "identify the patient exceeding the change criterion"
+ },
+ {
+  "id": "q4004",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hatching and subsequent development of head lice",
+  "concept": "Use the relationship between the organism and its attached casing to distinguish hatching of a nymph from egg laying or molting",
+  "asks": "predict the event and next stage"
  }
 ]
