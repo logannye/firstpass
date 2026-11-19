@@ -28190,5 +28190,325 @@
   "diagnosis": "Maternal contribution to the newborn's initial serum creatinine",
   "concept": "Interpret an elevated cord creatinine followed by a spontaneous decline using placental exchange before delivery and independent neonatal clearance afterward",
   "asks": "perinatal physiology"
+ },
+ {
+  "id": "q3525",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hot-tub-associated granulomatous pneumonitis",
+  "concept": "Diagnose the exposure-associated diffuse lung syndrome by integrating the setting, diffuse small-airway-centered inflammatory pattern and improvement away from the exposure",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3526",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Index-event bias in studies of recurrence",
+  "concept": "Recognize how selecting people by a shared consequence of risk factors can create an association between those factors and distort a prognosis study",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3527",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pontine localization using an abducens fascicle and medial lemniscus",
+  "concept": "Integrate ipsilateral monocular abduction weakness with contralateral loss of vibration to localize a small paramedian pontine lesion",
+  "asks": "anatomy"
+ },
+ {
+  "id": "q3528",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced bone formation with chronic glucocorticoids",
+  "concept": "Use reduced osteocalcin and osteoblast-covered trabecular surface to identify the bone remodeling deficit persisting during long-term glucocorticoid treatment",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3529",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Serum sickness-like reaction after cefaclor",
+  "concept": "Distinguish a delayed antibiotic-associated childhood rash and arthralgia from classic immune-complex consumption using complement and urine findings",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3530",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nonreciprocal gene conversion from a pseudogene",
+  "concept": "Use an intact donor sequence and a short shared tract of linked bases to distinguish gene conversion from reciprocal crossover or a change in gene dosage",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3531",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "A major depressive episode with atypical features",
+  "concept": "Interpret mood reactivity, rejection sensitivity and reversed vegetative symptoms during a major depressive episode",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3532",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a changing keratotic lip lesion",
+  "concept": "Compare clinical photographs before and after spontaneous detachment and assess whether the visible outcome establishes the nature of the original epithelial lesion",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3533",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Maternally inherited diabetes and deafness",
+  "concept": "Integrate a multigeneration maternal pedigree, sensorineural hearing loss and progressive nonautoimmune diabetes to distinguish a mitochondrial endocrine disorder",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3534",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Metal fume fever after work with galvanized steel",
+  "concept": "Distinguish a delayed self-limited febrile episode in a metal worker from acute asphyxiant toxicity and infectious pneumonia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3535",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Gastric hyperplastic polyp",
+  "concept": "Identify a discrete antral polyp from the mature surface mucous cells and inflamed vascular stroma in a genuine tissue section",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3536",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Injury to the recurrent motor branch at the wrist",
+  "concept": "Localize new isolated weakness of thumb opposition and palmar abduction after release of the flexor retinaculum when sensation and long thumb flexion are preserved",
+  "asks": "anatomy"
+ },
+ {
+  "id": "q3537",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retained infected stone as a reservoir",
+  "concept": "Explain rapid recurrence of the same urinary infection after temporary urine clearance when a struvite fragment persists in a renal calyx",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3538",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Circulating volume after bed rest",
+  "concept": "Infer the contribution of relative hypovolemia to orthostatic intolerance using paired pressure, heart rate and volume restoration in a bed-rest participant",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3539",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent familial hypocalciuric hypercalcemia after surgery",
+  "concept": "Relate persistence of mild familial hypercalcemia after removal of one gland to altered sensing in remaining parathyroid and renal tubular cells",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3540",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cross-reactive NSAID-exacerbated respiratory disease",
+  "concept": "Predict the relevant drug property causing respiratory reactions across structurally unrelated analgesics in a patient with nasal polyps and asthma",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3541",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Atrial flutter with variable atrioventricular conduction",
+  "concept": "Use the independent regularity of atrial signals and changing whole-number ventricular conduction ratios to classify an irregular narrow-complex rhythm",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3542",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Salt-wasting nephropathy with congenital deafness",
+  "concept": "Identify a shared basolateral chloride channel defect that impairs salt reabsorption in the thick ascending limb and electrolyte handling in the stria vascularis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3543",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fetal erythropoietin response to chronic placental hypoxemia",
+  "concept": "Use paired maternal and cord erythropoietin values and a high fetal red-cell mass to distinguish local oxygen sensing from transplacental hormone passage",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3544",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vitamin K deficiency and circulating dysfunctional prothrombin",
+  "concept": "Distinguish impaired functional maturation of prothrombin from reduced synthesis of its polypeptide using paired antigen, activity and phospholipid-binding results",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3545",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Massive intravascular hemolysis in clostridial sepsis",
+  "concept": "Recognize toxin-mediated erythrocyte membrane destruction during sepsis from abrupt hemolysis, ghosts and a gas-forming abdominal focus",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3546",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible calcium–ceftriaxone precipitates in gallbladder bile",
+  "concept": "Relate transient sonographic stones following antibiotic exposure to precipitation of a biliary-excreted drug with calcium",
+  "asks": "drug effect in bile"
+ },
+ {
+  "id": "q3547",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Adrenal myelolipoma",
+  "concept": "Distinguish a benign adrenal lesion containing mature fat and normal hematopoietic elements from an endocrine tumor or renal angiomyolipoma",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3548",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed circadian phase with preserved sleep on a preferred schedule",
+  "concept": "Distinguish the phase of the endogenous clock from impaired sleep generation using diary, actigraphy and dim-light melatonin timing",
+  "asks": "sleep physiology"
+ },
+ {
+  "id": "q3549",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Yellow nail syndrome with recurrent pleural effusions",
+  "concept": "Recognize a single disorder linking slow-growing dystrophic nails, chronic distal lymphedema and otherwise unexplained recurrent lymphocytic pleural effusions",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3550",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Bounds on sensitivity when some index results cannot be read",
+  "concept": "Compute best- and worst-case sensitivity using all reference-positive patients rather than dropping an inconclusive group",
+  "asks": "diagnostic evidence"
+ },
+ {
+  "id": "q3551",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpretive limit of lesion cytology in genital herpesvirus disease",
+  "concept": "Identify what a multinucleated epithelial cell can establish and which type-specific inference requires a separate test",
+  "asks": "clinical microbiology"
+ },
+ {
+  "id": "q3552",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Vestibular migraine",
+  "concept": "Recognize an episodic vestibular syndrome with a migraine history and qualifying migraine features during most attacks despite inconsistent headache",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3553",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal dietary thiamine and an exclusively breastfed infant",
+  "concept": "Use discordant changes in infant energy intake and measured vitamin biomarkers after a maternal intervention to identify the route determining cofactor availability during lactation",
+  "asks": "nutrient transfer across life stages"
+ },
+ {
+  "id": "q3554",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Kidney-intrinsic contribution to APOL1-associated allograft injury",
+  "concept": "Use recipient matching and variation in donor genotype to localize part of transplant risk to the donated kidney",
+  "asks": "genetics of glomerular injury"
+ },
+ {
+  "id": "q3555",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Blunt traumatic injury of the aortic isthmus",
+  "concept": "Identify the fetal-remnant attachment adjacent to the usual peri-isthmic site of rapid-deceleration injury.",
+  "asks": "identify an anatomic attachment"
+ },
+ {
+  "id": "q3556",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cheiro-oral thalamic sensory syndrome",
+  "concept": "Use the unusual combination of perioral and fingertip sensory symptoms to identify adjacent thalamic body and trigeminal relays.",
+  "asks": "localize an afferent pathway"
+ },
+ {
+  "id": "q3557",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Agreed callback wording on a shared voicemail",
+  "concept": "Honor a patient-defined confidential contact plan when others can hear a message.",
+  "asks": "choose a reply to a confidentiality request"
+ },
+ {
+  "id": "q3558",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interference by therapeutic anti-CD38 in pretransfusion testing",
+  "concept": "Trace panreactivity on an indirect antiglobulin test to therapeutic antibody binding a target on reagent red cells.",
+  "asks": "explain an interference pattern"
+ },
+ {
+  "id": "q3559",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Patient interpretation of language in a clinical note",
+  "concept": "Explore what a patient understood from a note and how that interpretation shaped the concern they bring to follow-up.",
+  "asks": "choose a first response"
+ },
+ {
+  "id": "q3560",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Right ventricular pressure-dependent coronary perfusion in pulmonary atresia",
+  "concept": "Predict the direction of change in flow through ventriculocoronary connections when a pressure-loaded right ventricle is decompressed.",
+  "asks": "predict a hemodynamic consequence"
+ },
+ {
+  "id": "q3561",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Critical illness myopathy with loss of muscle excitability",
+  "concept": "Differentiate primary ICU-acquired muscle dysfunction from peripheral axon loss using direct muscle stimulation and preserved sensory responses.",
+  "asks": "diagnose weakness during recovery"
+ },
+ {
+  "id": "q3562",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acidic epididymal storage environment and sperm quiescence",
+  "concept": "Separate reversible suppression of flagellar activity by the epididymal fluid environment from a structural flagellar defect.",
+  "asks": "interpret a reversible physiologic change"
+ },
+ {
+  "id": "q3563",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "A decision when the estimated benefit spans a personal threshold",
+  "concept": "Use uncertainty around absolute benefit when a patient specifies the minimum benefit worth the treatment burden.",
+  "asks": "discuss an evidence estimate"
+ },
+ {
+  "id": "q3564",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mesenteric arterial branching of jejunum and ileum",
+  "concept": "Infer relative small-bowel location by comparing arterial arcade depth and terminal straight vessel length.",
+  "asks": "interpret a branching diagram"
  }
 ]

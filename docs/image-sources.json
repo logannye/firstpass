@@ -2216,6 +2216,63 @@
       "contentProvider": "CDC/Dr. Steve Kraus",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q3532-skin-projection.jpg",
+      "group": "pd-author",
+      "author": "Skleeba",
+      "commonsTitle": "File:Cutaneous horn.JPG",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Cutaneous_horn.JPG",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition, explicitly released by the copyright holder.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Cutaneous_horn.JPG",
+        "basis": "The individual file credits the image to the uploader and documents the copyright holder’s worldwide public-domain dedication and unconditional fallback grant."
+      },
+      "sha256": "491361300de195b1cc2070a2a08e4bece5fd46d6dd19ff4ad987b59f7e38be3c",
+      "originalSha256": "6c16957d494a791b431208bc035d93ab9b9802a038c67d7c29e99534849ae0a2",
+      "width": 587,
+      "height": 980,
+      "bytes": 120035
+    },
+    {
+      "file": "img/q3535-antral-polyp.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of a gastric hyperplastic polyp, high magnification.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_a_gastric_hyperplastic_polyp,_high_magnification.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "3b2ad196fff5da1ef699599bad1286153275512b6adb06d0ed0d7833c9e8dafb",
+      "originalSha256": "ef62d247f5ed2fa1cd0daf064b6d215fdb1fb15b2b015769928a10b611fd8c21",
+      "width": 980,
+      "height": 724,
+      "bytes": 192490
+    },
+    {
+      "file": "img/q3551-lesion-cytology.jpg",
+      "sha256": "52fd65b30bc6ac7ad9f78ce803a5ff3ac375e4d1709f00b9c039b89dd45773b2",
+      "originalSha256": "62141a765b0514d440f71f5b95fe27de4d47e3f6a6055b4361e6c9f75dae0c01",
+      "bytes": 45244,
+      "width": 700,
+      "height": 459,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Joe Miller",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 6508",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=6508",
+      "contentProvider": "CDC/Joe Miller",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }

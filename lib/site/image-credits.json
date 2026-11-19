@@ -1,7 +1,7 @@
 {
-  "total": 130,
+  "total": 133,
   "cdc": {
-    "count": 35,
+    "count": 36,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "CDC",
@@ -21,6 +21,7 @@
       "Dr. Steve Kraus",
       "James Gathany",
       "Joe Millar",
+      "Joe Miller",
       "M. Rein",
       "Mr. Gust",
       "Renelle Woodall",
@@ -41,16 +42,17 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 4,
+    "count": 5,
     "authors": [
       "Bizorsilva",
       "Displaced",
       "James Heilman, MD",
-      "Schokohäubchen"
+      "Schokohäubchen",
+      "Skleeba"
     ]
   },
   "cc0": {
-    "count": 70,
+    "count": 71,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
