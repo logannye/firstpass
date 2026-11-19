@@ -36830,5 +36830,325 @@
   "diagnosis": "Rapid intracellular phosphate shift during acute respiratory alkalosis",
   "concept": "Distinguish a rapid redistribution of phosphate during hyperventilation from losses in urine or depletion of body stores using serial metabolic measurements.",
   "asks": "identify the mechanism of an acute phosphate decrease"
+ },
+ {
+  "id": "q4627",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible sequestration of circulating platelets during cooling",
+  "concept": "Predict the label content of circulating platelets after rewarming under competing explanations for rapid recovery",
+  "asks": "fate of the preexisting platelet population"
+ },
+ {
+  "id": "q4628",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Peptic injury with Brunner gland hyperplasia",
+  "concept": "Distinguish reactive mucous-gland expansion in an inflamed duodenal bulb from tissue heterotopia and diffuse enteropathy",
+  "asks": "diagnosis from a mucosal biopsy"
+ },
+ {
+  "id": "q4629",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cystic adventitial disease of the popliteal vein",
+  "concept": "Distinguish an intramural venous cyst compressing patent flow from thrombus, aneurysm and a joint-derived popliteal cyst",
+  "asks": "cause of unilateral leg swelling"
+ },
+ {
+  "id": "q4630",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oral aluminum bioavailability with two calcium supplement preparations",
+  "concept": "Normalize oral tracer exposure to intravenous exposure separately in each condition to distinguish a supplement-related absorption difference from a clearance change in CKD",
+  "asks": "interpretation of matched mineral exposures"
+ },
+ {
+  "id": "q4631",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Knee position and selective plantarflexor weakness",
+  "concept": "Localize an isolated posterior calf muscle deficit from the changing side-to-side torque difference when the knee is flexed",
+  "asks": "functional anatomy of the posterior leg"
+ },
+ {
+  "id": "q4632",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Misleadingly low sperm concentration after incomplete collection",
+  "concept": "Use opposing changes in sperm and seminal-vesicle markers to identify which segment of an ejaculate was lost",
+  "asks": "explanation for discordant semen analyses"
+ },
+ {
+  "id": "q4633",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bronchodilator response measured by operating lung volume during exercise",
+  "concept": "Calculate residual inspiratory room at a matched workload from inspiratory capacity and tidal volume despite little change in resting FEV1",
+  "asks": "mechanism of exertional symptom relief"
+ },
+ {
+  "id": "q4634",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Myocardial uptake and release of lactate after carbohydrate intake",
+  "concept": "Reconcile measured net coronary lactate uptake with tracer estimates of gross uptake to determine how feeding changes simultaneous lactate release",
+  "asks": "cardiac carbohydrate metabolism"
+ },
+ {
+  "id": "q4635",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "C4 cleavage-product measurements with unequal amounts of parent protein",
+  "concept": "Compare fragment-to-parent ratios across three visits in a patient with variable intact complement production",
+  "asks": "evidence of increased complement turnover"
+ },
+ {
+  "id": "q4636",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Occipital condyle syndrome",
+  "concept": "Localize progressive unilateral tongue wasting and occipital pain with preserved other lower cranial nerve functions to the adjacent skull base",
+  "asks": "site of a painful hypoglossal neuropathy"
+ },
+ {
+  "id": "q4637",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Renegotiating an agenda after a time-sensitive symptom emerges",
+  "concept": "Address the patient's immediate work concern while explaining why a transient monocular visual deficit requires prompt evaluation",
+  "asks": "response to competing priorities during an outpatient visit"
+ },
+ {
+  "id": "q4638",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Non-Helicobacter gastric urease activity in achlorhydria",
+  "concept": "Predict which test may remain positive from non-Helicobacter gastric urease despite absence of H pylori–specific evidence",
+  "asks": "interpretation of gastric infection tests"
+ },
+ {
+  "id": "q4639",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ductal dilution of bile salts during bicarbonate-rich choleresis",
+  "concept": "Distinguish bile salt concentration from total bile salt delivery after a duodenal acid signal while a fixed amount of dietary fat reaches the intestine",
+  "asks": "effect of postprandial bicarbonate-rich fluid secretion"
+ },
+ {
+  "id": "q4640",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent fifth aortic arch with a double-lumen systemic arch",
+  "concept": "Trace the lower channel of two parallel ipsilateral systemic arches separately from a true vascular ring or systemic-to-pulmonary shunt",
+  "asks": "congenital origin of an accessory vascular channel"
+ },
+ {
+  "id": "q4641",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hereditary pyropoikilocytosis",
+  "concept": "Recognize severe neonatal fragmentation with abnormal red-cell thermal stability in a family with milder elliptocytosis",
+  "asks": "cause of a neonate's hemolytic anemia"
+ },
+ {
+  "id": "q4642",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Double sampling initial nonrespondents to estimate cohort symptom rates",
+  "concept": "Combine complete early responses with a randomly sampled subset of initially unreachable patients using the correct sampling fraction",
+  "asks": "interpretation of outcome surveillance"
+ },
+ {
+  "id": "q4643",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Humor after difficult news when family members fear denial",
+  "concept": "Clarify the meaning of a patient's humor after she accurately describes her prognosis and requests planning, while acknowledging a relative's different reaction",
+  "asks": "response to contrasting expressions of distress"
+ },
+ {
+  "id": "q4644",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Normalizing wound fibroblast output and collagen hydroxylation",
+  "concept": "Separate a difference in total culture output caused by unequal fibroblast counts from impaired hydroxylation of the collagen actually made",
+  "asks": "interpretation of wound-repair measurements"
+ },
+ {
+  "id": "q4645",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localized EBV-positive mucocutaneous ulcer during immunosuppression",
+  "concept": "Weigh lesion distribution, EBV-positive atypical B cells and response after reduction of immunosuppression to distinguish localized immune-control failure from disseminated lymphoma",
+  "asks": "pathogenesis of a localized lymphoid proliferation"
+ },
+ {
+  "id": "q4646",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Secretory epithelial lobules within a lactating adenoma",
+  "concept": "Distinguish a solid mass composed of hormonally responsive secretory acini from obstructed milk ducts or a stromal breast neoplasm",
+  "asks": "basis of a pregnancy-associated breast mass"
+ },
+ {
+  "id": "q4647",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary solute required to excrete a fixed daily water intake",
+  "concept": "Combine net renal water disposal with the measured minimum urine osmolality to estimate the additional daily solute excretion required during a low-protein, low-salt diet",
+  "asks": "determine the minimum nutritional solute increment and the residual water balance after a particular proposed menu"
+ },
+ {
+  "id": "q4648",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Contemporaneous controls for a hospital policy evaluation",
+  "concept": "Estimate the exposed site's counterfactual outcome by applying the control site's absolute calendar change, then compare it with the observed outcome",
+  "asks": "quantify a policy-associated risk change under a specified parallel-trend assumption"
+ },
+ {
+  "id": "q4649",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Membranous nephropathy associated with secondary syphilis",
+  "concept": "Integrate the morphology and distribution of a photographed eruption with nephrotic protein loss to select a treatable infectious association and the expected glomerular immune deposits",
+  "asks": "predict the linked infectious and renal findings"
+ },
+ {
+  "id": "q4650",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Upper cervical motion in acute peri-odontoid crystal inflammation",
+  "concept": "Infer which upper cervical motion will be most restricted from the anatomic location of acute crystal inflammation relative to the dens",
+  "asks": "identify the clinical movement most affected and the responsible articulation"
+ },
+ {
+  "id": "q4651",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating the two blood-related effects of carboxyhemoglobin on pulmonary CO transfer",
+  "concept": "Use paired results in which CO back pressure has been corrected but hemoglobin binding capacity has not to choose a normal-blood comparison",
+  "asks": "predict a test result with functional hemoglobin reduced but no increase in blood CO pressure"
+ },
+ {
+  "id": "q4652",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Evening caffeine and separation of sleep delay from circadian phase delay",
+  "concept": "Compare same-night sleep onset with an independently measured dim-light phase marker on a later drug-free evening",
+  "asks": "distinguish acute wake promotion from a shifted circadian clock"
+ },
+ {
+  "id": "q4653",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Central redistribution and subsequent plasma expansion during head-out water immersion",
+  "concept": "Distinguish an early redistribution of blood within vessels from a later shift of extravascular water using independently measured plasma volume and red cell mass",
+  "asks": "interpret the ordered responses during controlled immersion"
+ },
+ {
+  "id": "q4654",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Carbohydrate replacement after exercise and later insulin responsiveness",
+  "concept": "Interpret a diet-by-exercise crossover after matching energy, insulin and glucose across postexercise clamps",
+  "asks": "identify whether carbohydrate replacement modifies the subsequent glucose uptake response"
+ },
+ {
+  "id": "q4655",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Juvenile plantar dermatosis on weight-bearing sites",
+  "concept": "Distinguish friction- and moisture-associated forefoot dermatitis from interdigital dermatophytosis, plantar psoriasis and contact allergy",
+  "asks": "diagnose a recurrent childhood plantar eruption from its distribution and exposure pattern"
+ },
+ {
+  "id": "q4656",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Traumatic intramural duodenal hematoma causing delayed obstruction",
+  "concept": "Distinguish an expanding duodenal wall lesion with preserved wall continuity from perforation or obstruction by an adjacent pancreatic collection",
+  "asks": "diagnose delayed bilious vomiting after a handlebar collision"
+ },
+ {
+  "id": "q4657",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inclusion of an intronic pseudoexon in a dystrophin transcript",
+  "concept": "Compare genomic sequence and mature muscle RNA junctions to distinguish a splicing change from a duplication of coding DNA or failure to remove an entire intron.",
+  "asks": "identify the molecular consequence of a deep intronic variant"
+ },
+ {
+  "id": "q4658",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing neonatal renovascular hypertension from perfusion and asymmetric renin release",
+  "concept": "Interpret early renal arterial enhancement, bilateral venous drainage and renal vein renin concentrations after removal of an umbilical artery catheter.",
+  "asks": "identify the source of hypertension in a newborn"
+ },
+ {
+  "id": "q4659",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Request to restrict disclosure to a health plan for a fully self-paid service",
+  "concept": "Apply a patient's specific request to an optional payment disclosure for a single self-paid visit without promising to erase the record or withhold unrelated services.",
+  "asks": "respond to a confidentiality request"
+ },
+ {
+  "id": "q4660",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Abrupt spontaneous remission of hyperparathyroidism after hemorrhage in an adenoma",
+  "concept": "Distinguish acute loss of autonomous PTH secretion from other causes of neck bleeding or hypocalcemia using paired serial PTH and imaging.",
+  "asks": "diagnose a complication of untreated primary hyperparathyroidism"
+ },
+ {
+  "id": "q4661",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating the effect of controllability from exposure to an unpleasant event",
+  "concept": "Use matched sequences to identify a response–outcome contingency as the earlier experience that changes later escape attempts.",
+  "asks": "interpret a behavioral experiment relevant to helplessness"
+ },
+ {
+  "id": "q4662",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting the topography of inflammation in diverticular disease",
+  "concept": "Compare the interdiverticular mucosa, diverticular openings, proximal colon and rectum to identify the pattern of segmental colitis associated with diverticulosis.",
+  "asks": "predict the mucosal distribution in a distinct form of colitis"
+ },
+ {
+  "id": "q4663",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of trunk and leg contributions to an adolescent height spurt",
+  "concept": "Use consecutive standing and sitting height measurements to separate estimated lower-limb growth from growth of the sitting-height component.",
+  "asks": "compare body proportions during an adolescent growth spurt"
+ },
+ {
+  "id": "q4664",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing a quantitative thyroid hormone carrier deficiency from altered binding affinity",
+  "concept": "Use binding curves, equilibrium-dialysis free T4 and family results to distinguish fewer binding sites from reduced affinity for hormone.",
+  "asks": "interpret a thyroid hormone binding assay"
+ },
+ {
+  "id": "q4665",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing levodopa-associated dyskinesia during both transitions into and out of motor benefit",
+  "concept": "Use simultaneous drug concentrations, voluntary movement and involuntary movements to distinguish a two-phase response from peak-dose dyskinesia and dystonia in the off state.",
+  "asks": "classify a motor fluctuation over a dose cycle"
+ },
+ {
+  "id": "q4666",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating two abnormal systolic outlets when quantifying mitral regurgitation",
+  "concept": "Subtract both effective aortic flow and an independently measured left-to-right ventricular shunt from total left ventricular ejection before attributing residual volume to the mitral valve.",
+  "asks": "calculate blood volume regurgitating to the atrium"
  }
 ]
