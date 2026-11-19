@@ -1,0 +1,257 @@
+{
+  "range": [
+    4787,
+    4826
+  ],
+  "reviewedRevision": "482b6e16039c1a0c804eeeed491f41ee6d5a0df3",
+  "reviewedAt": "2026-11-19T09:57:39Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "facece3045febe1f69827bcabd2f635808f7ce23ac2ef34efa408b9da5c655f5",
+  "sourceChecks": {
+    "total": 237,
+    "printedFirstAidPage": 139,
+    "caseOrSupplementalSource": 98
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 55,
+    "quartiles": [
+      73,
+      91,
+      102
+    ],
+    "maximum": 130,
+    "optionMedian": 9,
+    "choices": {
+      "5": 37,
+      "4": 3
+    },
+    "figures": 5,
+    "tables": 5,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "communication": 3,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "respiratory-renal": 6,
+      "multisystem": 3,
+      "reproductive-endocrine": 6,
+      "social-sciences": 3,
+      "gastrointestinal": 3,
+      "blood-immune": 4,
+      "msk-skin": 4,
+      "behavioral-nervous": 5,
+      "biostat-epi": 2,
+      "cardiovascular": 4
+    },
+    "licensedClinicalImages": 4,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q4787",
+      "selected": "C",
+      "reason": "Early venous opacification after biopsy indicates an AV fistula, which lowers feeding arterial resistance and transmits arterial pulsatility into its draining vein."
+    },
+    {
+      "id": "q4788",
+      "selected": "E",
+      "reason": "Both reduced and reversibly oxidized forms remain active. X has (3+7)/10=100% and Y has (3+2)/10=50%."
+    },
+    {
+      "id": "q4789",
+      "selected": "B",
+      "reason": "The delay reduces outlet recovery by 58−29=29 µg with X and 54−47=7 µg with Y, an additional loss of 22 µg with X. Corresponding increases on the chamber walls differ by 28−7=21 µg, accounting for nearly all of the difference."
+    },
+    {
+      "id": "q4790",
+      "selected": "E",
+      "reason": "A focal fold at the midpiece/principal-piece junction with intact dynein, axoneme and neck implicates the annulus separating the flagellar compartments."
+    },
+    {
+      "id": "q4791",
+      "selected": "D",
+      "reason": "A subpulmonic pleural effusion creates the upright pseudodiaphragm. Its dependent redistribution and the normally moving real diaphragm distinguish it from a fixed or abdominal elevation."
+    },
+    {
+      "id": "q4792",
+      "selected": "C",
+      "reason": "The patient links the prior omission to typing during disclosure. Acknowledge the interruption and invite the overlooked concern before returning to the medication list."
+    },
+    {
+      "id": "q4793",
+      "selected": "C",
+      "reason": "The actual round cyst shows a single nucleus and prominent inclusion, consistent with E. polecki. The common Campylobacter infection, meal link and negative invasive amoeba test favor a coincident finding."
+    },
+    {
+      "id": "q4794",
+      "selected": "D",
+      "reason": "After the early hepatocellular ischemic insult resolved, intrahepatic biliary casts, strictures and persistent cholestasis identify a structural secondary sclerosing cholangitis following critical illness."
+    },
+    {
+      "id": "q4795",
+      "selected": "A",
+      "reason": "The functional crossover localizes the defect to resident support cells and ligand availability. New hematopoietic precursors alone encounter that same deficient environment."
+    },
+    {
+      "id": "q4796",
+      "selected": "C",
+      "reason": "Activity is normal fasting and increases specifically after a fat-containing meal, with stable bone-specific and hepatobiliary markers. Group O secretor status is compatible with a pronounced postprandial contribution from the intestinal alkaline phosphatase fraction."
+    },
+    {
+      "id": "q4797",
+      "selected": "B",
+      "reason": "The jagged osteochondral junction, metaphyseal irregularity, periostitis and painful pseudoparalysis without peripheral motor loss support early congenital syphilitic osteochondritis."
+    },
+    {
+      "id": "q4798",
+      "selected": "A",
+      "reason": "Witnessed aspiration of acidic gastric contents produces abrupt hypoxemia and dependent infiltrates that resolve substantially within 36 hours. Early inflammatory fever and leukocytosis can accompany chemical pneumonitis."
+    },
+    {
+      "id": "q4799",
+      "selected": "D",
+      "reason": "Both days total 130 mmol. After the early 72 mmol loss, only 58 mmol can be excreted over 20 hours; at unchanged filtration, later tubular reabsorption must exceed baseline."
+    },
+    {
+      "id": "q4800",
+      "selected": "A",
+      "reason": "In the actual field the focal cluster of small elongated dark nuclei lies in the neuropil without surrounding a vascular lumen. This pattern in advanced HIV is consistent with a microglial nodule. Microglia remove injured neuronal material and other debris by phagocytosis."
+    },
+    {
+      "id": "q4801",
+      "selected": "E",
+      "reason": "Persistent extreme ADAMTS13 deficiency between episodes, absent inhibitor and a similarly affected brother distinguish hereditary TTP from acquired immune TTP or pregnancy-specific causes."
+    },
+    {
+      "id": "q4802",
+      "selected": "B",
+      "reason": "Cyclic pelvic symptoms and a uterosacral plaque narrowing the ureter from outside, despite intact mucosa, localize the obstruction to deep pelvic endometriosis."
+    },
+    {
+      "id": "q4803",
+      "selected": "D",
+      "reason": "Endogenous hyperinsulinemia suppresses ketones and is supported by C-peptide. Onset after the antibiotic, normal screening for secretagogues, and sustained remission after withdrawal favor a drug effect."
+    },
+    {
+      "id": "q4804",
+      "selected": "D",
+      "reason": "Large isolated APB responses to the ulnar nerve at both elbow and wrist place the crossover distal to the wrist. A palmar ulnar-to-median motor connection explains preserved abduction despite median sensory delay."
+    },
+    {
+      "id": "q4805",
+      "selected": "D",
+      "reason": "At the 8-pg threshold X protects all cells versus half of Y. At 12 pg X protects none versus the high-HbF half of Y. The relative advantage reverses."
+    },
+    {
+      "id": "q4806",
+      "selected": "D",
+      "reason": "Under the broad-consent refusal provision, an IRB cannot waive for the proposed identifiable use after an explicit refusal. The other group remains eligible for the stipulated waiver criteria."
+    },
+    {
+      "id": "q4807",
+      "selected": "A",
+      "reason": "For the right hand, preserved plexus and cervical responses with absent contralateral cortical SEP permit a left ascending medial lemniscal lesion after decussation, consistent with selective deep-sensory loss."
+    },
+    {
+      "id": "q4808",
+      "selected": "A",
+      "reason": "The actual small lesion is slate-blue/gray rather than brown. Melanin deeper in dermis can appear blue through intervening tissue, whereas predominantly epidermal melanin appears brown."
+    },
+    {
+      "id": "q4809",
+      "selected": "D",
+      "reason": "The patient identifies being talked about in front of him rather than included. Acknowledge that directly, apologize, and invite him into the still-uncertain discussion."
+    },
+    {
+      "id": "q4810",
+      "selected": "B",
+      "reason": "The sucrose adds 9 g to a 12-g/day prescribed carbohydrate plan. Switching only the vehicle while holding the active drug and diet constant tests whether ketosis and seizure control recover."
+    },
+    {
+      "id": "q4811",
+      "selected": "B",
+      "reason": "Persistently seeing developed arms as scrawny and avoiding others because of that perceived defect supports muscle dysmorphia. Diet scheduling and training alone are nonspecific."
+    },
+    {
+      "id": "q4812",
+      "selected": "A",
+      "reason": "Among admissions, severe fractions are 60/100 in X and 60/70 in the comparator. Restriction on hospitalization therefore enriches the comparator for baseline infection severity."
+    },
+    {
+      "id": "q4813",
+      "selected": "E",
+      "reason": "Splitting viable tumor from the same metastasis isolates the effect of acid processing while controlling underlying receptor status. A different external control could not separate artifact from real receptor loss."
+    },
+    {
+      "id": "q4814",
+      "selected": "C",
+      "reason": "Ask how often she wants greens with her family, establish a consistent pattern and monitor INR during the change. No arbitrary restriction or unsupervised dose changes are justified."
+    },
+    {
+      "id": "q4815",
+      "selected": "E",
+      "reason": "Serial microscopy of the same initially caspase-associated, probe-positive dye-excluding cells can show that those cells themselves later lose membrane integrity. Endpoint counts do not establish lineage."
+    },
+    {
+      "id": "q4816",
+      "selected": "B",
+      "reason": "Equal recurrence at the scar but fewer new cancers in previously uninvolved gastric mucosa after eradication support an effect on metachronous tumors in the remaining stomach."
+    },
+    {
+      "id": "q4817",
+      "selected": "C",
+      "reason": "Downstream passage into a second collector and then a node, paired with less total tracer retained in the limb, demonstrates transport rather than superficial redistribution of an unchanged pool."
+    },
+    {
+      "id": "q4818",
+      "selected": "E",
+      "reason": "During ventricular repolarization, some regions have recovered excitability while others still block conduction. A shock at this vulnerable point can initiate discontinuous propagation and reentry."
+    },
+    {
+      "id": "q4819",
+      "selected": "B",
+      "reason": "The saturation step-up occurs at the right atrium without a further RV increase. The measured RV-to-RA systolic gradient is only 21 mm Hg and cannot account for the high-speed jet. A direct ventricular-to-atrial shunt supplies both the systolic gradient and oxygenated blood."
+    },
+    {
+      "id": "q4820",
+      "selected": "B",
+      "reason": "Fc gamma receptor II engages the IgG complex and delivers it into an endosome, where TLR9 recognizes DNA and signals interferon production. TLR3 instead responds to double-stranded RNA."
+    },
+    {
+      "id": "q4821",
+      "selected": "C",
+      "reason": "Local inhibition reduces conversion of cortisol to cortisone on the left, raising the salivary ratio. It does not change the shared arterial delivery or its cortisol-to-cortisone ratio."
+    },
+    {
+      "id": "q4822",
+      "selected": "B",
+      "reason": "The solid artery A trace has a 0.20 jump within 1 cm, whereas B recovers the same total 0.30 ratio gradually over most of the 8 cm. A dominant focal gradient and distributed loss, respectively, explain this."
+    },
+    {
+      "id": "q4823",
+      "selected": "C",
+      "reason": "One quarter of four pooled copies identifies one altered copy but cannot localize it. Continuous physical linkage on independent molecules from that base to a functional-gene-specific flank resolves the locus."
+    },
+    {
+      "id": "q4824",
+      "selected": "D",
+      "reason": "The nail unit abuts the dorsal distal phalanx, where the terminal extensor mechanism inserts. That enthesis is continuous with the inflamed DIP/nail territory. Flexor digitorum profundus and the volar plate are volar, and the central slip inserts proximally on the middle phalanx."
+    },
+    {
+      "id": "q4825",
+      "selected": "C",
+      "reason": "Unchanged calcium pulse and maximal calcium-activated force, with increased force at intermediate calcium, indicate a leftward force–calcium response shift, independent of motor recruitment."
+    },
+    {
+      "id": "q4826",
+      "selected": "C",
+      "reason": "Growth confirmed as the pathogen depends on viable organisms at the sampling time. The two short-interval nucleic acid tests, structural antigen, antibody and sequence concordance cannot distinguish residual material from viable infection."
+    }
+  ]
+}
