@@ -1,0 +1,1340 @@
+{
+  "range": [
+    5344,
+    5383
+  ],
+  "reviewedRevision": "ae52f4def182310fb67e4e0264297080a25f3cd0",
+  "reviewedAt": "2026-11-19T20:23:57Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "82bf1287cfcf60b9c0c76dff54ba7b372434840e20c9796b01cd485dc487204d",
+  "sourceChecks": {
+    "total": 240,
+    "printedFirstAidPage": 167,
+    "caseOrSupplementalSource": 73
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 64,
+    "quartiles": [
+      82,
+      104,
+      126
+    ],
+    "maximum": 147,
+    "optionMedian": 8.0,
+    "choices": {
+      "5": 38,
+      "4": 1,
+      "6": 1
+    },
+    "figures": 6,
+    "tables": 7,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 24,
+      "patient-care-diagnosis": 11,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "reproductive-endocrine": 6,
+      "cardiovascular": 4,
+      "behavioral-nervous": 4,
+      "respiratory-renal": 6,
+      "multisystem": 3,
+      "msk-skin": 4,
+      "blood-immune": 4,
+      "human-development": 1,
+      "gastrointestinal": 3,
+      "social-sciences": 3,
+      "biostat-epi": 2
+    },
+    "licensedClinicalImages": 5,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q5344",
+      "selected": "B",
+      "reason": "At the same measured glucose and drug levels, a larger C-peptide response after a meal reflects amplified endogenous secretion from gut or nutrient signals once sulfonylurea helps close the channel."
+    },
+    {
+      "id": "q5345",
+      "selected": "C",
+      "reason": "The eccentric mitral jet selectively reverses right superior pulmonary venous flow and raises local upstream hydrostatic pressure. Rapid clearing after valve correction supports regional cardiogenic edema."
+    },
+    {
+      "id": "q5346",
+      "selected": "B",
+      "reason": "Low end-tidal carbon dioxide follows the large breaths. Both effort and airflow cease, then breathing resumes as carbon dioxide rises. That supports loss of central drive during sleep."
+    },
+    {
+      "id": "q5347",
+      "selected": "C",
+      "reason": "Nearly negative pre-massage specimens but many E. coli in prostatic secretions and first post-massage urine localize the interepisode reservoir to prostatic ducts/acini."
+    },
+    {
+      "id": "q5348",
+      "selected": "C",
+      "reason": "The dose was increased to compensate for malabsorption. On the same dose after mucosal recovery, more drug reaches blood, raising free T4 and suppressing TSH."
+    },
+    {
+      "id": "q5349",
+      "selected": "B",
+      "reason": "Residual product is demonstrable without ACE. Inhibiting chymase removes product and force, while bypassing the conversion step with angiotensin II leaves the downstream receptor-mediated contraction intact."
+    },
+    {
+      "id": "q5350",
+      "selected": "C",
+      "reason": "A supplied normal end product suppresses upstream flux, reducing the material diverted toward abnormal sterols and bile alcohols while the inherited enzyme defect persists."
+    },
+    {
+      "id": "q5351",
+      "selected": "D",
+      "reason": "An X chromosome physically carries SRY, which can initiate testicular differentiation. The Yq regions needed for spermatogenesis were not cotransferred, explaining azoospermia despite fetal testicular function."
+    },
+    {
+      "id": "q5352",
+      "selected": "D",
+      "reason": "The dark elongated form near the center has a line across it. In the clinical isolate this is a transverse division plane. A shared fungal antigen can explain positivity of the other assay."
+    },
+    {
+      "id": "q5353",
+      "selected": "B",
+      "reason": "Persistent circulating anodic antigen indicates metabolically active worms more directly than residual calcified eggs, stable scarring, antibody or hematuria."
+    },
+    {
+      "id": "q5354",
+      "selected": "E",
+      "reason": "The intermediate layer enhances whereas the center contains pus and the outer bone is densely sclerotic. Vascular granulation tissue lining a subacute intraosseous abscess explains this."
+    },
+    {
+      "id": "q5355",
+      "selected": "C",
+      "reason": "A ferritin of 6 with high iron-binding capacity and microcytosis indicates depleted stores. A recent oral dose can transiently increase circulating iron without correcting the deficiency."
+    },
+    {
+      "id": "q5356",
+      "selected": "C",
+      "reason": "I inspected the actual great nail: the smooth relatively translucent proximal segment contrasts with the pale distal portion. Outward travel of the boundary indicates matrix-derived new growth under the fold."
+    },
+    {
+      "id": "q5357",
+      "selected": "A",
+      "reason": "The molar-tooth pattern with abnormal breathing and oculomotor apraxia suggests Joubert syndrome, where superior cerebellar peduncle fibers can fail to decussate normally."
+    },
+    {
+      "id": "q5358",
+      "selected": "C",
+      "reason": "After pneumonectomy the displaced rotated mediastinum can compress the remaining mainstem bronchus between the pulmonary artery and aorta, explaining the delayed fixed obstruction."
+    },
+    {
+      "id": "q5359",
+      "selected": "A",
+      "reason": "Brief arousals persist as self-settling improves. Reliance on rocking to resume sleep thus explains the formerly prolonged waking rather than increased arousal generation."
+    },
+    {
+      "id": "q5360",
+      "selected": "B",
+      "reason": "Excess thrombin converting all available substrate yields less fibrin if fibrinogen is reduced. More residual Xa implies less inhibitory activity, consistent with loss of antithrombin during asparaginase treatment."
+    },
+    {
+      "id": "q5361",
+      "selected": "A",
+      "reason": "New gambling urges after titration and disappearance on stopping aripiprazole, without a broader hypomanic syndrome, support a drug-associated impulse-control disorder."
+    },
+    {
+      "id": "q5362",
+      "selected": "B",
+      "reason": "Tendons traveling immediately behind the lateral malleolus are the fibularis longus and brevis. Resisted eversion loads them, whereas joint compression does not test these tendons."
+    },
+    {
+      "id": "q5363",
+      "selected": "B",
+      "reason": "Subtracting urinary cystine from the fixed filtered load gives 0.8 and 1.2 mmol/day retained by the tubules, or net 40% and 60% fractional reabsorption."
+    },
+    {
+      "id": "q5364",
+      "selected": "D",
+      "reason": "Acarbose delays sucrose hydrolysis in the small bowel. With matched intraduodenal delivery the reduced early absorptive response predicts both a smaller mesenteric-flow rise and smaller glucose rise."
+    },
+    {
+      "id": "q5365",
+      "selected": "B",
+      "reason": "Onset of fever followed by hypotension during T-cell engagement, without major biochemical tumor lysis, neurologic change or an allergic phenotype, supports cytokine release syndrome."
+    },
+    {
+      "id": "q5366",
+      "selected": "A",
+      "reason": "Persistent clonal MALT1-rearranged small B-cell disease after confirmed bacterial clearance indicates autonomous survival signaling rather than continuing antigen dependence, transformation or an unrelated clone."
+    },
+    {
+      "id": "q5367",
+      "selected": "D",
+      "reason": "The capable patient is uncertain about his grandson remembering him this way. Exploring his goals and modes of sharing gives him a choice without presuming any intervention is wanted."
+    },
+    {
+      "id": "q5368",
+      "selected": "A",
+      "reason": "I inspected several adjacent anteriorly wedged vertebral bodies on the lateral film. Postpartum fractures and low lumbar density with normal metabolic studies support pregnancy/lactation-associated osteoporosis."
+    },
+    {
+      "id": "q5369",
+      "selected": "B",
+      "reason": "Absent light-adapted flicker ERG with preserved dark-adapted rod response localizes dysfunction to cone signaling, concordant with infantile color loss and photophobia despite a normal-appearing fundus."
+    },
+    {
+      "id": "q5370",
+      "selected": "C",
+      "reason": "Full-thickness bowel wall surrounds internalized serosa, fat and a vessel, with an ectopic patch of gastric mucosa. An inverted true Meckel diverticulum can form the lead point."
+    },
+    {
+      "id": "q5371",
+      "selected": "C",
+      "reason": "I inspected the oval protoscolex-like structure. Coughing out cyst contents and air entering the residual cavity without free pleural air fit rupture of an echinococcal cyst into a bronchus."
+    },
+    {
+      "id": "q5372",
+      "selected": "B",
+      "reason": "I counted 3 referred patients under A versus 6 under B despite 6 positive eyes each. Among 12 disease-free people, specificities are 75% and 50%, a 25-point advantage for A."
+    },
+    {
+      "id": "q5373",
+      "selected": "D",
+      "reason": "Showing unchanged clearance of intravenous urea directly tests the competing renal hypothesis. Urine volume and plasma snapshots alone do not measure clearance."
+    },
+    {
+      "id": "q5374",
+      "selected": "C",
+      "reason": "Anti-E appears after exposure to E-positive donor cells. The weak DAT documents binding, while stable hemoglobin and serial hemolysis markers establish a delayed serologic reaction without demonstrable hemolysis."
+    },
+    {
+      "id": "q5375",
+      "selected": "C",
+      "reason": "The patient asks for help personalizing and writing down both alternatives. Pacing the discussion and verifying her own wording meets that expressed need while retaining her participation."
+    },
+    {
+      "id": "q5376",
+      "selected": "B",
+      "reason": "Both caval samples rise on entering the RA, with no later RV or PA step. A common AV junction and left AV-valve regurgitation put the atrial-level defect low near the valves."
+    },
+    {
+      "id": "q5377",
+      "selected": "B",
+      "reason": "I examined the dark intraerythrocytic tetrad on the actual blood film. Loss of splenic red cell filtration and removal of parasitized erythrocytes explains the increased burden."
+    },
+    {
+      "id": "q5378",
+      "selected": "D",
+      "reason": "At triage the measurement did not exist for a user of the rule. Using its later result, even though collected earlier, would leak information unavailable at prediction time."
+    },
+    {
+      "id": "q5379",
+      "selected": "A",
+      "reason": "High EPO accompanying true polycythemia indicates a vigorous erythropoietic response; mobilizing stored iron into hemoglobin explains low ferritin at the same time."
+    },
+    {
+      "id": "q5380",
+      "selected": "E",
+      "reason": "High LH, low androgens and scant mature Leydig cells with no hCG response localize the abnormality to the LH/hCG receptor. Sertoli cells still suppress Müllerian development."
+    },
+    {
+      "id": "q5381",
+      "selected": "C",
+      "reason": "A return of spontaneous LH pulsatility during nutritional recovery supports restored endogenous GnRH drive and secondary restoration of Leydig steroid production."
+    },
+    {
+      "id": "q5382",
+      "selected": "C",
+      "reason": "The mealtime pump dose may already cover the sandwich. Withholding the second dose while checking the pump history and blood glucose avoids insulin stacking. Agreeing with the patient and nurse on who administers and documents each dose addresses the communication problem before the next meal."
+    },
+    {
+      "id": "q5383",
+      "selected": "D",
+      "reason": "Few squamous cells, abundant neutrophils and predominant intracellular diplococci identify a more representative inflammatory specimen without proving species from morphology alone."
+    }
+  ],
+  "styleComparison": {
+    "packet": 9,
+    "first": "q5344",
+    "last": "q5383",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 6,
+        "77to96": 9,
+        "97to127": 16,
+        "atLeast128": 9
+      },
+      "renderedStemBands": {
+        "atMost76": 8,
+        "77to96": 9,
+        "97to127": 14,
+        "atLeast128": 9
+      },
+      "answerOptions": {
+        "4": 1,
+        "5": 38,
+        "6": 1,
+        "7": 0
+      },
+      "authenticAcquisition": 5,
+      "originalRelationshipFigure": 1,
+      "inlineGraph": 0,
+      "stemResultsPanel": 3,
+      "multiColumnAnswer": 7,
+      "sectionedPatientChart": 0
+    },
+    "commissionedTargets": {
+      "packet": 9,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 31,
+        "6": 5,
+        "7": 0
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 1,
+        "standaloneStudyOrPopulation": 4
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 1
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5344",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "991b6b56d471afc850d4be6d8f2197ceb34603da89936752824bbfcf7367f061",
+      "explanationDigest": "42e131b1c7a7444e8fc637c792c6345a085ab15eb3bc877dc18b3a0893c46f51",
+      "sourceChecksDigest": "ab72cbad42dad619c3104ffe7b12ec87b7244b2972a97404e0a4863b2dda51a4",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "At the same measured glucose and drug levels, a larger C-peptide response after a meal reflects amplified endogenous secretion from gut or nutrient signals once sulfonylurea helps close the channel.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        338
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The treated KCNJ11 cohort examined oral meal versus glucose responses. Matching glucose/drug exposures and observing C-peptide distinguish endogenous meal amplification from altered hepatic extraction of insulin."
+    },
+    {
+      "id": "q5345",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c393af47e47cc1cb97556290ba4eeae5abd0783d680ccd82af7a4c885505afc7",
+      "explanationDigest": "4203b84f2bcaeca9a1c4e6da9c35b979503689cd9af0ea2602bb46c2c5660c79",
+      "sourceChecksDigest": "fff2afccb7c804da18aa933004cc60c4b67fd88c8924f494ffb03b6791046a34",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The eccentric mitral jet selectively reverses right superior pulmonary venous flow and raises local upstream hydrostatic pressure. Rapid clearing after valve correction supports regional cardiogenic edema.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        292
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The preferential pulmonary venous loading clinical report supports unilateral right upper zone edema from an eccentric mitral jet. Local venous reversal and rapid clearing after correction distinguish regional hydrostatic pressure from permeability or oncotic causes."
+    },
+    {
+      "id": "q5346",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "5cc6a012764353665e969ad636546222f3a93a37a1eeccce90e3df8abea5175d",
+      "explanationDigest": "cfab6bdee2aee907899bc83e6cef2e10fcd01c6a77eb3c5c912460cd75104a27",
+      "sourceChecksDigest": "6c8c7a1e19f3ab74226fd74cf1d38ebe92ff17d8abf350845fc117ad62def8d5",
+      "independentSolves": [
+        {
+          "report": "five-comparisons-report.json",
+          "reason": "Low end-tidal carbon dioxide follows the large breaths. Both effort and airflow cease, then breathing resumes as carbon dioxide rises. That supports loss of central drive during sleep.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        697
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Final measurements show effort disappearing after the CO2 fall and returning as CO2 recovers, without explicitly naming the target threshold. Sleep studies and p. 697 support treatment-emergent central apnea rather than residual airway obstruction."
+    },
+    {
+      "id": "q5347",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "a425405e22fe09ca4d3e5c265439b1452f32a27087a9273270e430cbf11dc6e8",
+      "explanationDigest": "0486a1bac3e3901da9765da4c2520f09d9cfe9dc3b6c9216622b7c78511a32a8",
+      "sourceChecksDigest": "658efacf2e0792a3ce646d36f406ffc73a1fab6d282d09559fb90d538fab33af",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Nearly negative pre-massage specimens but many E. coli in prostatic secretions and first post-massage urine localize the interepisode reservoir to prostatic ducts/acini.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        672
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Localization-test comparisons support preferential enrichment after prostate sampling between recurrent infections. The pre- and post-massage gradient discriminates a prostatic reservoir from urethral, renal or residual bladder urine."
+    },
+    {
+      "id": "q5348",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "36cee0b80979a0561685ed82f924edc0b3e6b6ba6cf33898de07adcd14f2d8d4",
+      "explanationDigest": "1713bf301c2e3ba2c243891c6227a24858361636c61005696877bf033d374249",
+      "sourceChecksDigest": "265e61d4be4bc9505262fef4ea2f6c7a4eda84c20c04478022c31935eaff3720",
+      "independentSolves": [
+        {
+          "report": "five-comparisons-report.json",
+          "reason": "The dose was increased to compensate for malabsorption. On the same dose after mucosal recovery, more drug reaches blood, raising free T4 and suppressing TSH.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        388
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The replacement uses restored enteral absorption of replacement T4 after treatment of celiac disease. The clinical requirement study supports the directional free-T4/TSH prediction without requiring recovery of the thyroid itself."
+    },
+    {
+      "id": "q5349",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "7f148bfc9c4087dd791fbb2184f6f0716192e6b79ada9cddd85b7f663ff1dc89",
+      "explanationDigest": "a0281b469e09fe91710ce27eb60213511f06afcd55b97d080407f2642909b869",
+      "sourceChecksDigest": "4d2b49a96af1d8888264329edd33489ac5bfc9f728071590ed008954cad267ef",
+      "independentSolves": [
+        {
+          "report": "two-preparations-report.json",
+          "reason": "Residual product is demonstrable without ACE. Inhibiting chymase removes product and force, while bypassing the conversion step with angiotensin II leaves the downstream receptor-mediated contraction intact.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        628
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Selective chymase inhibition after ACE inhibition prevents angiotensin II generation from supplied angiotensin I, whereas preformed angiotensin II still contracts the arterial segment. Human isolated-vessel studies support local conversion without extrapolation to all vascular beds."
+    },
+    {
+      "id": "q5350",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "4ebcea754d20c9fae7cb2cc82e9fa1c34c71930887e6bc39110112e8f4fa92a1",
+      "explanationDigest": "c313c5031b18f6bbccac9c5055fca353d64e188440c10008602e7107b0885331",
+      "sourceChecksDigest": "b4bf4a856aaf879fb0d7f9fb5e78a7378c25c6e9890e85525e7cd79dcdab01ed",
+      "independentSolves": [
+        {
+          "report": "five-comparisons-report.json",
+          "reason": "A supplied normal end product suppresses upstream flux, reducing the material diverted toward abnormal sterols and bile alcohols while the inherited enzyme defect persists.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The replacement concerns feedback in cerebrotendinous xanthomatosis. Human bile-acid studies and GeneReviews support reduced abnormal sterol intermediates after supplying chenodeoxycholate despite the persistent enzymatic defect."
+    },
+    {
+      "id": "q5351",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "f31b666246375387c0b911f0c5127bc19487e182cbee4b2a9bc26504e5fc6a75",
+      "explanationDigest": "9e2c8cecc497f0004bd2ee51b32daa7fb1a35391865f3a3211172580383387eb",
+      "sourceChecksDigest": "2b708873d334a2b9f8d11204e8161874fb3d8d11da4a40e3c00d576924943388",
+      "independentSolves": [
+        {
+          "report": "two-preparations-report.json",
+          "reason": "An X chromosome physically carries SRY, which can initiate testicular differentiation. The Yq regions needed for spermatogenesis were not cotransferred, explaining azoospermia despite fetal testicular function.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        639
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The revised alternatives include genuine tissue-restricted mosaicism, which does not account for X-linked SRY in blood cells. The SRY-positive 46,XX molecular series supports development of testes despite absent Yq spermatogenesis markers."
+    },
+    {
+      "id": "q5352",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "58a1f27f3a22b4392bf4aa84b663933ad07fbcb46070b655877aee21739cd270",
+      "explanationDigest": "c21fe91c4c6be40ed121b2c87403db2b1cb64fa6d2c216f57ef285267152911d",
+      "sourceChecksDigest": "1dd5226936fe53520d994d4c841f97d85d49efb7ed486a4a8422d9e60378f734",
+      "independentSolves": [
+        {
+          "report": "five-comparisons-report.json",
+          "reason": "The dark elongated form near the center has a line across it. In the clinical isolate this is a transverse division plane. A shared fungal antigen can explain positivity of the other assay.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the replacement dark central yeast with its transverse septum. The galactomannan study and NIH opportunistic-infections guidance support Talaromyces fission and cross-reactive antigen, without inferring simultaneous angioinvasive aspergillosis."
+    },
+    {
+      "id": "q5353",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "865db8ea2139f6db77562870749e5463129c199524107fec11a3e9fb460568e1",
+      "explanationDigest": "8196aa39279877dea7f9ccf9d87b9062a0afa8d1c17a1c160eb54f0786782fe1",
+      "sourceChecksDigest": "b4aaaf059ad6a8cb36076fc16d3b0687228c7d52176d299fcd048c8df031df94",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Persistent circulating anodic antigen indicates metabolically active worms more directly than residual calcified eggs, stable scarring, antibody or hematuria.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        158
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The study of post-treatment circulating schistosome antigens and CDC guidance support a worm-derived marker as stronger evidence of activity than persistent serum antibody, fibrosis or residual urinary injury."
+    },
+    {
+      "id": "q5354",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "923958124bf4ec976e271cd67c0c50771b5d93449c0e79cead7aecf3460a1223",
+      "explanationDigest": "2057d6fad55d060392aae773c109974219e2d850146c7bf51b054ec65a2b7f98",
+      "sourceChecksDigest": "368ea0a86aa5d17b242003ada3b6392ba53af395ad891a83d6e09b0afcce82fe",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The intermediate layer enhances whereas the center contains pus and the outer bone is densely sclerotic. Vascular granulation tissue lining a subacute intraosseous abscess explains this.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        133
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "MRI–histology correlation for a Brodie abscess identifies the vascular inner granulation layer responsible for contrast enhancement. The pus, sclerosis and avascular sequestrum alternatives correspond to distinct structures."
+    },
+    {
+      "id": "q5355",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "6746d3c02f28345a3f61e4f8bc0640149802de6ebfc6520be364661b8e60635c",
+      "explanationDigest": "07a5442ebf4a5381a8df4017da1ca3749f25b819c16efcda19a5a90d6130034a",
+      "sourceChecksDigest": "41bd8f4084d77209763338e9a46365f70f423cc9e310c6b9c7c8578bb2d29433",
+      "independentSolves": [
+        {
+          "report": "two-visits-report.json",
+          "reason": "A ferritin of 6 with high iron-binding capacity and microcytosis indicates depleted stores. A recent oral dose can transiently increase circulating iron without correcting the deficiency.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        423
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The concise revised form retains low ferritin, high binding capacity and the recent oral iron dose. Human absorption studies document postdose serum iron elevation despite ongoing iron deficiency."
+    },
+    {
+      "id": "q5356",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "e093f4c9b1fa597fe1f746a5a3200ac7729bf566df7036b012e6ebe17d1e1c40",
+      "explanationDigest": "36db4481f43ad9405e65f74f96591850e7bceb6c3c7cf7529df88201844a9760",
+      "sourceChecksDigest": "723470b0dc927e0fb2cc2713f8b3a881d62629d9a99494d06a18954cb09a97eb",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "I inspected the actual great nail: the smooth relatively translucent proximal segment contrasts with the pale distal portion. Outward travel of the boundary indicates matrix-derived new growth under the fold.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        488
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The CDC posttreatment image shows translucent proximal growth with distal opacity. The observation of a moving boundary and the clinical nail studies support outward plate growth without assuming microbiological cure."
+    },
+    {
+      "id": "q5357",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "a56de182d96bc6be3c8e949895cae8c70f0ffd9ea20dc4c6bd62d113a260887f",
+      "explanationDigest": "67c3648c608fcf49ca7e3f596946bf76eba457d5a63937de03f0cddcd28b1fdc",
+      "sourceChecksDigest": "9002183e277b66c7d29585bd8b37937e86c3ad289aad856ced5d0ea1e3364745",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The molar-tooth pattern with abnormal breathing and oculomotor apraxia suggests Joubert syndrome, where superior cerebellar peduncle fibers can fail to decussate normally.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        510
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The tractography study specifically documents reduced crossing in Joubert syndrome. First Aid's p. 510 cerebellar output diagram supplies anatomical context, while the imaging series substantiates the developmental exception."
+    },
+    {
+      "id": "q5358",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "537c49b721c0315baaca102136cede97f128584424594c74e3a433b8363af0f9",
+      "explanationDigest": "3e2771ab35ead4b37bda85b3bf7e7fec9622e931bea6654738b8f537f1752157",
+      "sourceChecksDigest": "6c43d5f95ff1d6f3b986a9573e3fd4ce407d4f1921ac086c8348b3c6fe5fbf60",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "After pneumonectomy the displaced rotated mediastinum can compress the remaining mainstem bronchus between the pulmonary artery and aorta, explaining the delayed fixed obstruction.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Two clinical series document compression of the remaining main bronchus after mediastinal shift. Delayed positional symptoms, external indentation and poor bronchodilator response distinguish this from stump leak, embolus or asthma."
+    },
+    {
+      "id": "q5359",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "06c3992dc9417a10126d683ff763c8fa84a3a0335f475671f221340787add8dd",
+      "explanationDigest": "2e57444e0c820d766c9404107d2435b8d0359b2070a803fbbed9dbe8d48b2455",
+      "sourceChecksDigest": "f3e546a9c0a8a8424686b91c1a2f93d7dcb67a518d8e56db36dd0f5735ff313a",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Brief arousals persist as self-settling improves. Reliance on rocking to resume sleep thus explains the formerly prolonged waking rather than increased arousal generation.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Observational infant sleep data and AASM parameters support a learned caregiver-dependent sleep association. Persisting brief arousals with improved self-settling separate the observed change from a shift in sleep phase or falling arousal frequency."
+    },
+    {
+      "id": "q5360",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "cae3b202ac17bfce577c745e789e172abcbf3bc59737f815bd78fcf88372a695",
+      "explanationDigest": "5be4d35bd902c53b2469d2eeed12c644bc3c559e08fbe559cc22b7f7e5362e5f",
+      "sourceChecksDigest": "fb171e424eb90987f80ec15bcb0ac006c2460ccda17355e472ce8f43bd75b122",
+      "independentSolves": [
+        {
+          "report": "two-visits-report.json",
+          "reason": "Excess thrombin converting all available substrate yields less fibrin if fibrinogen is reduced. More residual Xa implies less inhibitory activity, consistent with loss of antithrombin during asparaginase treatment.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The replacement uses two functional coagulation assays. Primary asparaginase cohorts support depletion of both fibrinogen and antithrombin; reduced final fibrin yield and higher residual Xa distinguish those substrates from other factors."
+    },
+    {
+      "id": "q5361",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "9cc0bbd61e1f0d1624c665a05e2a37cc4e83fa2604f969cd2f2b10f9b364eeb9",
+      "explanationDigest": "65b09970db16b9a5e0c2ce925163d575670b761c8080636e484d07ec1605dbf1",
+      "sourceChecksDigest": "128d256e3ffad5ab8ef524b3330e52f35ed2f2ebf19eb3f0ab7c64a11ba45f70",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "New gambling urges after titration and disappearance on stopping aripiprazole, without a broader hypomanic syndrome, support a drug-associated impulse-control disorder.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        591
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Dose timing, dechallenge and absence of a broad mood syndrome agree with reported aripiprazole-associated new gambling. Both the epidemiologic study and clinical cases support a medication effect without proving causation by timing alone."
+    },
+    {
+      "id": "q5362",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "37717882a82a6f6fa37e899ffebca414636916c256a838227303aa8d312f59c9",
+      "explanationDigest": "8d6a5da93d8587020dd52f478d216ec6cf2f1e302da9f52dac0bd3a78b15d092",
+      "sourceChecksDigest": "77a5731caaa457b74d4be71578e8a77127fbf829a68f6e2e346695f3a7b05f30",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Tendons traveling immediately behind the lateral malleolus are the fibularis longus and brevis. Resisted eversion loads them, whereas joint compression does not test these tendons.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        95
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Ultrasound series document periarticular ankle inflammation in Löfgren syndrome. The described tendons run behind the lateral malleolus and active resisted eversion loads them, unlike ankle compression or great-toe flexion."
+    },
+    {
+      "id": "q5363",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c9eb12fd231bab58757724f8a22b19c803ffd7e1ce8162a8c58d04be701ce1b8",
+      "explanationDigest": "0b64ef2094947362e35d55624592f0a7cbe92e4a047d05a3d5f843c376264c1a",
+      "sourceChecksDigest": "b794f326a5b06138ff00bf029bbee31fcae632ee9f4954031ba5a6e30beeba03",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Subtracting urinary cystine from the fixed filtered load gives 0.8 and 1.2 mmol/day retained by the tubules, or net 40% and 60% fractional reabsorption.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        617
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "At 2 mmol/day filtered, (2−1.2)/2 and (2−0.8)/2 yield 40% then 60% net reabsorption. The dietary studies support the setting, and the explanation restricts this directional finding to the measured patient."
+    },
+    {
+      "id": "q5364",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "f5ce2a9fc40e09a5ee6c1586c1e6ab8943518b49dbd890751b024c9bbb4871f7",
+      "explanationDigest": "9214101244a60e4c5663db12e2c0ac3adc85e2cd3b41c85d3a9cd66b73dee447",
+      "sourceChecksDigest": "f9a3a33d9ce20b2a54a603674e30f4b21c76edebe86a8a557080b9a29817d978",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Acarbose delays sucrose hydrolysis in the small bowel. With matched intraduodenal delivery the reduced early absorptive response predicts both a smaller mesenteric-flow rise and smaller glucose rise.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        359
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The intraduodenal sucrose trial with acarbose measured attenuation of the mesenteric and blood-pressure responses. Same gastric bypass, amount and rate isolate an early brush-border effect versus octreotide's vascular conductance objective."
+    },
+    {
+      "id": "q5365",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "9b174fc56da8cb1003c0896629e9cdbd22c199bf31c142c06699bd111182ff8c",
+      "explanationDigest": "01a9ed4c9d4fa09cf343029fa5a244fe2a7ccabf537925120eb67f5711f3f7a7",
+      "sourceChecksDigest": "33084b5c042ed35da9daec5b135775fe89cdad940279e4184d65b413cfa27217",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Onset of fever followed by hypotension during T-cell engagement, without major biochemical tumor lysis, neurologic change or an allergic phenotype, supports cytokine release syndrome.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Fever preceding hypotension after CD19-directed T-cell engagement, with normal lysis markers and little evidence for alternatives, fits cytokine release. Clinical pharmacodynamic/case reports support the association without excluding concurrent sepsis clinically."
+    },
+    {
+      "id": "q5366",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "0923c0d539ff2b69db7d75c80386457a476a3a7a2c3827fa828823722946e6c7",
+      "explanationDigest": "4417b4bd922c899b13b293378bc67027016934aa95f93222fd1720b3fa605a29",
+      "sourceChecksDigest": "e160ab83935b71c6ea3901dcf333f0d8555263702d07bdf1f1f6a8553a02a3fe",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Persistent clonal MALT1-rearranged small B-cell disease after confirmed bacterial clearance indicates autonomous survival signaling rather than continuing antigen dependence, transformation or an unrelated clone.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        435
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The t(11;18) studies support autonomous NF-κB survival after eradication in the persisting clone. The molecularly characterized nonresponder differs from q2271, which asks why the H. pylori-dependent clone regresses."
+    },
+    {
+      "id": "q5367",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "be610b82b6fe4811efe96d6c4c84f194f8b6063395b13de7c81c24f6fb6cbdba",
+      "explanationDigest": "9abd828b9ca8b0a9283c5cabe5b4db8fc3c382157b411cbfba48074e3870e62d",
+      "sourceChecksDigest": "c2ff5177c7da7ca0f604795ef66854b51e46850619f9edc07c4a60d7d5f3f590",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The capable patient is uncertain about his grandson remembering him this way. Exploring his goals and modes of sharing gives him a choice without presuming any intervention is wanted.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Palliative life-review trial and p. 271 support patient-directed exploration of the desired legacy. The alternatives obtain consent from someone else, prejudge benefit or preclude a choice the patient may still value."
+    },
+    {
+      "id": "q5368",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "98fbee0ce9bdecf24c79b9a511dab6c7ed48ad77628fea05f557ba6d7e4da773",
+      "explanationDigest": "2ca4f0ad9236aa0c4919dd37db6790a88fcb7ec149f0f5d974aa89cc5588af13",
+      "sourceChecksDigest": "75675ad855b8eef4179140afbe2896c8c4ab57a893097ebc391ea8dafd86b549",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "I inspected several adjacent anteriorly wedged vertebral bodies on the lateral film. Postpartum fractures and low lumbar density with normal metabolic studies support pregnancy/lactation-associated osteoporosis.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        467
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the real lateral vertebral wedge fractures. Postpartum clinical series and First Aid bone disease support low-trauma compression in pregnancy/lactation-associated osteoporosis. The teaching accurately calls it a representative film."
+    },
+    {
+      "id": "q5369",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "23024e1f5cfe90a4b8679141b45261bb59a09127ea5ecdfff1671bb2b32ea944",
+      "explanationDigest": "773757d8cc7ff0fa8af2cf0d2fa4cf871f51d6dab7814e731507c164ecdd1aea",
+      "sourceChecksDigest": "9fc8fd5dc46f85f83b70f21133d897e8f2743770f37b66c0763668e6947c62d1",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Absent light-adapted flicker ERG with preserved dark-adapted rod response localizes dysfunction to cone signaling, concordant with infantile color loss and photophobia despite a normal-appearing fundus.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The achromatopsia electrophysiology studies support nearly absent photopic flicker and retained scotopic response. These directly localize the deficit to cones rather than cortex, brainstem or postretinal transmission."
+    },
+    {
+      "id": "q5370",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "8f4f713983cc298e91dc0e7d5c2233f85db512c0878a80b1a5c8954d5052ffec",
+      "explanationDigest": "d33a4e59a2320182136de761bc6f874161b169e786b8f7b09dee56141dccf143",
+      "sourceChecksDigest": "54517bcf226893d80226272f43e62bdb4845ccdea7c7d26592711af55d8ae2d7",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Full-thickness bowel wall surrounds internalized serosa, fat and a vessel, with an ectopic patch of gastric mucosa. An inverted true Meckel diverticulum can form the lead point.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        391
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The radiologic–pathologic case series documents inverted Meckel diverticulum with internalized mesenteric fat and serosa. The full bowel wall and heterotopic gastric patch distinguish this lead point from lipoma or mucosal polyp."
+    },
+    {
+      "id": "q5371",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "625a769d29a8d899c1d7f24d23c31079a55d8ec26b87136f6c944174c8ba51d2",
+      "explanationDigest": "374635962b756edbb2af1c34bfc782df18b93fb9081b80fb6f7a35a044b57924",
+      "sourceChecksDigest": "22056a5af76a70751729e1505cfada78d4311e08fe8987a4328d37a563880004",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "I inspected the oval protoscolex-like structure. Coughing out cyst contents and air entering the residual cavity without free pleural air fit rupture of an echinococcal cyst into a bronchus.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        157
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the CDC protoscolex and compared the image text to its visible contents. Bronchoscopic pulmonary hydatid cases support expectoration through a bronchial communication; later q5399 using the same image was held for replacement."
+    },
+    {
+      "id": "q5372",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "fc9bdb304d0e94aeb1084f2b1dc4f4753069ca456fefe5aa57477c80fa2d98f9",
+      "explanationDigest": "8e5c80a66ca9b8414fc5fac305d0fb1234317560555564e22c247826af3b2a5e",
+      "sourceChecksDigest": "4af6b8ae971575cf92000abcaaa45a38aeceed11b21f0fb99defa3ee2842c2af",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "I counted 3 referred patients under A versus 6 under B despite 6 positive eyes each. Among 12 disease-free people, specificities are 75% and 50%, a 25-point advantage for A.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        261
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The paired figure has six erroneous positive eyes in each row but only 3 versus 6 affected patients. With 12 reference-negative people the difference is 25 points, favoring A; the cited clinical study distinguishes units of analysis."
+    },
+    {
+      "id": "q5373",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "513af70128c58546d68fe2e50cbb879c8ccb03aea819a3674dda2d5215ce5734",
+      "explanationDigest": "e08864516830158281bc8470f3d45e788ae6e10f2dafd810ae590f3f6320aeb2",
+      "sourceChecksDigest": "21b2d9c47d4eec03622deac95732e4659360838687779c367021111b59f41ba9",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Showing unchanged clearance of intravenous urea directly tests the competing renal hypothesis. Urine volume and plasma snapshots alone do not measure clearance.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Human colon-delivered tracer studies document altered bacterial/fecal nitrogen recovery. A separate intravenous urea clearance measurement directly scrutinizes renal handling, which static blood levels or urine volume alone cannot resolve."
+    },
+    {
+      "id": "q5374",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "45e38e5b9c54375547521e5e02dca5028597f68c9fd10900e87a66896aea8a78",
+      "explanationDigest": "ee9d93925b42e7dcad0b09dddbcda343c176d99bab73bb6c102bc91fb07831ea",
+      "sourceChecksDigest": "19cba76d99a072abd9c790393bf251bde6f1501514348765d4d1a57dcbe1570a",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Anti-E appears after exposure to E-positive donor cells. The weak DAT documents binding, while stable hemoglobin and serial hemolysis markers establish a delayed serologic reaction without demonstrable hemolysis.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        112
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "CDC hemovigilance criteria distinguish delayed serologic alloimmunization from a delayed hemolytic reaction. Stable hemoglobin and hemolysis indices provide the clinical discriminator despite a newly positive DAT and anti-E."
+    },
+    {
+      "id": "q5375",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "fa5ee7f43a3ff6e6c85f20378527e8bd073b02f8fe7a8c69085127b8c9d05050",
+      "explanationDigest": "5d77b174694e0457b8c89fdd89c53de7890096043d444545a9001f9418dfda12",
+      "sourceChecksDigest": "a190e66e5d9c8db537fb209e2774f53feb3291474d40944b469fb036a35964c5",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The patient asks for help personalizing and writing down both alternatives. Pacing the discussion and verifying her own wording meets that expressed need while retaining her participation.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "AHRQ encourages active participation and patient-directed notes. The patient wants her own written record of the two options, so pacing information and checking shared understanding meet her specific preference."
+    },
+    {
+      "id": "q5376",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "b0578125c62681d0d35cceab76d33597e4ea295272827d7e3352f8c8614c9136",
+      "explanationDigest": "01a859bcac159581ff7cfcd558f4445c3b7500dc2e4e571b7004140f16099d8a",
+      "sourceChecksDigest": "343e3cd878a0122d83025c3e0b73496fe38818d443051767e2f43d5aa4c02443",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Both caval samples rise on entering the RA, with no later RV or PA step. A common AV junction and left AV-valve regurgitation put the atrial-level defect low near the valves.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        285
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A reproducible first right-sided oxygen saturation rise at the atrium localizes the shunt. The common AV junction with two orifices and valve regurgitation distinguish a primum defect from a secundum ASD."
+    },
+    {
+      "id": "q5377",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "93cb17183162566c6cc4370d56445bfe1d24a918ff26ea5d506a977b0c9db259",
+      "explanationDigest": "61af0ad59c12a0ca5b48f31520d3fbf002acecc588575f85f6a858a6eeece49e",
+      "sourceChecksDigest": "67a65e60fe59b61426c5d97ab9d753b4b1966975616923a5c15850d0e66b01bf",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "I examined the dark intraerythrocytic tetrad on the actual blood film. Loss of splenic red cell filtration and removal of parasitized erythrocytes explains the increased burden.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        154
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The authentic CDC smear contains a red cell with four intraerythrocytic organisms. The clinical overview and First Aid's babesiosis discussion support splenic filtration of infected red cells; the exchange question using the same disease was replaced."
+    },
+    {
+      "id": "q5378",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "35824cb7d19b785120fcb181ee0f5f25bca035f5795efbadd6f9179ac9fc3e73",
+      "explanationDigest": "08f2f9b1e7963f5e3ccc8b38c5e93fe053efa1268c120f2bde7df42b5b5cbf02",
+      "sourceChecksDigest": "4f6783500d93306d1b4e7e4d48bdaeb50148dd6fb9c40115ac7494b23e83db29",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "At triage the measurement did not exist for a user of the rule. Using its later result, even though collected earlier, would leak information unavailable at prediction time.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The clinical prediction leakage framework specifically requires timing against deployment. A lab collected before triage but reported after it is missing at the intended decision point even in a temporally separate validation cohort."
+    },
+    {
+      "id": "q5379",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c2b48e10f1142708290c3283e6b8b89db908f237cf9b1609e0dc311e2456257e",
+      "explanationDigest": "17fa383e0632e9a68de2b1917d8f2821944091eaf9ad7ad308c206459166df07",
+      "sourceChecksDigest": "dda3727cf024bbde9a69b91c7971029b69ee16f32c6eeb1aefd52a51527efbfb",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "High EPO accompanying true polycythemia indicates a vigorous erythropoietic response; mobilizing stored iron into hemoglobin explains low ferritin at the same time.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The fetal tissue and cord studies support expansion of red cell iron at the expense of fetal iron stores in diabetic pregnancy. High erythropoietin with true polycythemia and low ferritin rules out isolated hemoconcentration."
+    },
+    {
+      "id": "q5380",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "2e0687212a13b3b0d88bb7e29a1e1c247c8ea9ceb2a8afa9ab4afda50fd5b52f",
+      "explanationDigest": "20decba51b5bafdf60d20702f175a158374b2992211eb92c395c399012562450",
+      "sourceChecksDigest": "6e02e18e5e75e0abf5caf52e85a64391138cbac7b80375723b274fd728365a51",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "High LH, low androgens and scant mature Leydig cells with no hCG response localize the abnormality to the LH/hCG receptor. Sertoli cells still suppress Müllerian development.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        646
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The human Leydig-cell and gonadotropin-receptor findings support failed LH/hCG signaling. Minimal androstenedione response distinguishes upstream receptor failure from terminal steroid conversion defects while Sertoli AMH activity persists."
+    },
+    {
+      "id": "q5381",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "dc3e687185b4c31beda878d7abdc4741a875ce242b3711019e9994956735a5ed",
+      "explanationDigest": "897eeef37db453c9fe98ca15576eb10fc5e7d70ad22238ccf6dc7ac2baa3eb6e",
+      "sourceChecksDigest": "8ef1028c294bf8c5e37e4e0703b83e3dae939146bb61924b7008a171a60dcbc9",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "A return of spontaneous LH pulsatility during nutritional recovery supports restored endogenous GnRH drive and secondary restoration of Leydig steroid production.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        663
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The human male functional hypogonadotropic hypogonadism series supports improved gonadotropin pulsatility and testosterone with energy recovery. Serial LH behavior probes endogenous drive without treating a single testosterone or binding-protein value as decisive."
+    },
+    {
+      "id": "q5382",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "560d7ff4ec73cd9b8db0604834f88eca3a192d20cb2d223c39c58089c3e85504",
+      "explanationDigest": "82956bdd903729f3038bfa1b9518bb2b742ce13eed08e15ff1623fdfb67c7bea",
+      "sourceChecksDigest": "9491bde62a6f173384840a11b4369acb5def0cfb6f979dbcf56146d798cd4791",
+      "independentSolves": [
+        {
+          "report": "meal-handoff-report.json",
+          "reason": "The mealtime pump dose may already cover the sandwich. Withholding the second dose while checking the pump history and blood glucose avoids insulin stacking. Agreeing with the patient and nurse on who administers and documents each dose addresses the communication problem before the next meal.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The replacement targets a potential duplicate insulin bolus during patient pump self-management. Joint Commission guidance supports verifying administered doses, reconciling orders and allocating documentation responsibilities before additional insulin."
+    },
+    {
+      "id": "q5383",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "34caf61e261f4fa55369ca9ec779fb891abca04d15d98fd58d518f130b536406",
+      "explanationDigest": "784e2ff0cb34a71a8fd722cbdd0ea5bef8d111cd088c31e13cf7462b09eb00ec",
+      "sourceChecksDigest": "2027ca54ebff4381d6faadf9bf0de16a98caa8af66e6072029438a14e9dbd5fa",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Few squamous cells, abundant neutrophils and predominant intracellular diplococci identify a more representative inflammatory specimen without proving species from morphology alone.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The primary sputum microscopy study supports selecting a sample with fewer squamous cells and abundant inflammatory cells. A predominant phagocytosed shape suggests a candidate organism without proving its species."
+    }
+  ]
+}

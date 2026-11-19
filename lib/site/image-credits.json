@@ -1,7 +1,7 @@
 {
-  "total": 242,
+  "total": 247,
   "cdc": {
-    "count": 73,
+    "count": 77,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -39,6 +39,7 @@
       "Richard S. Hibbits",
       "Robert Sumpter",
       "Sherry A. Brinkman",
+      "Steven Glenn",
       "Susan Lindsley",
       "Susan Linsley"
     ]
@@ -58,13 +59,14 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 18,
+    "count": 19,
     "authors": [
       "Ann McGrath",
       "anonyme973",
       "Bizorsilva",
       "Crohnie",
       "Displaced",
+      "Glitzy queen00",
       "Hg6996",
       "James Heilman, MD",
       "JeffyP",
