@@ -1,7 +1,7 @@
 {
-  "total": 123,
+  "total": 127,
   "cdc": {
-    "count": 32,
+    "count": 33,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "CDC",
@@ -9,6 +9,7 @@
       "Dr. D.S. Martin",
       "Dr. Daniel P. Perl",
       "Dr. Edwin P. Ewing, Jr.",
+      "Dr. George Healy",
       "Dr. George R. Healy",
       "Dr. H.G. Scott",
       "Dr. James H. Nakano",
@@ -27,9 +28,10 @@
     ]
   },
   "usGovernment": {
-    "count": 8,
+    "count": 9,
     "agencies": [
       "Armed Forces Institute of Pathology",
+      "Isaac Brownell",
       "National Cancer Institute",
       "National Eye Institute",
       "National Eye Institute, National Institutes of Health",
@@ -45,7 +47,7 @@
     ]
   },
   "cc0": {
-    "count": 68,
+    "count": 70,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
