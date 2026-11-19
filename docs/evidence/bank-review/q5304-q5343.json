@@ -1,0 +1,1340 @@
+{
+  "range": [
+    5304,
+    5343
+  ],
+  "reviewedRevision": "f1e42bd0c255466099c1e2a6af77ef6de1a20ac8",
+  "reviewedAt": "2026-11-19T20:07:52Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "b21292bdc7d0bee7fb990cd7c76b093d2d6392c84a8cf2a1ba4792faf09ba0bd",
+  "sourceChecks": {
+    "total": 240,
+    "printedFirstAidPage": 174,
+    "caseOrSupplementalSource": 66
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 57,
+    "quartiles": [
+      81,
+      100,
+      127
+    ],
+    "maximum": 138,
+    "optionMedian": 9.0,
+    "choices": {
+      "5": 32,
+      "4": 4,
+      "6": 4
+    },
+    "figures": 7,
+    "tables": 8,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 28,
+      "communication": 3,
+      "patient-care-diagnosis": 7,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "multisystem": 4,
+      "msk-skin": 3,
+      "blood-immune": 5,
+      "respiratory-renal": 5,
+      "social-sciences": 3,
+      "reproductive-endocrine": 5,
+      "biostat-epi": 2,
+      "gastrointestinal": 3,
+      "behavioral-nervous": 5,
+      "human-development": 1,
+      "cardiovascular": 4
+    },
+    "licensedClinicalImages": 5,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q5304",
+      "selected": "C",
+      "reason": "Diarrhea, muscle injury and cytopenias despite unchanged colchicine dose and renal function fit an antibiotic inhibiting both colchicine metabolism and efflux."
+    },
+    {
+      "id": "q5305",
+      "selected": "D",
+      "reason": "I inspected tapered translucent bodies with several short anterior projections. Demodex in eyelash follicles fits these organisms and the presentation, unlike a crab louse or burrowing round mite."
+    },
+    {
+      "id": "q5306",
+      "selected": "D",
+      "reason": "A physeal bridge across the triradiate cartilage arrests ipsilateral acetabular growth. The intact proximal femoral physis and head perfusion favor progressive undercoverage rather than femoral collapse or physeal slip."
+    },
+    {
+      "id": "q5307",
+      "selected": "C",
+      "reason": "Each preparation starts with the same heme concentration and fractional occupancy. Occupancy drops by ten percentage points with gamma tetramers and by 36 in the control, so less bound oxygen is liberated per equal volume of tetramer preparation."
+    },
+    {
+      "id": "q5308",
+      "selected": "C",
+      "reason": "The functioning graft carries donor SLC12A3 variants. DCT salt loss accounts for secondary aldosterone excess, hypomagnesemia and low urine calcium despite normal recipient leukocyte genotype."
+    },
+    {
+      "id": "q5309",
+      "selected": "C",
+      "reason": "The capable patient anticipates being unable to signal suction needs. Test the device and a backup directly with patient and transport team, then communicate them at handoff."
+    },
+    {
+      "id": "q5310",
+      "selected": "A",
+      "reason": "Brief in-vivo recovery of both antigen and activity despite normal in-vitro stability and a corrective mix fits tissue adsorption of factor X by amyloid."
+    },
+    {
+      "id": "q5311",
+      "selected": "C",
+      "reason": "An odor shared immediately with a mother who consumed fenugreek, with spontaneous fading, normal branched-chain amino acids during regular feeding and absent alloisoleucine, favors a maternally derived odorant rather than neonatal amino acid disease."
+    },
+    {
+      "id": "q5312",
+      "selected": "A",
+      "reason": "Arginase hydrolyzes arginine into urea and ornithine. Reducing arginine availability can lower ornithine despite persistently deficient ornithine aminotransferase."
+    },
+    {
+      "id": "q5313",
+      "selected": "B",
+      "reason": "Using the same expanded definition yields 120 cases in the first year and 132 in the second. With stable population this is a 10% increase."
+    },
+    {
+      "id": "q5314",
+      "selected": "B",
+      "reason": "Persistence of PML::RARA in individually isolated cells with segmented nuclei demonstrates maturation of the leukemic clone during ATRA treatment despite retention of the genetic lesion."
+    },
+    {
+      "id": "q5315",
+      "selected": "D",
+      "reason": "The percutaneous core avoids carriage through colonized cervical mucus. Organism-containing granules embedded in the lesion and spatially centered within host neutrophilic inflammation link the organism to the mass more directly than surface burden or mixed findings in mucus."
+    },
+    {
+      "id": "q5316",
+      "selected": "A",
+      "reason": "The viable tail is separated from the patent head duct by a necrotic gap. Continued meal-stimulated exocrine secretion from this disconnected segment repeatedly fills the cavity."
+    },
+    {
+      "id": "q5317",
+      "selected": "C",
+      "reason": "Longstanding elevated irregular optic nerve heads with refractile foci and ultrasound reflectivity persisting at low gain with shadowing indicate calcified drusen and pseudopapilledema."
+    },
+    {
+      "id": "q5318",
+      "selected": "D",
+      "reason": "Exocrine pancreatic insufficiency, intermittent neutropenia, metaphyseal irregularities and short stature together favor Shwachman-Diamond rather than CF or an isolated phagocyte disorder."
+    },
+    {
+      "id": "q5319",
+      "selected": "B",
+      "reason": "She demonstrates decision-making capacity with supports and explicitly requests her sister's continuing involvement. Permission to include the sister does not transfer control of consent."
+    },
+    {
+      "id": "q5320",
+      "selected": "E",
+      "reason": "Organism-specific valve staining and two concordant molecular targets support localized Tropheryma endocarditis despite normal intestinal histology and negative conventional cultures."
+    },
+    {
+      "id": "q5321",
+      "selected": "D",
+      "reason": "High ACTH and 21-hydroxylase antibodies identify deficient adrenal reserve. Increasing metabolic demand and cortisol clearance after thyroid replacement can precipitate crisis."
+    },
+    {
+      "id": "q5322",
+      "selected": "A",
+      "reason": "The externally shortened, patent tube directly fills the descending duodenum while the stomach remains distended and unopacified, indicating inward migration and outlet obstruction."
+    },
+    {
+      "id": "q5323",
+      "selected": "D",
+      "reason": "I inspected the rendered curves: later retention peaks around 280 versus 460 mg/day, and both gains become minimal above about 1,500 mg/day; longer-term outcomes were not measured."
+    },
+    {
+      "id": "q5324",
+      "selected": "A",
+      "reason": "Longstanding apical pouch has muscular continuity and contracts synchronously with the ventricle. A scarred true aneurysm or contained rupture would not actively empty this way."
+    },
+    {
+      "id": "q5325",
+      "selected": "A",
+      "reason": "Selective right upper lobe collapse, no orifice in the main bronchus and restoration on withdrawing a tracheal tube indicate temporary occlusion of a pre-carinal tracheal bronchus."
+    },
+    {
+      "id": "q5326",
+      "selected": "B",
+      "reason": "CD45 and granular peroxidase identify leukocytes, particularly granulocytes. Persistent inflammation in semen does not prove persistence of the previously treated pathogen."
+    },
+    {
+      "id": "q5327",
+      "selected": "B",
+      "reason": "If nutrient energy rather than osmolality is sufficient to cause the abnormal delay, the isotonic drink retaining the energy should still empty slowly, while the noncaloric drink retaining the high osmolality should behave like its healthy comparison. Those two tests separate the proposed drivers."
+    },
+    {
+      "id": "q5328",
+      "selected": "B",
+      "reason": "I inspected bilobed, coarsely eosinophilic cells in squamous epithelium. Recurrence on isolated wheat reintroduction supports a food trigger despite absent serum specific IgE."
+    },
+    {
+      "id": "q5329",
+      "selected": "B",
+      "reason": "The rendered figure shows the one-unit standard at 98% detection but 32% CV, meeting 95% detection and failing the quantitative precision requirement."
+    },
+    {
+      "id": "q5330",
+      "selected": "C",
+      "reason": "The arrowheads and the alt text place A on the superolateral tension surface and B on the inferomedial compression surface of the femoral neck. Under the stated bending load, the first crack tends to open and the second to close."
+    },
+    {
+      "id": "q5331",
+      "selected": "C",
+      "reason": "Nodules of normal neurons remain next to the ventricles in two relatives, consistent with a defect in movement of neuronal precursors toward the cortical plate."
+    },
+    {
+      "id": "q5332",
+      "selected": "A",
+      "reason": "Cardiac-type troponin T transcript and protein demonstrable within regenerating skeletal myofibers support a local tissue source; normal renal clearance or a raised CK only modifies plausibility."
+    },
+    {
+      "id": "q5333",
+      "selected": "C",
+      "reason": "The passively injected anti-F IgG cannot account for a large new rise against nucleoprotein. Maternal antibody ordinarily decays and viral RNA alone does not demonstrate an antibody response."
+    },
+    {
+      "id": "q5334",
+      "selected": "A",
+      "reason": "Repeated short severe unilateral orbital attacks with ipsilateral autonomic features, often exceeding five daily and separated by pain-free intervals, favor paroxysmal hemicrania. An absolute response to indomethacin is a defining distinction."
+    },
+    {
+      "id": "q5335",
+      "selected": "B",
+      "reason": "Focal new thickening and debris with tenderness and E. coli bacteremia despite two negative urine cultures is consistent with a separately infected, noncommunicating renal cyst."
+    },
+    {
+      "id": "q5336",
+      "selected": "D",
+      "reason": "The film places the opacity on the right just below the horizontal fissure. The anterior location and spared posterior lower lobe identify the right middle lobe, usually drained by the right superior pulmonary vein. Its blood becomes better oxygenated as that lobe's ventilation recovers. The description supplies the same visual landmarks."
+    },
+    {
+      "id": "q5337",
+      "selected": "B",
+      "reason": "Donor hepatocytes synthesize factor IX but the recipient still gives his affected X to every daughter. The partner's genotype excludes receiving a second affected copy."
+    },
+    {
+      "id": "q5338",
+      "selected": "B",
+      "reason": "The combined microsomal P450 defects with skeletal findings point to deficient common electron donor activity. Peripheral androgen conversion cannot explain reduced hydroxylase activities."
+    },
+    {
+      "id": "q5339",
+      "selected": "E",
+      "reason": "I examined the axial image: the anterior right ventricle is enlarged and the left ventricular lumen flattened. Methionine restriction decreases upstream homocysteine flux in CBS deficiency."
+    },
+    {
+      "id": "q5340",
+      "selected": "C",
+      "reason": "Tryptase elevation, contemporaneous allergic signs and focal nitrate-reversible narrowing before epinephrine favor mast-cell mediator coronary vasospasm."
+    },
+    {
+      "id": "q5341",
+      "selected": "D",
+      "reason": "Strong and reproducible CSF/plasma HIV RNA discordance with pleocytosis and subcortical dysfunction supports active compartmental CNS replication."
+    },
+    {
+      "id": "q5342",
+      "selected": "B",
+      "reason": "Acknowledging the reported bias, explaining universal screening and seeking permission addresses the question directly while restoring control to the patient."
+    },
+    {
+      "id": "q5343",
+      "selected": "D",
+      "reason": "Four tablets supply 64 mmol or 1,472 mg of sodium. Adding 1,500 mg from food gives 2,972 mg, approximately 2.97 g."
+    }
+  ],
+  "styleComparison": {
+    "packet": 8,
+    "first": "q5304",
+    "last": "q5343",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 6,
+        "77to96": 11,
+        "97to127": 13,
+        "atLeast128": 10
+      },
+      "renderedStemBands": {
+        "atMost76": 6,
+        "77to96": 11,
+        "97to127": 12,
+        "atLeast128": 11
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 32,
+        "6": 4,
+        "7": 0
+      },
+      "authenticAcquisition": 5,
+      "originalRelationshipFigure": 2,
+      "inlineGraph": 0,
+      "stemResultsPanel": 1,
+      "multiColumnAnswer": 8,
+      "sectionedPatientChart": 1
+    },
+    "commissionedTargets": {
+      "packet": 8,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 31,
+        "6": 5,
+        "7": 0
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 1,
+        "standaloneStudyOrPopulation": 4
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 2
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5304",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "3ccb15ae95aeaa2acafe8c7ae2ae53a3d7ee90bf5a1c43d7bbca7eed16f7827f",
+      "explanationDigest": "f4eecaf43528a1f808255eea2e6080189bebace787e438d851d0ba6511bd186c",
+      "sourceChecksDigest": "05d182c01f3509dd6bcf44df4e48a34a2bad1dcad6186184e026c160ee5340cd",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Diarrhea, muscle injury and cytopenias despite unchanged colchicine dose and renal function fit an antibiotic inhibiting both colchicine metabolism and efflux.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        189
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Colchicine exposure can increase through combined metabolic and efflux inhibition with clarithromycin. The interaction evidence and First Aid macrolide pharmacology account for marrow, muscle and gastrointestinal effects with unchanged dosing."
+    },
+    {
+      "id": "q5305",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "6781a1d1ced54174eb04d5b8fe191af16081062668e8a400f13593886e6f1a4a",
+      "explanationDigest": "40a24b114461ad365a4e200eeb67f54f806230d12bceeae46883ae7130eae080",
+      "sourceChecksDigest": "704b7b825adf368711abc2aeee0d784ed8bd31bf024dcc1d44cadae1030e06a2",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "I inspected tapered translucent bodies with several short anterior projections. Demodex in eyelash follicles fits these organisms and the presentation, unlike a crab louse or burrowing round mite.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the long tapered mounted mites and checked the accessible description. The human eyelash diagnostic study supports Demodex in lash follicles, distinguishable from broad pubic lice and round burrowing mites."
+    },
+    {
+      "id": "q5306",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "f52caa0e58d56d45472406c91524c68f47aeaf633ba9869e33bedf82857e6f2b",
+      "explanationDigest": "38b1f467fa06b31bb56ba3f1712a1c59c93b6201c377f5652b7b7a8905bd5c9d",
+      "sourceChecksDigest": "20553eb671fcc25448c09dd1dbdade50cd02f92e81c1510eabd45eb4d64b1eda",
+      "independentSolves": [
+        {
+          "report": "early-course-report.json",
+          "reason": "A physeal bridge across the triradiate cartilage arrests ipsilateral acetabular growth. The intact proximal femoral physis and head perfusion favor progressive undercoverage rather than femoral collapse or physeal slip.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The final question replaces the PTH duplicate with pediatric acetabular growth arrest. The triradiate injury follow-up documents later acetabular dysplasia; intact femoral physis and blood supply distinguish the alternatives."
+    },
+    {
+      "id": "q5307",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "d6bbc96a4c61cc0a032c66f907da23ded6904b95f2532cb03a426aa7ed009fe7",
+      "explanationDigest": "78ab1cd85801e032d1e09ae639a96c7ba4cae34183e5403c57de6e3c83c785d6",
+      "sourceChecksDigest": "612a693b57f76243ee1d0e4254b2600a3e177b656e68295a78f795d0152d787d",
+      "independentSolves": [
+        {
+          "report": "red-cell-comparison-report.json",
+          "reason": "Each preparation starts with the same heme concentration and fractional occupancy. Occupancy drops by ten percentage points with gamma tetramers and by 36 in the control, so less bound oxygen is liberated per equal volume of tetramer preparation.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        424
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The final comparison specifies equivalent starting oxygen content and the tissue-end saturation difference. Gamma-tetramer ligand-binding data and First Aid p. 424 support high affinity and less unloading per heme independent of erythrocyte count."
+    },
+    {
+      "id": "q5308",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "e54b427b3d43930b3f1fd9aa2f3e428d885ed74dad595842159f6e421ba47965",
+      "explanationDigest": "0fc0d5cc31f169b44470f856f5ddfedcfd7842a182a33886ed2bdcf8012744e3",
+      "sourceChecksDigest": "f62269183fa1abbaf06f7d38cb86f356eb0b05dd18c61fef045e71401b3b4e98",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The functioning graft carries donor SLC12A3 variants. DCT salt loss accounts for secondary aldosterone excess, hypomagnesemia and low urine calcium despite normal recipient leukocyte genotype.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        604
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The clinical report of a Gitelman donor graft documents transplanted tubular phenotype. Low urinary calcium, low magnesium and secondary renin activity favor DCT salt loss, unlike the other tubular or endocrine processes."
+    },
+    {
+      "id": "q5309",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c5438f10722257c4d94356ab77be7138e768ab62136bfaf637b1dfab93075868",
+      "explanationDigest": "c966bed874c6a8828b5afe86cfe1b5b4081d4c896c11a7ad7dbb781b4c45b5e9",
+      "sourceChecksDigest": "7a1635548f4b41f4356686dbff362453c4450dacebd43419596bc9f1683db638",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The capable patient anticipates being unable to signal suction needs. Test the device and a backup directly with patient and transport team, then communicate them at handoff.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The ASHA framework and First Aid p. 271 support involving a capable user in securing continuous communication and testing a backup during transport. This differs from teaching back with a newly established yes/no signal."
+    },
+    {
+      "id": "q5310",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "5739cb701dbb820df6b9eceb480bc5eb86ff3b8c6e5d54e2bac746670c46b479",
+      "explanationDigest": "de0ab6babd818406ab26d77ba387c14267ba1399ef9f47130374b0b45e72dce2",
+      "sourceChecksDigest": "ea4091beb9998fe3796b921018028909b208519f2b6efebe0d8928f68e023ef3",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Brief in-vivo recovery of both antigen and activity despite normal in-vitro stability and a corrective mix fits tissue adsorption of factor X by amyloid.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The factor X kinetic study supports accelerated in-vivo removal by amyloid. Normal incubated plasma and parallel loss of infused factor antigen and activity distinguish an extravascular sink from an inhibitor or synthesis defect."
+    },
+    {
+      "id": "q5311",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "0dbdbc83093ed9e20a3fd593aedd0bbbc8a4288656625b395dd172d2e32833a2",
+      "explanationDigest": "ae6b6648e062797c4b5074d9804fe54ae215b9954341754c2305dc0671d4f383",
+      "sourceChecksDigest": "555b3b526014d60f48562a873a3a551b8ae61928662969aa7a98e356fda9b0bc",
+      "independentSolves": [
+        {
+          "report": "early-course-report.json",
+          "reason": "An odor shared immediately with a mother who consumed fenugreek, with spontaneous fading, normal branched-chain amino acids during regular feeding and absent alloisoleucine, favors a maternally derived odorant rather than neonatal amino acid disease.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        82
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The maternal fenugreek report documents a transient infant odor after maternal ingestion. Normal branched-chain markers with feeding and concurrent maternal odor favor volatile transfer over classic infant metabolic disease."
+    },
+    {
+      "id": "q5312",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "930763de1f86e14424303bfa92ba7bcd3c9c825e10fe4c0eab1fa157f3193a56",
+      "explanationDigest": "b49f2870508ae4e2e41acee19cfe86450d9dab3ae65352ebbdb3c9d56c7b23c9",
+      "sourceChecksDigest": "e84a53122642198379dcda49119244e348863196fca75d5be52b3a1e7acecbd2",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Arginase hydrolyzes arginine into urea and ornithine. Reducing arginine availability can lower ornithine despite persistently deficient ornithine aminotransferase.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        80
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The human gyrate-atrophy dietary intervention documents reduction of hyperornithinemia. First Aid p. 80 identifies arginase as the source of ornithine and urea, distinct from the four incorrect enzymatic combinations."
+    },
+    {
+      "id": "q5313",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "e0215366b7f0d82fcdc064a340166938e04a445433e3296df0271516a76a338e",
+      "explanationDigest": "63e171e58cad2fa2c9b6df9ec7318552e43270ae4e048cccd8805684d60aba72",
+      "sourceChecksDigest": "bd60bb33ca89908e3e283b06d3e8e6e51eb8271d446a8ffc2ad67ef36d46a807",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Using the same expanded definition yields 120 cases in the first year and 132 in the second. With stable population this is a 10% increase.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Reclassifying both years under the expanded CDC-style surveillance definition yields 132 versus 120 or +10%. The alternatives instead compare old and new case definitions or isolated subsets."
+    },
+    {
+      "id": "q5314",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "69bde87542e0227e515608ef42e2d8f4af698e93382f381a7b7592db8ad3339c",
+      "explanationDigest": "7edf36ad255395af6030593e6cd0d066af60dd670ab4f8978a088472d4eaa3cd",
+      "sourceChecksDigest": "b2fb0a4fff413f11d06014ea68b728a5e3e6726ed27c7df40a74197b6df4c261",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Persistence of PML::RARA in individually isolated cells with segmented nuclei demonstrates maturation of the leukemic clone during ATRA treatment despite retention of the genetic lesion.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        64
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "European LeukemiaNet guidance and First Aid p. 64 support morphological differentiation before disappearance of the clone marker. A fusion within isolated mature nuclei rules out passive protein uptake. Later duplicate q5360 is held for replacement."
+    },
+    {
+      "id": "q5315",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "4c597ea3fcefcaa0a7a9e032bbe7ccf5706fafac6141a5ca9d2c0affcad37a0b",
+      "explanationDigest": "db2f40d6b9674cc97e5bf7da006d4eb95df2c0deb850cc687b3c82b5365c0408",
+      "sourceChecksDigest": "74eac523008fc55df27b1089a5244105afad7041bc76ce035093277091cdbb09",
+      "independentSolves": [
+        {
+          "report": "sampling-report.json",
+          "reason": "The percutaneous core avoids carriage through colonized cervical mucus. Organism-containing granules embedded in the lesion and spatially centered within host neutrophilic inflammation link the organism to the mass more directly than surface burden or mixed findings in mucus.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        137
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The revised case distinguishes cervical surface carryover from serial cores through an independent route showing a local organism-associated host response. The smear series supports colonization; simple abundance or a negative control alone is insufficient."
+    },
+    {
+      "id": "q5316",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "20e1a1a6349774e24849422da6d256bb229dd9c59ab96bc1f7d12c253e7e5c44",
+      "explanationDigest": "ae0a03f545817c928a22a3e9fd7db40458ec432d8fa55cca4a975d5b464f4daf",
+      "sourceChecksDigest": "4ebcb42a0c6c926f802a85343fc546ef77b8253d8ff4f8f927530ae01fd7e7ec",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The viable tail is separated from the patent head duct by a necrotic gap. Continued meal-stimulated exocrine secretion from this disconnected segment repeatedly fills the cavity.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        404
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The multicenter cohort explains persistent secretion from viable, disconnected pancreatic tissue following necrosis, extending the p. 404 discussion of collections. A functioning head duct and postprandial refill localize the source upstream."
+    },
+    {
+      "id": "q5317",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "178f88809f638b7f484866fba00ea2a3c88d910baa0ef6ff9715dd71065bf07c",
+      "explanationDigest": "12613e80c4428596f9b4b1e8988aa36dfc09a6d25de9dbbec249a1b9557ecbe6",
+      "sourceChecksDigest": "5bef0696e6d986db1a36d87c8653c4436d80530696e6b7caf1626c7aa3cc7ef6",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Longstanding elevated irregular optic nerve heads with refractile foci and ultrasound reflectivity persisting at low gain with shadowing indicate calcified drusen and pseudopapilledema.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The pediatric imaging report corroborates discrete bright, shadowing optic nerve head deposits. Serial stability and preserved acuity complement the imaging rather than serving as sole evidence against elevated intracranial pressure."
+    },
+    {
+      "id": "q5318",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "6e5e9c771a3ad87ad86e5dd5857ff34a0694e0240d3e16a18ab846f597a6e9fa",
+      "explanationDigest": "cd2eaa80045754b7367722ade19ff69f7764cdd61b181f967629abdb6687f389",
+      "sourceChecksDigest": "c304d07d3e9585ad1068f9530eb6ab78079bae886cfdd559758134b77f574e62",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Exocrine pancreatic insufficiency, intermittent neutropenia, metaphyseal irregularities and short stature together favor Shwachman-Diamond rather than CF or an isolated phagocyte disorder.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "GeneReviews supports the combination of neutropenia, exocrine pancreatic insufficiency and metaphyseal abnormalities. Improvement of steatorrhea alone on enzymes does not resolve the hematologic or skeletal abnormalities."
+    },
+    {
+      "id": "q5319",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "30eb3d93338fdda3a8929deb5d27366713c2fb4adf4e0039f330ab1c68f38b9c",
+      "explanationDigest": "86112e57a2d4cb21e46aede7e67688d9dfd9c8e04cb33bbb59c48c8a1d8cfca5",
+      "sourceChecksDigest": "6e93352f42ed35b0968e06db5cb886364cc3680cdee792b8adc99ab44504e181",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "She demonstrates decision-making capacity with supports and explicitly requests her sister's continuing involvement. Permission to include the sister does not transfer control of consent.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        269
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The AMA informed-consent guidance and First Aid p. 269 support the patient's authority after demonstrating all decision-specific capacities. The sister can participate at the patient's request but cannot veto the patient's choice."
+    },
+    {
+      "id": "q5320",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "8647d9fa8abba9d4f493f5b67b9169d27d2e702ddf5e573b87220757b0ecb64a",
+      "explanationDigest": "9c946647148834ecaad27e18866f458ed2596971d27498771f6a339d2eb97335",
+      "sourceChecksDigest": "e92d6b276f7049ec150a497ea64bcd1e3e369ee3c6c31633b5b5f039eb8a98c4",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Organism-specific valve staining and two concordant molecular targets support localized Tropheryma endocarditis despite normal intestinal histology and negative conventional cultures.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        388
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The original endocarditis series supports valve-confined disease with negative gastrointestinal testing. Concordant organism-specific tissue evidence avoids inferring either a false-positive valve result or enteropathy from an unrelated negative organ sample."
+    },
+    {
+      "id": "q5321",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "b33784c39689d471e8228a7384874a7a5d315cce8ab78db39226f7680975f80d",
+      "explanationDigest": "517d117135ae6630541238255a3bf660a114beed22f2e4202af3976197ef7f11",
+      "sourceChecksDigest": "046a52f91c097483ddd3a9e4b5ed5573ba0612338e392a9c797a762883cf4734",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "High ACTH and 21-hydroxylase antibodies identify deficient adrenal reserve. Increasing metabolic demand and cortisol clearance after thyroid replacement can precipitate crisis.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        353
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Primary autoimmune adrenal failure predates thyroid replacement. The case report and adrenal physiology support exposing limited cortisol reserve by raising clearance and requirements rather than destroying adrenal tissue."
+    },
+    {
+      "id": "q5322",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "84cdc00f309de74380116cd51533e48fcbb241bdcf99f64c8724f4762f097929",
+      "explanationDigest": "2e07fffd40bee327791843e5058cd2aff67a2ffee6d2f6cf0e6e564019744c59",
+      "sourceChecksDigest": "986114e9d3ac41fc30fa4f30135509b161a8073e69f6dd5fbfa4159615101633",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The externally shortened, patent tube directly fills the descending duodenum while the stomach remains distended and unopacified, indicating inward migration and outlet obstruction.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The original imaging case describes balloon migration producing gastric outlet obstruction despite a patent gastrostomy. The contrast first entering duodenum and the shortened external segment differentiate the mechanical alternatives."
+    },
+    {
+      "id": "q5323",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "9074f001b34aaed9bd877ae25f311665d429b08b1391bf6d658e826e8a91fdb3",
+      "explanationDigest": "b63227f800075db37fd2878b18fc6d80ba69c20d9659b11bcb18b7713c313728",
+      "sourceChecksDigest": "c6e31b54cd092c07756fefff282f1d9963958da9a31df017f11a318e2ee3d080",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "I inspected the rendered curves: later retention peaks around 280 versus 460 mg/day, and both gains become minimal above about 1,500 mg/day; longer-term outcomes were not measured.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The plotted trajectories and corresponding numeric alt values show substantially different plateau heights and a similar intake near flattening. The human balance study supports the principle. Further outcomes and dietary prescriptions do not follow."
+    },
+    {
+      "id": "q5324",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "6eb7781754e2103276492ea5c0027b335d74945ce8ecc722198c24d4552f6d80",
+      "explanationDigest": "03c5d6f9e9aeb43af7ac29b7e98298d627ee48de36ef08db87929f0cef65bb54",
+      "sourceChecksDigest": "d3643f463973b48abd0070958630e4054cb1b6dca2c274bd715acbd1f399313b",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Longstanding apical pouch has muscular continuity and contracts synchronously with the ventricle. A scarred true aneurysm or contained rupture would not actively empty this way.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "CT series and multimodality descriptions support congenital muscular diverticulum: wall continuity, active synchronous systolic emptying and a childhood finding distinguish it from a pseudoaneurysm or ischemic aneurysm."
+    },
+    {
+      "id": "q5325",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "78fc16c07a50dfcf56ce8a3ed4c2b3128ef644426f44fc3287d92d534f82696c",
+      "explanationDigest": "e1fd60ebd0e2e9b548eef45f3dd58b3937900da40304162733cc420455ddbc55",
+      "sourceChecksDigest": "646249ca7e4561008cc10725da4a42f73da449e89be3cb27155b67a7f1bf56a3",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Selective right upper lobe collapse, no orifice in the main bronchus and restoration on withdrawing a tracheal tube indicate temporary occlusion of a pre-carinal tracheal bronchus.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        678
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Published intubation cases document selective upper-lobe exclusion by an otherwise intratracheal tube. Air entry returns when the displaced upper-lobe bronchial orifice is exposed, unlike fixed atresia or right mainstem obstruction."
+    },
+    {
+      "id": "q5326",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "9795710e4a4cb9856799ac7f4af5c3f39d5a528e54ef7b996846c5362bb06a9f",
+      "explanationDigest": "7670ccb4c71a3eb4565bf0676446c1c0a227a8c24b7e286cad7052914ec1dcfc",
+      "sourceChecksDigest": "d115af69f4fd9e0393741678b519eb773b3a29343129496ae04840067e5b0afc",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "CD45 and granular peroxidase identify leukocytes, particularly granulocytes. Persistent inflammation in semen does not prove persistence of the previously treated pathogen.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        107
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Human seminal-cell immunophenotyping studies support peroxidase-positive granulocytes and CD45 leukocyte identity. These findings support inflammation but do not prove ongoing infection with the previously treated organism."
+    },
+    {
+      "id": "q5327",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "3519e9fc7c5cc4972447840545cfc24c6b60b4171b2f840e91e0b756632a761a",
+      "explanationDigest": "2d3bf972aa97893cc723ff05b543875d16d2c26c5a40427d5c8b49b054f589d9",
+      "sourceChecksDigest": "5018471f3e48f5963744bdc5fadc3ce0ab8fa9ba57af02e86976a88ea9d99ed8",
+      "independentSolves": [
+        {
+          "report": "matched-report.json",
+          "reason": "If nutrient energy rather than osmolality is sufficient to cause the abnormal delay, the isotonic drink retaining the energy should still empty slowly, while the noncaloric drink retaining the high osmolality should behave like its healthy comparison. Those two tests separate the proposed drivers.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        584
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The replacement uses crossed caloric and osmotic meal conditions. The original human study reports the confounding in its actual meal comparisons; the hypothetical controls distinguish calorie dependence from isolated hypertonicity without claiming those controls were studied."
+    },
+    {
+      "id": "q5328",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "76bf374e5eb8b7ecbc51edac07eab161ef2032b15eb7ae3d91fc7833fa10501d",
+      "explanationDigest": "539a0030f858ccf2e6793aacde9e08c9f6f72fc60bb67640dff60c7a89c99dde",
+      "sourceChecksDigest": "faa001d9c1b3d4dc30f343b78bd54ad0caa996dd83c834b36cf850d47e9a2336",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "I inspected bilobed, coarsely eosinophilic cells in squamous epithelium. Recurrence on isolated wheat reintroduction supports a food trigger despite absent serum specific IgE.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        384
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the bilobed granular eosinophils and matched histology to the alternative text. Prospective dietary reintroduction and allergy-testing studies support an occult esophageal food trigger despite negative serum specific IgE."
+    },
+    {
+      "id": "q5329",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "33865565dda36e07ee574db21958fba79ff078afb0c5f0fae00de795444c2b23",
+      "explanationDigest": "f464d75152b6013c09fe298b2279118d70062aec0e53416a21ad78467b537d37",
+      "sourceChecksDigest": "b66c0c68560ebcb3b1e33f98ab5bb6ba1ee43de251937c2ef8d0b9ec3794f965",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The rendered figure shows the one-unit standard at 98% detection but 32% CV, meeting 95% detection and failing the quantitative precision requirement.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The graph meets the assay's 95% replicate detection criterion at 1 unit yet exceeds its 20% imprecision maximum there. CLSI's distinct detection and quantitation concepts support reporting detection without a numerical concentration."
+    },
+    {
+      "id": "q5330",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "287cfae2a801a53c35ec0c5997a654774ee834228d37cbcd3d9d5155c049a459",
+      "explanationDigest": "197a3da99747198f215512f3e04b70e1224e8c3d5b96e64bff6bda4eea1b87e5",
+      "sourceChecksDigest": "9dc1f29e9c1d3c2eacb4c38a456e7273d1f404cc1925bce9b177e217cbedb0c1",
+      "independentSolves": [
+        {
+          "report": "mechanical-course-report.json",
+          "reason": "The arrowheads and the alt text place A on the superolateral tension surface and B on the inferomedial compression surface of the femoral neck. Under the stated bending load, the first crack tends to open and the second to close.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        663
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I verified the two actual femoral neck arrows. The revised crack-direction pairs require independent reasoning on superolateral tension and inferomedial compression. Imaging series and prospective athlete data support location and clinical risk."
+    },
+    {
+      "id": "q5331",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "0f6e25c99a78850b252d79ded26e37a2bc8110077e34d4c8d2d3da453313fd94",
+      "explanationDigest": "988e577bff1b8ace20e4a27a7a48263ac09200e258a6aeed47ff1a3dd7ad706e",
+      "sourceChecksDigest": "7fd341565b55e40581d74e6eaa4fca1712cbbfb1fa1309b89850af5cda3864f6",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Nodules of normal neurons remain next to the ventricles in two relatives, consistent with a defect in movement of neuronal precursors toward the cortical plate.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        501
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The FLNA imaging and genetic series characterize mature gray matter along ventricular surfaces. This location supports impaired neuronal migration rather than neural tube closure, spinal pathway crossing or postnatal synapse pruning."
+    },
+    {
+      "id": "q5332",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "39e1ad5b3b04316be7bc6ded35ff334a834f939a760d91b4a43b9770482cf2a0",
+      "explanationDigest": "3f5c09af30281e23fe91dd1f4743d3d5b43010ea8c18eccf7435c3231fdcb9c0",
+      "sourceChecksDigest": "b9380faefc88c23bb106baf16f6650f8d0ebc530d0479fa21f76cb0213616eb1",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Cardiac-type troponin T transcript and protein demonstrable within regenerating skeletal myofibers support a local tissue source; normal renal clearance or a raised CK only modifies plausibility.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        309
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The skeletal muscle expression study and checkpoint-myopathy report support a noncardiac contribution to measured T. Detection in the patient's skeletal fibers is stronger source evidence than a normal cardiac test in isolation."
+    },
+    {
+      "id": "q5333",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "830f95604ad2b6a600d919465d1c997d3fbddeec8720be0fa32718a03c48fc3d",
+      "explanationDigest": "ed088a6896316be737ec1aba4a1a9e705ba0849a5d30c30e29267aa29c72925b",
+      "sourceChecksDigest": "de24c9d61680276564b043df7085659519115cd5485bdf60edc48b7ee0e8e5bf",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The passively injected anti-F IgG cannot account for a large new rise against nucleoprotein. Maternal antibody ordinarily decays and viral RNA alone does not demonstrate an antibody response.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        164
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Clinical trial serology distinguishes the administered anti-F monoclonal from host responses to other RSV antigens. A convalescent nucleoprotein response cannot be created by the fixed specificity of prophylaxis."
+    },
+    {
+      "id": "q5334",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "5b4cd74ffb37b511fa4403092958b676d50433b697425575180797209489a948",
+      "explanationDigest": "a66825e99b5c8b01afab3e09b0793409b5262d0abac66284396575701faf9acf",
+      "sourceChecksDigest": "68bfffe98d77429a2b5ebd962c44f5003a9acf61640cdedf7a0a987c96a8528b",
+      "independentSolves": [
+        {
+          "report": "diary-side-report.json",
+          "reason": "Repeated short severe unilateral orbital attacks with ipsilateral autonomic features, often exceeding five daily and separated by pain-free intervals, favor paroxysmal hemicrania. An absolute response to indomethacin is a defining distinction.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        562
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The revised diary requires identifying recurrent short unilateral autonomic attacks before interpreting reproducible prevention with indomethacin. ICHD criteria and its prospective series support this response over nonspecific relief."
+    },
+    {
+      "id": "q5335",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "d706dbadecabf0aedb883285d56281b3838787e5ee3d511052d888a5bdc4759b",
+      "explanationDigest": "cfa4bca95485fc80eff792362a33da823d9cf822e2cdd5a3f007e44d5230dd07",
+      "sourceChecksDigest": "5bbc5e537efad31079c639aa8ee126bd6f272ed66eb3ec957c0a525c9795020f",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Focal new thickening and debris with tenderness and E. coli bacteremia despite two negative urine cultures is consistent with a separately infected, noncommunicating renal cyst.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        622
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The clinical ADPKD series supports infection localized to a cyst and potential urine-test discordance. Bacteremia and focal inflammatory change fit better than isolated hemorrhage, generalized pyelonephritis or distal obstruction."
+    },
+    {
+      "id": "q5336",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "efd23c49540bab2438c7ffacb693d286febf81ade79363ce2d07a572e5dce59e",
+      "explanationDigest": "7ea4681b6c7c4a425f7962d866b0b0e99b577ae7a011d44e22df4e45c2a64aed",
+      "sourceChecksDigest": "885cf4cda1e1b2e1e740ae5a7400dd2a8e89651b67fd50a96aa2b636a2af162e",
+      "independentSolves": [
+        {
+          "report": "diary-side-report.json",
+          "reason": "The film places the opacity on the right just below the horizontal fissure. The anterior location and spared posterior lower lobe identify the right middle lobe, usually drained by the right superior pulmonary vein. Its blood becomes better oxygenated as that lobe's ventilation recovers. The description supplies the same visual landmarks.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        685
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The final film supplies right-sided localization and the lateral description supplies anterior location. I checked the corrected wording: the right middle lobe drains to the right superior pulmonary vein; the lingula is served by the left superior vein."
+    },
+    {
+      "id": "q5337",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "157513698f1b4ba22363d458111d9c6765536a0de1ccf11ed186522317412846",
+      "explanationDigest": "7c1b48bd013604729e9cfb53d5b0414ec11026a2c5873404535d17b150194261",
+      "sourceChecksDigest": "3717626b6ea74273459c13ca7c35edeb2dc667b31072d32f1ddfc50299500b1c",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Donor hepatocytes synthesize factor IX but the recipient still gives his affected X to every daughter. The partner's genotype excludes receiving a second affected copy.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        418
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Human liver transplantation corrected factor IX deficiency in the case report. Donor organ synthesis and universal paternal X transmission to biological daughters are separate facts; genotype alone does not predict carrier factor levels."
+    },
+    {
+      "id": "q5338",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "9c8f1b9ed1143c24146e51c9a224d621d03c68676616c3135017368490fea503",
+      "explanationDigest": "021c2475547563dbe05f0517a4558ee3836b9166d6ef4588cc39ab62200af19f",
+      "sourceChecksDigest": "49f62f0bce47c154f0add6ef2fe0bab6a344d279b405e315a68654af7e948d6b",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The combined microsomal P450 defects with skeletal findings point to deficient common electron donor activity. Peripheral androgen conversion cannot explain reduced hydroxylase activities.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        45
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The original human POR report supports one electron-donor defect impairing both microsomal hydroxylases with skeletal and genital findings. The alternatives act peripherally or downstream without explaining the paired enzyme profile."
+    },
+    {
+      "id": "q5339",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "9473edd03e927f1bb33240f8495b4fcc7bc9d50b5ef0af8f2a78881fc950146f",
+      "explanationDigest": "41fc507758502919d188159a79d573debec35b439d0326f3e59e13fdd7a852b7",
+      "sourceChecksDigest": "e29d1ef231a3d9b9448c97772ec8e5eaa9ec8a835b0b26edb7709fe9531a22a8",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "I examined the axial image: the anterior right ventricle is enlarged and the left ventricular lumen flattened. Methionine restriction decreases upstream homocysteine flux in CBS deficiency.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        83
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the distended anterior chamber and narrowed LV on the chest CT. CBS pathway chemistry and the vascular outcome series support acute right-heart pressure loading and dietary restriction of upstream methionine."
+    },
+    {
+      "id": "q5340",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "a114b9a6dc1a303ff9d1cbcd9512f3f9f0309460e662627c321c619187f2fa73",
+      "explanationDigest": "ac2f71b112bdfbd1193cf989a6b6babd4631591b1be79dc2517411ab20f8df1b",
+      "sourceChecksDigest": "92cf1675411907cf07c8194aeeed6be37829777495c63fde5187c97371b87422",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Tryptase elevation, contemporaneous allergic signs and focal nitrate-reversible narrowing before epinephrine favor mast-cell mediator coronary vasospasm.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        110
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The allergy-associated coronary spasm case supports transient smooth nitrate-responsive epicardial narrowing during mast cell activation. Maintained perfusion and onset before epinephrine exclude systemic shock and treatment-induced ischemia."
+    },
+    {
+      "id": "q5341",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "45f9517da7e8fa1e4d3d9e529541661224778835ed6ebaab807a14cc0e1080aa",
+      "explanationDigest": "be0d7730825f82800ad6414308999c99d50d35449c3e06fdcf1389c307a69edd",
+      "sourceChecksDigest": "f799661a3717a4fd5c25f4522538495c18c33b284fca18f3f0b6f22ca1c6f82c",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Strong and reproducible CSF/plasma HIV RNA discordance with pleocytosis and subcortical dysfunction supports active compartmental CNS replication.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        198
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The compartmental HIV study supports active CNS infection during peripheral suppression. Reproducible paired RNA values, CSF lymphocytes, and minimal blood contamination distinguish this from mood or medication effects alone."
+    },
+    {
+      "id": "q5342",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "e8aac710566b4cdbc85a07fe3d2f670fd935de75a0a4fb37b685b3aaa0c3aadd",
+      "explanationDigest": "741cc1817581362d8cc186bd40392d586bb703859b04ed8d5a6a2414fbebf622",
+      "sourceChecksDigest": "016213f07f4aa743d8e766279906984cba61c7dbf73e634692ef7e8b167ff743",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Acknowledging the reported bias, explaining universal screening and seeking permission addresses the question directly while restoring control to the patient.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Acknowledge the history of bias, explain universal screening and ask permission. The CDC communication and AAFP screening resources substantiate the two parts and the rationale avoids assuming an unspoken answer."
+    },
+    {
+      "id": "q5343",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "6a4f7ed970a3731fe6f9bc59e8c4109314511d9bd465eee2d7e92c751c558c3b",
+      "explanationDigest": "f3d0131f7d869e49dbad628d028115db8c90e816164c0d4862b8c5db10a6c767",
+      "sourceChecksDigest": "753166dca34bc9e661181c63124003a783b2777402f05a311c8709c4b17391ab",
+      "independentSolves": [
+        {
+          "report": "diet-form-report.json",
+          "reason": "Four tablets supply 64 mmol or 1,472 mg of sodium. Adding 1,500 mg from food gives 2,972 mg, approximately 2.97 g.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The concise form gives all sodium exposures: 4 × 16 × 23 mg plus 1,500 mg = 2,972 mg. The crossover formulation study supports clinical context, while every distractor corresponds to a different identifiable unit or dose error."
+    }
+  ]
+}

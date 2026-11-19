@@ -42238,5 +42238,325 @@
   "diagnosis": "Unresponsive annular eruption treated with topical nystatin",
   "concept": "Use the distribution of scale to distinguish failure of an agent directed at cutaneous Candida from inadequate delivery to deeper tissues.",
   "asks": "explain why a correctly applied topical antifungal failed"
+ },
+ {
+  "id": "q5304",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Colchicine toxicity during treatment for a respiratory infection",
+  "concept": "Relate new gastrointestinal, skeletal muscle and marrow toxicity to a change in clearance of a long-tolerated drug.",
+  "asks": "identify a drug interaction from a new multisystem syndrome"
+ },
+ {
+  "id": "q5305",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Follicular mite-associated blepharitis",
+  "concept": "Use the organism's body shape together with the lash distribution to identify the associated cutaneous niche.",
+  "asks": "match an ectoparasite to its anatomic niche"
+ },
+ {
+  "id": "q5306",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquired acetabular dysplasia after premature triradiate closure",
+  "concept": "Predict which component of the growing hip becomes abnormal after an isolated pelvic growth cartilage injury.",
+  "asks": "predict the consequence of a childhood pelvic injury"
+ },
+ {
+  "id": "q5307",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced tissue unloading by hemoglobin Bart's despite high fractional saturation",
+  "concept": "Distinguish oxygen-binding capacity from unloading at fetal tissue oxygen tensions in alpha-thalassemia major.",
+  "asks": "interpret the functional consequence of gamma-chain tetramers"
+ },
+ {
+  "id": "q5308",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transfer of a distal tubular salt-transport phenotype with a donor kidney",
+  "concept": "Use discordant leukocyte and renal genotypes to explain renal salt wasting after kidney transplantation.",
+  "asks": "locate the defect responsible for an acquired renal phenotype"
+ },
+ {
+  "id": "q5309",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Continuity of augmentative communication during an interfacility transfer",
+  "concept": "Maintain a patient's reliable communication method during transfer and convey its use to the receiving team.",
+  "asks": "respond to a communication-access problem"
+ },
+ {
+  "id": "q5310",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accelerated factor X removal in immunoglobulin light-chain amyloidosis",
+  "concept": "Use selective postinfusion loss despite preserved ex vivo activity to distinguish factor sequestration from a neutralizing inhibitor.",
+  "asks": "interpret selective loss of an infused coagulation factor"
+ },
+ {
+  "id": "q5311",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Maternal dietary exposure mimicking the newborn odor of maple syrup urine disease",
+  "concept": "Distinguish a shared odorant from impaired branched-chain amino acid degradation using serial infant biochemistry.",
+  "asks": "diagnose an apparently abnormal newborn odor"
+ },
+ {
+  "id": "q5312",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reducing ornithine accumulation in ornithine aminotransferase deficiency",
+  "concept": "Trace the dietary contribution to a metabolite that accumulates upstream of a defective aminotransferase.",
+  "asks": "identify the precursor relevant to a dietary intervention"
+ },
+ {
+  "id": "q5313",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Comparing surveillance rates across a change in case definition",
+  "concept": "Use retrospective classification with a common surveillance rule when reporting criteria change between years.",
+  "asks": "interpret a surveillance trend using comparable case definitions"
+ },
+ {
+  "id": "q5314",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistence of an APL fusion in differentiating myeloid cells during induction",
+  "concept": "Distinguish persistence of a clone's DNA marker from failure of maturation during early differentiating therapy.",
+  "asks": "interpret an early molecular finding during leukemia therapy"
+ },
+ {
+  "id": "q5315",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Attributing a pelvic infection when cervical Actinomyces-like organisms are present",
+  "concept": "Evaluate collection route, host response and internal controls before attributing a lesion to a mucosal colonizer.",
+  "asks": "compare specimens from a patient with a pelvic mass"
+ },
+ {
+  "id": "q5316",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent external pancreatic fistula from a disconnected viable tail",
+  "concept": "Use the location of surviving acinar tissue and the direction of duct drainage to explain persistent secretion after infection resolves.",
+  "asks": "trace exocrine secretions after pancreatic necrosis"
+ },
+ {
+  "id": "q5317",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Optic nerve head drusen with pseudopapilledema",
+  "concept": "Distinguish focal deposits within an elevated disc from diffuse swelling due to raised intracranial pressure.",
+  "asks": "diagnose a stable optic disc abnormality"
+ },
+ {
+  "id": "q5318",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Shwachman-Diamond syndrome with impaired granulopoiesis and exocrine pancreatic dysfunction",
+  "concept": "Integrate bacterial infection susceptibility with exocrine malabsorption and skeletal findings.",
+  "asks": "diagnose a syndromic cause of neutropenia"
+ },
+ {
+  "id": "q5319",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Respecting a patient's decision when a chosen supporter disagrees",
+  "concept": "Distinguish voluntary assistance with understanding choices from authority to make the final decision.",
+  "asks": "respond to disagreement during supported decision-making"
+ },
+ {
+  "id": "q5320",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Valve-limited infection by Tropheryma whipplei",
+  "concept": "Interpret the diagnostic meaning of localized organism detection when testing of an uninvolved organ is negative.",
+  "asks": "localize evidence of a systemic infection"
+ },
+ {
+  "id": "q5321",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adrenal crisis unmasked by thyroid hormone replacement",
+  "concept": "Interpret the interaction between autoimmune endocrine failure and a change in cortisol requirement after thyroid replacement.",
+  "asks": "explain a deterioration after starting thyroid hormone"
+ },
+ {
+  "id": "q5322",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Gastric outlet obstruction from distal migration of a balloon gastrostomy tube",
+  "concept": "Use the external tube position and first site of intraluminal contrast to localize a migrated retention balloon.",
+  "asks": "diagnose a new mechanical obstruction in a patient with a feeding tube"
+ },
+ {
+  "id": "q5323",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of pubertal maturation on the plateau of calcium retention",
+  "concept": "Distinguish the maximum net retention achieved from the dietary intake at which the response plateaus.",
+  "asks": "interpret calcium balance during adolescent growth"
+ },
+ {
+  "id": "q5324",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital muscular diverticulum of the left ventricle",
+  "concept": "Distinguish a contractile congenital ventricular outpouching from a scarred aneurysm or a contained wall rupture using serial imaging.",
+  "asks": "diagnose a ventricular outpouching"
+ },
+ {
+  "id": "q5325",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Occlusion of a tracheal bronchus supplying the right upper lobe after intubation",
+  "concept": "Use persistent ventilation of the right middle and lower lobes and left lung during selective right upper lobe collapse to infer the anomalous bronchial origin.",
+  "asks": "localize an airway branch after selective lobar collapse"
+ },
+ {
+  "id": "q5326",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing seminal granulocytes from immature germ cells after urethritis",
+  "concept": "Use cell-specific staining to interpret residual round cells without mistaking them for either sperm precursors or proof of viable infection.",
+  "asks": "interpret cellular findings in a semen specimen"
+ },
+ {
+  "id": "q5327",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating nutrient and osmotic effects on gastric emptying during restrictive anorexia nervosa",
+  "concept": "Select the matched study meal that distinguishes two properties shared by the loads causing delayed emptying in a patient with restrictive intake.",
+  "asks": "interpret a controlled gastric-emptying comparison"
+ },
+ {
+  "id": "q5328",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recurrent food-triggered esophageal eosinophilia despite negative food-specific IgE",
+  "concept": "Interpret a controlled withdrawal and reintroduction alongside the cell population in the actual postchallenge biopsy.",
+  "asks": "identify the cellular response and its relationship to a food challenge"
+ },
+ {
+  "id": "q5329",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Lower limits for detection and reliable quantitative reporting of an assay",
+  "concept": "Use separate predefined requirements for detection and acceptable imprecision to interpret an analyte present between the two limits.",
+  "asks": "interpret low-concentration assay validation"
+ },
+ {
+  "id": "q5330",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opening of tension-side femoral neck stress injury in an athlete with low energy availability",
+  "concept": "Locate the tension cortex on a genuine reference radiograph and infer whether repeated stance loading tends to open or compress a fracture there.",
+  "asks": "localize the mechanically less stable femoral neck injury"
+ },
+ {
+  "id": "q5331",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ventricular nodules of mature neurons in familial FLNA-related heterotopia",
+  "concept": "Use gray-matter signal, X-linked family findings and normal mature neuronal morphology to identify the failed developmental step.",
+  "asks": "infer the developmental origin of epileptogenic nodules"
+ },
+ {
+  "id": "q5332",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "A skeletal-muscle contribution to cardiac troponin T during checkpoint inhibitor-associated myositis",
+  "concept": "Determine which tissue evidence supports expression of a measured troponin isoform in regenerating skeletal muscle when cardiac and skeletal markers diverge.",
+  "asks": "identify the source of a persistent biomarker signal"
+ },
+ {
+  "id": "q5333",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing passive RSV neutralizing antibody from an infant's response to infection",
+  "concept": "Use the antigen specificity and serial change of antibodies to identify evidence of an immune response despite passive prophylaxis.",
+  "asks": "interpret serial RSV antibody findings in an infant"
+ },
+ {
+  "id": "q5334",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Indomethacin-responsive paroxysmal hemicrania",
+  "concept": "Distinguish a primary headache by attack duration, daily frequency and reproducible suppression during preventive therapy.",
+  "asks": "predict the characteristic drug response"
+ },
+ {
+  "id": "q5335",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Infection of a noncommunicating renal cyst in polycystic kidney disease",
+  "concept": "Localize an infection despite negative bladder specimens by combining focal cyst evolution with the independent bloodstream findings.",
+  "asks": "identify the source of persistent fever"
+ },
+ {
+  "id": "q5336",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional oxygen delivery from the right middle lobe to the left atrium",
+  "concept": "Combine radiographic localization with standard pulmonary venous anatomy to identify where re-aeration alters venous blood before it mixes in the left atrium.",
+  "asks": "identify the pulmonary venous sample affected by local re-aeration"
+ },
+ {
+  "id": "q5337",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Correction of hemophilia B after liver transplantation",
+  "concept": "Separate donor hepatic synthesis of a circulating clotting factor from transmission of the recipient's germline F9 variant.",
+  "asks": "predict the relation of persistent factor activity to inheritance"
+ },
+ {
+  "id": "q5338",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "P450 oxidoreductase deficiency affecting multiple steroid hydroxylases",
+  "concept": "Use coincident partial defects in two microsomal P450 reaction pathways to localize a common electron-transfer defect.",
+  "asks": "identify the shared cellular function impaired"
+ },
+ {
+  "id": "q5339",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thromboembolic right ventricular pressure overload in homocystinuria",
+  "concept": "Integrate acute ventricular geometry with the metabolic purpose of limiting an essential amino acid in CBS deficiency.",
+  "asks": "link the cardiac finding to a dietary strategy that reduces the long-term vascular risk"
+ },
+ {
+  "id": "q5340",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Allergic coronary vasospasm during immediate drug hypersensitivity",
+  "concept": "Distinguish focal coronary mediator effects from global oxygen supply-demand imbalance using chronology and reversible angiographic findings.",
+  "asks": "identify the explanation for the transient coronary abnormality"
+ },
+ {
+  "id": "q5341",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Neurosymptomatic cerebrospinal fluid HIV escape",
+  "concept": "Recognize a compartment-specific failure of virologic suppression when new neurobehavioral symptoms coexist with repeatedly suppressed plasma HIV RNA.",
+  "asks": "interpret discordant central and peripheral virologic measurements"
+ },
+ {
+  "id": "q5342",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to concern about differential substance-use screening",
+  "concept": "Acknowledge a patient's prior experience of bias, make the practice's consistent screening purpose transparent and preserve the patient's participation in the conversation.",
+  "asks": "choose the next response to a concern about being singled out"
+ },
+ {
+  "id": "q5343",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sodium supplied by effervescent medication during dietary sodium restriction",
+  "concept": "Reconcile a stable meal plan with new sodium excretion and blood pressure during a switch between equivalent active-drug formulations.",
+  "asks": "estimate sodium exposure attributable to a formulation"
  }
 ]
