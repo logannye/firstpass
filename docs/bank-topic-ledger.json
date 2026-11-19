@@ -24670,5 +24670,325 @@
   "diagnosis": "Peripheral clearance of interstitial protein after axillary surgery",
   "concept": "Predict regional transport of an interstitial macromolecular tracer when limb venous outflow and plasma albumin are preserved.",
   "asks": "predict tracer movement"
+ },
+ {
+  "id": "q3085",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Assessing capacity in expressive aphasia",
+  "concept": "Assess a person's understanding and reasoning about a procedure through a reliable nonverbal mode of communication when acquired aphasia limits verbal expression",
+  "asks": "response"
+ },
+ {
+  "id": "q3086",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Valproate interaction with lamotrigine",
+  "concept": "Distinguish reduced glucuronide formation from competing pharmacokinetic explanations for a higher antiseizure drug concentration and longer half-life",
+  "asks": "drug mechanism"
+ },
+ {
+  "id": "q3087",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Suppressed endogenous cortisol in iatrogenic glucocorticoid excess",
+  "concept": "Explain cushingoid findings with low endogenous cortisol after a stable inhaled glucocorticoid is combined with an inhibitor of its clearance",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3088",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Effect modification on an absolute risk scale",
+  "concept": "Distinguish effect modification of the risk difference from uniformity of the risk ratio across strata in randomized event data",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3089",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sperm granuloma at a vasectomy site",
+  "concept": "Identify the local source of material responsible for a nodular foreign-body response at a divided vas deferens",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3090",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Retinal detachment on examination of the posterior eye",
+  "concept": "Identify displaced vascularized retinal tissue on a genuine examination photograph in a patient with new peripheral visual loss",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3091",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pancreatic ascites after a duct leak",
+  "concept": "Interpret low-gradient amylase-rich peritoneal fluid after pancreatitis to identify the route of ongoing fluid accumulation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3092",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Familial tumoral calcinosis with renal phosphate retention",
+  "concept": "Recognize inherited failure of renal phosphate excretion from periarticular mineral deposits in two siblings with preserved glomerular filtration",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3093",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Declining bicarbonaturic effect of sustained acetazolamide",
+  "concept": "Explain why a persistent proximal transport defect causes less bicarbonate loss after the plasma bicarbonate concentration falls",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3094",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining screening overdiagnosis before a screening decision",
+  "concept": "Respond to confusion between a false-positive test and detection of a genuine cancer that would cause no harm during the patient's life",
+  "asks": "response"
+ },
+ {
+  "id": "q3095",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hemorrhagic morphology of a pulmonary infarct",
+  "concept": "Explain how dual arterial inflow permits blood to enter necrotic alveolar tissue after embolic occlusion of a pulmonary artery",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3096",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Trabecular impaction in a subcapital femoral fracture",
+  "concept": "Infer compression of cancellous bone from increased radiodensity at the site of a structurally stable-appearing proximal femoral injury",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3097",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acetone in exhaled air during dietary ketosis",
+  "concept": "Distinguish the reaction producing the volatile ketone in breath from reactions supplying or consuming the other circulating ketone bodies",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3098",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Complement consumption in mixed cryoglobulinemic glomerulonephritis",
+  "concept": "Predict disproportionate C4 depletion in hepatitis C-associated immune complex disease using the pattern of glomerular deposits",
+  "asks": "finding"
+ },
+ {
+  "id": "q3099",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bacterial tracheitis complicating a respiratory illness",
+  "concept": "Distinguish secondary bacterial tracheal obstruction from uncomplicated croup and epiglottitis by clinical trajectory and the site of purulent material",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3100",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localization of second-degree block with a His electrogram",
+  "concept": "Use the presence of an atrial and His signal without subsequent ventricular activation to localize conduction failure beyond the recorded His potential",
+  "asks": "site"
+ },
+ {
+  "id": "q3101",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Linear growth velocity relative to menarche",
+  "concept": "Interpret a decrease in growth velocity after menarche in a healthy adolescent using her preceding pubertal trajectory",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3102",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postpartum endometritis following an unscheduled cesarean delivery",
+  "concept": "Localize a postpartum bacterial infection to the uterine lining using timing, fundal tenderness and purulent lochia with reassuring examination of adjacent sites",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3103",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Repairing distress after an abrupt disclosure",
+  "concept": "Acknowledge the patient's experience and take responsibility for the manner of delivering serious news before offering further detail",
+  "asks": "response"
+ },
+ {
+  "id": "q3104",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sinusoidal capillarization in hepatic fibrosis",
+  "concept": "Predict the consequence for hepatocyte exchange when endothelial fenestrae disappear and a continuous basal lamina forms in the space of Disse",
+  "asks": "finding"
+ },
+ {
+  "id": "q3105",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Thoracic spinal epidural abscess",
+  "concept": "Distinguish an expanding extradural pyogenic focus from intrinsic cord or meningeal disease",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3106",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective IgA deficiency during evaluation for celiac disease",
+  "concept": "Explain negative IgA serology despite gluten exposure and the presence of characteristic malabsorptive disease",
+  "asks": "immune mechanism"
+ },
+ {
+  "id": "q3107",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impaired muscle membrane repair in dysferlinopathy",
+  "concept": "Interpret continued dye entry after an initially matched membrane injury to localize failed resealing",
+  "asks": "cell function"
+ },
+ {
+  "id": "q3108",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Plasma loss into tissues after thermal injury",
+  "concept": "Interpret edema with hemoconcentration and falling serum albumin as escape of protein-containing fluid",
+  "asks": "fluid transfer"
+ },
+ {
+  "id": "q3109",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antipsychotic-related hypogonadism",
+  "concept": "Infer suppression of the hypothalamic–pituitary–gonadal axis from dopamine blockade with elevated prolactin",
+  "asks": "endocrine mechanism"
+ },
+ {
+  "id": "q3110",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oxidant hemolysis during urate oxidase therapy",
+  "concept": "Relate hydrogen peroxide produced by urate oxidation to the red-cell pathway needed for safe peroxide removal",
+  "asks": "metabolic pathway"
+ },
+ {
+  "id": "q3111",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maturation of a benign intradermal melanocytic nevus",
+  "concept": "Connect the low-power architecture of a stable dermal lesion with the expected change in melanocyte distribution at depth",
+  "asks": "predicted histologic finding"
+ },
+ {
+  "id": "q3112",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Right-sided carcinoid valvulopathy",
+  "concept": "Explain sparing of the left-sided valves despite right-sided fibrotic injury from a systemic mediator",
+  "asks": "physiologic mechanism"
+ },
+ {
+  "id": "q3113",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localized Arthus reaction",
+  "concept": "Distinguish a localized immune-complex response after booster immunization from immediate systemic hypersensitivity",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3114",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucocorticoid-associated manic symptoms",
+  "concept": "Infer the precipitant of a recurrent manic syndrome from treatment chronology with preserved attention",
+  "asks": "cause"
+ },
+ {
+  "id": "q3115",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Obstructed infracardiac total anomalous pulmonary venous connection",
+  "concept": "Distinguish anomalous pulmonary venous obstruction from other causes of neonatal cyanosis using the site of venous flow and the pattern of congestion.",
+  "asks": "anatomic diagnosis"
+ },
+ {
+  "id": "q3116",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Differentiation syndrome during induction for acute promyelocytic leukemia",
+  "concept": "Recognize pulmonary capillary leak accompanying induced maturation of leukemic cells during retinoid therapy.",
+  "asks": "mechanism of treatment complication"
+ },
+ {
+  "id": "q3117",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "First-pass use of dietary glutamine",
+  "concept": "Distinguish presystemic oxidation of an absorbed amino acid from failure of absorption using its circulating and expired labels.",
+  "asks": "interpret nutrient fate"
+ },
+ {
+  "id": "q3118",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intestinal calcium adaptation in normal pregnancy",
+  "concept": "Use oral and intravenous tracers to identify the maternal adaptation that supplies calcium for fetal skeletal mineralization.",
+  "asks": "interpret paired tracer results"
+ },
+ {
+  "id": "q3119",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identification of retained surgical material in a postoperative nodule",
+  "concept": "Use ordinary and polarized microscopy to distinguish a suture-centered tissue reaction from other causes of granulomatous inflammation.",
+  "asks": "predict confirmatory microscopy"
+ },
+ {
+  "id": "q3120",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transcortical sensory aphasia",
+  "concept": "Distinguish impaired access to meaning from disruption of phonologic repetition using an examination of spoken language.",
+  "asks": "functional localization"
+ },
+ {
+  "id": "q3121",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Age-related vocal fold atrophy",
+  "concept": "Distinguish aging-related glottic insufficiency from unilateral denervation, a focal mass and task-specific laryngeal spasm.",
+  "asks": "diagnosis of healthy aging"
+ },
+ {
+  "id": "q3122",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Outcome-related attrition in a randomized trial",
+  "concept": "Distinguish equal dropout proportions from comparable outcome ascertainment using reasons for missing observations in two treatment groups.",
+  "asks": "appraise missing outcome data"
+ },
+ {
+  "id": "q3123",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Post-transfusion hyperhemolysis in sickle cell disease",
+  "concept": "Use falls in both donor and recipient hemoglobin fractions to distinguish isolated donor-cell destruction from loss of both cell populations.",
+  "asks": "identify affected erythrocyte populations"
+ },
+ {
+  "id": "q3124",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local cellular immunity in tuberculous pleuritis",
+  "concept": "Relate a lymphocyte-predominant pleural exudate and pleural granulomas to the response of sensitized T cells to mycobacterial antigens.",
+  "asks": "host inflammatory response"
  }
 ]

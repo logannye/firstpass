@@ -1,4 +1,4 @@
-// A 3084-item BANK whose content mix matches the published USMLE Step 1 test
+// A 3124-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        60   1.95%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   335  10.86%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       364  11.80%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              304   9.86%  8-12
-//   Cardiovascular System                                    273   8.85%  7-11
-//   Respiratory & Renal/Urinary Systems                      395  12.81%  11-15
-//   Gastrointestinal System                                  244   7.91%  6-10
-//   Reproductive & Endocrine Systems                         424  13.75%  12-16
-//   Multisystem Processes & Disorders                        305   9.89%  8-12
-//   Biostatistics & Epidemiology/Population Health           152   4.93%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  228   7.39%  6-9
+//   Human Development                                        62   1.98%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   339  10.85%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       370  11.84%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              308   9.86%  8-12
+//   Cardiovascular System                                    276   8.83%  7-11
+//   Respiratory & Renal/Urinary Systems                      400  12.80%  11-15
+//   Gastrointestinal System                                  246   7.87%  6-10
+//   Reproductive & Endocrine Systems                         430  13.76%  12-16
+//   Multisystem Processes & Disorders                        308   9.86%  8-12
+//   Biostatistics & Epidemiology/Population Health           154   4.93%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  231   7.39%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 2008  65.11%  60-70
-//   Patient Care: Diagnosis                                   696  22.57%  20-25
-//   Communication and Interpersonal Skills                     228   7.39%  6-9
-//   Practice-based Learning & Improvement                      152   4.93%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 2035  65.14%  60-70
+//   Patient Care: Diagnosis                                   704  22.54%  20-25
+//   Communication and Interpersonal Skills                     231   7.39%  6-9
+//   Practice-based Learning & Improvement                      154   4.93%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -47333,5 +47333,617 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Preferential filtration of circulating tracer into the hand" }
     ],
     answer: "C"
+  },
+  {
+    id: "q3085",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 63-year-old man recovering from a stroke has difficulty producing speech. He follows multistep commands, reads short passages and reliably points to symbols on a communication board. The speech-language pathologist has verified that he can use the board to answer questions with several alternatives, including choices that do not merely agree with the examiner. He has not regained reliable swallowing despite rehabilitation. His physician recommends a nonurgent feeding procedure. At his request, his daughter, who has been helping with meals, is present for the discussion. When the procedure is discussed, he pushes the consent form away. His daughter says, “He can't tell you the reasons for a decision anymore. I can sign for him.” Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“Because he pushed the form away, I will document that he understands the risks and has refused.”" },
+      { label: "B", text: "“Could you sign today and we will ask him again when his speech improves?”" },
+      { label: "C", text: "“I can read the consent form aloud to him and ask you whether he seems comfortable.”" },
+      { label: "D", text: "“Let's use his board to ask what he thinks the procedure would do and why he might want or decline it.”" },
+      { label: "E", text: "“We should wait until he can explain the procedure in complete spoken sentences.”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3086",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology"],
+    stem: "A 24-year-old woman with epilepsy has taken a stable dose of lamotrigine for several months. Soon after valproate is added, she develops dizziness and diplopia. Her lamotrigine trough concentration has more than doubled. Kidney function and the fraction of drug bound to plasma proteins are unchanged. Pharmacokinetic testing shows that the elimination half-life of lamotrigine has increased. Which interaction most likely accounts for these findings?",
+    options: [
+      { label: "A", text: "Decreased intestinal dissolution of lamotrigine" },
+      { label: "B", text: "Displacement of lamotrigine from plasma albumin" },
+      { label: "C", text: "Increased activity of hepatic conjugating enzymes" },
+      { label: "D", text: "Increased glomerular filtration of unbound lamotrigine" },
+      { label: "E", text: "Reduced hepatic glucuronidation of lamotrigine" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3087",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 46-year-old man with asthma has used inhaled fluticasone for years without systemic adverse effects. Four months after starting an antiretroviral regimen containing ritonavir, he develops facial rounding, proximal weakness and easy bruising. He has not received oral or injected glucocorticoids. Plasma ACTH is low. A morning cortisol assay that does not detect fluticasone gives a value below the reference interval. Which change best explains this combination?",
+    options: [
+      { label: "A", text: "Accelerated degradation of circulating cortisol-binding globulin" },
+      { label: "B", text: "Autonomous cortisol production by an adrenal adenoma" },
+      { label: "C", text: "Ectopic production of biologically active ACTH" },
+      { label: "D", text: "Inhibition of adrenal 21-hydroxylase" },
+      { label: "E", text: "Reduced systemic clearance of the inhaled glucocorticoid" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3088",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A randomized trial evaluates a preventive drug. The investigators prespecify two equal-sized strata according to baseline risk. After one year, the event risks on usual care and on the drug are, respectively, 4% and 2% in the lower-risk stratum and 20% and 10% in the higher-risk stratum. Allocation is balanced within each stratum, and follow-up is complete. Treating these observed risks as exact for this comparison, how does the effect of the drug vary with baseline risk?",
+    stemBlocks: [{"type": "paragraph", "text": "A randomized trial evaluates a preventive drug. Investigators prespecify two equal-sized strata according to baseline risk. Allocation is balanced within each stratum, and follow-up is complete. One-year event risks are shown."}, {"type": "table", "headers": ["Baseline risk", "Usual care", "Drug"], "rows": [["Lower", "4%", "2%"], ["Higher", "20%", "10%"]]}, {"type": "paragraph", "text": "Treating these observed risks as exact for this comparison, how does the effect of the drug vary with baseline risk?"}],
+    options: [
+      { label: "A", text: "Both the absolute risk reduction and the risk ratio are constant" },
+      { label: "B", text: "Both the absolute risk reduction and the risk ratio vary" },
+      { label: "C", text: "Only the absolute risk reduction varies" },
+      { label: "D", text: "Only the risk ratio varies" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3089",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology", "histology-cell-biology"],
+    stem: "A 38-year-old man returns three months after a vasectomy because of a small tender nodule at one of the operative sites. He has no fever, dysuria, or urethral discharge. The testes are normal on examination. He asks whether the swelling means that sperm are still passing into the ejaculate. Two semen specimens collected after the required waiting period contain no sperm. Examination localizes the nodule to the scrotal end of the divided duct, separate from the testicular parenchyma. An excisional specimen from the nodule contains macrophages and multinucleated giant cells surrounding small structures with condensed heads and thin flagella. Which event initiated the local inflammatory response?",
+    options: [
+      { label: "A", text: "Ascending infection of the prostatic urethra" },
+      { label: "B", text: "Extravasation of sperm from the proximal vasal stump" },
+      { label: "C", text: "Ischemic necrosis of seminiferous tubules" },
+      { label: "D", text: "Migration of viable testicular germ cells through lymphatics" },
+      { label: "E", text: "Reflux of urine into the seminal vesicle" },
+      { label: "F", text: "Retention of sperm within intact epididymal ducts" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3090",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 34-year-old woman is evaluated for an enlarging area of dim vision in one eye. She has no eye pain. She has been followed for a small retinal vascular tumor in that eye. Visual acuity remains sufficient for reading large print, but she cannot see a moving target in part of her peripheral field. A photograph obtained during examination of the dilated eye is shown. Which complication best explains the new field defect and the appearance of the tissue in the photograph?",
+    options: [
+      { label: "A", text: "Central retinal arterial occlusion" },
+      { label: "B", text: "Central retinal venous occlusion" },
+      { label: "C", text: "Inflammatory optic neuropathy" },
+      { label: "D", text: "Isolated vitreous hemorrhage" },
+      { label: "E", text: "Macular degeneration" },
+      { label: "F", text: "Retinal detachment" }
+    ],
+    answer: "F",
+    media: { src: "img/q3090-eye-examination.jpg", alt: "The dilated eye shows a broad pale elevated fold with branching red vessels across its surface and darker red material near its edge." }
+  },
+  {
+    id: "q3091",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "One month after hospitalization for acute pancreatitis, a 49-year-old man develops progressive abdominal distention. He is afebrile and has no peripheral edema. Ultrasonography shows free peritoneal fluid and patent portal and hepatic veins. Serum albumin is 3.8 g/dL and ascitic-fluid albumin is 3.1 g/dL. Ascitic-fluid amylase is 4600 U/L, more than 30 times the simultaneous serum value. What process most likely sustains the accumulation of fluid?",
+    options: [
+      { label: "A", text: "Bile leakage from the gallbladder" },
+      { label: "B", text: "Disruption of a pancreatic duct" },
+      { label: "C", text: "Hepatic venous outflow obstruction" },
+      { label: "D", text: "Loss of plasma oncotic pressure from albumin deficiency" },
+      { label: "E", text: "Portal hypertension from cirrhosis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3092",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology", "genetics"],
+    stem: "A 17-year-old girl has firm, slowly enlarging masses over one elbow and one hip. When compressed, one lesion has discharged a small amount of chalky white material. Her younger brother recently developed a similar elbow mass. Both are otherwise well. Radiography shows lobulated mineral deposits in the periarticular soft tissue without destruction of underlying bone. The patient's serum phosphate is 7.3 mg/dL (reference 2.5–4.5). Calcium, parathyroid hormone and glomerular filtration rate are normal. The renal fraction of filtered phosphate reabsorbed is inappropriately high. Which disorder best explains these findings?",
+    options: [
+      { label: "A", text: "Dystrophic calcification after localized trauma" },
+      { label: "B", text: "Familial tumoral calcinosis" },
+      { label: "C", text: "Hypoparathyroidism" },
+      { label: "D", text: "Primary hyperparathyroidism" },
+      { label: "E", text: "Renal osteodystrophy from chronic kidney failure" },
+      { label: "F", text: "X-linked hypophosphatemic rickets" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3093",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "Volunteers receive the same dose of acetazolamide each day under controlled dietary conditions. Their measured glomerular filtration rate and unbound drug concentration remain constant. On day 1 urinary bicarbonate excretion rises sharply. By day 4 it has fallen substantially despite continued proximal carbonic anhydrase inhibition. Plasma bicarbonate fell from 25 to 17 mEq/L over the same period. Which change most directly reduces the amount of bicarbonate available to appear in the urine?",
+    options: [
+      { label: "A", text: "A decrease in the filtered bicarbonate load" },
+      { label: "B", text: "A decrease in the fraction of bicarbonate reclaimed distally" },
+      { label: "C", text: "A decrease in tubular hydrogen-ion secretion at all sites" },
+      { label: "D", text: "An increase in proximal carbonic anhydrase activity to baseline" },
+      { label: "E", text: "An increase in single-nephron bicarbonate delivery from plasma" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3094",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 59-year-old man is discussing cancer screening with his physician. A brochure lists the chance of finding a cancer that would never have made him ill. He asks, “Is that just another way of saying the first test is sometimes wrong? If a biopsy proves it really is cancer, surely finding it can only help me.” Which response best addresses his question?",
+    options: [
+      { label: "A", text: "“A biopsy generally clears up a false alarm. Once it confirms cancer, earlier treatment necessarily improves the outcome.”" },
+      { label: "B", text: "“A screening test can miss a cancer between visits, so you will still need to tell us about new symptoms.”" },
+      { label: "C", text: "“Finding it earlier means you will live longer from the date of diagnosis, which is the main benefit of screening.”" },
+      { label: "D", text: "“It can be a real cancer that never would have troubled you. Treating it could still cause harm. How does that possibility affect your decision?”" },
+      { label: "E", text: "“The first test is only an estimate. We can postpone discussing potential harms until a biopsy tells us whether cancer is present.”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3095",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 73-year-old man with severe left ventricular dysfunction becomes short of breath after a prolonged hospitalization. He dies several days later. Examination of the lungs shows a sharply demarcated, dark red wedge with its base against the pleural surface. A thrombus obstructs the small pulmonary artery at the apex of the wedge. Microscopy shows necrotic alveolar walls surrounded by red cells within the airspaces. What best explains the color of the lesion despite occlusion of its arterial supply?",
+    options: [
+      { label: "A", text: "Blood entering injured lung through bronchial arterial branches" },
+      { label: "B", text: "Conversion of extravasated iron to bilirubin within alveoli" },
+      { label: "C", text: "Increased production of erythrocytes within the infarct" },
+      { label: "D", text: "Occlusion of a second artery supplying the same lung segment" },
+      { label: "E", text: "Thrombosis of a pulmonary vein draining the involved segment" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3096",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 79-year-old woman is evaluated for groin pain after she fell directly onto her right hip. She was able to stand afterward, but weight bearing remains painful. She has no prior history of hip pain. The leg is not shortened or rotated. A frontal radiograph is shown. The apparent band just below the femoral head is confirmed to represent an acute injury by focal marrow edema on MRI. Which structural change best accounts for the increased density of the band on the radiograph?",
+    options: [
+      { label: "A", text: "Accumulation of unmineralized osteoid in the neck" },
+      { label: "B", text: "Compression and interlocking of adjacent trabeculae" },
+      { label: "C", text: "Deposition of mineral in the articular cartilage" },
+      { label: "D", text: "Formation of a mature external periosteal callus" },
+      { label: "E", text: "Separation of trabeculae across a fluid-filled gap" }
+    ],
+    answer: "B",
+    media: { src: "img/q3096-hip-projection.jpg", alt: "Frontal view of the right hip with a narrow oblique band of greater whiteness at the junction of femoral neck and head. The head remains seated in the acetabulum." }
+  },
+  {
+    id: "q3097",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "nutrition", "physiology"],
+    stem: "Healthy volunteers consume a nutritionally complete diet with very little carbohydrate for several days. Blood glucose remains within the reference interval, bicarbonate is normal, and no participant uses alcohol. A volatile three-carbon compound gradually becomes detectable in exhaled air as the liver increases ketone production. Which reaction most directly forms the compound measured in the breath?",
+    options: [
+      { label: "A", text: "Cleavage of HMG-CoA to acetoacetate and acetyl-CoA" },
+      { label: "B", text: "Condensation of two acetyl-CoA molecules to acetoacetyl-CoA" },
+      { label: "C", text: "Decarboxylation of acetoacetate to acetone" },
+      { label: "D", text: "Oxidation of beta-hydroxybutyrate to acetoacetate" },
+      { label: "E", text: "Reduction of acetoacetate to beta-hydroxybutyrate" },
+      { label: "F", text: "Transfer of coenzyme A from succinyl-CoA to acetoacetate" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3098",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology", "microbiology"],
+    stem: "A 55-year-old woman with longstanding untreated hepatitis C develops palpable purpura, arthralgias, edema and an active urinary sediment. Glomerular immunofluorescence shows granular IgM, IgG and complement along the capillary walls. A precipitate isolated from refrigerated serum redissolves when the sample is warmed. A monoclonal IgM within that precipitate binds the patient's IgG. Which serum finding most strongly supports consumption of early classical complement components by these complexes?",
+    options: [
+      { label: "A", text: "Absent C8 with preserved C3 and C4" },
+      { label: "B", text: "Isolated absence of factor B with normal C4" },
+      { label: "C", text: "Markedly decreased C4 with mildly decreased C3" },
+      { label: "D", text: "Normal C3 and C4 with absent properdin" },
+      { label: "E", text: "Undetectable C3 with repeatedly normal C4" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3099",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A previously healthy 5-year-old boy has two days of rhinorrhea, low fever and a barking cough. Overnight he develops a temperature of 40.0°C, stridor at rest, and increasing respiratory effort. He is ill appearing but can swallow his saliva. Nebulized epinephrine and dexamethasone produce little improvement. During airway stabilization, the epiglottis appears normal. Below the vocal cords, tenacious purulent material adheres to the inflamed tracheal wall and substantially narrows the lumen. Which diagnosis is most likely?",
+    options: [
+      { label: "A", text: "Acute bacterial epiglottitis" },
+      { label: "B", text: "Acute bacterial tracheitis" },
+      { label: "C", text: "Foreign-body aspiration" },
+      { label: "D", text: "Retropharyngeal abscess" },
+      { label: "E", text: "Uncomplicated viral croup" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3100",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 68-year-old man has recurrent lightheadedness. An atrial tracing shows regular P waves, but some are not followed by QRS complexes. During an electrophysiology study, every atrial signal is followed at a constant interval by a proximal His-bundle potential. On conducted beats a ventricular potential then appears; on dropped beats the His potential appears on time but no ventricular potential follows. Where is conduction interrupted on a dropped beat?",
+    options: [
+      { label: "A", text: "Atrial muscle before the AV node" },
+      { label: "B", text: "AV node before the His bundle" },
+      { label: "C", text: "Distal His–Purkinje conduction system" },
+      { label: "D", text: "Sinoatrial node exit into atrial muscle" },
+      { label: "E", text: "Sinus-node pacemaker cells" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3101",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 13-year-old girl comes for a routine visit with her mother, who is concerned that she is no longer growing as fast as she did in elementary school. She grew 8.7 cm between ages 10 and 11, 6.5 cm between 11 and 12, and 4.1 cm over the past year. Menarche occurred at age 12 years 4 months. Her weight tracks along the same percentile; she eats regular meals, plays recreational soccer and has no headaches, gastrointestinal symptoms or fatigue. Her height has followed a smooth curve without an abrupt fall. Which interpretation best accounts for the gradual change in height velocity?",
+    stemBlocks: [{"type": "paragraph", "text": "A 13-year-old girl is seen for a routine visit. Her mother is concerned that she is no longer growing as fast as she did in elementary school. Annual changes in height are shown."}, {"type": "table", "rowHeaders": true, "headers": ["Age interval", "Height gained"], "rows": [["10–11 years", "8.7 cm"], ["11–12 years", "6.5 cm"], ["12–13 years", "4.1 cm"]]}, {"type": "paragraph", "text": "Menarche occurred at age 12 years 4 months. Her weight tracks along the same percentile. She eats regular meals, plays recreational soccer and has no headaches, gastrointestinal symptoms or fatigue. Her height has followed a smooth curve without an abrupt fall. Which interpretation best accounts for the gradual change in height velocity?"}],
+    options: [
+      { label: "A", text: "A failure of the expected postmenarchal surge in linear growth" },
+      { label: "B", text: "Early loss of ovarian estrogen production" },
+      { label: "C", text: "Growth arrest at the onset of menstrual cycling" },
+      { label: "D", text: "Normal deceleration after an earlier pubertal growth peak" },
+      { label: "E", text: "Ongoing childhood growth before initiation of puberty" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3102",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 31-year-old woman develops a temperature of 39.1°C two days after an unscheduled cesarean delivery for arrest of labor. Her membranes had been ruptured for 21 hours before surgery. She now has increasing midline lower abdominal pain and a change in the odor of her vaginal discharge. The uterine fundus is markedly tender. Speculum examination shows purulent lochia at the cervical os. The abdominal incision is dry without surrounding erythema. There is no breast tenderness, costovertebral-angle tenderness or dysuria. Which diagnosis best explains these findings?",
+    options: [
+      { label: "A", text: "Acute pyelonephritis" },
+      { label: "B", text: "Cesarean wound infection" },
+      { label: "C", text: "Lactational mastitis" },
+      { label: "D", text: "Postpartum endometritis" },
+      { label: "E", text: "Septic pelvic thrombophlebitis" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3103",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A physician told a patient in a crowded examination bay that a biopsy showed cancer. The physician immediately began reviewing the staging tests. At a follow-up visit in a private office, the patient says, “I didn't hear a thing after the word cancer. I remember strangers walking past. It felt like you were reading somebody else's chart.” The patient turns away when the physician opens the report. Which response is most appropriate now?",
+    options: [
+      { label: "A", text: "“Could we start with the staging report? It may be more reassuring than what you remember.”" },
+      { label: "B", text: "“I can arrange for another clinician to review everything, since hearing it from me seems difficult.”" },
+      { label: "C", text: "“I should have found privacy and given you time. I'm sorry. What would you like me to understand about that conversation?”" },
+      { label: "D", text: "“Most people find it hard to listen after that news. Let me repeat what I said more slowly.”" },
+      { label: "E", text: "“Would it help to know why we thought getting the staging tests underway quickly was important?”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3104",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["histology-cell-biology", "pathology", "physiology"],
+    stem: "In a study of chronic liver injury, a small protein tracer normally leaves hepatic sinusoidal blood and reaches the surface of hepatocytes without traversing a continuous basement membrane. In fibrotic specimens the sinusoidal endothelium has fewer fenestrae. A nearly continuous layer of basement-membrane material now separates it from hepatocyte microvilli. Blood still enters the sampled sinusoids, and hepatocyte uptake of the tracer is normal when the cells are isolated from the tissue. Which finding is most likely after injection of the tracer into the portal circulation?",
+    options: [
+      { label: "A", text: "Accelerated appearance at the hepatocyte surface because fenestrae retain protein" },
+      { label: "B", text: "Delayed appearance in the space of Disse and at hepatocyte microvilli" },
+      { label: "C", text: "Immediate entry into bile canaliculi without crossing hepatocytes" },
+      { label: "D", text: "Increased passage of intact erythrocytes into the space of Disse" },
+      { label: "E", text: "Preserved delivery to the cell surface with selective loss of intracellular uptake" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3105",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "microbiology", "gross-anatomy-embryology"],
+    stem: "A 61-year-old man is admitted with fever and pain directly over the middle of his back. He had a draining forearm abscess a week ago. Overnight, a band of pain develops around his chest, followed by difficulty standing and passing urine. Tapping a lower thoracic spinous process reproduces the back pain. Both legs are weak, the plantar responses are extensor, and pin sensation is reduced below the umbilicus. Both arms are normal. Two blood cultures grow Staphylococcus aureus. Which diagnosis most likely unifies these findings?",
+    options: [
+      { label: "A", text: "Acute inflammatory demyelinating polyradiculoneuropathy" },
+      { label: "B", text: "Anterior spinal artery infarction" },
+      { label: "C", text: "Bacterial meningitis" },
+      { label: "D", text: "Intramedullary ependymoma" },
+      { label: "E", text: "Spinal epidural abscess" },
+      { label: "F", text: "Subacute combined degeneration" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3106",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "nutrition"],
+    stem: "A 10-year-old girl has chronic loose stools, a fall in height percentile and iron deficiency that persists despite adequate dietary iron. She eats wheat bread daily. Duodenal biopsy shows villous shortening, crypt hyperplasia and increased intraepithelial lymphocytes. Serum testing detects no IgA antibody against tissue transglutaminase. Her total IgA is below the assay limit, whereas total IgG, IgM and circulating B-cell counts are normal. Which explanation best reconciles the biopsy and the negative antibody test?",
+    options: [
+      { label: "A", text: "Absence of both mature B cells and plasma cells" },
+      { label: "B", text: "Failure to produce enough antibody of the measured isotype" },
+      { label: "C", text: "Lack of dietary substrate for an ongoing immune response" },
+      { label: "D", text: "Loss of all circulating immunoglobulins through the gut" },
+      { label: "E", text: "Loss of T-cell recognition of dietary gluten" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3107",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["histology-cell-biology", "pathology", "genetics"],
+    stem: "A young adult has slowly progressive calf weakness and a markedly elevated serum creatine kinase concentration. His younger brother has similar difficulty rising onto his toes. There is no ptosis or sensory loss, and his strength does not improve with repeated contractions. A biopsy shows degenerating and regenerating muscle fibers, with normal dystrophin staining along their surfaces. An investigator compares the patient's muscle fibers with healthy fibers in a solution containing calcium and a fluorescent dye that cannot cross an intact plasma membrane. The two groups exclude the dye before a small, comparable membrane injury. Dye enters both groups immediately after injury. Within seconds entry stops in healthy fibers, but in the patient's fibers the fluorescent region continues to expand. Which cellular process is most likely impaired?",
+    options: [
+      { label: "A", text: "ATP-dependent calcium uptake into the sarcoplasmic reticulum" },
+      { label: "B", text: "Attachment of acetylcholine to its postsynaptic receptor" },
+      { label: "C", text: "Calcium-dependent resealing of the sarcolemma" },
+      { label: "D", text: "Release of acetylcholine from motor terminals" },
+      { label: "E", text: "Sliding of thick filaments past thin filaments" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3108",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 32-year-old man is brought to the emergency department after an extensive burn from a house fire. Fluid resuscitation begins on arrival. A blood specimen obtained as the first infusion is started shows a markedly increased hematocrit compared with an earlier value and a lower serum albumin concentration. The burned limbs are swollen. There is no external or internal hemorrhage, his creatinine is normal, and no albumin is detected in the urine. Which fluid movement best explains the combination of edema and hemoconcentration?",
+    options: [
+      { label: "A", text: "Albumin-poor fluid moving from interstitium into plasma" },
+      { label: "B", text: "Albumin-rich plasma fluid moving into the interstitium" },
+      { label: "C", text: "Erythrocytes moving from plasma into lymphatics" },
+      { label: "D", text: "Free water moving from cells into plasma" },
+      { label: "E", text: "Whole blood moving into a closed body cavity" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3109",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 29-year-old woman has had no menstrual periods for four months after starting risperidone. She has noticed a milky breast discharge. She takes no other drugs. Pregnancy testing is negative, thyroid function is normal and her prolactin concentration is elevated. Estradiol is low, and her luteinizing hormone concentration is at the lower end of the reference interval. Her cycles were regular before treatment. Which change most directly accounts for the low estradiol?",
+    options: [
+      { label: "A", text: "Accelerated destruction of ovarian follicles" },
+      { label: "B", text: "Direct activation of ovarian luteinizing hormone receptors" },
+      { label: "C", text: "Increased pulsatility of gonadotropin-releasing hormone" },
+      { label: "D", text: "Reduced pulsatility of gonadotropin-releasing hormone" },
+      { label: "E", text: "Selective loss of pituitary lactotrophs" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3110",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "pharmacology", "pathology"],
+    stem: "A 58-year-old man has recurrent gout attacks and large deposits over the fingers despite standard urate-lowering therapy. He is being evaluated for treatment with a recombinant enzyme that converts urate to allantoin. Before administering the enzyme, the physician orders a red-cell test because hydrogen peroxide is generated during urate oxidation. Which red-cell function is the test intended to assess indirectly?",
+    options: [
+      { label: "A", text: "Conversion of methemoglobin to hemoglobin using NADH" },
+      { label: "B", text: "Formation of ATP by oxidative phosphorylation" },
+      { label: "C", text: "Generation of NADPH to maintain reduced glutathione" },
+      { label: "D", text: "Incorporation of iron into protoporphyrin" },
+      { label: "E", text: "Production of 2,3-bisphosphoglycerate to modify oxygen affinity" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3111",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 41-year-old woman requests removal of a small flesh-colored skin papule that bleeds when accidentally scratched. It has changed little since adolescence. A low-power section of the excised melanocytic proliferation is shown. Which finding on higher magnification would best fit the architecture and clinical course of this lesion?",
+    options: [
+      { label: "A", text: "Confluent atypical melanocytes spreading upward through the epidermis" },
+      { label: "B", text: "Increasing nuclear atypia toward the deep margin" },
+      { label: "C", text: "Numerous atypical mitoses in the deepest nests" },
+      { label: "D", text: "Progressively smaller melanocytes deeper in the dermis" },
+      { label: "E", text: "Sheets of large atypical cells invading dermal vessels" }
+    ],
+    answer: "D",
+    media: { src: "img/q3111-skin-section.jpg", alt: "A rounded elevation is covered by a continuous thin epidermis. Most of the lesion lies beneath the surface, with a broad smooth contour and no irregular tongues extending into deeper tissue in this section." }
+  },
+  {
+    id: "q3112",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 62-year-old man with an ileal neuroendocrine tumor and multiple liver metastases has episodic flushing and watery diarrhea. His urinary 5-hydroxyindoleacetic acid excretion is elevated. An echocardiogram shows thickened, retracted tricuspid and pulmonary valve leaflets. The mitral and aortic valves appear normal, and there is no intracardiac shunt. He asks why the tumor has affected only some of his valves. Which mechanism best explains the distribution?",
+    options: [
+      { label: "A", text: "Complete extraction of serotonin before it reaches the right atrium" },
+      { label: "B", text: "Diversion of pulmonary venous blood into the right atrium" },
+      { label: "C", text: "Preferential inactivation of circulating mediators during passage through the lungs" },
+      { label: "D", text: "Selective drainage of intestinal veins directly into the pulmonary veins" },
+      { label: "E", text: "Selective production of serotonin within the tricuspid leaflets" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3113",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "pathology"],
+    stem: "A 35-year-old man receives a tetanus-containing booster soon after an earlier booster given at another clinic. Within six hours, a painful area of induration and swelling develops at the injection site. He has no generalized urticaria, wheezing, hypotension, fever or arthralgia. A small skin biopsy shows neutrophils around damaged small vessels, with deposits of immunoglobulin and complement in their walls. Which reaction is most likely?",
+    options: [
+      { label: "A", text: "Allergic contact dermatitis" },
+      { label: "B", text: "Anaphylaxis" },
+      { label: "C", text: "Arthus reaction" },
+      { label: "D", text: "Cellulitis" },
+      { label: "E", text: "Serum sickness" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3114",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences", "pharmacology"],
+    stem: "A 48-year-old man has slept two hours each night for four nights but feels more energetic than usual. He speaks rapidly and tells his wife he will replace his employer by setting up a national company over the weekend. A week ago he began high-dose prednisone for an asthma exacerbation. He is fully oriented and attends to questions throughout a long interview. Oxygen saturation is 98% on room air, and examination shows no tremor or fever. His wife adds that his speech and behavior changed even as his wheezing improved and his need for a rescue inhaler diminished. She recalls a similar short episode during a course of the same medication three years ago. His mood and sleep returned to baseline after that course ended, and he has had no other episodes. Which is the most likely precipitant of his current symptoms?",
+    options: [
+      { label: "A", text: "Acute hypoxemia from asthma" },
+      { label: "B", text: "Alcohol withdrawal" },
+      { label: "C", text: "Bereavement-related insomnia" },
+      { label: "D", text: "Glucocorticoid exposure" },
+      { label: "E", text: "Untreated hyperthyroidism" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3115",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A male newborn develops tachypnea and cyanosis two hours after an uncomplicated delivery at 39 weeks. His arterial oxygen saturation is 80% despite supplemental oxygen. Breath sounds are equal. The peripheral pulses are easily palpable, and no prominent murmur is heard. Chest radiography shows diffuse interstitial and alveolar edema with a normal-sized cardiac silhouette. The mitral valve opens normally on echocardiography. Doppler examination behind the left atrium detects a venous channel coursing through the diaphragm toward the portal system, with accelerated flow where the channel crosses the diaphragm. Blood flows from right to left across an atrial communication. Which abnormality best explains these findings?",
+    options: [
+      { label: "A", text: "Anomalous pulmonary venous drainage below the diaphragm" },
+      { label: "B", text: "Atresia of the pulmonary valve" },
+      { label: "C", text: "Coarctation of the descending aorta" },
+      { label: "D", text: "Complete transposition of the great arteries" },
+      { label: "E", text: "Persistent patency of the ductus arteriosus" },
+      { label: "F", text: "Tetralogy of Fallot" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3116",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "pharmacology", "histology-cell-biology"],
+    stem: "A 34-year-old woman is hospitalized after several weeks of easy bruising. Bone marrow examination shows abnormal promyelocytes, and cytogenetic analysis identifies a rearrangement involving chromosomes 15 and 17. Oral tretinoin is started as part of induction therapy. Nine days later she develops fever, dyspnea, bibasilar infiltrates, and small bilateral pleural effusions. She has gained 4 kg, and her leukocyte count has risen with increasing numbers of maturing myeloid cells. Her left ventricular systolic function is preserved. Which process best accounts for her respiratory deterioration?",
+    options: [
+      { label: "A", text: "Accumulation of uric acid crystals within renal tubules" },
+      { label: "B", text: "Consumption of fibrinogen by disseminated coagulation" },
+      { label: "C", text: "Direct loss of cardiac myocytes from anthracycline exposure" },
+      { label: "D", text: "Inflammatory vascular leakage during myeloid maturation" },
+      { label: "E", text: "Obstruction of a pulmonary artery by a venous thrombus" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3117",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "biochemistry"],
+    stem: "A nutrition researcher administers equal amounts of carbon-labeled glutamine to healthy adult volunteers on separate days. The glutamine is given through a feeding tube on one day and into a peripheral vein on the other. The rest of the diet and the amounts of oxygen consumed are similar. After enteral delivery, little labeled glutamine appears in stool, yet less intact labeled glutamine reaches the systemic circulation. A substantial portion of the label is recovered as expired carbon dioxide. Which process best explains the lower systemic availability of the enteral dose?",
+    options: [
+      { label: "A", text: "Failure of luminal amino acid absorption" },
+      { label: "B", text: "Incorporation of the entire oral dose into skeletal muscle proteins" },
+      { label: "C", text: "Oxidation of dietary glutamine by splanchnic tissues" },
+      { label: "D", text: "Preferential excretion of orally supplied glutamine in urine" },
+      { label: "E", text: "Transport of the amino acid to the thoracic duct in chylomicrons" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3118",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 28-year-old woman participates in a nutrition study before conception and again at 28 weeks of an uncomplicated pregnancy. Her dietary calcium intake is similar at the two visits. At each visit an investigator gives one stable calcium isotope in a meal and a different isotope intravenously. After correcting for the administered doses, the ratio of oral to intravenous tracer recovered in urine is higher during pregnancy. Serum ionized calcium is normal at both visits. Which maternal change best explains the tracer result?",
+    options: [
+      { label: "A", text: "Greater calcium absorption from the intestinal lumen" },
+      { label: "B", text: "Greater filtration of circulating calcium at the glomerulus" },
+      { label: "C", text: "Greater release of maternal skeletal calcium" },
+      { label: "D", text: "Reduced placental transfer of maternal calcium" },
+      { label: "E", text: "Reduced renal tubular calcium reabsorption" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3119",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "Eleven months after repair of a ventral hernia, a 49-year-old woman notices a firm nodule at one end of the incision. She has no fever, drainage, or abdominal pain. A photomicrograph of the excised nodule is shown. The pathologist wishes to determine whether the material at the center of the reaction came from the operation. Which additional finding would most specifically support this interpretation?",
+    options: [
+      { label: "A", text: "A bundle of evenly spaced, uniform birefringent filaments at the center" },
+      { label: "B", text: "An acid-fast bacillus within a nearby histiocyte" },
+      { label: "C", text: "Clusters of budding yeast on a silver stain" },
+      { label: "D", text: "Coarse brown pigment staining for iron in scattered macrophages" },
+      { label: "E", text: "Multinucleated cells expressing a macrophage marker" }
+    ],
+    answer: "A",
+    media: { src: "img/q3119-abdominal-section.jpg", alt: "Pink fibrous tissue surrounds pale curled material. Large cells directly against it contain multiple dark oval nuclei in shared pale cytoplasm." }
+  },
+  {
+    id: "q3120",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 72-year-old right-handed man is recovering from a stroke. He speaks easily in long sentences, but his answers have little relation to the examiner's questions. When asked to point to a comb, he instead repeats the request aloud without choosing an object. He repeats an unfamiliar eight-word sentence accurately, including its unusual word order. Hearing testing is normal. He uses a comb appropriately when it is placed in his hand. Which functional pathway is most clearly preserved?",
+    options: [
+      { label: "A", text: "Access from heard object names to their meanings" },
+      { label: "B", text: "Conversion of a spoken instruction into a purposeful response" },
+      { label: "C", text: "Retrieval of information needed to answer spoken questions" },
+      { label: "D", text: "Transfer of heard sound sequences to speech output" },
+      { label: "E", text: "Translation of printed sentences into speech" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3121",
+    system: "human-development",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A 78-year-old man comes to the office because his grandchildren have difficulty hearing him when he reads to them. Over two years his voice has grown softer and more breathy. He can speak clearly at the start of a phrase but often takes an extra breath before finishing it. He has no pain, dysphagia, tremor, or weight loss. He has never smoked and has had no neck surgery. Flexible laryngoscopy shows thin vocal folds with smooth, bowed medial edges. Both folds move symmetrically. When he sustains a vowel their ends meet, but a small spindle-shaped gap persists between their midportions. No focal lesion is seen. Which explanation best accounts for his symptoms?",
+    options: [
+      { label: "A", text: "Age-related atrophy of the vocal folds" },
+      { label: "B", text: "Benign nodules from phonatory overuse" },
+      { label: "C", text: "Infiltrating glottic carcinoma" },
+      { label: "D", text: "Spasmodic hyperadduction during speech" },
+      { label: "E", text: "Unilateral recurrent laryngeal nerve palsy" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3122",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "Investigators randomly assign adults with chronic knee pain to a new treatment or placebo. The primary outcome is pain score at 12 weeks. Follow-up visits are equally available to both groups. The investigators report a lower mean score with the new treatment among participants who returned for the final assessment. Before interpreting the result, a clinician reviews the follow-up records. Randomized: 100 in the treatment group and 100 in the placebo group. Returned for final assessment: 80 in the treatment group and 80 in the placebo group. Missed visit after reporting poor pain relief: 18 in the treatment group and 2 in the placebo group. Missed visit after moving away: 2 in the treatment group and 18 in the placebo group. Participants who missed the final visit supplied no 12-week pain score. Which feature most threatens the estimate of benefit among all randomized participants?",
+    stemBlocks: [{"type": "paragraph", "text": "Investigators randomly assign adults with chronic knee pain to a new treatment or placebo. The primary outcome is pain score at 12 weeks. Follow-up visits are equally available to both groups. The investigators report a lower mean score with the new treatment among participants who returned for the final assessment. Before interpreting the result, a clinician reviews the follow-up records."}, {"type": "table", "headers": ["Follow-up record", "New treatment", "Placebo"], "rows": [["Randomized", "100", "100"], ["Returned for final assessment", "80", "80"], ["Missed visit after reporting poor pain relief", "18", "2"], ["Missed visit after moving away", "2", "18"]], "rowHeaders": true}, {"type": "paragraph", "text": "Participants who missed the final visit supplied no 12-week pain score. Which feature most threatens the estimate of benefit among all randomized participants?"}],
+    options: [
+      { label: "A", text: "Assignment to treatment was random" },
+      { label: "B", text: "Equal numbers were assigned to the two arms" },
+      { label: "C", text: "Final pain scores were disproportionately missing after poor relief in the treatment arm" },
+      { label: "D", text: "Pain scores were measured at a fixed time" },
+      { label: "E", text: "The two groups had identical follow-up percentages" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3123",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "immunology"],
+    stem: "A 24-year-old woman with hemoglobin SS disease receives red cells during an acute illness. Her hemoglobin rises from 7.6 to 10.0 g/dL. Eight days later she returns with dark urine and fatigue. Her hemoglobin is now 4.8 g/dL, and serum lactate dehydrogenase and indirect bilirubin are markedly elevated. She has no bleeding or splenic enlargement. Fractionation shows a sharp decrease in the absolute concentration of hemoglobin A compared with the posttransfusion value. The absolute concentration of hemoglobin S is also substantially lower than it was immediately before transfusion. Which change best accounts for these observations?",
+    options: [
+      { label: "A", text: "Accelerated destruction of both transfused and native red cells" },
+      { label: "B", text: "Accelerated destruction restricted to native red cells" },
+      { label: "C", text: "Accelerated destruction restricted to transfused red cells" },
+      { label: "D", text: "Acute expansion of plasma volume without red-cell injury" },
+      { label: "E", text: "Temporary arrest of erythroid precursor production alone" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3124",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "immunology", "pathology"],
+    stem: "A 31-year-old woman has three weeks of fever, dry cough and right-sided pleuritic pain. Imaging shows a unilateral pleural effusion. The fluid meets criteria for an exudate, and 88% of its nucleated cells are lymphocytes. No organisms are seen on the initial acid-fast stain of fluid. A pleural biopsy shows granulomatous inflammation, and a subsequent tissue culture grows Mycobacterium tuberculosis. Which host response most directly contributes to this pleural inflammation?",
+    options: [
+      { label: "A", text: "Activation of mast cells by antigen-bound IgE" },
+      { label: "B", text: "Antibody-dependent destruction of pleural erythrocytes" },
+      { label: "C", text: "Deposition of circulating soluble immune complexes" },
+      { label: "D", text: "Predominant release of eosinophil granule proteins" },
+      { label: "E", text: "Reactivation of antigen-specific T cells within the pleural space" }
+    ],
+    answer: "E"
   }
 ];
