@@ -39070,5 +39070,325 @@
   "diagnosis": "Organ-specific precursor production in erythropoietic protoporphyria and acute intermittent porphyria",
   "concept": "Predict which precursor can remain elevated after liver replacement by distinguishing erythroid protoporphyrin production from the hepatic source of acute neurovisceral porphyria",
   "asks": "compare the effects of replacing the liver while retaining the recipient's hematopoietic progenitors in two porphyrias"
+ },
+ {
+  "id": "q4907",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute pulmonary hypersensitivity during nitrofurantoin treatment",
+  "concept": "Use a rapid reproducible respiratory reaction after re-exposure to distinguish acute drug-related pneumonitis from cumulative fibrosis or persistent urinary infection",
+  "asks": "mechanism of recurrent lung injury"
+ },
+ {
+  "id": "q4908",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Macrocytic erythropoiesis uncovered during iron replacement",
+  "concept": "Distinguish a persistent macrocytic new cohort from brief reticulocyte enlargement, and identify a second dietary deficiency masked by older microcytes",
+  "asks": "additional defect limiting recovery from anemia"
+ },
+ {
+  "id": "q4909",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Somatic malignant transformation in a mature ovarian teratoma",
+  "concept": "Identify mature cutaneous adnexa in a real ovarian cyst wall and distinguish invasive squamous transformation from immature neural tissue in a separate mural nodule",
+  "asks": "tissue identity and malignant component"
+ },
+ {
+  "id": "q4910",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of lipin phosphatidate phosphatase activity in recurrent rhabdomyolysis",
+  "concept": "Localize a defect in muscle glycerolipid synthesis using the fate of fatty acyl chains after normal uptake and activation",
+  "asks": "deficient reaction in a muscle lipid pathway"
+ },
+ {
+  "id": "q4911",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal mitochondrial bottleneck and a tissue-specific phenotype threshold",
+  "concept": "Distinguish variation in starting heteroplasmy among offspring from differences in functional response across tissues in one child",
+  "asks": "interpretation of two family observations"
+ },
+ {
+  "id": "q4912",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Collagen type III glomerulopathy",
+  "concept": "Localize banded type III collagen to mesangial and subendothelial compartments rather than inside the basement membrane to distinguish two collagen-related nephropathies",
+  "asks": "interpretation of organized glomerular deposits"
+ },
+ {
+  "id": "q4913",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sleep-related rhythmic movement disorder with injury",
+  "concept": "Distinguish a clinically significant rhythmic movement disorder from common developmental sleep-onset movements using documented injury and sleep disruption",
+  "asks": "diagnosis of recurrent nighttime movement"
+ },
+ {
+  "id": "q4914",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contrasting nephron-segment responses in two salt-wasting phenotypes",
+  "concept": "Infer the affected segment from drug-specific changes in fractional chloride excretion and predict the opposite calcium excretion effects",
+  "asks": "matching a renal salt-wasting pattern to urinary calcium"
+ },
+ {
+  "id": "q4915",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acquired superficial lymphangiectasia following pelvic treatment",
+  "concept": "Use delayed clusters of clear vesicles and dilated endothelial channels after lymphatic injury to distinguish cutaneous lymph reflux from infection and vascular proliferation",
+  "asks": "diagnosis of chronic skin changes after pelvic treatment"
+ },
+ {
+  "id": "q4916",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Different allergens in two immediate reactions to NPH insulin",
+  "concept": "Use competitive antibody binding on the same formulation to distinguish risks from IV regular insulin versus a noninsulin exposure to its protamine excipient",
+  "asks": "matching an immediate allergy concern to subsequent exposures"
+ },
+ {
+  "id": "q4917",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating an intra-amniotic host response from evidence of microbial invasion",
+  "concept": "Use discordant microbiology and inflammatory results to interpret the source of an amniotic fluid cytokine signal.",
+  "asks": "interpret a finding in spontaneous preterm labor"
+ },
+ {
+  "id": "q4918",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconciling a food record with expenditure and mobilization of stored energy",
+  "concept": "Compare food records with metabolizable intake inferred from expenditure and changes in stored energy over a common interval.",
+  "asks": "quantify the energy discrepancy during dietary restriction"
+ },
+ {
+  "id": "q4919",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Maternal alloantibody against a high-prevalence erythrocyte antigen",
+  "concept": "Use a negative autocontrol and selective nonreactivity with rare genotype-matched cells to distinguish a single alloantibody from apparent panagglutinating autoimmunity.",
+  "asks": "classify an unexpected maternal blood-bank finding"
+ },
+ {
+  "id": "q4920",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing preswallow aspiration under a rapid liquid challenge",
+  "concept": "Use the order of bolus arrival, swallow initiation and airway entry to distinguish delayed pharyngeal response from incomplete closure or post-swallow residue.",
+  "asks": "localize the phase responsible for aspiration"
+ },
+ {
+  "id": "q4921",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating stromal collagen production from delayed matrix breakdown in marrow fibrosis",
+  "concept": "Interpret a short synthetic pulse and subsequent turnover measurements in marrow fibroblasts exposed to soluble signals from megakaryocytes.",
+  "asks": "distinguish two ways that excess marrow matrix can accumulate"
+ },
+ {
+  "id": "q4922",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective attenuation of the gastric emptying response during sustained GLP-1 exposure",
+  "concept": "Compare repeated oral meals with matched intravenous glucose challenges to separate altered nutrient delivery from loss of beta-cell responsiveness.",
+  "asks": "infer the site of an adaptive response to a meal-related hormone"
+ },
+ {
+  "id": "q4923",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Isolated medial antebrachial cutaneous nerve injury after venipuncture",
+  "concept": "Localize a sensory lesion by separating the medial forearm from the adjacent fifth digit and distal motor territories.",
+  "asks": "localize a focal neuropathy"
+ },
+ {
+  "id": "q4924",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Integrating umbilical venous and arterial flows after birth",
+  "concept": "Account for both directions and the unequal duration of two intervals to find the net transfusion while the cord remains intact.",
+  "asks": "calculate the volume transferred across the intact cord"
+ },
+ {
+  "id": "q4925",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Osteocyte response to lacunocanalicular fluid movement at negligible tissue strain",
+  "concept": "Choose the comparison that separates fluid-driven signaling in osteocytes from gross bending of mineralized matrix.",
+  "asks": "predict a mechanosensory response in bone"
+ },
+ {
+  "id": "q4926",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistence of host-derived skin memory despite donor blood chimerism",
+  "concept": "Interpret discordance between circulating T-cell genotype and longitudinal epidermal T-cell clonotypes after hematopoietic transplantation.",
+  "asks": "infer the source of persistent local T-cell memory"
+ },
+ {
+  "id": "q4927",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rebalanced plasma thrombin generation during cirrhosis",
+  "concept": "Compare thrombin generation with and without a protein-C pathway cofactor to interpret why a prolonged clotting time incompletely describes hemostasis",
+  "asks": "infer the relative strength of an anticoagulant response in hepatic synthetic disease"
+ },
+ {
+  "id": "q4928",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Withdrawal from future research collection after part of a sample bank has been irreversibly anonymized",
+  "concept": "Respect withdrawal and distinguish identifiable stored material from aggregates and aliquots that can no longer be linked to a person",
+  "asks": "respond accurately to a participant asking to retrieve prior research contributions"
+ },
+ {
+  "id": "q4929",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cystic duct patency during morphine-augmented hepatobiliary imaging",
+  "concept": "Follow tracer through the common duct and then into the gallbladder after sphincter contraction to distinguish initially delayed entry from fixed cystic obstruction",
+  "asks": "identify which biliary pathways the timed observations demonstrate to be patent"
+ },
+ {
+  "id": "q4930",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing the time horizon of benefit from a sustained dietary intervention",
+  "concept": "Use the trial's observed early and later cumulative risks to address the patient's proposed short treatment period while exploring a feasible dietary pattern",
+  "asks": "communicate what a multiyear prevention result can say about a six-month commitment"
+ },
+ {
+  "id": "q4931",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Aerococcus urinae bloodstream infection from a urinary source",
+  "concept": "Integrate coccal arrangement, hemolysis, catalase and the patient's urologic disease to distinguish a urinary-source valve pathogen from staphylococci and enterococci",
+  "asks": "identify the organism behind concordant urine and blood specimens"
+ },
+ {
+  "id": "q4932",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting parent and active metabolite exposure during venlafaxine treatment",
+  "concept": "Distinguish a change in the distribution of active compounds from a proportional change in combined pharmacologic exposure",
+  "asks": "interpret concentrations measured after inhibition of the pathway that forms an active metabolite"
+ },
+ {
+  "id": "q4933",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating pubertal changes in vocal fold vibration from vocal tract resonance",
+  "concept": "Use an externally fixed laryngeal signal before and after pubertal vocal-tract growth to predict changes in acoustic fundamental and formants",
+  "asks": "identify the acoustic change a longer tract can produce independently of the rate of glottal vibration"
+ },
+ {
+  "id": "q4934",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Confounding by diagnostic era in a comparison of two medicines",
+  "concept": "Standardize two treatment groups to the same calendar-era distribution to distinguish a secular change in outcome ascertainment from an exposure-associated difference",
+  "asks": "interpret an apparent adverse event excess when prescribing and diagnosis changed over time"
+ },
+ {
+  "id": "q4935",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Disclosing an erroneous dietary restriction based on food-specific IgG",
+  "concept": "Acknowledge prior advice and assess the nutritional consequences while distinguishing exposure-associated IgG from clinical food allergy",
+  "asks": "respond to a parent whose child lost dietary variety after an inappropriate test interpretation"
+ },
+ {
+  "id": "q4936",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Wall impingement and underestimation of mitral regurgitation by color jet area",
+  "concept": "Predict the bias when a color-area calibration derived from centrally directed jets is applied to a wall-hugging jet at comparable independently measured volume",
+  "asks": "interpret apparently discordant color Doppler and flow measurements"
+ },
+ {
+  "id": "q4937",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gastric-type epithelial islands as sites of duodenal Helicobacter colonization",
+  "concept": "Use the epithelial phenotype in adjacent areas of the same duodenal bulb biopsy to predict the distribution of adherent organisms.",
+  "asks": "predict the location of bacteria in duodenitis"
+ },
+ {
+  "id": "q4938",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tracking delayed burn conversion in an initially viable rim",
+  "concept": "Use serial perfusion and histologic viability to distinguish secondary ischemic progression from tissue killed at first contact.",
+  "asks": "identify the region capable of secondary burn progression"
+ },
+ {
+  "id": "q4939",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Focal necrotizing bronchitis from an aspirated oral iron preparation",
+  "concept": "Localize a deformed airway to focal chemical damage from a dissolving pill rather than alveolar bleeding or systemic iron storage.",
+  "asks": "diagnose a cause of persistent unilateral wheeze"
+ },
+ {
+  "id": "q4940",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Familial ligand-independent activation of the TSH receptor",
+  "concept": "Distinguish inherited baseline receptor activity from autoantibody stimulation, a somatic nodule and reducing TSH sensitivity.",
+  "asks": "identify the cause of familial childhood hyperthyroidism"
+ },
+ {
+  "id": "q4941",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Re-emergence of a rest-frequency hand tremor after a delay during posture",
+  "concept": "Compare tremor amplitude and spectral frequency at rest, immediately on assuming a posture and during sustained posture.",
+  "asks": "interpret a quantitative movement recording"
+ },
+ {
+  "id": "q4942",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pause-dependent failure of the distal conduction system",
+  "concept": "Interpret simultaneous atrial, His and ventricular activity before and after a long pause to localize intermittent conduction failure.",
+  "asks": "identify the mechanism of a paroxysm of heart block"
+ },
+ {
+  "id": "q4943",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interstitial refill during dialysis inferred from a conserved red cell volume",
+  "concept": "Use paired whole-body hematocrit and measured ultrafiltration to distinguish plasma contraction from transcapillary fluid replacement.",
+  "asks": "calculate a compensatory fluid shift"
+ },
+ {
+  "id": "q4944",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dependence of chemical pleurodesis on apposition of pleural surfaces",
+  "concept": "Separate an adhesion that obliterates the pleural space from changes in the rates of pleural fluid production and removal.",
+  "asks": "predict the durable effect of pleurodesis"
+ },
+ {
+  "id": "q4945",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Outcome-adaptive assignment in a randomized trial",
+  "concept": "Distinguish changes in the chance of assignment driven by earlier outcomes from balancing the numbers or baseline prognoses of enrolled participants.",
+  "asks": "identify the design responsible for changing assignment probabilities"
+ },
+ {
+  "id": "q4946",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Paraprotein interference causing an apparent phosphate elevation",
+  "concept": "Use a phosphate-free protein control to distinguish in-assay turbidity from true phosphate binding or release.",
+  "asks": "diagnose an unexpected serum phosphate result"
  }
 ]
