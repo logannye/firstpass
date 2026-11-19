@@ -1,0 +1,259 @@
+{
+  "range": [
+    4627,
+    4666
+  ],
+  "reviewedRevision": "0e66432226fbc8a0fde589eee1ae673b7ba2a8fc",
+  "reviewedAt": "2026-11-19T09:17:51Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "0f2b6f065e0e7e16885bffb7b2b3fa81546017d22a1c2491f1385c95f230675f",
+  "sourceChecks": {
+    "total": 243,
+    "printedFirstAidPage": 100,
+    "caseOrSupplementalSource": 143
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 58,
+    "quartiles": [
+      91,
+      115,
+      128
+    ],
+    "maximum": 148,
+    "optionMedian": 6,
+    "choices": {
+      "4": 3,
+      "5": 31,
+      "6": 6
+    },
+    "figures": 3,
+    "tables": 11,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "blood-immune": 4,
+      "multisystem": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "msk-skin": 4,
+      "reproductive-endocrine": 5,
+      "behavioral-nervous": 4,
+      "social-sciences": 3,
+      "gastrointestinal": 4,
+      "biostat-epi": 2,
+      "human-development": 1
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q4627",
+      "selected": "B",
+      "reason": "A returning fraction matching the originally labeled platelet pool, together with the simultaneous hepatic signal loss, favors sequestration followed by recirculation of the same cells."
+    },
+    {
+      "id": "q4628",
+      "selected": "E",
+      "reason": "The actual bulb field shows broad blunted villous contours, superficial injury and mucous glands situated among darker crypts. Combined with the localized process this favors peptic duodenitis with Brunner gland hyperplasia."
+    },
+    {
+      "id": "q4629",
+      "selected": "B",
+      "reason": "Gelatinous cyst contents follow the vein wall beneath its intact endothelium, and there is no connection with the knee bursa. This distinguishes an adventitial cyst from an external Baker cyst or intraluminal thrombus."
+    },
+    {
+      "id": "q4630",
+      "selected": "A",
+      "reason": "Equal route doses yield oral availability 12/60 = 0.20 on acetate and 36/90 = 0.40 on citrate. For the equal IV dose, greater complete AUC implies lower systemic clearance; it is 60/90 of the original value."
+    },
+    {
+      "id": "q4631",
+      "selected": "E",
+      "reason": "Knee flexion shortens gastrocnemius and reduces its contribution, exposing the disproportionate deficit of the knee-independent soleus."
+    },
+    {
+      "id": "q4632",
+      "selected": "B",
+      "reason": "Missing the initial prostatic, sperm-rich fraction leaves an ejaculate relatively rich in seminal-vesicle fructose, with low sperm and less prostatic marker."
+    },
+    {
+      "id": "q4633",
+      "selected": "C",
+      "reason": "Inspiratory reserve volume is inspiratory capacity minus tidal volume. It rises from 0.30 L to 0.70 L, an increase of 0.40 L."
+    },
+    {
+      "id": "q4634",
+      "selected": "E",
+      "reason": "Release is total entry minus net entry: 10 while fasting and 35 after feeding, an increase of 25 µmol/min."
+    },
+    {
+      "id": "q4635",
+      "selected": "A",
+      "reason": "Remission has 2/10 = 0.20 units per concentration unit of intact C4. X yields 3/6 = 0.50; both Y (3/15) and Z (1/5) remain at 0.20. Only X exceeds baseline under the specified normalization."
+    },
+    {
+      "id": "q4636",
+      "selected": "F",
+      "reason": "Ipsilateral tongue atrophy, fasciculation and weakness confine the deficit to right lower motor XII. A painful metastatic occipital condylar lesion near its canal can spare the neighboring jugular foramen nerves."
+    },
+    {
+      "id": "q4637",
+      "selected": "B",
+      "reason": "Transient unilateral painless monocular vision loss warrants urgent evaluation for retinal ischemia. The physician acknowledges the wage concern and can use the permitted transmission and existing restrictions to address the employer deadline in parallel."
+    },
+    {
+      "id": "q4638",
+      "selected": "C",
+      "reason": "A substrate test can detect any of the resident organisms’ urease, whereas target-specific H. pylori stool antigen would remain absent under the stated hypothesis."
+    },
+    {
+      "id": "q4639",
+      "selected": "D",
+      "reason": "Bile salts are 20 micromoles/min in each period. Bicarbonate delivery is 10 then 35 micromoles/min."
+    },
+    {
+      "id": "q4640",
+      "selected": "E",
+      "reason": "A second ipsilateral systemic connection beneath the superior head-vessel arch, joining ascending and descending aorta, defines the clinical systemic-to-systemic persistent fifth arch phenotype."
+    },
+    {
+      "id": "q4641",
+      "selected": "D",
+      "reason": "Marked neonatal fragmentation and microcytosis plus low thermal stability and milder maternal elliptocytosis support hereditary pyropoikilocytosis."
+    },
+    {
+      "id": "q4642",
+      "selected": "D",
+      "reason": "The sampled nonrespondents estimate 18/60 × 300 = 90 cases in that stratum. Adding 70 known cases gives 160/1,000."
+    },
+    {
+      "id": "q4643",
+      "selected": "A",
+      "reason": "She demonstrates understanding and is already arranging home care. Ask what she meant while acknowledging her daughter’s reaction; neither denial nor acceptance follows from the joke."
+    },
+    {
+      "id": "q4644",
+      "selected": "D",
+      "reason": "The reference and patient each make 20 units per million cells; hydroxylation reaches the threshold in 32/40 = 80% versus 8/20 = 40%. Thus normalized chain output is unchanged while the qualifying fraction is lower."
+    },
+    {
+      "id": "q4645",
+      "selected": "D",
+      "reason": "An isolated sharply bounded EBV-positive B-cell ulcer that regresses after methotrexate withdrawal supports a localized lymphoproliferation in impaired surveillance."
+    },
+    {
+      "id": "q4646",
+      "selected": "B",
+      "reason": "A solid circumscribed secretory lobular proliferation with preserved myoepithelium and little stroma fits lactating adenoma. A galactocele has a fluid cavity rather than these lobules."
+    },
+    {
+      "id": "q4647",
+      "selected": "D",
+      "reason": "The patient must excrete 2.5 L urine daily after nonrenal losses. At 80 mOsm/L, this takes 200 mOsm total, or 80 more than baseline. On the proposed menu 180/80 = 2.25 L urine; 3.0 − 0.5 − 2.25 = +0.25 L/day."
+    },
+    {
+      "id": "q4648",
+      "selected": "C",
+      "reason": "Both sites would share a two-point secular reduction under the assumption. The early adopter would reach 10%, making its observed 7% three points lower."
+    },
+    {
+      "id": "q4649",
+      "selected": "E",
+      "reason": "The supplied photograph shows bilateral scattered round palmar lesions with scale. The rash and systemic findings favor secondary syphilis; heavy proteinuria, acellular lipiduria and thick capillary walls point to subepithelial membranous deposits."
+    },
+    {
+      "id": "q4650",
+      "selected": "A",
+      "reason": "Calcified peri-odontoid ligament disease affects the atlantoaxial articulation that supplies much of head rotation. Flexion/extension of the occipital condyles is a different articulation."
+    },
+    {
+      "id": "q4651",
+      "selected": "C",
+      "reason": "A CO-free sample lacks the back-pressure component but matches unoccupied sites with the CO-containing sample. It should therefore match the corrected value of 93."
+    },
+    {
+      "id": "q4652",
+      "selected": "B",
+      "reason": "Drug-free dim-light melatonin onset marks circadian phase independent of acute alerting; a later onset supports a persistent delay."
+    },
+    {
+      "id": "q4653",
+      "selected": "A",
+      "reason": "Early central filling rises without total volume gain, favoring venous redistribution. Later plasma rises with constant red cells so hematocrit declines, implicating internal fluid recruitment."
+    },
+    {
+      "id": "q4654",
+      "selected": "E",
+      "reason": "Exercise increments are 2.0 with low carbohydrate and 0.6 with replacement. Replacement attenuates the increment by 1.4 mg/kg/min."
+    },
+    {
+      "id": "q4655",
+      "selected": "C",
+      "reason": "Load-bearing glazed, fissured skin in a child with spared interdigital spaces and occlusive shoe association favors juvenile plantar dermatosis."
+    },
+    {
+      "id": "q4656",
+      "selected": "C",
+      "reason": "Delayed obstruction after blunt trauma with hyperattenuating material inside the duodenal wall indicates an intramural hematoma. The normal vascular angle argues against SMA compression."
+    },
+    {
+      "id": "q4657",
+      "selected": "C",
+      "reason": "A short segment normally deep in an intron is included between normal flanking exons without a DNA copy gain. Use of cryptic flanking splice boundaries creates a pseudoexon."
+    },
+    {
+      "id": "q4658",
+      "selected": "A",
+      "reason": "Delayed delivery to the left cortex with normal subsequent venous emptying localizes impaired inflow on that side. Higher renin in left renal venous blood (36 vs 8) fits the reduced arteriolar perfusion pressure after arterial catheterization."
+    },
+    {
+      "id": "q4659",
+      "selected": "D",
+      "reason": "A covered provider must honor the qualifying restriction to the health plan for eligible fully privately paid services. The clinical encounter is still documented."
+    },
+    {
+      "id": "q4660",
+      "selected": "C",
+      "reason": "A previously functional solitary lesion now bleeds and shrinks, while PTH drops abruptly before or with hypocalcemia. Hemorrhagic infarction explains loss of autonomous function."
+    },
+    {
+      "id": "q4661",
+      "selected": "D",
+      "reason": "A new action–relief contingency restoring behavior better than identical unlinked relief isolates learned control from time, intensity and habituation."
+    },
+    {
+      "id": "q4662",
+      "selected": "B",
+      "reason": "Colitis between diverticula with verified rectal and proximal sparing is characteristic. Opening-limited inflammation would instead support diverticulitis."
+    },
+    {
+      "id": "q4663",
+      "selected": "B",
+      "reason": "Leg length progresses 74, 80, 83 cm while sitting height goes 75, 78, 84. Leg growth predominates first, then trunk/sitting height."
+    },
+    {
+      "id": "q4664",
+      "selected": "C",
+      "reason": "The infant's saturation plateau is about 27% of the control plateau, while the free ligand at half saturation is identical. Functional binding capacity falls but apparent affinity is unchanged, allowing normal free hormone despite low total T4."
+    },
+    {
+      "id": "q4665",
+      "selected": "D",
+      "reason": "I inspected both rendered curves. The filled day 1 observations are on the rising and falling limbs at 1.0 µg/mL. The second curve reaches this level at the 60- and 140-minute scheduled observations, respectively."
+    },
+    {
+      "id": "q4666",
+      "selected": "B",
+      "reason": "Total LV stroke volume is 155−55=100 mL. Subtract 60 mL aortic outflow and 12 mL across the septum, leaving 28 mL regurgitated into the left atrium."
+    }
+  ]
+}
