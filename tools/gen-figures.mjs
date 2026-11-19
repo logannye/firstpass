@@ -11155,6 +11155,35 @@ function pullback4822() {
   return parts.join('\n') + '\n';
 }
 
+function release4843() {
+  const x = t => 79 + t * 52,
+    y = v => 232 - v * 22;
+  let ticks = '';
+  for (let t = 0; t <= 8; t += 2) ticks += '<path d="M' + x(t) + ' 232v5" stroke="#222"/><text x="' + x(t) + '" y="256" text-anchor="middle">' + t + '</text>';
+  for (let v = 0; v <= 8; v += 2) ticks += '<path d="M73 ' + y(v) + 'h6" stroke="#222"/><text x="64" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 308"><rect width="580" height="308" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#161616"><path d="M79 35V232H520" fill="none" stroke="#222"/>' + ticks + '<path d="M79 232L131 100L287 232" fill="none" stroke="#222" stroke-width="3"/><path d="M79 232L235 188L495 232" fill="none" stroke="#444" stroke-dasharray="7 5" stroke-width="3"/><text x="127" y="87">A</text><text x="240" y="180">B</text><text x="288" y="289" text-anchor="middle">Time after flow begins to return (h)</text><text x="22" y="146" transform="rotate(-90 22 146)" text-anchor="middle">Release rate (units/h)</text></g></svg>';
+}
+
+function build4855() {
+  const x = n => 65 + 4.05 * n,
+    y = n => 234 - 1.78 * n;
+  const colors = ['#111', '#444'];
+  const curves = [0.80, 0.65].map((s, j) => {
+    const p50 = 30 * Math.pow((1 - s) / s, 1 / 2.7);
+    let pts = [];
+    for (let n = 0; n <= 100; n += 1) {
+      let f = 100 * Math.pow(n, 2.7) / (Math.pow(p50, 2.7) + Math.pow(n, 2.7));
+      pts.push(x(n).toFixed(1) + ',' + y(f).toFixed(1));
+    }
+    return '<polyline points="' + pts.join(' ') + '" stroke="' + colors[j] + '" stroke-width="2.8" fill="none" ' + (j ? 'stroke-dasharray="6 4"' : '') + '/>';
+  }).join('');
+  let ticks = '';
+  for (const n of [0, 20, 40, 60, 80, 100]) {
+    ticks += '<path d="M65 ' + y(n) + 'H470" stroke="#ddd"/><text x="56" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text><text x="' + x(n) + '" y="254" text-anchor="middle">' + n + '</text>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 503 291"><rect width="503" height="291" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#222">' + ticks + '<path d="M65 53V234h405" fill="none" stroke="#222"/><path d="M' + x(30) + ' 55V234" stroke="#999" stroke-dasharray="3 5"/>' + curves + '<path d="M89 27h36" stroke="#111" stroke-width="2.8"/><text x="134" y="32">Before</text><path d="M265 27h36" stroke="#444" stroke-width="2.8" stroke-dasharray="6 4"/><text x="310" y="32">After</text><text x="268" y="280" text-anchor="middle">Oxygen tension (mm Hg)</text><text transform="translate(20 143) rotate(-90)" text-anchor="middle">Oxygen saturation (%)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11590,6 +11619,8 @@ export const FIGURES = {
   'q4772-regional-velocity.svg': build4772,
   'q4782-restoring.svg': spring4782,
   'q4822-coronary.svg': pullback4822,
+  'q4843-release.svg': release4843,
+  'q4855-oxygen-binding.svg': build4855,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
