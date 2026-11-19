@@ -1,7 +1,7 @@
 {
-  "total": 234,
+  "total": 237,
   "cdc": {
-    "count": 71,
+    "count": 73,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -20,6 +20,7 @@
       "Dr. Leanor Haley",
       "Dr. Libero Ajello",
       "Dr. Lucille K. Georg",
+      "Dr. Lyle Conrad",
       "Dr. M.F. Rein",
       "Dr. Mae Melvin",
       "Dr. Martin Hicklin",
@@ -80,10 +81,11 @@
     ]
   },
   "cc0": {
-    "count": 118,
+    "count": 119,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
+      "Banane.c.l",
       "Catherine A. Bautista, Hee Jun Park, Courtney M. Mazur, Roy K. Aaron, Bahar Bilgen",
       "Jmarchn",
       "Lord of Konrad",
