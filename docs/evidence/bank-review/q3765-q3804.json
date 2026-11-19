@@ -1,0 +1,259 @@
+{
+  "range": [
+    3765,
+    3804
+  ],
+  "reviewedRevision": "7b23d4f07e2538ccce7237c431707b91fe41e9b4",
+  "reviewedAt": "2026-11-19T04:32:53Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "14026822d2291e1caf7e664b6991bc3a4f32ceaf0f884788268f63ce4ddbf432",
+  "sourceChecks": {
+    "total": 231,
+    "printedFirstAidPage": 76,
+    "caseOrSupplementalSource": 155
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 65,
+    "quartiles": [
+      80,
+      90,
+      114
+    ],
+    "maximum": 143,
+    "optionMedian": 9,
+    "choices": {
+      "5": 23,
+      "4": 13,
+      "6": 4
+    },
+    "figures": 3,
+    "tables": 1,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "practice-based-learning": 2,
+      "patient-care-diagnosis": 9,
+      "communication": 3
+    },
+    "systems": {
+      "multisystem": 5,
+      "msk-skin": 4,
+      "biostat-epi": 2,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "respiratory-renal": 5,
+      "blood-immune": 4,
+      "social-sciences": 3,
+      "cardiovascular": 3,
+      "behavioral-nervous": 5,
+      "human-development": 1
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q3765",
+      "selected": "A",
+      "reason": "Granulomatous inflammation in the subcutaneous fat necrosis of the newborn provides macrophage 1-alpha-hydroxylase, explaining elevated calcitriol despite suppressed PTH and normal substrate."
+    },
+    {
+      "id": "q3766",
+      "selected": "B",
+      "reason": "A geographic subchondral segment demarcated by a serpiginous rim supports focal osteonecrosis even before collapse. The remaining choices describe nonspecific edema or its resolution or migration."
+    },
+    {
+      "id": "q3767",
+      "selected": "A",
+      "reason": "The rendered graph rises across weeks despite modest fluctuations. A unidirectional control four weeks earlier samples lower exposure than the case day and therefore creates a spurious positive association."
+    },
+    {
+      "id": "q3768",
+      "selected": "D",
+      "reason": "Upper GI blood emerging from the papilla, biopsy, rising bilirubin and ductal debris localize bleeding to the biliary tract. Pancreatic-duct bleeding could emerge at the same site but fits the recent disruption less well."
+    },
+    {
+      "id": "q3769",
+      "selected": "D",
+      "reason": "A son receives his father’s Y chromosome and its constitutional AZFc deletion. SRY is retained, so incomplete prediction of severity, not variable inheritance among sons, is the essential counseling point."
+    },
+    {
+      "id": "q3770",
+      "selected": "B",
+      "reason": "Loss of nuclear labeling in the lesional mesothelial cells with positive nuclei in adjacent unaffected tissue is an interpretable selective loss. Global staining failure gives no comparable evidence."
+    },
+    {
+      "id": "q3771",
+      "selected": "C",
+      "reason": "The remaining allowance is 400−290=110 mg of the 390 mg dissolved in the cooking water, so at most 28.2% is allowed. One quarter is the largest offered fraction below that threshold."
+    },
+    {
+      "id": "q3772",
+      "selected": "E",
+      "reason": "Hemoglobinuria and urinary hemosiderin carry iron out of the body during PNH hemolysis rather than returning all hemoglobin iron from macrophages to plasma for recycling."
+    },
+    {
+      "id": "q3773",
+      "selected": "B",
+      "reason": "Deficient artificial-substrate assay activity but preserved physiologic sulfatide handling, normal urine and neurologic health of the affected family members suggest ARSA pseudodeficiency."
+    },
+    {
+      "id": "q3774",
+      "selected": "B",
+      "reason": "Inability to cleave C5 blocks C5b-dependent terminal complement complex formation despite capsular antibody recognition, explaining continued meningococcal susceptibility."
+    },
+    {
+      "id": "q3775",
+      "selected": "B",
+      "reason": "The default was population-wide. Explain that fact, discuss recovery versus repeat procedures, and elicit the patient’s preferences."
+    },
+    {
+      "id": "q3776",
+      "selected": "C",
+      "reason": "The two ejection fractions are 60%, but fractional longitudinal shortening is 10% in the hypertrophied heart and 20% in the control."
+    },
+    {
+      "id": "q3777",
+      "selected": "E",
+      "reason": "Motor loss involves right trigeminal muscles, including the right lateral pterygoid. Intact sensation in the chin makes combined mandibular division injury unlikely and points to its proximal motor root."
+    },
+    {
+      "id": "q3778",
+      "selected": "C",
+      "reason": "The near-junction pH resembles the transient esophageal nadir despite the buffered meal in the body, indicating a relatively unmixed proximal acid pocket."
+    },
+    {
+      "id": "q3779",
+      "selected": "A",
+      "reason": "An inhibitor affecting PT and aPTT with normal thrombin time, preserved II and X and diminished Xa cofactor is acquired factor V inhibition."
+    },
+    {
+      "id": "q3780",
+      "selected": "B",
+      "reason": "Subacute seizures, headache and asymmetric vasogenic edema superimposed on bilateral lobar microbleeds support CAA-related inflammation."
+    },
+    {
+      "id": "q3781",
+      "selected": "A",
+      "reason": "At matched free drug concentration, diminished occupancy of the isolated mutant target without competing ATP directly supports reduced drug affinity. The alternatives instead favor altered cell exposure, target abundance or bypass signaling."
+    },
+    {
+      "id": "q3782",
+      "selected": "E",
+      "reason": "Sleep-related tonic seizures, drop attacks and atypical absences occur with developmental impairment. Slow generalized spike-wave during wakefulness and fast generalized activity in sleep are the two characteristic EEG patterns of Lennox-Gastaut syndrome."
+    },
+    {
+      "id": "q3783",
+      "selected": "A",
+      "reason": "At the same ACE inhibitor dose, the lower sodium period coincided with lower proteinuria and lower pressure. Blood-pressure independence and structural remission do not follow."
+    },
+    {
+      "id": "q3784",
+      "selected": "B",
+      "reason": "The actual isolate field contains clusters of round budding forms along elongated elements and larger terminal round forms, consistent with Candida. Mobile nonshadowing debris rich in organisms can obstruct the renal collecting system in this diabetic patient with a ureteral stent."
+    },
+    {
+      "id": "q3785",
+      "selected": "A",
+      "reason": "The intermediate QRS combines early intrinsic and terminal paced activation, shifting toward a wholly paced pattern as timing moves earlier. This is true ventricular fusion."
+    },
+    {
+      "id": "q3786",
+      "selected": "C",
+      "reason": "She asks for company in a religious moment and describes feeling alone. Offering to remain present if she would welcome it acknowledges both needs and the physician's own limit without expecting her to accept a substitute or postpone results."
+    },
+    {
+      "id": "q3787",
+      "selected": "E",
+      "reason": "Human asparagine synthetase uses aspartate’s carbon skeleton and the side-chain amide nitrogen of glutamine to form the newly added amide."
+    },
+    {
+      "id": "q3788",
+      "selected": "D",
+      "reason": "Honor the participant’s preference for a comprehensible aggregate result. State the uncertainty and avoid inferring individual response from an inconclusive group comparison."
+    },
+    {
+      "id": "q3789",
+      "selected": "B",
+      "reason": "The GFR is 1 dL/min. Filtering 5.0 mg/min at 9% fractional excretion produces 0.45 mg/min, while 6.5 times 0.07 gives 0.455 mg/min. The larger percentage after milk does not imply more absolute urate excretion."
+    },
+    {
+      "id": "q3790",
+      "selected": "E",
+      "reason": "Both rows sum to 2,000 kcal. The patient consumes 750 after dinner versus 200 for the comparison subject. Similar sleep schedules and full recall of the nocturnal meals support shifted dietary timing with awareness, as in night-eating syndrome."
+    },
+    {
+      "id": "q3791",
+      "selected": "B",
+      "reason": "Cytotoxic cells adjacent to dying viral inclusion-bearing epidermal cells support local cellular clearance of resolving molluscum rather than a bacterial abscess or vasculitis."
+    },
+    {
+      "id": "q3792",
+      "selected": "B",
+      "reason": "An additive arthritis including small joints, with continuing original synovitis, favors poststreptococcal reactive arthritis over the classic migratory large-joint pattern of rheumatic fever."
+    },
+    {
+      "id": "q3793",
+      "selected": "E",
+      "reason": "Severe diastolic pulmonary regurgitation through a stenotic annulus with enlarged branch arteries compressing the bronchi is the absent/rudimentary pulmonary valve variant of tetralogy of Fallot."
+    },
+    {
+      "id": "q3794",
+      "selected": "A",
+      "reason": "A glycolipid presented to a lymphocyte bearing T-cell receptors and NK markers fits CD1d-restricted NKT recognition; conventional peptide MHC and costimulation do not supply that ligand."
+    },
+    {
+      "id": "q3795",
+      "selected": "C",
+      "reason": "Recurrent smoker-associated subareolar abscess and fistula to an obstructed duct fit keratin plugging from squamous metaplasia of lactiferous ducts."
+    },
+    {
+      "id": "q3796",
+      "selected": "A",
+      "reason": "The early anti-HBs appears too rapidly for active priming and was absent before treatment. HBIG supplies antibody, while infant lymphocytes stimulated by vaccination supply later memory."
+    },
+    {
+      "id": "q3797",
+      "selected": "A",
+      "reason": "The angle and idiopathic diagnosis match, but recent rapid growth, premenarchal status and lack of apophyseal ossification indicate more remaining adolescent skeletal growth and greater progression risk."
+    },
+    {
+      "id": "q3798",
+      "selected": "C",
+      "reason": "The patient has identified an important day without explaining its significance. An open invitation anchored to that day can elicit the trigger without suggesting which event occurred."
+    },
+    {
+      "id": "q3799",
+      "selected": "B",
+      "reason": "Surface channel number, electrochemical driving force, leak and unitary open current stay fixed. Increasing whole-patch current therefore requires increased average open probability."
+    },
+    {
+      "id": "q3800",
+      "selected": "A",
+      "reason": "Severe neonatal weakness with prenatal reduced movement and polyhydramnios plus clinical myotonia in the mother supports congenital myotonic dystrophy type 1."
+    },
+    {
+      "id": "q3801",
+      "selected": "C",
+      "reason": "A midline infundibulum traversing CSF to a thin normal-enhancing gland compressed against the sellar floor with no acquired pituitary insult supports primary empty sella."
+    },
+    {
+      "id": "q3802",
+      "selected": "B",
+      "reason": "Initial recall, new-list learning and false recognition are similar. The selective advantage for the first list after learning competing associations supports a nap-associated stabilization of prior learning against interference."
+    },
+    {
+      "id": "q3803",
+      "selected": "D",
+      "reason": "A somatostatin analog lowers both endogenous insulin and C-peptide at similar glucose concentrations, counteracting sulfonylurea-driven beta-cell secretion."
+    },
+    {
+      "id": "q3804",
+      "selected": "A",
+      "reason": "The actual cortical field contains concentric osteonal lamellae around a central canal. Refilling proceeds inward from the resorbed cavity edge, placing a later mineral label nearer the canal."
+    }
+  ]
+}
