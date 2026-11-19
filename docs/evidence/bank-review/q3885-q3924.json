@@ -1,0 +1,259 @@
+{
+  "range": [
+    3885,
+    3924
+  ],
+  "reviewedRevision": "dd871460a7d174bf36858783d534f93efe91fa67",
+  "reviewedAt": "2026-11-19T04:59:48Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "538fb3d2e6f17ed8ebf27d7686b7b1304cd7ce93dbe1f0739ae6e6d19fc8d172",
+  "sourceChecks": {
+    "total": 232,
+    "printedFirstAidPage": 95,
+    "caseOrSupplementalSource": 137
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 66,
+    "quartiles": [
+      85,
+      96,
+      116
+    ],
+    "maximum": 141,
+    "optionMedian": 7.0,
+    "choices": {
+      "5": 28,
+      "4": 10,
+      "6": 2
+    },
+    "figures": 3,
+    "tables": 7,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "practice-based-learning": 2,
+      "patient-care-diagnosis": 9,
+      "communication": 3
+    },
+    "systems": {
+      "gastrointestinal": 2,
+      "msk-skin": 3,
+      "multisystem": 4,
+      "respiratory-renal": 5,
+      "biostat-epi": 2,
+      "reproductive-endocrine": 6,
+      "cardiovascular": 3,
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "social-sciences": 3,
+      "human-development": 2
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q3885",
+      "selected": "D",
+      "reason": "Initial bile acid mass is 30×4 in matching volume units and stays fixed. A threefold concentration rise requires one third the starting volume (10 mL) with water leaving the lumen."
+    },
+    {
+      "id": "q3886",
+      "selected": "B",
+      "reason": "The low group rose by 35 and the higher group by 10 mmol/kg dry muscle, giving a 25 mmol/kg difference. Muscle accumulation alone does not quantify gut absorption."
+    },
+    {
+      "id": "q3887",
+      "selected": "C",
+      "reason": "The regular recurrence of fever, pharyngitis, cervical adenitis and aphthae with good health between attacks fits PFAPA. Growth of streptococcus during wellness and identical culture-negative attacks make carriage a better interpretation than repeated invasive infection."
+    },
+    {
+      "id": "q3888",
+      "selected": "C",
+      "reason": "The thoracic duct normally runs on the right below its midthoracic crossover and on the left above it. T9 and T3 leaks therefore favor the right and left pleural spaces respectively."
+    },
+    {
+      "id": "q3889",
+      "selected": "B",
+      "reason": "Recent seizures delay actual vaccination. Consequently a seizure is less likely during the week before a dose actually given, even if the vaccine has no causal effect."
+    },
+    {
+      "id": "q3890",
+      "selected": "B",
+      "reason": "Characteristic widespread Paget bone remodeling, elevated bone-source ALP, high output and low resistance support vascular shunting through hypervascular bone."
+    },
+    {
+      "id": "q3891",
+      "selected": "E",
+      "reason": "A lifelong dependent compressible slow-flow lesion with intralesional phleboliths and no arterial feeder, thrill or involution is a venous malformation."
+    },
+    {
+      "id": "q3892",
+      "selected": "C",
+      "reason": "The sugar-specific B cell has to internalize the carrier whose peptide is recognized by the memory T cell. Linking the sugar to X supports cognate recognition of X-derived peptide."
+    },
+    {
+      "id": "q3893",
+      "selected": "B",
+      "reason": "Per unit of ALT protein, extra substrate barely changes the deficient patient activity but pyridoxal phosphate restores it to near the donor value. This discriminates a lower fraction of functional holoenzyme from reduced enzyme quantity or permanent inactivation."
+    },
+    {
+      "id": "q3894",
+      "selected": "B",
+      "reason": "The initial release of both antigen and activity is brisk and proportionate; both rapidly return toward baseline, indicating accelerated clearance of functional VWF."
+    },
+    {
+      "id": "q3895",
+      "selected": "A",
+      "reason": "Proximal median and distal ulnar stimulation gain and lose the same 3.8 mV respectively relative to their partners; a proximal median-to-distal ulnar communicating branch explains both changes."
+    },
+    {
+      "id": "q3896",
+      "selected": "C",
+      "reason": "The shortest combined afferent-to-cortex and cortex-to-hand conduction takes 39 ms before allowing synaptic delay. The 48-ms burst can traverse cortex but the 23-ms component cannot. Selective attenuation of the long-latency burst with cortical suppression is therefore discriminating."
+    },
+    {
+      "id": "q3897",
+      "selected": "B",
+      "reason": "Competition from perchlorate reduces iodide trapping across the blood-facing basolateral sodium–iodide symporter. Direct luminal delivery preserves organification while secretion by preloaded follicles is intact, leaving entry from blood as the vulnerable step."
+    },
+    {
+      "id": "q3898",
+      "selected": "C",
+      "reason": "The new feeding removes 500 mL of water from the intake and the respiratory loss adds 250 mL per day. Added to the former water prescription, 750 mL/day restores the modeled balance."
+    },
+    {
+      "id": "q3899",
+      "selected": "A",
+      "reason": "Reducing only neighbor contractility causes a 75-point fall in barrier preservation, whereas reducing only the dying cell's contractility reduces it by 8 points; caspase activation is matched. The strong dependency is contraction by surviving neighbors."
+    },
+    {
+      "id": "q3900",
+      "selected": "C",
+      "reason": "Patient 1 has septal flattening in diastole that resolves in systole, favoring RV volume loading. Flattening is greatest at end-systole in patient 2, when elevated RV systolic pressure deforms the septum."
+    },
+    {
+      "id": "q3901",
+      "selected": "B",
+      "reason": "Unchanged transcript and secreted precursor argue against transcription and secretion. Precleaved enzyme bypasses X and restores degradation, localizing the defect to activation of the extracellular precursor."
+    },
+    {
+      "id": "q3902",
+      "selected": "B",
+      "reason": "Immediate, localized pruritic wheals during rewarming after contact with cold distinguish cold contact urticaria from a delayed systemic inflammatory reaction or persistent vascular disease."
+    },
+    {
+      "id": "q3903",
+      "selected": "A",
+      "reason": "The timing and gestational age, limited reticulocyte output and inappropriately low erythropoietin with adequate iron availability support anemia of prematurity. Neither hemolysis nor significant blood loss is indicated."
+    },
+    {
+      "id": "q3904",
+      "selected": "B",
+      "reason": "The original clinical photograph shows irregular scaly patches and raised plaques on protected skin. The chronic course and distribution favor mycosis fungoides with epidermotropic atypical T cells."
+    },
+    {
+      "id": "q3905",
+      "selected": "E",
+      "reason": "She describes coexisting grief and relief after demanding caregiving. Acknowledge both feelings and ask what relief meant to her without assuming its source."
+    },
+    {
+      "id": "q3906",
+      "selected": "B",
+      "reason": "Lower vaginal carriage without greater urinary antibacterial activity favors a change in the vaginal reservoir over a direct action of urine."
+    },
+    {
+      "id": "q3907",
+      "selected": "A",
+      "reason": "Focal paratrabecular aggregates of small cleaved lymphoma cells can be present on a core but underrepresented in a paucispicular aspirate. A diffuse replacement should affect more of the sample."
+    },
+    {
+      "id": "q3908",
+      "selected": "D",
+      "reason": "Involuntary hospitalization does not settle capacity to choose a separate elective procedure. Discuss this biopsy with the patient and assess her decision-specific understanding."
+    },
+    {
+      "id": "q3909",
+      "selected": "C",
+      "reason": "Low peaks specific to the maternal nontransmitted allele across three unlinked loci and absent from amniotic cells favor admixture with maternal cells in the placental specimen."
+    },
+    {
+      "id": "q3910",
+      "selected": "B",
+      "reason": "A large purposeful weight loss, intense fear of regain, restriction and physiologic instability despite a BMI near the age median indicate atypical anorexia nervosa."
+    },
+    {
+      "id": "q3911",
+      "selected": "C",
+      "reason": "Directly inspected the four short 90-unit pulses separated by zero exposure in A and constant 30 units in B. In this preparation preserved insulin responsiveness favors increased Akt phosphorylation and lower hepatic glucose output."
+    },
+    {
+      "id": "q3912",
+      "selected": "F",
+      "reason": "Rapidly developing precapillary pulmonary hypertension with negative large-artery imaging and known adenocarcinoma points to tumor microemboli with thrombosis and fibrointimal reaction in small pulmonary arteries."
+    },
+    {
+      "id": "q3913",
+      "selected": "C",
+      "reason": "At a fixed dose older adults experience twice the circulating rise and twice the meal suppression. The age difference disappears at matched measured exposure, favoring different exposure over greater responsiveness."
+    },
+    {
+      "id": "q3914",
+      "selected": "B",
+      "reason": "A heterozygous X-linked variant and segments producing versus lacking alpha5 despite an intact control stain fit clonal X-inactivation; the male lacks a second X to produce the mosaic."
+    },
+    {
+      "id": "q3915",
+      "selected": "D",
+      "reason": "Sudden loss of resistance requires prompt antagonist braking. Delayed recruitment of triceps permits the excessive flexion rebound despite preserved strength and proprioception."
+    },
+    {
+      "id": "q3916",
+      "selected": "D",
+      "reason": "The reported endpoint is at least halving seizure frequency, not freedom from seizures. Clarifying that and exploring school impact and family preparation requirements preserves the child’s goals."
+    },
+    {
+      "id": "q3917",
+      "selected": "C",
+      "reason": "An indolent cutaneous plaque preceding focal neurologic deficits and granulomatous encephalitis with trophozoites and cysts favors granulomatous amebic encephalitis."
+    },
+    {
+      "id": "q3918",
+      "selected": "B",
+      "reason": "At fixed contents, the message difference is 48−40 or 61−53, both eight points, separated from the 13-point content effect."
+    },
+    {
+      "id": "q3919",
+      "selected": "C",
+      "reason": "Intrarenal dopamine normally restrains proximal sodium reabsorption during salt loading. Its loss favors increased proximal uptake and initially lower urinary sodium at matched filtered load."
+    },
+    {
+      "id": "q3920",
+      "selected": "C",
+      "reason": "After abnormal activation ends, repolarization memory directs the native T wave toward the earlier paced QRS vector: positive in I and negative in II and V4."
+    },
+    {
+      "id": "q3921",
+      "selected": "D",
+      "reason": "Neonatal liver failure with extrahepatic siderosis sparing the spleen, prenatal growth restriction and recurrent early sibling disease favors gestational alloimmune liver disease."
+    },
+    {
+      "id": "q3922",
+      "selected": "C",
+      "reason": "The actual clinical photographs show pruritic tense bullae and linear erythematous streaks after an outdoor exposure. Transferred residual plant resin on equipment can trigger delayed dermatitis in another sensitized person."
+    },
+    {
+      "id": "q3923",
+      "selected": "C",
+      "reason": "January through April is one depression despite brief easing, followed by May mania; separate September depression and October mania make four episodes."
+    },
+    {
+      "id": "q3924",
+      "selected": "E",
+      "reason": "Consistent bronchoconstriction with preserved preparations but tolerance of unsulfured dried fruit and fresh fruit, including a controlled FEV1 comparison, supports sulfite-sensitive asthma."
+    }
+  ]
+}

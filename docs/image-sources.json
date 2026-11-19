@@ -2675,6 +2675,46 @@
       "width": 745,
       "height": 512,
       "bytes": 132684
+    },
+    {
+      "file": "img/q3904-truncal-lesions.jpg",
+      "sha256": "cbc2d3ca0dbfc40c0ffc6776b3eefba0d61aa4466f5aecb0f5ad59d2acf41d07",
+      "originalSha256": "4ef616dd45d11dbdd4934ee4bdbd3b1f68db5bfa662bf8286d721c722cc8d6f6",
+      "bytes": 56945,
+      "width": 700,
+      "height": 460,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Richard S. Hibbits",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 15467",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=15467",
+      "contentProvider": "CDC/Richard S. Hibbits",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q3922-arm-eruption.jpg",
+      "group": "pd-author",
+      "author": "Larsonja",
+      "commonsTitle": "File:Urushiol induced contact dermatitis.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Urushiol_induced_contact_dermatitis.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition, explicitly released by the copyright holder.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Urushiol_induced_contact_dermatitis.jpg",
+        "basis": "The individual file credits the image to the uploader and documents the copyright holder’s worldwide public-domain dedication and unconditional fallback grant."
+      },
+      "sha256": "178e80ac6a9641a765843b650c9036b8a32311783b36ca2dd36b4cc2c68ee142",
+      "originalSha256": "9252bb4076a7deffbe124241cd174bdb176afa9ff66feb3578fc46a8030af807",
+      "width": 980,
+      "height": 678,
+      "bytes": 105204
     }
   ]
 }
