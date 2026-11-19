@@ -3357,6 +3357,42 @@
       "contentProvider": "CDC/Dr. M.F. Rein",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4628-bulb-section.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of peptic duodenitis.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_peptic_duodenitis.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "19b17532ececd28254f5dd1d9f1e8a4cdf9ea2317ebabb10adf6299177691d72",
+      "originalSha256": "1c23b6a8bc88d52a172231e981fe63c1210c3cc877f951e6d01e2a794bf64e61",
+      "width": 724,
+      "height": 980,
+      "bytes": 186988
+    },
+    {
+      "file": "img/q4649-hands.jpg",
+      "sha256": "a253a773b20fc9f75b594345ee5b1db935f73d257a482a9bc5aeedb570acdfbd",
+      "originalSha256": "0c3f2e79d5623ca28a4b70d500f7c705654c242cbcccee68e5221985b3322e97",
+      "bytes": 64265,
+      "width": 700,
+      "height": 711,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Susan Lindsley",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 2369",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=2369",
+      "contentProvider": "CDC/Susan Lindsley",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }

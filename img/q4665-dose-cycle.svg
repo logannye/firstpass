@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 566 398"><rect width="566" height="398" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#161616">
+<text x="48" y="21">Plasma levodopa (µg/mL)</text>
+<text x="62" y="51" font-weight="bold">Day 1</text>
+<path d="M57 153H512" fill="none" stroke="#ddd"/><text x="49" y="158" text-anchor="end">0.0</text>
+<path d="M57 131.5H512" fill="none" stroke="#ddd"/><text x="49" y="136.5" text-anchor="end">0.5</text>
+<path d="M57 110H512" fill="none" stroke="#ddd"/><text x="49" y="115" text-anchor="end">1.0</text>
+<path d="M57 88.5H512" fill="none" stroke="#ddd"/><text x="49" y="93.5" text-anchor="end">1.5</text>
+<path d="M57 67H512" fill="none" stroke="#ddd"/><text x="49" y="72" text-anchor="end">2.0</text>
+<path d="M61 62V153H513" fill="none" stroke="#222"/>
+<polyline points="61,153 125,110 189,67 253,88.5 317,110 381,131.5 445,144.4 509,148.7" fill="none" stroke="#353535" stroke-width="2"/>
+<path d="M61 153v5" stroke="#222"/><text x="61" y="175" text-anchor="middle">0</text>
+<circle cx="61" cy="153" r="3.2" fill="white" stroke="#222" stroke-width="1.7"/>
+<path d="M125 153v5" stroke="#222"/><text x="125" y="175" text-anchor="middle">20</text>
+<path d="M125 104l6 6 -6 6 -6 -6z" fill="#111"/>
+<path d="M189 153v5" stroke="#222"/><text x="189" y="175" text-anchor="middle">40</text>
+<circle cx="189" cy="67" r="3.2" fill="white" stroke="#222" stroke-width="1.7"/>
+<path d="M253 153v5" stroke="#222"/><text x="253" y="175" text-anchor="middle">60</text>
+<circle cx="253" cy="88.5" r="3.2" fill="white" stroke="#222" stroke-width="1.7"/>
+<path d="M317 153v5" stroke="#222"/><text x="317" y="175" text-anchor="middle">80</text>
+<path d="M317 104l6 6 -6 6 -6 -6z" fill="#111"/>
+<path d="M381 153v5" stroke="#222"/><text x="381" y="175" text-anchor="middle">100</text>
+<circle cx="381" cy="131.5" r="3.2" fill="white" stroke="#222" stroke-width="1.7"/>
+<path d="M445 153v5" stroke="#222"/><text x="445" y="175" text-anchor="middle">120</text>
+<circle cx="445" cy="144.4" r="3.2" fill="white" stroke="#222" stroke-width="1.7"/>
+<path d="M509 153v5" stroke="#222"/><text x="509" y="175" text-anchor="middle">140</text>
+<circle cx="509" cy="148.7" r="3.2" fill="white" stroke="#222" stroke-width="1.7"/>
+<text x="62" y="208" font-weight="bold">Day 2</text>
+<path d="M57 310H512" fill="none" stroke="#ddd"/><text x="49" y="315" text-anchor="end">0.0</text>
+<path d="M57 288.5H512" fill="none" stroke="#ddd"/><text x="49" y="293.5" text-anchor="end">0.5</text>
+<path d="M57 267H512" fill="none" stroke="#ddd"/><text x="49" y="272" text-anchor="end">1.0</text>
+<path d="M57 245.5H512" fill="none" stroke="#ddd"/><text x="49" y="250.5" text-anchor="end">1.5</text>
+<path d="M57 224H512" fill="none" stroke="#ddd"/><text x="49" y="229" text-anchor="end">2.0</text>
+<path d="M61 219V310H513" fill="none" stroke="#222"/>
+<polyline points="61,310 125,301.4 189,288.5 253,267 317,224 381,236.9 445,249.8 509,267" fill="none" stroke="#353535" stroke-width="2"/>
+<path d="M61 310v5" stroke="#222"/><text x="61" y="332" text-anchor="middle">0</text>
+<circle cx="61" cy="310" r="3.2" fill="white" stroke="#222" stroke-width="1.7"/>
+<path d="M125 310v5" stroke="#222"/><text x="125" y="332" text-anchor="middle">20</text>
+<circle cx="125" cy="301.4" r="3.2" fill="white" stroke="#222" stroke-width="1.7"/>
+<path d="M189 310v5" stroke="#222"/><text x="189" y="332" text-anchor="middle">40</text>
+<circle cx="189" cy="288.5" r="3.2" fill="white" stroke="#222" stroke-width="1.7"/>
+<path d="M253 310v5" stroke="#222"/><text x="253" y="332" text-anchor="middle">60</text>
+<circle cx="253" cy="267" r="3.2" fill="white" stroke="#222" stroke-width="1.7"/>
+<path d="M317 310v5" stroke="#222"/><text x="317" y="332" text-anchor="middle">80</text>
+<circle cx="317" cy="224" r="3.2" fill="white" stroke="#222" stroke-width="1.7"/>
+<path d="M381 310v5" stroke="#222"/><text x="381" y="332" text-anchor="middle">100</text>
+<circle cx="381" cy="236.9" r="3.2" fill="white" stroke="#222" stroke-width="1.7"/>
+<path d="M445 310v5" stroke="#222"/><text x="445" y="332" text-anchor="middle">120</text>
+<circle cx="445" cy="249.8" r="3.2" fill="white" stroke="#222" stroke-width="1.7"/>
+<path d="M509 310v5" stroke="#222"/><text x="509" y="332" text-anchor="middle">140</text>
+<circle cx="509" cy="267" r="3.2" fill="white" stroke="#222" stroke-width="1.7"/>
+<text x="286" y="357" text-anchor="middle">Time after dose (minutes)</text>
+<path d="M120 374l6 6 -6 6 -6 -6z" fill="#111"/><text x="136" y="385">Involuntary leg movements observed</text>
+</g></svg>

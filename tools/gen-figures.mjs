@@ -10996,6 +10996,37 @@ function build4612() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 249"><rect width="490" height="249" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#222"><text x="115" y="22">Eye position</text>' + trace(h, 71, 'Horizontal') + trace(v, 146, 'Vertical') + '<path d="M115 193H452" fill="none" stroke="#222"/>' + ticks + '<text x="285" y="238" text-anchor="middle">Time (ms)</text><path d="M464 134v20m-3 -20h6m-6 20h6" fill="none" stroke="#333"/><text x="463" y="124" text-anchor="middle">5°</text></g></svg>';
 }
 
+function doseCycle4665() {
+  const x = time => 61 + time * 3.2;
+  const y = (level, base) => base - level * 43;
+  const levels = [[0, 1, 2, 1.5, 1, 0.5, 0.2, 0.1], [0, 0.2, 0.5, 1, 2, 1.7, 1.4, 1]];
+  const parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 566 398"><rect width="566" height="398" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#161616">', '<text x="48" y="21">Plasma levodopa (µg/mL)</text>'];
+  levels.forEach((values, panel) => {
+    const base = panel === 0 ? 153 : 310;
+    parts.push('<text x="62" y="' + (base - 102) + '" font-weight="bold">Day ' + (panel + 1) + '</text>');
+    for (const level of [0, 0.5, 1, 1.5, 2]) {
+      const v = y(level, base);
+      parts.push('<path d="M57 ' + v + 'H512" fill="none" stroke="#ddd"/><text x="49" y="' + (v + 5) + '" text-anchor="end">' + level.toFixed(1) + '</text>');
+    }
+    parts.push('<path d="M61 ' + (base - 91) + 'V' + base + 'H513" fill="none" stroke="#222"/>');
+    const points = values.map((value, index) => x(index * 20) + ',' + y(value, base)).join(' ');
+    parts.push('<polyline points="' + points + '" fill="none" stroke="#353535" stroke-width="2"/>');
+    values.forEach((value, index) => {
+      const t = index * 20,
+        cx = x(t),
+        cy = y(value, base);
+      parts.push('<path d="M' + cx + ' ' + base + 'v5" stroke="#222"/><text x="' + cx + '" y="' + (base + 22) + '" text-anchor="middle">' + t + '</text>');
+      if (panel === 0 && (index === 1 || index === 4)) {
+        parts.push('<path d="M' + cx + ' ' + (cy - 6) + 'l6 6 -6 6 -6 -6z" fill="#111"/>');
+      } else {
+        parts.push('<circle cx="' + cx + '" cy="' + cy + '" r="3.2" fill="white" stroke="#222" stroke-width="1.7"/>');
+      }
+    });
+  });
+  parts.push('<text x="286" y="357" text-anchor="middle">Time after dose (minutes)</text>', '<path d="M120 374l6 6 -6 6 -6 -6z" fill="#111"/><text x="136" y="385">Involuntary leg movements observed</text>', '</g></svg>');
+  return parts.join('\n') + '\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11422,6 +11453,7 @@ export const FIGURES = {
   'q4578-limb-flow.svg': build4578,
   'q4604-right.svg': right4604,
   'q4612-eye-position.svg': build4612,
+  'q4665-dose-cycle.svg': doseCycle4665,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
