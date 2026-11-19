@@ -1,4 +1,4 @@
-// A 4644-item BANK whose content mix matches the published USMLE Step 1 test
+// A 4684-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        92   1.98%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   507  10.92%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       551  11.86%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              460   9.91%  8-12
-//   Cardiovascular System                                    406   8.74%  7-11
-//   Respiratory & Renal/Urinary Systems                      590  12.70%  11-15
-//   Gastrointestinal System                                  369   7.95%  6-10
-//   Reproductive & Endocrine Systems                         635  13.67%  12-16
-//   Multisystem Processes & Disorders                        459   9.88%  8-12
-//   Biostatistics & Epidemiology/Population Health           230   4.95%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  345   7.43%  6-9
+//   Human Development                                        92   1.96%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   511  10.91%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       557  11.89%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              464   9.91%  8-12
+//   Cardiovascular System                                    409   8.73%  7-11
+//   Respiratory & Renal/Urinary Systems                      596  12.72%  11-15
+//   Gastrointestinal System                                  371   7.92%  6-10
+//   Reproductive & Endocrine Systems                         640  13.66%  12-16
+//   Multisystem Processes & Disorders                        464   9.91%  8-12
+//   Biostatistics & Epidemiology/Population Health           232   4.95%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  348   7.43%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 3023  65.09%  60-70
-//   Patient Care: Diagnosis                                   1046  22.52%  20-25
-//   Communication and Interpersonal Skills                     345   7.43%  6-9
-//   Practice-based Learning & Improvement                      230   4.95%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 3049  65.09%  60-70
+//   Patient Care: Diagnosis                                   1055  22.52%  20-25
+//   Communication and Interpersonal Skills                     348   7.43%  6-9
+//   Practice-based Learning & Improvement                      232   4.95%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -71111,5 +71111,618 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "60 mL through the mitral valve" }
     ],
     answer: "B"
+  },
+  {
+    id: "q4667",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "pathology"],
+    stem: "A 56-year-old man with mildly reduced baseline kidney function returns from a trip with nausea and reduced urine output. For several days he ate large amounts of star fruit while consuming very little other food or water. He had cooked regular meals until this trip, when he substituted the fruit for two meals a day. When nausea began, he assumed he was dehydrated and drank water but continued eating the fruit. He has no history of intestinal resection or chronic diarrhea, and he has taken no new medicines. His creatinine is 4.1 mg/dL, up from 1.4 mg/dL two weeks earlier. Ultrasound shows kidneys of normal size without hydronephrosis. A biopsy shows tubular epithelial injury and many colorless, strongly birefringent crystals in tubular lumens. Glomerular tufts are largely preserved. Which event most directly connects the dietary exposure with this distribution of injury?",
+    options: [
+      { label: "A", text: "Calcium oxalate precipitation in tubular fluid after absorption of dietary oxalate" },
+      { label: "B", text: "Deposition of circulating immune complexes in glomerular capillary walls" },
+      { label: "C", text: "Ischemia caused by showers of cholesterol crystals in renal arterioles" },
+      { label: "D", text: "Renal pelvic obstruction by a ureteral calculus" },
+      { label: "E", text: "Urate precipitation following breakdown of a large mass of nucleated cells" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4668",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 39-year-old woman with biopsy-confirmed pulmonary sarcoidosis reports that she has begun bumping into people approaching from either side. At an optometry visit she reads the central line on the chart with each eye but repeatedly misses targets in the temporal half of both visual fields. Over the same month she began carrying a water bottle everywhere and waking four or five times nightly to urinate. Serum sodium is 150 mEq/L. Urine osmolality is 104 mOsm/kg despite hyperosmolar plasma and rises to 510 mOsm/kg after desmopressin. She has no weakness, ophthalmoplegia, papilledema or change in facial sensation. Her clinicians suspect one region of granulomatous inflammation can account for both changes. Which region is the best fit?",
+    options: [
+      { label: "A", text: "Bilateral occipital poles" },
+      { label: "B", text: "Cavernous sinuses" },
+      { label: "C", text: "Lateral geniculate nuclei" },
+      { label: "D", text: "Medial longitudinal fasciculi" },
+      { label: "E", text: "Optic chiasm and pituitary stalk" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q4669",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A patient with slowly progressive exercise intolerance has a regular narrow-complex rhythm at 41/min. No P waves can be identified on prolonged recordings from multiple surface leads. Serum potassium, calcium, magnesium and TSH are normal. He takes no rate-slowing medication. Echocardiography shows no discrete atrial contraction before ventricular filling. A tracing from five years earlier shows a sinus rhythm with clearly identifiable atrial deflections, yet review of the three most recent tracings shows the same slow rhythm throughout. An electrophysiology study detects a His signal before each QRS. Recordings within three different atrial regions show no local atrial electrogram, and stimuli delivered there at high output fail to evoke one despite verified catheter contact. Ventricular stimulation captures normally. Which diagnosis best explains this combination?",
+    options: [
+      { label: "A", text: "Atrial fibrillation with complete atrioventricular block" },
+      { label: "B", text: "Atrial flutter with fixed high-grade atrioventricular conduction block" },
+      { label: "C", text: "Atrial standstill" },
+      { label: "D", text: "Complete atrioventricular block with an active sinus node" },
+      { label: "E", text: "Isolated sinus arrest with junctional escape" },
+      { label: "F", text: "Sinoatrial exit block" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4670",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "immunology"],
+    stem: "A man with long-standing cirrhosis develops hematuria and proteinuria. Glomerular biopsy shows mesangial IgA deposits. A model is used to test one possible contributor to this secondary nephropathy. Equal amounts of labeled preformed polymeric IgA complexes enter the portal circulation in two groups. In group 1 all portal blood traverses the liver. In group 2 half of it bypasses the liver through a surgical shunt. On a single pass, the liver removes 60% of the complexes from the blood it receives. No complexes are added or removed elsewhere before the groups' systemic blood is sampled. What fraction of the original labeled complexes reaches systemic blood in group 2?",
+    options: [
+      { label: "A", text: "20%" },
+      { label: "B", text: "30%" },
+      { label: "C", text: "40%" },
+      { label: "D", text: "50%" },
+      { label: "E", text: "70%" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q4671",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences", "pharmacology"],
+    stem: "A 35-year-old woman who has taken a prescribed stimulant at a stable dose for three years develops a crawling sensation after her dose is increased. She becomes convinced that thin insects are living in the seams of her skin and collects lint in jars to show her partner. Dermatologic examination and inspection of her home find no evidence of infestation. She remains alert and organized, sleeps when she can, and has no depressive or manic syndrome. During a supervised medication break, the crawling stops and over several weeks she recognizes that the collected material was lint. Months later another dose increase is followed by the same fixed belief, which again resolves after the drug is withdrawn. Which diagnosis best fits the full course?",
+    options: [
+      { label: "A", text: "Delirium from stimulant intoxication" },
+      { label: "B", text: "Excoriation disorder" },
+      { label: "C", text: "Isolated stimulant-associated tactile hallucinosis with preserved insight" },
+      { label: "D", text: "Primary somatic-type delusional disorder" },
+      { label: "E", text: "Stimulant-induced psychotic disorder with delusion of infestation" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q4672",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "biochemistry"],
+    stem: "A 58-year-old woman has a serum creatine kinase activity of 560 U/L (reference 35–180) on repeated measurements. She has normal strength, no myalgias or dark urine, and normal renal function. Avoiding strenuous exercise for three weeks makes little difference. A laboratory separates serum proteins by size. Most of the excess activity is in a fraction much larger than ordinary creatine kinase. After selectively removing IgG from her serum, measured activity falls into the reference range. Removing IgG from a control specimen containing free muscle creatine kinase has little effect. Which mechanism best explains her persistent elevation?",
+    options: [
+      { label: "A", text: "Continuous leakage of unbound creatine kinase from regenerating myofibers" },
+      { label: "B", text: "Decreased clearance of an immunoglobulin–creatine kinase complex" },
+      { label: "C", text: "Increased cardiac release of unbound creatine kinase MB" },
+      { label: "D", text: "Inhibition of the assay reaction by circulating IgG" },
+      { label: "E", text: "Release of free mitochondrial creatine kinase after extensive muscle necrosis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4673",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 36-year-old man tells his physician that he stopped smoking cigarettes two months ago. On an electronic intake form, he answered “no” to smoking and “yes” to current nicotine use. The physician learns that he uses flavored nicotine pouches several times a day. The patient says, “My brother says I should stop telling people I quit. I haven't lit a cigarette since my daughter was born, and nobody at work has even asked why I switched.” He has not asked for a prescription and has no acute symptoms. Which initial response best clarifies his perspective and helps set the agenda for counseling?",
+    options: [
+      { label: "A", text: "“Because the pouches contain nicotine, I would count this as a quit attempt. How long have you gone between pouches?”" },
+      { label: "B", text: "“Congratulations on becoming smoke-free. We can leave nicotine off the agenda unless you start smoking cigarettes again.”" },
+      { label: "C", text: "“Let's decide on a date for your last pouch. Would it be easier to stop during the workweek or on a weekend?”" },
+      { label: "D", text: "“You stopped cigarettes and still use nicotine in another form. What was most important to you in switching, and what would you like to do about the pouches now?”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4674",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A patient receives the same 100-µg nominal dose of an investigational inhaled corticosteroid using two device configurations. Imaging after each dose measures deposition. Without a spacer, 20 µg deposits in lung and 70 µg is swallowed. With a spacer, 35 µg deposits in lung and 25 µg is swallowed. Drug remaining in the device or exhaled makes no contribution. In this comparison, all drug deposited in the lung reaches systemic blood as active drug; after first-pass metabolism, only 10% of the swallowed amount does so. These fractions do not change between tests. Which change in systemic delivery follows when the spacer is used?",
+    stemBlocks: [{"type": "paragraph", "text": "A patient receives the same 100-µg nominal dose of an investigational inhaled corticosteroid using two device configurations. Imaging after each dose measures deposition."}, {"type": "table", "headers": ["Drug component", "Without spacer", "With spacer"], "rows": [["Deposited in lung", "20 µg", "35 µg"], ["Swallowed", "70 µg", "25 µg"]], "rowHeaders": true}, {"type": "paragraph", "text": "Drug remaining in the device or exhaled makes no contribution. In this comparison, all drug deposited in the lung reaches systemic blood as active drug; after first-pass metabolism, only 10% of the swallowed amount does so. These fractions do not change between tests. Which change in systemic delivery follows when the spacer is used?"}],
+    options: [
+      { label: "A", text: "A decrease of 4.5 µg" },
+      { label: "B", text: "A decrease of 30 µg" },
+      { label: "C", text: "An increase of 10.5 µg" },
+      { label: "D", text: "An increase of 15 µg" },
+      { label: "E", text: "No change" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4675",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology", "histology-cell-biology"],
+    stem: "A 31-year-old man has recurrent unilateral nasal obstruction and small-volume epistaxis. Examination identifies a friable polypoid mass. A biopsy is obtained because both inflammatory and neoplastic lesions can produce this gross appearance. The section is shown. Which process best accounts for the prominent rounded structures throughout the tissue?",
+    options: [
+      { label: "A", text: "Aggregates of macrophages containing small intracellular budding yeasts" },
+      { label: "B", text: "Bacterial microcolonies surrounded by radiating eosinophilic clubs" },
+      { label: "C", text: "Dilated endothelial-lined channels containing erythrocytes" },
+      { label: "D", text: "Maturing sporangia containing endospores" },
+      { label: "E", text: "Nests of squamous epithelium with central keratinization" }
+    ],
+    answer: "D",
+    media: { src: "img/q4675-nasal-section.jpg", alt: "Numerous round, magenta-walled spaces of very different sizes lie in a cellular tissue. Several appear nearly empty; others are filled with many much smaller granular bodies." }
+  },
+  {
+    id: "q4676",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "In a study of a mixed carbohydrate drink, a volunteer ingests 100 arbitrary units of labeled carbon as fructose. During a short observation period, 10 of these units appear for the first time in systemic blood in unchanged fructose. Another 30 units first appear as glucose and 15 as lactate. The assay assigns each labeled carbon atom to its first detected circulating product, so the categories do not overlap. The investigators have not measured label retained in intestinal or liver tissue, expired in carbon dioxide or delivered to the colon. A trainee concludes from the 10-unit measurement that only 10% of the dose could have entered the body. What is the smallest fraction of ingested fructose carbon that must have been absorbed on the basis of these observations?",
+    options: [
+      { label: "A", text: "10%" },
+      { label: "B", text: "30%" },
+      { label: "C", text: "45%" },
+      { label: "D", text: "55%" },
+      { label: "E", text: "100%" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4677",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "Investigators can enroll 120 adults in a trial of a drug versus placebo. The continuous primary outcome has the same population variance in each arm. Allocation is concealed, follow-up is complete, and observations are independent. One design assigns 60 participants to each arm. Another assigns 90 to the drug and 30 to placebo. The variance of a difference between independent sample means is σ²(1/n₁ + 1/n₂). Compared with equal allocation, what happens to the variance and the expected value of the estimated treatment difference under the 90:30 design?",
+    optionHeaders: ["Variance relative to 60:60", "Expected treatment difference"],
+    options: [
+      { label: "A", text: "Decreases to three quarters, Unchanged", cells: ["Decreases to three quarters", "Unchanged"] },
+      { label: "B", text: "Increases to four thirds, Moves away from zero", cells: ["Increases to four thirds", "Moves away from zero"] },
+      { label: "C", text: "Increases to four thirds, Unchanged", cells: ["Increases to four thirds", "Unchanged"] },
+      { label: "D", text: "Unchanged, Moves toward zero", cells: ["Unchanged", "Moves toward zero"] },
+      { label: "E", text: "Unchanged, Unchanged", cells: ["Unchanged", "Unchanged"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4678",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "physiology"],
+    stem: "Healthy volunteers consume two equal-energy meals on different days. A carbohydrate-rich meal produces a free plasma tryptophan concentration of 6 µmol/L and a summed concentration of competing large neutral amino acids of 300 µmol/L. A protein-rich meal produces values of 8 and 640 µmol/L, respectively. In the experimental model the competing amino acids have comparable transporter affinities, and their summed concentration is well above the carrier's half-saturation range. Which prediction best fits transport of tryptophan into the brain under these conditions?",
+    options: [
+      { label: "A", text: "Greater access after the carbohydrate-rich meal because competition increases more than tryptophan after the protein-rich meal" },
+      { label: "B", text: "Greater access after the protein-rich meal because the absolute tryptophan concentration alone determines occupation of a shared carrier" },
+      { label: "C", text: "Identical access because saturation fixes the amount of every individual amino acid transported" },
+      { label: "D", text: "Identical access because the two meals provide the same number of calories" },
+      { label: "E", text: "Less access after the carbohydrate-rich meal because transport of neutral amino acids requires protein digestion to continue in the intestine" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4679",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 58-year-old man with systolic heart failure has a high-quality Doppler tracing of a mitral regurgitant jet. The jet reaches 1.0 m/s and then reaches 3.0 m/s 40 milliseconds later. During this brief interval left atrial pressure changes negligibly. Use ΔP = 4v² for the instantaneous left ventricular–left atrial pressure difference in mm Hg, with velocity in m/s. What is the estimated mean rate of rise of left ventricular pressure during this interval?",
+    options: [
+      { label: "A", text: "200 mm Hg/s" },
+      { label: "B", text: "400 mm Hg/s" },
+      { label: "C", text: "800 mm Hg/s" },
+      { label: "D", text: "900 mm Hg/s" },
+      { label: "E", text: "1000 mm Hg/s" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4680",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "microbiology"],
+    stem: "A 32-year-old woman presents with fever and worsening unilateral pelvic pain two weeks after transvaginal oocyte retrieval. Before this episode she had years of dysmenorrhea and a persistent 5-cm ovarian cyst containing old blood on successive imaging studies. Laparoscopy now reveals a purulent cavity confined to that ovary. The ipsilateral fallopian tube is separate and grossly normal. Bacterial culture of the drained material is positive. Beneath the acutely inflamed surface, sections of the cyst wall contain glands surrounded by compact stroma and many hemosiderin-laden macrophages. Which diagnosis best explains both the old and new findings?",
+    options: [
+      { label: "A", text: "Hemorrhagic corpus luteum with acute rupture" },
+      { label: "B", text: "Infected mature cystic teratoma" },
+      { label: "C", text: "Infected ovarian endometrioma" },
+      { label: "D", text: "Primary tubo-ovarian abscess replacing both adnexal structures" },
+      { label: "E", text: "Ruptured tubal ectopic pregnancy" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4681",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology"],
+    stem: "A transplant recipient's dendritic cells are purified and exposed to cell-free donor vesicles. Clone X recognizes a donor class II HLA molecule bearing a particular peptide already present on those vesicles. Clone Y recognizes a different donor protein only after a fragment of it is bound by recipient class II HLA. Before exposure, the investigators selectively inhibit endosomal proteases in the recipient dendritic cells. Uptake of vesicles, transfer of intact membrane complexes, and surface HLA expression are unaffected. After washing away unbound vesicles, which pattern of T-cell activation is most likely compared with untreated cultures?",
+    optionHeaders: ["Clone X activation", "Clone Y activation"],
+    options: [
+      { label: "A", text: "Decreased, Decreased", cells: ["Decreased", "Decreased"] },
+      { label: "B", text: "Decreased, Preserved", cells: ["Decreased", "Preserved"] },
+      { label: "C", text: "Increased, Increased", cells: ["Increased", "Increased"] },
+      { label: "D", text: "Preserved, Decreased", cells: ["Preserved", "Decreased"] },
+      { label: "E", text: "Preserved, Preserved", cells: ["Preserved", "Preserved"] }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4682",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "immunology", "pathology"],
+    stem: "A 28-year-old woman with allergic rhinitis and asthma reports months of nasal obstruction and loss of smell. She has nasal polyps and thick, tenacious sinus contents. CT shows heterogeneous material expanding several sinus cavities. At surgery, the material contains abundant eosinophils, Charcot–Leyden crystals, and scattered fungal hyphae. Multiple samples from adjacent viable mucosa show neither tissue invasion nor angioinvasion. She has normal neutrophil and glucose levels. Which diagnosis best fits the findings?",
+    options: [
+      { label: "A", text: "Acute invasive fungal rhinosinusitis" },
+      { label: "B", text: "Allergic fungal rhinosinusitis" },
+      { label: "C", text: "Chronic invasive granulomatous fungal rhinosinusitis" },
+      { label: "D", text: "Noninvasive fungal ball" },
+      { label: "E", text: "Ordinary acute bacterial rhinosinusitis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4683",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "biochemistry", "pathology"],
+    stem: "A woman who has had recurrent deep venous thromboses takes rivaroxaban. The laboratory measures antithrombin activity by adding excess factor Xa to her plasma, then measuring how much Xa remains active. A calibrator converts less residual Xa activity into a higher reported antithrombin activity. A second test uses the same principle but substitutes thrombin for Xa. The reference plasma lacks rivaroxaban. If the patient has an inherited antithrombin deficiency, what interference is expected from her medication?",
+    optionHeaders: ["Reported activity in Xa-based test", "Reported activity in thrombin-based test"],
+    options: [
+      { label: "A", text: "Falsely high, Falsely high", cells: ["Falsely high", "Falsely high"] },
+      { label: "B", text: "Falsely high, No direct drug effect", cells: ["Falsely high", "No direct drug effect"] },
+      { label: "C", text: "Falsely low, No direct drug effect", cells: ["Falsely low", "No direct drug effect"] },
+      { label: "D", text: "No direct drug effect, Falsely high", cells: ["No direct drug effect", "Falsely high"] },
+      { label: "E", text: "No direct drug effect, No direct drug effect", cells: ["No direct drug effect", "No direct drug effect"] }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4684",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "physiology", "nutrition"],
+    stem: "A 6-year-old boy had severe diarrhea and required nutritional support in infancy. Over the last three years he has developed intense hunger and rapid weight gain. Fasting testing shows markedly elevated proinsulin relative to mature insulin, and low cortisol with inadequate mature ACTH. Cells obtained for a research study contain abundant precursor ACTH-related protein and a normal matching POMC transcript. Which defect best accounts for this combination?",
+    options: [
+      { label: "A", text: "Defective cleavage of peptide hormone precursors within the regulated secretory pathway" },
+      { label: "B", text: "Failure of adrenal cells to respond to circulating ACTH" },
+      { label: "C", text: "Failure of beta cells to transcribe the insulin gene" },
+      { label: "D", text: "Loss of hypothalamic leptin signaling alone" },
+      { label: "E", text: "Reduced peripheral conversion of thyroxine to triiodothyronine" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4685",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "Investigators evaluate an ultrasound examination for detecting leg thrombosis already present immediately after knee surgery. All patients have the index examination within two hours of surgery. A blinded reference examiner tests everyone on postoperative day 7. Some patients with negative initial results and positive day-7 results were also imaged accurately on day 2 for unrelated reasons and had no clot then. The investigators count every negative index examination followed by a positive day-7 reference as a false negative. Which change would best align the analysis with the stated diagnostic goal?",
+    options: [
+      { label: "A", text: "Classify all disagreements as positive on the initial test because surgery raises the prior probability of thrombosis" },
+      { label: "B", text: "Exclude all patients who develop leg symptoms before the seventh day" },
+      { label: "C", text: "Obtain an independent reference examination close enough to the index test that true clot status is unlikely to change" },
+      { label: "D", text: "Repeat the same analysis after balancing the number of positive and negative day-7 examinations" },
+      { label: "E", text: "Use a second blinded reader of the seventh-day images" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4686",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "In a physiology study, an anesthetized subject is maintained at constant temperature and metabolic demand. Whole-body oxygen consumption is measured by indirect calorimetry, independently of calculated oxygen delivery. The results during graded changes in delivery are shown. A measurement error that couples the two calculations has been excluded. At which labeled point would a further small decrease in delivery most likely decrease consumption immediately, and why?",
+    options: [
+      { label: "A", text: "Point P because reduced flow can be fully offset by increased extraction" },
+      { label: "B", text: "Point P because the available extraction response cannot fully compensate for less delivered oxygen" },
+      { label: "C", text: "Point Q because oxygen consumption there is necessarily equal to the total oxygen delivered" },
+      { label: "D", text: "Point Q because the plateau shows that tissue extraction is already maximal" }
+    ],
+    answer: "B",
+    media: { src: "img/q4686-uptake.svg", alt: "Oxygen consumption rises steeply as delivery increases from 4 to about 8 mL/kg/min, then remains near 3 mL/kg/min as delivery rises to 15. P is on the rising limb at a delivery of 5.5. Q is on the plateau at 12." }
+  },
+  {
+    id: "q4687",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "pathology"],
+    stem: "A 42-year-old woman has blood drawn before an elective operation. She has never received a transfusion, transplant or immunoglobulin. Her red cells react strongly with routine anti-A and do not react with anti-B. A lectin that agglutinates A1 red cells, but not A2 cells, gives no reaction with her cells. Control reactions are appropriate. In the reverse type at room temperature, her plasma agglutinates B cells and A1 cells. It does not agglutinate A2 cells, group O cells or her own cells. The results are reproduced in a freshly drawn specimen. Which diagnosis best explains the unexpected part of her reverse type?",
+    options: [
+      { label: "A", text: "A1 subgroup with an antibody against all A cells" },
+      { label: "B", text: "A2 subgroup with anti-A1 in plasma" },
+      { label: "C", text: "AB phenotype with acquired loss of all anti-B reactivity" },
+      { label: "D", text: "Broad cold-reactive autoantibody superimposed on group A" },
+      { label: "E", text: "Group O phenotype with conventional anti-A and anti-B" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4688",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "pharmacology", "physiology"],
+    stem: "A 64-year-old man with autonomic failure is referred because he becomes lightheaded after carbohydrate-rich meals but tolerates the same volume of water. Fasting glucose, hemoglobin and left ventricular function are normal. Investigators compare two study days with the same carbohydrate delivered into the duodenum at the same rate. On one day he receives placebo, and on the other he receives octreotide. Thirty minutes after feeding, mean arterial pressure is 60 mm Hg with placebo and 80 mm Hg with octreotide. The graph shows simultaneous blood flow in the superior mesenteric artery and one forearm. Venous pressure in both beds is negligible. Compared with placebo, which change in vascular conductance (flow divided by pressure) accompanies octreotide during nutrient delivery?",
+    optionHeaders: ["Mesenteric bed", "Forearm bed"],
+    options: [
+      { label: "A", text: "Decreased mesenteric conductance, Decreased forearm conductance", cells: ["Decreased mesenteric conductance", "Decreased forearm conductance"] },
+      { label: "B", text: "Decreased mesenteric conductance, Increased forearm conductance", cells: ["Decreased mesenteric conductance", "Increased forearm conductance"] },
+      { label: "C", text: "Decreased mesenteric conductance, Unchanged forearm conductance", cells: ["Decreased mesenteric conductance", "Unchanged forearm conductance"] },
+      { label: "D", text: "Increased mesenteric conductance, Unchanged forearm conductance", cells: ["Increased mesenteric conductance", "Unchanged forearm conductance"] },
+      { label: "E", text: "Unchanged mesenteric conductance, Increased forearm conductance", cells: ["Unchanged mesenteric conductance", "Increased forearm conductance"] },
+      { label: "F", text: "Unchanged mesenteric conductance, Unchanged forearm conductance", cells: ["Unchanged mesenteric conductance", "Unchanged forearm conductance"] }
+    ],
+    answer: "C",
+    media: { src: "img/q4688-regional-flow.svg", alt: "With placebo and octreotide, respectively, superior mesenteric flow is 600 and 400 mL/min, and forearm flow is 60 and 80 mL/min." }
+  },
+  {
+    id: "q4689",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "microbiology", "pathology"],
+    stem: "Two older adults have rapidly growing cutaneous nodules that show the same small-cell neuroendocrine morphology and perinuclear dotlike cytokeratin staining. Investigators compare their lesions with sun-damaged normal skin. In the control skin most base substitutions are C-to-T changes at adjacent pyrimidines. Tumor X contains 2 substitutions per megabase; 9% have the control pattern, and Merkel cell polyomavirus T antigen is detected. Tumor Y contains 48 substitutions per megabase; 78% have the control pattern, and T antigen is undetectable by two independent tissue assays. The sequencing laboratories had similar coverage and sequenced nonmalignant blood from each patient to identify acquired tumor variants. Neither patient has received treatment that would independently alter the spectrum of mutations in the lesions. Which interpretation of tumor Y is most justified?",
+    options: [
+      { label: "A", text: "A viral origin is equally likely in both lesions because cells of the two tumors look alike" },
+      { label: "B", text: "An inherited defect is established because tumor Y contains many substitutions" },
+      { label: "C", text: "Mismatch repair deficiency is established by a high mutation count alone" },
+      { label: "D", text: "Tumor Y is more consistent with UV-associated mutagenesis than with the virus-associated pattern" },
+      { label: "E", text: "Viral antigen loss is the most likely cause of the UV-pattern substitutions" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4690",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 67-year-old woman has an enlarging painless purple patch on one breast. Nine years earlier she underwent lumpectomy and radiotherapy for invasive ductal carcinoma. Over eight weeks the patch has enlarged beyond the lumpectomy scar and several firm dark papules have appeared within it. She has not taken anticoagulants and has no bruises at other sites. There is mild thickening of the involved breast skin without edema of the ipsilateral arm. Mammography shows skin thickening but no new parenchymal mass. A deep biopsy demonstrates irregular vascular spaces dissecting dermal collagen and extending into subcutaneous fat. Some spaces are lined by several layers of markedly atypical cells. The lining cells express CD31 and ERG, lack pancytokeratin, and show high-level MYC amplification. Which diagnosis is most likely?",
+    options: [
+      { label: "A", text: "Atypical vascular lesion following irradiation" },
+      { label: "B", text: "Chronic radiation dermatitis with telangiectasia" },
+      { label: "C", text: "Cutaneous metastasis of the original ductal carcinoma" },
+      { label: "D", text: "Postoperative fat necrosis" },
+      { label: "E", text: "Radiation-associated cutaneous angiosarcoma" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q4691",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 33-year-old woman joins a scheduled video visit from a private room at a community center. She wants to discuss an abnormal screening result. The video has frozen twice during introductions, although she can hear the physician now. Her electronic record lists a home telephone number and a former partner as an emergency contact. She says she recently moved and has a working mobile phone, but reception is uneven at the center. She has no urgent symptoms and is willing to continue the visit. Before discussing the result, which response is most appropriate?",
+    options: [
+      { label: "A", text: "“Before we start, what number reaches you privately? If we disconnect, let's agree on how to reconnect and whether I can leave a message.”" },
+      { label: "B", text: "“I can send a detailed message to the number in your record now so that you have the information if we lose the connection.”" },
+      { label: "C", text: "“I'll contact the person marked as your emergency contact if the picture freezes again.”" },
+      { label: "D", text: "“Let's end this visit and have you arrange another in person, since your video has frozen twice.”" },
+      { label: "E", text: "“Let's go ahead; if we lose the call, you'll need to contact our main scheduling line for another appointment.”" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4692",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "pathology", "histology-cell-biology"],
+    stem: "A 39-year-old woman undergoes myomectomy for menorrhagia. Three well-circumscribed uterine nodules contain bland smooth muscle without necrosis. The patient is heterozygous at a marker that identifies which X chromosome is inactive. Normal myometrium contains approximately equal numbers of cells with the maternal or paternal X inactive. In repeated samples of purified smooth muscle from nodules 1 and 2, nearly every cell has the maternal X inactive. In nodule 3, nearly every cell has the paternal X inactive. Both X chromosomes are present in all three nodules. In this assay a cell's inactive-X identity is stably transmitted to its daughters. Which conclusion about the origins of these nodules is best supported?",
+    options: [
+      { label: "A", text: "All three nodules must come from different founders" },
+      { label: "B", text: "Nodule 3 has a different founder from the first two; the relationship between 1 and 2 remains unresolved" },
+      { label: "C", text: "Nodules 1 and 2 are proven descendants of one founder because their inactive X matches" },
+      { label: "D", text: "The nodules are polyclonal because the normal myometrium contains both patterns" },
+      { label: "E", text: "The opposite result in nodule 3 establishes loss of the maternal X chromosome" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4693",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "Two healthy term infants are being followed during a transition to mixed feeding in a community with variable access to iodized salt. Their mothers' thyroid-stimulating hormone concentrations are within the laboratory reference range. Infant X consumes 0.30 L/day of expressed milk containing 180 µg/L of iodine and 0.50 L/day of prepared formula containing 80 µg/L. Infant Y consumes 0.70 L/day of expressed milk containing 130 µg/L and 0.10 L/day of the same formula. The milk samples represent each mother's full day's expression, and the recorded volumes are the amounts the infants actually drink. Neither infant receives solid food or a supplement. Which comparison best estimates the difference in daily dietary iodine intake?",
+    stemBlocks: [{"type": "paragraph", "text": "Two healthy term infants are being followed during a transition to mixed feeding in a community with variable access to iodized salt. Their mothers' thyroid-stimulating hormone concentrations are within the laboratory reference range."}, {"type": "table", "headers": ["Infant", "Expressed milk (L/day)", "Milk iodine (µg/L)", "Formula (L/day)", "Formula iodine (µg/L)"], "rows": [["X", "0.30", "180", "0.50", "80"], ["Y", "0.70", "130", "0.10", "80"]], "rowHeaders": true}, {"type": "paragraph", "text": "The milk samples represent each mother's full day's expression, and the recorded volumes are the amounts the infants actually drink. Neither infant receives solid food or a supplement. Which comparison best estimates the difference in daily dietary iodine intake?"}],
+    optionHeaders: ["Difference in intake", "Infant with greater intake"],
+    options: [
+      { label: "A", text: "5 µg/day greater intake, Infant X", cells: ["5 µg/day greater intake", "Infant X"] },
+      { label: "B", text: "5 µg/day greater intake, Infant Y", cells: ["5 µg/day greater intake", "Infant Y"] },
+      { label: "C", text: "32 µg/day greater intake, Infant X", cells: ["32 µg/day greater intake", "Infant X"] },
+      { label: "D", text: "37 µg/day greater intake, Infant Y", cells: ["37 µg/day greater intake", "Infant Y"] },
+      { label: "E", text: "50 µg/day greater intake, Infant X", cells: ["50 µg/day greater intake", "Infant X"] }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4694",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences", "physiology"],
+    stem: "A research team measures morning cortisol after dexamethasone in patients during a major depressive episode and again after sustained clinical remission. Drug exposure at the time of the test is matched across visits. Sixteen of 40 participants have an abnormal suppression result during the episode. After remission, 3 of those 16 still have an abnormal result, and none of the 24 originally normal participants develop one. In a separately recruited group of 40 patients with other psychiatric disorders and no current major depressive episode, 7 have an abnormal result under the same protocol. Which inference is best supported?",
+    options: [
+      { label: "A", text: "An abnormal response alone distinguishes a current depressive episode from other psychiatric disorders" },
+      { label: "B", text: "An abnormal response in this sample is largely a fixed individual trait" },
+      { label: "C", text: "Depressive symptoms are caused by an abnormal response in all affected patients" },
+      { label: "D", text: "Normal suppression excludes an active major depressive episode" },
+      { label: "E", text: "The response varies with depressive state in some patients but is shared across diagnoses" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q4695",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "physiology", "pathology"],
+    stem: "A 43-year-old man develops edema and a serum albumin concentration of 2.1 g/dL. He has no proteinuria and normal hepatic synthetic function apart from the low albumin. Gastric biopsies show marked foveolar hyperplasia in enlarged folds. A labeled albumin study demonstrates substantial loss of plasma protein into the stomach. Yet a stool test using endogenous alpha-1 antitrypsin initially suggests little protein loss. During a repeat collection, acid secretion is suppressed. Recovery of alpha-1 antitrypsin increases markedly, while loss of the independent albumin tracer is unchanged. Stool output, completeness of collection, serum levels of both markers and the site of leakage are comparable. Which explanation best reconciles the two studies?",
+    options: [
+      { label: "A", text: "Acid suppression increased gastric leakage of both markers" },
+      { label: "B", text: "Degradation of alpha-1 antitrypsin within the initially acidic gastric lumen" },
+      { label: "C", text: "Depletion of serum alpha-1 antitrypsin during the first collection" },
+      { label: "D", text: "Greater fecal dilution during the first study with no change in marker survival" },
+      { label: "E", text: "Loss of labeled albumin through the kidneys rather than the stomach" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4696",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 58-year-old man has a stable right homonymous field defect following a left occipital infarct involving primary visual cortex. Eye tracking confirms that he keeps his gaze on a central fixation point. In random order a small dot moves upward or downward well within the affected field. After every trial he rates whether he consciously saw motion, then selects one of the two directions even if he believes he is guessing. Across 200 trials in which he reports no awareness, his choices are correct 148 times. Upward and downward trials are equally frequent, no sound accompanies the dot, and trials without a dot show no systematic response bias. Which interpretation is most appropriate?",
+    options: [
+      { label: "A", text: "A bias toward responding “upward” accounts for the performance" },
+      { label: "B", text: "Conscious visual perception has been restored throughout the right hemifield" },
+      { label: "C", text: "Loss of both retinal representations of the right hemifield is necessary for this pattern" },
+      { label: "D", text: "Preserved visual processing can guide a directional choice without reported awareness" },
+      { label: "E", text: "The result proves that all visual responses travel exclusively through the pupillary light reflex" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4697",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A processed cortical bone graft is placed into the tibia of an experimental animal. Before grafting, all host hematopoietic progenitors and their descendants were permanently labeled. The host's mesenchymal progenitors and the implanted acellular matrix carry no label. Months later, a biopsy shows vascular tunnels extending into the graft. Multinucleated cells sit on scalloped bone surfaces at the advancing tip. A row of mononuclear cells lines newly deposited osteoid farther back. Which distribution of the label is expected?",
+    optionHeaders: ["Cells at advancing tip", "Cells lining new osteoid"],
+    options: [
+      { label: "A", text: "Labeled, Labeled", cells: ["Labeled", "Labeled"] },
+      { label: "B", text: "Labeled, Unlabeled", cells: ["Labeled", "Unlabeled"] },
+      { label: "C", text: "Unlabeled, Labeled", cells: ["Unlabeled", "Labeled"] },
+      { label: "D", text: "Unlabeled, Unlabeled", cells: ["Unlabeled", "Unlabeled"] }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4698",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "histology-cell-biology"],
+    stem: "After immunization, investigators isolate stromal cells from a lymph-node follicle. They briefly expose the cells to complement-coated protein complexes. An enzymatic wash removes all protein exposed on the cell surface. No further protein is added. Hours later an antibody that binds only the folded, undigested protein again stains the surface. A B-cell clone recognizes that same folded epitope. Which mechanism most directly permits the clone to encounter its ligand after the wash?",
+    options: [
+      { label: "A", text: "Cleavage of the protein followed by export of short peptides on class I MHC" },
+      { label: "B", text: "Generation of a second antibody with the same idiotype by follicular stromal cells" },
+      { label: "C", text: "Loading of lysosomal fragments onto class II MHC" },
+      { label: "D", text: "New synthesis of the foreign protein from peptides taken up during the pulse" },
+      { label: "E", text: "Recycling of protected immune complexes to the follicular cell surface" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q4699",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "In a passive isolated lung, a ventilator delivers gas at a constant flow of 0.50 L/s. Airway resistance is fixed and there is no leak. The recorded airway pressure after flow has begun is shown. Points A, B, and C are separated by equal time intervals. Which comparison between intervals AB and BC best describes the volume added and the incremental compliance of the lung?",
+    optionHeaders: ["Volume added during BC vs AB", "Compliance during BC vs AB"],
+    options: [
+      { label: "A", text: "Greater, Greater", cells: ["Greater", "Greater"] },
+      { label: "B", text: "Greater, Lower", cells: ["Greater", "Lower"] },
+      { label: "C", text: "Same, Greater", cells: ["Same", "Greater"] },
+      { label: "D", text: "Same, Lower", cells: ["Same", "Lower"] },
+      { label: "E", text: "Same, Same", cells: ["Same", "Same"] }
+    ],
+    answer: "D",
+    media: { src: "img/q4699-pressure.svg", alt: "Airway pressure rises from 7 at A to 10 at B and 16 cm H₂O at C. The representative points lie at 0.25, 0.75, and 1.25 seconds, respectively." }
+  },
+  {
+    id: "q4700",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "nutrition"],
+    stem: "A pharmacist investigates a falling INR after a patient starts receiving warfarin through an enteral feeding tube. She measures the amount of unchanged drug recovered at the intended delivery site in four bench preparations. Direct transfer recovers 99% when the drug is in water and 98% when it is in enteral formula. Transfer through a new tube recovers 68% in water and 67% in formula. A solvent rinse of the used tubes recovers most of the missing drug. Which additional finding would strengthen the explanation best supported by these results?",
+    options: [
+      { label: "A", text: "Adding vitamin K to the direct-transfer vial reduces the anticoagulant response in a liver-cell system" },
+      { label: "B", text: "Diluting the enteral formula restores recovery only for direct transfers" },
+      { label: "C", text: "Increasing the amount of formula protein lowers recovery in the direct-transfer preparation" },
+      { label: "D", text: "Reducing the binding capacity of the tube surface raises recovery while formula and flow remain fixed" },
+      { label: "E", text: "Replacing an enteral formula with a low-vitamin K formula changes INR without changing delivered drug mass" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4701",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A narrow beam illuminates the same retinal patch through either the center or the edge of a subject's pupil. After adjustment for losses in the cornea and lens, the fraction of incoming photons producing a receptor response is measured. With peripheral entry, the fraction is 40% of its central value in cone-dominated trials and 80% in rod-dominated trials. In the tested intensity range the number of receptor responses is proportional to the number of effective photons. Relative to central entry, by what factor must the number of photons arriving from the peripheral entry position be changed to produce the same response?",
+    optionHeaders: ["Cone-dominated trial", "Rod-dominated trial"],
+    options: [
+      { label: "A", text: "0.40-fold, 0.80-fold", cells: ["0.40-fold", "0.80-fold"] },
+      { label: "B", text: "0.80-fold, 0.40-fold", cells: ["0.80-fold", "0.40-fold"] },
+      { label: "C", text: "1.25-fold, 2.50-fold", cells: ["1.25-fold", "2.50-fold"] },
+      { label: "D", text: "1.60-fold, 1.20-fold", cells: ["1.60-fold", "1.20-fold"] },
+      { label: "E", text: "2.50-fold, 1.25-fold", cells: ["2.50-fold", "1.25-fold"] }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q4702",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 52-year-old patient brings two recommendations for an optional screening test. Both panels estimate that screening 1,000 people like her over 10 years prevents 2 serious complications and leads to 25 additional invasive follow-up procedures. One panel recommends routinely offering the test. The other favors testing selectively. She asks, “If they read the same studies, which group has the numbers wrong?” Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“An invasive follow-up is more likely than a prevented complication, so you should decline the test.”" },
+      { label: "B", text: "“Both groups agree on the numbers. What matters is whether another person in your family would accept the test.”" },
+      { label: "C", text: "“Let's repeat the calculation next year, when one of these panels is likely to change its recommendation.”" },
+      { label: "D", text: "“The panel that offers the test more widely has probably detected a larger benefit than the other one.”" },
+      { label: "E", text: "“They may weigh the same outcomes differently. For every 1,000 screened over 10 years, 2 avoid a serious complication and 25 more have an invasive procedure. How do you weigh those possibilities?”" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q4703",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 64-year-old woman with a new malignant pleural effusion undergoes thoracentesis. Pleural pressure falls from +4 to +2 to 0 cm H₂O as the first two 250-mL aliquots are removed. With the next two equal aliquots the pressure falls to −8 and then −18 cm H₂O. Ultrasonography initially shows the lung expanding toward the chest wall. It then stops expanding despite residual fluid. Cytology demonstrates metastatic carcinoma. There is no endobronchial obstruction. Which diagnosis best explains this sequence?",
+    options: [
+      { label: "A", text: "Active pleural disease causing lung entrapment" },
+      { label: "B", text: "Complete atelectasis from an obstructed main bronchus" },
+      { label: "C", text: "Freely expanding lung throughout uncomplicated fluid removal" },
+      { label: "D", text: "Mature fibrous pleural peel left by a remote, resolved effusion" },
+      { label: "E", text: "Positive-pressure accumulation of air in the pleural space" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4704",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences", "pathology"],
+    stem: "A 71-year-old retired teacher is seen because she takes longer to manage household bills. Testing a year apart shows a reproducible decline in delayed recall beyond that expected for age and education. She began using a written checklist and now completes every payment on time without help. She still independently arranges transportation, administers her medications, and shops. Attention is stable through the day. She describes enjoyment of her activities and has no persistent depressed mood. Which classification best fits her current condition?",
+    options: [
+      { label: "A", text: "Delirium" },
+      { label: "B", text: "Major depressive episode with cognitive symptoms" },
+      { label: "C", text: "Major neurocognitive disorder" },
+      { label: "D", text: "Mild neurocognitive disorder" },
+      { label: "E", text: "Typical cognitive aging without objective impairment" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4705",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 61-year-old woman has several metastases confined to the right lobe of the liver. In preparation for right hepatectomy, the surgeon embolizes the right portal branch, leaving the left portal branch and both hepatic arteries patent. Before embolization the right lobe measures 1,000 mL and the left lobe measures 350 mL. Four weeks later the right measures 850 mL and the left measures 510 mL. There is no biliary obstruction or hepatic venous congestion. Which interpretation best explains how this procedure prepares her for surgery?",
+    options: [
+      { label: "A", text: "An increase in the left lobe's share caused only by shrinkage of the right lobe" },
+      { label: "B", text: "Compensatory growth of the left lobe after redistribution of portal inflow" },
+      { label: "C", text: "Diffusely increased liver mass after an equal rise in portal perfusion of both lobes" },
+      { label: "D", text: "Passive congestion of the left lobe due to obstruction of its hepatic venous outflow" },
+      { label: "E", text: "Preferential arterialization of the right lobe followed by growth of the tissue that will be removed" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4706",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 55-year-old man with diabetes who receives hemodialysis develops intensely pruritic papules on the extensor forearms and shins. Several papules have a firm central plug. A biopsy of an intact lesion shows a cup-shaped epidermal depression containing keratin and collagen bundles that extend from the superficial dermis through the epidermis. There is no vascular calcification or ischemic necrosis. Which diagnosis best accounts for both the eruption and the biopsy?",
+    options: [
+      { label: "A", text: "Acquired perforating dermatosis" },
+      { label: "B", text: "Calcific uremic arteriolopathy" },
+      { label: "C", text: "Eosinophilic folliculitis" },
+      { label: "D", text: "Lichen simplex chronicus" },
+      { label: "E", text: "Prurigo nodularis" }
+    ],
+    answer: "A"
   }
 ];

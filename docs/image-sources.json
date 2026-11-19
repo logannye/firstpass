@@ -3393,6 +3393,25 @@
       "contentProvider": "CDC/Susan Lindsley",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4675-nasal-section.jpg",
+      "sha256": "94df6e56cae3b872a1d90bfa39138b7aed642ecba99df99f7f71f465e8832425",
+      "originalSha256": "701a05e4ce87e341ef1381df37732cee2e9613ecca2ea9640d1ccd239289470e",
+      "bytes": 102016,
+      "width": 700,
+      "height": 471,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. Martin Hicklin",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 3107",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=3107",
+      "contentProvider": "CDC/Dr. Martin Hicklin",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }
