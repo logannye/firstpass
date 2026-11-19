@@ -1,7 +1,7 @@
 {
-  "total": 94,
+  "total": 98,
   "cdc": {
-    "count": 22,
+    "count": 23,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "CDC",
@@ -9,6 +9,7 @@
       "Dr. D.S. Martin",
       "Dr. Daniel P. Perl",
       "Dr. Edwin P. Ewing, Jr.",
+      "Dr. James H. Nakano",
       "Dr. Leanor Haley",
       "Dr. Libero Ajello",
       "Dr. Lucille K. Georg",
@@ -38,7 +39,7 @@
     ]
   },
   "cc0": {
-    "count": 51,
+    "count": 54,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

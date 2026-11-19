@@ -1,0 +1,258 @@
+{
+  "range": [
+    3165,
+    3204
+  ],
+  "reviewedRevision": "a781484ed6c2350ec3c9d187e5eb75215b654c5b",
+  "reviewedAt": "2026-11-19T01:31:36Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "60d359c986d50a4978875c400d583c49922ffb99f055a89e9f75188343a12b17",
+  "sourceChecks": {
+    "total": 246,
+    "printedFirstAidPage": 155,
+    "caseOrSupplementalSource": 91
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 51,
+    "quartiles": [
+      71,
+      84,
+      104
+    ],
+    "maximum": 138,
+    "optionMedian": 6.0,
+    "choices": {
+      "5": 34,
+      "6": 6
+    },
+    "figures": 7,
+    "tables": 3,
+    "labs": 0,
+    "competencies": {
+      "practice-based-learning": 2,
+      "patient-care-diagnosis": 9,
+      "medical-knowledge": 26,
+      "communication": 3
+    },
+    "systems": {
+      "biostat-epi": 2,
+      "blood-immune": 4,
+      "respiratory-renal": 5,
+      "behavioral-nervous": 5,
+      "gastrointestinal": 4,
+      "reproductive-endocrine": 5,
+      "social-sciences": 3,
+      "multisystem": 4,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "human-development": 1
+    },
+    "licensedClinicalImages": 4,
+    "originalDrawings": 3
+  },
+  "blindReview": [
+    {
+      "id": "q3165",
+      "selected": "A",
+      "reason": "Only patients who responded to and tolerated the open lead-in were randomized. The ensuing comparison estimates the effect of continued treatment versus withdrawal on relapse within that selected population."
+    },
+    {
+      "id": "q3166",
+      "selected": "A",
+      "reason": "New donor-specific antibody with glomerular/peritubular microvascular inflammation and capillary C4d deposition supports active antibody-mediated graft rejection. The delayed onset excludes preexisting-antibody hyperacute rejection."
+    },
+    {
+      "id": "q3167",
+      "selected": "D",
+      "reason": "Recurrent multiple exophytic squamous papillae with fibrovascular cores on the true cords in a child with chronic hoarseness identify recurrent respiratory papillomatosis."
+    },
+    {
+      "id": "q3168",
+      "selected": "C",
+      "reason": "Loss of inhibitory striatal input disinhibits GPe. More GPe inhibition of the STN reduces STN firing."
+    },
+    {
+      "id": "q3169",
+      "selected": "B",
+      "reason": "The gross section has fine red-brown mottling diffusely repeated across tan parenchyma, consistent with lobular centrilobular congestion. Tricuspid disease, jugular venous distension, a pulsatile enlarged liver, and patent hepatic veins support chronic passive hepatic congestion."
+    },
+    {
+      "id": "q3170",
+      "selected": "B",
+      "reason": "The proximal lumen remains below this coating's dissolution threshold and intact active enzyme is released farther downstream. Earlier release at the same dose improves steatorrhea, supporting delayed encounter of lipase with substrate."
+    },
+    {
+      "id": "q3171",
+      "selected": "A",
+      "reason": "The specific BAL lymphocyte response and nonnecrotizing granulomas indicate a beryllium-specific helper T-cell response with macrophage activation and recruitment."
+    },
+    {
+      "id": "q3172",
+      "selected": "C",
+      "reason": "Reverse the reference group by reciprocating the estimate and switching the reciprocals of the confidence limits: 1/0.6=1.67, with lower 1/0.90=1.11 and upper 1/0.40=2.50."
+    },
+    {
+      "id": "q3173",
+      "selected": "A",
+      "reason": "Over-suppressed PTH, low bone-specific alkaline phosphatase, and sparse osteoblastic and osteoclastic activity with neither excess osteoid nor fibrosis indicate low-turnover adynamic bone disease."
+    },
+    {
+      "id": "q3174",
+      "selected": "A",
+      "reason": "A perforated intraluminal mucosal web distal to the major papilla causes partial bilious obstruction. This is a developmental failure of complete duodenal recanalization."
+    },
+    {
+      "id": "q3175",
+      "selected": "E",
+      "reason": "In polyuria with copious urea, urinary sodium plus potassium is only 40 mEq/L despite a total urine osmolality of 510. This delivers electrolyte-free water to the urine despite ongoing urinary solute excretion."
+    },
+    {
+      "id": "q3176",
+      "selected": "C",
+      "reason": "She has capacity, explicitly retains treatment decisions, and authorizes her spouse to hear one category of prognostic detail privately."
+    },
+    {
+      "id": "q3177",
+      "selected": "C",
+      "reason": "Brief recurrent febrile peritonitis and pleuritis with complete remissions, Armenian ancestry and AA amyloid in a relative fit FMF."
+    },
+    {
+      "id": "q3178",
+      "selected": "D",
+      "reason": "The great saphenous vein runs beside the sensory saphenous nerve near the medial ankle, and the distribution and preserved motor exam fit that branch."
+    },
+    {
+      "id": "q3179",
+      "selected": "D",
+      "reason": "The ulnar deviation can be passively corrected and films show no erosions. Chronic lupus-related periarticular laxity produces Jaccoud deformity."
+    },
+    {
+      "id": "q3180",
+      "selected": "A",
+      "reason": "A common bridging atrioventricular valve with inlet ventricular and primum atrial defects localizes the developmental problem to the cushions dividing the AV canal."
+    },
+    {
+      "id": "q3181",
+      "selected": "C",
+      "reason": "Appearance of fatty-acid label without comparable particle-protein transfer, and sensitivity to maternal surface lipase inhibition, support extracellular triglyceride cleavage and fatty acid uptake."
+    },
+    {
+      "id": "q3182",
+      "selected": "D",
+      "reason": "On the displayed curve the largest positive shift occurs at +2 hours. Two hours after the 6 am minimum is 8 am. The numeric alt matches the trajectory."
+    },
+    {
+      "id": "q3183",
+      "selected": "A",
+      "reason": "The drawn inversion from B through E contains the marked centromere in both homologs. A single exchange inside a pericentric inversion gives monocentric recombinants with reciprocal terminal duplication and deletion."
+    },
+    {
+      "id": "q3184",
+      "selected": "D",
+      "reason": "A six-year progressive multisite pure upper motor neuron syndrome with repeatedly normal denervation studies and exclusion of alternative structural or inherited disease supports primary lateral sclerosis."
+    },
+    {
+      "id": "q3185",
+      "selected": "D",
+      "reason": "A neuropathic, warm, relatively painless foot with a collapsing fragmented midfoot and intact pulses is Charcot neuroarthropathy. Loss of protective sensation permits repeated loading injury."
+    },
+    {
+      "id": "q3186",
+      "selected": "B",
+      "reason": "Hematocrit tracks cell count times MCV. A nearly unchanged erythrocyte count with falling MCV and ferritin after phlebotomy points to iron-limited hemoglobin synthesis."
+    },
+    {
+      "id": "q3187",
+      "selected": "A",
+      "reason": "Familial isolated glomerular hematuria and a heterozygous COL4A3 variant with largely normal function and light microscopy suggest diffuse GBM thinning."
+    },
+    {
+      "id": "q3188",
+      "selected": "D",
+      "reason": "On the supplied photograph the skin lesion is a discrete, lobulated, red-purple nodule with a roughly crusted surface. Its course after contact between abraded skin and affected lambs fits orf."
+    },
+    {
+      "id": "q3189",
+      "selected": "E",
+      "reason": "The bereaved daughter confirms she heard and asks for processing time. Remaining present in silence respects her cue and allows her to set the pace."
+    },
+    {
+      "id": "q3190",
+      "selected": "A",
+      "reason": "Two stable-state 2-hour OGTT glucoses exceed 200 mg/dL on separate occasions in a patient with CF. Normal fasting glucose and low HbA1c do not exclude CF-related diabetes."
+    },
+    {
+      "id": "q3191",
+      "selected": "C",
+      "reason": "Restoration of plasma volume plus a delayed fall in hematocrit implies recruitment of cell-free interstitial fluid into blood after acute whole-blood loss."
+    },
+    {
+      "id": "q3192",
+      "selected": "B",
+      "reason": "IL-17A promotes epithelial chemokine signals that recruit neutrophils to mucosal Candida. Normal circulating neutrophil number and oxidative function, together with few mucosal neutrophils after IL-17 blockade, favor disrupted local recruitment."
+    },
+    {
+      "id": "q3193",
+      "selected": "C",
+      "reason": "Pointing out an airplane while alternating gaze with the father shares an experience for its own sake. The food-related alternatives illustrate requesting."
+    },
+    {
+      "id": "q3194",
+      "selected": "E",
+      "reason": "New cysts arising in small kidneys after years of dialysis indicate acquired cystic kidney disease, which increases renal cell carcinoma risk."
+    },
+    {
+      "id": "q3195",
+      "selected": "A",
+      "reason": "Reduced gastric solubilization reduces ferric iron available for brush-border reduction. The first affected entry step in an enterocyte is apical transport of ferrous iron by DMT1. Ferroportin receives intracellular iron downstream."
+    },
+    {
+      "id": "q3196",
+      "selected": "E",
+      "reason": "The recurring distressing image is ego-dystonic, recognized as self-generated, and unwanted. Checking and avoidance respond to it."
+    },
+    {
+      "id": "q3197",
+      "selected": "C",
+      "reason": "The patient agreed to observation and explicitly expects the physician to perform drainage. Disclosing the actual proposed role and offering performance by the physician respects that choice."
+    },
+    {
+      "id": "q3198",
+      "selected": "A",
+      "reason": "Ampicillin and ceftriaxone can occupy complementary enterococcal PBPs, producing synergy in selected enterococcal infections."
+    },
+    {
+      "id": "q3199",
+      "selected": "C",
+      "reason": "The rendered curve shows a sharp increase in calcium after reperfusion. With renewed ATP availability, the damaged myofibrils hypercontract, leaving dense transverse contraction bands."
+    },
+    {
+      "id": "q3200",
+      "selected": "C",
+      "reason": "In the delivered field, granular pigment is conspicuous in elongated perinuclear aggregates in striated myocytes. With aging and a negative iron stain this fits lipofuscin, a lysosomal residual body pigment."
+    },
+    {
+      "id": "q3201",
+      "selected": "C",
+      "reason": "Destructive, extensive stromal invasion by irregular tumor nests separates carcinoma from a serous borderline tumor that may show papillae, tufting and stratification."
+    },
+    {
+      "id": "q3202",
+      "selected": "D",
+      "reason": "The photograph shows short intersecting bundles of bland spindle cells with radiating arrangements. With CD34 expression and a slow-growing plaque this supports DFSP, which has occult infiltrative projections through subcutaneous fat."
+    },
+    {
+      "id": "q3203",
+      "selected": "B",
+      "reason": "Preventing thrombin from binding endothelial thrombomodulin reduces activation of protein C. Less protein C activation leaves more factor Va active after incubation with protein S."
+    },
+    {
+      "id": "q3204",
+      "selected": "E",
+      "reason": "A newly disconnected adrenal cortex can still respond to exogenous ACTH the morning after surgery. After months without ACTH trophic support, the fasciculata atrophies and produces less stimulated cortisol despite bypassing the pituitary at both tests."
+    }
+  ]
+}

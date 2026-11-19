@@ -10506,6 +10506,40 @@ function openAndSolidBars(draw, solidFill, openFill) {
   };
 }
 
+function lightTiming3182() {
+  const observations = [[-8, -0.2], [-6, -0.7], [-4, -1.8], [-2, -1.1], [0, 0], [2, 1.5], [4, 0.9], [6, 0.4], [8, 0.1]];
+  const x = hour => 76 + (hour + 8) * 27;
+  const y = shift => 106 - shift * 36;
+  const line = (x1, y1, x2, y2, stroke = '#444') => '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + stroke + '"/>';
+  const tick = (xx, yy, value) => '<text x="' + xx + '" y="' + yy + '" text-anchor="middle">' + value + '</text>';
+  const grid = [-2, -1, 0, 1, 2].map(k => line(76, y(k), 508, y(k), k === 0 ? '#222' : '#ddd') + tick(52, y(k) + 4, k > 0 ? '+' + k : String(k)));
+  const ticks = [-8, -6, -4, -2, 0, 2, 4, 6, 8].map(k => line(x(k), 179, x(k), 184) + tick(x(k), 200, k > 0 ? '+' + k : String(k)));
+  const path = observations.map(([hour, shift]) => x(hour) + ',' + y(shift)).join(' ');
+  const points = observations.map(([hour, shift]) => '<circle cx="' + x(hour) + '" cy="' + y(shift) + '" r="3.7" fill="#222"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="550" height="246" viewBox="0 0 550 246"><rect width="550" height="246" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#222">' + grid.join('') + line(76, 34, 76, 179) + line(76, 179, 508, 179) + ticks.join('') + '<polyline points="' + path + '" fill="none" stroke="#222" stroke-width="2"/>' + points + '<text transform="translate(18,110) rotate(-90)" text-anchor="middle">Phase shift (hours)</text>' + tick(292, 225, 'Light pulse relative to body temperature minimum (hours)') + '</g></svg>';
+}
+function segments3183() {
+  const rows = [['Homolog 1', ['A', 'B', 'C', '●', 'D', 'E', 'F']], ['Homolog 2', ['A', 'E', 'D', '●', 'C', 'B', 'F']]];
+  const drawings = rows.map(([name, segments], row) => {
+    const mid = 40 + 46 * row;
+    const cells = segments.map((segment, i) => {
+      const xx = 122 + 45 * i;
+      if (segment === '●') return '<circle cx="' + (xx + 21) + '" cy="' + mid + '" r="7" fill="#252525"/>';
+      return '<rect x="' + xx + '" y="' + (mid - 13) + '" width="42" height="26" fill="white" stroke="#424242"/><text x="' + (xx + 21) + '" y="' + (mid + 5) + '" text-anchor="middle">' + segment + '</text>';
+    }).join('');
+    return '<text x="13" y="' + (mid + 5) + '">' + name + '</text><path d="M120 ' + mid + ' H435" stroke="#555"/>' + cells;
+  });
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="468" height="145" viewBox="0 0 468 145"><rect width="468" height="145" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#222">' + drawings.join('') + '<circle cx="157" cy="124" r="6" fill="#252525"/><text x="171" y="129">Centromere</text></g></svg>';
+}
+
+function reoxygenationCalciumCourse() {
+  const xs = [75, 141, 207, 273, 339, 405];
+  const ticks = ['−4', '−2', '0', '2', '4', '6'];
+  const timeLabels = xs.map((x, i) => '<path d="M' + x + ' 178v5" stroke="#333"/><text x="' + x + '" y="199" text-anchor="middle">' + ticks[i] + '</text>').join('');
+  const yLabels = [[158, '1'], [113, '2'], [68, '3']].map(([y, label]) => '<path d="M68 ' + y + 'h7" stroke="#333"/><text x="61" y="' + (y + 4) + '" text-anchor="end">' + label + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240"><rect width="440" height="240" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#171717"><text x="22" y="118" text-anchor="middle" transform="rotate(-90 22 118)">Cytosolic Ca²⁺ (relative units)</text><text x="240" y="227" text-anchor="middle">Time (min)</text><path d="M75 40v138h334" fill="none" stroke="#333" stroke-width="1.5"/>' + timeLabels + yLabels + '<path d="M207 42v136" stroke="#666" stroke-dasharray="4 4"/><text x="211" y="23" text-anchor="middle">Flow restored</text><path d="M207 27v9m-3-4 3 4 3-4" stroke="#555" fill="none"/><path d="M75 154 C105 153 124 150 142 147 S186 141 207 136 C211 128 214 97 222 62 S234 44 245 65 S264 104 279 117 S309 137 338 144 S384 151 405 153" fill="none" stroke="#191919" stroke-width="2.7" stroke-linecap="round"/></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -10895,6 +10929,9 @@ export const FIGURES = {
   'q2981-strain-pressure.svg': pressure,
   'q2991-hormone-course.svg': hormone2991,
   'q2997-outlet-vitamin-recovery-series.svg': openAndSolidBars(vitamins, '#286483', '#a85222'),
+  'q3182-light-response.svg': lightTiming3182,
+  'q3183-segment-order.svg': segments3183,
+  'q3199-calcium-course.svg': reoxygenationCalciumCourse,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
