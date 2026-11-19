@@ -11027,6 +11027,57 @@ function doseCycle4665() {
   return parts.join('\n') + '\n';
 }
 
+function uptake4686() {
+  const x = v => 75 + (v - 3) * 36,
+    y = v => 229 - v * 52,
+    marks = [[4, 1.52], [5.5, 2.09], [7, 2.67], [8, 2.98], [9, 3.0], [12, 3.0], [15, 3.0]];
+  const curve = '<polyline points="' + marks.map(p => x(p[0]) + ',' + y(p[1])).join(' ') + '" fill="none" stroke="#222" stroke-width="2.8"/>';
+  let ticks = '';
+  for (const v of [4, 6, 8, 10, 12, 14]) ticks += '<path d="M' + x(v) + ' 229v6" stroke="#222"/><text x="' + x(v) + '" y="254" text-anchor="middle">' + v + '</text>';
+  for (const v of [0, 1, 2, 3, 4]) ticks += '<path d="M69 ' + y(v) + 'h6" stroke="#222"/><text x="62" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 304"><rect width="580" height="304" fill="white"/><g font-family="Arial,sans-serif" fill="#171717" font-size="17"><path d="M75 19V229H520" fill="none" stroke="#222"/>' + ticks + curve + '<circle cx="' + x(5.5) + '" cy="' + y(2.09) + '" r="5"/><text x="' + (x(5.5) - 15) + '" y="' + (y(2.09) - 12) + '">P</text><circle cx="' + x(12) + '" cy="' + y(3) + '" r="5"/><text x="' + x(12) + '" y="' + (y(3) - 12) + '" text-anchor="middle">Q</text><text x="304" y="288" text-anchor="middle">Oxygen delivery (mL/kg/min)</text><text x="22" y="142" text-anchor="middle" transform="rotate(-90 22 142)">O₂ uptake (mL/kg/min)</text></g></svg>';
+}
+
+function build4688() {
+  const panels = [{
+    x: 79,
+    max: 600,
+    step: 200,
+    values: [600, 400],
+    name: 'Superior mesenteric artery'
+  }, {
+    x: 319,
+    max: 90,
+    step: 30,
+    values: [60, 80],
+    name: 'Forearm'
+  }];
+  const content = panels.map(p => {
+    const y = n => 209 - 142 * n / p.max;
+    let ticks = '';
+    for (let n = 0; n <= p.max; n += p.step) ticks += '<path d="M' + p.x + ' ' + y(n) + 'h152" stroke="#ddd"/><text x="' + (p.x - 9) + '" y="' + (y(n) + 5) + '" text-anchor="end">' + n + '</text>';
+    const bars = p.values.map((n, i) => '<rect x="' + (p.x + 27 + i * 63) + '" y="' + y(n) + '" width="34" height="' + (209 - y(n)) + '" fill="' + (i ? '#444' : 'white') + '" stroke="#222"/><text x="' + (p.x + 44 + i * 63) + '" y="230" text-anchor="middle">' + (i ? 'Octreotide' : 'Placebo') + '</text>').join('');
+    return ticks + bars + '<path d="M' + p.x + ' 58V209h152" fill="none" stroke="#222"/><text x="' + (p.x + 76) + '" y="35" text-anchor="middle">' + p.name + '</text>';
+  }).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 249"><rect width="512" height="249" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#222">' + content + '<text transform="translate(16 138) rotate(-90)" text-anchor="middle">Flow (mL/min)</text></g></svg>';
+}
+
+function pressure4699() {
+  const x = t => 70 + t * 300,
+    y = p => 237 - p * 10;
+  let marks = '';
+  for (const t of [0, 0.25, 0.50, 0.75, 1, 1.25, 1.5]) marks += '<path d="M' + x(t) + ' 237v5" stroke="#222"/><text x="' + x(t) + '" y="262" text-anchor="middle">' + t + '</text>';
+  for (const p of [0, 5, 10, 15, 20]) marks += '<path d="M64 ' + y(p) + 'h6" stroke="#222"/><text x="58" y="' + (y(p) + 5) + '" text-anchor="end">' + p + '</text>';
+  const pts = [];
+  for (let j = 0; j <= 140; j++) {
+    const t = j / 100,
+      p = 6.625 + 6 * t * t;
+    pts.push(x(t) + ',' + y(p));
+  }
+  for (const [t, p, l] of [[0.25, 7, 'A'], [0.75, 10, 'B'], [1.25, 16, 'C']]) marks += '<circle cx="' + x(t) + '" cy="' + y(p) + '" r="4.5"/><text x="' + (x(t) - 7) + '" y="' + (y(p) - 10) + '" text-anchor="end">' + l + '</text>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 310"><rect width="580" height="310" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#161616"><path d="M70 22V237H534" fill="none" stroke="#222"/><polyline points="' + pts.join(' ') + '" fill="none" stroke="#242424" stroke-width="2.5"/>' + marks + '<text x="295" y="291" text-anchor="middle">Inspiratory time (s)</text><text x="20" y="141" text-anchor="middle" transform="rotate(-90 20 141)">Airway pressure (cm H₂O)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11454,6 +11505,9 @@ export const FIGURES = {
   'q4604-right.svg': right4604,
   'q4612-eye-position.svg': build4612,
   'q4665-dose-cycle.svg': doseCycle4665,
+  'q4686-uptake.svg': uptake4686,
+  'q4688-regional-flow.svg': build4688,
+  'q4699-pressure.svg': pressure4699,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

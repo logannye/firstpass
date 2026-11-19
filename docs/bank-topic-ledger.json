@@ -37150,5 +37150,325 @@
   "diagnosis": "Separating two abnormal systolic outlets when quantifying mitral regurgitation",
   "concept": "Subtract both effective aortic flow and an independently measured left-to-right ventricular shunt from total left ventricular ejection before attributing residual volume to the mitral valve.",
   "asks": "calculate blood volume regurgitating to the atrium"
+ },
+ {
+  "id": "q4667",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary oxalate nephropathy after heavy star fruit intake",
+  "concept": "Differentiate intratubular crystal-mediated obstruction and injury from other causes of abrupt loss of filtration after a dietary exposure",
+  "asks": "mechanism of a food-associated kidney injury"
+ },
+ {
+  "id": "q4668",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Neurosarcoidosis involving the optic chiasm and hypothalamic-pituitary pathway",
+  "concept": "Localize new bitemporal field loss and central water-conservation failure to adjacent structures affected by inflammatory disease",
+  "asks": "location of a single inflammatory lesion"
+ },
+ {
+  "id": "q4669",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Atrial standstill with preserved ventricular excitability",
+  "concept": "Distinguish sinus arrest from diffuse atrial electrical inexcitability using local electrograms and atrial pacing during a regular escape rhythm",
+  "asks": "diagnosis of persistent bradycardia"
+ },
+ {
+  "id": "q4670",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Portosystemic bypass and mesangial IgA deposition",
+  "concept": "Predict the systemic fate of gut-derived IgA complexes when portal blood bypasses a hepatic clearance site without a change in immune production",
+  "asks": "mechanism of secondary glomerular deposition"
+ },
+ {
+  "id": "q4671",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Stimulant-associated delusional infestation",
+  "concept": "Distinguish a fixed infestation belief from an isolated tactile hallucination or primary delusional disorder using the course of prescribed stimulant exposure",
+  "asks": "diagnosis of a new fixed somatic belief"
+ },
+ {
+  "id": "q4672",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Macro–creatine kinase as a cause of persistent enzyme elevation",
+  "concept": "Distinguish delayed clearance of an immunoglobulin-bound enzyme from ongoing escape of new enzyme from injured myofibers",
+  "asks": "interpretation of persistent hyperCKemia"
+ },
+ {
+  "id": "q4673",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying what a patient means by stopping tobacco when using oral nicotine pouches",
+  "concept": "Distinguish a goal of stopping cigarette smoke exposure from a separate goal regarding nicotine and elicit the patient's next priority without invalidating progress",
+  "asks": "response to discordant screening responses"
+ },
+ {
+  "id": "q4674",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulmonary and swallowed contributions to systemic inhaled drug exposure",
+  "concept": "Calculate pulmonary and gastrointestinal delivery separately to show why reducing the swallowed share need not lower systemic exposure",
+  "asks": "systemic availability with two inhaler configurations"
+ },
+ {
+  "id": "q4675",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endosporulating structures within an inflammatory nasal polyp",
+  "concept": "Interpret variably sized tissue structures with distinct walls and internal granules to discriminate a sporangial inflammatory proliferation from neoplastic or other infectious lesions",
+  "asks": "tissue process producing a nasal mass"
+ },
+ {
+  "id": "q4676",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Systemic recovery of absorbed fructose carbon in other metabolites",
+  "concept": "Use differently reported quantities of tracer carbon to establish a lower bound on absorbed meal fructose despite limited unchanged fructose reaching systemic blood",
+  "asks": "interpretation of postprandial substrate tracing"
+ },
+ {
+  "id": "q4677",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Allocation ratio and statistical precision in a two-arm trial",
+  "concept": "Determine the variance penalty from unequal randomization at fixed total enrollment without interpreting it as a systematic difference in treatment effect.",
+  "asks": "compare two trial designs"
+ },
+ {
+  "id": "q4678",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary change in competition among amino acids for transport into the brain",
+  "concept": "Use two measured plasma concentrations to infer relative access of tryptophan to a shared blood–brain barrier carrier after two meals.",
+  "asks": "compare precursor availability after meals"
+ },
+ {
+  "id": "q4679",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Left ventricular pressure rise estimated from a mitral regurgitant jet",
+  "concept": "Apply the Doppler pressure relation at two instants in systole to estimate mean ventricular pressure rise per unit time under a stated atrial pressure assumption.",
+  "asks": "estimate a ventricular pressure derivative"
+ },
+ {
+  "id": "q4680",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ovarian abscess arising in an endometrioma",
+  "concept": "Use the antecedent behavior and wall of a chronically hemorrhagic ovarian cyst to identify a preexisting lesion that has become acutely infected.",
+  "asks": "identify the source of a pelvic abscess"
+ },
+ {
+  "id": "q4681",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antigen processing requirements of two recipient-cell pathways after transplantation",
+  "concept": "Use a preassembled donor complex and a donor protein recognized on recipient HLA to predict which alloreactive T-cell response survives inhibition of endosomal processing.",
+  "asks": "compare two clone responses after a selective intervention"
+ },
+ {
+  "id": "q4682",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Allergic fungal rhinosinusitis with fungal elements confined to eosinophilic mucus",
+  "concept": "Distinguish noninvasive eosinophil-rich airway disease from tissue-invasive fungal infection and a localized fungal ball using the location and inflammatory context of fungal elements.",
+  "asks": "identify a chronic sinonasal disorder"
+ },
+ {
+  "id": "q4683",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Masking of antithrombin deficiency in a factor Xa–based activity assay",
+  "concept": "Infer the direction of bias when both antithrombin and a circulating drug inhibit the enzyme used to estimate inhibitor activity.",
+  "asks": "predict two assay results from a patient's anticoagulant"
+ },
+ {
+  "id": "q4684",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of prohormone processing in proprotein convertase 1/3 deficiency",
+  "concept": "Unify severe infantile enteric dysfunction and multiple elevated peptide precursors by identifying a shared endocrine processing step.",
+  "asks": "identify the defective step in a multihormonal disorder"
+ },
+ {
+  "id": "q4685",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Disease progression between an index test and its diagnostic reference",
+  "concept": "Distinguish misclassification of disease present at testing from detection of true incident disease developing during a delay to the reference examination.",
+  "asks": "identify the design change needed to estimate contemporaneous sensitivity"
+ },
+ {
+  "id": "q4686",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Critical systemic oxygen delivery below which consumption becomes supply dependent",
+  "concept": "Use paired independent oxygen consumption and delivery data at fixed demand to locate exhaustion of extraction reserve and predict deterioration with a further fall in delivery.",
+  "asks": "interpret a whole-body oxygen transport curve"
+ },
+ {
+  "id": "q4687",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A2 blood subgroup with anti-A1 causing reverse typing discrepancy",
+  "concept": "Combine the patient's red cell reaction with a subgroup-specific lectin and differential serum reactivity against A1 and A2 reagent cells",
+  "asks": "diagnose the cause of discordant ABO results on a preoperative screen"
+ },
+ {
+  "id": "q4688",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional vascular effects of octreotide after a carbohydrate meal",
+  "concept": "Compare flow and simultaneous pressure in a splanchnic and a nonsplanchnic bed to distinguish a selective vascular response after nutrient delivery",
+  "asks": "identify the regional change in conductance associated with restoration of postprandial arterial pressure"
+ },
+ {
+  "id": "q4689",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinct etiologic pathways to Merkel cell carcinoma",
+  "concept": "Compare a tumor's sequence spectrum and viral-marker findings with a known UV-damaged skin control and an independent virus-associated tumor",
+  "asks": "infer which tumor has evidence for a nonviral mutational pathway despite identical histology"
+ },
+ {
+  "id": "q4690",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Radiation-associated cutaneous angiosarcoma of the breast",
+  "concept": "Distinguish a secondary infiltrative endothelial malignancy from chronic irradiation changes, atypical vascular lesions and recurrent mammary carcinoma",
+  "asks": "diagnose an enlarging cutaneous lesion within a previously irradiated field"
+ },
+ {
+  "id": "q4691",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Maintaining continuity when a telehealth connection is unreliable",
+  "concept": "Agree on a workable backup method and permissible contact details with the patient before discussing a sensitive matter on an unstable connection",
+  "asks": "choose the next communication step"
+ },
+ {
+  "id": "q4692",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting clonal relationships among multiple uterine leiomyomas",
+  "concept": "Use stable X-inactivation in separate benign nodules to distinguish evidence for independent origins from chance agreement at a binary marker",
+  "asks": "interpret three leiomyoma samples and normal myometrium"
+ },
+ {
+  "id": "q4693",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Calculating iodine delivery during mixed milk feeding",
+  "concept": "Weight milk iodine concentration by daily consumed volumes and include iodine in formula before comparing infant nutrient intake",
+  "asks": "determine which infant's estimated dietary iodine intake is higher and by how much"
+ },
+ {
+  "id": "q4694",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "State dependence of altered cortisol feedback in depression",
+  "concept": "Distinguish within-person change with remission from specificity for depression using matched dexamethasone exposure and a psychiatric comparison group",
+  "asks": "interpret a neuroendocrine study without inferring causation or assigning a diagnosis from a test"
+ },
+ {
+  "id": "q4695",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gastric destruction of a protein-loss marker",
+  "concept": "Use stable loss of independently labeled albumin and changing recovery of alpha-1 antitrypsin during acid suppression to distinguish marker degradation from increasing leakage",
+  "asks": "interpret discrepant measures of enteric protein loss in giant-fold gastropathy"
+ },
+ {
+  "id": "q4696",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Residual motion discrimination outside conscious vision after striate cortex injury",
+  "concept": "Compare forced-choice motion judgments and reported awareness in a mapped hemifield to infer residual access to extrastriate visual processing",
+  "asks": "identify the remaining function without assuming recovery of conscious visual perception"
+ },
+ {
+  "id": "q4697",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinct cellular origins of tunnel resorption and osteoid deposition during graft incorporation",
+  "concept": "Use restricted hematopoietic lineage labeling to distinguish the cells that excavate processed bone from cells that refill its tunnels.",
+  "asks": "predict the labeling pattern at a host–graft junction"
+ },
+ {
+  "id": "q4698",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reappearance of native antigen on follicular dendritic cells",
+  "concept": "Interpret two antibody probes and a surface stripping step to distinguish cycling of intact immune complexes from presentation of processed peptide.",
+  "asks": "identify antigen available to a germinal-center B cell"
+ },
+ {
+  "id": "q4699",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Within-breath loss of respiratory system compliance at constant inspiratory flow",
+  "concept": "Compare equal volume increments on a pressure-time tracing to determine the direction of change in incremental compliance.",
+  "asks": "interpret the shape of an inspiratory pressure trace"
+ },
+ {
+  "id": "q4700",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating feeding-tube loss of warfarin from an enteral formula effect",
+  "concept": "Use crossed delivery and formulation conditions to distinguish loss from the delivery device from nutrient effects on vitamin K–dependent factors.",
+  "asks": "interpret a simulation of medication delivery"
+ },
+ {
+  "id": "q4701",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Directional photon capture and the energy required for equal cone and rod responses",
+  "concept": "Infer the threshold change needed to compensate for loss of effective photon capture in cone- and rod-dominated conditions.",
+  "asks": "predict a brightness-matching adjustment"
+ },
+ {
+  "id": "q4702",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing conflicting preventive screening recommendations",
+  "concept": "Reconcile different recommendations that use the same outcome estimates by explaining trade-offs and eliciting the patient's priorities.",
+  "asks": "respond to a patient's uncertainty"
+ },
+ {
+  "id": "q4703",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Lung entrapment during an active malignant pleural effusion",
+  "concept": "Distinguish an initially expandable lung that reaches a mechanical limit during drainage from a chronically trapped lung restricted from the outset.",
+  "asks": "identify a pleural process from a biphasic response"
+ },
+ {
+  "id": "q4704",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mild neurocognitive disorder with preserved independent function",
+  "concept": "Use documented decline and compensatory strategies to distinguish mild from major neurocognitive disorder despite preserved independent living.",
+  "asks": "classify a cognitive syndrome"
+ },
+ {
+  "id": "q4705",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional hepatic growth after selective portal vein embolization",
+  "concept": "Use serial volumes of both lobes to distinguish growth of the future liver remnant from a rise in its percentage caused only by ipsilateral shrinkage.",
+  "asks": "explain a change in future remnant volume"
+ },
+ {
+  "id": "q4706",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acquired perforating dermatosis in chronic kidney disease",
+  "concept": "Identify a keratotic eruption by linking adult onset during dialysis to transepidermal extrusion rather than excoriation or ischemic necrosis.",
+  "asks": "diagnose a pruritic eruption from the biopsy"
  }
 ]
