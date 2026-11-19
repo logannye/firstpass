@@ -1,0 +1,258 @@
+{
+  "range": [
+    4747,
+    4786
+  ],
+  "reviewedRevision": "3b10312562ce74c93064508eacc5c9770f6ea64e",
+  "reviewedAt": "2026-11-19T09:47:39Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "a240e23e3c84a1990bb5eddc35a1cef2752808f0814ed8ef5e03001f1d1fb489",
+  "sourceChecks": {
+    "total": 242,
+    "printedFirstAidPage": 100,
+    "caseOrSupplementalSource": 142
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 52,
+    "quartiles": [
+      79,
+      91,
+      113
+    ],
+    "maximum": 138,
+    "optionMedian": 8.0,
+    "choices": {
+      "5": 38,
+      "6": 2
+    },
+    "figures": 4,
+    "tables": 5,
+    "labs": 0,
+    "competencies": {
+      "patient-care-diagnosis": 10,
+      "medical-knowledge": 25,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "blood-immune": 5,
+      "cardiovascular": 3,
+      "behavioral-nervous": 5,
+      "gastrointestinal": 3,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "respiratory-renal": 5,
+      "msk-skin": 4,
+      "social-sciences": 3,
+      "human-development": 1,
+      "reproductive-endocrine": 5
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 3
+  },
+  "blindReview": [
+    {
+      "id": "q4747",
+      "selected": "B",
+      "reason": "The actual spindle tumor cells carry CD21/CD23/CD35 without CD45 or keratin, identifying a follicular dendritic lineage rather than a tumor of interspersed lymphocytes."
+    },
+    {
+      "id": "q4748",
+      "selected": "A",
+      "reason": "At the same 40-mN load, shortening at 1.5 versus 3 mm/s halves external power. Both retain 80 mN peak isometric force."
+    },
+    {
+      "id": "q4749",
+      "selected": "C",
+      "reason": "The cell uptake measurement and adequate ATP do not explain poor activity in a lysate supplied with thiamine and ATP. Rescue with the already pyrophosphorylated cofactor localizes failure to thiamine diphosphate generation rather than the catalytic E1 protein or intestinal absorption."
+    },
+    {
+      "id": "q4750",
+      "selected": "C",
+      "reason": "The diplopia is monocular and diminishes when an aperture excludes the implant edge. An unstable decentered implant can split the optical image; a motor palsy would not persist monocularly."
+    },
+    {
+      "id": "q4751",
+      "selected": "B",
+      "reason": "The actual section shows small rounded bodies along the luminal surface of the epithelium. The free monosaccharide drink already causes little breath hydrogen. Predigesting lactose should similarly reduce delivery of unabsorbed sugar to fermenting colonic organisms, producing a smaller rise."
+    },
+    {
+      "id": "q4752",
+      "selected": "B",
+      "reason": "The gap changes from 141−132−25 = −16 to 141−105−25 = 11. Chloride falsely attributed to bromide by the first assay accounts for the 27-point difference."
+    },
+    {
+      "id": "q4753",
+      "selected": "C",
+      "reason": "Differencing independent repeats cancels the personal effect and adds two equal error variances, so measurement error variance is 16; the stable-effect variance is 36−16 = 20."
+    },
+    {
+      "id": "q4754",
+      "selected": "B",
+      "reason": "Chronic antiarrhythmic exposure, sun-exposed gray skin with normal central oxygenation, and dermal pigment indicate amiodarone pigmentation."
+    },
+    {
+      "id": "q4755",
+      "selected": "D",
+      "reason": "Movement during stable breathing and concurrent arousal persist on adequate pressure in Y but subside in X. This favors investigating an independent sleep motor process without assigning a diagnosis on these counts alone."
+    },
+    {
+      "id": "q4756",
+      "selected": "D",
+      "reason": "Normoglycemia and isolated glucosuria confined to pregnancy support a transient change in renal handling. There is neither evidence of global proximal tubulopathy nor a persistent inherited defect."
+    },
+    {
+      "id": "q4757",
+      "selected": "C",
+      "reason": "Patient-level sensitivity counts wrong-side positives so it is (66+18)/100 = 84%. Correct side localization is 66%, a difference of 18 percentage points."
+    },
+    {
+      "id": "q4758",
+      "selected": "B",
+      "reason": "Soluble A antigen in a secretor’s saliva binds the limiting anti-A before it can agglutinate the common indicator cells. Equal red-cell A typing does not imply equal secretion."
+    },
+    {
+      "id": "q4759",
+      "selected": "C",
+      "reason": "Atraumatic painful thigh swelling in advanced microvascular diabetes, normal CK, focal edematous enlarged muscle with central nonenhancement and no abscess or venous thrombus fit diabetic myonecrosis."
+    },
+    {
+      "id": "q4760",
+      "selected": "B",
+      "reason": "Two recipients share a seropositive organ donor, develop actual larval infection after transplantation in separate hospitals, and had negative preceding samples. This common link better explains both illnesses than independent prior infection, including in the recipient with no endemic exposure."
+    },
+    {
+      "id": "q4761",
+      "selected": "C",
+      "reason": "Twelve mL is 0.12 dL, containing 1.2 g hemoglobin and 4.08 mg iron. Absorbed intake is 2.8 mg, yielding approximately 1.3 mg net loss."
+    },
+    {
+      "id": "q4762",
+      "selected": "A",
+      "reason": "Failure of wrist flexion to passively extend the little MCP despite full range indicates loss of mechanical extensor continuity; a pure motor nerve lesion would preserve this tenodesis effect."
+    },
+    {
+      "id": "q4763",
+      "selected": "D",
+      "reason": "The patient explicitly identifies the operator's own experience as relevant to choosing between approaches. Separating primary and assistant roles answers the question truthfully, while colleague availability and the alternative can be discussed without treating institutional outcomes as the surgeon's own."
+    },
+    {
+      "id": "q4764",
+      "selected": "E",
+      "reason": "The negative oral challenge and regular tolerance verify the active restriction is outdated. Changing it in the ordering system and checking the next tray resolves the immediate nutrition problem."
+    },
+    {
+      "id": "q4765",
+      "selected": "E",
+      "reason": "From the actual bars, respiratory water losses are 0.020 × 600 = 12 mL and 0.030 × 600 = 18 mL. The 16-mL residual intake minus those losses gives +4 and −2 mL."
+    },
+    {
+      "id": "q4766",
+      "selected": "D",
+      "reason": "His stated objective is prevention related to his father’s experience, not weight. Explore what happened and which outcome he fears before offering an elimination plan or tests."
+    },
+    {
+      "id": "q4767",
+      "selected": "D",
+      "reason": "The recovered radiolucent obstruction was invisible even on noncontrast CT. Indinavir calculi can do this, whereas uric acid is commonly CT-visible despite being plain-film lucent."
+    },
+    {
+      "id": "q4768",
+      "selected": "C",
+      "reason": "Changing dietary nitrate and then modifying the oral contribution without a corresponding eosinophil, medication, or expiratory-flow change favors enterosalivary nitrate reduction."
+    },
+    {
+      "id": "q4769",
+      "selected": "A",
+      "reason": "On the same task the temporary hip block lowered pain six points versus one after knee block with matched saline injection in the other joint. This favors substantial hip-referred pain without excluding a knee component or quantifying long-term operative benefit."
+    },
+    {
+      "id": "q4770",
+      "selected": "A",
+      "reason": "A forceful kick loads rectus femoris, which flexes hip and extends knee. In an adolescent its attached unfused AIIS apophysis can avulse through cartilage."
+    },
+    {
+      "id": "q4771",
+      "selected": "E",
+      "reason": "A thrombus in the fetal vessel with regional downstream loss of villous capillaries and continued maternal blood around the villi identifies segmental fetal vascular malperfusion."
+    },
+    {
+      "id": "q4772",
+      "selected": "D",
+      "reason": "Only the left upper pole waveform has the low, delayed peak. Preserved main origins and the left lower pole localize obstruction to an upper-pole left segmental artery."
+    },
+    {
+      "id": "q4773",
+      "selected": "E",
+      "reason": "Destructive neutrophilic duct-epithelial lesions, inflammatory bowel disease, scant IgG4 cells and absent lymphoplasmacytic sclerosing features support type 2 autoimmune pancreatitis."
+    },
+    {
+      "id": "q4774",
+      "selected": "D",
+      "reason": "Inhibiting released lipase reduces fatty acid production and the resulting displacement of T4 from binding proteins in the specimen. Both free fatty acids and measured free T4 should be lower."
+    },
+    {
+      "id": "q4775",
+      "selected": "D",
+      "reason": "A jejunal tip downstream of the compressed duodenal third segment bypasses the obstruction. With endogenous bile and pancreatic enzymes reaching jejunum, standard triglyceride can still undergo digestion."
+    },
+    {
+      "id": "q4776",
+      "selected": "B",
+      "reason": "A new perinasal follicular pustulosis with repeated matching gram-negative isolates during months of tetracycline suggests altered flora causing secondary gram-negative folliculitis."
+    },
+    {
+      "id": "q4777",
+      "selected": "B",
+      "reason": "Restoring glycerol supplies 3-carbon substrate converted via glycerol-3-phosphate and DHAP into newly synthesized glucose. Neither unchanged glycogenolysis nor even-chain acetyl carbon explains the tracer."
+    },
+    {
+      "id": "q4778",
+      "selected": "B",
+      "reason": "Several neighboring premeiotic cells carry not only the same activating variant but also the same two rare neutral changes, which indicates a common ancestral lineage. Its expansion can enlarge the affected sperm fraction with age, unlike a segregation effect or recurrent independent postmeiotic mutations."
+    },
+    {
+      "id": "q4779",
+      "selected": "E",
+      "reason": "Marked maternal hypocalcemia with deficient maternal PTH limits fetal calcium supply, stimulating fetal PTH and skeletal mineral loss. Postnatal resolution with calcium availability favors transient secondary hyperparathyroidism."
+    },
+    {
+      "id": "q4780",
+      "selected": "A",
+      "reason": "A delayed positive closed patch test and dermatitis of air-exposed skin including shaded facial folds support airborne allergic contact dermatitis rather than photosensitivity."
+    },
+    {
+      "id": "q4781",
+      "selected": "C",
+      "reason": "Selective vulnerability to the tryptophan-free session after serotonergic treatment supports treatment-dependent precursor sensitivity during remission; an experimental relapse does not establish the initial cause of depression."
+    },
+    {
+      "id": "q4782",
+      "selected": "B",
+      "reason": "The actual curve is below zero at X, so passive restoring force lengthens the cell. Above zero at Y, force shortens it back toward the 1.9 µm slack length."
+    },
+    {
+      "id": "q4783",
+      "selected": "C",
+      "reason": "Emphysema reduces recoil while fibrosis increases it, allowing nearly preserved TLC. Loss of surface area and interstitial diffusion impairment both reduce DLCO."
+    },
+    {
+      "id": "q4784",
+      "selected": "D",
+      "reason": "With only 5% of 56,000 cells divided, approximately 53,200 are undivided after apoptosis blockade, versus about 14,400 when IL-7 is simply withheld. The divided fraction stays near 4–5% despite the large increase in viable cells, far below the 40% with IL-7."
+    },
+    {
+      "id": "q4785",
+      "selected": "A",
+      "reason": "Unabsorbed intake is 800×0.60=480 mg/day. The additional 570−480=90 mg/day in stool is endogenous."
+    },
+    {
+      "id": "q4786",
+      "selected": "B",
+      "reason": "Pseudoathetotic posturing worsens without visual guidance and finger-position discrimination is absent with intact strength and superficial sensation, supporting impaired proprioception."
+    }
+  ]
+}
