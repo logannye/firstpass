@@ -27870,5 +27870,325 @@
   "diagnosis": "Pulmonary veno-occlusive disease with vasodilator-associated edema",
   "concept": "Unify a normal wedge pressure, severely reduced diffusion capacity and edema after increasing pulmonary arterial inflow.",
   "asks": "diagnose a pulmonary vascular disorder"
+ },
+ {
+  "id": "q3485",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Competing agendas during a family-accompanied visit",
+  "concept": "Acknowledge a companion's request for cognitive testing and invite the patient to state the reason for the visit before prioritizing",
+  "asks": "response"
+ },
+ {
+  "id": "q3486",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localization of a superficial hypopigmenting mycosis",
+  "concept": "Choose the tissue layer in which to look for organisms causing photographed patchy truncal dyspigmentation and distinguish deeper causes",
+  "asks": "anatomy"
+ },
+ {
+  "id": "q3487",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Poor insight during obsessive-compulsive symptoms",
+  "concept": "Interpret a strongly held contamination prediction in light of changing conviction and relief-seeking rituals",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3488",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Load sensitivity of impaired ventricular contraction",
+  "concept": "Compare changes in ejected volume with the same pressure increment in ventricles with different end-systolic elastance",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3489",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Cumulative incidence with sequential conditional risks",
+  "concept": "Combine disease-free survival through two intervals when the second risk applies only to those still unaffected",
+  "asks": "calculation"
+ },
+ {
+  "id": "q3490",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nodular fasciitis",
+  "concept": "Distinguish a rapidly growing myofibroblastic proliferation from sarcoma using architecture, cell morphology and interval regression",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3491",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tissue-restricted APC mosaicism",
+  "concept": "Use sequencing from independent adenomas and non-neoplastic colonic crypts to infer the timing of a shared APC variant",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3492",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Uneven emptying of small airways in early cystic fibrosis",
+  "concept": "Interpret the discordance between normal forced spirometry and delayed end-tidal tracer clearance during tidal breathing",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3493",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vertebral endplate seeding in staphylococcal endocarditis",
+  "concept": "Identify how a valvular bloodstream infection can produce contiguous destruction across a lumbar disc in an adult without spinal instrumentation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3494",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Primary plasma cell leukemia",
+  "concept": "Distinguish a newly presenting symptomatic plasma cell malignancy with numerous clonal circulating cells from marrow-confined or reactive disorders",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3495",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anti-CCP antibodies in palindromic rheumatism",
+  "concept": "Interpret anticitrullinated peptide antibodies as a prognostic marker in episodic inflammatory arthritis with normal joints between attacks.",
+  "asks": "interpret a test in its clinical context"
+ },
+ {
+  "id": "q3496",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Infantile Alexander disease",
+  "concept": "Recognize frontal-predominant progressive white matter disease with megalencephaly and a pathogenic astrocytic intermediate-filament gene variant.",
+  "asks": "diagnose an infantile white matter disorder"
+ },
+ {
+  "id": "q3497",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Phosphodiesterase-4 inhibition during maintenance treatment of COPD",
+  "concept": "Predict the change in cyclic nucleotide turnover produced by a PDE4 inhibitor given to reduce COPD exacerbations.",
+  "asks": "infer a cellular drug effect"
+ },
+ {
+  "id": "q3498",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Muscular-predominant eosinophilic gastroenteritis",
+  "concept": "Diagnose predominant mural eosinophilic disease causing intermittent bowel obstruction despite unrevealing superficial samples.",
+  "asks": "diagnose intestinal wall inflammation"
+ },
+ {
+  "id": "q3499",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pretibial myxedema following treatment of Graves disease",
+  "concept": "Recognize localized autoimmune thyroid dermopathy despite biochemical euthyroidism and distinguish it from systemic edema.",
+  "asks": "diagnose persistent lower-leg plaques"
+ },
+ {
+  "id": "q3500",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retinotopic mapping of the inferior bank of the calcarine sulcus",
+  "concept": "Map a superior homonymous visual field defect to the contralateral inferior bank within confirmed primary occipital cortex.",
+  "asks": "localize a cortical field representation"
+ },
+ {
+  "id": "q3501",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Protease protection by epithelial secretory component of IgA",
+  "concept": "Distinguish the source of a protease-protective domain on luminal IgA from the joining chain supplied by a plasma cell.",
+  "asks": "interpret a protein-tracing experiment"
+ },
+ {
+  "id": "q3502",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Focal alveolar capillary injury in pulmonary contusion",
+  "concept": "Interpret localized vertical lung ultrasound artifacts after blunt trauma as evidence for loss of aeration from alveolar-capillary injury.",
+  "asks": "infer the underlying change on ultrasound"
+ },
+ {
+  "id": "q3503",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Basolateral GLUT2 deficiency in Fanconi–Bickel syndrome",
+  "concept": "Explain reversal of hepatic glucose flux between fasting and feeding in a renal-hepatic glucose transporter syndrome, distinguishing facilitated diffusion from coupled transport.",
+  "asks": "integrate transport data across kidney and liver"
+ },
+ {
+  "id": "q3504",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impaired neuronal tyrosine hydroxylation in dopa-responsive dystonia",
+  "concept": "Connect limited tetrahydrobiopterin synthesis to the dopamine pathway reaction bypassed by low-dose levodopa.",
+  "asks": "identify a deficient biochemical reaction"
+ },
+ {
+  "id": "q3505",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Object permanence during an infant's search",
+  "concept": "Interpret continued search for an entirely concealed object after its location is changed in view of the infant",
+  "asks": "developmental skill"
+ },
+ {
+  "id": "q3506",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent senescence after a damage-induced cell-cycle arrest",
+  "concept": "Separate durable arrest in metabolically active fibroblasts from reversible growth-factor withdrawal and terminal cell death",
+  "asks": "cellular response"
+ },
+ {
+  "id": "q3507",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Acknowledgment of a name and identity during bereavement",
+  "concept": "Respond to a bereaved parent's explicit request to refer to the deceased child by her name and preserve the parent's choice about discussing her",
+  "asks": "bereavement communication"
+ },
+ {
+  "id": "q3508",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Closing a pharmacy communication gap after a medication discontinuation",
+  "concept": "Resolve a refilled discontinued medicine by checking actual use and communicating the change directly to the dispensing pharmacy",
+  "asks": "team communication"
+ },
+ {
+  "id": "q3509",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Normal hepatic venous gradient despite a presinusoidal portal block",
+  "concept": "Localize portal resistance by comparing direct portal pressure with free and wedged hepatic venous pressures",
+  "asks": "pressure measurement"
+ },
+ {
+  "id": "q3510",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contribution of human milk lipase to neonatal fat digestion",
+  "concept": "Infer the role of a heat-labile milk component by selective restoration of ester hydrolysis at matched bile salt exposure",
+  "asks": "nutritional physiology"
+ },
+ {
+  "id": "q3511",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lymphoid origin of late implant-associated breast effusion",
+  "concept": "Identify the cellular source of a CD30-positive, clonally rearranged population in a delayed periprosthetic collection",
+  "asks": "tissue origin"
+ },
+ {
+  "id": "q3512",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Developmental coordination disorder",
+  "concept": "Distinguish longstanding impaired motor skill acquisition across school and self-care from weakness, ataxia or isolated difficulty with written expression",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3513",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute fetal blood redistribution after monochorionic cotwin demise",
+  "concept": "Explain abrupt anemia and hypoperfusion in the survivor by an acute pressure change across shared placental vessels",
+  "asks": "perinatal circulation"
+ },
+ {
+  "id": "q3514",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localization of molluscum inclusions within epidermal cells",
+  "concept": "Use an actual epidermal inclusion pattern to infer the intracellular compartment used by the causative DNA virus",
+  "asks": "clinical microbiology"
+ },
+ {
+  "id": "q3515",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Two tick-borne infections affecting distinct blood cell populations",
+  "concept": "Identify the red-cell coinfection underlying persistent nonimmune hemolysis once granulocytic anaplasmosis improves",
+  "asks": "clinical microbiology"
+ },
+ {
+  "id": "q3516",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anatomic path of septic portal thrombophlebitis from sigmoid diverticulitis",
+  "concept": "Trace the venous route by which a distal colonic infection produces portal branch thrombosis and multiple liver lesions",
+  "asks": "portal circulation"
+ },
+ {
+  "id": "q3517",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Activation of classical complement by surface-bound C-reactive protein",
+  "concept": "Distinguish antibody-independent recruitment of C1q from alternative and lectin pathway activation in an acute-phase serum experiment",
+  "asks": "innate immunity"
+ },
+ {
+  "id": "q3518",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "MAP kinase dependence of the classic hairy-cell leukemia clone",
+  "concept": "Use a leukemia-associated activating BRAF substitution to predict the earliest downstream change with selective kinase inhibition",
+  "asks": "oncogenic pathway"
+ },
+ {
+  "id": "q3519",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Absent pancreatic glucagon counterregulation after total pancreatectomy",
+  "concept": "Localize poor glucose recovery after insulin from retained hepatic response to exogenous glucagon but impaired endogenous glucagon response",
+  "asks": "endocrine integration"
+ },
+ {
+  "id": "q3520",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Small-vessel antiphospholipid nephropathy in lupus",
+  "concept": "Distinguish an occlusive renal vascular lesion from immune-complex glomerulonephritis in a patient with persistent antiphospholipid antibodies",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3521",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Number needed to treat when the absolute risk interval crosses zero",
+  "concept": "Transform the endpoints of an absolute risk difference interval into separate ranges of possible benefit and harm",
+  "asks": "interpretation of uncertainty"
+ },
+ {
+  "id": "q3522",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Basic calcium phosphate deposition in a destructive shoulder arthropathy",
+  "concept": "Identify the crystal family associated with a noninflammatory shoulder effusion, rotator cuff loss and submicroscopic calcium-containing particles",
+  "asks": "deposition mechanism"
+ },
+ {
+  "id": "q3523",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Abnormal force–frequency behavior in failing ventricular tissue",
+  "concept": "Use matched pacing and force data to identify loss of normal frequency-dependent contractile reserve in systolic heart failure",
+  "asks": "ventricular physiology"
+ },
+ {
+  "id": "q3524",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal contribution to the newborn's initial serum creatinine",
+  "concept": "Interpret an elevated cord creatinine followed by a spontaneous decline using placental exchange before delivery and independent neonatal clearance afterward",
+  "asks": "perinatal physiology"
  }
 ]

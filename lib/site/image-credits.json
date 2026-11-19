@@ -1,7 +1,7 @@
 {
-  "total": 127,
+  "total": 130,
   "cdc": {
-    "count": 33,
+    "count": 35,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "CDC",
@@ -9,6 +9,7 @@
       "Dr. D.S. Martin",
       "Dr. Daniel P. Perl",
       "Dr. Edwin P. Ewing, Jr.",
+      "Dr. Gavin Hart",
       "Dr. George Healy",
       "Dr. George R. Healy",
       "Dr. H.G. Scott",
@@ -17,6 +18,7 @@
       "Dr. Libero Ajello",
       "Dr. Lucille K. Georg",
       "Dr. Mae Melvin",
+      "Dr. Steve Kraus",
       "James Gathany",
       "Joe Millar",
       "M. Rein",
@@ -39,8 +41,9 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 3,
+    "count": 4,
     "authors": [
+      "Bizorsilva",
       "Displaced",
       "James Heilman, MD",
       "Schokohäubchen"

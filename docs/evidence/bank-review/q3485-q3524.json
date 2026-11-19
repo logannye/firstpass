@@ -1,0 +1,259 @@
+{
+  "range": [
+    3485,
+    3524
+  ],
+  "reviewedRevision": "e4a5cda4988433ad4355e2187a4954e81d23a9f8",
+  "reviewedAt": "2026-11-19T02:57:08Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "1e19078e5a189fd11c61097d91ad951ebb050c36b506adb6407c3584d4fba543",
+  "sourceChecks": {
+    "total": 233,
+    "printedFirstAidPage": 164,
+    "caseOrSupplementalSource": 69
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 47,
+    "quartiles": [
+      80,
+      104,
+      124
+    ],
+    "maximum": 155,
+    "optionMedian": 6,
+    "choices": {
+      "4": 10,
+      "5": 27,
+      "6": 3
+    },
+    "figures": 5,
+    "tables": 1,
+    "labs": 0,
+    "competencies": {
+      "communication": 3,
+      "medical-knowledge": 28,
+      "practice-based-learning": 2,
+      "patient-care-diagnosis": 7
+    },
+    "systems": {
+      "social-sciences": 3,
+      "msk-skin": 4,
+      "behavioral-nervous": 4,
+      "cardiovascular": 3,
+      "biostat-epi": 2,
+      "multisystem": 4,
+      "gastrointestinal": 4,
+      "respiratory-renal": 5,
+      "blood-immune": 4,
+      "reproductive-endocrine": 5,
+      "human-development": 2
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q3485",
+      "selected": "B",
+      "reason": "The patient invited her son to remain but explicitly says he has not identified her reason for attending. Recognize his concern and give her the first opportunity to describe her priorities."
+    },
+    {
+      "id": "q3486",
+      "selected": "B",
+      "reason": "The photograph shows numerous merging hypopigmented truncal macules without nodules. Fine scale and intact sensation support superficial Malassezia in the stratum corneum."
+    },
+    {
+      "id": "q3487",
+      "selected": "C",
+      "reason": "Repetitive checking relieves the intrusive fear temporarily and severe anxiety returns when the ritual is resisted. Insight into the danger can vary in obsessive-compulsive disorder."
+    },
+    {
+      "id": "q3488",
+      "selected": "E",
+      "reason": "A 12-mm Hg increase divided by the respective slopes gives an end-systolic volume increase of 4 mL versus 12 mL. Fixed end-diastolic volume makes the stroke-volume decline three times larger in the dysfunctional ventricle."
+    },
+    {
+      "id": "q3489",
+      "selected": "C",
+      "reason": "One minus the product of remaining event-free in each year is one minus 0.76 times 0.85, or 35.4%."
+    },
+    {
+      "id": "q3490",
+      "selected": "D",
+      "reason": "A rapidly growing superficial fascial mass with bland myofibroblasts, ordinary mitoses, myxoid matrix, extravasated erythrocytes and subsequent regression favors nodular fasciitis."
+    },
+    {
+      "id": "q3491",
+      "selected": "A",
+      "reason": "One shared APC variant in separate lesions and nonneoplastic crypts with distinct individual second hits and negative blood is expected with postzygotic mosaicism affecting a colonic progenitor."
+    },
+    {
+      "id": "q3492",
+      "selected": "A",
+      "reason": "The early curves are similar but tracer persists disproportionately in the patient at 7–9 turnovers. Slowly ventilated regions widen the distribution of regional emptying times."
+    },
+    {
+      "id": "q3493",
+      "selected": "A",
+      "reason": "During bacteremia arterial seeding of the vascularized adult vertebral endplate can spread across the intervening disc to the facing endplate. The MRI and prior endocarditis support hematogenous spondylodiscitis."
+    },
+    {
+      "id": "q3494",
+      "selected": "C",
+      "reason": "He has a plasma cell neoplasm with organ injury and a substantial circulating clonal plasma cell population on a separately collected blood specimen. At first diagnosis, that leukemic presentation favors primary plasma cell leukemia over ordinary symptomatic myeloma confined largely to marrow."
+    },
+    {
+      "id": "q3495",
+      "selected": "B",
+      "reason": "Anti-CCP positivity in palindromic rheumatism predicts a higher risk of evolving persistent inflammatory arthritis, without establishing an erosion or synovitis between attacks."
+    },
+    {
+      "id": "q3496",
+      "selected": "A",
+      "reason": "A pathogenic GFAP change, accelerating head growth and frontal-predominant periventricular white matter disease converge on infantile Alexander disease."
+    },
+    {
+      "id": "q3497",
+      "selected": "A",
+      "reason": "Roflumilast inhibits PDE4 in inflammatory cells and slows cyclic AMP hydrolysis. It is a maintenance agent in selected patients with chronic bronchitis."
+    },
+    {
+      "id": "q3498",
+      "selected": "D",
+      "reason": "Intermittent obstruction and demonstrable muscle-layer thickening despite preserved mucosa explain the earlier superficial sampling failures. Persistent eosinophilia and an atopic history support muscular-predominant eosinophilic gastroenteritis."
+    },
+    {
+      "id": "q3499",
+      "selected": "D",
+      "reason": "Localized nonpitting pretibial mucin and persistent proptosis in a euthyroid patient after treatment for Graves disease identify thyroid dermopathy."
+    },
+    {
+      "id": "q3500",
+      "selected": "C",
+      "reason": "The rendered diagram shows loss of the upper left quadrant in both eyes, from the patient’s perspective. That field maps to the contralateral inferior calcarine bank."
+    },
+    {
+      "id": "q3501",
+      "selected": "B",
+      "reason": "The retained epithelial fragment protecting transported dimeric IgA is the secretory component of the polymeric immunoglobulin receptor. The J chain already exists in both preparations."
+    },
+    {
+      "id": "q3502",
+      "selected": "C",
+      "reason": "Confluent bright vertical artifacts extend from the superficial pleural interface into the far field. With unilateral blunt trauma and a spared contralateral lung, peripheral hemorrhagic edema from pulmonary contusion best explains this interstitial pattern."
+    },
+    {
+      "id": "q3503",
+      "selected": "C",
+      "reason": "Glycosuria during hypoglycemia, postmeal hyperglycemia and hepatic glycogen storage support GLUT2 dysfunction. Facilitated diffusion of free glucose can change direction when the transmembrane glucose gradient reverses."
+    },
+    {
+      "id": "q3504",
+      "selected": "C",
+      "reason": "Reduced BH4 limits tyrosine hydroxylase, which forms L-DOPA. Giving levodopa bypasses this step while the downstream decarboxylation remains available."
+    },
+    {
+      "id": "q3505",
+      "selected": "B",
+      "reason": "She searches at the last observed location of a hidden, silent object, demonstrating that she represents it as continuing to exist even out of sight."
+    },
+    {
+      "id": "q3506",
+      "selected": "B",
+      "reason": "Damaged viable cells remain metabolically active and secrete inflammatory factors but cannot re-enter a clonogenic program despite prolonged restored growth conditions, consistent with senescence."
+    },
+    {
+      "id": "q3507",
+      "selected": "B",
+      "reason": "The grieving mother specifically wants Leila named. Using her name, acknowledging the hurt and allowing her to choose what to share addresses the immediate expressed need."
+    },
+    {
+      "id": "q3508",
+      "selected": "A",
+      "reason": "The hospital and clinician records already agree. Directly confirm any ingestion, cancel the actual dispensing order and replace the packets so present and future supplies match the intended regimen."
+    },
+    {
+      "id": "q3509",
+      "selected": "C",
+      "reason": "The wedge gradient is only 8−5=3 mm Hg, while direct portal pressure exceeds wedge pressure by 13 mm Hg. Most pressure is lost upstream of the sinusoids, not on the outflow side."
+    },
+    {
+      "id": "q3510",
+      "selected": "E",
+      "reason": "Substrate disappears into labeled free fatty acids with added milk protein and bile salts alone. The activity is bile-salt-stimulated milk lipase, not colipase or emulsification."
+    },
+    {
+      "id": "q3511",
+      "selected": "E",
+      "reason": "Delayed fluid around a textured implant with large CD30-positive, ALK-negative cells on the inner capsule supports implant-associated anaplastic large-cell lymphoma, of periprosthetic T-cell origin."
+    },
+    {
+      "id": "q3512",
+      "selected": "B",
+      "reason": "Multiple daily fine and gross motor tasks are impaired despite normal sensory, strength, cerebellar and cognitive examinations. Developmental coordination disorder unifies this broader pattern."
+    },
+    {
+      "id": "q3513",
+      "selected": "A",
+      "reason": "Sudden anemia after a monochorionic cotwin death with intertwin vascular connections supports acute exsanguination into the now low-pressure circulation. Chronic transfusion and maternal bleeding have different data."
+    },
+    {
+      "id": "q3514",
+      "selected": "A",
+      "reason": "The actual tissue shows large rounded intracytoplasmic inclusion bodies expanding keratinocytes and displacing residual cellular material to their periphery. This is the morphology of molluscum contagiosum, a DNA poxvirus associated with cytoplasmic replication."
+    },
+    {
+      "id": "q3515",
+      "selected": "A",
+      "reason": "Persistent nonimmune hemolytic anemia after anaplasmosis responds to doxycycline in an Ixodes-endemic area suggests concurrent babesiosis, an intraerythrocytic infection."
+    },
+    {
+      "id": "q3516",
+      "selected": "B",
+      "reason": "Sigmoid venous tributaries drain through the inferior mesenteric vein, most commonly into the splenic vein, which joins the superior mesenteric vein to form the portal trunk."
+    },
+    {
+      "id": "q3517",
+      "selected": "B",
+      "reason": "C1q-dependent C4 cleavage without immunoglobulins and with little dependence on factor B supports classical pathway initiation by C1q binding to surface-bound CRP."
+    },
+    {
+      "id": "q3518",
+      "selected": "B",
+      "reason": "BRAF V600E signals through the MAPK pathway. Acute inhibition in hairy cell leukemia should reduce phosphorylation of downstream MEK and ERK."
+    },
+    {
+      "id": "q3519",
+      "selected": "A",
+      "reason": "Glucose output rises with administered glucagon and epinephrine release is retained, whereas removal of pancreatic alpha cells removes the endogenous glucagon counterresponse."
+    },
+    {
+      "id": "q3520",
+      "selected": "A",
+      "reason": "Persistent antiphospholipid antibodies, prior thrombosis and organizing small-vessel thrombi with recanalization and focal atrophy identify antiphospholipid-associated renal vasculopathy."
+    },
+    {
+      "id": "q3521",
+      "selected": "B",
+      "reason": "Positive absolute benefits through 0.05 imply NNT at least 20. Magnitudes of harm through 0.01 imply NNH at least 100. Each extends without finite upper bound as the effect approaches zero."
+    },
+    {
+      "id": "q3522",
+      "selected": "A",
+      "reason": "An older woman with destructive cuff-tear arthropathy, large minimally inflammatory fluid and nonbirefringent calcium material resembling bone mineral fits basic calcium phosphate deposition."
+    },
+    {
+      "id": "q3523",
+      "selected": "C",
+      "reason": "The actual plot shows opposite force-frequency responses, rising to about 164% in the control but falling to about 78% in failure. Capture, starting length and relative myofilament calcium responsiveness are controlled, implicating failure to augment the systolic calcium transient during faster stimulation."
+    },
+    {
+      "id": "q3524",
+      "selected": "A",
+      "reason": "In cord blood the infant closely matches the elevated maternal value. Creatinine crosses the placenta, then neonatal filtration and production determine a separate trajectory. The subsequent fall with preserved perfusion, urine production and anatomy favors placental equilibration over asphyxial or volume-related renal injury."
+    }
+  ]
+}
