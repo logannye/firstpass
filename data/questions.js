@@ -1,4 +1,4 @@
-// A 4964-item BANK whose content mix matches the published USMLE Step 1 test
+// A 5000-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        99   1.99%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   542  10.92%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       590  11.89%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              491   9.89%  8-12
-//   Cardiovascular System                                    433   8.72%  7-11
-//   Respiratory & Renal/Urinary Systems                      631  12.71%  11-15
-//   Gastrointestinal System                                  394   7.94%  6-10
-//   Reproductive & Endocrine Systems                         678  13.66%  12-16
-//   Multisystem Processes & Disorders                        491   9.89%  8-12
-//   Biostatistics & Epidemiology/Population Health           246   4.96%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  369   7.43%  6-9
+//   Human Development                                        99   1.98%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   546  10.92%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       594  11.88%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              495   9.90%  8-12
+//   Cardiovascular System                                    436   8.72%  7-11
+//   Respiratory & Renal/Urinary Systems                      635  12.70%  11-15
+//   Gastrointestinal System                                  397   7.94%  6-10
+//   Reproductive & Endocrine Systems                         683  13.66%  12-16
+//   Multisystem Processes & Disorders                        495   9.90%  8-12
+//   Biostatistics & Epidemiology/Population Health           248   4.96%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  372   7.44%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 3232  65.11%  60-70
-//   Patient Care: Diagnosis                                   1117  22.50%  20-25
-//   Communication and Interpersonal Skills                     369   7.43%  6-9
-//   Practice-based Learning & Improvement                      246   4.96%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 3254  65.08%  60-70
+//   Patient Care: Diagnosis                                   1126  22.52%  20-25
+//   Communication and Interpersonal Skills                     372   7.44%  6-9
+//   Practice-based Learning & Improvement                      248   4.96%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -76016,5 +76016,552 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Restoration of blood flow through the occluded branch with no change in regional ventilation" }
     ],
     answer: "A"
+  },
+  {
+    id: "q4987",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A pathologist maps 900 outer cortical glomeruli and 100 juxtamedullary glomeruli in a kidney with early focal segmental glomerulosclerosis. She finds segmental scars in 18 outer glomeruli and 20 juxtamedullary glomeruli. She uses the map to simulate two biopsies of 10 distinct glomeruli each. The first samples randomly from the whole kidney. The second samples 5 glomeruli at random from each of the two regions. Compared with the first scheme, how would the second affect the probability of finding at least one scar and the average percentage of sampled glomeruli with scars across many biopsies?",
+    optionHeaders: ["Probability of finding a scar", "Mean percentage of sampled glomeruli with scars"],
+    options: [
+      { label: "A", text: "Decreases, Increases", cells: ["Decreases", "Increases"] },
+      { label: "B", text: "Increases, Decreases", cells: ["Increases", "Decreases"] },
+      { label: "C", text: "Increases, Increases", cells: ["Increases", "Increases"] },
+      { label: "D", text: "Increases, Unchanged", cells: ["Increases", "Unchanged"] },
+      { label: "E", text: "Unchanged, Unchanged", cells: ["Unchanged", "Unchanged"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4988",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["genetics"],
+    stem: "A registry studies families with an inherited hearing disorder. Every eligible family in a county has three children. Half the families have one affected child and half have two. Each affected child independently has a 1-in-2 chance of being referred to the registry. Unaffected children are never referred. After any referral, the registry examines all three children and enters the family only once, even if two siblings were referred. Of 100 eligible families of each type, which pair of expected counts will be represented in the registry?",
+    optionHeaders: ["Families with one affected child", "Families with two affected children"],
+    options: [
+      { label: "A", text: "25, 50", cells: ["25", "50"] },
+      { label: "B", text: "50, 25", cells: ["50", "25"] },
+      { label: "C", text: "50, 50", cells: ["50", "50"] },
+      { label: "D", text: "50, 75", cells: ["50", "75"] },
+      { label: "E", text: "50, 100", cells: ["50", "100"] }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4989",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "nutrition", "histology-cell-biology"],
+    stem: "An investigator perfuses the lumen of isolated proximal tubules with isotopically labeled 25-hydroxyvitamin D bound to its normal carrier protein. Compared with control tubules, mutant tubules return much more intact labeled carrier complex in the outflow, retain less label in the epithelium, and make little labeled 1,25-dihydroxyvitamin D. When equal amounts of 25-hydroxyvitamin D are delivered directly into the cells, the two groups make equal amounts of the active metabolite. Which process is most likely impaired in the mutant?",
+    options: [
+      { label: "A", text: "Apical internalization of vitamin D–binding protein and its ligand" },
+      { label: "B", text: "Glomerular passage of vitamin D–binding protein into tubular fluid" },
+      { label: "C", text: "Hepatic hydroxylation of cholecalciferol at carbon 25" },
+      { label: "D", text: "Intracellular binding of calcitriol to the vitamin D receptor" },
+      { label: "E", text: "Mitochondrial hydroxylation of 25-hydroxyvitamin D at carbon 1" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4990",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "immunology"],
+    stem: "A 41-year-old woman has had intermittent eruptions on her trunk and arms for 18 months. When new papules appear, several older ones have usually crusted or flattened; the oldest leave small shallow scars. She photographs individual lesions and shows that each disappears within 3 to 6 weeks without treatment. She has no persistent skin patches or palpable adenopathy. A biopsy of a new lesion shows a wedge-shaped mixed dermal infiltrate with scattered large atypical CD30-positive T cells. Which diagnosis best fits this course?",
+    options: [
+      { label: "A", text: "Adult T-cell leukemia/lymphoma" },
+      { label: "B", text: "Lymphomatoid papulosis" },
+      { label: "C", text: "Mycosis fungoides" },
+      { label: "D", text: "Pityriasis lichenoides et varioliformis acuta" },
+      { label: "E", text: "Primary cutaneous anaplastic large-cell lymphoma" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4991",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 24-year-old woman with episodes of impaired awareness agrees an EEG would be helpful. As the visit ends, she touches her braids and says, “Last time I showed up for one of these, I went straight home. If it will be like that again, I might skip it.” Her neurologist has not met the staff who saw her then. Which initial response would best help the neurologist plan a study she can attend?",
+    options: [
+      { label: "A", text: "“How about scheduling it for a day when you were planning to take your braids out anyway?”" },
+      { label: "B", text: "“I can arrange another laboratory so you won't have to go back to the same staff.”" },
+      { label: "C", text: "“Tell me about the last visit. What would you want the EEG team to know or do differently this time?”" },
+      { label: "D", text: "“Would going over the reasons for the EEG help you decide whether it's worth another try?”" },
+      { label: "E", text: "“Would you like the technician to show you the electrodes before you agree to the study?”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4992",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 72-year-old man is awake in the recovery unit and has begun shivering. A telemetry alarm reports a ventricular rate of 210/min for 20 seconds. Throughout the alarm a nurse palpates a regular radial pulse of 78/min. The arterial catheter has a crisp, uninterrupted waveform at the same rate. Review of two simultaneously recorded leads shows broad irregular deflections in one lead, with small narrow complexes 0.77 seconds apart superimposed on them. The other lead continues to show only the narrow complexes. What best explains the alarm?",
+    options: [
+      { label: "A", text: "Atrial fibrillation with preexcitation" },
+      { label: "B", text: "Atrial flutter with intermittent bundle branch block" },
+      { label: "C", text: "Monomorphic ventricular tachycardia with a pulse deficit" },
+      { label: "D", text: "Movement-related electrical artifact" },
+      { label: "E", text: "Ventricular bigeminy with poorly perfusing premature beats" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4993",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A physician meets the daughter of a patient who died overnight in the hospital. The daughter was her mother's designated contact. She knows her mother died and says, “My train got in too late. Was someone with her at the very end?” The physician had sat with the patient earlier and then left to see another patient. The bedside nurse returned before death was pronounced and is available to speak. The physician does not know when the nurse reached the bedside. Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“Everyone on our team was thinking of her. Is there someone I can call to come sit with you?”" },
+      { label: "B", text: "“I can check the recorded time of death and tell you whether your train arrived before or after it.”" },
+      { label: "C", text: "“I know it matters who was there. I sat with her earlier. Would you like me to bring in her nurse so we can tell you what each of us saw?”" },
+      { label: "D", text: "“The nurse was present when we pronounced her death, so you can take comfort in knowing she wasn't alone when she died.”" },
+      { label: "E", text: "“You couldn't control the train schedule. Would you like to talk about why you feel responsible?”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4994",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "physiology"],
+    stem: "A girl develops pubic hair at age 6 years. Basal and stimulated 17-hydroxyprogesterone concentrations are normal. Years later she has hirsutism and infrequent menses. Serum dehydroepiandrosterone sulfate (DHEAS) is persistently low. After a dose of labeled unconjugated dehydroepiandrosterone (DHEA), much less label than expected appears in DHEAS, while more appears in urinary androgen metabolites. In a separate experiment, a tracer dose of labeled DHEAS disappears from plasma at a normal rate. Which change best explains these findings?",
+    options: [
+      { label: "A", text: "Accelerated removal of sulfate from circulating DHEAS" },
+      { label: "B", text: "Decreased conversion of 17-hydroxypregnenolone to DHEA" },
+      { label: "C", text: "Decreased transfer of sulfate to DHEA" },
+      { label: "D", text: "Increased conversion of androstenedione to estrone" },
+      { label: "E", text: "Increased renal clearance of circulating DHEAS" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4995",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 59-year-old man has progressive weight loss, productive cough, and painful oral ulcers. He grew up working on a coffee farm in southern Brazil and moved to the United States 11 years ago. Examination shows granular ulcers along the gingiva and cervical lymphadenopathy. Chest imaging shows bilateral infiltrates. Alkaline phosphatase is elevated, and biopsy of a hepatic lesion reveals granulomatous inflammation. A high-power field from the liver specimen is shown. Which pathogen most likely accounts for these findings?",
+    options: [
+      { label: "A", text: "Blastomyces dermatitidis" },
+      { label: "B", text: "Coccidioides species" },
+      { label: "C", text: "Cryptococcus neoformans" },
+      { label: "D", text: "Histoplasma capsulatum" },
+      { label: "E", text: "Paracoccidioides species" }
+    ],
+    answer: "E",
+    media: { src: "img/q4995-liver.jpg", alt: "High-power field of a stained liver biopsy showing a round central structure with a ring of small attached structures." }
+  },
+  {
+    id: "q4996",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 30-year-old woman delivers at 35 weeks after intermittent bleeding in the second trimester and recent rupture of membranes. During placental examination, the resident measures a 14-cm chorionic plate on the fetal side and an 18-cm basal plate on the maternal side. The membranes insert well inside the margin of the disk and double back to create a raised firm ring. The umbilical cord inserts centrally. Which diagnosis should be recorded in the pathology report?",
+    options: [
+      { label: "A", text: "Bilobed placenta" },
+      { label: "B", text: "Circummarginate placenta" },
+      { label: "C", text: "Circumvallate placenta" },
+      { label: "D", text: "Succenturiate placenta" },
+      { label: "E", text: "Velamentous cord insertion" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4997",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "genetics", "pathology"],
+    stem: "A girl born with bilateral hip dislocations has recurrent shoulder dislocations and markedly hypermobile joints. Her fibroblasts secrete both normal and abnormal type I procollagen chains. A purified enzyme preparation from healthy tissue removes the terminal extension from the amino end of the normal chains but leaves it attached to the abnormal chains. The carboxyl-terminal extension is removed from both. Enzyme obtained from the patient's fibroblasts processes healthy donor chains normally. Which alteration best explains these findings?",
+    options: [
+      { label: "A", text: "Altered amino-terminal cleavage region of a procollagen chain" },
+      { label: "B", text: "Deficiency of the extracellular amino-propeptide cleaving enzyme" },
+      { label: "C", text: "Deficiency of the extracellular carboxyl-propeptide cleaving enzyme" },
+      { label: "D", text: "Loss of copper-dependent covalent cross-link formation between collagen molecules" },
+      { label: "E", text: "Loss of secretion of all type I procollagen chains" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4998",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "histology-cell-biology", "pathology"],
+    stem: "In an experimental arthritis, intravenous tracer reaches the tissue beneath the synovial lining at the same concentration as in healthy joints, but joint fluid accumulates more tracer. The investigators consider two explanations: the joint-facing layer permits more passive diffusion, or the lymphatic vessels remove tracer from the cavity more slowly. In a new experiment they place tracer in the joint cavity and hold its concentration above that in the underlying tissue. They measure initial movement across the joint-facing layer and, separately, lymphatic clearance from the cavity at a fixed concentration. Which result, relative to healthy joints, would favor the first explanation alone?",
+    optionHeaders: ["Initial cavity-to-tissue flux", "Lymphatic clearance"],
+    options: [
+      { label: "A", text: "Decreased, Decreased", cells: ["Decreased", "Decreased"] },
+      { label: "B", text: "Increased, Decreased", cells: ["Increased", "Decreased"] },
+      { label: "C", text: "Increased, Unchanged", cells: ["Increased", "Unchanged"] },
+      { label: "D", text: "Unchanged, Decreased", cells: ["Unchanged", "Decreased"] },
+      { label: "E", text: "Unchanged, Unchanged", cells: ["Unchanged", "Unchanged"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4999",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "physiology", "histology-cell-biology"],
+    stem: "Investigators compare washed human red blood cells before and after a mild oxidative stress. The membrane protein band 3 is diffuse on the control cells and forms small clusters on the stressed cells. The number of exposed antibody-binding sites per cell is unchanged. After washing away unbound antibody, substantially more intact anti–band 3 IgG remains on the stressed cells. Fab fragments prepared from the same IgG show no such increase. Which mechanism best accounts for the preferential retention of intact antibody?",
+    options: [
+      { label: "A", text: "A higher intrinsic affinity of each Fab binding site for its epitope" },
+      { label: "B", text: "A larger number of exposed antigen sites on each red cell" },
+      { label: "C", text: "Bivalent attachment of IgG to neighboring copies of its target" },
+      { label: "D", text: "New production of affinity-matured antibody by the donor" },
+      { label: "E", text: "Preferential binding of complement to Fab fragments" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5000",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["histology-cell-biology", "genetics", "pathology"],
+    stem: "During surveillance for longstanding colitis, a biopsy from healed mucosa shows regular epithelial maturation without dysplasia. Several adjacent crypts, including the two arms of a branching crypt, share the same set of three rare neutral sequence variants in their epithelial cells from base to surface. Stromal cells, blood and crypts farther along the colon lack all three variants. Which process best explains the patch?",
+    options: [
+      { label: "A", text: "A constitutional variant combination carried by all intestinal epithelial progenitors" },
+      { label: "B", text: "Independent acquisition of the same three neutral variants in each neighboring crypt" },
+      { label: "C", text: "Migration of short-lived mature cells from the lumen back into each crypt" },
+      { label: "D", text: "Replacement of multiple crypts by a dividing epithelial stem-cell lineage" },
+      { label: "E", text: "Selective infiltration of the crypts by genetically related leukocytes" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5001",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "Following an upper-limb amputation, sensory axons from a residual median nerve grow into a patch of previously denervated skin on the chest. A small area also regains some native chest-wall innervation. When a clinician touches that area the patient reports two simultaneous sensations, one on the chest and one on the missing index finger. A local anesthetic selectively blocks the transferred nerve proximal to the skin, sparing the native intercostal branches. Which change is most likely while the block is effective?",
+    optionHeaders: ["Chest percept", "Index-finger percept"],
+    options: [
+      { label: "A", text: "Absent, Absent", cells: ["Absent", "Absent"] },
+      { label: "B", text: "Absent, Preserved", cells: ["Absent", "Preserved"] },
+      { label: "C", text: "Preserved, Absent", cells: ["Preserved", "Absent"] },
+      { label: "D", text: "Preserved, Preserved", cells: ["Preserved", "Preserved"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5002",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 47-year-old woman develops intermittent right upper quadrant discomfort following repair of a liver laceration. MR cholangiography shows dilation of the ducts draining segments II and III. The segment IV ducts, right-sided ducts, and extrahepatic duct are of normal caliber. No stone or mass is seen. A simplified diagram of her ductal anatomy is shown, with the left-sided branches labeled by liver segment. Which site of a single postoperative stricture would produce this distribution?",
+    options: [
+      { label: "A", text: "Site A" },
+      { label: "B", text: "Site B" },
+      { label: "C", text: "Site C" },
+      { label: "D", text: "Site D" },
+      { label: "E", text: "Site E" }
+    ],
+    answer: "D",
+    media: { src: "img/q5002-ducts.svg", alt: "Right anterior and posterior ducts join, with A on their shared path. II and III join, with D on their shared channel and E on III alone. IV passes C before joining the combined channel. B is on the left-sided trunk beyond that junction. The two trunks join on the way to the duodenum." }
+  },
+  {
+    id: "q5003",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "nutrition", "gross-anatomy-embryology"],
+    stem: "A healthy infant is studied during breastfeeding after milk ejection has begun. Ultrasound shows milk entering the mouth as the posterior tongue lowers. At that moment oral pressure falls well below atmospheric pressure. Very little milk enters when the tongue rises toward the palate and oral pressure returns toward baseline. An investigator proposes that the pressure difference helps transfer milk on each suck. Which observation would most directly support this explanation?",
+    options: [
+      { label: "A", text: "A brief vent that equalizes oral and atmospheric pressure reduces flow despite preserved tongue excursion" },
+      { label: "B", text: "A later rise in maternal prolactin accompanies an increase in milk volume the following day" },
+      { label: "C", text: "Flow increases after maternal oxytocin release when oral pressure is kept unchanged" },
+      { label: "D", text: "Flow remains unchanged when a vent abolishes the fall in pressure but the same tongue movement continues" },
+      { label: "E", text: "Milk begins leaking from the opposite nipple during feeding" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q5004",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["genetics"],
+    stem: "A marker near an insulin-regulatory gene has alleles M and m. The M allele is more common among affected children than in unrelated volunteers, but the two samples have different ancestry. Investigators genotype affected children and their parents. Among heterozygous parents whose transmission can be determined, 42 passed M and 18 passed m. In the same study, 90 MM parents and 5 mm parents each transmitted one allele. Assuming ordinary Mendelian segregation and no relationship between the marker and disease, how many M transmissions are expected among the informative parents, and what could a reproducible excess over that expectation indicate?",
+    optionHeaders: ["Expected M transmissions", "Possible interpretation of an excess"],
+    options: [
+      { label: "A", text: "18, The marker is linked to a susceptibility variant", cells: ["18", "The marker is linked to a susceptibility variant"] },
+      { label: "B", text: "30, The marker is associated with a susceptibility variant in the region", cells: ["30", "The marker is associated with a susceptibility variant in the region"] },
+      { label: "C", text: "30, The marker itself must change insulin production", cells: ["30", "The marker itself must change insulin production"] },
+      { label: "D", text: "42, The marker itself must change insulin production", cells: ["42", "The marker itself must change insulin production"] },
+      { label: "E", text: "120, The marker is associated with a susceptibility variant in the region", cells: ["120", "The marker is associated with a susceptibility variant in the region"] }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q5005",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "biochemistry"],
+    stem: "Two groups begin with the same tissue glucose uptake at 90 mg/dL and the same basal insulin concentration. With insulin held at this concentration, raising glucose from 90 to 150 mg/dL increases tissue glucose uptake less in group Y than in group X. At 150 mg/dL, further increases in circulating insulin raise uptake by the same amount per unit increase in insulin in both groups. On another day, pancreatic secretion is allowed to respond normally. At a stable 150 mg/dL, the two groups now have the same tissue glucose uptake. C-peptide kinetics show equal pancreatic insulin secretion. Which difference in group Y could offset its smaller response to glucose?",
+    options: [
+      { label: "A", text: "Decreased effective clearance of endogenous insulin" },
+      { label: "B", text: "Decreased insulin secretion during the steady plateau" },
+      { label: "C", text: "Increased fractional extraction of insulin on its first passage through the liver" },
+      { label: "D", text: "Increased renal loss of glucose at the same plasma glucose concentration" },
+      { label: "E", text: "Reduced responsiveness of target tissues to each incremental rise in insulin" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q5006",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 67-year-old man with dilated cardiomyopathy and secondary mitral regurgitation undergoes an echocardiographic study during pacing at a fixed rate. With left ventricular pacing turned off, the two ventricular regions beneath the papillary muscles reach peak contraction 125 ms apart. With biventricular pacing, this difference falls to 25 ms and the effective regurgitant orifice is smaller within several beats. When the initial setting is restored, the regurgitant orifice enlarges again. End-diastolic volume, annular diameter, and the systolic pressure difference between the ventricle and atrium are similar at both settings. Which mechanism best accounts for the immediate change?",
+    options: [
+      { label: "A", text: "A fall in effective circulating volume that persistently reduces preload" },
+      { label: "B", text: "A reduction in annular circumference due to long-term ventricular reverse remodeling" },
+      { label: "C", text: "Improved timing of regional systolic forces that allow the leaflets to coapt" },
+      { label: "D", text: "Reduced systolic driving pressure across a fixed regurgitant opening" },
+      { label: "E", text: "Shortening of systole solely by an increase in heart rate" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5007",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "biochemistry", "pathology"],
+    stem: "A 29-year-old woman seeks care for severe diffuse abdominal pain, vomiting and new weakness of her hands. Her abdomen is soft without guarding. During the preceding year she had several fragile blisters on the backs of her hands after sun exposure. Ten days before this illness she began a very low-calorie diet and frequently skipped entire meals. Urine obtained during the pain contains markedly elevated porphobilinogen. Fecal testing shows that coproporphyrin greatly exceeds protoporphyrin, with isomer III accounting for 85% of fecal coproporphyrin. On examination her pulse is 112/min, her blood pressure is 158/92 mm Hg and pinprick sensation is preserved despite weakness. She has no anemia or basophilic stippling, and her blood lead concentration is normal. Which disorder and hepatic response to caloric deprivation best explain the onset of this attack?",
+    optionHeaders: ["Disorder", "Response to caloric deprivation"],
+    options: [
+      { label: "A", text: "Acute intermittent porphyria, Increased hepatic aminolevulinate synthase 1 activity", cells: ["Acute intermittent porphyria", "Increased hepatic aminolevulinate synthase 1 activity"] },
+      { label: "B", text: "Hereditary coproporphyria, Decreased hepatic aminolevulinate synthase 1 activity", cells: ["Hereditary coproporphyria", "Decreased hepatic aminolevulinate synthase 1 activity"] },
+      { label: "C", text: "Hereditary coproporphyria, Increased hepatic aminolevulinate synthase 1 activity", cells: ["Hereditary coproporphyria", "Increased hepatic aminolevulinate synthase 1 activity"] },
+      { label: "D", text: "Porphyria cutanea tarda, Increased hepatic aminolevulinate synthase 1 activity", cells: ["Porphyria cutanea tarda", "Increased hepatic aminolevulinate synthase 1 activity"] },
+      { label: "E", text: "Variegate porphyria, Decreased hepatic aminolevulinate synthase 1 activity", cells: ["Variegate porphyria", "Decreased hepatic aminolevulinate synthase 1 activity"] },
+      { label: "F", text: "Variegate porphyria, Increased hepatic aminolevulinate synthase 1 activity", cells: ["Variegate porphyria", "Increased hepatic aminolevulinate synthase 1 activity"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5008",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 68-year-old man has abrupt bursts of dry cough when he inserts a hearing aid into his right ear. Removing the device stops the episodes. He can climb two flights of stairs without coughing or wheezing, and spirometry is normal. He takes no medication associated with cough. While the physician inspects the ear, gentle contact with a small area of the posterior external auditory canal reproduces the symptom before the patient speaks or swallows. Touching the pinna and the opposite canal produces no cough. Which sensory branch most likely initiates this reflex?",
+    options: [
+      { label: "A", text: "Auricular branch of the vagus nerve" },
+      { label: "B", text: "Auriculotemporal branch of the mandibular nerve" },
+      { label: "C", text: "Great auricular branch of the cervical plexus" },
+      { label: "D", text: "Internal branch of the superior laryngeal nerve" },
+      { label: "E", text: "Tympanic branch of the glossopharyngeal nerve" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q5009",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "behavioral-sciences"],
+    stem: "Volunteers learn the locations of pictures on a grid. Each picture is paired with a distinct sound, such as a bell ringing or a bird chirping. Before an afternoon nap, each volunteer tries to place every picture in its original location without hearing the sound. The pictures are then divided into two sets matched for the volunteer's placement error. During electroencephalographically confirmed slow-wave sleep, only the sounds associated with one set are softly replayed. The sounds contain no information about grid coordinates and do not cause scored awakenings. After the nap the participants again place all pictures without any sounds. The order of the pictures is changed at the final test. The figure shows mean distance from the correct location for each set. Which process is best supported by the comparison?",
+    options: [
+      { label: "A", text: "Acquisition of new grid coordinates encoded acoustically during sleep" },
+      { label: "B", text: "Dependence of retrieval on hearing the original sound at the final test" },
+      { label: "C", text: "Equal protection of all spatial memories by the nap" },
+      { label: "D", text: "Preferential retention of preexisting associations linked to the replayed sounds" },
+      { label: "E", text: "Stronger original learning for the pictures whose sounds were replayed" }
+    ],
+    answer: "D",
+    media: { src: "img/q5009-location-error.svg", alt: "Mean distance from the correct position is 3.0 cm before sleep in both sets. After sleep the replayed set is at 3.3 cm and the unreplayed set is at 5.2 cm. Greater distance is a larger error." }
+  },
+  {
+    id: "q5010",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology", "pathology"],
+    stem: "A 70-year-old woman with cirrhosis and ascites has a creatinine of 2.2 mg/dL, up from 1.0. An automated suprapubic scanner estimates a bladder volume of 640 mL. A catheter drains 35 mL and irrigation returns easily, yet the automated estimate is still 610 mL. Formal ultrasonography outlines a thin-walled bladder with an estimated 18 mL of urine around the catheter balloon. A second fluid space extends laterally between several bowel loops. During a scheduled paracentesis, 2 L of clear fluid is removed through a separate abdominal needle. Immediately afterward the automatic scanner reads 75 mL; the urinary catheter has collected only another 5 mL. Neither kidney has collecting system dilation. Which interpretation best reconciles the measurements?",
+    options: [
+      { label: "A", text: "An obstructed catheter trapped the original urine volume, which remained in the bladder throughout the procedure" },
+      { label: "B", text: "External compression of the bladder forced approximately 535 mL of stored urine through the catheter during paracentesis" },
+      { label: "C", text: "Free peritoneal fluid contributed to the initial automated reading, while the actual bladder contained little urine" },
+      { label: "D", text: "The fall in the automated reading quantifies a postobstructive diuresis following catheter placement" },
+      { label: "E", text: "The first scanner reading primarily measured urine in a dilated renal pelvis downstream of a bladder outlet obstruction" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5011",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["histology-cell-biology", "immunology", "pathology"],
+    stem: "A woman has recurrent episodes of itchy, swollen red plaques on different parts of her arms and legs. Antibiotic courses during two earlier episodes did not alter the duration. She has no fever or systemic illness. A biopsy of a new plaque shows numerous dermal eosinophils. A specimen from an older plaque shows brightly eosinophilic material coating bundles of dermal collagen, with surrounding histiocytes. Most collagen bundles retain their original outlines. A pathologist wants to distinguish extracellular deposits made by infiltrating cells from nonspecific staining of the collagen itself. Which marker should most closely follow the material coating the bundles?",
+    options: [
+      { label: "A", text: "Collagen type IV" },
+      { label: "B", text: "Elastin" },
+      { label: "C", text: "Fibrinogen" },
+      { label: "D", text: "Major basic protein" },
+      { label: "E", text: "Mast cell tryptase" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5012",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "An ambulatory network is comparing two assays to identify an infection during a six-hour observation visit. If a positive result arrives before discharge, the team can enroll the patient in an on-site evaluation. Patients can still receive follow-up care after discharge, but enrollment in this evaluation closes at six hours. Each participating patient supplies a specimen for both assays and receives an independent reference test. Among patients confirmed to have infection, assay X is eventually positive in 92% and assay Y in 80%. Of the positive results in those confirmed cases, 60% from X and 90% from Y are reported within six hours. Which service produces more true-positive results eligible for on-site enrollment per 100 infected patients?",
+    optionHeaders: ["Service", "Additional timely true positives"],
+    options: [
+      { label: "A", text: "Assay X, About 12 more per 100", cells: ["Assay X", "About 12 more per 100"] },
+      { label: "B", text: "Assay X, About 17 more per 100", cells: ["Assay X", "About 17 more per 100"] },
+      { label: "C", text: "Assay Y, About 10 more per 100", cells: ["Assay Y", "About 10 more per 100"] },
+      { label: "D", text: "Assay Y, About 17 more per 100", cells: ["Assay Y", "About 17 more per 100"] },
+      { label: "E", text: "Assay Y, About 30 more per 100", cells: ["Assay Y", "About 30 more per 100"] }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5013",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["histology-cell-biology", "physiology", "pathology"],
+    stem: "Fibroblasts from healing skin wounds are tested on two substrates. On ordinary collagen, the cells normally develop enough traction to bend flexible posts attached to the matrix. On a reference surface, a different adhesion protein links the same cells to an elastic film, and contraction draws printed marks on the film together. An anonymous antibody lowers force on collagen from 8 to 1 unit but leaves shortening of the reference film at 19%, compared with 20% in untreated cells. A myosin inhibitor used as a control lowers collagen force to 1 unit and reference-film shortening to 2%. Collagen mass is stable. The investigators now attach the reference adhesion protein to the collagen posts so that fibroblasts can pull on these posts through either linkage. Which result is most likely?",
+    options: [
+      { label: "A", text: "Both treatments regain substantial post force because the added attachment directly restores actin-myosin activity" },
+      { label: "B", text: "Neither treatment regains post force because collagen mass is unchanged" },
+      { label: "C", text: "Only antibody-treated cells regain substantial post force" },
+      { label: "D", text: "Only myosin-inhibited cells regain substantial post force" },
+      { label: "E", text: "Untreated cells lose post force while both treated groups retain their initially low values" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5014",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "biochemistry", "physiology"],
+    stem: "A laboratory reexamines archived plasma obtained from a patient shortly after apixaban was bound by an infused, catalytically inactive factor Xa decoy. Two calibrated assays of the same plasma measure inhibition of newly added active factor Xa. One assay dilutes plasma much more extensively than the other before adding the active enzyme. For control samples containing apixaban alone, both assays recover the same inhibitor concentration after correcting for dilution. In the patient's specimen, the highly diluted assay reports substantially greater residual inhibitor activity even after that correction. The patient received no heparin. Which process most likely creates this discrepancy?",
+    options: [
+      { label: "A", text: "Conversion of the decoy into active factor Xa in the highly diluted aliquot" },
+      { label: "B", text: "Greater binding of apixaban to the decoy as the sample becomes more dilute" },
+      { label: "C", text: "Liberation of reversibly bound apixaban during extensive sample dilution" },
+      { label: "D", text: "Loss of active apixaban through direct chemical breakdown in the more dilute sample" },
+      { label: "E", text: "Uncorrected simple dilution of free inhibitor unrelated to the decoy" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5015",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "biochemistry", "pathology"],
+    stem: "A 32-year-old woman is evaluated for persistently very low total 25-hydroxyvitamin D despite documented adherence to oral supplements. She has no chronic diarrhea or weight loss, and her renal and hepatic function are normal. A mass spectrometry assay confirms the low total concentration. Serum calcium, phosphate and alkaline phosphatase are within their reference ranges, and parathyroid hormone is not increased. The laboratory directly measures unbound 25-hydroxyvitamin D in the same specimen. Its concentration is within the laboratory's range, so the fraction of the total present in unbound form is markedly increased. She has no fractures or proximal muscle weakness. Bone density measured because of the repeated laboratory finding is appropriate for her age, and urinary calcium excretion is within its reference range. Which abnormality best accounts for the discrepancy between the vitamin measurements and the mineral findings?",
+    options: [
+      { label: "A", text: "Decreased cutaneous formation of cholecalciferol" },
+      { label: "B", text: "Failure of intestinal fat absorption" },
+      { label: "C", text: "Loss of hepatic 25-hydroxylase activity" },
+      { label: "D", text: "Loss of renal 1-alpha-hydroxylase activity" },
+      { label: "E", text: "Severely reduced concentration of vitamin D binding protein" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q5016",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "immunology", "microbiology"],
+    stem: "Investigators follow a term infant whose mother produces milk containing secretory IgA against an intestinal bacterial surface antigen. The mother has two distinguishable IgA heavy-chain markers, M and S. The infant inherited S from her and a third marker, P, from the father. The father's marker is absent from the mother's serum and milk. During breastfeeding, antigen-binding secretory IgA bearing M is recovered in the infant's stool, establishing that some intact maternal antibody reaches the intestinal lumen. The investigators now want to know whether the infant also makes antigen-binding IgA that reaches the same compartment. Which additional finding would most directly demonstrate that contribution during breastfeeding?",
+    options: [
+      { label: "A", text: "Antigen-binding IgA carrying P in the infant's serum alone" },
+      { label: "B", text: "Antigen-binding secretory IgA carrying M in a second infant stool sample" },
+      { label: "C", text: "Antigen-binding secretory IgA carrying S in infant stool" },
+      { label: "D", text: "Increased total IgA in infant stool after a larger volume of milk" },
+      { label: "E", text: "Secretory IgA carrying P that binds the bacterial antigen in infant stool" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q5017",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["biochemistry", "pathology"],
+    stem: "A 25-year-old woman has gradually progressive exercise intolerance, mild ptosis and proximal muscle fatigue. Hemoglobin and arterial oxygen saturation are normal. During cycle exercise, cardiac output and leg blood flow rise briskly, but femoral venous oxygen content remains unusually high for that workload. Lactate rises at a much lower workload than in matched controls. An evaluation finds no arteriovenous shunt. Which disorder best explains these findings?",
+    options: [
+      { label: "A", text: "Autoimmune myasthenia gravis" },
+      { label: "B", text: "Carnitine palmitoyltransferase II deficiency" },
+      { label: "C", text: "McArdle disease" },
+      { label: "D", text: "Mitochondrial myopathy affecting oxidative phosphorylation" },
+      { label: "E", text: "Myotonic dystrophy type 1" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5018",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "Investigators track a septal segment in a patient with a left bundle branch block. Early in systole, the segment shortens by 2 mm while left ventricular pressure is still low. Later in systole, it lengthens by 2 mm as the lateral wall contracts and ventricular pressure is high. Local force is greater in the second interval. The septum ends at its starting length. Over these two intervals, which statement best describes the septal segment's mechanical work?",
+    options: [
+      { label: "A", text: "It absorbs net work because the higher force accompanies lengthening" },
+      { label: "B", text: "It delivers net work because shortening precedes lengthening" },
+      { label: "C", text: "It delivers net work because the higher force accompanies lengthening" },
+      { label: "D", text: "Its net work is zero because the initial and final lengths are equal" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q5019",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "An infant with an ileostomy has poor weight gain despite adequate energy and protein intake. Measured sodium intake is 3.0 mmol/kg/day, stomal loss is 4.2 mmol/kg/day and urinary loss is 0.1 mmol/kg/day. Serum sodium is 137 mmol/L. For this calculation, the nutrition team sets a target of 0.4 mmol/kg/day of net sodium retention for growth. Assume the measured losses are stable and other losses are negligible. What daily increase over the existing intake would achieve the target?",
+    options: [
+      { label: "A", text: "0.4 mmol/kg/day" },
+      { label: "B", text: "1.2 mmol/kg/day" },
+      { label: "C", text: "1.3 mmol/kg/day" },
+      { label: "D", text: "1.7 mmol/kg/day" },
+      { label: "E", text: "4.7 mmol/kg/day" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5020",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A volunteer uses one eye to judge which of two small lights is nearer in a dark room. The lights have the same apparent size and brightness and neither occludes the other. With her head stationary she performs poorly. When she is allowed to move her head laterally, performance improves. She is using the relative angular displacements of the lights against a distant stationary reference. Which relationship supplies the missing distance information?",
+    options: [
+      { label: "A", text: "Both lights shift equally relative to the reference as long as their apparent sizes are matched" },
+      { label: "B", text: "The farther light shifts through a larger angle than the nearer light" },
+      { label: "C", text: "The nearer light creates greater disparity between the two retinas" },
+      { label: "D", text: "The nearer light shifts through a larger angle than the farther light" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5021",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A woman considering elective knee replacement watches five interviews on a forum devoted to persistent pain after surgery. She says, “Every person I watched still hurts. Your handout says most patients improve. Are you saying I should ignore what happened to them?” She has time to decide and considers both continued nonsurgical care and surgery acceptable. Which response would best help her decide?",
+    options: [
+      { label: "A", text: "“Five reports are too few. If you read another fifty posts on that forum, we can use the fraction who still hurt.”" },
+      { label: "B", text: "“I can find five equally detailed stories from people who improved, so the two outcomes will be equally represented.”" },
+      { label: "C", text: "“Most patients improve, so the important question is whether you feel ready to choose a date.”" },
+      { label: "D", text: "“Those experiences are real. The forum selected for persistent pain. Let's look at how often it occurs in comparable patients and what that risk would mean to you.”" },
+      { label: "E", text: "“We can set the outcome estimates aside and base the choice on whichever interview sounds most like you.”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5022",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 34-year-old woman with no previous mood disorder meets full criteria for a major depressive episode for seven weeks. After starting treatment, she has three weeks of normal mood, interest and function with no other depressive symptoms. She then again meets full criteria for four weeks. There has never been elevated mood, increased energy or a decreased need for sleep. The clinician is documenting the number of distinct major depressive episodes. How should this course be classified?",
+    options: [
+      { label: "A", text: "Bipolar II disorder with a hypomanic interval between depressive episodes" },
+      { label: "B", text: "Major depressive disorder with one episode that has again become fully symptomatic" },
+      { label: "C", text: "Major depressive disorder with two distinct episodes separated by full remission" },
+      { label: "D", text: "Persistent depressive disorder with intermittent major depressive episodes" }
+    ],
+    answer: "B"
   }
 ];

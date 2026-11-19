@@ -11320,6 +11320,30 @@ function congestion4984() {
   return parts.join('\n') + '\n';
 }
 
+function segmentalDucts5002() {
+  const labels = [[46, 38, 'Right posterior'], [173, 38, 'Right anterior'], [334, 38, 'IV'], [474, 38, 'II'], [552, 62, 'III']];
+  const sites = [[189, 163, 211, 143, 'A'], [329, 168, 330, 196, 'B'], [373, 103, 346, 109, 'C'], [435, 116, 436, 150, 'D'], [506, 87, 510, 113, 'E']];
+  const out = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 614 280"><rect width="614" height="280" fill="white"/><g font-family="Arial,sans-serif" fill="#171717" text-anchor="middle">'];
+  for (const [x, y, label] of labels) out.push('<text x="' + x + '" y="' + y + '" font-size="14">' + label + '</text>');
+  out.push('<g fill="none" stroke="#36454d" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"><path d="M56 52L144 132L260 208V254 M170 52L144 132 M335 52L400 133L260 208 M473 52L466 100L400 133 M550 74L466 100"/></g>');
+  for (const [x, y, cx, cy, label] of sites) {
+    out.push('<line x1="' + x + '" y1="' + y + '" x2="' + cx + '" y2="' + cy + '" stroke="#222" stroke-width="1.4"/>');
+    out.push('<circle cx="' + x + '" cy="' + y + '" r="3" fill="white" stroke="#111"/><circle cx="' + cx + '" cy="' + cy + '" r="10" fill="white" stroke="#333"/><text x="' + cx + '" y="' + (cy + 4.5) + '" font-size="13">' + label + '</text>');
+  }
+  out.push('<text x="298" y="257" font-size="13" text-anchor="start">To duodenum</text></g></svg>');
+  return out.join('\n') + '\n';
+}
+
+function build5009() {
+  const frame = '<path d="M74 47v140h241" fill="none" stroke="#333"/>';
+  let tick = '';
+  for (let i = 0; i <= 6; i += 2) {
+    let y = 187 - i * 22;
+    tick += '<path d="M69 ' + y + 'h5" stroke="#333"/><text x="61" y="' + (y + 4) + '" text-anchor="end">' + i + '</text>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 238"><rect width="430" height="238" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#222"><path d="M84 18h30" stroke="#222" stroke-width="2"/><text x="121" y="23">Replayed sounds</text><path d="M255 18h30" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/><text x="291" y="23">Unreplayed</text>' + frame + tick + '<path d="M116 121L270 114.4" fill="none" stroke="#222" stroke-width="2"/><path d="M116 121L270 72.6" fill="none" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/><circle cx="116" cy="121" r="3.5"/><circle cx="270" cy="114.4" r="3.5"/><rect x="267" y="69.6" width="6" height="6" fill="#222"/><text x="95" y="115">3.0</text><text x="280" y="78">5.2</text><text x="280" y="120">3.3</text><text x="116" y="213" text-anchor="middle">Before nap</text><text x="270" y="213" text-anchor="middle">After nap</text><text transform="translate(25 118) rotate(-90)" text-anchor="middle">Mean placement error (cm)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11764,6 +11788,8 @@ export const FIGURES = {
   'q4957-marrow.svg': marrow4957,
   'q4968-airway-response.svg': build4968,
   'q4984-congestion.svg': congestion4984,
+  'q5002-ducts.svg': segmentalDucts5002,
+  'q5009-location-error.svg': build5009,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

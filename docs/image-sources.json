@@ -3615,6 +3615,25 @@
       "contentProvider": "CDC/Lucille H. Young",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4995-liver.jpg",
+      "sha256": "e53ce7bb23863ef0a41a942e27e957f48f88f274988e88fe439de935112af052",
+      "originalSha256": "e7592daf8dea8c659a9faee1d550530e0072a72ad5c778b5a204062b1529ac1d",
+      "bytes": 55601,
+      "width": 700,
+      "height": 476,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Armed Forces Institute of Pathology (AFIP)",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 25251",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=25251",
+      "contentProvider": "CDC/Armed Forces Institute of Pathology (AFIP)",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }

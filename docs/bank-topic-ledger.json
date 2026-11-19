@@ -39710,5 +39710,293 @@
   "diagnosis": "Local airway response to alveolar hypocapnia after focal pulmonary vascular obstruction",
   "concept": "Distinguish the regional effect of loss of carbon dioxide delivery from a systemic ventilatory drive or a response of pulmonary arteries to low oxygen.",
   "asks": "predict regional ventilation when carbon dioxide is restored to an underperfused lobe"
+ },
+ {
+  "id": "q4987",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of glomerular sampling depth on detecting and quantifying focal scars",
+  "concept": "Distinguish increased sensitivity for focal disease from biased estimation of its overall extent when an involved region is oversampled.",
+  "asks": "predict the effect of changing a biopsy sampling scheme"
+ },
+ {
+  "id": "q4988",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Preferential recruitment of multiplex families through affected children",
+  "concept": "Calculate the relative probabilities of including families of equal size with different numbers of potential probands.",
+  "asks": "quantify ascertainment bias after duplicate family records are removed"
+ },
+ {
+  "id": "q4989",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Proximal tubular retrieval of protein-bound vitamin D precursor",
+  "concept": "Localize the loss of active vitamin D synthesis to apical recovery of carrier-bound precursor using a bypass control.",
+  "asks": "identify the affected proximal tubular process"
+ },
+ {
+  "id": "q4990",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Lymphomatoid papulosis",
+  "concept": "Integrate the changing behavior of individual lesions over time with lymphoid atypia in a fresh papule.",
+  "asks": "diagnose a cutaneous lymphoproliferative disorder"
+ },
+ {
+  "id": "q4991",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Eliciting prior experience with EEG placement and preferred hair accommodations",
+  "concept": "Determine what occurred and what would make a repeat study workable before proposing changes to a protective hairstyle.",
+  "asks": "respond to a patient's concern about EEG electrode placement"
+ },
+ {
+  "id": "q4992",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Telemetry movement artifact mimicking ventricular tachycardia",
+  "concept": "Reconcile an apparent high-rate electrical rhythm with simultaneous native cardiac and mechanical activity.",
+  "asks": "identify the cause of a wide-complex telemetry alarm"
+ },
+ {
+  "id": "q4993",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating what is known about a dying patient's last moments",
+  "concept": "Offer witnessed facts and a firsthand account when a bereaved relative asks about an interval the physician did not observe.",
+  "asks": "respond to a bereaved family member's specific question"
+ },
+ {
+  "id": "q4994",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impaired adrenal precursor sulfation in a girl with androgen excess",
+  "concept": "Use two tracer experiments to distinguish poor formation of a steroid sulfate reservoir from accelerated release of its unconjugated precursor.",
+  "asks": "localize the metabolic change increasing precursor availability for androgen synthesis"
+ },
+ {
+  "id": "q4995",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Disseminated paracoccidioidomycosis",
+  "concept": "Combine a remote geographic exposure with the budding pattern of a yeast in diseased tissue.",
+  "asks": "identify a systemic mycosis from a clinical tissue section"
+ },
+ {
+  "id": "q4996",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Circumvallate placenta",
+  "concept": "Use the relation of the membrane insertion to the placental disk and the folded peripheral ridge to distinguish extrachorial placental variants.",
+  "asks": "interpret postdelivery placental examination"
+ },
+ {
+  "id": "q4997",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Substrate-specific failure of N-terminal procollagen processing in arthrochalasia",
+  "concept": "Use a substrate exchange to distinguish an inaccessible cleavage site in type I procollagen from deficiency of a shared extracellular processing enzyme.",
+  "asks": "localize a defect in type I collagen maturation"
+ },
+ {
+  "id": "q4998",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing a synovial permeability change by reversing a tracer gradient",
+  "concept": "Distinguish a passive barrier at the joint surface from an endothelial defect or impaired drainage by predicting flux after the concentration gradient is reversed.",
+  "asks": "predict a cross-compartment tracer pattern in experimental arthritis"
+ },
+ {
+  "id": "q4999",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bivalent recognition of clustered red cell membrane proteins after oxidative stress",
+  "concept": "Distinguish a change in avidity for grouped membrane epitopes from a change in either antigen amount or the affinity of a single antibody-binding site.",
+  "asks": "interpret selective retention of antibody on red cells"
+ },
+ {
+  "id": "q5000",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Expansion of a somatically marked intestinal crypt lineage in nonneoplastic colitis",
+  "concept": "Use shared private epithelial variants and crypt architecture to infer ancestry of adjacent regenerated crypts and distinguish lineage expansion from a diagnosis of cancer.",
+  "asks": "explain a patch of genetically related colonic glands"
+ },
+ {
+  "id": "q5001",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Referred touch in the missing hand after targeted sensory reinnervation",
+  "concept": "Use reversible interruption of a transferred nerve to distinguish a projected hand percept from local chest-wall sensation.",
+  "asks": "predict the effect of a selective sensory nerve block"
+ },
+ {
+  "id": "q5002",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective obstruction of the left lateral hepatic ductal drainage",
+  "concept": "Trace a patient's individual duct branching pattern to localize upstream left lateral dilation with preserved segment IV and right hepatic drainage.",
+  "asks": "locate a postoperative ductal narrowing"
+ },
+ {
+  "id": "q5003",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Negative intraoral pressure in transfer of milk during a suck cycle",
+  "concept": "Use synchronized flow and tongue observations to predict a perturbation that tests the contribution of the infant's pressure gradient separately from breast milk ejection.",
+  "asks": "predict a mechanical consequence of altering the infant's oral seal"
+ },
+ {
+  "id": "q5004",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Informative parental transmissions in a family-based marker study",
+  "concept": "Calculate expected Mendelian transmission among informative meioses while distinguishing association with a region from functional proof for the marker.",
+  "asks": "interpret allele transmission in families with an affected child"
+ },
+ {
+  "id": "q5005",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Compensation for a smaller glucose-mediated uptake response by greater circulating insulin exposure",
+  "concept": "Use matched pancreatic secretion and the direction of tissue response to identify a kinetic change that could restore uptake at the same glucose concentration.",
+  "asks": "predict a compensating change in insulin handling"
+ },
+ {
+  "id": "q5006",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute coordination of ventricular regions supporting mitral closure during resynchronization",
+  "concept": "Distinguish a beat-scale change in timing and coaptation from chronic structural reverse remodeling in secondary mitral regurgitation.",
+  "asks": "explain a reversible change during adjustment of a pacing device"
+ },
+ {
+  "id": "q5007",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hereditary coproporphyria presenting after marked caloric restriction",
+  "concept": "Integrate mixed cutaneous and neurovisceral disease with a specific stool porphyrin pattern and the hepatic response to fasting",
+  "asks": "identify the hepatic heme disorder and the direction of change in precursor synthesis during a dietary trigger"
+ },
+ {
+  "id": "q5008",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cough produced through the auricular branch of the vagus nerve",
+  "concept": "Use a reproducible site-specific sensory trigger with preserved airway caliber to identify the afferent limb of an extra-airway cough reflex",
+  "asks": "diagnose the source of immediate dry cough during external ear canal stimulation"
+ },
+ {
+  "id": "q5009",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective reinforcement of previously encoded spatial associations by matching sleep cues",
+  "concept": "Use within-person differences in location error before and after sleep to distinguish cue-specific retention from general practice or improved alertness",
+  "asks": "predict which uncued condition controls for general sleep benefit"
+ },
+ {
+  "id": "q5010",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ascitic fluid mistaken for bladder volume in an oliguric patient",
+  "concept": "Reconcile a persistently large automated volume estimate with a correctly draining catheter and generalized abdominal fluid using direct visualization",
+  "asks": "interpret divergence between automatic scanner change, visualized bladder dimensions and actual urinary drainage during fluid removal"
+ },
+ {
+  "id": "q5011",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Eosinophil granule deposition around dermal collagen in eosinophilic cellulitis",
+  "concept": "Distinguish eosinophil protein coating collagen from replacement of dermal collagen by another tissue constituent",
+  "asks": "predict which stain localizes to bright extracellular material surrounding intact dermal bundles"
+ },
+ {
+  "id": "q5012",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Diagnostic yield before a fixed clinical decision deadline",
+  "concept": "Use the conditional probability of timely reporting among true-positive results to compare actionable sensitivity with eventual analytical detection",
+  "asks": "determine which diagnostic service supplies more confirmed true-positive results before a decision"
+ },
+ {
+  "id": "q5013",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contraction of a preformed matrix by wound fibroblasts",
+  "concept": "Distinguish intrinsic cellular contraction from traction transmitted through a collagen attachment",
+  "asks": "predict differential rescue of matrix traction when an alternate adhesion route reaches a constrained collagen support"
+ },
+ {
+  "id": "q5014",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dilution-sensitive measurement of inhibitor activity after a factor Xa decoy",
+  "concept": "Interpret a dilution-dependent rise in recovered activity of a bound direct anticoagulant without assuming a change in the patient",
+  "asks": "identify the molecular equilibrium responsible for discordant clotting assay results in a stored specimen"
+ },
+ {
+  "id": "q5015",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Profoundly low total vitamin D metabolite concentrations in binding-protein deficiency",
+  "concept": "Distinguish depletion of circulating carrier-bound vitamin from a severe biologically available nutrient deficit using free fractions and mineral physiology",
+  "asks": "diagnose the cause of discordance between total vitamin D and biochemical bone indices"
+ },
+ {
+  "id": "q5016",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating ingested maternal secretory antibody from infant antibody production",
+  "concept": "Interpret shared and parent-specific IgA allotypes in milk, serum and stool to identify endogenous neonatal mucosal antibody during breastfeeding",
+  "asks": "choose a finding that identifies the infant-produced component of an antibacterial mucosal defense"
+ },
+ {
+  "id": "q5017",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Impaired oxygen extraction in a skeletal muscle mitochondrial myopathy",
+  "concept": "Localize exertional limitation to use of oxygen when muscle receives abundant blood but returns it unusually well oxygenated.",
+  "asks": "identify the cause of exertional muscle fatigue"
+ },
+ {
+  "id": "q5018",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Negative regional myocardial work during high-pressure systolic lengthening",
+  "concept": "Use the direction of segmental deformation and the ventricular pressure at which it occurs to infer work absorbed by a myocardial region.",
+  "asks": "interpret myocardial energy use during dyssynchronous contraction"
+ },
+ {
+  "id": "q5019",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sodium replacement for ongoing ileostomy losses and retention during growth",
+  "concept": "Use the measured intestinal and renal losses and a desired positive balance to calculate the dietary increment for a growing infant.",
+  "asks": "calculate an individualized sodium increment"
+ },
+ {
+  "id": "q5020",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Monocular depth judgment from head-translation motion parallax",
+  "concept": "Predict how relative image velocity changes with object distance when a viewer uses one eye and translates the head sideways.",
+  "asks": "identify a visual cue available with one eye"
+ },
+ {
+  "id": "q5021",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Using patient testimonials to identify a concern without mistaking selected stories for outcome frequencies",
+  "concept": "Respond to a perceived conflict between patient stories and systematic outcome data while preserving the patient's own priorities.",
+  "asks": "respond to a patient weighing an elective operation"
+ },
+ {
+  "id": "q5022",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing fluctuation within one major depressive episode from a separate recurrent episode",
+  "concept": "Use the interval below the diagnostic threshold to distinguish a recurrence from renewed symptoms during the same episode.",
+  "asks": "classify the longitudinal course of major depression"
  }
 ]
