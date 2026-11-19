@@ -27230,5 +27230,325 @@
   "diagnosis": "Reduced inflammation with extension of a dermatophyte infection during glucocorticoid treatment",
   "concept": "Distinguish local suppression of the host response from clearance of organisms when an enlarging eruption changes morphology during treatment.",
   "asks": "explain a discordant clinical response"
+ },
+ {
+  "id": "q3405",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Isolated congenital asplenia",
+  "concept": "Identify the host-defense defect behind recurrent invasive encapsulated infection and persistent erythrocyte nuclear remnants despite intact antibody production and complement screening",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3406",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Axial spondyloarthritis associated with inflammatory bowel disease",
+  "concept": "Recognize chronic inflammatory sacroiliac disease persisting independently of clinically and endoscopically controlled intestinal inflammation",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3407",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Non-albicans vulvovaginal candidiasis",
+  "concept": "Distinguish Candida glabrata from common causes of persistent vulvovaginal symptoms using pH, yeast morphology and response to initial treatment",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3408",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glomerular endothelial injury during VEGF neutralization",
+  "concept": "Infer the normal podocyte-to-endothelial signal from renal-limited thrombotic microangiopathy during anti-VEGF therapy",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3409",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Accessible comparison of absolute outcomes",
+  "concept": "Choose a shared decision response that replaces inaccessible color coding with comparable absolute frequencies and elicits the patient's priorities",
+  "asks": "response"
+ },
+ {
+  "id": "q3410",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Residual native urea clearance between hemodialysis treatments",
+  "concept": "Identify which timed measurements separate native renal removal from intermittent extracorporeal removal of urea",
+  "asks": "calculation"
+ },
+ {
+  "id": "q3411",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Resolving conflicting discharge insulin instructions",
+  "concept": "Use a closed-loop handoff to establish one verified regimen and check the patient's understanding before the next dose is due",
+  "asks": "response"
+ },
+ {
+  "id": "q3412",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Benign apocrine metaplasia in a breast cyst",
+  "concept": "Interpret the cytoplasm and luminal surface in a real breast cyst section to distinguish a benign differentiated epithelial lining from atypical proliferative lesions",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3413",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vitamin B6 transport in severe hypophosphatasia",
+  "concept": "Relate defective extracellular dephosphorylation to restricted cofactor delivery to the brain in a neonate with poor skeletal mineralization",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3414",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed recovery of thyrotroph secretion during early treatment of Graves disease",
+  "concept": "Interpret persistent early TSH suppression using the trajectory of free T4 and T3 rather than equating it with ongoing hormone excess",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3415",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Pausing a discussion of cancer recurrence at the patient’s request",
+  "concept": "Respond to an explicit request to stop receiving new details while preserving a timely opportunity for further discussion.",
+  "asks": "respond to difficult news"
+ },
+ {
+  "id": "q3416",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local glucose environment after hepatic islet autotransplantation",
+  "concept": "Use stimulus- and site-specific glucagon responses to predict the effect of glucose release by the liver on the signal reaching an intrahepatic graft.",
+  "asks": "evaluate a physiologic hypothesis"
+ },
+ {
+  "id": "q3417",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of retinal image contrast from forward light scatter in cataract",
+  "concept": "Explain glare-related elevation of the contrast threshold despite relatively preserved high-contrast acuity.",
+  "asks": "interpret visual function data"
+ },
+ {
+  "id": "q3418",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Immune-complex injury in hypocomplementemic urticarial vasculitis",
+  "concept": "Connect persistent bruising wheals and complement depletion to injury of postcapillary venules.",
+  "asks": "infer the mechanism of a systemic inflammatory illness"
+ },
+ {
+  "id": "q3419",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of skeletal mineral accrual relative to pubertal height gain",
+  "concept": "Use separately normalized growth-velocity curves to distinguish peak rate of mineral gain from maximum total skeletal mineral content.",
+  "asks": "interpret longitudinal growth measurements"
+ },
+ {
+  "id": "q3420",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Perivenous demyelination in acute disseminated encephalomyelitis",
+  "concept": "Distinguish the pathologic substrate of a monophasic postinfectious encephalopathy with multifocal white matter abnormalities.",
+  "asks": "infer the tissue lesion"
+ },
+ {
+  "id": "q3421",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Corticosteroid-related loss of viable cells in primary CNS lymphoma",
+  "concept": "Interpret a transiently nondiagnostic biopsy followed by malignant B-cell regrowth after corticosteroid withdrawal.",
+  "asks": "distinguish drug effects on tumor cells and surrounding brain"
+ },
+ {
+  "id": "q3422",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oxidation of dietary choline-derived trimethylamine",
+  "concept": "Compare total urinary amine with partition between free and oxidized forms to localize a nutrient-related metabolic defect.",
+  "asks": "interpret a dietary metabolite profile"
+ },
+ {
+  "id": "q3423",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Stepped-wedge cluster randomized trial",
+  "concept": "Use the randomized order of switching and concurrent observations to distinguish stepped rollout from a parallel or conventional crossover study.",
+  "asks": "classify a trial design"
+ },
+ {
+  "id": "q3424",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Facial sensory dissociation from injury to descending trigeminal fibers",
+  "concept": "Infer which facial modality and side are affected when primary afferents are interrupted before synapsing in the medulla.",
+  "asks": "predict a selective sensory deficit"
+ },
+ {
+  "id": "q3425",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oxygen efficiency of myocardial fuel oxidation",
+  "concept": "Determine how changing the oxidized fuel affects the ATP supply at a fixed rate of myocardial oxygen consumption",
+  "asks": "substrate comparison"
+ },
+ {
+  "id": "q3426",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rebound resorption after an interruption of denosumab",
+  "concept": "Interpret a resorption marker rising above pretreatment levels after interruption of reversible RANKL inhibition",
+  "asks": "drug effect"
+ },
+ {
+  "id": "q3427",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oxidative base damage in recessive colorectal polyposis",
+  "concept": "Infer the specific glycosylase substrate in a hereditary polyposis syndrome with excess G:C to T:A substitutions",
+  "asks": "DNA repair mechanism"
+ },
+ {
+  "id": "q3428",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Rosai-Dorfman disease with emperipolesis",
+  "concept": "Identify a histiocytic disorder from the architecture of an authentic immunostained specimen and intact inflammatory cells within histiocytes",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3429",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vancomycin-associated linear IgA bullous dermatosis",
+  "concept": "Predict the direct immunofluorescence pattern in a neutrophil-rich subepidermal blister that follows exposure to vancomycin",
+  "asks": "immunopathology"
+ },
+ {
+  "id": "q3430",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cavernous transformation of chronic extrahepatic portal vein obstruction",
+  "concept": "Integrate portal hypertension with collateral blood entering the liver in the absence of a patent native extrahepatic portal vein",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3431",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tropheryma whipplei endocarditis without intestinal symptoms",
+  "concept": "Recognize an afebrile, culture-negative valve infection from antecedent migratory arthralgia and intracellular material in excised valve macrophages",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3432",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Erythroferrone during recovery from blood loss",
+  "concept": "Relate an expanded erythroblast compartment to hepcidin suppression and greater iron delivery from intestine and macrophages",
+  "asks": "iron regulation"
+ },
+ {
+  "id": "q3433",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pseudodominant transmission of recessive disease",
+  "concept": "Infer the genotype of an unaffected child when an affected parent and heterozygous partner have children with an autosomal recessive disease",
+  "asks": "inheritance inference"
+ },
+ {
+  "id": "q3434",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Infantile epileptic spasms syndrome",
+  "concept": "Distinguish epileptic spasms from benign startles, reflux-associated posturing and other infantile events using clusters and EEG organization",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3435",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ferroptotic cell death",
+  "concept": "Classify a membrane lipid peroxidation-dependent form of death from selective rescue by iron chelation and interruption of lipid radical propagation",
+  "asks": "cell injury mechanism"
+ },
+ {
+  "id": "q3436",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Posterior credible interval for a treatment effect",
+  "concept": "Interpret probability assigned to a population treatment effect conditional on the observed trial, model and prior",
+  "asks": "interpretation of uncertainty"
+ },
+ {
+  "id": "q3437",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bilothorax after biliary drainage",
+  "concept": "Distinguish a pleural bile leak from common postoperative effusions using paired bilirubin results and the drain's path",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3438",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sequential blockade of compensatory distal sodium reabsorption",
+  "concept": "Explain enhanced natriuresis when a thiazide is added despite preserved loop-drug delivery and little further effect from increasing its dose",
+  "asks": "diuretic mechanism"
+ },
+ {
+  "id": "q3439",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient brush-border lactase deficiency after gastroenteritis",
+  "concept": "Distinguish acquired loss of a villus-tip hydrolase from persistent defects in monosaccharide uptake using selective intolerance and recovery",
+  "asks": "nutritional mechanism"
+ },
+ {
+  "id": "q3440",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tendon organ encoding of active tension",
+  "concept": "Identify the proprioceptive afferent recruited by isometric force from motor units in series with the receptor",
+  "asks": "receptor physiology"
+ },
+ {
+  "id": "q3441",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rebound sympathetic activity after clonidine withdrawal",
+  "concept": "Identify the autonomic change after interruption of long-term central alpha-2 agonist therapy",
+  "asks": "autonomic pharmacology"
+ },
+ {
+  "id": "q3442",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "GPVI-dependent platelet signaling after collagen exposure",
+  "concept": "Separate the direct collagen-evoked activation pathway from VWF-dependent tethering, ADP signaling and final aggregation",
+  "asks": "platelet receptor"
+ },
+ {
+  "id": "q3443",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rate-dependent QRS widening with flecainide",
+  "concept": "Use a pacing-response plot to infer accumulation of sodium channel block when less time is available for drug dissociation",
+  "asks": "channel kinetics"
+ },
+ {
+  "id": "q3444",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Disruptive mood dysregulation disorder",
+  "concept": "Distinguish chronic irritable mood with recurrent outbursts across settings from discrete mood episodes and isolated impulsive aggression",
+  "asks": "clinical diagnosis"
  }
 ]

@@ -2053,6 +2053,40 @@
       "width": 980,
       "height": 795,
       "bytes": 292068
+    },
+    {
+      "file": "img/q3412-epithelial-lining.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of apocrine metaplasia of breast, high magnification.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_apocrine_metaplasia_of_breast,_high_magnification.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "044bd78082fc92be6f523c3113a609eb5296481008e8de51ae23b8cd16d3e662",
+      "originalSha256": "1ff657a3124101671a6155d7e2cf53a601108c76fb1a411d6bb8cd3715937a0c",
+      "width": 980,
+      "height": 733,
+      "bytes": 98473
+    },
+    {
+      "file": "img/q3428-tissue-stain.jpg",
+      "group": "us-government",
+      "author": "Armed Forces Institute of Pathology",
+      "commonsTitle": "File:Rosai-dorfman.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Rosai-dorfman.jpg",
+      "originUrl": "https://commons.wikimedia.org/wiki/File:Rosai-dorfman.jpg",
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "origin": "Armed Forces Institute of Pathology, Atlas of Tumor Pathology, PEIR plate 490564. The institutional authorship and US government status are documented on the individual file record.",
+      "sha256": "ea477445a4ee60b92d09f86ca8e2b7c792dd271b4e329dfa87f702faa6cf48db",
+      "originalSha256": "7ebcf144a14749d40a762144ae38acad737be08e968a2e79931f01ca3a0638b5",
+      "width": 465,
+      "height": 512,
+      "bytes": 91111
     }
   ]
 }

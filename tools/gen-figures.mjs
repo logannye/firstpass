@@ -10603,6 +10603,33 @@ function postBleachThresholds() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 280" width="448" height="280"><rect width="448" height="280" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#111"><path d="M66 31v185h336" fill="none" stroke="#333" stroke-width="1.3"/><g stroke="#555">' + ticks.join('').replaceAll('<text ', '<text stroke="none" ') + '</g>' + series(normal, false) + series(patient, true) + '<path d="M246 21h26" stroke="#222" stroke-width="2.6"/><text x="278" y="26">Control</text><path d="M334 21h26" stroke="#222" stroke-width="2.6" stroke-dasharray="7 4"/><text x="365" y="26">Patient</text><text x="235" y="263" text-anchor="middle">Minutes in darkness</text><text x="19" y="127" transform="rotate(-90 19 127)" text-anchor="middle">Log detection threshold</text></g></svg>';
 }
 
+function growthRates3419() {
+  const ages = [-1.5, -1, -0.5, 0, 0.5, 1, 1.5, 2];
+  const height = [55, 70, 88, 100, 80, 56, 36, 19],
+    mineral = [34, 47, 68, 86, 100, 90, 65, 43];
+  const xx = i => 76 + i * 60,
+    yy = v => 218 - v * 1.5;
+  const line = (a, b, c, d, stroke) => '<line x1="' + a + '" y1="' + b + '" x2="' + c + '" y2="' + d + '" stroke="' + stroke + '"/>';
+  const label = (x, y, t) => '<text x="' + x + '" y="' + y + '" text-anchor="middle">' + t + '</text>';
+  const grid = [0, 25, 50, 75, 100].map(k => line(72, yy(k), 499, yy(k), '#ddd') + label(51, yy(k) + 4, k)).join('');
+  function series(values, open) {
+    return '<polyline fill="none" stroke="#222" stroke-width="2" ' + (open ? 'stroke-dasharray="6 4" ' : '') + 'points="' + values.map((v, i) => xx(i) + ',' + yy(v)).join(' ') + '"/>' + values.map((v, i) => '<circle cx="' + xx(i) + '" cy="' + yy(v) + '" r="4" stroke="#222" fill="' + (open ? 'white' : '#222') + '"/>').join('');
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="540" height="287" viewBox="0 0 540 287"><rect width="540" height="287" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#222">' + grid + line(72, 64, 72, 218, '#333') + line(72, 218, 499, 218, '#333') + ages.map((v, i) => label(xx(i), 239, v > 0 ? '+' + v : v)).join('') + series(height, false) + series(mineral, true) + '<circle cx="110" cy="29" r="4" fill="#222"/><text x="120" y="34">Height gain</text><circle cx="248" cy="29" r="4" fill="white" stroke="#222"/><text x="259" y="34">Bone mineral gain</text>' + label(285, 268, 'Years relative to peak height velocity') + '<text transform="translate(18,143) rotate(-90)" text-anchor="middle">Rate (% of its own peak)</text></g></svg>';
+}
+
+function conductionAtDifferentRates() {
+  const x = [99, 199, 299, 399, 499],
+    y = v => 208 - (v - 80) * 2.2;
+  const toPoints = a => a.map((v, i) => x[i] + ',' + y(v)).join(' ');
+  const treatment = [99, 105, 115, 129, 143],
+    baseline = [92, 93, 94, 96, 98];
+  const ticks = [80, 100, 120, 140, 160].map(v => '<path d="M80 ' + y(v) + ' H515" stroke="#dedede"/><text x="72" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const rates = [60, 80, 100, 120, 140].map((v, i) => '<text x="' + x[i] + '" y="230" text-anchor="middle">' + v + '</text>').join('');
+  const markers = (v, filled) => v.map((a, i) => '<circle cx="' + x[i] + '" cy="' + y(a) + '" r="4" fill="' + (filled ? '#252525' : 'white') + '" stroke="#252525" stroke-width="1.5"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="610" height="262" viewBox="0 0 610 262"><rect width="610" height="262" fill="white"/><g fill="#222" font-family="Arial, sans-serif" font-size="14"><text x="19" y="18">QRS duration (ms)</text>' + ticks + '<polyline fill="none" stroke="#252525" stroke-width="2.5" points="' + toPoints(treatment) + '"/>' + markers(treatment, true) + '<polyline fill="none" stroke="#555" stroke-width="2.5" stroke-dasharray="6 4" points="' + toPoints(baseline) + '"/>' + markers(baseline, false) + '<text x="510" y="' + (y(143) + 4) + '">On drug</text><text x="510" y="' + (y(98) + 5) + '">Baseline</text>' + rates + '<text x="300" y="252" text-anchor="middle">Atrial pacing rate (beats/min)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11000,6 +11027,8 @@ export const FIGURES = {
   'q3318-exercise-response.svg': anklePressures3318,
   'q3355-respiratory-pressure.svg': respiratoryVentricularPressures,
   'q3380-adaptation.svg': postBleachThresholds,
+  'q3419-growth-rates.svg': growthRates3419,
+  'q3443-paced-conduction.svg': conductionAtDifferentRates,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
