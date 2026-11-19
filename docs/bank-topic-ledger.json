@@ -28510,5 +28510,325 @@
   "diagnosis": "Mesenteric arterial branching of jejunum and ileum",
   "concept": "Infer relative small-bowel location by comparing arterial arcade depth and terminal straight vessel length.",
   "asks": "interpret a branching diagram"
+ },
+ {
+  "id": "q3565",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Phytophotodermatitis following citrus exposure",
+  "concept": "Diagnose a localized nonimmune phototoxic reaction from the distribution, timing and residual pigmentation after simultaneous plant juice and sunlight exposure",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3566",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alpha-globin triplication as a modifier of beta-thalassemia",
+  "concept": "Use the same beta-globin allele with different alpha-gene dosage in relatives to explain unequal ineffective erythropoiesis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3567",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glycogen synthase activity after exercise and feeding",
+  "concept": "Differentiate post-translational activation from a change in enzyme abundance using low and saturating glucose-6-phosphate and a phosphatase comparison",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3568",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Closing an incomplete specialty referral",
+  "concept": "Restore ownership of scheduling and confirm the patient's access when a referral has stalled between clinical offices",
+  "asks": "response"
+ },
+ {
+  "id": "q3569",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cystic neutrophilic granulomatous mastitis",
+  "concept": "Interpret the architecture of an authentic breast specimen to select the compartment most likely to contain sparse coryneform organisms",
+  "asks": "anatomy"
+ },
+ {
+  "id": "q3570",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Factor XII-associated hereditary angioedema with normal C1 inhibitor",
+  "concept": "Recognize a familial bradykinin-mediated angioedema syndrome despite repeatedly normal C1-inhibitor activity and complement",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3571",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent C3-dominant glomerular injury after infection",
+  "concept": "Interpret the trajectory of complement and urine abnormalities after recovery from an infection as evidence of continuing alternative-pathway dysregulation",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3572",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postantibiotic Lyme arthritis",
+  "concept": "Use clinical and microbiologic response to distinguish continuing inflammatory synovitis after adequate antimicrobial therapy from proof of ongoing joint infection",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3573",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tardive dystonia after chronic dopamine receptor blockade",
+  "concept": "Distinguish delayed sustained twisting postures from acute dystonia, stereotyped dyskinesia and parkinsonism in a patient receiving long-term treatment",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3574",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Crude birth and general fertility rates",
+  "concept": "Distinguish the effect of population composition on all-resident birth rates from the fertility rate calculated with the population of reproductive age",
+  "asks": "calculation"
+ },
+ {
+  "id": "q3575",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Long-term adaptation of renal medullary cells to hypertonicity",
+  "concept": "Infer the intracellular osmolyte response that restores volume without chronically raising inorganic ion concentrations.",
+  "asks": "predict a cell adaptation"
+ },
+ {
+  "id": "q3576",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "A blinded dietary challenge to assess symptoms attributed to lactose",
+  "concept": "Choose a within-person comparison that isolates the effect of dietary lactose while maintaining the same milk protein, volume and symptom ascertainment.",
+  "asks": "design an individual dietary comparison"
+ },
+ {
+  "id": "q3577",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rapid ester hydrolysis of esmolol",
+  "concept": "Distinguish rapid drug elimination from receptor adaptation by connecting parent drug and inactive acid metabolite after stopping an infusion.",
+  "asks": "infer a pharmacokinetic mechanism"
+ },
+ {
+  "id": "q3578",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "State-dependent retrieval with matched internal states",
+  "concept": "Interpret a crossed encoding-by-retrieval experiment without attributing a matching-state advantage to global drug enhancement.",
+  "asks": "interpret a memory experiment"
+ },
+ {
+  "id": "q3579",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mixed reflex findings in Friedreich ataxia",
+  "concept": "Explain simultaneous areflexia and extensor plantar responses using injuries at different levels of the sensory and motor pathways.",
+  "asks": "localize two coexisting examination findings"
+ },
+ {
+  "id": "q3580",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Patulous auditory tube and breath-synchronous tympanic motion",
+  "concept": "Connect autophony of breathing and tympanic motion during nasal respiration to a persistent air pathway at rest.",
+  "asks": "infer a middle-ear mechanism"
+ },
+ {
+  "id": "q3581",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Exon dosage testing after a small-variant-only dystrophin assay",
+  "concept": "Reconcile a normal-sized endpoint PCR band in a carrier with reduced exon dosage on quantitative testing for a familial dystrophin deletion.",
+  "asks": "select a molecular method"
+ },
+ {
+  "id": "q3582",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Noncommunicating renal sinus cysts on excretory imaging",
+  "concept": "Use the distribution of excreted contrast relative to central fluid spaces to distinguish noncommunicating cysts from dilated urine-containing calyces.",
+  "asks": "interpret the distribution of a tracer"
+ },
+ {
+  "id": "q3583",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Isolated myeloid sarcoma presenting before detectable marrow disease",
+  "concept": "Identify tissue infiltration by immature myeloid cells even when peripheral blood and marrow do not show overt leukemia.",
+  "asks": "diagnose a mass of hematopoietic cells"
+ },
+ {
+  "id": "q3584",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cathepsin K-dependent digestion of demineralized bone matrix",
+  "concept": "Distinguish organic matrix proteolysis from mineral dissolution in a resorption pit with preserved acidity.",
+  "asks": "identify the disrupted resorption step"
+ },
+ {
+  "id": "q3585",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of plasminogen activator inhibition in delayed bleeding",
+  "concept": "Localize excessive fibrinolysis upstream of plasmin when patient plasma neutralizes supplied plasmin but fails to inhibit tissue plasminogen activator",
+  "asks": "hemostatic mechanism"
+ },
+ {
+  "id": "q3586",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced fast sodium channel availability during acute myocardial ischemia",
+  "concept": "Relate a persistently less negative diastolic voltage in ischemic working ventricular muscle to slower upstroke and local conduction",
+  "asks": "membrane physiology"
+ },
+ {
+  "id": "q3587",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of preexisting antibody breadth following measles",
+  "concept": "Select independent evidence distinguishing a loss of preexisting antigen-specific memory clones after recovery from a transient decrease in circulating antibody",
+  "asks": "host response to infection"
+ },
+ {
+  "id": "q3588",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Fibrotic eosinophilic endomyocardial disease",
+  "concept": "Distinguish an eosinophil-associated restrictive endomyocardial lesion with apical thrombosis from cavity obliteration due to hypertrophy or infiltrative wall thickening",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3589",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Accumulated chance of at least one screening recall",
+  "concept": "Explain in natural frequencies how repeated screening can produce more people with at least one false alarm over ten rounds than the single-round probability suggests",
+  "asks": "shared risk communication"
+ },
+ {
+  "id": "q3590",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hypoglycemia from an insulin analog poorly detected by the first assay",
+  "concept": "Use suppressed ketones, low C-peptide and discordant insulin measurements from the same critical sample to identify the source of insulin activity",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3591",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Alagille syndrome with cholestasis and peripheral pulmonary stenosis",
+  "concept": "Integrate duct paucity and branch pulmonary stenosis with a vitamin-responsive coagulation abnormality to identify the disorder and nutritional complication",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3592",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thiamine depletion in an exclusively breastfed infant",
+  "concept": "Predict recovery of oxidative pyruvate disposal after nutritional correction using a cofactor-responsive erythrocyte enzyme assay",
+  "asks": "nutrient utilization"
+ },
+ {
+  "id": "q3593",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Stromal source of the desmoplastic reaction",
+  "concept": "Distinguish expansion of collagen-producing stromal cells from conversion of most carcinoma cells into matrix-producing cells using separate localization of a tumor variant and collagen transcription",
+  "asks": "tumor tissue mechanism"
+ },
+ {
+  "id": "q3594",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "EPCAM deletion and epigenetic silencing of a neighboring mismatch repair gene",
+  "concept": "Infer a tissue-dependent cis effect from the same germline deletion with allele-specific MSH2 methylation confined to cells transcribing EPCAM",
+  "asks": "hereditary tumor mechanism"
+ },
+ {
+  "id": "q3595",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Delusional disorder with an erotomanic theme",
+  "concept": "Identify a circumscribed persistent belief of being loved by an unfamiliar person in the absence of disorganization, sustained mood episodes or broader functional deterioration",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3596",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Site of latent genital herpesvirus preceding recurrent mucosal disease",
+  "concept": "Localize the long-lived reservoir that can seed recurrent lesions in a restricted sensory territory after prior epithelial lesions heal",
+  "asks": "clinical microbiology"
+ },
+ {
+  "id": "q3597",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of proteolytic inactivation of surface-bound C3b",
+  "concept": "Separate cofactor binding from complement factor I cleavage by testing whether factor H or factor I rescues generation of inactive C3b fragments",
+  "asks": "complement regulation"
+ },
+ {
+  "id": "q3598",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed excretion of an acute water load during healthy aging",
+  "concept": "Interpret the early time course versus total late recovery after a matched oral water load in healthy younger and older adults",
+  "asks": "physiologic reserve"
+ },
+ {
+  "id": "q3599",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pulmonary infarction as the source of a hemorrhagic exudative effusion",
+  "concept": "Identify an embolic pleural complication from a pleural-adjacent wedge, regional perfusion loss and a low pleural fluid hematocrit after immobilization",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3600",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Junctional automaticity during digoxin toxicity",
+  "concept": "Distinguish acceleration of a secondary pacemaker from increased conduction of atrial impulses or atrioventricular node-dependent reentry",
+  "asks": "cardiac pharmacology"
+ },
+ {
+  "id": "q3601",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transcellular potassium shift in thyrotoxic periodic paralysis",
+  "concept": "Use matched potassium intake but different carbohydrate loads to identify the hormonal response and direction of skeletal-muscle potassium movement during an attack",
+  "asks": "electrolyte physiology"
+ },
+ {
+  "id": "q3602",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transient hypercalcemia after implantation of absorbable calcium sulfate",
+  "concept": "Distinguish absorption of a newly introduced local calcium load from endocrine and immobilization causes using the perioperative time course and suppressed PTH",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3603",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Addressing distress after unanticipated electronic release of a pathology result",
+  "concept": "Acknowledge the experience of learning a diagnosis alone, address the result directly and elicit a realistic communication plan for the discussion ahead",
+  "asks": "communication"
+ },
+ {
+  "id": "q3604",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chronic colonic crypt architectural injury",
+  "concept": "Interpret a branched mucosal gland across multiple properly oriented biopsy sites as evidence of repeated injury and regeneration rather than isolated acute crypt inflammation",
+  "asks": "mucosal pathology"
  }
 ]

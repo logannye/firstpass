@@ -2273,6 +2273,57 @@
       "contentProvider": "CDC/Joe Miller",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q3569-mammary-focus.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of cystic neutrophilic granulomatous mastitis, high magnification.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_cystic_neutrophilic_granulomatous_mastitis,_high_magnification.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "54e49e50f8f8ec3408697bc954b60d6164724276400e7477096242ae373906f3",
+      "originalSha256": "1b5a7bde937cdfd7bb08b6ce1f140bb0b82ffadd9b023e9f98c5b70fa7022050",
+      "width": 735,
+      "height": 980,
+      "bytes": 226725
+    },
+    {
+      "file": "img/q3582-urographic-comparison.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:CT of peripelvic cysts with non-contrast and urography.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:CT_of_peripelvic_cysts_with_non-contrast_and_urography.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "a52eaa7102f1bf2eb10079e44ab9a9539b52bbb759f7b31e493a4e59c30140e1",
+      "originalSha256": "550803148c03557c361b40876ade14f02e211b140ffe886c9ed6c7e16ea180e0",
+      "width": 650,
+      "height": 404,
+      "bytes": 61388
+    },
+    {
+      "file": "img/q3604-mucosal-glands.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of crypt branching of colon.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_crypt_branching_of_colon.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "e12a444f7225e98fb9b155e7cde0b414fbcea58c730b9b858f462c8b2ef6f8ea",
+      "originalSha256": "057a794feed0969d18b92f85949d63bffaf7dfe5ec9c84f6da2a510801cd032b",
+      "width": 731,
+      "height": 980,
+      "bytes": 208865
     }
   ]
 }
