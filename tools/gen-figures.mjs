@@ -11480,6 +11480,27 @@ function build5293() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455 245"><rect width="455" height="245" fill="white"/><g font-family="Arial,sans-serif" fill="#222" font-size="13"><text x="231" y="19" text-anchor="middle">Pulmonary artery systolic pressure during matched hypoxia</text><path d="M69 33v138h322" fill="none" stroke="#222"/>' + [20, 25, 30, 35, 40].map(v => '<path d="M69 ' + y(v) + 'h-4" stroke="#222"/><text x="59" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>').join('') + x.map((xi, i) => '<text x="' + xi + '" y="194" text-anchor="middle">' + ['Room air', '2 hours', '4 hours'][i] + '</text>').join('') + '<text x="228" y="225" text-anchor="middle">Time during hypoxic exposure</text><text transform="translate(19 99) rotate(-90)" text-anchor="middle">Pressure (mm Hg)</text>' + curve([24, 31, 37], false) + curve([24, 27, 29], true) + '<text x="341" y="39">Visit A</text><text x="345" y="117">Visit B</text></g></svg>';
 }
 
+function calciumBalance5323() {
+  const x = v => 67 + (v - 600) * .26,
+    y = v => 236 - v * .35;
+  const rows = [[600, 90, 60], [900, 250, 150], [1200, 380, 235], [1500, 455, 275], [1800, 460, 280]];
+  const xt = rows.map(([v]) => '<path d="M' + x(v) + ' 236v5" stroke="#222"/><text x="' + x(v) + '" y="255" text-anchor="middle">' + v + '</text>').join('');
+  const yt = [0, 100, 200, 300, 400, 500].map(v => '<path d="M62 ' + y(v) + 'h5" stroke="#222"/><text x="56" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>').join('');
+  const line = (i, dash) => '<polyline fill="none" stroke="#222" stroke-width="2.5" ' + dash + ' points="' + rows.map(r => x(r[0]) + ',' + y(r[i])).join(' ') + '"/>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 462 290"><rect width="462" height="290" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#222"><path d="M67 41V236H393" stroke="#222" fill="none"/>' + xt + yt + line(1, '') + line(2, 'stroke-dasharray="7 4"') + '<text x="386" y="77">Earlier</text><text x="386" y="142">Later</text><text x="229" y="280" text-anchor="middle">Calcium intake (mg/day)</text><text transform="translate(16 140) rotate(-90)" text-anchor="middle">Net retention (mg/day)</text></g></svg>\n';
+}
+
+function build5329() {
+  const xs = [93, 186, 279, 372],
+    y = v => 186 - 1.40 * v;
+  const cv = [52, 32, 18, 10],
+    det = [76, 98, 100, 100];
+  function line(vs, dashed) {
+    return '<polyline fill="none" stroke="#222" stroke-width="2" ' + (dashed ? 'stroke-dasharray="6 4"' : '') + ' points="' + vs.map((v, i) => xs[i] + ',' + y(v)).join(' ') + '"/>' + vs.map((v, i) => '<circle cx="' + xs[i] + '" cy="' + y(v) + '" r="3.2" fill="' + (dashed ? 'white' : '#222') + '" stroke="#222"/>').join('');
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 445 245"><rect width="445" height="245" fill="white"/><g fill="#222" font-family="Arial,sans-serif" font-size="13"><text x="222" y="17" text-anchor="middle">Replicate performance of a clinical assay</text><path d="M67 32v154h331" fill="none" stroke="#222"/>' + [0, 20, 40, 60, 80, 100].map(v => '<path d="M67 ' + y(v) + 'h-4" stroke="#222"/><text x="57" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('') + xs.map((x, i) => '<path d="M' + x + ' 186v4" stroke="#222"/><text x="' + x + '" y="205" text-anchor="middle">' + [0.5, 1, 2, 4][i] + '</text>').join('') + '<text x="235" y="234" text-anchor="middle">Known concentration (units/mL, logarithmic scale)</text><text transform="translate(17 111) rotate(-90)" text-anchor="middle">Percent</text>' + line(det, false) + line(cv, true) + '<text x="226" y="37">Replicates detected</text><text x="211" y="128">Coefficient of variation</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11938,6 +11959,8 @@ export const FIGURES = {
   'q5268-tracers.svg': tracerRecovery5268,
   'q5278-uptake.svg': macrophageUptake5278,
   'q5293-pressure.svg': build5293,
+  'q5323-balance.svg': calciumBalance5323,
+  'q5329-rate.svg': build5329,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
