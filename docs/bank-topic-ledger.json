@@ -26270,5 +26270,325 @@
   "diagnosis": "Oropharyngeal drug exposure during inhaled corticosteroid therapy",
   "concept": "Relate altered airway deposition with a spacer to fewer local fungal infections at the same prescribed dose",
   "asks": "drug delivery mechanism"
+ },
+ {
+  "id": "q3285",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relationship of a primary tooth to its permanent successor",
+  "concept": "Use tooth development to identify the structure at risk if an avulsed primary maxillary incisor is replanted",
+  "asks": "localization"
+ },
+ {
+  "id": "q3286",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Prostatic utricle cyst",
+  "concept": "Localize a urine-filling midline periurethral cavity in a boy with repaired proximal hypospadias",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3287",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Exclusion restriction in an instrumental variable study",
+  "concept": "Detect an alternate causal pathway from the proposed instrument to the outcome despite relevance and balanced patient assignment",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3288",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nodular regenerative hyperplasia in noncirrhotic portal hypertension",
+  "concept": "Relate portal hypertension with preserved synthetic function and alternating hepatocyte plate thickness to nodular regeneration without fibrous septa",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3289",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Venous PTH concentration near a forearm parathyroid autograft",
+  "concept": "Distinguish local venous hormone enrichment from a systemic recurrence of hyperparathyroidism",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3290",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Interpreting relative risk uncertainty on an absolute harm scale",
+  "concept": "Determine which of two populations can exclude a prespecified absolute risk increase when a common upper relative risk bound is applied to fixed baseline risks",
+  "asks": "calculation"
+ },
+ {
+  "id": "q3291",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Plastic bronchitis in Fontan circulation",
+  "concept": "Identify the cause of episodic airway obstruction from a fibrinous bronchial cast in a child with abnormal lymphatic drainage after Fontan palliation",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3292",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Furuncular cutaneous myiasis",
+  "concept": "Recognize the tissue response underlying a persistent boil-like lesion from the authentic macroscopic form of its extracted occupant",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3293",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "A patient's revision of earlier permission to share information",
+  "concept": "Respect a capable patient's changed sharing preference and offer a supported path to selective disclosure",
+  "asks": "response"
+ },
+ {
+  "id": "q3294",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of recent iodinated contrast on thyroid uptake interpretation",
+  "concept": "Reconcile independently established Graves hyperthyroidism with low radioiodine uptake after a recent large iodine load",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3295",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Adjustment disorder with mixed anxiety and depressed mood",
+  "concept": "Distinguish a disabling response to an identifiable stressor from threshold depressive, anxiety and trauma disorders",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3296",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pubic louse-associated pruritus",
+  "concept": "Use the recovered ectoparasite to predict where attached eggs will be found on examination",
+  "asks": "finding"
+ },
+ {
+  "id": "q3297",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Giving a follow-up plan for an indeterminate biopsy",
+  "concept": "Separate unresolved diagnosis from a known next step and agree on how and when the patient will receive results",
+  "asks": "response"
+ },
+ {
+  "id": "q3298",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Propagation of thrombin generation in factor VIII deficiency",
+  "concept": "Distinguish early tissue factor initiation from platelet-surface amplification needed for a sustained thrombin burst",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3299",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nephrogenic syndrome of inappropriate antidiuresis",
+  "concept": "Infer autonomous collecting-duct antidiuresis from concentrated urine despite suppressed vasopressin in an affected maternal lineage",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3300",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Outer root sheath differentiation in a pilar cyst",
+  "concept": "Localize epithelial differentiation using the keratinization pattern of an unannotated genuine scalp cyst section",
+  "asks": "finding"
+ },
+ {
+  "id": "q3301",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Withdrawal following repeated stimulant use",
+  "concept": "Integrate postcessation hyperphagia, hypersomnia and dysphoria with the immediately preceding pattern of arousal and appetite suppression",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3302",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delta-chain-containing hemoglobin in beta-thalassemia trait",
+  "concept": "Relate a persistently elevated minor adult hemoglobin fraction to its globin-chain composition after iron repletion",
+  "asks": "finding"
+ },
+ {
+  "id": "q3303",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional control of gastric acid after antrectomy",
+  "concept": "Localize a reduced meal-stimulated gastrin rise despite preserved histamine-responsive oxyntic mucosa",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3304",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Perfusion territories in type B interrupted aortic arch",
+  "concept": "Determine the limb pulse pattern after ductal constriction from the precise location of interruption relative to arch branches",
+  "asks": "finding"
+ },
+ {
+  "id": "q3305",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient lactic acidosis following a tonic-clonic seizure",
+  "concept": "Identify the brief shift in muscle energy metabolism accounting for reversible postconvulsive acidosis",
+  "asks": "metabolic mechanism"
+ },
+ {
+  "id": "q3306",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Complete transverse vaginal septum",
+  "concept": "Localize menstrual outflow obstruction when the hymen and lower vagina are patent but menstrual blood distends the segment below the cervix",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3307",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Temperature dependence of monosodium urate solubility",
+  "concept": "Distinguish a change in the equilibrium solubility of urate from a change in the speed of crystal nucleation",
+  "asks": "experimental distinction"
+ },
+ {
+  "id": "q3308",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Myeloperoxidase deficiency",
+  "concept": "Localize a neutrophil killing defect downstream of preserved particle ingestion and superoxide production in invasive candidiasis",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3309",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Peutz-Jeghers syndrome presenting with intussusception",
+  "concept": "Integrate the architecture of a small-bowel lead point and a dominantly inherited cancer pattern to diagnose hamartomatous polyposis",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3310",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating complementary frames of the same risk",
+  "concept": "Respond to apparently conflicting survival and mortality estimates drawn from the same procedure and follow-up interval",
+  "asks": "communication response"
+ },
+ {
+  "id": "q3311",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Zone 2 pulmonary blood flow",
+  "concept": "Calculate the effective driving pressure when the alveolar pressure exceeds regional venous pressure",
+  "asks": "physiologic calculation"
+ },
+ {
+  "id": "q3312",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mammary fatty acid synthesis during lactation",
+  "concept": "Use differences in isotope enrichment between milk fatty acids and their circulating counterparts to identify local de novo synthesis",
+  "asks": "nutrient tracing"
+ },
+ {
+  "id": "q3313",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Direct cortical healing under rigid compression",
+  "concept": "Distinguish osteonal crossing of a tightly apposed fracture from the cartilage and callus typical of secondary healing",
+  "asks": "histologic prediction"
+ },
+ {
+  "id": "q3314",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Crossed dentatothalamic output in unilateral limb dysmetria",
+  "concept": "Localize cerebellar output on the side of a limb deficit before its decussation in the midbrain",
+  "asks": "tract localization"
+ },
+ {
+  "id": "q3315",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Paraspinal extramedullary hematopoiesis",
+  "concept": "Use chronic ineffective erythropoiesis and bilateral paravertebral masses to predict the cells present outside bone marrow.",
+  "asks": "infer tissue composition"
+ },
+ {
+  "id": "q3316",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute inversion of the postpartum uterus",
+  "concept": "Localize the absent fundus when a newly delivered patient develops sudden hemorrhage and a vaginal mass.",
+  "asks": "diagnose an obstetric emergency"
+ },
+ {
+  "id": "q3317",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Founder effect identified by a shared flanking haplotype",
+  "concept": "Use shared linked markers to distinguish transmission of one ancestral allele from recurrent independent mutation.",
+  "asks": "interpret population genetic data"
+ },
+ {
+  "id": "q3318",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dynamic popliteal artery entrapment",
+  "concept": "Use side-specific postexercise perfusion measurements and provocative examination to identify the cause of exertional calf symptoms.",
+  "asks": "interpret exercise physiology and anatomy"
+ },
+ {
+  "id": "q3319",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pancreatic duct hemorrhage from a splenic artery pseudoaneurysm",
+  "concept": "Trace blood from a splenic artery lesion to the major duodenal papilla during recurrent gastrointestinal bleeding.",
+  "asks": "reconstruct a route of hemorrhage"
+ },
+ {
+  "id": "q3320",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mesenteric desmoid-type fibromatosis in familial adenomatous polyposis",
+  "concept": "Diagnose a locally infiltrative spindle-cell lesion in the mesentery after surgery for familial adenomatous polyposis.",
+  "asks": "diagnosis from history and tissue architecture"
+ },
+ {
+  "id": "q3321",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Esophageal rupture with contamination of the left pleural space",
+  "concept": "Discriminate a transmural complication of retching from mucosal tears and other causes of acute pleural disease.",
+  "asks": "diagnose the source of a pleural collection"
+ },
+ {
+  "id": "q3322",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mechanical erythrocyte injury from a paravalvular regurgitant jet",
+  "concept": "Relate a focal paravalvular jet to reversible intravascular destruction of erythrocytes despite mobile prosthetic leaflets.",
+  "asks": "explain serial biochemical changes"
+ },
+ {
+  "id": "q3323",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Arteriolar intimal proliferation in scleroderma renal crisis",
+  "concept": "Predict the renal compartment and injury pattern underlying a hypertensive microangiopathic crisis in rapidly progressive systemic sclerosis.",
+  "asks": "predict microscopic changes"
+ },
+ {
+  "id": "q3324",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cutaneous pathergy in Behçet syndrome",
+  "concept": "Distinguish inflammatory hyperreactivity to minor trauma from a microbial infection or specific antigen recall.",
+  "asks": "interpret a sterile skin response"
  }
 ]
