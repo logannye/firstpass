@@ -1,0 +1,259 @@
+{
+  "range": [
+    4067,
+    4106
+  ],
+  "reviewedRevision": "8fb47cf4b73d3af04add6ca59871df720c8c2818",
+  "reviewedAt": "2026-11-19T05:57:43Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "3fb1e883eac3fbed3b6b48e55a45ad433c84aae59c0c1785a9cd60c0a18c7ec6",
+  "sourceChecks": {
+    "total": 244,
+    "printedFirstAidPage": 61,
+    "caseOrSupplementalSource": 183
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 52,
+    "quartiles": [
+      87,
+      108,
+      130
+    ],
+    "maximum": 140,
+    "optionMedian": 8.0,
+    "choices": {
+      "4": 2,
+      "5": 32,
+      "6": 6
+    },
+    "figures": 4,
+    "tables": 3,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 24,
+      "communication": 3,
+      "patient-care-diagnosis": 11,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "multisystem": 4,
+      "social-sciences": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 4,
+      "blood-immune": 5,
+      "cardiovascular": 4,
+      "human-development": 1,
+      "msk-skin": 4,
+      "reproductive-endocrine": 4,
+      "behavioral-nervous": 4,
+      "biostat-epi": 2
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q4067",
+      "selected": "A",
+      "reason": "I inspected the gastroesophageal section. Left multilayered squamous lining remains, while the right glandular mucosal surface is denuded without a deep inflammatory ulcer bed; delayed-fixation autolysis fits."
+    },
+    {
+      "id": "q4068",
+      "selected": "D",
+      "reason": "Prior consent to testing does not require current disclosure of this elective predictive information. Respecting her explicit no-hints choice and arranging possible later review preserves autonomy."
+    },
+    {
+      "id": "q4069",
+      "selected": "D",
+      "reason": "A recent symptomatic work shift gives patient and clinician the same time anchor even when day and night rotate. Walking forward from waking through meals, diabetes medicines and symptoms can identify a temporal pattern without treating her blank form as skipped meals or assuming hypoglycemia without glucose data."
+    },
+    {
+      "id": "q4070",
+      "selected": "E",
+      "reason": "X-linked adult lower motor neuron and bulbar disorder together with gynecomastia and impaired spermatogenesis points to androgen receptor–related spinal/bulbar muscular atrophy."
+    },
+    {
+      "id": "q4071",
+      "selected": "D",
+      "reason": "Preeclampsia with reduced filtration and narrowed capillary lumen reflects endothelial swelling and fenestral loss (glomerular endotheliosis)."
+    },
+    {
+      "id": "q4072",
+      "selected": "B",
+      "reason": "Acetazolamide produces bicarbonaturia and alkaline urine while systemic acidosis reduces urinary citrate, favoring calcium phosphate crystallization."
+    },
+    {
+      "id": "q4073",
+      "selected": "C",
+      "reason": "Normal exposure and reflux-event counts but positive symptoms after physiologic reflux, including weakly acidic events, identifies reflux hypersensitivity."
+    },
+    {
+      "id": "q4074",
+      "selected": "A",
+      "reason": "Repeated molecular testing identifies current E. dispar carriage, while the positive E. histolytica antibody can persist after the old abscess. Neither microscopy nor remote seropositivity establishes the cause of the current loose stools. The two time points and specimen types support a single defensible choice. CDC DPDx confirms persistence and species-specific molecular discrimination."
+    },
+    {
+      "id": "q4075",
+      "selected": "A",
+      "reason": "The post-treatment soluble pollen-specific IgG can intercept allergen before surface IgE cross-linking. Fixed receptor load and intact direct stimulation exclude reduced receptor numbers or downstream failure."
+    },
+    {
+      "id": "q4076",
+      "selected": "E",
+      "reason": "Recruitable thickening at low dose proves contractile reserve, while recurrent dysfunction at higher workload indicates demand-induced ischemia in viable tissue."
+    },
+    {
+      "id": "q4077",
+      "selected": "B",
+      "reason": "Improved peak flow and air entry with preserved perfusion contrast with new lactate-driven tachypnea after repeated beta agonist."
+    },
+    {
+      "id": "q4078",
+      "selected": "A",
+      "reason": "Intact basic tastes and irritant perception with impaired nasal and retronasal aroma recognition point to impaired olfaction."
+    },
+    {
+      "id": "q4079",
+      "selected": "E",
+      "reason": "Unchanged systemic clearance with less circulating and excreted drug after the same oral dose localizes the loss to reduced intestinal uptake."
+    },
+    {
+      "id": "q4080",
+      "selected": "D",
+      "reason": "The same mature clonal cells appear in blood as tissue disease shrinks, followed by resolution on continued treatment."
+    },
+    {
+      "id": "q4081",
+      "selected": "C",
+      "reason": "The sweat volume is 0.60 + 0.90 − 0.15 = 1.35 L over 1.5 hours, or 0.90 L/hour."
+    },
+    {
+      "id": "q4082",
+      "selected": "C",
+      "reason": "The inward-facing patellae and increased internal hip rotation with a normal thigh-foot angle localize the inward rotation to excessive femoral anteversion."
+    },
+    {
+      "id": "q4083",
+      "selected": "A",
+      "reason": "The actual upper field has groups of cells sitting in rounded lacuna-like spaces in a pale intercellular substance. The lower-left compartment is far more cellular, with scant matrix. The upper region supports cartilaginous differentiation in the uterine tumor, so its matrix should contain proteoglycan aggrecan with sulfated glycosaminoglycan chains. No mineralized lamellar trabeculae, keratin whorls or gland lumina occupy the target area."
+    },
+    {
+      "id": "q4084",
+      "selected": "E",
+      "reason": "Excretory contrast reaches a perinephric collection through a calyceal tract after ureteral obstruction, identifying a urine leak."
+    },
+    {
+      "id": "q4085",
+      "selected": "B",
+      "reason": "The residual volume follows fat signal after mobile fluid is removed, supporting an increase in subcutaneous adipose tissue with chronic lymphedema."
+    },
+    {
+      "id": "q4086",
+      "selected": "A",
+      "reason": "Wider expression of desmoglein 3 in oral epithelium explains retention of adhesion where desmoglein 1 function is lost."
+    },
+    {
+      "id": "q4087",
+      "selected": "C",
+      "reason": "Supine hypertension after bedtime dosing plus piloerection, scalp paresthesias and urinary outflow resistance point to the direct alpha-1 agonist midodrine."
+    },
+    {
+      "id": "q4088",
+      "selected": "C",
+      "reason": "Independent consumption of the feared already-opened food away from the family and without checking, reassurance, or ritual demonstrates functioning during an actual exposure. The other settings still avoid the feared situation or substitute reassurance."
+    },
+    {
+      "id": "q4089",
+      "selected": "E",
+      "reason": "Late pregnancy, short fasting, low glucose and a ketotic gap that resolves with carbohydrate alone favor accelerated starvation ketosis."
+    },
+    {
+      "id": "q4090",
+      "selected": "D",
+      "reason": "The 50-mm Hg systolic pressure change occurs within the right ventricle with only 2 mm Hg across the mobile pulmonary valve. An intraventricular muscle bundle fits the VSD association."
+    },
+    {
+      "id": "q4091",
+      "selected": "D",
+      "reason": "One to four additional cases mean 9–12 cases in 250,000 child-years, or 3.6–4.8 per 100,000."
+    },
+    {
+      "id": "q4092",
+      "selected": "A",
+      "reason": "Radial wrist deviation with intact thumbs and recurrent isolated hypomegakaryocytic thrombocytopenia in infancy indicates thrombocytopenia–absent radius syndrome. Cow's milk intolerance can accompany exacerbations. Radii can be absent bilaterally, and thrombocytopenic episodes tend to lessen with age."
+    },
+    {
+      "id": "q4093",
+      "selected": "C",
+      "reason": "Sudden pruritus, autonomic excitation, rebound spasticity and rhabdomyolysis indicate abrupt intrathecal withdrawal after a mechanical catheter interruption."
+    },
+    {
+      "id": "q4094",
+      "selected": "A",
+      "reason": "Relief of zinc-mediated inhibition increases flux through mitochondrial aconitase from citrate to isocitrate with equal substrate and enzyme abundance."
+    },
+    {
+      "id": "q4095",
+      "selected": "B",
+      "reason": "Washed patient cells type A. Saline disrupts rouleaux with A1 cells while immunologic anti-B agglutination of B cells persists."
+    },
+    {
+      "id": "q4096",
+      "selected": "C",
+      "reason": "Discontinuous sebaceous carcinoma involving flat adjacent surface without a stromal mass suggests intraepithelial pagetoid spread of atypical lipid-containing cells."
+    },
+    {
+      "id": "q4097",
+      "selected": "D",
+      "reason": "Reversible edema at an unchanged longstanding calcification without a new cyst or mass supports episodic inflammatory activity around a residual lesion."
+    },
+    {
+      "id": "q4098",
+      "selected": "E",
+      "reason": "The actual lateral radiograph shows posterior basal pleural opacity; genuinely mobile fluid will redistribute along the dependent lateral chest wall on decubitus imaging."
+    },
+    {
+      "id": "q4099",
+      "selected": "A",
+      "reason": "The graph isolates right monocular far temporal field loss with left eye and central fields preserved. This temporal crescent projects into the anterior contralateral calcarine cortex."
+    },
+    {
+      "id": "q4100",
+      "selected": "E",
+      "reason": "The obstacle is choosing or modifying variable home dishes to meet an already prescribed texture. Demonstrating a check with their own food addresses safety, intake and participation."
+    },
+    {
+      "id": "q4101",
+      "selected": "C",
+      "reason": "All four independent coverage events occur with probability 0.95 to the fourth power, approximately 81.45%."
+    },
+    {
+      "id": "q4102",
+      "selected": "B",
+      "reason": "Leptin replacement partly rescues integrated TSH while T3 and reverse T3 remain at fasting levels, supporting partially independent central drive."
+    },
+    {
+      "id": "q4103",
+      "selected": "C",
+      "reason": "Destructive DIP polyarthritis with periungual papules and ground-glass eosinophilic giant histiocytes fits multicentric reticulohistiocytosis."
+    },
+    {
+      "id": "q4104",
+      "selected": "C",
+      "reason": "Superior celiac indentation with high expiration velocity and relief on inspiration supports extrinsic compression by the median arcuate ligament."
+    },
+    {
+      "id": "q4105",
+      "selected": "D",
+      "reason": "Two baseline readings less than two weeks apart without intervening exposure fit boosting of a previously primed but waning delayed T-cell response."
+    },
+    {
+      "id": "q4106",
+      "selected": "A",
+      "reason": "Glands retain benign crypt pattern and lamina propria cuffs with hemorrhage but lack desmoplasia, supporting pseudoinvasive displacement in a hamartomatous polyp."
+    }
+  ]
+}

@@ -32350,5 +32350,325 @@
   "diagnosis": "Focal endometrial polyp missed by nontargeted cavity sampling",
   "concept": "Relate the histology and restricted distribution of an intracavitary lesion to a benign blind endometrial biopsy.",
   "asks": "reconcile two samples from a bleeding uterus"
+ },
+ {
+  "id": "q4067",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postmortem mucosal autolysis at the gastroesophageal junction",
+  "concept": "Use preserved and denuded surfaces on an autopsy section and the absence of a tissue reaction to distinguish self-digestion from a healing premortem ulcer",
+  "asks": "morphologic interpretation"
+ },
+ {
+  "id": "q4068",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Deferring disclosure of a completed adult predictive genetic test",
+  "concept": "Honor a capable adult's changed preference about learning an already processed predictive result without disclosing it indirectly",
+  "asks": "respect for autonomy"
+ },
+ {
+  "id": "q4069",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Eliciting the eating pattern of a rotating-shift worker",
+  "concept": "Reconstruct meals in the patient's own work and sleep schedule before interpreting apparently omitted meals on a clock-based intake form",
+  "asks": "dietary history"
+ },
+ {
+  "id": "q4070",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "X-linked spinal and bulbar muscular atrophy",
+  "concept": "Unify adult lower motor neuron dysfunction and partial androgen insensitivity with an inherited androgen receptor disorder",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q4071",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glomerular endotheliosis of preeclampsia",
+  "concept": "Localize the reduction in open filtration surface in proteinuric pregnancy-associated hypertension to swollen glomerular capillary lining cells",
+  "asks": "filtration mechanism"
+ },
+ {
+  "id": "q4072",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Urinary stone risk during carbonic anhydrase inhibition",
+  "concept": "Predict the urinary pH and citrate pattern that favors calcium phosphate crystallization during prolonged acetazolamide treatment",
+  "asks": "renal transport"
+ },
+ {
+  "id": "q4073",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Perception of otherwise physiologic esophageal reflux",
+  "concept": "Distinguish total acid exposure from the temporal association of symptoms with physiologic reflux events on ambulatory monitoring",
+  "asks": "sensory mechanism"
+ },
+ {
+  "id": "q4074",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent seropositivity and species identification after remote amebiasis",
+  "concept": "Distinguish evidence of prior invasive amebiasis from identification of a current morphologically similar intestinal organism",
+  "asks": "diagnostic inference"
+ },
+ {
+  "id": "q4075",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Blocking activity of allergen-specific IgG after immunotherapy",
+  "concept": "Distinguish interception of allergen before cross-linking cell-bound IgE from reduced mast cell signaling using a normal response to direct receptor cross-linking",
+  "asks": "hypersensitivity mechanism"
+ },
+ {
+  "id": "q4076",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Biphasic contractile response in ischemic viable myocardium",
+  "concept": "Distinguish preserved contraction reserve plus inducible ischemia from scar using a segment's response at successive levels of inotropic stress",
+  "asks": "ventricular function"
+ },
+ {
+  "id": "q4077",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hyperlactatemia during intensive inhaled beta agonist treatment",
+  "concept": "Reconcile tachypnea and rising lactate with improving airflow and preserved perfusion during treatment of acute asthma",
+  "asks": "drug effect"
+ },
+ {
+  "id": "q4078",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Olfactory loss presenting as reduced food flavor in an older adult",
+  "concept": "Distinguish loss of the aroma component of meals from primary gustatory or oral somatosensory dysfunction using separated sensory tests",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q4079",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced intestinal uptake of fexofenadine with fruit juice",
+  "concept": "Use route-specific changes in drug exposure to distinguish reduced intestinal entry from inhibition of metabolism or a systemic clearance effect",
+  "asks": "food-drug interaction"
+ },
+ {
+  "id": "q4080",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redistribution of chronic lymphocytic leukemia cells during BTK inhibitor therapy",
+  "concept": "Use discordant early changes in blood counts and nodal burden to distinguish mobilization of preexisting malignant cells from clonal acceleration",
+  "asks": "lymphoid physiology"
+ },
+ {
+  "id": "q4081",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sweat fluid loss despite partial weight replacement during exercise",
+  "concept": "Estimate whole-body sweat loss and its hourly rate by accounting separately for consumed fluid and measured urine during a controlled exercise session",
+  "asks": "fluid balance"
+ },
+ {
+  "id": "q4082",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Increased femoral anteversion as the site of an inward foot progression angle",
+  "concept": "Use the alignment of the patellae, the hip rotation profile, and the thigh-foot angle to locate a rotational gait variant",
+  "asks": "anatomic localization"
+ },
+ {
+  "id": "q4083",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Matrix composition in heterologous cartilage of a uterine carcinosarcoma",
+  "concept": "Infer the principal hydrated matrix component of a particular tissue region from the spatial relationship of lesional cells and surrounding material",
+  "asks": "tissue composition"
+ },
+ {
+  "id": "q4084",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Perinephric urinoma from spontaneous calyceal rupture",
+  "concept": "Identify the type of perinephric fluid collection from its delayed opacification during urine excretion downstream of an acute stone",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q4085",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent adipose expansion in chronic secondary lymphedema",
+  "concept": "Distinguish a reversible fluid component from a persistent tissue component using serial water-sensitive and fat-selective limb measurements",
+  "asks": "microvascular adaptation"
+ },
+ {
+  "id": "q4086",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preserved oral keratinocyte adhesion in staphylococcal scalded skin syndrome",
+  "concept": "Relate discordant mucosal and superficial epidermal involvement to the distribution of a compensating desmosomal cadherin in host epithelium",
+  "asks": "host tissue susceptibility"
+ },
+ {
+  "id": "q4087",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Midodrine-associated supine hypertension during treatment of orthostatic hypotension",
+  "concept": "Identify the pressor producing a posture-dependent adverse effect with pilomotor and urinary symptoms",
+  "asks": "identify the responsible medication"
+ },
+ {
+  "id": "q4088",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing reduced family accommodation from independent improvement in pediatric OCD",
+  "concept": "Compare performance in the presence and absence of family rituals when assessing change in the child's fear-driven behavior",
+  "asks": "identify the observation supporting improvement"
+ },
+ {
+  "id": "q4089",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Accelerated starvation ketoacidosis in late pregnancy",
+  "concept": "Identify inadequate carbohydrate intake as the source of severe ketotic acidosis with preserved endogenous insulin and no sustained hyperglycemia",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q4090",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Double-chambered right ventricle with an intracavitary systolic gradient",
+  "concept": "Localize an outflow obstruction to anomalous ventricular muscle from the pressure on both sides of an intact pulmonary valve",
+  "asks": "predict the anatomical finding"
+ },
+ {
+  "id": "q4091",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Bounds on a surveillance rate with a suppressed small count",
+  "concept": "Use the permitted numerator range for an undisclosed cell to bound the pooled incidence rate",
+  "asks": "calculate the possible rate range"
+ },
+ {
+  "id": "q4092",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Thrombocytopenia–absent radius syndrome with a feeding-associated exacerbation",
+  "concept": "Recognize a congenital platelet-production disorder from preserved thumbs, radial aplasia and episodic thrombocytopenia that can worsen with cow's milk exposure",
+  "asks": "predict the diagnostic pattern"
+ },
+ {
+  "id": "q4093",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Abrupt interruption of intrathecal baclofen causing spasticity and autonomic instability",
+  "concept": "Use the direction of neurologic change to distinguish withdrawal after interrupted intrathecal therapy from excessive drug delivery",
+  "asks": "explain the clinical change"
+ },
+ {
+  "id": "q4094",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Zinc-dependent control of citrate oxidation in prostate epithelium",
+  "concept": "Predict the immediate tricarboxylic acid cycle transformation altered by high mitochondrial zinc during citrate secretion",
+  "asks": "predict a biochemical flux"
+ },
+ {
+  "id": "q4095",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Rouleaux-related reverse ABO typing discrepancy in hyperproteinemia",
+  "concept": "Predict which reagent-cell reaction persists after replacing the protein-rich plasma phase in a reverse ABO test",
+  "asks": "diagnose the typing discrepancy"
+ },
+ {
+  "id": "q4096",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pagetoid intraepithelial spread of periocular sebaceous carcinoma",
+  "concept": "Predict the tissue compartment of a noncontiguous flat mucosal focus arising from an eyelid sebaceous carcinoma",
+  "asks": "predict a histologic pattern"
+ },
+ {
+  "id": "q4097",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient inflammatory edema around a calcified cerebral cysticercus",
+  "concept": "Distinguish recurrent local inflammation around a nonviable parasitic remnant from a new viable cyst, progressive abscess or acute infarction",
+  "asks": "explain a recurrent neurologic manifestation"
+ },
+ {
+  "id": "q4098",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Small mobile pleural effusion at the posterior costophrenic recess",
+  "concept": "Use the upright lateral chest contour and the predicted behavior after repositioning to distinguish mobile pleural fluid from fixed thickening",
+  "asks": "diagnose the pleural finding"
+ },
+ {
+  "id": "q4099",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Isolated temporal crescent field loss from anterior calcarine injury",
+  "concept": "Use the binocular overlap and the location of an isolated far peripheral defect to localize a cortical field representation",
+  "asks": "localize the lesion"
+ },
+ {
+  "id": "q4100",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Adapting a prescribed food texture to the family's meals after stroke",
+  "concept": "Work with a caregiver to verify a food's prescribed texture in the way the household actually prepares and serves it",
+  "asks": "best response to a caregiver"
+ },
+ {
+  "id": "q4101",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Simultaneous coverage of separately constructed confidence intervals",
+  "concept": "Calculate the long-run probability that all independent marginal confidence intervals cover their parameters",
+  "asks": "interpret joint uncertainty"
+ },
+ {
+  "id": "q4102",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fasting-related suppression of pulsatile TSH secretion during falling leptin",
+  "concept": "Use the distinct responses of pituitary output and serum T3/reverse T3 during leptin replacement at constant caloric intake",
+  "asks": "interpret an endocrine feeding experiment"
+ },
+ {
+  "id": "q4103",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Multicentric reticulohistiocytosis presenting with erosive arthritis and papules",
+  "concept": "Integrate destructive distal arthritis with a histiocytic periungual eruption",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q4104",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Symptomatic dynamic celiac artery compression by the median arcuate ligament",
+  "concept": "Use respiratory change in focal celiac stenosis to distinguish extrinsic compression from fixed mesenteric obstruction",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q4105",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Boosted delayed hypersensitivity during two-step tuberculin screening",
+  "concept": "Distinguish reactivation of preexisting cellular recall from new infection solely inferred from a second baseline reading",
+  "asks": "explain the change in skin response"
+ },
+ {
+  "id": "q4106",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Benign epithelial misplacement in a Peutz–Jeghers small-bowel polyp",
+  "concept": "Interpret glands below the muscularis mucosae using their architecture and associated stroma rather than depth alone",
+  "asks": "interpret deep glands"
  }
 ]

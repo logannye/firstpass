@@ -2857,6 +2857,57 @@
       "width": 931,
       "height": 980,
       "bytes": 287032
+    },
+    {
+      "file": "img/q4067-junction-section.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of autolytically denuded gastric mucosa at the gastroesophageal junction.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_autolytically_denuded_gastric_mucosa_at_the_gastroesophageal_junction.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "f89ebf715bf9e9d7399bdb78a8958a2920b3f4280c1392e3e3b80fdf5d876afa",
+      "originalSha256": "c8f5988ebbd2e22ce7e6809e21b2156736450e38ec0366dd6607093ac6b6a076",
+      "width": 980,
+      "height": 407,
+      "bytes": 145459
+    },
+    {
+      "file": "img/q4083-uterine-section.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of carcinosarcoma with chondroid matrix.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_carcinosarcoma_with_chondroid_matrix.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "2b4d6fbb9fb561135b6b3f7f742f81d06e1e3ad2b71c9b37a862ac800fb5a27c",
+      "originalSha256": "f818ce3034ba1e0e83436a56f99328de96b8ac96c87bfa27fb626916577dcb50",
+      "width": 980,
+      "height": 733,
+      "bytes": 153088
+    },
+    {
+      "file": "img/q4098-lateral-thorax.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Chest radiograph of a lung with Kerley B lines - lateral.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_of_a_lung_with_Kerley_B_lines_-_lateral.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "7793c552e685e2018b2b61a0f6c5cf0f0f543ee1454e5c24885f54fb5911febd",
+      "originalSha256": "1e7d44ba3bfdd6f002b02695075d726f21ff8292c95ec13721be3cdd6bfedbd2",
+      "width": 980,
+      "height": 961,
+      "bytes": 141814
     }
   ]
 }

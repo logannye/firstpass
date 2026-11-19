@@ -10734,6 +10734,14 @@ function recovery4053() {
   return '<svg viewBox="0 0 600 410" xmlns="http://www.w3.org/2000/svg"><rect width="600" height="410" fill="white"/><g font-family="Arial, sans-serif" font-size="16" fill="#151515"><g stroke="#242424" fill="none" stroke-width="1.6"><path d="M88 57V334H543"/></g><g stroke="#333" stroke-width="0.25">' + labels.join('') + '</g><g fill="none" stroke-width="3.5" stroke="#222"><path d="' + trace(32) + '"/><path stroke-dasharray="9 6" d="' + trace(91) + '"/></g><g font-size="16"><path d="M118 24h40" stroke="#222" stroke-width="3.5"/><text x="166" y="29">Volunteer</text><path d="M305 24h40" stroke="#222" stroke-width="3.5" stroke-dasharray="9 6"/><text x="353" y="29">Patient</text></g><text x="319" y="391" text-anchor="middle">Time after exercise (seconds)</text><text transform="translate(24 195) rotate(-90)" text-anchor="middle">Phosphocreatine (% of baseline)</text></g></svg>';
 }
 
+function build4099() {
+  const X = d => 370 + d * 2.45;
+  const rows = [['Right eye · control', -60, 95, 65], ['Right eye · patient', -60, 65, 106], ['Left eye · control', -95, 60, 168], ['Left eye · patient', -95, 60, 209]];
+  const lines = rows.map(([label, lo, hi, y]) => '<text x="13" y="' + (y - 12) + '" font-size="15">' + label + '</text><path stroke="#222" stroke-width="4" d="M' + X(lo) + ' ' + y + 'H' + X(hi) + '"/><g fill="#222"><circle cx="' + X(lo) + '" cy="' + y + '" r="4"/><circle cx="' + X(hi) + '" cy="' + y + '" r="4"/></g>').join('');
+  const ticks = [-100, -75, -50, -25, 0, 25, 50, 75, 100].map(t => '<path d="M' + X(t) + ' 250v6" stroke="#222"/><text x="' + X(t) + '" y="274" text-anchor="middle" font-size="13">' + t + '</text>').join('');
+  return '<svg viewBox="0 0 655 324" xmlns="http://www.w3.org/2000/svg"><rect width="655" height="324" fill="white"/><g font-family="Arial,sans-serif" fill="#151515"><text x="330" y="23" text-anchor="middle" font-size="16">Range in which moving target is detected</text><path d="M370 35V249" stroke="#999" stroke-dasharray="4 5"/>' + lines + '<path d="M125 250H615" stroke="#222"/>' + ticks + '<text x="370" y="296" text-anchor="middle" font-size="14">Degrees from fixation</text><text x="125" y="315" font-size="13">Patient’s left</text><text x="615" y="315" font-size="13" text-anchor="end">Patient’s right</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11139,6 +11147,7 @@ export const FIGURES = {
   'q3767-monitor.svg': monitor3767,
   'q3911-portal-profiles.svg': portalInsulinProfiles,
   'q4053-recovery.svg': recovery4053,
+  'q4099-horizontal-limits.svg': build4099,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
