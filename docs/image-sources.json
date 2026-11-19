@@ -2546,6 +2546,42 @@
       "width": 569,
       "height": 501,
       "bytes": 43898
+    },
+    {
+      "file": "img/q3784-isolate-field.jpg",
+      "sha256": "f48a7bf33f2a4169c2f7c320cf5c9b11b848849bd7644ef3cdedecbd0c4f759a",
+      "originalSha256": "179795bcab154947f80dc9e4c0946f626233f49d1caab2eb43afc75a024fa71a",
+      "bytes": 104611,
+      "width": 700,
+      "height": 544,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Hilliard F. Hardin",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 24273",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=24273",
+      "contentProvider": "CDC/Hilliard F. Hardin",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q3804-cortical-field.jpg",
+      "group": "cc0",
+      "author": "Lord of Konrad",
+      "commonsTitle": "File:Compact bone.png",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Compact_bone.png",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "4aab474bc5923ba910c23f90a5b107c43f227b09030692f54a9459d73c14d63c",
+      "originalSha256": "d888f4bbf46b1eaea52d22876d601245b2aac433e61bc7b093198621de3eac6b",
+      "width": 980,
+      "height": 757,
+      "bytes": 276966
     }
   ]
 }

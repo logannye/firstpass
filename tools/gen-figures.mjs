@@ -10683,6 +10683,28 @@ function mesentericArches3564() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="440" height="190" viewBox="0 0 440 190"><rect width="440" height="190" fill="white"/>' + segment(20, false) + segment(240, true) + '<g font-family="Arial,sans-serif" font-size="15" text-anchor="middle"><text x="107" y="163">Segment A</text><text x="327" y="163">Segment B</text></g></svg>';
 }
 
+function monitor3767() {
+  const weekly = [7, 8, 7.5, 8.5, 10, 9.5, 11, 12, 11.7, 13, 14, 14.8];
+  const left = 88,
+    bottom = 326,
+    width = 525,
+    height = 280;
+  const x = i => left + i * width / 11,
+    y = v => bottom - v * height / 16;
+  const values = weekly.map((v, i) => x(i).toFixed(1) + ',' + y(v).toFixed(1)).join(' ');
+  let ticks = '';
+  for (const v of [0, 4, 8, 12, 16]) {
+    ticks += '<path d="M' + (left - 5) + ' ' + y(v) + 'H' + (left + width) + '" stroke="#d1d1d1"/>';
+    ticks += '<text x="' + (left - 13) + '" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>';
+  }
+  for (const i of [0, 2, 4, 6, 8, 11]) {
+    ticks += '<path d="M' + x(i) + ' ' + bottom + 'v6" stroke="#333"/>';
+    ticks += '<text x="' + x(i) + '" y="' + (bottom + 24) + '" text-anchor="middle">' + (i + 1) + '</text>';
+  }
+  const points = weekly.map((v, i) => '<circle cx="' + x(i) + '" cy="' + y(v) + '" r="4" fill="#222"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 398" role="img"><rect width="670" height="398" fill="white"/><g font-family="Arial,sans-serif" font-size="17" fill="#222">' + ticks + '<path d="M88 46V326H613" fill="none" stroke="#222" stroke-width="2"/><polyline points="' + values + '" fill="none" stroke="#222" stroke-width="2.5"/>' + points + '<text x="350" y="386" text-anchor="middle">Calendar week</text><text transform="translate(28 188) rotate(-90)" text-anchor="middle">Mean concentration (µg/m³)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11085,6 +11107,7 @@ export const FIGURES = {
   'q3500-visual-fields.svg': quadrantFields3500,
   'q3523-rate-response.svg': ventricularFrequencyResponse,
   'q3564-mesenteric-vessels.svg': mesentericArches3564,
+  'q3767-monitor.svg': monitor3767,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

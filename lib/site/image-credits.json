@@ -1,7 +1,7 @@
 {
-  "total": 148,
+  "total": 150,
   "cdc": {
-    "count": 38,
+    "count": 39,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "CDC",
@@ -20,6 +20,7 @@
       "Dr. Mae Melvin",
       "Dr. Martin Hicklin",
       "Dr. Steve Kraus",
+      "Hilliard F. Hardin",
       "James Gathany",
       "Joe Millar",
       "Joe Miller",
@@ -56,11 +57,12 @@
     ]
   },
   "cc0": {
-    "count": 81,
+    "count": 82,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
       "Catherine A. Bautista, Hee Jun Park, Courtney M. Mazur, Roy K. Aaron, Bahar Bilgen",
+      "Lord of Konrad",
       "Makysm",
       "Mikael Häggström",
       "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
