@@ -38750,5 +38750,325 @@
   "diagnosis": "Antigen-receptor-independent lymphoid cytokine production after epithelial injury",
   "concept": "Interpret lineage-marker and cytokine data to distinguish an early innate lymphoid response from antigen-specific helper T-cell activation.",
   "asks": "identify the responding cell population"
+ },
+ {
+  "id": "q4867",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Decreased need for sleep versus externally restricted sleep in a mood evaluation",
+  "concept": "Interpret short sleep in relation to opportunity, subsequent fatigue and independent behavioral change when assessing possible hypomania",
+  "asks": "meaning of a sleep history during mood assessment"
+ },
+ {
+  "id": "q4868",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Locally mediated dysphonia during inhaled corticosteroid therapy",
+  "concept": "Distinguish reversible vocal-fold adductor dysfunction from mucosal candidiasis and focal nerve injury using laryngoscopy and exposure history",
+  "asks": "mechanism of a persistent voice change"
+ },
+ {
+  "id": "q4869",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anomalous right coronary artery draining into the pulmonary artery",
+  "concept": "Trace a coronary collateral circuit from a normally situated left ostium to an anomalous right ostium and predict the effect of lowering pulmonary arterial pressure",
+  "asks": "direction of flow through a congenital coronary connection"
+ },
+ {
+  "id": "q4870",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Conditional arginine dependence of a tumor cell population",
+  "concept": "Use differential nutritional rescue by citrulline and arginine to predict accumulation of a labeled intermediate when the first of two cytosolic reactions fails",
+  "asks": "localizing loss of endogenous amino acid synthesis"
+ },
+ {
+  "id": "q4871",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nutritional preparation and detection of viable hypoperfused myocardium",
+  "concept": "Distinguish a globally substrate-limited FDG study from interpretable regional perfusion–metabolism mismatch after matched preparation",
+  "asks": "interpretation of myocardial glucose use after changing metabolic state"
+ },
+ {
+  "id": "q4872",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Central antimuscarinic delirium after transdermal scopolamine",
+  "concept": "Distinguish drug-induced delirium from a primary anterograde amnesia by attention, fluctuating course and peripheral medication effects",
+  "asks": "cause of new confusion during travel"
+ },
+ {
+  "id": "q4873",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Treatment changes the outcome used to validate a prognostic test",
+  "concept": "Recognize that an intervention triggered by the test changes the event rate and choose a dataset that can estimate the risk the test was designed to predict",
+  "asks": "evaluation of a clinical prediction rule"
+ },
+ {
+  "id": "q4874",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Middle lobe torsion after right upper lobectomy",
+  "concept": "Connect simultaneous bronchial obstruction and loss of arterial perfusion and venous drainage in a displaced mobile lobe to rotation around its hilar pedicle",
+  "asks": "mechanism of postoperative lobar compromise"
+ },
+ {
+  "id": "q4875",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intestinal capillariasis with enteric protein loss",
+  "concept": "Combine morphology of a short striated egg with flat polar prominences and quantification of enteric protein loss despite adequate intake",
+  "asks": "parasite and nutritional consequence"
+ },
+ {
+  "id": "q4876",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "First bite syndrome after surgery in the parapharyngeal space",
+  "concept": "Localize the autonomic injury producing meal-triggered parotid pain that fades over the next several bites while facial movement and sweating remain intact",
+  "asks": "nerve supply involved in postoperative meal pain"
+ },
+ {
+  "id": "q4877",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tubular ectasia of the rete testis",
+  "concept": "Distinguish benign duct dilatation at the testicular mediastinum from scrotal veins, a solid intratesticular tumor and extratesticular epididymal cysts",
+  "asks": "diagnosis of an incidental testicular finding"
+ },
+ {
+  "id": "q4878",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Food-related delay versus incomplete oral digoxin absorption",
+  "concept": "Use matched full-interval exposure, peak timing and urinary recovery to avoid inferring a lower absorbed dose from a lower early concentration after breakfast",
+  "asks": "effect of a meal on drug absorption"
+ },
+ {
+  "id": "q4879",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inherited elevation of basal serum tryptase",
+  "concept": "Distinguish increased germline alpha-tryptase gene dosage from clonal mast-cell expansion using familial baseline values, genotype in nonhematopoietic tissue and marrow findings",
+  "asks": "mechanism underlying a persistently elevated biomarker"
+ },
+ {
+  "id": "q4880",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dependence of calcimimetic response on functional calcium-sensing receptors",
+  "concept": "Infer which familial parathyroid preparation retains a pharmacologically recruitable calcium response at fixed hormone stores and distinguish it from reduced secretory capacity",
+  "asks": "interpretation of a shift in the calcium response"
+ },
+ {
+  "id": "q4881",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Disposition of the terminal three carbons of an odd-chain dietary fatty acid",
+  "concept": "Use labeled propionyl and methylmalonyl intermediates to localize impaired entry of an odd-chain fatty acid carbon skeleton into the citric acid cycle",
+  "asks": "reaction affected by a nutrient-processing disorder"
+ },
+ {
+  "id": "q4882",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transient anticardiolipin positivity during acute Q fever",
+  "concept": "Distinguish an infection-associated immune response from an acquired thrombotic syndrome by integrating objective clinical events and repeat antibody testing after recovery",
+  "asks": "diagnostic meaning of a positive autoantibody"
+ },
+ {
+  "id": "q4883",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulmonary intravascular foreign-body granulomatosis",
+  "concept": "Use the distribution of particulate granulomas relative to small arteries and bronchioles to distinguish hematogenous embolization from inhalational deposition",
+  "asks": "route of pulmonary injury"
+ },
+ {
+  "id": "q4884",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Circumcaval ureter causing unilateral outflow obstruction",
+  "concept": "Trace the relation of a deviated ureter to the inferior vena cava and distinguish congenital caval malposition from an intraluminal lesion or acquired bilateral encasement",
+  "asks": "anatomic cause of hydronephrosis"
+ },
+ {
+  "id": "q4885",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diabetic cheiroarthropathy",
+  "concept": "Distinguish diffuse limited joint mobility associated with longstanding diabetes from focal palmar fascial contracture or active synovitis using passive alignment and skin findings",
+  "asks": "diagnosis of gradual hand stiffness"
+ },
+ {
+  "id": "q4886",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Constitutional mismatch repair deficiency in a child with multiple tumor types",
+  "concept": "Distinguish biallelic mismatch repair deficiency from an inherited single allele with tumor-specific second hit using loss of the same protein in normal tissues",
+  "asks": "timing and distribution of the genetic defect"
+ },
+ {
+  "id": "q4887",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinct cutaneous and intestinal antibody targets in gluten-related disease",
+  "concept": "Use reciprocal absorption and tissue staining to predict which immunoreactivity survives in serum from a patient with dermatitis herpetiformis",
+  "asks": "predict residual binding to two substrates after removing TG2-reactive IgA"
+ },
+ {
+  "id": "q4888",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Chronic histiocytic intervillositis in recurrent fetal growth restriction",
+  "concept": "Use the compartment and identity of placental inflammatory cells to distinguish maternal intervillous inflammation from fetal villous or membrane disease",
+  "asks": "identify the placental lesion that explains recurrent growth restriction"
+ },
+ {
+  "id": "q4889",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Absolute thyroid iodide uptake across two dietary intakes",
+  "concept": "Use blood iodide concentration, thyroid perfusion and the measured single-pass extraction fraction to compare iodide removal from plasma",
+  "asks": "determine how dietary iodine changes absolute thyroid iodide uptake when fractional extraction falls"
+ },
+ {
+  "id": "q4890",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Eye-specific adjustment of saccade amplitude after unequal optical magnification",
+  "concept": "Separate a persistent change in saccadic commands from an instantaneous optical or binocular correction by comparing recordings after lens removal",
+  "asks": "interpret the eye-specific aftereffect seen during monocular testing"
+ },
+ {
+  "id": "q4891",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thrombosis and resistance of a patient's fibrin to lysis",
+  "concept": "Use crossed clot-substrate and lytic-fraction comparisons to localize a prolonged lysis time to the polymerized substrate",
+  "asks": "identify the defect supported by the results after exchanging clot and soluble fractions"
+ },
+ {
+  "id": "q4892",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Posterior tibial translation with associated posterolateral knee instability",
+  "concept": "Interpret posterior stress translation together with rotational laxity and preserved anterior stability to identify a combined supporting-structure injury",
+  "asks": "identify the combination of structures best accounting for the injured knee's outlying measurements"
+ },
+ {
+  "id": "q4893",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating preparation-specific milk challenge outcomes",
+  "concept": "Relate nested observed reaction outcomes to the food actually tested and the family's reason for considering a supervised challenge",
+  "asks": "clarify the family's risk estimate and the dietary question a baked-milk challenge can answer"
+ },
+ {
+  "id": "q4894",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Subdural empyema as a complication of meningitis",
+  "concept": "Use the geometry, location and restricted diffusion of a new fluid collection to differentiate a suppurative collection from a common sterile effusion",
+  "asks": "identify the complication responsible for recurrent fever and focal seizures"
+ },
+ {
+  "id": "q4895",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reading-direction effects of a homonymous field deficit",
+  "concept": "Use opposite reading directions and a matched masking comparison to localize the lost preview hemifield and the side of a retrochiasmal lesion",
+  "asks": "localize the visual field and lesion that best mimic the observed reading asymmetry"
+ },
+ {
+  "id": "q4896",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Multilocus imprinting disturbance",
+  "concept": "Choose a test that distinguishes a single abnormal imprinting domain from abnormal methylation at independent sites",
+  "asks": "select the genetic study that tests whether an imprinting disturbance is confined to one chromosomal region"
+ },
+ {
+  "id": "q4897",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Methotrexate measurement after enzymatic rescue",
+  "concept": "Separate residual parent drug from a persistent immunoreactive metabolite by comparing parent-selective and cross-reactive measurements over time",
+  "asks": "predict the change in an assay discrepancy as the circulating cleavage product is cleared"
+ },
+ {
+  "id": "q4898",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Steroid sulfatase as a source of estrogen in breast tissue",
+  "concept": "Distinguish local estrogen formation from circulating conjugated estrone from the aromatization of androgen using paired precursor and product measurements",
+  "asks": "identify the route that still delivers estrogen after selective suppression of the androgen-derived signal"
+ },
+ {
+  "id": "q4899",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying a request for archived pathology material",
+  "concept": "Distinguish an unexplored purpose for obtaining tumor material from an assumed wish for a second interpretation or inherited-risk testing",
+  "asks": "choose the opening response that clarifies who would use the material and what the patient wants it to answer"
+ },
+ {
+  "id": "q4900",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Establishing a usable response signal for a person who uses augmentative communication",
+  "concept": "Verify a patient-selected way to signal specific responses before using agreement to teach a home-care plan",
+  "asks": "respond when apparent agreement is unreliable after a communication device fails"
+ },
+ {
+  "id": "q4901",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Net muscle glycogen recovery compared with retention of existing glucosyl units",
+  "concept": "Distinguish gross addition and loss of glucosyl units during dietary carbohydrate recovery from change in total muscle glycogen alone",
+  "asks": "compare replacement of glycogen when two recovery conditions yield the same final glucosyl content"
+ },
+ {
+  "id": "q4902",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Comparing uncertainty about an average effect with variation across clinics",
+  "concept": "Read confidence and prediction intervals separately when choosing which analysis estimates its mean more precisely and which more consistently predicts a meaningful benefit in a new clinic",
+  "asks": "select the program with the more precise mean and the one whose prediction interval lies above a clinical minimum"
+ },
+ {
+  "id": "q4903",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Membranous nephropathy associated with allogeneic hematopoietic stem-cell transplantation",
+  "concept": "Integrate renal biopsy distribution and a transplant-associated deposit antigen to distinguish a glomerular lesion from other causes of nephrosis following marrow transplantation",
+  "asks": "diagnose the best-supported renal process from the tissue and transplant history"
+ },
+ {
+  "id": "q4904",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Suppurative thrombophlebitis associated with an infected central venous catheter",
+  "concept": "Use persistent bacteremia after catheter removal with an anatomically linked venous thrombus and negative valve studies to distinguish the residual focus",
+  "asks": "identify the remaining intravascular source of bacteremia"
+ },
+ {
+  "id": "q4905",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Esophageal glycogenic acanthosis",
+  "concept": "Use glycogen-specific staining of thickened but mature squamous epithelium to distinguish small benign plaques from infectious and premalignant lesions",
+  "asks": "identify the incidental finding in biopsied esophageal plaques"
+ },
+ {
+  "id": "q4906",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Organ-specific precursor production in erythropoietic protoporphyria and acute intermittent porphyria",
+  "concept": "Predict which precursor can remain elevated after liver replacement by distinguishing erythroid protoporphyrin production from the hepatic source of acute neurovisceral porphyria",
+  "asks": "compare the effects of replacing the liver while retaining the recipient's hematopoietic progenitors in two porphyrias"
  }
 ]

@@ -3560,6 +3560,25 @@
       "contentProvider": "CDC/Dr. Lucille K. Georg",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4875-ovoid-body.jpg",
+      "sha256": "3b93335a9e8c0a1f0fa85e616197b45a8122cd2a247f3a1c0720288487911c40",
+      "originalSha256": "c346909413637f881fef7ac7d1f8763fb92668fe1f6bcd8feb2a165f909d3227",
+      "bytes": 43022,
+      "width": 700,
+      "height": 460,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. Mae Melvin",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 1376",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=1376",
+      "contentProvider": "CDC/Dr. Mae Melvin",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }
