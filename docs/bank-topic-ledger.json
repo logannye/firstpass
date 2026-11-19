@@ -24990,5 +24990,325 @@
   "diagnosis": "Local cellular immunity in tuberculous pleuritis",
   "concept": "Relate a lymphocyte-predominant pleural exudate and pleural granulomas to the response of sensitized T cells to mycobacterial antigens.",
   "asks": "host inflammatory response"
+ },
+ {
+  "id": "q3125",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Time to benefit in a screening decision",
+  "concept": "Discuss delayed screening benefit in the context of competing illness and immediate burdens important to a patient",
+  "asks": "response"
+ },
+ {
+  "id": "q3126",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Overt umbilical cord prolapse in labor",
+  "concept": "Diagnose acute mechanical cord compression after rupture of membranes by identifying the relationship of the pulsating structure to an unengaged presenting part",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3127",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "One-to-one atrial flutter after flecainide",
+  "concept": "Distinguish organized atrial flutter with rapid AV transmission from ventricular tachycardia and AV node-dependent reentry using transient interruption of nodal conduction",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3128",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Abnormal RNA processing with the hemoglobin E substitution",
+  "concept": "Explain diminished full-length beta globin RNA from a coding substitution that gives rise to both a variant protein and an abnormal exon junction",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3129",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating pulmonary vascular resistance from left-sided back pressure",
+  "concept": "Compare simultaneous pressure gradients and flows where identical pulmonary artery pressures arise through different hemodynamic mechanisms",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3130",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Euglycemic ketoacidosis during SGLT2 inhibition and restricted intake",
+  "concept": "Diagnose drug-associated ketoacidosis despite modest plasma glucose using a fasting trigger, persistent glycosuria and an elevated beta-hydroxybutyrate level",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3131",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Calculating the maternal mortality ratio",
+  "concept": "Select maternal causes and the live-birth denominator when calculating a population maternal mortality ratio",
+  "asks": "calculation"
+ },
+ {
+  "id": "q3132",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relative duration of folate and cobalamin reserves",
+  "concept": "Use changes over a few months of severely restricted intake to relate megaloblastic erythropoiesis to the difference in vitamin storage capacity",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3133",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Destructive thyrotoxicosis during amiodarone treatment",
+  "concept": "Use thyroid perfusion and response to a synthesis inhibitor to distinguish inflammatory liberation of hormone from iodine-driven overproduction",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3134",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Combined juvenile polyposis and hereditary hemorrhagic telangiectasia",
+  "concept": "Use two segregating phenotypes to identify an inherited signaling defect affecting both epithelial growth control and vascular development",
+  "asks": "gene"
+ },
+ {
+  "id": "q3135",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Superficial dermatophyte infection of glabrous skin",
+  "concept": "Distinguish an advancing annular dermatophyte eruption from other trunk eruptions using its configuration on a genuine clinical photograph",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3136",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A lectin-pathway carbohydrate recognition defect",
+  "concept": "Use surface binding, downstream reconstitution and preserved classical and alternative hemolysis to distinguish loss of the initiating recognition protein from protease or common-component deficiency",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3137",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Osteocyte regulation of bone formation during sclerostin blockade",
+  "concept": "Distinguish increased osteoblast Wnt signaling after removal of an osteocyte-derived inhibitor from antiresorptive mechanisms",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3138",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "ATP binding and loss of skeletal muscle rigor",
+  "concept": "Separate the nucleotide-binding step that detaches myosin from actin from ATP hydrolysis, phosphate release and calcium resequestration",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3139",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Membranous lupus nephritis",
+  "concept": "Infer a systemic immune-complex cause of a predominantly membranous lesion from subepithelial deposits, full-house staining and extrarenal findings",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3140",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Barotraumatic perilymphatic fistula",
+  "concept": "Identify an acquired inner-to-middle ear leak from acute pressure-induced cochleovestibular symptoms with air inside the labyrinth",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3141",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lymphatic clearance from the pleural space",
+  "concept": "Distinguish impaired clearance through parietal pleural lymphatic openings from increased capillary filtration in a patient with recurrent effusion",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3142",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Doxycycline-induced pill esophagitis",
+  "concept": "Diagnose medication contact injury from a sudden onset of odynophagia, recumbent pill ingestion and focal mid-esophageal ulceration",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3143",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anterior choroidal artery territory infarction",
+  "concept": "Localize a compact infarct affecting descending motor fibers, ascending somatic sensory fibers and the visual pathway at the posterior internal capsule",
+  "asks": "site"
+ },
+ {
+  "id": "q3144",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Immediate endothelial release of two preformed vascular proteins",
+  "concept": "Infer the shared endothelial storage granule from paired P-selectin surface mobilization and von Willebrand factor release before transcription can occur",
+  "asks": "site"
+ },
+ {
+  "id": "q3145",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Trichomonas vaginitis",
+  "concept": "Infer motility in a fresh specimen from inflammatory discharge and a wet-mount field",
+  "asks": "predicted microscopic finding"
+ },
+ {
+  "id": "q3146",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interleukin-5 neutralization in eosinophilic asthma",
+  "concept": "Predict the leukocyte response to neutralizing a cytokine in asthma",
+  "asks": "predicted cellular response"
+ },
+ {
+  "id": "q3147",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Providing access to a complete examination for a patient who uses a wheelchair",
+  "concept": "Address an inaccessible examination table by asking about transfer needs and arranging appropriate equipment with the patient",
+  "asks": "next physician response"
+ },
+ {
+  "id": "q3148",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recurrence of opioid-induced hypoventilation",
+  "concept": "Use serial respiratory findings to compare durations of methadone and naloxone",
+  "asks": "pharmacologic mechanism"
+ },
+ {
+  "id": "q3149",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lateral fifth metatarsal tendon insertion",
+  "concept": "Identify the ankle movement that loads the short fibular tendon at its lateral fifth metatarsal insertion",
+  "asks": "predicted examination finding"
+ },
+ {
+  "id": "q3150",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Starvation-related marrow transformation",
+  "concept": "Relate concurrent adipocyte and hematopoietic depletion to sustained energy deprivation",
+  "asks": "cause of tissue change"
+ },
+ {
+  "id": "q3151",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ventricular functional mitral regurgitation",
+  "concept": "Relate incomplete closure of intact leaflets to postinfarction displacement of the subvalvular apparatus",
+  "asks": "structural mechanism"
+ },
+ {
+  "id": "q3152",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Classic Rett syndrome",
+  "concept": "Diagnose loss of acquired hand use and spoken words with hand stereotypies and slowing head growth",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3153",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Passenger lymphocyte syndrome",
+  "concept": "Trace delayed anti-A production to lymphocytes transferred with a minor ABO-mismatched organ",
+  "asks": "source of an antibody"
+ },
+ {
+  "id": "q3154",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Secondary prevention following Sydenham chorea",
+  "concept": "Identify the event targeted by continuing antibiotic prophylaxis after the neurologic manifestations have resolved",
+  "asks": "preventive mechanism"
+ },
+ {
+  "id": "q3155",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Ruling out disease at different pretest probabilities",
+  "concept": "Determine the highest listed pretest probability at which a negative likelihood ratio crosses a prespecified no-further-testing threshold.",
+  "asks": "apply diagnostic decision threshold"
+ },
+ {
+  "id": "q3156",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Time-limited action of calcitonin in severe hypercalcemia",
+  "concept": "Distinguish rapid loss of response to calcitonin from the delayed onset of a concurrently administered antiresorptive after severe hypercalcemia.",
+  "asks": "drug response over time"
+ },
+ {
+  "id": "q3157",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dipyridamole potentiation of adenosine",
+  "concept": "Predict how a medication that inhibits nucleoside uptake alters the duration of transient atrioventricular block caused by adenosine.",
+  "asks": "pharmacokinetic interaction"
+ },
+ {
+  "id": "q3158",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reconciling a referral with the patient’s understanding of the visit",
+  "concept": "Clarify a discrepancy between the referring clinician’s documented purpose and the patient’s expectations before beginning elective procedural counseling.",
+  "asks": "establish the consultation agenda"
+ },
+ {
+  "id": "q3159",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Asymmetric ureteral jets in unilateral obstruction",
+  "concept": "Relate asymmetric intermittent bladder inflow to impaired ipsilateral urinary transport while overall filtration is preserved.",
+  "asks": "interpret dynamic ultrasound observations"
+ },
+ {
+  "id": "q3160",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Concentrated fibrinogen replacement during hemorrhage",
+  "concept": "Infer the missing clot substrate from a severely low fibrinogen despite adequate platelets and identify the plasma-derived component that delivers the most concentrated replacement.",
+  "asks": "mechanism of hemostatic support"
+ },
+ {
+  "id": "q3161",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Medication-induced slowing mistaken for negative symptoms",
+  "concept": "Use new rigidity and movement findings to distinguish a dose-related adverse effect from persistent negative symptoms of schizophrenia.",
+  "asks": "mechanism of a movement disorder"
+ },
+ {
+  "id": "q3162",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of systemic pH on salicylate distribution",
+  "concept": "Infer how falling arterial pH changes the form of a circulating weak acid that can cross into the central nervous system.",
+  "asks": "predict tissue distribution"
+ },
+ {
+  "id": "q3163",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antimicrobial secretion from ileal crypt cells",
+  "concept": "Connect apical eosinophilic granules in an unannotated human intestinal crypt to their role in local innate defense.",
+  "asks": "predict a secretory product"
+ },
+ {
+  "id": "q3164",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nonproliferative fibrocystic change of the breast",
+  "concept": "Infer benign cystic and stromal changes from cyclic nodularity, a simple cyst and nonbloody fluid that completely resolves a palpable focus.",
+  "asks": "expected tissue findings"
  }
 ]

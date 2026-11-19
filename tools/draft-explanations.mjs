@@ -126,6 +126,7 @@ function tableMarkup(part) {
 function questionMarkup(q) {
   const stem = stemPartsOf(q.stem, q.stemBlocks).map((part) => part.kind === 'text'
     ? part.text.split(/\n\s*\n/).map((text) => `<p>${esc(text)}</p>`).join('')
+    : part.kind === 'heading' ? `<h3>${esc(part.text)}</h3>`
     : part.kind === 'table' ? tableMarkup(part)
     : `<table class="chart"><caption>${esc(part.title)}</caption>${part.points.map((point) => `<tr><th>${esc(point.label)}</th><td>${esc(point.value)}</td></tr>`).join('')}</table>`
       + (part.caption ? `<p class="quiet">${esc(part.caption)}</p>` : '')).join('');
