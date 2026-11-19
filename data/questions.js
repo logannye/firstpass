@@ -1,4 +1,4 @@
-// A 4404-item BANK whose content mix matches the published USMLE Step 1 test
+// A 4444-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        87   1.98%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   480  10.90%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       523  11.88%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              436   9.90%  8-12
-//   Cardiovascular System                                    385   8.74%  7-11
-//   Respiratory & Renal/Urinary Systems                      560  12.72%  11-15
-//   Gastrointestinal System                                  349   7.92%  6-10
-//   Reproductive & Endocrine Systems                         603  13.69%  12-16
-//   Multisystem Processes & Disorders                        436   9.90%  8-12
-//   Biostatistics & Epidemiology/Population Health           218   4.95%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  327   7.43%  6-9
+//   Human Development                                        88   1.98%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   485  10.91%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       527  11.86%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              440   9.90%  8-12
+//   Cardiovascular System                                    389   8.75%  7-11
+//   Respiratory & Renal/Urinary Systems                      566  12.74%  11-15
+//   Gastrointestinal System                                  352   7.92%  6-10
+//   Reproductive & Endocrine Systems                         608  13.68%  12-16
+//   Multisystem Processes & Disorders                        439   9.88%  8-12
+//   Biostatistics & Epidemiology/Population Health           220   4.95%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  330   7.43%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 2868  65.12%  60-70
-//   Patient Care: Diagnosis                                   991  22.50%  20-25
-//   Communication and Interpersonal Skills                     327   7.43%  6-9
-//   Practice-based Learning & Improvement                      218   4.95%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 2893  65.10%  60-70
+//   Patient Care: Diagnosis                                   1001  22.52%  20-25
+//   Communication and Interpersonal Skills                     330   7.43%  6-9
+//   Practice-based Learning & Improvement                      220   4.95%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -67436,5 +67436,613 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Two thirds of the spared T4" }
     ],
     answer: "D"
+  },
+  {
+    id: "q4427",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "immunology"],
+    stem: "A 51-year-old woman with biopsy-confirmed Sjögren syndrome develops exertional dyspnea and dry cough over 9 months. She has never smoked. Weight is stable and there are no night sweats. Ophthalmologic and dental records document years of dryness, but she has never had a prior lymphoid malignancy or received a medication associated with cystic pulmonary toxicity. CT shows scattered bilateral thin-walled cysts intermixed with ground-glass opacity and small nodules, especially in the lower lungs. There is no dominant mass. A surgical biopsy shows an expanded pulmonary interstitium containing a mixture of small mature T cells, B cells, and plasma cells, with a few reactive follicles. Plasma cells express both kappa and lambda light chains. Congo red is negative, and no atypical lymphoid population disrupts the bronchiolar epithelium. Which diagnosis best fits the radiographic and tissue findings?",
+    options: [
+      { label: "A", text: "Langerhans cell histiocytosis" },
+      { label: "B", text: "Lymphangioleiomyomatosis" },
+      { label: "C", text: "Lymphoid interstitial pneumonia" },
+      { label: "D", text: "Pulmonary amyloidosis" },
+      { label: "E", text: "Pulmonary extranodal marginal zone lymphoma" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4428",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "immunology", "pathology"],
+    stem: "A 48-year-old man develops sudden shortness of breath and hypotension after a fall. Imaging shows that a preexisting cyst near the surface of the liver has ruptured. There is little free blood, and he has wheezing and raised, itchy skin lesions on his trunk. During emergency care, material recovered from the disrupted cyst is examined. A representative microscopic field is shown. Which combination best identifies the structure in the field and the mechanism most likely responsible for the abrupt systemic findings?",
+    optionHeaders: ["Microscopic structure", "Immediate systemic mechanism"],
+    options: [
+      { label: "A", text: "A protozoal trophozoite, acute mast-cell mediator release", cells: ["A protozoal trophozoite", "acute mast-cell mediator release"] },
+      { label: "B", text: "A protozoal trophozoite, delayed granulomatous inflammation", cells: ["A protozoal trophozoite", "delayed granulomatous inflammation"] },
+      { label: "C", text: "A tapeworm protoscolex, acute mast-cell mediator release", cells: ["A tapeworm protoscolex", "acute mast-cell mediator release"] },
+      { label: "D", text: "A tapeworm protoscolex, delayed granulomatous inflammation", cells: ["A tapeworm protoscolex", "delayed granulomatous inflammation"] }
+    ],
+    answer: "C",
+    media: { src: "img/q4428-cyst-field.jpg", alt: "An oval translucent body has several small round refractile structures inside it. In its middle is an ordered cluster of curved dark projections above a deep central fold." }
+  },
+  {
+    id: "q4429",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "gross-anatomy-embryology"],
+    stem: "A couple is evaluated after two miscarriages. Microarray of fetal tissue from the first loss showed a terminal deletion of 4q and a terminal duplication of 11q. Tissue from the second loss showed a terminal duplication of the same 4q segment and a deletion of the same 11q segment. Both parents are healthy. Their blood microarrays show two copies of both terminal intervals, and testing excludes maternal-cell admixture in the fetal samples. The laboratory wants to determine whether one parent carries an arrangement that could generate both fetal patterns. Which next observation would most directly support a common parental explanation?",
+    options: [
+      { label: "A", text: "Both parents have a normal number of autosomes on enumeration alone" },
+      { label: "B", text: "One parent has a 4q terminal probe on a chromosome 11 and an 11q terminal probe on a chromosome 4" },
+      { label: "C", text: "One parent has reduced dosage of both terminal segments in blood" },
+      { label: "D", text: "The two fetal samples have the same number of copies of an unrelated chromosome" },
+      { label: "E", text: "Two signals are present for both terminal probes in interphase nuclei of each parent" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4430",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 28-year-old volleyball player has painless weakness during overhead serves. Full passive range of motion is present. Abduction strength from 30° to 90° and external rotation with the elbow at the side are nearly normal. With the shoulder abducted to 90°, however, he struggles to hold the forearm externally rotated against resistance. MRI shows wasting of a small rotator cuff muscle along the lateral border of the scapula, just below the infraspinatus. The infraspinatus itself and all three parts of the deltoid have preserved bulk. A focal motor branch entering the wasted muscle is abnormal on electromyography. From which nerve does that branch arise?",
+    options: [
+      { label: "A", text: "Axillary nerve" },
+      { label: "B", text: "Dorsal scapular nerve" },
+      { label: "C", text: "Long thoracic nerve" },
+      { label: "D", text: "Lower subscapular nerve" },
+      { label: "E", text: "Suprascapular nerve" },
+      { label: "F", text: "Thoracodorsal nerve" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4431",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "histology-cell-biology", "behavioral-sciences"],
+    stem: "A 55-year-old man has difficulty rising from a low chair and lifting grocery bags to a high shelf. His symptoms progressed gradually over 18 months. He drinks heavily most evenings and has continued doing so despite regular meals and a recent course of vitamin replacement. He has no episodic muscle pain, dark urine, fluctuating eyelid droop, numbness, or recent immobilization. Examination shows wasting of the shoulder and pelvic girdles, preserved pinprick and vibration, and symmetric reflexes. Creatine kinase is minimally elevated. Nerve conduction studies show intact sensory responses. Muscle biopsy reveals selective atrophy of type II fibers without an inflammatory infiltrate, perifascicular atrophy, or widespread necrosis. He takes no glucocorticoids. Which diagnosis best explains these findings?",
+    options: [
+      { label: "A", text: "Acute alcohol-associated rhabdomyolysis" },
+      { label: "B", text: "Chronic alcohol-associated myopathy" },
+      { label: "C", text: "Dermatomyositis" },
+      { label: "D", text: "Myasthenia gravis" },
+      { label: "E", text: "Thiamine-deficiency polyneuropathy" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4432",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A clinic is comparing two complementary foods for children aged 1–2 years. Both provide 10 g of protein in a serving, with similar energy and total nitrogen contents. The dietitian uses a reference pattern of 50 mg of digestible lysine and 25 mg of digestible sulfur amino acids per gram of dietary protein for this exercise. Food X contains 60 mg lysine/g protein, 70% digestible, and 30 mg sulfur amino acids/g, 90% digestible. Food Y contains 55 mg lysine/g, 90% digestible, and 27 mg sulfur amino acids/g, 80% digestible. All other indispensable amino acids meet the reference in both foods. Which combination identifies the limiting group in X and the limiting group in Y, respectively?",
+    stemBlocks: [{"type": "paragraph", "text": "Two complementary foods for children aged 1–2 years each supply 10 g of protein per serving, with similar energy and total nitrogen. The dietitian uses the following reference pattern for this exercise."}, {"type": "table", "headers": ["Amino acid group", "Reference (mg/g protein)", "X: content; digestibility", "Y: content; digestibility"], "rows": [["Lysine", "50", "60 mg/g; 70%", "55 mg/g; 90%"], ["Sulfur amino acids", "25", "30 mg/g; 90%", "27 mg/g; 80%"]], "rowHeaders": true}, {"type": "paragraph", "text": "All other indispensable amino acids meet the reference in both foods. Which combination identifies the limiting group in X and the limiting group in Y, respectively?"}],
+    optionHeaders: ["Food X", "Food Y"],
+    options: [
+      { label: "A", text: "Lysine, lysine", cells: ["Lysine", "lysine"] },
+      { label: "B", text: "Lysine, sulfur amino acids", cells: ["Lysine", "sulfur amino acids"] },
+      { label: "C", text: "Sulfur amino acids, lysine", cells: ["Sulfur amino acids", "lysine"] },
+      { label: "D", text: "Sulfur amino acids, sulfur amino acids", cells: ["Sulfur amino acids", "sulfur amino acids"] }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4433",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 44-year-old man has fine scaling and red-brown plaques in both groins. Both plaques fluoresce coral-red under a Wood lamp. A dermatologist washes one side gently and dries it; its fluorescence nearly disappears, although the visible plaque remains. The unwashed side continues to fluoresce. The recovered wash fluid is passed through a membrane that retains bacterial cells but allows small dissolved molecules through. A sample of the washed plaque is also taken immediately for culture and compared with a same-sized sample from the unwashed side. Which combined finding most strongly supports removal of a soluble bacterial pigment with preservation of most organisms on the skin?",
+    optionHeaders: ["Location of fluorescence", "Viable counts from skin"],
+    options: [
+      { label: "A", text: "Cell-free wash filtrate fluoresces, markedly fewer viable organisms on the washed plaque", cells: ["Cell-free wash filtrate fluoresces", "markedly fewer viable organisms on the washed plaque"] },
+      { label: "B", text: "Cell-free wash filtrate fluoresces, similar viable counts on the two plaques", cells: ["Cell-free wash filtrate fluoresces", "similar viable counts on the two plaques"] },
+      { label: "C", text: "Only material retained on the membrane fluoresces, markedly fewer viable organisms on the washed plaque", cells: ["Only material retained on the membrane fluoresces", "markedly fewer viable organisms on the washed plaque"] },
+      { label: "D", text: "Only material retained on the membrane fluoresces, similar viable counts on the two plaques", cells: ["Only material retained on the membrane fluoresces", "similar viable counts on the two plaques"] }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4434",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "biochemistry"],
+    stem: "Two groups of growing rats receive diets with the same energy and total nitrogen. One diet contains less of the sulfur amino acids from which taurine can be made. After adaptation, researchers isolate equal amounts of proximal tubular brush-border membrane from both groups. They impose the same sodium gradient and measure initial taurine uptake at several extracellular taurine concentrations. At saturating taurine, uptake is 16 units per minute in the low-sulfur group and 8 in the control group. At 0.06 mmol/L taurine, the corresponding rates are 8 and 4. Which change in the low-sulfur group is most consistent with these results?",
+    optionHeaders: ["Transport capacity", "Apparent taurine affinity"],
+    options: [
+      { label: "A", text: "Decreased transport capacity, increased apparent substrate affinity", cells: ["Decreased transport capacity", "increased apparent substrate affinity"] },
+      { label: "B", text: "Increased transport capacity, decreased apparent substrate affinity", cells: ["Increased transport capacity", "decreased apparent substrate affinity"] },
+      { label: "C", text: "Increased transport capacity, unchanged apparent substrate affinity", cells: ["Increased transport capacity", "unchanged apparent substrate affinity"] },
+      { label: "D", text: "Unchanged transport capacity, increased apparent substrate affinity", cells: ["Unchanged transport capacity", "increased apparent substrate affinity"] },
+      { label: "E", text: "Unchanged transport capacity, unchanged apparent substrate affinity", cells: ["Unchanged transport capacity", "unchanged apparent substrate affinity"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4435",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 52-year-old woman has grouped breast calcifications without a palpable mass. A needle core contains a 1-mm focus of small uniformly spaced cells forming rigid bridges and round spaces inside a duct. The pathologist reports atypical ductal hyperplasia. Two weeks later an excision samples the entire calcified region. The same low-grade cells form a continuous proliferation extending through several adjacent ducts over 8 mm. Review of the needle cores confirms that both contained calcifications and represented the targeted abnormality, although they sampled only a small portion. Peripheral myoepithelial cells encircle the involved spaces, and serial sections show no malignant cells in the intervening stroma. The excision is classified as low-grade ductal carcinoma in situ. Which interpretation best explains the change in classification?",
+    options: [
+      { label: "A", text: "Greater contiguous involvement by the same low-grade intraductal proliferation" },
+      { label: "B", text: "Infiltration of intervening stroma inferred because several neighboring ducts are involved" },
+      { label: "C", text: "Loss of nuclear differentiation inferred from the interval between the procedures" },
+      { label: "D", text: "Transition from ductal to lobular differentiation demonstrated by the round intraluminal spaces" },
+      { label: "E", text: "Vascular invasion inferred from calcifications distributed across more than one duct" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4436",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 30-week twin pregnancy is under surveillance. Early imaging showed a single placenta and no membrane separating the fetuses on repeated examinations. Growth is appropriate and similar; both bladders fill, and neither twin has hydrops. During monitoring, abrupt variable decelerations occur in both fetal heart rate tracings at nearly the same time, often during vigorous movement. Color Doppler shows a bundle of umbilical vessels between the fetuses. Spectral sampling across this structure records two distinct arterial pulse rates matching the two fetuses. The umbilical artery resistance indices return to their previous values when the fetuses stop moving, and the mother has neither vaginal bleeding nor a sustained uterine contraction. Which mechanism best accounts for the intermittent heart rate changes?",
+    options: [
+      { label: "A", text: "Acute alternating passage of blood through a persistent fetal ductus venosus in one twin" },
+      { label: "B", text: "Chronic unbalanced transfusion through small placental vascular connections" },
+      { label: "C", text: "Intermittent compression of intertwined umbilical cords during fetal movement" },
+      { label: "D", text: "Persistent high placental resistance affecting only the smaller twin" },
+      { label: "E", text: "Sustained uterine hypoperfusion causing delayed decelerations after each contraction" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4437",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "pharmacology"],
+    stem: "A 58-year-old man participates in an imaging study after an acute coronary syndrome. A nonculprit coronary plaque is examined before and after a year of intensive lipid-lowering therapy. At the same location, minimum lumen area is 4.5 mm² initially and 4.6 mm² on follow-up. Minimum fibrous cap thickness increases from 55 to 125 µm and the arc occupied by lipid decreases. Blood pressure at imaging is similar. Which consequence is most directly supported by these changes?",
+    options: [
+      { label: "A", text: "A greater propensity for cap disruption because the core now occupies a smaller arc" },
+      { label: "B", text: "A large increase in resting coronary blood flow caused by dilation of the lesion" },
+      { label: "C", text: "A lower susceptibility to rupture with exposure of thrombogenic material" },
+      { label: "D", text: "Complete protection against all mechanisms of coronary thrombosis" },
+      { label: "E", text: "Loss of viable myocardium distal to the plaque" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4438",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences", "pharmacology", "physiology"],
+    stem: "A patient develops severe opioid-induced hypoventilation after a month of abstinence. He had previously used the same opioid repeatedly and still experiences craving. A clinical pharmacologist wants to distinguish loss of respiratory tolerance from a larger unbound drug exposure during the new episode. Earlier monitored clinical records include drug concentrations and ventilatory measurements. Which comparison would provide the strongest evidence specifically for loss of pharmacodynamic tolerance?",
+    options: [
+      { label: "A", text: "A higher unbound plasma peak after the same reported amount of opioid" },
+      { label: "B", text: "A larger decrease in ventilation at the same unbound concentration under matched respiratory conditions" },
+      { label: "C", text: "A longer interval before the unbound plasma concentration falls by half" },
+      { label: "D", text: "A lower total plasma concentration with the same unbound concentration, without ventilatory data" },
+      { label: "E", text: "A stronger urge to use the drug when returning to the previous setting" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4439",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "microbiology"],
+    stem: "A 39-year-old woman has persistent burning and yellow vaginal discharge. She menstruates regularly, takes no antiestrogen therapy, and has no vulvar or oral erosions. Examination shows patchy vaginal erythema and discharge coating the vaginal walls. There is preserved vaginal rugation between the patches; the cervix appears normal. Vaginal pH is 5.6. Two wet preparations show numerous neutrophils and parabasal epithelial cells, few lactobacilli, and no clue cells, hyphae, or motile organisms. The amine test is negative. Nucleic acid testing for gonorrhea, chlamydia, and trichomoniasis and fungal culture are negative. Which diagnosis best fits this constellation?",
+    options: [
+      { label: "A", text: "Bacterial vaginosis" },
+      { label: "B", text: "Desquamative inflammatory vaginitis" },
+      { label: "C", text: "Hypoestrogenic atrophic vaginitis" },
+      { label: "D", text: "Trichomoniasis" },
+      { label: "E", text: "Vulvovaginal candidiasis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4440",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A woman receiving comfort-focused care is no longer able to clear secretions. Her breathing has become loud and rattling. Her face is relaxed, and there is no accessory muscle use or grimacing. Her daughter says, “That sound is awful. Is she choking? Please do something.” The physician sits beside them. Which response best addresses the daughter's concern?",
+    options: [
+      { label: "A", text: "“Deep suction will stop the sound. I'll ask for it now before it gets worse.”" },
+      { label: "B", text: "“I hear how frightening it sounds. Saliva can collect when swallowing weakens. Let's check together for signs that your mother is uncomfortable.”" },
+      { label: "C", text: "“Most people make that sound. It is best to wait outside if you find it upsetting.”" },
+      { label: "D", text: "“The louder the sound, the more distress she is feeling. I will increase her medication.”" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4441",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "pathology"],
+    stem: "A 20-year-old man who has eaten a strict unsupplemented vegan diet for several years develops painless blurred vision in both eyes over 3 months. He has difficulty reading and reports that red objects look washed out. Perimetry shows symmetric defects extending between fixation and the normal blind spot, with relative preservation of peripheral fields. The maculae appear normal on optical coherence tomography and there is mild temporal pallor of both optic discs. He uses no medications or recreational drugs. Serum vitamin B12 is low, methylmalonic acid is elevated, and renal function is normal. Which diagnosis best accounts for the visual findings?",
+    options: [
+      { label: "A", text: "Age-related macular degeneration" },
+      { label: "B", text: "Bilateral occipital infarction" },
+      { label: "C", text: "Chiasmal compression" },
+      { label: "D", text: "Nutritional optic neuropathy" },
+      { label: "E", text: "Typical acute demyelinating optic neuritis" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4442",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A randomized trial reports absolute risk differences for a clinical outcome in two prespecified, nonoverlapping age groups. A negative value favors treatment. The estimated risk differences and their approximate 95% confidence intervals are shown. The standard errors are 2 percentage points in the younger group and 5 in the older group. Assume independent estimates and use 2 standard errors for an approximate 95% interval. Which finding best describes the younger-minus-older difference in treatment effects?",
+    options: [
+      { label: "A", text: "A reliably larger benefit in the younger group because only its interval excludes zero" },
+      { label: "B", text: "Adding the subgroup estimates gives a difference of −15 percentage points" },
+      { label: "C", text: "Subtracting the effects gives −1 percentage point with an approximate interval from −12 to +10" },
+      { label: "D", text: "The estimated contrast is −1 percentage point with an approximate interval from −3 to +1" },
+      { label: "E", text: "Younger minus older is +1 percentage point with an approximate interval from −10 to +12" }
+    ],
+    answer: "C",
+    media: { src: "img/q4442-estimates.svg", alt: "Risk differences in percentage points. Younger group, minus 8 with a 95% interval from minus 12 to minus 4. Older group, minus 7 with an interval from minus 17 to plus 3." }
+  },
+  {
+    id: "q4443",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pharmacology"],
+    stem: "A patient's electrocardiograms before and after development of a bundle branch block are compared because one of her medications can delay ventricular repolarization. Both tracings have a heart rate of 60/min, and T-wave end is clearly visible. Initially the QRS duration is 90 msec and QT is 410 msec. With the new block, QRS duration is 150 msec and QT is 470 msec. Which interpretation is best supported by these interval measurements?",
+    options: [
+      { label: "A", text: "A 60-msec increase in measured JT is masked by the wider QRS" },
+      { label: "B", text: "A 60-msec reduction in ventricular activation time accounts for the longer QT" },
+      { label: "C", text: "The increase in QT is accounted for by longer ventricular activation with unchanged measured JT" },
+      { label: "D", text: "The increase in QT proves that the medication has prolonged repolarization" },
+      { label: "E", text: "The two recordings cannot be compared because they have the same heart rate" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4444",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology", "microbiology"],
+    stem: "Eight days after repair of a perforated duodenal ulcer, a 62-year-old man has persistent fever, hiccups, and right shoulder pain that worsens with deep inspiration. The shoulder moves fully without pain on passive rotation. Chest imaging shows right basilar atelectasis and a small right effusion without lobar consolidation. The pleural aspirate is clear, has normal glucose, and is culture negative. Ultrasound shows the diaphragm moving above, rather than below, a complex collection with internal gas along the superior surface of the liver. Which diagnosis best unifies these findings?",
+    options: [
+      { label: "A", text: "Acute septic arthritis of the shoulder" },
+      { label: "B", text: "Empyema confined to the right pleural space" },
+      { label: "C", text: "Intraperitoneal subphrenic abscess" },
+      { label: "D", text: "Right lower lobe pneumonia with a parapneumonic effusion" },
+      { label: "E", text: "Uncomplicated postoperative atelectasis" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4445",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "genetics", "microbiology"],
+    stem: "An 8-year-old girl has recurrent bacterial sinus and lung infections, high serum IgM, and very low IgG and IgA. Enlarged tonsils contain prominent germinal centers. Naive B cells have a diverse set of rearranged immunoglobulin variable regions. In antigen-experienced B cells, however, the variable regions have strikingly few acquired point mutations, and few cells have switched from IgM to another antibody class. Activated T cells express CD40 ligand; stimulating patient B cells through CD40 still does not restore switching. Which abnormality most directly explains both immunoglobulin findings?",
+    options: [
+      { label: "A", text: "Absent assembly of antigen-receptor gene segments by RAG proteins" },
+      { label: "B", text: "Defective activation-induced cytidine deaminase in germinal-center B cells" },
+      { label: "C", text: "Failure of polymeric immunoglobulin receptor-mediated transport" },
+      { label: "D", text: "Impaired recycling of IgG by the neonatal Fc receptor" },
+      { label: "E", text: "Insufficient expression of CD40 ligand by activated helper T cells" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4446",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "pathology"],
+    stem: "A woman taking rivaroxaban has free protein S antigen of 40% of normal but a clot-based protein S activity of 94%. In this assay, a longer clotting time is interpreted as higher protein S activity. The laboratory divides her plasma into two aliquots. Selective removal of the drug from one aliquot lowers the reported activity to 42%, whereas the free antigen remains 40%. In drug-free controls the same removal procedure does not change either test. Which explanation best fits these results?",
+    options: [
+      { label: "A", text: "Direct factor Xa inhibition prolonged the clotting endpoint and inflated the reported protein S activity" },
+      { label: "B", text: "Removal of the drug converted a large amount of free protein S to its bound form" },
+      { label: "C", text: "Removal of the drug destroyed protein S regardless of whether anticoagulant was present" },
+      { label: "D", text: "Rivaroxaban lowered the immunologic free-antigen result while leaving the functional assay unaffected" },
+      { label: "E", text: "The initial functional result proves an inherited qualitative protein S variant with normal circulating antigen" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4447",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 9-year-old girl has edema and recurrent loose stools due to dilated intestinal lymphatics. Her stool contains excess plasma protein. Kidney and liver function are normal. An initial high-protein diet fails to normalize her serum albumin. The dietitian then replaces most dietary long-chain triglyceride with an equal number of calories from triglycerides made primarily of octanoate and decanoate. Protein intake, energy intake, and medication doses are unchanged. Over several weeks her fecal protein loss decreases and the edema improves. Which change is most likely to have reduced leakage from her intestinal lymphatics?",
+    options: [
+      { label: "A", text: "A greater fraction of absorbed fatty acids enters portal blood before reaching the systemic circulation" },
+      { label: "B", text: "A greater proportion of the dietary protein is absorbed as intact plasma albumin" },
+      { label: "C", text: "A larger number of chylomicron particles passes through each dilated lacteal" },
+      { label: "D", text: "A smaller fraction of bile salts returns to the liver through the terminal ileum" },
+      { label: "E", text: "An increase in plasma oncotic pressure directly closes the intestinal lymphatic vessels before protein loss changes" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4448",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "Researchers study the decrease in red-cell mass after a group of volunteers descends from high altitude. One label identifies circulating cells formed shortly before descent, and a different label identifies an older circulating cohort. Neither label enters any new cells during follow-up. The investigators account for blood volume and measure the total amount of each labeled cohort still circulating rather than its concentration in a sample. At descent, the young cohort contains 30 units and the older cohort contains 90. Seven days later they contain 27 and 81 units, respectively. Reticulocyte output and total red-cell mass also decline over that week. The volunteers have no episode of bleeding and receive no transfusions; no one is lost to follow-up. A researcher proposes that cells formed shortly before descent were preferentially cleared. Which interpretation best fits the observations?",
+    options: [
+      { label: "A", text: "More young than old cells were cleared because the young cohort is smaller at day 7" },
+      { label: "B", text: "Reduced new production is supported, with similar fractional survival of the two labeled cohorts" },
+      { label: "C", text: "Selective destruction of old cells is established by the difference between 9 and 3 units lost" },
+      { label: "D", text: "Selective destruction of young cells is established by the decrease in reticulocyte output" },
+      { label: "E", text: "Simple plasma-volume expansion explains both decreases in labeled cohort size" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4449",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology"],
+    stem: "Two adults, A and B, have nephrotic-range proteinuria and podocyte foot-process effacement. A laboratory studies whether either patient has circulating IgG directed at nephrin. Equal amounts of serum IgG are tested on intact uninjured cells displaying nephrin and on matched cells displaying an unrelated surface protein. Fluorescence measures bound patient IgG. In competition studies, albumin or soluble nephrin is included at the same molar concentration. For serum A, fluorescence is 16 on control cells and 82 on nephrin cells. On nephrin cells with added albumin or soluble nephrin it is 79 or 18, respectively. The corresponding values for serum B are 61, 70, 34, and 36. Which serum gives evidence of nephrin-specific binding, and which finding most strongly distinguishes it from nonspecific retention of IgG?",
+    stemBlocks: [{"type": "paragraph", "text": "Two adults, A and B, have nephrotic-range proteinuria and podocyte foot-process effacement. A laboratory studies whether either patient has circulating IgG directed at nephrin. Equal amounts of serum IgG are tested on intact uninjured cells displaying nephrin and on matched cells displaying an unrelated surface protein. Fluorescence measures bound patient IgG. In competition studies, albumin or soluble nephrin is included at the same molar concentration."}, {"type": "table", "headers": ["Target and competitor", "Serum A", "Serum B"], "rows": [["Unrelated control cells", "16", "61"], ["Nephrin cells", "82", "70"], ["Nephrin cells + soluble albumin", "79", "34"], ["Nephrin cells + soluble nephrin", "18", "36"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which serum gives evidence of nephrin-specific binding, and which finding most strongly distinguishes it from nonspecific retention of IgG?"}],
+    options: [
+      { label: "A", text: "Both sera, because each gives a higher signal on nephrin cells than on control cells" },
+      { label: "B", text: "Neither serum, because each binds at least weakly to control cells" },
+      { label: "C", text: "Serum A, because albumin preserves the signal while soluble nephrin largely removes it" },
+      { label: "D", text: "Serum B, because both soluble proteins reduce its binding by about half" },
+      { label: "E", text: "Serum B, because its control cells have the greatest absolute fluorescence" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4450",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "microbiology"],
+    stem: "An 8-year-old boy has required drainage of several deep Staphylococcus aureus abscesses. Despite marked local inflammation, serum C-reactive protein rises very little during the infections. Neutrophil oxidative burst and immunoglobulin concentrations are normal. In studies performed between episodes, washed patient cells and cells from a healthy donor respond similarly to added interleukin-6. When a purified IgG fraction from the boy is included, healthy donor cells no longer respond to interleukin-6 but retain their response to interferon-α. Passing the IgG over an insoluble support coated with interleukin-6 removes its inhibitory activity. An otherwise identical support coated with the interleukin-6 receptor does not. Which diagnosis is most likely?",
+    options: [
+      { label: "A", text: "Biallelic deficiency of the interleukin-6 receptor" },
+      { label: "B", text: "Chronic granulomatous disease" },
+      { label: "C", text: "Deficient production of interleukin-6 by the patient's monocytes" },
+      { label: "D", text: "Neutralizing autoantibodies against interleukin-6" },
+      { label: "E", text: "Neutralizing autoantibodies against the interleukin-6 receptor" },
+      { label: "F", text: "STAT3 loss of function within hematopoietic cells" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4451",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "physiology"],
+    stem: "Two patients beginning dialysis have similar urea concentrations and 24% carbamylation at a particular albumin lysine site. During the next month their urea exposures are matched. At the end of the month, 4% of the newly synthesized albumin molecules in each patient carry the modification at that site. Among molecules remaining from the original pool, the modified fraction is still 24% in each patient. An independent tracer of protein turnover shows that original molecules now constitute 30% of the total albumin in patient A and 70% in patient B. Each remaining molecule belongs to the newly synthesized pool. Which pair best estimates the percentage of all albumin molecules carrying the modification in A and B, respectively?",
+    optionHeaders: ["Patient A", "Patient B"],
+    options: [
+      { label: "A", text: "4% modified, 4% modified", cells: ["4% modified", "4% modified"] },
+      { label: "B", text: "10% modified, 18% modified", cells: ["10% modified", "18% modified"] },
+      { label: "C", text: "14% modified, 14% modified", cells: ["14% modified", "14% modified"] },
+      { label: "D", text: "18% modified, 10% modified", cells: ["18% modified", "10% modified"] },
+      { label: "E", text: "24% modified, 24% modified", cells: ["24% modified", "24% modified"] }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4452",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "physiology"],
+    stem: "Healthy adults complete two morning visits with identical overnight meals. They receive a fructose drink on one occasion and water on the other. At 20 minutes after fructose, circulating inorganic phosphate falls from 1.05 to 0.78 mmol/L. A liver phosphorus spectrum shows decreased free inorganic phosphate and increased sugar phosphates. A timed urine collection contains 0.12 mmol phosphate after fructose and 0.13 mmol after water; plasma volume is unchanged. Plasma calcium and parathyroid hormone do not change. By 2 hours the hepatic phosphate pattern and plasma phosphate have moved back toward baseline. Which process most likely accounts for the early fall in plasma phosphate?",
+    options: [
+      { label: "A", text: "Acute dilution of extracellular phosphate by retained water" },
+      { label: "B", text: "Increased calcium-phosphate precipitation in newly mineralizing bone" },
+      { label: "C", text: "Increased proximal phosphate excretion stimulated by parathyroid hormone" },
+      { label: "D", text: "Phosphate retention within newly accumulated hepatic sugar phosphates" },
+      { label: "E", text: "Reduced gastrointestinal absorption of phosphate during the test drink" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4453",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A pilot study randomly assigns eight patients to either treatment A or treatment B and follows everyone for exactly 1 year. There are no deaths, crossovers, or losses to follow-up. The graph is shown. Each symbol is a distinct hospital admission for the same prespecified illness. The investigators consider a time-to-first-admission analysis and a separate analysis of the crude rate of all admissions per patient-year. They want to describe the observed data without making a significance claim. Compared with group A, what are the first-admission experience and the all-admission rate in group B?",
+    optionHeaders: ["First-admission timing in B", "All-admission rate in B relative to A"],
+    options: [
+      { label: "A", text: "Earlier first admissions, 0.40 times A’s all-admission rate", cells: ["Earlier first admissions", "0.40 times A’s all-admission rate"] },
+      { label: "B", text: "Identical first-admission experience, 0.40 times A’s all-admission rate", cells: ["Identical first-admission experience", "0.40 times A’s all-admission rate"] },
+      { label: "C", text: "Identical first-admission experience, 1.00 times A’s all-admission rate", cells: ["Identical first-admission experience", "1.00 times A’s all-admission rate"] },
+      { label: "D", text: "Later first admissions, 0.60 times A’s all-admission rate", cells: ["Later first admissions", "0.60 times A’s all-admission rate"] },
+      { label: "E", text: "Later first admissions, 2.50 times A’s all-admission rate", cells: ["Later first admissions", "2.50 times A’s all-admission rate"] }
+    ],
+    answer: "B",
+    media: { src: "img/q4453-admission-times.svg", alt: "In group A, participant 1 is admitted at months 3, 7 and 10; participant 2 at months 6 and 11; participants 3 and 4 have none. In group B, participant 1 is admitted at month 3 and participant 2 at month 6. Participants 3 and 4 have none." }
+  },
+  {
+    id: "q4454",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "pathology", "physiology"],
+    stem: "A 7-year-old girl with malformed great toes develops soft-tissue ossification after a fall. Her cells carry a variant receptor that signals through SMAD1/5. With the usual bone morphogenetic protein (BMP) ligand, both patient and control cells signal strongly. Activin A produces equally strong SMAD1/5 signaling only in patient cells. Each ligand is studied separately in the same medium. Investigators compare an extracellular antibody that binds and neutralizes free activin A with an inhibitor that blocks the receptor kinase used by both responses in the patient cells. Each agent completely blocks its intended target without off-target effects. After confirming that both agents suppress the abnormal response, the investigators repeat the BMP challenge. What will the BMP-induced signal in patient cells do with each agent?",
+    optionHeaders: ["Activin-neutralizing antibody", "Receptor kinase inhibitor"],
+    options: [
+      { label: "A", text: "BMP response absent, BMP response absent", cells: ["BMP response absent", "BMP response absent"] },
+      { label: "B", text: "BMP response absent, BMP response preserved", cells: ["BMP response absent", "BMP response preserved"] },
+      { label: "C", text: "BMP response preserved, BMP response absent", cells: ["BMP response preserved", "BMP response absent"] },
+      { label: "D", text: "BMP response preserved, BMP response preserved", cells: ["BMP response preserved", "BMP response preserved"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4455",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 42-year-old man with established progressive multifocal leukoencephalopathy undergoes serial MRI for increasing weakness of his left hand. A radiologist registers the studies so that the same small area in the right cerebral white matter can be examined on each scan. At the first visit, this area is at the advancing margin of a lesion and has an apparent diffusion coefficient of 0.58 × 10⁻³ mm²/s. Six weeks later, the lesion has expanded past it, and its coefficient has increased to 1.42 × 10⁻³ mm²/s. Uninvolved contralateral white matter remains at 0.80 × 10⁻³ mm²/s. He has not begun a new therapy during the interval. There is no hemorrhage, major mass effect, or new contrast enhancement to suggest a superimposed inflammatory flare. Which sequence of tissue changes most likely accounts for the measured shift?",
+    options: [
+      { label: "A", text: "Axonal and myelin loss followed by increasing restriction within newly swollen cells" },
+      { label: "B", text: "Cavitation followed by restoration of tightly packed normal white matter" },
+      { label: "C", text: "Cellular swelling followed by loss of myelinated tissue and increased extracellular water mobility" },
+      { label: "D", text: "Mature gliosis followed by acute arterial cytotoxic edema" },
+      { label: "E", text: "Stable normal white matter with a change confined to the opposite hemisphere" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4456",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A patient who uses American Sign Language calls her physician's office for a result through a video relay service. A communications assistant voices her signed statements and signs the responses. This is the return-call method documented at the patient's last appointment. The patient is visiting a relative and has asked that her medical information be discussed directly with her. The assistant introduces the relay service without giving the patient's identifying information. The receptionist transfers the call to the physician, saying, “There are two people on the line. I wasn't sure which one to verify.” The patient says through the relay, “I made the call, and I'm ready to talk.” She has used this service for past visits but has never asked the interpreter to receive information outside the call. What should the physician do next?",
+    options: [
+      { label: "A", text: "Ask the assistant to verify the patient from the assistant's own records before the result is discussed" },
+      { label: "B", text: "Ask the patient to telephone again when a relative can answer the identity questions for her" },
+      { label: "C", text: "Confirm the patient's identity and privacy through the relay and discuss the result with her" },
+      { label: "D", text: "Discuss the result with the assistant separately and have the assistant relay a summary later" },
+      { label: "E", text: "Send the result to the patient's relative through the usual portal so it can be translated in private" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4457",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pharmacology", "physiology", "pathology"],
+    stem: "A 61-year-old woman starts prednisone each morning for an inflammatory disorder. Two weeks earlier her hemoglobin A1c and fasting glucose were normal. Since beginning treatment she notices thirst in the afternoon. Her glucose before breakfast is 96–108 mg/dL on four days, but measurements after lunch and before dinner are 235–280 mg/dL. Her meals are unchanged. She has no ketonuria, fever, or deterioration of the underlying disorder. After the prednisone is tapered, the later readings return toward their previous range. Which diagnosis best explains the pattern?",
+    options: [
+      { label: "A", text: "Dawn phenomenon" },
+      { label: "B", text: "Glucocorticoid-induced hyperglycemia" },
+      { label: "C", text: "Postprandial hypoglycemia from excessive insulin secretion" },
+      { label: "D", text: "Progressive absolute insulin deficiency from autoimmune beta-cell destruction" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4458",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "An asymptomatic 72-year-old man has a midsystolic murmur at the right upper sternal border. The carotid upstroke is brisk and the aortic component of the second heart sound is preserved. Echocardiography shows focal thickening and calcification of three aortic leaflets. They open well. Peak transvalvular velocity is 1.8 m/sec, estimated valve area is 2.1 cm², and stroke volume index is 42 mL/m². No left ventricular outflow tract gradient is detected below the valve. What is the most likely diagnosis?",
+    options: [
+      { label: "A", text: "Aortic valve sclerosis" },
+      { label: "B", text: "Dynamic obstruction of the left ventricular outflow tract" },
+      { label: "C", text: "High-gradient calcific aortic stenosis" },
+      { label: "D", text: "Low-flow, low-gradient severe aortic stenosis" },
+      { label: "E", text: "Severe chronic aortic regurgitation" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4459",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["genetics", "behavioral-sciences"],
+    stem: "A couple have one child with cystic fibrosis and two older children who are known to be unaffected but have not had carrier testing. Each parent carries one of the disease-causing CFTR variants found in the affected child. They are considering another pregnancy. One parent asks, “Since we've already had a child with CF, is that less likely to happen next time? And does being healthy mean our older children didn't inherit either change?” Which response best answers both questions?",
+    options: [
+      { label: "A", text: "“Because you have already had one affected child, the remaining children in a family of four are expected to be unaffected.”" },
+      { label: "B", text: "“Each future child has a one-in-four chance of CF. An older child who is known to be unaffected still has a two-in-three chance of being a carrier.”" },
+      { label: "C", text: "“Each future child has a one-in-four chance of CF. Since the older children are well, each must have inherited neither change.”" },
+      { label: "D", text: "“The chance of CF depends on whether either older child is a carrier. Testing them first will tell us the risk for your next pregnancy.”" },
+      { label: "E", text: "“Your older children each have a one-in-two chance of being carriers even after we know they are unaffected.”" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4460",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 45-year-old woman has a solitary multiloculated cyst in the pancreatic tail. Imaging shows no communication with the main or branch ducts. Cyst fluid contains abundant mucin and has an elevated carcinoembryonic antigen concentration. A second patient with an intraductal mucin-producing tumor also has elevated cyst-fluid carcinoembryonic antigen. In the resected lesion from the first patient, which finding would most specifically establish a pancreatic mucinous cystic neoplasm rather than an intraductal papillary mucinous neoplasm?",
+    options: [
+      { label: "A", text: "A wall of granulation tissue lacking any epithelial lining" },
+      { label: "B", text: "Clear glycogen-rich cuboidal epithelium around numerous tiny spaces" },
+      { label: "C", text: "Ovarian-type stroma directly beneath the mucinous epithelial lining" },
+      { label: "D", text: "Papillary mucin-producing epithelium extending continuously along a pancreatic duct" },
+      { label: "E", text: "Pools of mucin and focal epithelial dysplasia without characterization of the underlying stroma" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4461",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences", "pathology"],
+    stem: "A 26-year-old woman has had unstable close relationships, marked fear of abandonment, an unstable self-image, and recurrent impulsive behavior since adolescence. When a close friend did not answer several messages, she briefly became convinced that the friend and her coworkers were plotting to have her dismissed. A few hours later, after speaking with the friend, she questioned the belief and returned to her usual activities. Similar brief episodes have occurred during interpersonal crises. Between crises she has no disorganization, ongoing suspicious beliefs, sustained mood elevation, or functional decline. Which interpretation is most consistent with this course?",
+    options: [
+      { label: "A", text: "A manic episode with psychotic features" },
+      { label: "B", text: "A persistent delusional disorder of the persecutory type" },
+      { label: "C", text: "An independent schizophrenia-spectrum illness with continuous psychotic symptoms" },
+      { label: "D", text: "Transient stress-related paranoid ideation within borderline personality disorder" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4462",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "genetics", "pathology"],
+    stem: "The pedigree of a 44-year-old man evaluated for fatigue is shown. He is individual III-1. Records document microcytosis since adolescence. He has never received a transfusion. Hemoglobin is 9.0 g/dL, MCV is 65 µm³, and transferrin saturation is 77%. Marrow examination shows erythroid precursors with perinuclear iron-laden mitochondria and no excess blasts or multilineage dysplasia. Hemoglobin analysis and alpha-globin testing are unrevealing. Without a change in iron intake, supervised supplementation with pyridoxine produces reticulocytosis followed by a sustained rise in hemoglobin. Assume a single familial disorder and no new mutations. Which diagnosis and clinically unaffected relative who must have received the causative allele directly from I-1 best fit the findings?",
+    optionHeaders: ["Diagnosis", "Unaffected relative receiving the allele from I-1"],
+    options: [
+      { label: "A", text: "Beta-thalassemia trait, II-1", cells: ["Beta-thalassemia trait", "II-1"] },
+      { label: "B", text: "Beta-thalassemia trait, II-3", cells: ["Beta-thalassemia trait", "II-3"] },
+      { label: "C", text: "Myelodysplastic neoplasm with ring sideroblasts, II-3", cells: ["Myelodysplastic neoplasm with ring sideroblasts", "II-3"] },
+      { label: "D", text: "X-linked sideroblastic anemia, II-2", cells: ["X-linked sideroblastic anemia", "II-2"] },
+      { label: "E", text: "X-linked sideroblastic anemia, II-3", cells: ["X-linked sideroblastic anemia", "II-3"] }
+    ],
+    answer: "E",
+    media: { src: "img/q4462-family.svg", alt: "In generation I, affected man I-1 and unaffected woman I-2 have three unaffected children, sons II-1 and II-2 and daughter II-3. Daughter II-3 and unaffected male partner II-4 have two affected sons, III-1 and III-2. Affected individuals have persistent microcytosis with increased iron stores." }
+  },
+  {
+    id: "q4463",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A healthy young adult lies supine during an autonomic physiology study. Resting sinus rate is 54/min. Separate measurements show that the intrinsic pacemaker rate in the absence of autonomic input is 92/min. Systemic resistance vessels have resting sympathetic constrictor tone. A short-acting drug blocks neuronal nicotinic receptors at both sympathetic and parasympathetic ganglia without acting directly on cardiac or vascular muscle. Which pair of immediate changes is most likely?",
+    optionHeaders: ["Sinus rate", "Systemic vascular resistance"],
+    options: [
+      { label: "A", text: "Decreases, Decreases", cells: ["Decreases", "Decreases"] },
+      { label: "B", text: "Decreases, Increases", cells: ["Decreases", "Increases"] },
+      { label: "C", text: "Increases, Decreases", cells: ["Increases", "Decreases"] },
+      { label: "D", text: "Increases, Increases", cells: ["Increases", "Increases"] },
+      { label: "E", text: "Unchanged, Decreases", cells: ["Unchanged", "Decreases"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4464",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A respiratory therapist compares delivery of an inhaled bronchodilator. During a 6-minute test, a continuous-output nebulizer emits 0.15 mg of aerosol per minute at the mouthpiece. The patient inspires for 1 second and exhales for 2 seconds in each regular cycle. There is no reservoir. Aerosol emitted during exhalation is vented, and all aerosol emitted during inspiration reaches the mouth. Which statement about delivery during the test is correct?",
+    options: [
+      { label: "A", text: "About 0.15 mg reaches the mouth because this is the amount emitted each minute" },
+      { label: "B", text: "About 0.30 mg reaches the mouth, and the amount deposited in the lungs can be smaller" },
+      { label: "C", text: "About 0.60 mg reaches the mouth because exhalation occupies two-thirds of each cycle" },
+      { label: "D", text: "About 0.90 mg must deposit in the lungs because it leaves the device" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4465",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "gross-anatomy-embryology"],
+    stem: "Two boys with newly treated celiac disease have recovered their appetite and have no persistent diarrhea. Both are gaining height and advancing through puberty. At diagnosis each was 10 cm below the median of his age- and sex-matched reference. Over the next year, boy A grows 8 cm while his reference median increases 6 cm. Boy B grows 9 cm while his reference median increases 10 cm. The families ask whether the taller growth increment necessarily indicates more catch-up. Which conclusion is supported by the measurements?",
+    options: [
+      { label: "A", text: "Both narrowed their deficits because each grew at least 8 cm" },
+      { label: "B", text: "Boy A narrowed his deficit by 2 cm, while boy B's deficit widened by 1 cm" },
+      { label: "C", text: "Boy B narrowed his deficit more because his absolute height gain was larger" },
+      { label: "D", text: "Neither changed his deficit because both remained below the reference median" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4466",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "immunology"],
+    stem: "A 33-year-old man with ulcerative colitis has persistent pruritus, alkaline phosphatase more than three times the upper limit of normal, and elevated gamma-glutamyltransferase. Ultrasound shows no stones or duct dilation. High-quality magnetic resonance cholangiography shows normal intrahepatic and extrahepatic ducts. Antimitochondrial antibodies are absent and serum IgG4 is normal. Liver biopsy shows patchy duct loss and concentric fibrosis with obliteration of some small interlobular ducts. There is little interface hepatitis. Which diagnosis best explains these findings?",
+    options: [
+      { label: "A", text: "Autoimmune hepatitis" },
+      { label: "B", text: "Choledocholithiasis" },
+      { label: "C", text: "IgG4-related sclerosing cholangitis" },
+      { label: "D", text: "Primary biliary cholangitis" },
+      { label: "E", text: "Small-duct primary sclerosing cholangitis" }
+    ],
+    answer: "E"
   }
 ];
