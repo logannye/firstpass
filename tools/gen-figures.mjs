@@ -10574,6 +10574,19 @@ function anklePressures3318() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="455" height="248" viewBox="0 0 455 248"><rect width="455" height="248" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#222">' + ticks + line(76, y(1.2), 76, 185, '#333') + line(76, 185, 422, 185, '#333') + labels.map((v, i) => txt(x(i), 206, v)).join('') + series(left, false) + series(right, true) + '<text transform="translate(20,126) rotate(-90)" text-anchor="middle">Ankle–brachial index</text>' + txt(256, 231, 'Time after exercise') + '<circle cx="122" cy="29" r="4.5" fill="#222"/><text x="133" y="34">Left leg</text><circle cx="245" cy="29" r="4.5" fill="white" stroke="#222"/><text x="256" y="34">Right leg</text></g></svg>';
 }
 
+function respiratoryVentricularPressures() {
+  const points = [96, 224, 352, 480, 608];
+  const ordinate = v => 118 - v * 4.8;
+  const lines = a => a.map((v, i) => points[i] + ',' + ordinate(v)).join(' ');
+  const rv = [0, 7, 0, 8, 0],
+    lv = [0, -11, 0, -12, 0];
+  const ticks = [-15, -10, -5, 0, 5, 10].map(v => '<path d="M85 ' + ordinate(v) + ' H621" stroke="' + (v === 0 ? '#919191' : '#dedede') + '" /><text x="77" y="' + (ordinate(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const phases = ['Expiration', 'Inspiration', 'Expiration', 'Inspiration', 'Expiration'].map((v, i) => '<text x="' + points[i] + '" y="215" text-anchor="middle">' + v + '</text>').join('');
+  const rvMarkers = rv.map((v, i) => '<circle cx="' + points[i] + '" cy="' + ordinate(v) + '" r="4.5" fill="#202020"/>').join('');
+  const lvMarkers = lv.map((v, i) => '<rect x="' + (points[i] - 3.5) + '" y="' + (ordinate(v) - 3.5) + '" width="7" height="7" fill="white" stroke="#5f5f5f" stroke-width="2"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="680" height="235" viewBox="0 0 680 235"><rect width="680" height="235" fill="white"/><g fill="#202020" font-family="Arial, sans-serif" font-size="13"><text x="24" y="19">Change in peak systolic pressure from initial expiration (mm Hg)</text><path d="M140 42 h28" stroke="#202020" stroke-width="2.5"/><circle cx="154" cy="42" r="4" fill="#202020"/><text x="174" y="47">Right ventricle</text><path d="M368 42 h30" stroke="#5f5f5f" stroke-width="2.5" stroke-dasharray="6 4"/><rect x="379" y="38.5" width="7" height="7" fill="white" stroke="#5f5f5f" stroke-width="2"/><text x="405" y="47">Left ventricle</text>' + ticks + '<polyline fill="none" stroke="#202020" stroke-width="2.5" points="' + lines(rv) + '"/><polyline fill="none" stroke="#5f5f5f" stroke-width="2.5" stroke-dasharray="6 4" points="' + lines(lv) + '"/>' + rvMarkers + lvMarkers + phases + '</g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -10969,6 +10982,7 @@ export const FIGURES = {
   'q3228-protein-response.svg': muscleProteinDoseResponse,
   'q3248-meal-profile.svg': solidBreakfastGlucoseProfile,
   'q3318-exercise-response.svg': anklePressures3318,
+  'q3355-respiratory-pressure.svg': respiratoryVentricularPressures,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

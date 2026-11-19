@@ -358,7 +358,7 @@ sampled from the driver.
 
 ## The question set
 
-`data/questions.js` ships a bank of 3324 original items whose subject-matter mix
+`data/questions.js` ships a bank of 3364 original items whose subject-matter mix
 is proportioned to the **published USMLE Step 1 test specifications** — the
 percentage ranges recorded, with source URLs and a retrieval date, in
 `reference/step1-specifications.json`.
@@ -373,23 +373,23 @@ The study and exam planners continue to allocate questions by blueprint.
 | System | n | % | published |
 |---|---:|---:|---|
 | Human Development | 66 | 2.0 | 1–3 |
-| Blood & Lymphoreticular/Immune Systems | 361 | 10.9 | 9–13 |
-| Behavioral Health & Nervous Systems/Special Senses | 393 | 11.8 | 10–14 |
-| Musculoskeletal, Skin & Subcutaneous Tissue | 328 | 9.9 | 8–12 |
-| Cardiovascular System | 293 | 8.8 | 7–11 |
-| Respiratory & Renal/Urinary Systems | 425 | 12.8 | 11–15 |
-| Gastrointestinal System | 263 | 7.9 | 6–10 |
-| Reproductive & Endocrine Systems | 457 | 13.7 | 12–16 |
-| Multisystem Processes & Disorders | 328 | 9.9 | 8–12 |
-| Biostatistics & Epidemiology/Population Health | 164 | 4.9 | 4–6 |
-| Social Sciences: Communication and Interpersonal Skills | 246 | 7.4 | 6–9 |
+| Blood & Lymphoreticular/Immune Systems | 365 | 10.9 | 9–13 |
+| Behavioral Health & Nervous Systems/Special Senses | 398 | 11.8 | 10–14 |
+| Musculoskeletal, Skin & Subcutaneous Tissue | 332 | 9.9 | 8–12 |
+| Cardiovascular System | 297 | 8.8 | 7–11 |
+| Respiratory & Renal/Urinary Systems | 430 | 12.8 | 11–15 |
+| Gastrointestinal System | 266 | 7.9 | 6–10 |
+| Reproductive & Endocrine Systems | 463 | 13.8 | 12–16 |
+| Multisystem Processes & Disorders | 332 | 9.9 | 8–12 |
+| Biostatistics & Epidemiology/Population Health | 166 | 4.9 | 4–6 |
+| Social Sciences: Communication and Interpersonal Skills | 249 | 7.4 | 6–9 |
 
 | Physician task / competency | n | % | published |
 |---|---:|---:|---|
-| Medical Knowledge: Applying Foundational Science Concepts | 2164 | 65.1 | 60–70 |
-| Patient Care: Diagnosis | 750 | 22.6 | 20–25 |
-| Communication and Interpersonal Skills | 246 | 7.4 | 6–9 |
-| Practice-based Learning & Improvement | 164 | 4.9 | 4–6 |
+| Medical Knowledge: Applying Foundational Science Concepts | 2190 | 65.1 | 60–70 |
+| Patient Care: Diagnosis | 759 | 22.6 | 20–25 |
+| Communication and Interpersonal Skills | 249 | 7.4 | 6–9 |
+| Practice-based Learning & Improvement | 166 | 4.9 | 4–6 |
 
 The tests also check each discipline against its published range. Many items
 carry multiple discipline tags, so the percentages sum to more than 100%.
@@ -408,7 +408,7 @@ ceiling of the day's quota (Gastrointestinal owes 22 items over 14 blocks, so
 exactly, Human Development's 5 items included. A bank holding at least that
 many live items in every system (280 items apportioned as above is the
 smallest) is served with no item repeated in the day. The bank shipped here
-holds 3324, so a day draws 280 of them and repeats none. A smaller bank
+holds 3364, so a day draws 280 of them and repeats none. A smaller bank
 recycles: only the systems that have run out, least recently used item first,
 never an item twice in one block or in two consecutive blocks.
 `test/unit/examday.test.mjs` drives all fourteen blocks on both kinds of bank.
@@ -572,9 +572,9 @@ no longer matches the bank. Re-run it after every change to the bank.
 
 Every item carries `disciplines`, and every published discipline row is in
 range; items have four to seven options, some as
-option tables; laboratory panels are set out as aligned results; 506 items
-show a figure in the exhibit viewer (394 drawings and 112 photographs,
-radiographs, scans and micrographs) and one additional question carries an inline graph. Every
+option tables; laboratory panels are set out as aligned results; 512 items
+show a figure in the exhibit viewer (395 drawings and 117 photographs,
+radiographs, scans and micrographs) and 2 additional questions carry inline graphs. Every
 item is written to the form measured from the official sample booklet
 (`docs/STEP1-BLUEPRINT.md`, section 12). What is still short of the published
 record is listed in section 10 of that file.
@@ -761,7 +761,7 @@ for research that was never done:
   page cannot provide the operating-system lockdown or proctor controls used
   at a Prometric workstation.
 - **Questions can recur on a second exam day.** Exam Mode draws 280 distinct
-  questions from the 3324-item bank across fourteen blocks. Each day is drawn
+  questions from the 3364-item bank across fourteen blocks. Each day is drawn
   independently. In 400 simulated pairs, the second day repeated 74 to 115
   questions from the first, averaging 94 of 280. A bank that is short in some system (an earlier, smaller
   seed still in the database, for instance) recycles instead: once a system's
@@ -1230,7 +1230,7 @@ npm run -s build && WEB_TEST_PORT=3111 node --env-file=.env.local \
 
 ## Explanations
 
-This release pairs all 3324 questions with approved explanations. Every new question is authored with its teaching point, answer rationale, and distractor explanations. During the owner-authorized expansion through 4,004, independent blind solving and editorial review precede each release. The approval manifest identifies the actual reviewer and the release authorization. See `docs/APPROVED_EXPLANATIONS.md` for the record.
+This release pairs all 3364 questions with approved explanations. Every new question is authored with its teaching point, answer rationale, and distractor explanations. During the owner-authorized expansion through 4,004, independent blind solving and editorial review precede each release. The approval manifest identifies the actual reviewer and the release authorization. See `docs/APPROVED_EXPLANATIONS.md` for the record.
 
 **Where it is.** `data/approved-explanations.json` is the manifest of
 approved explanations, and the seed (`tools/seed-items.mjs --explanations`)
