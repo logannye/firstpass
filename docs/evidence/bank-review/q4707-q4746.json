@@ -1,0 +1,259 @@
+{
+  "range": [
+    4707,
+    4746
+  ],
+  "reviewedRevision": "64209016d489d368f977d0d7ea7f0cccd40bcbcb",
+  "reviewedAt": "2026-11-19T09:37:43Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "e5f52118efb53ab02e57e8c08af98c03a94e6db043469bdaf2145a99505f60e9",
+  "sourceChecks": {
+    "total": 243,
+    "printedFirstAidPage": 136,
+    "caseOrSupplementalSource": 107
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 70,
+    "quartiles": [
+      102,
+      120,
+      130
+    ],
+    "maximum": 161,
+    "optionMedian": 7,
+    "choices": {
+      "5": 35,
+      "6": 4,
+      "4": 1
+    },
+    "figures": 2,
+    "tables": 6,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "behavioral-nervous": 4,
+      "respiratory-renal": 4,
+      "reproductive-endocrine": 6,
+      "msk-skin": 3,
+      "biostat-epi": 2,
+      "multisystem": 4,
+      "blood-immune": 4,
+      "human-development": 2,
+      "cardiovascular": 4,
+      "social-sciences": 3,
+      "gastrointestinal": 4
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q4707",
+      "selected": "A",
+      "reason": "Regularized pronunciation of written exception words with intact spoken comprehension and repetition localizes the defect to use of stored pronunciations from print. Novel pronounceable strings can still be sounded out, and object concepts remain accessible."
+    },
+    {
+      "id": "q4708",
+      "selected": "C",
+      "reason": "Before therapy cystine contributes 2 × 0.90 = 1.80 mmol of cysteine equivalents. Afterward the total is 2 × 0.30 + 1.20 = 1.80 mmol. More of the unchanged output now resides in the soluble drug adduct."
+    },
+    {
+      "id": "q4709",
+      "selected": "D",
+      "reason": "The yolk sac is outside the continuous endometrial cavity within a thin myometrial mantle and connected by an interstitial line. This localizes implantation to the intramural tube."
+    },
+    {
+      "id": "q4710",
+      "selected": "C",
+      "reason": "With release unchanged and hydrolysis slowed, the extracellular pyrophosphate pool increases. Calcium pyrophosphate deposition fits the rhomboid weakly positive crystals."
+    },
+    {
+      "id": "q4711",
+      "selected": "E",
+      "reason": "The slight uniform resistance to examiner-directed repositioning is waxy flexibility. Retaining the imposed posture afterward is catalepsy, the other sign in the case."
+    },
+    {
+      "id": "q4712",
+      "selected": "C",
+      "reason": "Postassignment recruiters preferentially approach selected intervention participants. A common enrollment process before assignment disclosure addresses the selection directly; masking at outcome assessment and clustered SEs cannot repair it."
+    },
+    {
+      "id": "q4713",
+      "selected": "C",
+      "reason": "Perivascular escaped RBCs, unilateral venous hypertension, and dermal iron-positive macrophage pigment point to local heme breakdown and hemosiderin storage."
+    },
+    {
+      "id": "q4714",
+      "selected": "B",
+      "reason": "Supplying fructose 6-phosphate restores most glycolytic formation of lactate whereas glucose 6-phosphate does not, bracketing the deficient step at phosphoglucose isomerase."
+    },
+    {
+      "id": "q4715",
+      "selected": "A",
+      "reason": "Repeated productions vary, transitions between syllables are disrupted and lexical stress is abnormal despite normal strength, hearing and comprehension. This favors impaired planning of speech movements."
+    },
+    {
+      "id": "q4716",
+      "selected": "D",
+      "reason": "Inspected the actual tissue image. The mite is present in a superficial epidermal burrow, at the cornified surface. Improving itch without new lesions or viable mites supports a lingering hypersensitivity response."
+    },
+    {
+      "id": "q4717",
+      "selected": "D",
+      "reason": "Chamber A experiences repeated reversal of shear despite the same absolute magnitude as steady forward shear in B. Oscillatory flow promotes an adhesive endothelial phenotype. More adhesion molecule expression should increase monocyte retention under the identical subsequent test flow."
+    },
+    {
+      "id": "q4718",
+      "selected": "D",
+      "reason": "A heterozygous affected diploid cell contributes one variant among two copies. A 9% VAF is approximately 18% of leukocytes, but a haploid sperm carries one locus and its cell fraction is 9%."
+    },
+    {
+      "id": "q4719",
+      "selected": "D",
+      "reason": "The denominator is the 600 children reaching the specified birthday during the audit year. Only the 390 vaccinated by that birthday qualify; 390/600 = 65%."
+    },
+    {
+      "id": "q4720",
+      "selected": "B",
+      "reason": "Free tPA is 20×0.50 = 10 nmol/L in X and 32×0.25 = 8 nmol/L in Y, so the proportional initial rate is 80%."
+    },
+    {
+      "id": "q4721",
+      "selected": "E",
+      "reason": "Dermatomal sensory symptoms and smooth dumbbell extension through a neural foramen support a nerve sheath origin. The S100-positive spindle cells and alternating compact/loose areas fit Schwann cells."
+    },
+    {
+      "id": "q4722",
+      "selected": "C",
+      "reason": "One genuine commissure reaches the sinotubular junction. The lower fused ridges do not separate mobile cusps, supporting a unicommissural unicuspid stenotic valve with an eccentric opening."
+    },
+    {
+      "id": "q4723",
+      "selected": "D",
+      "reason": "Address the causal self-blame directly and empathetically. The pathogenic FGFR3 change explains the condition and missed prenatal vitamins did not cause it. Negative parental blood testing does not justify zero recurrence risk."
+    },
+    {
+      "id": "q4724",
+      "selected": "B",
+      "reason": "Pretreating the blastocyst alone changes attachment from 62% to 60%. Pretreating the uterine surface roughly halves attachment irrespective of which blastocyst is used. The model tests a persistent endometrial effect following washout and removes a continuous fluid-flow mechanism."
+    },
+    {
+      "id": "q4725",
+      "selected": "D",
+      "reason": "More time restores intake even with the original firm texture; a softer meal also restores intake during the short period. This specifically supports the pace of oral processing rather than a fixed low satiation limit."
+    },
+    {
+      "id": "q4726",
+      "selected": "B",
+      "reason": "With the free fatty acid downstream uptake, oxidation, and exhalation collectively suffice. Selectively low recovery when the same tracer enters esterified in triglyceride points upstream to lipolytic release."
+    },
+    {
+      "id": "q4727",
+      "selected": "E",
+      "reason": "Four prior proximal serrated lesions were at least 5 mm. The two fragments from the later 12-mm lesion count as one additional proximal lesion, giving five with two at least 10 mm. The 4-mm lesion, rectal diminutives and conventional adenoma are unnecessary."
+    },
+    {
+      "id": "q4728",
+      "selected": "D",
+      "reason": "At high output rapid local muscle activation coexists with a normal 89-ms transit to lateral LV. At lower output the local stimulus interval now matches the intrinsic 44-ms His-to-muscle interval while lateral activation remains fast, unlike the muscle-only control."
+    },
+    {
+      "id": "q4729",
+      "selected": "A",
+      "reason": "The six already independent at day 7 remain able at day 14. The 14 independent by day 21 include anyone who regained the task by day 14, so the intermediate count lies between 6 and 14. Return to work is not the specific dressing outcome. This supports discussing a backup without inventing a probability."
+    },
+    {
+      "id": "q4730",
+      "selected": "D",
+      "reason": "The protein meal requires 15/15 = 1 mmol/min and the carbohydrate meal 6/10 = 0.6 mmol/min for the specified pH change. Dividing rates gives about 1.67."
+    },
+    {
+      "id": "q4731",
+      "selected": "E",
+      "reason": "The original recording authorization specifies a closed teaching audience. Keeping that permission is compatible with deferring a separate public release after considering the clip, context, identifiability and redistribution."
+    },
+    {
+      "id": "q4732",
+      "selected": "B",
+      "reason": "At constant 25-hydroxyvitamin D, higher maternal parent cholecalciferol accompanies higher milk concentration. At constant maternal parent concentration, doubling 25-hydroxyvitamin D produces no change in milk. The paired table supports monitoring the parent compound for this purpose."
+    },
+    {
+      "id": "q4733",
+      "selected": "B",
+      "reason": "There are separate coronary origins and an intact aortic valve, yet a separate channel courses from ascending aorta to subvalvar left ventricle, explaining diastolic runoff without passage through the cusps or pulmonary artery."
+    },
+    {
+      "id": "q4734",
+      "selected": "E",
+      "reason": "Neither prolactin ratio approaches the specified selectivity threshold. Low ACTH gradients therefore cannot rule out a pituitary source. Tiny incidental lesions do not rescue the procedure."
+    },
+    {
+      "id": "q4735",
+      "selected": "C",
+      "reason": "IgM-depleted pretreatment aliquots keep the other serum factors matched. Changing only patient versus comparator IgM directly challenges the upstream hypothesis. Repeating IL-1 blockade tests a downstream response."
+    },
+    {
+      "id": "q4736",
+      "selected": "E",
+      "reason": "The discharge contains neutrophils with gram-negative diplococci. A valid negative gonococcal assay and utilization of maltose as well as glucose favor meningococcal urethritis following orogenital contact."
+    },
+    {
+      "id": "q4737",
+      "selected": "D",
+      "reason": "Staining returns on the same viable clonal cells immediately after removal of bound surface immunoglobulin. The CD20 epitope therefore persisted on the surface but was inaccessible to the detection antibody while occupied by the therapeutic antibody."
+    },
+    {
+      "id": "q4738",
+      "selected": "C",
+      "reason": "The actual plot shows highest ligand expression at 100 μm, distinct from peak apoptosis at the crack. Neutralized RANKL no longer stimulates RANK on osteoclast precursors."
+    },
+    {
+      "id": "q4739",
+      "selected": "E",
+      "reason": "Sixty times four and 120 times two both give 240 podocytes per tuft. With the same podocyte count but 50% more area, surface area per podocyte has increased."
+    },
+    {
+      "id": "q4740",
+      "selected": "D",
+      "reason": "Wave-like narrowing of the seminiferous tubule moves inert particles and sperm independently of flagella. Contractile peritubular myoid cells provide this wall force."
+    },
+    {
+      "id": "q4741",
+      "selected": "E",
+      "reason": "Pits are far above the healthy range but lower than the laboratory asplenic range on repeat samples, consistent with impaired but residual filtering. Splenic islands do not establish full functional restoration."
+    },
+    {
+      "id": "q4742",
+      "selected": "E",
+      "reason": "Before shunt narrowing, 60 bypass plus 0.25×40 escaping extraction = 70 units. After, 20+0.25×80 = 40. The bypass fraction applies before hepatic extraction."
+    },
+    {
+      "id": "q4743",
+      "selected": "D",
+      "reason": "Treated lobe receives 0.40 then 1.80 L/min, a 4.5-fold rise. The comparison lobe receives 0.96 L/min on both scans despite the lower relative share."
+    },
+    {
+      "id": "q4744",
+      "selected": "A",
+      "reason": "Pivaloylcarnitine excretion and a falling free carnitine pool in a nutritionally susceptible child explain deficient fatty acid oxidation and fasting hypoketotic hypoglycemia. Primary renal loss would favor free carnitine loss."
+    },
+    {
+      "id": "q4745",
+      "selected": "E",
+      "reason": "The first 8° movement has already occurred. Without remapping, the brain adds the original second target vector of 12° instead of a 4° residual vector; final gaze is at 20°."
+    },
+    {
+      "id": "q4746",
+      "selected": "E",
+      "reason": "Improvement in following commands when EEG discharges resolve supplies an independent clinical correlate. EEG attenuation after sedation alone does not distinguish ictal from metabolic periodic activity."
+    }
+  ]
+}
