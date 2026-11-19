@@ -2485,6 +2485,67 @@
       "width": 980,
       "height": 775,
       "bytes": 186958
+    },
+    {
+      "file": "img/q3732-colon-wall.jpg",
+      "sha256": "ed486dbbd96ab97f04e3f47b36c889b67143903cff2ee55688b83bb2a83090af",
+      "originalSha256": "05a3bda73495cbf79926d3d641d086812763f059401ea16c29bc270d2d7b7c46",
+      "bytes": 137560,
+      "width": 700,
+      "height": 545,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. Martin Hicklin",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 28661",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=28661",
+      "contentProvider": "CDC/Dr. Martin Hicklin",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q3738-digital-examination.jpg",
+      "group": "pd-author",
+      "author": "Ann McGrath",
+      "commonsTitle": "File:ClubbingFingers1.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:ClubbingFingers1.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition, explicitly released by the copyright holder.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:ClubbingFingers1.jpg",
+        "basis": "The individual file credits the image to the uploader and documents the copyright holder’s worldwide public-domain dedication and unconditional fallback grant."
+      },
+      "sha256": "a319c8b7c6157eadffd0419a4c8f6f2b4fafe0abcf720b854e24bb68f5caa105",
+      "originalSha256": "4efa861044407726a4a7da0e912d34e685ef15db553c19ba91f19eb07634070e",
+      "width": 980,
+      "height": 561,
+      "bytes": 84738
+    },
+    {
+      "file": "img/q3754-cutaneous-field.jpg",
+      "group": "pd-author",
+      "author": "JeffyP",
+      "commonsTitle": "File:Halo Nevus.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Halo_Nevus.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition, explicitly released by the copyright holder.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Halo_Nevus.jpg",
+        "basis": "The individual file credits the image to the uploader and documents the copyright holder’s worldwide public-domain dedication and unconditional fallback grant."
+      },
+      "sha256": "7d99e0c696c3ff2f4fcdcfffff66009be6d20661f3254c19d4ae7f7ba03409e0",
+      "originalSha256": "c0bc5aa6415f0a658bfc40a72126d37295fb4938162cab13a0817b2535c8e1a4",
+      "width": 569,
+      "height": 501,
+      "bytes": 43898
     }
   ]
 }
