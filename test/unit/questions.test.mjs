@@ -207,7 +207,7 @@ test('every released expansion item follows its commissioned system and competen
   assert.ok(released.length <= expansion.assignments.length);
   for (const [i, q] of released.entries()) {
     const slot = expansion.assignments[i];
-    assert.deepEqual([q.id, q.system, q.competency], [slot.id, slot.system, slot.competency], q.id);
+    assert.deepEqual([q.id, q.system, q.competency], [expansion.supersessions[slot.id] ?? slot.id, slot.system, slot.competency], q.id);
   }
 });
 for (const [dimension, table, field] of [
@@ -546,5 +546,18 @@ test('the systems and competencies tables equal the specification exactly', { sk
     const specKeys = keysOf(SPEC[dim]).sort();
     assert.deepEqual(dbKeys, specKeys,
       `${dim} has drifted from the specification\n  db:   ${dbKeys}\n  spec: ${specKeys}`);
+  }
+});
+
+test('the commissioned supersessions preserve original recordings and use distinct live numbers', () => {
+  const prescribed = {"q3007":"q4005","q3028":"q4006","q3031":"q4007","q3037":"q4008","q3066":"q4009","q3522":"q4010","q3044":"q4011","q3071":"q4012","q3144":"q4013","q3188":"q4014","q3355":"q4015","q3391":"q4016","q3441":"q4017","q3464":"q4018","q3431":"q4019","q3311":"q4020","q3510":"q4021","q3426":"q4022","q3392":"q4023","q3350":"q4024","q3047":"q4025","q3061":"q4026"};
+  assert.deepEqual(expansion.supersessions, prescribed);
+  const record = loadRecord();
+  const active = new Set(QUESTIONS.map(q => q.id));
+  const retired = new Set(record.retired.map(r => r.id));
+  for (const [oldId, newId] of Object.entries(prescribed)) {
+    assert.ok(retired.has(oldId) && !active.has(oldId));
+    assert.ok(!retired.has(newId) && active.has(newId));
+    assert.ok(Object.hasOwn(record.first, oldId) && Object.hasOwn(record.first, newId));
   }
 });

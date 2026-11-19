@@ -33,21 +33,21 @@ Each section says whether it is measured against something the USMLE **publishes
 
 ### Discipline
 
-4004 of 4004 items are tagged, with 1.89 disciplines per item on average. An item counts toward every discipline it carries, so the rows sum past 100% as the published table does. 179 items are classified to no published row (q11, q28, q111, q112, q113, q114, q142, q177, q178, q226, q227, q274, q275, q276, q316, q317, q356, q357, q396, q397, q440, q441, q480, q481, q520, q521, q560, q561, q600, q601, q640, q641, q680, q681, q720, q721, q760, q761, q800, q801, q841, q842, q880, q881, q920, q921, q960, q961, q1001, q1040, q1041, q1080, q1081, q1120, q1121, q1160, q1161, q1200, q1201, q1240, q1241, q1280, q1281, q1320, q1321, q1360, q1361, q1400, q1401, q1440, q1441, q1480, q1481, q1520, q1521, q1560, q1561, q1600, q1601, q1641, q1642, q1680, q1681, q1720, q1721, q1760, q1761, q1800, q1801, q1840, q1841, q1880, q1881, q1920, q1921, q1960, q1961, q2000, q2001, q2040, q2041, q2080, q2081, q2120, q2121, q2160, q2161, q2200, q2201, q2240, q2241, q2281, q2320, q2321, q2360, q2361, q2400, q2401, q2441, q2442, q2480, q2481, q2520, q2521, q2560, q2561, q2600, q2601, q2640, q2641, q2680, q2681, q2720, q2721, q2760, q2761, q2800, q2801, q2840, q2841, q2880, q2881, q2920, q2921, q2960, q2961, q3000, q3001, q3019, q3032, q3064, q3071, q3088, q3122, q3131, q3155, q3165, q3172, q3218, q3238, q3249, q3274, q3287, q3290, q3361, q3382, q3436, q3449, q3472, q3489, q3521, q3526, q3550, q3574, q3626, q3767, q3889, q4002, q4003): the table has no row for biostatistics.
+4004 of 4004 items are tagged, with 1.89 disciplines per item on average. An item counts toward every discipline it carries, so the rows sum past 100% as the published table does. 178 items are classified to no published row (q11, q28, q111, q112, q113, q114, q142, q177, q178, q226, q227, q274, q275, q276, q316, q317, q356, q357, q396, q397, q440, q441, q480, q481, q520, q521, q560, q561, q600, q601, q640, q641, q680, q681, q720, q721, q760, q761, q800, q801, q841, q842, q880, q881, q920, q921, q960, q961, q1001, q1040, q1041, q1080, q1081, q1120, q1121, q1160, q1161, q1200, q1201, q1240, q1241, q1280, q1281, q1320, q1321, q1360, q1361, q1400, q1401, q1440, q1441, q1480, q1481, q1520, q1521, q1560, q1561, q1600, q1601, q1641, q1642, q1680, q1681, q1720, q1721, q1760, q1761, q1800, q1801, q1840, q1841, q1880, q1881, q1920, q1921, q1960, q1961, q2000, q2001, q2040, q2041, q2080, q2081, q2120, q2121, q2160, q2161, q2200, q2201, q2240, q2241, q2281, q2320, q2321, q2360, q2361, q2400, q2401, q2441, q2442, q2480, q2481, q2520, q2521, q2560, q2561, q2600, q2601, q2640, q2641, q2680, q2681, q2720, q2721, q2760, q2761, q2800, q2801, q2840, q2841, q2880, q2881, q2920, q2921, q2960, q2961, q3000, q3001, q3019, q3032, q3064, q3088, q3122, q3131, q3155, q3165, q3172, q3218, q3238, q3249, q3274, q3287, q3290, q3361, q3382, q3436, q3449, q3472, q3489, q3521, q3526, q3550, q3574, q3626, q3767, q3889, q4002, q4003): the table has no row for biostatistics.
 
 |  | Items | Share | Published range |  |
 |---|---|---|---|---|
-| Pathology | 1897 | 47.4% | 45–55% | in range |
+| Pathology | 1898 | 47.4% | 45–55% | in range |
 | Physiology | 1584 | 39.6% | 30–40% | in range |
-| Nutrition | 609 | 15.2% | 15–20% | in range |
-| Gross Anatomy & Embryology | 575 | 14.4% | 10–20% | in range |
-| Microbiology | 424 | 10.6% | 10–20% | in range |
-| Pharmacology | 451 | 11.3% | 10–20% | in range |
-| Behavioral Sciences | 480 | 12.0% | 10–15% | in range |
+| Nutrition | 608 | 15.2% | 15–20% | in range |
+| Gross Anatomy & Embryology | 576 | 14.4% | 10–20% | in range |
+| Microbiology | 422 | 10.5% | 10–20% | in range |
+| Pharmacology | 454 | 11.3% | 10–20% | in range |
+| Behavioral Sciences | 481 | 12.0% | 10–15% | in range |
 | Biochemistry | 498 | 12.4% | 5–15% | in range |
-| Histology & Cell Biology | 368 | 9.2% | 5–15% | in range |
-| Immunology | 385 | 9.6% | 5–15% | in range |
-| Genetics | 303 | 7.6% | 5–10% | in range |
+| Histology & Cell Biology | 365 | 9.1% | 5–15% | in range |
+| Immunology | 383 | 9.6% | 5–15% | in range |
+| Genetics | 304 | 7.6% | 5–10% | in range |
 
 The tags are this project's own reading of each item; the USMLE publishes the ranges, not a rule for assigning an item to a row.
 
@@ -75,11 +75,11 @@ Items with a system or competency key the specification does not define: system 
 |---|---|
 | One best answer per item | all 4004 items have exactly one keyed option |
 | "4 or more response options" | no item below the minimum |
-| Option counts vary (official samples show 5 and 6) | 4 options: 554 (13.8%); 5 options: 2974 (74.3%); 6 options: 463 (11.6%); 7 options: 13 (0.3%) |
-| "A portion of the questions involves interpretation of graphic or pictorial materials" | 566 of 4004 items (14.1%) show a figure in the exhibit viewer: 403 drawings from tools/gen-figures.mjs (tracings, graphs, pedigrees, diagrams) and 163 photographs, radiographs, scans and micrographs from the sources in docs/image-sources.json. 3 more carry an inline graph |
+| Option counts vary (official samples show 5 and 6) | 4 options: 554 (13.8%); 5 options: 2977 (74.4%); 6 options: 460 (11.5%); 7 options: 13 (0.3%) |
+| "A portion of the questions involves interpretation of graphic or pictorial materials" | 564 of 4004 items (14.1%) show a figure in the exhibit viewer: 402 drawings from tools/gen-figures.mjs (tracings, graphs, pedigrees, diagrams) and 162 photographs, radiographs, scans and micrographs from the sources in docs/image-sources.json. 3 more carry an inline graph |
 | Options that are combinations of directional changes (the page's own example is a table of arrows) | 334 option-table items; 4 more state such combinations in prose |
 
-Also counted: 265 items whose vignette contains a tabular block (laboratory values set out in lines), and 136 whose options are all numeric.
+Also counted: 265 items whose vignette contains a tabular block (laboratory values set out in lines), and 139 whose options are all numeric.
 
 ## 3. Construction rules — NBME item-writing guidance
 
@@ -89,8 +89,8 @@ Also counted: 265 items whose vignette contains a tabular block (laboratory valu
 | The closing question is the last sentence | every item |
 | No negative closing question (EXCEPT / NOT / LEAST) | none |
 | Closed "which of the following" form | 1040 of 4004 |
-| The key is not cued by length | key is the longest option in 857 items (21.4%) and the shortest in 453 (11.3%); chance is about 20% each for five options. On average the key is 1.05× the length of its item's other options (1.00 would be no cue) |
-| Keyed letters are spread | A 765, B 947, C 938, D 813, E 486, F 55 |
+| The key is not cued by length | key is the longest option in 862 items (21.5%) and the shortest in 451 (11.3%); chance is about 20% each for five options. On average the key is 1.05× the length of its item's other options (1.00 would be no cue) |
+| Keyed letters are spread | A 764, B 949, C 939, D 814, E 484, F 54 |
 
 Not checkable by machine: cover-the-options and option homogeneity. Those need a reader.
 
@@ -100,10 +100,10 @@ Classified by pattern from the closing question's wording. Nothing is published 
 
 |  | Items | Share |
 |---|---|---|
-| mechanism / pathophysiology | 1778 | 44.4% |
-| other | 1210 | 30.2% |
-| communication / professional response | 364 | 9.1% |
-| anatomic location / structure | 241 | 6.0% |
+| mechanism / pathophysiology | 1777 | 44.4% |
+| other | 1212 | 30.3% |
+| communication / professional response | 362 | 9.0% |
+| anatomic location / structure | 242 | 6.0% |
 | cause / etiology | 214 | 5.3% |
 | diagnosis | 73 | 1.8% |
 | calculation / study interpretation | 57 | 1.4% |
@@ -111,10 +111,10 @@ Classified by pattern from the closing question's wording. Nothing is published 
 | no closing question | 18 | 0.4% |
 | next step in management | 6 | 0.1% |
 
-- **Medical Knowledge: Applying Foundational Science Concepts:** mechanism / pathophysiology 1229; other 893; anatomic location / structure 226; cause / etiology 91; communication / professional response 89; drug mechanism / pharmacology 42; calculation / study interpretation 19; no closing question 14; next step in management 4
-- **Patient Care: Diagnosis:** mechanism / pathophysiology 517; other 169; cause / etiology 123; diagnosis 73; anatomic location / structure 13; no closing question 4; communication / professional response 2; drug mechanism / pharmacology 1
+- **Medical Knowledge: Applying Foundational Science Concepts:** mechanism / pathophysiology 1227; other 894; anatomic location / structure 227; cause / etiology 92; communication / professional response 88; drug mechanism / pharmacology 42; calculation / study interpretation 19; no closing question 14; next step in management 4
+- **Patient Care: Diagnosis:** mechanism / pathophysiology 518; other 169; cause / etiology 122; diagnosis 73; anatomic location / structure 13; no closing question 4; communication / professional response 2; drug mechanism / pharmacology 1
 - **Communication and Interpersonal Skills:** communication / professional response 264; other 30; next step in management 2; mechanism / pathophysiology 1
-- **Practice-based Learning & Improvement:** other 118; calculation / study interpretation 38; mechanism / pathophysiology 31; communication / professional response 9; anatomic location / structure 2
+- **Practice-based Learning & Improvement:** other 119; calculation / study interpretation 38; mechanism / pathophysiology 31; communication / professional response 8; anatomic location / structure 2
 
 Unclassified closing questions:
 
@@ -1025,12 +1025,14 @@ Unclassified closing questions:
 - Which process most likely accounts for the initial antibody concentration?
 - Which disorder most likely accounts for these findings?
 - Which pair identifies the hepatic products that account for these observations?
+- Which result would most strongly support the first explanation?
 - Which histologic arrangement would best correspond to the configuration of the lesion in the photograph?
 - Which additional finding most strongly favors an acquired complement disorder over the usual inherited form?
 - Which maternal plasma protein normally delivers most of the circulating iron for this uptake step?
-- Which recently added medication most likely explains the edema by dilating precapillary arterioles more than the corresponding venules?
+- Which exposure most likely accounts for the findings?
 - Which process most likely produced the deposits?
 - Which property of leucovorin accounts for the recovery of cell division?
+- Which comparison is correct?
 - Which structural change most likely accounts for the coronary findings?
 - Which muscle forms the opening at this transition?
 - Formation of which intracellular messenger normally follows stimulation of this receptor?
@@ -1092,7 +1094,7 @@ Unclassified closing questions:
 - Which diagnosis best fits?
 - Which globin-chain combination makes up the increased fraction?
 - Which process most likely produced the initial elevation?
-- What is the effective pressure gradient driving flow at the end of the experiment?
+- Approximately what percentage of the initial alveolar fluid volume has been cleared over the two hours?
 - Which finding would be expected within the paravertebral masses?
 - Which diagnosis most likely explains the pleural findings?
 - A biopsy obtained after stabilization would most likely demonstrate which change as the predominant renal vascular lesion?
@@ -1102,7 +1104,9 @@ Unclassified closing questions:
 - Which change is most specifically illustrated by the missing memory of the gathering?
 - Which conclusion is best supported by these observations?
 - What changes in oxygen affinity are expected from the transfer of carbon dioxide alone?
+- Based on these measurements, what percentage of blood in the inlet line has already passed through the dialyzer on this circuit?
 - Which immediate change best links the leg maneuver to the larger stroke volume?
+- What is the total instantaneous volume flow across the repaired mitral valve?
 - Which diagnosis most likely explains these findings?
 - Which consequence of the reduced bile acid pool best links the stool and biliary findings in this patient?
 - Which event allows the dendritic cells to activate these T cells?
@@ -1125,10 +1129,10 @@ Unclassified closing questions:
 - Had the original process been only a reduction in blood–brain barrier permeability, which part of this course would be least readily explained?
 - Which examination finding best fits this localization?
 - Which consequence of the fuel shift is predicted by these values?
+- Which result would favor a direct block of mineral deposition over an effect limited to osteoclasts?
 - Relative to the controls, which paired changes in the affected group are most likely as the marrow responds?
 - Which form of cell death best fits these results?
 - Which receptor and afferent best fit this recording?
-- Which change most likely accounts for this rise?
 - Which interpretation of the child's molecular result is most appropriate?
 - How should the concurrent faster speech, racing thoughts and inflated self-esteem be interpreted?
 - Which difference in passive protection makes the first infant more vulnerable to neonatal infection?
@@ -1153,12 +1157,10 @@ Unclassified closing questions:
 - Which local tissue change most likely contributes to the abnormal pattern in the injured lung?
 - Which property makes that possible?
 - Which reaction immediately upstream of the administered drug is impaired?
-- Which activity is supplied by the added protein?
 - Which population most likely gave rise to the atypical cells?
 - Which concurrent infection most likely accounts for the evolving anemia?
 - Which sequence carries infected venous material from the sigmoid colon to intrahepatic portal branches?
 - Which range is consistent with the risk-difference interval?
-- Which material most likely contributes to this process?
 - Which diagnosis best fits this combination?
 - Which interpretation of the immune findings is most appropriate?
 - Which feature of her current mood pattern is most useful in assigning the appropriate depressive specifier?
@@ -1331,7 +1333,7 @@ Unclassified closing questions:
 
 Closing questions used verbatim more than once:
 
-- 79× Which diagnosis is most likely?
+- 78× Which diagnosis is most likely?
 - 68× Which of the following is the most likely diagnosis?
 - 44× Which response is most appropriate?
 - 21× ” Which response is most appropriate?
@@ -1349,8 +1351,8 @@ Closing questions used verbatim more than once:
 - 7× Which diagnosis best unifies these findings?
 - 6× Which of the following is the most likely underlying cause of this patient's condition?
 - 6× Which of the following is the most likely cause of this patient's condition?
-- 6× Which diagnosis best accounts for this pattern?
 - 5× Which of the following is most likely to be found on further history?
+- 5× Which diagnosis best accounts for this pattern?
 - 5× Which interpretation is best supported?
 - 5× Which diagnosis best accounts for the findings?
 - 5× Which diagnosis best explains the findings?
@@ -1360,7 +1362,6 @@ Closing questions used verbatim more than once:
 - 4× Which of the following is the most appropriate response?
 - 4× Which diagnosis best explains this course?
 - 4× ” Which response best addresses his concern?
-- 4× ” Which response by the physician is most appropriate?
 - 3× Which of the following best describes the mechanism of action of this drug?
 - 3× This patient most likely has a deficiency of which of the following?
 - 3× Which of the following is the most likely cause of this patient's hypercalcemia?
@@ -1373,6 +1374,7 @@ Closing questions used verbatim more than once:
 - 3× Which conclusion is best supported?
 - 3× Which reply is most appropriate?
 - 3× Which response best addresses his concern?
+- 3× ” Which response by the physician is most appropriate?
 - 3× Which inference is best supported?
 - 3× Which process is most likely impaired?
 - 3× Which disorder best explains these findings?
@@ -1435,6 +1437,7 @@ Closing questions used verbatim more than once:
 - 2× Which diagnosis best fits these findings?
 - 2× Which diagnosis best explains the symptoms?
 - 2× Which interpretation best fits these findings?
+- 2× Which comparison is correct?
 - 2× Which diagnosis best explains the episode?
 - 2× Which function is most directly impaired?
 - 2× Which interpretation best fits these results?
@@ -1467,34 +1470,34 @@ Stem length in words: minimum 28, lower quartile 78, median 95, upper quartile 1
 
 |  | Items | Share |
 |---|---|---|
-| patient vignette | 2855 | 71.3% |
-| no patient (experiment, study or concept) | 1149 | 28.7% |
+| patient vignette | 2853 | 71.3% |
+| no patient (experiment, study or concept) | 1151 | 28.7% |
 
 ### Patient sex (patient vignettes)
 
 |  | Items | Share |
 |---|---|---|
-| female | 1449 | 50.8% |
-| male | 1313 | 46.0% |
+| female | 1450 | 50.8% |
+| male | 1310 | 45.9% |
 | not stated | 93 | 3.3% |
 
 ### Patient age (patient vignettes)
 
 |  | Items | Share |
 |---|---|---|
-| middle-aged adult (40–64 y) | 861 | 30.2% |
-| young adult (18–39 y) | 777 | 27.2% |
-| older adult (65+ y) | 387 | 13.6% |
+| middle-aged adult (40–64 y) | 858 | 30.1% |
+| young adult (18–39 y) | 778 | 27.3% |
+| older adult (65+ y) | 384 | 13.5% |
 | not stated | 315 | 11.0% |
 | child (1–12 y) | 248 | 8.7% |
 | infant (<1 y) | 143 | 5.0% |
-| adolescent (13–17 y) | 124 | 4.3% |
+| adolescent (13–17 y) | 127 | 4.5% |
 
 ### Care setting (patient vignettes)
 
 |  | Items | Share |
 |---|---|---|
-| not stated / other | 1893 | 66.3% |
+| not stated / other | 1891 | 66.3% |
 | office / clinic | 619 | 21.7% |
 | emergency department | 207 | 7.3% |
 | inpatient | 136 | 4.8% |

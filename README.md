@@ -368,7 +368,7 @@ published range midpoints. For q3005–q4004, the coverage review assigned
 each question a system, physician task and topic family in
 `reference/step1-expansion-4004.json`. Release checks verify those
 assignments by ID and the whole bank against the published ranges.
-The study and exam planners continue to allocate questions by blueprint.
+The study and exam planners continue to allocate questions by blueprint. At 4,004 active questions, 22 commissioned positions received independently reviewed successors q4005–q4026. Original identities stay available in saved learner history. See `reference/step1-supersession-reviews.json`.
 
 | System | n | % | published |
 |---|---:|---:|---|
@@ -572,8 +572,8 @@ no longer matches the bank. Re-run it after every change to the bank.
 
 Every item carries `disciplines`, and every published discipline row is in
 range; items have four to seven options, some as
-option tables; laboratory panels are set out as aligned results; 566 items
-show a figure in the exhibit viewer (403 drawings and 163 photographs,
+option tables; laboratory panels are set out as aligned results; 564 items
+show a figure in the exhibit viewer (402 drawings and 162 photographs,
 radiographs, scans and micrographs) and 3 additional questions carry inline graphs. Every
 item is written to the form measured from the official sample booklet
 (`docs/STEP1-BLUEPRINT.md`, section 12). What is still short of the published

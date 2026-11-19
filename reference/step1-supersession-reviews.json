@@ -1,0 +1,1074 @@
+{
+  "version": 1,
+  "base": "7d94cf36f5beb5d32eeac51110c812690118002e",
+  "reviewedAt": "2026-11-19T03:52:57.206Z",
+  "reviewedBy": "Independent AI clinical editor",
+  "scope": "Independently checked twenty-two student solves, alternative-specific source audits and exact question records. Numeric reassignment changes only the ID at each original commissioned position.",
+  "historicalFigures": [
+    {
+      "id": "q3188",
+      "media": {
+        "src": "img/q3188-cutaneous-lesion.jpg",
+        "alt": "A localized reddish-purple raised lesion has a rough, partly crusted surface and a lobulated border on hair-bearing skin."
+      },
+      "sha256": "f72702f7033c49dce9077faa06e9bf01f7df37cf35b9d847ab3f7db8a6952aaa"
+    },
+    {
+      "id": "q3355",
+      "media": {
+        "src": "img/q3355-respiratory-pressure.svg",
+        "alt": "At inspiration, the right ventricular peak rises 7–8 mm Hg above its initial value while the left ventricular peak falls 11–12 mm Hg. Both return to baseline in expiration."
+      },
+      "sha256": "bb086d3e0b4b1fbe4d0256c14f6eebab8e3287331c831037c0900fd0ace4d0d9"
+    }
+  ],
+  "pairs": [
+    {
+      "original": "q3007",
+      "replacement": "q4005",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "4420fe33aa167319f7c7e915ffebad8009a364a9c7d15597903095eb8816e4a0",
+      "studentSHA256": "9cd5abdb7b406d7967991aae55cee101dd05284a04b9eea4c9dd8e82f37fb4dc",
+      "blindReportSHA256": "0542c309922988ca8406019e47b47d3c39b912e8db433f4c5912ae778c587ce9",
+      "clinicalAuditSHA256": "540d53343dce5084027ee62f18a806c96153665c6aacdbbdb56ee460a1700c36",
+      "reviewedQuestionHash": "1f975fbbdb6a608bf0710e275e3cd793d4bd74ce4ef4ac8df9b869c01ed6084e",
+      "reboundQuestionHash": "edb39b64b48fe96084e12f32fe560adf8d5f2495c8b44a3a152d67f88e007e34",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Both liver and kidneys remove circulating insulin. At a fixed intravenous infusion rate, reduced clearance raises the steady-state concentration of the infused insulin. Chronic kidney disease can diminish this clearance pathway.",
+          "page": 338,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/32785690/"
+        },
+        {
+          "part": "right",
+          "statement": "The label identifies administered insulin independently of beta-cell secretion. Its higher steady-state concentration means that less is removed per unit of plasma concentration. With stable hepatic handling and declining kidney function, reduced renal insulin extraction and degradation best explain the change.",
+          "page": 338,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/6026097/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Endogenous insulin would be unlabeled, and the undetectable C-peptide makes an increase in endogenous secretion especially unlikely.",
+          "page": 338
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The tracer is infused intravenously, so its steady-state input is independent of subcutaneous absorption.",
+          "page": 229
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This would change the amount of dextrose required to maintain glucose. It does not by itself explain increased plasma concentration of a labeled hormone delivered at a fixed rate.",
+          "page": 338
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Hepatic clearance was measured as unchanged. Greater removal would decrease the tracer's steady-state concentration at the same input rate.",
+          "page": 338
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Greater urinary loss would increase systemic elimination and lower the steady-state plasma tracer concentration at constant input.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/6026097/"
+        }
+      ]
+    },
+    {
+      "original": "q3028",
+      "replacement": "q4006",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "ee810ca46c84cb4ce78cdcaeb219a21ceff91d4a0c5c6482313999e105bfd458",
+      "studentSHA256": "252d00de66433335617b37e6b9b62b1a9603fdc5198ec1ea200cc7ffedee8a86",
+      "blindReportSHA256": "2f1039b9f0b70d6877cdb9c9480832c0045f8f8fb0a54b74314801375a7e46c6",
+      "clinicalAuditSHA256": "c9b90487ef9ce922a5c7b3050b2c169149f19553bebee51893f6577a72133658",
+      "reviewedQuestionHash": "bdb1e943ced4f30259ac03697eb05b462f7bd0bd28f5fde030e88e6b95619918",
+      "reboundQuestionHash": "d95e549839b60ffec593c35fea6f7a48c8683a9bbc2c7264f7589f60c2020e58",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Histamine transiently increases permeability of postcapillary venules. Escape of protein-rich plasma into the interstitium contributes to the wheal, while arteriolar dilation helps produce the surrounding redness.",
+          "page": 209,
+          "note": "First Aid 2026 p. 209 covers the immediate vascular effects of histamine and postcapillary venular endothelial contraction. The site and time course of the permeability response are documented in https://pubmed.ncbi.nlm.nih.gov/14468625/ and https://pubmed.ncbi.nlm.nih.gov/1566906/."
+        },
+        {
+          "part": "right",
+          "statement": "The albumin tracer distinguishes protein leakage from a change in blood flow alone. Rapid reversibility with viable endothelium is consistent with transient endothelial gaps in postcapillary venules.",
+          "page": 209,
+          "note": "First Aid 2026 p. 209 covers the immediate vascular effects of histamine and postcapillary venular endothelial contraction. The site and time course of the permeability response are documented in https://pubmed.ncbi.nlm.nih.gov/14468625/ and https://pubmed.ncbi.nlm.nih.gov/1566906/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "These normally drain interstitial protein and fluid. They do not provide the original route for the albumin tracer to leave blood.",
+          "page": 209,
+          "note": "First Aid 2026 p. 209 covers the immediate vascular effects of histamine and postcapillary venular endothelial contraction. The site and time course of the permeability response are documented in https://pubmed.ncbi.nlm.nih.gov/14468625/ and https://pubmed.ncbi.nlm.nih.gov/1566906/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Arteriolar dilation increases local blood flow and contributes to the flat red flare. The principal source of rapidly leaked plasma protein in this response is on the venous side of the capillary bed.",
+          "page": 209,
+          "note": "First Aid 2026 p. 209 covers the immediate vascular effects of histamine and postcapillary venular endothelial contraction. The site and time course of the permeability response are documented in https://pubmed.ncbi.nlm.nih.gov/14468625/ and https://pubmed.ncbi.nlm.nih.gov/1566906/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The larger veins collect blood downstream. Histamine-sensitive permeability changes in the skin principally affect a smaller microvascular segment.",
+          "page": 209,
+          "note": "First Aid 2026 p. 209 covers the immediate vascular effects of histamine and postcapillary venular endothelial contraction. The site and time course of the permeability response are documented in https://pubmed.ncbi.nlm.nih.gov/14468625/ and https://pubmed.ncbi.nlm.nih.gov/1566906/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Relaxation can increase blood flow into local capillaries. It does not identify the part of the circulation where protein crosses the endothelial barrier in this response.",
+          "page": 209,
+          "note": "First Aid 2026 p. 209 covers the immediate vascular effects of histamine and postcapillary venular endothelial contraction. The site and time course of the permeability response are documented in https://pubmed.ncbi.nlm.nih.gov/14468625/ and https://pubmed.ncbi.nlm.nih.gov/1566906/."
+        }
+      ]
+    },
+    {
+      "original": "q3031",
+      "replacement": "q4007",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "d126b572fb038c04864d178520d68dbbad16fa2f620846e6b16ecdb4beccbadb",
+      "studentSHA256": "7fe40e3f76076968dec0ef4e6bee084ff7a7b7ed4a76b0edfc9cba147edc4bd8",
+      "blindReportSHA256": "a793d9dba349937f492c15bd0f468e79a42231f6e36ecbd9f19610b31cecfc32",
+      "clinicalAuditSHA256": "db18b6f5855c62fe5c7bf4cc9b824fc3658054fdc7a22d80c8e4dcafffdc58dc",
+      "reviewedQuestionHash": "890356ad9db9b79dd303c22698989c9b8990ddc83ad9841a1bbb47d09465e03a",
+      "reboundQuestionHash": "2d4535715e7a85f78c2558def5b1332e7209776ea02c5db0da2caa047ec78611",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Calcific uremic arteriolopathy can produce severe pain, induration and ischemic skin necrosis in patients with advanced kidney disease. Calcification and thrombosis of small dermal and subcutaneous vessels impair tissue perfusion.",
+          "page": null,
+          "note": "Histopathology cohort examining the association of calcification and microthrombi with clinical calciphylaxis: https://pubmed.ncbi.nlm.nih.gov/29053546/."
+        },
+        {
+          "part": "right",
+          "statement": "The distribution in adipose-rich tissue, branching plaques and severe pain support small-vessel ischemia. Preserved major arterial pulses are compatible with occlusion at the arteriolar level. Persistent hyperphosphatemia adds supportive context but is not diagnostic.",
+          "page": null,
+          "note": "Histopathology cohort examining the association of calcification and microthrombi with clinical calciphylaxis: https://pubmed.ncbi.nlm.nih.gov/29053546/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This may cause livedo and painful blue toes with intact pulses, particularly after a vascular procedure. The progressive indurated proximal plaques in a long-term dialysis patient favor calcific arteriolopathy.",
+          "page": 304
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Venous stasis typically produces dependent edema and ulcers near the ankles, rather than exquisitely painful, firm proximal plaques.",
+          "page": null,
+          "note": "Histopathology cohort examining the association of calcification and microthrombi with clinical calciphylaxis: https://pubmed.ncbi.nlm.nih.gov/29053546/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Large-vessel arteritis would not directly account for this distribution of ischemic soft tissue lesions with preserved distal pulses.",
+          "page": null,
+          "note": "Histopathology cohort examining the association of calcification and microthrombi with clinical calciphylaxis: https://pubmed.ncbi.nlm.nih.gov/29053546/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An acute large-artery occlusion produces distal ischemia with coolness and diminished pulses rather than bilateral retiform plaques in the thighs.",
+          "page": null,
+          "note": "Histopathology cohort examining the association of calcification and microthrombi with clinical calciphylaxis: https://pubmed.ncbi.nlm.nih.gov/29053546/."
+        }
+      ]
+    },
+    {
+      "original": "q3037",
+      "replacement": "q4008",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "5de47ca8018e9b17cf5f83f09ea9a100f466aa669aec66f0706c007e9e7e490f",
+      "studentSHA256": "3ff028f6c5f532e45c5000bcee9baac6fd4dad97394328467e887ab88431ede7",
+      "blindReportSHA256": "f51271c25925656f95d1e23d5829d4633875fb8f020ffd286e003a618305f51f",
+      "clinicalAuditSHA256": "3ccb4d675e66998dfb7ba7bedec2a4e239e7809fd307ed36ecf8861bd215f322",
+      "reviewedQuestionHash": "ec6011ca97f45429f872b32918ef900bd22746d5e56ff40fabe919216fddd7b3",
+      "reboundQuestionHash": "d3df973366a7d73951f3ea50746e700fe5674239c2d67a4788a7e5da3953e7a3",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Factor VIIa bound to tissue factor initiates coagulation by activating factor X and factor IX. An isolated factor VII deficiency prolongs the prothrombin time while the activated partial thromboplastin time can remain normal.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418 illustrates the extrinsic coagulation pathway. The National Library of Medicine describes the role of F7: https://medlineplus.gov/genetics/gene/f7/."
+        },
+        {
+          "part": "right",
+          "statement": "The missing plasma factor is specifically identified and its replacement binds exposed tissue factor. This complex can cleave factor X to Xa, initiating events that generate thrombin. It does not itself cross-link the final fibrin polymer.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418 illustrates the extrinsic coagulation pathway. The National Library of Medicine describes the role of F7: https://medlineplus.gov/genetics/gene/f7/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Tissue-type and urokinase-type plasminogen activators catalyze this fibrinolytic reaction after a clot forms.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418 illustrates the extrinsic coagulation pathway. The National Library of Medicine describes the role of F7: https://medlineplus.gov/genetics/gene/f7/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Thrombin performs this later step. It lies downstream of factor X activation.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418 illustrates the extrinsic coagulation pathway. The National Library of Medicine describes the role of F7: https://medlineplus.gov/genetics/gene/f7/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Activated factor XIII stabilizes fibrin through covalent cross-links, after thrombin has generated fibrin.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418 illustrates the extrinsic coagulation pathway. The National Library of Medicine describes the role of F7: https://medlineplus.gov/genetics/gene/f7/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Activated protein C with protein S limits clotting by inactivating those cofactors. This is an anticoagulant response.",
+          "page": 419
+        }
+      ]
+    },
+    {
+      "original": "q3066",
+      "replacement": "q4009",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "178f5656426a1b768a6357367e9b0bd2dd786e39b45445d77eb8f6e230585b96",
+      "studentSHA256": "3b852de73d4d710af3d22296938127f4fc1b696700b74c5d94ee0019701d8276",
+      "blindReportSHA256": "9583fef0ac61d295cc6ec0bb9c0f20a1a2184c2451278210ab70b6d072c8a8a4",
+      "clinicalAuditSHA256": "3ed737249b57e05c7daf7e6d639774ab6d8674440643491931f5c923e34e0d9c",
+      "reviewedQuestionHash": "2c5292e6f8055ee765ac818d26149dc158b1bcbdfc7fadb6129aa8914c0d1594",
+      "reboundQuestionHash": "af7bc7436454016c27d32918f8dd60fdd730968b2bfc614da27f67a7269398ab",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "When a practical barrier shortens treatment, clarify what is already known and help organize a workable plan. With the patient’s permission, the dialysis team and transport service can align the end of treatment with an accessible return ride.",
+          "page": null,
+          "note": "Patient and staff interviews about barriers to in-center dialysis transportation and the role of coordination: https://pmc.ncbi.nlm.nih.gov/articles/PMC13089766/. USMLE Step 1 communication competency."
+        },
+        {
+          "part": "right",
+          "statement": "He wants full treatments and has identified a scheduling conflict that he could not resolve alone. Bringing both services into a shared conversation addresses the specific obstacle and retains his say in the arrangement.",
+          "page": null,
+          "note": "Patient and staff interviews about barriers to in-center dialysis transportation and the role of coordination: https://pmc.ncbi.nlm.nih.gov/articles/PMC13089766/. USMLE Step 1 communication competency."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "He has already stated that he understands the risks and wants the full treatment. Repeating education does not make a usable ride available.",
+          "page": null,
+          "note": "Patient and staff interviews about barriers to in-center dialysis transportation and the role of coordination: https://pmc.ncbi.nlm.nih.gov/articles/PMC13089766/. USMLE Step 1 communication competency."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A routine schedule conflict alone does not establish a preference for a major change in treatment modality. The current arrangement may be repairable.",
+          "page": null,
+          "note": "Patient and staff interviews about barriers to in-center dialysis transportation and the role of coordination: https://pmc.ncbi.nlm.nih.gov/articles/PMC13089766/. USMLE Step 1 communication competency."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This sends him back to a process he has tried repeatedly and leaves responsibility for resolving the conflict with him alone.",
+          "page": null,
+          "note": "Patient and staff interviews about barriers to in-center dialysis transportation and the role of coordination: https://pmc.ncbi.nlm.nih.gov/articles/PMC13089766/. USMLE Step 1 communication competency."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This accepts incomplete treatment without attempting to correct a specific, potentially reversible access problem.",
+          "page": null,
+          "note": "Patient and staff interviews about barriers to in-center dialysis transportation and the role of coordination: https://pmc.ncbi.nlm.nih.gov/articles/PMC13089766/. USMLE Step 1 communication competency."
+        }
+      ]
+    },
+    {
+      "original": "q3522",
+      "replacement": "q4010",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "4e25149334147cf26855a02e50b8a16e7fe885a1aa751c0ac3d69797fe748798",
+      "studentSHA256": "ed9672eee1a818180938c735a5e48cc69f2acad36482b33d095f4942e3938f8e",
+      "blindReportSHA256": "beda447e2f8cd1e323649844a4811a34386e46c9c68208abfa695621f6258c02",
+      "clinicalAuditSHA256": "5a4e57ad8447a7f79d8f567638c862e6d644d65f7423c3e96c243a2f994c23c0",
+      "reviewedQuestionHash": "990457fe2b9a976cf2ce8e04ef46ee7d1609a5209479be601b376685d8bf7239",
+      "reboundQuestionHash": "4f79b359ee957b83a04fc406e9cea83e015e57a2292a2d0005ed3369ffdc5183",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Lubricin adheres to cartilage surfaces and provides boundary lubrication during slow, loaded motion. Its loss can impair lubrication despite preserved bulk fluid viscosity.",
+          "page": null,
+          "note": "Primary study comparing synovial fluid from patients with inherited lubricin deficiency with control specimens under boundary lubrication conditions https://pubmed.ncbi.nlm.nih.gov/17968947/."
+        },
+        {
+          "part": "right",
+          "statement": "Friction changes as soon as the protein is added to fluid between identical surfaces. A molecular layer at the interface can reduce friction where the surfaces approach each other closely, without having to alter cartilage synthesis or thicken the fluid.",
+          "page": null,
+          "note": "Primary study comparing synovial fluid from patients with inherited lubricin deficiency with control specimens under boundary lubrication conditions https://pubmed.ncbi.nlm.nih.gov/17968947/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Both trials use the same cartilage surfaces and differ only in the applied fluid. An immediate change in friction does not require reconstruction of the cartilage-bone junction.",
+          "page": null,
+          "note": "Primary study comparing synovial fluid from patients with inherited lubricin deficiency with control specimens under boundary lubrication conditions https://pubmed.ncbi.nlm.nih.gov/17968947/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Matrix proteoglycans help cartilage resist compression by attracting water. Adding a small amount of the missing protein to the surrounding fluid primarily changes sliding friction in this test.",
+          "page": null,
+          "note": "Primary cartilage matrix study of proteoglycan osmotic swelling pressure and collagen tensile stress https://pubmed.ncbi.nlm.nih.gov/21843483/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Bulk viscosity is matched before the comparison and remains unchanged during rescue. A mechanism depending on increased viscosity does not account for the result.",
+          "page": null,
+          "note": "Primary study comparing synovial fluid from patients with inherited lubricin deficiency with control specimens under boundary lubrication conditions https://pubmed.ncbi.nlm.nih.gov/17968947/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A stronger collagen network can improve matrix tensile properties. The same surfaces regain low friction immediately with protein in the fluid, without incorporation of new collagen.",
+          "page": null,
+          "note": "Primary cartilage matrix study of proteoglycan osmotic swelling pressure and collagen tensile stress https://pubmed.ncbi.nlm.nih.gov/21843483/."
+        }
+      ]
+    },
+    {
+      "original": "q3044",
+      "replacement": "q4011",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "e6f008675e9165111311ee99d6fd60a785cc5ca80175af896c1014dbe1dfea56",
+      "studentSHA256": "210419d20162d9145eafc97c6b009fe17a180b2bcf5c9562e0f92b279ae65f2a",
+      "blindReportSHA256": "f3b007255c99a02c9c24e2e0b871b66030e131ac0bb174169cb75d8ccd73fda3",
+      "clinicalAuditSHA256": "a1a034f32449c3378e3347e5c0e7f7db804b71f6d3e78777dc113723eae1ed73",
+      "reviewedQuestionHash": "a0737aee7bfed2c479b0cc6aceafff37dfb673ed91551e9a6ded37409c79be78",
+      "reboundQuestionHash": "c86af2ff49fe220ed9066a6578c99232ef60ec69005dfa074b35f5b27e0ca7db",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Some people with insomnia perceive intervals of physiologically scored sleep as wakefulness and underestimate total sleep time. Pairing time-matched EEG recordings with subjective reports helps distinguish this discrepancy from an objectively short or delayed sleep period.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/20149068/ Direct serial awakening comparison: https://academic.oup.com/sleep/article/45/Supplement_1/A78/6592313"
+        },
+        {
+          "part": "right",
+          "statement": "If she experiences some EEG-scored sleep as wakefulness, immediate reports sampled during those intervals can already show disagreement. Sampling at the time minimizes the need to reconstruct duration the following morning.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/20149068/ Direct serial awakening comparison: https://academic.oup.com/sleep/article/45/Supplement_1/A78/6592313"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Agreement during sampled N2 intervals followed by a later short estimate is more consistent with difficulty reconstructing duration; it does not directly demonstrate experiencing those sampled intervals as wakefulness.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/20149068/ Inference from the timing of reports."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Variation in later estimates with recording length can describe retrospective judgment. It does not show that a contemporaneously scored sleep interval felt like wakefulness.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/20149068/ Inference from the protocol."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Agreement about interval duration does not show whether a person experienced a particular EEG-confirmed sleep interval as wakefulness.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/20149068/ Inference from the two different measurements."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Agreement during waking is expected. It does not address the disputed experience of intervals that the EEG identifies as sleep.",
+          "page": null,
+          "note": "Inference comparing wake reports with N2 reports in the supplied protocol. Direct serial-awakening comparison: https://academic.oup.com/sleep/article/45/Supplement_1/A78/6592313"
+        }
+      ]
+    },
+    {
+      "original": "q3071",
+      "replacement": "q4012",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "6b74e44165efa44d3b934b97c1c635e09e4591aec5a941d34362a2aeb55c9ef1",
+      "studentSHA256": "711f51a5c304b0051ab23f5dc513a926923def5d8c7f93ef96be1b69f6483f8d",
+      "blindReportSHA256": "1816d15070f40a6ce4b8d3b13feeec4eae0f2376580ef4412bae46d892119438",
+      "clinicalAuditSHA256": "8c705f2932c08b0b8dc1fea513798c2e479dc14c2c9d939a6f74817c3b2aa269",
+      "reviewedQuestionHash": "6961f49bf4341de2b1c6235298ca8075677f2917d3c8b8512fd11b810d17c13c",
+      "reboundQuestionHash": "633435d046772a778c519138a8b6d7b8bf77711e26a27608920b554eeb2de6d1",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "With a fixed reference age, years of potential life lost sum the positive differences between that age and the ages at death. Earlier deaths contribute more per death, and deaths beyond the cutoff contribute zero.",
+          "page": null,
+          "note": "CDC Principles of Epidemiology, measures of premature mortality and years of potential life lost: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section3.html."
+        },
+        {
+          "part": "right",
+          "statement": "Cause X contributes 2 × 40 = 80 years. Cause Y contributes 4 × 15 + 4 × 5 = 80 years. The causes therefore have equal total years of potential life lost although X has ten deaths and Y has eight. A common population denominator preserves the equality of their corresponding rates.",
+          "page": null,
+          "note": "CDC Principles of Epidemiology, measures of premature mortality and years of potential life lost: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section3.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Those deaths contribute zero, but the two earlier deaths each contribute 40 years, matching the total for Y.",
+          "page": null,
+          "note": "CDC Principles of Epidemiology, measures of premature mortality and years of potential life lost: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section3.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The count of deaths gives each death equal weight; this measure weights deaths by the number of years below 75.",
+          "page": null,
+          "note": "CDC Principles of Epidemiology, measures of premature mortality and years of potential life lost: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section3.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Every Y death contributes, but each contributes fewer years than either of the 35-year-old X deaths.",
+          "page": null,
+          "note": "CDC Principles of Epidemiology, measures of premature mortality and years of potential life lost: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section3.html."
+        }
+      ]
+    },
+    {
+      "original": "q3144",
+      "replacement": "q4013",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "77de5e95da5eaf1aad213fc5f8eed20796995e35f2499257792f47b568918281",
+      "studentSHA256": "916b0cf028f92d89200dcc7b9d4762638616afae0c76af208df40391c0b8f051",
+      "blindReportSHA256": "f5d23f619ce94866d0f41015331494af8c83370265e10d7c3317520460dfdfe0",
+      "clinicalAuditSHA256": "842ad34a952a147d4191279754981468fce9e9ddd1d59692a22d8fd2595f34b1",
+      "reviewedQuestionHash": "1441f7d05cbf6f39d3187d566959f40904bde1014fd961f2bbc0441c8fbd3a23",
+      "reboundQuestionHash": "0601c0d25607e54d330f33c787025ac44370c08edbb253d9f1c1b095a823515e",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Dependent positioning raises local venous pressure and can elicit a venoarteriolar response that increases precapillary resistance. Local mechanisms help limit excessive filtration when a limb is dependent.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 covers flow, perfusion pressure, viscosity and parallel resistance. Primary human studies of local vasoconstriction during venous congestion: https://pubmed.ncbi.nlm.nih.gov/970144/ and https://pubmed.ncbi.nlm.nih.gov/16002554/."
+        },
+        {
+          "part": "right",
+          "statement": "Flow falls despite a similar local arterial-to-venous pressure difference, so effective resistance must rise. Constriction of small upstream resistance vessels during local venous distention fits the result. The contralateral hand is a control for a generalized cardiovascular response.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 covers flow, perfusion pressure, viscosity and parallel resistance. Primary human studies of local vasoconstriction during venous congestion: https://pubmed.ncbi.nlm.nih.gov/970144/ and https://pubmed.ncbi.nlm.nih.gov/16002554/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Lower viscosity tends to improve flow at a fixed pressure difference.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 covers flow, perfusion pressure, viscosity and parallel resistance. Primary human studies of local vasoconstriction during venous congestion: https://pubmed.ncbi.nlm.nih.gov/970144/ and https://pubmed.ncbi.nlm.nih.gov/16002554/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This would decrease resistance and increase flow, the reverse of the observed response.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 covers flow, perfusion pressure, viscosity and parallel resistance. Primary human studies of local vasoconstriction during venous congestion: https://pubmed.ncbi.nlm.nih.gov/970144/ and https://pubmed.ncbi.nlm.nih.gov/16002554/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Adding parallel paths lowers total resistance and does not explain the fall in flow.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 covers flow, perfusion pressure, viscosity and parallel resistance. Primary human studies of local vasoconstriction during venous congestion: https://pubmed.ncbi.nlm.nih.gov/970144/ and https://pubmed.ncbi.nlm.nih.gov/16002554/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A generalized dilation would favor increased flow in both hands and would not account for the side-specific decrease.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 covers flow, perfusion pressure, viscosity and parallel resistance. Primary human studies of local vasoconstriction during venous congestion: https://pubmed.ncbi.nlm.nih.gov/970144/ and https://pubmed.ncbi.nlm.nih.gov/16002554/."
+        }
+      ]
+    },
+    {
+      "original": "q3188",
+      "replacement": "q4014",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "af314ecf18d2083bc15b29cac91fde2e8943dbf709f76dd84ec49a84485c458c",
+      "studentSHA256": "75dffe5f8689456dc264a388f3d8aff2807e7567dc7c16e11c2635049afa378a",
+      "blindReportSHA256": "28cebafe37d88b0c9876f0f69cbe4ff828c4dfe17f8dff0040d5d45b572a080d",
+      "clinicalAuditSHA256": "f693ad6a06599fd6942d1c8e65895547a7ca16661f0ff8774e9c50108fc828fe",
+      "reviewedQuestionHash": "997a71715c8bf3911009f2fefe28a435b8636d8a068648bb8ab8dda869c49608",
+      "reboundQuestionHash": "5aa71932f7803089a9e2d74d26f2816c3c718ea65a1d0cbe0d4d656c7307ce87",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Neutrophilic eccrine hidradenitis is associated with cytarabine-based chemotherapy. Injury centered on eccrine secretory coils helps distinguish it from other febrile neutrophilic eruptions.",
+          "page": null,
+          "note": "Primary patient report of cytarabine-associated neutrophilic eccrine hidradenitis https://pubmed.ncbi.nlm.nih.gov/6238061/ and confirmatory sweat-gland pathology https://pubmed.ncbi.nlm.nih.gov/9056658/."
+        },
+        {
+          "part": "right",
+          "statement": "The distribution of inflammation is more informative than the presence of neutrophils alone. Necrotic secretory coils with intact adjacent follicles and no tumor cells or organisms support this treatment-associated eruption.",
+          "page": null,
+          "note": "Primary patient report of cytarabine-associated neutrophilic eccrine hidradenitis https://pubmed.ncbi.nlm.nih.gov/6238061/ and confirmatory sweat-gland pathology https://pubmed.ncbi.nlm.nih.gov/9056658/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Angioinvasion or tissue organisms would support this important competing diagnosis in a patient receiving chemotherapy. Selective sterile necrosis of sweat coils is a better fit here.",
+          "page": 149,
+          "note": "First Aid 2026 p. 149 and First Aid 2026 p. 150 describe invasive fungi. Primary eccrine case https://pubmed.ncbi.nlm.nih.gov/6238061/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This would show infiltration by neoplastic leukocytes. Multiple sections show no atypical myeloid cells and instead reveal gland-centered epithelial injury.",
+          "page": null,
+          "note": "Histologically verified case series https://pmc.ncbi.nlm.nih.gov/articles/PMC3617317/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Folliculitis should center on hair follicles and may yield bacteria. The follicles are spared while coiled glands are damaged.",
+          "page": null,
+          "note": "Primary direct histologic examination of inflamed follicles and microbial distribution https://pubmed.ncbi.nlm.nih.gov/23656553/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Sweet syndrome can cause fever and painful plaques with dermal neutrophils. Selective injury and necrosis of deep secretory coils point to a different neutrophilic dermatosis.",
+          "page": null,
+          "note": "Primary Sweet syndrome histopathology series https://pubmed.ncbi.nlm.nih.gov/29265393/."
+        }
+      ]
+    },
+    {
+      "original": "q3355",
+      "replacement": "q4015",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "09ce7713842f457052aa6ad2c38a66afcb5e8c1d851554486d16e2293b3c52db",
+      "studentSHA256": "a18b70ed0d0d9de4ef6e0d84c20e6675e3c45aecdc395d70bfb9efb625a8c6b5",
+      "blindReportSHA256": "8b884406916e9695986316432e19da92c708922ebb4b36fe74e81016f80cc8d3",
+      "clinicalAuditSHA256": "51e23ddf02096bd9646a83a60831deee25ea1a484f7b8b17dadb6b9c25d76ff3",
+      "reviewedQuestionHash": "b037cb2b4669f65241270366dd0cacff2bf55255cd149b9769076d5449ed3329",
+      "reboundQuestionHash": "6d0507398b3b3eb4f84445a817230d383b2129546c44e1f8c94e5c56259d32bc",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Volumetric flow across an opening is its area multiplied by the spatial mean velocity normal to it. Flows through parallel openings into the same chamber add.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 explicitly gives flow as average velocity multiplied by cross-sectional area. Original human edge-to-edge repair study https://doi.org/10.1016/j.jacc.2005.07.065 and surgical description of double-orifice physiology https://pmc.ncbi.nlm.nih.gov/articles/PMC3484570/. Quantitative application of volumetric flow equals cross-sectional area times spatial mean velocity."
+        },
+        {
+          "part": "right",
+          "statement": "The two openings carry 1.5 × 80 = 120 cm³/s and 1.0 × 80 = 80 cm³/s simultaneously. Their sum is 200 cm³/s, or 200 mL/s.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 explicitly gives flow as average velocity multiplied by cross-sectional area. Original human edge-to-edge repair study https://doi.org/10.1016/j.jacc.2005.07.065 and surgical description of double-orifice physiology https://pmc.ncbi.nlm.nih.gov/articles/PMC3484570/. Quantitative application of volumetric flow equals cross-sectional area times spatial mean velocity."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This subtracts the two streams. Subtraction would apply if one stream were flowing in the opposite direction at this instant.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 explicitly gives flow as average velocity multiplied by cross-sectional area. Original human edge-to-edge repair study https://doi.org/10.1016/j.jacc.2005.07.065 and surgical description of double-orifice physiology https://pmc.ncbi.nlm.nih.gov/articles/PMC3484570/. Quantitative application of volumetric flow equals cross-sectional area times spatial mean velocity."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This counts only flow through the smaller opening and omits the simultaneous flow through the larger one.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 explicitly gives flow as average velocity multiplied by cross-sectional area. Original human edge-to-edge repair study https://doi.org/10.1016/j.jacc.2005.07.065 and surgical description of double-orifice physiology https://pmc.ncbi.nlm.nih.gov/articles/PMC3484570/. Quantitative application of volumetric flow equals cross-sectional area times spatial mean velocity."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This averages the volumetric flows through the two openings. Averaging undercounts the total entering the ventricle.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 explicitly gives flow as average velocity multiplied by cross-sectional area. Original human edge-to-edge repair study https://doi.org/10.1016/j.jacc.2005.07.065 and surgical description of double-orifice physiology https://pmc.ncbi.nlm.nih.gov/articles/PMC3484570/. Quantitative application of volumetric flow equals cross-sectional area times spatial mean velocity."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This counts only the larger opening. The smaller unobstructed opening also carries forward flow at the measured instant.",
+          "page": 290,
+          "note": "First Aid 2026 p. 290 explicitly gives flow as average velocity multiplied by cross-sectional area. Original human edge-to-edge repair study https://doi.org/10.1016/j.jacc.2005.07.065 and surgical description of double-orifice physiology https://pmc.ncbi.nlm.nih.gov/articles/PMC3484570/. Quantitative application of volumetric flow equals cross-sectional area times spatial mean velocity."
+        }
+      ]
+    },
+    {
+      "original": "q3391",
+      "replacement": "q4016",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "b3c0b073465d767573b888664bf73b1728c1acf6305092dd2693b08da7cd5b7b",
+      "studentSHA256": "033d477c9a5e2b0389c521ad967d9fe965b6d469bd23036befe8d63cb9d6ddce",
+      "blindReportSHA256": "d09d04f70a352fe99afcc1250f5db45b8a280fec2b5ab19ddf926420383b8cb7",
+      "clinicalAuditSHA256": "4c5389d88e4db480ff9f2c596a45be9aec66f91344f241d1c1a06dcc58208304",
+      "reviewedQuestionHash": "94ffe2717983ee558ee04db41ab9d9dd655cf43004f7abc58b40b9730a45fb5a",
+      "reboundQuestionHash": "5f5e0d0346cef15b51d5c4acd14c3268646fec8d37eec1e9384f188260dbcf11",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Abrupt interruption of a serotonergic antidepressant can produce a discontinuation syndrome with dizziness, nausea, sleep disturbances and sensory phenomena. Faster decline in drug exposure can make missed doses clinically apparent, and resumption may reverse symptoms promptly.",
+          "page": 593,
+          "note": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/020699s118lbl.pdf"
+        },
+        {
+          "part": "right",
+          "statement": "The symptoms began soon after interruption of stable venlafaxine treatment and resolved quickly when the dose resumed. Their sensory and vestibular character and lack of sustained mood symptoms are more consistent with discontinuation than recurrence of major depression.",
+          "page": null,
+          "note": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/020699s118lbl.pdf"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The duration and core mood findings do not establish a new depressive episode. Rapid resolution of shocklike sensations upon resumption also differs from the usual time course of improvement in depression.",
+          "page": 578
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A dystonic reaction causes involuntary sustained muscle contractions. Her vestibular and sensory symptoms began while the medication was absent, before treatment resumed.",
+          "page": 591
+        },
+        {
+          "part": "wrong.D",
+          "statement": "There is no new interacting drug, and the symptoms arise as exposure falls. Findings such as clonus and hyperthermia would instead support serotonin toxicity.",
+          "page": 593
+        },
+        {
+          "part": "wrong.E",
+          "statement": "There is no sustained elevated mood, increased activity or reduced need for sleep. The symptoms also preceded reintroduction.",
+          "page": 578
+        }
+      ]
+    },
+    {
+      "original": "q3441",
+      "replacement": "q4017",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "c1d145cfb295b9feb59e683ff660a0a7bd5edc6545d2ccbd2dbbb1ee97ebc186",
+      "studentSHA256": "4424563bf00ca03db8306ef71816898e220b2bc23934c2e0dfbd29be174a40e5",
+      "blindReportSHA256": "5c900e551c19dd0d13b107080388c11cd84af54af2fa9cf573f58f88a5bb592d",
+      "clinicalAuditSHA256": "1436efba901059a2fbe0d8b6d9a3db7b6262b14c4b1b10837177b6ff2783f33e",
+      "reviewedQuestionHash": "04ac4ac7fa059a8f9817e6c13a6ffb1998318d8635a48194cd416081f93019de",
+      "reboundQuestionHash": "8f96dc140fc1063f935cfc86ab83f09b4e03faad20187360e90aad8e5fdd9cab",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Fenoldopam is a peripheral dopamine-1 receptor agonist. Its vasodilator effects can reduce systemic pressure while increasing renal blood flow.",
+          "page": 241,
+          "note": "First Aid 2026 p. 241 covers fenoldopam and D1 receptor pharmacology. FDA fenoldopam label: https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/019922s016lbl.pdf. Primary renal flow study in hypertensive patients: https://pubmed.ncbi.nlm.nih.gov/2890447/."
+        },
+        {
+          "part": "right",
+          "statement": "Renal plasma flow rises despite a lower arterial driving pressure, indicating a decrease in renal vascular resistance. Loss of the isolated vessel response with dopamine-1 blockade points to a direct dopaminergic effect rather than beta stimulation, nitric oxide release or a secondary baroreflex.",
+          "page": 241,
+          "note": "First Aid 2026 p. 241 covers fenoldopam and D1 receptor pharmacology. FDA fenoldopam label: https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/019922s016lbl.pdf. Primary renal flow study in hypertensive patients: https://pubmed.ncbi.nlm.nih.gov/2890447/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "It lowers resistance by blocking vascular L-type calcium channels. Its defining vascular action does not require dopamine-1 receptor signaling.",
+          "page": 323,
+          "note": "First Aid 2026 p. 323 covers arteriolar antihypertensives and nitroprusside. FDA fenoldopam label: https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/019922s016lbl.pdf. Primary renal flow study in hypertensive patients: https://pubmed.ncbi.nlm.nih.gov/2890447/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This beta-1 antagonist mainly slows the heart and reduces contractility. A direct dopamine-sensitive relaxation of an isolated vessel points elsewhere.",
+          "page": 244,
+          "note": "First Aid 2026 p. 244 covers beta blockers including esmolol and labetalol. FDA fenoldopam label: https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/019922s016lbl.pdf. Primary renal flow study in hypertensive patients: https://pubmed.ncbi.nlm.nih.gov/2890447/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Its actions involve alpha-1 and beta receptor blockade. They do not explain abolition of the isolated response by selective dopamine-1 blockade.",
+          "page": 244,
+          "note": "First Aid 2026 p. 244 covers beta blockers including esmolol and labetalol. FDA fenoldopam label: https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/019922s016lbl.pdf. Primary renal flow study in hypertensive patients: https://pubmed.ncbi.nlm.nih.gov/2890447/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This vasodilator supplies nitric oxide and activates soluble guanylyl cyclase. Unlike a dopamine-1 agonist, its action does not require the receptor blocked in the experiment.",
+          "page": 323,
+          "note": "First Aid 2026 p. 323 covers arteriolar antihypertensives and nitroprusside. FDA fenoldopam label: https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/019922s016lbl.pdf. Primary renal flow study in hypertensive patients: https://pubmed.ncbi.nlm.nih.gov/2890447/."
+        }
+      ]
+    },
+    {
+      "original": "q3464",
+      "replacement": "q4018",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "b6eb36b349696911639a67319bba0d94367504128b3724b224c483570fdb42c9",
+      "studentSHA256": "51475d2eb17653b6cecc57ec0c1aca2ed5272e84f0e6e479b449087f811f579e",
+      "blindReportSHA256": "41d85cb3db5c8447e1379b843d7bd6be5f4bbffa52bd9a6962008e4aabc09ce5",
+      "clinicalAuditSHA256": "df941d19f961b032cb1a4f101a9ac0d618c7e75acb1bc82c69e3151f0b27a11c",
+      "reviewedQuestionHash": "edc7386b088d57b0b7fddf40e2602415b8ed9f70bb2433eb219c9662856031e9",
+      "reboundQuestionHash": "7d39d4424c2e87b9269d448490e634e778ce4f4581469c36eed33983576e02bc",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "An unstable structural hemoglobin variant can precipitate inside red cells, forming Heinz bodies and causing hereditary hemolytic anemia. Abnormal heat stability of purified hemoglobin localizes the defect to the hemoglobin molecule.",
+          "page": 421,
+          "note": "First Aid 2026 p. 421 covers Heinz bodies as a morphologic finding. Primary studies of unstable hemoglobins and Heinz-body formation: https://pubmed.ncbi.nlm.nih.gov/4854449/ and https://pubmed.ncbi.nlm.nih.gov/5475984/."
+        },
+        {
+          "part": "right",
+          "statement": "G6PD deficiency can also produce Heinz bodies, but it impairs cellular antioxidant defenses. Here the difference persists in purified hemoglobin without the cell’s enzyme system or membrane. The familial pattern and negative antiglobulin test further support an inherited structural variant.",
+          "page": 428,
+          "note": "First Aid 2026 p. 428 covers intrinsic hemolysis including G6PD deficiency, membrane defects and pyruvate kinase deficiency. Primary studies of unstable hemoglobins and Heinz-body formation: https://pubmed.ncbi.nlm.nih.gov/4854449/ and https://pubmed.ncbi.nlm.nih.gov/5475984/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Deficient NADPH production makes intact red cells vulnerable to oxidative damage. It does not make the isolated globin molecule intrinsically heat unstable.",
+          "page": 428,
+          "note": "First Aid 2026 p. 428 covers intrinsic hemolysis including G6PD deficiency, membrane defects and pyruvate kinase deficiency. Primary studies of unstable hemoglobins and Heinz-body formation: https://pubmed.ncbi.nlm.nih.gov/4854449/ and https://pubmed.ncbi.nlm.nih.gov/5475984/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A membrane skeleton defect shortens red cell survival but would not cause abnormal precipitation of purified hemoglobin.",
+          "page": 428,
+          "note": "First Aid 2026 p. 428 covers intrinsic hemolysis including G6PD deficiency, membrane defects and pyruvate kinase deficiency. Primary studies of unstable hemoglobins and Heinz-body formation: https://pubmed.ncbi.nlm.nih.gov/4854449/ and https://pubmed.ncbi.nlm.nih.gov/5475984/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Reduced red-cell ATP production can cause chronic hemolysis; the enzyme-free comparison does not test ATP production.",
+          "page": 428,
+          "note": "First Aid 2026 p. 428 covers intrinsic hemolysis including G6PD deficiency, membrane defects and pyruvate kinase deficiency. Primary studies of unstable hemoglobins and Heinz-body formation: https://pubmed.ncbi.nlm.nih.gov/4854449/ and https://pubmed.ncbi.nlm.nih.gov/5475984/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Antibody binding in vivo may cause extravascular hemolysis but does not account for a familial difference in heat stability of purified hemoglobin.",
+          "page": 429,
+          "note": "First Aid 2026 p. 429 covers warm autoimmune hemolytic anemia. Primary studies of unstable hemoglobins and Heinz-body formation: https://pubmed.ncbi.nlm.nih.gov/4854449/ and https://pubmed.ncbi.nlm.nih.gov/5475984/."
+        }
+      ]
+    },
+    {
+      "original": "q3431",
+      "replacement": "q4019",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "7241110872e0b08f588af6304dd70b27c0e4bb3685e39c62f1bee8dfbd685d16",
+      "studentSHA256": "e0450e66024b96d81708c5a753d97ee8bc136d1f5ca6d39c34a8eecb6a8a0d7f",
+      "blindReportSHA256": "7fa96768589a0581eeee3cde018da88d324fa00de148bc531df250402577390d",
+      "clinicalAuditSHA256": "617184c064ba9cf0a2fc9bda6a999b0cab58df5ab550e6d18e1b2aada8473595",
+      "reviewedQuestionHash": "c96fa20e64c1bfaed87f24302b9f00a69eaa6d876b61f180101a8a6940c5c126",
+      "reboundQuestionHash": "1ca7cc3d91bdc38894b01af2bb43547dc95ee246347aea9e05d34220f15100ef",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Thrombus on bioprosthetic valve leaflets can produce low-attenuation leaflet thickening, restricted motion and an acquired gradient. Resolution with anticoagulation supports thrombosis.",
+          "page": null,
+          "note": "Primary multimodality study of bioprosthetic leaflet motion and longitudinal anticoagulation https://pubmed.ncbi.nlm.nih.gov/26436963/."
+        },
+        {
+          "part": "right",
+          "statement": "The valve functioned well immediately after implantation. The subsequently acquired material and restoration of nearly baseline function fit a reversible blood clot on the leaflets.",
+          "page": null,
+          "note": "Primary multimodality study of bioprosthetic leaflet motion and longitudinal anticoagulation https://pubmed.ncbi.nlm.nih.gov/26436963/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Mineral accumulation would persist on CT. Established degenerative narrowing would not usually disappear over six weeks with restored leaflet motion.",
+          "page": null,
+          "note": "American Society of Echocardiography guideline on structural valve degeneration, patient-prosthesis mismatch, thrombus and pannus https://www.asecho.org/wp-content/uploads/2025/04/PIIS0894731723005333.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Infection can cause obstructing vegetations, but the clinical evaluation provides no supporting microbiologic or inflammatory evidence. Complete regression without antimicrobial treatment favors a thrombotic process.",
+          "page": 318
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A valve too small for the patient's flow demand generally produces an elevated gradient from implantation. The initial normal gradient and acquired visible material argue against it.",
+          "page": null,
+          "note": "American Society of Echocardiography guideline on structural valve degeneration, patient-prosthesis mismatch, thrombus and pannus https://www.asecho.org/wp-content/uploads/2025/04/PIIS0894731723005333.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Pannus typically develops as persistent fibrous ingrowth near the ring rather than transient material on leaflet surfaces. Spontaneous restoration of unrestricted opening during anticoagulation is unlikely.",
+          "page": null,
+          "note": "American Society of Echocardiography guideline on structural valve degeneration, patient-prosthesis mismatch, thrombus and pannus https://www.asecho.org/wp-content/uploads/2025/04/PIIS0894731723005333.pdf."
+        }
+      ]
+    },
+    {
+      "original": "q3311",
+      "replacement": "q4020",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "809acda72a7092b12f98035fc8d42438cee8e5ec9a04b428684bd7c805e1bfb2",
+      "studentSHA256": "2fef3c1d8aac4f6ee462cd4e27e5dd1ee7b547d6ab23f5dd7cceca01c96caab0",
+      "blindReportSHA256": "fdbe772612a1db4677306b76a2bd4a27bdfb94e842c67e946646b3f77fd1af0d",
+      "clinicalAuditSHA256": "5a6485926a24e76a0463af49948a26e31b7b1a641e3377b705d48d0bdf318dac",
+      "reviewedQuestionHash": "4abe1c8947048e727840205fa4614be3e0a79323651d4921aa95d02417e37077",
+      "reboundQuestionHash": "12d94a1019762246ab7000e135484b8d213f29abf3d1e9a162a90b9e26287547",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "As water leaves edematous alveoli more rapidly than protein, retained protein becomes more concentrated. Serial measurements of edema fluid protein can therefore estimate the fraction of the original fluid that has cleared.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/10517756/ Re-expansion setting: https://pubmed.ncbi.nlm.nih.gov/15258730/"
+        },
+        {
+          "part": "right",
+          "statement": "An initial deciliter holds 4.1 g of protein. With the same mass of protein at 5.0 g/dL, the volume is 0.82 dL. The decrease is 0.18 dL per initial deciliter, so 18% of the starting volume has been absorbed.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/10517756/ Calculation from the supplied concentrations under the stated assumption."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Unchanged protein mass is compatible with changing fluid volume. With no clearance, the concentration would remain 4.1 g/dL.",
+          "page": null,
+          "note": "Mass conservation using the stated assumption."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The protein concentration increases by roughly 22% of its starting value. Because concentration varies inversely with fluid volume, this increase is larger than the fraction of fluid cleared.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/10517756/ Arithmetic using the supplied concentrations."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Clearing half of the affected fluid with its protein retained would double the concentration to 8.2 g/dL, well above the measured 5.0 g/dL.",
+          "page": null,
+          "note": "Calculation under the supplied conservation assumption."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Dividing the initial concentration by the final concentration gives the fraction of the initial volume still present. Subtract that fraction from one to find clearance.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/10517756/ Arithmetic using the supplied concentrations."
+        }
+      ]
+    },
+    {
+      "original": "q3510",
+      "replacement": "q4021",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "f7f410e470b8a2a0f8bb512e7bedd0b32b971fcf14ddba05a8a39749801125cd",
+      "studentSHA256": "535327e08399721a48adba6e06f6d38f49817eaeec5de892bf0017dd4543bc60",
+      "blindReportSHA256": "3ef9c3c232ab8289438068923e9841592c3df13a581eefd508b576410c1d570d",
+      "clinicalAuditSHA256": "b2e1cf5ff78b8e96ae1cd030ac14c239e4dc083a8a71feb244c33e1a814fcfbf",
+      "reviewedQuestionHash": "cfce6c30d34471bc9a4c1b8250b508ec62c3e441fc42a09a4c030522daa47dd9",
+      "reboundQuestionHash": "efdf5f51d2e5693f26b2496d4d5aa60718a2c5d78f9224c8ad0666c0b3123b85",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Dietary selenomethionine can enter the pool used at ordinary methionine positions in newly synthesized proteins. Pool competition can distinguish that route from the production of specialized selenoproteins.",
+          "page": null,
+          "note": "Primary human albumin selenium study with selenomethionine and selenate comparison https://pubmed.ncbi.nlm.nih.gov/11568447/. The clinical albumin comparison involved a single selenium-replete participant; the proposed methionine-pool enrichment comparison is a prediction based on the stated assumptions."
+        },
+        {
+          "part": "right",
+          "statement": "With more unlabeled methionine available relative to labeled analog, the analog should account for a smaller fraction of the methionine positions in newly made albumin, even when the overall number of albumin molecules is unchanged.",
+          "page": null,
+          "note": "Primary human albumin selenium study with selenomethionine and selenate comparison https://pubmed.ncbi.nlm.nih.gov/11568447/. The clinical albumin comparison involved a single selenium-replete participant; the proposed methionine-pool enrichment comparison is a prediction based on the stated assumptions."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "With the labeled pool fixed, a larger competing unlabeled supply should dilute label at these positions, not enrich it.",
+          "page": null,
+          "note": "Primary human albumin selenium study with selenomethionine and selenate comparison https://pubmed.ncbi.nlm.nih.gov/11568447/. The clinical albumin comparison involved a single selenium-replete participant; the proposed methionine-pool enrichment comparison is a prediction based on the stated assumptions."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Invariance would weigh against uncomplicated competition within a common incorporation pool.",
+          "page": null,
+          "note": "Primary human albumin selenium study with selenomethionine and selenate comparison https://pubmed.ncbi.nlm.nih.gov/11568447/. The clinical albumin comparison involved a single selenium-replete participant; the proposed methionine-pool enrichment comparison is a prediction based on the stated assumptions."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This would implicate metabolism or incorporation through another amino acid pathway rather than direct substitution at methionine positions.",
+          "page": null,
+          "note": "Primary human albumin selenium study with selenomethionine and selenate comparison https://pubmed.ncbi.nlm.nih.gov/11568447/. The clinical albumin comparison involved a single selenium-replete participant; the proposed methionine-pool enrichment comparison is a prediction based on the stated assumptions."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Turnover of old protein would address release from storage, not the proposed route for entry into newly synthesized albumin.",
+          "page": null,
+          "note": "Primary human albumin selenium study with selenomethionine and selenate comparison https://pubmed.ncbi.nlm.nih.gov/11568447/. The clinical albumin comparison involved a single selenium-replete participant; the proposed methionine-pool enrichment comparison is a prediction based on the stated assumptions."
+        }
+      ]
+    },
+    {
+      "original": "q3426",
+      "replacement": "q4022",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "b059ed5407891989ad1c27d28ea309887b8415a1e05196db782cd3c0ce8b240a",
+      "studentSHA256": "7aff60e260ea035cffb251ec064cde103a462af7f01047b74c9f1e69b8fa80fb",
+      "blindReportSHA256": "4ade7fe6da92d1a214a49ae1fdd49786ce9cadc38088fd13a561f9f524c4ada6",
+      "clinicalAuditSHA256": "6dc1d8627bedb4fb673f579ded24882f71974520d8aa017497892f7e743c3d94",
+      "reviewedQuestionHash": "40e262c036a5b99cab15f9081282779935c51af70d283dfc3d42d9170718ff28",
+      "reboundQuestionHash": "18bfd648027290b1f544cdb9b01d2fe955984743c46ee6b583db49729c5d6be6",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Growth of preexisting mineral crystals can be measured independently of osteoclast resorption and osteoblast matrix synthesis. Suppressed growth in a cell-free system supports a direct mineral effect of etidronate.",
+          "page": null,
+          "note": "Double-blind human biopsy study documenting etidronate-associated mineralization defects in Paget disease https://pubmed.ncbi.nlm.nih.gov/3137773/. Primary cell-free hydroxyapatite growth study https://pubmed.ncbi.nlm.nih.gov/16046206/."
+        },
+        {
+          "part": "right",
+          "statement": "The discriminating finding is less new mineral added to identical seeds under the same ionic conditions without cells. This would show an action in addition to any effect on bone remodeling, though it would not quantify that action in a particular patient.",
+          "page": null,
+          "note": "Double-blind human biopsy study documenting etidronate-associated mineralization defects in Paget disease https://pubmed.ncbi.nlm.nih.gov/3137773/. Primary cell-free hydroxyapatite growth study https://pubmed.ncbi.nlm.nih.gov/16046206/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A difference in a separate vehicle sample does not isolate an effect on growth of the matched preexisting seeds.",
+          "page": null,
+          "note": "Double-blind human biopsy study documenting etidronate-associated mineralization defects in Paget disease https://pubmed.ncbi.nlm.nih.gov/3137773/. Primary cell-free hydroxyapatite growth study https://pubmed.ncbi.nlm.nih.gov/16046206/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This would not demonstrate a direct effect in the cell-free system. Slower turnover in vivo can arise from cellular remodeling changes.",
+          "page": null,
+          "note": "Double-blind human biopsy study documenting etidronate-associated mineralization defects in Paget disease https://pubmed.ncbi.nlm.nih.gov/3137773/. Primary cell-free hydroxyapatite growth study https://pubmed.ncbi.nlm.nih.gov/16046206/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Greater accretion in the drug condition would favor enhanced rather than impeded mineral deposition under the test conditions.",
+          "page": null,
+          "note": "Double-blind human biopsy study documenting etidronate-associated mineralization defects in Paget disease https://pubmed.ncbi.nlm.nih.gov/3137773/. Primary cell-free hydroxyapatite growth study https://pubmed.ncbi.nlm.nih.gov/16046206/."
+        }
+      ]
+    },
+    {
+      "original": "q3392",
+      "replacement": "q4023",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "0a04de9ed4017d49f4f25063d256fb55e4d9ed6d6a6af3bf4a0232dd1b89b7a8",
+      "studentSHA256": "005eb1f6840bf4fdad157a318cdef2b3cddfe09c07c88831fc0c5cdd5d2d83e5",
+      "blindReportSHA256": "bd3a43e1eb555bb3c376e0753c58724a0b89cfc73174be30e569566f9056d0ba",
+      "clinicalAuditSHA256": "540ad0671baafc32832619c8ce6d2df5f1e198e5dae7b24d7e14571439b13387",
+      "reviewedQuestionHash": "6dce648c30fbc9b962513d78a134837e919b3c14aab3197e0d2147e6f6218092",
+      "reboundQuestionHash": "8e598f6d6596006391a82f41ec8057f1976ef5b4431a36b9b8e771973283c23d",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Dietary fat stimulates cholecystokinin release by I cells of the proximal small intestine, and cholecystokinin promotes gallbladder contraction. In untreated celiac disease, impaired meal-stimulated hormone release can improve as injured mucosa heals.",
+          "page": 378,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/3965328/"
+        },
+        {
+          "part": "right",
+          "statement": "The gallbladder responds similarly to known intravenous hormone concentrations at both visits. The later improvement specifically follows fat ingestion and a larger circulating hormone rise, supporting recovery of intestinal signaling in this patient.",
+          "page": 378,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/10406250/ Inference limited to the supplied dose responses."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Increased end-organ sensitivity should shift the response to intravenous hormone. The two graded responses overlap.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/3428667/ Inference from matched intravenous responses in this patient."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Gastrin primarily regulates gastric acid secretion. The measured nutrient-responsive hormone and the gallbladder's experimentally demonstrated response point to cholecystokinin.",
+          "page": 378
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Greater duct resistance would oppose emptying. Imaging demonstrates patency and the gallbladder empties normally in response to infused hormone.",
+          "page": 375,
+          "note": "Inference from supplied imaging and physiology."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Secretin primarily stimulates bicarbonate-rich ductal secretion in response to luminal acid. It does not explain the measured cholecystokinin response to the fat meal.",
+          "page": 378
+        }
+      ]
+    },
+    {
+      "original": "q3350",
+      "replacement": "q4024",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "0f622f4e3b8e2d98898c8358a9d2535fba6bd938912b69ad646b43f869921cb5",
+      "studentSHA256": "b29c44c8c526354e5ab2b0955b9d9757ff618937cc794a0103272fc8dbbdcb89",
+      "blindReportSHA256": "4de43ecac8781521b8ed556c46254638dd2eea9ae546bd0bc5ef16bd5207c344",
+      "clinicalAuditSHA256": "5e19dac6584e146f7b92ec7c5d450cc50e03cce2e863c12de03319577fb8bfd1",
+      "reviewedQuestionHash": "3498b7366609b1a91d1e31effbdea2ba51351dcf5dc1a6be0f7dc51cf22c48d9",
+      "reboundQuestionHash": "440fca1c95459a717e150952d7e535766b7c60b13aea7683e69f0610a3fe441d",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Recirculation reduces effective dialysis because blood that has already undergone solute removal reenters the dialyzer. The inlet concentration then lies between the systemic and return-line concentrations.",
+          "page": null,
+          "note": "https://kidneyfoundation.cachefly.net/professionals/KDOQI/guideline_upHD_PD_VA/va_guide4.htm"
+        },
+        {
+          "part": "right",
+          "statement": "The 12-mg/dL deficit between systemic and inlet blood represents part of the 40-mg/dL difference between systemic and return-line blood. The recirculated fraction is 12/40, or 30%. Equivalently, a mixture of 70% systemic blood and 30% return blood gives 48 mg/dL.",
+          "page": null,
+          "note": "https://onlinelibrary.wiley.com/doi/10.1111/1744-9987.12296 Table 3; supplied measurements."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The inlet concentration is 20% below the systemic concentration. This calculation treats return blood as if its urea concentration were zero, whereas it still contains 20 mg/dL.",
+          "page": null,
+          "note": "https://onlinelibrary.wiley.com/doi/10.1111/1744-9987.12296 Calculation from supplied concentrations."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The decline from 48 to 20 mg/dL is about 58% of the inlet concentration. This describes extraction across the dialyzer on one pass, not mixing upstream of it.",
+          "page": null,
+          "note": "https://kidneyfoundation.cachefly.net/professionals/KDOQI/guideline_upHD_PD_VA/va_guide4.htm Calculation from supplied concentrations."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Untreated systemic blood accounts for 70% of the mixture. The smaller complementary component consists of blood from the return needle.",
+          "page": null,
+          "note": "https://onlinelibrary.wiley.com/doi/10.1111/1744-9987.12296 Calculation from supplied concentrations."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The ratio of inlet to systemic urea is 48/60, or 80%. The mass balance must also account for the nonzero concentration of urea in return blood.",
+          "page": null,
+          "note": "https://onlinelibrary.wiley.com/doi/10.1111/1744-9987.12296 Calculation from supplied concentrations."
+        }
+      ]
+    },
+    {
+      "original": "q3047",
+      "replacement": "q4025",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "9dd4fa92d386d56b1314be9f8e3f5e4aa3ea1fd159cb308fb5e9b17031e9be2d",
+      "studentSHA256": "f45f60a49b76a77888d8d48a6310abd33fff3d1ebf7675bdc6f746e490a1e3cd",
+      "blindReportSHA256": "1465123de648e51750df440a2c81a5e3fec2c1e08bb4c0b8a94def1a0790771b",
+      "clinicalAuditSHA256": "506bd04dc4f9a058edb6418dfa273fec8caa557941347d88fc81890a72e8432d",
+      "reviewedQuestionHash": "41f6cbf98b030e34bf803b26b35e3b2ebf4e2b1ccdffab6e4336fb1fe220c2b1",
+      "reboundQuestionHash": "6e09483f57370fcef45e3812f9d41ae7cdee2dbf8511c59d645eff80a6ca09ed",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "A pathogenic change in the APC 1B promoter can impair transcription from the linked allele and predispose to familial proximal gastric polyposis and gastric cancer. A germline regulatory defect need not change the amino acid sequence of APC.",
+          "page": 394,
+          "note": "First Aid 2026 p. 394 covers APC-associated polyposis. Primary analysis of APC promoter variants, transcription factor binding and allele-specific expression in proximal gastric polyposis: https://pubmed.ncbi.nlm.nih.gov/27087319/."
+        },
+        {
+          "part": "right",
+          "statement": "Both DNA copies are present, yet the linked copy yields less transcript in the same cells. A local promoter defect fits this allele-selective decrease. The phenotype and promoter location supply independent support.",
+          "page": 394,
+          "note": "First Aid 2026 p. 394 covers APC-associated polyposis. Primary analysis of APC promoter variants, transcription factor binding and allele-specific expression in proximal gastric polyposis: https://pubmed.ncbi.nlm.nih.gov/27087319/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The coding sequence is intact. A change in protein lifetime alone would not predict reduced transcription from one chromosome.",
+          "page": 394,
+          "note": "First Aid 2026 p. 394 covers APC-associated polyposis. Primary analysis of APC promoter variants, transcription factor binding and allele-specific expression in proximal gastric polyposis: https://pubmed.ncbi.nlm.nih.gov/27087319/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Substantial chromosome loss would also alter the relative representation of the two genomic markers, which is equal here.",
+          "page": 394,
+          "note": "First Aid 2026 p. 394 covers APC-associated polyposis. Primary analysis of APC promoter variants, transcription factor binding and allele-specific expression in proximal gastric polyposis: https://pubmed.ncbi.nlm.nih.gov/27087319/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A generalized decrease could affect total transcript, but on its own it would act on both alleles in the same nucleus and would not explain selective reduction of the linked allele.",
+          "page": 394,
+          "note": "First Aid 2026 p. 394 covers APC-associated polyposis. Primary analysis of APC promoter variants, transcription factor binding and allele-specific expression in proximal gastric polyposis: https://pubmed.ncbi.nlm.nih.gov/27087319/."
+        }
+      ]
+    },
+    {
+      "original": "q3061",
+      "replacement": "q4026",
+      "reviewer": "Independent AI clinical editor",
+      "authorSHA256": "bb9e5b7910b19dc486406e56349361c88f938b0af247c614c28f3b7422330f95",
+      "studentSHA256": "1b7cd7b3fc43add857db257a6589e97e488c01d5aca6a27c348eda138c001a4b",
+      "blindReportSHA256": "c95c4601550ebe99a6879f122127c7b0f225a63f8da423a62bb2c40e9948a2f1",
+      "clinicalAuditSHA256": "bed5c113c33a4a3477db2ff6ee187f6bbe7f65a80716d6401b5e97bf0e7edb60",
+      "reviewedQuestionHash": "02b223518268ad68db6dd28d620676212e42f5b8c2cfb97ecdc3918bbeffa7b6",
+      "reboundQuestionHash": "cdac40cc31b7cdb780a419f49b56e318c64e29b27605d3f11e0f2ed934333340",
+      "sources": [
+        {
+          "part": "point",
+          "statement": "Oral minoxidil can cause hypertrichosis, fluid retention and pericardial effusion during treatment of severe hypertension. A beta blocker and diuretic are often given to limit reflex tachycardia and fluid accumulation.",
+          "page": 676,
+          "note": "First Aid 2026 p. 676 covers minoxidil mechanism and uses including androgenetic alopecia. Manufacturer prescribing information for oral minoxidil, including hypertrichosis, pericardial effusion and fluid retention: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bc9f21d-c959-89ee-e063-6294a90a0a62."
+        },
+        {
+          "part": "right",
+          "statement": "The timing of a new effusion and acquired hypertrichosis after an add-on vasodilator implicates minoxidil. Normal renal and thyroid studies reduce support for two alternative causes of effusion. Preserved ejection fraction does not exclude a drug-associated pericardial complication.",
+          "page": 676,
+          "note": "First Aid 2026 p. 676 covers minoxidil mechanism and uses including androgenetic alopecia. Manufacturer prescribing information for oral minoxidil, including hypertrichosis, pericardial effusion and fluid retention: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bc9f21d-c959-89ee-e063-6294a90a0a62."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Amlodipine often causes dependent edema from preferential arteriolar dilation. The combination of a new pericardial effusion and generalized hair growth points elsewhere.",
+          "page": 323,
+          "note": "First Aid 2026 p. 323 covers dihydropyridine-related edema and hydralazine-induced lupus. Manufacturer prescribing information for oral minoxidil, including hypertrichosis, pericardial effusion and fluid retention: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bc9f21d-c959-89ee-e063-6294a90a0a62."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Hydralazine-induced lupus can cause serositis, usually with other inflammatory features. New coarse facial and limb hair during therapy points more strongly to another vasodilator.",
+          "page": 323,
+          "note": "First Aid 2026 p. 323 covers dihydropyridine-related edema and hydralazine-induced lupus. Manufacturer prescribing information for oral minoxidil, including hypertrichosis, pericardial effusion and fluid retention: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bc9f21d-c959-89ee-e063-6294a90a0a62."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Spironolactone can cause hyperkalemia and antiandrogenic effects. Hypertrichosis with a new pericardial effusion is not characteristic.",
+          "page": 627,
+          "note": "First Aid 2026 p. 627 covers potassium retention with spironolactone; First Aid 2026 p. 676 also covers antiandrogen effects. Manufacturer prescribing information for oral minoxidil, including hypertrichosis, pericardial effusion and fluid retention: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bc9f21d-c959-89ee-e063-6294a90a0a62."
+        }
+      ]
+    }
+  ]
+}

@@ -916,6 +916,11 @@ const PINNED = [
     from: 3965, to: 4004,
     digest: 'fc477fc4f36dfe4679d9bf8877e197bc0e603d16a257417a72fa34f197046f0e',
   },
+  {
+    title: 'the amendment recordings for q4005 to q4026 have not been edited',
+    from: 4005, to: 4026,
+    digest: '613e3616ecab3ab689d7c5f022ed5b9b35eafe081104f1a3331f64290b354a43',
+  },
 ];
 
 test('question numbers are written q01 to q99, then q100', () => {

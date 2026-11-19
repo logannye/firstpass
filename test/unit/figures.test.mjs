@@ -30,8 +30,15 @@ const win = {};
 new Function('window', readFileSync(join(root, 'data/questions.js'), 'utf8'))(win);
 const QUESTIONS = win.STEP1_QUESTIONS;
 const withMedia = QUESTIONS.filter((q) => q.media);
-const drawn = withMedia.filter((q) => q.media.src.endsWith('.svg'));
-const pictures = withMedia.filter((q) => /\.(jpg|png)$/.test(q.media.src));
+const historical = JSON.parse(readFileSync(join(root, 'reference/step1-supersession-reviews.json'), 'utf8')).historicalFigures;
+const archived = new Set(JSON.parse(readFileSync(join(root, 'data/right-answers.json'), 'utf8')).retired.map(r => r.id));
+for (const q of historical) {
+  assert.ok(archived.has(q.id) && !QUESTIONS.some(active => active.id === q.id));
+  assert.equal(createHash('sha256').update(readFileSync(join(root, q.media.src))).digest('hex'), q.sha256);
+}
+const allMedia = [...withMedia, ...historical];
+const drawn = allMedia.filter((q) => q.media.src.endsWith('.svg'));
+const pictures = allMedia.filter((q) => /\.(jpg|png)$/.test(q.media.src));
 const keyText = (q) => q.options.find((o) => o.label === q.answer).text;
 const SOURCES = loadSources();
 
@@ -68,7 +75,7 @@ test('the committed figures are what the generator draws', () => {
 });
 
 test('every item figure exists, and every figure is used by exactly one item', () => {
-  const used = withMedia.map((q) => q.media.src);
+  const used = allMedia.map((q) => q.media.src);
   for (const q of withMedia) {
     assert.match(q.media.src, /^img\/q\d+-[a-z-]+\.(svg|jpg|png)$/, `${q.id}: unexpected figure path ${q.media.src}`);
     assert.ok(q.media.src.startsWith(`img/${q.id}-`), `${q.id}: figure ${q.media.src} is named for another item`);
