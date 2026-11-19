@@ -36510,5 +36510,325 @@
   "diagnosis": "Delayed granulomatous reaction to a hyaluronic acid cosmetic filler",
   "concept": "Combine a localized distribution with extracellular mucin and its digestion profile to identify material provoking a foreign-body reaction",
   "asks": "diagnose the cause of submucosal nodules after a remote cosmetic procedure"
+ },
+ {
+  "id": "q4587",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing the probability of relief by a patient-specific deadline",
+  "concept": "Distinguish outcomes conditional on eventual response from outcomes among all patients starting treatment and explain how the time horizon changes a choice",
+  "asks": "response to a question about time to benefit"
+ },
+ {
+  "id": "q4588",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Skeletal effects of chronic excess preformed vitamin A",
+  "concept": "Distinguish retinoid toxicity from carotene-related skin discoloration and deficient matrix mineralization by linking supplemental form to bone and skin findings",
+  "asks": "nutritional exposure responsible for skeletal symptoms"
+ },
+ {
+  "id": "q4589",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Auditory release phenomena with acquired hearing loss",
+  "concept": "Interpret recurrent formed music with preserved insight, severe hearing impairment and improvement during external auditory stimulation",
+  "asks": "mechanism of unusual perceptions in an older adult"
+ },
+ {
+  "id": "q4590",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Preventing duplicate doses during handoff between home caregivers",
+  "concept": "Coordinate a shared record of actually administered as-needed doses across shifts while respecting the patient's chosen help",
+  "asks": "response to a medication handoff problem"
+ },
+ {
+  "id": "q4591",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Female genital schistosomiasis with bladder egg deposition",
+  "concept": "Use a paired bladder tissue finding to explain a coexisting cervical granulomatous bleeding lesion and distinguish infection from a primary cervical neoplasm",
+  "asks": "unifying cause of genital bleeding and urinary abnormalities"
+ },
+ {
+  "id": "q4592",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tendon stretch can accompany active fascicle shortening in a lengthening muscle-tendon unit",
+  "concept": "Partition measured length change between tendon and aligned muscle fascicles to identify the mode of active fascicle contraction",
+  "asks": "mechanical response during a loaded movement"
+ },
+ {
+  "id": "q4593",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Arterial consequences of acute renal allograft venous obstruction",
+  "concept": "Use demonstrable systolic arterial inflow, new reversed diastolic flow and absence of venous drainage to infer where graft vascular resistance abruptly increased",
+  "asks": "hemodynamic mechanism of abrupt allograft dysfunction"
+ },
+ {
+  "id": "q4594",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Neutralization of endogenous and recombinant erythropoietin by treatment-associated antibodies",
+  "concept": "Localize a transferable inhibitor of erythroid colony formation by comparing two different erythropoietin sources and an independent myeloid growth signal",
+  "asks": "mechanism of selective erythroid production failure"
+ },
+ {
+  "id": "q4595",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing first-pass insulin extraction from systemic delivery after gastric bypass",
+  "concept": "Calculate the amount of endogenous insulin reaching systemic blood and the fraction removed on its first passage through the liver during two meal routes",
+  "asks": "interpretation of a meal-routing comparison"
+ },
+ {
+  "id": "q4596",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Household-weighted and contact-weighted secondary infection risk",
+  "concept": "Distinguish the risk to a randomly sampled susceptible household contact from the average of two household-level attack proportions",
+  "asks": "population surveillance denominator"
+ },
+ {
+  "id": "q4597",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opposite CRH responses when a cortisol signal is withdrawn from trophoblasts and hypothalamus",
+  "concept": "Use placental washout data and feedback at the central stress axis to predict the paired response to reduced glucocorticoid exposure.",
+  "asks": "predict responses in two hormone-producing tissues"
+ },
+ {
+  "id": "q4598",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lytic myeloma lesions with little uptake on a bone scan",
+  "concept": "Identify why a tracer that reflects active mineral deposition can underestimate a destructive skeletal process visible on CT.",
+  "asks": "explain discordant imaging in a plasma cell disorder"
+ },
+ {
+  "id": "q4599",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Platelets bind monocytes after alpha-granule membrane proteins reach the surface",
+  "concept": "Localize a defect in platelet–monocyte adhesion when platelet–platelet aggregation remains intact and cell-specific blocking results distinguish the two contacts.",
+  "asks": "identify the platelet component mediating contact with activated leukocytes"
+ },
+ {
+  "id": "q4600",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Polymerase proofreading failure in microsatellite-stable colorectal neoplasia",
+  "concept": "Distinguish the immediate excision of a mismatched nucleotide at a growing strand end from correction of an escaped mismatch behind the replication fork.",
+  "asks": "identify the molecular step disrupted by a familial cancer variant"
+ },
+ {
+  "id": "q4601",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Load transfer from interstitial fluid to solid matrix during cartilage stress relaxation",
+  "concept": "Identify which component initially supports a step compressive displacement and why force falls with time while cartilage thickness is held constant.",
+  "asks": "interpret a cartilage compression experiment"
+ },
+ {
+  "id": "q4602",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining a coverage denial that conflicts with a clinical recommendation",
+  "concept": "Differentiate a payer's coverage determination from a clinician's judgment of the patient's rehabilitation needs while setting a timely plan to review options.",
+  "asks": "respond to distress about an insurance denial"
+ },
+ {
+  "id": "q4603",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying keratoderma blennorrhagicum from a palmar lesion in inflammatory arthritis",
+  "concept": "Use the surface of an authentic palmar lesion to distinguish psoriasiform keratoderma from hemorrhagic, nodular, and suppurative eruptions in patients with joint complaints.",
+  "asks": "identify a palmar lesion in a patient with joint symptoms"
+ },
+ {
+  "id": "q4604",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Valvular tricuspid stenosis localized by a persistent diastolic inflow gradient",
+  "concept": "Use simultaneous right atrial and ventricular pressures to distinguish a valvular inflow obstruction from impaired myocardial filling or a regurgitant lesion.",
+  "asks": "identify the cause of systemic venous congestion"
+ },
+ {
+  "id": "q4605",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "A small optical aperture changes defocus blur and retinal illumination at fixed lens power",
+  "concept": "Predict two optical effects when a moderately smaller entrance aperture is compared in an eye with fixed focal power.",
+  "asks": "predict paired optical changes after reducing an aperture"
+ },
+ {
+  "id": "q4606",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective impairment of organic nitrate bioactivation",
+  "concept": "Use paired vascular responses to nitroglycerin and a direct nitric oxide donor to localize a change upstream of smooth-muscle cyclic GMP signaling.",
+  "asks": "localize a selective pharmacodynamic response"
+ },
+ {
+  "id": "q4607",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retained opsonic activity of a cleaved complement fragment",
+  "concept": "Distinguish iC3b-mediated recognition by phagocytes from the ability to assemble the alternative-pathway C3 convertase",
+  "asks": "predict the behavior of otherwise identical particle coatings in two independent assays"
+ },
+ {
+  "id": "q4608",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contribution of the long biceps tendon to glenohumeral stability",
+  "concept": "Compare tissue-specific mechanical rescue in a shoulder with a torn cuff and predict the outcome of shifting biceps tension to an extra-articular humeral attachment",
+  "asks": "predict humeral head translation after a change in the proximal line of pull"
+ },
+ {
+  "id": "q4609",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Maternal origin of endometrial osseous metaplasia",
+  "concept": "Use informative maternal and paternal genetic markers in isolated bone to distinguish maternal metaplasia from retained fetal bone",
+  "asks": "identify the cause of secondary infertility and endometrial bony spicules"
+ },
+ {
+  "id": "q4610",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A freely mobile body in the pleural space",
+  "concept": "Use redistribution of a solid fat-containing calcified nodule during positional CT to distinguish a pleural loose body from attached pleural or parenchymal lesions",
+  "asks": "identify the nature of an incidentally detected thoracic nodule"
+ },
+ {
+  "id": "q4611",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of return to two atrial sites after entrainment",
+  "concept": "Compare the excess time required for the returning atrial wave after transient overdrive pacing to infer proximity to a macroreentrant circuit",
+  "asks": "localize a recording site relative to a circulating atrial impulse"
+ },
+ {
+  "id": "q4612",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Multidirectional saccadic oscillation as distinct from vestibular nystagmus",
+  "concept": "Interpret simultaneous horizontal and vertical eye-position recordings to distinguish repeated saccades from a vestibular slow phase and from horizontal ocular flutter",
+  "asks": "identify the motor pattern underlying a child's ocular instability"
+ },
+ {
+  "id": "q4613",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Exact randomization evidence in a matched-pair cluster trial",
+  "concept": "Count the permitted assignments under pair-level randomization and compute the two-sided probability of complete directional agreement",
+  "asks": "quantify trial-level evidence without treating each resident as independently assigned"
+ },
+ {
+  "id": "q4614",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Urea nitrogen retained during assessment of dietary protein in chronic kidney disease",
+  "concept": "Calculate the contribution of a changing body nitrogen pool to daily urea appearance rather than treating excretion as generation",
+  "asks": "compare measured urinary nitrogen with estimated urea nitrogen appearance during an observed diet"
+ },
+ {
+  "id": "q4615",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Gluten-responsive aminotransferase elevation accompanying celiac disease",
+  "concept": "Use biopsy findings and serial hepatic enzyme changes during withdrawal and inadvertent re-exposure to gluten to distinguish enteropathy-related liver injury from an independent chronic liver disorder",
+  "asks": "identify the cause of persistent mild hepatocellular enzyme elevations in a nutritionally deficient adult"
+ },
+ {
+  "id": "q4616",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Segmental motor radiculopathy after herpes zoster",
+  "concept": "Use weakness in muscles supplied by different named peripheral nerves and paraspinal denervation to localize motor spread after a dermatomal eruption",
+  "asks": "identify the neural compartment involved in a new focal weakness"
+ },
+ {
+  "id": "q4617",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Measuring total forward output when native ventricular ejection and an assist pump act in parallel",
+  "concept": "Use aortic-valve stroke volume, heart rate, and separately measured assist flow to distinguish changes in native output from changes in total systemic perfusion.",
+  "asks": "calculate systemic output at two levels of left ventricular assist"
+ },
+ {
+  "id": "q4618",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing cross-reactive serum albumin allergy from two independent sensitizations",
+  "concept": "Use a component-specific inhibition test to identify a single cross-reactive IgE population when a patient reports immediate symptoms after pork and cat exposure.",
+  "asks": "select the result supporting the proposed food allergy"
+ },
+ {
+  "id": "q4619",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cannabis withdrawal with irritability, diminished appetite and vivid dreams",
+  "concept": "Distinguish the time course and symptom profile after cessation of regular cannabis use from continued intoxication, stimulant withdrawal and a primary mood episode.",
+  "asks": "identify the cause of symptoms during a change in substance use"
+ },
+ {
+  "id": "q4620",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contribution of biliary cobalamin recycling to the rate of depletion of body stores",
+  "concept": "Calculate net loss of previously absorbed vitamin from measured biliary secretion and fractional intestinal recovery, distinguishing recycled from dietary cobalamin.",
+  "asks": "determine the effect of impaired ileal cobalamin recovery"
+ },
+ {
+  "id": "q4621",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced sodium cost of excreting ketoanion charge during later fasting",
+  "concept": "Quantify how a change in urinary cation composition can conserve sodium even when excretion of ketone anions continues at the same rate.",
+  "asks": "calculate the change in sodium lost with fasting adaptation"
+ },
+ {
+  "id": "q4622",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Functional consequence of half-molecule exchange by circulating IgG4",
+  "concept": "Infer how an intact bispecific immunoglobulin can bind each target but poorly cross-link repeated identical epitopes after exchange of antibody arms.",
+  "asks": "predict an antibody binding result"
+ },
+ {
+  "id": "q4623",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tissue-specific somatic repeat expansion in myotonic dystrophy",
+  "concept": "Distinguish within-person genomic repeat instability from copy-number gain and inherited heterozygosity using molecule-specific size and haplotype data.",
+  "asks": "interpret repeat-length distributions in muscle and blood"
+ },
+ {
+  "id": "q4624",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predilection of a hematogenous pituitary metastasis for the neurohypophysis",
+  "concept": "Relate early water-balance symptoms and a posterior pituitary lesion to the difference in the principal blood supply of the anterior and posterior lobes.",
+  "asks": "explain involvement of a specific pituitary compartment"
+ },
+ {
+  "id": "q4625",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fecal loss of a therapeutic antibody during severe ulcerative colitis",
+  "concept": "Distinguish a direct route of drug loss across severely inflamed bowel from antidrug antibodies and failure of target engagement at a normal exposure.",
+  "asks": "interpret the cause of low systemic exposure to an infused antibody"
+ },
+ {
+  "id": "q4626",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rapid intracellular phosphate shift during acute respiratory alkalosis",
+  "concept": "Distinguish a rapid redistribution of phosphate during hyperventilation from losses in urine or depletion of body stores using serial metabolic measurements.",
+  "asks": "identify the mechanism of an acute phosphate decrease"
  }
 ]

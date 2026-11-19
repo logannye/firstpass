@@ -1,0 +1,257 @@
+{
+  "range": [
+    4587,
+    4626
+  ],
+  "reviewedRevision": "97baaa7683c011486a0b303b4599c73ec0900452",
+  "reviewedAt": "2026-11-19T09:08:24Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "f32eb740b875ba5ed636e1a2f8fa3188ba6d07b2c2207da1054be617457b8b9c",
+  "sourceChecks": {
+    "total": 238,
+    "printedFirstAidPage": 120,
+    "caseOrSupplementalSource": 118
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 55,
+    "quartiles": [
+      73,
+      90,
+      116
+    ],
+    "maximum": 148,
+    "optionMedian": 6.0,
+    "choices": {
+      "5": 38,
+      "4": 2
+    },
+    "figures": 4,
+    "tables": 8,
+    "labs": 0,
+    "competencies": {
+      "communication": 3,
+      "medical-knowledge": 27,
+      "patient-care-diagnosis": 8,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "social-sciences": 3,
+      "msk-skin": 5,
+      "behavioral-nervous": 5,
+      "reproductive-endocrine": 6,
+      "respiratory-renal": 4,
+      "blood-immune": 5,
+      "biostat-epi": 2,
+      "gastrointestinal": 3,
+      "cardiovascular": 4,
+      "multisystem": 3
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q4587",
+      "selected": "B",
+      "reason": "Use all enrolled patients as denominator: 20% versus 30% by seven days, 80% versus 50% by a month. These comparisons address different patient priorities."
+    },
+    {
+      "id": "q4588",
+      "selected": "D",
+      "reason": "Chronic preformed vitamin A excess from duplicate supplements can produce periosteal bone, pain and dry skin with alopecia. Ordinary dietary carotene is not equivalent."
+    },
+    {
+      "id": "q4589",
+      "selected": "C",
+      "reason": "The familiar music occurs when external auditory input is reduced, with intact insight, cognition and mood. A release phenomenon in sensorineural hearing loss fits."
+    },
+    {
+      "id": "q4590",
+      "selected": "E",
+      "reason": "Both helpers know the prescription. Immediate shared documentation of actual dosing resolves the missing handoff information while keeping dosing symptom-driven."
+    },
+    {
+      "id": "q4591",
+      "selected": "D",
+      "reason": "The bladder specimen shows multiple large oval eggs with thick boundaries and internal structures amid dense inflammation. Finding the same bodies in a friable cervical lesion and bladder lesion supports urogenital schistosomiasis."
+    },
+    {
+      "id": "q4592",
+      "selected": "D",
+      "reason": "Fascicle change is whole-unit +4 minus series tendon +7 mm = −3 mm. An active shortening fascicle is concentric even as the whole unit lengthens."
+    },
+    {
+      "id": "q4593",
+      "selected": "B",
+      "reason": "Loss of a previously patent renal vein raises intragraft outflow resistance, allowing reversed diastolic arterial flow despite forward systolic inflow."
+    },
+    {
+      "id": "q4594",
+      "selected": "B",
+      "reason": "Patient IgG suppresses native and recombinant hormone responses on normal cells, and binding the native hormone removes inhibition. This identifies cross-neutralizing anti-EPO."
+    },
+    {
+      "id": "q4595",
+      "selected": "D",
+      "reason": "Oral feeding delivers 24 rather than 15 nmol systemically. The extracted fraction is (60−24)/60 = 60% orally and (30−15)/30 = 50% via the gastric remnant. The larger secretory input allows absolute delivery and fractional extraction both to rise."
+    },
+    {
+      "id": "q4596",
+      "selected": "D",
+      "reason": "Individual sampling gives 60/250 = 24%. With households weighted equally, the mean of the stratum-specific 20/50 and 40/200 probabilities is (0.40 + 0.20)/2 = 30%."
+    },
+    {
+      "id": "q4597",
+      "selected": "B",
+      "reason": "Placental CRH rises with cortisol in the supplied tissue and falls on withdrawal. Lowering cortisol removes negative feedback on hypothalamic CRH, increasing hypothalamic output."
+    },
+    {
+      "id": "q4598",
+      "selected": "C",
+      "reason": "Diphosphonate uptake reflects active bone deposition; uncoupled, strongly lytic myeloma sites have relatively little osteoblast-mediated mineral apposition, unlike the healing fracture."
+    },
+    {
+      "id": "q4599",
+      "selected": "D",
+      "reason": "P-selectin moves from platelet alpha granules to the surface and binds leukocyte PSGL-1. Preserved fibrinogen-mediated platelet aggregation distinguishes GPIIb/IIIa."
+    },
+    {
+      "id": "q4600",
+      "selected": "A",
+      "reason": "The polymerase can synthesize and postreplicative mismatch repair functions, but failure to excise a fresh terminal mismatch identifies impaired 3′→5′ exonuclease proofreading."
+    },
+    {
+      "id": "q4601",
+      "selected": "A",
+      "reason": "The initial pressure transient supports part of compressive load through interstitial fluid. As pressure dissipates at fixed thickness, the solid cartilage matrix bears a greater fraction of the lower residual load."
+    },
+    {
+      "id": "q4602",
+      "selected": "D",
+      "reason": "The insurer and clinical team made different determinations. Clarifying ongoing medical need permits collaboration on an appeal and a safe discharge plan."
+    },
+    {
+      "id": "q4603",
+      "selected": "D",
+      "reason": "The actual palm has small round raised lesions with a pale scaling rim rather than hemorrhagic pustules, branching erythema or tender violaceous nodules. In the joint and exposure context, keratoderma blennorrhagicum is the best morphology."
+    },
+    {
+      "id": "q4604",
+      "selected": "E",
+      "reason": "The graph shows a sustained diastolic right atrial to ventricular gradient with ordinary systolic RV pressure and normal wedge. The obstructed valve is tricuspid."
+    },
+    {
+      "id": "q4605",
+      "selected": "D",
+      "reason": "At fixed focus, a smaller aperture restricts marginal rays, decreases the defocus blur circle, and reduces retinal illuminance. The qualifier about diffraction removes a competing optical effect."
+    },
+    {
+      "id": "q4606",
+      "selected": "D",
+      "reason": "Preserved nitroprusside vasodilatation and a preserved independent relaxation response put the defect upstream of common vascular signaling, at ALDH2-associated nitroglycerin bioactivation."
+    },
+    {
+      "id": "q4607",
+      "selected": "C",
+      "reason": "Factor I cleavage disables the C3b surface needed to add factor B and assemble new C3bBb. The surface-retained fragment iC3b remains an opsonin recognized by CR3 (CD11b/CD18)."
+    },
+    {
+      "id": "q4608",
+      "selected": "D",
+      "reason": "Moving the attachment below the joint removes the tendon span between glenoid and humerus. The elbow tendon can transmit force while offering little resistance to superior humeral translation."
+    },
+    {
+      "id": "q4609",
+      "selected": "D",
+      "reason": "The osteocytes have both maternal alleles and none of the informative paternal alleles at four loci. Benign endometrial bone is therefore maternal, despite the temporally plausible second-trimester fetal origin."
+    },
+    {
+      "id": "q4610",
+      "selected": "C",
+      "reason": "The same patterned, fat-containing calcified nodule moves between pleural recesses with position. That observation demonstrates a mobile intrapleural body."
+    },
+    {
+      "id": "q4611",
+      "selected": "B",
+      "reason": "The postpacing excesses are 4 ms at X and 71 ms at Y. They represent access and return time outside the same 260-ms circuit."
+    },
+    {
+      "id": "q4612",
+      "selected": "D",
+      "reason": "On the actual position recording the horizontal and vertical traces reverse rapidly and irregularly over the same burst. Ocular flutter is horizontal, and jerk nystagmus requires a slow phase."
+    },
+    {
+      "id": "q4613",
+      "selected": "B",
+      "reason": "The six assignments each have two directions. Only all favorable or all unfavorable count, giving 2/64."
+    },
+    {
+      "id": "q4614",
+      "selected": "E",
+      "reason": "The 8 mg/dL rise in a 400-dL space retains 3200 mg of nitrogen. Adding 3.2 g to the 7.0 g collected gives 10.2 g."
+    },
+    {
+      "id": "q4615",
+      "selected": "B",
+      "reason": "The bowel histology and iron deficiency support celiac disease, while the predominantly hepatocellular abnormalities remit and return with withdrawal and inadvertent re-exposure to gluten. Normal IgG and absent interface activity make the low ANA titer insufficient to diagnose concurrent autoimmune hepatitis."
+    },
+    {
+      "id": "q4616",
+      "selected": "B",
+      "reason": "Deltoid and biceps denervation crosses terminal nerves, while concurrent paraspinal denervation locates the motor injury proximal to the plexus, chiefly at C5."
+    },
+    {
+      "id": "q4617",
+      "selected": "C",
+      "reason": "Total systemic flow is 2.4+0.032×75=4.8 versus 3.8+0.020×75=5.3 L/min, a 0.5 L/min increase after allowing for reduced native valve flow."
+    },
+    {
+      "id": "q4618",
+      "selected": "A",
+      "reason": "Specific inhibition of binding to porcine albumin by its feline counterpart supports a shared IgE recognition site. Positive tests to both antigens alone are compatible with independent sensitization."
+    },
+    {
+      "id": "q4619",
+      "selected": "B",
+      "reason": "Abrupt sustained cessation after heavy regular cannabis use is followed within days by irritability, insomnia with vivid dreams and reduced appetite, then gradual resolution without reuse. He wants to sleep and lacks an elevated mood or a new stimulant exposure."
+    },
+    {
+      "id": "q4620",
+      "selected": "C",
+      "reason": "Loss from existing stores is 4×.25=1.0 before and 4×.90=3.6 micrograms/day after resection. The additional loss is 2.6 micrograms/day."
+    },
+    {
+      "id": "q4621",
+      "selected": "D",
+      "reason": "The fall of 35 mEq/day in sodium excretion persists for two days, retaining 70 mEq relative to the comparison. Ammonium rises by the same 35 mEq/day, replacing positive urinary charge accompanying an unchanged ketoanion output."
+    },
+    {
+      "id": "q4622",
+      "selected": "B",
+      "reason": "Each switched molecule has one arm for A and one for B. It loses same-antigen bivalency but gains the ability to tether B while already bound to A."
+    },
+    {
+      "id": "q4623",
+      "selected": "D",
+      "reason": "On the same marker-bearing expanded homolog, repeat lengths vary among individual molecules and span a wider range in muscle. Twice-normal locus dosage, different proportions of inherited alleles or methylation would not create this range of lengths on that one haplotype."
+    },
+    {
+      "id": "q4624",
+      "selected": "B",
+      "reason": "The neurohypophysis receives direct inferior hypophyseal arterial blood. ADH reaches its terminals from magnocellular neurons of hypothalamic supraoptic and paraventricular nuclei."
+    },
+    {
+      "id": "q4625",
+      "selected": "B",
+      "reason": "Recovered 1,400×20 plus 600×5=31,000 micrograms =31 mg of a 300-mg dose, about 10%. Other compartments and clearance routes cannot be inferred from the stool collections."
+    },
+    {
+      "id": "q4626",
+      "selected": "C",
+      "reason": "Respiratory alkalosis can stimulate glycolytic phosphate use intracellularly. Suppressed urinary excretion and the isocapnic control favor a pH-dependent shift from plasma."
+    }
+  ]
+}
