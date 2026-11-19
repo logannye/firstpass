@@ -10718,6 +10718,22 @@ function portalInsulinProfiles() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="500" height="282" viewBox="0 0 500 282"><rect width="500" height="282" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#252525"><text x="16" y="22">Portal insulin concentration (arbitrary units)</text><path d="M94 52 h34" stroke="#202020" stroke-width="3"/><text x="138" y="57">Protocol A</text><path d="M262 52 h34" stroke="#303030" stroke-width="3" stroke-dasharray="7 4"/><text x="305" y="57">Protocol B</text>' + grid + '<path d="M93 82 V225 H453" fill="none" stroke="#252525" stroke-width="1.5"/><path d="' + pulses + '" fill="none" stroke="#202020" stroke-width="3"/><path d="M93 ' + y(30) + ' H453" fill="none" stroke="#303030" stroke-width="3" stroke-dasharray="7 4"/>' + ticks + '<text x="273" y="270" text-anchor="middle">Time (min)</text></g></svg>';
 }
 
+function recovery4053() {
+  const x = t => 88 + t * 3;
+  const y = v => 334 - (v - 40) * 4.4;
+  const labels = [];
+  for (const t of [0, 30, 60, 90, 120, 150]) {
+    labels.push('<path d="M' + x(t) + ' 334v6"/><text x="' + x(t) + '" y="358" text-anchor="middle">' + t + '</text>');
+  }
+  for (const v of [40, 60, 80, 100]) {
+    labels.push('<path d="M82 ' + y(v) + 'h6"/><text x="75" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>');
+  }
+  const trace = tau => Array.from({
+    length: 151
+  }, (_, t) => (t ? 'L' : 'M') + x(t).toFixed(1) + ' ' + y(100 - 55 * Math.exp(-t / tau)).toFixed(1)).join(' ');
+  return '<svg viewBox="0 0 600 410" xmlns="http://www.w3.org/2000/svg"><rect width="600" height="410" fill="white"/><g font-family="Arial, sans-serif" font-size="16" fill="#151515"><g stroke="#242424" fill="none" stroke-width="1.6"><path d="M88 57V334H543"/></g><g stroke="#333" stroke-width="0.25">' + labels.join('') + '</g><g fill="none" stroke-width="3.5" stroke="#222"><path d="' + trace(32) + '"/><path stroke-dasharray="9 6" d="' + trace(91) + '"/></g><g font-size="16"><path d="M118 24h40" stroke="#222" stroke-width="3.5"/><text x="166" y="29">Volunteer</text><path d="M305 24h40" stroke="#222" stroke-width="3.5" stroke-dasharray="9 6"/><text x="353" y="29">Patient</text></g><text x="319" y="391" text-anchor="middle">Time after exercise (seconds)</text><text transform="translate(24 195) rotate(-90)" text-anchor="middle">Phosphocreatine (% of baseline)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11122,6 +11138,7 @@ export const FIGURES = {
   'q3564-mesenteric-vessels.svg': mesentericArches3564,
   'q3767-monitor.svg': monitor3767,
   'q3911-portal-profiles.svg': portalInsulinProfiles,
+  'q4053-recovery.svg': recovery4053,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

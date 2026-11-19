@@ -1,0 +1,259 @@
+{
+  "range": [
+    4027,
+    4066
+  ],
+  "reviewedRevision": "fd5625aafcce75cf02a150c26496cc80e64b5178",
+  "reviewedAt": "2026-11-19T05:43:42Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "774f5e2f9f662421323cc4f9749de7f29aae432450b76a0402f9915c682cc124",
+  "sourceChecks": {
+    "total": 232,
+    "printedFirstAidPage": 92,
+    "caseOrSupplementalSource": 140
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 49,
+    "quartiles": [
+      82,
+      98,
+      115
+    ],
+    "maximum": 139,
+    "optionMedian": 8.5,
+    "choices": {
+      "4": 10,
+      "5": 28,
+      "6": 2
+    },
+    "figures": 3,
+    "tables": 6,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "respiratory-renal": 5,
+      "multisystem": 4,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "reproductive-endocrine": 6,
+      "blood-immune": 4,
+      "social-sciences": 3,
+      "human-development": 1,
+      "behavioral-nervous": 5,
+      "gastrointestinal": 3,
+      "biostat-epi": 2
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q4027",
+      "selected": "C",
+      "reason": "Recovered albumin mass is 10×0.30=3 g vs 8×1=8 g in 24 hours, an increased loss consistent with permeability changes during peritonitis."
+    },
+    {
+      "id": "q4028",
+      "selected": "C",
+      "reason": "A conjunctival granuloma and tender ipsilateral preauricular nodes after a kitten scratch localize an ocular-glandular Bartonella syndrome. The disc and macula are normal."
+    },
+    {
+      "id": "q4029",
+      "selected": "B",
+      "reason": "Root avulsion disables hoop load sharing and promotes extrusion. The same axial force is distributed over less effective cartilage area with higher peak local pressure."
+    },
+    {
+      "id": "q4030",
+      "selected": "B",
+      "reason": "The jet lasts one third of 0.30 s or 0.10 s. Multiplying the actual-leak rate of 132 mL/s gives 13.2 mL."
+    },
+    {
+      "id": "q4031",
+      "selected": "C",
+      "reason": "X-linked severe psychomotor signs, peripheral thyrotoxic features, high T3 and low free T4 with nonsuppressed TSH point to an MCT8 transport defect."
+    },
+    {
+      "id": "q4032",
+      "selected": "A",
+      "reason": "In the delivered colectomy section the large central profile contains atypical packed cells surrounded by a thin rim with elongated nuclei. The smaller lumen below has no comparable solid epithelial cluster. Cytokeratin in the large cluster plus a D2-40-positive endothelial boundary around that same cluster would support a lymphatic tumor embolus rather than an empty channel alongside tumor or retraction."
+    },
+    {
+      "id": "q4033",
+      "selected": "D",
+      "reason": "An affected beta chain first becomes a major contributor as gamma chains decline over infancy, explaining affected members with late onset and normal reductase."
+    },
+    {
+      "id": "q4034",
+      "selected": "E",
+      "reason": "The denominators are the amounts absorbed maternally. Fetal erythrocytes contain 0.16/0.80 = 20% of the absorbed meat label and 0.12/0.40 = 30% of the salt label. Equal oral doses do not make the denominators equal."
+    },
+    {
+      "id": "q4035",
+      "selected": "D",
+      "reason": "The early pulmonary/eosinophilic phase precedes intestinal maturation. A negative early stool and subsequent egg detection fit a single infection."
+    },
+    {
+      "id": "q4036",
+      "selected": "D",
+      "reason": "The mother has asked to hold her baby and her partner supports that decision while expressing a different preference for himself. Separate private support lets both choices stand, with an opportunity to change their minds. Joint participation, a substitute photograph, or positioning the partner in the room over his expressed hesitation would impose a choice."
+    },
+    {
+      "id": "q4037",
+      "selected": "D",
+      "reason": "Reproduction of the specific action the next day exceeds the group seeing the same toy and sound. Neither direct reward during the observation nor a model at recall accounts for this."
+    },
+    {
+      "id": "q4038",
+      "selected": "C",
+      "reason": "The displayed bars give 32 and 8 percent of total LV mass. The difference is 24 percentage points of the LV and 24/32 = 75% of the initial perfusion defect."
+    },
+    {
+      "id": "q4039",
+      "selected": "B",
+      "reason": "The slightly faster narrow-complex focus competes with slowly firing atria. Pacing the atria faster restores a fixed A–His–ventricular sequence and excludes sustained complete block."
+    },
+    {
+      "id": "q4040",
+      "selected": "B",
+      "reason": "Arterial minus venous pressure rises from 82−24=58 to 82−9=73 mm Hg after decongestion. The larger driving gradient favors more flow."
+    },
+    {
+      "id": "q4041",
+      "selected": "D",
+      "reason": "Prehydrolysis equalizes early labeled glucose appearance despite the different early responses to intact molecules. This implicates the rate of cleavage of the linkage."
+    },
+    {
+      "id": "q4042",
+      "selected": "B",
+      "reason": "The selective loss of IL-1 and several TLR responses with preserved TNF signaling, muted early inflammatory signs and recurrent invasive pyogenic disease localizes to MyD88–IRAK4."
+    },
+    {
+      "id": "q4043",
+      "selected": "D",
+      "reason": "Very little need for sleep, pressured speech and expansive delusions within days of delivery are a manic postpartum psychosis. Attention and sensorium are preserved."
+    },
+    {
+      "id": "q4044",
+      "selected": "B",
+      "reason": "Portal-pattern fibrosis with abnormal bile ducts, intact lobules, preserved synthesis and early renal cystic disease is congenital hepatic fibrosis producing portal hypertension."
+    },
+    {
+      "id": "q4045",
+      "selected": "D",
+      "reason": "Chloride moving out of the lumen leaves a positive luminal voltage, which favors movement of sodium from lumen to interstitium."
+    },
+    {
+      "id": "q4046",
+      "selected": "C",
+      "reason": "The union ranges from complete inclusion of the 9 among the 14 to zero overlap, or 14–23 of 100. That interval straddles the patient’s threshold."
+    },
+    {
+      "id": "q4047",
+      "selected": "C",
+      "reason": "Motion blindness with retained form/color and static visual abilities predicts impaired direction discrimination of coherently moving dots amid random motion."
+    },
+    {
+      "id": "q4048",
+      "selected": "E",
+      "reason": "Demyelinating neuropathy, organomegaly, sclerotic plasma cell lesions and skin changes point to POEMS. Elevated VEGF supports increased vascular permeability in the observed fluid accumulation."
+    },
+    {
+      "id": "q4049",
+      "selected": "E",
+      "reason": "Absent cuticular seal permits irritant dermatitis with secondary colonization. Clinical improvement without antifungal despite persistent Candida culture argues against persistent invasive infection."
+    },
+    {
+      "id": "q4050",
+      "selected": "B",
+      "reason": "90/120 among positives by the imperfect comparator is positive percent agreement. True clinical sensitivity requires independent disease status."
+    },
+    {
+      "id": "q4051",
+      "selected": "B",
+      "reason": "Diffuse bland neuroendocrine cell clusters and tumorlets in multiple small airways with constrictive fibrosis, nodules and air trapping support DIPNECH."
+    },
+    {
+      "id": "q4052",
+      "selected": "E",
+      "reason": "A single shared recessive defect producing low levels of V and VIII with intact coding sequences points to the LMAN1–MCFD2 secretory cargo pathway."
+    },
+    {
+      "id": "q4053",
+      "selected": "E",
+      "reason": "Actual graph shows matched initial depletion (~45%) but slower recovery (~70% vs ~90% near a minute). With matched oxygen delivery and demand, impaired mitochondrial ATP synthesis slows phosphocreatine replenishment."
+    },
+    {
+      "id": "q4054",
+      "selected": "E",
+      "reason": "The between-group difference in sleepiness remains 2 while the between-group lapse gap grows from 2 to 7. On average, subjective symptoms fail to track the accumulating attention deficit."
+    },
+    {
+      "id": "q4055",
+      "selected": "C",
+      "reason": "Coached households change shared meals, so exposed controls reduce sodium and the contrast is attenuated. Assigning both household members together prevents within-household contamination."
+    },
+    {
+      "id": "q4056",
+      "selected": "E",
+      "reason": "High phosphate, low calcium, appropriate PTH rise, normal kidney function for age and recovery with infant feeding support dietary phosphate exceeding neonatal clearance."
+    },
+    {
+      "id": "q4057",
+      "selected": "B",
+      "reason": "Localized complementary afterimage after adapting one eye to red indicates differential adaptation among opposing color responses. Equal adaptation or persistence of the same signals would not produce complementary color."
+    },
+    {
+      "id": "q4058",
+      "selected": "C",
+      "reason": "The work periods are missing, and retrospective scores or coding zeros would introduce assumptions. Inviting a description of a shift can reveal both symptoms and why recording it was difficult."
+    },
+    {
+      "id": "q4059",
+      "selected": "D",
+      "reason": "A transient lowering of circulating zinc with normal measured balance is consistent with movement to a hepatic pool. A labeled preexisting pool should gain hepatic label without a substantial loss of total label."
+    },
+    {
+      "id": "q4060",
+      "selected": "C",
+      "reason": "Early gestational primary varicella can produce segmental scarring and hypoplastic limbs. Infection immediately before delivery can expose the infant before protective maternal antibodies have crossed."
+    },
+    {
+      "id": "q4061",
+      "selected": "C",
+      "reason": "The family and model support a requirement for both variants. They segregate independently, so one-half times one-half gives one-quarter."
+    },
+    {
+      "id": "q4062",
+      "selected": "D",
+      "reason": "Acute atraumatic load-related condylar pain with a subchondral line parallel to the surface and surrounding edema is a subchondral insufficiency fracture."
+    },
+    {
+      "id": "q4063",
+      "selected": "C",
+      "reason": "Each initially isolated cell gives rise to descendants of the same color. Single-color aggregates of both lineages favor persistent attachment within families over mixing of unrelated cells."
+    },
+    {
+      "id": "q4064",
+      "selected": "B",
+      "reason": "Activity during silent language reading but not comparable nonword visual search or deliberately paced jaw motion supports a language-dependent response."
+    },
+    {
+      "id": "q4065",
+      "selected": "B",
+      "reason": "Only esterified cholesterol has reduced label uptake. Impaired luminal ester hydrolysis would decrease release of both oleate and free cholesterol while leaving uptake of free cholesterol intact."
+    },
+    {
+      "id": "q4066",
+      "selected": "C",
+      "reason": "Actual section contains irregularly arranged, sometimes dilated glands, substantial stroma and a thick-walled vessel. A focal endometrial polyp can be missed by sampling the surrounding inactive mucosa."
+    }
+  ]
+}

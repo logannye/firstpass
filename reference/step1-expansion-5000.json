@@ -1,0 +1,5985 @@
+{
+ "baseline": 4004,
+ "baselineHighestRecordedId": 4026,
+ "finalActive": 5000,
+ "packetSize": 40,
+ "lastPacketSize": 36,
+ "assignments": [
+  {
+   "id": "q4027",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4028",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4029",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4030",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Valves, endocardium and myocardium"
+  },
+  {
+   "id": "q4031",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4032",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4033",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4034",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4035",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4036",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Difficult news, emotion and disagreement"
+  },
+  {
+   "id": "q4037",
+   "system": "human-development",
+   "competency": "medical-knowledge",
+   "topicFamily": "Childhood development and surveillance"
+  },
+  {
+   "id": "q4038",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4039",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Conduction, arrhythmias and drug action"
+  },
+  {
+   "id": "q4040",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4041",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4042",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4043",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4044",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Liver injury and portal circulation"
+  },
+  {
+   "id": "q4045",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4046",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Shared decisions and risk communication"
+  },
+  {
+   "id": "q4047",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4048",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4049",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4050",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Diagnostic evidence and decision thresholds"
+  },
+  {
+   "id": "q4051",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4052",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4053",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Skeletal muscle, neuromuscular junction and repair"
+  },
+  {
+   "id": "q4054",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4055",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Bias, confounding and effect modification"
+  },
+  {
+   "id": "q4056",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4057",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4058",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4059",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4060",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Reproductive infection and host response"
+  },
+  {
+   "id": "q4061",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4062",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Bone, cartilage and mineralization"
+  },
+  {
+   "id": "q4063",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q4064",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Seizure and movement disorders"
+  },
+  {
+   "id": "q4065",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pancreatic and biliary physiology and disease"
+  },
+  {
+   "id": "q4066",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4067",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4068",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Capacity, autonomy, confidentiality and surrogates"
+  },
+  {
+   "id": "q4069",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4070",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4071",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4072",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4073",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Esophagus, stomach and acid suppression"
+  },
+  {
+   "id": "q4074",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q4075",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Hypersensitivity and transplant immunology"
+  },
+  {
+   "id": "q4076",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4077",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4078",
+   "system": "human-development",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Healthy aging and functional reserve"
+  },
+  {
+   "id": "q4079",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic drug effects and environmental illness"
+  },
+  {
+   "id": "q4080",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4081",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Whole-body adaptation, shock and fluid shifts"
+  },
+  {
+   "id": "q4082",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Functional and regional anatomy"
+  },
+  {
+   "id": "q4083",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4084",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4085",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Vascular wall, microcirculation and lymphatic return"
+  },
+  {
+   "id": "q4086",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4087",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Autonomic, vascular and cardiac pharmacology"
+  },
+  {
+   "id": "q4088",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4089",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4090",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Congenital anatomy and circulatory transitions"
+  },
+  {
+   "id": "q4091",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Risk, rates and population surveillance"
+  },
+  {
+   "id": "q4092",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4093",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4094",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Male reproductive anatomy and function"
+  },
+  {
+   "id": "q4095",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Transfusion and maternal–fetal blood groups"
+  },
+  {
+   "id": "q4096",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cutaneous neoplasia and tissue injury"
+  },
+  {
+   "id": "q4097",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammation, infection and degeneration of the nervous system"
+  },
+  {
+   "id": "q4098",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pleural disease, thoracic anatomy and infection"
+  },
+  {
+   "id": "q4099",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4100",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Barriers to care, health literacy and team communication"
+  },
+  {
+   "id": "q4101",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Uncertainty and interpreting estimates"
+  },
+  {
+   "id": "q4102",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4103",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4104",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "GI development, blood supply and motility"
+  },
+  {
+   "id": "q4105",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4106",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "GI neoplasia and hereditary cancer"
+  },
+  {
+   "id": "q4107",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4108",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4109",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4110",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Shared decisions and risk communication"
+  },
+  {
+   "id": "q4111",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4112",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4113",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Liver injury and portal circulation"
+  },
+  {
+   "id": "q4114",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Capacity, autonomy, confidentiality and surrogates"
+  },
+  {
+   "id": "q4115",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pleural disease, thoracic anatomy and infection"
+  },
+  {
+   "id": "q4116",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4117",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4118",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Skeletal muscle, neuromuscular junction and repair"
+  },
+  {
+   "id": "q4119",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Bone, cartilage and mineralization"
+  },
+  {
+   "id": "q4120",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Difficult news, emotion and disagreement"
+  },
+  {
+   "id": "q4121",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4122",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4123",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cutaneous neoplasia and tissue injury"
+  },
+  {
+   "id": "q4124",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Reproductive infection and host response"
+  },
+  {
+   "id": "q4125",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Hypersensitivity and transplant immunology"
+  },
+  {
+   "id": "q4126",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4127",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Trial design and appraisal"
+  },
+  {
+   "id": "q4128",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Bias, confounding and effect modification"
+  },
+  {
+   "id": "q4129",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4130",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4131",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4132",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4133",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Seizure and movement disorders"
+  },
+  {
+   "id": "q4134",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Inflammation, infection and degeneration of the nervous system"
+  },
+  {
+   "id": "q4135",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4136",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4137",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4138",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Valves, endocardium and myocardium"
+  },
+  {
+   "id": "q4139",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pancreatic and biliary physiology and disease"
+  },
+  {
+   "id": "q4140",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Whole-body adaptation, shock and fluid shifts"
+  },
+  {
+   "id": "q4141",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Congenital anatomy and circulatory transitions"
+  },
+  {
+   "id": "q4142",
+   "system": "human-development",
+   "competency": "medical-knowledge",
+   "topicFamily": "Adolescence, growth and puberty"
+  },
+  {
+   "id": "q4143",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Male reproductive anatomy and function"
+  },
+  {
+   "id": "q4144",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Conduction, arrhythmias and drug action"
+  },
+  {
+   "id": "q4145",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4146",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4147",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Transfusion and maternal–fetal blood groups"
+  },
+  {
+   "id": "q4148",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4149",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Autonomic, vascular and cardiac pharmacology"
+  },
+  {
+   "id": "q4150",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "GI neoplasia and hereditary cancer"
+  },
+  {
+   "id": "q4151",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4152",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Diagnostic evidence and decision thresholds"
+  },
+  {
+   "id": "q4153",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4154",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4155",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Barriers to care, health literacy and team communication"
+  },
+  {
+   "id": "q4156",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4157",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4158",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Shared decisions and risk communication"
+  },
+  {
+   "id": "q4159",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4160",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4161",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Vascular wall, microcirculation and lymphatic return"
+  },
+  {
+   "id": "q4162",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4163",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic drug effects and environmental illness"
+  },
+  {
+   "id": "q4164",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4165",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4166",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4167",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4168",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Skeletal muscle, neuromuscular junction and repair"
+  },
+  {
+   "id": "q4169",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4170",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4171",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Bone, cartilage and mineralization"
+  },
+  {
+   "id": "q4172",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Conduction, arrhythmias and drug action"
+  },
+  {
+   "id": "q4173",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Functional and regional anatomy"
+  },
+  {
+   "id": "q4174",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Reproductive infection and host response"
+  },
+  {
+   "id": "q4175",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4176",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4177",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pleural disease, thoracic anatomy and infection"
+  },
+  {
+   "id": "q4178",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4179",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4180",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4181",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4182",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q4183",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4184",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Esophagus, stomach and acid suppression"
+  },
+  {
+   "id": "q4185",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Risk, rates and population surveillance"
+  },
+  {
+   "id": "q4186",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4187",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4188",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Valves, endocardium and myocardium"
+  },
+  {
+   "id": "q4189",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4190",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Liver injury and portal circulation"
+  },
+  {
+   "id": "q4191",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammation, infection and degeneration of the nervous system"
+  },
+  {
+   "id": "q4192",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4193",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4194",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4195",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4196",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4197",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4198",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4199",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4200",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4201",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4202",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4203",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Seizure and movement disorders"
+  },
+  {
+   "id": "q4204",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4205",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Difficult news, emotion and disagreement"
+  },
+  {
+   "id": "q4206",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Uncertainty and interpreting estimates"
+  },
+  {
+   "id": "q4207",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pancreatic and biliary physiology and disease"
+  },
+  {
+   "id": "q4208",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4209",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4210",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Barriers to care, health literacy and team communication"
+  },
+  {
+   "id": "q4211",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cutaneous neoplasia and tissue injury"
+  },
+  {
+   "id": "q4212",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Hypersensitivity and transplant immunology"
+  },
+  {
+   "id": "q4213",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "GI development, blood supply and motility"
+  },
+  {
+   "id": "q4214",
+   "system": "human-development",
+   "competency": "medical-knowledge",
+   "topicFamily": "Childhood development and surveillance"
+  },
+  {
+   "id": "q4215",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4216",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Congenital anatomy and circulatory transitions"
+  },
+  {
+   "id": "q4217",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Trial design and appraisal"
+  },
+  {
+   "id": "q4218",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4219",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4220",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Capacity, autonomy, confidentiality and surrogates"
+  },
+  {
+   "id": "q4221",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4222",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4223",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4224",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4225",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Whole-body adaptation, shock and fluid shifts"
+  },
+  {
+   "id": "q4226",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q4227",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4228",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4229",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4230",
+   "system": "human-development",
+   "competency": "medical-knowledge",
+   "topicFamily": "Healthy aging and functional reserve"
+  },
+  {
+   "id": "q4231",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Bias, confounding and effect modification"
+  },
+  {
+   "id": "q4232",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4233",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4234",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Transfusion and maternal–fetal blood groups"
+  },
+  {
+   "id": "q4235",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4236",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Seizure and movement disorders"
+  },
+  {
+   "id": "q4237",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4238",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Research ethics and participant safeguards"
+  },
+  {
+   "id": "q4239",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4240",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4241",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4242",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4243",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Functional and regional anatomy"
+  },
+  {
+   "id": "q4244",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4245",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Vascular wall, microcirculation and lymphatic return"
+  },
+  {
+   "id": "q4246",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Conduction, arrhythmias and drug action"
+  },
+  {
+   "id": "q4247",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4248",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4249",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4250",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Esophagus, stomach and acid suppression"
+  },
+  {
+   "id": "q4251",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Bone, cartilage and mineralization"
+  },
+  {
+   "id": "q4252",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4253",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Male reproductive anatomy and function"
+  },
+  {
+   "id": "q4254",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Difficult news, emotion and disagreement"
+  },
+  {
+   "id": "q4255",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4256",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Whole-body adaptation, shock and fluid shifts"
+  },
+  {
+   "id": "q4257",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Liver injury and portal circulation"
+  },
+  {
+   "id": "q4258",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic drug effects and environmental illness"
+  },
+  {
+   "id": "q4259",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Reproductive infection and host response"
+  },
+  {
+   "id": "q4260",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4261",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "GI neoplasia and hereditary cancer"
+  },
+  {
+   "id": "q4262",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4263",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Shared decisions and risk communication"
+  },
+  {
+   "id": "q4264",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Skeletal muscle, neuromuscular junction and repair"
+  },
+  {
+   "id": "q4265",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pleural disease, thoracic anatomy and infection"
+  },
+  {
+   "id": "q4266",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4267",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cutaneous neoplasia and tissue injury"
+  },
+  {
+   "id": "q4268",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4269",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Bone, cartilage and mineralization"
+  },
+  {
+   "id": "q4270",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Risk, rates and population surveillance"
+  },
+  {
+   "id": "q4271",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4272",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4273",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4274",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4275",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4276",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Hypersensitivity and transplant immunology"
+  },
+  {
+   "id": "q4277",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4278",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4279",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4280",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Capacity, autonomy, confidentiality and surrogates"
+  },
+  {
+   "id": "q4281",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Liver injury and portal circulation"
+  },
+  {
+   "id": "q4282",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Valves, endocardium and myocardium"
+  },
+  {
+   "id": "q4283",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4284",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Autonomic, vascular and cardiac pharmacology"
+  },
+  {
+   "id": "q4285",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4286",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4287",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4288",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4289",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4290",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4291",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4292",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "GI development, blood supply and motility"
+  },
+  {
+   "id": "q4293",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4294",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pancreatic and biliary physiology and disease"
+  },
+  {
+   "id": "q4295",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4296",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Barriers to care, health literacy and team communication"
+  },
+  {
+   "id": "q4297",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Diagnostic evidence and decision thresholds"
+  },
+  {
+   "id": "q4298",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4299",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4300",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammation, infection and degeneration of the nervous system"
+  },
+  {
+   "id": "q4301",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q4302",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4303",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4304",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4305",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Conduction, arrhythmias and drug action"
+  },
+  {
+   "id": "q4306",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4307",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4308",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Congenital anatomy and circulatory transitions"
+  },
+  {
+   "id": "q4309",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4310",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Valves, endocardium and myocardium"
+  },
+  {
+   "id": "q4311",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4312",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pancreatic and biliary physiology and disease"
+  },
+  {
+   "id": "q4313",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Uncertainty and interpreting estimates"
+  },
+  {
+   "id": "q4314",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pleural disease, thoracic anatomy and infection"
+  },
+  {
+   "id": "q4315",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Vascular wall, microcirculation and lymphatic return"
+  },
+  {
+   "id": "q4316",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4317",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4318",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4319",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "GI neoplasia and hereditary cancer"
+  },
+  {
+   "id": "q4320",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4321",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Esophagus, stomach and acid suppression"
+  },
+  {
+   "id": "q4322",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Seizure and movement disorders"
+  },
+  {
+   "id": "q4323",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4324",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Skeletal muscle, neuromuscular junction and repair"
+  },
+  {
+   "id": "q4325",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4326",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Reproductive infection and host response"
+  },
+  {
+   "id": "q4327",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Shared decisions and risk communication"
+  },
+  {
+   "id": "q4328",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4329",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Difficult news, emotion and disagreement"
+  },
+  {
+   "id": "q4330",
+   "system": "human-development",
+   "competency": "medical-knowledge",
+   "topicFamily": "Childhood development and surveillance"
+  },
+  {
+   "id": "q4331",
+   "system": "human-development",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Adolescence, growth and puberty"
+  },
+  {
+   "id": "q4332",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4333",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Bias, confounding and effect modification"
+  },
+  {
+   "id": "q4334",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4335",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4336",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Male reproductive anatomy and function"
+  },
+  {
+   "id": "q4337",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4338",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4339",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4340",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4341",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4342",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4343",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Capacity, autonomy, confidentiality and surrogates"
+  },
+  {
+   "id": "q4344",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4345",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4346",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4347",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4348",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4349",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4350",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4351",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4352",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "GI development, blood supply and motility"
+  },
+  {
+   "id": "q4353",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4354",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Reproductive infection and host response"
+  },
+  {
+   "id": "q4355",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Shared decisions and risk communication"
+  },
+  {
+   "id": "q4356",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4357",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Autonomic, vascular and cardiac pharmacology"
+  },
+  {
+   "id": "q4358",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Trial design and appraisal"
+  },
+  {
+   "id": "q4359",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Conduction, arrhythmias and drug action"
+  },
+  {
+   "id": "q4360",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Diagnostic evidence and decision thresholds"
+  },
+  {
+   "id": "q4361",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Systemic drug effects and environmental illness"
+  },
+  {
+   "id": "q4362",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Hypersensitivity and transplant immunology"
+  },
+  {
+   "id": "q4363",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4364",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4365",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Liver injury and portal circulation"
+  },
+  {
+   "id": "q4366",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4367",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pleural disease, thoracic anatomy and infection"
+  },
+  {
+   "id": "q4368",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4369",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Transfusion and maternal–fetal blood groups"
+  },
+  {
+   "id": "q4370",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4371",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4372",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Bone, cartilage and mineralization"
+  },
+  {
+   "id": "q4373",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4374",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4375",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4376",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4377",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4378",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Skeletal muscle, neuromuscular junction and repair"
+  },
+  {
+   "id": "q4379",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Barriers to care, health literacy and team communication"
+  },
+  {
+   "id": "q4380",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4381",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cutaneous neoplasia and tissue injury"
+  },
+  {
+   "id": "q4382",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Valves, endocardium and myocardium"
+  },
+  {
+   "id": "q4383",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4384",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Whole-body adaptation, shock and fluid shifts"
+  },
+  {
+   "id": "q4385",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q4386",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammation, infection and degeneration of the nervous system"
+  },
+  {
+   "id": "q4387",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4388",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Risk, rates and population surveillance"
+  },
+  {
+   "id": "q4389",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4390",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4391",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4392",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4393",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Capacity, autonomy, confidentiality and surrogates"
+  },
+  {
+   "id": "q4394",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4395",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pancreatic and biliary physiology and disease"
+  },
+  {
+   "id": "q4396",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4397",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q4398",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4399",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4400",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4401",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4402",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4403",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Difficult news, emotion and disagreement"
+  },
+  {
+   "id": "q4404",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Vascular wall, microcirculation and lymphatic return"
+  },
+  {
+   "id": "q4405",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Congenital anatomy and circulatory transitions"
+  },
+  {
+   "id": "q4406",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4407",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4408",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4409",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cutaneous neoplasia and tissue injury"
+  },
+  {
+   "id": "q4410",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4411",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Hypersensitivity and transplant immunology"
+  },
+  {
+   "id": "q4412",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4413",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4414",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Whole-body adaptation, shock and fluid shifts"
+  },
+  {
+   "id": "q4415",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4416",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4417",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Bias, confounding and effect modification"
+  },
+  {
+   "id": "q4418",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Seizure and movement disorders"
+  },
+  {
+   "id": "q4419",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4420",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4421",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4422",
+   "system": "human-development",
+   "competency": "medical-knowledge",
+   "topicFamily": "Healthy aging and functional reserve"
+  },
+  {
+   "id": "q4423",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Functional and regional anatomy"
+  },
+  {
+   "id": "q4424",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Male reproductive anatomy and function"
+  },
+  {
+   "id": "q4425",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Esophagus, stomach and acid suppression"
+  },
+  {
+   "id": "q4426",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4427",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4428",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4429",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4430",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Functional and regional anatomy"
+  },
+  {
+   "id": "q4431",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Skeletal muscle, neuromuscular junction and repair"
+  },
+  {
+   "id": "q4432",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4433",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4434",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4435",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4436",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4437",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4438",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4439",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Reproductive infection and host response"
+  },
+  {
+   "id": "q4440",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Difficult news, emotion and disagreement"
+  },
+  {
+   "id": "q4441",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4442",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Uncertainty and interpreting estimates"
+  },
+  {
+   "id": "q4443",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Conduction, arrhythmias and drug action"
+  },
+  {
+   "id": "q4444",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pleural disease, thoracic anatomy and infection"
+  },
+  {
+   "id": "q4445",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4446",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4447",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q4448",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4449",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4450",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4451",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4452",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4453",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Trial design and appraisal"
+  },
+  {
+   "id": "q4454",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Bone, cartilage and mineralization"
+  },
+  {
+   "id": "q4455",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammation, infection and degeneration of the nervous system"
+  },
+  {
+   "id": "q4456",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Barriers to care, health literacy and team communication"
+  },
+  {
+   "id": "q4457",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4458",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Valves, endocardium and myocardium"
+  },
+  {
+   "id": "q4459",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Shared decisions and risk communication"
+  },
+  {
+   "id": "q4460",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "GI neoplasia and hereditary cancer"
+  },
+  {
+   "id": "q4461",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4462",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4463",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Autonomic, vascular and cardiac pharmacology"
+  },
+  {
+   "id": "q4464",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4465",
+   "system": "human-development",
+   "competency": "medical-knowledge",
+   "topicFamily": "Adolescence, growth and puberty"
+  },
+  {
+   "id": "q4466",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Liver injury and portal circulation"
+  },
+  {
+   "id": "q4467",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4468",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4469",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Reproductive infection and host response"
+  },
+  {
+   "id": "q4470",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "GI development, blood supply and motility"
+  },
+  {
+   "id": "q4471",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4472",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Whole-body adaptation, shock and fluid shifts"
+  },
+  {
+   "id": "q4473",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Transfusion and maternal–fetal blood groups"
+  },
+  {
+   "id": "q4474",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Esophagus, stomach and acid suppression"
+  },
+  {
+   "id": "q4475",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Hypersensitivity and transplant immunology"
+  },
+  {
+   "id": "q4476",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4477",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4478",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4479",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Vascular wall, microcirculation and lymphatic return"
+  },
+  {
+   "id": "q4480",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Conduction, arrhythmias and drug action"
+  },
+  {
+   "id": "q4481",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic drug effects and environmental illness"
+  },
+  {
+   "id": "q4482",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pleural disease, thoracic anatomy and infection"
+  },
+  {
+   "id": "q4483",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4484",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Diagnostic evidence and decision thresholds"
+  },
+  {
+   "id": "q4485",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4486",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4487",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Shared decisions and risk communication"
+  },
+  {
+   "id": "q4488",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4489",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4490",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4491",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Capacity, autonomy, confidentiality and surrogates"
+  },
+  {
+   "id": "q4492",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Male reproductive anatomy and function"
+  },
+  {
+   "id": "q4493",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cutaneous neoplasia and tissue injury"
+  },
+  {
+   "id": "q4494",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4495",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4496",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Skeletal muscle, neuromuscular junction and repair"
+  },
+  {
+   "id": "q4497",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4498",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pancreatic and biliary physiology and disease"
+  },
+  {
+   "id": "q4499",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4500",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4501",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Bone, cartilage and mineralization"
+  },
+  {
+   "id": "q4502",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Bias, confounding and effect modification"
+  },
+  {
+   "id": "q4503",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4504",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Congenital anatomy and circulatory transitions"
+  },
+  {
+   "id": "q4505",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Seizure and movement disorders"
+  },
+  {
+   "id": "q4506",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4507",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4508",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4509",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4510",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4511",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Uncertainty and interpreting estimates"
+  },
+  {
+   "id": "q4512",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "GI neoplasia and hereditary cancer"
+  },
+  {
+   "id": "q4513",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4514",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4515",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Seizure and movement disorders"
+  },
+  {
+   "id": "q4516",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4517",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4518",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4519",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4520",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Valves, endocardium and myocardium"
+  },
+  {
+   "id": "q4521",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4522",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q4523",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4524",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Risk, rates and population surveillance"
+  },
+  {
+   "id": "q4525",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4526",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4527",
+   "system": "human-development",
+   "competency": "medical-knowledge",
+   "topicFamily": "Childhood development and surveillance"
+  },
+  {
+   "id": "q4528",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4529",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4530",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4531",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4532",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Conduction, arrhythmias and drug action"
+  },
+  {
+   "id": "q4533",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Liver injury and portal circulation"
+  },
+  {
+   "id": "q4534",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Barriers to care, health literacy and team communication"
+  },
+  {
+   "id": "q4535",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4536",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4537",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4538",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4539",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4540",
+   "system": "human-development",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Childhood development and surveillance"
+  },
+  {
+   "id": "q4541",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4542",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Difficult news, emotion and disagreement"
+  },
+  {
+   "id": "q4543",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammation, infection and degeneration of the nervous system"
+  },
+  {
+   "id": "q4544",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4545",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Liver injury and portal circulation"
+  },
+  {
+   "id": "q4546",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4547",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Whole-body adaptation, shock and fluid shifts"
+  },
+  {
+   "id": "q4548",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4549",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4550",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Shared decisions and risk communication"
+  },
+  {
+   "id": "q4551",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Capacity, autonomy, confidentiality and surrogates"
+  },
+  {
+   "id": "q4552",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Diagnostic evidence and decision thresholds"
+  },
+  {
+   "id": "q4553",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Congenital anatomy and circulatory transitions"
+  },
+  {
+   "id": "q4554",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Skeletal muscle, neuromuscular junction and repair"
+  },
+  {
+   "id": "q4555",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pleural disease, thoracic anatomy and infection"
+  },
+  {
+   "id": "q4556",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic drug effects and environmental illness"
+  },
+  {
+   "id": "q4557",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Bias, confounding and effect modification"
+  },
+  {
+   "id": "q4558",
+   "system": "human-development",
+   "competency": "medical-knowledge",
+   "topicFamily": "Healthy aging and functional reserve"
+  },
+  {
+   "id": "q4559",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4560",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Male reproductive anatomy and function"
+  },
+  {
+   "id": "q4561",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4562",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cutaneous neoplasia and tissue injury"
+  },
+  {
+   "id": "q4563",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Bone, cartilage and mineralization"
+  },
+  {
+   "id": "q4564",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Esophagus, stomach and acid suppression"
+  },
+  {
+   "id": "q4565",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4566",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4567",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4568",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4569",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "GI development, blood supply and motility"
+  },
+  {
+   "id": "q4570",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4571",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Seizure and movement disorders"
+  },
+  {
+   "id": "q4572",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Transfusion and maternal–fetal blood groups"
+  },
+  {
+   "id": "q4573",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4574",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4575",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4576",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4577",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pancreatic and biliary physiology and disease"
+  },
+  {
+   "id": "q4578",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Vascular wall, microcirculation and lymphatic return"
+  },
+  {
+   "id": "q4579",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4580",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Reproductive infection and host response"
+  },
+  {
+   "id": "q4581",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4582",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4583",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4584",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Hypersensitivity and transplant immunology"
+  },
+  {
+   "id": "q4585",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4586",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4587",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Shared decisions and risk communication"
+  },
+  {
+   "id": "q4588",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Bone, cartilage and mineralization"
+  },
+  {
+   "id": "q4589",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4590",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Barriers to care, health literacy and team communication"
+  },
+  {
+   "id": "q4591",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Reproductive infection and host response"
+  },
+  {
+   "id": "q4592",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Skeletal muscle, neuromuscular junction and repair"
+  },
+  {
+   "id": "q4593",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4594",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4595",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4596",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Risk, rates and population surveillance"
+  },
+  {
+   "id": "q4597",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4598",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4599",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4600",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "GI neoplasia and hereditary cancer"
+  },
+  {
+   "id": "q4601",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4602",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Difficult news, emotion and disagreement"
+  },
+  {
+   "id": "q4603",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4604",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Valves, endocardium and myocardium"
+  },
+  {
+   "id": "q4605",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4606",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Autonomic, vascular and cardiac pharmacology"
+  },
+  {
+   "id": "q4607",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4608",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Functional and regional anatomy"
+  },
+  {
+   "id": "q4609",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4610",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pleural disease, thoracic anatomy and infection"
+  },
+  {
+   "id": "q4611",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Conduction, arrhythmias and drug action"
+  },
+  {
+   "id": "q4612",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4613",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Trial design and appraisal"
+  },
+  {
+   "id": "q4614",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4615",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Liver injury and portal circulation"
+  },
+  {
+   "id": "q4616",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammation, infection and degeneration of the nervous system"
+  },
+  {
+   "id": "q4617",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4618",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Hypersensitivity and transplant immunology"
+  },
+  {
+   "id": "q4619",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4620",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4621",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4622",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4623",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4624",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4625",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q4626",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4627",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4628",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4629",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Vascular wall, microcirculation and lymphatic return"
+  },
+  {
+   "id": "q4630",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4631",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Functional and regional anatomy"
+  },
+  {
+   "id": "q4632",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Male reproductive anatomy and function"
+  },
+  {
+   "id": "q4633",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4634",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4635",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4636",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4637",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4638",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Esophagus, stomach and acid suppression"
+  },
+  {
+   "id": "q4639",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pancreatic and biliary physiology and disease"
+  },
+  {
+   "id": "q4640",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Congenital anatomy and circulatory transitions"
+  },
+  {
+   "id": "q4641",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4642",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Uncertainty and interpreting estimates"
+  },
+  {
+   "id": "q4643",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Difficult news, emotion and disagreement"
+  },
+  {
+   "id": "q4644",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cutaneous neoplasia and tissue injury"
+  },
+  {
+   "id": "q4645",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4646",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4647",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4648",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Bias, confounding and effect modification"
+  },
+  {
+   "id": "q4649",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4650",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4651",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4652",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4653",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Whole-body adaptation, shock and fluid shifts"
+  },
+  {
+   "id": "q4654",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4655",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4656",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "GI development, blood supply and motility"
+  },
+  {
+   "id": "q4657",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4658",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4659",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Capacity, autonomy, confidentiality and surrogates"
+  },
+  {
+   "id": "q4660",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4661",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4662",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q4663",
+   "system": "human-development",
+   "competency": "medical-knowledge",
+   "topicFamily": "Adolescence, growth and puberty"
+  },
+  {
+   "id": "q4664",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4665",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Seizure and movement disorders"
+  },
+  {
+   "id": "q4666",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Valves, endocardium and myocardium"
+  },
+  {
+   "id": "q4667",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4668",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammation, infection and degeneration of the nervous system"
+  },
+  {
+   "id": "q4669",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Conduction, arrhythmias and drug action"
+  },
+  {
+   "id": "q4670",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4671",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4672",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Skeletal muscle, neuromuscular junction and repair"
+  },
+  {
+   "id": "q4673",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4674",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4675",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4676",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4677",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Trial design and appraisal"
+  },
+  {
+   "id": "q4678",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4679",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4680",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Reproductive infection and host response"
+  },
+  {
+   "id": "q4681",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Hypersensitivity and transplant immunology"
+  },
+  {
+   "id": "q4682",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4683",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4684",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4685",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Diagnostic evidence and decision thresholds"
+  },
+  {
+   "id": "q4686",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Whole-body adaptation, shock and fluid shifts"
+  },
+  {
+   "id": "q4687",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Transfusion and maternal–fetal blood groups"
+  },
+  {
+   "id": "q4688",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Autonomic, vascular and cardiac pharmacology"
+  },
+  {
+   "id": "q4689",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cutaneous neoplasia and tissue injury"
+  },
+  {
+   "id": "q4690",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4691",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Barriers to care, health literacy and team communication"
+  },
+  {
+   "id": "q4692",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4693",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4694",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4695",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q4696",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4697",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Bone, cartilage and mineralization"
+  },
+  {
+   "id": "q4698",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4699",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4700",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic drug effects and environmental illness"
+  },
+  {
+   "id": "q4701",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4702",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Shared decisions and risk communication"
+  },
+  {
+   "id": "q4703",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pleural disease, thoracic anatomy and infection"
+  },
+  {
+   "id": "q4704",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4705",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Liver injury and portal circulation"
+  },
+  {
+   "id": "q4706",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4707",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4708",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4709",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4710",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4711",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4712",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Bias, confounding and effect modification"
+  },
+  {
+   "id": "q4713",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4714",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4715",
+   "system": "human-development",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Childhood development and surveillance"
+  },
+  {
+   "id": "q4716",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4717",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Vascular wall, microcirculation and lymphatic return"
+  },
+  {
+   "id": "q4718",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4719",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Risk, rates and population surveillance"
+  },
+  {
+   "id": "q4720",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4721",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pleural disease, thoracic anatomy and infection"
+  },
+  {
+   "id": "q4722",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Valves, endocardium and myocardium"
+  },
+  {
+   "id": "q4723",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Difficult news, emotion and disagreement"
+  },
+  {
+   "id": "q4724",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4725",
+   "system": "human-development",
+   "competency": "medical-knowledge",
+   "topicFamily": "Healthy aging and functional reserve"
+  },
+  {
+   "id": "q4726",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pancreatic and biliary physiology and disease"
+  },
+  {
+   "id": "q4727",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "GI neoplasia and hereditary cancer"
+  },
+  {
+   "id": "q4728",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Conduction, arrhythmias and drug action"
+  },
+  {
+   "id": "q4729",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Shared decisions and risk communication"
+  },
+  {
+   "id": "q4730",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Esophagus, stomach and acid suppression"
+  },
+  {
+   "id": "q4731",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Capacity, autonomy, confidentiality and surrogates"
+  },
+  {
+   "id": "q4732",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4733",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Congenital anatomy and circulatory transitions"
+  },
+  {
+   "id": "q4734",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4735",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4736",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Reproductive infection and host response"
+  },
+  {
+   "id": "q4737",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4738",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Bone, cartilage and mineralization"
+  },
+  {
+   "id": "q4739",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4740",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Male reproductive anatomy and function"
+  },
+  {
+   "id": "q4741",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4742",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Liver injury and portal circulation"
+  },
+  {
+   "id": "q4743",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4744",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4745",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4746",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Seizure and movement disorders"
+  },
+  {
+   "id": "q4747",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4748",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4749",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammation, infection and degeneration of the nervous system"
+  },
+  {
+   "id": "q4750",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4751",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q4752",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic drug effects and environmental illness"
+  },
+  {
+   "id": "q4753",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Uncertainty and interpreting estimates"
+  },
+  {
+   "id": "q4754",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Autonomic, vascular and cardiac pharmacology"
+  },
+  {
+   "id": "q4755",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4756",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4757",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Diagnostic evidence and decision thresholds"
+  },
+  {
+   "id": "q4758",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Transfusion and maternal–fetal blood groups"
+  },
+  {
+   "id": "q4759",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Skeletal muscle, neuromuscular junction and repair"
+  },
+  {
+   "id": "q4760",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4761",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4762",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Functional and regional anatomy"
+  },
+  {
+   "id": "q4763",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Capacity, autonomy, confidentiality and surrogates"
+  },
+  {
+   "id": "q4764",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Barriers to care, health literacy and team communication"
+  },
+  {
+   "id": "q4765",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Whole-body adaptation, shock and fluid shifts"
+  },
+  {
+   "id": "q4766",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4767",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4768",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4769",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4770",
+   "system": "human-development",
+   "competency": "medical-knowledge",
+   "topicFamily": "Adolescence, growth and puberty"
+  },
+  {
+   "id": "q4771",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4772",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4773",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pancreatic and biliary physiology and disease"
+  },
+  {
+   "id": "q4774",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4775",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "GI development, blood supply and motility"
+  },
+  {
+   "id": "q4776",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4777",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4778",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4779",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4780",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Hypersensitivity and transplant immunology"
+  },
+  {
+   "id": "q4781",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4782",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Valves, endocardium and myocardium"
+  },
+  {
+   "id": "q4783",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4784",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4785",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4786",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4787",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4788",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4789",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4790",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Male reproductive anatomy and function"
+  },
+  {
+   "id": "q4791",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pleural disease, thoracic anatomy and infection"
+  },
+  {
+   "id": "q4792",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4793",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q4794",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Liver injury and portal circulation"
+  },
+  {
+   "id": "q4795",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4796",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4797",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Bone, cartilage and mineralization"
+  },
+  {
+   "id": "q4798",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4799",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4800",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammation, infection and degeneration of the nervous system"
+  },
+  {
+   "id": "q4801",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4802",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4803",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4804",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4805",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4806",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Research ethics and participant safeguards"
+  },
+  {
+   "id": "q4807",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4808",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cutaneous neoplasia and tissue injury"
+  },
+  {
+   "id": "q4809",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Difficult news, emotion and disagreement"
+  },
+  {
+   "id": "q4810",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Seizure and movement disorders"
+  },
+  {
+   "id": "q4811",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4812",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Bias, confounding and effect modification"
+  },
+  {
+   "id": "q4813",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4814",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Shared decisions and risk communication"
+  },
+  {
+   "id": "q4815",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4816",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "GI neoplasia and hereditary cancer"
+  },
+  {
+   "id": "q4817",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Vascular wall, microcirculation and lymphatic return"
+  },
+  {
+   "id": "q4818",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Conduction, arrhythmias and drug action"
+  },
+  {
+   "id": "q4819",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Congenital anatomy and circulatory transitions"
+  },
+  {
+   "id": "q4820",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4821",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4822",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4823",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4824",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4825",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Skeletal muscle, neuromuscular junction and repair"
+  },
+  {
+   "id": "q4826",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Reproductive infection and host response"
+  },
+  {
+   "id": "q4827",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4828",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4829",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "GI development, blood supply and motility"
+  },
+  {
+   "id": "q4830",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4831",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Seizure and movement disorders"
+  },
+  {
+   "id": "q4832",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Transfusion and maternal–fetal blood groups"
+  },
+  {
+   "id": "q4833",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Liver injury and portal circulation"
+  },
+  {
+   "id": "q4834",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4835",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pancreatic and biliary physiology and disease"
+  },
+  {
+   "id": "q4836",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Trial design and appraisal"
+  },
+  {
+   "id": "q4837",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4838",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4839",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4840",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4841",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4842",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Valves, endocardium and myocardium"
+  },
+  {
+   "id": "q4843",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4844",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4845",
+   "system": "human-development",
+   "competency": "medical-knowledge",
+   "topicFamily": "Childhood development and surveillance"
+  },
+  {
+   "id": "q4846",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4847",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Whole-body adaptation, shock and fluid shifts"
+  },
+  {
+   "id": "q4848",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4849",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4850",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Hypersensitivity and transplant immunology"
+  },
+  {
+   "id": "q4851",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Conduction, arrhythmias and drug action"
+  },
+  {
+   "id": "q4852",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4853",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Esophagus, stomach and acid suppression"
+  },
+  {
+   "id": "q4854",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Capacity, autonomy, confidentiality and surrogates"
+  },
+  {
+   "id": "q4855",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4856",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Difficult news, emotion and disagreement"
+  },
+  {
+   "id": "q4857",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4858",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Bone, cartilage and mineralization"
+  },
+  {
+   "id": "q4859",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cutaneous neoplasia and tissue injury"
+  },
+  {
+   "id": "q4860",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Barriers to care, health literacy and team communication"
+  },
+  {
+   "id": "q4861",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Reproductive infection and host response"
+  },
+  {
+   "id": "q4862",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4863",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4864",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Risk, rates and population surveillance"
+  },
+  {
+   "id": "q4865",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4866",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4867",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4868",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4869",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Congenital anatomy and circulatory transitions"
+  },
+  {
+   "id": "q4870",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4871",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4872",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4873",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Diagnostic evidence and decision thresholds"
+  },
+  {
+   "id": "q4874",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pleural disease, thoracic anatomy and infection"
+  },
+  {
+   "id": "q4875",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q4876",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4877",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Male reproductive anatomy and function"
+  },
+  {
+   "id": "q4878",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Autonomic, vascular and cardiac pharmacology"
+  },
+  {
+   "id": "q4879",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4880",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4881",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4882",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4883",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4884",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4885",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4886",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "GI neoplasia and hereditary cancer"
+  },
+  {
+   "id": "q4887",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4888",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4889",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4890",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4891",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4892",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Functional and regional anatomy"
+  },
+  {
+   "id": "q4893",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Shared decisions and risk communication"
+  },
+  {
+   "id": "q4894",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Inflammation, infection and degeneration of the nervous system"
+  },
+  {
+   "id": "q4895",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4896",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4897",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic drug effects and environmental illness"
+  },
+  {
+   "id": "q4898",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4899",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4900",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Barriers to care, health literacy and team communication"
+  },
+  {
+   "id": "q4901",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Skeletal muscle, neuromuscular junction and repair"
+  },
+  {
+   "id": "q4902",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Uncertainty and interpreting estimates"
+  },
+  {
+   "id": "q4903",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4904",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4905",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Esophagus, stomach and acid suppression"
+  },
+  {
+   "id": "q4906",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4907",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4908",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q4909",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q4910",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Skeletal muscle, neuromuscular junction and repair"
+  },
+  {
+   "id": "q4911",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q4912",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4913",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q4914",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4915",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Vascular wall, microcirculation and lymphatic return"
+  },
+  {
+   "id": "q4916",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Hypersensitivity and transplant immunology"
+  },
+  {
+   "id": "q4917",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Reproductive infection and host response"
+  },
+  {
+   "id": "q4918",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q4919",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q4920",
+   "system": "human-development",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Healthy aging and functional reserve"
+  },
+  {
+   "id": "q4921",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4922",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4923",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4924",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4925",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Bone, cartilage and mineralization"
+  },
+  {
+   "id": "q4926",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4927",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Liver injury and portal circulation"
+  },
+  {
+   "id": "q4928",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Capacity, autonomy, confidentiality and surrogates"
+  },
+  {
+   "id": "q4929",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pancreatic and biliary physiology and disease"
+  },
+  {
+   "id": "q4930",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Shared decisions and risk communication"
+  },
+  {
+   "id": "q4931",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4932",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4933",
+   "system": "human-development",
+   "competency": "medical-knowledge",
+   "topicFamily": "Adolescence, growth and puberty"
+  },
+  {
+   "id": "q4934",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Bias, confounding and effect modification"
+  },
+  {
+   "id": "q4935",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Difficult news, emotion and disagreement"
+  },
+  {
+   "id": "q4936",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Valves, endocardium and myocardium"
+  },
+  {
+   "id": "q4937",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q4938",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cutaneous neoplasia and tissue injury"
+  },
+  {
+   "id": "q4939",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4940",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4941",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Seizure and movement disorders"
+  },
+  {
+   "id": "q4942",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Conduction, arrhythmias and drug action"
+  },
+  {
+   "id": "q4943",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Whole-body adaptation, shock and fluid shifts"
+  },
+  {
+   "id": "q4944",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pleural disease, thoracic anatomy and infection"
+  },
+  {
+   "id": "q4945",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Trial design and appraisal"
+  },
+  {
+   "id": "q4946",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q4947",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q4948",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "GI neoplasia and hereditary cancer"
+  },
+  {
+   "id": "q4949",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Uncertainty and interpreting estimates"
+  },
+  {
+   "id": "q4950",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Transfusion and maternal–fetal blood groups"
+  },
+  {
+   "id": "q4951",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4952",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Hypersensitivity and transplant immunology"
+  },
+  {
+   "id": "q4953",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4954",
+   "system": "human-development",
+   "competency": "medical-knowledge",
+   "topicFamily": "Childhood development and surveillance"
+  },
+  {
+   "id": "q4955",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Congenital anatomy and circulatory transitions"
+  },
+  {
+   "id": "q4956",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "GI development, blood supply and motility"
+  },
+  {
+   "id": "q4957",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4958",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4959",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Esophagus, stomach and acid suppression"
+  },
+  {
+   "id": "q4960",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Vascular wall, microcirculation and lymphatic return"
+  },
+  {
+   "id": "q4961",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Reproductive infection and host response"
+  },
+  {
+   "id": "q4962",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Male reproductive anatomy and function"
+  },
+  {
+   "id": "q4963",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  },
+  {
+   "id": "q4964",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammation, infection and degeneration of the nervous system"
+  },
+  {
+   "id": "q4965",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q4966",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Barriers to care, health literacy and team communication"
+  },
+  {
+   "id": "q4967",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Autonomic, vascular and cardiac pharmacology"
+  },
+  {
+   "id": "q4968",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q4969",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Systemic drug effects and environmental illness"
+  },
+  {
+   "id": "q4970",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Capacity, autonomy, confidentiality and surrogates"
+  },
+  {
+   "id": "q4971",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q4972",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q4973",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4974",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q4975",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4976",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Risk, rates and population surveillance"
+  },
+  {
+   "id": "q4977",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q4978",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4979",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q4980",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q4981",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Seizure and movement disorders"
+  },
+  {
+   "id": "q4982",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pleural disease, thoracic anatomy and infection"
+  },
+  {
+   "id": "q4983",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Functional and regional anatomy"
+  },
+  {
+   "id": "q4984",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Whole-body adaptation, shock and fluid shifts"
+  },
+  {
+   "id": "q4985",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cutaneous neoplasia and tissue injury"
+  },
+  {
+   "id": "q4986",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Alveolar, interstitial and pulmonary vascular disease"
+  },
+  {
+   "id": "q4987",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glomerular, vascular and inflammatory renal disease"
+  },
+  {
+   "id": "q4988",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Bias, confounding and effect modification"
+  },
+  {
+   "id": "q4989",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Tubular transport, water balance and diuretics"
+  },
+  {
+   "id": "q4990",
+   "system": "blood-immune",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Marrow, lymphoid tissue and malignancy"
+  },
+  {
+   "id": "q4991",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Eliciting the patient's perspective and visit agenda"
+  },
+  {
+   "id": "q4992",
+   "system": "cardiovascular",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Conduction, arrhythmias and drug action"
+  },
+  {
+   "id": "q4993",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Difficult news, emotion and disagreement"
+  },
+  {
+   "id": "q4994",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Thyroid, adrenal and pituitary systems"
+  },
+  {
+   "id": "q4995",
+   "system": "multisystem",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Systemic infection and immune-mediated disease"
+  },
+  {
+   "id": "q4996",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Pregnancy, placentation and perinatal physiology"
+  },
+  {
+   "id": "q4997",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Bone, cartilage and mineralization"
+  },
+  {
+   "id": "q4998",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and degenerative joint disease"
+  },
+  {
+   "id": "q4999",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Red-cell production and survival"
+  },
+  {
+   "id": "q5000",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory, infectious and immune intestinal disease"
+  },
+  {
+   "id": "q5001",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Brain, cord and peripheral localization"
+  },
+  {
+   "id": "q5002",
+   "system": "gastrointestinal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Pancreatic and biliary physiology and disease"
+  },
+  {
+   "id": "q5003",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Female reproductive tract, breast and neoplasia"
+  },
+  {
+   "id": "q5004",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Genetics, inheritance and molecular diagnosis"
+  },
+  {
+   "id": "q5005",
+   "system": "reproductive-endocrine",
+   "competency": "medical-knowledge",
+   "topicFamily": "Glucose regulation and endocrine integration"
+  },
+  {
+   "id": "q5006",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Valves, endocardium and myocardium"
+  },
+  {
+   "id": "q5007",
+   "system": "gastrointestinal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Liver injury and portal circulation"
+  },
+  {
+   "id": "q5008",
+   "system": "respiratory-renal",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Airway disease and respiratory pharmacology"
+  },
+  {
+   "id": "q5009",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Substance use, cognition and sleep"
+  },
+  {
+   "id": "q5010",
+   "system": "respiratory-renal",
+   "competency": "medical-knowledge",
+   "topicFamily": "Obstruction, infection and chronic kidney disease"
+  },
+  {
+   "id": "q5011",
+   "system": "msk-skin",
+   "competency": "medical-knowledge",
+   "topicFamily": "Inflammatory and infectious skin disorders"
+  },
+  {
+   "id": "q5012",
+   "system": "biostat-epi",
+   "competency": "practice-based-learning",
+   "topicFamily": "Diagnostic evidence and decision thresholds"
+  },
+  {
+   "id": "q5013",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Cell injury, inflammation, repair and neoplasia"
+  },
+  {
+   "id": "q5014",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Platelets, coagulation and fibrinolysis"
+  },
+  {
+   "id": "q5015",
+   "system": "reproductive-endocrine",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Mineral metabolism and endocrine pharmacology"
+  },
+  {
+   "id": "q5016",
+   "system": "blood-immune",
+   "competency": "medical-knowledge",
+   "topicFamily": "Innate and adaptive host defense"
+  },
+  {
+   "id": "q5017",
+   "system": "msk-skin",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Skeletal muscle, neuromuscular junction and repair"
+  },
+  {
+   "id": "q5018",
+   "system": "cardiovascular",
+   "competency": "medical-knowledge",
+   "topicFamily": "Ischemia, ventricular function and remodeling"
+  },
+  {
+   "id": "q5019",
+   "system": "multisystem",
+   "competency": "medical-knowledge",
+   "topicFamily": "Nutrient use across organs and life stages"
+  },
+  {
+   "id": "q5020",
+   "system": "behavioral-nervous",
+   "competency": "medical-knowledge",
+   "topicFamily": "Eye, ear and vestibular function"
+  },
+  {
+   "id": "q5021",
+   "system": "social-sciences",
+   "competency": "communication",
+   "topicFamily": "Shared decisions and risk communication"
+  },
+  {
+   "id": "q5022",
+   "system": "behavioral-nervous",
+   "competency": "patient-care-diagnosis",
+   "topicFamily": "Mood, psychosis and anxiety across the lifespan"
+  }
+ ]
+}

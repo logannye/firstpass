@@ -32030,5 +32030,325 @@
   "diagnosis": "Hatching and subsequent development of head lice",
   "concept": "Use the relationship between the organism and its attached casing to distinguish hatching of a nymph from egg laying or molting",
   "asks": "predict the event and next stage"
+ },
+ {
+  "id": "q4027",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peritoneal protein loss during dialysis-associated peritonitis",
+  "concept": "Distinguish increased transfer of intact plasma protein across an inflamed peritoneum from dilution when estimating an external protein loss",
+  "asks": "dialysis physiology"
+ },
+ {
+  "id": "q4028",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cat-scratch disease with Parinaud oculoglandular syndrome",
+  "concept": "Distinguish a localized conjunctival and regional nodal infection from retinal, orbital and systemic causes of a unilateral red eye",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q4029",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of circumferential load transmission after a meniscal root tear",
+  "concept": "Predict the change in tibial contact area and cartilage pressure when the peripheral hoop loses its bony anchor",
+  "asks": "joint biomechanics"
+ },
+ {
+  "id": "q4030",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Systolic duration and the regurgitant volume in mitral valve prolapse",
+  "concept": "Infer the relation between total regurgitant blood and duration of leakage despite similar peak mitral flow",
+  "asks": "valvular hemodynamics"
+ },
+ {
+  "id": "q4031",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "MCT8 deficiency with cerebral thyroid hormone deprivation",
+  "concept": "Unify a male infant's neurodevelopmental phenotype and peripheral thyroid hormone profile with an X-linked thyroid transport defect",
+  "asks": "genetic endocrine diagnosis"
+ },
+ {
+  "id": "q4032",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Confirming lymphatic invasion in colorectal carcinoma",
+  "concept": "Interpret the relationship of a cluster of atypical cells to a flattened peripheral lining and select the staining pattern that confirms its route of local spread",
+  "asks": "tissue finding"
+ },
+ {
+  "id": "q4033",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postnatal emergence of beta-globin hemoglobin M",
+  "concept": "Infer which globin chain contains a ferric-heme-stabilizing variant from the timing of cyanosis during hemoglobin switching",
+  "asks": "developmental hematology"
+ },
+ {
+  "id": "q4034",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing fetal recovery after maternal absorption of two dietary iron sources",
+  "concept": "Separate the fraction of an ingested iron dose absorbed by the mother from the fraction of absorbed material recovered in fetal erythrocytes",
+  "asks": "maternal-fetal nutrient handling"
+ },
+ {
+  "id": "q4035",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient pulmonary eosinophilia during early intestinal roundworm infection",
+  "concept": "Explain the temporal gap between lung findings and a later positive stool examination during the clinical course of ascariasis",
+  "asks": "clinical timing"
+ },
+ {
+  "id": "q4036",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Different parental wishes about contact after stillbirth",
+  "concept": "Support one parent's wish to hold the baby and the other parent's wish to refrain without making contact a joint obligation",
+  "asks": "response to bereavement"
+ },
+ {
+  "id": "q4037",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recall of a novel observed action after a delay in infancy",
+  "concept": "Distinguish deferred imitation from recognition of a familiar object, spontaneous actions and immediate copying.",
+  "asks": "interpret an infant memory task"
+ },
+ {
+  "id": "q4038",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Myocardial salvage expressed relative to the left ventricle and to the threatened territory",
+  "concept": "Distinguish the absolute extent of salvaged myocardium from the fraction of the initial area at risk that survives.",
+  "asks": "calculate tissue salvage using paired perfusion measurements"
+ },
+ {
+  "id": "q4039",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interference atrioventricular dissociation from competing sinus and junctional pacemakers",
+  "concept": "Determine whether AV dissociation reflects failed conduction or timing of two independent impulses by changing the atrial rate.",
+  "asks": "identify a rhythm mechanism"
+ },
+ {
+  "id": "q4040",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of venous congestion on the renal perfusion gradient",
+  "concept": "Interpret different filtration rates at a common renal arterial pressure using downstream venous pressure and flow.",
+  "asks": "interpret a renal vascular response"
+ },
+ {
+  "id": "q4041",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Linkage-dependent hydrolysis of dietary isomaltulose before glucose absorption",
+  "concept": "Localize a difference in postprandial glucose appearance by bypassing gastric delivery and comparing intact and prehydrolyzed disaccharides.",
+  "asks": "localize a rate-limiting step in nutrient delivery"
+ },
+ {
+  "id": "q4042",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Defective MyD88–IRAK4-dependent innate signaling in recurrent pyogenic infection",
+  "concept": "Distinguish failure to generate early inflammatory signals from poor antibody production, phagocyte killing or complement activation.",
+  "asks": "identify the defective host-defense pathway"
+ },
+ {
+  "id": "q4043",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mania with psychosis in the early postpartum period",
+  "concept": "Use reduced need for sleep, grandiosity, loss of reality testing and timing to distinguish a psychiatric emergency from common postpartum symptoms.",
+  "asks": "identify an acute postpartum syndrome"
+ },
+ {
+  "id": "q4044",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital hepatic fibrosis associated with autosomal recessive polycystic kidney disease",
+  "concept": "Infer a developmental portal-tract process from presinusoidal portal hypertension with intact hepatic function and a renal collecting duct phenotype.",
+  "asks": "identify the hepatic lesion"
+ },
+ {
+  "id": "q4045",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chloride diffusion potential in the late proximal tubule",
+  "concept": "Predict the direction of a chloride diffusion potential and its electrical effect on passive sodium movement when chloride concentration exceeds that in the interstitium.",
+  "asks": "predict a transepithelial voltage and ion flux"
+ },
+ {
+  "id": "q4046",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating the chance of experiencing either of two overlapping treatment harms",
+  "concept": "Address a patient’s practical risk threshold by distinguishing separate event frequencies from the number of people with at least one event.",
+  "asks": "respond to a question about combined risk"
+ },
+ {
+  "id": "q4047",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective impairment of visual motion perception",
+  "concept": "Relate a discrepancy between static position judgments and perceived movement to extrastriate motion processing",
+  "asks": "predict a perceptual deficit"
+ },
+ {
+  "id": "q4048",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Plasma-cell disorder with neuropathy and extravascular volume overload",
+  "concept": "Identify the circulating signal associated with vascular leak in a patient with a small lambda-restricted clone and sclerotic bone lesions",
+  "asks": "predict a laboratory finding"
+ },
+ {
+  "id": "q4049",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chronic paronychia and loss of the nail-fold barrier",
+  "concept": "Distinguish Candida colonization of a chronically inflamed nail fold from evidence that fungal invasion is the primary cause",
+  "asks": "explain a discordant culture result"
+ },
+ {
+  "id": "q4050",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Positive agreement against a nonreference diagnostic comparator",
+  "concept": "Interpret a directional agreement statistic when neither assay independently establishes disease status",
+  "asks": "interpret paired test results"
+ },
+ {
+  "id": "q4051",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diffuse idiopathic pulmonary neuroendocrine cell hyperplasia with small-airway obstruction",
+  "concept": "Recognize a diffuse bronchiolar neuroendocrine proliferation accompanied by constrictive bronchiolitis",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q4052",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective inherited deficiency of factors V and VIII",
+  "concept": "Infer a shared secretory cargo defect from the pattern of factor antigens and intact activity of other secreted proteins",
+  "asks": "identify a protein-processing defect"
+ },
+ {
+  "id": "q4053",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oxidative ATP supply during postexercise muscle phosphocreatine recovery",
+  "concept": "Use a post-contraction recovery trajectory to distinguish ATP supply at rest from phosphagen consumption during exercise",
+  "asks": "interpret the recovery plot"
+ },
+ {
+  "id": "q4054",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chronic partial sleep restriction and underrecognition of impaired vigilance",
+  "concept": "Use separate time courses of subjective sleepiness and objective attention to assess adaptation to restricted sleep",
+  "asks": "interpret a longitudinal observation"
+ },
+ {
+  "id": "q4055",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Household spillover in a dietary sodium intervention",
+  "concept": "Relate reduced sodium excretion in untreated household members to interference with the assigned dietary comparison",
+  "asks": "identify the design consequence"
+ },
+ {
+  "id": "q4056",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dietary phosphate load and late neonatal hypocalcemia",
+  "concept": "Distinguish phosphate excess from impaired parathyroid secretion when a symptomatic term infant has hypocalcemia and high phosphate after a feeding change",
+  "asks": "most likely cause"
+ },
+ {
+  "id": "q4057",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Negative chromatic afterimage after monocular adaptation",
+  "concept": "Infer the change in relative opponent-channel output when a neutral field replaces a prolonged monochromatic stimulus.",
+  "asks": "explain an experimentally induced visual percept"
+ },
+ {
+  "id": "q4058",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Interpreting missing entries in a patient-reported symptom diary",
+  "concept": "Elicit what an unmarked day means in the patient’s daily routine before inferring the impact or setting of symptoms.",
+  "asks": "respond to a discrepancy between a diary and the patient’s account"
+ },
+ {
+  "id": "q4059",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inflammatory redistribution of zinc and interpretation of low serum zinc",
+  "concept": "Use an intake and loss balance plus compartmental tracer observations to distinguish redistribution during an acute-phase response from negative zinc balance.",
+  "asks": "interpret two measurements during a postoperative fall in serum zinc"
+ },
+ {
+  "id": "q4060",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different fetal and neonatal consequences of the timing of maternal varicella",
+  "concept": "Distinguish developmental damage following early fetal infection from neonatal disease after primary infection immediately around delivery.",
+  "asks": "relate a newborn phenotype to the timing of an exposure"
+ },
+ {
+  "id": "q4061",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Digenic inheritance involving two unlinked photoreceptor proteins",
+  "concept": "Use joint segregation and cell-based rescue to distinguish a two-locus requirement from incomplete penetrance or recessive inheritance at a single locus.",
+  "asks": "infer the hereditary model that fits the data"
+ },
+ {
+  "id": "q4062",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Subchondral insufficiency fracture of the medial femoral condyle",
+  "concept": "Use age, loading history and the position of a linear marrow abnormality to distinguish an insufficiency injury from common intraarticular causes of pain.",
+  "asks": "identify the cause of acute atraumatic weight-bearing knee pain"
+ },
+ {
+  "id": "q4063",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lineage composition of luminal bacterial aggregates formed in the presence of secretory IgA",
+  "concept": "Use mixed versus single-lineage cluster composition to distinguish encounters among free cells from retention of siblings during growth.",
+  "asks": "predict the result of a mucosal antibody observation"
+ },
+ {
+  "id": "q4064",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Language-triggered cortical myoclonus in reading epilepsy",
+  "concept": "Use matched visual and motor tasks to distinguish a language-network trigger for epileptic jaw jerks from flicker or voluntary jaw movement.",
+  "asks": "identify the relevant trigger for a reflex seizure"
+ },
+ {
+  "id": "q4065",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pancreatic carboxyl ester lipase and absorption of esterified dietary cholesterol",
+  "concept": "Localize impaired assimilation of esterified dietary sterol using matched bile salt delivery and a free cholesterol control.",
+  "asks": "infer which biochemical assay would be selectively abnormal"
+ },
+ {
+  "id": "q4066",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Focal endometrial polyp missed by nontargeted cavity sampling",
+  "concept": "Relate the histology and restricted distribution of an intracavitary lesion to a benign blind endometrial biopsy.",
+  "asks": "reconcile two samples from a bleeding uterus"
  }
 ]

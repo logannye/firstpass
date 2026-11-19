@@ -1,5 +1,7 @@
 # Approved explanation content
 
+**4,044 of 4,044 approved.** FirstPass editorial review (Codex) reviewed q4027–q4066 under the owner’s unattended release authorization. Each question has a teaching point, a rationale for the key, and an explanation for every distractor. The 232 source checks include 92 printed First Aid pages or page references. The exact reviewed revision and individual blind readings are in [the batch review](evidence/bank-review/q4027-q4066.json).
+
 The 22 active successors q4005–q4026 have independently verified explanations. Original question and explanation snapshots remain attached to previously dealt questions. The per-item source, blinded solve and approval hashes are recorded in `reference/step1-supersession-reviews.json`.
 
 **4,004 of 4,004 approved.** FirstPass editorial review (Codex) reviewed q3965–q4004 under the owner’s unattended release authorization. Each question has a teaching point, a rationale for the key, and an explanation for every distractor. The 239 source checks include 116 printed First Aid pages or page references. The exact reviewed revision and individual blind readings are in [the batch review](evidence/bank-review/q3965-q4004.json).

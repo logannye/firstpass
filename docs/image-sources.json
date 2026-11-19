@@ -2823,6 +2823,40 @@
       "contentProvider": "CDC",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4032-colectomy-field.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of colorectal adenocarcinoma with lymphatic invasion.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_colorectal_adenocarcinoma_with_lymphatic_invasion.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "1609abac68659a748b349c5c64ec67f06682b6f05c3d60220dd438df5d523b38",
+      "originalSha256": "a106f67fbb1a2b21846a19ce41c6bc016db79bc5bd89616a5b9dd100be7c528d",
+      "width": 980,
+      "height": 755,
+      "bytes": 236973
+    },
+    {
+      "file": "img/q4066-uterine-section.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of non-complex endometrial polyp without atypia (original).jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_non-complex_endometrial_polyp_without_atypia_(original).jpg",
+      "originUrl": null,
+      "changes": "Cropped the empty microscope margin above and below the tissue field; the specimen is unchanged. Proportionately resized and re-encoded with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "5e46378f8b129982cfe751cd526acbbb4099b80cd515244772d2c37f15732ebc",
+      "originalSha256": "35089773690ca2d4e9b1182101f1b5faa5e5ee1bc68e2e141ff49f8be7b64ef7",
+      "width": 931,
+      "height": 980,
+      "bytes": 287032
     }
   ]
 }
