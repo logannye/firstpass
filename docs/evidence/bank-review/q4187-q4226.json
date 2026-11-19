@@ -1,0 +1,259 @@
+{
+  "range": [
+    4187,
+    4226
+  ],
+  "reviewedRevision": "0542a31aab19a067980f559180cc134fcae355d1",
+  "reviewedAt": "2026-11-19T06:49:04Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "5c11ee181fc4c536a91bccc416ddbd1699120818da12a70581597b398834afaf",
+  "sourceChecks": {
+    "total": 236,
+    "printedFirstAidPage": 122,
+    "caseOrSupplementalSource": 114
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 64,
+    "quartiles": [
+      74,
+      86,
+      98
+    ],
+    "maximum": 145,
+    "optionMedian": 8.5,
+    "choices": {
+      "5": 34,
+      "6": 1,
+      "4": 5
+    },
+    "figures": 2,
+    "tables": 4,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "blood-immune": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 4,
+      "behavioral-nervous": 5,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "msk-skin": 4,
+      "social-sciences": 3,
+      "biostat-epi": 2,
+      "human-development": 1
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q4187",
+      "selected": "B",
+      "reason": "Lower interferon-gamma predicts reduced classical macrophage activation; near-preserved IL-4 supports preservation of its isotype-switch signal despite similar total CD4 count."
+    },
+    {
+      "id": "q4188",
+      "selected": "D",
+      "reason": "A stable peripherally calcified posterior mitral annular mass with echo-lucent avascular core fits caseous annular calcification containing calcium and lipid-rich debris."
+    },
+    {
+      "id": "q4189",
+      "selected": "A",
+      "reason": "The paired radiopaque venous and pulmonary arterial branching casts after vertebral augmentation are cement emboli; a ventilated acinus supplied by a fully obstructed branch becomes dead space."
+    },
+    {
+      "id": "q4190",
+      "selected": "C",
+      "reason": "Marked injury and hypoglycemia precede feeding, with no shock or vascular, toxic or immune cause; resolution with supervised feeding fits starvation-related hepatocellular injury."
+    },
+    {
+      "id": "q4191",
+      "selected": "A",
+      "reason": "HTLV-1 associated chronic myelopathy produces upper motor neuron leg signs, urinary involvement and thoracic long-tract injury without evidence of lymphoma."
+    },
+    {
+      "id": "q4192",
+      "selected": "E",
+      "reason": "Primary jaw muscle spindle afferents have cell bodies in the mesencephalic trigeminal nucleus rather than the trigeminal ganglion. The reflex remains intact when only cutaneous ganglion neurons are injured."
+    },
+    {
+      "id": "q4193",
+      "selected": "B",
+      "reason": "Persistent fibrin-rich ligneous mucosal lesions indicate plasminogen deficiency; activated plasmin degrades already-formed fibrin strands."
+    },
+    {
+      "id": "q4194",
+      "selected": "E",
+      "reason": "Icodextrin metabolites include maltose, which can contribute to a false high GDH-PQQ reading despite normal hexokinase glucose on the same specimen."
+    },
+    {
+      "id": "q4195",
+      "selected": "D",
+      "reason": "Discrete multi-day recurrent hypersomnia with hyperphagia, derealization and full interepisode recovery supports Kleine–Levin syndrome."
+    },
+    {
+      "id": "q4196",
+      "selected": "C",
+      "reason": "The pigment findings, family history of myxoma, ACTH-independent cortisol excess, and small pigmented adrenal nodules support Carney complex. Loss of inhibitory PRKAR1A with catalytic protein retained leaves less restraint at low cyclic AMP. The offered alternatives place the defect at a different level or predict the wrong direction. The human adrenal data in PMID 12424709 support augmented PKA signaling."
+    },
+    {
+      "id": "q4197",
+      "selected": "E",
+      "reason": "Hard tracheobronchial nodules containing cartilage and bone spare the posterior gap in the rings, characteristic of tracheobronchopathia osteochondroplastica."
+    },
+    {
+      "id": "q4198",
+      "selected": "A",
+      "reason": "Preserved glucagon-stimulated C-peptide after the DKA resolves plus negative islet antibodies gives antibody-negative, beta-cell-reserve-positive ketosis-prone diabetes."
+    },
+    {
+      "id": "q4199",
+      "selected": "E",
+      "reason": "Posterior electrodes face the injury current directly; the elevation should coexist with anterior reciprocal depression during occlusion and resolve with reperfusion."
+    },
+    {
+      "id": "q4200",
+      "selected": "C",
+      "reason": "Two typical chromosome 12s plus a marker with one 12p on each arm gives four copies of 12p in some skin cells only."
+    },
+    {
+      "id": "q4201",
+      "selected": "A",
+      "reason": "The central bone of the proximal carpal row is the lunate. Sclerosis and flattening with diffuse low T1 signal and retained alignment indicate osteonecrosis."
+    },
+    {
+      "id": "q4202",
+      "selected": "E",
+      "reason": "Inappropriately high urinary sodium with hyperkalemia, metabolic acidosis, volume depletion, and high renin and aldosterone indicates aldosterone resistance. The episode occurs during an infant urinary infection, and complete sustained resolution without replacement distinguishes transient renal resistance from a persistent systemic ENaC disorder."
+    },
+    {
+      "id": "q4203",
+      "selected": "A",
+      "reason": "I rendered the graph: a contralateral central EEG deflection begins about 20 ms before onset of the right forearm compound EMG burst. This supports cortical drive of action myoclonus."
+    },
+    {
+      "id": "q4204",
+      "selected": "A",
+      "reason": "The 1:200 blood leukocyte-to-red-cell ratio predicts ten contaminant leukocytes per 2000 RBC, including six blasts at 60 percent. Admixture suffices but does not exclude coexisting CNS leukemia."
+    },
+    {
+      "id": "q4205",
+      "selected": "C",
+      "reason": "The patient fears abandonment caused by his illness. Acknowledge this, give the actual reason, invite further discussion and offer a face-to-face transition."
+    },
+    {
+      "id": "q4206",
+      "selected": "A",
+      "reason": "Approximate a prediction interval around 10 using almost two residual SDs: approximately minus six to 26, far wider than the confidence interval around the mean."
+    },
+    {
+      "id": "q4207",
+      "selected": "C",
+      "reason": "21 g reaching bowel divided by a stable 3 g pool equals seven turnovers. New bile acids replace the 0.6 g lost, independent of total circulation through the intestine."
+    },
+    {
+      "id": "q4208",
+      "selected": "E",
+      "reason": "Responses follow the monocyte source: the healthy monocytes support both T-cell sources, while the patient monocytes support neither well. Supplying peptide bypasses intact protein digestion and direct stimulation shows preserved T-cell signaling. The result establishes a presenting-cell support defect without isolating an individual molecule."
+    },
+    {
+      "id": "q4209",
+      "selected": "E",
+      "reason": "A pulse confined to the initial secretory luminal cells marks descendants in the next lactation. This establishes a contribution but not monoclonality or persistence of secretion through involution."
+    },
+    {
+      "id": "q4210",
+      "selected": "D",
+      "reason": "The allergy calls for prompt accommodation and physical separation. Both visits can proceed at once with the handler retaining the controlled task-trained dog."
+    },
+    {
+      "id": "q4211",
+      "selected": "B",
+      "reason": "Independent UV-damaged clones may share the type of substitution but lack a shared suite of rare passenger variants. A matching private breakpoint with numerous passengers favors common ancestry."
+    },
+    {
+      "id": "q4212",
+      "selected": "A",
+      "reason": "Abrupt febrile diffuse sterile nonfollicular pustules, neutrophilia, eosinophils in the biopsy and prompt desquamative recovery after a beta-lactam indicate AGEP."
+    },
+    {
+      "id": "q4213",
+      "selected": "B",
+      "reason": "SMA flow is initially 10% of output, 15% with enteral feeding and 10% with IV. The route-specific difference is five percentage points."
+    },
+    {
+      "id": "q4214",
+      "selected": "C",
+      "reason": "A novel word can select the novel object, while a familiar name selects the familiar one and unlabeled probes show no general novelty preference."
+    },
+    {
+      "id": "q4215",
+      "selected": "A",
+      "reason": "The actual photograph shows clustered inflammatory papules in hair-bearing chin and submandibular skin, without evident large comedones, a boggy plaque or patchy alopecia. A curved hair reentering nearby skin under magnification would support pseudofolliculitis and explain poor durable response to antibiotics."
+    },
+    {
+      "id": "q4216",
+      "selected": "C",
+      "reason": "Left-to-right ductal runoff diverts descending aortic flow in diastole and adds flow that returns through the pulmonary veins. Closure therefore increases antegrade systemic diastolic flow and reduces pulmonary venous return."
+    },
+    {
+      "id": "q4217",
+      "selected": "B",
+      "reason": "Because the established active drug fails to show its usual effect over placebo, there is no demonstration of assay sensitivity. Tight estimates of similarity in this trial cannot recover the missing historical benefit."
+    },
+    {
+      "id": "q4218",
+      "selected": "A",
+      "reason": "Binding falls after either completing the glycan or removing it altogether, despite unchanged peptide sequence. A galactose-deficient but glycan-containing hinge determinant best fits."
+    },
+    {
+      "id": "q4219",
+      "selected": "B",
+      "reason": "Flow declines by 120 mL/min or 1.2 dL/min. At 18 mL oxygen/dL, delivery falls 21.6 mL oxygen/min."
+    },
+    {
+      "id": "q4220",
+      "selected": "C",
+      "reason": "Discuss the desired discretion and underlying values with the competent patient while documenting the role of the chosen surrogate."
+    },
+    {
+      "id": "q4221",
+      "selected": "C",
+      "reason": "Extended intravenous antiresorptive exposure and more than eight weeks of persistently exposed, nonviable maxillofacial bone after extraction support medication-related osteonecrosis. Neither jaw radiation nor local metastasis is present."
+    },
+    {
+      "id": "q4222",
+      "selected": "C",
+      "reason": "Both replacement phenotypes carry the permanent basal-cell lineage label. Changing differentiation of basal descendants accounts for the reversible phenotype without converting red-labeled mature cilia."
+    },
+    {
+      "id": "q4223",
+      "selected": "C",
+      "reason": "Friction and microtrauma at pressure-bearing contact sites explain plantar clustering after exposure to a rough pool floor; plantar skin lacks hair follicles."
+    },
+    {
+      "id": "q4224",
+      "selected": "D",
+      "reason": "Repeatedly experiencing tachycardia without collapse violates the feared prediction. Expectancy changes despite continued arousal and away from the therapist, distinguishing new safety learning from habituation or reliance on a safety person."
+    },
+    {
+      "id": "q4225",
+      "selected": "E",
+      "reason": "The regional effluent contains excess K before the systemic rise; rapid reperfusion transfers preaccumulated K from injured limb to circulation, faster than a renal explanation."
+    },
+    {
+      "id": "q4226",
+      "selected": "A",
+      "reason": "A limited periappendiceal inflammatory patch can accompany otherwise continuous distal ulcerative colitis. Normal intervening ileum and colon and absence of transmural features argue against the alternatives."
+    }
+  ]
+}

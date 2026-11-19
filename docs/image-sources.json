@@ -2978,6 +2978,25 @@
       "contentProvider": "CDC/M. Rein",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4215-submandibular-skin.jpg",
+      "sha256": "5a11662d9f76d8cbcaafff67cd01db9fc7440e0d60618069a94d0fb8e1737118",
+      "originalSha256": "083147c5548f4381fc7f467454769cdb3d48d8d4a84ecad930d0bf291864babf",
+      "bytes": 178622,
+      "width": 645,
+      "height": 980,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Renelle Woodall",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 15565",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=15565",
+      "contentProvider": "CDC/Renelle Woodall",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }
