@@ -34910,5 +34910,325 @@
   "diagnosis": "Lag between changing plasma glucose and cerebrospinal fluid glucose",
   "concept": "Interpret an apparently high cerebrospinal fluid-to-plasma glucose ratio during evaluation for meningitis by incorporating the hours preceding lumbar puncture.",
   "asks": "explain a discordant cerebrospinal fluid glucose ratio"
+ },
+ {
+  "id": "q4387",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Intravascular papillary endothelial hyperplasia in an organizing thrombus",
+  "concept": "Use confinement to an existing vessel and bland papillae within an organizing clot to distinguish benign endothelial proliferation from angiosarcoma",
+  "asks": "diagnosis of an enlarging vascular nodule"
+ },
+ {
+  "id": "q4388",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Underlying-cause and multiple-cause mortality attribution",
+  "concept": "Calculate how switching to an any-mention case definition affects the number of unique death certificates attributed to either of two diseases",
+  "asks": "surveillance numerator"
+ },
+ {
+  "id": "q4389",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discordant bladder and renal pelvic cultures behind an obstructing ureteral calculus",
+  "concept": "Use sampling location and flow direction to explain a negative pre-antibiotic bladder culture despite a concordant renal-pelvic and bloodstream organism",
+  "asks": "compartment of urinary infection"
+ },
+ {
+  "id": "q4390",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Compensatory eating during sustained pharmacologic glucosuria",
+  "concept": "Use chronic renal glucose loss and independently measured weight stability and expenditure to estimate the dietary compensation maintaining energy balance",
+  "asks": "renal loss and energy intake"
+ },
+ {
+  "id": "q4391",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Crystal burden during early urate-lowering therapy",
+  "concept": "Interpret joint fluid and serial urate during an early flare and distinguish control of soluble urate from disappearance of tissue deposits",
+  "asks": "course of crystal-induced arthritis"
+ },
+ {
+  "id": "q4392",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localization of a sensory deficit at the mental foramen",
+  "concept": "Use a dry mandibular specimen to predict which cutaneous territory is affected and which dental fibers remain functional after a focal injury at its outer opening",
+  "asks": "cranial sensory localization"
+ },
+ {
+  "id": "q4393",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying the physician's independent examiner role before an occupational assessment",
+  "concept": "Explain who the physician represents and what information has been authorized for release before examination when the worker expects confidential ongoing treatment",
+  "asks": "occupational evaluation and confidentiality"
+ },
+ {
+  "id": "q4394",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Therapeutic daratumumab appearing as a new serum immunofixation band",
+  "concept": "Interpret a selective reagent-induced shift to distinguish therapeutic IgG kappa from residual myeloma protein of the same isotype",
+  "asks": "drug interference in monitoring marrow malignancy"
+ },
+ {
+  "id": "q4395",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dose-normalized availability of two oral tocopherol preparations in cholestasis",
+  "concept": "Use an intravenous tracer reference to calculate the extra absorbed dose achieved with a different enteral formulation",
+  "asks": "absolute oral nutrient availability"
+ },
+ {
+  "id": "q4396",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed warm autoimmune hemolysis following treated babesiosis",
+  "concept": "Use a change in the mechanism of erythrocyte loss across two episodes to predict a warm antibody pattern on eluate testing",
+  "asks": "host response after parasite clearance"
+ },
+ {
+  "id": "q4397",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating fructan-related symptoms from a gluten-specific response",
+  "concept": "Use blinded oral challenges to predict a response to a new food containing fermentable fructan without wheat protein",
+  "asks": "nutrient-specific symptom attribution"
+ },
+ {
+  "id": "q4398",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nummular dermatitis distinguished from superficial dermatophyte infection",
+  "concept": "Use the distribution of scale within the pictured plaques and a negative fungal examination to diagnose eczematous inflammation",
+  "asks": "diagnosis of an itchy scaly eruption"
+ },
+ {
+  "id": "q4399",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transiently low nasal nitric oxide during viral rhinitis in a child evaluated for ciliary dysfunction",
+  "concept": "Distinguish a reversible influence on a screening biomarker from evidence of a persistent inherited mucociliary disorder",
+  "asks": "interpretation of nasal nitric oxide testing"
+ },
+ {
+  "id": "q4400",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Overflow diarrhea in clozapine-associated gastrointestinal hypomotility",
+  "concept": "Predict intestinal marker transit when small loose stools conceal severe fecal retention during clozapine therapy",
+  "asks": "mechanism of an antipsychotic complication"
+ },
+ {
+  "id": "q4401",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Eliciting the question behind a patient-generated health record",
+  "concept": "Clarify what decision or symptom the patient hoped to understand before selecting wearable data to review together",
+  "asks": "opening an agenda with patient-generated information"
+ },
+ {
+  "id": "q4402",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Familial glomerulopathy with fibronectin deposits",
+  "concept": "Recognize an inherited glomerular matrix-deposition disorder from the pedigree, compartment and staining of deposits",
+  "asks": "diagnosis of a familial proteinuric glomerulopathy"
+ },
+ {
+  "id": "q4403",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to hope for a milestone after an understood terminal prognosis",
+  "concept": "Recognize when a patient understands the prognosis and is expressing a personal goal, then collaborate on ways to pursue that goal",
+  "asks": "supporting a patient after serious news"
+ },
+ {
+  "id": "q4404",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating forearm arterial inflow during transient venous occlusion",
+  "concept": "Interpret the initial slope of limb volume at cuff pressure between venous and diastolic pressure and calculate how local heating changes inflow",
+  "asks": "forearm flow measurement"
+ },
+ {
+  "id": "q4405",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Absent ductus venosus with extrahepatic drainage of the umbilical vein",
+  "concept": "Trace an abnormal placental venous route that bypasses the liver before entering the iliac venous circulation and distinguish it from an intracardiac or arterial shunt",
+  "asks": "fetal vascular anomaly"
+ },
+ {
+  "id": "q4406",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sodium restriction masking an abnormal aldosterone-to-renin screening ratio",
+  "concept": "Interpret a reassuring screening ratio obtained during marked dietary sodium restriction and compare the adrenal response when usual sodium intake resumes",
+  "asks": "dietary influence on an endocrine screen"
+ },
+ {
+  "id": "q4407",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Time course of color adaptation after cataract extraction",
+  "concept": "Separate the immediate change in short-wavelength transmission from slow perceptual recalibration under a stable intraocular lens",
+  "asks": "interpret serial white matches made with the operated eye"
+ },
+ {
+  "id": "q4408",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Granular cell tumor mimicking breast carcinoma",
+  "concept": "Interpret enzyme-resistant cytoplasmic granules in a bland S100-positive mammary lesion despite suspicious imaging",
+  "asks": "predict the ultrastructural identity of the granules"
+ },
+ {
+  "id": "q4409",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mycobacterial spindle cell pseudotumor simulating a cutaneous sarcoma",
+  "concept": "Use intracellular acid-fast organisms throughout a spindle proliferation in an immunocompromised host to predict which lineage constitutes the mass",
+  "asks": "select the expected lineage and tissue marker"
+ },
+ {
+  "id": "q4410",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Post-systolic shortening in an ischemic ventricular segment",
+  "concept": "Use valve closure and the time course of regional deformation to distinguish systolic shortening from shortening too late to contribute to forward ejection",
+  "asks": "calculate the proportion of local shortening occurring after valve closure"
+ },
+ {
+  "id": "q4411",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Binding and cross-linking by milk-derived peptide fragments",
+  "concept": "Distinguish preservation of IgE binding in a milk protein hydrolysate from the ability to cross-link adjacent receptors and trigger release",
+  "asks": "predict the effect of adding excess free fragment"
+ },
+ {
+  "id": "q4412",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oxygenation during filling and drainage of a nonventilated lung",
+  "concept": "Predict the direction of perfusion redistribution when pressure alternates in a lavaged lung despite unchanged ventilation on the opposite side",
+  "asks": "explain the phase-linked arterial oxygen change"
+ },
+ {
+  "id": "q4413",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sudomotor nerve injury in Hansen disease",
+  "concept": "Localize reduced sweating in two cutaneous sites by comparing a neurally mediated axon reflex with direct activation of eccrine glands",
+  "asks": "distinguish loss of innervation from gland involvement"
+ },
+ {
+  "id": "q4414",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpretation of a skin sodium-to-potassium ratio during dietary salt loading",
+  "concept": "Correct tissue sodium for differing dry biopsy mass and distinguish sodium gain from potassium loss behind a higher skin electrolyte ratio",
+  "asks": "identify the participant with increased sodium per dry mass"
+ },
+ {
+  "id": "q4415",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Artifactual finger-stick hypoglycemia during digital vasoconstriction",
+  "concept": "Interpret paired glucose measurements under different local perfusion conditions to distinguish a low finger reading from systemic postprandial hypoglycemia",
+  "asks": "identify the cause of a recurrent discordant glucose result"
+ },
+ {
+  "id": "q4416",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Villous subsynovial fat proliferation in a chronically swollen knee",
+  "concept": "Use a lesion’s behavior relative to internal tissue standards on two MR sequences to predict synovial histology",
+  "asks": "identify the tissue composing villous projections"
+ },
+ {
+  "id": "q4417",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Correlated errors in two self-reported measures of dietary energy intake",
+  "concept": "Determine why agreement between dietary instruments can overstate accuracy when both share a person-specific reporting error.",
+  "asks": "interpret validation evidence for an exposure measure"
+ },
+ {
+  "id": "q4418",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cortical origin of brief interruptions of voluntary muscle activity",
+  "concept": "Use the timing of cortical activity relative to an EMG silent period to distinguish a focal cortical event from feedback after a limb drops.",
+  "asks": "interpret the temporal relation between a cortical discharge and loss of muscle activity"
+ },
+ {
+  "id": "q4419",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "First-pass use of an absorbed dietary amino acid by splanchnic tissues",
+  "concept": "Separate intestinal absorption from first-pass retention when measured dietary tracer entry into the systemic circulation is lower than the amount absorbed.",
+  "asks": "calculate the fraction of absorbed nutrient retained before systemic appearance"
+ },
+ {
+  "id": "q4420",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transient hemolytic anemia and hyperlipidemia after heavy alcohol use",
+  "concept": "Distinguish Zieve syndrome from isolated alcoholic hepatitis and from spur-cell hemolysis of advanced persistent hepatic dysfunction.",
+  "asks": "diagnose concurrent jaundice and red-cell loss"
+ },
+ {
+  "id": "q4421",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Quantifying a neutralizing factor VIII inhibitor after dilution",
+  "concept": "Use the residual functional activity relative to an incubated control and the reciprocal patient-plasma dilution to calculate inhibitor concentration.",
+  "asks": "interpret a factor inhibitor dilution series"
+ },
+ {
+  "id": "q4422",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing an age-related reduction in ventilatory capacity from increased demand",
+  "concept": "Compare breathing reserve at the same external workload by using measured exercise minute ventilation and maximal ventilatory capacity.",
+  "asks": "identify the source of a smaller functional reserve"
+ },
+ {
+  "id": "q4423",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "A bony landmark shared by the little-finger flexor tendons and the deep ulnar nerve",
+  "concept": "Locate a palm injury that simultaneously exposes an extrinsic flexor tendon to attrition and the adjacent deep motor branch to compression.",
+  "asks": "localize a carpal injury using two affected compartments"
+ },
+ {
+  "id": "q4424",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing a post-entry fertilization defect by rescuing calcium oscillations",
+  "concept": "Separate a deficient initiating signal from failure of downstream meiotic completion or paternal chromatin remodeling using a controlled oocyte response.",
+  "asks": "locate the defective postentry step"
+ },
+ {
+  "id": "q4425",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Change in reflux event frequency versus probability of reflux during a transient sphincter relaxation",
+  "concept": "Use counts of relaxations, linked retrograde bolus events and event duration to distinguish reduced triggering from improved clearance or altered opening competence.",
+  "asks": "interpret a postprandial reflux recording"
+ },
+ {
+  "id": "q4426",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Placental inactivation versus transfer of maternal thyroxine",
+  "concept": "Use complete tracer accounting to calculate which share of T4 spared from conversion to reverse T3 reaches the fetal side as intact hormone.",
+  "asks": "interpret a two-sided placental perfusion"
  }
 ]

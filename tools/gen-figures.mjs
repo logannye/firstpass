@@ -10844,6 +10844,31 @@ function sensing4359() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" role="img"><rect width="680" height="290" fill="white"/><g fill="#1a1a1a" font-size="17" font-family="Arial,sans-serif"><text x="12" y="37" font-weight="bold">Event markers</text><text x="12" y="74">Device sensed</text><text x="12" y="128">Device paced</text><text x="12" y="182">External QRS</text><path d="M163 69H639 M163 123H639 M163 177H639" stroke="#999"/>' + noise + pacing + qrs + '<path d="M169 213H629" stroke="#222"/>' + ticks + '<text x="398" y="272" text-anchor="middle">Time (seconds)</text></g></svg>';
 }
 
+function build4410() {
+  const left = 77,
+    right = 480,
+    top = 47,
+    bottom = 220;
+  const x = t => left + t * (right - left) / 430;
+  const y = s => top - s * (bottom - top) / 18;
+  const values = [[0, 0], [65, -1], [120, -3], [190, -6], [250, -9], [280, -12], [315, -15], [340, -14], [370, -10], [405, -5], [430, -2]];
+  const grid = [0, -3, -6, -9, -12, -15, -18].map(v => '<path d="M' + left + ' ' + y(v) + 'H' + right + '" stroke="#ddd"/><text x="65" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>').join('');
+  const ticks = [0, 100, 200, 300, 400].map(t => '<text x="' + x(t) + '" y="242" text-anchor="middle">' + t + '</text>').join('');
+  const dots = [values[4], values[6]].map(([t, s]) => '<circle cx="' + x(t) + '" cy="' + y(s) + '" r="4" fill="#222"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 280"><rect width="530" height="280" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#222">' + grid + ticks + '<path d="M77 47V220H480" fill="none" stroke="#222" stroke-width="2"/><path d="M' + x(250) + ' 36V220" stroke="#555" stroke-dasharray="5 4"/><text x="' + x(250) + '" y="26" text-anchor="middle">Aortic valve closure</text><polyline fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" points="' + values.map(([t, s]) => x(t) + ',' + y(s)).join(' ') + '"/>' + dots + '<text x="281" y="266" text-anchor="middle">Time from onset of systole (ms)</text><text transform="translate(19 137) rotate(-90)" text-anchor="middle">Regional strain (%)</text></g></svg>';
+}
+
+function latency4418() {
+  const x = t => 92 + (t + 50) * 6,
+    y = n => 237 - n * 3.7;
+  let ticks = '',
+    bars = '';
+  for (let n = 0; n <= 50; n += 10) ticks += '<path d="M86 ' + y(n) + 'h6" stroke="#222"/><text x="78" y="' + (y(n) + 5) + '" text-anchor="end">' + n + '</text>';
+  for (const t of [-50, -40, -30, -20, -10, 0, 10]) ticks += '<path d="M' + x(t) + ' 237v5" stroke="#222"/><text x="' + x(t) + '" y="262" text-anchor="middle">' + t + '</text>';
+  for (const [t, n] of [[-45, 2], [-35, 14], [-25, 48], [-15, 13], [-5, 2], [5, 1]]) bars += '<rect x="' + (x(t) - 24) + '" y="' + y(n) + '" width="48" height="' + n * 3.7 + '" stroke="#222" fill="#999"/>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 308"><rect width="570" height="308" fill="white"/><g fill="#191919" font-family="Arial,sans-serif" font-size="17"><path d="M92 39V237H475" stroke="#222" fill="none"/>' + ticks + bars + '<path d="M' + x(0) + ' 43V237" stroke="#555" stroke-dasharray="5 4"/><text x="281" y="293" text-anchor="middle">Cortical discharge relative to EMG pause onset (ms)</text><text x="28" y="144" transform="rotate(-90 28 144)" text-anchor="middle">Number of events</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11259,6 +11284,8 @@ export const FIGURES = {
   'q4294-fat-balance.svg': build4294,
   'q4344-binding-time.svg': build4344,
   'q4359-sensing-marks.svg': sensing4359,
+  'q4410-regional-motion.svg': build4410,
+  'q4418-latency.svg': latency4418,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

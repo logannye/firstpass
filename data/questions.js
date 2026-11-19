@@ -1,4 +1,4 @@
-// A 4364-item BANK whose content mix matches the published USMLE Step 1 test
+// A 4404-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        86   1.97%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   476  10.91%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       518  11.87%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              431   9.88%  8-12
-//   Cardiovascular System                                    382   8.75%  7-11
-//   Respiratory & Renal/Urinary Systems                      555  12.72%  11-15
-//   Gastrointestinal System                                  346   7.93%  6-10
-//   Reproductive & Endocrine Systems                         598  13.70%  12-16
-//   Multisystem Processes & Disorders                        432   9.90%  8-12
-//   Biostatistics & Epidemiology/Population Health           216   4.95%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  324   7.42%  6-9
+//   Human Development                                        87   1.98%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   480  10.90%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       523  11.88%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              436   9.90%  8-12
+//   Cardiovascular System                                    385   8.74%  7-11
+//   Respiratory & Renal/Urinary Systems                      560  12.72%  11-15
+//   Gastrointestinal System                                  349   7.92%  6-10
+//   Reproductive & Endocrine Systems                         603  13.69%  12-16
+//   Multisystem Processes & Disorders                        436   9.90%  8-12
+//   Biostatistics & Epidemiology/Population Health           218   4.95%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  327   7.43%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 2840  65.08%  60-70
-//   Patient Care: Diagnosis                                   984  22.55%  20-25
-//   Communication and Interpersonal Skills                     324   7.42%  6-9
-//   Practice-based Learning & Improvement                      216   4.95%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 2868  65.12%  60-70
+//   Patient Care: Diagnosis                                   991  22.50%  20-25
+//   Communication and Interpersonal Skills                     327   7.43%  6-9
+//   Practice-based Learning & Improvement                      218   4.95%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -66820,5 +66820,621 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Increased de novo glucose synthesis by organisms growing in cerebrospinal fluid" }
     ],
     answer: "C"
+  },
+  {
+    id: "q4387",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 44-year-old woman has a slowly enlarging tender blue nodule on a finger. She first noticed it after catching the finger in a drawer. Ultrasound shows a localized superficial lesion. At excision it appears attached to a small vein. There is no discoloration elsewhere, and she has no history of radiation or prior cancer. The pathologist examines deeper levels because the initial section contains papillary fronds lined by cells that stain for CD31 and ERG. Each frond has a fibrous core and a single layer of bland endothelial cells. The papillae interdigitate with organizing thrombus and remain entirely inside the preexisting vessel. The surrounding fat is undisturbed. No atypical mitotic figures are found in the additional sections, and the papillary structures are continuous with the organizing clot. Which diagnosis best accounts for this architecture?",
+    options: [
+      { label: "A", text: "Angiosarcoma" },
+      { label: "B", text: "Glomus tumor" },
+      { label: "C", text: "Intravascular papillary endothelial hyperplasia" },
+      { label: "D", text: "Lobular capillary hemangioma" },
+      { label: "E", text: "Venous malformation" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4388",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["behavioral-sciences"],
+    stem: "A county registry examines 3000 death certificates. Heart failure is listed as the underlying cause on 220 and anywhere on 500. Chronic kidney disease is listed as the underlying cause on 90 and anywhere on 260. On 140 certificates both conditions are mentioned. Each certificate has exactly one underlying cause but can list several other conditions. The county switches from counting deaths with either condition as the underlying cause to counting unique deaths that mention either condition anywhere. With no change in the population or certificates reviewed, how many additional deaths enter the numerator?",
+    stemBlocks: [{"type": "paragraph", "text": "A county registry examines 3000 death certificates. Each has exactly one underlying cause but can list several additional conditions."}, {"type": "table", "headers": ["Condition", "Underlying cause", "Mentioned anywhere"], "rows": [["Heart failure", "220", "500"], ["Chronic kidney disease", "90", "260"]], "rowHeaders": true}, {"type": "paragraph", "text": "Both conditions appear on 140 certificates. The county switches from counting deaths with either condition as the underlying cause to counting unique deaths that mention either condition anywhere. With no change in the population or certificates reviewed, how many additional deaths enter the numerator?"}],
+    options: [
+      { label: "A", text: "140" },
+      { label: "B", text: "170" },
+      { label: "C", text: "310" },
+      { label: "D", text: "450" },
+      { label: "E", text: "620" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4389",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology", "gross-anatomy-embryology"],
+    stem: "A 63-year-old woman is admitted with fever, shaking chills, left flank pain, and hypotension. CT shows a calculus obstructing the proximal left ureter, marked upstream dilation, and a normal right kidney. Before antibiotics, two blood cultures and a catheterized bladder specimen are obtained. The bladder specimen grows no organism. Her left kidney is urgently drained, yielding turbid urine that grows Escherichia coli with a susceptibility pattern matching both blood cultures. The ureter remains occluded until later stone removal. On review, the bladder specimen was collected and processed correctly. Which explanation best reconciles the findings?",
+    options: [
+      { label: "A", text: "A short bladder dwell time prevented nitrite formation despite an equivalent viable bacterial burden" },
+      { label: "B", text: "Antibiotic exposure preferentially sterilized the bladder before the initial collection" },
+      { label: "C", text: "Impaired antegrade drainage limited delivery of organisms from the left renal pelvis to the bladder" },
+      { label: "D", text: "Reflux of infected bladder urine into both renal pelves produced symmetric infection" },
+      { label: "E", text: "The matching bloodstream organism most likely contaminated both renal cultures during laboratory processing" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4390",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "pharmacology", "physiology"],
+    stem: "An adult with type 2 diabetes participates in a long-term study of a selective proximal tubular sodium-glucose cotransporter inhibitor. Before treatment his weight is stable, urine contains negligible glucose, and dietary intake is about 2400 kcal/day. After an initial weight loss, repeated measurements show a stable fat mass and lean mass for 3 months while he continues treatment. During this plateau, total daily energy expenditure is 2300 kcal, and complete 24-hour urine collections consistently contain 65 g of glucose. Other urinary and fecal energy losses are negligible. Glucose contains approximately 4 kcal/g. Which daily dietary intake would be required during the plateau, and how does it compare with his pretreatment intake?",
+    optionHeaders: ["Estimated intake", "Compared with pretreatment"],
+    options: [
+      { label: "A", text: "2560 kcal/day, higher than before treatment", cells: ["2560 kcal/day", "higher than before treatment"] },
+      { label: "B", text: "2660 kcal/day, higher than before treatment", cells: ["2660 kcal/day", "higher than before treatment"] },
+      { label: "C", text: "2040 kcal/day, lower than before treatment", cells: ["2040 kcal/day", "lower than before treatment"] },
+      { label: "D", text: "2300 kcal/day, lower than before treatment", cells: ["2300 kcal/day", "lower than before treatment"] },
+      { label: "E", text: "2400 kcal/day, unchanged from before treatment", cells: ["2400 kcal/day", "unchanged from before treatment"] }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4391",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "pathology"],
+    stem: "A 58-year-old man with crystal-proven gout agrees to take daily urate-lowering therapy after several years of intermittent attacks and an enlarging elbow tophus. Serum urate falls from 9.6 to 5.0 mg/dL. Five weeks after starting treatment his ankle becomes acutely painful and swollen. He is afebrile. Synovial fluid contains abundant neutrophils and intracellular needle-shaped crystals with strong negative birefringence, and cultures remain sterile. He has taken the medication consistently; serum urate measured two weeks after the attack is 5.3 mg/dL. The elbow tophus is still palpable. What best explains how this attack can occur while the serum measurements show a sustained fall?",
+    options: [
+      { label: "A", text: "A supersaturated serum urate concentration is required at the exact time of every crystal-induced attack" },
+      { label: "B", text: "Existing monosodium urate deposits can remain and provoke synovial inflammation as circulating urate falls" },
+      { label: "C", text: "Replacement of urate deposits by calcium pyrophosphate produced the current attack" },
+      { label: "D", text: "The apparent reduction in serum urate is entirely due to the acute inflammatory episode" },
+      { label: "E", text: "The treatment lowered serum urate by moving newly formed urate crystals from blood into the joint" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4392",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "After reconstruction of the mandibular body, a patient notices a new patch of numbness on one side of the face. Jaw opening and closure are symmetric, and the tongue moves normally. Imaging shows that a short fixation screw impinges on a nerve as it emerges through a bony opening, without entering the canal proximal to that opening. A representative dry specimen is shown. The screw corresponds to the round opening visible below the anterior end of the metal dental bridge. Which pair of sensory findings would be most consistent with this location?",
+    optionHeaders: ["Cutaneous territory", "Pulp sensation"],
+    options: [
+      { label: "A", text: "Lower lip and chin numbness, mandibular incisor pulp sensation absent", cells: ["Lower lip and chin numbness", "mandibular incisor pulp sensation absent"] },
+      { label: "B", text: "Lower lip and chin numbness, mandibular incisor pulp sensation preserved", cells: ["Lower lip and chin numbness", "mandibular incisor pulp sensation preserved"] },
+      { label: "C", text: "Tip of tongue numbness, mandibular incisor pulp sensation absent", cells: ["Tip of tongue numbness", "mandibular incisor pulp sensation absent"] },
+      { label: "D", text: "Upper lip and lateral nose numbness, mandibular incisor pulp sensation preserved", cells: ["Upper lip and lateral nose numbness", "mandibular incisor pulp sensation preserved"] }
+    ],
+    answer: "B",
+    media: { src: "img/q4392-jaw-surface.jpg", alt: "Outer side of a dry lower jaw. A small round hole in the bone lies below a tooth capped with metal at the front end of a bridge." }
+  },
+  {
+    id: "q4393",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A municipal driver is referred by an employer to an independent physician for an assessment of fitness to operate a vehicle. The physician does not treat employees at this workplace. The referral authorizes a report of work capacity and restrictions, and the driver has not yet signed the release. Before the history is taken he asks, \"I thought you were going to take care of my back from now on. Can I tell you everything privately, and let you decide later whether the company really needs to know?\" He has no emergency symptoms and already has a primary care physician. Which response should the independent examiner give first?",
+    options: [
+      { label: "A", text: "“First tell me what has been happening; once I know how serious it is, I can work out what role I should take.”" },
+      { label: "B", text: "“I can become your back specialist during this visit, then use those treatment findings to write a separate company report.”" },
+      { label: "C", text: "“I can keep the complete assessment private unless I conclude that your symptoms are severe enough to share.”" },
+      { label: "D", text: "“I was asked to assess your ability to work. Before we begin, let's review my role and exactly what report you would be authorizing.”" },
+      { label: "E", text: "“Since the company is paying, the usual arrangement is for your own doctor to explain afterward what information I sent.”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4394",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "pathology"],
+    stem: "A 64-year-old woman is receiving a regimen containing daratumumab for IgG-kappa multiple myeloma. Her initial monoclonal protein measured 3.2 g/dL. Bone pain improves and the free light-chain ratio normalizes, but a weak IgG-kappa band persists on serum immunofixation. The original tumor protein and daratumumab migrate close together in the routine assay. A specialized laboratory repeats immunofixation after adding a reagent that binds daratumumab selectively and changes the migration of reagent-bound drug. The weak band disappears from its original position and a new band appears at the position of the shifted drug complex. No residual band is detectable at the original position. How should the physician interpret this result?",
+    options: [
+      { label: "A", text: "Daratumumab accounts for the detectable band, although microscopic or below-threshold disease is still possible" },
+      { label: "B", text: "Daratumumab and endogenous tumor protein both remain detectable as separate components at their original position" },
+      { label: "C", text: "The change in migration demonstrates a new plasma-cell clone with a different heavy chain" },
+      { label: "D", text: "The original myeloma protein persists unchanged because its isotype matches the therapeutic antibody" },
+      { label: "E", text: "The shift establishes complete absence of clonal plasma cells throughout the marrow" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4395",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "pharmacology"],
+    stem: "A 7-year-old girl with chronic cholestasis and low vitamin E participates in a study comparing two oral preparations of labeled alpha-tocopherol. The same meal accompanies each oral dose, and samples are collected until the labeled material is no longer detectable in plasma. An intravenous reference dose is given on a separate visit. The exposures are expressed as areas under the plasma tracer concentration–time curve, in identical units. Standard oral preparation: 30 mg with area 18. Water-miscible oral preparation: 30 mg with area 72. Intravenous reference: 3 mg with area 18. Distribution and clearance of the absorbed tracer are the same at all visits, and exposure is proportional to the amount entering the circulation. How much more of the administered dose reaches the systemic circulation with the water-miscible preparation than with the standard preparation?",
+    stemBlocks: [{"type": "paragraph", "text": "A 7-year-old girl with chronic cholestasis and low vitamin E receives labeled alpha-tocopherol on three visits. Both oral doses accompany the same meal. Samples are collected until the label is undetectable; plasma area under the concentration–time curve is measured in identical units."}, {"type": "table", "headers": ["Preparation", "Dose (mg)", "Area under curve"], "rows": [["Standard oral", "30", "18"], ["Water-miscible oral", "30", "72"], ["Intravenous reference", "3", "18"]], "rowHeaders": true}, {"type": "paragraph", "text": "Distribution and clearance of the absorbed tracer are the same at all visits, and exposure is proportional to the amount entering the circulation. How much more of the administered dose reaches the systemic circulation with the water-miscible preparation than with the standard preparation?"}],
+    options: [
+      { label: "A", text: "0.9 mg" },
+      { label: "B", text: "3 mg" },
+      { label: "C", text: "9 mg" },
+      { label: "D", text: "12 mg" },
+      { label: "E", text: "21 mg" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4396",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "immunology", "pathology"],
+    stem: "A 57-year-old man who underwent splenectomy after trauma develops babesiosis after a hiking trip. At diagnosis his hemoglobin is 9.3 g/dL, 5% of erythrocytes contain parasites, and a direct antiglobulin test is negative. He receives antimicrobial therapy and no transfusions. His fever resolves, consecutive smears become negative, and hemoglobin rises. Three weeks later he develops jaundice and fatigue again. Hemoglobin is 7.8 g/dL, reticulocytes are increased, haptoglobin is undetectable, and several repeat blood smears and a whole-blood PCR are negative for the parasite. Spherocytes are present; there are no schistocytes, and platelet count is normal. The direct antiglobulin test is now positive for IgG. Which result from additional testing would most strongly support a new mechanism for this second episode of hemolysis?",
+    options: [
+      { label: "A", text: "Antibody eluted from erythrocytes agglutinates most reagent red cells at 37°C" },
+      { label: "B", text: "Clumping of erythrocytes occurs only at 4°C and disappears after warming" },
+      { label: "C", text: "Decreased CD55 and CD59 expression on circulating granulocytes" },
+      { label: "D", text: "Fragmentation of normal red cells increases when they pass through a high-shear model" },
+      { label: "E", text: "Serum IgG recognizes a Babesia antigen but does not react with uninfected red cells" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4397",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "pathology"],
+    stem: "A 34-year-old woman reports less bloating and cramping after removing wheat from her diet. Before she changed her diet, duodenal biopsies obtained while eating gluten showed normal villous architecture, her total IgA was normal, and tissue transglutaminase IgA was negative. She has no history of hives, wheezing, or hypotension after wheat. In a dietitian-supervised blinded crossover study, she eats three otherwise identical bars on several occasions separated by washout intervals. Symptoms are mild after the placebo and after purified wheat gluten but recur consistently after a bar containing purified fructan. Stool inflammatory markers are unchanged. The investigator plans a follow-up challenge to determine whether a fructan from a nonwheat source can reproduce the symptoms independently of gluten. Which test preparation is most suitable?",
+    options: [
+      { label: "A", text: "A barley preparation containing gluten and a similar amount of fructan" },
+      { label: "B", text: "A low-fructan wheat preparation containing its usual amount of gluten" },
+      { label: "C", text: "A rice-based preparation containing purified inulin" },
+      { label: "D", text: "A wheat-based preparation with added lactase" },
+      { label: "E", text: "White rice with glucose added to match energy content" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4398",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "microbiology"],
+    stem: "A 39-year-old man develops intensely itchy lesions on the arms and legs during the winter. His skin has become progressively drier since indoor heating began. Several began as closely spaced small papules that became confluent. Heavy scratching occasionally disrupts the surface. He has no fever or mucosal lesions and has started no new medicines. His nails, scalp, toe webs, and soles are normal. A representative photograph is shown. Material from the periphery of two untreated lesions shows no branching hyphae on potassium hydroxide examination; subsequent fungal cultures are negative. Which diagnosis best fits the clinical and photographic findings?",
+    options: [
+      { label: "A", text: "Granuloma annulare" },
+      { label: "B", text: "Nummular dermatitis" },
+      { label: "C", text: "Pityriasis rosea" },
+      { label: "D", text: "Plaque psoriasis" },
+      { label: "E", text: "Tinea corporis" }
+    ],
+    answer: "B",
+    media: { src: "img/q4398-skin-surface.jpg", alt: "Two separate roughly circular tan-pink patches on a limb. Their surfaces have fine flakes, small raised spots and scattered shallow crusts. The middle of each patch is also involved." }
+  },
+  {
+    id: "q4399",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 9-year-old boy has had a wet cough and frequent ear infections since early infancy. He required oxygen for unexplained respiratory distress after a term delivery. Sweat chloride testing is normal. A clinic measures nasal nitric oxide because of concern for impaired ciliary function. At his first visit he has new rhinorrhea and a respiratory swab is positive for rhinovirus. His nasal nitric oxide value is below the laboratory threshold. The maneuver is technically adequate, and a second measurement on the same afternoon is similarly low. An electron micrograph from a prior nasal sampling did not show a classic axonemal defect. After recovery, he has repeat nasal nitric oxide testing on two separate well visits and evaluation of newly formed respiratory cilia. Which combination would most strongly favor temporary postinfectious suppression over an intrinsic disorder of ciliary function?",
+    optionHeaders: ["Results during recovery", "Motion of newly formed cilia"],
+    options: [
+      { label: "A", text: "Low nasal nitric oxide at both well visits, coordinated ciliary beating", cells: ["Low nasal nitric oxide at both well visits", "coordinated ciliary beating"] },
+      { label: "B", text: "Low nasal nitric oxide at both well visits, persistently abnormal ciliary beating", cells: ["Low nasal nitric oxide at both well visits", "persistently abnormal ciliary beating"] },
+      { label: "C", text: "Normal nasal nitric oxide at both well visits, coordinated ciliary beating", cells: ["Normal nasal nitric oxide at both well visits", "coordinated ciliary beating"] },
+      { label: "D", text: "Normal nasal nitric oxide at both well visits, persistently abnormal ciliary beating", cells: ["Normal nasal nitric oxide at both well visits", "persistently abnormal ciliary beating"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4400",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "behavioral-sciences", "physiology"],
+    stem: "A 46-year-old man whose chronic clozapine dose was increased 5 weeks ago reports that he now passes frequent small watery stools. Before the dose increase he passed a formed stool most days. His caregiver has noticed abdominal distention and reduced appetite. There is no fever, vomiting, gastrointestinal bleeding, or recent antibiotic exposure. CT shows stool distributed through the colon without inflammation, perforation, or a focal mechanical transition. He has normal anal sphincter relaxation and can expel a rectal balloon promptly. Once acute complications have been excluded, a standard radiopaque-marker study is performed during supervised follow-up to characterize the transit disorder. Which pattern would most strongly support the suspected medication effect?",
+    options: [
+      { label: "A", text: "All markers are passed well before the expected clearance time" },
+      { label: "B", text: "Markers accumulate almost exclusively just above the anal canal with otherwise normal proximal transit" },
+      { label: "C", text: "Markers appear late in the colon but then traverse each colonic segment at normal speed" },
+      { label: "D", text: "Numerous markers remain throughout the right colon, left colon, and rectosigmoid beyond the usual interval" },
+      { label: "E", text: "Only a few scattered markers remain within the normal reference range" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4401",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 53-year-old woman arrives for a follow-up appointment carrying three months of heart-rate readings from a wrist device. She places the printout on the desk and says, \"Last time someone told me to keep track, so I did. Now I don't even know which numbers matter.\" She has no chest pain, fainting, or acute symptoms today. Some readings were recorded during exercise and some during rest, but the patient has not marked which periods worried her or whether she felt unwell. The physician has 20 minutes and has not previously seen these measurements. Which opening response best elicits her agenda while making the record usable during this visit?",
+    options: [
+      { label: "A", text: "“Before we pick a target heart rate, tell me the highest and lowest values the watch recorded.”" },
+      { label: "B", text: "“I can order a formal monitor today and we can discuss the printout after we have something to compare it with.”" },
+      { label: "C", text: "“Let's begin with the days that were outside the device's reference range and leave the other readings for later.”" },
+      { label: "D", text: "“Tell me what you hoped the readings would help us understand. We can use that to choose a few days to look at together.”" },
+      { label: "E", text: "“Would you summarize the readings at home in a shorter log so that I can use them at our next visit?”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4402",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "genetics", "histology-cell-biology"],
+    stem: "A 38-year-old woman is found to have hypertension, microscopic hematuria, and 3.6 g of urinary protein per day. Her father received a kidney transplant at 53, and her paternal aunt has similar urinary findings. She has no diabetes, chronic infection, monoclonal protein, or systemic inflammatory disease. The kidney biopsy shows enlarged glomeruli with prominent periodic acid–Schiff-positive deposits expanding the mesangium and subendothelial regions. Routine immunofluorescence for immunoglobulins and complement is negative, as are Congo red and DNAJB9 staining. Electron microscopy shows bulky predominantly granular material rather than organized microtubules. Protein analysis finds that the dominant deposit constituent is a plasma glycoprotein with binding sites for collagen, fibrin, and cell-surface integrins. A variant in its gene segregates with disease in the tested family members. Which diagnosis best explains the family and biopsy findings?",
+    options: [
+      { label: "A", text: "AL amyloidosis" },
+      { label: "B", text: "Diabetic nodular glomerulosclerosis" },
+      { label: "C", text: "Fibrillary glomerulonephritis" },
+      { label: "D", text: "Fibronectin glomerulopathy" },
+      { label: "E", text: "Immunotactoid glomerulopathy" },
+      { label: "F", text: "Lupus nephritis" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4403",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 63-year-old man has an incurable cancer. At a family meeting he accurately explains back that treatment is no longer expected to slow the disease and that his oncologist thinks he may have weeks rather than months. His daughter, who lives several hours away, will graduate in 3 months. He says quietly, \"I hear what you're saying. I still want to be there when she gets her diploma.\" His wife says, \"I don't think he understood you. Tell him again.\" Which response by the physician best addresses the patient's statement?",
+    options: [
+      { label: "A", text: "“Attending could motivate you; let's plan on your being there and leave alternatives until closer to graduation.”" },
+      { label: "B", text: "“Before we talk about graduation, please repeat the survival estimate again so your wife knows you heard it.”" },
+      { label: "C", text: "“Graduation matters a great deal to you. What part are you most hoping to share with her? We can think together about ways to make that possible.”" },
+      { label: "D", text: "“I can give your wife the usual survival range again and let her decide when to discuss it with you at home.”" },
+      { label: "E", text: "“It may help to choose a goal that can definitely be completed within the next few days instead.”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4404",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A physiologist records forearm volume with a strain gauge. A cuff around the upper arm is rapidly inflated high enough to stop venous outflow but below diastolic arterial pressure. The radial pulse persists. Over the first 10 seconds the forearm gains 0.50 mL per 100 mL of tissue. On a second trial after local warming, the forearm gains 0.85 mL per 100 mL over the same initial interval. The experiment uses these early slopes before venous filling raises downstream pressure appreciably. The investigator is evaluating a complaint of cold hands and wants to distinguish impaired arterial entry from unusually rapid venous emptying. Under the stated conditions, which interpretation follows from the two recordings?",
+    options: [
+      { label: "A", text: "Arterial inflow decreased from 5.1 to 3.0 mL/min per 100 mL" },
+      { label: "B", text: "Arterial inflow increased from 0.50 to 0.85 mL/min per 100 mL" },
+      { label: "C", text: "Arterial inflow increased from 3.0 to 5.1 mL/min per 100 mL" },
+      { label: "D", text: "Venous outflow increased from 0.50 to 0.85 mL/min per 100 mL" },
+      { label: "E", text: "Venous outflow increased from 3.0 to 5.1 mL/min per 100 mL" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4405",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A fetal ultrasound at 26 weeks shows cardiomegaly with preserved ventricular contraction. The heart has four chambers, normally connected great arteries, and no major valvular regurgitation. The hepatic veins enter the inferior vena cava normally. When the sonographer follows the principal vessel entering at the umbilical ring, it turns toward the pelvis rather than dividing at the liver. At the iliac venous confluence a large continuous high-velocity stream enters the inferior vena cava. The portal branches fill chiefly from the mesenteric circulation, and a high-resolution sweep of the usual portal-to-caval junction shows no flow there. The ductus arteriosus carries blood in the expected direction. Which fetal venous anomaly best unifies the distribution of flow?",
+    options: [
+      { label: "A", text: "Absent ductus venosus with extrahepatic umbilical-systemic drainage" },
+      { label: "B", text: "Absent ductus venosus with umbilical drainage confined to the intrahepatic portal tree" },
+      { label: "C", text: "Dilated but normally connected ductus venosus draining from the left portal region into the inferior vena cava" },
+      { label: "D", text: "Persistent right umbilical vein entering the right portal system with an intact ductus venosus" },
+      { label: "E", text: "Stenosis of the ductus venosus with entry of the umbilical vein into normal intrahepatic portal branches" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4406",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "pathology"],
+    stem: "A 52-year-old man has hypertension despite three agents. At his clinician's request, interfering medications have been adjusted and hypokalemia corrected before testing. Concerned about his blood pressure, he independently adopts a very low sodium diet. His 24-hour urine sodium is 28 mmol, plasma aldosterone is 22 ng/dL, and plasma renin activity is 2.0 ng/mL/h. Four weeks later, on a usual sodium intake and the same medicines, 24-hour urine sodium is 148 mmol. Aldosterone remains 20 ng/dL, but renin activity is now 0.2 ng/mL/h. Collections are complete and both blood samples were obtained under the same conditions. The clinic calls a ratio above 30 positive when aldosterone is at least 10 ng/dL. How could interpreting the first sample alone misclassify this patient?",
+    stemBlocks: [{"type": "paragraph", "text": "A 52-year-old man has hypertension despite three agents. Interfering medicines are adjusted and hypokalemia is corrected before testing. He independently adopts a very low sodium diet. Tests are repeated four weeks later on a usual sodium intake and the same medicines. Both urine collections are complete, and blood is sampled under the same conditions."}, {"type": "table", "headers": ["Measurement", "Low sodium", "Usual sodium"], "rows": [["24-hour urine sodium (mmol)", "28", "148"], ["Plasma aldosterone (ng/dL)", "22", "20"], ["Renin activity (ng/mL/h)", "2.0", "0.2"]], "rowHeaders": true}, {"type": "paragraph", "text": "The clinic calls a ratio above 30 positive when aldosterone is at least 10 ng/dL. How could interpreting the first sample alone misclassify this patient?"}],
+    options: [
+      { label: "A", text: "A falsely negative screen because dietary restriction stimulated renin and reduced the ratio" },
+      { label: "B", text: "A falsely negative screen because low dietary sodium preferentially suppressed aldosterone secretion" },
+      { label: "C", text: "A falsely positive screen because dietary restriction stimulated aldosterone and raised the ratio above 30" },
+      { label: "D", text: "A falsely positive screen because salt restriction increased the denominator more than the numerator" },
+      { label: "E", text: "The same screening classification because both aldosterone concentrations exceed 10 ng/dL" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4407",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 73-year-old painter has a yellowed cataract removed from one eye and receives a clear intraocular lens. The other eye is scheduled for surgery later. When she covers the unoperated eye the next day, paper she previously called white looks blue. She adjusts the light on a white surface until it looks neutral to the operated eye. Initially she must add a substantial amount of yellow light. On repeat testing with the same apparatus over the next 10 weeks, she needs progressively less yellow. The implant remains clear, its spectral transmission is unchanged, and the chromatic match with her unoperated eye remains near baseline. Which sequence best accounts for the immediate appearance and its subsequent change?",
+    options: [
+      { label: "A", text: "Decreased blue transmission followed by increasing blue-cone sensitivity" },
+      { label: "B", text: "Decreased blue transmission followed by progressive implant clouding" },
+      { label: "C", text: "Increased blue transmission followed by chromatic recalibration" },
+      { label: "D", text: "Increased blue transmission followed by yellowing of the implant" },
+      { label: "E", text: "Increased red transmission alone followed by loss of rod pigment" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4408",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 47-year-old woman undergoes biopsy of a firm, poorly mobile breast mass with irregular margins on mammography. Sections show sheets of large polygonal cells insinuating between mammary ducts. The nuclei are small and uniform, and the cytoplasm contains many coarse eosinophilic granules. The granules retain periodic acid–Schiff reactivity after diastase treatment. The cells express S100 and lack epithelial cytokeratins. Electron microscopy is performed to distinguish stored carbohydrate or secretory material from the characteristic organelles in this lesion. Which structure most likely accounts for the granules?",
+    options: [
+      { label: "A", text: "Cytoplasmic lipid droplets containing neutral fat" },
+      { label: "B", text: "Dense-core secretory granules" },
+      { label: "C", text: "Mitochondria with abundant cristae" },
+      { label: "D", text: "Nonmembranous glycogen particles" },
+      { label: "E", text: "Rough endoplasmic reticulum filled with immunoglobulin" },
+      { label: "F", text: "Secondary lysosomes containing partially degraded material" }
+    ],
+    answer: "F"
+  },
+  {
+    id: "q4409",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology", "histology-cell-biology"],
+    stem: "A 48-year-old man with a kidney transplant develops a slowly enlarging painless nodule on his forearm. He receives maintenance immunosuppression. A biopsy shows a dermal proliferation of interlacing spindle cells that extends into the subcutis. On routine sections it resembles a soft-tissue neoplasm. The nuclei are uniform and there is no conspicuous mitotic activity. Additional sections show numerous beaded acid-fast rods within the cytoplasm of the spindle cells themselves, including cells at the center of the mass. A deep specimen yields a member of the Mycobacterium avium complex. The pathologist considers whether the organism is incidental to a spindle cell cancer or whether infected host cells form the mass. Which combination would most strongly support the second interpretation?",
+    optionHeaders: ["Spindle cell lineage", "Expected finding"],
+    options: [
+      { label: "A", text: "Endothelial cells, nuclear ERG expression", cells: ["Endothelial cells", "nuclear ERG expression"] },
+      { label: "B", text: "Epidermal cells, broad-spectrum cytokeratin expression", cells: ["Epidermal cells", "broad-spectrum cytokeratin expression"] },
+      { label: "C", text: "Macrophages, diffuse CD68 expression", cells: ["Macrophages", "diffuse CD68 expression"] },
+      { label: "D", text: "Peripheral nerve sheath cells, diffuse SOX10 expression", cells: ["Peripheral nerve sheath cells", "diffuse SOX10 expression"] },
+      { label: "E", text: "Smooth muscle cells, desmin and smooth muscle actin expression", cells: ["Smooth muscle cells", "desmin and smooth muscle actin expression"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4410",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 62-year-old man undergoes echocardiography for exertional chest discomfort. A tracking system measures the length of a region of the anterior ventricular wall relative to its length at the onset of systole. More negative strain means greater shortening. While the patient has symptoms, the recorded curve for this region and the time of aortic valve closure are shown. There is no aortic regurgitation. The investigator expresses the amount of shortening that occurs after closure as a percentage of the total shortening from baseline to the most negative value. Which percentage applies to this segment?",
+    options: [
+      { label: "A", text: "6% of the segment’s total shortening" },
+      { label: "B", text: "15% of the segment’s total shortening" },
+      { label: "C", text: "40% of the segment’s total shortening" },
+      { label: "D", text: "60% of the segment’s total shortening" },
+      { label: "E", text: "67% of the segment’s total shortening" }
+    ],
+    answer: "C",
+    media: { src: "img/q4410-regional-motion.svg", alt: "Strain begins at zero. At the marked aortic valve closure, the value is minus 9%. The curve then reaches minus 15% before returning toward baseline." }
+  },
+  {
+    id: "q4411",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "nutrition"],
+    stem: "A protein hydrolysate intended for infant feeding contains a small fragment of milk protein. Investigators compare the free fragment with an inert scaffold that displays several copies of the same fragment. Both forms bind one patient's purified milk-specific IgE. The scaffold alone does not bind. Basophils sensitized with this IgE release histamine in response to the decorated scaffold but not to free fragments at the same concentration of binding sites. In a second experiment, the cells are first exposed to a large excess of free fragment. It remains present when a fixed low concentration of decorated scaffold is added. Cell viability is unchanged. Which change in histamine release is most likely compared with the decorated scaffold alone, and why?",
+    options: [
+      { label: "A", text: "Decrease because free fragment competes for the IgE sites needed for cross-linking" },
+      { label: "B", text: "Decrease because free fragment removes the basophil’s entire surface pool of IgE" },
+      { label: "C", text: "Increase because soluble fragment stabilizes bridges between neighboring receptors" },
+      { label: "D", text: "Increase because two fragments bound separately deliver the same signal as a linked pair" },
+      { label: "E", text: "Unchanged because fragment binding leaves the same number of unoccupied IgE sites for the scaffold" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4412",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 49-year-old woman with pulmonary alveolar proteinosis undergoes therapeutic lavage of one lung. A divided airway keeps liquid from reaching the other lung, which receives the same tidal volume and inspired oxygen fraction throughout. The treated lung receives no gas ventilation. During repeated cycles, arterial oxygen saturation improves when the treated lung fills with saline and falls several seconds after the saline drains. Cardiac output and mixed venous oxygen content remain stable. Measurements confirm greater pressure within the treated air spaces during filling. The pattern recurs before the protein content of the recovered liquid has substantially changed. Assuming unchanged vascular resistance in the ventilated lung, which changes in the treated lung’s vascular resistance and its fraction of cardiac output best explain the filling phase compared with drainage?",
+    optionHeaders: ["Treated-lung vascular resistance", "Fraction of cardiac output to treated lung"],
+    options: [
+      { label: "A", text: "Higher vascular resistance, larger flow fraction", cells: ["Higher vascular resistance", "larger flow fraction"] },
+      { label: "B", text: "Higher vascular resistance, smaller flow fraction", cells: ["Higher vascular resistance", "smaller flow fraction"] },
+      { label: "C", text: "Lower vascular resistance, larger flow fraction", cells: ["Lower vascular resistance", "larger flow fraction"] },
+      { label: "D", text: "Lower vascular resistance, smaller flow fraction", cells: ["Lower vascular resistance", "smaller flow fraction"] },
+      { label: "E", text: "Unchanged vascular resistance, unchanged flow fraction", cells: ["Unchanged vascular resistance", "unchanged flow fraction"] }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4413",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "physiology"],
+    stem: "A patient receiving treatment for Hansen disease has two longstanding skin patches that remain dry in warm weather. One test activates an axon reflex that requires functioning local sudomotor axons and sweat glands. A second stimulus, methacholine, activates glandular muscarinic receptors directly. In surrounding uninvolved skin, both stimuli produce sweat. In patch 1, the axon-reflex response is 15% of the nearby control and the direct response is 92%. In patch 2, the respective responses are 12% and 18%. Assume comparable drug delivery to all sites. Which paired interpretation of the two patches is best supported?",
+    stemBlocks: [{"type": "paragraph", "text": "A patient receiving treatment for Hansen disease has two longstanding skin patches that remain dry in warm weather. One test activates an axon reflex that requires functioning local sudomotor axons and sweat glands. A second stimulus, methacholine, activates glandular muscarinic receptors directly. Both results are expressed as a percentage of the response of surrounding uninvolved skin."}, {"type": "table", "headers": ["Test", "Patch 1", "Patch 2"], "rows": [["Axon-reflex sweating", "15%", "12%"], ["Sweating with direct methacholine stimulation", "92%", "18%"]], "rowHeaders": true}, {"type": "paragraph", "text": "Assume comparable drug delivery to all sites. Which paired interpretation of the two patches is best supported?"}],
+    optionHeaders: ["Patch 1", "Patch 2"],
+    options: [
+      { label: "A", text: "Gland-level dysfunction, isolated axonal dysfunction", cells: ["Gland-level dysfunction", "isolated axonal dysfunction"] },
+      { label: "B", text: "Isolated axonal dysfunction, normal direct responsiveness", cells: ["Isolated axonal dysfunction", "normal direct responsiveness"] },
+      { label: "C", text: "Predominantly neural dysfunction, impaired direct gland responsiveness", cells: ["Predominantly neural dysfunction", "impaired direct gland responsiveness"] },
+      { label: "D", text: "Preserved local innervation, impaired direct gland responsiveness", cells: ["Preserved local innervation", "impaired direct gland responsiveness"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4414",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "Two volunteers complete low-salt and high-salt diet periods in random order. Water and potassium intake are held constant. A skin biopsy is obtained from a comparable site at the end of each period. Samples vary in size, so the laboratory reports separately the dry tissue mass and the total sodium and potassium recovered. Both participants have a higher skin sodium-to-potassium ratio on the high-salt diet. For participant 1, biopsy dry mass rises from 20 to 25 mg, sodium from 2.0 to 3.5 µmol, and potassium from 2.0 to 2.5 µmol. For participant 2, the respective values change from 20 to 25 mg, 2.0 to 2.5 µmol, and 2.0 to 2.0 µmol. Which participant has an increase in sodium per unit dry tissue, and what explains the other participant's ratio change?",
+    stemBlocks: [{"type": "paragraph", "text": "Two volunteers complete low-salt and high-salt diet periods in random order. Water and potassium intake are held constant. A skin biopsy is obtained from a comparable site at the end of each period. Samples vary in size, so the laboratory reports separately the dry tissue mass and the total sodium and potassium recovered. Both participants have a higher skin sodium-to-potassium ratio on the high-salt diet."}, {"type": "table", "headers": ["Participant and diet", "Dry tissue mass (mg)", "Sodium (µmol)", "Potassium (µmol)"], "rows": [["1, low salt", "20", "2.0", "2.0"], ["1, high salt", "25", "3.5", "2.5"], ["2, low salt", "20", "2.0", "2.0"], ["2, high salt", "25", "2.5", "2.0"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which participant has an increase in sodium per unit dry tissue, and what explains the other participant's ratio change?"}],
+    options: [
+      { label: "A", text: "Both participants gain sodium per dry mass because both biopsy sodium totals rise" },
+      { label: "B", text: "Neither gains sodium per dry mass because water and potassium intake are unchanged" },
+      { label: "C", text: "Only participant 1 gains sodium per dry mass; participant 2 loses potassium per dry mass" },
+      { label: "D", text: "Only participant 1 gains sodium per dry mass; participant 2’s tissue potassium concentration stays constant" },
+      { label: "E", text: "Only participant 2 gains sodium per dry mass; participant 1 loses potassium per dry mass" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4415",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 52-year-old woman is referred for episodes of low glucose recorded at home. She previously underwent gastric bypass. For the last month she has checked finger-stick glucose whenever her hands feel cold after breakfast. Readings are often 38–50 mg/dL, yet she remains alert and has no tremor, hunger, or sweating. Some readings are still low shortly after she drinks juice. Her fingertips turn pale when she handles frozen food. At the clinic, a cold fingertip yields 42 mg/dL while an earlobe sample tested on the same meter yields 94 mg/dL. Promptly processed venous plasma obtained at the same time contains 96 mg/dL. Before any food or medication is given, 10 minutes of hand warming raises the finger value to 91 mg/dL. Which diagnosis best explains this pattern?",
+    options: [
+      { label: "A", text: "Artifactual hypoglycemia caused by low digital blood flow" },
+      { label: "B", text: "Endogenous hyperinsulinemic hypoglycemia after gastric bypass" },
+      { label: "C", text: "Excess glucose consumption in a delayed venous specimen" },
+      { label: "D", text: "Factitious hypoglycemia due to exogenous insulin" },
+      { label: "E", text: "Unrecognized fasting hypoglycemia from cortisol deficiency" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q4416",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 58-year-old man has progressive, largely painless swelling of one knee. Aspiration yields clear yellow fluid with 350 leukocytes/mm³ and no crystals. MRI shows an effusion with branching, frond-like projections arising from the suprapatellar synovium. On a T1-weighted sequence the projections have the same high signal as subcutaneous tissue anterior to the patella. A second sequence suppresses the signal in that reference tissue and in the projections equally. The joint fluid remains visible. There are no separate mineralized bodies or susceptibility deposits. Which microscopic finding is most likely within the fronds?",
+    options: [
+      { label: "A", text: "Aggregates of monosodium urate surrounded by giant cells" },
+      { label: "B", text: "Cartilaginous nodules budding from synovium" },
+      { label: "C", text: "Hemosiderin-rich sheets of histiocytes and multinucleated cells" },
+      { label: "D", text: "Inflamed granulation tissue eroding articular cartilage" },
+      { label: "E", text: "Mature adipocytes expanding synovium-lined villi" },
+      { label: "F", text: "Unorganized fibrin and necrotic material in rice bodies" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q4417",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["nutrition"],
+    stem: "Investigators compare food-frequency questionnaires with repeated 24-hour recalls in adults whose body energy stores are stable. The two instruments agree closely. Doubly labeled water measurements of energy expenditure nevertheless show that the same participants substantially underreport intake on both instruments. Participants with the greatest underestimate on the questionnaire also tend to have the greatest underestimate on the recalls. Which feature most limits use of the recalls as the sole validation of the questionnaire?",
+    options: [
+      { label: "A", text: "Differences in the units used to express intake and expenditure" },
+      { label: "B", text: "Failure of energy expenditure to reflect intake when body energy stores are stable" },
+      { label: "C", text: "Independent day-to-day fluctuations in a participant's real intake" },
+      { label: "D", text: "Shared person-specific errors in the two dietary reports" },
+      { label: "E", text: "Variation in true energy requirements across the study population" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4418",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A patient has repeated brief drops of the right hand while maintaining wrist extension. During each event, forearm surface EMG activity pauses for 60 ms without an initial muscle burst. The graph shown summarizes the timing of discharges recorded over the left sensorimotor cortex relative to the start of 80 such pauses. The timing relationship disappears when EEG records from one event are randomly paired with EMG records from another. Which interpretation is most consistent with the observations?",
+    options: [
+      { label: "A", text: "A burst of flexor muscle contraction initiates each movement and secondarily activates cortex" },
+      { label: "B", text: "A cortical event precedes a brief interruption of ongoing postural muscle activation" },
+      { label: "C", text: "A fixed peripheral motor conduction block selectively prevents activation of one wrist extensor" },
+      { label: "D", text: "Sensory feedback from the descending hand produces the recorded cortical discharge" },
+      { label: "E", text: "The EEG and EMG arise independently at unrelated times" }
+    ],
+    answer: "B",
+    media: { src: "img/q4418-latency.svg", alt: "Histogram of 80 events. Counts at −45, −35, −25, −15, −5, and +5 milliseconds relative to EMG silence are 2, 14, 48, 13, 2, and 1, respectively." }
+  },
+  {
+    id: "q4419",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "physiology"],
+    stem: "During a feeding study, a participant receives 100 units of labeled dietary phenylalanine. Over the collection interval, 90 units are absorbed from the lumen. A separate intravenous reference tracer permits investigators to estimate that 63 units of the dietary label enter the systemic circulation as intact phenylalanine on first passage. Assume complete accounting and negligible recirculation during this interval. What fraction of the absorbed dietary phenylalanine is used or retained by the gut and liver before reaching the systemic circulation as intact phenylalanine?",
+    options: [
+      { label: "A", text: "10% of the absorbed dose" },
+      { label: "B", text: "27% of the absorbed dose" },
+      { label: "C", text: "30% of the absorbed dose" },
+      { label: "D", text: "37% of the absorbed dose" },
+      { label: "E", text: "70% of the absorbed dose" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4420",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "biochemistry"],
+    stem: "A 42-year-old man is hospitalized with jaundice after several days of heavy alcohol intake. His hemoglobin has fallen from 14 to 9 g/dL, reticulocytes are 11%, haptoglobin is undetectable, and direct antiglobulin testing is negative. Both bilirubin fractions are elevated. Serum triglycerides are 760 mg/dL, compared with 145 mg/dL two months earlier. The smear shows polychromasia without a predominance of acanthocytes. Albumin and INR are normal. During abstinence his triglycerides fall promptly and the hemolysis resolves over the following weeks. Which diagnosis best accounts for the episode?",
+    options: [
+      { label: "A", text: "Alcohol-associated hepatitis without hemolysis" },
+      { label: "B", text: "Autoimmune warm-antibody hemolytic anemia" },
+      { label: "C", text: "Hereditary spherocytosis" },
+      { label: "D", text: "Spur-cell anemia of advanced cirrhosis" },
+      { label: "E", text: "Zieve syndrome" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q4421",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "immunology"],
+    stem: "A patient with new spontaneous bleeding has low factor VIII activity and an inhibitor is suspected. The laboratory incubates serial dilutions of patient plasma with an equal volume of normal pooled plasma and measures residual factor VIII activity against an incubated control. A concentration of 1 Bethesda unit/mL in the tested patient dilution corresponds to 50% residual activity. At patient dilutions of 1:4, 1:8 and 1:16 the residual activities are 25%, 50% and 71%, respectively. What is the inhibitor concentration in the original patient plasma?",
+    options: [
+      { label: "A", text: "0.125 Bethesda units/mL" },
+      { label: "B", text: "1 Bethesda unit/mL" },
+      { label: "C", text: "4 Bethesda units/mL" },
+      { label: "D", text: "8 Bethesda units/mL" },
+      { label: "E", text: "16 Bethesda units/mL" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q4422",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "Two groups of healthy adults complete the same submaximal cycle task. Both groups have mean exercise ventilation of 48 L/min and comparable carbon dioxide output. Mean maximal voluntary ventilation is 120 L/min in the younger group and 80 L/min in the older group. For this comparison, breathing reserve is defined as (maximal voluntary ventilation − exercise ventilation)/maximal voluntary ventilation. Which pair correctly describes the older group relative to the younger group at this workload?",
+    optionHeaders: ["Older group's breathing reserve", "Feature accounting for the difference"],
+    options: [
+      { label: "A", text: "40%, Higher exercise ventilation", cells: ["40%", "Higher exercise ventilation"] },
+      { label: "B", text: "40%, Lower maximal ventilatory capacity", cells: ["40%", "Lower maximal ventilatory capacity"] },
+      { label: "C", text: "60%, Higher exercise ventilation", cells: ["60%", "Higher exercise ventilation"] },
+      { label: "D", text: "60%, Lower maximal ventilatory capacity", cells: ["60%", "Lower maximal ventilatory capacity"] },
+      { label: "E", text: "67%, Lower carbon dioxide output during exercise", cells: ["67%", "Lower carbon dioxide output during exercise"] }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4423",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "After striking the heel of his hand with a tool, a carpenter develops persistent pain in the proximal palm. Several months later the little finger loses active distal interphalangeal flexion. Ultrasound shows a focal break in its deep flexor tendon at the wrist. He also has weak finger abduction and thumb adduction with preserved palmar sensation. Forearm muscle strength is otherwise normal. Surgery identifies one ununited bony fragment beside both the injured tendon and the deep motor branch of the ulnar nerve. Which carpal landmark was fractured?",
+    options: [
+      { label: "A", text: "Dorsal tubercle of the radius" },
+      { label: "B", text: "Hook of the hamate" },
+      { label: "C", text: "Radial styloid process" },
+      { label: "D", text: "Scaphoid tubercle" },
+      { label: "E", text: "Tubercle of the trapezium" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4424",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "An infertility study compares mature oocytes from the same donor. After direct injection of control sperm, calcium oscillations appear, a second polar body is released, and two pronuclei form. Injection of a patient's sperm produces none of these three events. In a third group receiving the patient's sperm, investigators impose brief intracellular calcium elevations. These oocytes release a second polar body, form two pronuclei and undergo their first cleavage. Which defect best explains the first failure with the patient's sperm?",
+    options: [
+      { label: "A", text: "Failure of maternal chromosomes to complete the second meiotic division despite a calcium signal" },
+      { label: "B", text: "Failure of paternal chromatin to form a pronucleus after oocyte activation" },
+      { label: "C", text: "Failure of sperm-dependent initiation of calcium release in the oocyte" },
+      { label: "D", text: "Failure of the first embryonic mitotic spindle to function after pronuclear formation" },
+      { label: "E", text: "Failure of the oocyte to respond to intracellular calcium elevations" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q4425",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A volunteer undergoes impedance and manometry testing for equal periods after identical meals on two days. On day 1, 20 lower esophageal sphincter relaxations unrelated to swallowing occur. Twelve of them are accompanied by retrograde liquid movement. On day 2, there are 10 such relaxations and 6 have retrograde liquid movement. There are no reflux episodes outside these relaxations. Basal sphincter pressure and the average time needed to clear each refluxed bolus are unchanged. Which feature accounts for the difference in the total number of reflux episodes?",
+    options: [
+      { label: "A", text: "A lower probability of liquid reflux during each nonswallow relaxation" },
+      { label: "B", text: "A reduction in how often the lower esophageal sphincter relaxes independently of swallowing" },
+      { label: "C", text: "An increase in basal pressure that prevents bolus entry between transient events" },
+      { label: "D", text: "Faster removal of liquid from the distal esophagus after each event" },
+      { label: "E", text: "More frequent swallow-triggered contractions interrupting already established reflux episodes" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q4426",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "biochemistry"],
+    stem: "In an isolated placental preparation, 1,000 tracer units of maternal-side T4 are recovered as either intact T4 or inactive reverse T3. Before selective inhibition of inner-ring deiodination, 100 units leave the fetal side as intact T4, 600 leave the maternal side as intact T4, and 300 are recovered as reverse T3. After complete inhibition, fetal and maternal recovery of intact T4 are 200 and 800, respectively, with no reverse T3. Input, unbound maternal T4 and perfusion rates are unchanged. What fraction of the T4 spared from inactivation appears as additional intact T4 on the fetal side?",
+    options: [
+      { label: "A", text: "All of the spared T4" },
+      { label: "B", text: "One fifth of the spared T4" },
+      { label: "C", text: "One half of the spared T4" },
+      { label: "D", text: "One third of the spared T4" },
+      { label: "E", text: "Two thirds of the spared T4" }
+    ],
+    answer: "D"
   }
 ];
