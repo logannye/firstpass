@@ -25630,5 +25630,325 @@
   "diagnosis": "Early secondary adrenal insufficiency after pituitary injury",
   "concept": "Predict the evolution of adrenal responsiveness to injected ACTH after abrupt loss of pituitary stimulation",
   "asks": "longitudinal test interpretation"
+ },
+ {
+  "id": "q3205",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistence of airway muscarinic receptor blockade",
+  "concept": "Use recovery at two receptor populations after washout to predict the remaining effect of a long-acting inhaled antagonist",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3206",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Monoclonal light-chain deposition disease",
+  "concept": "Differentiate nonfibrillar basement membrane deposits from intraluminal light-chain casts and amyloid",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3207",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Xanthogranulomatous pyelonephritis",
+  "concept": "Diagnose chronic destructive inflammation in a stone-obstructed kidney with parenchymal replacement by foamy macrophages",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3208",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating a revised pathology diagnosis",
+  "concept": "Acknowledge the prior communication, explain the interpretation that changed and invite the patient's response",
+  "asks": "response"
+ },
+ {
+  "id": "q3209",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Withdrawal seizure after chronic ethanol exposure",
+  "concept": "Predict the direction of compensatory excitatory signaling that outlasts abrupt alcohol cessation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3210",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Polarization of the tonsillar germinal center",
+  "concept": "Relate the distribution of cells in a reactive tonsil follicle to the dark-zone centroblast proliferation and light-zone selection cycle",
+  "asks": "finding"
+ },
+ {
+  "id": "q3211",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anxiolytic acting at serotonin 1A receptors",
+  "concept": "Identify the mechanism of a maintenance anxiolytic from its delayed benefit and lack of benzodiazepine-like effects",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3212",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent architecture in inactive chronic colitis",
+  "concept": "Identify residual histologic chronicity when neutrophil-mediated mucosal injury subsides after treatment",
+  "asks": "finding"
+ },
+ {
+  "id": "q3213",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Granuloma inguinale",
+  "concept": "Distinguish a chronic genital ulcer by intracytoplasmic bodies in a genuine lesion smear",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3214",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Idiopathic systemic capillary leak syndrome",
+  "concept": "Integrate recurrent shock, hemoconcentration and hypoalbuminemia before resuscitation to infer movement of plasma into tissue",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3215",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating the limits of a laboratory outcome",
+  "concept": "Discuss a treatment's surrogate endpoint in relation to the functional outcome the patient values",
+  "asks": "response"
+ },
+ {
+  "id": "q3216",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatocyte lipofuscin with a positive internal iron stain",
+  "concept": "Infer the cellular origin of yellow-brown perinuclear pigment distinct from iron in an adjacent cell",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3217",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Somatic silencing of mismatch repair in sporadic colon cancer",
+  "concept": "Use paired tumor and normal methylation plus BRAF status to distinguish sporadic MLH1 silencing from germline disease",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3218",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Significant new information in an ongoing trial",
+  "concept": "Revisit an active participant's consent when a newly established risk could change the choice to continue",
+  "asks": "decision"
+ },
+ {
+  "id": "q3219",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Myotonia due to reduced skeletal muscle chloride conductance",
+  "concept": "Explain repetitive muscle fiber action potentials after a single stimulus in a child with a warm-up phenomenon",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3220",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Temperature-dependent artifactual macrocytosis",
+  "concept": "Diagnose cold red-cell agglutination as the source of implausible automated indices that normalize when the same tube is warmed",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3221",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Perilesional biopsy for direct immunofluorescence",
+  "concept": "Choose intact perilesional skin for locating deposited immunoreactants separately from routine lesional histology",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3222",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal urate handling during losartan therapy",
+  "concept": "Use fractional clearance during selective drug exposure to localize uricosuria to reduced proximal tubular reabsorption",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3223",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pyridoxal phosphate-responsive neonatal seizures from impaired vitamin activation",
+  "concept": "Localize a vitamin B6 salvage defect using response to the active cofactor plus a comparison of phosphorylated precursor and product",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3224",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transfusion-related acute lung injury",
+  "concept": "Diagnose acute transfusion-associated permeability edema using timing, prior respiratory stability and lack of elevated left-sided filling pressure",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3225",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Subscapularis tendon injury",
+  "concept": "Localize selective loss of resisted lift-off to the anterior rotator cuff in a mobile shoulder",
+  "asks": "injured structure"
+ },
+ {
+  "id": "q3226",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pontine one-and-a-half syndrome",
+  "concept": "Infer the side and combination of horizontal gaze center and internuclear pathway injury from a single remaining horizontal movement",
+  "asks": "neural localization"
+ },
+ {
+  "id": "q3227",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Smooth muscle in the ductus deferens",
+  "concept": "Use the architecture of a male reproductive duct to predict its role during emission",
+  "asks": "structure-function relationship"
+ },
+ {
+  "id": "q3228",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Age-related skeletal muscle response to ingested protein",
+  "concept": "Distinguish a change in sensitivity to dietary protein from loss of maximal muscle synthetic capacity",
+  "asks": "interpretation of a dose-response curve"
+ },
+ {
+  "id": "q3229",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Eliciting patient strengths with a confidence ruler",
+  "concept": "Use a patient's own confidence estimate to uncover existing sources of support for a chosen change",
+  "asks": "next physician statement"
+ },
+ {
+  "id": "q3230",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced left ventricular filling during right ventricular infarction",
+  "concept": "Predict how decreased venous return affects left ventricular filling when an infarcted right ventricle cannot sustain pulmonary forward flow",
+  "asks": "hemodynamic mechanism"
+ },
+ {
+  "id": "q3231",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible hypoxic cell swelling",
+  "concept": "Identify failure of membrane ion transport before loss of membrane integrity",
+  "asks": "cellular mechanism"
+ },
+ {
+  "id": "q3232",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Intestinal failure-associated cholestasis in a surgical infant",
+  "concept": "Recognize conjugated jaundice associated with prolonged parenteral nutrition in an infant with severely limited enteral intake",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3233",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dawn phenomenon in type 1 diabetes",
+  "concept": "Infer an early-morning change in endogenous glucose production during a fixed basal insulin infusion without overnight hypoglycemia",
+  "asks": "metabolic adaptation"
+ },
+ {
+  "id": "q3234",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fibrin-enhanced plasminogen activation by alteplase",
+  "concept": "Identify the clot component that accelerates local plasmin production during fibrinolytic therapy",
+  "asks": "drug mechanism"
+ },
+ {
+  "id": "q3235",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of protein-bound thyroid hormone in nephrosis",
+  "concept": "Predict free hormone and pituitary response when total circulating thyroid hormone decreases because its binding proteins are lost in urine.",
+  "asks": "interpret paired endocrine results"
+ },
+ {
+  "id": "q3236",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Infantile Blount disease",
+  "concept": "Distinguish progressive localized proximal tibial varus from physiologic bowing and generalized failure of mineralization.",
+  "asks": "diagnosis from growth trajectory"
+ },
+ {
+  "id": "q3237",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Thromboangiitis obliterans affecting distal arteries and superficial veins",
+  "concept": "Interpret migration of superficial venous inflammation in a young tobacco user with distal arterial occlusion and preserved proximal vessels.",
+  "asks": "integrate clinical record findings"
+ },
+ {
+  "id": "q3238",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Surveillance bias in detection of asymptomatic venous thrombi",
+  "concept": "Use two ascertainment schedules and separately adjudicated symptomatic events to determine why an observed event-rate difference may arise.",
+  "asks": "evaluate bias in an observational comparison"
+ },
+ {
+  "id": "q3239",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Geometry of classical complement activation by surface-bound IgM",
+  "concept": "Relate the multiple Fc regions in one bound IgM pentamer to recruitment of the first classical complement component at low antibody density.",
+  "asks": "explain antibody isotype effect"
+ },
+ {
+  "id": "q3240",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible pigment formation during bismuth subsalicylate use",
+  "concept": "Relate matching dark discoloration of the tongue and stool to a compound formed locally during drug transit.",
+  "asks": "explain a medication effect"
+ },
+ {
+  "id": "q3241",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Molecular progression of low-grade serous ovarian neoplasia",
+  "concept": "Identify the growth-signaling lesion that can be shared by an ovarian epithelial precursor and a subsequent low-grade serous carcinoma.",
+  "asks": "predict a shared molecular alteration"
+ },
+ {
+  "id": "q3242",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diabetic macular edema",
+  "concept": "Integrate circinate hard exudates on retinal photography with central visual loss and retinal thickening to distinguish macular edema from ischemic or proliferative complications.",
+  "asks": "localize cause of visual change"
+ },
+ {
+  "id": "q3243",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relative positions within the main intercostal neurovascular bundle",
+  "concept": "Relate a named thoracic wall vessel to its immediate neighbors in the typical main costal groove bundle.",
+  "asks": "regional anatomic relationships"
+ },
+ {
+  "id": "q3244",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced dynamic obstruction from negative inotropy in hypertrophic cardiomyopathy",
+  "concept": "Explain an observed fall in the systolic outflow gradient on disopyramide under matched heart rate and loading conditions.",
+  "asks": "explain a drug effect"
  }
 ]

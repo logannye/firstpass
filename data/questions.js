@@ -1,4 +1,4 @@
-// A 3204-item BANK whose content mix matches the published USMLE Step 1 test
+// A 3244-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        63   1.97%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   348  10.86%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       379  11.83%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              316   9.86%  8-12
-//   Cardiovascular System                                    283   8.83%  7-11
-//   Respiratory & Renal/Urinary Systems                      410  12.80%  11-15
-//   Gastrointestinal System                                  253   7.90%  6-10
-//   Reproductive & Endocrine Systems                         441  13.76%  12-16
-//   Multisystem Processes & Disorders                        316   9.86%  8-12
-//   Biostatistics & Epidemiology/Population Health           158   4.93%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  237   7.40%  6-9
+//   Human Development                                        64   1.97%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   353  10.88%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       383  11.81%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              320   9.86%  8-12
+//   Cardiovascular System                                    286   8.82%  7-11
+//   Respiratory & Renal/Urinary Systems                      415  12.79%  11-15
+//   Gastrointestinal System                                  256   7.89%  6-10
+//   Reproductive & Endocrine Systems                         446  13.75%  12-16
+//   Multisystem Processes & Disorders                        321   9.90%  8-12
+//   Biostatistics & Epidemiology/Population Health           160   4.93%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  240   7.40%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 2087  65.14%  60-70
-//   Patient Care: Diagnosis                                   722  22.53%  20-25
-//   Communication and Interpersonal Skills                     237   7.40%  6-9
-//   Practice-based Learning & Improvement                      158   4.93%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 2113  65.14%  60-70
+//   Patient Care: Diagnosis                                   731  22.53%  20-25
+//   Communication and Interpersonal Skills                     240   7.40%  6-9
+//   Practice-based Learning & Improvement                      160   4.93%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -49176,5 +49176,620 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "A smaller increment from atrophy of the cortisol-producing adrenal cortex" }
     ],
     answer: "E"
+  },
+  {
+    id: "q3205",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 68-year-old man with chronic obstructive pulmonary disease can walk farther after starting inhaled tiotropium. In a study of the drug, human airway preparations are briefly exposed to it. Investigators then repeatedly change the surrounding solution until no free drug remains. Six hours later, stimulation of parasympathetic nerve endings releases less acetylcholine when a selective M2 agonist is added, just as in an untreated preparation. However, the contractile response of the airway muscle to an M3 agonist is still markedly reduced. Both responses return to normal the following day. Which property of tiotropium best accounts for this pattern?",
+    options: [
+      { label: "A", text: "Covalent inactivation of acetylcholinesterase" },
+      { label: "B", text: "Faster dissociation from M3 than from M2 receptors" },
+      { label: "C", text: "Persistent stimulation of beta-2 receptors on motor nerve endings" },
+      { label: "D", text: "Reduced synthesis of acetylcholine in nerve terminals" },
+      { label: "E", text: "Slower dissociation from M3 than from M2 receptors" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3206",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 63-year-old woman has increasing ankle edema and a creatinine of 2.5 mg/dL, up from 1.1 mg/dL nine months ago. She has hypertension but no history of diabetes. Her urine contains 3.7 g of protein per day, predominantly albumin. Serum testing detects a monoclonal kappa light chain. A kidney biopsy shows nodular mesangial expansion and linear kappa staining along glomerular and tubular basement membranes. Congo red staining is negative. Electron microscopy shows fine, powdery electron-dense material along the inner aspect of glomerular basement membranes. Which process best explains the renal injury?",
+    options: [
+      { label: "A", text: "Accumulation of nonfibrillar monoclonal protein in renal extracellular matrix" },
+      { label: "B", text: "Binding of autoantibodies to glomerular type IV collagen" },
+      { label: "C", text: "Formation of amyloid fibrils from circulating light chains" },
+      { label: "D", text: "Obstruction of distal tubular lumina by light-chain casts" },
+      { label: "E", text: "Trapping of circulating immune complexes beneath podocytes" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3207",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "microbiology"],
+    stem: "A 56-year-old woman has a dull left flank ache, intermittent fever and a 5-kg weight loss over four months. Antibiotics prescribed twice for Proteus urinary infection relieved her dysuria, but the flank discomfort persisted. Imaging shows an enlarged left kidney with a branching calculus filling the renal pelvis and several rounded low-attenuation areas extending through the parenchyma. The right kidney appears normal. A nuclear scan shows little function on the left. Examination of the removed kidney reveals yellow areas surrounding dilated calyces. These areas contain sheets of lipid-laden macrophages, mixed inflammation and fibrosis without atypical epithelial cells. Which diagnosis is most likely?",
+    options: [
+      { label: "A", text: "Clear cell renal cell carcinoma" },
+      { label: "B", text: "Emphysematous pyelonephritis" },
+      { label: "C", text: "Renal papillary necrosis" },
+      { label: "D", text: "Upper tract urothelial carcinoma" },
+      { label: "E", text: "Xanthogranulomatous pyelonephritis" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3208",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 41-year-old woman returns to discuss surgery for what she was told one week ago was an invasive breast cancer. At the hospital's preoperative review, two breast pathologists examined the original slides and additional tissue sections. Both concluded that the lesion was confined to the ducts and that the area initially thought to be invasive represented tissue displaced by the biopsy. The surgeon has confirmed these findings with the pathologists. The patient arrives with her sister and says, “I haven't slept since you told me the cancer had spread into the breast tissue. What did the review show?” Which response by the surgeon is most appropriate?",
+    options: [
+      { label: "A", text: "“I can arrange for the pathologists to call so that you can hear the diagnosis directly from them.”" },
+      { label: "B", text: "“I have good news about your operation. Let’s first choose a date and then we can review the tissue findings.”" },
+      { label: "C", text: "“I told you last week it was invasive. The review shows it is confined to the ducts. I’m sorry for the worry this caused. Can we look together at what changed?”" },
+      { label: "D", text: "“Pathology has updated its report. The important thing is that your cancer was found early.”" },
+      { label: "E", text: "“We often change our treatment plans after review. How much detail would you like about the operation?”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3209",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 49-year-old man has a generalized seizure on the second day after admission for an ankle fracture. He had been alert on arrival but has since become tremulous and diaphoretic. His partner says he has had several large drinks every night for years and drank none after the fall. Blood glucose, sodium and magnesium are normal and head CT shows no acute abnormality. The seizure stops after a benzodiazepine is given. Which adaptation that developed before hospitalization most directly increased his susceptibility to this seizure once ethanol was withdrawn?",
+    options: [
+      { label: "A", text: "Decreased responsiveness of NMDA receptors to glutamate" },
+      { label: "B", text: "Increased inhibitory chloride current through GABA-A receptors" },
+      { label: "C", text: "Increased potassium efflux through postsynaptic GABA-B receptor signaling" },
+      { label: "D", text: "Increased responsiveness of NMDA receptors to glutamate" },
+      { label: "E", text: "Reduced availability of voltage-gated sodium channels during repetitive firing" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3210",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "histology-cell-biology"],
+    stem: "A histologist stains a section of a reactive palatine tonsil with an antibody against CD10. A photograph of a single follicle is shown. Near its lower-left margin, the cells outlined by brown stain are closely packed. Toward the upper right, the same cell population is interspersed with more unstained cells. An adjacent section is examined for cells undergoing mitosis. Compared with the more loosely arranged upper-right region, the densely packed region is expected to contain a greater concentration of which cells?",
+    options: [
+      { label: "A", text: "Antigen-retaining follicular dendritic cells" },
+      { label: "B", text: "Dividing B-cell blasts" },
+      { label: "C", text: "Long-lived antibody-secreting plasma cells" },
+      { label: "D", text: "Naive B cells awaiting activation" },
+      { label: "E", text: "T cells providing cognate help to selected B cells" }
+    ],
+    answer: "B",
+    media: { src: "img/q3210-follicle-field.jpg", alt: "In an oval follicle, brown membrane staining is denser toward the lower left. More pale interruptions separate stained cells toward the upper right." }
+  },
+  {
+    id: "q3211",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology"],
+    stem: "A 36-year-old teacher has worried about finances, her children's health and her performance at work nearly every day for a year. The worry persists despite reassurance and keeps her awake. She stopped two trials of serotonin reuptake inhibitors because of sexual adverse effects. She has been in recovery from alcohol use disorder for five years and asks to avoid a sedating medication with dependence potential. Her physician prescribes a scheduled medication and explains that it will take several weeks to help. At follow-up, her worry has diminished without daytime sleepiness. She learns that the medication has little affinity for GABA-A receptors. Which action best explains its therapeutic effect?",
+    options: [
+      { label: "A", text: "Antagonism of histamine H1 receptors" },
+      { label: "B", text: "Blockade of beta-adrenergic receptors" },
+      { label: "C", text: "Inhibition of monoamine oxidase A and B" },
+      { label: "D", text: "Partial agonism at serotonin 5-HT1A receptors" },
+      { label: "E", text: "Positive allosteric modulation of GABA-A receptors" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3212",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 27-year-old man with ulcerative colitis returns six months after starting maintenance therapy. During his last flare he had six bloody stools each day and endoscopy showed friable mucosa extending proximally from the rectum. He now passes one formed stool daily without blood. His hemoglobin has recovered, and the endoscopist describes a smooth mucosal surface. After reviewing several rectal biopsies, the pathologist reports quiescent chronic colitis. Which finding would support the chronicity of his disease while remaining consistent with this assessment of its current activity?",
+    options: [
+      { label: "A", text: "Branched, irregularly spaced crypts" },
+      { label: "B", text: "Clusters of neutrophils in crypt lumina" },
+      { label: "C", text: "Fibrinopurulent debris on an ulcerated surface" },
+      { label: "D", text: "Neutrophils traversing crypt epithelium" },
+      { label: "E", text: "Well-formed noncaseating granulomas away from ruptured crypts" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3213",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 32-year-old man has a gradually enlarging ulcer on the shaft of the penis. It began six weeks ago as a painless bump. The surface now bleeds when rubbed by clothing. There are no tender inguinal nodes and no lesions in the mouth or on the palms. Testing for syphilis, including a repeat serologic test, is negative. A stained preparation of tissue from the ulcer is shown. Which diagnosis best accounts for the lesion and the findings in the large cell at the center of the field?",
+    options: [
+      { label: "A", text: "Chancroid" },
+      { label: "B", text: "Genital herpes" },
+      { label: "C", text: "Granuloma inguinale" },
+      { label: "D", text: "Lymphogranuloma venereum" },
+      { label: "E", text: "Primary syphilis" }
+    ],
+    answer: "C",
+    media: { src: "img/q3213-biopsy-field.jpg", alt: "A large round cell with a purple nucleus has numerous small, dark-staining bodies in its cytoplasm. A neighboring cell has a segmented nucleus." }
+  },
+  {
+    id: "q3214",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 46-year-old woman develops light-headedness and swelling of her arms and legs the morning after a day of fatigue. During two similar hospitalizations over the past three years the swelling resolved over several days, followed by brisk urination. She has no urticaria, wheezing, diarrhea or bleeding. Her blood pressure is 76/42 mm Hg, the neck veins are flat and the lungs are clear. The limbs are swollen and tense. Before intravenous fluids, her hematocrit is 58% and serum albumin is 2.2 g/dL. At a routine visit two weeks ago they were 40% and 4.1 g/dL. Urinalysis shows no protein, and echocardiography shows a small, vigorously contracting left ventricle. Which diagnosis best fits this presentation?",
+    options: [
+      { label: "A", text: "Acute left ventricular systolic failure" },
+      { label: "B", text: "Acute nephrotic syndrome" },
+      { label: "C", text: "Gastrointestinal water loss" },
+      { label: "D", text: "Idiopathic systemic capillary leak syndrome" },
+      { label: "E", text: "Occult acute hemorrhage" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3215",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 32-year-old woman with a progressive inherited muscle disorder is considering a new medication. The only completed controlled study lasted six months and found a decrease in a blood marker of muscle injury. The investigators did not measure walking ability or the time until participants needed a wheelchair. Long-term studies are under way. After hearing about the blood test result, the patient says, “I want to be able to walk my daughter to school when she starts kindergarten. Does this medicine mean I can count on that?” Which response by the physician is most appropriate?",
+    options: [
+      { label: "A", text: "“Because your goal is several years away, we should wait until closer to kindergarten to talk about treatment.”" },
+      { label: "B", text: "“Let's follow your blood marker for six months. If it improves, we'll know the medicine is preserving your ability to walk.”" },
+      { label: "C", text: "“Since walking was not tested, it is safest to assume the drug has no effect on mobility.”" },
+      { label: "D", text: "“The marker improved, but we don't yet know whether people walk longer. Could we talk about how that uncertainty affects your decision?”" },
+      { label: "E", text: "“The overall study result is encouraging. Most patients would want to try anything that might help them keep walking.”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3216",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "Liver tissue from an 80-year-old man is stained with Prussian blue. The field is shown. A pigment-containing sinusoidal cell lies left of center. Consider the hepatocyte immediately to its lower right. The surrounding lobules have normal architecture, there are no bile plugs, and serum bilirubin was normal. Which process most likely produced the pigment in this hepatocyte?",
+    options: [
+      { label: "A", text: "Accumulation of incompletely degraded products of membrane lipid oxidation" },
+      { label: "B", text: "Aggregation of iron within ferritin-derived storage granules" },
+      { label: "C", text: "Canalicular retention of conjugated bile pigments" },
+      { label: "D", text: "Deposition of copper in hepatocyte lysosomes due to defective biliary excretion" },
+      { label: "E", text: "Polymerization of tyrosine-derived intermediates within melanosomes" }
+    ],
+    answer: "A",
+    media: { src: "img/q3216-pigment-field.jpg", alt: "An iron-stained tissue field contains blue coarse granules in a cell at left and yellow-brown granules around the nucleus of a larger adjacent cell." }
+  },
+  {
+    id: "q3217",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "genetics"],
+    stem: "A 76-year-old woman undergoes right hemicolectomy for an adenocarcinoma discovered during evaluation of iron deficiency. She has had two previous colonoscopies without a large polyp burden and has no known first-degree relatives with colorectal or endometrial cancer. Tumor testing shows microsatellite instability, absent MLH1 and PMS2 staining, and preserved MSH2 and MSH6 staining. The tumor has a BRAF V600E variant. Methylation is present across the MLH1 promoter in tumor tissue but absent from matched normal mucosa. Germline sequencing identifies no pathogenic mismatch repair variant. Which event most directly accounts for the repair defect in this patient's tumor?",
+    options: [
+      { label: "A", text: "Constitutional deletion of the 3′ end of EPCAM causing MSH2 silencing" },
+      { label: "B", text: "Germline loss of APC followed by somatic loss of its remaining allele" },
+      { label: "C", text: "Germline loss of mismatch repair in every copy of the patient's MLH1 gene" },
+      { label: "D", text: "Inherited failure of base-excision repair of oxidized guanine" },
+      { label: "E", text: "Silencing of MLH1 transcription acquired in the neoplastic lineage" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3218",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "An independent monitoring committee identifies a previously unknown risk of persistent hearing loss in an ongoing trial of a medication for severe inflammatory disease. Paired audiograms and clinical follow-up substantiate the finding. The risk is small, and the institutional review board approves continued enrollment with a revised consent form and additional monitoring. One participant, a professional musician who still has normal hearing, is due for another cycle this week. She consented before the finding was known. Which action best respects her rights as a participant?",
+    options: [
+      { label: "A", text: "Continue dosing under her original consent and discuss the risk if her audiogram changes" },
+      { label: "B", text: "Disclose the risk before the next cycle and ask whether she wishes to continue under the revised conditions" },
+      { label: "C", text: "Enroll her in additional hearing surveillance and reserve the revised consent process for new participants" },
+      { label: "D", text: "Have the monitoring committee choose whether participants with music-related employment should stay in the trial" },
+      { label: "E", text: "Remove her from the trial because her occupation makes any risk of hearing loss unacceptable" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3219",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "genetics"],
+    stem: "An 11-year-old boy has trouble releasing a tight grip and is stiff during his first steps after getting up from his desk. Walking becomes easier after a few steps. His father had similar symptoms as a child. The boy has prominent calves but normal strength and no cataracts, cardiac conduction abnormalities or cognitive changes. Stimulation of an isolated muscle fiber produces several additional action potentials after a single brief stimulus. Once electrical activity stops, intracellular calcium returns normally to its resting level. Which abnormality best explains the delayed relaxation?",
+    options: [
+      { label: "A", text: "Decreased chloride conductance across the sarcolemma" },
+      { label: "B", text: "Decreased number of postsynaptic acetylcholine receptors" },
+      { label: "C", text: "Deficient calcium reuptake into the sarcoplasmic reticulum" },
+      { label: "D", text: "Impaired release of acetylcholine from motor nerve terminals" },
+      { label: "E", text: "Reduced calcium release through skeletal muscle ryanodine receptors" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3220",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "immunology"],
+    stem: "A 71-year-old man has a complete blood count before cataract surgery. He has no fatigue or jaundice. Results obtained from the same tube at room temperature and after warming are shown. In both runs, hemoglobin is measured after red cells are lysed. The laboratory verifies the patient's identity, and there has been no transfusion between measurements. Measurement; At room temperature; After warming to 37°C. Hemoglobin (g/dL); 13.0; 13.0. Red cell count (million/mm³); 2.1; 4.3. Hematocrit (%); 27; 39. Mean corpuscular volume (fL); 129; 91. Mean corpuscular hemoglobin concentration (g/dL); 48; 33. Which explanation is most likely?",
+    stemBlocks: [{"type": "paragraph", "text": "A 71-year-old man has a complete blood count before cataract surgery. He has no fatigue or jaundice. Results obtained from the same tube at room temperature and after warming are shown. In both runs, hemoglobin is measured after red cells are lysed. The laboratory verifies the patient's identity, and there has been no transfusion between measurements."}, {"type": "table", "headers": ["Measurement", "At room temperature", "After warming to 37°C"], "rows": [["Hemoglobin (g/dL)", "13.0", "13.0"], ["Red cell count (million/mm³)", "2.1", "4.3"], ["Hematocrit (%)", "27", "39"], ["Mean corpuscular volume (fL)", "129", "91"], ["Mean corpuscular hemoglobin concentration (g/dL)", "48", "33"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which explanation is most likely?"}],
+    options: [
+      { label: "A", text: "Cold-reactive antibody causing erythrocyte clumping in the tube" },
+      { label: "B", text: "Erythrocyte membrane protein deficiency causing hereditary spherocytosis" },
+      { label: "C", text: "Folate deficiency causing ineffective erythropoiesis" },
+      { label: "D", text: "Iron deficiency with a small population of transfused normocytes" },
+      { label: "E", text: "Reticulocytosis following an episode of blood loss" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3221",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "immunology", "histology-cell-biology"],
+    stem: "A 77-year-old woman develops intensely pruritic plaques and tense blisters on her abdomen and thighs. Some older blisters have ruptured and formed crusts. A biopsy across the edge of a fresh blister is sent in formalin for routine histology. To help distinguish autoimmune blistering disorders, the dermatologist also plans a separate biopsy for direct immunofluorescence. The second specimen will be transported in appropriate immunofluorescence medium. Which site is most likely to preserve the diagnostic distribution of bound antibody and complement?",
+    options: [
+      { label: "A", text: "Crusted base of the oldest erosion" },
+      { label: "B", text: "Detached roof of a collapsed blister" },
+      { label: "C", text: "Healed skin at the site of a blister that disappeared six months ago" },
+      { label: "D", text: "Intact skin a few millimeters from a fresh blister" },
+      { label: "E", text: "Normal skin on a forearm distant from the current eruption" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3222",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 54-year-old man with hypertension and gout changes from candesartan to losartan. During a metabolic study he eats the same diet on both drugs. His blood pressure and measured GFR are similar during both periods. On the first morning after switching drugs, the fraction of filtered urate excreted increases. Over subsequent weeks his serum urate declines. There is no glycosuria or aminoaciduria, and his daily purine turnover is unchanged. Which change in renal handling most directly accounts for the early increase in fractional urate excretion?",
+    options: [
+      { label: "A", text: "Decreased reabsorption of luminal urate into proximal tubular cells" },
+      { label: "B", text: "Decreased secretion of urate from proximal tubular cells into the lumen" },
+      { label: "C", text: "Increased hydrostatic pressure in glomerular capillaries" },
+      { label: "D", text: "Increased reabsorption of urate across the apical membrane" },
+      { label: "E", text: "Increased water reabsorption in collecting ducts without solute transport" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3223",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "genetics"],
+    stem: "A newborn has recurrent seizures despite correction of glucose and electrolytes and treatment with antiseizure medication. Brain imaging is normal, and there is no evidence of infection. A monitored trial of pyridoxine does not reduce electrographic seizures, but treatment with pyridoxal 5′-phosphate does. The mother had adequate vitamin intake during pregnancy. Urine alpha-aminoadipic semialdehyde is normal. In the infant's cells, labeled pyridoxine is taken up and rapidly converted to pyridoxine 5′-phosphate, which accumulates. Very little label subsequently appears in pyridoxal 5′-phosphate despite adequate flavin cofactor. Which biochemical defect best fits these findings?",
+    options: [
+      { label: "A", text: "Decreased intestinal absorption of pyridoxine" },
+      { label: "B", text: "Excessive binding of active cofactor by a lysine degradation intermediate" },
+      { label: "C", text: "Failure to oxidize phosphorylated vitamin B6 precursors" },
+      { label: "D", text: "Failure to phosphorylate intracellular pyridoxine" },
+      { label: "E", text: "Impaired release of vitamin B6 from dietary proteins" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3224",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "pathology", "physiology"],
+    stem: "A 43-year-old woman recovering from an uncomplicated procedure receives a plasma transfusion for active bleeding with a multiple-factor deficiency. Just before transfusion she is breathing room air comfortably, her chest radiograph is clear and she has no clinical evidence of infection. Seventy minutes later she develops dyspnea, a temperature of 38.2°C, blood pressure of 91/58 mm Hg and an oxygen saturation of 81%. A new radiograph shows diffuse bilateral alveolar opacities. There is no wheezing, rash, jugular venous distension or peripheral edema. Echocardiography shows no evidence of elevated left atrial pressure. The direct antiglobulin test is negative and plasma free hemoglobin is unchanged. Which diagnosis is most likely?",
+    options: [
+      { label: "A", text: "Acute hemolytic transfusion reaction" },
+      { label: "B", text: "Anaphylactic transfusion reaction" },
+      { label: "C", text: "Febrile nonhemolytic transfusion reaction" },
+      { label: "D", text: "Transfusion-associated circulatory overload" },
+      { label: "E", text: "Transfusion-related acute lung injury" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3225",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A 57-year-old woman falls backward while holding a railing, forcibly rotating her right arm outward. Six weeks later she can reach behind her waist but cannot lift the back of her hand away from her lumbar spine against the examiner's hand. The examiner can move the arm through its full range without a mechanical block. The patient can initiate abduction and can rotate the humerus externally against resistance. Sensation over the lateral shoulder is intact. Which tendon is most likely injured?",
+    options: [
+      { label: "A", text: "Infraspinatus" },
+      { label: "B", text: "Long head of the biceps brachii" },
+      { label: "C", text: "Subscapularis" },
+      { label: "D", text: "Supraspinatus" },
+      { label: "E", text: "Teres minor" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3226",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 64-year-old man has abrupt horizontal diplopia. His eyelids are level and his pupils are equal and reactive. Vertical movements of both eyes are normal. When he looks to his left, neither eye moves beyond the midline. When he looks to his right, the right eye abducts with nystagmus but the left eye fails to adduct. Both eyes adduct when he follows a target brought toward his nose. There is no previous history of strabismus. Which pair of ipsilateral structures could be injured by one small brainstem infarct that accounts for the findings?",
+    stemBlocks: [{"type": "paragraph", "text": "A 64-year-old man has abrupt horizontal diplopia. His eyelids are level and his pupils are equal and reactive. Vertical movements of both eyes are normal."}, {"type": "table", "headers": ["Maneuver", "Left eye", "Right eye"], "rows": [["Look left", "No abduction", "No adduction"], ["Look right", "No adduction", "Abduction with nystagmus"], ["Look at a near target", "Adduction", "Adduction"]], "rowHeaders": true}, {"type": "paragraph", "text": "There is no previous history of strabismus. Which pair of ipsilateral structures could be injured by one small brainstem infarct that accounts for the findings?"}],
+    options: [
+      { label: "A", text: "Left abducens nerve and left oculomotor nerve" },
+      { label: "B", text: "Left horizontal gaze center and left medial longitudinal fasciculus" },
+      { label: "C", text: "Left oculomotor nucleus and left Edinger-Westphal nucleus" },
+      { label: "D", text: "Right abducens nerve and right medial longitudinal fasciculus" },
+      { label: "E", text: "Right horizontal gaze center and right medial longitudinal fasciculus" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3227",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "histology-cell-biology", "physiology"],
+    stem: "A short segment of a tubular structure is removed from the spermatic cord during an elective procedure. A transverse section is shown. At higher magnification the central folds have a pseudostratified epithelial lining. The surrounding pink layers are composed predominantly of smooth muscle. Which function is most directly served by the unusually thick wall of this structure?",
+    options: [
+      { label: "A", text: "Acquisition of progressive sperm motility" },
+      { label: "B", text: "Forceful propulsion of sperm toward the ejaculatory duct" },
+      { label: "C", text: "Production of fluid rich in fructose" },
+      { label: "D", text: "Production of testosterone in response to luteinizing hormone" },
+      { label: "E", text: "Support of meiotic division in developing germ cells" }
+    ],
+    answer: "B",
+    media: { src: "img/q3227-duct-section.jpg", alt: "A cross-section of a round tube has a small, irregular folded lumen surrounded by a broad compact pink wall containing elongated nuclei." }
+  },
+  {
+    id: "q3228",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "Healthy younger and older adults of similar body mass participate in a crossover study. Each visits the laboratory on five mornings after an overnight fast and drinks a different amount of the same high-quality protein. The investigators measure the change in muscle protein synthesis above each person's fasting value. Between study days, participants return to their usual diets. They avoid strenuous exercise before each visit, and fasting measurements remain stable throughout the series. At the two largest doses, both groups maintain the increase for a similar duration. For each matched dose, the increases in circulating essential amino acids are similar in the two age groups. None of the participants has untreated endocrine disease or intestinal malabsorption. The graph is shown. Which age-related difference in the response of skeletal muscle best fits these results?",
+    options: [
+      { label: "A", text: "Greater sensitivity with a lower maximum response" },
+      { label: "B", text: "Higher fasting synthesis with a greater maximal increase" },
+      { label: "C", text: "Lower sensitivity with a preserved maximum response" },
+      { label: "D", text: "Reduced intestinal delivery of amino acids at each dose" },
+      { label: "E", text: "Similar sensitivity with a lower maximum response" }
+    ],
+    answer: "C",
+    media: { src: "img/q3228-protein-response.svg", alt: "The younger group rises more steeply at low protein doses. The older group requires more protein to reach the same response; the curves meet at 40 g and remain level through 50 g." }
+  },
+  {
+    id: "q3229",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 46-year-old woman with hypertension has selected a goal of walking after work, a change she hopes will let her keep up with her children. She understands how to exercise safely and says she has already considered several obstacles. Her physician asks how confident she feels that she can carry out the change, on a scale from 0 to 10. She answers, “Maybe a five.” The physician wants to learn what strengths the patient already sees and have her describe them in her own words. Which response best serves that purpose?",
+    options: [
+      { label: "A", text: "“Do you agree that your confidence should be higher, given the benefits?”" },
+      { label: "B", text: "“How many minutes of exercise do you think I usually recommend?”" },
+      { label: "C", text: "“I think someone in your position can do this if she really tries.”" },
+      { label: "D", text: "“What is it that puts you at a five instead of a two?”" },
+      { label: "E", text: "“What would have to change to move you from five to six?”" },
+      { label: "F", text: "“Which barriers explain why you didn't choose a nine?”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3230",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pharmacology", "pathology"],
+    stem: "A 60-year-old man develops crushing chest discomfort while climbing stairs. Before the right-sided ECG leads are recorded, he receives sublingual nitroglycerin. His pain diminishes but his blood pressure drops from 108/76 to 72/48 mm Hg. Neck veins remain distended and the lungs are clear. ECG subsequently shows ST elevation in lead V4R as well as the inferior leads. Bedside echocardiography shows a dilated hypokinetic right ventricle, preserved left ventricular contraction and no pericardial fluid. The mitral valve is competent. Which change most directly links the venous action of the drug to the fall in systemic arterial pressure?",
+    options: [
+      { label: "A", text: "Decreased left ventricular contractility from direct depression of the myocardium" },
+      { label: "B", text: "Decreased left ventricular filling from reduced right ventricular forward flow" },
+      { label: "C", text: "Increased left ventricular afterload from systemic arteriolar constriction" },
+      { label: "D", text: "Increased left ventricular filling from faster pulmonary venous drainage" },
+      { label: "E", text: "Increased right ventricular afterload from acute pulmonary vasoconstriction" },
+      { label: "F", text: "Loss of left ventricular ejection from acute mitral regurgitation" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3231",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology", "biochemistry"],
+    stem: "A briefly ischemic tissue sample contains swollen cells with dilated endoplasmic reticulum. The extracellular fluid has normal osmolarity, and an impermeant fluorescent dye remains outside the cells. When oxygen delivery is restored, cellular ATP rises and most of the swelling resolves. Which process best explains the original increase in cell volume?",
+    options: [
+      { label: "A", text: "Accumulation of intracellular sodium after reduced sodium-potassium ATPase activity" },
+      { label: "B", text: "Disruption of the plasma membrane with unrestricted dye entry" },
+      { label: "C", text: "Expulsion of sodium through persistently active membrane pumps" },
+      { label: "D", text: "Loss of intracellular protein through a ruptured plasma membrane" },
+      { label: "E", text: "Movement of water into cells because of hypotonic extracellular fluid" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3232",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "pathology"],
+    stem: "A girl born at 28 weeks' gestation requires extensive small-bowel resection for necrotizing enterocolitis. She is now 9 weeks old. Her direct bilirubin was 0.3 mg/dL at 2 weeks of age. For the last 6 weeks, intravenous nutrition has supplied nearly all of her calories because attempts to advance milk feeds cause large ostomy losses. She now has scleral icterus and mild hepatomegaly. Total bilirubin is 7.0 mg/dL, direct bilirubin is 5.8 mg/dL, and gamma-glutamyltransferase is elevated. Her stools contain pigment, ultrasonography shows no biliary dilation and biliary tracer reaches the intestine. She is clinically stable and blood cultures are negative. There has been no recent circulatory compromise. Her hemoglobin is stable, and reticulocyte count and direct antiglobulin testing do not suggest ongoing hemolysis. Which diagnosis best explains this course?",
+    stemBlocks: [{"type": "paragraph", "text": "A girl born at 28 weeks’ gestation requires extensive small-bowel resection for necrotizing enterocolitis. She is now 9 weeks old."}, {"type": "heading", "text": "Nutrition history"}, {"type": "paragraph", "text": "For the last 6 weeks, intravenous nutrition has supplied nearly all of her calories because attempts to advance milk feeds cause large ostomy losses."}, {"type": "heading", "text": "Current findings"}, {"type": "paragraph", "text": "Scleral icterus and mild hepatomegaly are present. Direct bilirubin was 0.3 mg/dL at 2 weeks of age. Total bilirubin is now 7.0 mg/dL, direct bilirubin is 5.8 mg/dL, and gamma-glutamyltransferase is elevated. Her stools contain pigment, ultrasonography shows no biliary dilation and biliary tracer reaches the intestine. She is clinically stable and blood cultures are negative. There has been no recent circulatory compromise. Her hemoglobin is stable, and reticulocyte count and direct antiglobulin testing do not suggest ongoing hemolysis."}, {"type": "paragraph", "text": "Which diagnosis best explains this course?"}],
+    options: [
+      { label: "A", text: "Biliary atresia" },
+      { label: "B", text: "Breast milk jaundice" },
+      { label: "C", text: "Congenital deficiency of bilirubin conjugation" },
+      { label: "D", text: "Immune hemolysis of the newborn" },
+      { label: "E", text: "Intestinal failure-associated liver disease" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3233",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "biochemistry"],
+    stem: "A 16-year-old girl with type 1 diabetes participates in an overnight metabolic study. She eats dinner at 6 PM and has nothing else to eat. The study team administers a fixed basal insulin infusion through a separate line and confirms stable circulating insulin concentrations. Her plasma glucose stays near 105 mg/dL from midnight until 4 AM, then rises gradually to 165 mg/dL before breakfast. No value falls below 90 mg/dL. She remains asleep without interruption. A glucose tracer infused at a fixed rate is increasingly diluted in the blood during the morning rise, and tracer measurements show no measurable change in the rate at which glucose leaves the circulation. This pattern has recurred on three visits with similar basal insulin delivery. Which metabolic change best explains this pattern?",
+    options: [
+      { label: "A", text: "Decreased hepatic glucose production after suppression of glucagon" },
+      { label: "B", text: "Decreased intestinal uptake of dietary glucose" },
+      { label: "C", text: "Enlargement of the subcutaneous insulin depot near dawn" },
+      { label: "D", text: "Increased counterregulatory glucose release after an unrecognized nocturnal low" },
+      { label: "E", text: "Increased hepatic glucose release despite constant basal insulin" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3234",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "biochemistry", "physiology"],
+    stem: "A 66-year-old man is treated with intravenous alteplase after imaging excludes hemorrhage and an acute ischemic stroke is confirmed. During a teaching session, equal concentrations of alteplase and plasminogen are added to two samples of otherwise identical buffered fluid. One contains a preformed fibrin clot and the other contains soluble fibrinogen. The clot-containing sample generates plasmin more rapidly. Which property of alteplase best accounts for this difference?",
+    options: [
+      { label: "A", text: "Binding fibrin and catalyzing activation of clot-associated plasminogen" },
+      { label: "B", text: "Cleaving cross-linked fibrin directly without a protease intermediate" },
+      { label: "C", text: "Enhancing the ability of antithrombin to inactivate thrombin" },
+      { label: "D", text: "Inhibiting platelet glycoprotein IIb/IIIa binding to fibrinogen" },
+      { label: "E", text: "Preventing factor XIII from stabilizing newly formed fibrin" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3235",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 41-year-old woman is evaluated for leg swelling. Urine protein excretion is 7.2 g/day and serum albumin is 2.0 g/dL. She has no goiter, bradycardia, temperature intolerance or change in bowel habits. Her total serum thyroxine is below the reference interval. Urine studies show loss of thyroid hormone-binding proteins. Her thyroid gland and pituitary have normal reserve, and she has reached a new steady state with sufficient thyroid hormone production to compensate for the urinary losses. Which combination is most likely at this point?",
+    optionHeaders: ["Free T4", "TSH"],
+    options: [
+      { label: "A", text: "Decreased, Decreased", cells: ["Decreased", "Decreased"] },
+      { label: "B", text: "Decreased, Increased", cells: ["Decreased", "Increased"] },
+      { label: "C", text: "Increased, Decreased", cells: ["Increased", "Decreased"] },
+      { label: "D", text: "Normal, Increased", cells: ["Normal", "Increased"] },
+      { label: "E", text: "Normal, Normal", cells: ["Normal", "Normal"] }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3236",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "nutrition", "gross-anatomy-embryology"],
+    stem: "A 3-year-old boy is brought to the clinic because his left leg looks more bowed than it did at his last visit. He began walking at 10 months. His body mass index is above the 97th percentile, and height has tracked near the 55th percentile. He consumes fortified milk and has no history of malabsorption. The family first noticed bowing of both legs during infancy. The right leg has since become straighter. When he bears weight, his left knee shifts laterally during each step. The angulation is centered just below the knee. His wrists and costochondral junctions are normal. Calcium, phosphate, age-adjusted alkaline phosphatase and 25-hydroxyvitamin D are within their reference intervals. Standing films show depression and beaking of the medial proximal tibial metaphysis on the left. Which diagnosis is most likely?",
+    options: [
+      { label: "A", text: "Blount disease" },
+      { label: "B", text: "Developmental dysplasia of the hip" },
+      { label: "C", text: "Nutritional vitamin D deficiency rickets" },
+      { label: "D", text: "Physiologic genu varum" },
+      { label: "E", text: "Skeletal dysplasia with generalized short-limb dwarfism" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3237",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 33-year-old man has three months of pain in his feet when walking, followed by pain in his toes at rest. Two fingers also become painful and pale in cold weather. For the past year he has had several episodes of tender red cords appearing at different sites on his forearms. He has smoked cigarettes daily since his teens. He has no diabetes and takes no vasoactive medication. A small ulcer is present on the fifth toe. Several superficial veins of the forearm are firm and tender. Femoral and popliteal pulses are strong, and pedal pulses are reduced. There is no cardiac murmur. Angiography shows segmental occlusions of distal arteries in more than one limb. The larger proximal vessels are smooth. Echocardiography identifies no source of emboli. Which diagnosis best explains both the arterial and venous findings?",
+    stemBlocks: [{"type": "heading", "text": "History"}, {"type": "paragraph", "text": "A 33-year-old man has three months of pain in his feet when walking, followed by pain in his toes at rest. Two fingers also become painful and pale in cold weather. For the past year he has had several episodes of tender red cords appearing at different sites on his forearms. He has smoked cigarettes daily since his teens. He has no diabetes and takes no vasoactive medication."}, {"type": "heading", "text": "Examination"}, {"type": "paragraph", "text": "A small ulcer is present on the fifth toe. Several superficial veins of the forearm are firm and tender. Femoral and popliteal pulses are strong, and pedal pulses are reduced. There is no cardiac murmur."}, {"type": "heading", "text": "Studies"}, {"type": "paragraph", "text": "Angiography shows segmental occlusions of distal arteries in more than one limb. The larger proximal vessels are smooth. Echocardiography identifies no source of emboli."}, {"type": "paragraph", "text": "Which diagnosis best explains both the arterial and venous findings?"}],
+    options: [
+      { label: "A", text: "Atherosclerotic peripheral arterial disease" },
+      { label: "B", text: "Cardioembolic arterial occlusion" },
+      { label: "C", text: "Polyarteritis nodosa" },
+      { label: "D", text: "Primary Raynaud phenomenon" },
+      { label: "E", text: "Thromboangiitis obliterans" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3238",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A hospital network compares two postoperative pathways for patients having the same elective procedure. Both pathways use the same thromboprophylaxis. At hospitals using pathway A, every patient has a leg ultrasound before discharge. At hospitals using pathway B, ultrasound is ordered only for symptoms. Investigators count every imaging-confirmed deep venous thrombosis. The crude rate is substantially higher with A, although rates of symptomatic thrombosis and pulmonary embolism are similar. Medical records are complete at all hospitals. Which study change would most directly address the bias introduced by the different pathways for finding events?",
+    options: [
+      { label: "A", text: "Adjust for duration of hospitalization without changing testing" },
+      { label: "B", text: "Increase the number of hospitals using each pathway" },
+      { label: "C", text: "Require an independent radiologist to reread every existing positive study" },
+      { label: "D", text: "Use identical prespecified ultrasound surveillance in both groups" },
+      { label: "E", text: "Use propensity weighting for preoperative risk factors alone" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3239",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology"],
+    stem: "A child has normal amounts of IgM and IgG. In a laboratory exercise, red cells bearing the same target antigen are exposed separately to antibodies of each isotype. Antigen-bound IgM initiates the classical complement pathway at a surface density at which bound IgG does so poorly. Increasing the density of appropriately oriented IgG makes activation more effective. Which property of IgM best accounts for its effectiveness at low surface density?",
+    options: [
+      { label: "A", text: "Greater intrinsic affinity of each individual antigen-binding site" },
+      { label: "B", text: "Longer survival of surface-bound C3 convertase" },
+      { label: "C", text: "Preferential amplification by the alternative pathway after C3b deposition" },
+      { label: "D", text: "Presentation of multiple Fc sites by one surface-bound molecule" },
+      { label: "E", text: "Recruitment of mannose-binding lectin to clustered carbohydrate ligands" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3240",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "biochemistry"],
+    stem: "A 32-year-old woman takes an over-the-counter liquid containing bismuth subsalicylate for two days of self-limited diarrhea. Her stools become dark although they are now formed. She has also noticed a black coating on her tongue. She has no abdominal pain, dizziness, hematemesis or history of peptic ulcer disease. Her vital signs and hemoglobin are unchanged, and the oral mucosa beneath the coating appears normal. The discoloration gradually clears after she stops taking the liquid. Which process best explains the color change at both sites?",
+    options: [
+      { label: "A", text: "Accumulation of bilirubin from impaired hepatic conjugation" },
+      { label: "B", text: "Conversion of heme to dark pigment during gastrointestinal bleeding" },
+      { label: "C", text: "Deposition of melanin in basal epithelial cells" },
+      { label: "D", text: "Formation of a dark metal sulfide within the mouth and gut" },
+      { label: "E", text: "Oxidation of circulating hemoglobin iron to the ferric state" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3241",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology", "genetics"],
+    stem: "A 41-year-old woman has a slowly growing peritoneal nodule removed nine years after excision of an ovarian mass. The nodule is a low-grade serous carcinoma. The original ovarian specimen contained branching papillae lined by mildly atypical epithelium. A photomicrograph of its epithelial–stromal interface is shown. Additional sampling at that time found no destructive invasion. Sequencing is performed on carefully separated epithelial cells from the old specimen and the new tumor. Which alteration is most likely to be present in both as an early driver of this pathway of tumor development?",
+    options: [
+      { label: "A", text: "Activating KRAS mutation" },
+      { label: "B", text: "BCR–ABL1 fusion" },
+      { label: "C", text: "EWSR1–FLI1 fusion" },
+      { label: "D", text: "FOXL2 hotspot mutation" },
+      { label: "E", text: "VHL inactivation" }
+    ],
+    answer: "A",
+    media: { src: "img/q3241-ovarian-interface.jpg", alt: "Purple epithelial cells line several round and branching spaces within pink connective tissue. Many of the epithelial–stromal borders are smooth." }
+  },
+  {
+    id: "q3242",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 56-year-old woman who has had type 2 diabetes for 18 years is having increasing difficulty reading price tags with her left eye. She can still see pedestrians approaching from the side. The change has been gradual and painless. She has no photopsias, new floaters, or curtain across her vision. The anterior chamber and lens are clear. A photograph of the posterior pole is shown. Optical coherence tomography demonstrates thickening of the central retina with small intraretinal fluid spaces. No neovascular fronds are visible at the disc. Which process is most directly responsible for her difficulty reading?",
+    options: [
+      { label: "A", text: "Acute occlusion of the central retinal artery" },
+      { label: "B", text: "Detachment of the posterior vitreous" },
+      { label: "C", text: "Leakage from retinal capillaries into the macula" },
+      { label: "D", text: "Loss of peripheral photoreceptors from inherited degeneration" },
+      { label: "E", text: "Vitreous hemorrhage from proliferating retinal vessels" }
+    ],
+    answer: "C",
+    media: { src: "img/q3242-retinal-field.jpg", alt: "Retinal vessels cross the field. Groups of sharply defined yellow deposits outline an irregular ring to the right of the optic disc, with scattered small dark red spots." }
+  },
+  {
+    id: "q3243",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "Following a blunt injury to the lateral chest, a 47-year-old man has a small hemothorax. At exploration the surgeon traces a damaged posterior intercostal artery along the groove on the inferior aspect of a rib. The injury is well lateral to the vertebral column. The surgeon is examining the main bundle in this groove, distinct from its collateral branches. Which structures normally lie immediately superior and immediately inferior to this artery, respectively?",
+    optionHeaders: ["Immediately superior", "Immediately inferior"],
+    options: [
+      { label: "A", text: "Intercostal nerve, Intercostal vein", cells: ["Intercostal nerve", "Intercostal vein"] },
+      { label: "B", text: "Intercostal nerve, Parietal pleura", cells: ["Intercostal nerve", "Parietal pleura"] },
+      { label: "C", text: "Intercostal vein, Intercostal nerve", cells: ["Intercostal vein", "Intercostal nerve"] },
+      { label: "D", text: "Intercostal vein, Parietal pleura", cells: ["Intercostal vein", "Parietal pleura"] },
+      { label: "E", text: "Parietal pleura, Intercostal nerve", cells: ["Parietal pleura", "Intercostal nerve"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3244",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 47-year-old man with obstructive hypertrophic cardiomyopathy continues to have exertional dyspnea despite a beta blocker. He has asymmetric septal hypertrophy and systolic anterior motion of the mitral valve. His cardiologist adds disopyramide. On subsequent echocardiography, the left ventricular outflow gradient during a standardized maneuver falls from 72 to 34 mm Hg, and mitral leaflet–septal contact is shorter. Heart rate, end-diastolic cavity size and arterial pressure are similar at the two measurements. Which effect best accounts for the improvement in dynamic obstruction?",
+    options: [
+      { label: "A", text: "Augmentation of early systolic contractile force" },
+      { label: "B", text: "Decreased myocardial contractility during systole" },
+      { label: "C", text: "Increased venous return with greater diastolic filling" },
+      { label: "D", text: "Reduction of systemic vascular resistance" },
+      { label: "E", text: "Slowing of the sinus rate as the sole mechanism" }
+    ],
+    answer: "B"
   }
 ];
