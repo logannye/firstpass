@@ -1,0 +1,258 @@
+{
+  "range": [
+    4347,
+    4386
+  ],
+  "reviewedRevision": "b29c5384f256b9943137b3aaf15318e834913c6d",
+  "reviewedAt": "2026-11-19T08:06:50Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "cc745ed1cbfe4f1d68d4d0dee35c4c46173ac37a4d0013f0abb8aac6c41f4d15",
+  "sourceChecks": {
+    "total": 237,
+    "printedFirstAidPage": 121,
+    "caseOrSupplementalSource": 116
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 51,
+    "quartiles": [
+      78,
+      96,
+      114
+    ],
+    "maximum": 147,
+    "optionMedian": 8,
+    "choices": {
+      "4": 6,
+      "5": 31,
+      "6": 3
+    },
+    "figures": 4,
+    "tables": 8,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "respiratory-renal": 5,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "gastrointestinal": 3,
+      "cardiovascular": 4,
+      "social-sciences": 3,
+      "blood-immune": 5,
+      "biostat-epi": 2,
+      "behavioral-nervous": 4,
+      "msk-skin": 4
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q4347",
+      "selected": "A",
+      "reason": "Infused normal inhibitor reaching epithelial lining fluid can neutralize neutrophil elastase there. This extracellular replacement does not correct intracellular misfolding of nascent hepatic Z protein."
+    },
+    {
+      "id": "q4348",
+      "selected": "C",
+      "reason": "Maternal stored energy changes by 2100 minus 1900 minus 480, or a loss of 280 kcal daily. The synthesis cost is already included; chemical energy exported in milk is separate."
+    },
+    {
+      "id": "q4349",
+      "selected": "C",
+      "reason": "Inappropriately high PTH persists with hypercalcemia, while the initially low urinary clearance ratio rises to 0.026 after vitamin D correction. This supports primary hyperparathyroidism initially mimicking familial hypocalciuric hypercalcemia."
+    },
+    {
+      "id": "q4350",
+      "selected": "B",
+      "reason": "The two DNA sources agree, while mature RNA reproducibly reads A as G in cDNA without a junction change. Conversion of RNA adenosine to inosine explains the observed glutamine-to-arginine codon change."
+    },
+    {
+      "id": "q4351",
+      "selected": "B",
+      "reason": "The actual field shows multiple vacuoles scalloping the nuclear contour. Strong CD68 would support a lipid-laden histiocyte in fat injury; the marker alone would not establish that identity."
+    },
+    {
+      "id": "q4352",
+      "selected": "A",
+      "reason": "The closed-loop ileal cluster and converging vessels with an intact abdominal wall and normal duodenojejunal junction support an internal hernia through an ileal mesenteric defect."
+    },
+    {
+      "id": "q4353",
+      "selected": "E",
+      "reason": "A persistent focal T2* decrement at the reperfused infarct core indicates residual iron from local hemorrhage. Hemosiderin in local macrophages fits delayed blood-product breakdown with normal systemic iron indices."
+    },
+    {
+      "id": "q4354",
+      "selected": "E",
+      "reason": "Acute EBV serology, illness compatible with mononucleosis, opposed deep vulvar ulcers and negative lesion HSV testing favor reactive acute genital ulceration."
+    },
+    {
+      "id": "q4355",
+      "selected": "B",
+      "reason": "Of 800 recurrence-free at three years, 80 recur over the remaining two years, or 10%. That conditional estimate addresses the horizon relevant to her plans."
+    },
+    {
+      "id": "q4356",
+      "selected": "A",
+      "reason": "The epithelial receptor transports J-chain-bearing polymeric IgM even when there is no IgA. Its cleaved ectodomain also supplies free secretory component. The receptor-null epithelium lacks both receptor-dependent transport and a source of secretory component."
+    },
+    {
+      "id": "q4357",
+      "selected": "D",
+      "reason": "Preserved IV alpha agonist response and high circulating precursor with a reduced norepinephrine response after carbidopa localize to peripheral decarboxylation."
+    },
+    {
+      "id": "q4358",
+      "selected": "D",
+      "reason": "The prespecified active-drug category combines 18+14 events among 200 randomized patients. Only the 100 actual placebo patients contribute to the comparison, with 24 events. Duplicating the common placebo group or halving its effective sample changes precision."
+    },
+    {
+      "id": "q4359",
+      "selected": "E",
+      "reason": "The rendered event strips show sensed marks with no external QRS or stimulus, followed one full escape interval later by a paced, captured beat. Movement-dependent high impedance supports an intermittent broken lead conductor whose noise is mistaken for depolarizations."
+    },
+    {
+      "id": "q4360",
+      "selected": "A",
+      "reason": "Selecting the maximum observed performance across 30 cutoffs makes the training estimate optimistic. A locked cutoff in a separate consecutive reference-tested cohort gives a direct test."
+    },
+    {
+      "id": "q4361",
+      "selected": "A",
+      "reason": "Barracuda, gastrointestinal symptoms followed by cold allodynia, paresthesias and bradycardia fit ciguatera."
+    },
+    {
+      "id": "q4362",
+      "selected": "D",
+      "reason": "A preserved anti-B response in serum and isolated B cells despite missing anti-A selectively supports donor antigen nonresponsiveness, beyond adsorption by the graft."
+    },
+    {
+      "id": "q4363",
+      "selected": "C",
+      "reason": "Preserved shape change and the calcium signal indicate that ADP and its Gq-coupled receptor still function. Loss of the ADP-dependent fall in cAMP and sustained aggregation, with a normal epinephrine cAMP response, localizes inhibition to the Gi-coupled P2Y12 receptor rather than global Gi or a fibrinogen-binding integrin."
+    },
+    {
+      "id": "q4364",
+      "selected": "C",
+      "reason": "Rapid effacement in the index recipient with recovery in a second host makes a reversible, host-dependent circulating influence much more plausible than an intrinsic permanent graft lesion."
+    },
+    {
+      "id": "q4365",
+      "selected": "C",
+      "reason": "Infected brown common-duct stones rich in calcium bilirubinate fit local bacterial hydrolysis of bilirubin glucuronides, releasing precipitable bilirubin."
+    },
+    {
+      "id": "q4366",
+      "selected": "E",
+      "reason": "At fixed albumin mass, the control retains 4/5 of its initial volume, clearing 20%. The inhibited segment retains 4/4.1, clearing about 2.44%. The relative proportion of control clearance prevented is (20−2.44)/20 ≈ 88%."
+    },
+    {
+      "id": "q4367",
+      "selected": "A",
+      "reason": "Exposure, exudate, nonspecific pleural biopsy, spontaneous resolution and multiyear stability make a benign asbestos-related effusion likely."
+    },
+    {
+      "id": "q4368",
+      "selected": "A",
+      "reason": "With similar ion activities, higher local duct pH favors calcium phosphate precipitation. Alkalinization increases ionized urate and uric acid solubility in bulk urine."
+    },
+    {
+      "id": "q4369",
+      "selected": "D",
+      "reason": "Adsorption with C-positive/D-negative cells clears both reactions; the eluate still binds D-positive/C-negative cells. A common G antigen accounts for the recovered antibody."
+    },
+    {
+      "id": "q4370",
+      "selected": "C",
+      "reason": "An interval of normal behavior and cognition separates the seizures from new psychotic symptoms, with no ongoing ictal activity, typical of postictal psychosis."
+    },
+    {
+      "id": "q4371",
+      "selected": "C",
+      "reason": "The two intake-matched groups trap nearly identical amounts of tracer, but binding falls from 65% to 32% with low iron. Thus the organification deficit persists after controlling energy intake."
+    },
+    {
+      "id": "q4372",
+      "selected": "C",
+      "reason": "Migratory tender soft-tissue swellings, mandibular involvement and diaphyseal periosteal new bone in early infancy favor Caffey disease."
+    },
+    {
+      "id": "q4373",
+      "selected": "C",
+      "reason": "Sensation at the mandibular angle and lower auricle is supplied by the great auricular nerve emerging near posterior SCM, outside V3."
+    },
+    {
+      "id": "q4374",
+      "selected": "E",
+      "reason": "A neutral structured timeline preserves her account before attributing the experience to awareness or emergence. The chart can be reviewed in parallel."
+    },
+    {
+      "id": "q4375",
+      "selected": "D",
+      "reason": "Cholesterol contains 26 units on each exposure (40 × 0.65 and 100 × 0.26). The fatty-acid recovery increases from 14 to 74 units."
+    },
+    {
+      "id": "q4376",
+      "selected": "A",
+      "reason": "The photographed helix and adjacent folds bear the inflammation, while the soft earlobe is relatively spared. Gram-negative rods in the injured pinna favor Pseudomonas; perichondrial separation risks cartilage loss."
+    },
+    {
+      "id": "q4377",
+      "selected": "C",
+      "reason": "Initial variant generation and division are matched. Increased survival of low-affinity descendants that normally disappear during selection is explained by BCL2 preventing mitochondrial permeabilization and apoptosis after inadequate survival signals. Faster cycling or altered diversification conflicts with the measured observations."
+    },
+    {
+      "id": "q4378",
+      "selected": "B",
+      "reason": "Mechanical power is force times shortening velocity: the four trials produce 0.18, 0.45, 0.21 and 0 watts. Trial 2 therefore has the largest rate of external work."
+    },
+    {
+      "id": "q4379",
+      "selected": "D",
+      "reason": "Agree on what medical information and grocery advice may be shared, and include the neighbor only in the portion requested by the patient."
+    },
+    {
+      "id": "q4380",
+      "selected": "D",
+      "reason": "Preserved face and voice matching with loss of familiar identity across names, faces and voices localizes the deficit to semantic knowledge about people."
+    },
+    {
+      "id": "q4381",
+      "selected": "E",
+      "reason": "The actual section shows invasive epithelial islands with prominent concentric keratin pearls, supporting squamous carcinoma. Enhancement ascending from the mental foramen in the mandibular canal, together with chin sensory loss, supports retrograde perineural extension along mental/inferior alveolar nerve branches."
+    },
+    {
+      "id": "q4382",
+      "selected": "C",
+      "reason": "Stable early postoperative gradients in a larger patient with thin mobile leaflets and a small effective area indexed to body surface suggest prosthesis-patient mismatch."
+    },
+    {
+      "id": "q4383",
+      "selected": "D",
+      "reason": "Increased meal-stimulated C-peptide at comparable glucose and normal renal clearance identifies temporarily improved endogenous insulin secretion."
+    },
+    {
+      "id": "q4384",
+      "selected": "B",
+      "reason": "At matched core temperature, reduced thermal gradient decreases metabolic heat production by about 400 kcal/day, while expenditure remains 700 kcal/day above the preinjury estimate even in the warmer setting. Thus thermoregulation explains part of the elevation."
+    },
+    {
+      "id": "q4385",
+      "selected": "D",
+      "reason": "Failure to absorb both free and pre-bound cobalamin with ileal Crohn localizes the defect downstream of intrinsic-factor binding to ileal receptor-mediated uptake."
+    },
+    {
+      "id": "q4386",
+      "selected": "C",
+      "reason": "After a large recent plasma glucose drop the CSF still reflects preceding higher glucose, inflating the instantaneous ratio."
+    }
+  ]
+}
