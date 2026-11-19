@@ -1,7 +1,7 @@
 {
-  "total": 276,
+  "total": 282,
   "cdc": {
-    "count": 88,
+    "count": 89,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -66,7 +66,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 26,
+    "count": 27,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -75,6 +75,7 @@
       "Displaced",
       "DRPEDS",
       "Ellisbjohns",
+      "Feedmecereal~commonswiki",
       "Glitzy queen00",
       "Hg6996",
       "James Heilman, MD",
@@ -96,7 +97,7 @@
     ]
   },
   "cc0": {
-    "count": 133,
+    "count": 137,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

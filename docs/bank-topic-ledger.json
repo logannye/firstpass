@@ -45438,5 +45438,325 @@
   "diagnosis": "Transplacental alloantibody to a fetal podocyte antigen",
   "concept": "Distinguish a transferred maternal antibody that binds a paternally inherited renal antigen from fetal autoimmunity and deposition of circulating complexes.",
   "asks": "identify the origin and site of the pathogenic antibody reaction"
+ },
+ {
+  "id": "q5704",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Divalent calcium and expansion of newly secreted airway mucus",
+  "concept": "Use removal and readdition of a divalent cation at fixed hydration and pH to distinguish a change in polymer packing from a change in airway water volume.",
+  "asks": "infer how calcium alters a negatively charged airway mucin"
+ },
+ {
+  "id": "q5705",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Working through a newly identified transportation barrier before outpatient sedation",
+  "concept": "Explore feasible, policy-consistent options with the patient and procedural team before administering sedation when the expected escort is unavailable.",
+  "asks": "respond to a patient who has lost the planned escort before a procedure"
+ },
+ {
+  "id": "q5706",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Age-associated pupillary miosis and illuminance at the retina",
+  "concept": "Use pupil area to compare how much external illumination two eyes require for equal retinal illumination under fixed optical conditions.",
+  "asks": "compare the illumination needed to compensate for a smaller pupil"
+ },
+ {
+  "id": "q5707",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Measuring functional right ventricular emptying in Ebstein anomaly",
+  "concept": "Exclude the atrialized portion above the displaced tricuspid leaflets in both phases when estimating the functional ventricular ejection fraction.",
+  "asks": "calculate a functional ejection fraction from separately measured chamber compartments"
+ },
+ {
+  "id": "q5708",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Follicular keratin accumulation in a chronic papular eruption",
+  "concept": "Identify a follicle-centered eruption in a clinical photograph and relate it to the compartment affected by keratin plugging.",
+  "asks": "predict the microscopic abnormality in a representative papule"
+ },
+ {
+  "id": "q5709",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Separating a clinically indicated biopsy from optional storage of excess tissue for research",
+  "concept": "Address concern about an optional research choice without jeopardizing diagnostic care or promising disposal of the clinical record.",
+  "asks": "respond to a patient declining an optional tissue donation"
+ },
+ {
+  "id": "q5710",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cortisol cosecretion can distort adrenal venous localization of aldosterone",
+  "concept": "Recognize how a dilution marker that is itself overproduced can conceal unilateral aldosterone excess despite adequate sampling.",
+  "asks": "explain discordant lateralization indices from adrenal vein samples"
+ },
+ {
+  "id": "q5711",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Uterine late effects of childhood pelvic radiation despite preserved ovarian endocrine function",
+  "concept": "Localize an impairment of uterine growth and pregnancy support independently of ovarian reserve after gonad-sparing treatment.",
+  "asks": "identify the reproductive tissue most directly implicated by preserved ovulation and restricted uterine growth"
+ },
+ {
+  "id": "q5712",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contrasting diffuse breast skin edema with focal skin retraction",
+  "concept": "Localize two surface changes over invasive breast carcinoma to different structures in the skin and its support system.",
+  "asks": "identify the process responsible for diffuse pitting rather than focal traction"
+ },
+ {
+  "id": "q5713",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "RhD sensitization after platelet-component transfusion",
+  "concept": "Identify the cellular source of a red-cell alloantigen introduced during a platelet transfusion when platelet-specific antibodies are absent.",
+  "asks": "identify the likely source of antigen leading to anti-D after platelet transfusion"
+ },
+ {
+  "id": "q5714",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Doxycycline-associated phototoxic injury",
+  "concept": "Distinguish a first-exposure phototoxic injury from delayed sensitization by relating the time course and boundaries of tissue injury to light exposure.",
+  "asks": "identify the cause of an acute cutaneous reaction"
+ },
+ {
+  "id": "q5715",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Late erythroid maturation during treatment with a ligand trap",
+  "concept": "Use selective rescue across stages of a lineage to predict which marrow sample will remain poorly responsive when committed erythroid precursors are absent.",
+  "asks": "predict a limitation of a maturation-directed treatment"
+ },
+ {
+  "id": "q5716",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Etoposide stabilization of a DNA cleavage intermediate",
+  "concept": "Distinguish trapping of a covalent protein–DNA intermediate from simply preventing topoisomerase binding or catalytic cutting.",
+  "asks": "identify which reversible step of the enzyme's cycle is interrupted"
+ },
+ {
+  "id": "q5717",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Late sympathetic reinnervation of a transplanted heart",
+  "concept": "Use paired aortic and coronary venous norepinephrine concentrations during local stimulation to distinguish reinnervation of the donor heart from a systemic adrenal response.",
+  "asks": "identify evidence of local neurotransmitter release"
+ },
+ {
+  "id": "q5718",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Primary hypothyroidism masquerading as mood recurrence during lithium therapy",
+  "concept": "Use the change from a patient's prior mood episodes and paired pituitary and thyroid results to identify a reversible explanation for functional decline.",
+  "asks": "explain the new symptoms during ongoing mood stabilization"
+ },
+ {
+  "id": "q5719",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Suppressed fetal endogenous cortisol despite antenatal exposure to an active synthetic glucocorticoid",
+  "concept": "Distinguish endogenous cortisol concentration from total glucocorticoid receptor activity when interpreting neonatal testing after antenatal medication.",
+  "asks": "interpret a low cord cortisol result"
+ },
+ {
+  "id": "q5720",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Functional ovarian remnant after technically difficult bilateral oophorectomy",
+  "concept": "Connect cyclical follicular growth and feedback suppression of gonadotropins to a source of estradiol after surgery.",
+  "asks": "identify the source of the recurrent pelvic findings"
+ },
+ {
+  "id": "q5721",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Residual capsular perfusion of an infarcted kidney",
+  "concept": "Infer the source of a thin enhancing subcapsular rim despite interruption of the main renal arterial blood supply.",
+  "asks": "identify the blood supply responsible for the residual enhancement"
+ },
+ {
+  "id": "q5722",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Conducted atrial bigeminy on a genuine multilead clinical tracing",
+  "concept": "Use recurring premature atrial deflections and preserved ventricular activation to distinguish atrial ectopy from ventricular extrasystoles and conduction block.",
+  "asks": "identify the rhythm underlying intermittent palpitations"
+ },
+ {
+  "id": "q5723",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of polarized delivery of a growth signal for tubular magnesium transport",
+  "concept": "Use side-specific rescue of magnesium uptake in polarized renal epithelial cells to discriminate deficient ligand delivery from insensitivity of the downstream receptor or channel.",
+  "asks": "identify the epithelial defect responsible for urinary magnesium loss"
+ },
+ {
+  "id": "q5724",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ipsilateral weakness after cerebral injury in a congenital axon-crossing disorder",
+  "concept": "Use a documented developmental change in corticospinal tract anatomy to predict laterality after a focal supratentorial lesion.",
+  "asks": "predict the side of new weakness"
+ },
+ {
+  "id": "q5725",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Independent validation of a diagnostic model when patients contribute repeated recordings",
+  "concept": "Keep all recordings from each patient together when estimating diagnostic accuracy in previously unseen people.",
+  "asks": "select the validation comparison that estimates the intended clinical performance"
+ },
+ {
+  "id": "q5726",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "A patient's request to defer detailed prognostic information for a limited time",
+  "concept": "Clarify a capable patient's desired timing and urgent-information limits and define how the team will revisit the conversation.",
+  "asks": "choose the response that best respects the patient's information preference"
+ },
+ {
+  "id": "q5727",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neurotrophic keratopathy following ophthalmic zoster",
+  "concept": "Use reduced corneal sensation, a persistent epithelial defect and preserved eyelid closure to distinguish a sensory trophic injury from exposure or recurrent acute infection.",
+  "asks": "identify the process most likely preventing epithelial healing"
+ },
+ {
+  "id": "q5728",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "BCG-related osteitis with an expected antimicrobial resistance pattern",
+  "concept": "Use a delayed solitary mycobacterial bone lesion and vaccine-strain confirmation to interpret an unexpected susceptibility report.",
+  "asks": "identify the drug expected to lack activity against the vaccine lineage"
+ },
+ {
+  "id": "q5729",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of medial restraint during lateral patellar translation",
+  "concept": "Interpret patellar position on a genuine axial film and identify the ligament providing passive restraint against displacement in that direction.",
+  "asks": "identify the soft tissue opposing the displacement"
+ },
+ {
+  "id": "q5730",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accumulation of an alkaline phosphatase substrate in adult hypophosphatasia",
+  "concept": "Interpret elevated circulating pyridoxal phosphate in an adult with impaired bone mineralization and persistently low enzyme activity despite absence of vitamin supplementation.",
+  "asks": "explain the vitamin derivative abnormality"
+ },
+ {
+  "id": "q5731",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Genotype-dependent response to pyridoxine in primary hyperoxaluria",
+  "concept": "Use contrasting effects of pyridoxine in patients with residual enzyme protein versus absent protein to infer why a cofactor-sensitive metabolic phenotype is not uniform.",
+  "asks": "explain the different metabolic responses to a cofactor"
+ },
+ {
+  "id": "q5732",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Donor-derived activated protein C resistance after liver transplantation",
+  "concept": "Distinguish an acquired source of resistant plasma factor V from a defect in the patient's circulating anticoagulant using reciprocal purified-protein testing.",
+  "asks": "identify which specimen would demonstrate the source of the resistant substrate"
+ },
+ {
+  "id": "q5733",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Esophageal intramural pseudodiverticulosis",
+  "concept": "Use the distribution and shape of tiny wall pockets in an esophagus with a benign stricture to identify their glandular origin.",
+  "asks": "identify the structure that has become dilated"
+ },
+ {
+  "id": "q5734",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting an antidepressant in a patient with a remitted eating disorder",
+  "concept": "Recognize that a prior syndrome of binge eating with recurrent compensatory vomiting affects the safety of a proposed antidepressant even after recovery.",
+  "asks": "identify the antidepressant specifically contraindicated by the history"
+ },
+ {
+  "id": "q5735",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A pulmonary route for septic embolization in a patient with mucocutaneous vascular lesions",
+  "concept": "Use the examination photograph and a remote intracranial infection to identify an anatomic route bypassing the normal pulmonary filter.",
+  "asks": "identify the most likely underlying cardiopulmonary lesion"
+ },
+ {
+  "id": "q5736",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A sterile meningeal reaction after intravenous immunoglobulin",
+  "concept": "Use the recurrence after separate infusions, pretreatment CSF and microbiology to distinguish an adverse immune therapy reaction from infection.",
+  "asks": "identify the cause of the meningeal syndrome"
+ },
+ {
+  "id": "q5737",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Selective susceptibility to recurrent herpes simplex encephalitis despite preserved systemic immunity",
+  "concept": "Select the innate immune defect that fits repeated virologically documented encephalitis in an otherwise healthy child.",
+  "asks": "identify the immune disorder suggested by this infection pattern"
+ },
+ {
+  "id": "q5738",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fractional lipogenesis versus absolute hepatic lipid output after acute ethanol exposure",
+  "concept": "Use fractional isotope labeling and total fatty acid secretion together to quantify the additional amount released from new synthesis.",
+  "asks": "estimate the change in absolute newly synthesized palmitate output"
+ },
+ {
+  "id": "q5739",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reciprocal changes in unilateral airflow in the normal nasal cycle",
+  "concept": "Use reciprocal pressure-flow changes at a fixed head position to distinguish fluctuations in mucosal vascular volume from fixed obstruction.",
+  "asks": "identify the structure producing the changing resistance"
+ },
+ {
+  "id": "q5740",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Late contrast retention in a region of healed myocardial injury",
+  "concept": "Use a gross tissue section to identify the local substrate for delayed enhancement by an extracellular contrast agent.",
+  "asks": "identify the regional property that accounts for the delayed signal"
+ },
+ {
+  "id": "q5741",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing eosinophil-derived crystals during evaluation for an intestinal parasite",
+  "concept": "Distinguish a product of host inflammatory cells from an organism-specific stage in a stained stool specimen.",
+  "asks": "identify the source of the pictured material"
+ },
+ {
+  "id": "q5742",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Interpreting a change in wastewater signal after dilution of a catchment sample",
+  "concept": "Compare a surveillance signal with a stable fecal marker to determine what can be concluded after a rainfall-related change in sample concentration.",
+  "asks": "interpret the change in the community surveillance signal"
+ },
+ {
+  "id": "q5743",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Normal lumbar opening pressure in a patient with imaging evidence of spinal CSF loss",
+  "concept": "Distinguish one recumbent pressure measurement from a persistent deficit in CSF volume producing postural neurologic symptoms.",
+  "asks": "explain why the recorded pressure does not settle the diagnosis"
  }
 ]
