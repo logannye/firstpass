@@ -38110,5 +38110,325 @@
   "diagnosis": "Pseudoathetosis caused by loss of limb position sense",
   "concept": "Localize involuntary drifting movements that become pronounced without visual guidance by integrating deep sensory testing with preserved motor function.",
   "asks": "identify the deficit underlying abnormal hand movement"
+ },
+ {
+  "id": "q4787",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postbiopsy intrarenal arteriovenous fistula",
+  "concept": "Predict paired arterial and venous Doppler changes when a biopsy creates a short circuit that bypasses a resistance bed",
+  "asks": "regional blood-flow waveforms after biopsy"
+ },
+ {
+  "id": "q4788",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Storage-dependent loss of bioactive vitamin C in fortified milk",
+  "concept": "Use total active vitamin rather than reduced ascorbate alone to distinguish reversible oxidation from net nutrient loss in two stored feeds",
+  "asks": "retained amount of usable dietary vitamin"
+ },
+ {
+  "id": "q4789",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Time-dependent aerosol loss within two inhaler spacers",
+  "concept": "Compare changes in outlet delivery with delayed inhalation within each spacer and use wall recovery to locate a device-specific loss",
+  "asks": "effect of waiting before inhalation"
+ },
+ {
+  "id": "q4790",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mechanical weakness at the sperm annulus",
+  "concept": "Identify the junction of midpiece and principal piece as the site of a focal flagellar hinge with a preserved axonemal motor",
+  "asks": "organization of the sperm tail"
+ },
+ {
+  "id": "q4791",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Subpulmonic pleural effusion mimicking an elevated hemidiaphragm",
+  "concept": "Distinguish the lung–fluid interface from the true diaphragm using dependent redistribution and dynamic ultrasound",
+  "asks": "location of an apparent rise in the diaphragmatic contour"
+ },
+ {
+  "id": "q4792",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Repairing a missed concern during electronic chart use",
+  "concept": "Acknowledge how attention to documentation disrupted the patient's account and invite resumption at the point where the patient felt unheard",
+  "asks": "physician response"
+ },
+ {
+  "id": "q4793",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing an incidental uninucleate intestinal amebic cyst from an invasive cause of diarrhea",
+  "concept": "Interpret the nuclear pattern and inclusion in a stool cyst alongside separately established outbreak evidence to avoid causal misattribution",
+  "asks": "morphologic and clinical interpretation of a stool finding"
+ },
+ {
+  "id": "q4794",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Secondary sclerosing cholangitis after prolonged critical illness",
+  "concept": "Distinguish evolving structural biliary injury with casts after circulatory collapse from transient hepatocellular ischemia or reversible ICU cholestasis",
+  "asks": "diagnosis of persistent cholestasis"
+ },
+ {
+  "id": "q4795",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Marrow failure from osteoclast-poor osteopetrosis",
+  "concept": "Predict whether hematopoietic transplantation corrects failure of the stromal RANKL signal when recipient osteoclast precursors respond to normal support",
+  "asks": "cellular requirement for bone resorption"
+ },
+ {
+  "id": "q4796",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Meal-dependent elevation of intestinal alkaline phosphatase",
+  "concept": "Distinguish a reversible intestinal contribution to total alkaline phosphatase from bone or liver disease by comparing fasting and fed samples and stable bone-specific activity",
+  "asks": "cause of an apparent bone turnover abnormality"
+ },
+ {
+  "id": "q4797",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Early congenital syphilitic osteochondritis presenting as painful pseudoparalysis",
+  "concept": "Distinguish injury at the provisional zone of ossification from central motor weakness or isolated septic arthritis in an infant.",
+  "asks": "diagnose a cause of reduced limb movement in infancy"
+ },
+ {
+  "id": "q4798",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Early chemical pneumonitis after witnessed aspiration of gastric contents",
+  "concept": "Distinguish immediate sterile lung injury with a short inflammatory course from infection and other causes of perioperative hypoxemia.",
+  "asks": "diagnose a pulmonary complication of impaired airway protection"
+ },
+ {
+  "id": "q4799",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postdiuretic sodium retention offsets a brisk early natriuretic response",
+  "concept": "Compare early and late timed sodium excretion at fixed dietary intake and filtrate delivery to identify compensation after a short-acting loop dose.",
+  "asks": "predict urinary sodium balance during the drug-free interval"
+ },
+ {
+  "id": "q4800",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Microglial nodules as a local innate phagocyte response in inflamed brain",
+  "concept": "Distinguish a small parenchymal collection of activated brain phagocytes from perivascular lymphocytes or neoplastic and myelinating glia without assigning a specific virus by morphology.",
+  "asks": "identify the function of cells contributing to a focal brain lesion"
+ },
+ {
+  "id": "q4801",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Previously unrecognized hereditary thrombotic thrombocytopenic purpura triggered by pregnancy",
+  "concept": "Use sustained loss of plasma protease activity, family history and inhibitor testing to distinguish an inherited microangiopathy from acquired causes in pregnancy.",
+  "asks": "diagnose a pregnancy-associated microangiopathy"
+ },
+ {
+  "id": "q4802",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Extrinsic ureteral endometriosis causing distal ureteral obstruction",
+  "concept": "Relate preserved mucosa and a localized parametrial lesion to extrinsic obstruction in a reproductive-age adult with cyclic pain.",
+  "asks": "diagnose the cause of unilateral upper tract obstruction"
+ },
+ {
+  "id": "q4803",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Levofloxacin-associated hypoglycemia with inappropriate endogenous insulin secretion",
+  "concept": "Integrate the critical sample and the timing of a medication exposure and withdrawal in a patient without diabetes.",
+  "asks": "diagnose an episodic metabolic complication during treatment"
+ },
+ {
+  "id": "q4804",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ulnar-to-median motor communication in the palm supplies abductor pollicis brevis",
+  "concept": "Use stimulation proximal and distal to the forearm to localize unexpected ulnar motor supply of a thenar muscle.",
+  "asks": "identify the course of fibers reaching a thenar muscle"
+ },
+ {
+  "id": "q4805",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distribution of fetal hemoglobin among red cells at a fixed mean",
+  "concept": "Apply a single-cell protection threshold to identify when a population-average HbF value conceals susceptibility to HbS polymer formation.",
+  "asks": "predict the pattern of polymer formation in a red cell experiment"
+ },
+ {
+  "id": "q4806",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Refusal of broad consent limits an IRB waiver for identifiable secondary research",
+  "concept": "Distinguish documented refusal from never having been asked when seeking a consent waiver under the US Common Rule.",
+  "asks": "apply a consent requirement to two groups of research specimens"
+ },
+ {
+  "id": "q4807",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing sensory conduction failure between cervical and cortical recordings",
+  "concept": "Use preserved peripheral and cervical potentials together with unilateral loss of the contralateral cortical response to locate the affected portion of the sensory pathway",
+  "asks": "identify the segment of the pathway consistent with paired median nerve responses"
+ },
+ {
+  "id": "q4808",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Apparent color of dermal melanin in a blue nevus",
+  "concept": "Use the hue in an actual photograph to predict the location of pigment relative to that in a comparison brown nevus with similar melanin content",
+  "asks": "identify which histologic comparison would explain the difference by optical depth"
+ },
+ {
+  "id": "q4809",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Repairing exclusion during a bedside case presentation",
+  "concept": "Acknowledge the specific communication failure and invite the patient to participate in reviewing the team's assessment before offering to change how subsequent rounds are conducted",
+  "asks": "choose the immediate response to a patient who felt ignored on rounds"
+ },
+ {
+  "id": "q4810",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Carbohydrate in a liquid drug formulation during ketogenic therapy",
+  "concept": "Combine ingredient amounts, stable antiepileptic drug exposure and loss of nutritional ketosis after a formulation change to infer a cause of seizure recurrence",
+  "asks": "choose a formulation change capable of testing the suspected dietary mechanism"
+ },
+ {
+  "id": "q4811",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing muscle dysmorphia from an eating disorder in a weightlifter",
+  "concept": "Determine whether compulsive training, food rituals and avoidance are driven primarily by a perceived lack of muscularity, fear of weight gain or compensatory behavior after binges",
+  "asks": "elicit the diagnostic distinction in an athlete with impairing body preoccupation"
+ },
+ {
+  "id": "q4812",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Selection on hospital admission after randomized treatment",
+  "concept": "Compare the mix of pretreatment severity across randomized groups before and after restricting to a subset chosen by a postrandomization event",
+  "asks": "identify how an unrelated adverse effect changes the apparent baseline risk composition"
+ },
+ {
+  "id": "q4813",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preanalytic loss of hormone-receptor staining in a decalcified breast metastasis",
+  "concept": "Distinguish true receptor discordance from processing-related loss of antigenicity using parallel specimens from the same metastatic focus",
+  "asks": "choose a comparison that isolates the effect of bone decalcification"
+ },
+ {
+  "id": "q4814",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Shared planning for a meaningful dietary change during warfarin therapy",
+  "concept": "Integrate an anticoagulated patient's preferred food with consistent vitamin K exposure and a coordinated follow-up INR",
+  "asks": "choose a counseling response that preserves a dietary preference while planning safe monitoring"
+ },
+ {
+  "id": "q4815",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Secondary loss of membrane integrity in apoptotic cells that are not cleared",
+  "concept": "Track the same initially membrane-intact cells through time to distinguish secondary membrane failure from an admixture of cells injured by separate mechanisms",
+  "asks": "identify which observation supports progression within a single cell population"
+ },
+ {
+  "id": "q4816",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Metachronous gastric carcinoma after endoscopic removal of an early primary tumor",
+  "concept": "Separate effects of Helicobacter eradication on new gastric primaries from effects on residual tumor at a treated site",
+  "asks": "interpret a location-specific difference during randomized endoscopic follow-up"
+ },
+ {
+  "id": "q4817",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing effective collateral lymphatic drainage from dermal backflow without onward clearance",
+  "concept": "Use regional node counts and retained limb tracer to assess whether rerouted channels actually compensate for collecting obstruction.",
+  "asks": "interpret a second drainage route in a swollen limb"
+ },
+ {
+  "id": "q4818",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ventricular vulnerability during spatially uneven recovery of excitability",
+  "concept": "Explain why an electrical impulse can fragment into reentry when adjacent ventricular regions have recovered unequally following a beat.",
+  "asks": "identify the electrophysiologic basis of vulnerability during repolarization"
+ },
+ {
+  "id": "q4819",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital left ventricular to right atrial shunt mistaken for tricuspid regurgitation",
+  "concept": "Localize a systolic high-velocity jet by combining right-sided oxygen sampling and measured chamber pressures with its septal origin.",
+  "asks": "diagnose a congenital intracardiac communication"
+ },
+ {
+  "id": "q4820",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cooperation of Fc receptor uptake and endosomal DNA recognition in lupus",
+  "concept": "Separate the step that internalizes a host DNA immune complex from the step that initiates the interferon signal inside the recipient cell.",
+  "asks": "identify complementary functions of two innate receptors"
+ },
+ {
+  "id": "q4821",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of salivary cortisol oxidation on paired local steroid measurements",
+  "concept": "Combine isotopic identity with a change in local metabolism to predict how inhibiting an enzyme changes the paired parent-to-product ratios.",
+  "asks": "predict the effect of altered salivary steroid metabolism"
+ },
+ {
+  "id": "q4822",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing focal versus distributed coronary pressure loss with sensor pullback",
+  "concept": "Use changes along the length of a vessel to distinguish two coronary arteries with the same distal hyperemic pressure ratio.",
+  "asks": "infer the distribution of epicardial flow resistance"
+ },
+ {
+  "id": "q4823",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using flanking sequence in cis to resolve a potential pathogenic base in a gene–pseudogene pair",
+  "concept": "Decide which molecular observation locates an ambiguous short-read change on the functional gene copy.",
+  "asks": "choose evidence needed to interpret a hereditary cancer result"
+ },
+ {
+  "id": "q4824",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anatomic continuity between the distal interphalangeal enthesis and the nail unit",
+  "concept": "Localize an inflammatory focus in a psoriatic finger to the attachment anatomically continuous with periungual soft tissue.",
+  "asks": "identify the structure relating nail and joint disease"
+ },
+ {
+  "id": "q4825",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Enhanced twitch force after activation at a matched calcium transient",
+  "concept": "Use matched excitation, a force-calcium comparison and a preserved maximum to identify a change in contractile sensitivity after a conditioning contraction.",
+  "asks": "interpret postactivation twitch potentiation"
+ },
+ {
+  "id": "q4826",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing early chlamydial nucleic acid persistence from evidence of surviving organisms",
+  "concept": "Choose a follow-up observation that addresses organism viability independently of molecular target abundance after treatment.",
+  "asks": "interpret the biological meaning of an early positive follow-up result"
  }
 ]
