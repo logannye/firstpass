@@ -1400,6 +1400,58 @@
       "width": 980,
       "height": 735,
       "sha256": "06355238803d6fb37b058306e0ac3b16f4931c53648dcc9215caecf482daccdd"
+    },
+    {
+      "file": "img/q3048-skin-nodule.jpg",
+      "group": "us-government",
+      "author": "Armed Forces Institute of Pathology",
+      "commonsTitle": "File:Keratoacanthoma.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Keratoacanthoma.jpg",
+      "originUrl": "https://commons.wikimedia.org/wiki/File:Keratoacanthoma.jpg",
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "origin": "Armed Forces Institute of Pathology, Atlas of Tumor Pathology, PEIR plate 400008. The institutional authorship and US government status are documented on the individual file record.",
+      "sha256": "4f3601169f1761f10db2cf75e98f07099adf5381930c6e3c1346ee6801fdd914",
+      "originalSha256": "d77ec18aa9cc454f4baac58e6b578873dae6473827d7d41b95e5a323d7ef1b47",
+      "width": 632,
+      "height": 512,
+      "bytes": 79090
+    },
+    {
+      "file": "img/q3067-core-section.jpg",
+      "sha256": "2ab444ca20f9309bbb72fd81c225dbbcb9ef595a4e306ba261d7be2f22e9d97a",
+      "bytes": 212475,
+      "width": 980,
+      "height": 733,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
+      "commonsTitle": "File:Histopathology of ductal carcinoma in situ with comedo necrosis.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_ductal_carcinoma_in_situ_with_comedo_necrosis.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q3077-chest-view.jpg",
+      "sha256": "e516c03b1bee6b52faf3cc2a6a4a80ae07d78f8c0b7cbe07a1376c891c2d4ba4",
+      "originalSha256": "4660b34d5f07d49ecec9611d12edb52931ea712dc94ebdb9e85697c0176ce025",
+      "bytes": 54207,
+      "width": 700,
+      "height": 481,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. Lucille K. Georg",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 12535",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=12535",
+      "contentProvider": "CDC/Dr. Lucille K. Georg",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }

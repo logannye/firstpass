@@ -24350,5 +24350,325 @@
   "diagnosis": "REM sleep behavior disorder",
   "concept": "Predict the overnight EMG finding from recall and timing of dream enactment",
   "asks": "predicted physiologic finding"
+ },
+ {
+  "id": "q3045",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glomerular injury in bacterial endocarditis",
+  "concept": "Explain granular immune deposits and complement consumption during persistent bloodstream infection",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3046",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antimuscarinic impairment of thermoregulation",
+  "concept": "Identify the autonomic effector pathway responsible for absent sweating and severe illness in the heat",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3047",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partner stability in colorectal mismatch repair",
+  "concept": "Explain loss of two mismatch-repair proteins from tumor nuclei when the demonstrable defect lies in one binding partner",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3048",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Architecture of a crateriform squamous proliferation",
+  "concept": "Predict the configuration of viable epithelium around a central keratin plug from a genuine clinical photograph",
+  "asks": "finding"
+ },
+ {
+  "id": "q3049",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Early postoperative mechanical small-bowel obstruction",
+  "concept": "Use return and subsequent loss of bowel function plus a discrete transition point to distinguish a mechanical blockage from diffuse postoperative ileus",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3050",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acid-dependent activation of a gastric proton pump inhibitor",
+  "concept": "Distinguish activation in an acidic compartment from the prolonged covalent effect on the gastric acid pump",
+  "asks": "drug mechanism"
+ },
+ {
+  "id": "q3051",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute postinfectious cerebellar ataxia",
+  "concept": "Interpret isolated acute cerebellar signs after a recently resolved viral exanthem in a young child",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3052",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Establishing a patient-defined functional goal",
+  "concept": "Elicit a concrete activity that would signal meaningful benefit before selecting treatment for chronic pain",
+  "asks": "physician response"
+ },
+ {
+  "id": "q3053",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquired deficiency of C1 inhibitor",
+  "concept": "Use C1q consumption, late onset and a lymphoid disorder to distinguish acquired loss from inherited bradykinin-mediated angioedema",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3054",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal transferrin in placental iron uptake",
+  "concept": "Identify the maternal plasma carrier used for iron uptake at the trophoblast from tracer evidence separating iron transfer from transfer of the carrier protein",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3055",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective trapezius denervation after posterior triangle biopsy",
+  "concept": "Use spared sternocleidomastoid function with impaired shoulder elevation to localize a distal accessory nerve injury",
+  "asks": "localization"
+ },
+ {
+  "id": "q3056",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Allelic dropout in diagnostic genotyping",
+  "concept": "Distinguish an assay falsely calling a heterozygous locus homozygous from a true segregation anomaly using a second independent measurement",
+  "asks": "test interpretation"
+ },
+ {
+  "id": "q3057",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient right-to-left passage through a patent foramen ovale",
+  "concept": "Explain venous contrast entering the left atrium immediately after release of straining despite normal resting right-sided pressures",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3058",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hepatic hydrothorax with little detectable ascites",
+  "concept": "Identify transdiaphragmatic fluid transfer from cirrhosis using a unilateral transudate and peritoneal tracer passage",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3059",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Alloanti-D in a pregnant patient with a partial D phenotype",
+  "concept": "Distinguish absent antigenic epitopes from low antigen density when a genuinely D-positive mother makes alloanti-D",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3060",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Eicosapentaenoate and inflammatory resolution",
+  "concept": "Use isotope tracking to distinguish an omega-3-derived resolution mediator from arachidonate-derived eicosanoids",
+  "asks": "predicted finding"
+ },
+ {
+  "id": "q3061",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dihydropyridine-associated dependent edema",
+  "concept": "Identify a medication-related transcapillary pressure change in an ambulatory patient with normal estimated filling pressures and serum albumin",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3062",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Adult-onset Still disease",
+  "concept": "Identify a systemic inflammatory syndrome from fever pattern, rash timing, arthritis and ferritin after microbiologic and malignant alternatives are evaluated",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3063",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A platelet alpha-granule storage defect",
+  "concept": "Identify selective loss of alpha-granule cargo with preservation of dense-granule content and release in inherited mucocutaneous bleeding",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3064",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Interpreting the precision of two risk-ratio estimates",
+  "concept": "Distinguish an imprecise estimate compatible with benefit or harm from evidence of absence despite identical point estimates",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3065",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preload reserve in circulatory shock",
+  "concept": "Infer the hemodynamic effect of passive leg raising from an immediately reversible rise in aortic stroke distance",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3066",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Medication identification with low vision",
+  "concept": "Explore the specific access barrier and arrange a consistently usable labeling system",
+  "asks": "physician response"
+ },
+ {
+  "id": "q3067",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intraductal breast carcinoma with comedo necrosis",
+  "concept": "Associate central necrotic material in a distended duct with the mechanism of mammographic calcification",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3068",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Subacute granulomatous thyroiditis",
+  "concept": "Recognize destructive thyrotoxicosis from low uptake, a tender thyroid and an inflammatory course",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3069",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tubular adaptation to dietary phosphate restriction",
+  "concept": "Infer dietary upregulation of sodium-dependent luminal phosphate transport from an isolated brush-border uptake experiment",
+  "asks": "transport mechanism"
+ },
+ {
+  "id": "q3070",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Folinic acid rescue after methotrexate",
+  "concept": "Explain why reduced folate supports nucleotide synthesis despite continued inhibition of dihydrofolate reductase",
+  "asks": "drug mechanism"
+ },
+ {
+  "id": "q3071",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Proportionate mortality versus a population mortality rate",
+  "concept": "Choose a denominator that determines whether infection mortality changed when deaths from another cause declined",
+  "asks": "population measurement"
+ },
+ {
+  "id": "q3072",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Korsakoff amnestic syndrome",
+  "concept": "Identify impairment of new declarative learning despite preserved wakefulness, immediate attention and motor performance after nutritional injury",
+  "asks": "expected finding"
+ },
+ {
+  "id": "q3073",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying a capable patient's perioperative preferences",
+  "concept": "Revisit a prior directive with a patient who requests surgery and distinguishes temporary interventions from prolonged life support",
+  "asks": "physician response"
+ },
+ {
+  "id": "q3074",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postinfarction scar-mediated ventricular tachycardia",
+  "concept": "Infer why a surviving channel of conducting myocardium beside a mature scar supports recurrent monomorphic ventricular excitation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3075",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hemochromatosis-associated joint disease",
+  "concept": "Infer systemic iron overload from early CPP crystal arthritis, characteristic MCP osteophytes and mild liver injury.",
+  "asks": "predict iron studies"
+ },
+ {
+  "id": "q3076",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mirtazapine-associated somnolence",
+  "concept": "Separate the receptor action producing prompt somnolence from the presynaptic mechanism that increases monoamine release.",
+  "asks": "drug adverse effect"
+ },
+ {
+  "id": "q3077",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Residual dyspigmentation after pityriasis versicolor",
+  "concept": "Use an original pretreatment skin photograph, loss of scale and cleared microscopy to distinguish resolving pigmentation changes from ongoing infection.",
+  "asks": "interpret change after therapy"
+ },
+ {
+  "id": "q3078",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chronic cardiac allograft vasculopathy",
+  "concept": "Distinguish the distribution and layer of chronic transplant arterial remodeling from focal plaque, acute myocardial rejection and hyperacute thrombosis.",
+  "asks": "predict vascular pathology"
+ },
+ {
+  "id": "q3079",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Penetrating Crohn disease with an enterovesical fistula",
+  "concept": "Infer the depth of bowel injury required for pneumaturia and recurrent enteric urinary isolates adjacent to inflamed terminal ileum.",
+  "asks": "anatomic mechanism"
+ },
+ {
+  "id": "q3080",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pyonephrosis above a ureteral obstruction",
+  "concept": "Distinguish infected contents under pressure in a dilated collecting system from isolated parenchymal infection or an adjacent abscess.",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3081",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Passage of the femoral artery to the popliteal fossa",
+  "concept": "Localize the muscular aperture that carries the femoral vessels into the posterior knee during distal arterial reconstruction.",
+  "asks": "operative regional anatomy"
+ },
+ {
+  "id": "q3082",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "CFTR-related obstructive male infertility",
+  "concept": "Separate preserved sperm production from failed delivery in a man with classic cystic fibrosis and azoospermia.",
+  "asks": "predicted tissue finding"
+ },
+ {
+  "id": "q3083",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Muscarinic bronchodilation in airflow obstruction",
+  "concept": "Predict which calcium-mobilizing signal falls when an inhaled antagonist prevents vagally mediated airway narrowing.",
+  "asks": "intracellular signaling"
+ },
+ {
+  "id": "q3084",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peripheral clearance of interstitial protein after axillary surgery",
+  "concept": "Predict regional transport of an interstitial macromolecular tracer when limb venous outflow and plasma albumin are preserved.",
+  "asks": "predict tracer movement"
  }
 ]

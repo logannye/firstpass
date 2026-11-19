@@ -1,7 +1,7 @@
 {
-  "total": 84,
+  "total": 87,
   "cdc": {
-    "count": 19,
+    "count": 20,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "CDC",
@@ -11,6 +11,7 @@
       "Dr. Edwin P. Ewing, Jr.",
       "Dr. Leanor Haley",
       "Dr. Libero Ajello",
+      "Dr. Lucille K. Georg",
       "Dr. Mae Melvin",
       "James Gathany",
       "Joe Millar",
@@ -19,7 +20,7 @@
     ]
   },
   "usGovernment": {
-    "count": 4,
+    "count": 5,
     "agencies": [
       "Armed Forces Institute of Pathology",
       "National Cancer Institute",
@@ -36,7 +37,7 @@
     ]
   },
   "cc0": {
-    "count": 46,
+    "count": 47,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
