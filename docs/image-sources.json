@@ -2360,6 +2360,61 @@
       "bytes": 259071,
       "width": 980,
       "height": 638
+    },
+    {
+      "file": "img/q3647-stromal-field.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of pseudoangiomatous stromal hyperplasia (PASH).jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_pseudoangiomatous_stromal_hyperplasia_(PASH).jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "10b6dfc6e5bde93740f1bf611f1255ddd7240ee6fc47e6499745864912130ac9",
+      "originalSha256": "1091c52205b01c73bfc2f39c9b6985f3fd4e7dcbc14b8e4fa19e9e8047947276",
+      "width": 980,
+      "height": 733,
+      "bytes": 268637
+    },
+    {
+      "file": "img/q3660-articular-section.jpg",
+      "group": "cc0",
+      "author": "Catherine A. Bautista, Hee Jun Park, Courtney M. Mazur, Roy K. Aaron, Bahar Bilgen",
+      "commonsTitle": "File:Histology of articular cartilage zones.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histology_of_articular_cartilage_zones.jpg",
+      "originUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0158976",
+      "changes": "Cropped the printed zone names from the left margin, preserving the original tissue fields, letters and scale bars; proportionately resized and re-encoded with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Original PLOS ONE publication by Bautista and colleagues, which explicitly places the work under a CC0 dedication. The individual figure record identifies the source paper.",
+      "sha256": "7ab24b08edb708e6c574d887cf26c89bf1675b07ac4051fddb8039dcae9e1cd6",
+      "originalSha256": "4b41cf1da6f2f736b6151f6611b64dbfaa54c97a12003876244bf0fb8617e03a",
+      "width": 412,
+      "height": 980,
+      "bytes": 131292
+    },
+    {
+      "file": "img/q3668-specimen.jpg",
+      "group": "pd-author",
+      "author": "anonyme973",
+      "commonsTitle": "File:Puce chique (Tonga penetrans).jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Puce_chique_(Tonga_penetrans).jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition, explicitly released by the copyright holder.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Puce_chique_(Tonga_penetrans).jpg",
+        "basis": "The individual file credits the image to the uploader and documents the copyright holder’s worldwide public-domain dedication and unconditional fallback grant."
+      },
+      "sha256": "2d499136a87abaf3b2bddc7b102958ab37e4478564499827bd639fb4ad004d43",
+      "originalSha256": "b03abbe4d2cdfe93267fcca38aa192901347440007dbfabf0daee689d8725352",
+      "width": 980,
+      "height": 807,
+      "bytes": 206392
     }
   ]
 }
