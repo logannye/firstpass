@@ -7,7 +7,8 @@
     "This file is not served and must not be: it names the subject of each image. The public credits (lib/site/image-credits.json, shown at /credits) are generated from it by tools/image-credits.mjs and carry no file names.",
     "The initial collection was downloaded from Wikimedia Commons: the first 35 on 2026-11-12, and the three of q657, q661 and q675 on 2026-11-14. The 13 CDC records were read at phil.cdc.gov and the four journal licences at Europe PMC on the same day; Flickr licences rest on the Wikimedia Commons Flickr review; CC0 own-work files rest on the uploader's declaration.",
     "Additional CC0 photographs were verified against the own-work declaration and licence on the individual Commons file pages recorded below.",
-    "Additional CDC images were checked on their individual Public Health Image Library records for public-domain terms and contributor attribution, and matched to the individual Commons file records."
+    "Additional CDC images were checked on their individual Public Health Image Library records for public-domain terms and contributor attribution, and matched to the individual Commons file records.",
+    "Additional CDC images were checked on their individual Public Health Image Library records for public-domain terms and contributor attribution, and, when applicable, matched to their individual Commons file records."
   ],
   "images": [
     {
@@ -1310,6 +1311,95 @@
       "origin": "CDC Public Health Image Library, image 352",
       "originUrl": "https://phil.cdc.gov/Details.aspx?pid=352",
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q3005-arm-surface.jpg",
+      "group": "cdc",
+      "author": "CDC/Renelle Woodall",
+      "changes": "Proportionally resized, JPEG encoded and stripped of source metadata.",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=4051",
+      "origin": "CDC Public Health Image Library, image 4051",
+      "contentProvider": "CDC/Renelle Woodall",
+      "photoCredit": null,
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "originalSha256": "6c26a512cd98305cae3a72e63b07ebac9e42caca508327e590324f2502dd0d5a",
+      "bytes": 73884,
+      "width": 700,
+      "height": 750,
+      "sha256": "1a5ddf48ecb09d711938fb3f5a02fa5d23e3b4a246e421eb8eb80f8f892aefe7"
+    },
+    {
+      "file": "img/q3012-breast-field.jpg",
+      "sha256": "083ec1923215e917887d05ae9a9d170f201bb9a9bf93e2680de4df66420ed9b6",
+      "bytes": 197120,
+      "width": 980,
+      "height": 653,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
+      "commonsTitle": "File:Histopathology of subtle invasive lobular carcinoma.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_subtle_invasive_lobular_carcinoma.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q3015-colon-specimen.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström, MD",
+      "changes": "Proportionally resized, JPEG encoded and stripped of source metadata.",
+      "commonsTitle": "File:Severe ulcerative colitis.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Severe_ulcerative_colitis.jpg",
+      "originUrl": null,
+      "origin": "Clinical photograph by its author, identified on the individual file record.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalSha256": "66ee774d50ec228a55d45a60591cc22af1ecf3cd431f2b251682b11c55592c6c",
+      "bytes": 268224,
+      "width": 980,
+      "height": 735,
+      "sha256": "8c07ea84e7baca381237fbbc2ac1d8057006785b94383fd11c73b1351f0b2612"
+    },
+    {
+      "file": "img/q3025-upper-abdominal-study.jpg",
+      "sha256": "5ffbbf814fb02b812d097b740a9f17375f11e0c4f97f1097f38f3cf544a07cc8",
+      "bytes": 64519,
+      "width": 505,
+      "height": 702,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Written informed consent was obtained from the individual, including online publication.",
+      "commonsTitle": "File:Ultrasonography of sludge and gallstones.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Ultrasonography_of_sludge_and_gallstones.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q3033-placental-surface.jpg",
+      "group": "pd-author",
+      "author": "Schokohäubchen",
+      "changes": "Proportionally resized, JPEG encoded and stripped of source metadata.",
+      "commonsTitle": "File:Insertio velamentosa.JPG",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Insertio_velamentosa.JPG",
+      "originUrl": null,
+      "origin": "Clinical photograph by its author, identified on the individual file record.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Insertio_velamentosa.JPG",
+        "basis": "The named author submitted this as their own work and released it worldwide under PD-self on the individual file record."
+      },
+      "originalSha256": "ab1357ac6bc7f4e2018e99323cb86a02c6dce463e29d6ce8216406c1ca2ced57",
+      "bytes": 207343,
+      "width": 980,
+      "height": 735,
+      "sha256": "06355238803d6fb37b058306e0ac3b16f4931c53648dcc9215caecf482daccdd"
     }
   ]
 }

@@ -24030,5 +24030,325 @@
   "diagnosis": "Counseling after a negative penicillin allergy evaluation",
   "concept": "Explain the meaning of negative skin and observed oral testing and coordinate removal of a stale allergy alert across records",
   "asks": "response to a patient confronting a pharmacy allergy warning"
+ },
+ {
+  "id": "q3005",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Plaque psoriasis during cytokine-targeted therapy",
+  "concept": "Link improvement of the skin disease with impaired defense against mucosal Candida after inhibition of a T-cell cytokine",
+  "asks": "drug mechanism"
+ },
+ {
+  "id": "q3006",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partial posttraumatic growth arrest",
+  "concept": "Predict angular deformity when one edge of a growth plate is tethered and the opposite edge continues elongating",
+  "asks": "predicted finding"
+ },
+ {
+  "id": "q3007",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed postprandial hypoglycemia from insulin-binding antibodies",
+  "concept": "Use the timing of free versus total insulin and endogenous secretion to infer delayed release from a circulating binding reservoir",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3008",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tachycardia-bradycardia syndrome",
+  "concept": "Use loss of atrial activity during postconversion syncope to distinguish sinus node dysfunction from distal conduction block",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3009",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postinfarction remodeling and systolic wall stress",
+  "concept": "Combine increasing chamber radius and regional wall thinning to predict a change in force per unit area at matched pressure",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3010",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed urinary hemosiderin after intravascular hemolysis",
+  "concept": "Explain positive intracellular iron staining in the urinary sediment after free hemoglobin in urine has cleared",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3011",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Osteitis fibrosa cystica in primary hyperparathyroidism",
+  "concept": "Distinguish multiple reparative giant-cell bone lesions from a primary bone neoplasm using mineral physiology and lesion distribution",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3012",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Invasive lobular carcinoma of the breast",
+  "concept": "Infer disrupted cell-to-cell adhesion from subtle infiltrating discohesive epithelial cells in genuine breast tissue",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3013",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Associative visual object agnosia after posterior cerebral injury",
+  "concept": "Distinguish preserved form perception with impaired access to object meaning from impaired perception, anomia and unilateral inattention",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3014",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Return to sodium balance during autonomous aldosterone production",
+  "concept": "Explain why a salt-retaining patient resumes matching urinary sodium to intake before potassium depletion resolves",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3015",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postinflammatory pseudopolyps in ulcerative colitis",
+  "concept": "Infer the origin of numerous residual mucosal elevations from the gross transition and the injury pattern",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3016",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Myelophthisic anemia due to metastatic carcinoma",
+  "concept": "Interpret circulating immature myeloid and erythroid cells plus biopsy evidence of epithelial marrow replacement",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3017",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Testing for active airway hyperresponsiveness",
+  "concept": "Interpret a negative supervised bronchoprovocation study obtained during ongoing symptoms without suppressive medication",
+  "asks": "test interpretation"
+ },
+ {
+  "id": "q3018",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Urea recycling and urine concentrating capacity",
+  "concept": "Explain loss of concentrating ability when collecting-duct urea transport is selectively disrupted despite a normal vasopressin water-channel response",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3019",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Minimum sensitivity needed to limit missed cases",
+  "concept": "Use the expected number with disease as the denominator for a bound on false negatives",
+  "asks": "calculation"
+ },
+ {
+  "id": "q3020",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Absolute benefit in a shared medication decision",
+  "concept": "Express trial risks with a common denominator and invite a patient to weigh benefit against treatment burden",
+  "asks": "physician response"
+ },
+ {
+  "id": "q3021",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redistribution of blood flow during regional bronchial obstruction",
+  "concept": "Predict the direction of change in perfusion of an underventilated lung region with patent pulmonary vessels",
+  "asks": "predicted finding"
+ },
+ {
+  "id": "q3022",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chronic pelvic actinomycosis",
+  "concept": "Explain a mass extending across pelvic tissue planes from histologic evidence of an invasive filamentous bacterium",
+  "asks": "cause"
+ },
+ {
+  "id": "q3023",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Eliciting the personal meaning of a symptom",
+  "concept": "Explore the patient's own explanation for persistent worry after reassuring test results before offering further reassurance",
+  "asks": "physician response"
+ },
+ {
+  "id": "q3024",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Social referencing during infancy",
+  "concept": "Differentiate reliance on a caregiver's emotional response to an ambiguous situation from imitation and object permanence",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q3025",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Biliary pancreatitis",
+  "concept": "Localize transient common outflow obstruction from a lipase rise and the gallbladder ultrasound",
+  "asks": "anatomic location"
+ },
+ {
+  "id": "q3026",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Marginal erosions in rheumatoid arthritis",
+  "concept": "Infer the targeted effector cell when bone erosion slows despite persistent synovitis",
+  "asks": "cell function"
+ },
+ {
+  "id": "q3027",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pupillary block in angle closure",
+  "concept": "Infer the pressure effect of a successful peripheral iridotomy from the change in iris contour",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3028",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Remodeling of a healing surgical incision",
+  "concept": "Predict the changing collagen ratio during replacement of provisional scar matrix",
+  "asks": "predicted tissue change"
+ },
+ {
+  "id": "q3029",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cardiac ascites from systemic venous congestion",
+  "concept": "Identify high-gradient protein-rich ascites with elevated jugular venous pressure",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3030",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "VMAT2 inhibition in Huntington chorea",
+  "concept": "Infer the synaptic change that links diminished chorea with new bradykinesia",
+  "asks": "pharmacologic mechanism"
+ },
+ {
+  "id": "q3031",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute ureteral obstruction",
+  "concept": "Identify the filtration force directly altered by urinary back pressure in one newly obstructed kidney",
+  "asks": "predicted physiological change"
+ },
+ {
+  "id": "q3032",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Calendar-time confounding with historical controls",
+  "concept": "Distinguish a documented concurrent change in care from an effect of the exposure under study",
+  "asks": "study limitation"
+ },
+ {
+  "id": "q3033",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Vasa previa with membranous cord insertion",
+  "concept": "Identify ruptured fetal vessels from the course of perinatal bleeding and an actual placental attachment",
+  "asks": "source of hemorrhage"
+ },
+ {
+  "id": "q3034",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Epithelial crescents in rapidly progressive glomerulonephritis",
+  "concept": "Identify the epithelial population proliferating outside the damaged glomerular tuft",
+  "asks": "cell of origin"
+ },
+ {
+  "id": "q3035",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postenteric reactive arthritis",
+  "concept": "Infer a postinfectious joint mechanism from enthesitis, conjunctivitis and the timing of a prior enteric illness",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3036",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Placental transfer of pathogen-specific maternal IgG",
+  "concept": "Interpret antibody detected before an infant can mount a vaccine response and its subsequent decline",
+  "asks": "physiologic mechanism"
+ },
+ {
+  "id": "q3037",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antifibrinolytic action of tranexamic acid",
+  "concept": "Infer which molecular interaction prolongs the survival of formed fibrin during tranexamic acid exposure",
+  "asks": "drug mechanism"
+ },
+ {
+  "id": "q3038",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nonbacterial thrombotic endocarditis",
+  "concept": "Infer valve lesion composition from embolic findings in cancer without evidence of valve infection or destruction",
+  "asks": "predicted pathologic finding"
+ },
+ {
+  "id": "q3039",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Clozapine-associated myocarditis",
+  "concept": "Infer the treatment complication from myocardial injury soon after starting therapy for resistant psychosis",
+  "asks": "drug adverse effect"
+ },
+ {
+  "id": "q3040",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mitochondrial encephalomyopathy with stroke-like episodes",
+  "concept": "Distinguish a mitochondrial syndrome from inherited neurologic mimics using the distribution of cortical abnormalities",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3041",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Facioscapulohumeral muscular dystrophy",
+  "concept": "Identify a muscular dystrophy from asymmetric scapular stabilizer and facial weakness in two generations",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3042",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucose–alanine cycle in fasting muscle",
+  "concept": "Trace muscle amino nitrogen and pyruvate carbon to different hepatic products",
+  "asks": "metabolic products"
+ },
+ {
+  "id": "q3043",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to grief about loss of a valued role",
+  "concept": "Identify and explore a particular patient's loss after a difficult functional prognosis",
+  "asks": "physician response"
+ },
+ {
+  "id": "q3044",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "REM sleep behavior disorder",
+  "concept": "Predict the overnight EMG finding from recall and timing of dream enactment",
+  "asks": "predicted physiologic finding"
  }
 ]

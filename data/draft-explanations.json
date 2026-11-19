@@ -2,5 +2,1884 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q3005",
+      "questionHash": "3abf57fea84c4cf0737a52ff456916dbbb882cf5d3751b4fbabe982c90bfc64b",
+      "parts": {
+        "point": "Interleukin-17A helps drive epidermal inflammation in plaque psoriasis and contributes to mucosal defense against Candida. Neutralizing it can improve plaques while increasing susceptibility to mucocutaneous candidiasis.",
+        "right": "The sharply demarcated, scaly plaques identify the indication for treatment. The new infections remain at a mucosal surface despite a normal circulating neutrophil count. Reduced IL-17 signaling weakens local epithelial and neutrophil-mediated defenses at that surface.",
+        "wrong": {
+          "A": "Interferon-gamma activates macrophages. Defective signaling primarily compromises control of intracellular organisms rather than explaining clearance of these plaques and new mucosal candidiasis.",
+          "B": "IL-4 promotes type 2 differentiation and IgE class switching. Its pathway is targeted for atopic inflammation and does not account as well for the plaque morphology and new Candida infections.",
+          "C": "IL-5 stimulates eosinophil growth and activation. Blocking it treats eosinophilic disease and does not specifically impair mucosal antifungal signaling."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Interleukin-17A helps drive epidermal inflammation in plaque psoriasis and contributes to mucosal defense against Candida. Neutralizing it can improve plaques while increasing susceptibility to mucocutaneous candidiasis.",
+          "page": 498,
+          "note": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=77c4b13e-7df3-42d4-81db-3d0cddb7f67a"
+        },
+        {
+          "part": "right",
+          "statement": "The sharply demarcated, scaly plaques identify the indication for treatment. The new infections remain at a mucosal surface despite a normal circulating neutrophil count. Reduced IL-17 signaling weakens local epithelial and neutrophil-mediated defenses at that surface.",
+          "page": 100,
+          "note": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=77c4b13e-7df3-42d4-81db-3d0cddb7f67a"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Interferon-gamma activates macrophages. Defective signaling primarily compromises control of intracellular organisms rather than explaining clearance of these plaques and new mucosal candidiasis.",
+          "page": 100
+        },
+        {
+          "part": "wrong.B",
+          "statement": "IL-4 promotes type 2 differentiation and IgE class switching. Its pathway is targeted for atopic inflammation and does not account as well for the plaque morphology and new Candida infections.",
+          "page": 100
+        },
+        {
+          "part": "wrong.C",
+          "statement": "IL-5 stimulates eosinophil growth and activation. Blocking it treats eosinophilic disease and does not specifically impair mucosal antifungal signaling.",
+          "page": 100
+        }
+      ]
+    },
+    {
+      "id": "q3006",
+      "questionHash": "701bf3e475230346059ac039904cea694c6d5c6c5ce9162fedbf0165f707317d",
+      "parts": {
+        "point": "A bony bridge at the edge of a physis tethers longitudinal growth locally. Continued growth on the opposite side produces increasing angulation and may also contribute to shortening.",
+        "right": "The medial edge cannot lengthen normally across its bony tether, while the lateral cartilage continues to produce longitudinal growth. That difference progressively changes the angle of the distal tibia even though the original fracture healed straight.",
+        "wrong": {
+          "A": "Injury to one distal tibial physis has a local mechanical effect. There is no evidence of a systemic growth disorder affecting the opposite leg.",
+          "C": "A bony bridge limits elongation at its location. Growth at the tethered medial edge should lag behind growth laterally.",
+          "D": "A complete bridge could stop growth across the entire plate. This small peripheral bridge leaves functional growth cartilage laterally.",
+          "E": "Generalized defective mineralization can widen growth plates at several sites. This child has an isolated posttraumatic connection across part of one plate."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A bony bridge at the edge of a physis tethers longitudinal growth locally. Continued growth on the opposite side produces increasing angulation and may also contribute to shortening.",
+          "page": 461,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5883917/"
+        },
+        {
+          "part": "right",
+          "statement": "The medial edge cannot lengthen normally across its bony tether, while the lateral cartilage continues to produce longitudinal growth. That difference progressively changes the angle of the distal tibia even though the original fracture healed straight.",
+          "page": 461,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5883917/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Injury to one distal tibial physis has a local mechanical effect. There is no evidence of a systemic growth disorder affecting the opposite leg.",
+          "page": 461
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A bony bridge limits elongation at its location. Growth at the tethered medial edge should lag behind growth laterally.",
+          "page": 461,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5883917/"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A complete bridge could stop growth across the entire plate. This small peripheral bridge leaves functional growth cartilage laterally.",
+          "page": 461,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5883917/"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Generalized defective mineralization can widen growth plates at several sites. This child has an isolated posttraumatic connection across part of one plate.",
+          "page": 468
+        }
+      ]
+    },
+    {
+      "id": "q3007",
+      "questionHash": "87c3038407b4a7ea36efe531ea665871e2c6facd3e6ce10d5d270922133b11cd",
+      "parts": {
+        "point": "Insulin-binding autoantibodies can temporarily sequester endogenous insulin after a meal. Subsequent dissociation releases active insulin after glucose has started to fall, producing delayed hypoglycemia.",
+        "right": "Early in the test, much of the insulin measured is bound, so less is available to lower glucose. Later, free insulin rises despite decreasing C-peptide, which indicates waning endogenous secretion. The large immunoglobulin-bound fraction provides a reservoir that explains the discordant time courses.",
+        "wrong": {
+          "A": "Faster insulin clearance would shorten its effect. It would not account for abundant insulin associated with immunoglobulins or delayed appearance of free active hormone.",
+          "C": "Fewer available receptors would generally cause resistance and higher glucose. This mechanism does not explain the delayed change in the unbound insulin fraction.",
+          "D": "Endogenous insulin secretion also releases C-peptide. The fall in C-peptide while free insulin rises and the removal of most measured insulin with immunoglobulins favor a circulating reservoir."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Insulin-binding autoantibodies can temporarily sequester endogenous insulin after a meal. Subsequent dissociation releases active insulin after glucose has started to fall, producing delayed hypoglycemia.",
+          "page": 338,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/21325768/"
+        },
+        {
+          "part": "right",
+          "statement": "Early in the test, much of the insulin measured is bound, so less is available to lower glucose. Later, free insulin rises despite decreasing C-peptide, which indicates waning endogenous secretion. The large immunoglobulin-bound fraction provides a reservoir that explains the discordant time courses.",
+          "page": 338,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/21325768/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Faster insulin clearance would shorten its effect. It would not account for abundant insulin associated with immunoglobulins or delayed appearance of free active hormone.",
+          "page": 338,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/21325768/"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Fewer available receptors would generally cause resistance and higher glucose. This mechanism does not explain the delayed change in the unbound insulin fraction.",
+          "page": 338
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Endogenous insulin secretion also releases C-peptide. The fall in C-peptide while free insulin rises and the removal of most measured insulin with immunoglobulins favor a circulating reservoir.",
+          "page": 338,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/21325768/"
+        }
+      ]
+    },
+    {
+      "id": "q3008",
+      "questionHash": "fe36c83da8c8b77719f05442dc4c8c0e1f5e361d27192d29dc5896a966d9ef64",
+      "parts": {
+        "point": "Sinus node dysfunction can alternate with atrial tachyarrhythmias. A prolonged pause after the tachyarrhythmia terminates can cause transient cerebral hypoperfusion.",
+        "right": "The fast irregular rhythm is consistent with atrial fibrillation. After conversion, atrial impulses fail to appear for seven seconds precisely when she feels faint. That localizes the pause to failure of sinus impulse formation or exit rather than interruption of transmitted atrial activity farther downstream.",
+        "wrong": {
+          "A": "This generally causes a regular narrow-complex tachycardia. It does not account for the documented irregular rhythm followed by a symptomatic pause without atrial activity.",
+          "B": "Atrial impulses would continue independently during a failure of ventricular conduction. No atrial depolarizations are recorded during this pause.",
+          "C": "In Mobitz type II block, intermittent P waves are not followed by QRS complexes. The atrial rhythm itself disappears after conversion here.",
+          "E": "Ventricular tachycardia typically produces a wide-complex rapid rhythm, and it does not account for the sequence of atrial fibrillation and a long postconversion sinus pause."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Sinus node dysfunction can alternate with atrial tachyarrhythmias. A prolonged pause after the tachyarrhythmia terminates can cause transient cerebral hypoperfusion.",
+          "page": 311
+        },
+        {
+          "part": "right",
+          "statement": "The fast irregular rhythm is consistent with atrial fibrillation. After conversion, atrial impulses fail to appear for seven seconds precisely when she feels faint. That localizes the pause to failure of sinus impulse formation or exit rather than interruption of transmitted atrial activity farther downstream.",
+          "page": 311
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This generally causes a regular narrow-complex tachycardia. It does not account for the documented irregular rhythm followed by a symptomatic pause without atrial activity.",
+          "page": 310
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Atrial impulses would continue independently during a failure of ventricular conduction. No atrial depolarizations are recorded during this pause.",
+          "page": 312
+        },
+        {
+          "part": "wrong.C",
+          "statement": "In Mobitz type II block, intermittent P waves are not followed by QRS complexes. The atrial rhythm itself disappears after conversion here.",
+          "page": 312
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Ventricular tachycardia typically produces a wide-complex rapid rhythm, and it does not account for the sequence of atrial fibrillation and a long postconversion sinus pause.",
+          "page": 311
+        }
+      ]
+    },
+    {
+      "id": "q3009",
+      "questionHash": "03bf512cbfbf8b4fa6236866a1acc5e7e74e2684d38209b5dfabd48416b6b629",
+      "parts": {
+        "point": "For a simplified ventricular wall, systolic stress is proportional to intracavitary pressure times chamber radius divided by wall thickness. Dilation and thinning both increase the stress required to contain a given pressure.",
+        "right": "Both geometric changes act in the same direction. A larger cavity requires greater circumferential force, and a thinner segment has less cross-sectional tissue to bear that force. Matching systolic pressure between studies isolates the contribution of geometry.",
+        "wrong": {
+          "A": "At fixed pressure and thickness, increasing chamber radius increases the force that the wall must bear.",
+          "B": "Thinning concentrates the required force over less myocardial cross-sectional area and increases stress.",
+          "D": "Pressure is only one determinant. The altered radius and thickness increase stress even with no pressure change."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "For a simplified ventricular wall, systolic stress is proportional to intracavitary pressure times chamber radius divided by wall thickness. Dilation and thinning both increase the stress required to contain a given pressure.",
+          "page": 288
+        },
+        {
+          "part": "right",
+          "statement": "Both geometric changes act in the same direction. A larger cavity requires greater circumferential force, and a thinner segment has less cross-sectional tissue to bear that force. Matching systolic pressure between studies isolates the contribution of geometry.",
+          "page": 288
+        },
+        {
+          "part": "wrong.A",
+          "statement": "At fixed pressure and thickness, increasing chamber radius increases the force that the wall must bear.",
+          "page": 288
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Thinning concentrates the required force over less myocardial cross-sectional area and increases stress.",
+          "page": 288
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Pressure is only one determinant. The altered radius and thickness increase stress even with no pressure change.",
+          "page": 288
+        }
+      ]
+    },
+    {
+      "id": "q3010",
+      "questionHash": "8f1743f53a5dd3add1e77fb331e892eeb945011328f809655acd0356bc2f881c",
+      "parts": {
+        "point": "Tubular epithelial cells take up filtered hemoglobin during intravascular hemolysis. Iron from its breakdown is stored as hemosiderin and can appear in urine when these cells are shed, even after free hemoglobin has cleared.",
+        "right": "The original heme-positive urine without intact erythrocytes, together with the low haptoglobin and high free plasma hemoglobin, identifies hemoglobinuria. The later stain detects iron deposited during that earlier period of filtration. It does not require continued mechanical fragmentation.",
+        "wrong": {
+          "A": "Intact erythrocytes were absent during the initial episode. The later stain localizes iron to tubular epithelial cells rather than circulating red cells passing through the glomerulus.",
+          "B": "Conjugated bilirubin can darken urine, but bilirubin lacks iron and would not explain a positive Prussian blue stain in tubular cells.",
+          "C": "Myoglobin can cause a heme-positive dipstick with no erythrocytes, but normal creatine kinase and the independently documented red-cell fragmentation favor hemoglobin as the filtered pigment."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Tubular epithelial cells take up filtered hemoglobin during intravascular hemolysis. Iron from its breakdown is stored as hemosiderin and can appear in urine when these cells are shed, even after free hemoglobin has cleared.",
+          "page": 427,
+          "note": "https://www.mayocliniclabs.com/test-catalog/overview/620554"
+        },
+        {
+          "part": "right",
+          "statement": "The original heme-positive urine without intact erythrocytes, together with the low haptoglobin and high free plasma hemoglobin, identifies hemoglobinuria. The later stain detects iron deposited during that earlier period of filtration. It does not require continued mechanical fragmentation.",
+          "page": 427,
+          "note": "https://www.rcpa.edu.au/Manuals/RCPA-Manual/Pathology-Tests/H/Haemosiderin-urine"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Intact erythrocytes were absent during the initial episode. The later stain localizes iron to tubular epithelial cells rather than circulating red cells passing through the glomerulus.",
+          "page": 427
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Conjugated bilirubin can darken urine, but bilirubin lacks iron and would not explain a positive Prussian blue stain in tubular cells.",
+          "page": 400
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Myoglobin can cause a heme-positive dipstick with no erythrocytes, but normal creatine kinase and the independently documented red-cell fragmentation favor hemoglobin as the filtered pigment.",
+          "page": 427,
+          "note": "https://www.mayocliniclabs.com/test-catalog/overview/620554"
+        }
+      ]
+    },
+    {
+      "id": "q3011",
+      "questionHash": "6b669a96636abab0410546db32f1ef1b42a5e6fba55ed1e03bd427c29ecc989b",
+      "parts": {
+        "point": "Prolonged excess parathyroid hormone can cause osteitis fibrosa cystica, including focal giant-cell-rich lesions known as brown tumors. Hemorrhage and iron deposition contribute to the name.",
+        "right": "The multiple lesions, hypercalcemia, low phosphate and inappropriately high parathyroid hormone connect the bone changes to excess PTH. Giant cells alone can resemble a primary bone tumor; the biochemical findings and distribution reveal a systemic process.",
+        "wrong": {
+          "A": "A giant cell tumor can produce an expansile giant-cell-rich lesion, usually near a joint in a skeletally mature patient. It does not explain multiple lesions accompanied by elevated PTH and hypercalcemia.",
+          "B": "PTH-related peptide can produce hypercalcemia and low phosphate, but endogenous intact PTH should be suppressed. No malignant epithelial population was described.",
+          "D": "A defining feature is osteoid production by malignant cells. Reactive giant cells and old hemorrhage without malignant osteoid do not support this diagnosis.",
+          "E": "Impaired mineralization may elevate PTH secondarily, but hypocalcemia or low-normal calcium is more typical. It does not account for these focal lesions and high calcium."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Prolonged excess parathyroid hormone can cause osteitis fibrosa cystica, including focal giant-cell-rich lesions known as brown tumors. Hemorrhage and iron deposition contribute to the name.",
+          "page": 469,
+          "note": "First Aid 2026 p. 349 explains the mineral pattern in primary hyperparathyroidism. https://www.ncbi.nlm.nih.gov/books/NBK278923/"
+        },
+        {
+          "part": "right",
+          "statement": "The multiple lesions, hypercalcemia, low phosphate and inappropriately high parathyroid hormone connect the bone changes to excess PTH. Giant cells alone can resemble a primary bone tumor; the biochemical findings and distribution reveal a systemic process.",
+          "page": 349,
+          "note": "First Aid 2026 p. 469 describes giant-cell-rich brown tumors. https://www.ncbi.nlm.nih.gov/books/NBK278923/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A giant cell tumor can produce an expansile giant-cell-rich lesion, usually near a joint in a skeletally mature patient. It does not explain multiple lesions accompanied by elevated PTH and hypercalcemia.",
+          "page": 470
+        },
+        {
+          "part": "wrong.B",
+          "statement": "PTH-related peptide can produce hypercalcemia and low phosphate, but endogenous intact PTH should be suppressed. No malignant epithelial population was described.",
+          "page": 224
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A defining feature is osteoid production by malignant cells. Reactive giant cells and old hemorrhage without malignant osteoid do not support this diagnosis.",
+          "page": 471
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Impaired mineralization may elevate PTH secondarily, but hypocalcemia or low-normal calcium is more typical. It does not account for these focal lesions and high calcium.",
+          "page": 468
+        }
+      ]
+    },
+    {
+      "id": "q3012",
+      "questionHash": "6f846eb7d900208a958a3d84fcbbcb4fb6af5027fecec87f1a5a6bd230e987a3",
+      "parts": {
+        "point": "Invasive lobular carcinoma often consists of loosely associated malignant epithelial cells that infiltrate the stroma individually or in thin files. Loss of E-cadherin disrupts adhesion between neighboring epithelial cells.",
+        "right": "The right panel shows small rounded cells dispersed among pink collagen bundles, with some in short chains. They infiltrate rather than forming cohesive glands. Reduced E-cadherin explains this loss of cohesion and helps account for a diffuse area of thickening instead of a discrete tumor.",
+        "wrong": {
+          "A": "Desmin is an intermediate filament of muscle. Loss of this protein would not explain why keratin-positive breast epithelial cells separate from one another.",
+          "C": "Elastin contributes recoil to extracellular tissue. Failure of epithelial cell adhesion is the distinguishing feature of the pattern in the biopsy.",
+          "D": "Laminin is a component of basement membranes. Although malignant cells cross basement membranes during invasion, loss of laminin does not specifically explain the discohesive architecture of lobular carcinoma.",
+          "E": "Vimentin is an intermediate filament associated with mesenchymal cells. It does not form the adherens junctions linking adjacent breast epithelial cells."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Invasive lobular carcinoma often consists of loosely associated malignant epithelial cells that infiltrate the stroma individually or in thin files. Loss of E-cadherin disrupts adhesion between neighboring epithelial cells.",
+          "page": 668
+        },
+        {
+          "part": "right",
+          "statement": "The right panel shows small rounded cells dispersed among pink collagen bundles, with some in short chains. They infiltrate rather than forming cohesive glands. Reduced E-cadherin explains this loss of cohesion and helps account for a diffuse area of thickening instead of a discrete tumor.",
+          "page": 668
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Desmin is an intermediate filament of muscle. Loss of this protein would not explain why keratin-positive breast epithelial cells separate from one another.",
+          "page": 46
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Elastin contributes recoil to extracellular tissue. Failure of epithelial cell adhesion is the distinguishing feature of the pattern in the biopsy.",
+          "page": 50
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Laminin is a component of basement membranes. Although malignant cells cross basement membranes during invasion, loss of laminin does not specifically explain the discohesive architecture of lobular carcinoma.",
+          "page": 217
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Vimentin is an intermediate filament associated with mesenchymal cells. It does not form the adherens junctions linking adjacent breast epithelial cells.",
+          "page": 46
+        }
+      ]
+    },
+    {
+      "id": "q3013",
+      "questionHash": "e80da4e3be066f144a2bcf6b25c6d3ae18944c6639c3b049b4fd2dbf204d4cdc",
+      "parts": {
+        "point": "Associative visual agnosia impairs access to the meaning of an object through vision even when its shape can be perceived and copied. Recognition through another sensory modality can remain intact.",
+        "right": "Copying and matching demonstrate that he constructs a usable visual representation. His inability to select the lock shows loss of visual access to meaning beyond word retrieval alone. Immediate tactile recognition demonstrates that his knowledge of the object is preserved.",
+        "wrong": {
+          "A": "Difficulty constructing a coherent visual representation would impair copying or matching forms. Both abilities are preserved.",
+          "C": "Conduction aphasia primarily impairs repetition. It does not selectively prevent identification and demonstration of visually presented familiar objects.",
+          "D": "Neglect causes failure to attend to stimuli in one region of space. He attends to and copies the objects accurately.",
+          "E": "A pure word-retrieval deficit could prevent naming while sparing the ability to demonstrate use or match the key to its lock. Both nonverbal associations fail by vision."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Associative visual agnosia impairs access to the meaning of an object through vision even when its shape can be perceived and copied. Recognition through another sensory modality can remain intact.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/20957586/ Primary case study of visual object agnosia with preserved perceptual processing."
+        },
+        {
+          "part": "right",
+          "statement": "Copying and matching demonstrate that he constructs a usable visual representation. His inability to select the lock shows loss of visual access to meaning beyond word retrieval alone. Immediate tactile recognition demonstrates that his knowledge of the object is preserved.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/20957586/ The distinction follows from these modality-specific examination findings."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Difficulty constructing a coherent visual representation would impair copying or matching forms. Both abilities are preserved.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/20957586/ Preserved perceptual processing distinguishes the associative deficit."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Conduction aphasia primarily impairs repetition. It does not selectively prevent identification and demonstration of visually presented familiar objects.",
+          "page": 529
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Neglect causes failure to attend to stimuli in one region of space. He attends to and copies the objects accurately.",
+          "page": 524
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A pure word-retrieval deficit could prevent naming while sparing the ability to demonstrate use or match the key to its lock. Both nonverbal associations fail by vision.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/20957586/ The nonverbal semantic tasks in the vignette separate this from a naming deficit."
+        }
+      ]
+    },
+    {
+      "id": "q3014",
+      "questionHash": "00e49a4d21e64241275d36acf629138244a54c7df57c71a7aa4abec2ee0002e0",
+      "parts": {
+        "point": "During sustained aldosterone excess, initial sodium retention expands extracellular volume and raises arterial pressure. Pressure natriuresis and natriuretic signaling can restore sodium balance while aldosterone continues to promote potassium secretion.",
+        "right": "A stable weight and urinary sodium matching intake show that the patient has reached a new balance at an expanded extracellular volume. Persistent hypertension, low renin and potassium loss indicate that aldosterone action has continued during this adjustment.",
+        "wrong": {
+          "A": "A fall in effective arterial volume favors renal sodium retention and renin release. The weight gain, hypertension and suppressed renin point in the opposite direction.",
+          "C": "Renin activity remains low. Activation of the renin–angiotensin system would generally increase tubular sodium reabsorption.",
+          "D": "Autonomous aldosterone production and ongoing urinary potassium loss persist. Sodium balance can return without removal or suppression of the adenoma."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "During sustained aldosterone excess, initial sodium retention expands extracellular volume and raises arterial pressure. Pressure natriuresis and natriuretic signaling can restore sodium balance while aldosterone continues to promote potassium secretion.",
+          "page": 354
+        },
+        {
+          "part": "right",
+          "statement": "A stable weight and urinary sodium matching intake show that the patient has reached a new balance at an expanded extracellular volume. Persistent hypertension, low renin and potassium loss indicate that aldosterone action has continued during this adjustment.",
+          "page": 354
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A fall in effective arterial volume favors renal sodium retention and renin release. The weight gain, hypertension and suppressed renin point in the opposite direction.",
+          "page": 606
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Renin activity remains low. Activation of the renin–angiotensin system would generally increase tubular sodium reabsorption.",
+          "page": 606
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Autonomous aldosterone production and ongoing urinary potassium loss persist. Sodium balance can return without removal or suppression of the adenoma.",
+          "page": 354
+        }
+      ]
+    },
+    {
+      "id": "q3015",
+      "questionHash": "6f8b233b5b8ba68bf5f2ab46360190318f4074cdcf1caf6c1e7ac1f5ab449651",
+      "parts": {
+        "point": "Uneven ulceration in ulcerative colitis can leave projecting islands of residual or regenerating mucosa. These inflammatory pseudopolyps reflect injury and repair and do not require dysplastic change.",
+        "right": "The specimen changes from smooth folds to a broad contiguous area of numerous irregular elevations. In this setting the elevations are islands of mucosa standing above the more severely ulcerated surrounding surface. Their distribution and nondysplastic epithelium distinguish them from an incidental cluster of neoplastic polyps.",
+        "wrong": {
+          "A": "An adenoma requires epithelial dysplasia. The sampled elevations contain inflamed, regenerating epithelium without dysplasia.",
+          "B": "Venous collaterals form tortuous submucosal vessels. They do not explain numerous elevations lined by regenerating mucosa across a continuous region of colitis.",
+          "C": "Bowel endometriosis usually involves the serosa or muscular wall and contains endometrial glands and stroma. It does not account for widespread inflamed colonic mucosal islands.",
+          "E": "Acquired diverticula are outpouchings through weak points in the wall. They do not form raised islands on a diffusely inflamed inner surface."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Uneven ulceration in ulcerative colitis can leave projecting islands of residual or regenerating mucosa. These inflammatory pseudopolyps reflect injury and repair and do not require dysplastic change.",
+          "page": 394
+        },
+        {
+          "part": "right",
+          "statement": "The specimen changes from smooth folds to a broad contiguous area of numerous irregular elevations. In this setting the elevations are islands of mucosa standing above the more severely ulcerated surrounding surface. Their distribution and nondysplastic epithelium distinguish them from an incidental cluster of neoplastic polyps.",
+          "page": 394
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An adenoma requires epithelial dysplasia. The sampled elevations contain inflamed, regenerating epithelium without dysplasia.",
+          "page": 394
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Venous collaterals form tortuous submucosal vessels. They do not explain numerous elevations lined by regenerating mucosa across a continuous region of colitis.",
+          "page": 396
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Bowel endometriosis usually involves the serosa or muscular wall and contains endometrial glands and stroma. It does not account for widespread inflamed colonic mucosal islands.",
+          "page": 666
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Acquired diverticula are outpouchings through weak points in the wall. They do not form raised islands on a diffusely inflamed inner surface.",
+          "page": 390
+        }
+      ]
+    },
+    {
+      "id": "q3016",
+      "questionHash": "bfbf1cc1602664fc2a928ff7614b99c5bb5d0bff62fbb65ec672256b24e16abe",
+      "parts": {
+        "point": "Replacement of marrow by metastatic carcinoma can produce myelophthisic anemia with a leukoerythroblastic blood picture. Immature myeloid cells and nucleated erythrocytes appear together as the normal marrow architecture is disrupted.",
+        "right": "An infiltrative marrow process explains the anemia, thrombocytopenia, teardrop cells and poor aspirate. The gland-forming keratin-positive cells identify metastatic epithelium. The findings therefore establish the cause of the disrupted architecture as well as its effect on blood production.",
+        "wrong": {
+          "A": "An isolated immune platelet disorder does not explain lost erythroid production, circulating immature myeloid cells or replacement of the marrow by epithelial cells.",
+          "B": "Megaloblastic hematopoiesis can cause cytopenias, but usually produces macro-ovalocytes and hypersegmented neutrophils. It does not create glandular structures in the marrow.",
+          "D": "Primary myelofibrosis can also produce a poor aspirate and teardrop cells. Its biopsy shows atypical megakaryocytes and fibrosis rather than clusters of keratin-positive glands."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Replacement of marrow by metastatic carcinoma can produce myelophthisic anemia with a leukoerythroblastic blood picture. Immature myeloid cells and nucleated erythrocytes appear together as the normal marrow architecture is disrupted.",
+          "page": 412
+        },
+        {
+          "part": "right",
+          "statement": "An infiltrative marrow process explains the anemia, thrombocytopenia, teardrop cells and poor aspirate. The gland-forming keratin-positive cells identify metastatic epithelium. The findings therefore establish the cause of the disrupted architecture as well as its effect on blood production.",
+          "page": 420,
+          "note": "First Aid 2026 p. 223 identifies cytokeratin as a carcinoma marker."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An isolated immune platelet disorder does not explain lost erythroid production, circulating immature myeloid cells or replacement of the marrow by epithelial cells.",
+          "page": 432
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Megaloblastic hematopoiesis can cause cytopenias, but usually produces macro-ovalocytes and hypersegmented neutrophils. It does not create glandular structures in the marrow.",
+          "page": 426
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Primary myelofibrosis can also produce a poor aspirate and teardrop cells. Its biopsy shows atypical megakaryocytes and fibrosis rather than clusters of keratin-positive glands.",
+          "page": 438
+        }
+      ]
+    },
+    {
+      "id": "q3017",
+      "questionHash": "ac4dad2dac63f7ddfc77911efb89bb79e712bdf7d81fde0f2521281dc463cdd2",
+      "parts": {
+        "point": "Methacholine challenge tests for airway hyperresponsiveness. A negative properly performed study in a currently symptomatic, untreated patient makes active asthma substantially less likely.",
+        "right": "Normal baseline spirometry alone cannot exclude intermittent obstruction. The small fall in FEV₁ during an adequate bronchoconstrictor challenge adds evidence against asthma as the explanation for ongoing symptoms; it does not by itself identify another diagnosis.",
+        "wrong": {
+          "B": "A small decline alone does not establish airway hyperresponsiveness. The usual positive threshold is a fall of at least 20% in FEV₁.",
+          "C": "Fixed obstruction generally lowers the baseline FEV₁/FVC ratio. Neither the normal baseline test nor this negative challenge establishes fixed obstruction.",
+          "D": "Restriction is established by reduced total lung capacity. The response to methacholine does not measure total lung capacity."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Methacholine challenge tests for airway hyperresponsiveness. A negative properly performed study in a currently symptomatic, untreated patient makes active asthma substantially less likely.",
+          "page": 693,
+          "note": "https://www.thoracic.org/patients/patient-resources/resources/lung-function-studies-methacholine.pdf"
+        },
+        {
+          "part": "right",
+          "statement": "Normal baseline spirometry alone cannot exclude intermittent obstruction. The small fall in FEV₁ during an adequate bronchoconstrictor challenge adds evidence against asthma as the explanation for ongoing symptoms; it does not by itself identify another diagnosis.",
+          "page": 693,
+          "note": "https://www.thoracic.org/patients/patient-resources/resources/lung-function-studies-methacholine.pdf"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A small decline alone does not establish airway hyperresponsiveness. The usual positive threshold is a fall of at least 20% in FEV₁.",
+          "page": 693,
+          "note": "https://www.thoracic.org/patients/patient-resources/resources/lung-function-studies-methacholine.pdf"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Fixed obstruction generally lowers the baseline FEV₁/FVC ratio. Neither the normal baseline test nor this negative challenge establishes fixed obstruction.",
+          "page": 692
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Restriction is established by reduced total lung capacity. The response to methacholine does not measure total lung capacity.",
+          "page": 692
+        }
+      ]
+    },
+    {
+      "id": "q3018",
+      "questionHash": "9f6313db3f14d0311c97f8c9b420e767de66d48f94effd8b4b7f4785a1a11f66",
+      "parts": {
+        "point": "Urea leaving the terminal collecting duct contributes solute to the inner medullary interstitium. Its recycling supports the osmotic gradient that draws water out of a vasopressin-permeable collecting duct.",
+        "right": "Water can cross the epithelium, but a smaller interstitial solute concentration reduces the force driving it outward. The genetic change removes one contribution to the gradient without preventing the water-channel response itself.",
+        "wrong": {
+          "A": "Plasma vasopressin is matched, and the water-channel response is intact. A difference in hormonal delivery is unnecessary to explain the result.",
+          "C": "The thick ascending limb normally reabsorbs salt while remaining relatively impermeable to water. The selective collecting-duct change does not alter that segment's water permeability.",
+          "D": "The investigators directly demonstrate normal channel insertion. An intact permeability pathway can coexist with a weaker osmotic gradient."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Urea leaving the terminal collecting duct contributes solute to the inner medullary interstitium. Its recycling supports the osmotic gradient that draws water out of a vasopressin-permeable collecting duct.",
+          "page": 603,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/15123796/"
+        },
+        {
+          "part": "right",
+          "statement": "Water can cross the epithelium, but a smaller interstitial solute concentration reduces the force driving it outward. The genetic change removes one contribution to the gradient without preventing the water-channel response itself.",
+          "page": 603,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/15123796/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Plasma vasopressin is matched, and the water-channel response is intact. A difference in hormonal delivery is unnecessary to explain the result.",
+          "page": 332
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The thick ascending limb normally reabsorbs salt while remaining relatively impermeable to water. The selective collecting-duct change does not alter that segment's water permeability.",
+          "page": 603
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The investigators directly demonstrate normal channel insertion. An intact permeability pathway can coexist with a weaker osmotic gradient.",
+          "page": 332
+        }
+      ]
+    },
+    {
+      "id": "q3019",
+      "questionHash": "12158fb72326d29ed86b4795c95bab66329439a72422dc9158d6ab231ed78dff",
+      "parts": {
+        "point": "Sensitivity is the fraction of people with the disease who test positive. To set a limit on missed cases, apply the allowable false-negative count to the number expected to have the disease.",
+        "right": "Of 2,000 symptomatic patients, 240 are expected to have the disease. At most 6 of the 240 may be missed, so the maximum false-negative fraction is 6/240, or 2.5%. The minimum sensitivity is 97.5%.",
+        "wrong": {
+          "A": "This is the fraction of the entire symptomatic group expected to be disease free. It does not incorporate the allowable number of missed cases.",
+          "B": "At 94% sensitivity, 6% of the 240 diseased patients would test negative, producing 14.4 missed cases on average.",
+          "C": "Missing 3% of 240 produces 7.2 missed cases on average, above the specified maximum.",
+          "E": "This value subtracts 6/2,000 from one. That uses everyone tested as the denominator instead of restricting the calculation to people with disease."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Sensitivity is the fraction of people with the disease who test positive. To set a limit on missed cases, apply the allowable false-negative count to the number expected to have the disease.",
+          "page": 260
+        },
+        {
+          "part": "right",
+          "statement": "Of 2,000 symptomatic patients, 240 are expected to have the disease. At most 6 of the 240 may be missed, so the maximum false-negative fraction is 6/240, or 2.5%. The minimum sensitivity is 97.5%.",
+          "page": 260
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This is the fraction of the entire symptomatic group expected to be disease free. It does not incorporate the allowable number of missed cases.",
+          "page": 260
+        },
+        {
+          "part": "wrong.B",
+          "statement": "At 94% sensitivity, 6% of the 240 diseased patients would test negative, producing 14.4 missed cases on average.",
+          "page": 260
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Missing 3% of 240 produces 7.2 missed cases on average, above the specified maximum.",
+          "page": 260
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This value subtracts 6/2,000 from one. That uses everyone tested as the denominator instead of restricting the calculation to people with disease.",
+          "page": 260
+        }
+      ]
+    },
+    {
+      "id": "q3020",
+      "questionHash": "b29e1327eef647488cb079137f7c7b0beb49cdf9adf1cb197d27f08b70e49e14",
+      "parts": {
+        "point": "Absolute event frequencies over a common time horizon make a relative treatment effect easier to judge. A shared decision incorporates the patient's view of the expected benefit and the burden of treatment.",
+        "right": "The difference is three fewer events per 100 people over five years. Framing both groups in the same terms gives her a meaningful comparison and allows her to decide how much that difference matters given the difficulty of another daily pill.",
+        "wrong": {
+          "B": "The 25% figure is relative to baseline risk. The absolute difference is three percentage points, so this statement overstates the benefit.",
+          "C": "Individual outcomes are uncertain, but the absolute trial rates still inform her decision. Ignoring them would leave her specific question unanswered.",
+          "D": "A treated-group rate without the comparison group does not show benefit. The final question also steers her toward declining treatment.",
+          "E": "This moves to adherence before learning whether the expected benefit justifies the treatment burden for this patient."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Absolute event frequencies over a common time horizon make a relative treatment effect easier to judge. A shared decision incorporates the patient's view of the expected benefit and the burden of treatment.",
+          "page": 273,
+          "note": "https://www.ahrq.gov/sites/default/files/wysiwyg/sdm/share-approach/share-communicating-numbers.pdf"
+        },
+        {
+          "part": "right",
+          "statement": "The difference is three fewer events per 100 people over five years. Framing both groups in the same terms gives her a meaningful comparison and allows her to decide how much that difference matters given the difficulty of another daily pill.",
+          "page": 258,
+          "note": "https://www.ahrq.gov/sites/default/files/wysiwyg/sdm/share-approach/share-communicating-numbers.pdf"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The 25% figure is relative to baseline risk. The absolute difference is three percentage points, so this statement overstates the benefit.",
+          "page": 258
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Individual outcomes are uncertain, but the absolute trial rates still inform her decision. Ignoring them would leave her specific question unanswered.",
+          "page": 273,
+          "note": "https://www.ahrq.gov/cahps/quality-improvement/improvement-guide/6-strategies-for-improving/communication/strategy6i-shared-decisionmaking.html"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A treated-group rate without the comparison group does not show benefit. The final question also steers her toward declining treatment.",
+          "page": 273,
+          "note": "https://www.ahrq.gov/sites/default/files/wysiwyg/sdm/share-approach/share-communicating-numbers.pdf"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This moves to adherence before learning whether the expected benefit justifies the treatment burden for this patient.",
+          "page": 273,
+          "note": "https://www.ahrq.gov/cahps/quality-improvement/improvement-guide/6-strategies-for-improving/communication/strategy6i-shared-decisionmaking.html"
+        }
+      ]
+    },
+    {
+      "id": "q3021",
+      "questionHash": "b8c8febb78bea97230eab31c5d80a12f45c471cea62fa6c95325799a92040eaf",
+      "parts": {
+        "point": "Low alveolar oxygen tension constricts nearby small pulmonary arteries. This diverts some flow away from poorly ventilated units and toward regions where blood can take up oxygen.",
+        "right": "A bronchial plug reduces ventilation without initially blocking perfusion, producing a low ventilation-to-perfusion ratio. Local arteriolar constriction decreases the amount of blood passing through that region without oxygenation. This compensates only partly for the obstruction.",
+        "wrong": {
+          "B": "This would direct a greater fraction of blood toward the underventilated region and worsen oxygenation.",
+          "C": "Dilation would increase perfusion of poorly ventilated alveoli. Pulmonary arterioles respond to alveolar hypoxia by constricting, unlike many systemic vascular beds.",
+          "D": "A channel that bypasses ventilated capillaries increases the fraction of blood returning without effective gas exchange."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Low alveolar oxygen tension constricts nearby small pulmonary arteries. This diverts some flow away from poorly ventilated units and toward regions where blood can take up oxygen.",
+          "page": 684
+        },
+        {
+          "part": "right",
+          "statement": "A bronchial plug reduces ventilation without initially blocking perfusion, producing a low ventilation-to-perfusion ratio. Local arteriolar constriction decreases the amount of blood passing through that region without oxygenation. This compensates only partly for the obstruction.",
+          "page": 684
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This would direct a greater fraction of blood toward the underventilated region and worsen oxygenation.",
+          "page": 684
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Dilation would increase perfusion of poorly ventilated alveoli. Pulmonary arterioles respond to alveolar hypoxia by constricting, unlike many systemic vascular beds.",
+          "page": 684
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A channel that bypasses ventilated capillaries increases the fraction of blood returning without effective gas exchange.",
+          "page": 684
+        }
+      ]
+    },
+    {
+      "id": "q3022",
+      "questionHash": "ce35bdbe106687db58be5e83254f59e18489083fdb121d83fe23db4d0a6d21b3",
+      "parts": {
+        "point": "Pelvic actinomycosis can accompany prolonged intrauterine device use. Chronic suppuration and fibrosis permit a bacterial infection to form an infiltrative mass that crosses tissue planes and resembles a malignancy.",
+        "right": "Branching gram-positive filaments within granules in an inflamed deep tissue sample support invasive Actinomyces infection. The tissue reaction and extension beyond the adnexa distinguish invasive disease from incidental organisms reported on cervical cytology.",
+        "wrong": {
+          "B": "Genital tuberculosis can cause chronic pelvic symptoms, but acid-fast bacilli and granulomatous inflammation would fit better than suppurative granules containing branching gram-positive organisms.",
+          "C": "Endometriosis may produce an adherent pelvic mass. The biopsy would show endometrial glands and stroma, often with hemosiderin-laden macrophages.",
+          "D": "An ovarian malignancy can extend through the pelvis, but malignant epithelial cells rather than bacterial filaments within granules would explain malignant implants."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Pelvic actinomycosis can accompany prolonged intrauterine device use. Chronic suppuration and fibrosis permit a bacterial infection to form an infiltrative mass that crosses tissue planes and resembles a malignancy.",
+          "page": 137,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/26001364/"
+        },
+        {
+          "part": "right",
+          "statement": "Branching gram-positive filaments within granules in an inflamed deep tissue sample support invasive Actinomyces infection. The tissue reaction and extension beyond the adnexa distinguish invasive disease from incidental organisms reported on cervical cytology.",
+          "page": 137,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/19499694/"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Genital tuberculosis can cause chronic pelvic symptoms, but acid-fast bacilli and granulomatous inflammation would fit better than suppurative granules containing branching gram-positive organisms.",
+          "page": 138
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Endometriosis may produce an adherent pelvic mass. The biopsy would show endometrial glands and stroma, often with hemosiderin-laden macrophages.",
+          "page": 666
+        },
+        {
+          "part": "wrong.D",
+          "statement": "An ovarian malignancy can extend through the pelvis, but malignant epithelial cells rather than bacterial filaments within granules would explain malignant implants.",
+          "page": 664
+        }
+      ]
+    },
+    {
+      "id": "q3023",
+      "questionHash": "819e038efdfcf47b8dccdadcedc3214c30471dde1820485572b6ce416c42b424",
+      "parts": {
+        "point": "Asking what a symptom means to the patient can reveal a feared outcome or an experience that has shaped her interpretation. This helps the physician tailor information and agree on an appropriate plan.",
+        "right": "She understands that the results are reassuring but still associates the sensation with danger. Acknowledging how frightening it feels and inviting her to name the feared event addresses the gap between her understanding of the results and her experience.",
+        "wrong": {
+          "A": "Reviewing the tracing may be helpful once her concern is known. She has already acknowledged the results, so repeating the explanation first may miss what she fears.",
+          "B": "Anxiety could eventually warrant attention, but assigning it as the problem before learning what worries her may prematurely narrow the discussion.",
+          "D": "Offering another test presumes that additional data are what she wants. She has not requested testing or explained what she thinks would happen.",
+          "E": "Functional goals can help in planning, but shifting to activities leaves her expressed fear unexplored."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Asking what a symptom means to the patient can reveal a feared outcome or an experience that has shaped her interpretation. This helps the physician tailor information and agree on an appropriate plan.",
+          "page": 274
+        },
+        {
+          "part": "right",
+          "statement": "She understands that the results are reassuring but still associates the sensation with danger. Acknowledging how frightening it feels and inviting her to name the feared event addresses the gap between her understanding of the results and her experience.",
+          "page": 274
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Reviewing the tracing may be helpful once her concern is known. She has already acknowledged the results, so repeating the explanation first may miss what she fears.",
+          "page": 274
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Anxiety could eventually warrant attention, but assigning it as the problem before learning what worries her may prematurely narrow the discussion.",
+          "page": 274
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Offering another test presumes that additional data are what she wants. She has not requested testing or explained what she thinks would happen.",
+          "page": 274
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Functional goals can help in planning, but shifting to activities leaves her expressed fear unexplored.",
+          "page": 274
+        }
+      ]
+    },
+    {
+      "id": "q3024",
+      "questionHash": "82db7764efca1ac5eb13f585a974fbb045f084d06759bfb415347b72e0582acc",
+      "parts": {
+        "point": "In social referencing, an infant uses another person's emotional response to guide behavior in an uncertain situation. The same unfamiliar stimulus can therefore elicit different actions depending on the caregiver's expression.",
+        "right": "Her father performs no action with the toy for her to copy. Instead, she checks his facial expression and changes her response to the same sound when the emotional signal changes.",
+        "wrong": {
+          "A": "Deferred imitation involves reproducing a previously observed action. Her father has not demonstrated either touching the toy or withdrawing from it.",
+          "B": "Object permanence is awareness that an object continues to exist when it is out of view. The toy remains visible throughout the encounter.",
+          "C": "Separation anxiety occurs when a child is separated from the attachment figure. Her father remains present, and it is his expression that changes."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In social referencing, an infant uses another person's emotional response to guide behavior in an uncertain situation. The same unfamiliar stimulus can therefore elicit different actions depending on the caregiver's expression.",
+          "page": null,
+          "note": "https://doi.org/10.1037/0012-1649.21.1.195"
+        },
+        {
+          "part": "right",
+          "statement": "Her father performs no action with the toy for her to copy. Instead, she checks his facial expression and changes her response to the same sound when the emotional signal changes.",
+          "page": null,
+          "note": "https://doi.org/10.1037/0012-1649.21.1.195"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Deferred imitation involves reproducing a previously observed action. Her father has not demonstrated either touching the toy or withdrawing from it.",
+          "page": null,
+          "note": "https://doi.org/10.1037/0012-1649.21.1.195 The case contains no modeled action."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Object permanence is awareness that an object continues to exist when it is out of view. The toy remains visible throughout the encounter.",
+          "page": 572
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Separation anxiety occurs when a child is separated from the attachment figure. Her father remains present, and it is his expression that changes.",
+          "page": 572
+        }
+      ]
+    },
+    {
+      "id": "q3025",
+      "questionHash": "722d541f8912f41f0475bb1dd6b3f661454fb917d5b047172c9ae26ac1421962",
+      "parts": {
+        "point": "A gallstone that passes into the shared outlet of the biliary and pancreatic ducts can provoke acute pancreatitis, even if duct caliber later returns to normal.",
+        "right": "The dependent bright foci with posterior shadowing are calculi. Severe persistent pain radiating to the back and the marked lipase elevation identify pancreatic injury. A small stone passing through the hepatopancreatic ampulla can briefly obstruct pancreatic drainage.",
+        "wrong": {
+          "A": "A stone here can obstruct hepatic bile drainage. The common hepatic duct lies upstream of the junction with the pancreatic duct.",
+          "B": "Obstruction here can produce biliary colic or gallbladder inflammation. It does not block pancreatic outflow and cannot by itself explain this marked lipase elevation.",
+          "D": "Isolated obstruction affects the left hepatic biliary tree. Pancreatic secretions would still have access to the duodenum.",
+          "E": "This papilla drains the accessory pancreatic duct. A calculus traveling from the gallbladder does not normally pass through that opening."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A gallstone that passes into the shared outlet of the biliary and pancreatic ducts can provoke acute pancreatitis, even if duct caliber later returns to normal.",
+          "page": 375,
+          "note": "See also First Aid 2026 pp. 403–404 for gallstone complications and acute pancreatitis. The unannotated ultrasound of sludge and stones is a representative clinical acquisition by Mikael Häggström, CC0."
+        },
+        {
+          "part": "right",
+          "statement": "The dependent bright foci with posterior shadowing are calculi. Severe persistent pain radiating to the back and the marked lipase elevation identify pancreatic injury. A small stone passing through the hepatopancreatic ampulla can briefly obstruct pancreatic drainage.",
+          "page": 375,
+          "note": "See also First Aid 2026 pp. 403–404 for gallstone complications and acute pancreatitis. The unannotated ultrasound of sludge and stones is a representative clinical acquisition by Mikael Häggström, CC0."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A stone here can obstruct hepatic bile drainage. The common hepatic duct lies upstream of the junction with the pancreatic duct.",
+          "page": 375,
+          "note": "See also First Aid 2026 pp. 403–404 for gallstone complications and acute pancreatitis. The unannotated ultrasound of sludge and stones is a representative clinical acquisition by Mikael Häggström, CC0."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Obstruction here can produce biliary colic or gallbladder inflammation. It does not block pancreatic outflow and cannot by itself explain this marked lipase elevation.",
+          "page": 375,
+          "note": "See also First Aid 2026 pp. 403–404 for gallstone complications and acute pancreatitis. The unannotated ultrasound of sludge and stones is a representative clinical acquisition by Mikael Häggström, CC0."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Isolated obstruction affects the left hepatic biliary tree. Pancreatic secretions would still have access to the duodenum.",
+          "page": 375,
+          "note": "See also First Aid 2026 pp. 403–404 for gallstone complications and acute pancreatitis. The unannotated ultrasound of sludge and stones is a representative clinical acquisition by Mikael Häggström, CC0."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This papilla drains the accessory pancreatic duct. A calculus traveling from the gallbladder does not normally pass through that opening.",
+          "page": 375,
+          "note": "See also First Aid 2026 pp. 403–404 for gallstone complications and acute pancreatitis. The unannotated ultrasound of sludge and stones is a representative clinical acquisition by Mikael Häggström, CC0."
+        }
+      ]
+    },
+    {
+      "id": "q3026",
+      "questionHash": "8dc615006577b11656e97dd01e3e405f0be131c0ae5ddb314b0cc8d0cc3ca026",
+      "parts": {
+        "point": "RANKL stimulates osteoclast differentiation. In rheumatoid arthritis, blocking it can slow the formation of bone erosions without a corresponding reduction in synovitis or cartilage loss.",
+        "right": "Osteoclasts resorb bone at the synovial margin. The selective reduction in marginal erosions, even while swelling and joint-space narrowing continue, points to interference with bone resorption.",
+        "wrong": {
+          "A": "These cells maintain articular cartilage. A dominant effect on cartilage loss would be expected to change the rate of joint-space narrowing.",
+          "B": "These cells contribute to pannus and local inflammatory signaling. They can supply the ligand, but they are not the bone-resorbing cells whose maturation requires it.",
+          "C": "Osteoblasts form bone matrix and can provide RANKL to neighboring cells. Blocking the ligand acts on the maturation of osteoclast precursors.",
+          "E": "Plasma cells secrete antibodies. Suppressing their maturation would not directly account for selective inhibition of bone resorption downstream of RANKL."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "RANKL stimulates osteoclast differentiation. In rheumatoid arthritis, blocking it can slow the formation of bone erosions without a corresponding reduction in synovitis or cartilage loss.",
+          "page": 472,
+          "note": "First Aid 2026 p. 472 covers synovitis, pannus and erosions; First Aid 2026 p. 467 identifies denosumab as an anti-RANKL antibody. The differential effect on erosions and joint space is supported by the DESIRABLE trial https://pmc.ncbi.nlm.nih.gov/articles/PMC6585575/."
+        },
+        {
+          "part": "right",
+          "statement": "Osteoclasts resorb bone at the synovial margin. The selective reduction in marginal erosions, even while swelling and joint-space narrowing continue, points to interference with bone resorption.",
+          "page": 472,
+          "note": "First Aid 2026 p. 472 covers synovitis, pannus and erosions; First Aid 2026 p. 467 identifies denosumab as an anti-RANKL antibody. The differential effect on erosions and joint space is supported by the DESIRABLE trial https://pmc.ncbi.nlm.nih.gov/articles/PMC6585575/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "These cells maintain articular cartilage. A dominant effect on cartilage loss would be expected to change the rate of joint-space narrowing.",
+          "page": 472,
+          "note": "First Aid 2026 p. 472 covers synovitis, pannus and erosions; First Aid 2026 p. 467 identifies denosumab as an anti-RANKL antibody. The differential effect on erosions and joint space is supported by the DESIRABLE trial https://pmc.ncbi.nlm.nih.gov/articles/PMC6585575/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "These cells contribute to pannus and local inflammatory signaling. They can supply the ligand, but they are not the bone-resorbing cells whose maturation requires it.",
+          "page": 472,
+          "note": "First Aid 2026 p. 472 covers synovitis, pannus and erosions; First Aid 2026 p. 467 identifies denosumab as an anti-RANKL antibody. The differential effect on erosions and joint space is supported by the DESIRABLE trial https://pmc.ncbi.nlm.nih.gov/articles/PMC6585575/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Osteoblasts form bone matrix and can provide RANKL to neighboring cells. Blocking the ligand acts on the maturation of osteoclast precursors.",
+          "page": 472,
+          "note": "First Aid 2026 p. 472 covers synovitis, pannus and erosions; First Aid 2026 p. 467 identifies denosumab as an anti-RANKL antibody. The differential effect on erosions and joint space is supported by the DESIRABLE trial https://pmc.ncbi.nlm.nih.gov/articles/PMC6585575/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Plasma cells secrete antibodies. Suppressing their maturation would not directly account for selective inhibition of bone resorption downstream of RANKL.",
+          "page": 472,
+          "note": "First Aid 2026 p. 472 covers synovitis, pannus and erosions; First Aid 2026 p. 467 identifies denosumab as an anti-RANKL antibody. The differential effect on erosions and joint space is supported by the DESIRABLE trial https://pmc.ncbi.nlm.nih.gov/articles/PMC6585575/."
+        }
+      ]
+    },
+    {
+      "id": "q3027",
+      "questionHash": "4433cec1093e7a8792e1a0bc74fe663f18e639482a1d0f6a2a885cd796da00d7",
+      "parts": {
+        "point": "In pupillary block, impaired passage of aqueous humor from the posterior to the anterior chamber creates a pressure difference that bows the iris forward. A peripheral iridotomy bypasses the block.",
+        "right": "The opening lets aqueous cross the iris directly. As the pressure on either side becomes similar, the iris no longer bows forward and the peripheral drainage angle can reopen.",
+        "wrong": {
+          "A": "Suppressing secretion can lower pressure medically. The immediate mechanical effect of a hole in the iris is a new route for aqueous flow.",
+          "C": "The vitreous lies behind the lens. The opening connects the two aqueous-filled chambers in front of the lens.",
+          "D": "The procedure leaves the suspensory fibers of the lens intact. Changes in zonular tension are part of accommodation.",
+          "E": "Prostaglandin analogues can enhance this route. An iridotomy instead provides a passage between the posterior and anterior chambers."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In pupillary block, impaired passage of aqueous humor from the posterior to the anterior chamber creates a pressure difference that bows the iris forward. A peripheral iridotomy bypasses the block.",
+          "page": 551,
+          "note": "First Aid 2026 p. 551 discusses glaucoma. American Academy of Ophthalmology, pupillary block and laser peripheral iridotomy: https://www.aao.org/young-ophthalmologists/yo-info/article/yo-need-to-know-acute-angle-closure."
+        },
+        {
+          "part": "right",
+          "statement": "The opening lets aqueous cross the iris directly. As the pressure on either side becomes similar, the iris no longer bows forward and the peripheral drainage angle can reopen.",
+          "page": 551,
+          "note": "First Aid 2026 p. 551 discusses glaucoma. American Academy of Ophthalmology, pupillary block and laser peripheral iridotomy: https://www.aao.org/young-ophthalmologists/yo-info/article/yo-need-to-know-acute-angle-closure."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Suppressing secretion can lower pressure medically. The immediate mechanical effect of a hole in the iris is a new route for aqueous flow.",
+          "page": 551,
+          "note": "First Aid 2026 p. 551 discusses glaucoma. American Academy of Ophthalmology, pupillary block and laser peripheral iridotomy: https://www.aao.org/young-ophthalmologists/yo-info/article/yo-need-to-know-acute-angle-closure."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The vitreous lies behind the lens. The opening connects the two aqueous-filled chambers in front of the lens.",
+          "page": 551,
+          "note": "First Aid 2026 p. 551 discusses glaucoma. American Academy of Ophthalmology, pupillary block and laser peripheral iridotomy: https://www.aao.org/young-ophthalmologists/yo-info/article/yo-need-to-know-acute-angle-closure."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The procedure leaves the suspensory fibers of the lens intact. Changes in zonular tension are part of accommodation.",
+          "page": 551,
+          "note": "First Aid 2026 p. 551 discusses glaucoma. American Academy of Ophthalmology, pupillary block and laser peripheral iridotomy: https://www.aao.org/young-ophthalmologists/yo-info/article/yo-need-to-know-acute-angle-closure."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Prostaglandin analogues can enhance this route. An iridotomy instead provides a passage between the posterior and anterior chambers.",
+          "page": 551,
+          "note": "See also First Aid 2026 p. 568 for ocular drug effects."
+        }
+      ]
+    },
+    {
+      "id": "q3028",
+      "questionHash": "2daa6d3803d982872976ec981d2ea05feef08129759e395e6b47afa2d5489cf7",
+      "parts": {
+        "point": "Scar remodeling replaces early type III collagen with type I collagen. Matrix reorganization and cross-linking increase tensile strength as cellularity and vascularity decline.",
+        "right": "The stronger, less vascular late scar is in the remodeling phase. The proportion of type I collagen relative to type III rises as the provisional matrix is replaced and reorganized.",
+        "wrong": {
+          "A": "Capillary buds are prominent in early granulation tissue and regress as the scar matures. There are already fewer capillaries in the later sample.",
+          "B": "Neutrophils characterize the initial inflammatory response. Their persistence months later would prompt concern for a complication.",
+          "C": "Fibrin forms an early provisional scaffold. It is cleared as collagen-rich scar tissue accumulates."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Scar remodeling replaces early type III collagen with type I collagen. Matrix reorganization and cross-linking increase tensile strength as cellularity and vascularity decline.",
+          "page": 212,
+          "note": "First Aid 2026 pp. 212–214 cover wound healing, collagen replacement and recovery of tensile strength."
+        },
+        {
+          "part": "right",
+          "statement": "The stronger, less vascular late scar is in the remodeling phase. The proportion of type I collagen relative to type III rises as the provisional matrix is replaced and reorganized.",
+          "page": 212,
+          "note": "First Aid 2026 pp. 212–214 cover wound healing, collagen replacement and recovery of tensile strength."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Capillary buds are prominent in early granulation tissue and regress as the scar matures. There are already fewer capillaries in the later sample.",
+          "page": 212,
+          "note": "First Aid 2026 pp. 212–214 cover wound healing, collagen replacement and recovery of tensile strength."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Neutrophils characterize the initial inflammatory response. Their persistence months later would prompt concern for a complication.",
+          "page": 212,
+          "note": "First Aid 2026 pp. 212–214 cover wound healing, collagen replacement and recovery of tensile strength."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Fibrin forms an early provisional scaffold. It is cleared as collagen-rich scar tissue accumulates.",
+          "page": 212,
+          "note": "First Aid 2026 pp. 212–214 cover wound healing, collagen replacement and recovery of tensile strength."
+        }
+      ]
+    },
+    {
+      "id": "q3029",
+      "questionHash": "0e9a6c2c9584b0faa52bbbda6254a84fee85821e715426e187d3fbb8d8c7c866",
+      "parts": {
+        "point": "Cardiac ascites usually combines an elevated serum–ascites albumin gradient with a relatively high ascitic protein concentration. Systemic venous congestion raises hepatic sinusoidal pressure.",
+        "right": "The albumin gradient is 1.7 g/dL, consistent with portal hypertension. Protein-rich ascites together with elevated neck veins and a tender congested liver favors elevated right-sided cardiac pressure.",
+        "wrong": {
+          "A": "Cirrhosis commonly gives a high gradient, but the fluid tends to have a lower protein concentration. The raised jugular venous pressure especially favors cardiac congestion.",
+          "B": "Severe urinary protein loss lowers serum oncotic pressure and usually produces low-gradient ascites. His serum albumin is relatively preserved.",
+          "C": "A pancreatic leak usually produces low-gradient fluid with elevated amylase. It would not explain the jugular venous distention.",
+          "D": "Peritoneal tumor can produce protein-rich ascites, but the gradient generally is low without a separate cause of portal hypertension."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Cardiac ascites usually combines an elevated serum–ascites albumin gradient with a relatively high ascitic protein concentration. Systemic venous congestion raises hepatic sinusoidal pressure.",
+          "page": 396,
+          "note": "First Aid 2026 p. 396 describes the serum–ascites albumin gradient. First Aid 2026 p. 316 covers congestion in right heart failure. Ascitic protein and gradient interpretation: AASLD practice guidance, https://doi.org/10.1002/hep.31884."
+        },
+        {
+          "part": "right",
+          "statement": "The albumin gradient is 1.7 g/dL, consistent with portal hypertension. Protein-rich ascites together with elevated neck veins and a tender congested liver favors elevated right-sided cardiac pressure.",
+          "page": 396,
+          "note": "First Aid 2026 p. 396 describes the serum–ascites albumin gradient. First Aid 2026 p. 316 covers congestion in right heart failure. Ascitic protein and gradient interpretation: AASLD practice guidance, https://doi.org/10.1002/hep.31884."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cirrhosis commonly gives a high gradient, but the fluid tends to have a lower protein concentration. The raised jugular venous pressure especially favors cardiac congestion.",
+          "page": 396,
+          "note": "First Aid 2026 p. 396 describes the serum–ascites albumin gradient. First Aid 2026 p. 316 covers congestion in right heart failure. Ascitic protein and gradient interpretation: AASLD practice guidance, https://doi.org/10.1002/hep.31884."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Severe urinary protein loss lowers serum oncotic pressure and usually produces low-gradient ascites. His serum albumin is relatively preserved.",
+          "page": 396,
+          "note": "First Aid 2026 p. 396 describes the serum–ascites albumin gradient. First Aid 2026 p. 316 covers congestion in right heart failure. Ascitic protein and gradient interpretation: AASLD practice guidance, https://doi.org/10.1002/hep.31884."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A pancreatic leak usually produces low-gradient fluid with elevated amylase. It would not explain the jugular venous distention.",
+          "page": 396,
+          "note": "First Aid 2026 p. 396 describes the serum–ascites albumin gradient. First Aid 2026 p. 316 covers congestion in right heart failure. Ascitic protein and gradient interpretation: AASLD practice guidance, https://doi.org/10.1002/hep.31884."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Peritoneal tumor can produce protein-rich ascites, but the gradient generally is low without a separate cause of portal hypertension.",
+          "page": 396,
+          "note": "First Aid 2026 p. 396 describes the serum–ascites albumin gradient. First Aid 2026 p. 316 covers congestion in right heart failure. Ascitic protein and gradient interpretation: AASLD practice guidance, https://doi.org/10.1002/hep.31884."
+        }
+      ]
+    },
+    {
+      "id": "q3030",
+      "questionHash": "7b6019bab07056cc24b5316e08fa705b14ef560fa73a5e87a9d7ebbc66e91eaa",
+      "parts": {
+        "point": "Inhibiting vesicular monoamine transporter 2 reduces presynaptic storage of dopamine and other monoamines. Diminished dopaminergic signaling can improve chorea and can also produce parkinsonism.",
+        "right": "The history suggests Huntington disease. VMAT2 normally uses a proton gradient to load monoamines into synaptic vesicles. Less vesicular dopamine is available for release after an action potential.",
+        "wrong": {
+          "A": "Dopamine beta-hydroxylase catalyzes this reaction in noradrenergic cells. It is an enzyme, and inhibition does not explain reduced packaging of dopamine.",
+          "B": "Aromatic L-amino acid decarboxylase carries out this reaction. It is distinct from the transporter responsible for monoamine storage.",
+          "C": "Extracellular dopamine crosses the cleft by diffusion after release. The targeted transporter acts before release, inside the nerve terminal.",
+          "D": "This occurs through a transporter in the plasma membrane. Blocking it prolongs extracellular dopamine signaling."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Inhibiting vesicular monoamine transporter 2 reduces presynaptic storage of dopamine and other monoamines. Diminished dopaminergic signaling can improve chorea and can also produce parkinsonism.",
+          "page": 564,
+          "note": "First Aid 2026 p. 564 covers treatment of Huntington disease. FDA tetrabenazine label, including VMAT2 and parkinsonism: https://www.accessdata.fda.gov/drugsatfda_docs/label/2008/021894lbl.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The history suggests Huntington disease. VMAT2 normally uses a proton gradient to load monoamines into synaptic vesicles. Less vesicular dopamine is available for release after an action potential.",
+          "page": 564,
+          "note": "First Aid 2026 p. 564 covers treatment of Huntington disease. FDA tetrabenazine label, including VMAT2 and parkinsonism: https://www.accessdata.fda.gov/drugsatfda_docs/label/2008/021894lbl.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Dopamine beta-hydroxylase catalyzes this reaction in noradrenergic cells. It is an enzyme, and inhibition does not explain reduced packaging of dopamine.",
+          "page": 238
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Aromatic L-amino acid decarboxylase carries out this reaction. It is distinct from the transporter responsible for monoamine storage.",
+          "page": 564
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Extracellular dopamine crosses the cleft by diffusion after release. The targeted transporter acts before release, inside the nerve terminal.",
+          "page": 564,
+          "note": "First Aid 2026 p. 564 covers treatment of Huntington disease. FDA tetrabenazine label, including VMAT2 and parkinsonism: https://www.accessdata.fda.gov/drugsatfda_docs/label/2008/021894lbl.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This occurs through a transporter in the plasma membrane. Blocking it prolongs extracellular dopamine signaling.",
+          "page": 564,
+          "note": "First Aid 2026 p. 564 covers treatment of Huntington disease. FDA tetrabenazine label, including VMAT2 and parkinsonism: https://www.accessdata.fda.gov/drugsatfda_docs/label/2008/021894lbl.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q3031",
+      "questionHash": "c674e6d22f89a99f14d2ad4be70287821bb80af905735f5703f05fd18c47e28f",
+      "parts": {
+        "point": "Pressure transmitted upstream from an obstructed ureter increases hydrostatic pressure in Bowman space. This force opposes filtration across glomerular capillaries.",
+        "right": "Urine cannot leave the affected collecting system. The resulting rise in tubular and capsular pressure reduces the outward net pressure driving filtration, even while the contralateral kidney functions normally.",
+        "wrong": {
+          "A": "Increasing capillary hydrostatic pressure favors movement of fluid into Bowman space and therefore increases filtration if other forces are held constant.",
+          "C": "Oncotic pressure in the filtrate would favor movement out of the capillary. Normal filtrate also contains very little protein.",
+          "D": "Greater hydraulic permeability increases the filtration coefficient. It would increase filtration for a given net driving pressure."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Pressure transmitted upstream from an obstructed ureter increases hydrostatic pressure in Bowman space. This force opposes filtration across glomerular capillaries.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 gives the filtration pressure equation. First Aid 2026 p. 618 describes upper urinary tract dilation from obstruction."
+        },
+        {
+          "part": "right",
+          "statement": "Urine cannot leave the affected collecting system. The resulting rise in tubular and capsular pressure reduces the outward net pressure driving filtration, even while the contralateral kidney functions normally.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 gives the filtration pressure equation. First Aid 2026 p. 618 describes upper urinary tract dilation from obstruction."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Increasing capillary hydrostatic pressure favors movement of fluid into Bowman space and therefore increases filtration if other forces are held constant.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 gives the filtration pressure equation. First Aid 2026 p. 618 describes upper urinary tract dilation from obstruction."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Oncotic pressure in the filtrate would favor movement out of the capillary. Normal filtrate also contains very little protein.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 gives the filtration pressure equation. First Aid 2026 p. 618 describes upper urinary tract dilation from obstruction."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Greater hydraulic permeability increases the filtration coefficient. It would increase filtration for a given net driving pressure.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 gives the filtration pressure equation. First Aid 2026 p. 618 describes upper urinary tract dilation from obstruction."
+        }
+      ]
+    },
+    {
+      "id": "q3032",
+      "questionHash": "ddecd21d7dac777b2a06cd3ade3a879082da81ced9a1d589562cb4b97c03823c",
+      "parts": {
+        "point": "When an exposure changes at the same time as other effective care, a historical comparison can conflate the effects. Calendar period here predicts both dressing use and exposure to the prevention program.",
+        "right": "No patients received the different dressings under the same prevention policy. Therefore these data cannot distinguish a benefit of the new dressing from a benefit of the concurrent program.",
+        "wrong": {
+          "B": "Dressing assignment came from the surgery date and policy. It does not depend on patients remembering their dressings.",
+          "C": "Effect modification would involve different dressing effects in groups with different baseline risks. No such subgroup comparison is described.",
+          "D": "Earlier diagnosis can lengthen measured survival from diagnosis. The study compares infection occurrence using identical definitions and follow-up.",
+          "E": "Sampling variability can affect the observed difference, but it cannot resolve the specific systematic difference in prevention practices between periods."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When an exposure changes at the same time as other effective care, a historical comparison can conflate the effects. Calendar period here predicts both dressing use and exposure to the prevention program.",
+          "page": 264,
+          "note": "First Aid 2026 p. 264 describes confounding. Calendar period and hospital policy in this original study exemplify an exposure–outcome association created by a common temporal determinant."
+        },
+        {
+          "part": "right",
+          "statement": "No patients received the different dressings under the same prevention policy. Therefore these data cannot distinguish a benefit of the new dressing from a benefit of the concurrent program.",
+          "page": 264,
+          "note": "First Aid 2026 p. 264 describes confounding. Calendar period and hospital policy in this original study exemplify an exposure–outcome association created by a common temporal determinant."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Dressing assignment came from the surgery date and policy. It does not depend on patients remembering their dressings.",
+          "page": 263
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Effect modification would involve different dressing effects in groups with different baseline risks. No such subgroup comparison is described.",
+          "page": 264,
+          "note": "First Aid 2026 p. 264 describes confounding. Calendar period and hospital policy in this original study exemplify an exposure–outcome association created by a common temporal determinant."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Earlier diagnosis can lengthen measured survival from diagnosis. The study compares infection occurrence using identical definitions and follow-up.",
+          "page": 263
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Sampling variability can affect the observed difference, but it cannot resolve the specific systematic difference in prevention practices between periods.",
+          "page": 264,
+          "note": "First Aid 2026 p. 264 describes confounding. Calendar period and hospital policy in this original study exemplify an exposure–outcome association created by a common temporal determinant."
+        }
+      ]
+    },
+    {
+      "id": "q3033",
+      "questionHash": "ebb31203fa247f271921221658e3a4b8d8b7b1e99adb95c7fd3f7519d0ea697b",
+      "parts": {
+        "point": "Velamentous insertion leaves fetal vessels exposed as they travel through the membranes. Vessels that cross the cervical opening can rupture when the membranes break, causing acute fetal blood loss.",
+        "right": "The photograph shows the vessels traversing membranes before entering the placenta. Bleeding at membrane rupture, rapid fetal deterioration and neonatal pallor with stable maternal circulation favor rupture of a fetal vessel in vasa previa.",
+        "wrong": {
+          "B": "A cervical vein can bleed during labor, but a small maternal venous bleed does not account for the infant's marked pallor and sudden compromise.",
+          "C": "Disruption of a maternal vessel at the placental bed can accompany abruption. That mechanism does not explain the exposed fetal vessels and abrupt neonatal anemia as well.",
+          "D": "Significant loss from the uterine artery primarily compromises the mother's circulation. Her vital signs are stable.",
+          "E": "Vessels within the cord are surrounded by protective connective tissue. The vulnerable vessel in this specimen is in the membranes beyond the cord insertion."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Velamentous insertion leaves fetal vessels exposed as they travel through the membranes. Vessels that cross the cervical opening can rupture when the membranes break, causing acute fetal blood loss.",
+          "page": 657,
+          "note": "First Aid 2026 p. 657 covers vasa previa and velamentous insertion. The representative public-domain specimen illustrates the unprotected course of the vessels; the clinical sequence locates them at the lower uterine opening."
+        },
+        {
+          "part": "right",
+          "statement": "The photograph shows the vessels traversing membranes before entering the placenta. Bleeding at membrane rupture, rapid fetal deterioration and neonatal pallor with stable maternal circulation favor rupture of a fetal vessel in vasa previa.",
+          "page": 657,
+          "note": "First Aid 2026 p. 657 covers vasa previa and velamentous insertion. The representative public-domain specimen illustrates the unprotected course of the vessels; the clinical sequence locates them at the lower uterine opening."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A cervical vein can bleed during labor, but a small maternal venous bleed does not account for the infant's marked pallor and sudden compromise.",
+          "page": 657,
+          "note": "First Aid 2026 p. 657 covers vasa previa and velamentous insertion. The representative public-domain specimen illustrates the unprotected course of the vessels; the clinical sequence locates them at the lower uterine opening."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Disruption of a maternal vessel at the placental bed can accompany abruption. That mechanism does not explain the exposed fetal vessels and abrupt neonatal anemia as well.",
+          "page": 657,
+          "note": "First Aid 2026 p. 657 covers vasa previa and velamentous insertion. The representative public-domain specimen illustrates the unprotected course of the vessels; the clinical sequence locates them at the lower uterine opening."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Significant loss from the uterine artery primarily compromises the mother's circulation. Her vital signs are stable.",
+          "page": 657,
+          "note": "First Aid 2026 p. 657 covers vasa previa and velamentous insertion. The representative public-domain specimen illustrates the unprotected course of the vessels; the clinical sequence locates them at the lower uterine opening."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Vessels within the cord are surrounded by protective connective tissue. The vulnerable vessel in this specimen is in the membranes beyond the cord insertion.",
+          "page": 657,
+          "note": "First Aid 2026 p. 657 covers vasa previa and velamentous insertion. The representative public-domain specimen illustrates the unprotected course of the vessels; the clinical sequence locates them at the lower uterine opening."
+        }
+      ]
+    },
+    {
+      "id": "q3034",
+      "questionHash": "0e70134934c46d7ec078a78b776155e4a1c9b1d2431f36324ba506197bc31a76",
+      "parts": {
+        "point": "Glomerular capillary injury allows fibrin to enter Bowman space. Proliferation of parietal epithelial cells together with recruited inflammatory cells forms a crescent that can compress the glomerular tuft.",
+        "right": "The layers are outside the capillary tuft, along the inner surface of Bowman capsule. Proliferation of its parietal epithelial lining is characteristic of cellular crescents in rapidly progressive glomerulonephritis.",
+        "wrong": {
+          "A": "Endothelial proliferation takes place within the capillary tuft. These cells are separated from the urinary space by the filtration barrier.",
+          "B": "These modified smooth muscle cells are in the afferent arteriolar wall and secrete renin. They do not line Bowman space.",
+          "C": "Macula densa cells sense distal tubular sodium chloride at the vascular pole. They form part of the juxtaglomerular apparatus.",
+          "D": "Mesangial proliferation expands the central supporting regions of the tuft, rather than the epithelial layers lining the outer capsule."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Glomerular capillary injury allows fibrin to enter Bowman space. Proliferation of parietal epithelial cells together with recruited inflammatory cells forms a crescent that can compress the glomerular tuft.",
+          "page": 614,
+          "note": "First Aid 2026 p. 614 describes rapidly progressive glomerulonephritis and crescent formation. The involved epithelium lines Bowman capsule."
+        },
+        {
+          "part": "right",
+          "statement": "The layers are outside the capillary tuft, along the inner surface of Bowman capsule. Proliferation of its parietal epithelial lining is characteristic of cellular crescents in rapidly progressive glomerulonephritis.",
+          "page": 614,
+          "note": "First Aid 2026 p. 614 describes rapidly progressive glomerulonephritis and crescent formation. The involved epithelium lines Bowman capsule."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Endothelial proliferation takes place within the capillary tuft. These cells are separated from the urinary space by the filtration barrier.",
+          "page": 614,
+          "note": "First Aid 2026 p. 614 describes rapidly progressive glomerulonephritis and crescent formation. The involved epithelium lines Bowman capsule."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "These modified smooth muscle cells are in the afferent arteriolar wall and secrete renin. They do not line Bowman space.",
+          "page": 606
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Macula densa cells sense distal tubular sodium chloride at the vascular pole. They form part of the juxtaglomerular apparatus.",
+          "page": 600
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Mesangial proliferation expands the central supporting regions of the tuft, rather than the epithelial layers lining the outer capsule.",
+          "page": 614,
+          "note": "First Aid 2026 p. 614 describes rapidly progressive glomerulonephritis and crescent formation. The involved epithelium lines Bowman capsule."
+        }
+      ]
+    },
+    {
+      "id": "q3035",
+      "questionHash": "2e7d508859099a75d4d9fc07a60c84f9540b1ed39eba8e4ca53377322aa22df7",
+      "parts": {
+        "point": "Reactive arthritis is an inflammatory arthritis that can follow gastrointestinal or genitourinary infection. The joint syndrome can persist after the initial infection resolves.",
+        "right": "The delay after enteritis, asymmetric lower-extremity inflammation, enthesitis and conjunctivitis point to a postinfectious immune response. Viable organisms need not be present in the joint.",
+        "wrong": {
+          "A": "Hematogenous septic arthritis usually causes a hot, acutely painful joint. The recovered enteric illness, sterile aspirate, enthesitis and conjunctivitis favor a postinfectious process.",
+          "B": "This causes acute crystal arthritis, especially in older adults. It does not unify the antecedent enteritis and extra-articular findings.",
+          "C": "Rheumatoid arthritis more typically causes persistent, symmetric small-joint synovitis. The acute asymmetric syndrome and tendon insertion pain suggest a different mechanism.",
+          "E": "Cartilage loss results in a chronic use-related arthropathy with much less inflammatory joint fluid. It does not explain the red eyes."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Reactive arthritis is an inflammatory arthritis that can follow gastrointestinal or genitourinary infection. The joint syndrome can persist after the initial infection resolves.",
+          "page": 475,
+          "note": "First Aid 2026 p. 475 describes typical preceding infections and sterile inflammatory arthritis."
+        },
+        {
+          "part": "right",
+          "statement": "The delay after enteritis, asymmetric lower-extremity inflammation, enthesitis and conjunctivitis point to a postinfectious immune response. Viable organisms need not be present in the joint.",
+          "page": 475,
+          "note": "First Aid 2026 p. 475 describes typical preceding infections and sterile inflammatory arthritis."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Hematogenous septic arthritis usually causes a hot, acutely painful joint. The recovered enteric illness, sterile aspirate, enthesitis and conjunctivitis favor a postinfectious process.",
+          "page": 475,
+          "note": "First Aid 2026 p. 475 describes typical preceding infections and sterile inflammatory arthritis."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This causes acute crystal arthritis, especially in older adults. It does not unify the antecedent enteritis and extra-articular findings.",
+          "page": 473
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Rheumatoid arthritis more typically causes persistent, symmetric small-joint synovitis. The acute asymmetric syndrome and tendon insertion pain suggest a different mechanism.",
+          "page": 472
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Cartilage loss results in a chronic use-related arthropathy with much less inflammatory joint fluid. It does not explain the red eyes.",
+          "page": 472
+        }
+      ]
+    },
+    {
+      "id": "q3036",
+      "questionHash": "2abcae6196cd58afa4ee6cf653cdf4d6c85fa60aa073ed9367826d1f6c48a784",
+      "parts": {
+        "point": "Maternal IgG crosses the placenta by receptor-mediated transport and gives the newborn temporary systemic antibody protection. Without new production, these antibodies decay after birth.",
+        "right": "The high antigen-specific IgG at birth, absent specific IgM and subsequent decline fit antibody made by the mother and transferred before delivery. An infant response to vaccination cannot precede the first dose.",
+        "wrong": {
+          "A": "Active fetal antigen exposure can elicit fetal IgM. The high birth IgG titer without specific IgM and its subsequent decline favor passive transfer.",
+          "B": "Milk IgA protects mucosal surfaces. The serum antibody measured here is IgG, and the infant has not yet fed.",
+          "D": "Passive humoral protection at birth is primarily supplied by maternal IgG molecules transported across the placenta.",
+          "E": "Maternal IgM normally does not cross the placenta. The measured antigen-specific antibody belongs to the IgG class."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Maternal IgG crosses the placenta by receptor-mediated transport and gives the newborn temporary systemic antibody protection. Without new production, these antibodies decay after birth.",
+          "page": 103,
+          "note": "First Aid 2026 p. 103 describes IgG placental transfer and mucosal IgA."
+        },
+        {
+          "part": "right",
+          "statement": "The high antigen-specific IgG at birth, absent specific IgM and subsequent decline fit antibody made by the mother and transferred before delivery. An infant response to vaccination cannot precede the first dose.",
+          "page": 103,
+          "note": "First Aid 2026 p. 103 describes IgG placental transfer and mucosal IgA."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Active fetal antigen exposure can elicit fetal IgM. The high birth IgG titer without specific IgM and its subsequent decline favor passive transfer.",
+          "page": 103,
+          "note": "First Aid 2026 p. 103 describes IgG placental transfer and mucosal IgA."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Milk IgA protects mucosal surfaces. The serum antibody measured here is IgG, and the infant has not yet fed.",
+          "page": 103,
+          "note": "First Aid 2026 p. 103 describes IgG placental transfer and mucosal IgA."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Passive humoral protection at birth is primarily supplied by maternal IgG molecules transported across the placenta.",
+          "page": 103,
+          "note": "First Aid 2026 p. 103 describes IgG placental transfer and mucosal IgA."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Maternal IgM normally does not cross the placenta. The measured antigen-specific antibody belongs to the IgG class.",
+          "page": 103,
+          "note": "First Aid 2026 p. 103 describes IgG placental transfer and mucosal IgA."
+        }
+      ]
+    },
+    {
+      "id": "q3037",
+      "questionHash": "f2746cf91ed7e0fc60a4bb7671a5b2f54e062643ad6a5cc9d6dc344aa56997a3",
+      "parts": {
+        "point": "Tranexamic acid occupies lysine-binding sites on plasminogen and decreases its binding to fibrin. This reduces local fibrinolysis and helps preserve a formed clot.",
+        "right": "The near-normal time to clot formation and delayed dissolution localize the effect to fibrinolysis. Blocking plasminogen interaction with fibrin reduces effective plasmin generation and action at the clot surface.",
+        "wrong": {
+          "A": "Inhibiting antithrombin would increase thrombin activity during clot formation. It does not explain the selective inhibition of fibrin dissolution.",
+          "B": "Blocking this interaction reduces platelet aggregation. The study tests the stability of an already formed fibrin clot.",
+          "D": "Inhibiting thrombin-dependent conversion of fibrinogen would delay initial clot formation. That time was nearly unchanged.",
+          "E": "Vitamin K antagonism impairs synthesis of functional coagulation factors over time. Adding tranexamic acid to plasma acts on an existing clot."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Tranexamic acid occupies lysine-binding sites on plasminogen and decreases its binding to fibrin. This reduces local fibrinolysis and helps preserve a formed clot.",
+          "page": 442,
+          "note": "First Aid 2026 pp. 418 and 442 discuss fibrinolysis and its inhibitors. The lysine-binding interaction is described in the FDA label: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40e3e10f-a787-42f2-a2c0-0ce2cb1ab916."
+        },
+        {
+          "part": "right",
+          "statement": "The near-normal time to clot formation and delayed dissolution localize the effect to fibrinolysis. Blocking plasminogen interaction with fibrin reduces effective plasmin generation and action at the clot surface.",
+          "page": 442,
+          "note": "First Aid 2026 pp. 418 and 442 discuss fibrinolysis and its inhibitors. The lysine-binding interaction is described in the FDA label: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40e3e10f-a787-42f2-a2c0-0ce2cb1ab916."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Inhibiting antithrombin would increase thrombin activity during clot formation. It does not explain the selective inhibition of fibrin dissolution.",
+          "page": 440
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Blocking this interaction reduces platelet aggregation. The study tests the stability of an already formed fibrin clot.",
+          "page": 417
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Inhibiting thrombin-dependent conversion of fibrinogen would delay initial clot formation. That time was nearly unchanged.",
+          "page": 418
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Vitamin K antagonism impairs synthesis of functional coagulation factors over time. Adding tranexamic acid to plasma acts on an existing clot.",
+          "page": 440
+        }
+      ]
+    },
+    {
+      "id": "q3038",
+      "questionHash": "2c9b83a18fe122902584717a573e52503197f31c478f5c6a7ab6221d93cfe047",
+      "parts": {
+        "point": "Advanced malignancy can produce sterile valve vegetations composed largely of platelet aggregates and fibrin. Their friability predisposes patients to systemic emboli.",
+        "right": "Several arterial territories are involved, and the mitral lesions provide a plausible embolic source. Metastatic adenocarcinoma, absent fever, negative cultures without prior antibiotics and intact leaflets favor nonbacterial thrombotic endocarditis.",
+        "wrong": {
+          "A": "These findings favor infective endocarditis, which can erode the valve. The culture history and lack of an inflammatory syndrome weigh against it.",
+          "B": "Degenerative calcification produces firm deposits and often restricts leaflet motion. It does not account well for these new mobile embolic lesions.",
+          "D": "Myxomatous degeneration can cause ballooning or prolapse of leaflets, rather than small embolizing masses at their closure lines."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Advanced malignancy can produce sterile valve vegetations composed largely of platelet aggregates and fibrin. Their friability predisposes patients to systemic emboli.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318 discusses nonbacterial thrombotic endocarditis in malignancy."
+        },
+        {
+          "part": "right",
+          "statement": "Several arterial territories are involved, and the mitral lesions provide a plausible embolic source. Metastatic adenocarcinoma, absent fever, negative cultures without prior antibiotics and intact leaflets favor nonbacterial thrombotic endocarditis.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318 discusses nonbacterial thrombotic endocarditis in malignancy."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "These findings favor infective endocarditis, which can erode the valve. The culture history and lack of an inflammatory syndrome weigh against it.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318 discusses nonbacterial thrombotic endocarditis in malignancy."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Degenerative calcification produces firm deposits and often restricts leaflet motion. It does not account well for these new mobile embolic lesions.",
+          "page": 295
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Myxomatous degeneration can cause ballooning or prolapse of leaflets, rather than small embolizing masses at their closure lines.",
+          "page": 295
+        }
+      ]
+    },
+    {
+      "id": "q3039",
+      "questionHash": "06118534752148656d839617d0e40077e5db5f08cdd2c0178a3501213b185cb3",
+      "parts": {
+        "point": "Clozapine can cause myocarditis, particularly early in therapy. New persistent tachycardia with objective evidence of myocardial injury warrants evaluation even when the neutrophil count is normal.",
+        "right": "The indication and neutrophil surveillance identify clozapine. The timing, troponin elevation and global ventricular dysfunction fit inflammatory myocardial injury rather than isolated autonomic tachycardia.",
+        "wrong": {
+          "A": "Clozapine can produce severe neutropenia, but his neutrophil count is normal and the case lacks evidence of sepsis.",
+          "B": "Antimuscarinic activity can increase heart rate, but isolated sinus tachycardia does not explain the elevated troponin and new diffuse ventricular dysfunction.",
+          "D": "Marked rigidity, hyperthermia and altered mental status typically accompany this syndrome. The predominant abnormalities here are cardiac.",
+          "E": "QT prolongation can predispose to episodic polymorphic ventricular tachycardia with syncope. This patient's sustained clinical course and ventricular dysfunction point to myocardial disease."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Clozapine can cause myocarditis, particularly early in therapy. New persistent tachycardia with objective evidence of myocardial injury warrants evaluation even when the neutrophil count is normal.",
+          "page": 591,
+          "note": "First Aid 2026 p. 591 covers clozapine adverse effects. FDA CLOZARIL labeling includes early myocarditis, persistent tachycardia, fatigue, dyspnea and ventricular dysfunction https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/019758s081lbl.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The indication and neutrophil surveillance identify clozapine. The timing, troponin elevation and global ventricular dysfunction fit inflammatory myocardial injury rather than isolated autonomic tachycardia.",
+          "page": 591,
+          "note": "First Aid 2026 p. 591 covers clozapine adverse effects. FDA CLOZARIL labeling includes early myocarditis, persistent tachycardia, fatigue, dyspnea and ventricular dysfunction https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/019758s081lbl.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Clozapine can produce severe neutropenia, but his neutrophil count is normal and the case lacks evidence of sepsis.",
+          "page": 591,
+          "note": "First Aid 2026 p. 591 covers clozapine adverse effects. FDA CLOZARIL labeling includes early myocarditis, persistent tachycardia, fatigue, dyspnea and ventricular dysfunction https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/019758s081lbl.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Antimuscarinic activity can increase heart rate, but isolated sinus tachycardia does not explain the elevated troponin and new diffuse ventricular dysfunction.",
+          "page": 591,
+          "note": "First Aid 2026 p. 591 covers clozapine adverse effects. FDA CLOZARIL labeling includes early myocarditis, persistent tachycardia, fatigue, dyspnea and ventricular dysfunction https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/019758s081lbl.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Marked rigidity, hyperthermia and altered mental status typically accompany this syndrome. The predominant abnormalities here are cardiac.",
+          "page": 591,
+          "note": "First Aid 2026 p. 591 covers clozapine adverse effects. FDA CLOZARIL labeling includes early myocarditis, persistent tachycardia, fatigue, dyspnea and ventricular dysfunction https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/019758s081lbl.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "QT prolongation can predispose to episodic polymorphic ventricular tachycardia with syncope. This patient's sustained clinical course and ventricular dysfunction point to myocardial disease.",
+          "page": 591,
+          "note": "First Aid 2026 p. 591 covers clozapine adverse effects. FDA CLOZARIL labeling includes early myocarditis, persistent tachycardia, fatigue, dyspnea and ventricular dysfunction https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/019758s081lbl.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q3040",
+      "questionHash": "a859a149a85e874efcaa3ebdf7100507f2669622f7838b43648dd5624ef1a92b",
+      "parts": {
+        "point": "MELAS is a mitochondrial encephalomyopathy characterized by stroke-like episodes and lactic acidosis. Cortical lesions can cross arterial territories, and other maternal relatives may have different manifestations of mitochondrial dysfunction.",
+        "right": "Recurrent focal deficits, migraine-like symptoms, seizures, persistent hyperlactatemia and a lesion unconstrained by arterial anatomy form a coherent mitochondrial syndrome. Hearing loss and diabetes in maternal relatives strengthen the inference.",
+        "wrong": {
+          "A": "Fabry disease can cause early vascular events, but typically features neuropathic pain or renal and cardiac disease. It does not explain the nonterritorial cortical lesions and persistent lactic acidosis as well.",
+          "B": "Huntington disease usually produces progressive movement, behavioral and cognitive changes. Recurrent stroke-like lesions and lactic acidosis are not typical.",
+          "D": "Demyelination may cause episodes separated in time and space, but it does not characteristically cause this combination of cortical stroke-like lesions, persistent lactate elevation and maternal clustering.",
+          "E": "Copper accumulation can cause hepatic and basal ganglia disease. It is autosomal recessive and does not ordinarily cause these nonvascular stroke-like episodes."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "MELAS is a mitochondrial encephalomyopathy characterized by stroke-like episodes and lactic acidosis. Cortical lesions can cross arterial territories, and other maternal relatives may have different manifestations of mitochondrial dysfunction.",
+          "page": 60,
+          "note": "First Aid 2026 p. 60 covers mitochondrial inheritance and MELAS. The nonvascular distribution and diagnostic clinical features are detailed in GeneReviews https://www.ncbi.nlm.nih.gov/books/NBK1233/."
+        },
+        {
+          "part": "right",
+          "statement": "Recurrent focal deficits, migraine-like symptoms, seizures, persistent hyperlactatemia and a lesion unconstrained by arterial anatomy form a coherent mitochondrial syndrome. Hearing loss and diabetes in maternal relatives strengthen the inference.",
+          "page": 60,
+          "note": "First Aid 2026 p. 60 covers mitochondrial inheritance and MELAS. The nonvascular distribution and diagnostic clinical features are detailed in GeneReviews https://www.ncbi.nlm.nih.gov/books/NBK1233/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Fabry disease can cause early vascular events, but typically features neuropathic pain or renal and cardiac disease. It does not explain the nonterritorial cortical lesions and persistent lactic acidosis as well.",
+          "page": 86
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Huntington disease usually produces progressive movement, behavioral and cognitive changes. Recurrent stroke-like lesions and lactic acidosis are not typical.",
+          "page": 534
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Demyelination may cause episodes separated in time and space, but it does not characteristically cause this combination of cortical stroke-like lesions, persistent lactate elevation and maternal clustering.",
+          "page": 537
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Copper accumulation can cause hepatic and basal ganglia disease. It is autosomal recessive and does not ordinarily cause these nonvascular stroke-like episodes.",
+          "page": 402
+        }
+      ]
+    },
+    {
+      "id": "q3041",
+      "questionHash": "853b0e9eb727a5b8fa50ec94b30db98c893d547726a8775aae48e25e6bf5413c",
+      "parts": {
+        "point": "Facioscapulohumeral muscular dystrophy typically affects facial muscles and scapular stabilizers, often asymmetrically. Weakness of the stabilizers limits arm elevation and can improve mechanically when the scapula is fixed.",
+        "right": "A combined facial and shoulder-girdle pattern explains both the weak eye closure and scapular winging. Similar findings in father and son support dominant inheritance; preserved ocular movements and swallowing are compatible.",
+        "wrong": {
+          "A": "Becker dystrophy usually produces pelvic-girdle weakness and follows X-linked inheritance. Direct transmission from an affected father to his son would not fit.",
+          "C": "Serratus anterior denervation can cause scapular winging but would not explain facial weakness or the familial distribution.",
+          "D": "Myasthenia commonly produces fluctuating ocular or bulbar weakness. Fixed asymmetric scapular weakness across generations is more suggestive of a muscular dystrophy.",
+          "E": "Facial weakness may occur, but impaired muscle relaxation or distal weakness would support myotonic dystrophy. Scapular stabilizer involvement dominates here."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Facioscapulohumeral muscular dystrophy typically affects facial muscles and scapular stabilizers, often asymmetrically. Weakness of the stabilizers limits arm elevation and can improve mechanically when the scapula is fixed.",
+          "page": null,
+          "note": "GeneReviews, Facioscapulohumeral Muscular Dystrophy https://www.ncbi.nlm.nih.gov/books/NBK1443/. The clinical distribution, frequent asymmetry, generally spared extraocular and bulbar muscles, and dominant transmission are described there."
+        },
+        {
+          "part": "right",
+          "statement": "A combined facial and shoulder-girdle pattern explains both the weak eye closure and scapular winging. Similar findings in father and son support dominant inheritance; preserved ocular movements and swallowing are compatible.",
+          "page": null,
+          "note": "GeneReviews, Facioscapulohumeral Muscular Dystrophy https://www.ncbi.nlm.nih.gov/books/NBK1443/. The clinical distribution, frequent asymmetry, generally spared extraocular and bulbar muscles, and dominant transmission are described there."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Becker dystrophy usually produces pelvic-girdle weakness and follows X-linked inheritance. Direct transmission from an affected father to his son would not fit.",
+          "page": 59
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Serratus anterior denervation can cause scapular winging but would not explain facial weakness or the familial distribution.",
+          "page": 452
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Myasthenia commonly produces fluctuating ocular or bulbar weakness. Fixed asymmetric scapular weakness across generations is more suggestive of a muscular dystrophy.",
+          "page": 480
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Facial weakness may occur, but impaired muscle relaxation or distal weakness would support myotonic dystrophy. Scapular stabilizer involvement dominates here.",
+          "page": 59
+        }
+      ]
+    },
+    {
+      "id": "q3042",
+      "questionHash": "9273d566fd35ff7c7f59ffc47f26eb759c86cfcafce271eafad73693b8039637",
+      "parts": {
+        "point": "Muscle exports both amino nitrogen and a three-carbon skeleton as alanine. In the liver the nitrogen can enter urea, whereas pyruvate can provide carbon for glucose synthesis.",
+        "right": "Hepatic alanine aminotransferase transfers the amino group to an acceptor and regenerates pyruvate. Disposal of nitrogen through the urea cycle and return of gluconeogenic glucose to muscle account for the two labels.",
+        "wrong": {
+          "A": "The regulated liver product carrying most nitrogen to the kidneys is urea. Glycogen remains stored in tissues rather than circulating back to muscle.",
+          "B": "Glucose is the correct carbon product. Creatinine arises primarily from spontaneous conversion of creatine and phosphocreatine in muscle.",
+          "D": "Urea accounts for the nitrogen label, but lactate is a three-carbon compound. The six-carbon product returning to muscle is glucose."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Muscle exports both amino nitrogen and a three-carbon skeleton as alanine. In the liver the nitrogen can enter urea, whereas pyruvate can provide carbon for glucose synthesis.",
+          "page": 80,
+          "note": "First Aid 2026 p. 80 depicts transport of ammonia by alanine and the glucose–alanine shuttle."
+        },
+        {
+          "part": "right",
+          "statement": "Hepatic alanine aminotransferase transfers the amino group to an acceptor and regenerates pyruvate. Disposal of nitrogen through the urea cycle and return of gluconeogenic glucose to muscle account for the two labels.",
+          "page": 80,
+          "note": "First Aid 2026 p. 80 depicts transport of ammonia by alanine and the glucose–alanine shuttle."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The regulated liver product carrying most nitrogen to the kidneys is urea. Glycogen remains stored in tissues rather than circulating back to muscle.",
+          "page": 80,
+          "note": "First Aid 2026 p. 80 depicts transport of ammonia by alanine and the glucose–alanine shuttle."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Glucose is the correct carbon product. Creatinine arises primarily from spontaneous conversion of creatine and phosphocreatine in muscle.",
+          "page": 80,
+          "note": "First Aid 2026 p. 80 describes alanine nitrogen entering urea. Creatinine origin from muscle creatine is described by the NIH National Library of Medicine https://medlineplus.gov/lab-tests/creatinine-test/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Urea accounts for the nitrogen label, but lactate is a three-carbon compound. The six-carbon product returning to muscle is glucose.",
+          "page": 80,
+          "note": "First Aid 2026 p. 80 depicts transport of ammonia by alanine and the glucose–alanine shuttle."
+        }
+      ]
+    },
+    {
+      "id": "q3043",
+      "questionHash": "96ebfaa7f05020be67ab9dc05abc2b0c0ea4b688647808b56a6682518c2b1477",
+      "parts": {
+        "point": "After difficult news, attending to the specific meaning of a loss helps the patient feel heard and guides subsequent support. Acknowledging the loss gives the patient room to describe what matters.",
+        "right": "He understands the prognosis and explicitly distinguishes his grief from the practical questions his family has discussed. Naming the importance of the wedding dance and inviting him to talk meets the concern he is expressing now.",
+        "wrong": {
+          "A": "A family meeting might be useful later. Moving immediately to planning repeats the practical focus he has just described as isolating.",
+          "B": "Adaptation may become meaningful to him, but offering a solution now skips his expression of loss and assumes what he wants.",
+          "D": "He has accurately restated the prognosis. Additional probabilities do not address the personal meaning of the news.",
+          "E": "Education about mobility may help with other concerns. He is telling the physician that the attention to equipment has left his grief unrecognized."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "After difficult news, attending to the specific meaning of a loss helps the patient feel heard and guides subsequent support. Acknowledging the loss gives the patient room to describe what matters.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 271 and 273 discuss empathy, assessing the patient's perspective and delivering difficult news."
+        },
+        {
+          "part": "right",
+          "statement": "He understands the prognosis and explicitly distinguishes his grief from the practical questions his family has discussed. Naming the importance of the wedding dance and inviting him to talk meets the concern he is expressing now.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 271 and 273 discuss empathy, assessing the patient's perspective and delivering difficult news."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A family meeting might be useful later. Moving immediately to planning repeats the practical focus he has just described as isolating.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 271 and 273 discuss empathy, assessing the patient's perspective and delivering difficult news."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Adaptation may become meaningful to him, but offering a solution now skips his expression of loss and assumes what he wants.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 271 and 273 discuss empathy, assessing the patient's perspective and delivering difficult news."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "He has accurately restated the prognosis. Additional probabilities do not address the personal meaning of the news.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 271 and 273 discuss empathy, assessing the patient's perspective and delivering difficult news."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Education about mobility may help with other concerns. He is telling the physician that the attention to equipment has left his grief unrecognized.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 271 and 273 discuss empathy, assessing the patient's perspective and delivering difficult news."
+        }
+      ]
+    },
+    {
+      "id": "q3044",
+      "questionHash": "695d90b8c8a6f4b38c10916d0b069dc8dcb494ac0888d4cd116c89a47e538d06",
+      "parts": {
+        "point": "Normal REM sleep includes suppression of most skeletal muscle tone. Loss of this atonia allows a sleeper to act out a dream while the brain and eye movements show REM sleep.",
+        "right": "Late-night timing, prompt orientation on awakening and recall of dream content suggest REM sleep behavior disorder. Sustained or phasic muscle activity on electromyography during REM demonstrates the abnormality.",
+        "wrong": {
+          "A": "Persistent REM atonia during awakening produces sleep paralysis. The problem here is active movement while he is still asleep.",
+          "B": "Periodic limb movements are repetitive, stereotyped movements. They do not explain coordinated enactment of a recalled dream.",
+          "D": "Non-REM parasomnias arise from deep sleep, often early in the night, and commonly leave incomplete recall. His symptoms occur late and correspond to a vivid dream.",
+          "E": "Earlier entry into REM can occur in narcolepsy and other settings. It changes when REM begins and does not explain persistence of motor activity during the dream."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Normal REM sleep includes suppression of most skeletal muscle tone. Loss of this atonia allows a sleeper to act out a dream while the brain and eye movements show REM sleep.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507 describes REM sleep and REM sleep behavior disorder."
+        },
+        {
+          "part": "right",
+          "statement": "Late-night timing, prompt orientation on awakening and recall of dream content suggest REM sleep behavior disorder. Sustained or phasic muscle activity on electromyography during REM demonstrates the abnormality.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507 describes REM sleep and REM sleep behavior disorder."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Persistent REM atonia during awakening produces sleep paralysis. The problem here is active movement while he is still asleep.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507 describes REM sleep and REM sleep behavior disorder."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Periodic limb movements are repetitive, stereotyped movements. They do not explain coordinated enactment of a recalled dream.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507 describes REM sleep and REM sleep behavior disorder."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Non-REM parasomnias arise from deep sleep, often early in the night, and commonly leave incomplete recall. His symptoms occur late and correspond to a vivid dream.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507 describes REM sleep and REM sleep behavior disorder."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Earlier entry into REM can occur in narcolepsy and other settings. It changes when REM begins and does not explain persistence of motor activity during the dream.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507 describes REM sleep and REM sleep behavior disorder."
+        }
+      ]
+    }
+  ]
 }
