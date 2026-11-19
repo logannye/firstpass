@@ -1,5 +1,5 @@
 {
-  "total": 157,
+  "total": 160,
   "cdc": {
     "count": 40,
     "library": "https://phil.cdc.gov/",
@@ -45,7 +45,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 11,
+    "count": 12,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -57,11 +57,12 @@
       "Kilbad",
       "Larsonja",
       "Schokohäubchen",
-      "Skleeba"
+      "Skleeba",
+      "সাজিদ শরীফ"
     ]
   },
   "cc0": {
-    "count": 84,
+    "count": 86,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

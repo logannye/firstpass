@@ -2715,6 +2715,61 @@
       "width": 980,
       "height": 678,
       "bytes": 105204
+    },
+    {
+      "file": "img/q3928-lateral-chest.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:X-ray of port-a-cath in azygos vein - lateral.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:X-ray_of_port-a-cath_in_azygos_vein_-_lateral.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "2dbfa5f27ec0ccfab85f0ba684f14089f394d8af4631dab68880241bbcbe66d2",
+      "originalSha256": "beca0e724b99374abe29c1781fcf562ee079ee11c799c68f9211cb1980ab4924",
+      "width": 962,
+      "height": 980,
+      "bytes": 248673
+    },
+    {
+      "file": "img/q3939-helical-rim.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of chondrodermatitis nodularis chronica helicis.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_chondrodermatitis_nodularis_chronica_helicis.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "142c6404c76720c398ec410598d5d8b1f6e99b593defb2d20e1c6f555e164f38",
+      "originalSha256": "c26c9572c98cfedca9a42a5490f21893fe53f6af885338e8093b99bf30a55e1a",
+      "width": 980,
+      "height": 473,
+      "bytes": 150628
+    },
+    {
+      "file": "img/q3948-oral-surface.jpg",
+      "group": "pd-author",
+      "author": "সাজিদ শরীফ",
+      "commonsTitle": "File:Amalgam induced lichen planus 03.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Amalgam_induced_lichen_planus_03.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition, explicitly released by the copyright holder.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Amalgam_induced_lichen_planus_03.jpg",
+        "basis": "The individual file credits the image to the uploader and documents the copyright holder’s worldwide public-domain dedication and unconditional fallback grant."
+      },
+      "sha256": "6282e937185a61352ceec92e61d11d2b77d4ecd2a7725c027fc374ba2a21bbee",
+      "originalSha256": "f9ab7c796e8ca35a44122411210259007dbed8c20002c9c1194bdb962b3dcdac",
+      "width": 960,
+      "height": 980,
+      "bytes": 150437
     }
   ]
 }

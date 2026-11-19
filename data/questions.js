@@ -1,4 +1,4 @@
-// A 3924-item BANK whose content mix matches the published USMLE Step 1 test
+// A 3964-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        78   1.99%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   428  10.91%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       465  11.85%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              387   9.86%  8-12
-//   Cardiovascular System                                    344   8.77%  7-11
-//   Respiratory & Renal/Urinary Systems                      500  12.74%  11-15
-//   Gastrointestinal System                                  310   7.90%  6-10
-//   Reproductive & Endocrine Systems                         539  13.74%  12-16
-//   Multisystem Processes & Disorders                        388   9.89%  8-12
-//   Biostatistics & Epidemiology/Population Health           194   4.94%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  291   7.42%  6-9
+//   Human Development                                        78   1.97%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   432  10.90%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       470  11.86%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              392   9.89%  8-12
+//   Cardiovascular System                                    348   8.78%  7-11
+//   Respiratory & Renal/Urinary Systems                      505  12.74%  11-15
+//   Gastrointestinal System                                  314   7.92%  6-10
+//   Reproductive & Endocrine Systems                         543  13.70%  12-16
+//   Multisystem Processes & Disorders                        392   9.89%  8-12
+//   Biostatistics & Epidemiology/Population Health           196   4.94%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  294   7.42%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 2555  65.11%  60-70
-//   Patient Care: Diagnosis                                   884  22.53%  20-25
-//   Communication and Interpersonal Skills                     291   7.42%  6-9
-//   Practice-based Learning & Improvement                      194   4.94%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 2581  65.11%  60-70
+//   Patient Care: Diagnosis                                   893  22.53%  20-25
+//   Communication and Interpersonal Skills                     294   7.42%  6-9
+//   Practice-based Learning & Improvement                      196   4.94%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -60112,5 +60112,612 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Sulfite-sensitive asthma" }
     ],
     answer: "E"
+  },
+  {
+    id: "q3925",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 42-year-old man with HIV stopped antiretroviral treatment several months ago. He develops severe lower back and buttock pain followed by difficulty emptying his bladder. Over ten days he becomes unable to climb stairs. He is alert and has normal arm strength. Both legs are weak and flaccid, the knee and ankle reflexes are absent, and pinprick is reduced in the saddle area. There is no thoracic sensory level. Spinal MRI shows enhancement of the cauda equina without an epidural mass or vertebral destruction. He reports no recent epidural injections, back trauma, or surgery. He has no ascending upper-limb weakness, cranial nerve involvement, or respiratory muscle symptoms. His CD4 count is 21/mm³. Cerebrospinal fluid contains 410 leukocytes/mm³, predominantly neutrophils, protein 218 mg/dL, and glucose 32 mg/dL with serum glucose 100 mg/dL. Which diagnosis is most likely?",
+    options: [
+      { label: "A", text: "Cytomegalovirus polyradiculomyelopathy" },
+      { label: "B", text: "Distal symmetric HIV sensory polyneuropathy" },
+      { label: "C", text: "Epidural spinal abscess" },
+      { label: "D", text: "Guillain-Barré syndrome" },
+      { label: "E", text: "HIV-associated vacuolar myelopathy" },
+      { label: "F", text: "Progressive multifocal leukoencephalopathy" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3926",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 43-year-old woman is asked what brought her to the clinic. She begins by explaining that the east entrance was closed, that the bus driver recommended a different stop, and that a pharmacy near the stop recently changed its hours. Without a reminder she continues, “So I had to ask my sister to get the refill. I came because I have only two lithium tablets left.” Her speech is of ordinary speed and volume, and the connections between each part of her account are understandable. Which term best describes this thought process?",
+    options: [
+      { label: "A", text: "Circumstantiality" },
+      { label: "B", text: "Flight of ideas" },
+      { label: "C", text: "Loose associations" },
+      { label: "D", text: "Perseveration" },
+      { label: "E", text: "Tangentiality" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3927",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pharmacology", "nutrition"],
+    stem: "A 12-year-old girl with confirmed allergies to peanut and cashew participates in a blinded study. An initial supervised challenge produces objective symptoms at 40 mg of peanut protein and 35 mg of cashew protein. While receiving an antibody that binds free IgE, she continues avoiding these foods outside the study. Four months later, during supervised challenges while still receiving the medication, she tolerates 650 mg of each protein before the planned challenge ends. She has never eaten a full serving during testing, and there has been no challenge following withdrawal of the antibody. Her family asks what has been established about dietary exposure. Which conclusion do the observations support?",
+    options: [
+      { label: "A", text: "A food protein dose of 650 mg is now the precise threshold for inducing her symptoms" },
+      { label: "B", text: "Avoidance alone has removed all clinically relevant peanut- and cashew-specific immune memory" },
+      { label: "C", text: "Her tolerated dose on treatment increased for both tested foods" },
+      { label: "D", text: "Similar results for the two foods establish identical untreated thresholds" },
+      { label: "E", text: "Tolerance of an unrestricted serving will persist after the antibody is stopped" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3928",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A 66-year-old man has difficulty obtaining blood return from an implanted upper chest port. He is comfortable and has a normal oxygen saturation. A frontal radiograph shows the tip projecting near the right tracheobronchial angle. The lateral radiograph is shown. Which position best accounts for the course shown?",
+    options: [
+      { label: "A", text: "Azygos arch" },
+      { label: "B", text: "Coronary sinus" },
+      { label: "C", text: "Internal thoracic vein" },
+      { label: "D", text: "Lower superior vena cava" },
+      { label: "E", text: "Right internal jugular vein" }
+    ],
+    answer: "A",
+    media: { src: "img/q3928-lateral-chest.jpg", alt: "Lateral chest radiograph. At the upper hilar level the distal radiopaque port catheter turns nearly horizontal toward the spine and ends behind the usual vertical route to the right atrium." }
+  },
+  {
+    id: "q3929",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "pathology", "genetics"],
+    stem: "A 67-year-old woman underwent gastric bypass ten years ago and has stopped taking her prescribed trace-element supplement. She is evaluated for anemia and neutropenia. Her serum copper is markedly low, with adequate folate, iron, and vitamin B12. The marrow has vacuoles in erythroid and myeloid precursors, mild atypia, and no excess blasts. Blood sequencing identifies a single DNMT3A variant in 5% of reads. A blood count from two years earlier, while she was taking her supplement regularly, was normal. The variant is absent from an independently obtained nonhematopoietic sample. After replacement of copper, the blood counts normalize and a follow-up marrow no longer has vacuoles or dysplasia. She has received no antineoplastic therapy. Repeat blood sequencing detects the same DNMT3A variant in 5% of reads. Which conclusion is best supported by this course?",
+    options: [
+      { label: "A", text: "A constitutional DNMT3A variant is the likely shared cause of copper malabsorption and the marrow phenotype" },
+      { label: "B", text: "A persistent small clone coexists with cytopenias attributable to nutritional deficiency" },
+      { label: "C", text: "Copper replacement restored hematopoiesis by eliminating the mutant clone" },
+      { label: "D", text: "Persistent myelodysplastic marrow failure is established by the single mutation despite the normal post-treatment marrow" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3930",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "pathology"],
+    stem: "A 32-year-old woman learns that she carries the pathogenic CDH1 variant previously found in her mother, who had diffuse gastric carcinoma. The patient has no weight loss, anemia, or gastrointestinal symptoms. Endoscopy shows supple folds and no visible ulcer, polyp, or suspicious mass. Multiple samples from different parts of the stomach show normal mucosa. Her family asks whether the endoscopy sampled enough tissue to exclude early disease, because her mother had first presented with a thickened stomach wall. The patient discusses the risks of surveillance and surgery and elects risk-reducing gastrectomy. Gross examination again shows no mass, but extensive microscopic examination of the resection identifies several deposits containing only a few malignant cells each. Which feature of early familial disease best accounts for the negative endoscopic evaluation?",
+    options: [
+      { label: "A", text: "A single localized polyp harboring most of the early neoplastic burden" },
+      { label: "B", text: "Extensive continuous replacement of the surface epithelium throughout the stomach" },
+      { label: "C", text: "Initial restriction of neoplastic cells to regional lymph nodes" },
+      { label: "D", text: "Scattered microscopic intramucosal foci underneath largely unremarkable surface epithelium" },
+      { label: "E", text: "Uniform subserosal tumor growth with the mucosa completely spared" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3931",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 48-year-old patient returns after a wrist fracture. The radiographs show healing, and grip strength has improved over six weeks of occupational therapy. The therapist's note describes steady progress. The patient says, “Everyone says I'm getting better, but this still isn't working for me.” The physician knows the patient is attending therapy regularly and has no new swelling, sensory deficit, or worsening pain. Which response would best help establish a shared goal for today's visit?",
+    options: [
+      { label: "A", text: "“Could we review the grip-strength measurements together? They should make your progress easier to see.”" },
+      { label: "B", text: "“Has the therapist explained why some people get frustrated even when their fracture is healing normally?”" },
+      { label: "C", text: "“Is there a different type of therapy you would like me to prescribe today?”" },
+      { label: "D", text: "“What are you hoping to do with that hand that you still can't do the way you need to?”" },
+      { label: "E", text: "“Would it help if we agreed to repeat the strength test once more before changing anything?”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3932",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 2-week-old infant is evaluated for rapid breathing and sweating during feeds. Echocardiography shows two separate semilunar valves, normal atrioventricular connections, and no ventricular septal defect. The left pulmonary artery continues from the pulmonary trunk. The right pulmonary artery arises separately from the ascending aorta. Pulmonary venous drainage is normal. Arterial saturation is 96% and mixed systemic venous saturation is 66%. There is no persistent ductal connection. Which pattern of oxygen saturation is expected in samples from the two branch pulmonary arteries before the blood reaches the lungs?",
+    optionHeaders: ["Right pulmonary artery", "Left pulmonary artery"],
+    options: [
+      { label: "A", text: "Approximately 66%, Approximately 66%", cells: ["Approximately 66%", "Approximately 66%"] },
+      { label: "B", text: "Approximately 66%, Approximately 96%", cells: ["Approximately 66%", "Approximately 96%"] },
+      { label: "C", text: "Approximately 81%, Approximately 81%", cells: ["Approximately 81%", "Approximately 81%"] },
+      { label: "D", text: "Approximately 96%, Approximately 66%", cells: ["Approximately 96%", "Approximately 66%"] },
+      { label: "E", text: "Approximately 96%, Approximately 96%", cells: ["Approximately 96%", "Approximately 96%"] }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3933",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "pathology"],
+    stem: "A primigravid woman with group O, RhD-negative blood has a negative antibody screen at her first prenatal visit and again at 28 weeks, immediately before receiving routine anti-D immune globulin. At 31 weeks she is evaluated for bleeding after a minor fall. A repeat screen detects weak anti-D and no other antibody. The fetal evaluation is reassuring. Her blood bank confirms that the 28-week specimen was drawn before the documented injection. With no further antigen exposure, a follow-up sample months after delivery contains no detectable anti-D. She has never been transfused. Which explanation best fits the antibody findings?",
+    options: [
+      { label: "A", text: "A maternal autoantibody against D on her own red cells" },
+      { label: "B", text: "An anti-A isoagglutinin misidentified because the mother is group O" },
+      { label: "C", text: "Maternal active alloimmunization definitely established by the 31-week result" },
+      { label: "D", text: "Passively circulating anti-D from the antenatal injection" },
+      { label: "E", text: "Transplacental transfer of fetal IgM to the mother" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3934",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 55-year-old man undergoes staging of a newly diagnosed melanoma of the left shoulder. He has had a large dark tattoo over the nearby upper arm since his twenties. During sentinel node sampling, one left axillary node has sharply demarcated black discoloration. On microscopy its architecture is preserved. Coarse black particles lie in large sinus cells with bland oval nuclei. These cells express CD68 but not SOX10 or Melan-A. No atypical melanocytic nests are found on additional tissue levels. Which mechanism best explains the gross discoloration?",
+    options: [
+      { label: "A", text: "Accumulation of lipofuscin in long-lived nodal stromal cells" },
+      { label: "B", text: "Clonal expansion of melanin-producing melanoma cells in the node" },
+      { label: "C", text: "Deposition of iron after diffuse intranodal hemorrhage" },
+      { label: "D", text: "Lymphatic transport of dermal pigment with retention in sinus macrophages" },
+      { label: "E", text: "Synthesis of melanin by the node's resident macrophages" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3935",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 38-year-old man reports numbness after repair of a distal biceps tendon tear. Light touch is reduced along the radial side of the forearm from the elbow toward the wrist. Sensation is intact on the thumb, the palm, and the dorsum of the hand. Elbow flexion and supination have recovered, and the biceps reflex is symmetric. Wrist extension, finger extension, and finger abduction are normal. Which nerve was most likely affected near the operation site?",
+    options: [
+      { label: "A", text: "Lateral antebrachial cutaneous nerve" },
+      { label: "B", text: "Medial antebrachial cutaneous nerve" },
+      { label: "C", text: "Median nerve at the elbow" },
+      { label: "D", text: "Musculocutaneous nerve proximal to the coracobrachialis" },
+      { label: "E", text: "Posterior interosseous nerve" },
+      { label: "F", text: "Superficial radial nerve" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q3936",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "An investigator studies why the distribution of lycopene isomers in human blood differs from that in tomatoes. Healthy adults eat a standardized meal containing a small amount of carbon-labeled lycopene. Analysis of the dose immediately before ingestion detects labeled all-trans and 5-cis lycopene only. Before the meal, the participants have small amounts of several unlabeled lycopene isomers in plasma. At later sampling, labeled 9-cis and 13-cis lycopene appear in the circulation. An aliquot of the dose and a labeled standard carried through the same sample processing retain their original isomer distributions. Which process is required to explain the postprandial result?",
+    options: [
+      { label: "A", text: "Faster plasma clearance of the administered all-trans form" },
+      { label: "B", text: "Preferential intestinal uptake of the administered 5-cis form" },
+      { label: "C", text: "Release of stored 9-cis and 13-cis lycopene from adipose tissue" },
+      { label: "D", text: "Selective retention of preexisting circulating cis isomers" },
+      { label: "E", text: "Stereochemical rearrangement of one or more labeled dietary molecules" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3937",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A patient with severe brain injury lacks capacity to decide between two nonemergency treatments. His valid written directive asks his older sister to serve as health care agent and names a friend as alternate if the sister is unable or unwilling to serve. The sister understands the options and says, “I know he asked me, but I can't be the person making this decision. His friend and I talked about it, and he is willing. Does stepping aside mean I have to stop visiting?” Both adults have visited regularly and know the patient well. The directive describes some of his values but does not specify which treatment to choose. The friend can be reached today, and the decision can safely wait for that conversation. Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“Because you know the options, you remain responsible for choosing until a court removes you.”" },
+      { label: "B", text: "“Could you and his friend each make a choice so the team can use whichever option has more support?”" },
+      { label: "C", text: "“His friend can decide, but you should avoid visiting until the decision is settled so you don't influence him.”" },
+      { label: "D", text: "“You can still visit and support him. He named his friend for this situation, and we'll contact him about the decision.”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3938",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 53-year-old man has received hemodialysis for 7 years and has passed no urine for the past 16 months. He develops low-grade fever and a dull pressure behind the pubic symphysis. At first he assumes that a urinary disorder is impossible because he no longer urinates. During the following week small amounts of foul-smelling material intermittently emerge from the urethra. His dialysis fistula is nontender. There is mild midline suprapubic tenderness; the prostate is neither enlarged nor tender. Ultrasound shows 170 mL of mobile echogenic material within the bladder. The native kidneys are small without collecting-system dilation. Which diagnosis best accounts for these findings?",
+    options: [
+      { label: "A", text: "Acute bacterial prostatitis" },
+      { label: "B", text: "Dialysis access infection" },
+      { label: "C", text: "Infected hydronephrosis" },
+      { label: "D", text: "Pyocystis" },
+      { label: "E", text: "Urethritis" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3939",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["histology-cell-biology", "pathology"],
+    stem: "A 69-year-old man has a painful 5-mm nodule on the superior rim of his right ear. It occasionally crusts, then opens again. The overlying skin has considerable sun damage. A biopsy is performed to evaluate the possibility of squamous cell carcinoma. A section through the center is shown. Which process best explains the lesion?",
+    options: [
+      { label: "A", text: "Atypical melanocytes spreading along the dermoepidermal junction" },
+      { label: "B", text: "Infiltration of the dermis by atypical keratinizing squamous nests" },
+      { label: "C", text: "Localized pressure injury with degeneration beneath an epidermal ulcer" },
+      { label: "D", text: "Proliferation of basaloid cells with peripheral palisading" },
+      { label: "E", text: "Vascular proliferation in sharply circumscribed capillary lobules" }
+    ],
+    answer: "C",
+    media: { src: "img/q3939-helical-rim.jpg", alt: "Photomicrograph of ear skin. The surface dips into a broad crater containing crust. The pink tissue directly below has many small dark nuclei and a lighter central region." }
+  },
+  {
+    id: "q3940",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pharmacology", "pathology"],
+    stem: "A 61-year-old woman reports that her gums have slowly grown over parts of the front teeth. Nine months ago nifedipine was added to losartan for persistent hypertension; she also takes atorvastatin. At the previous dental visit shortly before the new antihypertensive was started, the dentist documented mild plaque but no gum enlargement. A recent two-week course of an antiseptic rinse reduced bleeding but did not change how tightly her dental appliance fits. There is no history of seizures or organ transplantation. The interdental papillae are markedly enlarged, firm, and lobulated, particularly over the anterior teeth. They bleed slightly during flossing. Plaque removal improves the marginal erythema but leaves much of the firm overgrowth. She has no bruising or perifollicular hemorrhages. Leukocyte and platelet counts are normal. Which explanation is most likely?",
+    options: [
+      { label: "A", text: "Acute myeloid leukemic infiltration" },
+      { label: "B", text: "Ascorbic acid deficiency" },
+      { label: "C", text: "Bradykinin-mediated angioedema" },
+      { label: "D", text: "Chronic plaque-associated gingivitis" },
+      { label: "E", text: "Nifedipine-associated gingival enlargement" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3941",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 54-year-old woman beginning anthracycline therapy has a baseline ejection fraction of 62%. Longitudinal strain, the percentage change in myocardial length during systole, is −20%. Three months later she is asymptomatic, her blood pressure and heart rate are similar, and repeat imaging with the same acquisition system shows an ejection fraction of 58% and longitudinal strain of −16%. On both studies a negative strain value denotes shortening. The team considers a relative decrease of more than 15% in the magnitude of longitudinal strain to be significant. Which interpretation best describes the change?",
+    options: [
+      { label: "A", text: "A 4% relative fall in shortening, below the team's threshold" },
+      { label: "B", text: "A 4% relative improvement because the strain becomes less negative" },
+      { label: "C", text: "A 20% relative fall in shortening, above the team's threshold" },
+      { label: "D", text: "A 25% relative fall in shortening obtained using the follow-up magnitude" },
+      { label: "E", text: "No measurable deterioration because the ejection fraction remains above 50%" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3942",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "physiology", "pathology"],
+    stem: "A newborn has prolonged jaundice, poor feeding, a high thyrotropin concentration, and a low free thyroxine concentration. Ultrasonography shows a thyroid gland in its usual location. The mother has longstanding autoimmune hypothyroidism treated with levothyroxine and has never taken an antithyroid drug. The mother recalls that she took the same prescribed thyroid replacement throughout both pregnancies, and serial measurements showed adequate circulating free thyroxine. A previous child also needed thyroxine in infancy but had normal thyroid function when treatment was later withdrawn under supervision. Samples of maternal and neonatal serum both reduce the response of normal thyroid cells to an identical amount of thyrotropin. Months later the effect is absent in the infant's serum but remains detectable in the mother's. Which diagnosis best explains the newborn's illness?",
+    options: [
+      { label: "A", text: "Congenital deficiency of hypothalamic thyrotropin-releasing hormone" },
+      { label: "B", text: "Inherited loss of thyroid peroxidase activity in the infant" },
+      { label: "C", text: "Reduced passage of maternal thyroxine alone" },
+      { label: "D", text: "Thyroid dysgenesis with complete absence of the gland" },
+      { label: "E", text: "Transient hypothyroidism from maternal TSH receptor-blocking IgG" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3943",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A volunteer wears a subcutaneous glucose sensor during a mixed-meal study. After an overnight fast, laboratory blood glucose and sensor glucose are both 91 mg/dL. The meal causes glucose to rise rapidly and later fall toward baseline. The instrument accurately reports the glucose concentration in the surrounding interstitial fluid; separate checks show no constant calibration error. In a later steady period the two measurements again agree. Blood glucose changes before the corresponding change in interstitial glucose. Which pair best describes the sensor reading relative to blood during the two steep portions of the excursion?",
+    optionHeaders: ["Sensor during rapid blood glucose rise", "Sensor during rapid blood glucose fall"],
+    options: [
+      { label: "A", text: "Higher during the rise, Higher during the fall", cells: ["Higher during the rise", "Higher during the fall"] },
+      { label: "B", text: "Higher during the rise, Lower during the fall", cells: ["Higher during the rise", "Lower during the fall"] },
+      { label: "C", text: "Lower during the rise, Higher during the fall", cells: ["Lower during the rise", "Higher during the fall"] },
+      { label: "D", text: "Lower during the rise, Lower during the fall", cells: ["Lower during the rise", "Lower during the fall"] },
+      { label: "E", text: "Virtually identical during the rise, Virtually identical during the fall", cells: ["Virtually identical during the rise", "Virtually identical during the fall"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3944",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "genetics"],
+    stem: "An adult identified during blood group testing has a rare inherited absence of aquaporin-1. He has normal filtration and serum sodium while drinking freely. During a supervised study, his maximum urine osmolality is substantially below that of unaffected adults. Plasma vasopressin rises appropriately, and his collecting-duct principal cells retain their normal response to vasopressin, including apical insertion of aquaporin-2. The team considers why intact aquaporin-2 does not fully restore concentrating ability. Loss of constitutive water permeability in which nephron segment best explains a direct impairment of the normal loop concentration process?",
+    options: [
+      { label: "A", text: "Cortical collecting duct" },
+      { label: "B", text: "Early distal convoluted tubule" },
+      { label: "C", text: "Thick ascending limb" },
+      { label: "D", text: "Thin ascending limb" },
+      { label: "E", text: "Thin descending limb" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3945",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["behavioral-sciences"],
+    stem: "An infection-control team audits 80 of the 100 operations performed at a hospital last year, chosen at random without replacement. The target is the mean time to prophylactic antibiotics among these 100 operations. Applying the usual large-population calculation gives a standard error of 5 minutes. For this calculation the finite-population correction to the standard error is the square root of (N − n)/(N − 1), where N is the population size and n is the sample size. Which standard error is appropriate for the stated target?",
+    options: [
+      { label: "A", text: "1.01 minutes" },
+      { label: "B", text: "2.25 minutes" },
+      { label: "C", text: "4.49 minutes" },
+      { label: "D", text: "5.00 minutes" },
+      { label: "E", text: "11.12 minutes" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3946",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "microbiology"],
+    stem: "In a previously completed study, healthy infants of the same age were grouped by their concentration of maternal measles IgG just before a first vaccine dose. None had experienced measles. The groups were similar in birth weight and nutritional status. Samples were collected on the same schedule using separate assays for vaccine-specific IgM and total neutralizing activity. No infant received an immunoglobulin product during follow-up. The group with high maternal IgG initially had the highest total neutralizing titer. Three months later, its total titer had fallen below that of the group with low initial maternal IgG. Investigators consider two explanations: decay of transferred IgG alone or an additional reduction in the infants' active antibody response. Which observation would most strongly support the additional effect on the active response?",
+    options: [
+      { label: "A", text: "A faster numerical decline in total IgG among infants with more IgG initially" },
+      { label: "B", text: "A higher cord neutralizing titer among infants whose mothers had higher titers" },
+      { label: "C", text: "A similar later response to an unrelated vaccine in both groups" },
+      { label: "D", text: "A similar vaccine-specific IgM rise in the two groups" },
+      { label: "E", text: "A smaller vaccine-specific IgM rise in infants with high baseline maternal IgG" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3947",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "In a nutrition study, participants receive a meal enriched with stable carbon isotopes in two fatty acids before a scheduled cesarean delivery. Maternal and umbilical venous plasma are sampled at the same time. A laboratory measures labeled molecules as a percentage of all molecules of the corresponding fatty acid in each sample. For docosahexaenoic acid (DHA), maternal enrichment is 4.0% and umbilical venous enrichment is 2.0%. For linoleic acid, the corresponding values are 12.0% and 3.0%. The investigators compare cord enrichment normalized to the maternal enrichment available for each species. Which interpretation is supported?",
+    stemBlocks: [{"type": "paragraph", "text": "In a nutrition study, participants receive a meal enriched with stable carbon isotopes in two fatty acids before a scheduled cesarean delivery. Maternal and umbilical venous plasma are sampled at the same time. A laboratory measures labeled molecules as a percentage of all molecules of the corresponding fatty acid in each sample."}, {"type": "table", "headers": ["Fatty acid", "Maternal enrichment", "Umbilical venous enrichment"], "rows": [["DHA", "4.0%", "2.0%"], ["Linoleic acid", "12.0%", "3.0%"]], "rowHeaders": true}, {"type": "paragraph", "text": "The investigators compare cord enrichment normalized to the maternal enrichment available for each species. Which interpretation is supported?"}],
+    options: [
+      { label: "A", text: "DHA and linoleic acid have equal normalized enrichment" },
+      { label: "B", text: "DHA has twice the normalized enrichment of linoleic acid" },
+      { label: "C", text: "Linoleic acid has greater normalized enrichment because its cord value is 3%" },
+      { label: "D", text: "More grams of DHA than linoleic acid must have reached the fetus" },
+      { label: "E", text: "The placenta synthesized half the fetal DHA from labeled linoleic acid" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3948",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology", "histology-cell-biology"],
+    stem: "A patient reports focal oral burning for 5 months. The oral cavity is shown with the tongue drawn away from the teeth. The arrow marks a dental restoration. No lesions are visible on the palate or wrists. A biopsy shows interface mucositis without dysplasia, a finding compatible with either idiopathic lichen planus or a localized reaction to a dental material. The dentist replaces only the restoration marked in the photograph. No topical or systemic treatment is given. To test the contact hypothesis, which entry should link the photographic baseline to the follow-up examination?",
+    optionHeaders: ["Mapped mucosal site", "Subsequent course"],
+    options: [
+      { label: "A", text: "Gingiva at the lower left edge of the image, clears after replacement", cells: ["Gingiva at the lower left edge of the image", "clears after replacement"] },
+      { label: "B", text: "Gingiva bordering the indicated tooth, clears after replacement", cells: ["Gingiva bordering the indicated tooth", "clears after replacement"] },
+      { label: "C", text: "Lateral tongue at the left edge of the image, clears after replacement", cells: ["Lateral tongue at the left edge of the image", "clears after replacement"] },
+      { label: "D", text: "Lateral tongue at the right edge of the image, clears after replacement", cells: ["Lateral tongue at the right edge of the image", "clears after replacement"] },
+      { label: "E", text: "Lateral tongue at the right edge of the image, remains unchanged after replacement", cells: ["Lateral tongue at the right edge of the image", "remains unchanged after replacement"] },
+      { label: "F", text: "Midline dorsal tongue, remains unchanged after replacement", cells: ["Midline dorsal tongue", "remains unchanged after replacement"] }
+    ],
+    answer: "D",
+    media: { src: "img/q3948-oral-surface.jpg", alt: "At the arrow on the right is a restored molar. The side of the tongue facing it has a broad mottled area. The central and opposite tongue surfaces have a different appearance." }
+  },
+  {
+    id: "q3949",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "Two cyclists generate the same metabolic heat at the same workload, air temperature and air speed. Both replace the same quantity of fluid, and each produces 1 kg of sweat in an hour. Under the drier condition, 90% of the sweat evaporates. Under the humid condition, only 40% evaporates and the remainder drips into a collection tray. Dry heat exchange is the same in both conditions. Evaporation of 1 kg of water removes approximately 2,400 kJ from the skin. Which difference in body heat storage should be attributed to the difference in evaporation over that hour?",
+    options: [
+      { label: "A", text: "0 kJ because sweat production is matched" },
+      { label: "B", text: "1,200 kJ less in the humid condition" },
+      { label: "C", text: "1,200 kJ more in the humid condition" },
+      { label: "D", text: "2,160 kJ more in the humid condition" },
+      { label: "E", text: "960 kJ more in the humid condition" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3950",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 34-year-old woman reports 5 months of aching across the lower back and upper buttocks. She delivered her second child a year ago. Carrying the baby up stairs or standing through a long shift makes the pain worse; sitting down usually helps. There is no prolonged morning stiffness, fever, uveitis or leg weakness. Examination reproduces discomfort near the sacroiliac joints and shows painless full hip motion. Her C-reactive protein is normal. She had no episodes of inflammatory back pain before the pregnancy, and her pelvic radiograph was obtained because discomfort persisted after several months of activity modification. Pelvic radiographs show sharply marginated triangular sclerosis on the iliac side of both inferior sacroiliac joints. The joint spaces are preserved without erosions. MRI shows no sacral fracture line. Which diagnosis best accounts for the pattern?",
+    options: [
+      { label: "A", text: "Axial spondyloarthritis" },
+      { label: "B", text: "Bacterial sacroiliitis" },
+      { label: "C", text: "Degenerative osteoarthritis of both hips" },
+      { label: "D", text: "Healing sacral stress fracture" },
+      { label: "E", text: "Osteitis condensans ilii" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3951",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A man with nocturnal reflux symptoms takes an H2 receptor antagonist at the same hour for 2 weeks under study conditions. Before any treatment, his stomach pH is above 4 for 12% of the night. After the first dose the value is 71%; after the fourteenth it is 29%. The oral dose, evening meal and measured plasma concentration–time profile are the same on both treatment nights. He has no additional medications. After a drug-free interval, a single dose again keeps his pH above 4 for 69% of the night. Which process best explains the sequence?",
+    options: [
+      { label: "A", text: "Accumulation of active drug as renal clearance declines" },
+      { label: "B", text: "Decreased absorption from the later oral doses" },
+      { label: "C", text: "Induction of hepatic enzymes that accelerate drug elimination" },
+      { label: "D", text: "Loss of acid-secreting parietal cells over the treatment period" },
+      { label: "E", text: "Tolerance to the antisecretory effect of the H2 receptor antagonist" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3952",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 63-year-old man has several minutes of profuse clear rhinorrhea whenever he eats a spicy soup. He has no oral itching, wheezing, hives or sneezing and can eat the same ingredients without the spice. At two visits he samples the same soup after receiving saline in one nostril and a topical muscarinic antagonist in the other. The solutions are switched between nostrils at the second visit. Nasal secretion is consistently much lower on the drug-treated side, but he reports the same oral burning and flavor on each occasion. Which process does the medication most directly interrupt?",
+    options: [
+      { label: "A", text: "Activation of histamine H1 receptors on nasal sensory nerves" },
+      { label: "B", text: "Binding of food-specific IgE to mucosal mast cells" },
+      { label: "C", text: "Depolarization of oral heat-sensitive afferents by the spice" },
+      { label: "D", text: "Release of norepinephrine from sympathetic vasoconstrictor nerves" },
+      { label: "E", text: "Stimulation of nasal gland cells by parasympathetic acetylcholine" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3953",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "pharmacology"],
+    stem: "A 62-year-old man develops hearing loss, numbness in both feet and declining exercise tolerance over a year. Echocardiography shows a dilated left ventricle with reduced systolic function. Thyrotropin is elevated and free thyroxine is low. Five years ago a fractured ceramic hip bearing was revised with a metal femoral head. He now has worsening pain in that hip. He previously had normal hearing and thyroid function, and coronary angiography during evaluation for heart failure shows no obstructive coronary disease. His family reports no similar cluster of illnesses. At revision, the surgeon finds damage to the head and extensive dark debris in periarticular tissue. The patient reports no heavy alcohol use and has never worked with industrial metals. Which exposure best unifies the clinical findings?",
+    options: [
+      { label: "A", text: "Aluminum" },
+      { label: "B", text: "Cobalt" },
+      { label: "C", text: "Copper" },
+      { label: "D", text: "Iron" },
+      { label: "E", text: "Lead" },
+      { label: "F", text: "Mercury" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3954",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences", "nutrition"],
+    stem: "A woman at 8 weeks of gestation brings her prenatal tablets to a visit. She says she also takes a spoonful of an oil sent by a relative because she was told that omega-3 fats are good for the baby. “It's food, so I didn't put it on the medication form,” she says. She alternates between two bottles and does not remember whether they are fish body oil or fish liver oil. The prenatal product lists some vitamin A as retinol and some as beta-carotene. She would like to keep taking a source of omega-3 and asks whether she has been getting too much vitamin A. Which response best addresses her question?",
+    options: [
+      { label: "A", text: "“An omega-3 dose on either bottle will let us estimate its vitamin A, even if its source isn't listed.”" },
+      { label: "B", text: "“Count all the vitamin A on your prenatal label as retinol and compare that with your daily limit.”" },
+      { label: "C", text: "“Let's use the standard amount for a teaspoon of cod liver oil to decide today whether your exposure is excessive.”" },
+      { label: "D", text: "“Since the oil is a food in your routine, the prenatal label is all we need for this calculation.”" },
+      { label: "E", text: "“Would you bring both bottles or pictures of their labels and show me your usual spoonful? We can review the vitamin A forms together and discuss an omega-3 source that fits.”" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q3955",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology"],
+    stem: "A patient with membranous nephropathy has a high concentration of circulating anti-PLA2R antibodies and urinary protein excretion of 8.2 g/day. Following B-cell-directed therapy, the antibody concentration falls below the limit of detection by month 3. At that time, urine protein is still 5.8 g/day. It falls to 1.0 g/day at month 12 without a second course of immunosuppression. Kidney function and the dose of the patient's antiproteinuric medication are stable. Which interpretation best accounts for the sequence?",
+    options: [
+      { label: "A", text: "A fall in glomerular filtration alone explains the later decline in urinary protein" },
+      { label: "B", text: "Antibody production fell before the filtration barrier had substantially recovered" },
+      { label: "C", text: "Loss of anti-PLA2R antibodies in the urine necessarily explains their disappearance from blood" },
+      { label: "D", text: "Persistent proteinuria at month 3 establishes ongoing production of the pathogenic antibody" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3956",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pharmacology", "physiology", "behavioral-sciences"],
+    stem: "A 58-year-old man receiving a long-acting opioid for chronic pain develops morning headaches and daytime sleepiness after his dose is increased. He snores occasionally. During an overnight study, repeated airflow pauses last 15–30 seconds. Thoracic and abdominal effort signals are both flat throughout most pauses and resume with the airflow. Between events the respiratory rhythm is irregular without a repeating crescendo–decrescendo pattern. Left ventricular systolic function is normal, and he lives at sea level. Which diagnosis best accounts for the predominant events?",
+    options: [
+      { label: "A", text: "Cheyne–Stokes respiration associated with systolic heart failure" },
+      { label: "B", text: "Medication-associated central sleep apnea" },
+      { label: "C", text: "Obstructive sleep apnea from pharyngeal collapse" },
+      { label: "D", text: "Periodic limb movement disorder causing secondary arousals" },
+      { label: "E", text: "Upper airway resistance with arousal" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3957",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "genetics"],
+    stem: "A man with infertility has normal sperm concentration and progressive motility in a routine semen analysis. His mature sperm lack a functional flagellar CatSper calcium channel. The proposed defect is a failure to generate the forceful, asymmetric beat needed to penetrate the egg coat. Assume that this is the only fertilization defect and that the oocytes are normal. Which pair of observations would most strongly support the proposed localization?",
+    optionHeaders: ["With an intact egg coat", "When later steps are assessed"],
+    options: [
+      { label: "A", text: "Few sperm attach to the outer egg coat, Fusion is normal when the coat is bypassed", cells: ["Few sperm attach to the outer egg coat", "Fusion is normal when the coat is bypassed"] },
+      { label: "B", text: "Many sperm attach, but few reach the space beneath the coat, Fusion is normal when the coat is bypassed", cells: ["Many sperm attach, but few reach the space beneath the coat", "Fusion is normal when the coat is bypassed"] },
+      { label: "C", text: "Many sperm reach the space beneath the coat and fuse, Egg activation still fails", cells: ["Many sperm reach the space beneath the coat and fuse", "Egg activation still fails"] },
+      { label: "D", text: "Many sperm reach the space beneath the coat, Fusion remains low when the coat is bypassed", cells: ["Many sperm reach the space beneath the coat", "Fusion remains low when the coat is bypassed"] }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3958",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A premature neonate develops bilious vomiting shortly after birth. Imaging shows several dilated proximal loops and no gas in the distal intestine. At exploration the proximal jejunum ends blindly. A substantial length of small bowel and its mesentery are absent. The remaining distal small bowel is shortened and wraps helically around a single vessel extending retrogradely from the ileocolic circulation. There is no continuous twisted mesenteric root and no obstructing intraluminal material. Which diagnosis is most likely?",
+    options: [
+      { label: "A", text: "Annular pancreas" },
+      { label: "B", text: "Apple-peel jejunal atresia" },
+      { label: "C", text: "Duodenal web from incomplete recanalization" },
+      { label: "D", text: "Meconium ileus" },
+      { label: "E", text: "Midgut volvulus without intestinal atresia" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3959",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A patient develops watery stools after antibiotics while also receiving an osmotic laxative. A stool nucleic acid test directed at a Clostridioides difficile toxin gene is positive, but a fecal free-toxin immunoassay is negative. The laboratory confirms that both assays performed as designed. Diarrhea stops after the laxative is discontinued, without targeted antibiotic treatment. Which statement most accurately interprets the laboratory evidence in this patient?",
+    options: [
+      { label: "A", text: "A low fecal toxin concentration can be inferred to have caused the diarrhea because the patient had received antibiotics" },
+      { label: "B", text: "A negative free-toxin result rules out symptomatic infection even in a patient with ongoing otherwise unexplained colitis" },
+      { label: "C", text: "A toxin-associated gene was detected, while pathogenic toxin activity sufficient to explain the episode remains unestablished" },
+      { label: "D", text: "Clinical improvement identifies the original positive nucleic acid test as an analytical false positive" },
+      { label: "E", text: "The laxative-associated resolution establishes that any organism in the bowel was nontoxigenic" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3960",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["behavioral-sciences"],
+    stem: "A state monitors heat-related emergency visits by date of illness. For one recent week, region A has reported 21 visits and region B has reported 16. Residents are counted in only one region. At this reporting lag, A typically has received 70% of its eventual reports and B has received 40%. A comparable earlier week had 60 visits statewide after all reports arrived. Assuming the regional reporting patterns have remained stable, which comparison best estimates eventual visits in the recent week?",
+    options: [
+      { label: "A", text: "Approximately 37 visits, a decrease of 38%" },
+      { label: "B", text: "Approximately 53 visits, a decrease of 12%" },
+      { label: "C", text: "Approximately 70 visits, an increase of 17%" },
+      { label: "D", text: "Approximately 93 visits, an increase of 55%" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3961",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "After percutaneous repair of an Achilles tendon rupture, a patient reports numbness extending from the posterolateral ankle to the lateral border of the foot. An incision just lateral to the tendon reproduces tingling in that territory when tapped. Plantar flexion, eversion and toe movement are intact. Sensation in the first dorsal web space, sole and medial ankle is normal. Which nerve is most likely involved?",
+    options: [
+      { label: "A", text: "Deep fibular nerve" },
+      { label: "B", text: "Saphenous nerve" },
+      { label: "C", text: "Superficial fibular nerve" },
+      { label: "D", text: "Sural nerve" },
+      { label: "E", text: "Tibial nerve in the tarsal tunnel" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q3962",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "Investigators compare the vascular response to the same mild sympathetic stimulus in three conditions. One forearm performs rhythmic handgrip. A resting forearm is studied both at baseline and during local vasodilation adjusted to match the blood flow in the exercising forearm. Arterial pressure changes similarly in all conditions. The graph gives the percentage fall in forearm vascular conductance during the stimulus. Conductance falls by 28% at rest, 25% in the resting forearm at matched high flow, and 8% during handgrip at the same high flow. Which inference is best supported by the matched-flow comparison?",
+    stemBlocks: [{"type": "paragraph", "text": "Investigators compare the vascular response to the same mild sympathetic stimulus in three conditions. One forearm performs rhythmic handgrip. A resting forearm is studied both at baseline and during local vasodilation adjusted to match the blood flow in the exercising forearm. Arterial pressure changes similarly in all conditions. The graph gives the percentage fall in forearm vascular conductance during the stimulus."}, {"type": "chart", "chartType": "bar", "title": "Vascular conductance during sympathetic stimulation", "labels": ["Rest", "Rest, matched flow", "Handgrip"], "values": [28, 25, 8], "xAxisLabel": "Forearm condition", "yAxisLabel": "Fall in conductance (%)"}, {"type": "paragraph", "text": "Which inference is best supported by the matched-flow comparison?"}],
+    options: [
+      { label: "A", text: "An elevated resting flow is sufficient to reproduce the attenuation seen with contraction" },
+      { label: "B", text: "Contraction completely eliminates the ability of sympathetic stimulation to constrict vessels" },
+      { label: "C", text: "Contraction-associated local conditions attenuate the vasoconstrictor response beyond the effect of high flow alone" },
+      { label: "D", text: "The findings identify a specific metabolite as the necessary mediator of the change" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q3963",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A patient with angiographically confirmed central retinal artery occlusion retains a small central island of useful vision. The ophthalmologist considers two explanations: a separate cilioretinal artery still supplies an inner retinal sector, or ordinary diffusion from the underlying choroid has preserved outer retinal tissue alone. The unaffected eye shows distinct early choroidal filling followed by retinal arterial filling. Which findings in the affected eye would most strongly favor the first explanation?",
+    optionHeaders: ["Angiographic finding", "Optical coherence tomography finding"],
+    options: [
+      { label: "A", text: "A central retinal branch fills only when the remaining central retinal branches fill late, Inner retinal layers are relatively preserved in that branch’s territory", cells: ["A central retinal branch fills only when the remaining central retinal branches fill late", "Inner retinal layers are relatively preserved in that branch’s territory"] },
+      { label: "B", text: "A localized retinal arteriole fills during the early choroidal phase, Inner retinal layers are relatively preserved in the same sector", cells: ["A localized retinal arteriole fills during the early choroidal phase", "Inner retinal layers are relatively preserved in the same sector"] },
+      { label: "C", text: "Choroidal filling is delayed together with filling of all retinal branches, Outer retinal layers show diffuse injury", cells: ["Choroidal filling is delayed together with filling of all retinal branches", "Outer retinal layers show diffuse injury"] },
+      { label: "D", text: "Choroidal filling occurs on time without a visible filling retinal arteriole, Outer retinal layers are preserved despite inner retinal injury", cells: ["Choroidal filling occurs on time without a visible filling retinal arteriole", "Outer retinal layers are preserved despite inner retinal injury"] }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q3964",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "histology-cell-biology"],
+    stem: "An adult with osteomalacia caused by prolonged vitamin D and calcium deficiency receives nutritional replacement. Renal function is normal. Paired labeled bone studies before and after replacement use markers given 10 days apart. On surfaces with two labels, average separation is 8 micrometers at both examinations. The fraction of total bone surface undergoing mineralization rises from 10% to 30%. For this comparison, surface-referenced bone formation rate equals the apposition rate at active sites multiplied by the mineralizing fraction. Which change best describes the second examination?",
+    optionHeaders: ["At double-labeled sites", "Across total bone surface"],
+    options: [
+      { label: "A", text: "Decreased local apposition, Unchanged surface-referenced formation", cells: ["Decreased local apposition", "Unchanged surface-referenced formation"] },
+      { label: "B", text: "Threefold higher local apposition, Threefold higher surface-referenced formation", cells: ["Threefold higher local apposition", "Threefold higher surface-referenced formation"] },
+      { label: "C", text: "Unchanged local apposition, Threefold higher surface-referenced formation", cells: ["Unchanged local apposition", "Threefold higher surface-referenced formation"] },
+      { label: "D", text: "Unchanged local apposition, Unchanged surface-referenced formation", cells: ["Unchanged local apposition", "Unchanged surface-referenced formation"] }
+    ],
+    answer: "C"
   }
 ];
