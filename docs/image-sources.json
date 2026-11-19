@@ -3264,6 +3264,23 @@
       "width": 499,
       "height": 907,
       "bytes": 34665
+    },
+    {
+      "file": "img/q4512-mucosal-field.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of reactive inflammatory changes in a hyperplastic polyp.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_reactive_inflammatory_changes_in_a_hyperplastic_polyp.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "d31e27ed874fe9a40fedc5cde6cde342f5736028ce535a65ec5f89945cc6f41e",
+      "originalSha256": "2fce3ec3fc75cd4fb243916fc256570bf1cd8f436983170411a584d66d5125e3",
+      "width": 980,
+      "height": 542,
+      "bytes": 212004
     }
   ]
 }

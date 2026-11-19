@@ -35870,5 +35870,325 @@
   "diagnosis": "Tuberculous mastitis involving breast and regional nodes",
   "concept": "Use evidence from deep breast and nodal tissue to identify extrapulmonary infection despite a normal chest radiograph",
   "asks": "diagnose a persistent breast mass and draining sinus"
+ },
+ {
+  "id": "q4507",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Separating an isolated early antibody-class defect from impaired polysaccharide-specific IgG production",
+  "concept": "Integrate preserved class-switched titers and an isotype-specific early defect in two patients with similar sinopulmonary infections",
+  "asks": "comparison of primary humoral defects"
+ },
+ {
+  "id": "q4508",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mitotic instability of a constitutional ring chromosome",
+  "concept": "Explain why cells from one individual carry different copy numbers and configurations of the same abnormal chromosome despite an inheritedly stable homolog",
+  "asks": "origin of variable chromosome configurations"
+ },
+ {
+  "id": "q4509",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Organizing neonatal adrenal hemorrhage",
+  "concept": "Interpret the evolving echogenicity, perfusion and size of a suprarenal lesion in the period after a difficult birth",
+  "asks": "diagnosis of a changing neonatal suprarenal mass"
+ },
+ {
+  "id": "q4510",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Differential bronchoprotection against direct airway agonists",
+  "concept": "Compare concentration ratios rather than resting airway caliber to infer receptor selectivity of a bronchodilator",
+  "asks": "effect of a drug on two provocative challenges"
+ },
+ {
+  "id": "q4511",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Reliability of an averaged patient measurement",
+  "concept": "Partition true between-patient and independent within-patient variance to predict how much variability in an average reflects stable patient differences",
+  "asks": "precision of a repeated measurement"
+ },
+ {
+  "id": "q4512",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "An inflammatory mimic of epithelial dysplasia in a colorectal polyp",
+  "concept": "Interpret the relationship of darker epithelial nuclei, pale goblet cells, and intervening lamina propria cells in an actual colorectal field",
+  "asks": "best explanation of a focal abnormality in a polyp"
+ },
+ {
+  "id": "q4513",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Uterine gland secretions as an early source of material for trophoblast",
+  "concept": "Use tissue-specific transcription and protein localization to distinguish maternal glandular production from uptake by early placental trophoblast",
+  "asks": "route of early conceptus support"
+ },
+ {
+  "id": "q4514",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Compensated generalized glucocorticoid resistance",
+  "concept": "Infer a reduced glucocorticoid feedback response from high free hormone, preserved clinical glucocorticoid targets and excess ACTH-responsive steroids",
+  "asks": "disrupted feedback in the hypothalamic-pituitary-adrenal axis"
+ },
+ {
+  "id": "q4515",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of internally initiated movement after supplementary motor area surgery",
+  "concept": "Predict dissociation between spontaneous use and externally elicited movement after removal of a mesial frontal seizure focus with spared descending pathways",
+  "asks": "postoperative examination after mesial frontal surgery"
+ },
+ {
+  "id": "q4516",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Physical disruption of the plant matrix and carotenoid bioaccessibility",
+  "concept": "Combine the fraction of vegetable carotene reaching mixed micelles with conversion per unit of micellar substrate to compare overall vitamin A yield",
+  "asks": "micellar availability and vitamin A formation"
+ },
+ {
+  "id": "q4517",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute febrile neutrophilic dermatosis during marrow recovery",
+  "concept": "Distinguish a reactive neutrophil-rich eruption from cutaneous leukemia, infection and vasculitis after a myeloid growth factor.",
+  "asks": "identify the cause of a new febrile eruption"
+ },
+ {
+  "id": "q4518",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Quantifying ketone carbon delivery to the failing heart with unequal tracer enrichment",
+  "concept": "Normalize acetyl-unit labeling to precursor enrichment and total turnover to calculate myocardial use of a circulating alternative fuel.",
+  "asks": "calculate the rate of ketone-derived acetyl unit production"
+ },
+ {
+  "id": "q4519",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Evaporative tear instability in cutaneous and ocular rosacea",
+  "concept": "Distinguish rapid tear evaporation from diminished aqueous tear production in a patient with inflammatory facial and lid-margin disease.",
+  "asks": "identify the impaired component of the tear film"
+ },
+ {
+  "id": "q4520",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inspiratory attenuation of a valvular pulmonary ejection click",
+  "concept": "Predict the diastolic valve motion that underlies a softer early ejection sound in a patient with congenital pulmonary stenosis.",
+  "asks": "predict the echo finding corresponding to an inspiratory sound change"
+ },
+ {
+  "id": "q4521",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Collecting duct adaptation during sustained antidiuresis",
+  "concept": "Infer the epithelial change that permits water excretion to rise gradually despite sustained V2 receptor stimulation and water intake.",
+  "asks": "identify a cellular adaptation from a water-balance record"
+ },
+ {
+  "id": "q4522",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ileocecal tuberculosis with necrotizing regional lymphadenitis",
+  "concept": "Distinguish a chronic granulomatous intestinal infection from idiopathic ileitis and other causes of a right-sided inflammatory mass.",
+  "asks": "identify the cause of chronic ulcerating ileocecal disease"
+ },
+ {
+  "id": "q4523",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recycling the dietary iron carrier during erythroid iron acquisition",
+  "concept": "Predict the separate fates of transferrin protein and its iron in an erythroid precursor as endosomal and extracellular pH change.",
+  "asks": "identify the route by which an erythroid cell unloads and returns an iron carrier"
+ },
+ {
+  "id": "q4524",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Identifying birth-cohort and calendar-period effects in surveillance",
+  "concept": "Recognize the confounding of calendar period with birth cohort when disease rates are compared at a single fixed age over time.",
+  "asks": "identify the limitation of a time trend"
+ },
+ {
+  "id": "q4525",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discriminating continued ex vivo urate oxidation from loss of analyte during measurement",
+  "concept": "Choose a specimen-based control that distinguishes true enzymatic conversion after collection from bias of the urate assay in a rasburicase recipient.",
+  "asks": "identify a control for a clinically important specimen artifact"
+ },
+ {
+  "id": "q4526",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of water-binding products of filaggrin degradation in atopic skin",
+  "concept": "Identify a depleted stratum corneum chemical pool when keratin aggregation protein is deficient and epidermal lipid measurements are preserved.",
+  "asks": "predict the change in the outer epidermis"
+ },
+ {
+  "id": "q4527",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing a toddler's linear growth across a change of measurement technique",
+  "concept": "Use same-day paired recumbent and standing measurements to distinguish an offset from a change in true growth velocity.",
+  "asks": "interpret serial growth measurements"
+ },
+ {
+  "id": "q4528",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Matching beta-agonist exposure across a racemate and a single enantiomer",
+  "concept": "Compare amounts of active enantiomer at equal deposition without inferring therapeutic equivalence from nominal dose alone.",
+  "asks": "calculate a target amount of inhaled receptor-active drug"
+ },
+ {
+  "id": "q4529",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Seronegative pauci-immune necrotizing crescentic glomerulonephritis",
+  "concept": "Use the deposit pattern on biopsy to classify a rapidly progressive nephritic illness despite negative circulating ANCA.",
+  "asks": "identify an underlying renal disease"
+ },
+ {
+  "id": "q4530",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lowering a B cell's antigen threshold by linked complement recognition",
+  "concept": "Interpret stimulation by an antigen carrying a complement fragment compared with the same two molecules given unlinked.",
+  "asks": "identify the source of enhanced B-cell signaling"
+ },
+ {
+  "id": "q4531",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Balancing medial and lateral knee loads during stance in medial compartment osteoarthritis",
+  "concept": "Use two compartment loads and a constant total to identify frontal-plane redistribution by an unloading support rather than a reduction in total weight bearing.",
+  "asks": "interpret paired knee contact measurements"
+ },
+ {
+  "id": "q4532",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Atrial tachycardia with variable atrioventricular block during digitalis excess",
+  "concept": "Use independent atrial and ventricular timing to distinguish drug-related atrial automaticity with conduction block from a junctional or ventricular tachycardia.",
+  "asks": "diagnose an arrhythmia"
+ },
+ {
+  "id": "q4533",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating ascitic fluid change from tissue mass during nutritional follow-up in cirrhosis",
+  "concept": "Compare two outpatient weights taken immediately before and after near-complete drainage to identify a tissue trend masked by recurrent ascites.",
+  "asks": "interpret body weight during assessment of nutrition"
+ },
+ {
+  "id": "q4534",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Planning for a loss of household power when oxygen delivery depends on electricity",
+  "concept": "Use backup runtime, the planned interruption and the patient's preferences to close a specific gap in home oxygen access.",
+  "asks": "choose a response to a barrier to care"
+ },
+ {
+  "id": "q4535",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Locating the fetal contribution to maternal estriol production using precursor substitution",
+  "concept": "Use differential rescue by hydroxylated and unhydroxylated precursors to distinguish a fetal hepatic conversion from placental desulfation and aromatization.",
+  "asks": "identify the deficient step in a fetoplacental pathway"
+ },
+ {
+  "id": "q4536",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying pseudovascular spaces in a breast stromal proliferation",
+  "concept": "Use tissue lining, luminal contents and internal immunostain controls to distinguish a myofibroblastic mimic from a vascular lesion.",
+  "asks": "identify the origin of spaces in a breast mass"
+ },
+ {
+  "id": "q4537",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Context-specific name use when a patient invites a family member into a visit",
+  "concept": "Ask how an adult wants to be addressed in the family conversation after learning that an established private preference may not extend to other listeners.",
+  "asks": "select the next response before bringing a relative into the room"
+ },
+ {
+  "id": "q4538",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vascular permeability and the localization of circulating immune complexes",
+  "concept": "Distinguish local trapping of circulating antigen–antibody complexes from local synthesis of antigen or antibody in an immune-complex illness.",
+  "asks": "infer a mechanism for uneven distribution of vascular deposits"
+ },
+ {
+  "id": "q4539",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Falling pulmonary vascular resistance as pulmonary flow rises during exercise",
+  "concept": "Use pressure, wedge pressure and output at two workloads to identify how a pulmonary vascular bed accommodates a threefold increase in flow.",
+  "asks": "explain a pressure–flow response to exercise"
+ },
+ {
+  "id": "q4540",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Social pragmatic communication disorder in a school-aged child",
+  "concept": "Distinguish difficulties with the social use of otherwise well-developed language from structural language delay and autism across developmental history.",
+  "asks": "identify the disorder underlying impaired use of language in context"
+ },
+ {
+  "id": "q4541",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Quantitative interpretation of a relative perfusion map in multivessel ischemia",
+  "concept": "Normalize the lowest absolute stress flow to the patient's best territory and interpret that ratio when none reaches an external normal range.",
+  "asks": "calculate relative myocardial perfusion and infer what it establishes"
+ },
+ {
+  "id": "q4542",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Correcting a child's literal interpretation of sleep as a description of death",
+  "concept": "Guide a caregiver in explaining the permanence of death concretely when a euphemism has made ordinary bedtime frightening.",
+  "asks": "choose language for a caregiver after a family death"
+ },
+ {
+  "id": "q4543",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed white matter injury after recovery from carbon monoxide poisoning",
+  "concept": "Use a lucid interval and the anatomical distribution of delayed injury to distinguish posthypoxic white matter damage from persistent carboxyhemoglobinemia.",
+  "asks": "identify the tissue change underlying delayed neurologic decline"
+ },
+ {
+  "id": "q4544",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A focal precentral hand-area infarct mimicking a peripheral motor lesion",
+  "concept": "Localize abrupt weakness of selected hand movements across three peripheral nerve territories with preserved sensation, recognizing the cortical representation of the hand.",
+  "asks": "localize an isolated acute hand paresis"
+ },
+ {
+  "id": "q4545",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Canalicular bilirubin transport during sepsis-associated cholestasis",
+  "concept": "Use bilirubin fractionation, hepatocellular injury markers and absence of mechanical obstruction to identify impaired hepatocellular excretion during a systemic infection.",
+  "asks": "identify the disrupted step in bile handling"
+ },
+ {
+  "id": "q4546",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "The feared consequence underlying performance-limited social anxiety",
+  "concept": "Distinguish fear of social evaluation from fear of a panic sensation itself, inability to escape, or illness using a matched private and public task.",
+  "asks": "identify the belief that best explains situation-specific anxiety"
  }
 ]
