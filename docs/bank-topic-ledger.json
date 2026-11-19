@@ -37470,5 +37470,325 @@
   "diagnosis": "Acquired perforating dermatosis in chronic kidney disease",
   "concept": "Identify a keratotic eruption by linking adult onset during dialysis to transepidermal extrusion rather than excoriation or ischemic necrosis.",
   "asks": "diagnose a pruritic eruption from the biopsy"
+ },
+ {
+  "id": "q4707",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "A selective impairment accessing familiar pronunciations from print",
+  "concept": "Localize acquired regularization errors by cross-checking spoken comprehension and repetition of the very same exception words",
+  "asks": "processing step impaired in acquired dyslexia"
+ },
+ {
+  "id": "q4708",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Urinary cystine versus soluble drug–cysteine mixed disulfide during thiol therapy",
+  "concept": "Count cysteine equivalents in chromatographically separated species to distinguish altered luminal solubility from improved proximal amino acid reabsorption",
+  "asks": "mechanism of reduced stone-forming material"
+ },
+ {
+  "id": "q4709",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interstitial ectopic pregnancy versus eccentric intrauterine implantation",
+  "concept": "Use separation from the endometrial cavity, a thin myometrial mantle and the interstitial line to identify implantation in the intramural tube",
+  "asks": "site of early pregnancy implantation"
+ },
+ {
+  "id": "q4710",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Magnesium depletion and extracellular pyrophosphate in crystal arthritis",
+  "concept": "Predict which joint-fluid substrate accumulates when low magnesium limits a pyrophosphate-hydrolyzing activity despite normal urate and calcium",
+  "asks": "metabolic basis of chondrocalcinosis in malabsorption"
+ },
+ {
+  "id": "q4711",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Waxy flexibility in mood-associated catatonia",
+  "concept": "Distinguish slight sustained resistance during passive positioning from maintenance of an imposed posture alone, increasing opposition and imitation",
+  "asks": "identification of a psychomotor sign"
+ },
+ {
+  "id": "q4712",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Recruitment bias after cluster allocation",
+  "concept": "Distinguish selective enrollment of individual participants after clinic allocation from imbalance in randomized clinic characteristics or differential follow-up",
+  "asks": "threat to the validity of a cluster trial"
+ },
+ {
+  "id": "q4713",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local hemosiderin accumulation in chronic venous disease",
+  "concept": "Use paired tissue compartments and a pigment reaction to distinguish local erythrocyte breakdown from systemic iron deposition or increased epidermal melanin",
+  "asks": "origin of pigment around a healed venous ulcer"
+ },
+ {
+  "id": "q4714",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucose phosphate isomerase deficiency in erythrocytes",
+  "concept": "Locate a glycolytic block by comparing lactate formation from two successive phosphorylated hexoses in an erythrocyte lysate",
+  "asks": "mechanism of congenital nonspherocytic hemolysis"
+ },
+ {
+  "id": "q4715",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Childhood apraxia of speech",
+  "concept": "Distinguish inconsistent sequencing errors and abnormal stress with intact strength from a phonological rule error, dysarthria and receptive language impairment",
+  "asks": "diagnosis of a developmental speech disorder"
+ },
+ {
+  "id": "q4716",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent hypersensitivity after resolution of scabies",
+  "concept": "Pair the pretreatment tissue compartment with the cause of residual itch after cessation of new lesions and coordinated household therapy",
+  "asks": "interpretation of sequential skin findings"
+ },
+ {
+  "id": "q4717",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endothelial inflammatory response to directionally reversing shear",
+  "concept": "Infer which endothelial monolayer receives the atheroprone waveform at matched shear magnitude and predict its behavior in a subsequent standardized monocyte-binding assay",
+  "asks": "endothelial response at a vascular bifurcation"
+ },
+ {
+  "id": "q4718",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a mosaic variant in haploid and diploid samples",
+  "concept": "Convert the same variant allele fraction into the proportion of cells carrying a heterozygous autosomal variant in blood and haploid sperm",
+  "asks": "interpretation of parental mosaic testing"
+ },
+ {
+  "id": "q4719",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Vaccination by an attained age in an open birth cohort",
+  "concept": "Distinguish completed vaccination by the age cutoff from coverage at a later audit and exclude cohorts that have not yet reached the cutoff",
+  "asks": "population surveillance estimate"
+ },
+ {
+  "id": "q4720",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Free versus inhibitor-bound tissue plasminogen activator",
+  "concept": "Calculate functional fibrinolytic capacity from the free concentration and per-molecule activity despite an increased total tPA antigen level",
+  "asks": "mechanism of slower fibrin clot dissolution"
+ },
+ {
+  "id": "q4721",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Intercostal nerve sheath tumor with extension through a neural foramen",
+  "concept": "Localize an extrapleural thoracic mass with a foraminal waist and matching dermatomal pain to a thoracic spinal nerve rather than pleural surface or lung",
+  "asks": "origin of a posterior chest mass"
+ },
+ {
+  "id": "q4722",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "True commissures and rudimentary raphes in a unicuspid aortic valve",
+  "concept": "Identify valve architecture from attachment of the free margin rather than counting every ridge seen on diseased valve tissue",
+  "asks": "congenital mechanism of valvular obstruction"
+ },
+ {
+  "id": "q4723",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Addressing parental guilt about a newly diagnosed genetic condition",
+  "concept": "Respond to a parent's proposed preventable cause with a specific explanation of the molecular finding and an invitation to discuss blame and immediate needs",
+  "asks": "communication after a child's genetic diagnosis"
+ },
+ {
+  "id": "q4724",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating embryonic and endometrial effects of fluid from a communicating hydrosalpinx",
+  "concept": "Use a crossed pretreatment and washout assay to localize persistent impairment of attachment to the recipient surface instead of the transferred embryo",
+  "asks": "mechanism of impaired implantation after direct uterine transfer"
+ },
+ {
+  "id": "q4725",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Time-limited meal intake and oral processing in older adults",
+  "concept": "Use meal duration and texture crossovers to distinguish a slower oral processing rate from lower satiation threshold or impaired nutrient uptake",
+  "asks": "mechanism of reduced intake at group meals"
+ },
+ {
+  "id": "q4726",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating triglyceride lipolysis from subsequent handling of an absorbed fatty-acid tracer",
+  "concept": "Interpret two breath tests with the same labeled fatty acid supplied in an esterified or already released form to localize impaired dietary fat digestion",
+  "asks": "nutrient-processing step before appearance of labeled carbon dioxide"
+ },
+ {
+  "id": "q4727",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cumulative serrated polyposis criteria",
+  "concept": "Count distinct serrated colorectal lesions across procedures using the size, location and large-lesion thresholds",
+  "asks": "decide which polyposis phenotype the combined records establish"
+ },
+ {
+  "id": "q4728",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective recruitment of the His–Purkinje system",
+  "concept": "Use the timing of local versus distant depolarization to interpret an output-dependent transition during His pacing",
+  "asks": "identify the tissues captured at two pacing outputs"
+ },
+ {
+  "id": "q4729",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing recovery between scheduled rehabilitation assessments",
+  "concept": "Match the patient's functional goal to its measured endpoint and bound the unknown number recovered on a date between two assessments",
+  "asks": "counsel about arranging help when the patient's target date falls between study visits"
+ },
+ {
+  "id": "q4730",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meal buffering and postprandial acid appearance",
+  "concept": "Separate acid delivered into a meal from the observed time to an identical pH endpoint",
+  "asks": "infer relative net acid delivery using each meal's titration curve and elapsed time"
+ },
+ {
+  "id": "q4731",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Permission for a new audience for a clinical teaching recording",
+  "concept": "Apply the audience and identifiability limits of an earlier permission to a proposed public use of an existing recording",
+  "asks": "respond to a patient asking whether the restricted recording will be placed online"
+ },
+ {
+  "id": "q4732",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal parent cholecalciferol compared with its hydroxylated status marker",
+  "concept": "Use reciprocal matched comparisons to distinguish association of circulating parent vitamin D with milk cholecalciferol from the mother's serum status marker",
+  "asks": "select the maternal measurement supported by both visit pairs"
+ },
+ {
+  "id": "q4733",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital aorto-left ventricular tunnel",
+  "concept": "Localize an extracardiac regurgitant connection from aortic root and ventricular dye sequences with separate coronary ostia and competent leaflets",
+  "asks": "diagnose the route of diastolic flow despite an apparently competent aortic valve"
+ },
+ {
+  "id": "q4734",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing uninformative pituitary venous sampling in ACTH-dependent hypercortisolism",
+  "concept": "Use a second pituitary secretory product to test whether a negative ACTH gradient was measured in true pituitary effluent",
+  "asks": "judge whether the apparent absence of an ACTH gradient excludes a central source"
+ },
+ {
+  "id": "q4735",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating cytokine dependence from the role of monoclonal IgM in Schnitzler syndrome",
+  "concept": "Distinguish downstream inflammatory control from evidence about an upstream paraprotein",
+  "asks": "select the additional comparison that tests a causal question unresolved by the clinical response"
+ },
+ {
+  "id": "q4736",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localized meningococcal urethritis mimicking gonorrhea",
+  "concept": "Use direct smear, molecular testing and a clinical isolate report to distinguish potential bacterial causes of urethritis",
+  "asks": "select the organism that accounts for the discordant results after oral sexual exposure"
+ },
+ {
+  "id": "q4737",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a negative lymphoma surface marker during anti-CD20 therapy",
+  "concept": "Use noncompeting detection and antibody removal on the same malignant-cell population to distinguish occupied epitopes from actual loss of the target protein",
+  "asks": "explain discordant surface immunophenotyping in a treated B-cell lymphoma"
+ },
+ {
+  "id": "q4738",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Spatial coupling of fatigue microdamage to targeted bone remodeling",
+  "concept": "Read spatially separated peaks in osteocyte apoptosis and osteoclastogenic signaling to predict the effect of blocking RANKL at different positions",
+  "asks": "identify the location where selective ligand blockade should most directly reduce osteoclast differentiation"
+ },
+ {
+  "id": "q4739",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relative podocyte depletion during glomerular enlargement",
+  "concept": "Distinguish a density decrease caused by a larger glomerulus from loss of cells by reconstructing mean total cell number",
+  "asks": "infer cell number and coverage demand from glomerular morphometry"
+ },
+ {
+  "id": "q4740",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Propulsion of immotile testicular sperm by peritubular myoid cells",
+  "concept": "Distinguish movement of luminal contents from maturation of intrinsic sperm motility using changes in tubule caliber and inert particle displacement",
+  "asks": "identify the structure responsible for seminiferous luminal transport"
+ },
+ {
+  "id": "q4741",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Incomplete recovery of splenic filtering function after traumatic splenectomy",
+  "concept": "Interpret the discordance between detectable residual splenic tissue and persistently abnormal red-cell pitting compared with two reference groups",
+  "asks": "identify the functional status of a patient with recurrent pneumococcal bloodstream infection"
+ },
+ {
+  "id": "q4742",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary galactose delivery after a change in portosystemic bypass",
+  "concept": "Account for the separate contributions of unextracted galactose from perfused liver and completely bypassed galactose to systemic delivery",
+  "asks": "predict the first-pass systemic appearance of an identical absorbed sugar dose after shunt reduction"
+ },
+ {
+  "id": "q4743",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relative lobar perfusion after pulmonary thromboendarterectomy",
+  "concept": "Reconstruct absolute regional flow from paired perfusion shares and cardiac output to distinguish a redistribution of relative counts from actual loss of regional flow",
+  "asks": "interpret an early postoperative lung perfusion scan"
+ },
+ {
+  "id": "q4744",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acquired carnitine depletion during pivalate-containing antibiotic exposure",
+  "concept": "Use an isolated urinary drug–carnitine conjugate and baseline nutrient reserve to distinguish acquired depletion from competing inherited metabolic diagnoses",
+  "asks": "identify the metabolic cause of a young child's hypoketotic hypoglycemia"
+ },
+ {
+  "id": "q4745",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Spatial updating of a remembered saccade target after an intervening eye movement",
+  "concept": "Infer the contribution of internal eye-movement signals from the direction of the error on a double-step gaze task in darkness",
+  "asks": "predict the endpoint when the second saccade uses the first retinal coordinates without updating"
+ },
+ {
+  "id": "q4746",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Electroclinical interpretation of generalized periodic discharges during encephalopathy",
+  "concept": "Distinguish EEG suppression in isolation from independent clinical evidence for an ictal contribution to impaired awareness",
+  "asks": "identify which paired change would most strengthen an ictal interpretation"
  }
 ]

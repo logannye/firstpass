@@ -11078,6 +11078,17 @@ function pressure4699() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 310"><rect width="580" height="310" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#161616"><path d="M70 22V237H534" fill="none" stroke="#222"/><polyline points="' + pts.join(' ') + '" fill="none" stroke="#242424" stroke-width="2.5"/>' + marks + '<text x="295" y="291" text-anchor="middle">Inspiratory time (s)</text><text x="20" y="141" text-anchor="middle" transform="rotate(-90 20 141)">Airway pressure (cm H₂O)</text></g></svg>';
 }
 
+function build4738() {
+  const scores = [[76, 45, 15, 6, 3], [8, 26, 64, 33, 5]],
+    x = n => 73 + n * 1.47,
+    y = n => 237 - n * 2.1;
+  let grid = '';
+  for (let z = 0; z <= 80; z += 20) grid += '<path d="M73 ' + y(z) + 'h377" stroke="#ddd"/><text x="65" y="' + (y(z) + 4) + '" text-anchor="end">' + z + '</text>';
+  for (const z of [0, 50, 100, 150, 200, 250]) grid += '<text x="' + x(z) + '" y="260" text-anchor="middle">' + z + '</text>';
+  const curves = scores.map((s, j) => '<polyline points="' + s.map((v, k) => x([0, 50, 100, 150, 250][k]) + ',' + y(v)).join(' ') + '" fill="none" stroke="#222" stroke-width="2.5" ' + (j ? 'stroke-dasharray="7 4"' : '') + '/>' + s.map((v, k) => j ? '<rect x="' + (x([0, 50, 100, 150, 250][k]) - 3) + '" y="' + (y(v) - 3) + '" width="6" height="6" fill="white" stroke="#222"/>' : '<circle cx="' + x([0, 50, 100, 150, 250][k]) + '" cy="' + y(v) + '" r="3.5" fill="#222"/>').join('')).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 507 294"><rect width="507" height="294" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#222">' + grid + '<path d="M73 62V237h377" fill="none" stroke="#222"/>' + curves + '<path d="M90 22h31" stroke="#222" stroke-width="2"/><circle cx="105" cy="22" r="3"/><text x="128" y="27">Apoptotic</text><path d="M226 22h31" stroke="#222" stroke-width="2" stroke-dasharray="7 4"/><rect x="239" y="19" width="6" height="6" fill="white" stroke="#222"/><text x="264" y="27">Expressing ligand</text><text x="258" y="283" text-anchor="middle">Distance from crack (µm)</text><text transform="translate(18 156) rotate(-90)" text-anchor="middle">Osteocytes positive (%)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11508,6 +11519,7 @@ export const FIGURES = {
   'q4686-uptake.svg': uptake4686,
   'q4688-regional-flow.svg': build4688,
   'q4699-pressure.svg': pressure4699,
+  'q4738-injury-signals.svg': build4738,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
