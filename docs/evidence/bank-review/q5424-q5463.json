@@ -1,0 +1,1352 @@
+{
+  "range": [
+    5424,
+    5463
+  ],
+  "reviewedRevision": "88d0e6e68ceb509ad98f2d2daf3a9b0146e6e87a",
+  "reviewedAt": "2026-11-19T20:55:23Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "58f13485cd9698f610f914115098b235c54a7d1f1ffefcedc9fc409b0838985a",
+  "sourceChecks": {
+    "total": 250,
+    "printedFirstAidPage": 187,
+    "caseOrSupplementalSource": 63
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 66,
+    "quartiles": [
+      91,
+      114,
+      124
+    ],
+    "maximum": 154,
+    "optionMedian": 8.0,
+    "choices": {
+      "5": 30,
+      "6": 10
+    },
+    "figures": 4,
+    "tables": 2,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "practice-based-learning": 2,
+      "patient-care-diagnosis": 9,
+      "communication": 3
+    },
+    "systems": {
+      "multisystem": 4,
+      "reproductive-endocrine": 6,
+      "cardiovascular": 4,
+      "biostat-epi": 2,
+      "blood-immune": 5,
+      "behavioral-nervous": 4,
+      "respiratory-renal": 5,
+      "msk-skin": 5,
+      "gastrointestinal": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q5424",
+      "selected": "D",
+      "reason": "With both oxygen consumption and flow held constant, extraction fraction is inversely proportional to arterial oxygen content. At equal saturation this leaves 14/9 = 1.56 times the original value."
+    },
+    {
+      "id": "q5425",
+      "selected": "C",
+      "reason": "The apparently unaffected daughter has a one-half probability of carrying this sex-limited autosomal allele. Conditional on a male fetus, her one-half transmission probability yields 1/4 for disease."
+    },
+    {
+      "id": "q5426",
+      "selected": "A",
+      "reason": "Before treatment free carnitine is 50−10=40; during the episode it is 45−32=13, so the loss from the free rather than total pool is large."
+    },
+    {
+      "id": "q5427",
+      "selected": "B",
+      "reason": "Sinus depolarizations return before effective left atrial appendage contraction; transient mechanical stunning explains the low appendage velocity and temporary spontaneous echo contrast."
+    },
+    {
+      "id": "q5428",
+      "selected": "D",
+      "reason": "Program B has a larger cumulative proportion, 18/100 versus 12/100, while A has 10 versus 5 injuries per 1,000 participation hours."
+    },
+    {
+      "id": "q5429",
+      "selected": "A",
+      "reason": "The conjugate cannot cross the barrier, the unlinked antibody produces no effect, and the antigen-negative targets are sensitive to free drug. A small released antimitotic agent must leave the treated compartment and enter antigen-negative cells."
+    },
+    {
+      "id": "q5430",
+      "selected": "C",
+      "reason": "An uncomplicated simple ovarian cyst present before birth and regressing with an intact perfused ovary fits involution of a hormonally stimulated follicular cyst."
+    },
+    {
+      "id": "q5431",
+      "selected": "B",
+      "reason": "Target occupancy is already roughly 77–80% from day 2 onward. Its time course diverges from the delayed symptom improvement; the trial does not establish a named secondary adaptation."
+    },
+    {
+      "id": "q5432",
+      "selected": "C",
+      "reason": "Slow smooth simultaneous narrowing of pulmonary artery, vein and bronchus around old histoplasma-associated nodal calcification localizes to fibrosing mediastinitis and external collagen encasement."
+    },
+    {
+      "id": "q5433",
+      "selected": "B",
+      "reason": "Epigastric pain with characteristic pancreatic inflammation by MRI supports pancreatitis even with minimally elevated amylase. Marked hypertriglyceridemia, unremarkable biliary tract and normal liver/platelet studies favor a lipid-related cause."
+    },
+    {
+      "id": "q5434",
+      "selected": "A",
+      "reason": "Autosomal dominant loss-of-function in a macrophage membrane transporter with Kupffer-cell and splenic iron, low saturation and poor tolerance of venesection fits ferroportin deficiency, which impairs iron export to transferrin."
+    },
+    {
+      "id": "q5435",
+      "selected": "D",
+      "reason": "Intact medial and lateral patellar retinacula provide lateral pathways for quadriceps force across the disrupted patellar extensor chain."
+    },
+    {
+      "id": "q5436",
+      "selected": "D",
+      "reason": "Supplying preformed crystals removes the need for spontaneous nucleation. If mucin supplies a nucleus without changing either growth or solubility, both preparations grow similarly after seeding and eventually contain the same dissolved cholesterol concentration with solid present."
+    },
+    {
+      "id": "q5437",
+      "selected": "E",
+      "reason": "Retrograde passage from prostatic urethra to ejaculatory duct reaches the epididymis through the vas deferens; entering the other branch would lead into the seminal vesicle."
+    },
+    {
+      "id": "q5438",
+      "selected": "E",
+      "reason": "Recurrent bilateral medial clavicular/sternal sterile osteitis and hyperostosis with palmoplantar pustulosis strongly support SAPHO."
+    },
+    {
+      "id": "q5439",
+      "selected": "D",
+      "reason": "The successive LV-minus-aortic gradients are 50, 55, 25 and −10 mm Hg. Peak-to-peak difference is 180−155=25, giving 55 and 25."
+    },
+    {
+      "id": "q5440",
+      "selected": "B",
+      "reason": "Cells with the abnormal X active cannot mature efficiently into circulating B cells. Normal mature B cells therefore preferentially express the intact allele while retaining the variant X in their genomes."
+    },
+    {
+      "id": "q5441",
+      "selected": "E",
+      "reason": "Moving the sensitive and necessary clinical details into a private handoff while retaining the patient-requested bedside plan honors privacy, participation and continuity of care."
+    },
+    {
+      "id": "q5442",
+      "selected": "B",
+      "reason": "The exposed and opaque devices differ by (380−240) µg/L × 0.50 L=70 µg at their outlets. This identifies a postexpression handling difference before the infants' absorption."
+    },
+    {
+      "id": "q5443",
+      "selected": "D",
+      "reason": "After streptococcal infection small scaly lesions with neutrophils in parakeratotic stratum corneum and a positive family history indicate guttate psoriasis, through host inflammatory stimulation of epidermal turnover."
+    },
+    {
+      "id": "q5444",
+      "selected": "C",
+      "reason": "In the younger group disease-positive and disease-negative people each test positive 10% of the time, and the corresponding older proportion is 80% for both. The test separates age groups but adds no within-stratum discrimination."
+    },
+    {
+      "id": "q5445",
+      "selected": "C",
+      "reason": "Apixaban limits new clot formation and propagation while endogenous fibrinolysis gradually clears existing thrombus. This corrects the patient's specific expectation without equating persistent pain with failure."
+    },
+    {
+      "id": "q5446",
+      "selected": "C",
+      "reason": "The actual photograph shows a dry irregular pale plaque on the ocular surface temporal to the iris. Pancreatic malabsorption can cause vitamin A deficiency with conjunctival keratinization and vitamin K deficiency with impaired gamma-carboxylation of coagulation proteins."
+    },
+    {
+      "id": "q5447",
+      "selected": "D",
+      "reason": "A preserved IL-3 response shows shared beta and downstream machinery work. GM-CSF failure in healthy serum therefore localizes to its specific receptor alpha chain, impairing alveolar macrophage clearance of surfactant."
+    },
+    {
+      "id": "q5448",
+      "selected": "B",
+      "reason": "Meninigitic lymphocytic CSF after Lyme disease accompanies elevated opening pressure, papilledema with visual obscurations and a pressure-related abducens palsy."
+    },
+    {
+      "id": "q5449",
+      "selected": "D",
+      "reason": "Loss of inhibitory innervation impairs deglutitive relaxation, and concomitant loss of excitatory input impairs propagation and can lower resting LES pressure in Chagas esophagopathy."
+    },
+    {
+      "id": "q5450",
+      "selected": "A",
+      "reason": "The closed central cavity lies in the track of bladder dome to umbilicus, with no communication at either end, defining an infected urachal cyst."
+    },
+    {
+      "id": "q5451",
+      "selected": "B",
+      "reason": "Both simultaneously drawn samples produce reproducible results, so systemic glucose is represented by the peripheral 118. The bag contains 20,000 mg/dL, and the mixed fraction is (516−118)/(20,000−118) = 0.020. The native results table supplies both measurements."
+    },
+    {
+      "id": "q5452",
+      "selected": "E",
+      "reason": "The patient wants to understand postoperative and nonoperative daily function, not simply survival. Comparing probable courses and then eliciting what matters supports an informed patient-led choice."
+    },
+    {
+      "id": "q5453",
+      "selected": "A",
+      "reason": "A profound true early platelet decline and antibody binding that requires eptifibatide are consistent with drug-dependent platelet clearance. A functional receptor block alone does not explain the fall."
+    },
+    {
+      "id": "q5454",
+      "selected": "D",
+      "reason": "Correcting each recovery by its state's fraction gives 30/0.60 = 50 and 36/0.72 = 50 units entering bicarbonate. The higher exhaled amount is accounted for by recovery."
+    },
+    {
+      "id": "q5455",
+      "selected": "A",
+      "reason": "An inspiratory systolic regurgitant murmur and a new flail right-sided leaflet with its hinge intact localize traumatic damage to the subvalvular support. There is neither annular enlargement nor an apically displaced attachment."
+    },
+    {
+      "id": "q5456",
+      "selected": "C",
+      "reason": "After resolution of early cytokine release, recurrent fever with new cytopenias, sharp ferritin rise, falling fibrinogen and liver injury indicates a distinct immune effector cell-associated HLH-like syndrome."
+    },
+    {
+      "id": "q5457",
+      "selected": "A",
+      "reason": "Paternal transmission and a nuclear inner-mitochondrial-membrane fusion protein implicate dominant optic atrophy. Preserved ERG with temporal pallor supports optic nerve rather than diffuse retinal disease."
+    },
+    {
+      "id": "q5458",
+      "selected": "B",
+      "reason": "Filtered loads are 1.00 and 1.32 mg/min. Net secretions are therefore 1.15−1.00 = 0.15 and 1.62−1.32 = 0.30, an increase of 0.15 mg/min."
+    },
+    {
+      "id": "q5459",
+      "selected": "C",
+      "reason": "I inspected the film: the arthroplasty is on the patient's left. Stress shielding should affect the proximal left femoral cortex bypassed by load passing distally through the stem."
+    },
+    {
+      "id": "q5460",
+      "selected": "A",
+      "reason": "I inspected the cancellation display. Both halves contain appropriately marked complete circles but false markings only when each object's own left gap is overlooked, indicating object-centered left neglect."
+    },
+    {
+      "id": "q5461",
+      "selected": "E",
+      "reason": "Verapamil impairs L-type channel-dependent AV conduction and impairs beta-cell calcium entry needed for insulin release. Severe hyperglycemia with low C-peptide differentiates it from other listed cardioactive agents."
+    },
+    {
+      "id": "q5462",
+      "selected": "E",
+      "reason": "Risk of infection is 40/200 = 20% and 20/100 = 20%. Among infected adults, prolonged illness affects 12/40 = 30% in the higher-response group and 12/20 = 60% in the lower-response group."
+    },
+    {
+      "id": "q5463",
+      "selected": "B",
+      "reason": "The photograph shows peeling pale macerated interdigital epidermis with fissuring. The break provides a plausible portal of bacterial entry in the leg that repeatedly develops cellulitis."
+    }
+  ],
+  "styleComparison": {
+    "packet": 11,
+    "first": "q5424",
+    "last": "q5463",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 2,
+        "77to96": 12,
+        "97to127": 18,
+        "atLeast128": 8
+      },
+      "renderedStemBands": {
+        "atMost76": 5,
+        "77to96": 14,
+        "97to127": 14,
+        "atLeast128": 7
+      },
+      "answerOptions": {
+        "4": 0,
+        "5": 30,
+        "6": 10,
+        "7": 0
+      },
+      "authenticAcquisition": 3,
+      "originalRelationshipFigure": 1,
+      "inlineGraph": 0,
+      "stemResultsPanel": 10,
+      "multiColumnAnswer": 2,
+      "sectionedPatientChart": 0
+    },
+    "commissionedTargets": {
+      "packet": 11,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 31,
+        "6": 5,
+        "7": 0
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 1,
+        "standaloneStudyOrPopulation": 4
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 2
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5424",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "148e0898eeacf91a805fd524f7570b92ad2d86c4c6287645c12f34e485acd111",
+      "explanationDigest": "02f72ac1c8f1aa38529879a010c3218b8fc18aabd13922aa2c45eda5225a71ec",
+      "sourceChecksDigest": "2a8841a2de717332acd6493a0d01a1da457b8a3329b474b01e2d1f153722f2f3",
+      "independentSolves": [
+        {
+          "report": "numbered-comparisons-report.json",
+          "reason": "With both oxygen consumption and flow held constant, extraction fraction is inversely proportional to arterial oxygen content. At equal saturation this leaves 14/9 = 1.56 times the original value.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        190
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The changed item requires using constant flow and oxygen consumption to compute the reciprocal delivery fraction, 14/9 ≈ 1.56. Reviewed every ratio alternative; dapsone toxicity is clinical context and Fick mass balance supports the new inference, distinct from q290."
+    },
+    {
+      "id": "q5425",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "96928be94f16431a92d2cba550e1ce64da12c8ddcc2a6f271ce76869b8b0a3d0",
+      "explanationDigest": "9c15d2e4eacb2c305afe529bd8890e543753cd9c7f2f82d960a3518219c08fd8",
+      "sourceChecksDigest": "c426eed662d71bdaac2f9d8bd47d9321255e6d91ece8a160f12b9a2f643044e0",
+      "independentSolves": [
+        {
+          "report": "numbered-comparisons-report.json",
+          "reason": "The apparently unaffected daughter has a one-half probability of carrying this sex-limited autosomal allele. Conditional on a male fetus, her one-half transmission probability yields 1/4 for disease.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        646
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The affected heterozygous grandfather transmits with probability 1/2 and his untested daughter transmits with probability 1/2; the fetus is known to be male, giving 1/4. NIH inheritance guidance supports male-limited expression without excluding carrier daughters."
+    },
+    {
+      "id": "q5426",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c4b5a7c7ab1f7c3996d1001b7888fcf6748c44b2ac61ae790bbdc39d31d0012e",
+      "explanationDigest": "3334fdfa88dc66874c486a173292056d4dff42153c5f5b9c1120646fa232b246",
+      "sourceChecksDigest": "6f23e8676afa157466b37e05049d2ad93b580819c8f4be4997af0529fab03b9c",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Before treatment free carnitine is 50−10=40; during the episode it is 45−32=13, so the loss from the free rather than total pool is large.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        87
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Computed free carnitine independently as 40 and 13 µmol/L and fractional availability as 80% and approximately 29%. Clinical report 8740302 and the fatty-acid chapter support the association; concentrations do not establish a sole cause of hyperammonemia."
+    },
+    {
+      "id": "q5427",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "f6d5ba53c4126e4ee0a741afcaf588afb19c16aeb928359bed75a04a28fdf8de",
+      "explanationDigest": "1928f1cbb01a31a2746dc9aa6f5ef42c1ad12e7dbc0bbc2e15b57a5dd8929fa6",
+      "sourceChecksDigest": "d2b6985bbef6be2d4d8788c6ff0b06533caf2415a0bbbe61cd711ac25aa6487c",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Sinus depolarizations return before effective left atrial appendage contraction; transient mechanical stunning explains the low appendage velocity and temporary spontaneous echo contrast.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Serial TEE studies 8294679/8227792 support reduced appendage emptying and spontaneous echo contrast after electrical conversion. Maintained sinus rhythm and stable valves and ventricular function distinguish stunning from the other five possibilities."
+    },
+    {
+      "id": "q5428",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "730bd2c7da2c6816b14bd4c1ad5f3ea1bc51065aced86af228ee6f828565fd39",
+      "explanationDigest": "e256b77d683268e8d9317ada83cf3da3528b03f36fe401c40a632db1e06f914c",
+      "sourceChecksDigest": "9b6b0b1b66675abcc5ac71c0450823fd0d00791f5334ca627d48b8328d53b7d6",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Program B has a larger cumulative proportion, 18/100 versus 12/100, while A has 10 versus 5 injuries per 1,000 participation hours.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        256
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "IOC exposure-denominator methods and p256 support 12% vs 18% by athlete and 10 vs 5/1000 hours by participation time. The six answer combinations and their teach-backs were verified independently."
+    },
+    {
+      "id": "q5429",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "8f18652c2953ba07d3db4d773db37e386d1338d59bd246f74c8442aee8421624",
+      "explanationDigest": "f89a191d620fe83bd195ec4a0ecd50974003c1ecc239182077f6b7d39056e14c",
+      "sourceChecksDigest": "1d23eefdabb11314bef47f1d0533f4eaa9aed9b8ea9401eaf9d6bb8e5e27846e",
+      "independentSolves": [
+        {
+          "report": "numbered-comparisons-report.json",
+          "reason": "The conjugate cannot cross the barrier, the unlinked antibody produces no effect, and the antigen-negative targets are sensitive to free drug. A small released antimitotic agent must leave the treated compartment and enter antigen-negative cells.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        443
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The replacement tests a permeable cytotoxic payload across a barrier excluding antibody and cells; antigen-negative cells respond to free payload. Anti-CD30 conjugate study 20086002 supports this bystander mechanism, distinct from the q4737 diagnostic epitope."
+    },
+    {
+      "id": "q5430",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1a1e9d75dfd53eaf5b38b021488ff09dd465abd672e2a10c2746f48399753879",
+      "explanationDigest": "7dabf6a1dcfdcde3a628d2043403e6cc1c10cc6a8b72e1f06c56ad155ae77a97",
+      "sourceChecksDigest": "c8ffaedac9b5bb3d37fb4eb8c9fb3227c32a00b5262a37ba99f011e6c58746da",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "An uncomplicated simple ovarian cyst present before birth and regressing with an intact perfused ovary fits involution of a hormonally stimulated follicular cyst.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Serial fetal ovarian cyst studies 18207672/10949421 support postnatal regression of uncomplicated follicles. The evidence excludes a tract collection and makes hemorrhage, torsion or a postpubertal corpus luteum poor alternatives."
+    },
+    {
+      "id": "q5431",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "f3490abe254e550c4cc99a06331bf6a3da7a179e641f1c4f0a7db26a1af31b54",
+      "explanationDigest": "19cd8d68209112182c806a9902a133a1455a2c3d1a369dc91fdbf1d73cce3d6c",
+      "sourceChecksDigest": "371ce5bc6d26b156591933c1711e3de14a65c1717aaf1e6b7d53ab220bc4328a",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Target occupancy is already roughly 77–80% from day 2 onward. Its time course diverges from the delayed symptom improvement; the trial does not establish a named secondary adaptation.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        593
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "SERT PET study 15121647 supports the measured variable. Early similar occupancy with later different symptoms excludes merely delayed target occupancy while leaving specific downstream adaptations uncertain; numbers presented as illustrative."
+    },
+    {
+      "id": "q5432",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "72a7ad5fc5d18c2d3c9841cb8c860326dbc021e312faa2d93eac8779a9999c20",
+      "explanationDigest": "4d2a337cf380080fd1327cb3280c21f8401523c071948ec4b1fd083d90b34288",
+      "sourceChecksDigest": "73f5b57e36ed7915d73dbe268be69405fc8c93898f38d76ab0fe0abe66838aef",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Slow smooth simultaneous narrowing of pulmonary artery, vein and bronchus around old histoplasma-associated nodal calcification localizes to fibrosing mediastinitis and external collagen encasement.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        691
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Mayo cohort 22033450 and the vascular case report support combined extraluminal encasement after histoplasmosis. Here tissue location and composition matter; q3648 asks instead about the hemodynamic effect of blocking lung venous outflow."
+    },
+    {
+      "id": "q5433",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "3c5c9ee4909f3babb6898355deb32125a24e8291e075de2a1f252ec8c906f97c",
+      "explanationDigest": "950460c84bbd932ece4eebc3648bb4bf5b2b9fd278fe73cafb581b0d742c8670",
+      "sourceChecksDigest": "ccbc5287521128cc9e9ee352e6e171a3a8c24232a5c493bada4651574b3fa4d9",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Epigastric pain with characteristic pancreatic inflammation by MRI supports pancreatitis even with minimally elevated amylase. Marked hypertriglyceridemia, unremarkable biliary tract and normal liver/platelet studies favor a lipid-related cause.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        404
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Primary gestational hypertriglyceridemia case and 28826568 support pancreatitis despite nondiagnostic enzyme values. The narrative supplies characteristic pain and concordant MRI; no unsupported requirement for a threefold amylase level."
+    },
+    {
+      "id": "q5434",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "edc37aa351bf0c0051303b070c9421a1fb65dbe4725bd59989514344d8b9e8d8",
+      "explanationDigest": "1a152a9f6eba5b9cd4ec195243b478c08aa9bee44999983ef251f7beb22ec6a7",
+      "sourceChecksDigest": "17e87f950a0fb5ae4928a2c48654a32c43bb60b044ae455223b9e62ef629160b",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Autosomal dominant loss-of-function in a macrophage membrane transporter with Kupffer-cell and splenic iron, low saturation and poor tolerance of venesection fits ferroportin deficiency, which impairs iron export to transferrin.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        209
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Familial ferroportin study 11518736, First Aid p209 and the Kupffer/splenic distribution distinguish macrophage export failure from hepcidin deficiency, thalassemia and urinary loss; recurrent iron-restricted anemia explains intolerance of blood removal."
+    },
+    {
+      "id": "q5435",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "a70f83a275a80656bcb7e666d28fce3a1daffe0b002d7d1b7b3825838c041579",
+      "explanationDigest": "43b9c02f4920084b3d2107b441f71587617723f69dcdae287a8acc486fd714c9",
+      "sourceChecksDigest": "6c6ad88b89bb202a3ea06670a384b8c60946ff03027dc7748767488195ed5cf4",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Intact medial and lateral patellar retinacula provide lateral pathways for quadriceps force across the disrupted patellar extensor chain.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        466
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "AO Foundation clinical examination and p466 support preserved active extension after bony disruption if retinacula are intact. The five anatomic groups were checked for continuity with the lateral extension pathway."
+    },
+    {
+      "id": "q5436",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "c348219cc59d82875b4c2a202beacbf10e9c626ad72dec98a1b9a8870d6969a1",
+      "explanationDigest": "40c7ee02f93a41b0645d9a92c0d61e0f00119cb6972fc705ab6c4bdbcc4e1a67",
+      "sourceChecksDigest": "c5e06066fb01703ea804e79fb6dcc78eee6e76a02c773e5ce3232e262a68f816",
+      "independentSolves": [
+        {
+          "report": "matched-preparations-report.json",
+          "reason": "Supplying preformed crystals removes the need for spontaneous nucleation. If mucin supplies a nucleus without changing either growth or solubility, both preparations grow similarly after seeding and eventually contain the same dissolved cholesterol concentration with solid present.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        403
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Final revision contrasts seeded nucleation kinetics with equilibrium chemistry. Preformed seed should reduce a nucleation-only lag difference without altering dissolved cholesterol at equilibrium. Mucin studies 3655561/6428962 directly support the experiment's foundation."
+    },
+    {
+      "id": "q5437",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "e924a241981659d1c00f841f5c92f59fc5cafb2899eb7758c9b10d2610499077",
+      "explanationDigest": "f5a8fee17767deb6d075d2426fe38e291609a0398e7bb74fe1688dbaa3d8d5b7",
+      "sourceChecksDigest": "233d1e3fa51c4cd4ca1dad744691e971204f95917a64155e068789d3235f172e",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Retrograde passage from prostatic urethra to ejaculatory duct reaches the epididymis through the vas deferens; entering the other branch would lead into the seminal vesicle.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        644
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "First Aid pp644/671 and the urethro-ejaculatory reflux series place the vas between ejaculatory duct and epididymis. Other named ducts exit into urethra or seminal vesicle; the venous plexus has no ductal lumen."
+    },
+    {
+      "id": "q5438",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "fe16da72eab14e3b4bbdf71ac2dee8f84f2712938598376c18e73bde7d2b54de",
+      "explanationDigest": "1528c587370d08301ea982a30888e6ccb89b6fbfd7787d0698a5465e6e6670a9",
+      "sourceChecksDigest": "1dbaa4ca936b767f417df593067b4d7bd5387efde5a37755ca5c7a02588bc8c2",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Recurrent bilateral medial clavicular/sternal sterile osteitis and hyperostosis with palmoplantar pustulosis strongly support SAPHO.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The SAPHO series of 164 patients corroborates recurrent sterile sternocostoclavicular disease with palmoplantar eruptions. Bilaterality, time course, pre-antibiotic cultures and tissue exclude localized alternatives without assuming that all skin and bone episodes coincide."
+    },
+    {
+      "id": "q5439",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "1fa4721048247ef326bd2cc6db22d92137a97e77a90d66b3cd0eea0eccf2f52a",
+      "explanationDigest": "9bcc283d2445b6e7f73af4e776fbc5f8dbc20a30d119c4a9eda5ee8d87776fe6",
+      "sourceChecksDigest": "fa6f3046c698b883a75daad06b9188b6ce5c6c41e849ec96de0e5bed2f4fceb3",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The successive LV-minus-aortic gradients are 50, 55, 25 and −10 mm Hg. Peak-to-peak difference is 180−155=25, giving 55 and 25.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        292
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Verified all four instantaneous differences and separate pressure maxima. Peak-to-peak 25 is smaller than maximum instantaneous 55; clinical catheter literature supports the temporal distinction and the six numeric alternatives reflect distinct calculation errors."
+    },
+    {
+      "id": "q5440",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "a97260a0f44ce181aab2694149dc160e19703a3b28418497335a15474e984784",
+      "explanationDigest": "17ca13d09d804987a6b774006b3e1a1a36dd610309c2aa19a1166976625c8b2b",
+      "sourceChecksDigest": "f71c6e4ee6de5f10ae5593c86b2293c9a68081dcb6a4d7f8f1f69c8c0d70cbfa",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Cells with the abnormal X active cannot mature efficiently into circulating B cells. Normal mature B cells therefore preferentially express the intact allele while retaining the variant X in their genomes.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        114
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Study 2880293 confirmed selective X inactivation in carrier B cells. BTK-dependent selection is lineage specific, preserves the inactive variant chromosome in genomic DNA and does not require late reactivation."
+    },
+    {
+      "id": "q5441",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "5d682d194b808dc2b0de6624be98bb5e7a3c34a107bfec1a8839058ce3de3eae",
+      "explanationDigest": "5542682e2d0bffb446b3a925557dc3e67c25e9779054e912be45a21708ee432f",
+      "sourceChecksDigest": "885fc004fbe7d5d808f72244dcb8aabe92af6b7b744980dd6389588857715b22",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Moving the sensitive and necessary clinical details into a private handoff while retaining the patient-requested bedside plan honors privacy, participation and continuity of care.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        270
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "HHS safeguards and the confidentiality foundation on p270 support retaining a bedside update while moving sensitive, necessary professional handoff out of earshot. Each competing response fails a stated privacy, participation or safety need."
+    },
+    {
+      "id": "q5442",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "4f39675f3cd135f77cb93c206b53283403c7db7f0ef82d5bd9bfc4afdb2eb4dd",
+      "explanationDigest": "f711a2398373985cb9baf81cf0c8177653473b2f12a910d803d0a239e57236f4",
+      "sourceChecksDigest": "755794e0a74ed969a9a9bc1fbc1f1ac61ffaa2252e438f80c9b5d5227ff6a8e6",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The exposed and opaque devices differ by (380−240) µg/L × 0.50 L=70 µg at their outlets. This identifies a postexpression handling difference before the infants' absorption.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        65
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The two delivery masses are 120 and 190 µg; redirection and concentration units were checked. Human milk light-exposure study 3984726 supports photolability, with the observed 70-µg loss upstream of intestinal absorption."
+    },
+    {
+      "id": "q5443",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "9942a2d9777b024fdf0a29347548064695c4b962c57f75f0ee54643579fe9bfd",
+      "explanationDigest": "d9f47273b13921731b416ca191d0295b4a62511d9419b77bdd640ab02cbe9614",
+      "sourceChecksDigest": "03a74951de0ca496d7323f310cc9b2c7a4aeaf9481e77fc311d49cae86188eed",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "After streptococcal infection small scaly lesions with neutrophils in parakeratotic stratum corneum and a positive family history indicate guttate psoriasis, through host inflammatory stimulation of epidermal turnover.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        485
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Streptococcus-triggered cutaneous T-cell study 27056267 and p485 support delayed guttate psoriasis. Histologic parakeratosis/neutrophils and a sterile lesion distinguish it from direct growth or toxin rash during acute disease."
+    },
+    {
+      "id": "q5444",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "3aec11d7965e38804a521b0fafda4bcaa2e3bb9dd1820d69180eccbb3764a11e",
+      "explanationDigest": "083d688cde4a1d4ff85df98db4a6247e8e95599bef3512d520f73673af2454be",
+      "sourceChecksDigest": "348cd5257bc0a7afbacded721661e0e9564e895e731f7024942acc61677bdeb8",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "In the younger group disease-positive and disease-negative people each test positive 10% of the time, and the corresponding older proportion is 80% for both. The test separates age groups but adds no within-stratum discrimination.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        261
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The table yields positive likelihood ratios of 1 within both strata. Pooled sensitivity 66% and specificity 76% reflect the differing age structure. Direct classification methodology and p261 support the interpretation and exclude verification bias."
+    },
+    {
+      "id": "q5445",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "5313200c599df97375d6c644341096ba520da9206e72847d2f627ba033d76e99",
+      "explanationDigest": "98785ca446df29e716ff5f616343f6751b63e80d3beff8744009c9e098fc87ed",
+      "sourceChecksDigest": "d4b5ffe52395a82af26ac3f555f2b145b92bcf2e613be37efe0d24b8ad733584",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Apixaban limits new clot formation and propagation while endogenous fibrinolysis gradually clears existing thrombus. This corrects the patient's specific expectation without equating persistent pain with failure.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        419
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "NHS anticoagulant guidance and p419 support inhibition of propagation and prevention of new thrombosis, while endogenous pathways remove clot. Communicating early symptom trajectory does not require inferring endpoint from pain or scan."
+    },
+    {
+      "id": "q5446",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "92b49d0dec61c192f39a199fac09db3044226c8701dfebd2ebb8bf972385dff9",
+      "explanationDigest": "691d2239f3a106c57bd28ec3e324405429572b15a7b6f7e544a359dedaf44d86",
+      "sourceChecksDigest": "9363a88eee94f948f94ee6cabaad7330235b0556f2ee405f6606919ee955f0a0",
+      "independentSolves": [
+        {
+          "report": "three-visits-report.json",
+          "reason": "The actual photograph shows a dry irregular pale plaque on the ocular surface temporal to the iris. Pancreatic malabsorption can cause vitamin A deficiency with conjunctival keratinization and vitamin K deficiency with impaired gamma-carboxylation of coagulation proteins.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        64
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Inspected original clinical conjunctival photograph and final symptom-neutral student form. Its surface lesion plus the vitamin-responsive PT distinguish joint vitamin A/K deficiency from cataract, subconjunctival hemorrhage and capillary fragility; p64 and coagulation support both halves."
+    },
+    {
+      "id": "q5447",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "b8ef1b4203e0d5f26abf18924e6de00c334595dd99070f60f7b50f0adc2a7c01",
+      "explanationDigest": "41f2d0f5803a361189ac537deb6f0212dd843bf9b21c95aea85fcd4cbdba3e4a",
+      "sourceChecksDigest": "81e55aa4d0f8e6b004847f2a9e2afd0b3a81344f729092d262eb2885f0acede5",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "A preserved IL-3 response shows shared beta and downstream machinery work. GM-CSF failure in healthy serum therefore localizes to its specific receptor alpha chain, impairing alveolar macrophage clearance of surfactant.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Human hereditary GM-CSF receptor study 20622029 supports alpha-chain PAP. Preserved IL-3 response separates ligand-specific receptor failure from loss of shared beta or signal pathways; serum/washed-cell controls distinguish extracellular blockade."
+    },
+    {
+      "id": "q5448",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "93ab46e352643208f157f26715ce29375a93687039c00ac892e7d552a6184a20",
+      "explanationDigest": "20b400b4a7dd6e54d2b56c92961642402a05c4e16cebd1dcf0e9b95c8624a6af",
+      "sourceChecksDigest": "346ba88c547b8ef651dcb8be9ebe529465c92e8984bbe81c11b7b5c6bf130899",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Meninigitic lymphocytic CSF after Lyme disease accompanies elevated opening pressure, papilledema with visual obscurations and a pressure-related abducens palsy.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        144
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Pediatric Lyme papilledema cohorts support transient diplopia and visual obscurations with high opening pressure in meningitis. CSF lymphocytic inflammation is incompatible with idiopathic intracranial hypertension; ocular motility localizes to CN VI."
+    },
+    {
+      "id": "q5449",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "fdf9249499c15b0e82204a14ead573949a0c0989602b5229f655f5b3fe7471ea",
+      "explanationDigest": "f85d2c78099c9569f625b61e14e949a02495cc961a6ac5c58bcdacf5e248be59",
+      "sourceChecksDigest": "a9063dab393fe57441f8eb18f6360aaa1052c98d8cae9538fa6ac1317006acf0",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Loss of inhibitory innervation impairs deglutitive relaxation, and concomitant loss of excitatory input impairs propagation and can lower resting LES pressure in Chagas esophagopathy.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        383
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Comparative manometry studies 11414294 and 2108007 support low or normal basal LES pressure in Chagas esophagopathy. Loss of both excitatory and inhibitory enteric pathways explains impaired propulsion and deglutitive relaxation independently of basal tone."
+    },
+    {
+      "id": "q5450",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "7ffa8ffcbb97662c09f081654bfb9fa6c5de3340c3497538ba7c7fd89c9aab14",
+      "explanationDigest": "3f72dc39b084402289ace6ca54e4297aee2619c9ec86b0e34f467c8cda056e30",
+      "sourceChecksDigest": "64a596b4846b375ce7cdb8930810a1b9be3247189358c62844d7f7cefa0cd08b",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The closed central cavity lies in the track of bladder dome to umbilicus, with no communication at either end, defining an infected urachal cyst.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        286
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "First Aid pp286/636 and pediatric urachal cyst reports support an infected central remnant. Two sealed ends and the extraperitoneal path from umbilicus to bladder exclude urinary/vitelline fistulas and a vesicourachal diverticulum."
+    },
+    {
+      "id": "q5451",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "03864a2d0c0b394cf6f99ecd4aa80330b5ba3ef7bde65036e3fdcea98a548754",
+      "explanationDigest": "fe62b4f967f322b46b2736c67161d180d0b791e521f64c62bcf97fe2ebfb15f7",
+      "sourceChecksDigest": "dd8937c81b987d59e287bbab2067985971e596d5d0ff5e8c42fb0bfe18aeefcc",
+      "independentSolves": [
+        {
+          "report": "three-visits-report.json",
+          "reason": "Both simultaneously drawn samples produce reproducible results, so systemic glucose is represented by the peripheral 118. The bag contains 20,000 mg/dL, and the mixed fraction is (516−118)/(20,000−118) = 0.020. The native results table supplies both measurements.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Substitute asks for an approximate specimen mixture fraction, not an insulinoma diagnosis. With 20,000 mg/dL in the solution, roughly 2% admixed with 118 mg/dL gives 516 mg/dL. Paired draws and nutrition-contamination literature support the explanation."
+    },
+    {
+      "id": "q5452",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "33310e8d13d205b0fad0893932ec9dfb237272d86a068558db4fb87c6ce97653",
+      "explanationDigest": "9aba1807cd13b8dbd129bc8dd0fe82eecd9e2667ce2951e96fd8d7426fa53d89",
+      "sourceChecksDigest": "c17c156a7e237181c8661e1cab42b7a2571cc8a6d328e479f4ec6068c7ead957",
+      "independentSolves": [
+        {
+          "report": "three-visits-report.json",
+          "reason": "The patient wants to understand postoperative and nonoperative daily function, not simply survival. Comparing probable courses and then eliciting what matters supports an informed patient-led choice.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        269
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The replacement requires comparing concrete functional trajectories on either side of high-risk surgery. The Best Case/Worst Case prospective report 28146230 and patient-priority study 36519912 support the approach; empathy alone cannot choose among the final alternatives."
+    },
+    {
+      "id": "q5453",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "0c059e7123b175e9d970864ca26ac01ee920bd1df93d804af349ba3336a163dc",
+      "explanationDigest": "d678d36da0afb4d086823bb5efae58b6d5fd9b52a6529ee6e2bd41f244e14b03",
+      "sourceChecksDigest": "6c1a67d3cb4066ef1ea220fc4c4d5e79c59d7f9bb9f6ca2361c087dafa586c13",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "A profound true early platelet decline and antibody binding that requires eptifibatide are consistent with drug-dependent platelet clearance. A functional receptor block alone does not explain the fall.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        442
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The eptifibatide-specific antibody series 12200368 supports rapid drug-dependent platelet clearance despite no prior recognized exposure. Citrated sample, smear and negative PF4 separate a low count from functional blockade, clumping, TTP or HIT."
+    },
+    {
+      "id": "q5454",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "29b3133671dbc56267b73a336523e2aeb1c6b30daa4efc8366ddb71226a22f9c",
+      "explanationDigest": "43c4d6be36bb33a53d6f7b7e8fc195c56d42d7a3b5e941e5a20896b0fd5a34e0",
+      "sourceChecksDigest": "f70512659e7fcd58e385011015f4169222856c295825404b0fc7e153bb7a4d8b",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Correcting each recovery by its state's fraction gives 30/0.60 = 50 and 36/0.72 = 50 units entering bicarbonate. The higher exhaled amount is accounted for by recovery.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Corrected tracer oxidation was 30/0.60=36/0.72=50. Direct bicarbonate recovery study 2551178 supports state-dependent breath recovery; all competing calculations distinguish raw versus recovery-corrected signal."
+    },
+    {
+      "id": "q5455",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "960007f77131edb71d3713712b8aab8933b26d47751a6e4fc8f9db0017cc6450",
+      "explanationDigest": "14c537b31089fb3bace19c3aa32dc54b6f7c0e68ba64ae6d462db844f314becc",
+      "sourceChecksDigest": "908a650ab6faa103ee63b9dc99405df9fb52324f28844a69f0623776f9d5fc5f",
+      "independentSolves": [
+        {
+          "report": "three-records-report.json",
+          "reason": "An inspiratory systolic regurgitant murmur and a new flail right-sided leaflet with its hinge intact localize traumatic damage to the subvalvular support. There is neither annular enlargement nor an apically displaced attachment.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        292
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Final basal leaflet attachment language is anatomically clear. Traumatic papillary rupture study 23232298 supports excessive systolic leaflet motion with normal annulus, distinguishing acute loss of support from Ebstein displacement or secondary regurgitation."
+    },
+    {
+      "id": "q5456",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "972cf120cab7ae1dd007eb825919a1994791e8bc45cb93599d9f5f8c75bd857a",
+      "explanationDigest": "00399f5cd2030a2792e265cd84e31d80a1ddf0940a0ac8686822c05fbe32404f",
+      "sourceChecksDigest": "490ea0334f697dbeb3f3b2e24a52562c293bdc79c58becaa1b5b468c03c3e357",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "After resolution of early cytokine release, recurrent fever with new cytopenias, sharp ferritin rise, falling fibrinogen and liver injury indicates a distinct immune effector cell-associated HLH-like syndrome.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Verified current ASTCT consensus PMID 42711241 against the linked 2026 article, with earlier syndrome-specific consensus 36906275. Ferritin, fibrinogen, cytopenias, transaminitis and intervening clinical recovery support IEC-HS over early CRS and neurotoxicity."
+    },
+    {
+      "id": "q5457",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "72b9974c229e1269fcf6994a1a2573dd812d8928247f34c8e40e76bfd3e37335",
+      "explanationDigest": "6db830336a62bbc6f59735904e379d2332939695782468dc9bc525f975c981b3",
+      "sourceChecksDigest": "17579b6632f7a8f5761a6034812d9bab58655f99b71f620c4fbe635c3f2ad48b",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Paternal transmission and a nuclear inner-mitochondrial-membrane fusion protein implicate dominant optic atrophy. Preserved ERG with temporal pallor supports optic nerve rather than diffuse retinal disease.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "OPA1 family study 17415700 supports temporal disc pallor, early central optic deficits and autosomal dominant inheritance. Father-to-son segregation distinguishes the nuclear mitochondrial disorder from Leber hereditary optic neuropathy."
+    },
+    {
+      "id": "q5458",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "128ca10a5a624e24fc81255b08bcced11479ddb8833c3d217803bbbeff82a45f",
+      "explanationDigest": "8cfa7d70e1c94e8a1e84c73da5486cec5ee2f0b548b09d1dfac3fe56da2acf18",
+      "sourceChecksDigest": "1d0d5e61a6cc9966a2daa4ad159f3eea46ba468fc1f330db1450f131890ac35f",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Filtered loads are 1.00 and 1.32 mg/min. Net secretions are therefore 1.15−1.00 = 0.15 and 1.62−1.32 = 0.30, an increase of 0.15 mg/min.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        600
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Recalculated filtered rates 1.00 and 1.32 mg/min, secreted rates 0.15 and 0.30, difference +0.15. PMID 9550637 and p600 support discriminating secretion from meal-associated filtration change."
+    },
+    {
+      "id": "q5459",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "39b5352aa1a6efc5b4de80d8290e045ddaea6ea16ae5a32a817958b13fce8066",
+      "explanationDigest": "36f9a95eb7b0ee06cb36aa6867f26fad094c530ddc97bc4826dff465c368b8d5",
+      "sourceChecksDigest": "618c61f9c5df6d8295e9d3d3fedfac7817908a287968ad2dc4c6cb02647e32d0",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "I inspected the film: the arthroplasty is on the patient's left. Stress shielding should affect the proximal left femoral cortex bypassed by load passing distally through the stem.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the original pelvis film and the side marker in the clinical form. The implanted left stem bypasses proximal medial femoral load; longitudinal study 11409458 supports local stress shielding rather than a pelvic or contralateral process."
+    },
+    {
+      "id": "q5460",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "a0cebe3496e014e76d942de0283c657ce6c48923a241df3b0a74128d0ed122c9",
+      "explanationDigest": "6ff4b72439f690dabc8a4998f9ac7473d4a1fd12f69a31a618819a9202ad1259",
+      "sourceChecksDigest": "e3e02655745cffab817e4206cbade9c3e38a05ea3c3eedb4d69b3dd60f03a750",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "I inspected the cancellation display. Both halves contain appropriately marked complete circles but false markings only when each object's own left gap is overlooked, indicating object-centered left neglect.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Examined the rendered original cancellation record and both halves of the page. Failure to detect a left-sided gap follows each object, even on the right of the page. Study 22608082 differentiates object- and viewer-centered neglect."
+    },
+    {
+      "id": "q5461",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "7aba561b9109726b630300ec3410a866b2189de63fccfa86836a6bdd3ab4b18b",
+      "explanationDigest": "f2c857fd4baa20d4cb1a9fe13a05e6cfd138139b8cb9530bd5def32af1129a78",
+      "sourceChecksDigest": "aaed79e526fa35f8ad5193a04859a05b768fc90a70cd287f53414338a8ac2c2c",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Verapamil impairs L-type channel-dependent AV conduction and impairs beta-cell calcium entry needed for insulin release. Severe hyperglycemia with low C-peptide differentiates it from other listed cardioactive agents.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        322
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Clinical overdose series 17855820 supports the combined finding of hyperglycemia and nodal depression. First Aid cardiovascular drug foundation supports L-type blockade; beta blockade, venodilators and isolated vasodilation fail the endogenous-insulin finding."
+    },
+    {
+      "id": "q5462",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "ef393b26b00135241854e34f79af3cfe6e9d674c82d9b0655a5e1dcb079946b2",
+      "explanationDigest": "d81be4214510ba64a1a77b996fe1c6e6f6f13a097fc82348bd22eefdde71fe44",
+      "sourceChecksDigest": "8ffdd608b906deafabf2ae68f1644a810874ec1fdfb2c90bb6530cd4b83c9ce8",
+      "independentSolves": [
+        {
+          "report": "household-counts-report.json",
+          "reason": "Risk of infection is 40/200 = 20% and 20/100 = 20%. Among infected adults, prolonged illness affects 12/40 = 30% in the higher-response group and 12/20 = 60% in the lower-response group.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        166
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The independent reader cleared the final denominator comparison. The incidence fraction is 20% in each exposed group, while prolonged symptoms among cases are 30% and 60%. The T-cell study 22286307 supports the context without assigning causation to these illustrative data."
+    },
+    {
+      "id": "q5463",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "4431e6d3739d31ceb14e75b662d899a6bfdb0cba7113641dee88acb23cf199d2",
+      "explanationDigest": "259587de17f0caaee2381535442054702b6eccd098495fcd1fa8a56d8dddd025",
+      "sourceChecksDigest": "c9866dbe100cdc36b61c60504d6eac59d97cbe472b790defaddb2e3c97f34cfd",
+      "independentSolves": [
+        {
+          "report": "three-records-report.json",
+          "reason": "The photograph shows peeling pale macerated interdigital epidermis with fissuring. The break provides a plausible portal of bacterial entry in the leg that repeatedly develops cellulitis.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        488
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Inspected the newly added CDC clinical toe-web photo; the superficial fissure and white maceration support a portal for bacterial cellulitis with ipsilateral tinea. The case-control study 10364117 supports this site without implying that the fungus causes bacteremia."
+    }
+  ]
+}

@@ -11529,6 +11529,21 @@ function build5407() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="470" height="243" viewBox="0 0 470 243"><rect width="470" height="243" fill="white"/><g font-family="Arial, sans-serif" font-size="13" fill="#222"><text x="235" y="18" text-anchor="middle">Change in impedance during one episode</text>' + body + '<path d="M 141 194 H 421" fill="none" stroke="#333"/>' + ticks + '<text x="281" y="236" text-anchor="middle">Time (seconds)</text></g></svg>';
 }
 
+function cancellationRecord5460() {
+  const rows = [['right', 'closed', 'left', 'closed', 'right', 'left'], ['left', 'right', 'closed', 'left', 'closed', 'right'], ['closed', 'left', 'right', 'right', 'left', 'closed']];
+  const shapes = [];
+  rows.forEach((row, iy) => row.forEach((type, ix) => {
+    const x = 45 + 81 * ix;
+    const y = 39 + 91 * iy;
+    if (type === 'closed') shapes.push('<circle cx="' + x + '" cy="' + y + '" r="20"/>');else {
+      const rotate = type === 'left' ? 180 : 0;
+      shapes.push('<path transform="translate(' + x + ' ' + y + ') rotate(' + rotate + ')" d="M18.13 8.45 A20 20 0 1 1 18.13 -8.45"/>');
+    }
+    if (type !== 'right') shapes.push('<path d="M' + (x - 6) + ' ' + (y + 29) + 'l12 12m0 -12l-12 12" stroke-width="2.2"/>');
+  }));
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 273"><rect width="496" height="273" fill="white"/><g fill="none" stroke="#202020" stroke-width="3" stroke-linecap="round">' + shapes.join('') + '</g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11992,6 +12007,7 @@ export const FIGURES = {
   'q5372-paired.svg': build5372,
   'q5387-caliber.svg': airwayCaliber5387,
   'q5407-levels.svg': build5407,
+  'q5460-record.svg': cancellationRecord5460,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
