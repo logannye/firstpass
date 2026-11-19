@@ -1,5 +1,5 @@
 {
-  "total": 87,
+  "total": 91,
   "cdc": {
     "count": 20,
     "library": "https://phil.cdc.gov/",
@@ -20,10 +20,11 @@
     ]
   },
   "usGovernment": {
-    "count": 5,
+    "count": 6,
     "agencies": [
       "Armed Forces Institute of Pathology",
       "National Cancer Institute",
+      "National Eye Institute",
       "National Eye Institute, National Institutes of Health",
       "U.S. Department of Energy Human Genome Program"
     ]
@@ -37,11 +38,12 @@
     ]
   },
   "cc0": {
-    "count": 47,
+    "count": 50,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
       "Makysm",
+      "Mikael Häggström",
       "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features ( List of HIPAA identifiers ) in the media and case information ( See also HIPAA case reports guidance ).",
       "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Written informed consent was obtained from the individual, including online publication.",
       "Mikael Häggström, M.D.",

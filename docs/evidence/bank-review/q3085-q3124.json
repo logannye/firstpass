@@ -1,0 +1,259 @@
+{
+  "range": [
+    3085,
+    3124
+  ],
+  "reviewedRevision": "356230d4defe6a040b75ec8cabd89d005cf0afd0",
+  "reviewedAt": "2026-11-19T01:13:50Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "911b487a3e7bd24ca6266fbfadd1d340eeca22496507986ca93fec4a5342492b",
+  "sourceChecks": {
+    "total": 245,
+    "printedFirstAidPage": 178,
+    "caseOrSupplementalSource": 67
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 48,
+    "quartiles": [
+      67,
+      78,
+      89
+    ],
+    "maximum": 144,
+    "optionMedian": 7,
+    "choices": {
+      "5": 33,
+      "4": 1,
+      "6": 6
+    },
+    "figures": 4,
+    "tables": 0,
+    "labs": 0,
+    "competencies": {
+      "communication": 3,
+      "medical-knowledge": 27,
+      "practice-based-learning": 2,
+      "patient-care-diagnosis": 8
+    },
+    "systems": {
+      "social-sciences": 3,
+      "behavioral-nervous": 6,
+      "reproductive-endocrine": 6,
+      "biostat-epi": 2,
+      "gastrointestinal": 2,
+      "respiratory-renal": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "human-development": 2,
+      "blood-immune": 4,
+      "multisystem": 3
+    },
+    "licensedClinicalImages": 4,
+    "originalDrawings": 0
+  },
+  "blindReview": [
+    {
+      "id": "q3085",
+      "selected": "D",
+      "reason": "Aphasia limits spoken output but the patient can make reliable choices with his board. Use it to assess decision-specific understanding, appreciation and reasons before acting on a gesture or seeking surrogate consent."
+    },
+    {
+      "id": "q3086",
+      "selected": "E",
+      "reason": "Reduced clearance explains both rising concentration and prolonged half-life. Valproate inhibits glucuronidation of lamotrigine; the unchanged unbound fraction argues against displacement."
+    },
+    {
+      "id": "q3087",
+      "selected": "E",
+      "reason": "Ritonavir inhibits CYP3A-mediated clearance of fluticasone. Increased exogenous steroid effect causes Cushingoid changes, suppresses ACTH and lowers endogenous cortisol measured by the specific assay."
+    },
+    {
+      "id": "q3088",
+      "selected": "C",
+      "reason": "The ratio is 2%/4% = 10%/20% = 0.5 in both rows. The absolute risk reductions are 2 versus 10 percentage points. Only the absolute scale changes."
+    },
+    {
+      "id": "q3089",
+      "selected": "B",
+      "reason": "Flagellated structures inside a giant-cell reaction next to the testicular end of a divided vas indicate a sperm granuloma caused by sperm leakage. A local leak does not reestablish transit into the ejaculate."
+    },
+    {
+      "id": "q3090",
+      "selected": "F",
+      "reason": "Through the dilated pupil I see pale elevated folded tissue carrying branching vessels, including a broad fold next to a dark and bright red zone. Elevation of retina rather than blood alone in vitreous explains the regional field loss."
+    },
+    {
+      "id": "q3091",
+      "selected": "B",
+      "reason": "The serum–ascites gradient is only 0.7 g/dL. The fluid's amylase exceeds serum by more than thirtyfold after pancreatitis, indicating direct leakage of pancreatic secretions into the peritoneum."
+    },
+    {
+      "id": "q3092",
+      "selected": "B",
+      "reason": "The sibling recurrence, lobulated periarticular mineralization and failure to excrete phosphate appropriately despite preserved filtration are characteristic of hyperphosphatemic familial tumoral calcinosis. The parathyroid and calcium values and the direction of phosphate handling exclude the other systemic options."
+    },
+    {
+      "id": "q3093",
+      "selected": "A",
+      "reason": "At a constant filtration rate, a lower plasma bicarbonate concentration reduces its filtered load. Less bicarbonate is available for urinary loss despite persistent proximal carbonic anhydrase inhibition."
+    },
+    {
+      "id": "q3094",
+      "selected": "D",
+      "reason": "Overdiagnosis is detection of genuine disease that would never have become clinically consequential. The response distinguishes this from a false positive, addresses treatment harms and asks how the patient weighs them."
+    },
+    {
+      "id": "q3095",
+      "selected": "A",
+      "reason": "Blood supplied by the bronchial circulation can leak into pulmonary arterial infarcted alveolar tissue, producing the red peripheral wedge. The demonstrated arterial obstruction and alveolar necrosis support a hemorrhagic pulmonary infarct."
+    },
+    {
+      "id": "q3096",
+      "selected": "B",
+      "reason": "On the actual film the femoral head remains located, with a subtle denser oblique band across the subcapital neck. Impaction overlaps/compresses trabeculae, producing opacity without the displacement or time required for a mature callus."
+    },
+    {
+      "id": "q3097",
+      "selected": "C",
+      "reason": "The volatile three-carbon ketone body is acetone, formed by spontaneous decarboxylation of the four-carbon ketone body acetoacetate."
+    },
+    {
+      "id": "q3098",
+      "selected": "C",
+      "reason": "A cold-precipitable complex of monoclonal IgM rheumatoid factor and IgG in hepatitis C suggests mixed cryoglobulinemia. Classical-pathway activation disproportionately depletes C4, with lesser C3 reduction."
+    },
+    {
+      "id": "q3099",
+      "selected": "B",
+      "reason": "High fever and toxic worsening after croup-like symptoms, poor response to epinephrine, a normal epiglottis and adherent purulent tracheal material identify bacterial tracheitis."
+    },
+    {
+      "id": "q3100",
+      "selected": "C",
+      "reason": "Each atrial impulse reaches the proximal His bundle on time. Failure to activate the ventricle on a dropped beat therefore localizes to conduction tissue distal to the recorded His potential."
+    },
+    {
+      "id": "q3101",
+      "selected": "D",
+      "reason": "The table shows a peak of 8.7 cm/year before menarche, followed by gradual deceleration to 4.1 cm/year with otherwise normal development. The peak female pubertal growth spurt usually precedes menarche."
+    },
+    {
+      "id": "q3102",
+      "selected": "D",
+      "reason": "The fever, tender fundus and purulent malodorous lochia soon after cesarean delivery with prolonged rupture are characteristic of postpartum endometritis. Wound, urinary and breast localization are unsupported."
+    },
+    {
+      "id": "q3103",
+      "selected": "C",
+      "reason": "Acknowledging the privacy lapse and premature transition to staging, apologizing, and inviting the patient to explain the impact addresses the damaged relationship before attempting more education."
+    },
+    {
+      "id": "q3104",
+      "selected": "B",
+      "reason": "Loss of hepatic sinusoidal fenestrations and new basement membrane impede exchange toward the space of Disse. Isolated hepatocytes retain normal uptake, localizing the defect to access across the sinusoidal wall."
+    },
+    {
+      "id": "q3105",
+      "selected": "E",
+      "reason": "S. aureus bacteremia with focal spinal percussion pain followed by radicular pain, a sensory level, pyramidal weakness and urinary retention indicates infected epidural compression of the thoracic cord."
+    },
+    {
+      "id": "q3106",
+      "selected": "B",
+      "reason": "The histology and ongoing gluten exposure support celiac disease. Profound selective IgA deficiency prevents adequate synthesis of IgA anti-tTG despite preserved B cells and other immunoglobulin classes."
+    },
+    {
+      "id": "q3107",
+      "selected": "C",
+      "reason": "Equivalent immediate dye entry after identical injury establishes comparable membrane injury. Persistent entry only in affected fibers indicates failed calcium-dependent sarcolemmal sealing, rather than a junctional or contractile defect."
+    },
+    {
+      "id": "q3108",
+      "selected": "B",
+      "reason": "Hemoconcentration with hypoalbuminemia and local swelling before substantial dilution, in the absence of bleeding or renal protein loss, indicates leakage of protein-rich plasma across injured capillaries into tissue."
+    },
+    {
+      "id": "q3109",
+      "selected": "D",
+      "reason": "Risperidone blocks tuberoinfundibular dopamine signaling, elevating prolactin; this suppresses pulsatile GnRH, reduces gonadotropin drive and lowers ovarian estradiol production."
+    },
+    {
+      "id": "q3110",
+      "selected": "C",
+      "reason": "Urate oxidation generates peroxide, which puts G6PD-deficient erythrocytes at risk of oxidative injury. G6PD supplies the NADPH that keeps glutathione reduced."
+    },
+    {
+      "id": "q3111",
+      "selected": "D",
+      "reason": "The low-power section has a domed, appreciably circumscribed dermal proliferation beneath continuous epithelium. The small papule has persisted since adolescence. A benign dermal nevus typically shows maturation with depth, so the deeper cells should be smaller. The other findings would instead point toward malignancy."
+    },
+    {
+      "id": "q3112",
+      "selected": "C",
+      "reason": "Hepatic metastases allow mediators to reach the right heart. Pulmonary metabolism of circulating serotonin and other mediators ordinarily spares the left-sided valves in the absence of a right-to-left shunt."
+    },
+    {
+      "id": "q3113",
+      "selected": "C",
+      "reason": "Hours after repeat antigen exposure, localized neutrophilic vasculitis with vessel-wall immunoglobulin and complement is an Arthus reaction. Generalized serum sickness develops on a different time course."
+    },
+    {
+      "id": "q3114",
+      "selected": "D",
+      "reason": "A well-oriented patient repeatedly develops sustained high energy, little need for sleep and grandiosity only during glucocorticoid courses. The close temporal relationship to prednisone and resolution between courses support a medication-induced mood syndrome."
+    },
+    {
+      "id": "q3115",
+      "selected": "A",
+      "reason": "A descending pulmonary venous channel with a stenotic diaphragmatic passage toward the portal system identifies obstructed infracardiac anomalous pulmonary venous return. Pulmonary edema and necessary atrial right-to-left flow explain cyanosis."
+    },
+    {
+      "id": "q3116",
+      "selected": "D",
+      "reason": "Fever, edema, pleural effusions and lung infiltrates during tretinoin-associated promyelocyte maturation fit differentiation syndrome with inflammatory capillary leakage. Preserved LV function weighs against anthracycline cardiomyopathy."
+    },
+    {
+      "id": "q3117",
+      "selected": "C",
+      "reason": "Minimal unabsorbed enteral tracer together with labeled expired CO2 supports metabolism of glutamine by gut and other splanchnic tissues before it reaches the systemic circulation intact."
+    },
+    {
+      "id": "q3118",
+      "selected": "A",
+      "reason": "The intravenous calcium tracer acts as a reference for postabsorption distribution and excretion. A larger dose-adjusted oral/IV recovery ratio indicates greater fractional intestinal calcium absorption."
+    },
+    {
+      "id": "q3119",
+      "selected": "A",
+      "reason": "Pale coiled foreign material is apposed to multinucleated giant cells in a collagen-rich field. Uniform parallel birefringent filaments would support suture material. Giant-cell markers identify the response but not the source."
+    },
+    {
+      "id": "q3120",
+      "selected": "D",
+      "reason": "Exact repetition of unfamiliar sound sequences survives profound difficulty extracting meaning from spoken language. Thus auditory input can still drive the speech output network."
+    },
+    {
+      "id": "q3121",
+      "selected": "A",
+      "reason": "Symmetric mobile but thin bowed folds with a spindle-shaped gap indicate age-related atrophy and incomplete glottic closure. The mobile folds and smooth contours argue against unilateral paralysis or a focal lesion."
+    },
+    {
+      "id": "q3122",
+      "selected": "C",
+      "reason": "Each arm lost 20 of 100 patients, yet 18 treated patients versus two placebo patients left after reporting poor relief. A complete-case result may selectively omit worse treated outcomes despite identical follow-up percentages."
+    },
+    {
+      "id": "q3123",
+      "selected": "A",
+      "reason": "Falling donor-derived HbA and a recipient HbS concentration below its own pretransfusion level, with severe hemolysis and no blood loss, indicate destruction of donor and recipient red cells in posttransfusion hyperhemolysis."
+    },
+    {
+      "id": "q3124",
+      "selected": "E",
+      "reason": "A lymphocyte-predominant exudate and granulomatous tissue in confirmed tuberculosis fit a delayed cellular response to mycobacterial antigens, involving local reactivation of antigen-specific T cells."
+    }
+  ]
+}
