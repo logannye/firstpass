@@ -11089,6 +11089,52 @@ function build4738() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 507 294"><rect width="507" height="294" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#222">' + grid + '<path d="M73 62V237h377" fill="none" stroke="#222"/>' + curves + '<path d="M90 22h31" stroke="#222" stroke-width="2"/><circle cx="105" cy="22" r="3"/><text x="128" y="27">Apoptotic</text><path d="M226 22h31" stroke="#222" stroke-width="2" stroke-dasharray="7 4"/><rect x="239" y="19" width="6" height="6" fill="white" stroke="#222"/><text x="264" y="27">Expressing ligand</text><text x="258" y="283" text-anchor="middle">Distance from crack (µm)</text><text transform="translate(18 156) rotate(-90)" text-anchor="middle">Osteocytes positive (%)</text></g></svg>';
 }
 
+function water4765() {
+  let ticks = '';
+  for (let n = 0; n <= 35; n += 5) {
+    let y = 222 - n * 5;
+    ticks += '<path d="M79 ' + y + 'h7" stroke="#222"/><text x="69" y="' + (y + 5) + '" text-anchor="end">' + n + '</text>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 295"><rect width="520" height="295" fill="white"/><g fill="#191919" font-family="Arial,sans-serif" font-size="17"><path d="M86 35V222H463" stroke="#222" fill="none"/>' + ticks + '<rect x="143" y="122" width="78" height="100" fill="#969696" stroke="#222"/><rect x="324" y="72" width="78" height="150" fill="#969696" stroke="#222"/><text x="182" y="248" text-anchor="middle">Nasal</text><text x="363" y="248" text-anchor="middle">Oral</text><text x="270" y="280" text-anchor="middle">Breathing route</text><text x="27" y="134" text-anchor="middle" transform="rotate(-90 27 134)">Net water added (mg/L)</text></g></svg>';
+}
+
+function build4772() {
+  const sites = [['Left upper pole', 0.145, 0.54], ['Left lower pole', 0.048, 0.89], ['Right upper pole', 0.047, 0.9], ['Right lower pole', 0.05, 0.87]];
+  const parts = sites.map(([title, t, a], j) => {
+    const ox = 62 + 241 * (j % 2),
+      oy = 112 + 119 * Math.floor(j / 2),
+      width = 185,
+      span = .30;
+    const dots = [[0, .22], [t * .32, .22 + a * .18], [t * .7, .22 + a * .65], [t, .22 + a], [t + .018, .22 + a * .98], [t + .07, .22 + a * .57], [.26, .22 + a * .37], [.30, .22 + a * .27]];
+    const pts = dots.map(([n, y]) => (ox + width * n / span).toFixed(1) + ',' + (oy - y * 62).toFixed(1)).join(' ');
+    const ticks = [0, 100, 200, 300].map(n => '<path d="M' + (ox + width * n / 300) + ' ' + oy + 'v4" stroke="#222"/><text x="' + (ox + width * n / 300) + '" y="' + (oy + 15) + '" text-anchor="middle">' + n + '</text>').join('');
+    return '<text x="' + (ox + width / 2) + '" y="' + (oy - 76) + '" font-size="15" text-anchor="middle">' + title + '</text><path d="M' + ox + ' ' + (oy - 70) + 'v70h' + width + '" stroke="#333" fill="none"/>' + ticks + '<polyline points="' + pts + '" fill="none" stroke="#222" stroke-width="2.6"/>';
+  }).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 525 281"><rect width="525" height="281" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#222">' + parts + '<text transform="translate(20 140) rotate(-90)" text-anchor="middle" font-size="14">Arterial velocity (same scale)</text><text x="275" y="271" text-anchor="middle" font-size="14">Time from onset of systole (ms)</text></g></svg>';
+}
+
+function spring4782() {
+  const x = L => 82 + (L - 1.5) * 550,
+    y = F => 150 - F * 40;
+  let ticks = '';
+  for (const l of [1.5, 1.7, 1.9, 2.1, 2.3]) ticks += '<path d="M' + x(l) + ' 248v5" stroke="#222"/><text x="' + x(l) + '" y="274" text-anchor="middle">' + l + '</text>';
+  for (const v of [-2, -1, 0, 1, 2]) ticks += '<path d="M76 ' + y(v) + 'h6" stroke="#222"/><text x="70" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>';
+  const pts = [];
+  for (let i = 0; i <= 80; i++) {
+    let l = 1.5 + i * .01,
+      dx = l - 1.9,
+      f = 4 * dx + 8 * dx ** 3;
+    pts.push(x(l) + ',' + y(f));
+  }
+  let marks = '';
+  for (const [l, n] of [[1.7, 'X'], [2.1, 'Y']]) {
+    const dx = l - 1.9,
+      cy = y(4 * dx + 8 * dx ** 3);
+    marks += '<circle cx="' + x(l) + '" cy="' + cy + '" r="5"/><text x="' + (x(l) - 6) + '" y="' + (cy - 11) + '" text-anchor="end">' + n + '</text>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 320"><rect width="584" height="320" fill="white"/><g fill="#161616" font-family="Arial,sans-serif" font-size="17"><path d="M82 37V248H540" fill="none" stroke="#222"/><path d="M82 150H535" stroke="#777" stroke-dasharray="4 4"/>' + ticks + '<polyline points="' + pts.join(' ') + '" fill="none" stroke="#222" stroke-width="2.5"/>' + marks + '<text x="297" y="305" text-anchor="middle">Sarcomere length (μm)</text><text x="25" y="146" transform="rotate(-90 25 146)" text-anchor="middle">Passive force (relative units)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11520,6 +11566,9 @@ export const FIGURES = {
   'q4688-regional-flow.svg': build4688,
   'q4699-pressure.svg': pressure4699,
   'q4738-injury-signals.svg': build4738,
+  'q4765-water.svg': water4765,
+  'q4772-regional-velocity.svg': build4772,
+  'q4782-restoring.svg': spring4782,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

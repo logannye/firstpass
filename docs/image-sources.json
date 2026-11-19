@@ -3431,6 +3431,25 @@
       "contentProvider": "CDC/Susan Lindsley",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4751-intestinal-surface.jpg",
+      "sha256": "d0804e334cf5167b8e9ce8fd5d8d05a1f28bcdc06f8b359de3cff93a38d31842",
+      "originalSha256": "c2d37ae73df7effcd1607fa9a2b3c6fbad6e0834f903a54477b7f0d60c900ff9",
+      "bytes": 82243,
+      "width": 700,
+      "height": 479,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. Edwin P. Ewing, Jr.",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 550",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=550",
+      "contentProvider": "CDC/Dr. Edwin P. Ewing, Jr.",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }

@@ -37790,5 +37790,325 @@
   "diagnosis": "Electroclinical interpretation of generalized periodic discharges during encephalopathy",
   "concept": "Distinguish EEG suppression in isolation from independent clinical evidence for an ictal contribution to impaired awareness",
   "asks": "identify which paired change would most strengthen an ictal interpretation"
+ },
+ {
+  "id": "q4747",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Follicular dendritic cell sarcoma",
+  "concept": "Identify a stromal antigen-presenting cell neoplasm from whorled spindle cells bearing complement receptors, interspersed with nonneoplastic lymphocytes",
+  "asks": "diagnosis of a lymph node mass"
+ },
+ {
+  "id": "q4748",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contractile power in ventricular tissue with preserved isometric force",
+  "concept": "Distinguish peak isometric force from power at a common external load using shortening velocity measured during ejection-like work",
+  "asks": "ventricular muscle mechanics"
+ },
+ {
+  "id": "q4749",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Deficient activation of thiamine in episodic childhood encephalopathy",
+  "concept": "Localize impaired thiamine diphosphate production after normal cellular uptake and rescue of an otherwise functional pyruvate-dehydrogenase complex by the active cofactor",
+  "asks": "defect in utilization of a dietary vitamin"
+ },
+ {
+  "id": "q4750",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Monocular diplopia from a displaced intraocular lens",
+  "concept": "Use occlusion of each eye, pupil size and the relationship between the implant edge and visual axis to distinguish an optical cause from ocular motor misalignment",
+  "asks": "cause of double vision after cataract surgery"
+ },
+ {
+  "id": "q4751",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Apical intestinal cryptosporidiosis and an acquired brush-border digestive deficit",
+  "concept": "Interpret the intestinal biopsy, then distinguish a dietary substrate needing a brush-border disaccharidase from one that can enter without prior hydrolysis",
+  "asks": "pairing of epithelial localization and nutrient digestion"
+ },
+ {
+  "id": "q4752",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bromide interference causing an apparent large negative anion gap",
+  "concept": "Use an independently measured chloride and simultaneous blood gas to distinguish real hyperchloremic acidosis from halide interference",
+  "asks": "mechanism of discrepant electrolyte results"
+ },
+ {
+  "id": "q4753",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Separating stable person-to-person variation in response from within-person variation across repeated crossovers",
+  "concept": "Use independent replicate differences to estimate noise variance and subtract it from total observed contrast variance",
+  "asks": "interpretation of treatment response heterogeneity"
+ },
+ {
+  "id": "q4754",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Photodistributed amiodarone pigmentation",
+  "concept": "Differentiate chronic photoaccentuated drug deposition from central cyanosis and other dyschromias in a patient receiving rhythm control therapy",
+  "asks": "cause of blue-gray discoloration"
+ },
+ {
+  "id": "q4755",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Coupling of sleep-related leg movements to obstructive respiratory events",
+  "concept": "Interpret event timing and response to relief of upper-airway obstruction before attributing sleep fragmentation to an independent limb movement disorder",
+  "asks": "mechanism of observed nocturnal movements"
+ },
+ {
+  "id": "q4756",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pregnancy-associated isolated renal glycosuria",
+  "concept": "Distinguish transient pregnancy-related alteration of tubular glucose handling from sustained hyperglycemia and generalized proximal tubular loss using matched plasma and urine evidence",
+  "asks": "cause of glycosuria on prenatal screening"
+ },
+ {
+  "id": "q4757",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Correct localization versus patient-level detection in diagnostic imaging",
+  "concept": "Calculate site-matched sensitivity and distinguish it from detection of any abnormality in a patient with a verified lesion.",
+  "asks": "evaluate the performance of a localizing test"
+ },
+ {
+  "id": "q4758",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Soluble ABO antigen in saliva despite identical erythrocyte phenotypes",
+  "concept": "Interpret two-stage saliva inhibition of anti-A to distinguish expression of soluble blood-group substances from erythrocyte agglutination.",
+  "asks": "identify the source of a discordant inhibition result"
+ },
+ {
+  "id": "q4759",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diabetic muscle infarction presenting with an acutely swollen thigh",
+  "concept": "Use the distribution of muscle injury and the absence of a collection, venous clot, or systemic infection to distinguish ischemic myonecrosis from common causes of thigh swelling.",
+  "asks": "diagnose a painful spontaneous muscle lesion"
+ },
+ {
+  "id": "q4760",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Donor-derived strongyloidiasis in recipients with different exposure histories",
+  "concept": "Distinguish a graft-associated infection from reactivation of old infection in multiple recipients by comparing the epidemiologic links and archived results.",
+  "asks": "identify the most likely explanation for a cluster"
+ },
+ {
+  "id": "q4761",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing iron removed in neonatal blood samples with absorbed dietary iron",
+  "concept": "Convert the hemoglobin in serial blood draws to elemental iron loss and compare with iron actually absorbed from enteral feeds.",
+  "asks": "calculate net iron balance from two specified routes"
+ },
+ {
+  "id": "q4762",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using the passive wrist tenodesis effect to identify extensor tendon discontinuity",
+  "concept": "Separate a deficit of motor nerve activation from a mechanically interrupted extensor tendon by comparing passive and active digital movement.",
+  "asks": "localize a loss of finger extension"
+ },
+ {
+  "id": "q4763",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Answering a patient's request for the surgeon's personal experience",
+  "concept": "Distinguish personal operative experience from institutional statistics and communicate both honestly when a patient says it will affect an elective decision.",
+  "asks": "respond to a patient's question before consent"
+ },
+ {
+  "id": "q4764",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Closing a food-allergy documentation discrepancy across the inpatient team",
+  "concept": "Address a documented negative challenge and a conflicting meal-service order by reconciling the active record and confirming the corrected plan reached the people delivering meals.",
+  "asks": "communicate across clinical and nutrition teams"
+ },
+ {
+  "id": "q4765",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Respiratory water loss and the contribution of dietary water to a measured intake–output balance",
+  "concept": "Use a measured humidity difference and expired volume to estimate the respiratory loss and combine it with known intake and nonrespiratory losses.",
+  "asks": "calculate a water-balance change across two breathing conditions"
+ },
+ {
+  "id": "q4766",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Eliciting the outcome a patient seeks from a restrictive diet",
+  "concept": "Respond to a request for a list of foods to eliminate by exploring the patient's stated goal, context, and interpretation before prescribing or dismissing a diet.",
+  "asks": "open a discussion about a requested diet"
+ },
+ {
+  "id": "q4767",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ureteral obstruction by a poorly visible pure indinavir calculus",
+  "concept": "Compare the meaning of a negative plain film with a negative noncontrast CT in a patient with obstruction and a documented drug exposure",
+  "asks": "identify the stone material most consistent with persistent secondary signs of obstruction"
+ },
+ {
+  "id": "q4768",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oropharyngeal contribution of a nitrate-rich meal to an exhaled airway biomarker",
+  "concept": "Interpret a crossover meal challenge and a mouth-rinse control before attributing a rise in exhaled nitric oxide to lower-airway inflammation",
+  "asks": "select the likely source of a short-lived change during asthma monitoring"
+ },
+ {
+  "id": "q4769",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hip osteoarthritis presenting predominantly as ipsilateral knee pain",
+  "concept": "Compare responses of the usual distal pain to selective intra-articular knee and hip anesthesia without conflating radiographic damage with the pain generator",
+  "asks": "localize the major source of pain reproduced by climbing stairs"
+ },
+ {
+  "id": "q4770",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Skeletal maturity and avulsion at the anterior inferior iliac spine",
+  "concept": "Combine the two painful resisted movements with an unfused apophysis to identify the failing structure under sudden force",
+  "asks": "predict the site of failure in an adolescent soccer player"
+ },
+ {
+  "id": "q4771",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Segmental fetal vascular malperfusion of the placenta",
+  "concept": "Use viable trophoblast and retained maternal intervillous flow around a group of avascular terminal villi to localize an upstream occlusion",
+  "asks": "identify the placental circulatory lesion in fetal growth restriction"
+ },
+ {
+  "id": "q4772",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using intrarenal timing to localize a segmental renal artery stenosis",
+  "concept": "Compare the systolic acceleration time in different poles of the same kidney with a contralateral control to locate the common upstream arterial lesion",
+  "asks": "identify the vessel that supplies the abnormal flow territory"
+ },
+ {
+  "id": "q4773",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Duct-centric autoimmune pancreatitis associated with ulcerative colitis",
+  "concept": "Combine the distribution of pancreatic neutrophils with tissue IgG4 findings to classify unexplained focal pancreatitis",
+  "asks": "distinguish type 2 autoimmune pancreatitis from type 1 disease and other pancreatic lesions"
+ },
+ {
+  "id": "q4774",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Apparent free thyroxine elevation during postheparin sample incubation",
+  "concept": "Interpret paired aliquots and lipase inhibition to distinguish ex vivo binding displacement from a change in circulating hormone production",
+  "asks": "predict the effect of blocking lipolysis in an incubated plasma sample"
+ },
+ {
+  "id": "q4775",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Feeding and pancreaticobiliary mixing distal to compression of the third duodenum",
+  "concept": "Map an enteral feeding route relative to a postampullary obstruction and predict whether bile and pancreatic secretions can reach the infused nutrients",
+  "asks": "select the feeding location and expected enzyme requirement during nutritional rehabilitation"
+ },
+ {
+  "id": "q4776",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gram-negative folliculitis complicating prolonged treatment for acne",
+  "concept": "Use discordant responses of comedones and new inflammatory lesions plus concordant nasal and follicular bacteriology to infer a change in the predominant microbial population",
+  "asks": "identify the process responsible for new perinasal pustules"
+ },
+ {
+  "id": "q4777",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adipose glycerol supply and hepatic glucose production during the transition out of fasting",
+  "concept": "Distinguish an indirect effect of suppressing adipose substrate supply from a direct effect of insulin on the hepatocyte using matched feeding and selective glycerol replacement.",
+  "asks": "identify the pathway responsible for a tracer response"
+ },
+ {
+  "id": "q4778",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Clonal expansion of mutant spermatogonial progenitors in paternal-age-effect disorders",
+  "concept": "Infer a premeiotic growth advantage from spatial clustering and shared passenger variants in the germline instead of attributing every affected sperm to an independent copying error.",
+  "asks": "explain a pattern in seminiferous tubules"
+ },
+ {
+  "id": "q4779",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transient fetal parathyroid stimulation caused by maternal hypocalcemia",
+  "concept": "Distinguish a fetal compensatory response from intrinsic neonatal parathyroid disease using opposite maternal and neonatal PTH patterns and resolution after birth.",
+  "asks": "identify the origin of neonatal skeletal findings"
+ },
+ {
+  "id": "q4780",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Airborne allergic contact dermatitis involving exposed and shadowed facial skin",
+  "concept": "Distinguish airborne workplace contact from a light-dependent eruption using distribution, timing and a paired exposure history.",
+  "asks": "identify the route of a delayed hypersensitivity eruption"
+ },
+ {
+  "id": "q4781",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different responses to temporary dietary tryptophan depletion during antidepressant remission",
+  "concept": "Interpret a controlled precursor-depletion challenge without extrapolating from short-term sensitivity to the cause of every depressive episode.",
+  "asks": "interpret a neurotransmitter challenge during pharmacologic remission"
+ },
+ {
+  "id": "q4782",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Direction of passive restoring force after shortening below cardiac slack length",
+  "concept": "Use force direction on either side of slack length to predict motion immediately after release in relaxed ventricular muscle.",
+  "asks": "infer the response to release during early relaxation"
+ },
+ {
+  "id": "q4783",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opposing effects on lung volumes in combined emphysema and pulmonary fibrosis",
+  "concept": "Explain a preserved total lung capacity and markedly impaired gas transfer when destructive and fibrotic abnormalities coexist.",
+  "asks": "integrate pulmonary mechanics and exchange measurements"
+ },
+ {
+  "id": "q4784",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating survival and proliferation signals in mature naive T-cell homeostasis",
+  "concept": "Use viable-cell recovery and division tracking after selective inhibition of apoptosis to distinguish two effects of stromal IL-7.",
+  "asks": "interpret a rescue experiment in peripheral T cells"
+ },
+ {
+  "id": "q4785",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endogenous fecal calcium and the difference between true and apparent intestinal absorption",
+  "concept": "Combine an independent tracer measurement with measured intake and fecal output to estimate calcium secreted into the gut and lost in stool.",
+  "asks": "calculate an unmeasured component of intestinal mineral balance"
+ },
+ {
+  "id": "q4786",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pseudoathetosis caused by loss of limb position sense",
+  "concept": "Localize involuntary drifting movements that become pronounced without visual guidance by integrating deep sensory testing with preserved motor function.",
+  "asks": "identify the deficit underlying abnormal hand movement"
  }
 ]
