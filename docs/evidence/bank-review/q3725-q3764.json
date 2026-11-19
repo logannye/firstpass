@@ -1,0 +1,258 @@
+{
+  "range": [
+    3725,
+    3764
+  ],
+  "reviewedRevision": "7f635e2c37f98dadf4b893759d0c2d395b54dd85",
+  "reviewedAt": "2026-11-19T04:16:22Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "5a409cf137670d49038ad969473292724be5181b0aafb92857a41d249cc8c377",
+  "sourceChecks": {
+    "total": 231,
+    "printedFirstAidPage": 46,
+    "caseOrSupplementalSource": 185
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 58,
+    "quartiles": [
+      84,
+      92,
+      120
+    ],
+    "maximum": 141,
+    "optionMedian": 7,
+    "choices": {
+      "5": 27,
+      "4": 11,
+      "6": 2
+    },
+    "figures": 3,
+    "tables": 11,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "multisystem": 3,
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "cardiovascular": 4,
+      "reproductive-endocrine": 6,
+      "gastrointestinal": 3,
+      "biostat-epi": 2,
+      "social-sciences": 3,
+      "respiratory-renal": 5,
+      "msk-skin": 4
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 0
+  },
+  "blindReview": [
+    {
+      "id": "q3725",
+      "selected": "B",
+      "reason": "The plateau remains 80 units. Requiring fourfold more free complex for half-maximal binding indicates lower apparent affinity with unchanged maximal capacity."
+    },
+    {
+      "id": "q3726",
+      "selected": "C",
+      "reason": "Clonal CD4/PD-1/ICOS-positive follicular-helper-type T cells coexist with EBV RNA in PAX5-positive B immunoblasts, compatible with angioimmunoblastic T-cell lymphoma."
+    },
+    {
+      "id": "q3727",
+      "selected": "D",
+      "reason": "An open long-stored flour lot triggers anaphylaxis despite tolerance of the listed ingredients, negative standard wheat/egg tests and indoor mite sensitization. Oral mite anaphylaxis explains the lot-specific reaction."
+    },
+    {
+      "id": "q3728",
+      "selected": "C",
+      "reason": "Participant 1 has the pharmaceutical nicotine profile; participant 2 has an added tobacco alkaloid with background CO, fitting smokeless tobacco. The third profile validates a combustion exposure comparator."
+    },
+    {
+      "id": "q3729",
+      "selected": "C",
+      "reason": "Volume is fixed so external integral PdV is zero. Active calcium cycling and myocardial tension still consume oxygen above the quiescent baseline."
+    },
+    {
+      "id": "q3730",
+      "selected": "C",
+      "reason": "With matched maternal input and no fetal liver, greater fetal-side recovery of the natural form must be attributable to processes on the maternal–placental–fetal path within the isolated preparation."
+    },
+    {
+      "id": "q3731",
+      "selected": "A",
+      "reason": "Supine direct caval flow decreases 0.8 L/min and collateral flow increases only 0.4, leaving net return 0.4 L/min lower. Preload therefore falls."
+    },
+    {
+      "id": "q3732",
+      "selected": "A",
+      "reason": "The actual central section has a complex bounded body with internal structures within a vascular profile, fitting adult schistosome. Retained tissue eggs and their antigens drive the separate granulomas."
+    },
+    {
+      "id": "q3733",
+      "selected": "B",
+      "reason": "The fetus is D-positive and the mother D-negative, so enumerating D-positive intact cells in maternal blood distinguishes fetal cells even if some of her own erythrocytes retain HbF."
+    },
+    {
+      "id": "q3734",
+      "selected": "D",
+      "reason": "Beyond the round window membrane the array enters the basal scala tympani. New mineralization along that path explains the unilateral mechanical stop."
+    },
+    {
+      "id": "q3735",
+      "selected": "E",
+      "reason": "The odds among cases are 60/20 or 3 and among noncases 30/90 or one-third. Their ratio is 9."
+    },
+    {
+      "id": "q3736",
+      "selected": "C",
+      "reason": "The patient specifically opposed disclosure to this person. Respond to his grief and invite discussion while maintaining her stated confidentiality after death."
+    },
+    {
+      "id": "q3737",
+      "selected": "A",
+      "reason": "At fixed radius, higher surface tension increases the pressure needed to balance inward recoil at end expiration, independent of airway plugging."
+    },
+    {
+      "id": "q3738",
+      "selected": "B",
+      "reason": "The actual photograph shows expanded rounded terminal digits and convex nails. Clubbing with bilateral symmetric long-bone pain in lung cancer supports hypertrophic pulmonary osteoarthropathy."
+    },
+    {
+      "id": "q3739",
+      "selected": "B",
+      "reason": "She wants the prolonged or delayed cost of the activity documented. Asking about a real prior episode elicits its time course and functional impact."
+    },
+    {
+      "id": "q3740",
+      "selected": "C",
+      "reason": "Congenital cystic hypoplastic kidneys, magnesium wasting, pancreatic body/tail hypoplasia and young antibody-negative diabetes form the HNF1B phenotype. Disease can be de novo."
+    },
+    {
+      "id": "q3741",
+      "selected": "C",
+      "reason": "Lipid reaching distal ileum activates the ileal brake, slowing proximal transit so digestible material remains available for absorption longer."
+    },
+    {
+      "id": "q3742",
+      "selected": "D",
+      "reason": "Subepithelial deposits abut podocyte foot processes. The glomerular basement membrane intervenes between these deposits and capillary blood, making them less accessible to circulating neutrophils than subendothelial deposits."
+    },
+    {
+      "id": "q3743",
+      "selected": "D",
+      "reason": "Only 100 trials reached significance, and of these 17 estimated the wrong direction. Conditioning on significance gives 17%."
+    },
+    {
+      "id": "q3744",
+      "selected": "C",
+      "reason": "In an unaffected volunteer a glucose load suppresses GH. Autonomous somatotroph secretion commonly fails to suppress despite an equivalent glucose rise and a nondiagnostic single baseline GH."
+    },
+    {
+      "id": "q3745",
+      "selected": "B",
+      "reason": "A high-plus aphakic spectacle lens at a distance from the cornea magnifies the affected eye’s view. Moving the correction to the cornea reduces interocular image-size disparity although the two distance acuities are the same."
+    },
+    {
+      "id": "q3746",
+      "selected": "B",
+      "reason": "The lower sinus rate and brief brightness on light transitions fit retinal HCN-current inhibition by ivabradine, a counterpart of its nodal action."
+    },
+    {
+      "id": "q3747",
+      "selected": "A",
+      "reason": "Leucine is formed by transamination of its existing carbon skeleton. Glutamate donates the labeled amino group."
+    },
+    {
+      "id": "q3748",
+      "selected": "D",
+      "reason": "Water day balance is 0 minus 81 mmol; electrolyte day balance is 90 minus 54 mmol. Subtracting the two balances gives +117 mmol."
+    },
+    {
+      "id": "q3749",
+      "selected": "A",
+      "reason": "Shortening one profundus tendon restricts excursion of adjacent profundus slips sharing the muscle belly. Active terminal flexion suffers without a mechanical block to passive joint flexion."
+    },
+    {
+      "id": "q3750",
+      "selected": "C",
+      "reason": "A mismatch in language variety can alter core symptoms and consent. Verify the preferred language with the patient, arrange a matching qualified interpreter and revisit the consultation."
+    },
+    {
+      "id": "q3751",
+      "selected": "E",
+      "reason": "Four recurrent major depressive episodes aligned with winter and full euthymic spring recovery support recurrent major depression with a seasonal pattern. No period meets mania or hypomania criteria."
+    },
+    {
+      "id": "q3752",
+      "selected": "B",
+      "reason": "The ectopic intervals are exact multiples of 1.48 s despite variable coupling. A protected ventricular pacemaker continues firing independently and may fire into refractory myocardium."
+    },
+    {
+      "id": "q3753",
+      "selected": "B",
+      "reason": "The later fragile red nodules of the eruptive phase of Carrion disease represent a dermal angioproliferative response."
+    },
+    {
+      "id": "q3754",
+      "selected": "C",
+      "reason": "The actual photograph shows a pale halo immediately around a small pigmented central lesion on the forehead. That local pattern is consistent with a cytotoxic immune response and loss of melanocytes around a halo nevus."
+    },
+    {
+      "id": "q3755",
+      "selected": "C",
+      "reason": "Renal phosphate excretion is appropriately suppressed during hypophosphatemia. An aluminum-containing binder taken with meals prevents dietary repletion despite adequate intake and can cause osteomalacia."
+    },
+    {
+      "id": "q3756",
+      "selected": "C",
+      "reason": "A patent side-to-side bypass leaves the distal native duct below the connection as a poorly cleared sump collecting enteric debris and causing recurrent cholangitis."
+    },
+    {
+      "id": "q3757",
+      "selected": "E",
+      "reason": "High urine sodium with clinical volume depletion and activated renin/aldosterone, accompanied by hyperkalemia and acidosis, support trimethoprim-induced distal sodium-channel blockade."
+    },
+    {
+      "id": "q3758",
+      "selected": "C",
+      "reason": "A transient hypertonic airway lumen draws water into the surface liquid, improving mucus transport while defective CFTR chloride conductance persists."
+    },
+    {
+      "id": "q3759",
+      "selected": "A",
+      "reason": "Accurate visual meaning and picture associations, preserved copying, and intact tactile and auditory naming isolate visual-to-verbal naming access (optic aphasia)."
+    },
+    {
+      "id": "q3760",
+      "selected": "B",
+      "reason": "Immediately before QRS the aortic pressure 58 exceeds LV 29, which exceeds LA 23. Residual flow is aorta to ventricle and ventricle to atrium."
+    },
+    {
+      "id": "q3761",
+      "selected": "A",
+      "reason": "Tighter paracellular junctions lower flux at fixed solute gradients in both directions: less sodium enters milk and less milk lactose escapes."
+    },
+    {
+      "id": "q3762",
+      "selected": "A",
+      "reason": "Nuclear condensation and fragmentation supply morphologic evidence of apoptosis. Loss of colony-forming capacity after adhesive conditions return then distinguishes irreversible cell loss from a reversible pause that should recover."
+    },
+    {
+      "id": "q3763",
+      "selected": "D",
+      "reason": "Articular cartilage lacks sensory innervation, whereas the infrapatellar fat pad is innervated and pressure-sensitive. A second intact cartilage surface would likewise give little direct sensation."
+    },
+    {
+      "id": "q3764",
+      "selected": "A",
+      "reason": "Both sets of leukocytes lose their interferon-gamma-specific response only in patient plasma. A neutralizing circulating autoantibody explains the adult-onset opportunistic mycobacterial susceptibility."
+    }
+  ]
+}
