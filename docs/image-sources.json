@@ -2157,6 +2157,65 @@
       "width": 980,
       "height": 735,
       "bytes": 289753
+    },
+    {
+      "file": "img/q3486-back-surface.jpg",
+      "sha256": "83754994a1171b483e4587e70e7c874598ffe776f797d68c1eb54c8160da3536",
+      "originalSha256": "1049fbd493127a80eafe3ad5f94cad7a534a49933edb6c294125f3b572a96ded",
+      "bytes": 130622,
+      "width": 645,
+      "height": 980,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. Gavin Hart",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 17273",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=17273",
+      "contentProvider": "CDC/Dr. Gavin Hart",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q3502-thoracic-ultrasound.jpg",
+      "group": "pd-author",
+      "author": "Bizorsilva",
+      "commonsTitle": "File:Lung Contusion.png",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Lung_Contusion.png",
+      "originUrl": null,
+      "changes": "Original ultrasound acquisition proportionately cropped to remove the outer scanner header and margin; metadata removed and re-encoded for the exhibit viewer.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition, explicitly released by the copyright holder.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Lung_Contusion.png",
+        "basis": "The individual file credits the image to the uploader and documents the copyright holder’s worldwide public-domain dedication and unconditional fallback grant."
+      },
+      "sha256": "719994b9e8d3766e882730f9f648dc975db5dc57af4fcf27c7ef458ce9e2b6b5",
+      "originalSha256": "4a4136abea76b69b2b005afbff5073772d1e1a89b9b91838f3f9634ec1f77284",
+      "width": 446,
+      "height": 409,
+      "bytes": 23889
+    },
+    {
+      "file": "img/q3514-epidermal-biopsy.jpg",
+      "sha256": "c21bba70e573d7e749388593d38f51b13ea80e56b2d0489caf2487c4af53b5c1",
+      "originalSha256": "8741e4375eefee457deb3b2fe152f27e6314c8af172ba754067a4616211780bd",
+      "bytes": 33974,
+      "width": 700,
+      "height": 460,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. Steve Kraus",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 16689",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=16689",
+      "contentProvider": "CDC/Dr. Steve Kraus",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }

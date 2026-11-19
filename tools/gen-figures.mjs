@@ -10630,6 +10630,25 @@ function conductionAtDifferentRates() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="610" height="262" viewBox="0 0 610 262"><rect width="610" height="262" fill="white"/><g fill="#222" font-family="Arial, sans-serif" font-size="14"><text x="19" y="18">QRS duration (ms)</text>' + ticks + '<polyline fill="none" stroke="#252525" stroke-width="2.5" points="' + toPoints(treatment) + '"/>' + markers(treatment, true) + '<polyline fill="none" stroke="#555" stroke-width="2.5" stroke-dasharray="6 4" points="' + toPoints(baseline) + '"/>' + markers(baseline, false) + '<text x="510" y="' + (y(143) + 4) + '">On drug</text><text x="510" y="' + (y(98) + 5) + '">Baseline</text>' + rates + '<text x="300" y="252" text-anchor="middle">Atrial pacing rate (beats/min)</text></g></svg>';
 }
 
+function quadrantFields3500() {
+  function field(x, label) {
+    return '<g transform="translate(' + x + ' 91)"><circle r="59" fill="white" stroke="#333" stroke-width="2"/><path d="M0 0 H-59 A59 59 0 0 1 0 -59 Z" fill="#666"/><path d="M-59 0 H59 M0 -59 V59" stroke="#444"/><circle r="3" fill="#111"/><text y="85" text-anchor="middle">' + label + '</text></g>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="217" viewBox="0 0 420 217"><rect width="420" height="217" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#222">' + field(112, 'Left eye') + field(308, 'Right eye') + '<rect x="106" y="190" width="15" height="12" fill="#666"/><text x="131" y="201">Stimuli not perceived</text></g></svg>';
+}
+
+function ventricularFrequencyResponse() {
+  const x = [95, 220, 345, 470],
+    y = v => 224 - (v - 60) * 1.51;
+  const points = a => a.map((v, i) => x[i] + ',' + y(v)).join(' ');
+  const control = [100, 127, 150, 164],
+    failing = [100, 95, 87, 78];
+  const ticks = [60, 80, 100, 120, 140, 160, 180].map(v => '<path d="M78 ' + y(v) + ' H486" stroke="#dedede"/><text x="72" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const rates = ['0.5', '1.0', '1.5', '2.0'].map((v, i) => '<text x="' + x[i] + '" y="245" text-anchor="middle">' + v + '</text>').join('');
+  const markers = (a, fill) => a.map((v, i) => '<circle cx="' + x[i] + '" cy="' + y(v) + '" r="4" fill="' + fill + '" stroke="#252525" stroke-width="1.5"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="590" height="280" viewBox="0 0 590 280"><rect width="590" height="280" fill="white"/><g fill="#222" font-family="Arial,sans-serif" font-size="14"><text x="18" y="21">Twitch force (% of force at 0.5 Hz)</text>' + ticks + '<polyline fill="none" stroke="#252525" stroke-width="2.5" points="' + points(control) + '"/>' + markers(control, '#252525') + '<polyline fill="none" stroke="#555" stroke-width="2.5" stroke-dasharray="6 4" points="' + points(failing) + '"/>' + markers(failing, 'white') + '<text x="481" y="' + (y(164) + 4) + '">Nonfailing</text><text x="481" y="' + (y(78) + 4) + '">Failing</text>' + rates + '<text x="275" y="269" text-anchor="middle">Stimulation frequency (Hz)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11029,6 +11048,8 @@ export const FIGURES = {
   'q3380-adaptation.svg': postBleachThresholds,
   'q3419-growth-rates.svg': growthRates3419,
   'q3443-paced-conduction.svg': conductionAtDifferentRates,
+  'q3500-visual-fields.svg': quadrantFields3500,
+  'q3523-rate-response.svg': ventricularFrequencyResponse,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
