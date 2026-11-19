@@ -1,0 +1,260 @@
+{
+  "range": [
+    3405,
+    3444
+  ],
+  "reviewedRevision": "25af1c773d801bafd1c39a7c6a9d84cdbab11206",
+  "reviewedAt": "2026-11-19T02:38:30Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "a47968b4e4dd794f1cbdf6642a87cceebd4913ee5e1f1e2f85066b9cb46a6a59",
+  "sourceChecks": {
+    "total": 240,
+    "printedFirstAidPage": 144,
+    "caseOrSupplementalSource": 96
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 69,
+    "quartiles": [
+      84,
+      98,
+      132
+    ],
+    "maximum": 159,
+    "optionMedian": 7.0,
+    "choices": {
+      "5": 29,
+      "4": 6,
+      "6": 4,
+      "7": 1
+    },
+    "figures": 4,
+    "tables": 1,
+    "labs": 0,
+    "competencies": {
+      "patient-care-diagnosis": 10,
+      "medical-knowledge": 25,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "blood-immune": 5,
+      "msk-skin": 4,
+      "reproductive-endocrine": 5,
+      "respiratory-renal": 4,
+      "social-sciences": 3,
+      "behavioral-nervous": 5,
+      "multisystem": 4,
+      "human-development": 1,
+      "biostat-epi": 2,
+      "cardiovascular": 4,
+      "gastrointestinal": 3
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q3405",
+      "selected": "C",
+      "reason": "Recurrent different pneumococcal serotypes, Howell–Jolly bodies and mild thrombocytosis with normal complement and antibody screening suggest loss of congenital splenic function."
+    },
+    {
+      "id": "q3406",
+      "selected": "A",
+      "reason": "Inflammatory axial pain and bilateral MRI sacroiliitis persist despite inactive bowel inflammation. This fits IBD-associated axial spondyloarthritis, distinct from the prior flare-related peripheral arthritis."
+    },
+    {
+      "id": "q3407",
+      "selected": "B",
+      "reason": "Symptomatic acidic vaginal discharge with repeatedly observed small budding yeasts without hyphae and relative fluconazole nonresponse supports C. glabrata."
+    },
+    {
+      "id": "q3408",
+      "selected": "D",
+      "reason": "Podocyte-derived VEGF normally supports adjacent glomerular endothelium. Its blockade can produce kidney-limited thrombotic microangiopathy with proteinuria and hypertension."
+    },
+    {
+      "id": "q3409",
+      "selected": "C",
+      "reason": "Absolute frequencies for both equally timed outcomes in comparable groups are accessible without color discrimination; asking how they affect his work elicits his priorities."
+    },
+    {
+      "id": "q3410",
+      "selected": "C",
+      "reason": "Urine flow is 1440 mL / 2880 min = 0.5 mL/min. Urea urine-to-plasma concentration ratio is 180/45 = 4, so residual clearance is 2 mL/min."
+    },
+    {
+      "id": "q3411",
+      "selected": "B",
+      "reason": "Two incompatible discharge insulin plans need same-day reconciliation with the discharger and pharmacist, a callback before the dose and confirmation of patient understanding."
+    },
+    {
+      "id": "q3412",
+      "selected": "A",
+      "reason": "The actual cyst lining shows large cells with abundant granular eosinophilic cytoplasm and rounded apical projections into the lumen. This is apocrine metaplasia."
+    },
+    {
+      "id": "q3413",
+      "selected": "C",
+      "reason": "Tissue-nonspecific alkaline phosphatase converts extracellular phosphorylated pyridoxal to transportable pyridoxal. In its absence PLP accumulates extracellularly while CNS vitamin availability falls."
+    },
+    {
+      "id": "q3414",
+      "selected": "C",
+      "reason": "Following prolonged thyrotoxicosis, pituitary TSH secretion can recover more slowly than serum T4/T3 return to range. The current numbers exclude T3 excess and overt primary hypothyroidism."
+    },
+    {
+      "id": "q3415",
+      "selected": "D",
+      "reason": "Respect the requested pause, assess her immediate support needs and set a definite appointment while it remains safe to defer treatment decisions."
+    },
+    {
+      "id": "q3416",
+      "selected": "B",
+      "reason": "Hepatic glucose output could keep the islet microenvironment richer in glucose than the systemic sample suggests. The liver-only grafts would then experience a smaller hypoglycemic stimulus, despite intact ability to secrete glucagon to arginine. The other choices do not demonstrate this local glucose-sensing explanation."
+    },
+    {
+      "id": "q3417",
+      "selected": "B",
+      "reason": "The lens opacity markedly raises the contrast needed under glare while high-contrast reading remains possible. Forward light scatter reduces retinal image contrast."
+    },
+    {
+      "id": "q3418",
+      "selected": "B",
+      "reason": "Prolonged burning urticarial lesions with residual bruising, joint symptoms and complement consumption indicate immune-complex small-vessel vasculitis."
+    },
+    {
+      "id": "q3419",
+      "selected": "C",
+      "reason": "The filled height-rate series peaks at zero, whereas the open bone-mineral-rate series peaks around half a year later while height velocity has already fallen. Positive rates still signify net gain and separate normalization precludes comparing absolute rates."
+    },
+    {
+      "id": "q3420",
+      "selected": "B",
+      "reason": "Monophasic encephalopathy, polyfocal deficits and demyelinating lesions shortly after infection support acute disseminated encephalomyelitis with perivenous inflammation and myelin loss."
+    },
+    {
+      "id": "q3421",
+      "selected": "A",
+      "reason": "Reduced vascular permeability can reduce edema and enhancement. It does not account for apoptotic lymphoma cells or the paucity of viable diagnostic cells after glucocorticoid exposure."
+    },
+    {
+      "id": "q3422",
+      "selected": "B",
+      "reason": "The free volatile amine markedly predominates despite normal combined excretion, localizing trimethylaminuria to failure of hepatic N-oxidation."
+    },
+    {
+      "id": "q3423",
+      "selected": "D",
+      "reason": "All randomized clusters cross once from usual practice to the new pathway at staggered dates while all are observed each period, defining a stepped-wedge trial."
+    },
+    {
+      "id": "q3424",
+      "selected": "B",
+      "reason": "The descending primary trigeminal pain/temperature fibers have not crossed. A left dorsolateral medullary injury reduces ipsilateral facial cold sensation while the pontine touch pathway remains intact."
+    },
+    {
+      "id": "q3425",
+      "selected": "B",
+      "reason": "Glucose provides 30/6 = 5 ATP per oxygen molecule versus 106/23 ≈ 4.61 for palmitate. With the given constraints, the shift increases ATP yield at fixed oxygen consumption."
+    },
+    {
+      "id": "q3426",
+      "selected": "D",
+      "reason": "After the anti-RANKL antibody wears off, osteoclast resorption can rebound. CTX is a degradation fragment of type I collagen and rises above the woman's pretreatment value; formation markers and altered clearance do not explain the matched serial measurements."
+    },
+    {
+      "id": "q3427",
+      "selected": "A",
+      "reason": "Adenine opposite 8-oxoguanine must be removed by the MUTYH glycosylase before it directs insertion of thymine and fixes the transversion. Removing oxidized guanine first would leave adenine instructing the repair synthesis."
+    },
+    {
+      "id": "q3428",
+      "selected": "E",
+      "reason": "The photograph shows intact small mononuclear cells lying within the cytoplasm of the larger brown-stained histiocytes. Emperipolesis together with painless bilateral cervical nodes and extranodal nasal disease supports Rosai-Dorfman disease."
+    },
+    {
+      "id": "q3429",
+      "selected": "A",
+      "reason": "Vancomycin, a new annular/edge-forming tense blister eruption and a neutrophil-rich subepidermal split support linear IgA bullous dermatosis. Granular papillary IgA would suggest dermatitis herpetiformis."
+    },
+    {
+      "id": "q3430",
+      "selected": "B",
+      "reason": "A replaced extrahepatic portal vein and a network of hepatopetal collaterals indicate portal cavernoma after chronic thrombosis. Portal hypertension explains varices, thrombocytopenia and splenomegaly despite preserved liver synthesis."
+    },
+    {
+      "id": "q3431",
+      "selected": "F",
+      "reason": "The longstanding migratory, nonerosive arthropathy together with culture-negative endocarditis and PAS-positive, diastase-resistant material in foamy macrophages points to Tropheryma whipplei. Gastrointestinal symptoms need not accompany the cardiac presentation."
+    },
+    {
+      "id": "q3432",
+      "selected": "A",
+      "reason": "Failure of the posthemorrhage hepcidin decline leaves less enterocyte ferroportin on the surface. Accordingly less ingested tracer enters plasma early relative to controls."
+    },
+    {
+      "id": "q3433",
+      "selected": "C",
+      "reason": "Every gamete from the affected compound heterozygous mother carries a pathogenic allele. Normal enzyme function rules out inheriting the father’s pathogenic allele under full penetrance."
+    },
+    {
+      "id": "q3434",
+      "selected": "D",
+      "reason": "Brief clustered flexor/extensor spasms around awakening, skill loss, interictal hypsarrhythmia and an ictal electrodecrement identify infantile epileptic spasms syndrome."
+    },
+    {
+      "id": "q3435",
+      "selected": "B",
+      "reason": "Protection by iron chelation (83%) and lipid radical trapping (86%) compared with vehicle (19%), plus phospholipid oxidation before membrane failure, supports ferroptosis. The validated caspase and MLKL inhibitors barely change survival."
+    },
+    {
+      "id": "q3436",
+      "selected": "B",
+      "reason": "Conditionally on the specified prior, model and observed outcomes, 95% of posterior probability falls in the interval for the population risk difference."
+    },
+    {
+      "id": "q3437",
+      "selected": "A",
+      "reason": "A withdrawn transpleural biliary drain plus pleural-to-serum bilirubin about 5.2 and dark green fluid identify a bile leak into the pleural cavity."
+    },
+    {
+      "id": "q3438",
+      "selected": "C",
+      "reason": "A larger loop dose reaches the urine without substantial extra natriuresis, whereas adding a distal NaCl cotransport blocker restores sodium loss. Sequential nephron blockade targets downstream compensation."
+    },
+    {
+      "id": "q3439",
+      "selected": "A",
+      "reason": "Reversible milk-specific carbohydrate intolerance after gastroenteritis, positive lactose breath hydrogen, and tolerance of free monosaccharides and milk protein support temporary villus-tip lactase loss."
+    },
+    {
+      "id": "q3440",
+      "selected": "A",
+      "reason": "Rising contractile force with fixed overall muscle-tendon length drives a series tension receptor. The Golgi tendon organ sends this signal on a group Ib fiber."
+    },
+    {
+      "id": "q3441",
+      "selected": "B",
+      "reason": "Abrupt clonidine omission removes central alpha-2 sympatholysis, producing increased norepinephrine, tachycardia, tremor and marked rebound hypertension."
+    },
+    {
+      "id": "q3442",
+      "selected": "C",
+      "reason": "Preserved vWF capture, integrin adhesion, ADP and thrombin responses isolate collagen-triggered Syk signaling through platelet GPVI."
+    },
+    {
+      "id": "q3443",
+      "selected": "A",
+      "reason": "The plotted on-drug QRS increases from about 99 to 143 ms while the baseline remains near 92–98 ms. Faster pacing leaves less time for slow drug dissociation between sodium-channel activations, increasing ventricular conduction block."
+    },
+    {
+      "id": "q3444",
+      "selected": "C",
+      "reason": "The severe frequent outbursts cross settings, begin before age 10, and coexist with continuous interepisode irritability for more than 12 months, without a prolonged remission or discrete manic episode. This supports disruptive mood dysregulation disorder."
+    }
+  ]
+}
