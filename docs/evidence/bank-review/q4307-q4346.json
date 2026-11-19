@@ -1,0 +1,259 @@
+{
+  "range": [
+    4307,
+    4346
+  ],
+  "reviewedRevision": "f2c205939b7ac89a6310cb59ac2ace6a3280d125",
+  "reviewedAt": "2026-11-19T07:48:15Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "2f4aa2eb1a5ccb82d3373c2121f02e4406f8d8a386aaff53deb3223d65df8581",
+  "sourceChecks": {
+    "total": 240,
+    "printedFirstAidPage": 179,
+    "caseOrSupplementalSource": 61
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 86,
+    "quartiles": [
+      100,
+      111,
+      129
+    ],
+    "maximum": 145,
+    "optionMedian": 8.0,
+    "choices": {
+      "5": 32,
+      "6": 4,
+      "4": 4
+    },
+    "figures": 3,
+    "tables": 6,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 24,
+      "practice-based-learning": 2,
+      "patient-care-diagnosis": 11,
+      "communication": 3
+    },
+    "systems": {
+      "respiratory-renal": 5,
+      "cardiovascular": 3,
+      "msk-skin": 3,
+      "behavioral-nervous": 6,
+      "gastrointestinal": 3,
+      "biostat-epi": 2,
+      "blood-immune": 4,
+      "multisystem": 4,
+      "reproductive-endocrine": 5,
+      "social-sciences": 3,
+      "human-development": 2
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q4307",
+      "selected": "C",
+      "reason": "An earlier independent episode on the same agent, also remitting after withdrawal, provides a repeated temporal exposure-response association. Other findings document the original syndrome or its improvement without distinguishing spontaneous remission."
+    },
+    {
+      "id": "q4308",
+      "selected": "D",
+      "reason": "Ten versus four mm Hg propels oxygenated pulmonary venous blood through the open vertical vein into the innominate vein. Distal venous saturation steps up and recirculation makes pulmonary flow exceed systemic flow."
+    },
+    {
+      "id": "q4309",
+      "selected": "B",
+      "reason": "Urate crystals and independently concordant operative and synovial cultures support coexistence of crystal inflammation and true infection. A negative initial joint Gram stain cannot overturn the positive cultures."
+    },
+    {
+      "id": "q4310",
+      "selected": "B",
+      "reason": "The actual photograph shows bulky irregular masses on chordae-supported valve leaflets above a thick-walled ventricle. Together with the prolonged febrile illness this favors infected mitral vegetations containing bacteria and platelet-fibrin material. A fragment can pass into the aorta and a renal artery. The updated alt describes the thick wall, leaflet margins and masses without naming the inference."
+    },
+    {
+      "id": "q4311",
+      "selected": "A",
+      "reason": "Preserved sensory discrimination and withdrawal but loss of pain unpleasantness suggests pain asymbolia/endoperception network injury, classically anterior insular and opercular lesions."
+    },
+    {
+      "id": "q4312",
+      "selected": "C",
+      "reason": "Exogenous cholic acid restores the intraluminal micellar pool and exerts end-product feedback that reduces upstream production of atypical intermediates."
+    },
+    {
+      "id": "q4313",
+      "selected": "B",
+      "reason": "Eight treatment events still give 0.0491. Nine reach 0.0854, three more events than observed; four missing outcomes make sensitivity worth checking but do not establish their values."
+    },
+    {
+      "id": "q4314",
+      "selected": "E",
+      "reason": "The displaced extrapleural fat and unresponsive peripheral lens-shaped collection localize blood outside the parietal pleura, in contrast with the drained dependent hemothorax."
+    },
+    {
+      "id": "q4315",
+      "selected": "B",
+      "reason": "An expansile arterial-continuous popliteal sac with layered mural thrombus can embolize selectively into toe arteries despite a warm foot and proximal pulse."
+    },
+    {
+      "id": "q4316",
+      "selected": "B",
+      "reason": "New erythrocytes are formed from selenium-repleted translating precursors. Mature red cells have no translational machinery; initially only a minority of the mixed red-cell pool has restored enzyme activity."
+    },
+    {
+      "id": "q4317",
+      "selected": "C",
+      "reason": "Calorie deprivation and rapid weight loss mobilize stored fatty acids, including accumulated phytanic acid, despite minimal new intake."
+    },
+    {
+      "id": "q4318",
+      "selected": "B",
+      "reason": "Cold-water exposure, bilateral multifocal smooth bony growths in the deep canal, water trapping and conductive deficit fit external auditory exostoses. An osteoma is generally solitary and unilateral."
+    },
+    {
+      "id": "q4319",
+      "selected": "A",
+      "reason": "The actual field shows isolated pale tumor cells and short strands among collagen, with no glandular lumina. ER- and GATA3-positive infiltrating cells beneath intact colonic mucosa support metastatic breast carcinoma."
+    },
+    {
+      "id": "q4320",
+      "selected": "D",
+      "reason": "An activating PDGFRA fusion in marrow myeloid cells establishes a clonal kinase-driven myeloid neoplasm with eosinophilia. Reactive eosinophilia cannot explain this rearrangement."
+    },
+    {
+      "id": "q4321",
+      "selected": "E",
+      "reason": "Initially reduced gastric vitamin C is 20 × 0.40 = 8; after treatment it is 55 × 0.80 = 44. The ratio is 5.50."
+    },
+    {
+      "id": "q4322",
+      "selected": "B",
+      "reason": "Transverse stepping targets give an external spatial cue that can sustain stride amplitude and reduce progressive shortening during freezing near the doorway."
+    },
+    {
+      "id": "q4323",
+      "selected": "A",
+      "reason": "Episodic tachycardia, tremor, polyuria, insomnia and restlessness track large caffeine doses rather than either examination stress or a sustained mood syndrome."
+    },
+    {
+      "id": "q4324",
+      "selected": "D",
+      "reason": "Interstitial fibroblasts are the main source of skeletal muscle collagen VI deposited around the fibers. Restoring production in that compartment should produce greater extracellular deposition than restoring production only in the contractile cells."
+    },
+    {
+      "id": "q4325",
+      "selected": "A",
+      "reason": "Uptake falls from 3.0 − 0.90 = 2.10 to 0.60 − 0.06 = 0.54 mg/min. The fraction appearing in urine falls from 0.90/3.0 = 30% to 0.06/0.60 = 10%."
+    },
+    {
+      "id": "q4326",
+      "selected": "D",
+      "reason": "An infectious matching strain in maternal milk precedes documented infant viruria, unlike a delivery-source or post-onset specimen. This strengthens the route attribution without proving it."
+    },
+    {
+      "id": "q4327",
+      "selected": "D",
+      "reason": "The feeding study estimates the substitution of unsaturated oil for butter. It does not estimate replacing butter with refined carbohydrate; asking about feasible alternatives addresses her own breakfast choices."
+    },
+    {
+      "id": "q4328",
+      "selected": "B",
+      "reason": "Lichen striatus follows a Blaschko line reflecting embryonic epidermal migration. Crossing sensory territories and absence of trauma disfavor dermatome or scratch-related explanations."
+    },
+    {
+      "id": "q4329",
+      "selected": "C",
+      "reason": "The heartbeat was documented and loss confirmed. Pathology describes the sample after tissue passage and cannot negate the pregnancy or determine that the entire embryo passed at home."
+    },
+    {
+      "id": "q4330",
+      "selected": "B",
+      "reason": "Mass per bite increased from 6 to 8 g at 1.5 kcal/g, increasing each bite by 3 kcal at identical total bite counts."
+    },
+    {
+      "id": "q4331",
+      "selected": "D",
+      "reason": "Longstanding familial fine hair over nonandrogen-dependent sites without growth acceleration, pubertal change, advanced bone age or androgen elevation supports prepubertal hypertrichosis."
+    },
+    {
+      "id": "q4332",
+      "selected": "B",
+      "reason": "Very low morning cortisol with inappropriately low ACTH localizes central adrenal insufficiency. PD-1 treatment can cause isolated corticotropin deficiency even when MRI and other pituitary axes are normal."
+    },
+    {
+      "id": "q4333",
+      "selected": "C",
+      "reason": "True events are 60 and 120 among 800 per group. Risks 7.5% and 15% give a ratio of 0.50 and absolute reduction of 7.5 percentage points."
+    },
+    {
+      "id": "q4334",
+      "selected": "D",
+      "reason": "The 120 labeled cells represent a random one-half of the descendants of initially active stellate cell lineages. Estimating 120/0.50 gives 240 such cells at reinjury, and 240/400 gives 60%. Both matrix columns are consistent."
+    },
+    {
+      "id": "q4335",
+      "selected": "D",
+      "reason": "Cross-reactive titers and a shared valve sequence cannot identify the first patient's species. The replicated independent valve sequence distinguishing B. quintana identifies that species in the second patient, despite a higher B. henselae serum titer."
+    },
+    {
+      "id": "q4336",
+      "selected": "E",
+      "reason": "Concentration is normal and most sperm have intact membranes in two vitality assays despite almost absent progressive motility. This is severe asthenozoospermia with comparatively preserved vitality."
+    },
+    {
+      "id": "q4337",
+      "selected": "B",
+      "reason": "A maternal exon deletion leaves only the reference maternal copy detectable in her, while the child retains only the paternal stop-containing copy at that exon. Biparental flanking markers support variants in trans."
+    },
+    {
+      "id": "q4338",
+      "selected": "B",
+      "reason": "Earlier onset, reduced latency during rest and spread to the arms during long-term dopamine agonist use are characteristic of augmentation, distinct from predawn rebound."
+    },
+    {
+      "id": "q4339",
+      "selected": "C",
+      "reason": "A smooth nonenhancing homogeneous endobronchial mass of −92 HU represents macroscopic fat. An endobronchial lipoma can obstruct drainage and cause recurrent same-lobe pneumonia."
+    },
+    {
+      "id": "q4340",
+      "selected": "C",
+      "reason": "Calcium binds ingested oxalate while both are in the gut, so less oral label reaches urine. The identical IV route bypasses luminal binding and should have similar recovery."
+    },
+    {
+      "id": "q4341",
+      "selected": "E",
+      "reason": "The existing spoken response and its consequences are held constant while the teacher is gradually introduced and the mother withdrawn. That is stimulus fading, not shaping response approximations."
+    },
+    {
+      "id": "q4342",
+      "selected": "C",
+      "reason": "Both the mother and the patient's postexchange blood give the same alkali-sensitive response as the bloody emesis. The unrelated neonatal HbF control validates the reagent but cannot distinguish maternal blood from the patient's circulating adult donor erythrocytes or a mixture."
+    },
+    {
+      "id": "q4343",
+      "selected": "E",
+      "reason": "Legal consent does not assure technical confidentiality when someone else can access the personal account and notifications. Explain this before ordering and review safer options with her."
+    },
+    {
+      "id": "q4344",
+      "selected": "E",
+      "reason": "The actual graph retains 52% vs 13% at 6 minutes. Sample 2 must begin at four times the signal to end with the same bound amount."
+    },
+    {
+      "id": "q4345",
+      "selected": "D",
+      "reason": "In the old effusion the pleural rind prevents reinflation; stable post-drainage basilar air partly replaced by recurrent fluid with unchanged lung contour is consistent with pneumothorax ex vacuo."
+    },
+    {
+      "id": "q4346",
+      "selected": "C",
+      "reason": "Baseline and high-dose plateaus agree. The patient preparation reaches near-half activation at 10 instead of 1 unit, consistent with decreased apparent cofactor sensitivity."
+    }
+  ]
+}
