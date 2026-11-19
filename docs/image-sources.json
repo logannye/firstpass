@@ -2582,6 +2582,65 @@
       "width": 980,
       "height": 757,
       "bytes": 276966
+    },
+    {
+      "file": "img/q3805-fundal-nodule.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Cholesterol polyp with reactive changes.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Cholesterol_polyp_with_reactive_changes.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "c1676907485e68043563fbd4382f75b44b1dbdb0ab4eca5fba4a064204fb3545",
+      "originalSha256": "7094835b0e9a47b007635870cce1d5e3416a9fbab6ad3acf2026325a0fc343ce",
+      "width": 980,
+      "height": 952,
+      "bytes": 277474
+    },
+    {
+      "file": "img/q3817-pretibial-ulcer.jpg",
+      "group": "pd-author",
+      "author": "Crohnie",
+      "commonsTitle": "File:Crohnie Pyoderma gangrenosum.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Crohnie_Pyoderma_gangrenosum.jpg",
+      "originUrl": null,
+      "changes": "Cropped the bottom background strip containing a camera date; the entire lesion is preserved. Re-encoded and removed metadata.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition, explicitly released by the copyright holder.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Crohnie_Pyoderma_gangrenosum.jpg",
+        "basis": "The individual file credits the image to the uploader and documents the copyright holder’s worldwide public-domain dedication and unconditional fallback grant."
+      },
+      "sha256": "92ad8db4c3bceb3ab4ea6d81b9980d27f6db0a168be78648b4f4c83c2ea85786",
+      "originalSha256": "3e18208e3d068f76267dc3cd20c5961baa8ff36ae5f033c51ee5e215f5f9dc99",
+      "width": 640,
+      "height": 439,
+      "bytes": 67737
+    },
+    {
+      "file": "img/q3833-cutaneous-section.jpg",
+      "group": "pd-author",
+      "author": "Kilbad",
+      "commonsTitle": "File:Insertion of sebaceous glands into hair shaft x10.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Insertion_of_sebaceous_glands_into_hair_shaft_x10.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition, explicitly released by the copyright holder.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Insertion_of_sebaceous_glands_into_hair_shaft_x10.jpg",
+        "basis": "The individual file credits the image to the uploader and documents the copyright holder’s worldwide public-domain dedication and unconditional fallback grant."
+      },
+      "sha256": "a2caa8f517ebaa5bfae9c305b6c4558fb81dbf29e46de44d3ea2baa73772a7f7",
+      "originalSha256": "e4b30e126c8c4d2160fb8201226427be5191778fedca912896d73c8a9c811d5b",
+      "width": 980,
+      "height": 735,
+      "bytes": 299620
     }
   ]
 }
