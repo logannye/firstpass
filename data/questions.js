@@ -1,4 +1,4 @@
-// A 5520-item BANK whose content mix matches the published USMLE Step 1 test
+// A 5560-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        109   1.97%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   600  10.87%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       654  11.85%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              544   9.86%  8-12
-//   Cardiovascular System                                    485   8.79%  7-11
-//   Respiratory & Renal/Urinary Systems                      705  12.77%  11-15
-//   Gastrointestinal System                                  437   7.92%  6-10
-//   Reproductive & Endocrine Systems                         759  13.75%  12-16
-//   Multisystem Processes & Disorders                        545   9.87%  8-12
-//   Biostatistics & Epidemiology/Population Health           273   4.95%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  409   7.41%  6-9
+//   Human Development                                        110   1.98%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   604  10.86%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       659  11.85%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              548   9.86%  8-12
+//   Cardiovascular System                                    489   8.79%  7-11
+//   Respiratory & Renal/Urinary Systems                      710  12.77%  11-15
+//   Gastrointestinal System                                  440   7.91%  6-10
+//   Reproductive & Endocrine Systems                         764  13.74%  12-16
+//   Multisystem Processes & Disorders                        549   9.87%  8-12
+//   Biostatistics & Epidemiology/Population Health           275   4.95%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  412   7.41%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 3595  65.13%  60-70
-//   Patient Care: Diagnosis                                   1243  22.52%  20-25
-//   Communication and Interpersonal Skills                     409   7.41%  6-9
-//   Practice-based Learning & Improvement                      273   4.95%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 3622  65.14%  60-70
+//   Patient Care: Diagnosis                                   1251  22.50%  20-25
+//   Communication and Interpersonal Skills                     412   7.41%  6-9
+//   Practice-based Learning & Improvement                      275   4.95%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -84567,6 +84567,622 @@ window.STEP1_QUESTIONS = [
       { label: "C", text: "Compulsive behavior as a manifestation of recurrent untreated psychosis" },
       { label: "D", text: "Independent obsessive-compulsive disorder with no relation to treatment" },
       { label: "E", text: "Manic goal-directed overactivity after remission of psychosis" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q5544",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology", "gross-anatomy-embryology"],
+    stem: "A 58-year-old electrician scraped his elbow on an access panel one week ago. He now has fever and a tender swelling. A reference photograph of the swelling is shown. The area is warm, and pressure on the swelling reproduces his pain. He can extend the elbow against resistance. Passive flexion and extension are nearly full, although pressure on the collection hurts. A needle placed into the most prominent part of the swelling returns cloudy fluid containing numerous neutrophils and gram-positive cocci in clusters. Which diagnosis best accounts for these findings?",
+    options: [
+      { label: "A", text: "Distal triceps tendon rupture" },
+      { label: "B", text: "Isolated cellulitis without a focal collection" },
+      { label: "C", text: "Olecranon osteomyelitis" },
+      { label: "D", text: "Septic arthritis of the elbow" },
+      { label: "E", text: "Septic bicipitoradial bursitis" },
+      { label: "F", text: "Septic olecranon bursitis" }
+    ],
+    answer: "F",
+    media: { src: "img/q5544-elbow.jpg", alt: "A rounded, sharply localized bulge projects from the point of the bent elbow. There is little swelling in the adjacent upper arm or forearm." }
+  },
+  {
+    id: "q5545",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology", "physiology"],
+    stem: "A 61-year-old man receiving immune checkpoint therapy develops biopsy-confirmed lymphocytic myocarditis. His global ventricular ejection fraction is 58%. A previous electrophysiology study provides baseline recordings. On a repeat study atrial rate, recording sites and the interval from the atrial electrogram to first ventricular activation are unchanged. The atrial-to-His and His-to-ventricular intervals were 90 and 45 ms at baseline. They are now 47 and 88 ms. At the same rate, investigators compare selective His-bundle pacing with pacing that directly captures the adjacent ventricular muscle. Both catheters capture their intended tissue promptly. Compared with baseline, which pairing predicts the time from stimulation to the first ventricular electrogram?",
+    stemBlocks: [{"type": "paragraph", "text": "A 61-year-old man receiving immune checkpoint therapy develops biopsy-confirmed lymphocytic myocarditis. His global ventricular ejection fraction is 58%. A previous electrophysiology study provides baseline recordings. On a repeat study atrial rate, recording sites and the interval from the atrial electrogram to first ventricular activation are unchanged."}, {"type": "table", "caption": "Intracardiac electrogram intervals", "headers": ["Interval", "Baseline", "Current"], "rows": [["Atrial to His", "90 ms", "47 ms"], ["His to earliest ventricular activation", "45 ms", "88 ms"]], "rowHeaders": true}, {"type": "paragraph", "text": "At the same rate, investigators compare selective His-bundle pacing with pacing that directly captures the adjacent ventricular muscle. Both catheters capture their intended tissue promptly. Compared with baseline, which pairing predicts the time from stimulation to the first ventricular electrogram?"}],
+    options: [
+      { label: "A", text: "Direct muscle stimulation delayed, His-bundle stimulation delayed" },
+      { label: "B", text: "Direct muscle stimulation delayed, His-bundle stimulation unchanged" },
+      { label: "C", text: "Direct muscle stimulation unchanged, His-bundle stimulation delayed" },
+      { label: "D", text: "Direct muscle stimulation unchanged, His-bundle stimulation unchanged" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5546",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 51-year-old woman experiences abrupt pressure in the chest while walking uphill. Her resting ECG and echocardiogram are normal. She has no discomfort at rest and no limitation during ordinary activities that keep her pulse below the threshold at which symptoms generally begin. On three exercise tests a left bundle branch block appears at approximately the same heart rate, and the pain starts within a beat or two. It stops when the QRS narrows during recovery. Coronary imaging shows no obstructive lesions; perfusion testing produces no regional defect. During an electrophysiology study, atrial pacing at 112/min reproduces the wide QRS and her exact discomfort. Selective stimulation that recruits the conduction system narrows the QRS while the rate remains 112/min. Her pain stops immediately and returns when the prior activation pattern resumes. Which diagnosis best explains these observations?",
+    options: [
+      { label: "A", text: "Dynamic left ventricular outflow obstruction" },
+      { label: "B", text: "Epicardial coronary flow limitation from a fixed stenosis" },
+      { label: "C", text: "Microvascular ischemia driven solely by increasing heart rate" },
+      { label: "D", text: "Painful rate-related left bundle branch block" },
+      { label: "E", text: "Paroxysmal supraventricular tachycardia" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5547",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A woman develops irritation beneath both breasts during a period of hot weather. A reference photograph of the affected folds is shown. The clinician obtains a superficial scraping from a small active lesion near the edge of the main eruption. Which combination of the visible distribution and expected microscopic finding best identifies the cause?",
+    options: [
+      { label: "A", text: "Confluent patches with separate peripheral spots, budding yeast with pseudohyphae" },
+      { label: "B", text: "Confluent patches with separate peripheral spots, long uniform branching septate filaments without budding yeast" },
+      { label: "C", text: "Discrete annular plaques with complete central clearing, budding yeast with pseudohyphae" },
+      { label: "D", text: "Discrete annular plaques with complete central clearing, long branching septate filaments without budding yeast" },
+      { label: "E", text: "Uniform smooth plaques confined sharply to a fold, no identifiable fungal structures" }
+    ],
+    answer: "A",
+    media: { src: "img/q5547-folds.jpg", alt: "Broad darker areas occupy both opposing lower breast folds. Small isolated round spots lie beyond the irregular margins on adjacent skin. The photograph is monochrome." }
+  },
+  {
+    id: "q5548",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["behavioral-sciences"],
+    stem: "A wound clinic tracks two types of nonoverlapping treatment episodes in a stable population. A patient can have only one active episode at a time. On a typical day, an average of 20 people are receiving care for type A and 80 for type B. Type A episodes remain active for one week on average, and type B episodes remain active for four weeks. Patients start treatment at approximately constant rates throughout the year and complete observation when their episode ends. The director is planning supplies needed once at the start of each new episode. What proportion of all new episodes should the director expect to be type B?",
+    options: [
+      { label: "A", text: "20%" },
+      { label: "B", text: "25%" },
+      { label: "C", text: "50%" },
+      { label: "D", text: "80%" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5549",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A woman taking memantine for cognitive impairment takes part in a study of renal drug elimination. On two separate mornings she receives the same dose of memantine, a weak base whose conjugate acid has a pKa of 10.3. Water intake is adjusted so that urine flow is equal on the two mornings. Glomerular filtration rate and unbound plasma drug concentration are also matched. In one collection the urine pH is 5.5. In the other it is 7.5. The uncharged base crosses the tubular epithelium much more readily than its protonated form. At the higher pH, how does the ratio of uncharged to protonated drug in tubular fluid change, and what is the resulting effect on passive reabsorption?",
+    options: [
+      { label: "A", text: "The ratio decreases one hundredfold and passive reabsorption decreases" },
+      { label: "B", text: "The ratio decreases one hundredfold and passive reabsorption increases" },
+      { label: "C", text: "The ratio increases one hundredfold and passive reabsorption decreases" },
+      { label: "D", text: "The ratio increases one hundredfold and passive reabsorption increases" },
+      { label: "E", text: "The ratio increases twofold and passive reabsorption decreases" },
+      { label: "F", text: "The ratio increases twofold and passive reabsorption increases" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5550",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "pathology", "biochemistry"],
+    stem: "A 19-month-old child has bulky greasy stools, poor growth and delayed independent walking. The parents give the prescribed vitamin D regularly. A reference photograph of the finding that first brought the child to medical attention is shown. The child has a slightly enlarged liver without splenomegaly or jaundice. Vitamin E and 25-hydroxyvitamin D are low and the alkaline phosphatase activity is elevated. A parenteral dose of vitamin K corrects a prolonged prothrombin time. Stool pancreatic elastase is normal. Ultrasonography shows a gallbladder and no dilated ducts. The usual conjugated primary bile acids are barely detectable in urine, whereas several atypical intermediates in the pathway from cholesterol to bile acids are markedly increased. Which pairing best identifies the physical finding and the disorder responsible for the overall presentation?",
+    options: [
+      { label: "A", text: "Broadening of the wrist, failure of pancreatic enzyme secretion" },
+      { label: "B", text: "Broadening of the wrist, impaired formation of primary bile acids" },
+      { label: "C", text: "Broadening of the wrist, mechanical obstruction after normal bile acid synthesis" },
+      { label: "D", text: "Swelling of the finger joints, failure of pancreatic enzyme secretion" },
+      { label: "E", text: "Swelling of the finger joints, impaired formation of primary bile acids" }
+    ],
+    answer: "B",
+    media: { src: "img/q5550-wrists.jpg", alt: "The arm appears widest immediately above the wrist crease and tapers toward the elbow. The palm and fingers are visible without similar enlargement of the finger joints." }
+  },
+  {
+    id: "q5551",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology", "behavioral-sciences"],
+    stem: "A 53-year-old man is referred for a change in behavior. He previously managed a grocery store independently. Over 18 months he began making repeated accounting errors, accusing employees of theft without evidence and neglecting his usual grooming. He sometimes makes extravagant purchases and talks rapidly, but the family has seen no interval when his memory or judgment returned to baseline. He was treated for depression several years ago. Examination shows a fine tremor of the tongue, slurred articulation and brisk symmetric reflexes. He recognizes his spouse but cannot recall the day or explain why he no longer works. Joint position sense is preserved and his gait is steady with eyes closed. Serum treponemal and nontreponemal tests are reactive. An atraumatic CSF sample has increased lymphocytes, elevated protein and a reactive VDRL. Which syndrome best explains the longitudinal presentation?",
+    stemBlocks: [{"type": "heading", "text": "Referral and functional history"}, {"type": "paragraph", "text": "A 53-year-old man is referred for a change in behavior. He previously managed a grocery store independently. Over 18 months he began making repeated accounting errors, accusing employees of theft without evidence and neglecting his usual grooming. He sometimes makes extravagant purchases and talks rapidly, but the family has seen no interval when his memory or judgment returned to baseline. He was treated for depression several years ago."}, {"type": "heading", "text": "Examination and studies"}, {"type": "paragraph", "text": "Examination shows a fine tremor of the tongue, slurred articulation and brisk symmetric reflexes. He recognizes his spouse but cannot recall the day or explain why he no longer works. Joint position sense is preserved and his gait is steady with eyes closed. Serum treponemal and nontreponemal tests are reactive. An atraumatic CSF sample has increased lymphocytes, elevated protein and a reactive VDRL."}, {"type": "paragraph", "text": "Which syndrome best explains the longitudinal presentation?"}],
+    options: [
+      { label: "A", text: "Behavioral-variant frontotemporal dementia" },
+      { label: "B", text: "Bipolar I disorder with psychotic features" },
+      { label: "C", text: "General paresis" },
+      { label: "D", text: "Meningovascular syphilis causing a cerebral infarct" },
+      { label: "E", text: "Tabes dorsalis" },
+      { label: "F", text: "Wernicke encephalopathy" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5552",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "histology-cell-biology"],
+    stem: "A child has congenital bilateral sensorineural hearing loss. One chromosome carries an inherited GJB2 missense variant. The variant produces stable messenger RNA but a nonfunctional connexin 26 protein. The other chromosome has a normal GJB2 coding sequence and a nearby deletion outside the gene. The two parents each hear normally. Researchers are considering two explanations. One is that the deletion removes a regulatory element needed for expression of the nearby GJB2 copy. The other is that it impairs only a different gene whose protein also participates in hearing, leaving expression of both GJB2 copies normal. A marker allows the researchers to distinguish transcripts made from each chromosome in cells that normally express GJB2. Which result most strongly supports the first explanation?",
+    options: [
+      { label: "A", text: "Comparable reduction in transcripts from both chromosomes" },
+      { label: "B", text: "Normal transcript quantities from both chromosomes" },
+      { label: "C", text: "Selective reduction in transcripts from the chromosome carrying the deletion" },
+      { label: "D", text: "Selective reduction in transcripts from the chromosome carrying the missense variant" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5553",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "An asymptomatic 37-year-old woman has a fasting plasma glucose of 88 mg/dL and a stable hemoglobin A1c of 5.2%. Two hours after a 75-g oral glucose load, her plasma glucose is 204 mg/dL. On review, she had eaten almost no carbohydrate for several days before the test. Two weeks later, after she resumes her usual mixed diet, her fasting plasma glucose is 90 mg/dL and her two-hour value is 124 mg/dL. Her weight and medications have not changed. The team suspects that glucose tolerance during a challenge may depend on the recent dietary pattern. To evaluate this explanation, they recruit additional weight-stable adults with similar fasting glucose. All testing occurs after the same overnight fast and with the same glucose load. Which design best separates a dietary preparation effect from a time or ordering effect?",
+    options: [
+      { label: "A", text: "Assign the restricted diet to adults with the higher first result and compare them with the others on a mixed diet" },
+      { label: "B", text: "Give all adults both diets in the same sequence with a washout between them" },
+      { label: "C", text: "Randomly order isocaloric diet periods within each adult, with comparable activity and a washout between periods" },
+      { label: "D", text: "Test all adults twice after the mixed diet, then compare those with large and small changes" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5554",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "biochemistry", "pathology"],
+    stem: "A 29-year-old woman has eight months of fluctuating weakness. She struggles to carry groceries upstairs, tires while chewing firm foods and recently had difficulty lifting her head late in an illness. She has no diplopia or sensory loss. The weakness is present on awakening and several proximal muscle groups remain weak after a rest. A trial of treatment for a presumed inflammatory myopathy did not restore her strength. Her creatine kinase is 1,100 U/L. A muscle biopsy shows numerous small neutral lipid droplets within fibers, without substantial inflammatory infiltrates or excess glycogen. Plasma acylcarnitines of short, medium and long chain lengths are increased. During a supervised course of riboflavin her proximal strength improves substantially and several of the previously elevated acylcarnitines fall. Her diet contains adequate calories and protein. Which diagnosis best accounts for the pattern across the muscle, blood and treatment observations?",
+    options: [
+      { label: "A", text: "Acid alpha-glucosidase deficiency" },
+      { label: "B", text: "Carnitine palmitoyltransferase II deficiency" },
+      { label: "C", text: "Medium-chain acyl-CoA dehydrogenase deficiency" },
+      { label: "D", text: "Multiple acyl-CoA dehydrogenase deficiency" },
+      { label: "E", text: "Muscle glycogen phosphorylase deficiency" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5555",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A healthy runner spends two study days on the same measured sodium intake, with equal sodium losses in stool. On the first day she exercises in a cool room. Sweat volume is 0.8 L, sweat sodium concentration is 50 mmol/L, and the complete 24-hour urine contains 120 mmol of sodium. She repeats the same work in a warm room. Sweat volume is now 2.0 L, sweat sodium concentration is 40 mmol/L, and the day's urine contains 90 mmol of sodium. Sweat values represent the entire body. Other losses are negligible. Compared with the cool day, how does her net sodium balance change on the warm day?",
+    stemBlocks: [{"type": "paragraph", "text": "A healthy runner spends two study days on the same measured sodium intake, with equal sodium losses in stool. She exercises in a cool room, then repeats the same work in a warm room."}, {"type": "table", "headers": ["Measurement", "Cool day", "Warm day"], "rows": [["Sweat volume", "0.8 L", "2.0 L"], ["Sweat sodium", "50 mmol/L", "40 mmol/L"], ["24-hour urinary sodium", "120 mmol", "90 mmol"]], "rowHeaders": true}, {"type": "paragraph", "text": "Sweat values represent the entire body. Other losses are negligible. Compared with the cool day, how does her net sodium balance change on the warm day?"}],
+    options: [
+      { label: "A", text: "10 mmol higher" },
+      { label: "B", text: "10 mmol lower" },
+      { label: "C", text: "30 mmol higher" },
+      { label: "D", text: "40 mmol lower" },
+      { label: "E", text: "70 mmol lower" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q5556",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 66-year-old man reports pounding in his neck during brisk walking. At the heart rate that reproduces the symptom, sinus P waves recur every 600 ms, and each is followed 500 ms later by a narrow QRS. There are no dropped beats or premature ventricular complexes. Atrial mechanical contraction begins about 40 ms after each P wave. The tricuspid valve remains closed from ventricular depolarization through approximately 300 ms after that QRS, then opens normally. There is no tricuspid regurgitation. Which event best explains the neck pulses?",
+    options: [
+      { label: "A", text: "Atrial contraction after the tricuspid valve has opened, generating an exaggerated early filling wave" },
+      { label: "B", text: "Atrial contraction against the closed tricuspid valve of the preceding ventricular cycle" },
+      { label: "C", text: "Backflow through the tricuspid valve during ventricular systole, generating a large v wave" },
+      { label: "D", text: "Rapid atrial emptying through the open tricuspid valve, producing a prominent y descent" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q5557",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 16-day-old infant develops fever, irritability and poor feeding and is admitted after a focal seizure. The infant was born at term, had normal cord gases and fed well during the first two weeks. There has been no cardiorespiratory arrest. The mother had a healthy pregnancy and received routine prenatal testing. The infant has no vesicles or hepatosplenomegaly. Blood and CSF bacterial cultures obtained before antibacterial treatment remain negative. The CSF contains 2 leukocytes/mm³, with age-appropriate glucose and protein. Specific CSF tests for herpes simplex virus and enterovirus are negative. Brain MRI shows restricted diffusion distributed bilaterally through the frontoparietal white matter and corpus callosum. During the same month several other young infants in the region have had a similar febrile neurologic illness. Which cause best fits this combination?",
+    stemBlocks: [{"type": "heading", "text": "Birth and early course"}, {"type": "paragraph", "text": "A 16-day-old infant develops fever, irritability and poor feeding and is admitted after a focal seizure. The infant was born at term, had normal cord gases and fed well during the first two weeks. There has been no cardiorespiratory arrest. The mother had a healthy pregnancy and received routine prenatal testing. The infant has no vesicles or hepatosplenomegaly."}, {"type": "heading", "text": "Investigations"}, {"type": "paragraph", "text": "Blood and CSF bacterial cultures obtained before antibacterial treatment remain negative. The CSF contains 2 leukocytes/mm³, with age-appropriate glucose and protein. Specific CSF tests for herpes simplex virus and enterovirus are negative. Brain MRI shows restricted diffusion distributed bilaterally through the frontoparietal white matter and corpus callosum. During the same month several other young infants in the region have had a similar febrile neurologic illness."}, {"type": "paragraph", "text": "Which cause best fits this combination?"}],
+    options: [
+      { label: "A", text: "Congenital cytomegalovirus infection" },
+      { label: "B", text: "Congenital toxoplasmosis" },
+      { label: "C", text: "Group B streptococcal meningitis" },
+      { label: "D", text: "Herpes simplex encephalitis" },
+      { label: "E", text: "Parechovirus encephalitis" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q5558",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "An older man develops a ventricular septal rupture several days after a myocardial infarction. The shunt is left to right throughout systole. A catheter remains in the left ventricle so its pressure can be recorded at the same instant as each Doppler measurement. A Doppler study is repeated when the murmur becomes softer. On the first examination the simultaneous left ventricular pressure at peak jet speed is 110 mm Hg and the jet speed is 4 m/s. On the repeat examination the respective values are 96 mm Hg and 3 m/s. Both jets are well aligned with the ultrasound beam, and the proximal flow velocity is negligible. The instantaneous pressure drop in mm Hg can be estimated as four times the square of the jet speed in m/s. Which statement best describes the right ventricular pressure at peak flow on the repeat study?",
+    options: [
+      { label: "A", text: "It decreases by 14 mm Hg" },
+      { label: "B", text: "It decreases by 28 mm Hg" },
+      { label: "C", text: "It increases by 14 mm Hg" },
+      { label: "D", text: "It increases by 28 mm Hg" },
+      { label: "E", text: "It remains unchanged" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5559",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A patient in an infusion unit wants to make an audio recording of instructions for an ambulatory pump so that she can replay the alarm instructions at home. Unit policy permits patients to record their own counseling with the agreement of those participating. Her nurse and physician agree, and the patient has not yet started the recording. On the other side of the curtain another patient is discussing a diagnosis with a clinician. Both sides of that conversation are clearly audible. A private teaching room across the hall is available now and the pump can be moved safely. Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“Hold the phone close to the pump while we talk here so the alarm and your instructions will be clearest.”" },
+      { label: "B", text: "“Let’s give you the general pump recording after this conversation so that you won’t need to make your own.”" },
+      { label: "C", text: "“Let’s take the pump to the teaching room. Once we’re there you can record the instructions and your questions.”" },
+      { label: "D", text: "“Start the recording here and we’ll listen together afterward to remove anything unrelated to your instructions.”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5560",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "behavioral-sciences"],
+    stem: "A woman with primary orthostatic tremor has a reproducible 15-Hz rhythm in both calves when she stands unsupported. The rhythm is absent while she sits with her feet on a footrest. The two observations differ in both posture and the work required of the legs. The neurologist wants to determine whether loading a leg can evoke the same rhythm without an upright stance. Surface electrodes remain in the same positions. Each recording lasts one minute and is repeated three times. Which additional finding would most directly support load as a sufficient trigger in this patient?",
+    options: [
+      { label: "A", text: "During a transition from sitting to free standing, the calf rhythm starts as the knees extend" },
+      { label: "B", text: "During free standing, the calf rhythm increases with time while ankle position is kept constant" },
+      { label: "C", text: "During seated testing, the rhythm appears while the feet press against a fixed plate and stops when the force is released without a positional change" },
+      { label: "D", text: "During unsupported standing, the rhythm falls in amplitude when the patient takes several steps forward" },
+      { label: "E", text: "While supine without leg loading, the calves lack a detectable rhythm" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5561",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["behavioral-sciences"],
+    stem: "A health system will compare changes in the number of missed appointments per 100 visits after one clinic starts providing bus passes. Three other clinics have similar eligibility criteria, patient populations and recording practices. None will change its transport program. Before seeing any postprogram data, the investigators review monthly missed-visit rates. At the intervention clinic the rates are 26, 24, 22 and 20. At clinic A they are 20, 20, 20 and 20. At clinic B they are 34, 32, 30 and 28. At clinic C they are 14, 16, 18 and 20. They plan to compare changes on the absolute rate scale. Based only on these data, which comparison and rationale are most defensible?",
+    stemBlocks: [{"type": "paragraph", "text": "A health system will compare changes in the number of missed appointments per 100 visits after one clinic starts providing bus passes. Three other clinics have similar eligibility criteria, patient populations and recording practices. None will change its transport program. Before seeing any postprogram data, the investigators review monthly missed-visit rates."}, {"type": "table", "headers": ["Clinic", "Month 1", "Month 2", "Month 3", "Month 4"], "rows": [["Intervention", "26", "24", "22", "20"], ["A", "20", "20", "20", "20"], ["B", "34", "32", "30", "28"], ["C", "14", "16", "18", "20"]], "rowHeaders": true}, {"type": "paragraph", "text": "They plan to compare changes on the absolute rate scale. Based only on these data, which comparison and rationale are most defensible?"}],
+    options: [
+      { label: "A", text: "Clinic A, because a stable rate in a comparison clinic is needed to measure a change at the intervention clinic" },
+      { label: "B", text: "Clinic A, because its final baseline value matches the intervention clinic and its earlier values vary least" },
+      { label: "C", text: "Clinic B, because the absolute gap from the intervention clinic is stable over all four baseline months" },
+      { label: "D", text: "Clinic C, because convergence to the same final value removes differences in both levels and trends" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5562",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "pathology"],
+    stem: "A child with bilateral thumb abnormalities, short stature and a history of marrow failure has two inherited loss-of-function variants in a Fanconi anemia gene. An archived skin sample carries both variants. Each parent carries one variant and the variants lie on different copies of the gene. Several years later the blood counts improve without transplantation. Peripheral blood now contains two populations of lymphocytes. In one population a second sequence change restores the reading frame of one affected allele while preserving its linked inherited markers. The other population retains both original frameshifts. DNA from repeat skin sampling retains both original frameshifts without the compensating change. The laboratory compares the excess chromosome breakage produced by DNA cross-link damage in separated cell populations. Which pair should differ most clearly if the new blood cell population has regained functional repair?",
+    options: [
+      { label: "A", text: "Corrected lymphocytes and fibroblasts both show excessive breakage" },
+      { label: "B", text: "Corrected lymphocytes and fibroblasts both show near-normal breakage" },
+      { label: "C", text: "Corrected lymphocytes show excessive breakage, while fibroblasts show near-normal breakage" },
+      { label: "D", text: "Corrected lymphocytes show near-normal breakage, while fibroblasts show excessive breakage" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5563",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "pathology"],
+    stem: "A 4-year-old child with Kawasaki disease receives pooled intravenous immunoglobulin. On admission the child had blood group A, a normal hemoglobin and a negative direct antiglobulin test. Four days after treatment the child appears jaundiced and the hemoglobin has fallen. The reticulocyte count and indirect bilirubin are increased, and haptoglobin is low. The child has received no red cells, plasma or organ transplant. The platelet count is preserved, the creatinine concentration is unchanged and a peripheral smear shows occasional spherocytes without fragmented red cells. A new direct antiglobulin test is positive for IgG. An eluate from the child's erythrocytes reacts with group A reagent cells but not group O reagent cells. Testing of retained immunoglobulin from the administered lot shows the same antibody specificity. Which diagnosis best explains these changes?",
+    stemBlocks: [{"type": "heading", "text": "History and clinical course"}, {"type": "paragraph", "text": "A 4-year-old child with Kawasaki disease receives pooled intravenous immunoglobulin. On admission the child had blood group A, a normal hemoglobin and a negative direct antiglobulin test. Four days after treatment the child appears jaundiced and the hemoglobin has fallen. The reticulocyte count and indirect bilirubin are increased, and haptoglobin is low. The child has received no red cells, plasma or organ transplant. The platelet count is preserved, the creatinine concentration is unchanged and a peripheral smear shows occasional spherocytes without fragmented red cells."}, {"type": "heading", "text": "Immunohematology"}, {"type": "paragraph", "text": "A new direct antiglobulin test is positive for IgG. An eluate from the child's erythrocytes reacts with group A reagent cells but not group O reagent cells. Testing of retained immunoglobulin from the administered lot shows the same antibody specificity."}, {"type": "paragraph", "text": "Which diagnosis best explains these changes?"}],
+    options: [
+      { label: "A", text: "Delayed hemolytic reaction to an alloantigen on donor red cells" },
+      { label: "B", text: "Intravascular fragmentation from thrombotic microangiopathy" },
+      { label: "C", text: "Passive immune hemolysis from the immunoglobulin preparation" },
+      { label: "D", text: "Red-cell injury from a cold-reactive complement-fixing IgM autoantibody" },
+      { label: "E", text: "Warm autoimmune hemolytic anemia with a broadly reactive autoantibody" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5564",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "After an unexplained stillbirth, a woman and her partner meet with the physician. They would like to know whether another pregnancy could be affected. After hearing what a full autopsy involves, both say firmly that they do not consent to incisions on their baby's body. They do consent to examination of the placenta and ask if pictures of the baby's organs could help. The hospital offers postmortem imaging through its perinatal pathology service. What is the best response?",
+    options: [
+      { label: "A", text: "“Imaging is usually enough to predict the risk in another pregnancy, so we can give you a definite answer without an autopsy.”" },
+      { label: "B", text: "“Let’s ask the pathology team what placental examination and imaging can tell us, and what they may miss. We will respect the limit you have set.”" },
+      { label: "C", text: "“May I ask you to leave the full autopsy consent open until we receive the placenta results?”" },
+      { label: "D", text: "“The placenta can be examined. I suggest we wait until you are considering another pregnancy to talk about imaging.”" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q5565",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "histology-cell-biology"],
+    stem: "In serial sections of early human embryos, a population of large rounded cells first appears near the hindgut. Later specimens contain the same cell type within the dorsal mesentery and then within the paired genital ridges. The surrounding coelomic epithelium is intact. In a model of ovarian development, the corresponding migrating population is permanently marked before it enters the ridge. The mark is inherited by daughter cells and does not transfer to neighboring tissues. Which cell in a primordial follicle or its surrounding ovarian tissue would be expected to carry the mark?",
+    options: [
+      { label: "A", text: "A capillary endothelial cell within the ovarian stroma" },
+      { label: "B", text: "A fibroblast between primordial follicles" },
+      { label: "C", text: "A flattened follicular cell immediately around the oocyte" },
+      { label: "D", text: "An epithelial cell on the ovarian surface" },
+      { label: "E", text: "The primary oocyte inside the layer of flattened follicular cells" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q5566",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 68-year-old woman has an adenoma removed for primary hyperparathyroidism. Two days later, as serum calcium falls toward normal, her knee suddenly becomes swollen and painful. Before surgery she sometimes had pain when climbing stairs but never a hot effusion. A radiograph illustrating her preoperative knee findings is shown. The aspirate from the new effusion has neutrophils, no organisms on Gram stain and a negative bacterial culture. Which interpretation best connects the preoperative finding to the new attack?",
+    options: [
+      { label: "A", text: "A pre-existing calcific tendon deposit released hydroxyapatite into a neighboring bursa" },
+      { label: "B", text: "A pre-existing cartilage crystal deposit became associated with acute neutrophilic synovitis during the postoperative calcium change" },
+      { label: "C", text: "A pre-existing subchondral insufficiency fracture progressed to articular collapse during surgery" },
+      { label: "D", text: "Chronic mineralization within an arterial wall marked a vessel that occluded during surgery" },
+      { label: "E", text: "New calcium deposition in previously unmineralized cartilage developed only after the gland was removed" },
+      { label: "F", text: "Osteonecrosis of the femoral condyle caused the preoperative cartilage lines and the subsequent inflammatory effusion" }
+    ],
+    answer: "B",
+    media: { src: "img/q5566-projection.jpg", alt: "Frontal knee radiograph. Thin irregular white lines lie between the femur and tibia on both sides, approximately parallel to the tibial surface. There are also small bony projections at the joint margins." }
+  },
+  {
+    id: "q5567",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "pathology"],
+    stem: "A young adult with beta-thalassemia has fatigue, splenomegaly and a markedly elevated soluble transferrin receptor concentration. The family asks whether this means the patient needs more dietary iron. Magnetic resonance imaging documents excess hepatic iron, and transferrin saturation is elevated. She recalls a prior recommendation to take iron as a child because her cells were small. A marrow examination obtained for an unrelated question showed abundant stainable iron together with striking expansion of the erythroid compartment. There is no bleeding or inflammation. Before the change, hemoglobin is 7.8 g/dL and the soluble receptor is 11 mg/L. With a more regular red-cell transfusion schedule, the pretransfusion hemoglobin rises and erythropoietin falls. The patient does not start iron supplementation or chelation and has no substantial change in nutrition. Several weeks later hemoglobin is 10.2 g/dL and the soluble receptor is 5 mg/L, although hepatic iron remains elevated. All samples were drawn before a scheduled transfusion. Which process best explains why the soluble receptor concentration fell?",
+    stemBlocks: [{"type": "paragraph", "text": "A young adult with beta-thalassemia has fatigue, splenomegaly and a markedly elevated soluble transferrin receptor concentration. The family asks whether this means the patient needs more dietary iron. Magnetic resonance imaging documents excess hepatic iron, and transferrin saturation is elevated. She recalls a prior recommendation to take iron as a child because her cells were small. A marrow examination obtained for an unrelated question showed abundant stainable iron together with striking expansion of the erythroid compartment. There is no bleeding or inflammation. With a more regular red-cell transfusion schedule, the pretransfusion hemoglobin rises and erythropoietin falls. The patient does not start iron supplementation or chelation and has no substantial change in nutrition."}, {"type": "table", "caption": "Pretransfusion values on each schedule", "headers": ["Measurement", "Earlier schedule", "After several weeks of regular transfusion"], "rows": [["Hemoglobin (g/dL)", "7.8", "10.2"], ["Soluble transferrin receptor (mg/L)", "11", "5"]], "rowHeaders": true}, {"type": "paragraph", "text": "Hepatic iron remains elevated. All samples were drawn before a scheduled transfusion. Which process best explains why the soluble receptor concentration fell?"}],
+    options: [
+      { label: "A", text: "Clearance of stored liver iron by the transfused red cells" },
+      { label: "B", text: "Decreased cleavage of plasma transferrin into receptor fragments as dietary iron intake fell" },
+      { label: "C", text: "Expansion of the pool of receptor-rich erythroid precursors in response to lower erythropoietin" },
+      { label: "D", text: "Reduced receptor shedding from an erythroid precursor population that is less strongly stimulated" },
+      { label: "E", text: "Replacement of a missing dietary cofactor for hemoglobin synthesis by new oral supplementation" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5568",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 69-year-old man had an abdominal aortic aneurysm repaired with a graft 3 years ago. He now has intermittent fever, unintentional weight loss and dull lumbar pain. Routine blood cultures are negative. Several years ago he worked near livestock. Antibody testing shows a strongly elevated phase I IgG titer against Coxiella burnetii. Echocardiography shows no vegetation or new valve dysfunction. CT performed 18 months earlier showed a small, stable amount of tissue along the graft, which was interpreted as a postoperative finding. He was then well and did not have lumbar pain or constitutional symptoms. The current CT shows a gradually enlarging soft-tissue rind near part of the graft, and the surgeon obtains specimens during revision. The team considers persistent infection of the aortic prosthesis as well as a prior infection unrelated to a sterile graft reaction. Which finding most directly distinguishes these possibilities?",
+    options: [
+      { label: "A", text: "A high phase II IgG titer in serum archived after his prior livestock exposure" },
+      { label: "B", text: "A positive PCR on a peripheral blood sample collected during fever" },
+      { label: "C", text: "A similar phase I IgG titer on repeat testing with a second serum sample" },
+      { label: "D", text: "Detection of organism-specific DNA in independent graft-region specimens with inflammation and negative processing controls" },
+      { label: "E", text: "Failure to recover bacteria on an additional routine peripheral blood culture" },
+      { label: "F", text: "Focal uptake of a glucose tracer around the graft on PET imaging" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5569",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "microbiology"],
+    stem: "An adult who received a partially matched hematopoietic stem cell transplant has persistent cytomegalovirus infection. Colonic epithelial cells still have the recipient's HLA type. The transplant team is evaluating CD8-positive T cells from two other donors. The first donor shares four HLA alleles with the patient and the second shares two. Both cell populations recognize the same viral protein when it is presented by cells of their respective donors. They have comparable viability and cytotoxic activity on those donor targets. The patient's colonic cells express HLA-A*02 and HLA-B*07. Tests with antigen-presenting cells bearing single HLA alleles show that the first population recognizes the viral protein only with HLA-B*08; the second recognizes it only with HLA-A*02. Neither cell population reacts to uninfected patient epithelium. Which result is most likely when the two populations are tested separately against the patient's infected colonic epithelial cells?",
+    stemBlocks: [{"type": "paragraph", "text": "An adult who received a partially matched hematopoietic stem cell transplant has persistent cytomegalovirus infection. Colonic epithelial cells still have the recipient's HLA type. The transplant team is evaluating CD8-positive T cells from two other donors. The first donor shares four HLA alleles with the patient and the second shares two. Both cell populations recognize the same viral protein when it is presented by cells of their respective donors. They have comparable viability and cytotoxic activity on those donor targets."}, {"type": "paragraph", "text": "The patient's colonic cells express HLA-A*02 and HLA-B*07. Neither donor cell population reacts to uninfected patient epithelium."}, {"type": "table", "caption": "Presentation of the viral protein to each donor population", "headers": ["Donor cell population", "Total HLA alleles shared with patient", "HLA required for viral recognition"], "rows": [["First", "4", "B*08"], ["Second", "2", "A*02"]], "rowHeaders": true}, {"type": "paragraph", "text": "The last column was determined using antigen-presenting cells bearing one HLA allele at a time. Which result is most likely when the two populations are tested separately against the patient's infected colonic epithelial cells?"}],
+    options: [
+      { label: "A", text: "Both populations recognize the infected epithelium" },
+      { label: "B", text: "Neither population recognizes the infected epithelium" },
+      { label: "C", text: "Only the first population recognizes the infected epithelium" },
+      { label: "D", text: "Only the second population recognizes the infected epithelium" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q5570",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology"],
+    stem: "A 45-year-old woman has a small recurrent draining nodule in the skin between two fingers. She repairs clothing, cuts her family's hair and tends rose bushes. There was no operation at that site. Removal of the tract reveals several short rigid fragments without roots. A reference micrograph illustrating the relationship of the inflammatory cells to this type of material is shown. Which explanation best accounts for the lesion?",
+    options: [
+      { label: "A", text: "A cut hair implanted in the web space elicited a foreign-body giant-cell response" },
+      { label: "B", text: "A fragment of leaf tissue elicited a giant-cell response to a plant cell wall" },
+      { label: "C", text: "A remnant of braided surgical suture produced a reaction centered on multiple intertwined filaments" },
+      { label: "D", text: "A ruptured epidermal inclusion cyst released laminated keratin flakes into the dermis" },
+      { label: "E", text: "Fungal hyphae from a gardening injury grew along the tract and invaded surrounding tissue" }
+    ],
+    answer: "A",
+    media: { src: "img/q5570-field.jpg", alt: "A broad elongated tan-brown structure with fine parallel internal lines crosses the field. Along its surface lie several large pink cells that contain multiple round nuclei within a common outline. The central structure has no branching pattern." }
+  },
+  {
+    id: "q5571",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 4-year-old boy's parents say that he can feed himself and chew meat with his back teeth but has difficulty biting a thin slice from an apple. He drinks from an open cup during the day and eats a variety of foods. The family uses a pacifier to help him fall asleep, and he usually keeps it in his mouth through the night. They have used the same routine since infancy. His height and weight have tracked near the median. Both sides of his face move symmetrically, he can hold air in his cheeks and his jaw closes with normal strength. All primary incisors and molars are present and intact. When the posterior teeth touch, there is a vertical space between the upper and lower front teeth. He can readily protrude his tongue past the lower lip. Which change would most directly address the developmental influence on this bite pattern?",
+    stemBlocks: [{"type": "heading", "text": "Feeding and sleep history"}, {"type": "paragraph", "text": "A 4-year-old boy's parents say that he can feed himself and chew meat with his back teeth but has difficulty biting a thin slice from an apple. He drinks from an open cup during the day and eats a variety of foods. The family uses a pacifier to help him fall asleep, and he usually keeps it in his mouth through the night. They have used the same routine since infancy."}, {"type": "heading", "text": "Oral and growth examination"}, {"type": "paragraph", "text": "His height and weight have tracked near the median. Both sides of his face move symmetrically, he can hold air in his cheeks and his jaw closes with normal strength. All primary incisors and molars are present and intact. When the posterior teeth touch, there is a vertical space between the upper and lower front teeth. He can readily protrude his tongue past the lower lip."}, {"type": "paragraph", "text": "Which change would most directly address the developmental influence on this bite pattern?"}],
+    options: [
+      { label: "A", text: "Add daily jaw-closing resistance exercises" },
+      { label: "B", text: "Gradually discontinue overnight pacifier use" },
+      { label: "C", text: "Increase calcium intake above age-appropriate requirements" },
+      { label: "D", text: "Introduce exercises to increase tongue protrusion" },
+      { label: "E", text: "Replace foods requiring an anterior bite with purées" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q5572",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A previously healthy 19-year-old man has 2 days of fever and right upper quadrant pain. Ultrasound shows a normal gallbladder. At laparoscopy a short inflamed appendix lies just below the liver. The surgeon considers two ways the inflamed segment might have reached the upper abdomen. A long appendix can extend behind a normally positioned right colon, or the bowel segment from which it arises may itself be high. The terminal ileum is followed to the point where it empties into the large intestine. That junction, the appendiceal base and the convergence of the three taeniae coli are all located beneath the liver. The ascending colon is extremely short. The duodenojejunal junction is in its usual left-sided position, and there is no twisted mesentery or obstructing band. Which developmental change best explains this arrangement?",
+    options: [
+      { label: "A", text: "Abnormally long growth of an ascending appendix arising from a normally positioned cecum" },
+      { label: "B", text: "Failure of descent of the cecum from its initial subhepatic position" },
+      { label: "C", text: "Failure of the vitelline duct to disappear from the antimesenteric ileum" },
+      { label: "D", text: "Persistence of a complete dorsal mesocolon allowing a normally descended cecum to twist acutely" },
+      { label: "E", text: "Reversed rotation placing the transverse colon posterior to the superior mesenteric artery" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q5573",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 48-year-old hospital custodian works nights. At his visit, a clinician sees that nearly all the high home blood pressure values are marked “morning,” while the “evening” values are lower. The patient says the pattern reverses on his days off. He has brought his monitor, whose readings agree with the clinic device. The physician starts to describe a change in the timing of his medication, but the patient says, “I put them in the boxes you gave me. I’m not sure we call the same thing morning.” What is the most appropriate next response?",
+    options: [
+      { label: "A", text: "“Could you show me two actual days, including when you slept, took the pill and checked the pressure? Then we can decide how to label the readings.”" },
+      { label: "B", text: "“Do you think taking your pill in the evening would prevent the high values at the end of your shift?”" },
+      { label: "C", text: "“I’ll interpret morning as the first reading after you wake up. Is that a reasonable definition for your next log?”" },
+      { label: "D", text: "“The numbers on days off probably best represent your usual pressure. Could we use just those to choose a dose time?”" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q5574",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology", "physiology"],
+    stem: "A 38-year-old man with untreated HIV infection has fever, cough and increasing breathlessness. His CD4 count is 85/mm³. A specimen obtained during evaluation of his bilateral lung infiltrates is shown in the photomicrograph. On room air at sea level his calculated alveolar oxygen tension is 110 mm Hg and his measured arterial oxygen tension is 72 mm Hg. He has no history of intolerance to antimicrobial agents. Which initial treatment is most appropriate for the disease identified in the specimen and the degree of gas exchange impairment?",
+    options: [
+      { label: "A", text: "Atovaquone alone" },
+      { label: "B", text: "Ganciclovir alone" },
+      { label: "C", text: "Liposomal amphotericin B alone" },
+      { label: "D", text: "Trimethoprim–sulfamethoxazole alone" },
+      { label: "E", text: "Trimethoprim–sulfamethoxazole with adjunctive glucocorticoids" },
+      { label: "F", text: "Voriconazole with adjunctive glucocorticoids" }
+    ],
+    answer: "E",
+    media: { src: "img/q5574-lung-field.jpg", alt: "Stained lung impression smear showing clusters of small purple, round-to-oval bodies. Several have an indented, crescent-shaped profile in a pale pink background." }
+  },
+  {
+    id: "q5575",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "pathology"],
+    stem: "A 27-year-old woman has taken minocycline for inflammatory acne for 16 months. She notices flat blue-black discoloration confined largely to old acne scars on her cheeks. There is no active bleeding, and her clinically normal skin between the scars has its usual color. Serum transferrin saturation and ferritin are normal. A biopsy shows coarse granules in dermal macrophages that stain with Prussian blue. Which explanation best accounts for this distribution and stain?",
+    options: [
+      { label: "A", text: "Accumulation of an iron-containing pigment associated with minocycline in previously inflamed dermis" },
+      { label: "B", text: "Deposition of excess circulating iron throughout the skin in hereditary hemochromatosis" },
+      { label: "C", text: "Dermal deposition of silver particles after systemic exposure" },
+      { label: "D", text: "Increased production of epidermal melanin after ultraviolet exposure" },
+      { label: "E", text: "Postinflammatory incontinence of melanin into dermal macrophages" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q5576",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology"],
+    stem: "A 60-year-old man was treated three years ago for pulmonary hemorrhage and crescentic glomerulonephritis. He entered clinical remission with normalization of urine sediment and stabilization of kidney function. He now returns with weight loss, rising creatinine and erythrocyte casts. He has had no fever, new medication or known recent infection. The nephrologist requests repeat serum studies and a biopsy to determine whether the present kidney injury reflects the same pattern seen at the original hospitalization. The new biopsy again shows focal necrosis and cellular crescents. Two separately collected serum samples give the same current antibody results. At presentation three years ago, serum anti–basement membrane and myeloperoxidase antibodies were both detected, and biopsy showed linear capillary IgG. Currently anti–basement membrane antibody is absent, myeloperoxidase antibody is present and there is little or no glomerular immunoglobulin or complement staining. Which mechanism best explains the recurrent renal injury?",
+    stemBlocks: [{"type": "paragraph", "text": "A 60-year-old man was treated three years ago for pulmonary hemorrhage and crescentic glomerulonephritis. He entered clinical remission with normalization of urine sediment and stabilization of kidney function. He now returns with weight loss, rising creatinine and erythrocyte casts. He has had no fever, new medication or known recent infection. The nephrologist requests repeat serum studies and a biopsy to determine whether the present kidney injury reflects the same pattern seen at the original hospitalization. The new biopsy again shows focal necrosis and cellular crescents. Two separately collected serum samples give the same current antibody results."}, {"type": "table", "caption": "Findings at the two presentations", "headers": ["Test", "Original episode", "Current episode"], "rows": [["Serum anti–basement membrane antibody", "Detected", "Not detected"], ["Serum myeloperoxidase antibody", "Detected", "Detected"], ["Glomerular immunofluorescence", "Linear capillary IgG", "Little or no staining for immunoglobulin or complement"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which mechanism best explains the recurrent renal injury?"}],
+    options: [
+      { label: "A", text: "Antibody binding directly to type IV collagen in the glomerular basement membrane" },
+      { label: "B", text: "Circulating antigen–antibody complexes depositing in the mesangium and capillary wall" },
+      { label: "C", text: "Complement-dominant deposition within the glomerular basement membrane" },
+      { label: "D", text: "Glomerular deposition of randomly arranged immunoglobulin-containing fibrils" },
+      { label: "E", text: "Neutrophil-mediated small-vessel injury associated with myeloperoxidase-directed antibody" },
+      { label: "F", text: "Podocyte slit-diaphragm injury without capillary necrosis" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q5577",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology", "gross-anatomy-embryology"],
+    stem: "A 77-year-old woman returns for osteoporosis assessment. Her diet, activity and medications have not changed substantially in three years. Dual-energy x-ray absorptiometry on the same instrument shows lower femoral-neck density than before, but a higher mean density at the lumbar spine. Review of the individual vertebrae shows little change at L1 and L2; most of the increase is at L3 and L4. Radiographs obtained for stiffness show prominent osteophytes and endplate sclerosis at those two levels, without compression fractures. The technologist confirms the same positioning and analysis region on both examinations. Which explanation is most likely?",
+    options: [
+      { label: "A", text: "Decreased mineral content of the lumbar osteophytes lowers measured attenuation" },
+      { label: "B", text: "Generalized gain of trabecular bone due to increased dietary calcium" },
+      { label: "C", text: "Increase in projected mineral from degenerative bone inside the lumbar measurement field" },
+      { label: "D", text: "Increase in vertebral body height following an occult compression fracture" },
+      { label: "E", text: "Systematic calibration drift increasing density readings at every skeletal site" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q5578",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "physiology"],
+    stem: "A 30-year-old woman reports vulvar burning and swelling within 15 minutes after intercourse with her partner on several occasions. Episodes do not occur when they use an intact nonlatex condom. They use the same lubricant on both occasions. Examination between episodes and tests for common genital infections are normal. During evaluation by an allergist she has an immediate wheal to a cell-free fraction of her partner's semen, with negative responses to washed sperm cells and to the saline control. Which exposure best accounts for her symptoms?",
+    options: [
+      { label: "A", text: "A delayed contact reaction to a cleansing product used after intercourse" },
+      { label: "B", text: "A protein dissolved in seminal plasma" },
+      { label: "C", text: "An antigen on the outer membrane of spermatozoa" },
+      { label: "D", text: "An ingredient in the lubricant used by the couple" },
+      { label: "E", text: "Latex protein transferred from the barrier" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q5579",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 49-year-old woman undergoes open carpal tunnel release. Numbness in the index and middle fingertips improves, and thumb opposition remains strong. Two weeks later she notices a new patch of diminished light touch centered on the skin over the thenar eminence near the incision. Sensation in the dorsal first web space and over the hypothenar eminence is normal. Which nerve was most likely injured?",
+    options: [
+      { label: "A", text: "Deep motor branch of the ulnar nerve" },
+      { label: "B", text: "Dorsal cutaneous branch of the ulnar nerve" },
+      { label: "C", text: "Lateral antebrachial cutaneous nerve" },
+      { label: "D", text: "Median digital branch to the index finger" },
+      { label: "E", text: "Palmar cutaneous branch of the median nerve" },
+      { label: "F", text: "Recurrent motor branch of the median nerve" },
+      { label: "G", text: "Superficial radial nerve" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q5580",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology", "physiology"],
+    stem: "A 79-year-old woman has four days of early satiety and vomiting of undigested food several hours after meals. She has had intermittent right upper quadrant discomfort for years but has never undergone abdominal surgery or biliary instrumentation. Examination shows epigastric fullness and a succussion splash. CT shows a greatly distended stomach, a nondilated distal small bowel and gas within a contracted gallbladder adherent to the duodenal bulb. Endoscopy shows a hard, rounded object approximately 3 cm across obstructing the lumen just beyond the pylorus. The adjacent mucosa is inflamed but contains no obstructing neoplasm. Which sequence most likely produced the obstruction?",
+    options: [
+      { label: "A", text: "Direct passage through a cholecystoduodenal fistula with impaction in the duodenal bulb" },
+      { label: "B", text: "Extrinsic compression of the common hepatic duct by a stone in the gallbladder neck" },
+      { label: "C", text: "Migration through a cholecystoenteric fistula with impaction near the ileocecal valve" },
+      { label: "D", text: "Passage down the common bile duct with impaction at the major papilla" },
+      { label: "E", text: "Torsion of the gastric antrum around its long axis" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q5581",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 70-year-old woman becomes breathless when walking uphill after a full meal. She can climb the same hill before breakfast without difficulty. She sometimes notices a pressure sensation behind the lower sternum when she bends forward after eating. She does not wheeze or cough; examination and oxygen saturation are normal at rest and during the walk. Spirometry before and after eating shows similar flow rates and lung volumes. CT has shown a distensible air-containing structure in the lower posterior mediastinum adjacent to the heart. Echocardiography is repeated during a supervised meal test. The record of the two atrial volumes is shown. Ventricular systolic function and valve motion remain normal. Which mechanical effect of the mediastinal structure best explains both the plotted response and her postprandial breathlessness?",
+    options: [
+      { label: "A", text: "Compression of both atria by fluid rapidly entering the pericardial sac" },
+      { label: "B", text: "Compression of the left atrium by a distending intrathoracic stomach" },
+      { label: "C", text: "Compression of the main bronchi by an expanding esophagus" },
+      { label: "D", text: "Compression of the right atrium by a distending intrathoracic stomach" },
+      { label: "E", text: "Obstruction of mitral inflow by distortion of the valve leaflets" }
+    ],
+    answer: "B",
+    media: { src: "img/q5581-filling.svg", alt: "Atrial volume in mL at 0, 10, 20, 30, 45 and 60 minutes after a meal. Left atrium: 32, 28, 22, 20, 29, 32. Right atrium: 28, 28, 29, 28, 28, 28." }
+  },
+  {
+    id: "q5582",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pharmacology", "pathology"],
+    stem: "A 57-year-old woman with a mechanical valve takes a stable dose of warfarin. She has adhered to the same diet and medication schedule for years. During a new illness she loses weight despite a good appetite, feels hot in cool rooms and develops a tremor. Her INR rises without a change in the prescribed dose. She has not taken antibiotics and has no diarrhea, cholestasis or evidence of hepatic failure. A research team later compares her coagulation response during hyperthyroidism with her response after thyroid function has normalized. Exposure to unbound warfarin and the amount of vitamin K in her diet are matched in the two periods. During hyperthyroidism, labeled functional factor II has a shorter circulating half-life, and the fall in functional factor VII after warfarin is greater. After thyroid normalization, factor II has a longer circulating half-life and the fall in factor VII is smaller. Which process best accounts for the stronger anticoagulant effect in the first period?",
+    stemBlocks: [{"type": "paragraph", "text": "A 57-year-old woman with a mechanical valve takes a stable dose of warfarin. She has adhered to the same diet and medication schedule for years. During a new illness she loses weight despite a good appetite, feels hot in cool rooms and develops a tremor. Her INR rises without a change in the prescribed dose. She has not taken antibiotics and has no diarrhea, cholestasis or evidence of hepatic failure. A research team later compares her coagulation response during hyperthyroidism with her response after thyroid function has normalized. Exposure to unbound warfarin and the amount of vitamin K in her diet are matched in the two periods."}, {"type": "table", "caption": "Comparison at matched unbound warfarin exposure", "headers": ["Measurement", "Hyperthyroid", "After thyroid normalization"], "rows": [["Half-life of labeled functional factor II", "Shorter", "Longer"], ["Fall in functional factor VII after warfarin", "Greater", "Smaller"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which process best accounts for the stronger anticoagulant effect in the first period?"}],
+    options: [
+      { label: "A", text: "Decreased clearance of free warfarin causing higher unbound exposure" },
+      { label: "B", text: "Faster loss of active clotting factors while synthesis of functional replacements is inhibited" },
+      { label: "C", text: "Increased intestinal delivery of vitamin K to the liver" },
+      { label: "D", text: "Increased synthesis of fully carboxylated clotting proteins despite warfarin" },
+      { label: "E", text: "Selective inhibition of fibrin breakdown with unchanged clotting factor turnover" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q5583",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "gross-anatomy-embryology", "physiology"],
+    stem: "A 3-year-old boy with an affected maternal uncle has adducted thumbs and progressive spasticity in both legs. MRI shows enlargement of the lateral and third ventricles with marked narrowing of the cerebral aqueduct. The fourth ventricle is normal in size. Genetic testing identifies a pathogenic L1CAM variant. Because pressure-related symptoms are worsening, a neurosurgeon creates an opening in the floor of the third ventricle. Follow-up flow-sensitive MRI shows fluid passing through the opening even though the aqueduct remains narrow. Which space receives this fluid directly as it leaves the ventricular system through the new opening?",
+    options: [
+      { label: "A", text: "Basal subarachnoid cistern anterior to the midbrain and upper pons" },
+      { label: "B", text: "Central canal of the cervical spinal cord" },
+      { label: "C", text: "Fourth ventricle through the median aperture" },
+      { label: "D", text: "Lateral ventricle through the interventricular foramen" },
+      { label: "E", text: "Superior sagittal sinus through an arachnoid granulation" }
     ],
     answer: "A"
   }

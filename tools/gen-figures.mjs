@@ -11591,6 +11591,16 @@ function chainSizes() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 476 235"><rect width="476" height="235" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#222">' + ticks + '<path d="M 73 36 V 171 H 351" fill="none" stroke="#222" stroke-width="1.5"/>' + chart + '<text x="146" y="193" text-anchor="middle">1</text><text x="286" y="193" text-anchor="middle">4</text><text x="219" y="221" text-anchor="middle">Chain mass (millions of daltons)</text><text x="19" y="107" transform="rotate(-90 19 107)" text-anchor="middle">Polymer mass (%)</text><rect x="353" y="58" width="14" height="14" fill="#424242" stroke="#222"/><text x="374" y="70">Flare</text><rect x="353" y="87" width="14" height="14" fill="white" stroke="#222"/><text x="374" y="99">Recovery</text></g></svg>';
 }
 
+function fillingRecord5581() {
+  const x = t => 110 + t * 5.5,
+    y = v => 230 - v * 4;
+  const curves = [[32, 28, 22, 20, 29, 32], [28, 28, 29, 28, 28, 28]];
+  const times = [0, 10, 20, 30, 45, 60];
+  const ticks = [0, 10, 20, 30, 40].map(v => '<path d="M104 ' + y(v) + 'h6" stroke="#222"/><text x="98" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>').join('') + [0, 15, 30, 45, 60].map(v => '<path d="M' + x(v) + ' 231v5" stroke="#222"/><text x="' + x(v) + '" y="252" text-anchor="middle">' + v + '</text>').join('');
+  const series = curves.map((values, k) => '<polyline points="' + values.map((v, i) => x(times[i]) + ',' + y(v)).join(' ') + '" fill="none" stroke="#222" stroke-width="2.6" ' + (k ? 'stroke-dasharray="8 6"' : '') + '/>' + values.map((v, i) => k ? '<rect x="' + (x(times[i]) - 3.2) + '" y="' + (y(v) - 3.2) + '" width="6.4" height="6.4" fill="white" stroke="#222"/>' : '<circle cx="' + x(times[i]) + '" cy="' + y(v) + '" r="3.6" fill="#222"/>').join('')).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 294"><rect width="500" height="294" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#161616"><path d="M110 67V230H450" fill="none" stroke="#222" stroke-width="2"/><path d="M72 31h28" stroke="#222" stroke-width="2.6"/><circle cx="86" cy="31" r="3" fill="#222"/><text x="106" y="36">Left atrium</text><path d="M250 31h28" stroke="#222" stroke-width="2.6" stroke-dasharray="8 6"/><rect x="261" y="28" width="6" height="6" stroke="#222" fill="white"/><text x="284" y="36">Right atrium</text>' + ticks + series + '<text x="280" y="281" text-anchor="middle">Time after meal (min)</text><text transform="translate(34,149) rotate(-90)" text-anchor="middle">Atrial volume (mL)</text></g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12059,6 +12069,7 @@ export const FIGURES = {
   'q5474-courtyard.svg': build5474,
   'q5499-upright.svg': uprightPressure5499,
   'q5529-chain-sizes.svg': chainSizes,
+  'q5581-filling.svg': fillingRecord5581,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
