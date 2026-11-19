@@ -1,0 +1,259 @@
+{
+  "range": [
+    3685,
+    3724
+  ],
+  "reviewedRevision": "f34346d6c6ea66a1ba31d0abe86761bfc908c9bd",
+  "reviewedAt": "2026-11-19T04:06:31Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "00f8135b28b1c9b52362be2fdab8bf9bc602f80d8ccd267a4c525216710fddea",
+  "sourceChecks": {
+    "total": 238,
+    "printedFirstAidPage": 72,
+    "caseOrSupplementalSource": 166
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 28,
+    "quartiles": [
+      78,
+      96,
+      125
+    ],
+    "maximum": 159,
+    "optionMedian": 9.0,
+    "choices": {
+      "5": 30,
+      "4": 6,
+      "6": 4
+    },
+    "figures": 4,
+    "tables": 5,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "communication": 3,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "msk-skin": 4,
+      "social-sciences": 3,
+      "gastrointestinal": 4,
+      "reproductive-endocrine": 5,
+      "blood-immune": 4,
+      "multisystem": 4,
+      "respiratory-renal": 5,
+      "cardiovascular": 3,
+      "behavioral-nervous": 5,
+      "human-development": 1,
+      "biostat-epi": 2
+    },
+    "licensedClinicalImages": 4,
+    "originalDrawings": 0
+  },
+  "blindReview": [
+    {
+      "id": "q3685",
+      "selected": "B",
+      "reason": "The original field shows branching cords and small round ducts lined by cuboidal cells in a pale, much less cellular matrix. The larger white spaces are separate, focal structures."
+    },
+    {
+      "id": "q3686",
+      "selected": "E",
+      "reason": "A capacitated person in custody can agree to medically indicated repair independently of an unrelated forensic collection. In the stipulated absence of consent or legal authority, proceed with the agreed repair alone."
+    },
+    {
+      "id": "q3687",
+      "selected": "A",
+      "reason": "Infiltrative mucin-rich rounded clusters and tubules with epithelial labeling and limited neuroendocrine staining beneath a preserved surface fit appendiceal goblet cell adenocarcinoma."
+    },
+    {
+      "id": "q3688",
+      "selected": "C",
+      "reason": "Median urinary iodine and thyroglobulin respond to adequate intake sooner than longstanding anatomic goiter resolves. Persistent baseline enlargement alone cannot establish current iodine deficiency."
+    },
+    {
+      "id": "q3689",
+      "selected": "C",
+      "reason": "In an isolated release defect the mature granules contain lactoferrin before stimulation but extracellular recovery remains low afterward. This differs from the missing intracellular stores in the observed child."
+    },
+    {
+      "id": "q3690",
+      "selected": "B",
+      "reason": "Hypercalcemia, mature CD4/CD25 T cells with flower-like nuclei, skin involvement and residence in southern Japan point to HTLV-1-associated adult T-cell leukemia/lymphoma."
+    },
+    {
+      "id": "q3691",
+      "selected": "D",
+      "reason": "The time course after palatal trauma, bland metaplastic ducts, ischemic acinar necrosis and retention of lobular architecture support necrotizing sialometaplasia."
+    },
+    {
+      "id": "q3692",
+      "selected": "B",
+      "reason": "Disappearance of administered labeled calcidiol from plasma is compatible with either tissue sequestration or catabolism. Finding a larger fraction of that same intravenous dose in chemically identified inactive metabolites demonstrates conversion; intact adipose label would instead support sequestration."
+    },
+    {
+      "id": "q3693",
+      "selected": "B",
+      "reason": "A minority of cells carries the CSF1 rearrangement and expresses ligand. Neighboring unrearranged receptor-bearing macrophages enlarge the mass through recruitment."
+    },
+    {
+      "id": "q3694",
+      "selected": "D",
+      "reason": "Splenic venous obstruction with a patent portal vein causes left-sided portal hypertension and diversion through short gastric venous collaterals in the fundus."
+    },
+    {
+      "id": "q3695",
+      "selected": "F",
+      "reason": "Caplacizumab interrupts the vWF A1 domain interaction with platelet GPIb, suppressing microvascular platelet recruitment while ADAMTS13 inhibition persists."
+    },
+    {
+      "id": "q3696",
+      "selected": "B",
+      "reason": "The extrinsic estimate is 150 mg × 0.13 = 19.5 mg, versus 150 × 0.04 = 6 mg using the native isotope. The overestimate equals 13.5 mg."
+    },
+    {
+      "id": "q3697",
+      "selected": "E",
+      "reason": "At the red-cell-rich region of the authentic placental section, numerous tiny dark dots/ring-like profiles differ from the large nearby nuclei. With endemic exposure, maternal anemia and growth restriction, falciparum sequestration in the placental intervillous space is the best explanation despite negative peripheral smear."
+    },
+    {
+      "id": "q3698",
+      "selected": "D",
+      "reason": "Fresh sweat at cleaned openings is clear; blue appears on uncleansed skin bearing a pigment-producing organism. This localizes pseudochromhidrosis to the surface."
+    },
+    {
+      "id": "q3699",
+      "selected": "E",
+      "reason": "Chronic wet cough with bronchoalveolar neutrophils, H. influenzae and durable resolution on an appropriate antibiotic course supports protracted bacterial bronchitis."
+    },
+    {
+      "id": "q3700",
+      "selected": "C",
+      "reason": "Normally produced villus-interstitial chylomicrons fail to enter lacteals despite normal downstream clearance. Converting permeable junctions to continuous junctions can limit particle entry."
+    },
+    {
+      "id": "q3701",
+      "selected": "C",
+      "reason": "Demonstrating granular monotypic IgG and kappa in the very same deposits after antigen unmasking would identify missed immunoglobulin in the initial C3-dominant stain."
+    },
+    {
+      "id": "q3702",
+      "selected": "B",
+      "reason": "Because the wife is driving, arrange to give the news as soon as she is safely stopped, without misleading her or disclosing distressing details in traffic."
+    },
+    {
+      "id": "q3703",
+      "selected": "D",
+      "reason": "REM increases from 31 to 101 minutes and settles toward 76 despite constant total sleep time, sleep schedule and PAP pressure. Sleep rebound after relief of recurrent airway-related REM fragmentation fits that trajectory."
+    },
+    {
+      "id": "q3704",
+      "selected": "D",
+      "reason": "Following energy surplus the compensatory change should be below maintenance. A smaller reduction in the older adults than the younger group supports blunted downward adjustment, the counterpart to their weak upward adjustment after deprivation."
+    },
+    {
+      "id": "q3705",
+      "selected": "C",
+      "reason": "Each stratum has OR 2 and balanced allocation. Pooling 78/42 vs 60/60 yields OR 1.86. This is noncollapsibility of the odds ratio, not imbalance or interaction."
+    },
+    {
+      "id": "q3706",
+      "selected": "B",
+      "reason": "Predictable immediate fear of blood/needles with bradycardic vasovagal fainting and persistent function-limiting avoidance fits blood-injection-injury phobia."
+    },
+    {
+      "id": "q3707",
+      "selected": "A",
+      "reason": "The solid extratesticular mass and photographed bland cells around irregular empty spaces, distinct from RBC-containing true vessels, support an adenomatoid tumor of mesothelial origin."
+    },
+    {
+      "id": "q3708",
+      "selected": "D",
+      "reason": "A monoclonal protein prevents assigning the myocardial material to ATTR solely from bone tracer uptake. Direct mass-spectrometric typing of deposits distinguishes AL and ATTR."
+    },
+    {
+      "id": "q3709",
+      "selected": "B",
+      "reason": "Exogenous CCK restores the amylase response in the trypsin condition. The suppressive effect is predominantly upstream of acinar CCK responsiveness."
+    },
+    {
+      "id": "q3710",
+      "selected": "B",
+      "reason": "Glycolytic ATP is needed for Na/K-ATPase sodium extrusion. Red-cell pentose phosphate activity and its NADPH-dependent glutathione recycling can remain intact under the stated assumptions before oxidative challenge."
+    },
+    {
+      "id": "q3711",
+      "selected": "B",
+      "reason": "Different blood strains on the two occasions, each matching the contemporaneous intestinal flora, favor two separate translocation events over recurrent bacteremia from one stable endovascular clone."
+    },
+    {
+      "id": "q3712",
+      "selected": "A",
+      "reason": "SHOX lies in the pseudoautosomal region. Paternal meiotic exchange between the homologous X and Y segments allows the previously X-associated allele to segregate with Y."
+    },
+    {
+      "id": "q3713",
+      "selected": "C",
+      "reason": "A accumulates (11−3)×10 = 80 mL and B (13−9)×10 = 40 mL, so B accumulates 40 mL less."
+    },
+    {
+      "id": "q3714",
+      "selected": "C",
+      "reason": "Dynamic extension of aerated lung through a thoracotomy intercostal gap with strain and reduction on relaxation identifies a lung hernia."
+    },
+    {
+      "id": "q3715",
+      "selected": "D",
+      "reason": "Right-lung hypoplasia, rightward displacement with leftward apex, and partial venous return to the IVC are the scimitar combination."
+    },
+    {
+      "id": "q3716",
+      "selected": "C",
+      "reason": "A period life table applies the current age-specific mortality schedule to a synthetic birth cohort throughout its life."
+    },
+    {
+      "id": "q3717",
+      "selected": "A",
+      "reason": "The delivered section has multiple rounded spaces lined by glandular epithelium within mucosa below an intact surface. Body location and prolonged acid suppression support cystic dilation of oxyntic glands in a fundic gland polyp."
+    },
+    {
+      "id": "q3718",
+      "selected": "A",
+      "reason": "The utricle experiences the same fore-aft shear. Initial pitch rotation of the head changes the cupular signal in a vertical canal, while translation in the dark supplies neither rotation nor a visual reference."
+    },
+    {
+      "id": "q3719",
+      "selected": "A",
+      "reason": "Vigabatrin irreversibly disables GABA transaminase. Conversion of GABA to succinic semialdehyde stays low after removing free drug."
+    },
+    {
+      "id": "q3720",
+      "selected": "C",
+      "reason": "The session with active lengthening is Y, which produced far greater delayed soreness. The immediate lactate rise was smaller in Y, and by two hours concentrations converged, so the time course and ordering dissociate lactate rise from delayed soreness."
+    },
+    {
+      "id": "q3721",
+      "selected": "B",
+      "reason": "Maternal carriage predosing remains stable, but newborn colonization before neonatal treatment decreases. Reduced intrapartum acquisition explains fewer invasive cases in the first days and little change in the later-onset cases."
+    },
+    {
+      "id": "q3722",
+      "selected": "B",
+      "reason": "Denervation is isolated to the rhomboids with weak retraction, while trapezius and serratus are spared, identifying the dorsal scapular nerve."
+    },
+    {
+      "id": "q3723",
+      "selected": "B",
+      "reason": "Fractional magnesium excretion is inappropriately high at 8% despite depletion and normal filtration. Impaired distal apical magnesium entry is the renal-wasting mechanism under EGFR blockade."
+    },
+    {
+      "id": "q3724",
+      "selected": "C",
+      "reason": "Prior effort is irreversible, while the experience gained during therapy and the effects of each future option can inform current preferences. The response acknowledges the investment and shifts the comparison to prospective consequences without steering the patient."
+    }
+  ]
+}
