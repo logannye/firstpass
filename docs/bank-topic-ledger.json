@@ -28830,5 +28830,325 @@
   "diagnosis": "Chronic colonic crypt architectural injury",
   "concept": "Interpret a branched mucosal gland across multiple properly oriented biopsy sites as evidence of repeated injury and regeneration rather than isolated acute crypt inflammation",
   "asks": "mucosal pathology"
+ },
+ {
+  "id": "q3605",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Skewed X inactivation and bacterial infection in an oxidative-burst carrier",
+  "concept": "Explain discordant susceptibility to catalase-positive infections in two heterozygous relatives using the fraction of individual neutrophils able to generate an oxidative burst",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3606",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pigment and cell lineage in a dermatofibroma",
+  "concept": "Read the linked epidermal and dermal fields to distinguish the source of surface pigmentation from the primary dermal cell proliferation",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3607",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Variant fibular innervation and selective distal nerve injury",
+  "concept": "Predict residual motor innervation and first web-space sensation following an ankle injury when electrophysiology identifies a second innervation route to extensor digitorum brevis",
+  "asks": "predicted finding"
+ },
+ {
+  "id": "q3608",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inadequate inspiratory flow for a dry powder inhaler",
+  "concept": "Distinguish impaired aerosol generation from reduced beta-receptor responsiveness when a patient responds differently to two devices containing the same bronchodilator",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3609",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "IgM flare following rituximab for Waldenström macroglobulinemia",
+  "concept": "Use the discordant early time course of rising paraprotein and decreasing lymphoid burden to interpret worsening viscosity during anti-CD20 therapy",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3610",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Sleep-related hypermotor epilepsy",
+  "concept": "Distinguish clustered, stereotyped, brief motor events in sleep from disorders of arousal or dream enactment despite an unremarkable routine EEG",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3611",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Systemic oxygen delivery in parallel neonatal circulation",
+  "concept": "Explain worsening peripheral oxygen delivery despite rising arterial saturation during redistribution of a fixed common ventricular output to the lungs",
+  "asks": "physiologic mechanism"
+ },
+ {
+  "id": "q3612",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gallbladder storage and the timing of postprandial bile delivery",
+  "concept": "Interpret fasting and early postmeal duodenal bile acid output after uncomplicated cholecystectomy when total daily hepatic production and terminal ileal function are preserved",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3613",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Caspase-cleaved keratin and the morphology of hepatocyte death",
+  "concept": "Predict the relative frequency of a histologic injury pattern from paired total and caspase-cleaved epithelial markers at equal total release",
+  "asks": "predicted finding"
+ },
+ {
+  "id": "q3614",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Response of dynamic postrepair outflow obstruction to loading and inotropy",
+  "concept": "Predict separate effects of increased preload and increased contractility on the subaortic gradient produced by systolic mitral leaflet motion",
+  "asks": "predicted finding"
+ },
+ {
+  "id": "q3615",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nutritional bilateral horizontal vestibular dysfunction",
+  "concept": "Combine prolonged dietary deprivation and plane-specific vestibulo-ocular findings to distinguish a thiamine-sensitive central vestibular syndrome from diffuse peripheral injury",
+  "asks": "localization"
+ },
+ {
+  "id": "q3616",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pneumococcal thrombotic microangiopathy with erythrocyte T activation",
+  "concept": "Explain a positive antiglobulin test in a child developing microangiopathic hemolysis with thrombocytopenia during invasive pneumococcal disease",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3617",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Exploring a patient's response to survivorship language",
+  "concept": "Respond to an unexpected reaction to a cancer-care label by inviting the patient's meaning and identifying how they would like the transition discussed",
+  "asks": "communication"
+ },
+ {
+  "id": "q3618",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lipid hydrolysis and nutrient feedback on gastric emptying",
+  "concept": "Predict which test meal retains its slowing of gastric emptying under gastrointestinal lipase inhibition",
+  "asks": "predicted finding"
+ },
+ {
+  "id": "q3619",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Proliferative glomerulonephritis with monoclonal immunoglobulin deposits",
+  "concept": "Distinguish granular deposits composed of a single intact immunoglobulin from linear monoclonal deposition or ordinary polyclonal immune complexes despite negative circulating studies",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3620",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Progesterone-responsive renal mineralocorticoid receptor",
+  "concept": "Predict the tubular response to rising progesterone in pregnancy when receptor ligand specificity changes despite suppression of renin and aldosterone",
+  "asks": "predicted finding"
+ },
+ {
+  "id": "q3621",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Estimating the prevalence of low habitual nutrient intake",
+  "concept": "Select the sampling design that separates day-to-day dietary variation from differences between participants when estimating the lower tail of usual nutrient intake",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3622",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Secondary oxalate crystal arthritis during dialysis",
+  "concept": "Combine the route of clearance and a vitamin exposure with mixed forms of birefringent synovial crystals to identify the material underlying arthritis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3623",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Corynebacterial encrusted cystitis",
+  "concept": "Identify a slow-growing coryneform as a clinically significant urinary pathogen from urothelial calcification and concordant deep tissue findings following instrumentation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3624",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mood-congruent psychosis during major depression",
+  "concept": "Distinguish a fixed conviction of culpability from depressive rumination, an obsession or an overvalued idea using conviction and response to contradictory evidence",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3625",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neurologic decompression sickness after repetitive diving",
+  "concept": "Distinguish delayed joint, skin and spinal symptoms caused by dissolved inert gas coming out of solution from focal pulmonary overexpansion injury",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3626",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Prognostic differences by adherence within a placebo group",
+  "concept": "Explain why an outcome contrast based on pill-taking behavior within a randomized placebo arm does not estimate a randomized effect of taking more tablets",
+  "asks": "confounding"
+ },
+ {
+  "id": "q3627",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute pharmacodynamic tolerance to a subjective alcohol effect",
+  "concept": "Distinguish within-occasion tolerance from faster metabolism by comparing subjective response at the same measured concentration on rising and falling limbs",
+  "asks": "substance pharmacology"
+ },
+ {
+  "id": "q3628",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Complement-associated acute reaction to a liposomal infusion",
+  "concept": "Use postinfusion complement activation and a neutrophil migration assay to distinguish a soluble chemotactic cleavage fragment from opsonins, regulatory proteins and terminal complexes",
+  "asks": "hypersensitivity mechanism"
+ },
+ {
+  "id": "q3629",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endometrial response to locally delivered progestin",
+  "concept": "Predict inactive glands and pseudodecidualized stroma during sustained levonorgestrel exposure despite continuing ovulation",
+  "asks": "endometrial physiology"
+ },
+ {
+  "id": "q3630",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Compensated resistance to thyroid-stimulating hormone",
+  "concept": "Distinguish impaired thyroid responsiveness to TSH from pituitary thyroid hormone resistance by paired hormone measurements and a family pattern",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3631",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fall in 1,5-anhydroglucitol during brief glycosuric excursions",
+  "concept": "Relate disproportionately low circulating dietary polyol at a matched average glucose to urinary losses during short postprandial glucose peaks",
+  "asks": "metabolic marker"
+ },
+ {
+  "id": "q3632",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Uninformative X-inactivation readout in a homozygous marker",
+  "concept": "Identify why methylation-sensitive marker analysis cannot distinguish random from skewed X inactivation when both X chromosomes carry the same repeat length",
+  "asks": "genetic assay interpretation"
+ },
+ {
+  "id": "q3633",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Restoration of venous drainage during sympathetic detumescence",
+  "concept": "Predict the joint change in cavernosal tissue tension and subtunical venous outflow when a pressurized erectile body returns to the flaccid state",
+  "asks": "reproductive physiology"
+ },
+ {
+  "id": "q3634",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Fixed drug eruption",
+  "concept": "Distinguish a medication reaction that returns to precisely the same skin sites from recurrent urticaria, infection and a generalized drug exanthem",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3635",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cervical dorsal column somatotopy",
+  "concept": "Identify the dorsal column fascicle serving the upper limb before the medullary decussation based on selective sensory loss below a small cervical lesion.",
+  "asks": "localize a spinal pathway"
+ },
+ {
+  "id": "q3636",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Compound heterozygous hemoglobin SC disease",
+  "concept": "Use the absence of HbA and nearly equal quantities of two distinct beta-chain variants to separate a sickling disease from carrier states and sickle beta-thalassemia.",
+  "asks": "diagnose a hemoglobinopathy"
+ },
+ {
+  "id": "q3637",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute neutrophilic inflammation in a type 2 leprosy reaction",
+  "concept": "Compare the acute infiltrate with the underlying tissue response in multibacillary Hansen disease to interpret a systemic inflammatory episode.",
+  "asks": "interpret inflammation in an authentic tissue section"
+ },
+ {
+  "id": "q3638",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to self-blame after the word failure is used for a treatment",
+  "concept": "Recognize and address a patient’s interpretation that disease progression represents a personal failure, without offering false reassurance about prognosis.",
+  "asks": "respond to self-blame"
+ },
+ {
+  "id": "q3639",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of placental bilirubin clearance after birth",
+  "concept": "Distinguish continued bilirubin production from loss of maternal disposal across the placenta when immune hemolysis spans delivery.",
+  "asks": "explain a neonatal biochemical transition"
+ },
+ {
+  "id": "q3640",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Revisiting an earlier refusal when the clinical circumstances change",
+  "concept": "Clarify a capable patient’s current decision when an earlier refusal referred to a materially different clinical situation.",
+  "asks": "respond to a prior preference"
+ },
+ {
+  "id": "q3641",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hypothenar hammer syndrome",
+  "concept": "Recognize localized traumatic ulnar arteriopathy as the source of distal digital ischemia while distinguishing it from vasospasm and proximal embolism.",
+  "asks": "diagnose a hand vascular lesion"
+ },
+ {
+  "id": "q3642",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Restoration of intestinal colonization resistance after recurrent C. difficile colitis",
+  "concept": "Distinguish the protective function of a recovering intestinal microbial community from immediate toxin neutralization during treatment of recurrent colitis.",
+  "asks": "infer the source of protection"
+ },
+ {
+  "id": "q3643",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient physiologic insulin resistance during puberty",
+  "concept": "Predict the longitudinal pattern of insulin sensitivity during normal puberty while recognizing a compensatory insulin response with preserved glycemia.",
+  "asks": "predict a developmental trajectory"
+ },
+ {
+  "id": "q3644",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Resolving pneumatocele after bacterial pneumonia",
+  "concept": "Infer escape of gas across visceral pleura when a subpleural postinfectious air space abruptly shrinks as acute ipsilateral pleuritic symptoms begin.",
+  "asks": "explain an interval imaging finding"
  }
 ]

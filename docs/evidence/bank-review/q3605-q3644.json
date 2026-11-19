@@ -1,0 +1,259 @@
+{
+  "range": [
+    3605,
+    3644
+  ],
+  "reviewedRevision": "11169b35531f1ececc8c16c979617e00d9c91f91",
+  "reviewedAt": "2026-11-19T03:44:04Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "9d7d7b1ce08f3c08e480bb6745bd1d0a93927479e8133ae5271e327b976e6e3a",
+  "sourceChecks": {
+    "total": 232,
+    "printedFirstAidPage": 118,
+    "caseOrSupplementalSource": 114
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 58,
+    "quartiles": [
+      85,
+      100,
+      124
+    ],
+    "maximum": 143,
+    "optionMedian": 8.0,
+    "choices": {
+      "5": 30,
+      "4": 9,
+      "6": 1
+    },
+    "figures": 2,
+    "tables": 6,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 28,
+      "patient-care-diagnosis": 7,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "blood-immune": 5,
+      "msk-skin": 4,
+      "respiratory-renal": 5,
+      "behavioral-nervous": 5,
+      "cardiovascular": 3,
+      "gastrointestinal": 3,
+      "multisystem": 4,
+      "social-sciences": 3,
+      "biostat-epi": 2,
+      "reproductive-endocrine": 5,
+      "human-development": 1
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 0
+  },
+  "blindReview": [
+    {
+      "id": "q3605",
+      "selected": "A",
+      "reason": "The competent subgroup has comparable burst amplitude, but it represents only 7% of the symptomatic sister’s neutrophils. Unequal X inactivation explains this functional mosaicism."
+    },
+    {
+      "id": "q3606",
+      "selected": "A",
+      "reason": "The actual image pairs brown pigment in basal epidermal cells with a bland dermal spindle-cell proliferation wrapping and separating thick collagen. This explains the color of a dermatofibroma."
+    },
+    {
+      "id": "q3607",
+      "selected": "D",
+      "reason": "The absent 5 mV at the anterior ankle is recruited behind the lateral malleolus, supporting a spared accessory motor branch to part of extensor digitorum brevis. Division of the usual deep fibular branch removes some motor input and impairs cutaneous sensation in the first dorsal web space."
+    },
+    {
+      "id": "q3608",
+      "selected": "B",
+      "reason": "A dry-powder inhaler needs adequate inspiratory energy to deaggregate its powder into respirable particles. The alternative delivery device demonstrates preserved bronchodilator response."
+    },
+    {
+      "id": "q3609",
+      "selected": "D",
+      "reason": "A sustained fall in IgM without additional tumor-directed treatment, accompanied by stable marrow burden, favors a transient rituximab-associated flare over progression."
+    },
+    {
+      "id": "q3610",
+      "selected": "E",
+      "reason": "Very brief stereotyped, clustered hypermotor spells with unilateral tonic posturing and rapid recovery favor sleep-related hypermotor epilepsy. A normal routine EEG does not exclude it."
+    },
+    {
+      "id": "q3611",
+      "selected": "A",
+      "reason": "Systemic flow falls from 0.5 to 0.25 L/min as the parallel pulmonary circuit takes a greater share of constant total output. Oxygen delivery to the body falls from about 75 to 42.5 mL/min despite the increased arterial content."
+    },
+    {
+      "id": "q3612",
+      "selected": "C",
+      "reason": "The gallbladder stores bile between meals for regulated release. Its removal redistributes duodenal delivery toward fasting with a smaller initial postprandial rise."
+    },
+    {
+      "id": "q3613",
+      "selected": "C",
+      "reason": "Greater caspase-specific cleavage at matched keratin release supports comparatively more apoptotic epithelial injury, which features cell shrinkage, condensed nuclear chromatin and membrane-bound bodies."
+    },
+    {
+      "id": "q3614",
+      "selected": "B",
+      "reason": "Leaflet-septal approximation in a small hyperdynamic ventricle produces dynamic LV outflow obstruction. Increasing filling widens the cavity and reduces the gradient. More forceful ejection at the same initial filling accentuates obstruction and increases the gradient."
+    },
+    {
+      "id": "q3615",
+      "selected": "C",
+      "reason": "Prolonged vomiting and low intake after gastric surgery can produce early thiamine depletion. Bilaterally impaired horizontal vestibulo-ocular responses with vertical preservation and a dorsal brainstem lesion favor medial vestibular nuclei rather than cochlear, peripheral sensory or posterior-column disease."
+    },
+    {
+      "id": "q3616",
+      "selected": "B",
+      "reason": "Pneumococcal neuraminidase exposes the normally cryptic Thomsen–Friedenreich antigen by removing terminal sialic acid; pre-existing antibodies then bind."
+    },
+    {
+      "id": "q3617",
+      "selected": "A",
+      "reason": "The patient welcomes ongoing care but objects to a term associated with her sister’s death. Asking what it evokes and her preferred wording addresses that concern."
+    },
+    {
+      "id": "q3618",
+      "selected": "B",
+      "reason": "Lipase inhibition impedes production of free fatty acids from triglyceride, reducing nutrient feedback that slows gastric emptying. The prehydrolyzed meal bypasses the block."
+    },
+    {
+      "id": "q3619",
+      "selected": "E",
+      "reason": "Proliferative glomerular morphology and granular nonorganized deposits restricted to IgG3 and kappa support PGNMID even in the absence of detectable circulating paraprotein."
+    },
+    {
+      "id": "q3620",
+      "selected": "D",
+      "reason": "Progesterone acts as an agonist at the variant mineralocorticoid receptor, increasing distal electrogenic sodium uptake and potassium secretion."
+    },
+    {
+      "id": "q3621",
+      "selected": "B",
+      "reason": "Repeat nonconsecutive observations in an unbiased subset estimate within-person day-to-day noise, allowing correction of the distribution of usual intakes."
+    },
+    {
+      "id": "q3622",
+      "selected": "C",
+      "reason": "Excess vitamin C can generate oxalate that cannot clear with negligible renal function; variable rods and bipyramidal positively birefringent synovial crystals fit calcium oxalate."
+    },
+    {
+      "id": "q3623",
+      "selected": "A",
+      "reason": "A slow-growing urease-producing coryneform organism after instrumentation causes adherent alkaline encrusted cystitis. Repeated recovery from plaques supports causation."
+    },
+    {
+      "id": "q3624",
+      "selected": "B",
+      "reason": "Fixed mood-congruent belief in responsibility for an unrelated calamity despite contrary evidence is a delusion of guilt during severe depression."
+    },
+    {
+      "id": "q3625",
+      "selected": "C",
+      "reason": "Delayed articular pain, skin mottling and spinal cord dysfunction after returning from diving fit decompression sickness. Immediate cerebral embolism at ascent, at-depth narcosis and primary lung or carbon monoxide injury fit less well."
+    },
+    {
+      "id": "q3626",
+      "selected": "A",
+      "reason": "Adherence within the placebo arm was never randomized and may reflect illness trajectory, social support or other survival predictors. Randomization of assigned treatment does not balance those postrandomization groups."
+    },
+    {
+      "id": "q3627",
+      "selected": "A",
+      "reason": "At the same blood alcohol level, perceived intoxication fell on the descending limb during the same exposure. This suggests acute subjective tolerance without evidence about driving or chronic metabolism."
+    },
+    {
+      "id": "q3628",
+      "selected": "C",
+      "reason": "Among the complement products listed, C5a is the potent soluble chemoattractant for neutrophils. Terminal-complex elevation establishes activation but the pore itself does not direct the migration."
+    },
+    {
+      "id": "q3629",
+      "selected": "B",
+      "reason": "Continuing ovulation with a levonorgestrel-releasing device permits local progestational pseudodecidualization of the stroma and suppression of gland growth, explaining lighter bleeding."
+    },
+    {
+      "id": "q3630",
+      "selected": "B",
+      "reason": "Elevated TSH maintains normal free thyroxine in children whose thyroid cells respond poorly to TSH but normally to direct adenylyl cyclase activation. Partial familial thyroid resistance to TSH fits."
+    },
+    {
+      "id": "q3631",
+      "selected": "A",
+      "reason": "Glycosuria during brief peaks competes with normally near-complete tubular recovery of 1,5-anhydroglucitol. Increased loss through reduced fractional reabsorption explains its lower serum concentration."
+    },
+    {
+      "id": "q3632",
+      "selected": "D",
+      "reason": "Only a 20-repeat peak appears even before digestion despite two independently confirmed X chromosomes. If the repeat lengths coincide, protected copies cannot be assigned to either parental X, so no skewing ratio follows."
+    },
+    {
+      "id": "q3633",
+      "selected": "B",
+      "reason": "Sympathetic contraction of trabecular smooth muscle reduces sinusoidal filling and pressure against the tunica, allowing the draining veins to reopen."
+    },
+    {
+      "id": "q3634",
+      "selected": "C",
+      "reason": "The systemic drug reproducibly triggers a sharply demarcated painful plaque at the identical site with persistent hyperpigmentation afterward. This repeated site-specific pattern favors fixed drug eruption."
+    },
+    {
+      "id": "q3635",
+      "selected": "A",
+      "reason": "Left hand vibration and proprioception ascend ipsilaterally in fasciculus cuneatus at C4. Fasciculus gracilis carries lower-body information and decussation is rostral."
+    },
+    {
+      "id": "q3636",
+      "selected": "B",
+      "reason": "Near-equal HbS and HbC with no HbA in an untransfused patient indicates compound heterozygous HbSC. Neither sickle trait nor sickle beta-zero thalassemia would supply this HbC fraction."
+    },
+    {
+      "id": "q3637",
+      "selected": "B",
+      "reason": "The actual nerve field shows patches of small multilobed inflammatory nuclei among vacuolated macrophages, indicating a neutrophilic inflammatory influx in a type 2 lepra reaction."
+    },
+    {
+      "id": "q3638",
+      "selected": "B",
+      "reason": "The patient heard a judgment about her conduct despite adherence. Recognizing the effect of the clinician’s wording, acknowledging her effort, and inviting her response addresses the immediate concern."
+    },
+    {
+      "id": "q3639",
+      "selected": "C",
+      "reason": "Unconjugated fetal bilirubin can cross the placenta for maternal liver handling. Loss of that clearance at birth permits rapid accumulation when immune hemolysis continues at the prior pace."
+    },
+    {
+      "id": "q3640",
+      "selected": "D",
+      "reason": "A capable patient may make a new informed decision in the changed situation; discuss a temporary tube and alternatives in light of current goals."
+    },
+    {
+      "id": "q3641",
+      "selected": "B",
+      "reason": "Repetitive hypothenar striking traumatises the ulnar artery against the hamate; a thrombosed aneurysm and distal digital ischemia distinguish hypothenar hammer syndrome from vasospasm or neuropathy."
+    },
+    {
+      "id": "q3642",
+      "selected": "B",
+      "reason": "Re-establishment of the commensal gut community can restore colonization resistance against recurrent C. difficile without systemic antitoxin or eradication of every spore."
+    },
+    {
+      "id": "q3643",
+      "selected": "B",
+      "reason": "Healthy adolescents can transiently become less sensitive to insulin during midpuberty and compensate with increased secretion despite normoglycemia, with recovery toward baseline later."
+    },
+    {
+      "id": "q3644",
+      "selected": "D",
+      "reason": "A subpleural poststaphylococcal pneumatocele nearly disappears at the onset of abrupt pleuritic pain, dyspnea, and decreased ipsilateral breath sounds. Rupture through visceral pleura allows its air to enter the pleural space and produce pneumothorax."
+    }
+  ]
+}

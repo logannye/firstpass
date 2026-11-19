@@ -8,7 +8,8 @@
     "The initial collection was downloaded from Wikimedia Commons: the first 35 on 2026-11-12, and the three of q657, q661 and q675 on 2026-11-14. The 13 CDC records were read at phil.cdc.gov and the four journal licences at Europe PMC on the same day; Flickr licences rest on the Wikimedia Commons Flickr review; CC0 own-work files rest on the uploader's declaration.",
     "Additional CC0 photographs were verified against the own-work declaration and licence on the individual Commons file pages recorded below.",
     "Additional CDC images were checked on their individual Public Health Image Library records for public-domain terms and contributor attribution, and matched to the individual Commons file records.",
-    "Additional CDC images were checked on their individual Public Health Image Library records for public-domain terms and contributor attribution, and, when applicable, matched to their individual Commons file records."
+    "Additional CDC images were checked on their individual Public Health Image Library records for public-domain terms and contributor attribution, and, when applicable, matched to their individual Commons file records.",
+    "Wellcome Collection photographs were checked against the named creator and CC0 licence in the institutional record for each individual specimen."
   ],
   "images": [
     {
@@ -2324,6 +2325,41 @@
       "width": 731,
       "height": 980,
       "bytes": 208865
+    },
+    {
+      "file": "img/q3606-dermal-lesion.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of dermatofibroma.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_dermatofibroma.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "2e3bb49689b7d28bf052ccea50220329701ca7edf999bf1f47aab5b694847e56",
+      "originalSha256": "f8d2dec1d50b3740f2104b068f210669f1c0092e6e612803b5af3ea65fe55e62",
+      "width": 980,
+      "height": 772,
+      "bytes": 261133
+    },
+    {
+      "file": "img/q3637-nerve-section.jpg",
+      "group": "cc0",
+      "author": "SB Lucas",
+      "commonsTitle": "File:Lepromatous leprosy type 2 ENL reaction Wellcome W0043406.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Lepromatous_leprosy_type_2_ENL_reaction_Wellcome_W0043406.jpg",
+      "originUrl": "https://wellcomecollection.org/works/k766k3f2",
+      "sourceImageUrl": "https://iiif.wellcomecollection.org/image/W0043406/full/1280,/0/default.jpg",
+      "origin": "Wellcome Collection, individual S. B. Lucas pathology photograph; the institutional catalogue item records its CC0 licence.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Resized proportionately and re-encoded with image metadata removed.",
+      "originalSha256": "35b7bd1513722d6176a19290954c16382df1404452c2a35929f71592ff92cd99",
+      "sha256": "480188126a40ffb40046c2ae0d5559a90c3887f80e6c8d9b26a7c5e23d465c1c",
+      "bytes": 259071,
+      "width": 980,
+      "height": 638
     }
   ]
 }
