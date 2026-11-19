@@ -1,7 +1,7 @@
 {
-  "total": 112,
+  "total": 117,
   "cdc": {
-    "count": 28,
+    "count": 31,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "CDC",
@@ -19,6 +19,7 @@
       "James Gathany",
       "Joe Millar",
       "M. Rein",
+      "Mr. Gust",
       "Renelle Woodall",
       "Sherry A. Brinkman",
       "Susan Lindsley",
@@ -44,7 +45,7 @@
     ]
   },
   "cc0": {
-    "count": 62,
+    "count": 64,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

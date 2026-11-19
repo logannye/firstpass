@@ -26590,5 +26590,325 @@
   "diagnosis": "Cutaneous pathergy in Behçet syndrome",
   "concept": "Distinguish inflammatory hyperreactivity to minor trauma from a microbial infection or specific antigen recall.",
   "asks": "interpret a sterile skin response"
+ },
+ {
+  "id": "q3325",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional loss of airway sensation after lung transplantation",
+  "concept": "Localize a side-specific early loss of reflex coughing despite intact voluntary cough and effective respiratory muscles after a single-lung transplant",
+  "asks": "localization"
+ },
+ {
+  "id": "q3326",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "REM rebound confounding a daytime sleep study",
+  "concept": "Identify which recent change can transiently increase sleep-onset REM periods despite a documented stable sleep schedule",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3327",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mechanical fixation from rheumatoid cricoarytenoid arthritis",
+  "concept": "Use preserved laryngeal activation and impaired passive motion to distinguish synovial joint fixation from neural abductor weakness",
+  "asks": "localization"
+ },
+ {
+  "id": "q3328",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vascular response to depletion of sympathetic transmitter stores",
+  "concept": "Infer the presynaptic dependency of a mixed sympathomimetic from differential changes in pressor response after catecholamine depletion",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3329",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cardioinhibitory swallow syncope",
+  "concept": "Identify a situational vagal bradyarrhythmia from repeated time-locked symptoms and simultaneous changes in sinus rate and AV conduction",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3330",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Breadth of HLA sensitization on a transplant waiting list",
+  "concept": "Interpret a high calculated panel-reactive antibody value when an individual potential donor has no listed unacceptable antigens",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3331",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meal-related glucose and insulin excursions in glycogenic hepatopathy",
+  "concept": "Infer which change in hepatic glycogen synthase activity produces reversible enlargement of hepatocytes in unstable type 1 diabetes",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3332",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Paraprotein-associated pseudohypercalcemia",
+  "concept": "Distinguish excess protein-bound calcium from osteolytic hypercalcemia using paired total and ionized measurements and the PTH response",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3333",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of pulmonary epithelial phosphate clearance",
+  "concept": "Use an intra-alveolar laminated inclusion and normal serum mineral concentrations to infer which transport process fails in a familial lung disorder",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3334",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hydralazine-associated ANCA glomerulonephritis",
+  "concept": "Use pauci-immune glomerular injury and MPO-ANCA to distinguish a drug-associated vasculitic lesion despite coexisting antihistone antibodies",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3335",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Epidermal hyperplasia in lichen simplex chronicus",
+  "concept": "Relate the surface architecture of a repeatedly rubbed plaque to the expected epidermal response.",
+  "asks": "infer histology from morphology"
+ },
+ {
+  "id": "q3336",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible synaptic receptor loss in anti-NMDA receptor encephalitis",
+  "concept": "Explain reduced surface receptor density with preserved neuronal viability in an antibody-mediated encephalitis.",
+  "asks": "interpret a neuronal response"
+ },
+ {
+  "id": "q3337",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Compressive femoral neuropathy caused by an iliacus hematoma",
+  "concept": "Use the spared muscles and sensory territory to distinguish an isolated nerve injury under the iliacus fascia from a root or plexus lesion.",
+  "asks": "localize a deficit"
+ },
+ {
+  "id": "q3338",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reconciling a modified-release order with the enteral route",
+  "concept": "Respond to a nurse’s route-formulation concern by verifying a safe alternative and communicating the revised administration plan.",
+  "asks": "team communication about medication safety"
+ },
+ {
+  "id": "q3339",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retrograde loss of autobiographical memory following electroconvulsive therapy",
+  "concept": "Classify a temporally delimited change in recall using testing of new learning and retrieval of past personal events.",
+  "asks": "classify a cognitive effect"
+ },
+ {
+  "id": "q3340",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Apparent loss of sensitivity with an imperfect reference standard",
+  "concept": "Reconstruct the sensitivity denominator when an older comparison test labels index-negative healthy participants as diseased.",
+  "asks": "diagnostic accuracy from grouped counts"
+ },
+ {
+  "id": "q3341",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fructosamine during a rapid improvement in glycemia",
+  "concept": "Use the different lifetimes of circulating serum proteins and erythrocytes to explain discordant integrated glycemic markers.",
+  "asks": "interpret the time window of a laboratory measurement"
+ },
+ {
+  "id": "q3342",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing benefits and harms reported over different time horizons",
+  "concept": "Explain why event percentages observed over different intervals do not directly establish a patient’s net chance of benefit.",
+  "asks": "communicate risk in a treatment choice"
+ },
+ {
+  "id": "q3343",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute epididymitis following urinary instrumentation",
+  "concept": "Localize acute scrotal inflammation from the initial pain distribution, pyuria and sonographic flow after urinary instrumentation.",
+  "asks": "diagnose a reproductive infection"
+ },
+ {
+  "id": "q3344",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early myocardial ischemic preconditioning",
+  "concept": "Interpret reduced necrosis after prior brief ischemic episodes when coronary territory, collateral flow and baseline work are matched.",
+  "asks": "draw a physiologic inference from an experiment"
+ },
+ {
+  "id": "q3345",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Double Bohr effect at the placenta",
+  "concept": "Predict changes in maternal and fetal hemoglobin oxygen affinity produced by placental transfer of carbon dioxide",
+  "asks": "paired physiologic changes"
+ },
+ {
+  "id": "q3346",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hemolytic disease of the newborn from maternal anti-c",
+  "concept": "Interpret paired erythrocyte antigen phenotypes and maternal antibody reactions in hemolysis of a newborn despite matched RhD",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3347",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Phase I depolarizing neuromuscular block",
+  "concept": "Distinguish the response to a short exposure to succinylcholine from nondepolarizing blockade using repeated motor nerve stimulation",
+  "asks": "mechanism of paralysis"
+ },
+ {
+  "id": "q3348",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Platelet-generated force in clot retraction",
+  "concept": "Identify the cellular force that compacts an existing fibrin network independently of its formation and lysis",
+  "asks": "mechanism of hemostasis"
+ },
+ {
+  "id": "q3349",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meningococcal purpura fulminans",
+  "concept": "Infer the role of impaired endothelial activation of protein C in septic acral ischemia despite patent major arteries",
+  "asks": "mechanism of tissue injury"
+ },
+ {
+  "id": "q3350",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced ammonium excretion in advanced chronic kidney disease",
+  "concept": "Distinguish an acidic urine from adequate total buffered acid excretion during dietary acid production",
+  "asks": "acid-base physiology"
+ },
+ {
+  "id": "q3351",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Caseating inflammation in pulmonary coccidioidomycosis",
+  "concept": "Predict the microscopic appearance of a pale necrotic focus in an authentic gross lung specimen from a deep fungal infection",
+  "asks": "microscopic prediction"
+ },
+ {
+  "id": "q3352",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Obturator hernia causing small-bowel obstruction",
+  "concept": "Locate bowel entrapped at the obturator canal using its muscular neighbors and the sensory distribution of pain",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3353",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Leg muscle counterpressure during orthostatic presyncope",
+  "concept": "Identify the immediate hemodynamic effect of tensing leg muscles while upright using objective venous and cardiac measurements",
+  "asks": "cardiovascular adaptation"
+ },
+ {
+  "id": "q3354",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Empyema necessitans",
+  "concept": "Diagnose extension of pleural infection into the chest wall from two fluid collections connected through an intercostal space",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3355",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Respiratory ventricular interdependence from pericardial constriction",
+  "concept": "Interpret opposite changes in simultaneous ventricular systolic pressures as a clue to an external constraint on cardiac filling",
+  "asks": "mechanism from a pressure plot"
+ },
+ {
+  "id": "q3356",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed fall in thyroid output after synthesis blockade",
+  "concept": "Identify the thyroidal reservoir that permits secretion to continue transiently after organification has stopped",
+  "asks": "pharmacologic time course"
+ },
+ {
+  "id": "q3357",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Eliciting a patient's interpretation of a recurring symptom",
+  "concept": "Explore the unspoken concern prompting the visit after a patient links a mild symptom to a relative’s experience",
+  "asks": "communication response"
+ },
+ {
+  "id": "q3358",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cecal volvulus from rotation of a mobile proximal colon",
+  "concept": "Localize a closed-loop large bowel obstruction using the position of the appendix, twisted ileocolic mesentery and distal decompression",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3359",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vascular and cellular organization of a hemorrhagic corpus luteum",
+  "concept": "Use the gross appearance of a hemorrhagic ovarian cavity to predict the organization of its steroidogenic cells and capillaries",
+  "asks": "microscopic prediction"
+ },
+ {
+  "id": "q3360",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cholesterol solubility and fat absorption after ileal Crohn disease",
+  "concept": "Connect a measured loss of the bile acid pool to biliary cholesterol supersaturation and diminished intestinal lipid solubilization",
+  "asks": "nutritional mechanism"
+ },
+ {
+  "id": "q3361",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Repeated interim testing of an accumulating trial",
+  "concept": "Identify the inflation of trial-wide false-positive probability caused by repeated unadjusted efficacy testing",
+  "asks": "trial appraisal"
+ },
+ {
+  "id": "q3362",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acquired 5-oxoproline acidosis",
+  "concept": "Diagnose an otherwise unexplained organic acidosis associated with chronic acetaminophen exposure and nutritional depletion",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3363",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cross-presentation of material from apoptotic tumor cells",
+  "concept": "Infer presentation of extracellularly acquired tumor protein on the dendritic cell's own class I molecule",
+  "asks": "antigen presentation"
+ },
+ {
+  "id": "q3364",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Central vestibular compensation after unilateral peripheral loss",
+  "concept": "Explain improving static symptoms despite persistent dynamic loss from an interrupted unilateral vestibular input",
+  "asks": "physiologic adaptation"
  }
 ]

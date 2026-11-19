@@ -1,0 +1,258 @@
+{
+  "range": [
+    3325,
+    3364
+  ],
+  "reviewedRevision": "2fd324c44600f497a047c4420f138ee1b5cb5272",
+  "reviewedAt": "2026-11-19T02:11:07Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "1d02c7747b4eb64241bdafd2e7832fbeecd6bcb8e38000c8a6868e86edf1fd5f",
+  "sourceChecks": {
+    "total": 241,
+    "printedFirstAidPage": 161,
+    "caseOrSupplementalSource": 80
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 60,
+    "quartiles": [
+      82,
+      98,
+      121
+    ],
+    "maximum": 144,
+    "optionMedian": 7,
+    "choices": {
+      "5": 35,
+      "4": 2,
+      "6": 3
+    },
+    "figures": 6,
+    "tables": 1,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "respiratory-renal": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "blood-immune": 4,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "social-sciences": 3,
+      "biostat-epi": 2,
+      "multisystem": 4
+    },
+    "licensedClinicalImages": 5,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q3325",
+      "selected": "E",
+      "reason": "Intact voluntary cough and response from the untransplanted proximal airway show preserved motor and central pathways. Absent response only distal to the right anastomosis localizes to donor vagal afferents."
+    },
+    {
+      "id": "q3326",
+      "selected": "E",
+      "reason": "Abrupt cessation of a REM-suppressing SNRI can cause REM rebound and short-latency REM episodes despite adequate verified sleep, confounding the test."
+    },
+    {
+      "id": "q3327",
+      "selected": "A",
+      "reason": "Normal abductor recruitment combined with resistance to passive rotation supports articular fixation from rheumatoid cricoarytenoid arthritis."
+    },
+    {
+      "id": "q3328",
+      "selected": "B",
+      "reason": "Phenylephrine still directly activates vascular alpha receptors after depletion, whereas ephedrine loses most of the response dependent on releasing nerve-terminal norepinephrine."
+    },
+    {
+      "id": "q3329",
+      "selected": "E",
+      "reason": "Swallow-linked sinus slowing and temporary AV block with prompt recovery document a cardioinhibitory situational reflex."
+    },
+    {
+      "id": "q3330",
+      "selected": "B",
+      "reason": "Calculated PRA estimates frequency of reference donors with at least one unacceptable antigen; it can be high while a specific donor with none of those antigens crossmatches negatively."
+    },
+    {
+      "id": "q3331",
+      "selected": "B",
+      "reason": "Diastase-cleared PAS material is glycogen. Insulin given amid hyperglycemia activates glycogen synthase by dephosphorylation."
+    },
+    {
+      "id": "q3332",
+      "selected": "D",
+      "reason": "Confirmed high total calcium with normal ionized calcium at normal pH, preserved PTH and a monoclonal protein supports an enlarged protein-bound calcium pool."
+    },
+    {
+      "id": "q3333",
+      "selected": "B",
+      "reason": "A concentrically laminated concretion sits in an alveolus. Familial calcium phosphate microliths at normal serum levels fit reduced epithelial uptake of luminal phosphate by type II pneumocytes."
+    },
+    {
+      "id": "q3334",
+      "selected": "E",
+      "reason": "Pauci-immune necrotizing crescentic GN with anti-MPO after prolonged hydralazine use supports ANCA-mediated neutrophil endothelial injury despite accompanying ANA and antihistone antibodies."
+    },
+    {
+      "id": "q3335",
+      "selected": "A",
+      "reason": "The actual close-up shows an erythematous scaly plaque with a coarse crosshatched skin surface. Chronic rubbing produces lichenification through acanthosis and hyperkeratosis."
+    },
+    {
+      "id": "q3336",
+      "selected": "A",
+      "reason": "Preserved cells and synapses, selective loss of surface NMDA signal detected at a second epitope, reciprocal endosomal accumulation, and recovery after IgG withdrawal indicate reversible receptor internalization. Cross-linking by extracellular autoantibody fits this redistribution."
+    },
+    {
+      "id": "q3337",
+      "selected": "A",
+      "reason": "The iliacus hematoma compresses the femoral nerve in the pelvis. Reduced quadriceps strength, absent patellar reflex and anterior thigh plus saphenous sensory deficits fit, with adduction spared."
+    },
+    {
+      "id": "q3338",
+      "selected": "D",
+      "reason": "Crushing an extended-release tablet can destroy its release properties. Hold the unsuitable route/formulation while promptly coordinating a compatible replacement and updating the nurse and order."
+    },
+    {
+      "id": "q3339",
+      "selected": "D",
+      "reason": "A documented previously acquired personal event has become inaccessible following ECT despite formation of recent memories and intact knowledge of family. This illustrates retrograde episodic autobiographical amnesia."
+    },
+    {
+      "id": "q3340",
+      "selected": "B",
+      "reason": "True positives among definitively diseased patients are 72/80=90%. The old test's positives include 20 extra rapid negatives, giving 72/(72+8+20)=72%."
+    },
+    {
+      "id": "q3341",
+      "selected": "B",
+      "reason": "Fructosamine mainly reflects glycated serum proteins such as albumin. Their shorter lifetime weights recent improvement more heavily than erythrocyte hemoglobin glycation."
+    },
+    {
+      "id": "q3342",
+      "selected": "D",
+      "reason": "Separate outcomes observed over different windows cannot be subtracted to produce an individual net-benefit probability. Seek comparable time windows and discuss how he values the different outcomes."
+    },
+    {
+      "id": "q3343",
+      "selected": "A",
+      "reason": "Recent urinary instrumentation, posterior epididymal tenderness and hyperemia, pyuria/nitrites and preserved testicular arterial flow support acute epididymitis."
+    },
+    {
+      "id": "q3344",
+      "selected": "C",
+      "reason": "The native bar chart gives infarct as percent of area at risk (44% control, 16% after preceding ischemia). Similar ischemic territory, collaterals and oxygen consumption support acquired preconditioning; necrosis is reduced, not abolished."
+    },
+    {
+      "id": "q3345",
+      "selected": "B",
+      "reason": "Maternal CO2 gain acidifies the local maternal compartment and favors oxygen release, while fetal CO2 loss raises fetal oxygen affinity."
+    },
+    {
+      "id": "q3346",
+      "selected": "B",
+      "reason": "Maternal IgG is coating the newborn's red cells. The table identifies little c as the antigen the child expresses and the mother lacks; the other tested antigens cannot produce this particular mismatch."
+    },
+    {
+      "id": "q3347",
+      "selected": "D",
+      "reason": "Early fasciculations and marked depression of all four twitches without fade indicate phase-I depolarizing block with voltage-gated sodium channel inactivation."
+    },
+    {
+      "id": "q3348",
+      "selected": "B",
+      "reason": "A stable cross-linked clot fails to retract despite no increased lysis. Transmission of platelet actomyosin tension through fibrin attachment is impaired."
+    },
+    {
+      "id": "q3349",
+      "selected": "A",
+      "reason": "The photograph demonstrates fixed acral necrosis with major arterial flow intact. Severe meningococcal sepsis can impair endothelial thrombomodulin-dependent protein C activation, promoting dermal microvascular thrombosis and purpura fulminans."
+    },
+    {
+      "id": "q3350",
+      "selected": "C",
+      "reason": "Net acid excretion depends on ammonium and titratable acid minus bicarbonate. Low free urine pH cannot make up for markedly reduced daily ammonium excretion."
+    },
+    {
+      "id": "q3351",
+      "selected": "A",
+      "reason": "The pale, solid regions of this cut lung in pulmonary coccidioidomycosis suggest confluent necrotizing inflammation. The center is expected to contain granular acellular material with lost alveolar structure, rather than intact epithelioid granuloma cells or a collagen scar."
+    },
+    {
+      "id": "q3352",
+      "selected": "D",
+      "reason": "A loop between pectineus and obturator externus with medial thigh pain on hip extension identifies the obturator canal."
+    },
+    {
+      "id": "q3353",
+      "selected": "C",
+      "reason": "Contraction empties leg capacitance veins, increases central venous return and filling, and raises stroke volume through Frank–Starling physiology."
+    },
+    {
+      "id": "q3354",
+      "selected": "B",
+      "reason": "A purulent pleural collection tracking through an intercostal space into the chest wall is empyema necessitans."
+    },
+    {
+      "id": "q3355",
+      "selected": "B",
+      "reason": "The pressure curves move in opposite directions during inspiration. A rigid pericardium increases ventricular interdependence so greater right filling competes with left filling."
+    },
+    {
+      "id": "q3356",
+      "selected": "A",
+      "reason": "Thionamide treatment inhibits new organification and coupling. Proteolysis of previously iodinated follicular colloid can still release preformed hormone."
+    },
+    {
+      "id": "q3357",
+      "selected": "B",
+      "reason": "An open question about his family experience and its meaning gives him room to explain the concern beneath the request for a scan."
+    },
+    {
+      "id": "q3358",
+      "selected": "B",
+      "reason": "The appendix identifies the distended loop as cecum, and paired distal ileal/proximal colonic transition points with a twisted mesentery indicate cecal volvulus."
+    },
+    {
+      "id": "q3359",
+      "selected": "E",
+      "reason": "The two yellow folded margins around the central clot are the wall of a hemorrhagic corpus luteum. Luteinized cells form folds penetrated by thecal capillaries after ovulation. A simple epithelial cyst, an endometrioma or a hyalinized scar would have a different gross wall."
+    },
+    {
+      "id": "q3360",
+      "selected": "A",
+      "reason": "A smaller enterohepatic bile acid pool impairs intestinal micellar fat absorption and biliary solubilization of cholesterol, explaining steatorrhea and cholesterol stones."
+    },
+    {
+      "id": "q3361",
+      "selected": "D",
+      "reason": "Under the null, extra opportunities to cross the significance boundary inflate the probability of at least one erroneous efficacy declaration. Reusing accumulated outcomes correlates the tests, so the exact inflation requires their joint distribution."
+    },
+    {
+      "id": "q3362",
+      "selected": "A",
+      "reason": "The high anion gap with normal L-lactate/ketones and 5-oxoproline accumulation after therapeutic acetaminophen and malnutrition supports acquired pyroglutamic acidosis."
+    },
+    {
+      "id": "q3363",
+      "selected": "C",
+      "reason": "Antigen from an unrelated dead tumor is shown on a recipient-specific class I molecule to CD8 cells, establishing cross-presentation by recipient dendritic cells."
+    },
+    {
+      "id": "q3364",
+      "selected": "A",
+      "reason": "Reduced resting symptoms despite persistent loss of the ipsilateral dynamic reflex indicate central compensation of vestibular nuclear activity rather than peripheral recovery."
+    }
+  ]
+}
