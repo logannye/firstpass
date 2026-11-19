@@ -10787,6 +10787,14 @@ function mitral4138() {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 390" role="img"><rect width="570" height="390" fill="white"/><g stroke="#292929" stroke-linejoin="round" stroke-linecap="round"><path d="M122 145 C74 93 134 35 232 36 C321 29 391 66 386 145" fill="#f5f5f5" stroke-width="5"/><path d="M121 145 C102 190 102 236 145 289 Q217 381 284 350 C336 330 381 230 387 145" fill="#fafafa" stroke-width="6"/><path d="M122 145 Q166 153 219 211 Q162 174 121 156 Z M387 145 Q344 154 272 209 Q350 174 388 154 Z" fill="#9a9a9a" stroke-width="3"/><path d="M219 211 L232 272 M191 185 L228 270 M161 171 L224 271 M272 209 L237 271 M304 187 L241 272 M348 170 L244 273" stroke-width="2.6" fill="none"/><path d="M176 322 Q205 303 217 280 Q232 251 244 272 Q253 291 249 309 L251 353 Q207 351 176 322 Z" fill="#a6a6a6" stroke-width="3"/><path d="M377 100 H424 M365 230 H423" fill="none" stroke-width="1.6"/></g><g font-family="Arial,sans-serif" fill="#222" font-size="17"><text x="430" y="106">Left atrium</text><text x="430" y="235">Left ventricle</text></g></svg>`;
 }
 
+function build4178() {
+  const x = s => 190 + s;
+  const readings = [[164, 73, 'Soon after protamine', 'Standard'], [310, 132, '3 hours later', 'Standard'], [161, 184, '3 hours later', 'With heparinase']];
+  const markers = readings.map(([s, y, time, channel]) => '<text x="12" y="' + (y - 4) + '">' + time + '</text><text x="12" y="' + (y + 12) + '" font-size="12">' + channel + '</text><path d="M190 ' + y + 'H550" stroke="#c7c7c7" stroke-dasharray="3 4"/><circle cx="' + x(s) + '" cy="' + y + '" r="5" fill="#222"/><text x="' + x(s) + '" y="' + (y - 10) + '" text-anchor="middle">' + s + '</text>').join('');
+  const ticks = [0, 60, 120, 180, 240, 300, 360].map(t => '<path d="M' + x(t) + ' 208v5" stroke="#222"/><text x="' + x(t) + '" y="229" text-anchor="middle" font-size="12">' + t + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 266"><rect width="590" height="266" fill="white"/><g font-family="Arial,sans-serif" fill="#191919" font-size="14"><text x="12" y="28" font-weight="bold">Sample and assay channel</text><text x="366" y="28" text-anchor="middle" font-weight="bold">Time to clot initiation</text>' + markers + '<path d="M190 208H550" stroke="#222"/>' + ticks + '<text x="370" y="252" text-anchor="middle">Seconds</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11196,6 +11204,7 @@ export const FIGURES = {
   'q4118-fiber-force.svg': fiberLength4118,
   'q4136-perfusion-visits.svg': build4136,
   'q4138-valve.svg': mitral4138,
+  'q4178-clot-initiation.svg': build4178,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

@@ -32990,5 +32990,325 @@
   "diagnosis": "Migration before cell division during epidermal wound closure",
   "concept": "Infer the basis for early epithelial coverage of a superficial wound using cell tracking and an intervention that selectively inhibits division.",
   "asks": "identify a cellular mechanism of early re-epithelialization"
+ },
+ {
+  "id": "q4147",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Evolution of a transfusion-altered newborn hemoglobin pattern",
+  "concept": "Predict which beta-chain fractions an infant can continue to produce as donor erythrocytes disappear and postnatal globin switching advances",
+  "asks": "hemoglobin physiology"
+ },
+ {
+  "id": "q4148",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Disseminated talaromycosis involving marrow and lymphoid organs",
+  "concept": "Distinguish fission yeast in marrow from other intracellular organisms in a patient with advanced HIV and relevant geographic exposure",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q4149",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thiocyanate accumulation during nitroprusside treatment in renal failure",
+  "concept": "Use delayed excitatory neurologic signs, acid–base findings and loss of renal clearance to distinguish two clinically important metabolites of a vasodilator",
+  "asks": "drug metabolism"
+ },
+ {
+  "id": "q4150",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Traditional serrated adenoma of the distal colon",
+  "concept": "Use the luminal contour and cytologic differentiation on the tissue field to recognize the specific serrated precursor",
+  "asks": "histologic inference"
+ },
+ {
+  "id": "q4151",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Circulating iron carrier deficiency in congenital hypotransferrinemia",
+  "concept": "Explain why adding iron-free carrier, without donor erythrocytes or an increase in dietary iron, can restore delivery of existing iron to a child's erythroblasts",
+  "asks": "nutritional iron utilization"
+ },
+ {
+  "id": "q4152",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Applying a validated age-adjusted D-dimer threshold only within its diagnostic pathway",
+  "concept": "Apply age and clinical probability jointly in two older adults with D-dimer concentrations above a fixed laboratory limit",
+  "asks": "diagnostic evidence"
+ },
+ {
+  "id": "q4153",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal clearance of dietary iodide in pregnancy",
+  "concept": "Recognize altered maternal iodide clearance at identical measured daily excretion and distinguish clearance from the absolute nutritional loss",
+  "asks": "maternal nutrient handling"
+ },
+ {
+  "id": "q4154",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute focal bacterial nephritis without a drainable renal abscess",
+  "concept": "Infer the tissue state within a poorly enhancing renal focus using E. coli bacteriuria, nonliquefying imaging features and resolution on antimicrobial treatment",
+  "asks": "renal infection mechanism"
+ },
+ {
+  "id": "q4155",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Resolving a patient-identification discrepancy before a clinic procedure",
+  "concept": "Invite active identification with two independently matched identifiers and pause the ordered intervention when a near-name mismatch is reported",
+  "asks": "initial response"
+ },
+ {
+  "id": "q4156",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Venous congestive myelopathy from a spinal dural arteriovenous fistula",
+  "concept": "Explain progressive thoracolumbar cord dysfunction by elevated perimedullary venous pressure and a reduced gradient for cord perfusion",
+  "asks": "vascular localization"
+ },
+ {
+  "id": "q4157",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Brown syndrome from restricted superior oblique tendon excursion",
+  "concept": "Use passive testing in adduction to separate a mechanical tendon restriction from weak active elevation of the same eye",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q4158",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating clinically meaningful response rates despite equal mean changes",
+  "concept": "Use the proportions meeting a patient's functional threshold rather than equal group-level mean changes to explain two rehabilitation choices",
+  "asks": "risk communication"
+ },
+ {
+  "id": "q4159",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Longitudinal symptom density in cyclothymic disorder",
+  "concept": "Identify which interval in a prospective mood diary would interrupt the continuous subthreshold course needed for cyclothymic disorder in an adult",
+  "asks": "longitudinal diagnostic criterion"
+ },
+ {
+  "id": "q4160",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Organic dust toxic syndrome in previously unexposed workers",
+  "concept": "Distinguish a group-wide acute inflammatory response to heavy organic dust exposure from a disease requiring individual prior sensitization or a replicating infection",
+  "asks": "pulmonary immune response"
+ },
+ {
+  "id": "q4161",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressure-dependent remodeling of an arterialized vein conduit",
+  "concept": "Use matched venous segments tested with loose and fitted external supports to separate vessel expansion from pressure, contact material and common harvest injury",
+  "asks": "vascular remodeling"
+ },
+ {
+  "id": "q4162",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Severe hypocalcemia after denosumab in advanced kidney disease",
+  "concept": "Identify which source of extracellular calcium has been abruptly lost when low calcitriol already limits the ability to compensate through intestinal uptake",
+  "asks": "calcium flux"
+ },
+ {
+  "id": "q4163",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ascorbate turnover during tobacco exposure",
+  "concept": "Calculate the difference in absorbed daily vitamin C input needed to maintain an equal body pool when measured fractional irreversible loss differs",
+  "asks": "environmental effect on nutrient use"
+ },
+ {
+  "id": "q4164",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Calcium oxalate in a breast cyst sampled for mammographic calcifications",
+  "concept": "Use the morphology and location of deposits in the breast core to predict their optical behavior and distinguish cyst contents from unrelated stromal birefringence",
+  "asks": "tissue interpretation"
+ },
+ {
+  "id": "q4165",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Addressing frightening and fragmented memories after intensive care",
+  "concept": "Invite a recovering patient's own account, establish which events matter to them, and offer to reconstruct verifiable parts of the ICU course with permission",
+  "asks": "initial response"
+ },
+ {
+  "id": "q4166",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nuclear mitochondrial DNA masquerading as paternal mitochondrial transmission",
+  "concept": "Use nuclear flanking sequence to predict behavior of a putative mitochondrial haplotype after organelle enrichment and its inheritance from a heterozygous man",
+  "asks": "molecular inheritance"
+ },
+ {
+  "id": "q4167",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Macro-thyrotropin masquerading as primary hypothyroidism",
+  "concept": "Predict concordant biochemical and biological findings in IgG-bound TSH with weak hormonal action",
+  "asks": "select the confirmatory test pair"
+ },
+ {
+  "id": "q4168",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Turnover of the intramyocellular triglyceride pool during endurance exercise",
+  "concept": "Infer mobilization and replenishment even when the measured mass of stored muscle fat is unchanged",
+  "asks": "interpret the muscle tracer observations"
+ },
+ {
+  "id": "q4169",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Photoallergic contact dermatitis during use of topical ketoprofen",
+  "concept": "Infer prior sensitization and light dependence from duplicate drug and vehicle challenges",
+  "asks": "identify the mechanism of the eruption"
+ },
+ {
+  "id": "q4170",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional sensory vigilance during the first night in an unfamiliar sleep laboratory",
+  "concept": "Predict an auditory response that distinguishes lateralized vigilance from generalized lighter sleep",
+  "asks": "select the discriminating physiologic observation"
+ },
+ {
+  "id": "q4171",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local mineralization failure at aluminum-bearing fronts in parenteral nutrition",
+  "concept": "Distinguish a site-specific skeletal effect from uniform systemic phosphate or endocrine effects",
+  "asks": "select the strongest spatial comparison"
+ },
+ {
+  "id": "q4172",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Idiopathic left posterior fascicular ventricular tachycardia",
+  "concept": "Use atrioventricular dissociation, ventricular activation direction and a presystolic Purkinje potential to identify the rhythm",
+  "asks": "diagnose the tachycardia"
+ },
+ {
+  "id": "q4173",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ischiofemoral impingement with quadratus femoris edema",
+  "concept": "Use the boundaries of the narrowed interval to predict which muscle is compressed during hip extension and adduction",
+  "asks": "identify the affected muscle"
+ },
+ {
+  "id": "q4174",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Volatile amines in bacterial vaginosis",
+  "concept": "Use the epithelial smear to predict the joint chemical and microscopy findings after adding alkali",
+  "asks": "predict paired specimen findings"
+ },
+ {
+  "id": "q4175",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Extracellular cytokine neutralization in autoimmune polyendocrine syndrome",
+  "concept": "Separate a circulating antibody effect on mucosal defense from an intrinsic epithelial signaling or T-cell production defect",
+  "asks": "identify the mechanism of impaired cytokine action"
+ },
+ {
+  "id": "q4176",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Remitting seronegative symmetrical synovitis with pitting edema",
+  "concept": "Identify a distal tenosynovitis syndrome in an older patient with abrupt inflammatory hand swelling",
+  "asks": "identify the clinical syndrome"
+ },
+ {
+  "id": "q4177",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mechanical accommodation of a pleural effusion",
+  "concept": "Use conservation of volume to infer how the thoracic boundaries move when a pleural effusion is removed",
+  "asks": "calculate the paired changes in enclosed hemithorax volume"
+ },
+ {
+  "id": "q4178",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Residual heparin activity after cardiopulmonary bypass",
+  "concept": "Use paired clot-initiation measurements to localize a postoperative coagulation delay to circulating heparin",
+  "asks": "identify the mechanism of delayed clot initiation"
+ },
+ {
+  "id": "q4179",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute schistosomiasis in returning freshwater swimmers",
+  "concept": "Use the interval from freshwater exposure and systemic hypersensitivity findings to distinguish an early helminth syndrome",
+  "asks": "identify the cause of the delayed febrile illness"
+ },
+ {
+  "id": "q4180",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diabetic striatopathy in severe nonketotic hyperglycemia",
+  "concept": "Identify the metabolic cause of a reversible focal hyperkinetic movement disorder",
+  "asks": "diagnose the unifying condition"
+ },
+ {
+  "id": "q4181",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Airway dysanapsis and a persistently low expiratory flow ratio",
+  "concept": "Relate airway size scaled to the lung it serves to a difference in maximal expiratory flow",
+  "asks": "identify the structural relationship"
+ },
+ {
+  "id": "q4182",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antibody-deficiency enteropathy with celiac-like villous changes",
+  "concept": "Distinguish the lamina propria finding of common variable immunodeficiency from isolated celiac enteropathy",
+  "asks": "predict an additional biopsy finding"
+ },
+ {
+  "id": "q4183",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mammary fucosyltransferase and dietary human milk oligosaccharides",
+  "concept": "Locate a selective difference in milk carbohydrate synthesis using linkage-specific products and a common donor substrate",
+  "asks": "identify the step differing between milk donors"
+ },
+ {
+  "id": "q4184",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Gastric phytobezoar in a patient with prior gastric surgery",
+  "concept": "Recognize retained indigestible dietary material from an acquired dietary exposure and mobile gas-containing intraluminal mass",
+  "asks": "identify the cause of intermittent gastric outlet obstruction"
+ },
+ {
+  "id": "q4185",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Surveillance of neural tube defects across pregnancy outcomes",
+  "concept": "Use prenatal diagnoses, fetal losses and live-born cases to evaluate whether a lower live-born rate indicates prevention",
+  "asks": "interpret the registry comparison"
+ },
+ {
+  "id": "q4186",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nail–patella syndrome nephropathy",
+  "concept": "Combine inherited skeletal and nail abnormalities with glomerular basement membrane changes",
+  "asks": "identify the syndromic cause of proteinuria"
  }
 ]
