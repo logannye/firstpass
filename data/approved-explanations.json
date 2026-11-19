@@ -240411,60 +240411,60 @@
       ]
     },
     {
-      "id": "q4126",
+      "id": "q5023",
       "status": "approved",
-      "questionHash": "1a1483eee75c1d34932f81468542f304d588b6e78930747c8a77c3b6747c3135",
-      "text": "Renal lithium clearance can fall during sodium restriction. With a stable filtration rate and negligible secretion, a smaller fraction of the filtered lithium load reaching the urine implies greater net tubular reabsorption. The same daily dose then sustains a higher plasma concentration.\n\nWhy E is correct: The fraction of filtered lithium excreted falls from 24% to 15%. Neither increased gastrointestinal absorption nor a change in distribution would by itself explain the measured decline in renal clearance. The clearance measurements establish the net renal change without assigning it to a particular nephron segment.\n\nWhy A is not correct: Inulin clearance is unchanged. A fall in filtration therefore cannot account for the observed change.\n\nWhy B is not correct: Distribution can alter concentrations after a dose, but it cannot independently explain the change in measured renal clearance.\n\nWhy C is not correct: A higher absorbed dose could raise the concentration. It would not account for the reduced renal clearance at an unchanged GFR.\n\nWhy D is not correct: This would raise fractional clearance, whereas the measured value falls.",
+      "questionHash": "e550a3cb068de3b433f4564fb573cd69ab6687641697354549b273886f92cf60",
+      "text": "A complete 24-hour sodium balance can hide a large change in the timing of renal excretion. A higher fraction of sodium excreted at night in salt-sensitive hypertension can accompany a reduction in the normal nighttime blood pressure decline.\n\nWhy C is correct: Of the extra 80 mmol/day taken in, 75 mmol/day is accounted for by increased night excretion and only 5 mmol/day by the daytime increment. Total daily intake and urinary output match on each diet. The comparison links a change in excretory timing with the pressure pattern without establishing a cause from blood pressure measurements alone.\n\nWhy A is not correct: Equal collection duration permits comparisons of rates but does not impose equal sodium excretion. The nocturnal increment is 75 of 80 mmol.\n\nWhy B is not correct: The full day, including the overnight collection, accounts for all 160 mmol on the higher-sodium diet.\n\nWhy D is not correct: Glomerular filtration was not measured. The urine collections do not distinguish a change in filtered load from tubular or hemodynamic responses.\n\nWhy E is not correct: Sodium output shifts substantially toward the overnight period even with similar daytime blood pressure.",
       "parts": {
-        "point": "Renal lithium clearance can fall during sodium restriction. With a stable filtration rate and negligible secretion, a smaller fraction of the filtered lithium load reaching the urine implies greater net tubular reabsorption. The same daily dose then sustains a higher plasma concentration.",
-        "right": "The fraction of filtered lithium excreted falls from 24% to 15%. Neither increased gastrointestinal absorption nor a change in distribution would by itself explain the measured decline in renal clearance. The clearance measurements establish the net renal change without assigning it to a particular nephron segment.",
+        "point": "A complete 24-hour sodium balance can hide a large change in the timing of renal excretion. A higher fraction of sodium excreted at night in salt-sensitive hypertension can accompany a reduction in the normal nighttime blood pressure decline.",
+        "right": "Of the extra 80 mmol/day taken in, 75 mmol/day is accounted for by increased night excretion and only 5 mmol/day by the daytime increment. Total daily intake and urinary output match on each diet. The comparison links a change in excretory timing with the pressure pattern without establishing a cause from blood pressure measurements alone.",
         "wrong": {
-          "A": "Inulin clearance is unchanged. A fall in filtration therefore cannot account for the observed change.",
-          "B": "Distribution can alter concentrations after a dose, but it cannot independently explain the change in measured renal clearance.",
-          "C": "A higher absorbed dose could raise the concentration. It would not account for the reduced renal clearance at an unchanged GFR.",
-          "D": "This would raise fractional clearance, whereas the measured value falls."
+          "A": "Equal collection duration permits comparisons of rates but does not impose equal sodium excretion. The nocturnal increment is 75 of 80 mmol.",
+          "B": "The full day, including the overnight collection, accounts for all 160 mmol on the higher-sodium diet.",
+          "D": "Glomerular filtration was not measured. The urine collections do not distinguish a change in filtered load from tubular or hemodynamic responses.",
+          "E": "Sodium output shifts substantially toward the overnight period even with similar daytime blood pressure."
         }
       },
-      "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T06:09:54Z",
-      "source": "Owner-authorized unattended batch q4107–q4146. Review 7e4d2b989fe8fbe7c020bf56bcb498c5aeaa90e5. docs/evidence/bank-review/q4107-q4146.json. Sheet SHA-256 ed7058035f0c3bebf187d7a828af71b8f6ddd1027d6eb8de59d7e8db8dafefa4.",
+      "reviewedBy": "Independent AI clinical editor",
+      "reviewedAt": "2026-11-19T07:04:30.763Z",
+      "source": "reference/step1-5000-supersession-reviews.json",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
           "part": "point",
-          "statement": "Renal lithium clearance can fall during sodium restriction. With a stable filtration rate and negligible secretion, a smaller fraction of the filtered lithium load reaching the urine implies greater net tubular reabsorption. The same daily dose then sustains a higher plasma concentration.",
+          "statement": "A complete 24-hour sodium balance can hide a large change in the timing of renal excretion. A higher fraction of sodium excreted at night in salt-sensitive hypertension can accompany a reduction in the normal nighttime blood pressure decline.",
           "page": null,
-          "note": "Primary human dietary sodium and lithium clearance studies: https://pubmed.ncbi.nlm.nih.gov/7733329/ and https://pubmed.ncbi.nlm.nih.gov/2325335/."
+          "note": "Human crossover and day–night sodium balance studies: https://pubmed.ncbi.nlm.nih.gov/9323073/ and https://pubmed.ncbi.nlm.nih.gov/9915264/. The teaching data use complete collections and matched inputs."
         },
         {
           "part": "right",
-          "statement": "The fraction of filtered lithium excreted falls from 24% to 15%. Neither increased gastrointestinal absorption nor a change in distribution would by itself explain the measured decline in renal clearance. The clearance measurements establish the net renal change without assigning it to a particular nephron segment.",
+          "statement": "Of the extra 80 mmol/day taken in, 75 mmol/day is accounted for by increased night excretion and only 5 mmol/day by the daytime increment. Total daily intake and urinary output match on each diet. The comparison links a change in excretory timing with the pressure pattern without establishing a cause from blood pressure measurements alone.",
           "page": null,
-          "note": "Primary human dietary sodium and lithium clearance studies: https://pubmed.ncbi.nlm.nih.gov/7733329/ and https://pubmed.ncbi.nlm.nih.gov/2325335/."
+          "note": "Human crossover and day–night sodium balance studies: https://pubmed.ncbi.nlm.nih.gov/9323073/ and https://pubmed.ncbi.nlm.nih.gov/9915264/. The teaching data use complete collections and matched inputs."
         },
         {
           "part": "wrong.A",
-          "statement": "Inulin clearance is unchanged. A fall in filtration therefore cannot account for the observed change.",
+          "statement": "Equal collection duration permits comparisons of rates but does not impose equal sodium excretion. The nocturnal increment is 75 of 80 mmol.",
           "page": null,
-          "note": "Primary human dietary sodium and lithium clearance studies: https://pubmed.ncbi.nlm.nih.gov/7733329/ and https://pubmed.ncbi.nlm.nih.gov/2325335/."
+          "note": "Human crossover and day–night sodium balance studies: https://pubmed.ncbi.nlm.nih.gov/9323073/ and https://pubmed.ncbi.nlm.nih.gov/9915264/. The teaching data use complete collections and matched inputs."
         },
         {
           "part": "wrong.B",
-          "statement": "Distribution can alter concentrations after a dose, but it cannot independently explain the change in measured renal clearance.",
+          "statement": "The full day, including the overnight collection, accounts for all 160 mmol on the higher-sodium diet.",
           "page": null,
-          "note": "Primary human dietary sodium and lithium clearance studies: https://pubmed.ncbi.nlm.nih.gov/7733329/ and https://pubmed.ncbi.nlm.nih.gov/2325335/."
-        },
-        {
-          "part": "wrong.C",
-          "statement": "A higher absorbed dose could raise the concentration. It would not account for the reduced renal clearance at an unchanged GFR.",
-          "page": null,
-          "note": "Primary human dietary sodium and lithium clearance studies: https://pubmed.ncbi.nlm.nih.gov/7733329/ and https://pubmed.ncbi.nlm.nih.gov/2325335/."
+          "note": "Human crossover and day–night sodium balance studies: https://pubmed.ncbi.nlm.nih.gov/9323073/ and https://pubmed.ncbi.nlm.nih.gov/9915264/. The teaching data use complete collections and matched inputs."
         },
         {
           "part": "wrong.D",
-          "statement": "This would raise fractional clearance, whereas the measured value falls.",
+          "statement": "Glomerular filtration was not measured. The urine collections do not distinguish a change in filtered load from tubular or hemodynamic responses.",
           "page": null,
-          "note": "Primary human dietary sodium and lithium clearance studies: https://pubmed.ncbi.nlm.nih.gov/7733329/ and https://pubmed.ncbi.nlm.nih.gov/2325335/."
+          "note": "Human crossover and day–night sodium balance studies: https://pubmed.ncbi.nlm.nih.gov/9323073/ and https://pubmed.ncbi.nlm.nih.gov/9915264/. The teaching data use complete collections and matched inputs."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Sodium output shifts substantially toward the overnight period even with similar daytime blood pressure.",
+          "page": null,
+          "note": "Human crossover and day–night sodium balance studies: https://pubmed.ncbi.nlm.nih.gov/9323073/ and https://pubmed.ncbi.nlm.nih.gov/9915264/. The teaching data use complete collections and matched inputs."
         }
       ]
     },

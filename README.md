@@ -368,7 +368,7 @@ published range midpoints. For q3005–q4004, the coverage review assigned
 each question a system, physician task and topic family in
 `reference/step1-expansion-4004.json`. Release checks verify those
 assignments by ID and the whole bank against the published ranges.
-The subsequent 996 positions follow `reference/step1-expansion-5000.json`. Retired IDs from earlier editions remain reserved for saved learner history. The study and exam planners continue to allocate questions by blueprint. At 4,004 active questions, 22 commissioned positions received independently reviewed successors q4005–q4026. Original identities stay available in saved learner history. See `reference/step1-supersession-reviews.json`.
+The subsequent 996 positions follow `reference/step1-expansion-5000.json`. Retired IDs from earlier editions remain reserved for saved learner history. The study and exam planners continue to allocate questions by blueprint. At 5,000 active questions, the additional reviewed successors are documented in `reference/step1-5000-supersession-reviews.json`; the previous identifiers remain available in learner history. At 4,004 active questions, 22 commissioned positions received independently reviewed successors q4005–q4026. Original identities stay available in saved learner history. See `reference/step1-supersession-reviews.json`.
 
 | System | n | % | published |
 |---|---:|---:|---|

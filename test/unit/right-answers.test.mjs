@@ -1046,6 +1046,11 @@ const PINNED = [
     from: 4987, to: 5022,
     digest: 'a11ef4773c2ca7d62383b7b5ee2310aa1c556efd0b9e6eeeba44eb28d6dc2931',
   },
+  {
+    title: 'the successor recordings for q5023 through q5023 are unchanged',
+    from: 5023, to: 5023,
+    digest: '917ab94379b4f0cb06cebcf24ded088778083cd6ba46173e00ad8ad648e83c20',
+  },
 ];
 
 test('question numbers are written q01 to q99, then q100', () => {

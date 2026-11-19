@@ -581,6 +581,19 @@ test('the next 996 commissioned questions preserve historical IDs and match the 
   assert.ok(released.length % plan.packetSize === 0 || released.length === plan.assignments.length);
   for (const [i, q] of released.entries()) {
     const slot = plan.assignments[i];
-    assert.deepEqual([q.id, q.system, q.competency], [slot.id, slot.system, slot.competency], q.id);
+    assert.deepEqual([q.id, q.system, q.competency], [plan.supersessions[slot.id] ?? slot.id, slot.system, slot.competency], q.id);
+  }
+});
+
+test('the second expansion successors retain their predecessors in historical records', () => {
+  const prescribed = {"q4126":"q5023"};
+  assert.deepEqual(furtherExpansion.supersessions, prescribed);
+  const record = loadRecord();
+  const active = new Set(QUESTIONS.map(q => q.id));
+  const retired = new Set(record.retired.map(r => r.id));
+  for (const [oldId, newId] of Object.entries(prescribed)) {
+    assert.ok(retired.has(oldId) && !active.has(oldId));
+    assert.ok(!retired.has(newId) && active.has(newId));
+    assert.ok(Object.hasOwn(record.first, oldId) && Object.hasOwn(record.first, newId));
   }
 });

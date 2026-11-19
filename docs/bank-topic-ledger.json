@@ -32824,12 +32824,12 @@
   "asks": "interpret discordant serologic and allograft biopsy findings"
  },
  {
-  "id": "q4126",
+  "id": "q5023",
   "system": "respiratory-renal",
   "competency": "medical-knowledge",
-  "diagnosis": "Dietary sodium and exposure to renally eliminated lithium",
-  "concept": "Infer a change in net tubular lithium reabsorption from steady-state exposure, measured clearance and filtration during sodium restriction.",
-  "asks": "explain a change in renal drug handling"
+  "diagnosis": "Nocturnal sodium excretion in salt-sensitive hypertension",
+  "concept": "Use paired daytime and nighttime collections under two steady-state dietary sodium conditions to distinguish redistribution of renal sodium excretion from continued positive sodium balance.",
+  "asks": "interpret the renal response to an increase in dietary sodium"
  },
  {
   "id": "q4127",

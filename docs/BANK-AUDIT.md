@@ -42,7 +42,7 @@ Each section says whether it is measured against something the USMLE **publishes
 | Nutrition | 778 | 15.6% | 15–20% | in range |
 | Gross Anatomy & Embryology | 740 | 14.8% | 10–20% | in range |
 | Microbiology | 525 | 10.5% | 10–20% | in range |
-| Pharmacology | 576 | 11.5% | 10–20% | in range |
+| Pharmacology | 575 | 11.5% | 10–20% | in range |
 | Behavioral Sciences | 633 | 12.7% | 10–15% | in range |
 | Biochemistry | 634 | 12.7% | 5–15% | in range |
 | Histology & Cell Biology | 504 | 10.1% | 5–15% | in range |
@@ -89,8 +89,8 @@ Also counted: 265 items whose vignette contains a tabular block (laboratory valu
 | The closing question is the last sentence | every item |
 | No negative closing question (EXCEPT / NOT / LEAST) | none |
 | Closed "which of the following" form | 1040 of 5000 |
-| The key is not cued by length | key is the longest option in 1125 items (22.5%) and the shortest in 549 (11.0%); chance is about 20% each for five options. On average the key is 1.05× the length of its item's other options (1.00 would be no cue) |
-| Keyed letters are spread | A 907, B 1165, C 1202, D 1044, E 626, F 56 |
+| The key is not cued by length | key is the longest option in 1125 items (22.5%) and the shortest in 548 (11.0%); chance is about 20% each for five options. On average the key is 1.05× the length of its item's other options (1.00 would be no cue) |
+| Keyed letters are spread | A 907, B 1165, C 1203, D 1044, E 625, F 56 |
 
 Not checkable by machine: cover-the-options and option homogeneity. Those need a reader.
 
@@ -1950,18 +1950,18 @@ Stem length in words: minimum 28, lower quartile 78, median 96, upper quartile 1
 
 |  | Items | Share |
 |---|---|---|
-| female | 1790 | 51.5% |
-| male | 1561 | 44.9% |
+| female | 1791 | 51.5% |
+| male | 1560 | 44.9% |
 | not stated | 126 | 3.6% |
 
 ### Patient age (patient vignettes)
 
 |  | Items | Share |
 |---|---|---|
-| middle-aged adult (40–64 y) | 1029 | 29.6% |
+| middle-aged adult (40–64 y) | 1028 | 29.6% |
 | young adult (18–39 y) | 915 | 26.3% |
 | older adult (65+ y) | 467 | 13.4% |
-| not stated | 451 | 13.0% |
+| not stated | 452 | 13.0% |
 | child (1–12 y) | 301 | 8.7% |
 | infant (<1 y) | 169 | 4.9% |
 | adolescent (13–17 y) | 145 | 4.2% |

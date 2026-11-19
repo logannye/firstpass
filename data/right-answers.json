@@ -5022,7 +5022,8 @@
     "q5019": { "answer": "D", "text": "1.7 mmol/kg/day" },
     "q5020": { "answer": "D", "text": "The nearer light shifts through a larger angle than the farther light" },
     "q5021": { "answer": "D", "text": "“Those experiences are real. The forum selected for persistent pain. Let's look at how often it occurs in comparable patients and what that risk would mean to you.”" },
-    "q5022": { "answer": "B", "text": "Major depressive disorder with one episode that has again become fully symptomatic" }
+    "q5022": { "answer": "B", "text": "Major depressive disorder with one episode that has again become fully symptomatic" },
+    "q5023": { "answer": "C", "text": "Most of the additional sodium is excreted during sleep, even though 24-hour excretion matches intake on both diets" }
   },
   "changes": [
     { "id": "q181", "date": "2026-11-17", "kind": "right-answer-reworded", "reason": "Qualify the promise of confidentiality in adolescent contraceptive care. The clinical choice and answer letter are preserved.", "answer": "B", "text": "\"I can prescribe this without calling your mom. Let’s talk about when I might need to share information.\"" }
@@ -5049,6 +5050,7 @@
     { "id": "q3392", "date": "2026-11-19", "reason": "Superseded by independently reviewed q4023 at the original commissioned position. Historical attempts continue to reference this item." },
     { "id": "q3350", "date": "2026-11-19", "reason": "Superseded by independently reviewed q4024 at the original commissioned position. Historical attempts continue to reference this item." },
     { "id": "q3047", "date": "2026-11-19", "reason": "Superseded by independently reviewed q4025 at the original commissioned position. Historical attempts continue to reference this item." },
-    { "id": "q3061", "date": "2026-11-19", "reason": "Superseded by independently reviewed q4026 at the original commissioned position. Historical attempts continue to reference this item." }
+    { "id": "q3061", "date": "2026-11-19", "reason": "Superseded by independently reviewed q4026 at the original commissioned position. Historical attempts continue to reference this item." },
+    { "id": "q4126", "date": "2026-11-19", "reason": "Superseded by independently reviewed q5023 at the original commissioned position. Historical attempts continue to reference this item." }
   ]
 }

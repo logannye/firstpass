@@ -62836,19 +62836,19 @@ window.STEP1_QUESTIONS = [
     answer: "D"
   },
   {
-    id: "q4126",
+    id: "q5023",
     system: "respiratory-renal",
     competency: "medical-knowledge",
-    disciplines: ["physiology", "nutrition", "pharmacology"],
-    stem: "A 47-year-old man taking a stable dose of lithium changes from his usual diet to meals containing substantially less sodium. Several weeks later his predose lithium concentration is higher. He has taken the same tablets on the same schedule and has had no vomiting or diarrhea. A timed study shows a fall in renal lithium clearance from 24 to 15 mL/min. Inulin clearance remains 100 mL/min. Lithium is freely filtered, and tubular secretion of lithium is negligible. Which change best explains the new steady state?",
+    disciplines: ["nutrition","physiology"],
+    stem: "A woman with salt-sensitive hypertension completes two supervised diets in crossover order. After reaching steady state, she excretes 55 mmol of sodium while awake and 25 mmol during sleep on an 80-mmol/day sodium intake. With a 160-mmol/day intake, she excretes 60 mmol while awake and 100 mmol during sleep. Day and night collections are complete and equal in length. Meals are served at the same times, daytime blood pressure is similar, and the usual nighttime fall in blood pressure is smaller on the higher-sodium diet. Which conclusion is most directly supported?",
     options: [
-      { label: "A", text: "A reduction in the glomerular filtration rate without a change in tubular handling" },
-      { label: "B", text: "A reduction in the volume of distribution with unchanged renal elimination" },
-      { label: "C", text: "An increase in absorption of lithium from the gastrointestinal tract alone" },
-      { label: "D", text: "An increase in the fraction of filtered lithium remaining in tubular fluid at excretion" },
-      { label: "E", text: "An increase in the fraction of filtered lithium returned to the blood" }
+      { label: "A", text: "About one half of the additional daily sodium is cleared at night because the collection periods are equal" },
+      { label: "B", text: "About one third of the added sodium is retained each day because the daytime excretion rate changes little" },
+      { label: "C", text: "Most of the additional sodium is excreted during sleep, even though 24-hour excretion matches intake on both diets" },
+      { label: "D", text: "The nighttime pressure pattern demonstrates a fall in glomerular filtration as the sole cause of altered sodium excretion" },
+      { label: "E", text: "The unchanged daytime blood pressure establishes that the higher intake has no effect on renal sodium handling" }
     ],
-    answer: "E"
+    answer: "C"
   },
   {
     id: "q4127",
