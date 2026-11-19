@@ -29790,5 +29790,325 @@
   "diagnosis": "Reconsidering a treatment when prior investment weighs on the patient",
   "concept": "Acknowledge prior effort while helping the patient separate information learned from that effort from costs that cannot be recovered under either option.",
   "asks": "respond to reluctance to reconsider treatment"
+ },
+ {
+  "id": "q3725",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Calcium-sensitive change in binding of a cobalamin complex during metformin exposure",
+  "concept": "Distinguish a rightward shift in the luminal binding curve from a change in maximal binding capacity in a nutritional drug-interaction experiment",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3726",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lineage of Epstein–Barr virus-positive bystanders in nodal follicular helper T-cell lymphoma",
+  "concept": "Interpret paired lineage and viral stains in a mixed lymph node to distinguish the malignant T-cell population from virus-positive B immunoblasts",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3727",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Oral mite anaphylaxis from stored flour",
+  "concept": "Distinguish allergy to a storage contaminant from allergy to wheat or another recipe ingredient using ingredient tolerance, source-specific reactivity and environmental sensitization",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3728",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting tobacco biomarkers during nicotine replacement",
+  "concept": "Combine a tobacco-leaf marker with a combustion marker to distinguish current smokeless tobacco from nicotine replacement alone or recent cigarette smoking",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3729",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Energy cost of isovolumic ventricular contraction",
+  "concept": "Distinguish external stroke work from the energetic cost of developing pressure at a fixed ventricular volume",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3730",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Stereoselective handling of maternal dietary vitamin E",
+  "concept": "Select a follow-up observation distinguishing selective placental transfer from selective retention by the fetal liver when cord plasma favors one dietary vitamin E stereoisomer",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3731",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Position-dependent redistribution of venous return in late pregnancy",
+  "concept": "Distinguish partial collateral compensation for caval compression from complete preservation of total venous return using paired maternal flow measurements",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3732",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different tissue roles of adult schistosomes and retained eggs",
+  "concept": "Use a colon wall field to locate the adult parasite and distinguish it from the stage responsible for surrounding mucosal granulomas",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3733",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal F cells and apparent fetomaternal hemorrhage",
+  "concept": "Separate maternal persistence of fetal hemoglobin from actual transplacental fetal red-cell transfer using a fetal-specific antigen absent from maternal red cells",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3734",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anatomic site of postmeningitic cochlear obstruction",
+  "concept": "Localize acquired inner-ear ossification by the round-window entry site and the usual intracochlear course of an implant electrode",
+  "asks": "localization"
+ },
+ {
+  "id": "q3735",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Diagnostic odds ratio across two reference groups",
+  "concept": "Compute a diagnostic odds ratio from paired positive and negative counts within each reference stratum.",
+  "asks": "calculate from a two-by-two table"
+ },
+ {
+  "id": "q3736",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Respecting a documented confidentiality preference after death",
+  "concept": "Respond to a request for a deceased adult’s private history when the patient specifically declined disclosure to that requester.",
+  "asks": "respond to a request for private information"
+ },
+ {
+  "id": "q3737",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inactivation of pulmonary surfactant after meconium aspiration",
+  "concept": "Use a matched surfactant-film experiment to isolate an alveolar mechanical effect from meconium’s separate airway effects.",
+  "asks": "predict an alveolar mechanical change"
+ },
+ {
+  "id": "q3738",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hypertrophic pulmonary osteoarthropathy",
+  "concept": "Combine the observed digital change with bilateral long-bone pain in a thoracic malignancy to distinguish periosteal disease from metastases.",
+  "asks": "diagnose a paraneoplastic musculoskeletal syndrome"
+ },
+ {
+  "id": "q3739",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Exploring delayed functional cost after a normal observed task",
+  "concept": "Elicit what happens after a patient performs an activity when the clinic examination captures only immediate performance.",
+  "asks": "choose a response to a concern about function"
+ },
+ {
+  "id": "q3740",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "HNF1B-associated renal cysts and diabetes syndrome",
+  "concept": "Unify early nonimmune diabetes, abnormal kidneys preceding hyperglycemia, and an underdeveloped pancreas.",
+  "asks": "diagnose a multisystem form of diabetes"
+ },
+ {
+  "id": "q3741",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nutrient-induced ileal brake and upstream motility",
+  "concept": "Interpret a within-subject distal ileal lipid challenge as feedback slowing proximal transit.",
+  "asks": "predict a gastrointestinal motor response"
+ },
+ {
+  "id": "q3742",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anatomic separation of subepithelial viral immune deposits from circulating inflammatory cells",
+  "concept": "Explain why capillary immune deposits containing hepatitis B antigen can cause heavy proteinuria with little endocapillary inflammation.",
+  "asks": "infer the consequences of immune deposit location"
+ },
+ {
+  "id": "q3743",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Probability of a direction error conditional on significance",
+  "concept": "Distinguish the proportion of significant studies pointing the wrong way from the frequency of the event in all replicated studies.",
+  "asks": "interpret a simulation of uncertain estimates"
+ },
+ {
+  "id": "q3744",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Suppression of growth hormone after oral glucose",
+  "concept": "Use dynamic pituitary suppression with age-adjusted IGF-1 to distinguish normal GH variation from autonomous excess.",
+  "asks": "interpret paired endocrine tests"
+ },
+ {
+  "id": "q3745",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Image-size mismatch with spectacle correction of unilateral aphakia",
+  "concept": "Predict which monocular change permits improved binocular fusion when an aphakic high-plus correction is moved from the spectacle plane to the cornea",
+  "asks": "visual optics"
+ },
+ {
+  "id": "q3746",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ivabradine-related luminous phenomena",
+  "concept": "Use a change in sinus rate paired with characteristic light-triggered transient enhanced brightness to identify an HCN-channel drug adverse effect",
+  "asks": "pharmacologic diagnosis"
+ },
+ {
+  "id": "q3747",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Utilization of a nitrogen-free ketoacid analog in chronic kidney disease",
+  "concept": "Infer the separate sources of carbon skeleton and amino nitrogen in newly available leucine during a supervised low-protein diet",
+  "asks": "nutritional renal physiology"
+ },
+ {
+  "id": "q3748",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sodium balance after different oral beverages in a high-output jejunostomy",
+  "concept": "Use both oral sodium input and stomal output to compare the direction and magnitude of net balance when drink volume is matched",
+  "asks": "fluid and nutrient balance"
+ },
+ {
+  "id": "q3749",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Coupled finger flexor excursion after a shortened tendon repair",
+  "concept": "Predict a distinctive pattern in neighboring digits after excess shortening of one deep flexor tendon",
+  "asks": "regional musculoskeletal anatomy"
+ },
+ {
+  "id": "q3750",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Repairing a dialect mismatch during interpreter-assisted care",
+  "concept": "Identify and correct an interpreter language mismatch before relying on apparent assent",
+  "asks": "communication response"
+ },
+ {
+  "id": "q3751",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recurrent major depression with a seasonal pattern",
+  "concept": "Distinguish recurrent winter depressive episodes with complete nonmanic spring remissions from bipolar illness or persistent depressed mood",
+  "asks": "psychiatric diagnosis"
+ },
+ {
+  "id": "q3752",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Independent automatic focus in ventricular parasystole",
+  "concept": "Use variable coupling to normal beats and a common divisor of interectopic intervals to distinguish a protected autonomous ventricular oscillator from fixed coupling",
+  "asks": "electrophysiology"
+ },
+ {
+  "id": "q3753",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cellular targets during the acute and eruptive phases of Carrion disease",
+  "concept": "Use the history of febrile red-cell destruction to predict the tissue lineage involved in a delayed lesion of the same infection",
+  "asks": "clinical microbiology and hematology"
+ },
+ {
+  "id": "q3754",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Immune-mediated regression around a benign melanocytic nevus",
+  "concept": "Infer the cellular response to an acquired pigment change surrounding a longstanding pigmented lesion from a representative clinical photograph",
+  "asks": "cutaneous immunopathology"
+ },
+ {
+  "id": "q3755",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Phosphate-depletion osteomalacia after chronic phosphate binding",
+  "concept": "Distinguish a deficiency of available dietary phosphate from renal wasting using urine phosphate conservation and prolonged meal-time antacid exposure",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3756",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Sump syndrome after side-to-side biliary bypass",
+  "concept": "Identify the source of recurrent enteric cholangitis when the bypass is open but debris accumulates in the poorly drained retained distal common bile duct",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3757",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Renal salt wasting with trimethoprim-associated distal sodium channel inhibition",
+  "concept": "Distinguish drug-related salt loss from inappropriate antidiuresis in pulmonary infection using volume, urine sodium, potassium and renin-aldosterone findings",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3758",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Airway surface rehydration during inhaled hypertonic saline",
+  "concept": "Predict an early change in airway-surface water and distinguish it from restoration of CFTR chloride conductance",
+  "asks": "airway pharmacology"
+ },
+ {
+  "id": "q3759",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Optic aphasia with preserved recognition of visually presented items",
+  "concept": "Distinguish a visual-to-language access deficit from failure of visual recognition using nonverbal semantic matching and tactile naming",
+  "asks": "cortical localization"
+ },
+ {
+  "id": "q3760",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversal of the late-diastolic transmitral gradient in acute aortic regurgitation",
+  "concept": "Infer chamber-pressure ordering from backward mitral flow before ventricular systole and distinguish it from ordinary systolic mitral regurgitation",
+  "asks": "cardiac hemodynamics"
+ },
+ {
+  "id": "q3761",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Closure of mammary epithelial paracellular pathways during secretory activation",
+  "concept": "Predict reciprocal changes in milk sodium and escape of a milk-restricted carbohydrate when tight junctions seal after birth",
+  "asks": "nutrient secretion"
+ },
+ {
+  "id": "q3762",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating detachment-induced cell death from a reversible proliferative arrest",
+  "concept": "Predict a delayed reattachment outcome that distinguishes apoptosis in suspension from a reversible pause in proliferation",
+  "asks": "mechanism of tissue injury"
+ },
+ {
+  "id": "q3763",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sensitivity of periarticular structures in degenerative knee disease",
+  "concept": "Predict contrasting sensory responses to localized stimulation of intact cartilage versus fat pad while separating cartilage injury from the tissue generating pain",
+  "asks": "functional anatomy"
+ },
+ {
+  "id": "q3764",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acquired neutralization of interferon gamma in adult-onset disseminated nontuberculous mycobacterial disease",
+  "concept": "Identify a circulating inhibitor using crossed patient and control plasma and cytokine response findings",
+  "asks": "clinical diagnosis"
  }
 ]
