@@ -1,0 +1,257 @@
+{
+  "range": [
+    3245,
+    3284
+  ],
+  "reviewedRevision": "1997d3e95cc07fee1c46122dc66e1a2fe737e14e",
+  "reviewedAt": "2026-11-19T01:55:49Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "9ed1159490b4c39d1be07c5d34d1b12a18f588358b2f58e9d4661829b81f40c8",
+  "sourceChecks": {
+    "total": 243,
+    "printedFirstAidPage": 157,
+    "caseOrSupplementalSource": 86
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 63,
+    "quartiles": [
+      83,
+      92,
+      100
+    ],
+    "maximum": 143,
+    "optionMedian": 6,
+    "choices": {
+      "5": 37,
+      "6": 3
+    },
+    "figures": 5,
+    "tables": 2,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "reproductive-endocrine": 6,
+      "biostat-epi": 2,
+      "multisystem": 3,
+      "msk-skin": 4,
+      "social-sciences": 3,
+      "blood-immune": 4,
+      "gastrointestinal": 3,
+      "behavioral-nervous": 6
+    },
+    "licensedClinicalImages": 4,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q3245",
+      "selected": "C",
+      "reason": "Gradual obstruction years after implantation and fixed dense periannular tissue despite therapeutic anticoagulation suggest vascularized collagenous pannus."
+    },
+    {
+      "id": "q3246",
+      "selected": "D",
+      "reason": "A pancreatic-insufficient child in hot weather with volume depletion, low urinary chloride, hypokalemic alkalosis and high renin is losing salt in sweat."
+    },
+    {
+      "id": "q3247",
+      "selected": "D",
+      "reason": "Early denervation blunts vagal reflex slowing at the donor sinus node, while donor AV conduction is unusually sensitive to exogenous adenosine."
+    },
+    {
+      "id": "q3248",
+      "selected": "C",
+      "reason": "The plotted early dip followed by a late rise matches insulin acting before delayed delivery of solid carbohydrate; the liquid meal reduces that mismatch."
+    },
+    {
+      "id": "q3249",
+      "selected": "D",
+      "reason": "The rule refers the 75 abnormal and 15 unreadable disease-positive patients. Sensitivity is 90/125, or 72%."
+    },
+    {
+      "id": "q3250",
+      "selected": "B",
+      "reason": "A continuing influx of unlabeled galactose dilutes the exclusively labeled infusion even when exogenous dietary galactose is withheld, indicating endogenous production."
+    },
+    {
+      "id": "q3251",
+      "selected": "A",
+      "reason": "Uniform free cartilaginous bodies and corresponding synovial nodules without an articular donor defect point to synovial chondromatosis."
+    },
+    {
+      "id": "q3252",
+      "selected": "A",
+      "reason": "Reconstructing yesterday’s volumes from the two sheets with the patient and his chosen helper identifies how the ambiguity affected water delivery."
+    },
+    {
+      "id": "q3253",
+      "selected": "E",
+      "reason": "Recently added ocular timolol can reach systemic circulation and produce both beta-1-mediated bradycardia and beta-2 blockade with bronchospasm."
+    },
+    {
+      "id": "q3254",
+      "selected": "B",
+      "reason": "Clustered iron-positive Pappenheimer bodies contain ferritin/hemosiderin material; a single iron-negative post-splenectomy nuclear remnant is a separate inclusion."
+    },
+    {
+      "id": "q3255",
+      "selected": "C",
+      "reason": "Pulsatile teriparatide favors early osteoblast-mediated formation, consistent with collagen synthesis rising before resorption increases."
+    },
+    {
+      "id": "q3256",
+      "selected": "B",
+      "reason": "Increased bile acid delivery to the colon produces fluid and electrolyte secretion. Elevated fecal bile acids and improvement with a binding resin support this mechanism."
+    },
+    {
+      "id": "q3257",
+      "selected": "A",
+      "reason": "In the actual low-power section, the well-demarcated stromal lesion projects into epithelial-lined clefts in a leaflike pattern. Rapid enlargement and periductal stromal cellularity favor phyllodes over fibroadenoma. A circumscribed border, little atypia and low mitotic rate favor benign grade."
+    },
+    {
+      "id": "q3258",
+      "selected": "A",
+      "reason": "Complete resolution followed by recurrent multisystem anaphylaxis six symptom-free hours later without re-exposure favors a biphasic reaction."
+    },
+    {
+      "id": "q3259",
+      "selected": "D",
+      "reason": "The purpose and audience of the document are unknown. Asking concerning both elicits her actual need before choosing tests, benefits paperwork or a disability claim."
+    },
+    {
+      "id": "q3260",
+      "selected": "B",
+      "reason": "Restored tissue perfusion precedes delayed spontaneous recovery of regional systolic function, consistent with transient postischemic stunning in viable myocardium."
+    },
+    {
+      "id": "q3261",
+      "selected": "B",
+      "reason": "The delivered section shows an irregular subepithelial eosinophilic band beneath intact columnar epithelium, comparable to or exceeding the scale bar depth in portions. Chronic watery diarrhea and trichrome staining point to deposited collagen."
+    },
+    {
+      "id": "q3262",
+      "selected": "C",
+      "reason": "Delayed hypoxemia with diffuse infiltrates, confusion, thrombocytopenia and a conjunctival/upper chest petechial eruption after femoral fracture are characteristic of fat embolism syndrome."
+    },
+    {
+      "id": "q3263",
+      "selected": "C",
+      "reason": "High-resistance placental flow raises umbilical artery pulsatility; cerebral vasodilation to preserve oxygen delivery lowers middle cerebral artery pulsatility."
+    },
+    {
+      "id": "q3264",
+      "selected": "D",
+      "reason": "Recently ingested nonacidic food returns effortlessly and is sometimes reswallowed. The close meal timing, absence of retching or dysphagia, and gastric-pressure rises immediately before retrograde flow support rumination syndrome."
+    },
+    {
+      "id": "q3265",
+      "selected": "C",
+      "reason": "Both healthy prediagnostic recipient tissue and recipient leukemia are recognized, whereas HLA-identical donor cells are not. Presentation on shared class I is required. This fits an inherited polymorphic recipient peptide serving as a minor histocompatibility antigen."
+    },
+    {
+      "id": "q3266",
+      "selected": "C",
+      "reason": "Appointing a proxy is a different decision from choosing an operation. Evaluate whether he understands delegation and can give a reasoned, voluntary and stable choice of agent."
+    },
+    {
+      "id": "q3267",
+      "selected": "C",
+      "reason": "Transient loss of a delayed recall-antigen response with later nutritional restoration suggests impaired antigen-specific memory T-cell cytokine function. The direct histamine wheal checks immediate vascular responsiveness."
+    },
+    {
+      "id": "q3268",
+      "selected": "C",
+      "reason": "The actual photograph shows bilateral grouped, flat reddish-purple flexor-wrist papules. The reticular oral lesions, interface lymphocytes and apoptotic basal cells are consistent with cytotoxic lymphocyte injury in lichen planus."
+    },
+    {
+      "id": "q3269",
+      "selected": "D",
+      "reason": "Maternal hyperglycemia can provoke fetal hyperinsulinemia, macrosomia, postnatal hypoglycemia and transient septal hypertrophy. Spontaneously resolving dynamic obstruction supports this over inherited progressive myopathy or structural obstruction."
+    },
+    {
+      "id": "q3270",
+      "selected": "E",
+      "reason": "Erythroderma with lymphadenopathy, a large population of abnormal circulating cerebriform CD4 cells and a matching skin clone indicate Sézary syndrome."
+    },
+    {
+      "id": "q3271",
+      "selected": "A",
+      "reason": "Hypotension can injure bilateral anterior/middle cerebral watershed territories serving proximal upper limbs, yielding predominantly brachial weakness with preserved face and much of hand and leg power."
+    },
+    {
+      "id": "q3272",
+      "selected": "C",
+      "reason": "The L1 injury affects the conus and nearby sacral roots. Early symmetric saddle/bladder findings plus depressed segmental reflexes and later bilateral extensor plantar responses fit combined cord/root involvement."
+    },
+    {
+      "id": "q3273",
+      "selected": "A",
+      "reason": "At fixed oral dose, the AUC nearly doubles with either 500-kcal meal, independently of fat proportion. Preserved elimination half-life favors enhanced oral bioavailability over altered elimination."
+    },
+    {
+      "id": "q3274",
+      "selected": "B",
+      "reason": "Independent capture gives an estimated total of 120×90/60=180, while 120+90−60=150 unique cases appear in either source. An estimated 30 are missed by both."
+    },
+    {
+      "id": "q3275",
+      "selected": "E",
+      "reason": "Decades of dialysis, carpal tunnel syndrome, bone cysts and amyloid in tenosynovium indicate beta-2 microglobulin accumulation. This protein is the noncovalent light chain of class I MHC."
+    },
+    {
+      "id": "q3276",
+      "selected": "A",
+      "reason": "Symmetric proximal weakness and marked CK elevation progress for eight weeks after statin withdrawal. Extensive necrosis and regeneration with minimal inflammation favors the immune-mediated anti-HMGCR syndrome over self-limited drug toxicity."
+    },
+    {
+      "id": "q3277",
+      "selected": "C",
+      "reason": "An obstructed pharyngeal segment develops a greater pressure gradient despite continued inspiratory effort. Alcohol can reduce upper-airway dilator tone, worsening obstructive events."
+    },
+    {
+      "id": "q3278",
+      "selected": "E",
+      "reason": "Sorbitol can be converted to fructose and supply substrate for the blocked hepatic aldolase B pathway despite no free fructose on the label."
+    },
+    {
+      "id": "q3279",
+      "selected": "B",
+      "reason": "Protein-permeable nephrotic glomeruli can pass lipid-associated material which proximal tubular cells take up. Intracellular Maltese-cross droplets and epithelial markers fit oval fat bodies."
+    },
+    {
+      "id": "q3280",
+      "selected": "A",
+      "reason": "A cochlear electrode stimulates peripheral auditory neurons downstream of sensory transduction. The spiral ganglion axons that form the cochlear nerve must conduct signals to the brainstem."
+    },
+    {
+      "id": "q3281",
+      "selected": "E",
+      "reason": "On the actual image, basaloid tumor lobules extend from the epidermis into the stroma and show peripheral palisading. Hedgehog-pathway inhibitors used in locally advanced BCC target Smoothened."
+    },
+    {
+      "id": "q3282",
+      "selected": "D",
+      "reason": "Brain osmolytes are depleted during chronic hyponatremia. Raising extracellular tonicity faster than osmolytes recover draws water out and predisposes to osmotic demyelination."
+    },
+    {
+      "id": "q3283",
+      "selected": "A",
+      "reason": "At the same norepinephrine dose after resuscitation, restoring cortisol improves vascular adrenergic responsiveness. The hemodynamic change cannot be explained by increased endogenous catecholamine synthesis alone."
+    },
+    {
+      "id": "q3284",
+      "selected": "B",
+      "reason": "The holding chamber decreases local mouth and pharyngeal steroid exposure by reducing impaction of large aerosol particles, explaining fewer episodes of oral candidiasis despite ongoing pulmonary treatment."
+    }
+  ]
+}

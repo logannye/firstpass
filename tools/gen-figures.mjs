@@ -10548,6 +10548,17 @@ function muscleProteinDoseResponse() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 245" width="460" height="245"><rect width="460" height="245" fill="#fff"/><g font-family="Arial,sans-serif" font-size="13" fill="#171717"><text x="23" y="104" text-anchor="middle" transform="rotate(-90 23 104)">Change in muscle protein</text><text x="42" y="104" text-anchor="middle" transform="rotate(-90 42 104)">synthesis (relative units)</text><text x="247" y="230" text-anchor="middle">Protein dose (g)</text><path d="M86 22v159h335" fill="none" stroke="#252525" stroke-width="1.4"/>' + xt + yt + '<path d="M86 171L151 93L216 45L281 31L346 31L411 31" fill="none" stroke="#222" stroke-width="2.4"/><path d="M86 171L151 143L216 90L281 45L346 31L411 31" fill="none" stroke="#555" stroke-width="2.4" stroke-dasharray="7 4"/><rect x="285" y="101" width="154" height="51" fill="white"/><path d="M291 112h32" stroke="#222" stroke-width="2.4"/><text x="330" y="116">Younger adults</text><path d="M291 136h32" stroke="#555" stroke-width="2.4" stroke-dasharray="7 4"/><text x="330" y="140">Older adults</text></g></svg>';
 }
 
+function solidBreakfastGlucoseProfile() {
+  const xs = [0, 1, 2, 3, 4, 5];
+  const ys = [50, 100, 150, 200, 250];
+  const x = h => 70 + h * 66;
+  const y = v => 202 - (v - 50) * 0.82;
+  const xTicks = xs.map(h => '<path d="M' + x(h) + ' 202v5"/><text x="' + x(h) + '" y="224" text-anchor="middle">' + h + '</text>').join('');
+  const yTicks = ys.map(v => '<path d="M65 ' + y(v) + 'h5"/><text x="59" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const points = [[0, 119], [0.3, 110], [0.6, 91], [0.9, 77], [1.2, 72], [1.5, 76], [1.8, 90], [2.1, 117], [2.4, 145], [2.7, 175], [3, 196], [3.3, 214], [3.6, 221], [3.9, 218], [4.2, 208], [4.5, 198], [4.8, 183], [5, 167]].map(([h, v]) => x(h) + ',' + y(v)).join(' ');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 438 260" width="438" height="260"><rect width="438" height="260" fill="#fff"/><g font-family="Arial,sans-serif" font-size="14" fill="#111"><path d="M70 28v174h334" fill="none" stroke="#333" stroke-width="1.4"/><g stroke="#333" stroke-width="1">' + xTicks.replaceAll('<text ', '<text stroke="none" ') + yTicks.replaceAll('<text ', '<text stroke="none" ') + '</g><text x="235" y="250" text-anchor="middle">Time after solid breakfast (hours)</text><text x="18" y="122" text-anchor="middle" transform="rotate(-90 18 122)">Glucose (mg/dL)</text><polyline points="' + points + '" fill="none" stroke="#222" stroke-width="2.6"/></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -10941,6 +10952,7 @@ export const FIGURES = {
   'q3183-segment-order.svg': segments3183,
   'q3199-calcium-course.svg': reoxygenationCalciumCourse,
   'q3228-protein-response.svg': muscleProteinDoseResponse,
+  'q3248-meal-profile.svg': solidBreakfastGlucoseProfile,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
