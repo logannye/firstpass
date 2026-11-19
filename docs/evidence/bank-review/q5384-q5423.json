@@ -1,0 +1,1334 @@
+{
+  "range": [
+    5384,
+    5423
+  ],
+  "reviewedRevision": "dcfe93944dfd945eb31ce1f3af2e7ef3424ff5cc",
+  "reviewedAt": "2026-11-19T20:38:11Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "cd405389cf9849dfbadb71753e6b98bd0b5ca770d83d13a519b860f1df605d6d",
+  "sourceChecks": {
+    "total": 244,
+    "printedFirstAidPage": 142,
+    "caseOrSupplementalSource": 102
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 63,
+    "quartiles": [
+      87,
+      99,
+      117
+    ],
+    "maximum": 138,
+    "optionMedian": 8.0,
+    "choices": {
+      "5": 34,
+      "6": 5,
+      "4": 1
+    },
+    "figures": 5,
+    "tables": 3,
+    "labs": 0,
+    "competencies": {
+      "patient-care-diagnosis": 8,
+      "medical-knowledge": 28,
+      "practice-based-learning": 2,
+      "communication": 2
+    },
+    "systems": {
+      "behavioral-nervous": 5,
+      "blood-immune": 3,
+      "multisystem": 4,
+      "respiratory-renal": 5,
+      "biostat-epi": 2,
+      "gastrointestinal": 4,
+      "cardiovascular": 4,
+      "reproductive-endocrine": 6,
+      "human-development": 1,
+      "msk-skin": 4,
+      "social-sciences": 2
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q5384",
+      "selected": "A",
+      "reason": "Spasticity and posterior-column dysfunction in a woman with adrenal failure in a maternal uncle and childhood cerebral VLCFA disease in her sister's son strongly support X-linked adrenomyeloneuropathy in a heterozygote."
+    },
+    {
+      "id": "q5385",
+      "selected": "D",
+      "reason": "The removable contributions are 30−20 = 10 before and 130−45 = 85 after. Their increase is 75 of the total increase of 130−30 = 100, or 75%. The values agree in the native panel and fallback."
+    },
+    {
+      "id": "q5386",
+      "selected": "E",
+      "reason": "Cavitary pulmonary infection in an immunosuppressed horse worker with reproducible, weakly acid-fast, salmon-pigmented nonbranching intracellular coccobacilli supports Rhodococcus equi."
+    },
+    {
+      "id": "q5387",
+      "selected": "C",
+      "reason": "The actual diagram gives radii 3 and 6. Open area drops by 5 pi and 11 pi square mm, respectively, which represent 5/9 and 11/36 of initial area. B loses more absolute area and A loses a larger fraction."
+    },
+    {
+      "id": "q5388",
+      "selected": "D",
+      "reason": "Pontobulbar/peripheral neuron involvement plus deafness, mixed-chain acylcarnitines and a response to pharmacologic riboflavin support a riboflavin transport defect."
+    },
+    {
+      "id": "q5389",
+      "selected": "D",
+      "reason": "A historical exposed worker cohort, exposure-comparison group, and cases/person-time after migration allow a risk estimate tied to past employment. Residence at time of diagnosis misallocates long-latency exposures."
+    },
+    {
+      "id": "q5390",
+      "selected": "A",
+      "reason": "The enteral versus IV differential isolates presystemic metabolism; higher exposure can inhibit intestinal and hepatic MAO-A and lower the oral pressor threshold without equivalent change in IV responses."
+    },
+    {
+      "id": "q5391",
+      "selected": "C",
+      "reason": "Anti-HBc documents prior natural infection. B-cell depletion followed by recurrent HBV DNA and reverse surface-antigen seroconversion supports reactivation."
+    },
+    {
+      "id": "q5392",
+      "selected": "C",
+      "reason": "Fixed right colonic stricture with submucosal fibrosis and prior very high pancreatic enzyme exposure is classic fibrosing colonopathy."
+    },
+    {
+      "id": "q5393",
+      "selected": "B",
+      "reason": "Control secreted protein suppresses healthy cells challenged with a fixed ligand level; the affected secretome can be rescued by normal IL-1 receptor antagonist. Failed competitive IL-1 receptor inhibition explains sterile osteitis."
+    },
+    {
+      "id": "q5394",
+      "selected": "C",
+      "reason": "A fixed subaortic membrane accelerates flow below a normal tricuspid valve. Repeated exposure of the cusps to the eccentric high-velocity jet can impair closure and cause diastolic regurgitation."
+    },
+    {
+      "id": "q5395",
+      "selected": "C",
+      "reason": "The same autosomal copy segregates with 46,XY testicular dysgenesis and later hypergonadotropic ovarian failure in a woman who underwent normal puberty, compatible with variable sex-dependent gonadal effects."
+    },
+    {
+      "id": "q5396",
+      "selected": "C",
+      "reason": "After a week without clozapine the previously well-tolerated full dose acts like a rapid restart, producing marked orthostasis from lost tolerance to initial hypotension."
+    },
+    {
+      "id": "q5397",
+      "selected": "A",
+      "reason": "Weight loss, postural symptoms, low sodium, high potassium and less need for insulin imply coexisting primary autoimmune adrenal insufficiency; 21-hydroxylase antibodies target the adrenal cortex."
+    },
+    {
+      "id": "q5398",
+      "selected": "B",
+      "reason": "CXCR4 antagonism disrupts progenitor retention by CXCL12-expressing marrow niches and rapidly mobilizes preexisting multipotent cells without dedifferentiating mature lineages."
+    },
+    {
+      "id": "q5399",
+      "selected": "B",
+      "reason": "Dysuria and clots, isomorphic cells, normal pressure and renal function, and negative bacterial cultures localize to a hemorrhagic bladder process after a febrile conjunctival syndrome."
+    },
+    {
+      "id": "q5400",
+      "selected": "D",
+      "reason": "Timed monitoring before and after ordinary meals directly tests for early peaks and later low glucose in daily life, which a fasting measurement, HbA1c, or a single insulin result would miss."
+    },
+    {
+      "id": "q5401",
+      "selected": "B",
+      "reason": "A fixed 300 total with 210 then 174 subcutaneous implies visceral areas of 90 and 126. As fractions they rise from 30% to 42% without estimating body mass from one section."
+    },
+    {
+      "id": "q5402",
+      "selected": "B",
+      "reason": "Persistent inward sodium current initially causes hyperexcitability. Continued membrane depolarization inactivates the remaining available sodium channels and prevents action potential initiation."
+    },
+    {
+      "id": "q5403",
+      "selected": "B",
+      "reason": "The posterior vestibular location and recurrent painless collection of clear mucus after resolution of an abscess indicate retained Bartholin gland secretion behind a persistently obstructed or scarred outlet."
+    },
+    {
+      "id": "q5404",
+      "selected": "C",
+      "reason": "On the inspected midline specimen C points to the upper cerebellar vermis. Alcohol-associated degeneration there causes prominent truncal and gait ataxia with relatively preserved seated upper-limb targeting."
+    },
+    {
+      "id": "q5405",
+      "selected": "C",
+      "reason": "Restored digestion of fat augments nutrient-related gut endocrine signaling. A stronger GLP-1 response and slower gastric emptying would reduce the early glucose surge from the otherwise identical meal."
+    },
+    {
+      "id": "q5406",
+      "selected": "E",
+      "reason": "Flowing poststreptococcal chorea and motor impersistence point to Sydenham chorea. The putamen belongs to the striatal circuit, unlike the other listed structures."
+    },
+    {
+      "id": "q5407",
+      "selected": "A",
+      "reason": "On the rendered tracing impedance rises first proximally then distally, returns to baseline first distally, and is unchanged in the stomach. Gas enters the esophagus from above and exits orally."
+    },
+    {
+      "id": "q5408",
+      "selected": "B",
+      "reason": "All pulmonary veins are well oxygenated yet LA blood is desaturated, and RA pressure exceeds LA pressure. Right-to-left flow through an interatrial flap accounts for the observed mixing site."
+    },
+    {
+      "id": "q5409",
+      "selected": "C",
+      "reason": "Rapidly destructive myocarditis with block and VT, diffuse necrosis, eosinophils and dispersed giant cells without well-formed granulomas favors giant cell myocarditis over sarcoidosis."
+    },
+    {
+      "id": "q5410",
+      "selected": "E",
+      "reason": "The mother asks for recognition of the son who died alongside her surviving baby. Inviting her to choose how her son is remembered addresses that request without shutting off either child's care."
+    },
+    {
+      "id": "q5411",
+      "selected": "B",
+      "reason": "Deep fat necrosis and fibrous septa in a leg with reflux and a venous ulcer favor lipodermatosclerosis. Surface S. aureus growth does not establish a deep persisting staphylococcal abscess."
+    },
+    {
+      "id": "q5412",
+      "selected": "D",
+      "reason": "Both flow curves rise 50 mL/s per cm H2O. The zero intercept changes from +2 to −2 cm H2O after weight loss, indicating that the passive pharynx tolerates more negative pressure."
+    },
+    {
+      "id": "q5413",
+      "selected": "C",
+      "reason": "Providing the available puncture-resistant container and discussing child-inaccessible storage and a local disposal route addresses the patient's immediate barrier while preserving treatment."
+    },
+    {
+      "id": "q5414",
+      "selected": "C",
+      "reason": "The mechanical analyzer detects a normal clot before lipid removal; normal optical timing after clearing this same sample without factors shows that turbidity obscured its optical endpoint."
+    },
+    {
+      "id": "q5415",
+      "selected": "A",
+      "reason": "For the proposed vascular mechanism, leukocytes within small pulmonary arterial lumina can directly narrow the perfusion bed. Alveolar or bronchiolar material more directly supports impairment of ventilation."
+    },
+    {
+      "id": "q5416",
+      "selected": "A",
+      "reason": "High xanthine with very low serum and urine urate despite normal fractional handling fits reduced oxidation of xanthine to uric acid rather than a tubular urate transport defect."
+    },
+    {
+      "id": "q5417",
+      "selected": "A",
+      "reason": "Subacute symmetric dentate injury with dysmetria after prolonged exposure improves after metronidazole withdrawal, favoring medication-related cerebellar toxicity over focal abscess or infarct."
+    },
+    {
+      "id": "q5418",
+      "selected": "C",
+      "reason": "In the limb leads with upright QRS complexes, especially II, the ST segment dips below the preceding baseline in a sagging contour and returns upward. The neutral description agrees with the tracing, and this fits a digoxin effect."
+    },
+    {
+      "id": "q5419",
+      "selected": "E",
+      "reason": "The paired images show dynamic scapholunate separation and instability. Subsequent SLAC change begins toward the scaphoid facet/radial styloid, with the radiolunate articulation spared early."
+    },
+    {
+      "id": "q5420",
+      "selected": "A",
+      "reason": "The intermittently enlarging scar-isolated cornual pocket contains old blood in step with monthly pain, indicating trapped residual cycling endometrium rather than ongoing infection or ovarian disease."
+    },
+    {
+      "id": "q5421",
+      "selected": "D",
+      "reason": "The identical anchoring vignette acquired a different severity rating, and she describes redefining severe. Stable self-ratings therefore need not indicate stable symptoms."
+    },
+    {
+      "id": "q5422",
+      "selected": "D",
+      "reason": "Chronic inflammatory monoarthritis with vascular synovium and ipsilateral osseous overgrowth near an open physis favors oligoarticular juvenile idiopathic arthritis."
+    },
+    {
+      "id": "q5423",
+      "selected": "A",
+      "reason": "A higher pain rating at identical pressure and measured volume directly supports greater visceral sensory responsiveness; a volume difference alone would instead indicate changed compliance."
+    }
+  ],
+  "styleComparison": {
+    "packet": 10,
+    "first": "q5384",
+    "last": "q5423",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 7,
+        "77to96": 11,
+        "97to127": 15,
+        "atLeast128": 7
+      },
+      "renderedStemBands": {
+        "atMost76": 8,
+        "77to96": 10,
+        "97to127": 16,
+        "atLeast128": 6
+      },
+      "answerOptions": {
+        "4": 1,
+        "5": 34,
+        "6": 5,
+        "7": 0
+      },
+      "authenticAcquisition": 3,
+      "originalRelationshipFigure": 2,
+      "inlineGraph": 0,
+      "stemResultsPanel": 3,
+      "multiColumnAnswer": 3,
+      "sectionedPatientChart": 0
+    },
+    "commissionedTargets": {
+      "packet": 10,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 30,
+        "6": 5,
+        "7": 1
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 2,
+        "standaloneStudyOrPopulation": 3
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 1
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5384",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ddcdecf4fa3d30bfd762e8c499d004483e36769e50e8b63cf6618a1a3d2a0606",
+      "explanationDigest": "273d6c84f55413b44fcd7899f38552e78a7155da2db4296726c4b097978b4ee8",
+      "sourceChecksDigest": "f10131338aa1173bea1d4569f2d11bb8e5c6c8f9c1bd14923d4ed61c2f5224a8",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Spasticity and posterior-column dysfunction in a woman with adrenal failure in a maternal uncle and childhood cerebral VLCFA disease in her sister's son strongly support X-linked adrenomyeloneuropathy in a heterozygote.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        46
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The ABCD1 GeneReview and First Aid p46 support sex-dependent myeloneuropathy with a positive maternal pedigree; reviewed all CNS nutritional, ataxic, demyelinating and anterior-horn alternatives."
+    },
+    {
+      "id": "q5385",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "3935ca31d9c7108f268d54de7a75d46174d897839f08b7351de4d2f862505f18",
+      "explanationDigest": "a274686971bc34a971f6cee7a9965bc2fea75548593c718988addd871dda3aa2",
+      "sourceChecksDigest": "dfed81ba70ecfd5f7c84c87135988ae6c59f778240156b762cc45a341c560d78",
+      "independentSolves": [
+        {
+          "report": "binding-panels-report.json",
+          "reason": "The removable contributions are 30−20 = 10 before and 130−45 = 85 after. Their increase is 75 of the total increase of 130−30 = 100, or 75%. The values agree in the native panel and fallback.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        99
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "New adsorption form has a 75-unit rise after removing both preexisting cross-reactive binding and new-strain-only binding. Each numeric distractor denotes a defined alternate baseline or denominator. The influenza landscape study and the First Aid memory chapter supply context; adsorption alone cannot establish clonal origin."
+    },
+    {
+      "id": "q5386",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "7263d4a04c2e4a5d573c0c6e11c3a3b8eb32dfbfdd3e3f645da0c098dc8c74a7",
+      "explanationDigest": "dce8f398c6fa58cc2b462ee2f12c88582bd3d3f3e2e77d121cbeed0ab72f18a1",
+      "sourceChecksDigest": "97bfb4a869692dbe5eb8a3cbdf135085eab6945bc0521cf9e10be8869a593c4a",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Cavitary pulmonary infection in an immunosuppressed horse worker with reproducible, weakly acid-fast, salmon-pigmented nonbranching intracellular coccobacilli supports Rhodococcus equi.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Transplant case PMID 11840398 and clinical series 16771229 support the host, cavitation and organism. Explanation distinguishes corynebacterial resemblance, Nocardia branching, and acid-fast mycobacteria without overvaluing a single blood culture."
+    },
+    {
+      "id": "q5387",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "cc4984954e01929990e1bd550239aba9869218547f799890b4ad75404a039796",
+      "explanationDigest": "3fa6c17dece3b89e22a71fec40a3b00bcc56a468d95e12f47e832a246dcdc4e2",
+      "sourceChecksDigest": "90d6b9342a531b8b47c27b1a6a79add62d33058ce8de51d67016898ad26b2a07",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The actual diagram gives radii 3 and 6. Open area drops by 5 pi and 11 pi square mm, respectively, which represent 5/9 and 11/36 of initial area. B loses more absolute area and A loses a larger fraction.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        680
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Independently verified the diagram and 5π vs 11π losses and reciprocal fractional ordering. The pediatric geometry study measures real airway variation; the circular schematic is explicitly a model, so there is no unsupported clinical cutoff."
+    },
+    {
+      "id": "q5388",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "16e8af3432125bac1bcfc6f6770b7505f390e9f9234a855801ef5fcc638cefea",
+      "explanationDigest": "a2ac4e013e5702f5a2757613f0e81c9922a28daf8482fc9fc186c98861c3f7e9",
+      "sourceChecksDigest": "c6b98f9251c5b37760af1956cc01d8e00a1f8ccc9b2a2cadcd6c74ee672a4652",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Pontobulbar/peripheral neuron involvement plus deafness, mixed-chain acylcarnitines and a response to pharmacologic riboflavin support a riboflavin transport defect.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        65
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Flavin cofactor chemistry on p65 and the transporter-deficiency GeneReview support auditory/bulbar neuropathy with a mixed acylcarnitine profile. Neither nutrient responsiveness alone nor a single-chain oxidation defect explains all findings."
+    },
+    {
+      "id": "q5389",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "e1af814a1bcab899008d7e7e90194dbcc2c4b1569a4736d16fa6f358a653261f",
+      "explanationDigest": "ed7d3fc1646df0e22dbe6a0c0f082a8e5883b1a18d93da2a03c3f7871f9d4a64",
+      "sourceChecksDigest": "ce991f62ae92b5f011bb751a3ffe1eb5341b5f74d13225e3c15e43ae5fd80ece",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "A historical exposed worker cohort, exposure-comparison group, and cases/person-time after migration allow a risk estimate tied to past employment. Residence at time of diagnosis misallocates long-latency exposures.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        256
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "CDC cancer cluster guidance explicitly highlights long latency, migration and the loss of exposure addresses at diagnosis. Only worker person-time linked across counties gives an exposure-aligned incidence denominator; each geographic comparator was checked."
+    },
+    {
+      "id": "q5390",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ce76eff5743034f6c8da721eb3705f4d83a77853fb1d4535e64e54167dcfa194",
+      "explanationDigest": "624266eab8785b8e516018d2bce64f78e5af5c2ee613bd0e4fc0dc7d751863ca",
+      "sourceChecksDigest": "ff706d3d9093103fbfd556cab57bebd3e459af7a84e1120fef298f3dfeb2b124",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The enteral versus IV differential isolates presystemic metabolism; higher exposure can inhibit intestinal and hepatic MAO-A and lower the oral pressor threshold without equivalent change in IV responses.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        587
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The high-exposure oral pressor interaction is specifically supported by PMID 16855078. The vignette uses illustrative paired-route observations and a direct agonist control. This targets presystemic extraction rather than old q1178's presynaptic release step."
+    },
+    {
+      "id": "q5391",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "5cad9a364bfb784f16719bca017117dd420d63f0f276cd2e62fa84f258f1b205",
+      "explanationDigest": "5a23405fb16f7faa4a78772ee21d262081e249ef4311320a4364514a81096d59",
+      "sourceChecksDigest": "b5ebc0ce5bdcbde53ef7255aa0bc879386a30be2b5e5adc84971ea3217dc7933",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Anti-HBc documents prior natural infection. B-cell depletion followed by recurrent HBV DNA and reverse surface-antigen seroconversion supports reactivation.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        171
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Longitudinal rituximab study 25287829 and p171 support immune reactivation after resolved infection. Rising DNA rules out the vaccine and passive-antibody explanations, which were individually targeted in q2879 and q1887."
+    },
+    {
+      "id": "q5392",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "2b348f0ca0526b4590360b057c7b8f912067663e8639dce5d675efa59cf54e8b",
+      "explanationDigest": "4a709a306c22d4e58b96e04f3b22d049288ddc5bcdd4097f87bb8f5047d1041e",
+      "sourceChecksDigest": "c4f39c63fec860c388a0a7937ace9a37e0bef79b2c78cc584574a5fb6cd3015f",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Fixed right colonic stricture with submucosal fibrosis and prior very high pancreatic enzyme exposure is classic fibrosing colonopathy.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        58
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "CFF guidance and the dose/colonopathy case-control study support the association with high-dose enzymes. Tissue fibrosis and fixed caliber, rather than blockage by retained contents, distinguish the complication from DIOS and undertreatment."
+    },
+    {
+      "id": "q5393",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "4e683b766e31153f71947fe430fe5cd4d5e107eb292c304c43fe328c409e622f",
+      "explanationDigest": "d243e9be4a94105556e2aa9b28e62e5c1c3706f88819d6104748511e4b26f76a",
+      "sourceChecksDigest": "44888f5178a1ac7d6c797a73e5650502dc50bda66fa206ec8ba7e7eeaac6b8f8",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Control secreted protein suppresses healthy cells challenged with a fixed ligand level; the affected secretome can be rescued by normal IL-1 receptor antagonist. Failed competitive IL-1 receptor inhibition explains sterile osteitis.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        254
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The original IL1RN disease description and First Aid's anakinra entry support receptor competition; extracellular rescue and equal residual ligand distinguish competition from ligand destruction, binding or an intrinsic reporter defect."
+    },
+    {
+      "id": "q5394",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "50f48a3f2b8df8f794d874bc6264f522590d4bb3c3982b5c4650e5ce0a95a6a3",
+      "explanationDigest": "e936185e8c67f6b16e65a661f5c2c85ba1202d88d9934edaaffa328722a822db",
+      "sourceChecksDigest": "84c0fcf0e263e2bb110e6ff2b3008c02484f2cdebd5b24849b2f6c8b38ddc6ca",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "A fixed subaortic membrane accelerates flow below a normal tricuspid valve. Repeated exposure of the cusps to the eccentric high-velocity jet can impair closure and cause diastolic regurgitation.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Both serial pediatric echo studies address subaortic narrowing and aortic regurgitation; the site of initial acceleration distinguishes secondary injury from fixed valvar, aortic-root, dynamic and ductal alternatives."
+    },
+    {
+      "id": "q5395",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "b9005029af3b94169790a900a1decc1491c0aac38c0d807620875829c7b263bc",
+      "explanationDigest": "5e7f6f64f2885b71163e9555e3ff1236c4dc640f6e24848c84943e77323d8b2d",
+      "sourceChecksDigest": "867dffd9594b7ce042a14089ee96a7540f15dc1f5510f6d012ffae3dc2d67622",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The same autosomal copy segregates with 46,XY testicular dysgenesis and later hypergonadotropic ovarian failure in a woman who underwent normal puberty, compatible with variable sex-dependent gonadal effects.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        662
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The original familial NR5A1 study documents both 46,XX ovarian insufficiency and 46,XY gonadal dysgenesis. The six option explanations distinguish age at onset, tissue-specific effects and chromosome location without invoking gonadotropin deficiency."
+    },
+    {
+      "id": "q5396",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1a83ca664087ff439ac78728f9f5481543930b70d73ac1a293dca9376d175ac9",
+      "explanationDigest": "5b12a4209f2def7f5c1817cd78fdd89f9061aa52cf674d56219cb2cad7dd8aa5",
+      "sourceChecksDigest": "bb952991df877bd1833528f4da4feee6f184eda12dae7a001d6f1d7a40ded469",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "After a week without clozapine the previously well-tolerated full dose acts like a rapid restart, producing marked orthostasis from lost tolerance to initial hypotension.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        591
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The FDA clozapine label identifies orthostatic hypotension when resuming after interruption. Explanations distinguish lost tolerance from altered clearance, induction or withdrawal; no dose regime is recommended."
+    },
+    {
+      "id": "q5397",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "add5bf1f237b30438c310f5aba64c0abcce727a51be9e4d0cc70cd3a518a0a0d",
+      "explanationDigest": "4ffed403da33321cbd7c12307eefd2479d28ce7aa91ea02e02949735e220c684",
+      "sourceChecksDigest": "1353c2e13200c4eee397bf43cd23dbc4880b82b66578480ecd97982d22bd7075",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Weight loss, postural symptoms, low sodium, high potassium and less need for insulin imply coexisting primary autoimmune adrenal insufficiency; 21-hydroxylase antibodies target the adrenal cortex.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        353
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "First Aid p353 supports mineralocorticoid and glucocorticoid loss, and PMID 32597157 specifically concerns falling basal insulin needs. The four markers of associated autoimmune diseases do not explain the renal electrolyte pattern."
+    },
+    {
+      "id": "q5398",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c62fbbdcebb76fe0a03d52704624d3fc7995a5a2f83b11839a1dcbbf1089ec27",
+      "explanationDigest": "d2c98b059bb6db32b3be6a86c8876c3ba51e1c8eb2d92cb4ec64272b4f90e869",
+      "sourceChecksDigest": "2f3a80d738c9dfdae228f9484827d916b62435ef602ddaeade7435c0591e973d",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "CXCR4 antagonism disrupts progenitor retention by CXCL12-expressing marrow niches and rapidly mobilizes preexisting multipotent cells without dedifferentiating mature lineages.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "FDA plerixafor labeling links CXCR4/stromal ligand antagonism and rapid progenitor mobilization. Existing CD34-positive multilineage potential excludes platelets and mature-neutrophil alternatives; no treatment procedure is taught."
+    },
+    {
+      "id": "q5399",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "5560eb334c2926a71b85b755d9676c022acb85d3adf6bd05f01428cc953583a5",
+      "explanationDigest": "d262eaab26bb902914493bfdc531d8eb566ad3d59350a1bf7028e9bbb060f992",
+      "sourceChecksDigest": "1ed136953a2bd5bf77418db3ea4e13ccbab8cffd067f1c4dcfade76ad3dbd7af",
+      "independentSolves": [
+        {
+          "report": "urinary-course-report.json",
+          "reason": "Dysuria and clots, isomorphic cells, normal pressure and renal function, and negative bacterial cultures localize to a hemorrhagic bladder process after a febrile conjunctival syndrome.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        161
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The final form localizes clotted bleeding following dysuria and viral mucosal symptoms. First Aid p161 and pediatric hematuria study 15723924 support the answer; timing, sediment, cultures and fever address IgA, poststreptococcal, bacterial and calculus alternatives."
+    },
+    {
+      "id": "q5400",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "de33191f7c58cf01739553892787637eb716d5584d18dbce42b7b7cbb0891690",
+      "explanationDigest": "1c5ed6abccc4619397113694b0be48d22c53c67fc3b260dc728cea92b60c4842",
+      "sourceChecksDigest": "e045c60e7beaae6df2df33fb1fb8bec9c96ad2ba2d57bad97435001d8ff34af0",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Timed monitoring before and after ordinary meals directly tests for early peaks and later low glucose in daily life, which a fasting measurement, HbA1c, or a single insulin result would miss.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Matched pregnancy study 27757488 supports nonstandard post-bypass challenge kinetics; a single two-hour value or integrated mean cannot capture both ordinary postmeal excursions. This is a measurement choice, not a universal screening regimen."
+    },
+    {
+      "id": "q5401",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "129cb328199e57000703c9584b33ef3fae75e3a25cb538be5aa0b2572387b3ea",
+      "explanationDigest": "88d69c9f1aee9aa0df862604c6d9368977789853c40604570264db5bfa3b9b44",
+      "sourceChecksDigest": "48b6fa754ae5f91ee2218a911d3eebf066f4206b6426f225377c5b17f6a56fb5",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "A fixed 300 total with 210 then 174 subcutaneous implies visceral areas of 90 and 126. As fractions they rise from 30% to 42% without estimating body mass from one section.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Recalculated visceral 90→126, absolute change 36 cm² and relative rise 40%. The longitudinal UK Biobank study supports the distinction between regional adiposity and BMI; the alternatives correctly distinguish a sampled area from whole-body mass."
+    },
+    {
+      "id": "q5402",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "039eef4df3d8504e01ed6a249ef083bfe36bd3b0f9475134f987b68d520f1acb",
+      "explanationDigest": "62e78994457198e35df80e8ba2877041a33600db69b706a8194a52c705d8e0a9",
+      "sourceChecksDigest": "a0723a833078c87f4c95aa08762b119d47da110109dcee9c4b64aba1e84c7aa1",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Persistent inward sodium current initially causes hyperexcitability. Continued membrane depolarization inactivates the remaining available sodium channels and prevents action potential initiation.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Human recordings 15774523 and 4422263 support abnormal fast inactivation and cold-associated weakness. Persistent inward sodium depolarizes muscle and can inactivate its remaining sodium channels; presynaptic substrate or potassium explanations contradict direct evidence."
+    },
+    {
+      "id": "q5403",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "9a163ef9abcfc17e979379647dfb0a124f947d913cfb9bdf1ea3ba644f6aba6a",
+      "explanationDigest": "2d6f79773df683f9329a4b47e46ad0d0a371b82051de5d22f9524fc1a3502659",
+      "sourceChecksDigest": "4511b9c89286cc2019ee1d2c25d9a3ee7b7bf29dd8af6f48a31058144c359138",
+      "independentSolves": [
+        {
+          "report": "return-visit-report.json",
+          "reason": "The posterior vestibular location and recurrent painless collection of clear mucus after resolution of an abscess indicate retained Bartholin gland secretion behind a persistently obstructed or scarred outlet.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        661
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The final closed-drainage clinical sequence tests retention of continued mucus with little inflammation. First Aid p661 and the Bartholin abscess/drainage studies support the mechanism; reviewed keratin, blood and urethral diverticulum alternatives."
+    },
+    {
+      "id": "q5404",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "d37a8249d71caeaab0ce72e4d5c551b30ce3cf59ab328cd8e135f3a02a87daf9",
+      "explanationDigest": "ffa74b4bc9fcb6ce46f66745eb0921a09a4198e91e16890d922439fbe3c03a10",
+      "sourceChecksDigest": "5c4aefeb4e7bb42ab93942fd98e7bafbe65610555df3ff34fe5d6fdc95f81d7e",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "On the inspected midline specimen C points to the upper cerebellar vermis. Alcohol-associated degeneration there causes prominent truncal and gait ataxia with relatively preserved seated upper-limb targeting.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        510
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Inspected the labeled real midline brain and identified superior vermis. First Aid pp510/524 and clinical ataxia studies support predominantly axial incoordination and the alternate labels were mapped to actual anatomy."
+    },
+    {
+      "id": "q5405",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "7db41c445304572e64b5fb0687f32c025fd6cc6e2c1791f7318776eb6347520b",
+      "explanationDigest": "4797369e0d6aa72898b8223ec81d01989476785279e9175135f2072f5455c351",
+      "sourceChecksDigest": "9d1554cb3b16ceeb5c8852937891e5138822f5b0233e337e17576a53b0f8e40c",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Restored digestion of fat augments nutrient-related gut endocrine signaling. A stronger GLP-1 response and slower gastric emptying would reduce the early glucose surge from the otherwise identical meal.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        338
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Paired feeding studies 24670086 and 21389144 directly compare enzymes, emptying and incretin output in CF. The predicted lower early glucose follows two concurrent processes, and all matrix reversals were checked."
+    },
+    {
+      "id": "q5406",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "4ee978e180381c1a02b46cbf2ab63592b2895ebe4ea2a074ddded63da0615bf2",
+      "explanationDigest": "9b76c9829b1879e79a7c3094c712a41cb31a46aa55dfb4842b9d7a3bc0f01d9c",
+      "sourceChecksDigest": "f87edf59118b234f0cf533088e257d97a9e341bacbe17c23c84a024e5445508c",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Flowing poststreptococcal chorea and motor impersistence point to Sydenham chorea. The putamen belongs to the striatal circuit, unlike the other listed structures.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        319
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Motor impersistence and flowing chorea after GAS localize to striatum; First Aid pp319/533 and putamen/basal-ganglia imaging corroborate. The other cortical, cerebellar, hippocampal and motor-neuron alternatives were individually reviewed."
+    },
+    {
+      "id": "q5407",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "7e93d13cfbb307271cf179e0983394e5f3e9ea425e790ab215ad38e16cfead3f",
+      "explanationDigest": "d5b76426a887966f3d8cb637e27003a574ec1dbc084bfe84019f90fc42b756b7",
+      "sourceChecksDigest": "d5907f5f9385b88b32dc406effc3a4172bc5d086da5025dfe12a0ebb16a1aa86",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "On the rendered tracing impedance rises first proximally then distally, returns to baseline first distally, and is unchanged in the stomach. Gas enters the esophagus from above and exits orally.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Read independent onsets and offsets on the actual plot. Esophageal gas enters proximally and clears distally first with a flat stomach trace; intraluminal impedance studies 15479671 and 20095992 support differentiation from gastric venting."
+    },
+    {
+      "id": "q5408",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "6a8363a0b46ed79eee91a58ed4013ed4f84f30fe083e8ba276a54a0101265c30",
+      "explanationDigest": "b8537db14d8d2b5cfa2e1351b344c260b565e23ef3bd9dc198055460f5de89c5",
+      "sourceChecksDigest": "3581c62d3e9619566ef085271495570d8fd2ce1b56e14d37069c9dc97642ab0a",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "All pulmonary veins are well oxygenated yet LA blood is desaturated, and RA pressure exceeds LA pressure. Right-to-left flow through an interatrial flap accounts for the observed mixing site.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        284
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Four well-saturated pulmonary veins followed by an LA step-down localize admixture to atrial level. Right ventricular infarct/PFO case series support the pressure mechanism; ductal and ventricular shunts would leave left atrial saturation high."
+    },
+    {
+      "id": "q5409",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "a38c2becb75a949d271e03cd3a5e0f06b67e1200c223d47d7623d2088e090714",
+      "explanationDigest": "b412fa1709d1d34cd60198916987574038471ef472ac85b9da086e31fc9fcbfe",
+      "sourceChecksDigest": "70c7a69056a37d72c14f9584e2cae741386b03f501f9f393106f8d4cc2e88029",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Rapidly destructive myocarditis with block and VT, diffuse necrosis, eosinophils and dispersed giant cells without well-formed granulomas favors giant cell myocarditis over sarcoidosis.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Histologic comparison study 12535829 and the GCM registry support extensive destructive necrosis with unorganized giant cells. Alternatives acknowledge sarcoid arrhythmias, distinguish eosinophilic endocardial disease, and explain Aschoff bodies."
+    },
+    {
+      "id": "q5410",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "c722ea4ec903501183eab44d4b6e7aa2aee3af92551ae8391494090aace0bc97",
+      "explanationDigest": "6d413c43d75071dc9c1b7c63d54c8c9078de9282bbab6d5ee73007897d427e04",
+      "sourceChecksDigest": "40e25266382d0171a1a8f282154a0a0c39f99560e8f30bd7588f5b1bbbf36b56",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The mother asks for recognition of the son who died alongside her surviving baby. Inviting her to choose how her son is remembered addresses that request without shutting off either child's care.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Bereavement studies and p271 communication guidance support asking how the parent wants both twins acknowledged. Each competing response postpones or redirects her stated need; the explanation does not presume one family preference is universal."
+    },
+    {
+      "id": "q5411",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "431205b7b417469f56a475e34f4d95b96d0d5c3da95759597889b68fa1ebf7db",
+      "explanationDigest": "8ca43dba43fc08d6f500d759a816997b54452a2824bdc9a13251e6af116e4896",
+      "sourceChecksDigest": "33726a5b1642294cf6fe4e309d919c087970ae1c925c2b5f261aa1153a386822",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Deep fat necrosis and fibrous septa in a leg with reflux and a venous ulcer favor lipodermatosclerosis. Surface S. aureus growth does not establish a deep persisting staphylococcal abscess.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Biopsy series 19278432/26275890 and venous physiology report 8859285 support lipomembranous fat necrosis with venous disease. Deep tissue and chronic reflux distinguish the inflammatory panniculitis from superficial culture evidence, vasculitis and calcification."
+    },
+    {
+      "id": "q5412",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "e8b08b29c2ca05e72a2112e41977e38aa917a6dcaa9cf935cbc260a70c8a4fa1",
+      "explanationDigest": "ebe3687fca9a2061a368e9674a0580155cffeadc3941cafa876710b9edcf5a76",
+      "sourceChecksDigest": "1aa73297c8fbe8edb7b311fb9eabf5122a0b822b8ab0177d24b9916a64f1fd20",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Both flow curves rise 50 mL/s per cm H2O. The zero intercept changes from +2 to −2 cm H2O after weight loss, indicating that the passive pharynx tolerates more negative pressure.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Independently extrapolated fixed 50 mL/s/cm H2O slopes to +2 and −2; this reduces Pcrit by 4 cm and improves stability. The weight loss/Pcrit study supports the direction. Each sign/interpretation combination was checked."
+    },
+    {
+      "id": "q5413",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "11a6fc216df2a0484e9627752f5e8ec98486f8a3efc914f04ddc0cd01fb93428",
+      "explanationDigest": "08f51f8d0cc9fc49563be7994adb1974b5b35d433e1acb288bd10db016d9a9dc",
+      "sourceChecksDigest": "426717957a5416bc3e8a20cd431fbadfe10ecca6e314b6c059fd90d06f4afed7",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Providing the available puncture-resistant container and discussing child-inaccessible storage and a local disposal route addresses the patient's immediate barrier while preserving treatment.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "FDA household sharps guidance supports available puncture-resistant containment, keeping it away from children and local disposal arrangements. The distractors expose loose sharps or unnecessarily postpone an established therapy."
+    },
+    {
+      "id": "q5414",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "0a8fe3434f45c53c57d79f4d491269e1d758ac88b71115a9118e337c9661c004",
+      "explanationDigest": "d31938451ee861a4e9390af8d8c28260b4fa56b5e417b0f54ab8bd260aba854e",
+      "sourceChecksDigest": "057b0b73e022c2d1aacf41ad6e56e1bee9fc33529b9607baf7fd51a8dccd63b0",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The mechanical analyzer detects a normal clot before lipid removal; normal optical timing after clearing this same sample without factors shows that turbidity obscured its optical endpoint.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Optical clot-detection study 31769186 directly observed restored readings after reducing lipemia. Mechanical clotting establishes intact fibrin formation independently; a severe factor or inhibitor effect would not disappear upon clearing turbidity."
+    },
+    {
+      "id": "q5415",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "4febb5a8a53d5082d5f28b977fa49d74cd61cb6734e535da6e2865194fdd8c5c",
+      "explanationDigest": "e89c421d7aa3ff32b9793b0d0ef2c1551dc3aa103aeda0ffc1c9b7d1c133b249",
+      "sourceChecksDigest": "54f200b1994125bc9d44766ccef48a507a629354469c29d4fb8cc04cde89e7af",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "For the proposed vascular mechanism, leukocytes within small pulmonary arterial lumina can directly narrow the perfusion bed. Alveolar or bronchiolar material more directly supports impairment of ventilation.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        141
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Primary autopsy series 18558873 documented intravascular aggregates alongside bronchiolitis and edema. The explanation makes appropriately limited mechanistic inferences and distinguishes all intraluminal airway/alveolar alternatives."
+    },
+    {
+      "id": "q5416",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "2713658befca254dbb8f9c90ceeb03a45aacc8563937a8bf34299259c2a5a1ff",
+      "explanationDigest": "ff55bb498dfb730c0eedfb86b6f4c5b0ed779addd04d9117ecd151e00db5c8a5",
+      "sourceChecksDigest": "71d2ab54191e7739235fe407b58a9295f3dfca3d53e07a4aea0e5318e078b8b2",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "High xanthine with very low serum and urine urate despite normal fractional handling fits reduced oxidation of xanthine to uric acid rather than a tubular urate transport defect.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        35
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Low urate with usual fractional excretion and urinary xanthine supports reduced formation. First Aid p35 and the xanthinuria case support the enzyme step; the APRT alternative instead yields 2,8-dihydroxyadenine."
+    },
+    {
+      "id": "q5417",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c5ec8253f1382b26ee67adc7be43173e501e1159572d7004902a28112ae70bf6",
+      "explanationDigest": "15fb293d6dcecbf9e4ea1886acef5eb45ea38c2cec533fbe0b0709e9a7981fdc",
+      "sourceChecksDigest": "e736932d1a7bed0068cb4adcccf4fb9516d3f252466abb12fcd00d5aa962bc98",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Subacute symmetric dentate injury with dysmetria after prolonged exposure improves after metronidazole withdrawal, favoring medication-related cerebellar toxicity over focal abscess or infarct.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Case report 41926295 documents bilateral dentate findings resolving after withdrawal, consonant with symmetric cerebellar dysfunction. Reversible lesions and the lack of an abscess cavity distinguish the vascular, focal infection, posterior-column and vestibular alternatives."
+    },
+    {
+      "id": "q5418",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "19e532588364d5279399bf7197771378e5e7c66881d85c3fff2174602dbce295",
+      "explanationDigest": "308e78d57acbecfbe7667a3ced239e31399a93a1d99bcbf9f6db61382d2df41c",
+      "sourceChecksDigest": "da8ce1018ad78d03b1cba7a35bb3574650030db426fc6ca9c60b3f02639d2d58",
+      "independentSolves": [
+        {
+          "report": "repolarization-report.json",
+          "reason": "In the limb leads with upright QRS complexes, especially II, the ST segment dips below the preceding baseline in a sagging contour and returns upward. The neutral description agrees with the tracing, and this fits a digoxin effect.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        326
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Inspected the genuine limb-lead acquisition. The final answer alternatives all refer to observed repolarization morphology and require the exhibit; FDA digoxin labeling supports therapeutic ST depression independent of toxicity. Stable AF is not a new intoxication rhythm."
+    },
+    {
+      "id": "q5419",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "40ac7d5b47899f2ad093321de6e2b3e2ac2cda8882ef5df4ed2f6381c4b3b67d",
+      "explanationDigest": "8aba63ffd99d74295edde9090b2449a0041f251559da5e32b1d845dc13a82fd4",
+      "sourceChecksDigest": "dd8b3a6ed8c21afa7f3d197505584a9fe5633816d3e81a70766e6749e2394926",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The paired images show dynamic scapholunate separation and instability. Subsequent SLAC change begins toward the scaphoid facet/radial styloid, with the radiolunate articulation spared early.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        453
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Inspected positional films and confirmed variable scapholunate widening rather than DRUJ change. The original SLAC wrist series 6725894 supports early radial styloid–scaphoid wear and relative sparing of radiolunate cartilage."
+    },
+    {
+      "id": "q5420",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "21dae9d1841689020b2dec876a99a4845e920dfcf5621b0e0fd831b2a0b44c28",
+      "explanationDigest": "c00bb8ab9b544ecad5ff58af3603f51510fd8e0fd1c0fe593a31a13ab1ee3b46",
+      "sourceChecksDigest": "4b1d47b37a1cf3245885fe3139ebe1d39c984dc3237aee06bbcd61bc37b4951a",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The intermittently enlarging scar-isolated cornual pocket contains old blood in step with monthly pain, indicating trapped residual cycling endometrium rather than ongoing infection or ovarian disease.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The failed-ablation series 25760902 supports residual cornual mucosa and scarring. Ongoing ovarian cycling with a trapped blood collection explains timing; myoma, ovarian mass and suppuration do not."
+    },
+    {
+      "id": "q5421",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "55d3746ed3410dbe8292c2d054439f9c6ad0ff3fe0f08773c97cc83be80cf4e2",
+      "explanationDigest": "541ea80c6a71d04d356a3a6537030ac7a25c4bbc53913d7d661aa01d3fadba72",
+      "sourceChecksDigest": "14d2ea2fb9119d5c590ea50fdc0d547008369a407e11e0e94cc161e5c616e362",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The identical anchoring vignette acquired a different severity rating, and she describes redefining severe. Stable self-ratings therefore need not indicate stable symptoms.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Response-shift study 14616450 supports changing internal standards during repeat ratings. The unchanged external scenario distinguishes genuine recalibration from regression to the mean, ceiling, attrition or allocation bias."
+    },
+    {
+      "id": "q5422",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "dc1720e01b1ab5884c31c975b0e955281eef299075957aeaa2bfda1407b737a9",
+      "explanationDigest": "d3931a4c7480a0094b8a338ff9b1dc30d578f3042c4ac37e673df3bdb042215f",
+      "sourceChecksDigest": "97a88794dd588d5e735586929d0d471805f52c958ba7cba36a99ed183cdcdf2c",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Chronic inflammatory monoarthritis with vascular synovium and ipsilateral osseous overgrowth near an open physis favors oligoarticular juvenile idiopathic arthritis.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Serial measurements in childhood monoarthritis 7462277 support true overgrowth with early synovitis. The standing and bony measurements differentiate real lengthening from a contracture, reduced girth and eventual physeal arrest."
+    },
+    {
+      "id": "q5423",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "4eabc16d98a0713de97549b4fa0b1146b2714797bd8de380abe1285d89c7524b",
+      "explanationDigest": "28f6ae8533d41a09b5e5121c6e313a921fd23c72fe2a1d9724aea7fbee00baf8",
+      "sourceChecksDigest": "7997f367d2f7fa9dbf0f0e265d2e619975e430bba89dfe72b97344868d70cb96",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "A higher pain rating at identical pressure and measured volume directly supports greater visceral sensory responsiveness; a volume difference alone would instead indicate changed compliance.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Controlled stimulus and expansion isolate a sensory threshold in this case. Campylobacter cohort 31567167 and the 24602083 barostat study support context and test method. The latter does not establish a threshold unique to postinfectious versus other IBS, a claim the explanation avoids."
+    }
+  ]
+}
