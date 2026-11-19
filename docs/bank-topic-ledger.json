@@ -29150,5 +29150,325 @@
   "diagnosis": "Resolving pneumatocele after bacterial pneumonia",
   "concept": "Infer escape of gas across visceral pleura when a subpleural postinfectious air space abruptly shrinks as acute ipsilateral pleuritic symptoms begin.",
   "asks": "explain an interval imaging finding"
+ },
+ {
+  "id": "q3645",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Including the patient during multidisciplinary bedside rounds",
+  "concept": "Reopen a team plan to correction when the patient reports that clinicians discussed her recovery in unfamiliar terms without checking the basis for discharge",
+  "asks": "communication"
+ },
+ {
+  "id": "q3646",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nephrotic relapse with mesangial lupus deposits",
+  "concept": "Predict the ultrastructural change accounting for abrupt nephrotic protein loss when the mesangial immune deposits and light microscopic appearance are nearly unchanged from a prior biopsy",
+  "asks": "predicted finding"
+ },
+ {
+  "id": "q3647",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mammary stromal pseudovascular spaces",
+  "concept": "Use the positions and lining-cell morphology of three structures in a genuine breast field to predict distinct epithelial, endothelial and stromal immunostaining patterns",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3648",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulmonary venous obstruction from posthistoplasmosis mediastinal fibrosis",
+  "concept": "Infer the site of hemodynamic obstruction from lung-limited edema, delayed pulmonary venous return and calcified invasive mediastinal fibrosis following a fungal illness",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3649",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Exercise and digoxin-mediated ventricular rate control",
+  "concept": "Relate a reproducible exertional loss of ventricular rate control in persistent atrial fibrillation to diminished vagal influence at the atrioventricular node",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3650",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hepatotoxicity after a change in niacin formulation",
+  "concept": "Identify supplement-related hepatocellular injury after a switch from immediate to sustained-release pharmacologic niacin at the same labeled daily dose",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3651",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Excoriation disorder",
+  "concept": "Distinguish recurrent skin picking driven by an urge and causing tissue damage from an appearance preoccupation, delusional infestation or deliberate symptom falsification",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3652",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Energy offered versus energy consumed in a controlled feeding trial",
+  "concept": "Distinguish an effect of assigned menu on voluntary calorie intake from an effect of menu composition at identical actual intake",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3653",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary planning in latex-associated fruit allergy",
+  "concept": "Use individual ingestion history and cross-reactive sensitization to identify which food to remove while preserving tolerated sources of nutrients",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3654",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transient acquired B reactivity during intestinal sepsis",
+  "concept": "Resolve adult forward and reverse blood group discordance using previous typing, the absence of donor cells and transient alteration of A antigen during bowel infection",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3655",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Platelet-dependent local fibrinolysis in Quebec platelet disorder",
+  "concept": "Locate excessive fibrinolytic activity using reciprocal mixtures of patient and control platelets and plasma.",
+  "asks": "interpret an exchange experiment"
+ },
+ {
+  "id": "q3656",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Isolated intestinal angioedema from an ACE inhibitor",
+  "concept": "Identify reversible bradykinin-associated bowel edema from episodic symptoms, bowel-wall imaging and medication history without requiring cutaneous swelling.",
+  "asks": "diagnose abdominal symptoms during antihypertensive therapy"
+ },
+ {
+  "id": "q3657",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fecal calprotectin as a host response to inflammatory enteritis",
+  "concept": "Explain why an elevated fecal inflammatory marker can occur in bacterial colitis and active IBD and cannot identify a specific enteric organism.",
+  "asks": "interpret an inflammatory stool marker"
+ },
+ {
+  "id": "q3658",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cecal bascule from anterior folding without axial torsion",
+  "concept": "Recognize the folding form of mechanical cecal obstruction from cecal position, patent untwisted vessels and the site of the transition.",
+  "asks": "diagnose colonic obstruction"
+ },
+ {
+  "id": "q3659",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early translational attenuation during endoplasmic reticulum stress",
+  "concept": "Use the selective initiation-factor response to distinguish reversible relief of protein-folding load from irreversible injury.",
+  "asks": "predict an acute adaptive response"
+ },
+ {
+  "id": "q3660",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional nutrition of superficial articular cartilage",
+  "concept": "Identify the articular surface from a genuine tissue section and infer the nearby compartment supplying small dissolved nutrients to avascular cartilage.",
+  "asks": "interpret zonal histology"
+ },
+ {
+  "id": "q3661",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating dietary and endogenous contributions to glucose appearance after a meal",
+  "concept": "Use measured entry of meal carbohydrate into plasma to infer the direction of endogenous glucose production despite an increase in total glucose appearance.",
+  "asks": "interpret a postprandial glucose tracer study"
+ },
+ {
+  "id": "q3662",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Expected value of a perfect diagnostic test compared with treating everyone",
+  "concept": "Quantify the expected harm avoided among unaffected patients net of a test burden when treatment is already beneficial for all affected patients under either policy.",
+  "asks": "calculate a decision consequence"
+ },
+ {
+  "id": "q3663",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Secondary hyperparathyroidism from insufficient dietary calcium with a normal serum calcium concentration",
+  "concept": "Use vitamin D status, kidney function, intake and the response to adequate calcium to distinguish compensatory from autonomous parathyroid secretion.",
+  "asks": "diagnose a cause of elevated parathyroid hormone"
+ },
+ {
+  "id": "q3664",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Coactivation of cardiac vagal and peripheral sympathetic responses during simulated diving",
+  "concept": "Distinguish the cardiac and skeletal muscle vascular limbs of a short facial cooling and apnea response.",
+  "asks": "predict autonomic activity"
+ },
+ {
+  "id": "q3665",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regenerating marrow B-cell precursors after chemotherapy",
+  "concept": "Use coordinated progression across multiple maturation markers to distinguish normal hematogones from a uniform population of residual leukemic blasts",
+  "asks": "marrow laboratory interpretation"
+ },
+ {
+  "id": "q3666",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transmission of low-frequency sound across a perforated tympanic membrane",
+  "concept": "Explain a reversible low-frequency air-bone gap by a change in the acoustic pressure difference driving an intact ossicular chain",
+  "asks": "auditory mechanics"
+ },
+ {
+  "id": "q3667",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Learning which experiences underlie a patient's global health rating",
+  "concept": "Invite a patient to explain the basis of a seemingly discordant self-rating before interpreting it as denial or misunderstanding",
+  "asks": "communication response"
+ },
+ {
+  "id": "q3668",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tungiasis following travel with barefoot soil exposure",
+  "concept": "Recognize an embedded adult ectoparasite using the shape of the extracted specimen and its periungual site",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3669",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Gastropleural fistula after proximal gastric surgery",
+  "concept": "Localize a recurrent pleural infection to an occult gastric communication using serial contrast phases and the timing and composition of chest drainage",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3670",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endochondral formation of a growing marginal osteophyte",
+  "concept": "Predict the sequence of cells and matrix immediately beneath the cartilaginous cap of a marginal bony outgrowth in osteoarthritis",
+  "asks": "joint tissue development"
+ },
+ {
+  "id": "q3671",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Defective clearance of acetylcholine from a congenital neuromuscular junction",
+  "concept": "Use normal receptor single-channel open times and prolonged endplate current decay to distinguish delayed transmitter removal from a slow-channel receptor disorder",
+  "asks": "neuromuscular physiology"
+ },
+ {
+  "id": "q3672",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing poor mucociliary clearance by exchanging mucus between ciliated surfaces",
+  "concept": "Interpret a crossed mucus and epithelium comparison to identify a transferable transport limitation without assuming a specific biochemical defect",
+  "asks": "airway physiology"
+ },
+ {
+  "id": "q3673",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partial hepatic arterial compensation for a fall in portal flow",
+  "concept": "Calculate how much lost portal inflow is replaced through the hepatic artery by interpreting separate measured inflows during a selective vascular maneuver",
+  "asks": "hepatic circulation"
+ },
+ {
+  "id": "q3674",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Limbic dysfunction after faciobrachial dystonic seizures",
+  "concept": "Connect subacute anterograde amnesia and brief unilateral face-arm spells to an antibody-mediated hippocampal syndrome despite coexisting mild hyponatremia",
+  "asks": "neuroinflammation"
+ },
+ {
+  "id": "q3675",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating a conditional biopsy risk during screening discussions",
+  "concept": "Identify which group a patient belongs to at the time of counseling and explain how the probability changes once a relevant test result is known",
+  "asks": "communication response"
+ },
+ {
+  "id": "q3676",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Type-specific prevention by prophylactic HPV vaccination",
+  "concept": "Predict different effects on preexisting infection and future acquisition of a different covered type in the same previously unvaccinated patient",
+  "asks": "host response"
+ },
+ {
+  "id": "q3677",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Specific learning disorder with impairment in mathematics",
+  "concept": "Distinguish a persistent circumscribed difficulty in number sense and calculation from global intellectual, attention or language impairment after adequate educational support",
+  "asks": "developmental diagnosis"
+ },
+ {
+  "id": "q3678",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Secondary mitral leaflet injury from an infected aortic regurgitant jet",
+  "concept": "Predict the initially exposed mitral leaflet face and subsequent phase of leakage across a second valve from the direction of aortic regurgitation",
+  "asks": "valvular infection anatomy"
+ },
+ {
+  "id": "q3679",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partition of dietary choline between direct phospholipid synthesis and oxidation in late pregnancy",
+  "concept": "Use relative enrichments in intact choline-containing phospholipid and betaine under matched tracer intake to distinguish altered nutrient partitioning from a change in total choline requirements",
+  "asks": "prenatal nutrient metabolism"
+ },
+ {
+  "id": "q3680",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early loss of the dialysate osmotic gradient with fast peritoneal solute transport",
+  "concept": "Distinguish rapid small-solute equilibration from resistance to water transport by interpreting both serial creatinine and glucose ratios during a peritoneal dwell",
+  "asks": "renal replacement physiology"
+ },
+ {
+  "id": "q3681",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lower systemic availability of lysine from highly glycated food protein",
+  "concept": "Select an independent luminal mass-balance finding to distinguish impaired net small-bowel availability of modified food lysine from increased extraction after absorption",
+  "asks": "nutrient availability"
+ },
+ {
+  "id": "q3682",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Right homonymous hemiachromatopsia",
+  "concept": "Localize impaired perception of hue in one visual hemifield despite preserved form and naming by testing each eye and matching color patches without words",
+  "asks": "visual localization"
+ },
+ {
+  "id": "q3683",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recirculation of pump output during aortic insufficiency in left ventricular assistance",
+  "concept": "Reconcile estimated pump flow with independently measured systemic output by accounting for blood returning from the aorta to the left ventricle without traversing the systemic circulation",
+  "asks": "ventricular physiology"
+ },
+ {
+  "id": "q3684",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recurrent acute suppurative thyroiditis from a pyriform sinus tract",
+  "concept": "Distinguish recurrent bacterial infection confined to the left thyroid from diffuse painful thyroid inflammation and other congenital neck lesions",
+  "asks": "clinical diagnosis"
  }
 ]

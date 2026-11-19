@@ -1,0 +1,259 @@
+{
+  "range": [
+    3645,
+    3684
+  ],
+  "reviewedRevision": "90d91db193042e299b40679a3070d128ebb36d26",
+  "reviewedAt": "2026-11-19T03:58:00Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "f7ea7571cfcca629b5b71a9c578cd46a519946643a2ffc266f38c2321ecd7236",
+  "sourceChecks": {
+    "total": 235,
+    "printedFirstAidPage": 97,
+    "caseOrSupplementalSource": 138
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 49,
+    "quartiles": [
+      76,
+      103,
+      120
+    ],
+    "maximum": 161,
+    "optionMedian": 7,
+    "choices": {
+      "5": 33,
+      "6": 1,
+      "4": 6
+    },
+    "figures": 3,
+    "tables": 5,
+    "labs": 0,
+    "competencies": {
+      "communication": 3,
+      "medical-knowledge": 25,
+      "patient-care-diagnosis": 10,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "social-sciences": 3,
+      "respiratory-renal": 5,
+      "reproductive-endocrine": 6,
+      "cardiovascular": 4,
+      "multisystem": 4,
+      "behavioral-nervous": 4,
+      "biostat-epi": 2,
+      "blood-immune": 4,
+      "gastrointestinal": 3,
+      "msk-skin": 4,
+      "human-development": 1
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 0
+  },
+  "blindReview": [
+    {
+      "id": "q3645",
+      "selected": "C",
+      "reason": "The patient disputes the level of support, so pause, explain the term, and obtain her account and the observations of staff who actually helped before planning discharge."
+    },
+    {
+      "id": "q3646",
+      "selected": "A",
+      "reason": "New heavy protein loss without inflammatory sediment or capillary-wall deposits suggests lupus podocytopathy with diffuse foot-process effacement superimposed on mesangial lupus."
+    },
+    {
+      "id": "q3647",
+      "selected": "D",
+      "reason": "The lower-left duct has an epithelial lining, predicting pancytokeratin. The small red-cell-containing vessel just right of center has CD31-positive endothelium. The long empty clefts lack true epithelium or endothelium and are bordered by stromal spindle cells; neither panel marker should outline them."
+    },
+    {
+      "id": "q3648",
+      "selected": "D",
+      "reason": "A patent pulmonary arterial inflow but delayed venous egress in a single encased hilum raises upstream hydrostatic pressure solely in the diseased lung."
+    },
+    {
+      "id": "q3649",
+      "selected": "D",
+      "reason": "Exercise withdraws vagal braking and accelerates sympathetic AV node conduction, offsetting digoxin’s resting negative dromotropic effect despite stable exposure and persistent AF."
+    },
+    {
+      "id": "q3650",
+      "selected": "E",
+      "reason": "Matching high-dose nicotinic acid intake with a new sustained-release preparation, decline in flushing, hepatocellular injury and improvement off supplementation identify niacin hepatotoxicity."
+    },
+    {
+      "id": "q3651",
+      "selected": "C",
+      "reason": "Recurrent tension-driven skin manipulation with failed attempts to stop, accessible lesions, distress and impairment fits excoriation disorder without delusional belief or deceptive intent."
+    },
+    {
+      "id": "q3652",
+      "selected": "C",
+      "reason": "Randomized ad libitum menus permit inference about intake, but actual calories consumed differ by 450 per day. Weight change therefore does not isolate a menu effect conditional on equal intake."
+    },
+    {
+      "id": "q3653",
+      "selected": "D",
+      "reason": "Documented immediate reactions establish clinical avocado allergy. Repeated normal portions of banana and kiwi establish current oral tolerance despite detectable cognate IgE; their positive tests alone do not justify removing those foods."
+    },
+    {
+      "id": "q3654",
+      "selected": "A",
+      "reason": "Transient weak anti-B forward reaction during intestinal infection with retained anti-B in plasma and preserved A typing before and after supports acquired B in a group A patient."
+    },
+    {
+      "id": "q3655",
+      "selected": "B",
+      "reason": "Accelerated plasmin-dependent dissolution travels with the washed patient platelets rather than plasma. Normal initial fibrin formation supports excess platelet-delivered plasminogen activation."
+    },
+    {
+      "id": "q3656",
+      "selected": "A",
+      "reason": "Episodic bowel edema and ascites on lisinopril, without obstruction, hives or ischemia, and resolution after discontinuation fit visceral ACE inhibitor angioedema."
+    },
+    {
+      "id": "q3657",
+      "selected": "A",
+      "reason": "Intestinal neutrophilic inflammation can release calprotectin into stool in either infectious colitis or IBD. It is a marker of inflammatory cells rather than a pathogen-specific toxin."
+    },
+    {
+      "id": "q3658",
+      "selected": "C",
+      "reason": "The appendix locates the displaced blind-ending loop to the cecum. Forward folding at the ascending colon creates the transition, while the untwisted mesenteric vessels distinguish a bascule from axial torsion."
+    },
+    {
+      "id": "q3659",
+      "selected": "B",
+      "reason": "Phosphorylation of eIF2α in ER stress limits general translation initiation, reducing influx of nascent proteins while selected stress-response transcripts remain translatable."
+    },
+    {
+      "id": "q3660",
+      "selected": "B",
+      "reason": "Field A has a genuine articular margin with flattened chondrocytes nearby; middle round cells and deeper columns are visible in D and G. The exposed superficial boundary adjoins nutritive synovial fluid."
+    },
+    {
+      "id": "q3661",
+      "selected": "B",
+      "reason": "Endogenous appearance falls from 2.0 to 3.8 minus 3.0, or 0.8 mg/kg/min. The 1.2 decline is 60% of the fasting rate."
+    },
+    {
+      "id": "q3662",
+      "selected": "B",
+      "reason": "Avoiding needless treatment saves 0.70 × 2 = 1.4 units per eligible person, then subtract testing burden of 0.5 for everyone to gain 0.9."
+    },
+    {
+      "id": "q3663",
+      "selected": "D",
+      "reason": "Low intake and low urinary calcium with maintained serum calcium fit compensatory parathyroid stimulation. Adequate dietary calcium alone normalizes PTH, favoring secondary rather than autonomous secretion."
+    },
+    {
+      "id": "q3664",
+      "selected": "D",
+      "reason": "Facial cooling plus apnea evokes a diving response: increased cardiac vagal activity slows the heart and greater sympathetic vasoconstrictor activity decreases calf perfusion."
+    },
+    {
+      "id": "q3665",
+      "selected": "A",
+      "reason": "Normal hematogones span successive B-cell stages: CD34/CD10 decline while CD20 increases. A discrete aberrant cluster recreating the original blasts would raise concern for recurrent leukemia."
+    },
+    {
+      "id": "q3666",
+      "selected": "C",
+      "reason": "Closing a tympanic perforation restores the pressure differential that drives motion of the tympanic membrane, accounting for selective improvement of air conduction."
+    },
+    {
+      "id": "q3667",
+      "selected": "E",
+      "reason": "She knows her residual limitations. An open question about what informed her health rating lets her identify changes in functioning or priorities in her own terms."
+    },
+    {
+      "id": "q3668",
+      "selected": "D",
+      "reason": "The specimen is a small pale expanded round structure with a brown projection, appropriate for an embedded gravid sand flea causing a stationary periungual nodule."
+    },
+    {
+      "id": "q3669",
+      "selected": "D",
+      "reason": "After the esophagus fills intact, contrast leaks only when the gastric pouch fills, with passage across the diaphragm into a food-containing pleural collection."
+    },
+    {
+      "id": "q3670",
+      "selected": "C",
+      "reason": "An advancing marginal osteophyte can undergo endochondral ossification. Hypertrophic chondrocytes, calcified cartilage cores and new bone directly beneath the cap distinguish this from intramembranous bone or destructive pannus."
+    },
+    {
+      "id": "q3671",
+      "selected": "A",
+      "reason": "Long endplate current despite normal channel opening time and preserved receptor density fits prolonged residence of acetylcholine when endplate acetylcholinesterase lacks its anchor."
+    },
+    {
+      "id": "q3672",
+      "selected": "B",
+      "reason": "Patient mucus slows transport on either surface, whereas patient epithelium moves control mucus nearly normally. The transferred factor resides with the mucus in this assay; its particular rheologic mechanism cannot be specified from speed alone."
+    },
+    {
+      "id": "q3673",
+      "selected": "B",
+      "reason": "Arterial flow rises 120 mL/min as portal inflow falls 400 mL/min. Compensation is 120/400 or 30%."
+    },
+    {
+      "id": "q3674",
+      "selected": "B",
+      "reason": "Very frequent short faciobrachial dystonic seizures followed by subacute limbic memory impairment, hyponatremia and mesial temporal signal suggest anti-LGI1 encephalitis."
+    },
+    {
+      "id": "q3675",
+      "selected": "A",
+      "reason": "Before testing, biopsy occurred in 20 of 1000 people; conditional on an abnormal result it occurred in 20 of 100."
+    },
+    {
+      "id": "q3676",
+      "selected": "C",
+      "reason": "Prophylactic HPV vaccination protects against a subsequently encountered vaccine type but does not accelerate clearance of a type already established."
+    },
+    {
+      "id": "q3677",
+      "selected": "D",
+      "reason": "Persistent specific mathematical impairment despite targeted support, preserved general ability, and intact reading, language and attentional function meet the described pattern."
+    },
+    {
+      "id": "q3678",
+      "selected": "D",
+      "reason": "The aortic regurgitant jet travels from the aorta into the LV and strikes the ventricular face of the anterior leaflet. LV pressure exceeds LA pressure during systole, allowing additional regurgitation into the atrium through the perforation."
+    },
+    {
+      "id": "q3679",
+      "selected": "D",
+      "reason": "Betaine label relative to label in directly formed phosphatidylcholine falls from 0.80 to 0.42. This establishes a relative shift toward the directly labeled phospholipid, without identifying an absolute maternal or fetal flux."
+    },
+    {
+      "id": "q3680",
+      "selected": "A",
+      "reason": "Faster creatinine equilibration plus rapid glucose disappearance in A identify high solute transport that dissipates the crystalloid osmotic gradient earlier."
+    },
+    {
+      "id": "q3681",
+      "selected": "A",
+      "reason": "Recovery of more ingested label at the terminal ileum demonstrates reduced net disappearance before the colon. Increased hepatic extraction after absorption could suppress peripheral appearance but cannot itself account for recovery in that intestinal compartment."
+    },
+    {
+      "id": "q3682",
+      "selected": "B",
+      "reason": "Failure of nonverbal hue discrimination in the right hemifield of both eyes, with preserved object/word knowledge, localizes to left ventral extrastriate cortex."
+    },
+    {
+      "id": "q3683",
+      "selected": "A",
+      "reason": "Regurgitant aortic blood can reenter the LV and be counted again by the pump. This loop explains high device flow with little net systemic increase and poor unloading."
+    },
+    {
+      "id": "q3684",
+      "selected": "A",
+      "reason": "A recurrent unilateral intrathyroidal abscess growing oral flora is seeded through a left pyriform-sinus communication, causing acute suppurative thyroiditis."
+    }
+  ]
+}
