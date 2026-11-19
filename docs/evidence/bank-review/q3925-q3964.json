@@ -1,0 +1,258 @@
+{
+  "range": [
+    3925,
+    3964
+  ],
+  "reviewedRevision": "9ba6ceee376e7e9b2085c9569c60c7dd2b54a02e",
+  "reviewedAt": "2026-11-19T05:07:41Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "cf33aa08b4b3f7c3fd9cd218014f5a184223f1b80928f96be9e9c941beae8bd2",
+  "sourceChecks": {
+    "total": 236,
+    "printedFirstAidPage": 98,
+    "caseOrSupplementalSource": 138
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 48,
+    "quartiles": [
+      80,
+      94,
+      110
+    ],
+    "maximum": 136,
+    "optionMedian": 8.0,
+    "choices": {
+      "6": 4,
+      "5": 28,
+      "4": 8
+    },
+    "figures": 3,
+    "tables": 6,
+    "labs": 0,
+    "competencies": {
+      "patient-care-diagnosis": 9,
+      "medical-knowledge": 26,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "behavioral-nervous": 5,
+      "blood-immune": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 4,
+      "social-sciences": 3,
+      "cardiovascular": 4,
+      "multisystem": 4,
+      "msk-skin": 5,
+      "reproductive-endocrine": 4,
+      "biostat-epi": 2
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 0
+  },
+  "blindReview": [
+    {
+      "id": "q3925",
+      "selected": "A",
+      "reason": "Neutrophilic, low-glucose CSF in advanced AIDS with a painful flaccid cauda equina syndrome strongly favors CMV polyradiculomyelopathy."
+    },
+    {
+      "id": "q3926",
+      "selected": "A",
+      "reason": "Connected but excessive details eventually reach the original question without redirection, defining circumstantiality."
+    },
+    {
+      "id": "q3927",
+      "selected": "C",
+      "reason": "Two on-treatment challenge thresholds exceed baseline. Stopping at 650 mg provides a lower bound on current tolerance and says nothing about off-treatment persistence."
+    },
+    {
+      "id": "q3928",
+      "selected": "A",
+      "reason": "I followed the distal catheter on the lateral radiograph: it projects posteriorly and horizontally at the upper hilum after a caudal segment, compatible with an azygos arch tip rather than lower SVC or an anterior thoracic vein."
+    },
+    {
+      "id": "q3929",
+      "selected": "B",
+      "reason": "Copper replacement resolves the blood and marrow abnormalities while the somatic DNMT3A fraction stays at 5 percent. The clone therefore coexists with the deficiency."
+    },
+    {
+      "id": "q3930",
+      "selected": "D",
+      "reason": "Several tiny deposits under an unremarkable mucosal surface can evade visualization and random biopsies in hereditary diffuse gastric cancer."
+    },
+    {
+      "id": "q3931",
+      "selected": "D",
+      "reason": "Eliciting the desired hand function directs the visit toward an individual goal that the strength measurement may miss."
+    },
+    {
+      "id": "q3932",
+      "selected": "D",
+      "reason": "The aortic-origin right branch has systemic arterial saturation while the left branch receives venous blood from the pulmonary trunk."
+    },
+    {
+      "id": "q3933",
+      "selected": "D",
+      "reason": "A previously negative specimen drawn before anti-D, weak subsequent reactivity, and eventual disappearance support passive antibody."
+    },
+    {
+      "id": "q3934",
+      "selected": "D",
+      "reason": "Bland CD68-positive sinus cells contain inert particles from lymphatic drainage of a longstanding tattoo; melanoma markers and morphology are absent."
+    },
+    {
+      "id": "q3935",
+      "selected": "A",
+      "reason": "A distal pure sensory loss of lateral forearm sensation with intact musculocutaneous motor function and preserved radial hand sensation localizes the lateral antebrachial cutaneous nerve."
+    },
+    {
+      "id": "q3936",
+      "selected": "E",
+      "reason": "The emergent isomers contain dietary label but were absent from the dose, and processing controls do not generate them. Reconfiguration of labeled molecules is required."
+    },
+    {
+      "id": "q3937",
+      "selected": "D",
+      "reason": "The primary agent is able to decline. The contingency appoints the willing friend without imposing any restriction on sister visits or support."
+    },
+    {
+      "id": "q3938",
+      "selected": "D",
+      "reason": "An anuric patient may still accumulate infected debris and secretions in a defunctionalized bladder. Suprapubic pressure, purulent material passing through the urethra, and intracystic debris localize the source there rather than in the prostate, kidneys or dialysis access."
+    },
+    {
+      "id": "q3939",
+      "selected": "C",
+      "reason": "The actual helical-rim section shows a broad crusted central ulcer and inflamed pale subjacent dermis, without invasive squamous nests, atypical melanocytes or basaloid aggregates. Focal pressure injury fits the painful helical nodule."
+    },
+    {
+      "id": "q3940",
+      "selected": "E",
+      "reason": "Firm lobulated interdental overgrowth persisting after plaque reduction developed after nifedipine, a known gingival adverse effect."
+    },
+    {
+      "id": "q3941",
+      "selected": "C",
+      "reason": "Magnitude of shortening fell from 20 to 16. Four divided by the baseline value of 20 is 20 percent and exceeds the stated cutoff."
+    },
+    {
+      "id": "q3942",
+      "selected": "E",
+      "reason": "Shared reversible serum inhibition of normal-cell TSH responses, with a neonatal recovery as transferred IgG disappears, supports maternal receptor-blocking antibody."
+    },
+    {
+      "id": "q3943",
+      "selected": "C",
+      "reason": "An interstitial concentration that lags the blood change is lower on the steep rise and higher on the steep subsequent fall."
+    },
+    {
+      "id": "q3944",
+      "selected": "E",
+      "reason": "Constitutive water permeability in the thin descending limb lets fluid equilibrate with the medullary gradient. Intact regulated AQP2 in collecting ducts does not restore that loop function."
+    },
+    {
+      "id": "q3945",
+      "selected": "B",
+      "reason": "Five minutes times sqrt(20/99) is 2.25 minutes. The sample-based error falls because 80 percent of the finite target was observed."
+    },
+    {
+      "id": "q3946",
+      "selected": "E",
+      "reason": "Measles-specific IgM is produced by the infant. A smaller rise despite matched sampling indicates less active response beyond the decay of transplacental IgG."
+    },
+    {
+      "id": "q3947",
+      "selected": "B",
+      "reason": "The cord-to-maternal fractional enrichment is 2/4 for DHA and 3/12 for linoleate, a twofold ratio. Absolute mass transfer is unmeasured."
+    },
+    {
+      "id": "q3948",
+      "selected": "D",
+      "reason": "The patient photograph has a broad pale irregular mucosal area along the lateral tongue on the image right, next to the arrowed restored molar, rather than along either gingival margin. Resolution at that contact site after removal of the restoration would support a localized material-associated lichenoid reaction."
+    },
+    {
+      "id": "q3949",
+      "selected": "C",
+      "reason": "The humid cyclist evaporates 0.5 kg less water, removing 1200 kJ less heat and storing 1200 kJ more with the other terms fixed."
+    },
+    {
+      "id": "q3950",
+      "selected": "E",
+      "reason": "Postpartum mechanical pain and symmetric triangular iliac-side SI sclerosis with preserved space and no erosion favor osteitis condensans ilii."
+    },
+    {
+      "id": "q3951",
+      "selected": "E",
+      "reason": "Attenuated acid suppression at unchanged concentration, with restoration after washout, indicates reversible pharmacodynamic tolerance."
+    },
+    {
+      "id": "q3952",
+      "selected": "E",
+      "reason": "Unilateral muscarinic blockade reduces nasal fluid with preserved oral sensation and no immediate allergic syndrome. The blocked efferent step is parasympathetic acetylcholine on secretory cells."
+    },
+    {
+      "id": "q3953",
+      "selected": "B",
+      "reason": "Third-body wear of the metal head after fractured ceramic produces systemic cobalt exposure consistent with dilated cardiomyopathy, hearing loss, neuropathy and hypothyroidism."
+    },
+    {
+      "id": "q3954",
+      "selected": "E",
+      "reason": "Volume and product type are unknown; inspecting both bottles and the actual portion permits separate accounting for preformed retinol and carotenoid while respecting the omega-3 objective."
+    },
+    {
+      "id": "q3955",
+      "selected": "B",
+      "reason": "Immunologic remission can precede clinical remission in PLA2R-associated membranous nephropathy. Recovery of podocyte/barrier structure lags behind the fall in circulating antibody, allowing residual proteinuria."
+    },
+    {
+      "id": "q3956",
+      "selected": "B",
+      "reason": "Absent respiratory effort throughout a pause localizes it to central drive. Opioid escalation and irregular breathing favor medication-associated central apnea over airflow obstruction or Cheyne–Stokes respiration."
+    },
+    {
+      "id": "q3957",
+      "selected": "B",
+      "reason": "Sperm that can bind but cannot penetrate the egg coat accumulate externally and seldom reach the perivitelline space. Removing the coat restores access to the oocyte membrane and permits fusion if later steps are intact."
+    },
+    {
+      "id": "q3958",
+      "selected": "B",
+      "reason": "Proximal jejunal atresia with absent mesentery and distal shortened bowel coiling around a single retrograde vessel is the apple-peel variant."
+    },
+    {
+      "id": "q3959",
+      "selected": "C",
+      "reason": "NAAT detects the targeted gene, which may be present in an individual carrying a toxigenic strain without disease. A negative free-toxin immunoassay does not absolutely exclude infection. Resolution with laxative withdrawal favors another cause here; these results alone do not document clinically relevant toxin action."
+    },
+    {
+      "id": "q3960",
+      "selected": "C",
+      "reason": "Regional completion fractions differ. Estimate each complete count separately: 21/0.70 = 30 and 16/0.40 = 40, totaling 70 versus 60 in the mature comparison week. The relative increase is 10/60 or about 17%."
+    },
+    {
+      "id": "q3961",
+      "selected": "D",
+      "reason": "The sural nerve courses near the Achilles tendon and supplies posterolateral ankle and lateral foot. The intact strength and spared web space, sole, and medial ankle support this sensory localization."
+    },
+    {
+      "id": "q3962",
+      "selected": "C",
+      "reason": "Conductance falls only 8% during contraction versus 25% at matching resting flow. Contraction-specific attenuation is partial, and the data do not identify a particular mediator."
+    },
+    {
+      "id": "q3963",
+      "selected": "B",
+      "reason": "A cilioretinal arteriole fills with the posterior ciliary or choroidal circulation, before ordinary retinal branches. Its perfused sector preserves inner retina, linking spared central vision to the separate arteriole."
+    },
+    {
+      "id": "q3964",
+      "selected": "C",
+      "reason": "Double-label distance divided by 10 days remains 0.8 micrometers/day locally. Tripling the fraction of mineralizing surface triples total-surface formation, from 0.08 to 0.24 in matching units."
+    }
+  ]
+}
