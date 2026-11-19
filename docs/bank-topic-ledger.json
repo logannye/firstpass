@@ -29470,5 +29470,325 @@
   "diagnosis": "Recurrent acute suppurative thyroiditis from a pyriform sinus tract",
   "concept": "Distinguish recurrent bacterial infection confined to the left thyroid from diffuse painful thyroid inflammation and other congenital neck lesions",
   "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3685",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Duct formation within a cutaneous mixed tumor",
+  "concept": "Use the microscopic relation of small lumens to epithelial cords and surrounding matrix to distinguish adnexal ductal differentiation from vascular or stromal spaces",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3686",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Consent to clinical care and a separate forensic blood draw",
+  "concept": "Respond when a capable patient accepts injury care but declines a separately requested evidentiary procedure with no medical indication or applicable compulsory authority",
+  "asks": "communication"
+ },
+ {
+  "id": "q3687",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Appendiceal goblet cell adenocarcinoma",
+  "concept": "Distinguish an infiltrative appendiceal epithelial neoplasm with intracytoplasmic mucin and focal neuroendocrine staining from a conventional neuroendocrine tumor or low-grade mucinous lesion",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3688",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thyroid enlargement after correction of dietary iodine deficiency",
+  "concept": "Interpret discordant short-term nutritional and structural markers after introducing adequately iodized salt into an iodine-deficient population",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3689",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Neutrophil specific granule deficiency",
+  "concept": "Use the distribution of stored antimicrobial proteins in unstimulated cells to distinguish deficient granule formation from a defect limited to release of preformed granules",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3690",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "HTLV-1-associated adult T-cell leukemia/lymphoma",
+  "concept": "Use the distribution of skin and blood disease, mature T-cell phenotype, multilobulated nuclei and hypercalcemia to identify a virally associated lymphoid malignancy",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3691",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Necrotizing sialometaplasia",
+  "concept": "Use preserved lobular architecture and squamous replacement within injured salivary units to distinguish a benign ischemic ulcer from invasive oral carcinoma",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3692",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mechanism of reduced vitamin D availability during phenobarbital therapy",
+  "concept": "Distinguish increased breakdown of a circulating vitamin metabolite from redistribution of the intact molecule by selecting a discriminating tracer observation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3693",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recruitment of macrophages in diffuse tenosynovial giant cell tumor",
+  "concept": "Explain a macrophage-rich recurrent synovial lesion in which the clonal rearrangement occurs only in the minority of cells producing a macrophage survival and recruitment signal",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3694",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Left-sided portal hypertension following pancreatic inflammation",
+  "concept": "Trace splenic outflow through the gastric fundus to explain isolated variceal hemorrhage despite preserved flow in the main portal vein",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3695",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Platelet recovery during caplacizumab therapy",
+  "concept": "Explain how thrombocytopenia can resolve despite persistently severe deficiency of the von Willebrand factor cleaving protease during treatment of immune TTP",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3696",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intrinsic and extrinsic tracers of food calcium",
+  "concept": "Interpret discordant recovery of calcium incorporated into a vegetable during growth and calcium added at serving to evaluate whether an external label accurately tracks absorption of native nutrient",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3697",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Placental malaria with a negative maternal peripheral smear",
+  "concept": "Integrate microscopic material in a placental blood space with discordant maternal and neonatal studies to recognize a pregnancy-associated infection",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3698",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pigment acquired by sweat after it reaches the skin",
+  "concept": "Separate surface coloration associated with chromogenic skin flora from pigment generated by a secretory gland in a patient with apparently colored sweat",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3699",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Protracted bacterial bronchitis in childhood",
+  "concept": "Distinguish sustained bacterial airway infection from asthma and structural or systemic alternatives using chronic wet cough, lower airway findings and an observed response to treatment",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3700",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Entry of dietary fat into intestinal lymphatic capillaries",
+  "concept": "Localize impaired long-chain fat transport to the initial lymphatic endothelial barrier rather than enterocyte assembly or downstream lymph propulsion using measurements in adjacent compartments",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3701",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Complement-dominant renal staining with masked monotypic immunoglobulin deposits",
+  "concept": "Decide which tissue comparison distinguishes limited detection in the original glomerular immunostain from a complement-only lesion accompanying an unrelated circulating monoclonal protein",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q3702",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Telephone notification after an unexpected death",
+  "concept": "Select the immediate communication step when a verified family contact is driving before honest direct notification of a sudden death",
+  "asks": "communication"
+ },
+ {
+  "id": "q3703",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early REM rebound after relief of obstructive sleep disruption",
+  "concept": "Distinguish recovery of a sleep stage previously fragmented by airway obstructions from a new REM-onset disorder using serial polysomnography",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3704",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Age and compensation after a period of reduced food intake",
+  "concept": "Relate a blunted spontaneous increase in food intake to persistent weight loss in otherwise healthy older adults after short-term underfeeding",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3705",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Noncollapsibility of an odds ratio in a balanced randomized study",
+  "concept": "Explain why an unadjusted odds ratio can differ from a common stratum-specific odds ratio despite exact balance on a prognostic variable",
+  "asks": "interpretation of study estimates"
+ },
+ {
+  "id": "q3706",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Specific phobia of blood, injections and injury",
+  "concept": "Distinguish a sustained cue-bound phobia with vasovagal fainting and impairment from panic disorder or fear of an underlying illness",
+  "asks": "psychiatric diagnosis"
+ },
+ {
+  "id": "q3707",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Paratesticular adenomatoid tumor",
+  "concept": "Combine extratesticular localization with bland tubule-like mesothelial architecture to distinguish a solid epididymal neoplasm from other benign paratesticular lesions",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3708",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Typing cardiac amyloid in the presence of a monoclonal protein",
+  "concept": "Recognize when bone-avid tracer uptake cannot establish the precursor of myocardial amyloid without tissue typing",
+  "asks": "diagnostic evidence"
+ },
+ {
+  "id": "q3709",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Feedback control of pancreatic enzyme output during exposure to a dietary amino acid",
+  "concept": "Localize an inhibitory effect of luminal protease on the meal-related CCK response using preserved secretion during direct hormonal stimulation",
+  "asks": "nutrition and enteropancreatic physiology"
+ },
+ {
+  "id": "q3710",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Erythrocyte energy failure in severe post-refeeding hypophosphatemia",
+  "concept": "Predict differential changes in pump-mediated sodium extrusion and peroxide reduction in phosphate-depleted red cells without oxidant stress",
+  "asks": "red-cell metabolism"
+ },
+ {
+  "id": "q3711",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Secondary enteric bacteremia during severe strongyloidiasis",
+  "concept": "Distinguish repeated seeding from the injured intestine from relapse of one persisting bloodstream strain by comparing isolate identity over separate episodes",
+  "asks": "systemic infection"
+ },
+ {
+  "id": "q3712",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pseudoautosomal transmission of SHOX deficiency",
+  "concept": "Explain father-to-son transmission of a variant initially phased to paternal X by exchange within the homologous sex-chromosome region",
+  "asks": "genetic inheritance"
+ },
+ {
+  "id": "q3713",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulmonary lymphatic reserve during rising hydrostatic pressure",
+  "concept": "Quantify the difference between lung preparations in fluid accumulation from separately measured filtration and lymphatic outflow at matched pulmonary vascular pressure",
+  "asks": "pulmonary fluid physiology"
+ },
+ {
+  "id": "q3714",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acquired intercostal lung herniation following thoracic surgery",
+  "concept": "Distinguish a reducible pressure-dependent protrusion of aerated lung through an intercostal defect from fixed pleural or subcutaneous complications",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3715",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Scimitar syndrome with right pulmonary venous drainage to the inferior vena cava",
+  "concept": "Distinguish anomalous venous return associated with a hypoplastic right lung from other causes of a rightward cardiac silhouette.",
+  "asks": "diagnose a pulmonary venous anomaly"
+ },
+ {
+  "id": "q3716",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Period life expectancy in a synthetic cohort",
+  "concept": "Interpret life expectancy at birth calculated using one calendar year of age-specific death rates.",
+  "asks": "interpret a surveillance measure"
+ },
+ {
+  "id": "q3717",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cystic oxyntic glands in fundic gland polyps",
+  "concept": "Identify the structural basis of the dominant spaces in a gastric body polyp on an authentic biopsy.",
+  "asks": "interpret gastric histology"
+ },
+ {
+  "id": "q3718",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing head tilt from translation using semicircular canal signals",
+  "concept": "Determine which sensor supplies an angular-motion cue when two movements produce the same otolith deflection.",
+  "asks": "interpret a vestibular experiment"
+ },
+ {
+  "id": "q3719",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent inhibition of GABA degradation by vigabatrin",
+  "concept": "Identify a reduced metabolic flux following irreversible inhibition of GABA transaminase.",
+  "asks": "predict a tracer result"
+ },
+ {
+  "id": "q3720",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed soreness after unaccustomed eccentric exercise",
+  "concept": "Use the direction and timing of paired measurements to distinguish delayed soreness after mechanical loading from transient lactate increases.",
+  "asks": "interpret paired exercise data"
+ },
+ {
+  "id": "q3721",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective reduction in early-onset neonatal group B streptococcal disease",
+  "concept": "Recognize reduced transmission around delivery as the explanation supported by paired colonization and infant disease data after intrapartum antibiotic prophylaxis.",
+  "asks": "interpret age-specific infection trends"
+ },
+ {
+  "id": "q3722",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dorsal scapular neuropathy and rhomboid denervation",
+  "concept": "Localize a selective deficit of scapular retraction with intact deltoid, trapezius, and serratus anterior.",
+  "asks": "localize a peripheral nerve lesion"
+ },
+ {
+  "id": "q3723",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "EGFR blockade and inappropriate renal magnesium loss",
+  "concept": "Use fractional magnesium excretion to distinguish renal wasting during EGFR blockade from reduced gastrointestinal absorption.",
+  "asks": "identify a transport defect"
+ },
+ {
+  "id": "q3724",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reconsidering a treatment when prior investment weighs on the patient",
+  "concept": "Acknowledge prior effort while helping the patient separate information learned from that effort from costs that cannot be recovered under either option.",
+  "asks": "respond to reluctance to reconsider treatment"
  }
 ]
