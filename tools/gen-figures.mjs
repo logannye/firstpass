@@ -10649,6 +10649,40 @@ function ventricularFrequencyResponse() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="590" height="280" viewBox="0 0 590 280"><rect width="590" height="280" fill="white"/><g fill="#222" font-family="Arial,sans-serif" font-size="14"><text x="18" y="21">Twitch force (% of force at 0.5 Hz)</text>' + ticks + '<polyline fill="none" stroke="#252525" stroke-width="2.5" points="' + points(control) + '"/>' + markers(control, '#252525') + '<polyline fill="none" stroke="#555" stroke-width="2.5" stroke-dasharray="6 4" points="' + points(failing) + '"/>' + markers(failing, 'white') + '<text x="481" y="' + (y(164) + 4) + '">Nonfailing</text><text x="481" y="' + (y(78) + 4) + '">Failing</text>' + rates + '<text x="275" y="269" text-anchor="middle">Stimulation frequency (Hz)</text></g></svg>';
 }
 
+function mesentericArches3564() {
+  const line = (x, y, u, v) => '<path d="M' + x + ' ' + y + ' L' + u + ' ' + v + '"/>';
+  function segment(dx, multiple) {
+    const starts = [24, 66, 108, 150];
+    let paths = line(12, 28, 159, 28);
+    starts.forEach(x => paths += line(x, 28, x, 47));
+    const mids = [45, 87, 129];
+    mids.forEach(x => paths += '<path d="M' + (x - 21) + ' 47 Q' + (x - 14) + ' 62 ' + x + ' 65 Q' + (x + 14) + ' 62 ' + (x + 21) + ' 47"/>');
+    let terminals = mids.map(x => [x, 65]);
+    if (multiple) {
+      const forks = [24, 45, 66, 87, 108, 129, 150];
+      starts.forEach(x => paths += line(x, 47, x, 65));
+      const lower = [];
+      for (let i = 0; i < forks.length - 1; i++) {
+        const x = forks[i] + 10.5;
+        lower.push(x);
+        paths += '<path d="M' + forks[i] + ' 65 Q' + forks[i] + ' 77 ' + x + ' 82 Q' + forks[i + 1] + ' 77 ' + forks[i + 1] + ' 65"/>';
+      }
+      terminals = [];
+      for (let i = 0; i < lower.length - 1; i++) {
+        const x = lower[i] + 10.5;
+        paths += '<path d="M' + lower[i] + ' 82 Q' + lower[i] + ' 93 ' + x + ' 99 Q' + lower[i + 1] + ' 93 ' + lower[i + 1] + ' 82"/>';
+        terminals.push([x, 99]);
+      }
+    }
+    terminals.forEach(([x, y]) => {
+      paths += line(x, y, x, 122);
+      paths += line(x, y, x - 11, 122);
+    });
+    return '<g transform="translate(' + dx + ' 0)"><rect x="11" y="123" width="154" height="15" rx="5" fill="#e1e1e1" stroke="#444"/><g fill="none" stroke="#222" stroke-width="1.8">' + paths + '</g></g>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="440" height="190" viewBox="0 0 440 190"><rect width="440" height="190" fill="white"/>' + segment(20, false) + segment(240, true) + '<g font-family="Arial,sans-serif" font-size="15" text-anchor="middle"><text x="107" y="163">Segment A</text><text x="327" y="163">Segment B</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11050,6 +11084,7 @@ export const FIGURES = {
   'q3443-paced-conduction.svg': conductionAtDifferentRates,
   'q3500-visual-fields.svg': quadrantFields3500,
   'q3523-rate-response.svg': ventricularFrequencyResponse,
+  'q3564-mesenteric-vessels.svg': mesentericArches3564,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
