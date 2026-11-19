@@ -24048,11 +24048,11 @@
   "asks": "predicted finding"
  },
  {
-  "id": "q3007",
+  "id": "q4005",
   "system": "reproductive-endocrine",
   "competency": "medical-knowledge",
-  "diagnosis": "Delayed postprandial hypoglycemia from insulin-binding antibodies",
-  "concept": "Use the timing of free versus total insulin and endogenous secretion to infer delayed release from a circulating binding reservoir",
+  "diagnosis": "Removal of exogenous insulin as kidney function declines",
+  "concept": "Interpret a change in steady-state insulin concentration at an unchanged intravenous infusion rate by comparing measured organ extraction and persistent absence of endogenous insulin secretion",
   "asks": "mechanism"
  },
  {
@@ -24216,12 +24216,12 @@
   "asks": "mechanism"
  },
  {
-  "id": "q3028",
+  "id": "q4006",
   "system": "multisystem",
   "competency": "medical-knowledge",
-  "diagnosis": "Remodeling of a healing surgical incision",
-  "concept": "Predict the changing collagen ratio during replacement of provisional scar matrix",
-  "asks": "predicted tissue change"
+  "diagnosis": "Immediate vascular leakage during a cutaneous wheal",
+  "concept": "Localize transient histamine-induced protein leakage to the venous side of the dermal microcirculation",
+  "asks": "site of vascular response"
  },
  {
   "id": "q3029",
@@ -24240,12 +24240,12 @@
   "asks": "pharmacologic mechanism"
  },
  {
-  "id": "q3031",
+  "id": "q4007",
   "system": "respiratory-renal",
   "competency": "medical-knowledge",
-  "diagnosis": "Acute ureteral obstruction",
-  "concept": "Identify the filtration force directly altered by urinary back pressure in one newly obstructed kidney",
-  "asks": "predicted physiological change"
+  "diagnosis": "Calcific uremic arteriolopathy in advanced kidney disease",
+  "concept": "Relate severe pain and retiform skin necrosis during dialysis to local vascular mineral deposition and thrombosis.",
+  "asks": "predict the microvascular injury"
  },
  {
   "id": "q3032",
@@ -24288,12 +24288,12 @@
   "asks": "physiologic mechanism"
  },
  {
-  "id": "q3037",
+  "id": "q4008",
   "system": "blood-immune",
   "competency": "medical-knowledge",
-  "diagnosis": "Antifibrinolytic action of tranexamic acid",
-  "concept": "Infer which molecular interaction prolongs the survival of formed fibrin during tranexamic acid exposure",
-  "asks": "drug mechanism"
+  "diagnosis": "Restoring tissue factor dependent initiation in factor VII deficiency",
+  "concept": "Identify the clotting reaction directly restored by factor VII replacement in a patient with isolated prolonged prothrombin time.",
+  "asks": "map replacement therapy to a specific pathway"
  },
  {
   "id": "q3038",
@@ -24344,12 +24344,12 @@
   "asks": "physician response"
  },
  {
-  "id": "q3044",
+  "id": "q4011",
   "system": "behavioral-nervous",
   "competency": "medical-knowledge",
-  "diagnosis": "REM sleep behavior disorder",
-  "concept": "Predict the overnight EMG finding from recall and timing of dream enactment",
-  "asks": "predicted physiologic finding"
+  "diagnosis": "Perception of sleep in insomnia",
+  "concept": "Predict an immediate awakening report that distinguishes perceiving scored sleep as wakefulness from difficulty reconstructing duration the next morning",
+  "asks": "predicted observation"
  },
  {
   "id": "q3045",
@@ -24368,12 +24368,12 @@
   "asks": "mechanism"
  },
  {
-  "id": "q3047",
+  "id": "q4025",
   "system": "gastrointestinal",
   "competency": "medical-knowledge",
-  "diagnosis": "Partner stability in colorectal mismatch repair",
-  "concept": "Explain loss of two mismatch-repair proteins from tumor nuclei when the demonstrable defect lies in one binding partner",
-  "asks": "mechanism"
+  "diagnosis": "A gastric polyposis pedigree with a cis-regulatory defect in APC",
+  "concept": "Distinguish altered transcription of one allele from a protein-coding or trans-acting defect in familial proximal gastric polyposis.",
+  "asks": "infer the effect of a noncoding variant"
  },
  {
   "id": "q3048",
@@ -24480,12 +24480,12 @@
   "asks": "predicted finding"
  },
  {
-  "id": "q3061",
+  "id": "q4026",
   "system": "cardiovascular",
   "competency": "patient-care-diagnosis",
-  "diagnosis": "Dihydropyridine-associated dependent edema",
-  "concept": "Identify a medication-related transcapillary pressure change in an ambulatory patient with normal estimated filling pressures and serum albumin",
-  "asks": "diagnosis"
+  "diagnosis": "An adverse effect of oral minoxidil during treatment of resistant hypertension",
+  "concept": "Identify a medication-associated pericardial effusion from the treatment indication, associated hair growth, time course and exclusion of competing causes.",
+  "asks": "identify the cause of a symptomatic effusion"
  },
  {
   "id": "q3062",
@@ -24520,12 +24520,12 @@
   "asks": "mechanism"
  },
  {
-  "id": "q3066",
+  "id": "q4009",
   "system": "social-sciences",
   "competency": "communication",
-  "diagnosis": "Medication identification with low vision",
-  "concept": "Explore the specific access barrier and arrange a consistently usable labeling system",
-  "asks": "physician response"
+  "diagnosis": "Coordinating dialysis and accessible transportation after a schedule change",
+  "concept": "Respond to a defined transportation barrier by coordinating two incompatible schedules with the patient’s permission.",
+  "asks": "choose an appropriate physician response"
  },
  {
   "id": "q3067",
@@ -24560,12 +24560,12 @@
   "asks": "drug mechanism"
  },
  {
-  "id": "q3071",
+  "id": "q4012",
   "system": "biostat-epi",
   "competency": "practice-based-learning",
-  "diagnosis": "Proportionate mortality versus a population mortality rate",
-  "concept": "Choose a denominator that determines whether infection mortality changed when deaths from another cause declined",
-  "asks": "population measurement"
+  "diagnosis": "Years of potential life lost with a fixed reference age",
+  "concept": "Compare premature mortality burden across causes by summing years lost before a specified age rather than simply counting deaths.",
+  "asks": "interpret a community mortality measure"
  },
  {
   "id": "q3072",
@@ -25144,12 +25144,12 @@
   "asks": "site"
  },
  {
-  "id": "q3144",
+  "id": "q4013",
   "system": "cardiovascular",
   "competency": "medical-knowledge",
-  "diagnosis": "Immediate endothelial release of two preformed vascular proteins",
-  "concept": "Infer the shared endothelial storage granule from paired P-selectin surface mobilization and von Willebrand factor release before transcription can occur",
-  "asks": "site"
+  "diagnosis": "Local arteriolar response to venous distention in a dependent limb",
+  "concept": "Separate a local change in precapillary resistance during limb dependency from a systemic pressure reflex using paired limb measurements.",
+  "asks": "interpret local flow measurements"
  },
  {
   "id": "q3145",
@@ -25496,11 +25496,11 @@
   "asks": "ultrastructural finding"
  },
  {
-  "id": "q3188",
+  "id": "q4014",
   "system": "msk-skin",
   "competency": "patient-care-diagnosis",
-  "diagnosis": "Cutaneous orf",
-  "concept": "Interpret the morphology and course of a localized crusted nodule after handling affected sheep",
+  "diagnosis": "Neutrophilic eccrine hidradenitis during induction chemotherapy",
+  "concept": "Identify an acute drug-associated sweat gland reaction from which cutaneous structures are injured, rather than using neutrophilia alone",
   "asks": "clinical diagnosis"
  },
  {
@@ -26480,11 +26480,11 @@
   "asks": "communication response"
  },
  {
-  "id": "q3311",
+  "id": "q4020",
   "system": "respiratory-renal",
   "competency": "medical-knowledge",
-  "diagnosis": "Zone 2 pulmonary blood flow",
-  "concept": "Calculate the effective driving pressure when the alveolar pressure exceeds regional venous pressure",
+  "diagnosis": "Epithelial clearance of alveolar edema",
+  "concept": "Calculate the proportion of alveolar water cleared using concentration of retained protein in serial samples after unilateral lung re-expansion",
   "asks": "physiologic calculation"
  },
  {
@@ -26792,12 +26792,12 @@
   "asks": "mechanism of tissue injury"
  },
  {
-  "id": "q3350",
+  "id": "q4024",
   "system": "respiratory-renal",
   "competency": "medical-knowledge",
-  "diagnosis": "Reduced ammonium excretion in advanced chronic kidney disease",
-  "concept": "Distinguish an acidic urine from adequate total buffered acid excretion during dietary acid production",
-  "asks": "acid-base physiology"
+  "diagnosis": "Dialysis access recirculation",
+  "concept": "Estimate the proportion of previously treated blood returning immediately to a dialyzer from a three-compartment urea comparison",
+  "asks": "physiologic calculation"
  },
  {
   "id": "q3351",
@@ -26832,12 +26832,12 @@
   "asks": "clinical diagnosis"
  },
  {
-  "id": "q3355",
+  "id": "q4015",
   "system": "cardiovascular",
   "competency": "medical-knowledge",
-  "diagnosis": "Respiratory ventricular interdependence from pericardial constriction",
-  "concept": "Interpret opposite changes in simultaneous ventricular systolic pressures as a clue to an external constraint on cardiac filling",
-  "asks": "mechanism from a pressure plot"
+  "diagnosis": "Parallel mitral inflow after central edge-to-edge repair",
+  "concept": "Calculate total instantaneous ventricular inflow from two distinct simultaneous mitral orifices after leaflet approximation using measured average velocity and area",
+  "asks": "valve hemodynamics"
  },
  {
   "id": "q3356",
@@ -27120,20 +27120,20 @@
   "asks": "clinical diagnosis"
  },
  {
-  "id": "q3391",
+  "id": "q4016",
   "system": "behavioral-nervous",
   "competency": "medical-knowledge",
-  "diagnosis": "Context-dependent renewal of a fear response",
-  "concept": "Distinguish return of conditioned fear in a new context from passage of time or a newly aversive encounter",
-  "asks": "learning mechanism"
+  "diagnosis": "Antidepressant discontinuation after interrupted maintenance therapy",
+  "concept": "Distinguish a short-half-life drug discontinuation syndrome from early depressive recurrence using the symptom pattern and time course before and after resuming treatment",
+  "asks": "interpretation"
  },
  {
-  "id": "q3392",
+  "id": "q4023",
   "system": "gastrointestinal",
   "competency": "medical-knowledge",
-  "diagnosis": "Acid inactivation of pancreatic lipase during gastric hypersecretion",
-  "concept": "Separate intraluminal loss of lipase activity from a pancreatic production defect in an adult with fat maldigestion",
-  "asks": "nutrient digestion"
+  "diagnosis": "Meal-stimulated gallbladder emptying in untreated celiac disease",
+  "concept": "Use two dose-response observations to separate loss of an intestinal nutrient signal from altered gallbladder responsiveness in one patient",
+  "asks": "mechanism"
  },
  {
   "id": "q3393",
@@ -27400,12 +27400,12 @@
   "asks": "substrate comparison"
  },
  {
-  "id": "q3426",
+  "id": "q4022",
   "system": "reproductive-endocrine",
   "competency": "medical-knowledge",
-  "diagnosis": "Rebound resorption after an interruption of denosumab",
-  "concept": "Interpret a resorption marker rising above pretreatment levels after interruption of reversible RANKL inhibition",
-  "asks": "drug effect"
+  "diagnosis": "Defective bone mineralization during prolonged etidronate exposure",
+  "concept": "Distinguish a direct effect on mineral deposition from an isolated osteoclast effect by comparing drug-exposed cell-free seeded crystal growth against matched controls",
+  "asks": "bone pharmacology"
  },
  {
   "id": "q3427",
@@ -27440,11 +27440,11 @@
   "asks": "clinical diagnosis"
  },
  {
-  "id": "q3431",
+  "id": "q4019",
   "system": "cardiovascular",
   "competency": "patient-care-diagnosis",
-  "diagnosis": "Tropheryma whipplei endocarditis without intestinal symptoms",
-  "concept": "Recognize an afebrile, culture-negative valve infection from antecedent migratory arthralgia and intracellular material in excised valve macrophages",
+  "diagnosis": "Acquired leaflet thrombosis of a bioprosthetic aortic valve",
+  "concept": "Identify acquired reversible bioprosthetic obstruction from initially normal postoperative function, new leaflet surface material and recovery of leaflet motion",
   "asks": "clinical diagnosis"
  },
  {
@@ -27520,12 +27520,12 @@
   "asks": "receptor physiology"
  },
  {
-  "id": "q3441",
+  "id": "q4017",
   "system": "cardiovascular",
   "competency": "medical-knowledge",
-  "diagnosis": "Rebound sympathetic activity after clonidine withdrawal",
-  "concept": "Identify the autonomic change after interruption of long-term central alpha-2 agonist therapy",
-  "asks": "autonomic pharmacology"
+  "diagnosis": "Fenoldopam and peripheral dopamine-1 mediated vasodilation",
+  "concept": "Use preserved renal flow despite lower arterial pressure and selective receptor blockade to identify a peripheral vasodilator mechanism.",
+  "asks": "identify the vascular pharmacology"
  },
  {
   "id": "q3442",
@@ -27704,12 +27704,12 @@
   "asks": "calculation"
  },
  {
-  "id": "q3464",
+  "id": "q4018",
   "system": "blood-immune",
   "competency": "patient-care-diagnosis",
-  "diagnosis": "Spur-cell anemia of advanced cirrhosis",
-  "concept": "Distinguish acquired membrane lipid–mediated hemolysis from hypersplenism or antibody injury using abnormal survival of previously normal donor erythrocytes",
-  "asks": "diagnosis"
+  "diagnosis": "Congenital hemolytic anemia caused by an unstable hemoglobin variant",
+  "concept": "Distinguish primary instability of the globin molecule from failure of erythrocyte antioxidant defenses or a membrane defect.",
+  "asks": "diagnose a hereditary hemolytic anemia"
  },
  {
   "id": "q3465",
@@ -28072,12 +28072,12 @@
   "asks": "pressure measurement"
  },
  {
-  "id": "q3510",
+  "id": "q4021",
   "system": "multisystem",
   "competency": "medical-knowledge",
-  "diagnosis": "Contribution of human milk lipase to neonatal fat digestion",
-  "concept": "Infer the role of a heat-labile milk component by selective restoration of ester hydrolysis at matched bile salt exposure",
-  "asks": "nutritional physiology"
+  "diagnosis": "Dietary selenomethionine incorporation into ordinary plasma proteins",
+  "concept": "Predict how an independently increased free methionine pool changes incorporation of dietary selenomethionine into albumin if the two amino acids share a route into ordinary protein",
+  "asks": "nutrient handling"
  },
  {
   "id": "q3511",
@@ -28168,12 +28168,12 @@
   "asks": "interpretation of uncertainty"
  },
  {
-  "id": "q3522",
+  "id": "q4010",
   "system": "msk-skin",
   "competency": "medical-knowledge",
-  "diagnosis": "Basic calcium phosphate deposition in a destructive shoulder arthropathy",
-  "concept": "Identify the crystal family associated with a noninflammatory shoulder effusion, rotator cuff loss and submicroscopic calcium-containing particles",
-  "asks": "deposition mechanism"
+  "diagnosis": "Synovial boundary lubrication in an inherited noninflammatory arthropathy",
+  "concept": "Use failure of joint fluid under slow heavily loaded sliding despite matched bulk viscosity to distinguish surface lubrication from fluid-film and cartilage-bulk properties",
+  "asks": "cartilage biomechanics"
  },
  {
   "id": "q3523",

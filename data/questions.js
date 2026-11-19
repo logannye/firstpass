@@ -46162,19 +46162,20 @@ window.STEP1_QUESTIONS = [
     answer: "B"
   },
   {
-    id: "q3007",
+    id: "q4005",
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
-    disciplines: ["physiology", "immunology"],
-    stem: "A 48-year-old woman who has never used insulin has repeated episodes of confusion several hours after carbohydrate-rich meals. During a supervised meal test the glucose concentration initially reaches 182 mg/dL while free insulin remains relatively low. Four hours later, glucose is 38 mg/dL, free insulin is high, and C-peptide has fallen substantially. Total insulin remains markedly elevated at both times. Removing immunoglobulins from the serum removes most of its measured insulin. Which mechanism best explains the delayed fall in glucose?",
-    stemBlocks: [{"type": "paragraph", "text": "A 48-year-old woman who has never used insulin has repeated episodes of confusion several hours after carbohydrate-rich meals. Results of a supervised meal test are shown."}, {"type": "table", "headers": ["Time after meal", "Glucose (mg/dL)", "Free insulin", "C-peptide"], "rows": [["30 minutes", "182", "Low relative to glucose", "Elevated"], ["4 hours", "38", "High despite hypoglycemia", "Much lower than at 30 minutes"]], "rowHeaders": true}, {"type": "paragraph", "text": "Total insulin is markedly elevated at both times. Removing immunoglobulins from the serum removes most of its measured insulin. Which mechanism best explains the delayed fall in glucose?"}],
+    disciplines: ["physiology","pharmacology"],
+    stem: "A 55-year-old woman with longstanding type 1 diabetes undergoes metabolic testing twice, three years apart. During each study a fixed intravenous infusion of labeled insulin is given until its plasma concentration is stable. The same absolute infusion rate is used, and bedside glucose is maintained in the same range with dextrose. At the second visit her glomerular filtration rate has fallen from 86 to 23 mL/min, and the steady plasma concentration of labeled insulin is higher. Liver function is stable, and measured hepatic removal of the tracer per unit of circulating tracer is unchanged. C-peptide remains undetectable. Which change most directly accounts for the higher concentration of the tracer?",
     options: [
-      { label: "A", text: "Accelerated destruction of insulin by the liver" },
-      { label: "B", text: "Delayed dissociation of previously secreted insulin from antibodies" },
-      { label: "C", text: "Increased cell-surface insulin receptor degradation" },
-      { label: "D", text: "Persistent release of newly synthesized insulin from a beta-cell tumor" }
+      { label: "A", text: "Accelerated release of insulin by pancreatic beta cells" },
+      { label: "B", text: "Decreased absorption of insulin from a subcutaneous depot" },
+      { label: "C", text: "Decreased renal extraction and degradation of circulating insulin" },
+      { label: "D", text: "Increased entry of glucose into insulin-sensitive skeletal muscle" },
+      { label: "E", text: "Increased hepatic extraction of circulating insulin" },
+      { label: "F", text: "Increased urinary excretion of intact labeled insulin" }
     ],
-    answer: "B"
+    answer: "C"
   },
   {
     id: "q3008",
@@ -46472,16 +46473,17 @@ window.STEP1_QUESTIONS = [
     answer: "B"
   },
   {
-    id: "q3028",
+    id: "q4006",
     system: "multisystem",
     competency: "medical-knowledge",
-    disciplines: ["pathology", "histology-cell-biology"],
-    stem: "An investigator takes small specimens from separate regions of a patient's long abdominal scar, first when the incision is closed but still pink and then four months later during a planned second operation. Both regions healed without infection. The later specimen has fewer capillaries and withstands a greater stretching force before it tears. Compared with the early specimen, which increase is most likely in the later specimen?",
+    disciplines: ["pathology","physiology","histology-cell-biology"],
+    stem: "A healthy volunteer undergoes an allergy skin test. At the histamine control site, a raised pale wheal appears within minutes, surrounded by flat redness. The saline control remains flat. In a study of the same response, a tracer bound to plasma albumin appears in the interstitial fluid at the site of the wheal. The tracer stops leaking when the local reaction subsides, and no endothelial cells have died. Which part of the local circulation is the most likely source of the leaked tracer?",
     options: [
-      { label: "A", text: "Density of capillary buds" },
-      { label: "B", text: "Fraction of tissue occupied by neutrophils" },
-      { label: "C", text: "Proportion of extracellular matrix composed of fibrin" },
-      { label: "D", text: "Ratio of type I to type III collagen" }
+      { label: "A", text: "Collecting lymphatic vessels" },
+      { label: "B", text: "Dermal arterioles" },
+      { label: "C", text: "Muscular veins" },
+      { label: "D", text: "Postcapillary venules" },
+      { label: "E", text: "Precapillary sphincters" }
     ],
     answer: "D"
   },
@@ -46516,16 +46518,17 @@ window.STEP1_QUESTIONS = [
     answer: "E"
   },
   {
-    id: "q3031",
+    id: "q4007",
     system: "respiratory-renal",
     competency: "medical-knowledge",
-    disciplines: ["physiology"],
-    stem: "A 39-year-old man develops sudden left flank pain that radiates to his groin. A calculus completely occludes the left ureter at its junction with the bladder. The right kidney appears normal. During the first minutes after occlusion, pressure is transmitted up the left collecting system while arterial pressure is maintained. Which increase most directly accounts for reduced filtration in the left kidney at this time?",
+    disciplines: ["pathology","physiology"],
+    stem: "A 59-year-old woman treated with hemodialysis for six years develops deep tenderness in both thighs. Over two weeks, the tender areas become firm, violaceous plaques with an irregular branching outline. An ulcer with a black base has formed in one plaque. Her phosphate has been persistently elevated despite dietary changes. Both feet are warm, and pedal pulses are symmetric. She has had no recent angiography and does not take warfarin. Which process in the affected tissue best explains the progression from pain to necrosis?",
     options: [
-      { label: "A", text: "Glomerular capillary hydrostatic pressure" },
-      { label: "B", text: "Hydrostatic pressure in Bowman space" },
-      { label: "C", text: "Oncotic pressure in Bowman space" },
-      { label: "D", text: "Permeability of the filtration barrier to water" }
+      { label: "A", text: "Arterial embolization of cholesterol crystals from an aortic plaque" },
+      { label: "B", text: "Calcification and thrombosis of small subcutaneous arteries and arterioles" },
+      { label: "C", text: "Excess venous hydrostatic pressure from chronic valvular incompetence" },
+      { label: "D", text: "Inflammatory destruction of large elastic arteries" },
+      { label: "E", text: "Occlusion of a main femoral artery by a fresh thrombus" }
     ],
     answer: "B"
   },
@@ -46606,17 +46609,17 @@ window.STEP1_QUESTIONS = [
     answer: "C"
   },
   {
-    id: "q3037",
+    id: "q4008",
     system: "blood-immune",
     competency: "medical-knowledge",
-    disciplines: ["pharmacology", "physiology"],
-    stem: "A woman with postpartum hemorrhage receives tranexamic acid while the cause of bleeding is being treated. In a study of the drug, adding it to plasma leaves the time required to form a fibrin clot nearly unchanged. When tissue plasminogen activator is added to the clot, dissolution is substantially delayed. Which interaction is most directly inhibited by the drug?",
+    disciplines: ["pharmacology","physiology"],
+    stem: "A 14-year-old girl with recurrent epistaxis and heavy menstrual bleeding is assessed before surgery. Her platelet count, fibrinogen and activated partial thromboplastin time are normal. The prothrombin time is prolonged and corrects when her plasma is mixed with normal plasma. A factor assay shows activity of factor VII below 5%, with normal activities of factors II, V and X. Recombinant activated factor VII is given. At a site where subendothelial tissue factor is exposed, which reaction can the newly formed complex most directly catalyze?",
     options: [
-      { label: "A", text: "Antithrombin binding to thrombin" },
-      { label: "B", text: "Fibrinogen binding to platelet glycoprotein IIb/IIIa" },
-      { label: "C", text: "Plasminogen binding to fibrin" },
-      { label: "D", text: "Thrombin binding to fibrinogen" },
-      { label: "E", text: "Vitamin K binding to its recycling enzyme" }
+      { label: "A", text: "Activation of plasminogen to plasmin" },
+      { label: "B", text: "Cleavage of fibrinogen into fibrin monomers" },
+      { label: "C", text: "Conversion of factor X into factor Xa" },
+      { label: "D", text: "Cross-linking of adjacent fibrin strands" },
+      { label: "E", text: "Inactivation of factors Va and VIIIa" }
     ],
     answer: "C"
   },
@@ -46710,19 +46713,19 @@ window.STEP1_QUESTIONS = [
     answer: "C"
   },
   {
-    id: "q3044",
+    id: "q4011",
     system: "behavioral-nervous",
     competency: "medical-knowledge",
-    disciplines: ["behavioral-sciences", "physiology"],
-    stem: "A 69-year-old man has begun calling out and making vigorous arm movements in the last few hours of the night. His spouse wakes him during an episode, and he immediately describes a dream that matches the movements she observed. He has no daytime sleep attacks and no evening urge to move his legs. Which finding during overnight polysomnography would best account for these episodes?",
+    disciplines: ["behavioral-sciences","physiology"],
+    stem: "A 44-year-old woman reports poor sleep despite a regular schedule and eight hours in bed each night. She lies quietly for long periods and remembers hearing a clock at several points overnight. She feels tired at work but seldom falls asleep unintentionally. Across three home studies, she estimates each morning that she slept two to three hours. Scoring of EEG, eye movements and chin electromyography from those same nights shows sleep onset within 15–22 minutes, 6.7–7.1 hours of sleep and ordinary progression through non-REM and REM stages. The studies show few respiratory events or movement-related arousals. A researcher wants to distinguish experiencing some intervals of sleep as wakefulness from difficulty estimating their length the next morning. On a fourth night, standardized signals briefly awaken her from different EEG-verified stages. Immediately after each signal she reports whether she was awake or asleep just before it. Which result would most strongly support the first explanation?",
     options: [
-      { label: "A", text: "Loss of the normal rise in muscle tone on awakening" },
-      { label: "B", text: "Periodic leg movements during non-REM sleep" },
-      { label: "C", text: "Persistent chin muscle activity during REM sleep" },
-      { label: "D", text: "Repeated awakenings from deep slow-wave sleep" },
-      { label: "E", text: "Shortened latency to the first REM period" }
+      { label: "A", text: "Consistent recognition of preceding sleep during N2, followed only the next morning by a short total estimate" },
+      { label: "B", text: "Frequent reports of having been awake immediately before signals delivered during established N2 sleep" },
+      { label: "C", text: "Higher morning estimates on nights with longer total recording times, with no difference in immediate reports" },
+      { label: "D", text: "Similar subjective and recorded estimates of the time elapsed between scheduled signals" },
+      { label: "E", text: "Usual reports of being awake when signaled during EEG-confirmed wakefulness" }
     ],
-    answer: "C"
+    answer: "B"
   },
   {
     id: "q3045",
@@ -46756,19 +46759,18 @@ window.STEP1_QUESTIONS = [
     answer: "B"
   },
   {
-    id: "q3047",
+    id: "q4025",
     system: "gastrointestinal",
     competency: "medical-knowledge",
-    disciplines: ["genetics", "pathology", "histology-cell-biology"],
-    stem: "A 46-year-old woman undergoes resection of a right-sided colon cancer. Her sister had endometrial cancer before age 50. The resected tumor lacks nuclear staining for both MSH2 and MSH6. Adjacent normal epithelium, lymphocytes and stromal cells stain for both proteins on the same sections. Tumor sequencing detects biallelic inactivation of MSH2, but the MSH6 coding sequence is intact. The laboratory also detects MSH6 messenger RNA. The other two routinely examined mismatch-repair proteins are present in the malignant nuclei. A repeat stain using a separate block gives identical results. Which mechanism best reconciles the MSH6 sequencing and staining results?",
+    disciplines: ["genetics","pathology"],
+    stem: "Several generations of a family have numerous polyps in the body and fundus of the stomach, with relative sparing of the antrum. Some affected relatives developed gastric adenocarcinoma. Colonoscopy shows no diffuse colorectal polyposis. The affected relatives share a germline substitution in a promoter of APC but have intact APC coding sequences. In nonneoplastic gastric mucosa, an informative sequence marker distinguishes transcripts arising from each inherited chromosome. The chromosome bearing the substitution accounts for only 12% of APC transcripts, although both copies are equally abundant in genomic DNA. Which defect best accounts for this result?",
     options: [
-      { label: "A", text: "Absence of mismatch-repair proteins from all proliferating cells" },
-      { label: "B", text: "Deletion of both MSH6 coding alleles" },
-      { label: "C", text: "Destabilization after loss of a heterodimer partner" },
-      { label: "D", text: "Failure of the antibody reagent to bind MSH6 in this specimen" },
-      { label: "E", text: "Silencing of MSH6 transcription throughout the tumor" }
+      { label: "A", text: "Accelerated degradation of proteins carrying a mutant APC amino acid sequence" },
+      { label: "B", text: "Decreased initiation of transcription from the APC copy linked to the substitution" },
+      { label: "C", text: "Deletion of the APC-bearing chromosome from most sampled cells" },
+      { label: "D", text: "Reduced abundance of a diffusible activator that acts equally on both normal promoters" }
     ],
-    answer: "C"
+    answer: "B"
   },
   {
     id: "q3048",
@@ -46970,20 +46972,18 @@ window.STEP1_QUESTIONS = [
     answer: "D"
   },
   {
-    id: "q3061",
+    id: "q4026",
     system: "cardiovascular",
     competency: "patient-care-diagnosis",
-    disciplines: ["pharmacology", "physiology"],
-    stem: "A 67-year-old woman returns one month after her antihypertensive regimen was changed. Blood pressure has improved, but both ankles swell by evening. The swelling is nearly gone when she wakes in the morning. There is no orthopnea, dyspnea or weight gain. Jugular venous pressure is normal, and the lungs are clear. Creatinine and serum albumin are normal, and urinalysis shows no protein. Her echocardiogram shows normal ventricular function and filling pressures. Which recently added medication most likely explains the edema by dilating precapillary arterioles more than the corresponding venules?",
+    disciplines: ["pharmacology","pathology"],
+    stem: "A 49-year-old woman with resistant hypertension develops exertional dyspnea six weeks after another oral antihypertensive was added to her beta blocker and loop diuretic. She has gained weight and noticed coarser hair growing over her cheeks and forearms. Echocardiography shows a new circumferential pericardial effusion, normal left ventricular systolic function and no chamber collapse. Serum creatinine and TSH are normal. She has no fever, arthralgias or pleuritic chest pain. The effusion decreases after the new medication is withdrawn. Which exposure most likely accounts for the findings?",
     options: [
       { label: "A", text: "Amlodipine" },
-      { label: "B", text: "Chlorthalidone" },
-      { label: "C", text: "Lisinopril" },
-      { label: "D", text: "Losartan" },
-      { label: "E", text: "Metoprolol" },
-      { label: "F", text: "Spironolactone" }
+      { label: "B", text: "Hydralazine" },
+      { label: "C", text: "Minoxidil" },
+      { label: "D", text: "Spironolactone" }
     ],
-    answer: "A"
+    answer: "C"
   },
   {
     id: "q3062",
@@ -47048,17 +47048,17 @@ window.STEP1_QUESTIONS = [
     answer: "C"
   },
   {
-    id: "q3066",
+    id: "q4009",
     system: "social-sciences",
     competency: "communication",
     disciplines: ["behavioral-sciences"],
-    stem: "A 76-year-old woman with macular degeneration takes two medicines each morning and one at bedtime. She accurately describes why she takes each medicine and when to take it. She keeps her morning and evening medicines on separate shelves and has used the same routine for years. Her daughter checks the list against the clinic record each time a medicine is changed. Her pharmacy recently changed suppliers, and two tablets that used to look different are now nearly identical. When she brings the bottles to the visit, she can open them herself but cannot read the small print on either label. She says, “I keep bringing the bottles into a bright room, but lately I still can't tell which one I'm holding. I don't want my son to have to come over twice a day.” Which response by the physician is most appropriate?",
+    stem: "A patient receiving in-center hemodialysis has shortened two treatments since the center changed his afternoon shift. He depends on a wheelchair-accessible shared ride. The driver must leave before the new session ends. He knows why the full treatment matters and has called both services, but each tells him to ask the other to change its schedule. He says, “The new time works for me if I can get home, but I can’t fix this by making the same calls again.” Which response by the physician would best address his concern?",
     options: [
-      { label: "A", text: "“Could you ask your son to take over the medicines so you do not need to check the bottles?”" },
-      { label: "B", text: "“Could you list the reasons for the medicines again before we decide what needs to change?”" },
-      { label: "C", text: "“Let's see which labels you can reliably use by touch, sight, or sound and arrange them with your pharmacist.”" },
-      { label: "D", text: "“Would a printed timetable with the names and doses give you more confidence about the schedule?”" },
-      { label: "E", text: "“Would you be willing to memorize the new tablets by their shape and color?”" }
+      { label: "A", text: "“Could we go over the risks of leaving early so you can decide whether to stay?”" },
+      { label: "B", text: "“Have you considered moving to home dialysis so you would no longer have to travel?”" },
+      { label: "C", text: "“Let’s ask our social worker to speak with the center and the ride service together, with your permission, and check which times work for you.”" },
+      { label: "D", text: "“Please call the ride service again tomorrow and ask to speak to someone else.”" },
+      { label: "E", text: "“Would you be willing to keep the shorter treatments while we see how your next labs look?”" }
     ],
     answer: "C"
   },
@@ -47126,19 +47126,18 @@ window.STEP1_QUESTIONS = [
     answer: "D"
   },
   {
-    id: "q3071",
+    id: "q4012",
     system: "biostat-epi",
     competency: "practice-based-learning",
-    disciplines: [],
-    stem: "A county health department reports that infections accounted for 5% of all deaths during one year and 10% during the next. The county had 60 deaths from infection in each year. Its population was stable, and follow-up provided 120,000 person-years in each year. During the second year there were fewer deaths from other causes. Case definitions and completeness of reporting did not change. Which statement about these data is correct?",
+    disciplines: ["behavioral-sciences"],
+    stem: "A county compares two causes of death using years of potential life lost before age 75. For this calculation, a death after the reference age contributes zero years. During one year, cause X accounts for two deaths at age 35 and eight at age 80. Cause Y accounts for four deaths at age 60 and four at age 70. The census population used for both causes is identical. Which comparison is correct?",
     options: [
-      { label: "A", text: "The annual incidence of infection doubled" },
-      { label: "B", text: "The case-fatality proportion of infection was unchanged" },
-      { label: "C", text: "The infection-specific mortality rate was unchanged" },
-      { label: "D", text: "The overall mortality rate doubled" },
-      { label: "E", text: "The prevalence of infection doubled" }
+      { label: "A", text: "Cause X contributes fewer years because eight of its deaths occurred after age 75" },
+      { label: "B", text: "Cause X contributes more years because it accounts for more deaths" },
+      { label: "C", text: "Cause Y contributes more years because all its deaths occurred before age 75" },
+      { label: "D", text: "The two causes contribute the same total years despite different numbers of deaths" }
     ],
-    answer: "C"
+    answer: "D"
   },
   {
     id: "q3072",
@@ -48241,19 +48240,19 @@ window.STEP1_QUESTIONS = [
     answer: "B"
   },
   {
-    id: "q3144",
+    id: "q4013",
     system: "cardiovascular",
     competency: "medical-knowledge",
-    disciplines: ["histology-cell-biology", "physiology", "immunology"],
-    stem: "Cultured human endothelial cells are briefly exposed to histamine. Within minutes, P-selectin appears at the luminal cell surface and long von Willebrand factor strands appear outside the cells. The response persists when new protein synthesis is blocked before stimulation. It disappears if regulated secretory granules are depleted beforehand. Which intracellular structure most likely supplied both proteins for this rapid response?",
+    disciplines: ["physiology"],
+    stem: "A healthy volunteer lies supine while one forearm is lowered and the other stays level with the heart. Arterial and venous pressures measured locally in the dependent hand each increase by approximately the same amount, leaving their difference nearly unchanged. Skin temperature and heart rate are stable. Steady cutaneous blood flow falls in the dependent hand but remains unchanged in the other hand. Which local change best accounts for the lower flow despite the nearly unchanged driving pressure?",
     options: [
-      { label: "A", text: "Alpha granules of platelets" },
-      { label: "B", text: "Constitutive rough endoplasmic reticulum" },
-      { label: "C", text: "Dense granules of platelets" },
-      { label: "D", text: "Peroxisomes" },
-      { label: "E", text: "Weibel-Palade bodies" }
+      { label: "A", text: "A reduction in blood viscosity limited to the dependent hand" },
+      { label: "B", text: "A reduction in local precapillary tone caused by venular distention" },
+      { label: "C", text: "An increase in precapillary arteriolar resistance in the dependent hand" },
+      { label: "D", text: "Recruitment of additional parallel capillary pathways without other resistance changes" },
+      { label: "E", text: "Systemic arteriolar dilation affecting the two hands equally" }
     ],
-    answer: "E"
+    answer: "C"
   },
   {
     id: "q3145",
@@ -48915,20 +48914,19 @@ window.STEP1_QUESTIONS = [
     answer: "A"
   },
   {
-    id: "q3188",
+    id: "q4014",
     system: "msk-skin",
     competency: "patient-care-diagnosis",
-    disciplines: ["microbiology", "pathology"],
-    stem: "A 30-year-old veterinary assistant examines several lambs with sores around their mouths. She has a shallow abrasion on her forearm. A week later, a papule develops at that site. Over the next 10 days it becomes a raised nodule. A clinical photograph is shown. The lesion is mildly tender, and there is no fever, regional lymphadenopathy or spreading redness. Which diagnosis is most likely?",
+    disciplines: ["pathology","pharmacology","histology-cell-biology"],
+    stem: "A 38-year-old woman receiving induction chemotherapy with cytarabine and daunorubicin for acute myeloid leukemia develops fever and several tender red plaques on her face and upper trunk. Cultures are obtained and empiric antimicrobial therapy is started. A skin biopsy shows necrosis of coiled secretory epithelia deep in the dermis, with neutrophils clustered around the injured structures. Nearby hair follicles are intact. There are no atypical myeloid cells, fungal hyphae or organisms in vessels on repeated sections. Bacterial and fungal tissue cultures remain negative. Which diagnosis best explains the biopsy pattern?",
     options: [
-      { label: "A", text: "Cat-scratch disease" },
-      { label: "B", text: "Cutaneous sporotrichosis" },
-      { label: "C", text: "Herpetic whitlow" },
-      { label: "D", text: "Orf" },
-      { label: "E", text: "Ulceroglandular tularemia" }
+      { label: "A", text: "Disseminated invasive fungal infection" },
+      { label: "B", text: "Leukemia cutis" },
+      { label: "C", text: "Neutrophilic eccrine hidradenitis" },
+      { label: "D", text: "Suppurative bacterial folliculitis" },
+      { label: "E", text: "Sweet syndrome" }
     ],
-    answer: "D",
-    media: { src: "img/q3188-cutaneous-lesion.jpg", alt: "A localized reddish-purple raised lesion has a rough, partly crusted surface and a lobulated border on hair-bearing skin." }
+    answer: "C"
   },
   {
     id: "q3189",
@@ -50799,18 +50797,17 @@ window.STEP1_QUESTIONS = [
     answer: "A"
   },
   {
-    id: "q3311",
+    id: "q4020",
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["physiology"],
-    stem: "An isolated ventilated lung is perfused with blood. In one region, local pulmonary arterial pressure is 22 cm H₂O, alveolar pressure is 14 cm H₂O, and local pulmonary venous pressure is 8 cm H₂O. Investigators lower the venous pressure to 4 cm H₂O without changing arterial or alveolar pressure. Measured flow in this region does not change. What is the effective pressure gradient driving flow at the end of the experiment?",
+    stem: "A 29-year-old man develops pulmonary edema in the right lung after drainage of a large pneumothorax that had been present for several days. Mechanical ventilation is required. During the next two hours his oxygenation improves. Undiluted fluid sampled from the same affected region initially contains 4.1 g/dL of protein and two hours later contains 5.0 g/dL. Plasma protein concentration remains stable. Over this short interval, assume that little additional fluid enters the alveoli and that the protein already present in the affected airspaces is retained while water is absorbed. Approximately what percentage of the initial alveolar fluid volume has been cleared over the two hours?",
     options: [
-      { label: "A", text: "4 cm H₂O" },
-      { label: "B", text: "8 cm H₂O" },
-      { label: "C", text: "10 cm H₂O" },
-      { label: "D", text: "14 cm H₂O" },
-      { label: "E", text: "18 cm H₂O" },
-      { label: "F", text: "22 cm H₂O" }
+      { label: "A", text: "0%" },
+      { label: "B", text: "18%" },
+      { label: "C", text: "22%" },
+      { label: "D", text: "50%" },
+      { label: "E", text: "82%" }
     ],
     answer: "B"
   },
@@ -51399,19 +51396,19 @@ window.STEP1_QUESTIONS = [
     media: { src: "img/q3349-feet.jpg", alt: "An infant’s foot has blackened areas at the tips of the toes, dark discoloration near the ankle and peeling skin over the heel." }
   },
   {
-    id: "q3350",
+    id: "q4024",
     system: "respiratory-renal",
     competency: "medical-knowledge",
-    disciplines: ["nutrition", "physiology", "biochemistry"],
-    stem: "A 62-year-old man with advanced chronic kidney disease takes part in a metabolic study. He has no diarrhea, takes no alkali, and has a stable glomerular filtration rate of 19 mL/min/1.73 m². His diet supplies a fixed daily amount of sulfur-containing amino acids. Compared with a matched person eating the same diet, his serum bicarbonate is lower. Both participants receive the same quantities of sodium and potassium, and neither has a urinary tract infection. To verify that a single spot specimen does not account for the result, the investigators collect all urine over a second closely supervised day with the same findings. His urine pH is 5.0, but his complete 24-hour collection contains much less ammonium. Titratable acid excretion is similar and urinary bicarbonate is negligible in both participants. Which statement best explains how he can be retaining acid despite an acidic urine?",
+    disciplines: ["physiology"],
+    stem: "A 61-year-old man receiving hemodialysis has a diminishing reduction in systemic urea across treatments despite completing each session. The dialyzer and prescribed pump rates have remained the same. During a period of steady operation, urea nitrogen is 60 mg/dL in systemic arterial blood, 48 mg/dL in blood entering the dialyzer, and 20 mg/dL in blood returning from it. The inlet draws from a mixture of untreated systemic blood and recently treated blood from the return needle. No intravenous fluid is entering the access. Based on these measurements, what percentage of blood in the inlet line has already passed through the dialyzer on this circuit?",
     options: [
-      { label: "A", text: "Acidic urine prevents proximal glutamine metabolism in both participants" },
-      { label: "B", text: "Daily acid loss depends solely on the lowest urine pH achieved" },
-      { label: "C", text: "Fewer acid equivalents are carried out bound to urinary ammonia" },
-      { label: "D", text: "More filtered bicarbonate is lost in the urine" },
-      { label: "E", text: "Oxidation of dietary sulfur-containing amino acids produces an alkali load" }
+      { label: "A", text: "20%" },
+      { label: "B", text: "30%" },
+      { label: "C", text: "58%" },
+      { label: "D", text: "70%" },
+      { label: "E", text: "80%" }
     ],
-    answer: "C"
+    answer: "B"
   },
   {
     id: "q3351",
@@ -51475,20 +51472,19 @@ window.STEP1_QUESTIONS = [
     answer: "B"
   },
   {
-    id: "q3355",
+    id: "q4015",
     system: "cardiovascular",
     competency: "medical-knowledge",
-    disciplines: ["physiology", "pathology"],
-    stem: "A 59-year-old man has progressive ankle swelling, early satiety and exertional fatigue. The jugular venous pressure is elevated. Echocardiography shows preserved left ventricular ejection fraction, biatrial enlargement and no hemodynamically important valvular lesion. The team considers a stiff myocardium and external restriction of the heart as possible causes. During spontaneous breathing, catheter tips in both ventricles measure peak systolic pressure at the same time. The graph is shown. Heart rate remains stable, and the patient has no wheeze or large respiratory swings in esophageal pressure. Which mechanism best explains the difference between the two ventricular responses?",
+    disciplines: ["physiology","gross-anatomy-embryology"],
+    stem: "A 71-year-old woman undergoes repair of mitral regurgitation by joining the centers of the anterior and posterior leaflets with a clip. During diastole, blood now passes from the left atrium to the left ventricle through two separate openings on opposite sides of the clip. At one instant of early filling, their planimetered areas are 1.5 and 1.0 cm². At that same instant the spatially averaged velocity perpendicular to each opening is 80 cm/s, directed into the ventricle. Assume the measurements cover each opening completely. What is the total instantaneous volume flow across the repaired mitral valve?",
     options: [
-      { label: "A", text: "A fixed mitral inflow obstruction independently limiting left atrial emptying" },
-      { label: "B", text: "A rigid pericardial envelope increasing competition between the ventricles for space" },
-      { label: "C", text: "An acute fall in left ventricular contractility during each inspiration" },
-      { label: "D", text: "Equal transmission of intrathoracic pressure changes to both ventricular chambers" },
-      { label: "E", text: "Symmetric loss of myocardial compliance without an external volume constraint" }
+      { label: "A", text: "40 mL/s" },
+      { label: "B", text: "80 mL/s" },
+      { label: "C", text: "100 mL/s" },
+      { label: "D", text: "120 mL/s" },
+      { label: "E", text: "200 mL/s" }
     ],
-    answer: "B",
-    media: { src: "img/q3355-respiratory-pressure.svg", alt: "At inspiration, the right ventricular peak rises 7–8 mm Hg above its initial value while the left ventricular peak falls 11–12 mm Hg. Both return to baseline in expiration." }
+    answer: "E"
   },
   {
     id: "q3356",
@@ -52024,31 +52020,32 @@ window.STEP1_QUESTIONS = [
     answer: "E"
   },
   {
-    id: "q3391",
+    id: "q4016",
     system: "behavioral-nervous",
     competency: "medical-knowledge",
-    disciplines: ["behavioral-sciences"],
-    stem: "A 29-year-old woman with a longstanding fear of dogs attends a course of exposure therapy. In one quiet room she repeatedly approaches the same calm dog without harm. By the final visit she can stand next to it with little distress. The same afternoon, she encounters that dog at the same distance in a different room. Her fear returns despite no growling, sudden movement or change in the handler. When she returns to the treatment room minutes later, she again reports little fear. Which feature of learning best explains this pattern?",
+    disciplines: ["behavioral-sciences","pharmacology"],
+    stem: "A 38-year-old woman has been well for a year on once-daily extended-release venlafaxine after a major depressive episode. Because her luggage is lost, she misses three consecutive doses. Within two days she develops nausea, dizziness, vivid dreams and brief shocklike sensations when she moves her eyes. She is worried by the symptoms but still enjoys her trip, and she has no sustained low mood, fever, clonus or new drug exposure. The symptoms resolve over the two days after she obtains her usual prescription and resumes the same dose. Her previous depressive episode had developed over weeks with progressive anhedonia and hopelessness. Which explanation best accounts for this episode?",
     options: [
-      { label: "A", text: "Acquisition of a new fear association after an aversive encounter" },
-      { label: "B", text: "Context-dependent retrieval of extinction learning" },
-      { label: "C", text: "Generalization of extinction across different settings" },
-      { label: "D", text: "Spontaneous recovery caused by a prolonged extinction-to-test interval" }
+      { label: "A", text: "A new major depressive episode precipitated by travel" },
+      { label: "B", text: "A rapid fall in exposure during interruption of chronic antidepressant treatment" },
+      { label: "C", text: "An acute dystonic reaction to resumed treatment" },
+      { label: "D", text: "Excess serotonergic stimulation from a medication interaction" },
+      { label: "E", text: "Hypomania triggered by reintroduction of an antidepressant" }
     ],
     answer: "B"
   },
   {
-    id: "q3392",
+    id: "q4023",
     system: "gastrointestinal",
     competency: "medical-knowledge",
-    disciplines: ["nutrition", "biochemistry", "physiology"],
-    stem: "A 46-year-old woman has recurrent postbulbar ulcers and bulky, oily stools. Endoscopy shows no villous atrophy. A study finds markedly elevated gastric acid output and a persistently acidic duodenal lumen after a fat-containing test meal. Lipase activity measured immediately in pancreatic juice collected at the duct outlet is normal. In samples taken farther down the duodenum, lipase activity is very low despite a normal amount of immunoreactive enzyme protein. During a second test after control of gastric acid secretion, downstream lipase activity rises and substantially more dietary triglyceride is digested without a rise in the amount of enzyme delivered by the pancreas. Which mechanism most directly explains the change?",
+    disciplines: ["physiology","nutrition"],
+    stem: "A 35-year-old woman with newly diagnosed celiac disease undergoes a physiologic study before and after a year of dietary treatment. At the first visit she has flattened duodenal villi. Her gallbladder empties poorly after a liquid fat meal, and serial samples show a small postprandial increase in plasma cholecystokinin. At the later visit, a biopsy shows mucosal healing. The identical meal produces a larger hormone response and greater gallbladder emptying. On a separate fasting day at each visit, several concentrations of intravenous cholecystokinin produce nearly identical gallbladder ejection fractions at corresponding concentrations. Fasting gallbladder volumes are comparable, and imaging shows a patent cystic duct. Which change best accounts for the improved response to the meal in this patient?",
     options: [
-      { label: "A", text: "Decreased acid-mediated inactivation of secreted pancreatic lipase" },
-      { label: "B", text: "Increased delivery of pancreatic lipase from newly recruited acinar cells" },
-      { label: "C", text: "Increased intestinal uptake of intact triglycerides" },
-      { label: "D", text: "Increased synthesis of brush-border enteropeptidase" },
-      { label: "E", text: "Restoration of pancreatic lipase release from an inactive zymogen" }
+      { label: "A", text: "Enhanced release of cholecystokinin by proximal intestinal I cells after exposure to dietary lipid" },
+      { label: "B", text: "Greater responsiveness of gallbladder muscle to a given circulating cholecystokinin concentration" },
+      { label: "C", text: "Increased gastric secretion of gastrin as the direct signal for gallbladder contraction" },
+      { label: "D", text: "Increased retention of bile because of greater resistance in the cystic duct" },
+      { label: "E", text: "Recovery of secretin release as the direct stimulus for gallbladder smooth muscle" }
     ],
     answer: "A"
   },
@@ -52556,17 +52553,16 @@ window.STEP1_QUESTIONS = [
     answer: "B"
   },
   {
-    id: "q3426",
+    id: "q4022",
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
-    disciplines: ["pharmacology", "pathology", "physiology"],
-    stem: "A 67-year-old woman with osteoporosis received regular denosumab injections for four years. Her fasting serum C-terminal telopeptide of type I collagen was 0.46 ng/mL before treatment and 0.07 ng/mL during treatment. A move interrupts her scheduled visits, and she receives no replacement osteoporosis medication. Eleven months after her last dose the marker is 0.91 ng/mL, measured by the same assay. Her current glomerular filtration rate is similar to pretreatment and on-treatment values. Her weight has been stable and she continues to walk the same distance each day. She has had no recent fracture, takes no glucocorticoid, and has not started a second antiresorptive or anabolic agent. All three measurements were made on fasting samples obtained in the morning. Her calcium intake, serum calcium, phosphate, 25-hydroxyvitamin D and parathyroid hormone are similar to the pretreatment values. Which process best accounts for the direction of the late marker change?",
+    disciplines: ["pharmacology","pathology","biochemistry"],
+    stem: "Archived biopsies from patients treated continuously with etidronate for Paget disease show excess unmineralized osteoid. One hypothesis is that all of the change arises indirectly from suppression of osteoclast activity. Another is that the drug can impede deposition of new mineral directly, an effect that may persist even where osteoblasts continue to make matrix. Researchers place equal amounts of preformed hydroxyapatite seed crystals in identical cell-free chambers at the same calcium, phosphate and pH. The solutions favor growth of existing crystals. Etidronate is added to one chamber and vehicle to the other. Which result would favor a direct block of mineral deposition over an effect limited to osteoclasts?",
     options: [
-      { label: "A", text: "Continued suppression of osteoclast formation by retained drug bound to hydroxyapatite" },
-      { label: "B", text: "Increased osteoblast secretion of intact type I procollagen" },
-      { label: "C", text: "Increased renal retention of circulating collagen fragments" },
-      { label: "D", text: "Renewed RANKL-dependent osteoclast activity after antibody effect wanes" },
-      { label: "E", text: "Secondary hyperparathyroidism from a new dietary calcium deficit" }
+      { label: "A", text: "Equal accretion on existing seeds but fewer spontaneously formed seeds in a separately prepared vehicle sample" },
+      { label: "B", text: "Equal mineral accretion in both chambers despite slower turnover in the patients’ biopsies" },
+      { label: "C", text: "Greater accretion of calcium phosphate onto seeds in the etidronate chamber" },
+      { label: "D", text: "Less accretion of calcium phosphate onto seeds in the etidronate chamber" }
     ],
     answer: "D"
   },
@@ -52633,20 +52629,19 @@ window.STEP1_QUESTIONS = [
     answer: "B"
   },
   {
-    id: "q3431",
+    id: "q4019",
     system: "cardiovascular",
     competency: "patient-care-diagnosis",
-    disciplines: ["microbiology", "pathology", "histology-cell-biology"],
-    stem: "A 62-year-old man is referred for progressive dyspnea and a new diastolic murmur. For four years he has had intermittent pain and swelling in different knees, wrists and ankles, with complete relief between attacks. Several evaluations found no erosions or rheumatoid factor. He reports a recent unintentional weight loss but has had no diarrhea, abdominal pain or fever. Echocardiography shows a severely regurgitant aortic valve with an irregular mobile lesion. Three sets of routine blood cultures collected before antimicrobial therapy are negative. The valve is replaced because of heart failure. Sections of the lesion contain numerous foamy macrophages filled with granular material that stains with periodic acid–Schiff after diastase treatment. Acid-fast stains are negative and no fungal forms are seen. Which organism most likely accounts for the valvular disease?",
+    disciplines: ["pathology","physiology"],
+    stem: "A 75-year-old woman had a tissue aortic valve implanted four months ago. At discharge, all three leaflets opened freely and the mean transvalvular gradient was 9 mm Hg. She now reports breathlessness, and the gradient is 29 mm Hg at a similar heart rate and stroke volume. Gated CT shows smooth, low-attenuation thickening on the aortic face of two leaflets with restricted opening. The sewing ring is stable. Repeated blood cultures are negative and inflammatory markers are normal. She subsequently receives anticoagulation for newly documented atrial fibrillation. Six weeks later the thickening is no longer visible, all three leaflets open freely and the gradient is 11 mm Hg. Which diagnosis best explains the transient obstruction?",
     options: [
-      { label: "A", text: "Bartonella henselae" },
-      { label: "B", text: "Candida parapsilosis" },
-      { label: "C", text: "Coxiella burnetii" },
-      { label: "D", text: "Mycobacterium avium complex" },
-      { label: "E", text: "Streptococcus gallolyticus" },
-      { label: "F", text: "Tropheryma whipplei" }
+      { label: "A", text: "Bioprosthetic leaflet thrombosis" },
+      { label: "B", text: "Calcific structural valve degeneration" },
+      { label: "C", text: "Infective prosthetic valve endocarditis" },
+      { label: "D", text: "Patient-prosthesis mismatch" },
+      { label: "E", text: "Subvalvular fibrous pannus" }
     ],
-    answer: "F"
+    answer: "A"
   },
   {
     id: "q3432",
@@ -52785,19 +52780,19 @@ window.STEP1_QUESTIONS = [
     answer: "A"
   },
   {
-    id: "q3441",
+    id: "q4017",
     system: "cardiovascular",
     competency: "medical-knowledge",
-    disciplines: ["pharmacology", "physiology"],
-    stem: "A 60-year-old man with resistant hypertension routinely takes clonidine and amlodipine. During an admission for vomiting he continues to receive amlodipine, but the clonidine tablets are omitted for two days. His vomiting resolves after intravenous fluid replacement. His blood pressure remains near its outpatient range through the first night. The following evening he develops a headache, hand tremor and profuse sweating while resting in bed. His pulse is 124/min and blood pressure is 214/116 mm Hg. ECG shows sinus tachycardia. He had been afebrile with stable blood pressure on admission. He has no history of alcohol or sedative use, and the hospital record shows no sympathomimetic administration. Plasma norepinephrine obtained during the episode is substantially higher than on an earlier stable outpatient measurement. Which change most likely accounts for this rise?",
+    disciplines: ["pharmacology","physiology"],
+    stem: "An intravenous infusion lowers arterial pressure in a patient with severe hypertension. During the infusion renal plasma flow increases while renal venous pressure remains unchanged. An isolated human renal resistance vessel also relaxes in response to the drug. The response persists during beta-adrenergic blockade and during inhibition of nitric oxide synthase, but disappears when a dopamine-1 receptor antagonist is added. Which drug best accounts for these findings?",
     options: [
-      { label: "A", text: "Decreased sympathetic outflow after activation of medullary alpha-2 receptors" },
-      { label: "B", text: "Increased central sympathetic discharge after withdrawal of alpha-2 agonism" },
-      { label: "C", text: "Increased norepinephrine spillover after inhibition of presynaptic catecholamine reuptake" },
-      { label: "D", text: "Loss of peripheral alpha-1 blockade with no change in sympathetic nerve activity" },
-      { label: "E", text: "Reflex sympathetic activation from a fall in arterial pressure during ongoing vasodilation" }
+      { label: "A", text: "Clevidipine" },
+      { label: "B", text: "Esmolol" },
+      { label: "C", text: "Fenoldopam" },
+      { label: "D", text: "Labetalol" },
+      { label: "E", text: "Sodium nitroprusside" }
     ],
-    answer: "B"
+    answer: "C"
   },
   {
     id: "q3442",
@@ -53135,20 +53130,19 @@ window.STEP1_QUESTIONS = [
     answer: "B"
   },
   {
-    id: "q3464",
+    id: "q4018",
     system: "blood-immune",
     competency: "patient-care-diagnosis",
-    disciplines: ["pathology", "biochemistry"],
-    stem: "A 55-year-old woman with advanced cirrhosis develops worsening fatigue and jaundice. She has no bleeding, her reticulocyte count is 9.4%, serum LDH and indirect bilirubin are elevated, and the direct antiglobulin test is negative. Repeated testing shows no new red cell alloantibody. An endoscopic examination fails to identify an active bleeding source. Her anemia returns soon after a compatible red-cell transfusion. A reference laboratory follows donor cells identified by a red cell antigen absent in the patient. The donor cells initially have normal morphology, then acquire irregularly spaced projections of unequal length before their numbers decline. Membrane studies show an increased ratio of free cholesterol to phospholipid in circulating red cells. Her sister has a normal blood film, and the patient had no anemia before developing advanced liver disease. Which diagnosis best accounts for this pattern?",
+    disciplines: ["biochemistry","genetics","pathology"],
+    stem: "A 14-year-old girl and her father have lifelong intermittent jaundice and mild splenomegaly. Both have reticulocytosis and negative direct antiglobulin tests. Supravital staining of the girl's red cells shows inclusions made of denatured hemoglobin. Her quantitative G6PD activity is normal on repeat testing months after an episode. To study the cause, a laboratory isolates hemoglobin from the patient and a healthy control, removes cell membranes and enzymes, and places equal amounts of the purified proteins in identical buffered solutions. A substantial fraction of the patient's hemoglobin precipitates with mild heating while the control preparation remains soluble. Which disorder best explains the findings?",
     options: [
-      { label: "A", text: "Anemia of chronic inflammation" },
+      { label: "A", text: "Erythrocyte G6PD deficiency" },
       { label: "B", text: "Hereditary spherocytosis" },
-      { label: "C", text: "Hypersplenism without an acquired erythrocyte membrane abnormality" },
-      { label: "D", text: "Microangiopathic hemolytic anemia" },
-      { label: "E", text: "Spur-cell hemolytic anemia" },
-      { label: "F", text: "Warm autoimmune hemolytic anemia" }
+      { label: "C", text: "Pyruvate kinase deficiency" },
+      { label: "D", text: "Unstable hemoglobin-associated hemolytic anemia" },
+      { label: "E", text: "Warm autoimmune hemolytic anemia" }
     ],
-    answer: "E"
+    answer: "D"
   },
   {
     id: "q3465",
@@ -53824,19 +53818,19 @@ window.STEP1_QUESTIONS = [
     answer: "C"
   },
   {
-    id: "q3510",
+    id: "q4021",
     system: "multisystem",
     competency: "medical-knowledge",
-    disciplines: ["nutrition", "biochemistry", "physiology"],
-    stem: "Investigators compare two aliquots of the same human milk in a model of the small intestine of a preterm infant. One aliquot is gently stored and the other is pasteurized. The amount and fatty acid composition of triglyceride in each aliquot are identical before the experiment. Both receive the same pancreatic secretion, pH and concentration of bile salts. Fewer free long-chain fatty acids appear from labeled milk triglyceride after pasteurization. Adding a purified milk protein to that aliquot restores liberation of the fatty acids, but its effect is small when bile salts are withheld. In a separate experiment the protein also releases labeled fatty acids from triglyceride in the presence of bile salts alone. Which activity is supplied by the added protein?",
+    disciplines: ["nutrition","biochemistry"],
+    stem: "A nutrition study compares two labeled sources of selenium. Plasma albumin gains more isotope after selenomethionine than after selenate, although glutathione peroxidase activity changes little. One proposed explanation is that selenomethionine enters the ordinary methionine pool used for protein synthesis. In a follow-up experiment, hepatocytes receive a fixed extracellular concentration of labeled selenomethionine. In the second condition, the intracellular supply of unlabeled methionine is increased without changing the intracellular amount of labeled selenomethionine, albumin synthesis rate or sulfur amino acid turnover. Which result would most directly support the proposed route?",
     options: [
-      { label: "A", text: "Binding pancreatic lipase at the lipid-water interface without intrinsic hydrolytic activity" },
-      { label: "B", text: "Cleavage of phospholipids at the second acyl position" },
-      { label: "C", text: "Emulsification of lipid droplets by an amphipathic bile salt" },
-      { label: "D", text: "Hydrolysis of apolipoprotein peptide bonds at the lipid interface" },
-      { label: "E", text: "Hydrolysis of triglyceride ester bonds by a milk lipase" }
+      { label: "A", text: "A higher isotope fraction at albumin methionine positions after the unlabeled methionine pool expands" },
+      { label: "B", text: "A lower isotope fraction at albumin methionine positions after the unlabeled methionine pool expands" },
+      { label: "C", text: "An unchanged isotope fraction in albumin despite a large fall in the labeled-to-unlabeled precursor ratio" },
+      { label: "D", text: "Appearance of isotope exclusively at cysteine positions of newly synthesized albumin" },
+      { label: "E", text: "Greater release of labeled selenium from preexisting albumin at unchanged incorporation into new albumin" }
     ],
-    answer: "E"
+    answer: "B"
   },
   {
     id: "q3511",
@@ -54006,19 +54000,19 @@ window.STEP1_QUESTIONS = [
     answer: "B"
   },
   {
-    id: "q3522",
+    id: "q4010",
     system: "msk-skin",
     competency: "medical-knowledge",
-    disciplines: ["pathology", "histology-cell-biology"],
-    stem: "An 82-year-old woman has slowly progressive swelling and loss of movement in her dominant shoulder. She reports intermittent discomfort that seems modest compared with the radiographic joint destruction. A prior examination documented a large rotator cuff tear. The humeral head now lies superiorly, and there is extensive joint surface damage with periarticular calcification. Aspiration yields 65 mL of blood-tinged fluid containing 550 leukocytes/mm³. Microbial cultures are negative. No birefringent crystals are seen by compensated polarized microscopy, including on repeat examination by an experienced observer. An alizarin red stain reveals dense calcium-containing aggregates. Electron diffraction of isolated particles shows a mineral pattern like that in bone. Which material most likely contributes to this process?",
+    disciplines: ["pathology","physiology","biochemistry"],
+    stem: "A 13-year-old girl has congenital flexion contractures of several fingers and progressive painless swelling of both knees. The aspirated knee fluid contains few leukocytes and no crystals. Her affected brother has the same biallelic loss-of-function variants in a gene encoding a glycoprotein normally secreted into synovial fluid. In a laboratory test, aliquots of patient and control fluid are adjusted to the same bulk viscosity. Each is placed between two identical cartilage surfaces. When the surfaces slide slowly under a high load, friction is much greater with the patient's fluid. Adding a small amount of the missing glycoprotein restores low friction without changing bulk viscosity. Which function of the glycoprotein best explains the result?",
     options: [
-      { label: "A", text: "Basic calcium phosphate" },
-      { label: "B", text: "Calcium oxalate" },
-      { label: "C", text: "Calcium pyrophosphate dihydrate" },
-      { label: "D", text: "Cholesterol" },
-      { label: "E", text: "Monosodium urate" }
+      { label: "A", text: "Anchoring cartilage to underlying subchondral bone" },
+      { label: "B", text: "Coating contacting cartilage surfaces with a low-friction molecular layer" },
+      { label: "C", text: "Generating an osmotic swelling pressure within cartilage matrix" },
+      { label: "D", text: "Increasing bulk fluid viscosity enough to separate moving surfaces" },
+      { label: "E", text: "Reinforcing the collagen network against tensile strain" }
     ],
-    answer: "A"
+    answer: "B"
   },
   {
     id: "q3523",
