@@ -1,0 +1,258 @@
+{
+  "range": [
+    3445,
+    3484
+  ],
+  "reviewedRevision": "4bcde3f51f0ede5c2fb3b74d3bdc6989c110a208",
+  "reviewedAt": "2026-11-19T02:48:28Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "ddb21553696919ccf824837572a6131365455db069a13e2084d60b947080c947",
+  "sourceChecks": {
+    "total": 235,
+    "printedFirstAidPage": 163,
+    "caseOrSupplementalSource": 72
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 57,
+    "quartiles": [
+      77,
+      100,
+      126
+    ],
+    "maximum": 144,
+    "optionMedian": 7,
+    "choices": {
+      "5": 23,
+      "6": 6,
+      "4": 11
+    },
+    "figures": 4,
+    "tables": 2,
+    "labs": 0,
+    "competencies": {
+      "communication": 3,
+      "medical-knowledge": 25,
+      "practice-based-learning": 2,
+      "patient-care-diagnosis": 10
+    },
+    "systems": {
+      "social-sciences": 3,
+      "behavioral-nervous": 5,
+      "gastrointestinal": 3,
+      "blood-immune": 4,
+      "biostat-epi": 2,
+      "multisystem": 4,
+      "msk-skin": 4,
+      "reproductive-endocrine": 6,
+      "respiratory-renal": 6,
+      "cardiovascular": 3
+    },
+    "licensedClinicalImages": 4,
+    "originalDrawings": 0
+  },
+  "blindReview": [
+    {
+      "id": "q3445",
+      "selected": "C",
+      "reason": "Address the patient through her usual communication board, ask what she wants to know and whether she wants her mother involved. Limited speech does not establish inability to decide."
+    },
+    {
+      "id": "q3446",
+      "selected": "C",
+      "reason": "The witnesses document preserved arousal, learned social behavior and immediate registration. Loss of events experienced during intoxication localizes to encoding/consolidation into lasting episodic memory."
+    },
+    {
+      "id": "q3447",
+      "selected": "B",
+      "reason": "Loss of biliary phosphatidylcholine reduces protection against the detergent action of bile salts in MDR3/ABCB4 deficiency, injuring small bile ducts despite patent extrahepatic drainage."
+    },
+    {
+      "id": "q3448",
+      "selected": "A",
+      "reason": "The central erythrocyte in the actual film contains a tetrad with occasional ring forms elsewhere. Babesia carried in transfused RBCs explains the delayed febrile DAT-negative hemolysis."
+    },
+    {
+      "id": "q3449",
+      "selected": "C",
+      "reason": "All 12 known cases recorded as >100 are exactly the positives at the strict 100-unit cutoff, so sensitivity is 12/80 = 15%. Their further distribution above that bound is unavailable."
+    },
+    {
+      "id": "q3450",
+      "selected": "B",
+      "reason": "Both detected variants were transmitted together on the paternal homolog; this panel identifies a single affected inherited allele and does not exclude a second undetected maternal variant."
+    },
+    {
+      "id": "q3451",
+      "selected": "A",
+      "reason": "Acute spinal shock initially suppresses segmental detrusor reflexes, resulting in retention and absent contraction with filling. Later reflex responses after a suprasacral lesion are a different phase."
+    },
+    {
+      "id": "q3452",
+      "selected": "C",
+      "reason": "The current depressive syndrome has three concurrent hypomanic-type features without a distinct activated episode; this supports major depression with mixed features."
+    },
+    {
+      "id": "q3453",
+      "selected": "E",
+      "reason": "Septate filaments in external canal debris, predominant itching and an intact drum without deeper invasion support superficial otomycosis."
+    },
+    {
+      "id": "q3454",
+      "selected": "D",
+      "reason": "Long-term very high tea intake with diffuse axial osteosclerosis, ossified ligament insertions and interosseous membrane calcification supports excess fluoride exposure."
+    },
+    {
+      "id": "q3455",
+      "selected": "D",
+      "reason": "Actual nests of vacuolated cells within pink stroma contain discrete luminal and intracellular secretions. With invasive growth and diastase-resistant PAS material this supports secretory breast carcinoma."
+    },
+    {
+      "id": "q3456",
+      "selected": "A",
+      "reason": "The earlier infection provided time to develop type-specific circulating IgG and transfer it through the placenta. A primary episode near delivery leaves less of this preexisting antibody in the newborn. Maternal IgM does not cross efficiently and postnatal milk cannot explain differences already present during delivery."
+    },
+    {
+      "id": "q3457",
+      "selected": "C",
+      "reason": "New pleural neutrophilia and E. coli growth in a known hepatic hydrothorax without pneumonia meet the pattern of spontaneous bacterial empyema, even with uninfected ascites."
+    },
+    {
+      "id": "q3458",
+      "selected": "B",
+      "reason": "Uromodulin from the thick ascending limb can trap uropathogenic bacteria in filaments and encourage elimination in urine, fitting antiadhesion without loss of viability or complement."
+    },
+    {
+      "id": "q3459",
+      "selected": "D",
+      "reason": "N-acetylcysteine reduces disulfide links between mucin chains, yielding additional free sulfhydryls and reduced viscosity while DNA and water content remain unchanged."
+    },
+    {
+      "id": "q3460",
+      "selected": "D",
+      "reason": "Net reabsorption is 2.4, 2.9, 3.2 and 3.2 mmol/min. The sustained 3.2 value under increased delivery identifies the observed plateau."
+    },
+    {
+      "id": "q3461",
+      "selected": "A",
+      "reason": "This mesenteric-border lesion shares bowel muscle and intestinal mucosa, consistent with an ileal duplication cyst, typically supplied together with adjacent bowel."
+    },
+    {
+      "id": "q3462",
+      "selected": "D",
+      "reason": "A full hypomanic syndrome persists beyond a short-acting antidepressant’s physiologic effects without mania-level impairment. It can count in classification of bipolar II illness."
+    },
+    {
+      "id": "q3463",
+      "selected": "B",
+      "reason": "Net fluid retained is 2.0 L. Subtract the 0.55 L plasma rise and unchanged intracellular volume to obtain 1.45 L accumulating outside the vasculature."
+    },
+    {
+      "id": "q3464",
+      "selected": "E",
+      "reason": "In severe cirrhosis donor cells acquire irregular acanthocytic projections and an excess cholesterol-to-phospholipid ratio before hemolysis. This supports acquired spur-cell anemia."
+    },
+    {
+      "id": "q3465",
+      "selected": "B",
+      "reason": "hCG activates testicular Leydig-cell LH receptors despite pituitary gonadotropin suppression. This permits higher local testosterone at matched serum concentrations."
+    },
+    {
+      "id": "q3466",
+      "selected": "C",
+      "reason": "Rapid, clustered flushing, headache, palpitations and peppery tuna in several diners with response to H1 blockade support histamine-mediated scombroid poisoning."
+    },
+    {
+      "id": "q3467",
+      "selected": "C",
+      "reason": "Ectopic posterior pituitary, hypoplastic anterior lobe and noncontinuous stalk are the imaging triad of pituitary stalk interruption syndrome, consistent with combined hormone deficits."
+    },
+    {
+      "id": "q3468",
+      "selected": "C",
+      "reason": "Splenic marginal-zone B cells normally respond promptly to repetitive polysaccharide antigens. Prior protein-specific memory and long-lived plasma-cell function may be retained after splenectomy."
+    },
+    {
+      "id": "q3469",
+      "selected": "C",
+      "reason": "The actual micrograph shows widespread green around densely packed extravascular tumor cells, with vessel linings marked principally by red. The abundant ligand-bearing surfaces are therefore available for contact with neighboring macrophages."
+    },
+    {
+      "id": "q3470",
+      "selected": "C",
+      "reason": "Warmth increases high-volume low-extraction flow bypassing nutritive loops. Faster arterial-to-venous passage and higher venous oxygen support opening cutaneous arteriovenous anastomoses."
+    },
+    {
+      "id": "q3471",
+      "selected": "D",
+      "reason": "Only recipient dendritic cells, recipient HLA-DR, donor-derived peptide and responding CD4 cells are present. This demonstrates recipient class II presentation of a donor HLA fragment."
+    },
+    {
+      "id": "q3472",
+      "selected": "B",
+      "reason": "Most household pairs will be concordant for water source and will contribute little information to the matched exposure estimate. Fewer discordant pairs reduce precision. The matching-induced loss of exposure contrast does not alone predict the direction of a point-estimate change."
+    },
+    {
+      "id": "q3473",
+      "selected": "D",
+      "reason": "Neutralizing FGF23 increases proximal tubular phosphate retention and the renal threshold. With stable intake and filtration, fasting plasma phosphate should also rise."
+    },
+    {
+      "id": "q3474",
+      "selected": "B",
+      "reason": "At nearly identical immediate RR intervals of 440 or 460 ms, a longer prior interval (1080 or 1100) predicts QRS wider than 140 ms versus 92–94 ms. This long-short sequence fits Ashman aberrancy during atrial fibrillation."
+    },
+    {
+      "id": "q3475",
+      "selected": "B",
+      "reason": "Watching the segment she chooses and asking what she noticed clarifies the part that concerns her without imposing a color-focused interpretation."
+    },
+    {
+      "id": "q3476",
+      "selected": "A",
+      "reason": "A type IV collagen determinant absent from the native Alport basement membrane can elicit an alloantibody after transplantation, producing linear graft GBM IgG with crescentic injury."
+    },
+    {
+      "id": "q3477",
+      "selected": "D",
+      "reason": "The vertical right-sided course with an arch over the right main bronchus is azygos continuation; its arch normally empties into the superior vena cava."
+    },
+    {
+      "id": "q3478",
+      "selected": "C",
+      "reason": "The upper enrollment age limits direct generalizability, without proving increased harm or absent benefit. Address that uncertainty alongside her priorities."
+    },
+    {
+      "id": "q3479",
+      "selected": "F",
+      "reason": "Weakness pulling a raised arm down and back with poor posterior axillary fold contraction localizes to latissimus dorsi and the thoracodorsal nerve."
+    },
+    {
+      "id": "q3480",
+      "selected": "A",
+      "reason": "The lower-pH, higher-PCO2, higher-base-deficit sample is umbilical arterial blood carrying the fetus's metabolic products toward the placenta."
+    },
+    {
+      "id": "q3481",
+      "selected": "C",
+      "reason": "The upper esophageal island has gastric-type columnar foveolae and glands amid otherwise normal intervening esophagus, fitting heterotopic gastric mucosa."
+    },
+    {
+      "id": "q3482",
+      "selected": "C",
+      "reason": "Skeletal muscle membrane injury during daptomycin exposure releases creatine kinase and filterable myoglobin, producing heme positivity without urinary erythrocytes."
+    },
+    {
+      "id": "q3483",
+      "selected": "C",
+      "reason": "Washed platelets provide factor V from alpha granules despite undetectable plasma activity; neutralization removes the factor Va cofactor for Xa-mediated thrombin generation."
+    },
+    {
+      "id": "q3484",
+      "selected": "E",
+      "reason": "Severe DLCO reduction, characteristic CT findings, precapillary hemodynamics and edema after pulmonary vasodilation point to obstruction of small pulmonary veins."
+    }
+  ]
+}
