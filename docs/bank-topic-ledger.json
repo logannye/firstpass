@@ -25950,5 +25950,325 @@
   "diagnosis": "Reduced dynamic obstruction from negative inotropy in hypertrophic cardiomyopathy",
   "concept": "Explain an observed fall in the systolic outflow gradient on disopyramide under matched heart rate and loading conditions.",
   "asks": "explain a drug effect"
+ },
+ {
+  "id": "q3245",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fibrous pannus narrowing a mechanical aortic prosthesis",
+  "concept": "Predict the tissue type responsible for slowly progressive, dense circumferential subprosthetic obstruction despite therapeutic anticoagulation",
+  "asks": "finding"
+ },
+ {
+  "id": "q3246",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Extrarenal chloride depletion from sweat in cystic fibrosis",
+  "concept": "Distinguish heat-associated sweat chloride depletion from inherited renal salt wasting through volume findings and renal chloride conservation",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3247",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Direct AV nodal drug action in the denervated donor heart",
+  "concept": "Compare a baroreflex-dependent nodal response with direct adenosine receptor effects after recent cardiac transplantation",
+  "asks": "finding"
+ },
+ {
+  "id": "q3248",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prandial insulin action before intestinal nutrient delivery",
+  "concept": "Explain the timing of glucose excursions after a solid meal in insulin-treated diabetes with gastric dysmotility",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3249",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Sensitivity of a clinical referral pathway when images cannot be interpreted",
+  "concept": "Count unreadable examinations according to the actual referral rule and use all independently verified cases in the sensitivity denominator",
+  "asks": "calculation"
+ },
+ {
+  "id": "q3250",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endogenous galactose production during dietary restriction",
+  "concept": "Distinguish continued formation of galactose within the body from residual food intake or inadequate conversion of an infused tracer",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3251",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Synovial chondromatosis with multiple intra-articular bodies",
+  "concept": "Infer the origin of recurrent cartilaginous loose bodies in a joint with preserved articular surfaces",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3252",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Resolving conflicting home tube-feeding instructions",
+  "concept": "Identify how differing instructions are actually being used before constructing one shared plan with patient and caregiver",
+  "asks": "response"
+ },
+ {
+  "id": "q3253",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Systemic beta blockade from an ophthalmic preparation",
+  "concept": "Identify a nonoral drug as the cause of new sinus slowing and bronchoconstriction temporally linked to ocular dosing",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q3254",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iron-containing granules in circulating erythrocytes",
+  "concept": "Distinguish peripheral clustered iron-positive particles from retained nuclear material and ribosomal aggregates",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q3255",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anabolic window during intermittent teriparatide therapy",
+  "concept": "Relate the early divergence of formation and resorption markers to intermittent stimulation of PTH receptors in osteoporosis.",
+  "asks": "interpret time-dependent skeletal response"
+ },
+ {
+  "id": "q3256",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bile acid diarrhea after gallbladder removal",
+  "concept": "Determine how increased fecal bile acids and improvement with a sequestrant explain postprandial water loss without generalized fat malabsorption.",
+  "asks": "intestinal secretory mechanism"
+ },
+ {
+  "id": "q3257",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Benign phyllodes tumor of the breast",
+  "concept": "Distinguish a rapidly enlarging biphasic breast neoplasm by leaflike stromal projections, cellularity and a pushing border.",
+  "asks": "integrate course and surgical tissue"
+ },
+ {
+  "id": "q3258",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Biphasic anaphylaxis without re-exposure",
+  "concept": "Distinguish a second systemic allergic episode after full clinical recovery from a continuous reaction or an immediate response to a second exposure.",
+  "asks": "interpret immune response timing"
+ },
+ {
+  "id": "q3259",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Exploring a request to document an invisible illness",
+  "concept": "Elicit the intended audience and purpose of a requested explanatory letter before writing conclusions or assuming the patient seeks an employment restriction.",
+  "asks": "understand the purpose of a patient request"
+ },
+ {
+  "id": "q3260",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Myocardial stunning after transient coronary occlusion",
+  "concept": "Distinguish reversible postischemic systolic dysfunction from chronic low-flow adaptation and irreversible loss of contractile tissue.",
+  "asks": "interpret perfusion and function over time"
+ },
+ {
+  "id": "q3261",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Subepithelial collagen deposition in microscopic colitis",
+  "concept": "Infer the material in an abnormal superficial band on colonic biopsy despite unremarkable endoscopic mucosa.",
+  "asks": "interpret a stained tissue section"
+ },
+ {
+  "id": "q3262",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulmonary injury from marrow fat after a long-bone fracture",
+  "concept": "Relate delayed hypoxemia, neurologic change and cutaneous findings after skeletal trauma to microvascular obstruction and inflammatory lung injury.",
+  "asks": "integrate pulmonary and systemic findings"
+ },
+ {
+  "id": "q3263",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cerebral redistribution in fetal growth restriction",
+  "concept": "Predict paired placental and fetal cerebral arterial resistance changes during adaptation to chronic placental insufficiency.",
+  "asks": "interpret paired Doppler measurements"
+ },
+ {
+  "id": "q3264",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postprandial rumination syndrome",
+  "concept": "Use meal-linked retrograde flow following an increase in gastric pressure to distinguish regurgitation from vomiting or failed esophageal transit.",
+  "asks": "interpret clinical history and pressure observations"
+ },
+ {
+  "id": "q3265",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Minor histocompatibility antigens after HLA-matched transplantation",
+  "concept": "Infer why donor T cells distinguish healthy pretransplant host cells from donor cells even though their classical HLA alleles match",
+  "asks": "immune recognition"
+ },
+ {
+  "id": "q3266",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Capacity to appoint a health care agent",
+  "concept": "Assess a proposed agent designation separately from a patient's ability to make a complex treatment decision",
+  "asks": "next physician action"
+ },
+ {
+  "id": "q3267",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Attenuated delayed hypersensitivity during severe malnutrition",
+  "concept": "Infer reversible impairment of antigen-specific cellular recall from paired skin responses during nutritional rehabilitation",
+  "asks": "immune response"
+ },
+ {
+  "id": "q3268",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interface injury in lichen planus",
+  "concept": "Relate a flexural eruption and basal keratinocyte apoptosis to cytotoxic T-cell injury",
+  "asks": "cellular mechanism"
+ },
+ {
+  "id": "q3269",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transient myocardial hypertrophy in an infant of a diabetic mother",
+  "concept": "Diagnose a perinatal cardiac phenotype from growth pattern, hypoglycemia, septal thickening and spontaneous regression",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3270",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Sézary syndrome",
+  "concept": "Integrate erythroderma, adenopathy and concordant clonal blood and skin CD4 populations",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3271",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bilateral cortical border-zone ischemia",
+  "concept": "Identify low-flow cerebral injury from arm-predominant proximal deficits after prolonged hypotension",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3272",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Conus medullaris syndrome",
+  "concept": "Localize early bilateral sacral sensory and sphincter deficits with combined long-tract and segmental findings",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3273",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meal-dependent absorption of ziprasidone",
+  "concept": "Separate the effect of meal energy from fat content and elimination as determinants of oral drug exposure",
+  "asks": "pharmacokinetic interpretation"
+ },
+ {
+  "id": "q3274",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Two-source estimation of unreported cases",
+  "concept": "Use linked and independent surveillance lists to estimate the number of cases missed by both",
+  "asks": "estimated case count"
+ },
+ {
+  "id": "q3275",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dialysis-related osteoarticular amyloidosis",
+  "concept": "Identify the retained low-molecular-weight protein in osteoarticular deposits after prolonged dialysis",
+  "asks": "composition of a deposit"
+ },
+ {
+  "id": "q3276",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Anti-HMGCR immune-mediated necrotizing myopathy",
+  "concept": "Distinguish ongoing statin-associated autoimmunity from a self-limited toxic reaction using the clinical course and muscle pathology",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q3277",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alcohol-associated sleep-disordered breathing",
+  "concept": "Infer diminished pharyngeal dilator activity from airway pressure and airflow changes after evening alcohol intake",
+  "asks": "mechanism of airflow limitation"
+ },
+ {
+  "id": "q3278",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sorbitol exposure in hereditary fructose intolerance",
+  "concept": "Trace a sugar alcohol in a liquid medication to the accumulating substrate in a child with biallelic ALDOB variants",
+  "asks": "metabolic conversion"
+ },
+ {
+  "id": "q3279",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Epithelial lipid inclusions in nephrotic urine",
+  "concept": "Explain how heavy glomerular protein leakage produces cholesterol-rich droplets in shed urinary epithelial cells",
+  "asks": "origin of a urinary finding"
+ },
+ {
+  "id": "q3280",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Neural requirement for cochlear implantation",
+  "concept": "Determine why an implant can bypass acoustic hair-cell transduction but requires a functioning neural path to the brainstem",
+  "asks": "site of signal transmission"
+ },
+ {
+  "id": "q3281",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hedgehog signaling in basal cell carcinoma",
+  "concept": "Connect a basaloid skin tumor and loss of ligand-independent pathway restraint to the pharmacologic target of vismodegib",
+  "asks": "drug target"
+ },
+ {
+  "id": "q3282",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Osmotic demyelination after rapid correction of chronic hyponatremia",
+  "concept": "Predict the direction of brain cell water movement from slow recovery of previously depleted organic osmolytes",
+  "asks": "cell volume mechanism"
+ },
+ {
+  "id": "q3283",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cortisol permissiveness for vascular catecholamine response",
+  "concept": "Separate vascular responsiveness to infused norepinephrine from mineralocorticoid volume effects during isolated cortisol deficiency",
+  "asks": "physiologic effect"
+ },
+ {
+  "id": "q3284",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oropharyngeal drug exposure during inhaled corticosteroid therapy",
+  "concept": "Relate altered airway deposition with a spacer to fewer local fungal infections at the same prescribed dose",
+  "asks": "drug delivery mechanism"
  }
 ]
