@@ -1,0 +1,259 @@
+{
+  "range": [
+    3965,
+    4004
+  ],
+  "reviewedRevision": "cc152786350ec97e02bdd165e06f76f8b0b41617",
+  "reviewedAt": "2026-11-19T05:28:37Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion q3005–q4004 in batches of 40, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "d17a2ab258e995aa496a5f6709dbb7863286be987425b1a7e276b612bd444f28",
+  "sourceChecks": {
+    "total": 239,
+    "printedFirstAidPage": 116,
+    "caseOrSupplementalSource": 123
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 56,
+    "quartiles": [
+      84,
+      108,
+      128
+    ],
+    "maximum": 151,
+    "optionMedian": 7,
+    "choices": {
+      "5": 31,
+      "4": 5,
+      "6": 4
+    },
+    "figures": 3,
+    "tables": 4,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "communication": 3,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "human-development": 1,
+      "social-sciences": 3,
+      "respiratory-renal": 5,
+      "multisystem": 4,
+      "blood-immune": 4,
+      "reproductive-endocrine": 6,
+      "gastrointestinal": 3,
+      "behavioral-nervous": 5,
+      "cardiovascular": 3,
+      "msk-skin": 4,
+      "biostat-epi": 2
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 0
+  },
+  "blindReview": [
+    {
+      "id": "q3965",
+      "selected": "D",
+      "reason": "Both word forms count for translation equivalents: 32+37=69 forms, with 14 shared meanings removed once to give 55 concepts."
+    },
+    {
+      "id": "q3966",
+      "selected": "C",
+      "reason": "The randomized average difference is four fewer per hundred, but the course this same stroke-free patient would have had without the drug is unobserved."
+    },
+    {
+      "id": "q3967",
+      "selected": "A",
+      "reason": "Timed albumin excretion remains stable despite an ACR rise. Major muscle loss lowers creatinine production and urinary denominator, magnifying the spot ratio."
+    },
+    {
+      "id": "q3968",
+      "selected": "D",
+      "reason": "Nonoliguric AKI with excretion of 68 mEq potassium during hypokalemia signals inappropriate renal losses compatible with leptospiral tubulointerstitial injury."
+    },
+    {
+      "id": "q3969",
+      "selected": "E",
+      "reason": "Wilms tumor, severe bilateral iris hypoplasia and a genitourinary anomaly indicate WAGR, consistent with contiguous PAX6/WT1 loss."
+    },
+    {
+      "id": "q3970",
+      "selected": "D",
+      "reason": "Immediate sun-induced pain without urinary abnormalities and excess metal-free erythrocyte protoporphyrin point to failure of ferrochelatase to add iron."
+    },
+    {
+      "id": "q3971",
+      "selected": "A",
+      "reason": "With fixed total enzyme and normal intrinsic activity, greater nuclear sequestration reduces the cytoplasmic glucokinase available to generate labeled G6P from new glucose."
+    },
+    {
+      "id": "q3972",
+      "selected": "C",
+      "reason": "Reduced cumulative intact labeled fructose at the end of the small intestine supports reduced substrate reaching the colon independently of downstream microbial hydrogen yield."
+    },
+    {
+      "id": "q3973",
+      "selected": "B",
+      "reason": "The ipsilateral pressure doubles only while the low-resistance arteriovenous route is compressed; the opposite side and systemic pressure are stable."
+    },
+    {
+      "id": "q3974",
+      "selected": "A",
+      "reason": "I inspected the gallbladder lumen: low-level particulate echoes extend throughout it without the clean deep shadow of a stone or high-reflection wall calcification. Sludge/suspended particles fit."
+    },
+    {
+      "id": "q3975",
+      "selected": "B",
+      "reason": "Severe persistent cutaneous viral disease, multiple allergies and marked IgE elevation with lymphopenia fit DOCK8 deficiency; preserved teeth, bones and platelet volume distinguish the major alternatives."
+    },
+    {
+      "id": "q3976",
+      "selected": "B",
+      "reason": "At the same circulating platelet count, patient 2 has many more megakaryocytes carrying thrombopoietin receptors. A larger receptor-bearing cell mass removes more free hormone."
+    },
+    {
+      "id": "q3977",
+      "selected": "C",
+      "reason": "The phagocytic CD68-positive cells occupy the villous stroma and carry a paternal marker; these identify fetal Hofbauer macrophages rather than maternal decidual/intervillous cells."
+    },
+    {
+      "id": "q3978",
+      "selected": "C",
+      "reason": "The three-panel specimen shows glistening cores and small epithelial clusters within broad pale wispy extracellular pools. Extracellular mucin unifies the gross and microscopic appearance of mucinous carcinoma."
+    },
+    {
+      "id": "q3979",
+      "selected": "C",
+      "reason": "Goldmann applanation depends on flattening the cornea. An altered postsurgical central cornea can require less applied force and give a spuriously lower reading while actual ocular pressure stays similar."
+    },
+    {
+      "id": "q3980",
+      "selected": "E",
+      "reason": "Rapid thinning with maintenance of original infarct boundaries and too little cellular shrinkage points to rearrangement/slippage of myocyte bundles, leaving fewer cross-wall layers before scar maturation."
+    },
+    {
+      "id": "q3981",
+      "selected": "A",
+      "reason": "Irregular blood-filled hepatic cavities containing silver-positive bacilli in an immunocompromised patient support bacillary peliosis; the lining is unlike a mature vascular neoplasm."
+    },
+    {
+      "id": "q3982",
+      "selected": "C",
+      "reason": "Removing negatively charged aggrecan side chains reduces counterion attraction and osmotic swelling pressure. At equal compression the cartilage therefore resists the load less."
+    },
+    {
+      "id": "q3983",
+      "selected": "A",
+      "reason": "Caffeine raises unloaded amplitude from 1.0 to 1.7 at the same frequency. The frequency falls from 9 to 6 Hz after loading on both days, indicating a mechanically influenced oscillatory component."
+    },
+    {
+      "id": "q3984",
+      "selected": "C",
+      "reason": "Carbohydrate-dependent binding and greater phagocytic uptake suggest a collectin opsonin. Preserved minimum tension after removal leaves a primary film-spreading role unsupported."
+    },
+    {
+      "id": "q3985",
+      "selected": "D",
+      "reason": "A preoccupation with emitting an undetectable odor plus referential interpretations and repetitive checking/washing indicates olfactory reference disorder."
+    },
+    {
+      "id": "q3986",
+      "selected": "E",
+      "reason": "True vascular wall penetration with tumor adherent to thrombus and direct thyroid invasion establish carcinoma in a PTH-producing parathyroid mass."
+    },
+    {
+      "id": "q3987",
+      "selected": "E",
+      "reason": "Small longstanding symmetric periarticular sclerotic bone islands, familial and nonaggressive, fit osteopoikilosis."
+    },
+    {
+      "id": "q3988",
+      "selected": "B",
+      "reason": "From the study table ATP/work falls from 12/120=.10 to 13.5/150=.09. ATP/oxygen stays at 2 for both conditions. Actual total ATP and work both rise, so the ratios are necessary."
+    },
+    {
+      "id": "q3989",
+      "selected": "D",
+      "reason": "The patient describes ambivalence rather than a fixed desire for either referral. Asking what information or support she wants while leaving prevention, preparation, or both available best establishes her agenda."
+    },
+    {
+      "id": "q3990",
+      "selected": "F",
+      "reason": "Severe early bronchiolitis with persistent unilateral expiratory air trapping, a small hypovascular lung and bronchiectasis supports postinfectious obliterative bronchiolitis/Swyer–James–MacLeod syndrome."
+    },
+    {
+      "id": "q3991",
+      "selected": "B",
+      "reason": "Condition on the negative antibody column: 18 of 88 have ongoing injury, about 20%. Neither all participants nor just those with injury is the proper denominator for this clinical test result."
+    },
+    {
+      "id": "q3992",
+      "selected": "C",
+      "reason": "Temperature equalization with fixed electrodes promptly reverses slowing without a meaningful amplitude change, supporting a local thermal effect on measured conduction."
+    },
+    {
+      "id": "q3993",
+      "selected": "B",
+      "reason": "The same endogenous chromosomal lineage marker occurs in 6% then 87% of an expanding infected-cell population. This supports clonal expansion but does not prove malignant status for every cell."
+    },
+    {
+      "id": "q3994",
+      "selected": "B",
+      "reason": "At matched alkaline urine pH and flow, the urine-minus-blood PCO2 gradient is only 2 in the first patient versus 35 in the second. Little locally formed carbon dioxide supports impaired distal proton secretion."
+    },
+    {
+      "id": "q3995",
+      "selected": "B",
+      "reason": "Fibronectin organizes a provisional fibrin-rich matrix that permits fibroblast entry. Reconstitution before clotting, with comparable fibrin mass, localizes the missing adhesive component."
+    },
+    {
+      "id": "q3996",
+      "selected": "E",
+      "reason": "One atrial electrogram produces two separately conducted His–ventricle responses without a second atrial beat or sustained independent circuit; dual antegrade AV nodal conduction fits."
+    },
+    {
+      "id": "q3997",
+      "selected": "D",
+      "reason": "Maternal edema, hemodilution and hypertension mirror hydropic fetus/placenta and reverse with fetal therapy. B19 erythroid suppression gives low fetal reticulocytes."
+    },
+    {
+      "id": "q3998",
+      "selected": "B",
+      "reason": "Longer tracer residence after eliminating washout jets implies more local stasis and less clearance of activated factors, promoting pivot thrombus."
+    },
+    {
+      "id": "q3999",
+      "selected": "B",
+      "reason": "An acute bedtime dose that yields substantial breath alcohol at sleep onset tends to delay and suppress early REM. Sleep becomes more fragmented, with more wakefulness in the second part of the night as the alcohol level falls. The matched crossover with apnea, sedatives, and withdrawal excluded favors this paired change."
+    },
+    {
+      "id": "q4000",
+      "selected": "D",
+      "reason": "Clarify the sister’s own understanding and interest, prepare her for what she will see/hear and offer an optional supported visit."
+    },
+    {
+      "id": "q4001",
+      "selected": "E",
+      "reason": "The chosen meal nearly triples free methoxytyramine but does not raise free normetanephrine. A deconjugated total is a different measurement, so food alone does not explain both abnormalities."
+    },
+    {
+      "id": "q4002",
+      "selected": "D",
+      "reason": "Equal representation of both groups on each plate plus random positions disentangles status from day/plate and within-plate gradients."
+    },
+    {
+      "id": "q4003",
+      "selected": "B",
+      "reason": "Independent measurement errors give SD of a difference sqrt(32) ≈ 5.66, so the flag threshold is about 11.1. Only X (13) crosses it."
+    },
+    {
+      "id": "q4004",
+      "selected": "A",
+      "reason": "The CDC image shows a legged form emerging from an elongated egg casing glued to the shaft. The newly emerged louse is a feeding nymph; the spent casing remains attached."
+    }
+  ]
+}
