@@ -1,0 +1,259 @@
+{
+  "range": [
+    4827,
+    4866
+  ],
+  "reviewedRevision": "3b3d07aac52852fad97e584acbf50bbffb3fe829",
+  "reviewedAt": "2026-11-19T10:08:32Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "3702d42ddb8ca8434115987bb328a3b9b8ef9af647ef0841c337a49e7e4fa2b9",
+  "sourceChecks": {
+    "total": 239,
+    "printedFirstAidPage": 107,
+    "caseOrSupplementalSource": 132
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 45,
+    "quartiles": [
+      73,
+      94,
+      112
+    ],
+    "maximum": 152,
+    "optionMedian": 7,
+    "choices": {
+      "5": 37,
+      "6": 1,
+      "4": 2
+    },
+    "figures": 4,
+    "tables": 12,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 27,
+      "patient-care-diagnosis": 8,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "gastrointestinal": 4,
+      "msk-skin": 5,
+      "behavioral-nervous": 4,
+      "blood-immune": 5,
+      "biostat-epi": 2,
+      "respiratory-renal": 4,
+      "cardiovascular": 3,
+      "human-development": 1,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q4827",
+      "selected": "C",
+      "reason": "Baseline tissue uptake is 50−8−2=40 g. On treatment it is 50−4−12=34 g. The higher urine loss outweighs the smaller amount left in plasma, so tissue uptake of meal-derived glucose is 6 g lower."
+    },
+    {
+      "id": "q4828",
+      "selected": "E",
+      "reason": "The opposed dense chromosome groups in the actual tissue resemble a mitotic figure. The 3-fold higher occupancy is matched by 3-fold longer residence, giving an unchanged entry rate."
+    },
+    {
+      "id": "q4829",
+      "selected": "C",
+      "reason": "Intact haustrated bowel extends beneath an intact diaphragm from the transverse colon; mobility of a redundant colonic segment admits this interposition."
+    },
+    {
+      "id": "q4830",
+      "selected": "A",
+      "reason": "Transient amorphous soft-tissue calcification beside the ligament with no bony donor site favors acute calcific periarthritis."
+    },
+    {
+      "id": "q4831",
+      "selected": "D",
+      "reason": "The negative holding potential removes T-channel inactivation, increasing the available pool at the identical test voltage."
+    },
+    {
+      "id": "q4832",
+      "selected": "B",
+      "reason": "With conserved total Hb and HbS-free replacement, 24/80 = 30% of original Hb remains, so 70% was replaced."
+    },
+    {
+      "id": "q4833",
+      "selected": "B",
+      "reason": "Predominantly indirect bilirubin, normal liver and hemolysis tests and medication dechallenge favor atazanavir inhibition of conjugation."
+    },
+    {
+      "id": "q4834",
+      "selected": "A",
+      "reason": "Prolonged phonation is confined to expiration after deep inspiration, the audio-respiratory pattern of catathrenia."
+    },
+    {
+      "id": "q4835",
+      "selected": "C",
+      "reason": "The first aliquot exceeds equilibrium solubility by 2 µmol/mL across 5 mL, so 10 µmol moves to the solid. The second has room to dissolve 3 µmol/mL across 10 mL, so its crystal loses 30 µmol."
+    },
+    {
+      "id": "q4836",
+      "selected": "C",
+      "reason": "90 to 86 to 82 loses four points at each step while losing eight overall."
+    },
+    {
+      "id": "q4837",
+      "selected": "B",
+      "reason": "Absolute compliance drops from 0.18 to 0.09 L/cm water, but each divided by its own resting volume gives the same 0.06 per cm."
+    },
+    {
+      "id": "q4838",
+      "selected": "B",
+      "reason": "I inspected the bilateral anterior shin photograph. Multiple intact, raised, bruise-colored areas with deep tenderness and resolving discoloration fit erythema nodosum, for which a deep specimen shows predominantly septal panniculitis. A superficial shave misses the fat; ghost adipocytes would suggest pancreatic panniculitis."
+    },
+    {
+      "id": "q4839",
+      "selected": "A",
+      "reason": "Naproxen exposure, PCT-like skin changes and normal porphyrins on two active visits favor pseudoporphyria."
+    },
+    {
+      "id": "q4840",
+      "selected": "D",
+      "reason": "Free fraction rises from 5% to 15%, consistent with progressive occupancy of finite high-affinity CBG sites."
+    },
+    {
+      "id": "q4841",
+      "selected": "B",
+      "reason": "The product of GFR and concentration drops from 600 to 360 in the same relative units. Excretion cannot isolate intestinal absorption when kidney clearance changes."
+    },
+    {
+      "id": "q4842",
+      "selected": "C",
+      "reason": "Dividing 30 mL by compliance yields 10 mm Hg for X and 3 for Y."
+    },
+    {
+      "id": "q4843",
+      "selected": "D",
+      "reason": "The final graph shows peaks 6 and 2 units/h. Peak A/B is 3. Triangle A integrates to 4 × 6/2 = 12 units; triangle B to 8 × 2/2 = 8 units. Total A/B is 1.5. Both axes, groups and breakpoints are legible."
+    },
+    {
+      "id": "q4844",
+      "selected": "B",
+      "reason": "X reports increased probability (2 to 25 percent) with stable moral culpability. Y reports increased moral culpability (1 to 8) with stable probability. The defined scale and crossed observations distinguish likelihood from moral thought–action fusion."
+    },
+    {
+      "id": "q4845",
+      "selected": "C",
+      "reason": "Consistent failure of the left hand for either target, while the right hand succeeds on both sides, ties the impairment to the limb. A left-sided spatial deficit would instead impair grasping leftward targets across hands."
+    },
+    {
+      "id": "q4846",
+      "selected": "D",
+      "reason": "An intact separate tube and villi implanted within follicle-containing ovarian stroma establish ovarian implantation."
+    },
+    {
+      "id": "q4847",
+      "selected": "B",
+      "reason": "At nearly fixed cardiac output and venous pressure, the greater water-induced MAP rise requires increased systemic vascular resistance; equal volumes weaken the distension hypothesis."
+    },
+    {
+      "id": "q4848",
+      "selected": "A",
+      "reason": "A liver-based supplement and reduced renal capacity to handle retinoids fit bone pain, peeling skin and PTH-independent hypercalcemia; high serum retinol with normal 25-OHD separates this from vitamin D intoxication."
+    },
+    {
+      "id": "q4849",
+      "selected": "C",
+      "reason": "Antigen was already present during clinically documented recovery. The new concordant urine and blood E. coli and absent respiratory findings support prolonged antigen excretion."
+    },
+    {
+      "id": "q4850",
+      "selected": "D",
+      "reason": "Grass-specific, reproducible early nasal obstruction and tryptase release with later local eosinophil activity fit local allergic rhinitis despite negative systemic testing; diluent and unrelated allergen comparisons undermine nonspecific irritation."
+    },
+    {
+      "id": "q4851",
+      "selected": "D",
+      "reason": "Atrial pacing precedes each beat only during externally applied vibration, with no preceding intrinsic or retrograde rapid atrial signal, consistent with rate-responsive sensing."
+    },
+    {
+      "id": "q4852",
+      "selected": "C",
+      "reason": "12/200 = 0.06 L/h versus 6/300 = 0.02 L/h. Accounting for exposure, the renal clearance is threefold higher with severe proteinuria."
+    },
+    {
+      "id": "q4853",
+      "selected": "B",
+      "reason": "With a lower barrier at the junction but persistently absent propagated body contractions, gravity improves upright liquid transit. Recumbency removes that advantage and residual retention is expected."
+    },
+    {
+      "id": "q4854",
+      "selected": "C",
+      "reason": "Capacity and treatment preference reside with the patient. The financial agent may assist with expenses with permission."
+    },
+    {
+      "id": "q4855",
+      "selected": "B",
+      "reason": "At 30 mm Hg the curve falls from 0.80 to 0.65, yet 13x0.65 exceeds 7x0.80; lower saturation accompanies higher bound oxygen content."
+    },
+    {
+      "id": "q4856",
+      "selected": "B",
+      "reason": "Specify active, assisted hand feeding of enjoyable portions as tolerated with observation and pauses for distress, directly addressing the feared abandonment."
+    },
+    {
+      "id": "q4857",
+      "selected": "C",
+      "reason": "The inhibitor gains the ability to stop new X activation when Xa is present, consistent with TFPI binding Xa and then inhibiting the TF–VIIa complex."
+    },
+    {
+      "id": "q4858",
+      "selected": "B",
+      "reason": "The outer cortex moves outward by net periosteal deposition. The marrow radius also moves outward, requiring net removal at the endocortical boundary."
+    },
+    {
+      "id": "q4859",
+      "selected": "D",
+      "reason": "The positive likelihood ratios are 0.64/0.08 = 8 for extension beyond the scar, 0.60/0.20 = 3 for eccentric darkening, 0.70/0.35 = 2 for discontinuous growth, and 0.52/0.20 = 2.6 for late onset. Extension has the greatest impact on the same prior odds."
+    },
+    {
+      "id": "q4860",
+      "selected": "E",
+      "reason": "The request concerns use when lying down and inability to generate enough force; a head switch uses a reliable movement, and confirmation at the nurse station tests the complete communication path in that actual position."
+    },
+    {
+      "id": "q4861",
+      "selected": "C",
+      "reason": "The sample slows inert particles and bacteria without reducing recovered viable counts. Physical restriction can explain both observations independent of microbial killing."
+    },
+    {
+      "id": "q4862",
+      "selected": "B",
+      "reason": "Recent G-CSF, rising neutrophils, regressing nodes and uniform marrow/splenic uptake fit stimulated hematopoiesis."
+    },
+    {
+      "id": "q4863",
+      "selected": "B",
+      "reason": "Prolonged one-eye photostress recovery at matched acuity suggests slow recovery of the macular photoreceptor–RPE system after pigment bleaching."
+    },
+    {
+      "id": "q4864",
+      "selected": "C",
+      "reason": "Resident deaths total 70+10=80 even though 10 occurred elsewhere. 80/200,000×100,000 = 40."
+    },
+    {
+      "id": "q4865",
+      "selected": "B",
+      "reason": "Initially the hyperosmolar patient produces very dilute urine with scarcely any response to exogenous desmopressin. After potassium restoration, urine is already concentrated before desmopressin at the same plasma osmolality, supporting recovery of the transient renal concentrating defect."
+    },
+    {
+      "id": "q4866",
+      "selected": "D",
+      "reason": "IL-33-responsive cells lacking an antigen receptor and producing IL-5/IL-13 fit ILC2. ILC1 and ILC3 have different effector cytokines."
+    }
+  ]
+}

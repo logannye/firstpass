@@ -38430,5 +38430,325 @@
   "diagnosis": "Distinguishing early chlamydial nucleic acid persistence from evidence of surviving organisms",
   "concept": "Choose a follow-up observation that addresses organism viability independently of molecular target abundance after treatment.",
   "asks": "interpret the biological meaning of an early positive follow-up result"
+ },
+ {
+  "id": "q4827",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partitioning meal-derived glucose during SGLT2 inhibition",
+  "concept": "Separate disappearance of meal carbohydrate into urine from its nonurinary disposal by using a dietary label, rather than assuming a lower postprandial glucose indicates increased tissue uptake",
+  "asks": "disposition of glucose from a measured meal"
+ },
+ {
+  "id": "q4828",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mitotic dwell time and the proportion of cells in mitosis",
+  "concept": "Distinguish mitosis from resting tumor nuclei in a real clinical section and use phase duration to interpret a change in snapshot counts",
+  "asks": "cellular process and its rate of entry"
+ },
+ {
+  "id": "q4829",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mobile colon interposed between liver and diaphragm",
+  "concept": "Identify intraluminal gas above the liver as an effect of colonic mobility and distinguish it from a perforation or transdiaphragmatic herniation",
+  "asks": "anatomic basis of an incidental imaging sign"
+ },
+ {
+  "id": "q4830",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute calcific periarthritis of a finger collateral ligament",
+  "concept": "Distinguish a transient periarticular mineral deposit from an avulsed bone fragment or chronic joint-centered crystal arthropathy",
+  "asks": "cause of acute digital inflammation"
+ },
+ {
+  "id": "q4831",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rebound thalamic bursting after hyperpolarization",
+  "concept": "Use the holding potential before identical depolarizing steps to identify recovery from inactivation of a low-threshold calcium current relevant to absence seizures",
+  "asks": "voltage-dependent availability of a neuronal current"
+ },
+ {
+  "id": "q4832",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hemoglobin S fraction remaining after red-cell exchange",
+  "concept": "Use preserved total circulating hemoglobin mass and exchange with HbS-free donor cells to distinguish percent HbS from the proportion of original hemoglobin removed",
+  "asks": "replacement of the patient's circulating hemoglobin"
+ },
+ {
+  "id": "q4833",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Atazanavir-associated unconjugated hyperbilirubinemia",
+  "concept": "Distinguish an acquired bilirubin-conjugation effect from hepatocellular drug injury and increased heme turnover in a person receiving antiretroviral treatment",
+  "asks": "diagnosis of new isolated jaundice"
+ },
+ {
+  "id": "q4834",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Catathrenia producing prolonged nocturnal expiratory groaning",
+  "concept": "Recognize the relationship of sound to a prolonged exhalation and distinguish it from respiratory obstruction, central apnea and dream enactment",
+  "asks": "diagnosis of an unusual nocturnal sound"
+ },
+ {
+  "id": "q4835",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Biliary cholesterol saturation and exchange with a cholesterol crystal",
+  "concept": "Calculate both the direction and total amount of cholesterol exchange from the original concentration, solvent capacity and aliquot volume",
+  "asks": "paired crystal mass changes approaching equilibrium"
+ },
+ {
+  "id": "q4836",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Accumulated efficacy loss across successive noninferiority comparisons",
+  "concept": "Distinguish pairwise margins against successive active controls from a guarantee against the original anchor",
+  "asks": "trial interpretation"
+ },
+ {
+  "id": "q4837",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of parallel lung units on absolute and specific compliance",
+  "concept": "Distinguish a fall in total compliance caused by loss of ventilated lung volume from a change in the distensibility of each remaining unit.",
+  "asks": "interpret paired static lung measurements"
+ },
+ {
+  "id": "q4838",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing the microscopic compartment of inflammatory shin nodules from lobular fat necrosis",
+  "concept": "Match a nonulcerating symmetric nodular eruption with an inflamed septal pattern in an adequate biopsy, in contrast with enzyme-mediated lobular necrosis.",
+  "asks": "identify an expected deep biopsy finding"
+ },
+ {
+  "id": "q4839",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pseudoporphyria during naproxen exposure",
+  "concept": "Distinguish a porphyria-like drug eruption from biochemical porphyrin accumulation using active-lesion sampling and porphyrin measurements.",
+  "asks": "interpret discordant cutaneous and biochemical findings"
+ },
+ {
+  "id": "q4840",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Disproportionate increase in free cortisol as high-affinity plasma binding sites fill",
+  "concept": "Use measured total and free cortisol to identify a concentration-dependent change in binding and distinguish a greater fraction unbound from a rise in total hormone alone.",
+  "asks": "interpret the availability of circulating cortisol"
+ },
+ {
+  "id": "q4841",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Falling urinary oxalate despite rising plasma oxalate as filtration deteriorates",
+  "concept": "Distinguish a decrease in absolute filtered load from improvement in dietary oxalate handling using paired concentration and filtration measurements.",
+  "asks": "interpret an apparent improvement in a stone-risk marker"
+ },
+ {
+  "id": "q4842",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of atrial compliance on the systolic pressure rise during mitral regurgitation",
+  "concept": "At fixed regurgitant volume, use the difference in atrial distensibility to explain why v-wave amplitude does not measure regurgitant volume directly.",
+  "asks": "compare the atrial consequences of equal regurgitant volumes"
+ },
+ {
+  "id": "q4843",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peak versus cumulative myocardial marker recovery after reperfusion",
+  "concept": "Integrate time-resolved enzyme efflux after different reflow patterns and distinguish a higher instantaneous peak from a larger cumulative marker loss.",
+  "asks": "compare peak and total regional marker release"
+ },
+ {
+  "id": "q4844",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating probability estimates from self-condemnation after an intrusive thought",
+  "concept": "Use independently measured risk and blame ratings to distinguish two proposed interpretations of unwanted thoughts.",
+  "asks": "compare appraisals in patients with obsessive-compulsive symptoms"
+ },
+ {
+  "id": "q4845",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating an infant's unilateral hand limitation from a spatial attention deficit",
+  "concept": "Compare hand and target location independently to distinguish a limb-specific motor difference from a deficit tied to one side of space.",
+  "asks": "choose a developmental assessment pattern"
+ },
+ {
+  "id": "q4846",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Primary ovarian implantation distinguished from a corpus luteum beside a tubal pregnancy",
+  "concept": "Use the relationship of chorionic villi to ovarian cortex and the separate intact tube to identify the implantation site.",
+  "asks": "locate an ectopic pregnancy"
+ },
+ {
+  "id": "q4847",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating an osmopressor response to enteral water from distension and vascular filling",
+  "concept": "Compare an equal-volume isotonic challenge with water while using simultaneous cardiac output and pressure to locate the dominant hemodynamic response",
+  "asks": "infer why hypotonic water raises pressure in autonomic failure"
+ },
+ {
+  "id": "q4848",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing retinol accumulation from vitamin D excess in a child with kidney disease",
+  "concept": "Use the feeding exposure and the paired retinol and vitamin-D metabolite results to identify the likely nutritional cause of PTH-independent hypercalcemia",
+  "asks": "select the laboratory pattern that would support the dietitian's concern about stored preformed vitamin"
+ },
+ {
+  "id": "q4849",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistence of pneumococcal urinary antigen after treated invasive infection",
+  "concept": "Use an intervening asymptomatic specimen and direct microbiologic findings from a new illness to distinguish antigen persistence from active recurrence",
+  "asks": "interpret a repeated positive urinary pneumococcal antigen"
+ },
+ {
+  "id": "q4850",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Local allergic rhinitis despite absence of measurable systemic sensitization",
+  "concept": "Distinguish a compartmental allergen-specific nasal response from nonspecific nasal hyperreactivity with paired diluent and antigen controls",
+  "asks": "diagnose a patient with reproducible seasonal nasal symptoms and discordant systemic testing"
+ },
+ {
+  "id": "q4851",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Environmental activation of a rate-responsive pacemaker sensor",
+  "concept": "Use timed atrial and ventricular markers during mechanical chest vibration to distinguish sensor-initiated pacing from tracking intrinsic or retrograde atrial depolarizations",
+  "asks": "diagnose brief tachycardia during airway clearance therapy"
+ },
+ {
+  "id": "q4852",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Quantifying renal clearance of an intact therapeutic antibody in severe nephrosis",
+  "concept": "Normalize timed urinary recovery of intact drug to its circulating exposure in the same interval rather than interpreting recovered mass alone",
+  "asks": "determine whether renal elimination capacity changed between two stages of proteinuria"
+ },
+ {
+  "id": "q4853",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Improved gravity-assisted esophageal emptying after myotomy without recovered peristalsis",
+  "concept": "Combine pressure topography with position-dependent passage after lower sphincter myotomy to distinguish reduced outlet resistance from return of propagated contractions",
+  "asks": "predict upright versus supine emptying in a treated patient"
+ },
+ {
+  "id": "q4854",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying financial agency while supporting a patient's present medical decision",
+  "concept": "Read the actual scope of an agent's authority and directly include a capable patient in consent while allowing the patient's chosen family support",
+  "asks": "respond when a relative claims decision authority based on a document covering only financial transactions"
+ },
+ {
+  "id": "q4855",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating fetal blood oxygen content from saturation after intrauterine red-cell transfusion",
+  "concept": "Use a dissociation plot at fixed placental oxygen tension with a changing hemoglobin concentration to distinguish fractional binding from total oxygen carriage",
+  "asks": "predict the directions of change in saturation and hemoglobin-bound oxygen content"
+ },
+ {
+  "id": "q4856",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining an active comfort-focused oral feeding plan in advanced dementia",
+  "concept": "Address a family's fear that a plan to stop tube feeding means withholding any food, using the patient's enjoyment and distress to describe what care will continue",
+  "asks": "respond to a daughter's question about a comfort-feeding order"
+ },
+ {
+  "id": "q4857",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Product-dependent feedback on tissue factor–initiated coagulation",
+  "concept": "Identify why an inhibitor shuts down the initiating complex efficiently only after the first activated factor X appears.",
+  "asks": "infer the components of an inhibitory complex"
+ },
+ {
+  "id": "q4858",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separate bone-forming and bone-resorbing surfaces during growth in width",
+  "concept": "Use motion of both cortical boundaries to infer the predominant cellular activity on each surface of a growing diaphysis.",
+  "asks": "localize opposing changes in bone during growth"
+ },
+ {
+  "id": "q4859",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Weighing dermoscopic findings in a pigmented biopsy scar",
+  "concept": "Compare how frequently each feature occurs in recurrent melanoma and benign recurrent nevi to identify the most discriminating finding when prior odds are the same.",
+  "asks": "interpret new pigmentation at a biopsy site"
+ },
+ {
+  "id": "q4860",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Restoring independent access to the inpatient call system",
+  "concept": "A patient's ability to summon help changes with position. Verify an adapted signal in the situation in which the patient is otherwise unable to call.",
+  "asks": "choose the team's next communication step"
+ },
+ {
+  "id": "q4861",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing physical trapping in cervical mucus from loss of viability",
+  "concept": "Use the behavior of inert particles and the recovery of viable organisms to distinguish two components of the mucosal barrier.",
+  "asks": "interpret matched measurements of cervical secretions"
+ },
+ {
+  "id": "q4862",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting diffuse marrow and splenic metabolic activity after a myeloid growth factor",
+  "concept": "Use timing, distribution and the blood count to identify a treatment effect on an oncologic response study.",
+  "asks": "explain an unexpected imaging finding"
+ },
+ {
+  "id": "q4863",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing prolonged recovery of central vision after photostress",
+  "concept": "Distinguish delayed recovery from bleaching from a stable reduction of visual acuity after a postretinal lesion.",
+  "asks": "localize a visual recovery abnormality"
+ },
+ {
+  "id": "q4864",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Assigning deaths by residence to estimate a population mortality rate",
+  "concept": "Match the mortality numerator and population denominator despite patients crossing a county boundary for treatment.",
+  "asks": "calculate the annual resident mortality rate"
+ },
+ {
+  "id": "q4865",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting two renal concentrating tests during and after potassium depletion",
+  "concept": "Use desmopressin responses at comparable plasma osmolality before and after nutritional repletion to identify reversible impaired renal responsiveness.",
+  "asks": "localize water diuresis across two visits"
+ },
+ {
+  "id": "q4866",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antigen-receptor-independent lymphoid cytokine production after epithelial injury",
+  "concept": "Interpret lineage-marker and cytokine data to distinguish an early innate lymphoid response from antigen-specific helper T-cell activation.",
+  "asks": "identify the responding cell population"
  }
 ]

@@ -3524,6 +3524,42 @@
       "width": 934,
       "height": 980,
       "bytes": 197548
+    },
+    {
+      "file": "img/q4828-tumor-field.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Mitosis in a neuroendocrine tumor (original).jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Mitosis_in_a_neuroendocrine_tumor_(original).jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "693b452651f4ee885da3cefa993c7f9e4af1498541147740643b8babdba737d8",
+      "originalSha256": "9f365c6c95d5e7a1b3f2e041410948fd7341226382aae55e2a26f577bb3a5fd5",
+      "width": 980,
+      "height": 733,
+      "bytes": 204335
+    },
+    {
+      "file": "img/q4838-lower-legs.jpg",
+      "sha256": "31df8cbec57a9eb84cca4954cdf5ac4d9a0e0714a981de1e55eff5c9e8600856",
+      "originalSha256": "fa02f67204b4fd79ab438acabdd0ea03b971572c1bd2f27e51bb2df42622e3f2",
+      "bytes": 39275,
+      "width": 700,
+      "height": 460,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. Lucille K. Georg",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 27616",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=27616",
+      "contentProvider": "CDC/Dr. Lucille K. Georg",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }
