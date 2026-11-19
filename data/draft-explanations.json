@@ -2,5 +2,2083 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q4067",
+      "questionHash": "58d8471a7a1a7a21f05ee56dd706918db335a6b56b02cdb8873779b1f5576546",
+      "parts": {
+        "point": "Gastric mucosal epithelium may be lost through postmortem autolysis while adjacent squamous epithelium persists. A superficial denuded surface without an inflammatory or reparative response differs from a healing ulcer formed during life.",
+        "right": "Multilayered squamous epithelium remains on the left; deeper glands identify the right side as gastric, where the surface lining is largely absent. The distribution, fixation delay, and absence of an ulcer bed favor autolysis on the glandular side.",
+        "wrong": {
+          "B": "The site is correct, but the field lacks a deep ulcer bed and the vascular fibroblastic repair tissue expected beneath a healing defect.",
+          "C": "A continuous segment of stratified squamous epithelium remains visible at the left; widespread denudation is on the opposite side.",
+          "D": "The left surface is multilayered squamous epithelium. Invasive malignant glands are not present in the displayed area."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Gastric mucosal epithelium may be lost through postmortem autolysis while adjacent squamous epithelium persists. A superficial denuded surface without an inflammatory or reparative response differs from a healing ulcer formed during life.",
+          "page": null,
+          "note": "https://commons.wikimedia.org/wiki/File:Histopathology_of_autolytically_denuded_gastric_mucosa_at_the_gastroesophageal_junction.jpg https://www.niehs.nih.gov/sites/default/files/2025-08/Artifacts_Module_long_508.pdf"
+        },
+        {
+          "part": "right",
+          "statement": "Multilayered squamous epithelium remains on the left; deeper glands identify the right side as gastric, where the surface lining is largely absent. The distribution, fixation delay, and absence of an ulcer bed favor autolysis on the glandular side.",
+          "page": null,
+          "note": "https://commons.wikimedia.org/wiki/File:Histopathology_of_autolytically_denuded_gastric_mucosa_at_the_gastroesophageal_junction.jpg"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The site is correct, but the field lacks a deep ulcer bed and the vascular fibroblastic repair tissue expected beneath a healing defect.",
+          "page": 387,
+          "note": "General ulcer background; comparison to original autopsy section."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A continuous segment of stratified squamous epithelium remains visible at the left; widespread denudation is on the opposite side.",
+          "page": null,
+          "note": "https://commons.wikimedia.org/wiki/File:Histopathology_of_autolytically_denuded_gastric_mucosa_at_the_gastroesophageal_junction.jpg"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The left surface is multilayered squamous epithelium. Invasive malignant glands are not present in the displayed area.",
+          "page": null,
+          "note": "https://commons.wikimedia.org/wiki/File:Histopathology_of_autolytically_denuded_gastric_mucosa_at_the_gastroesophageal_junction.jpg"
+        }
+      ]
+    },
+    {
+      "id": "q4068",
+      "questionHash": "673590fa4f9bc0e7dd0fec5129378142371a905cf9bad4d1d175e954d03c0e8d",
+      "parts": {
+        "point": "Consent to undergo presymptomatic testing does not obligate a capable adult to receive the result on the originally scheduled date. The team can support the current choice and preserve an opportunity for voluntary disclosure later.",
+        "right": "She distinguishes having the test from hearing its result and expressly declines both direct and indirect disclosure. Confirm that choice, agree on how the result will be handled within the care system, and leave a way to return if she changes her mind.",
+        "wrong": {
+          "A": "Her earlier testing decision does not remove her present choice about predictive disclosure.",
+          "B": "She has given no permission to disclose the result to her partner or delegate the timing of disclosure.",
+          "C": "That could convey the result indirectly, contrary to her explicit request.",
+          "E": "Deferring disclosure does not invalidate a completed genetic test. Repetition is unnecessary solely because her preference changed."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Consent to undergo presymptomatic testing does not obligate a capable adult to receive the result on the originally scheduled date. The team can support the current choice and preserve an opportunity for voluntary disclosure later.",
+          "page": 268,
+          "note": "https://doi.org/10.1111/j.1399-0004.2012.01900.x"
+        },
+        {
+          "part": "right",
+          "statement": "She distinguishes having the test from hearing its result and expressly declines both direct and indirect disclosure. Confirm that choice, agree on how the result will be handled within the care system, and leave a way to return if she changes her mind.",
+          "page": null,
+          "note": "https://hdsa.org/wp-content/uploads/2015/02/HDSA-Gen-Testing-Protocol-for-HD.pdf"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Her earlier testing decision does not remove her present choice about predictive disclosure.",
+          "page": null,
+          "note": "https://doi.org/10.1111/j.1399-0004.2012.01900.x"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "She has given no permission to disclose the result to her partner or delegate the timing of disclosure.",
+          "page": 270
+        },
+        {
+          "part": "wrong.C",
+          "statement": "That could convey the result indirectly, contrary to her explicit request.",
+          "page": null,
+          "note": "https://hdsa.org/wp-content/uploads/2015/02/HDSA-Gen-Testing-Protocol-for-HD.pdf"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Deferring disclosure does not invalidate a completed genetic test. Repetition is unnecessary solely because her preference changed.",
+          "page": null,
+          "note": "Case consent and testing history."
+        }
+      ]
+    },
+    {
+      "id": "q4069",
+      "questionHash": "cb56aafc9901272a625280e10912365d55f868bba9f6978873bfe9658b4b40a3",
+      "parts": {
+        "point": "A meal label anchored to a standard clock time can misrepresent eating during shift work. Reconstructing a specific workday from waking through sleep can expose the relation of meals, medications, activity and symptoms before assigning a cause.",
+        "right": "The blank box reflects a mismatch between the questionnaire and her schedule. A concrete recent shift provides a sequence she can describe in her own terms and keeps her symptom question central; a contrasting symptom-free shift can then clarify what differs.",
+        "wrong": {
+          "A": "A weekly total does not recover timing of intake, medication, or symptoms during a particular shift.",
+          "B": "Standardizing the label may improve a form but does not establish what happened around a symptomatic episode.",
+          "C": "This assumes that a meal was actually skipped and that it explains the symptom.",
+          "E": "This proposes a change before the clinician understands the timing of symptoms or her current pattern."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A meal label anchored to a standard clock time can misrepresent eating during shift work. Reconstructing a specific workday from waking through sleep can expose the relation of meals, medications, activity and symptoms before assigning a cause.",
+          "page": 271,
+          "note": "https://dietassessmentprimer.cancer.gov/profiles/recall/ NCI multiple-pass recall principles."
+        },
+        {
+          "part": "right",
+          "statement": "The blank box reflects a mismatch between the questionnaire and her schedule. A concrete recent shift provides a sequence she can describe in her own terms and keeps her symptom question central; a contrasting symptom-free shift can then clarify what differs.",
+          "page": 271
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A weekly total does not recover timing of intake, medication, or symptoms during a particular shift.",
+          "page": null,
+          "note": "https://dietassessmentprimer.cancer.gov/profiles/recall/"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Standardizing the label may improve a form but does not establish what happened around a symptomatic episode.",
+          "page": 271
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This assumes that a meal was actually skipped and that it explains the symptom.",
+          "page": 271
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This proposes a change before the clinician understands the timing of symptoms or her current pattern.",
+          "page": 271
+        }
+      ]
+    },
+    {
+      "id": "q4070",
+      "questionHash": "756d2745060ea3369c33df4080483bc14eea4ac1a6800bda5137ae69f372aa57",
+      "parts": {
+        "point": "Spinal and bulbar muscular atrophy, also called Kennedy disease, is an X-linked androgen receptor CAG-repeat disorder. Adult men can have lower motor neuron degeneration alongside manifestations of partial androgen insensitivity, including gynecomastia and reduced fertility.",
+        "right": "The bulbar fasciculations and reduced reflexes localize the weakness to lower motor neurons. Gynecomastia and reduced spermatogenesis point to altered androgen receptor function, and the affected maternal uncle fits X-linked transmission.",
+        "wrong": {
+          "A": "This can cause progressive limb and bulbar weakness but often adds upper motor neuron findings. It does not explain longstanding androgen-insensitivity features in the same family.",
+          "B": "This is an X-linked myopathy, rather than a lower motor neuron disorder with lingual fasciculations. Gynecomastia and reduced fertility are not its defining combination.",
+          "C": "A neuromuscular junction disorder can cause swallowing difficulty, but fluctuating fatigability is more typical than motor neuron loss with fasciculations and atrophy.",
+          "D": "Testicular dysfunction may occur, but myotonia, distal weakness, cataracts, and autosomal dominant transmission are more typical.",
+          "F": "Lower motor neuron weakness could occur, but that condition does not explain partial androgen insensitivity or the X-linked pedigree."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Spinal and bulbar muscular atrophy, also called Kennedy disease, is an X-linked androgen receptor CAG-repeat disorder. Adult men can have lower motor neuron degeneration alongside manifestations of partial androgen insensitivity, including gynecomastia and reduced fertility.",
+          "page": null,
+          "note": "https://www.ncbi.nlm.nih.gov/sites/books/NBK1333/"
+        },
+        {
+          "part": "right",
+          "statement": "The bulbar fasciculations and reduced reflexes localize the weakness to lower motor neurons. Gynecomastia and reduced spermatogenesis point to altered androgen receptor function, and the affected maternal uncle fits X-linked transmission.",
+          "page": null,
+          "note": "https://www.ncbi.nlm.nih.gov/sites/books/NBK1333/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This can cause progressive limb and bulbar weakness but often adds upper motor neuron findings. It does not explain longstanding androgen-insensitivity features in the same family.",
+          "page": 544,
+          "note": "https://www.ncbi.nlm.nih.gov/sites/books/NBK1333/ Differential diagnosis."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This is an X-linked myopathy, rather than a lower motor neuron disorder with lingual fasciculations. Gynecomastia and reduced fertility are not its defining combination.",
+          "page": 59
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A neuromuscular junction disorder can cause swallowing difficulty, but fluctuating fatigability is more typical than motor neuron loss with fasciculations and atrophy.",
+          "page": 480
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Testicular dysfunction may occur, but myotonia, distal weakness, cataracts, and autosomal dominant transmission are more typical.",
+          "page": 59
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Lower motor neuron weakness could occur, but that condition does not explain partial androgen insensitivity or the X-linked pedigree.",
+          "page": 544,
+          "note": "https://www.ncbi.nlm.nih.gov/sites/books/NBK1333/"
+        }
+      ]
+    },
+    {
+      "id": "q4071",
+      "questionHash": "6263fd94eea796c4252de2e762d28bd356890cfeb9d029fdd0fddf44627f0e9e",
+      "parts": {
+        "point": "Preeclampsia can produce glomerular endotheliosis. Swelling of capillary endothelial cells and loss of fenestrations narrow the lumen and reduce the available filtering surface.",
+        "right": "The relevant cells face the capillary blood. Enlargement of their cytoplasm can nearly occlude the lumen even without a fibrin thrombus or immune deposits. The resulting reduction in open capillary surface can lower filtration.",
+        "wrong": {
+          "A": "Crescents form outside the capillary tuft in severe glomerular injury. They are distinct from swelling of its blood-facing lining.",
+          "B": "Foot processes sit outside the basement membrane. Diffuse effacement causes proteinuria but does not produce the described swelling inside the loops.",
+          "C": "Amyloid deposition can cause proteinuria, but extracellular fibrils are distinct from swelling of the cellular capillary lining.",
+          "E": "The specimen lacks immune deposits. Subepithelial deposits lie outside the basement membrane and do not explain swollen luminal cells."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Preeclampsia can produce glomerular endotheliosis. Swelling of capillary endothelial cells and loss of fenestrations narrow the lumen and reduce the available filtering surface.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3065976/"
+        },
+        {
+          "part": "right",
+          "statement": "The relevant cells face the capillary blood. Enlargement of their cytoplasm can nearly occlude the lumen even without a fibrin thrombus or immune deposits. The resulting reduction in open capillary surface can lower filtration.",
+          "page": 599,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3065976/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Crescents form outside the capillary tuft in severe glomerular injury. They are distinct from swelling of its blood-facing lining.",
+          "page": 614
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Foot processes sit outside the basement membrane. Diffuse effacement causes proteinuria but does not produce the described swelling inside the loops.",
+          "page": 616
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Amyloid deposition can cause proteinuria, but extracellular fibrils are distinct from swelling of the cellular capillary lining.",
+          "page": 616
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The specimen lacks immune deposits. Subepithelial deposits lie outside the basement membrane and do not explain swollen luminal cells.",
+          "page": 616
+        }
+      ]
+    },
+    {
+      "id": "q4072",
+      "questionHash": "a960e864bfbf044dbd4a0466306c7643e3c22df4b4cee67515f5e294d87acf4a",
+      "parts": {
+        "point": "Carbonic anhydrase inhibition promotes bicarbonate loss in urine and can reduce urinary citrate. Alkaline urine favors calcium phosphate precipitation, while less citrate leaves less urinary calcium complexed with a crystallization inhibitor.",
+        "right": "Acetazolamide reduces bicarbonate reclamation in the proximal tubule. The combination of higher urine pH and hypocitraturia promotes calcium phosphate stones even with normal circulating calcium. This mechanism is independent of a urease-positive infection.",
+        "wrong": {
+          "A": "Alkalinity favors calcium phosphate, but increased citrate would bind calcium and oppose crystallization. Prolonged acetazolamide can lower citrate.",
+          "C": "Both changes generally move away from the calcium phosphate-promoting combination. Bicarbonate loss tends to raise urine pH.",
+          "D": "Low citrate favors calcium stones but acidic urine favors uric acid over calcium phosphate precipitation.",
+          "E": "This does not demonstrate the characteristic procrystallization changes during prolonged carbonic anhydrase inhibition."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Carbonic anhydrase inhibition promotes bicarbonate loss in urine and can reduce urinary citrate. Alkaline urine favors calcium phosphate precipitation, while less citrate leaves less urinary calcium complexed with a crystallization inhibitor.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/3433023/"
+        },
+        {
+          "part": "right",
+          "statement": "Acetazolamide reduces bicarbonate reclamation in the proximal tubule. The combination of higher urine pH and hypocitraturia promotes calcium phosphate stones even with normal circulating calcium. This mechanism is independent of a urease-positive infection.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/3433023/ https://pmc.ncbi.nlm.nih.gov/articles/PMC1922295/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Alkalinity favors calcium phosphate, but increased citrate would bind calcium and oppose crystallization. Prolonged acetazolamide can lower citrate.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/3433023/"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Both changes generally move away from the calcium phosphate-promoting combination. Bicarbonate loss tends to raise urine pH.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/3433023/"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Low citrate favors calcium stones but acidic urine favors uric acid over calcium phosphate precipitation.",
+          "page": 617,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/3433023/"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This does not demonstrate the characteristic procrystallization changes during prolonged carbonic anhydrase inhibition.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/3433023/"
+        }
+      ]
+    },
+    {
+      "id": "q4073",
+      "questionHash": "134123ae4e4f119808a0750b30bbad4181ec1295c5ed65a6056b10cc4b7dff65",
+      "parts": {
+        "point": "A patient can perceive physiologic reflux episodes disproportionately despite normal total esophageal acid exposure. A positive symptom association with acid or weakly acidic reflux supports reflux hypersensitivity after competing structural and major motility disorders are excluded.",
+        "right": "Total exposure and symptom timing answer different questions. The study shows neither excessive acid time nor excess reflux frequency, but many reported symptoms closely follow recorded reflux. This pattern favors heightened perception rather than a larger reflux burden.",
+        "wrong": {
+          "A": "Acid exposure is within the normal range, and reported episodes are temporally associated with events rather than independent of them.",
+          "B": "Normal sphincter relaxation and preserved peristalsis argue against impaired clearance from achalasia.",
+          "D": "The recorded number of events and total acid exposure are physiologic. Their temporal relation to pain, rather than excess frequency, distinguishes this case.",
+          "E": "This would fit a negative relationship between symptoms and reflux. The formal association is positive, including for weakly acidic events."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A patient can perceive physiologic reflux episodes disproportionately despite normal total esophageal acid exposure. A positive symptom association with acid or weakly acidic reflux supports reflux hypersensitivity after competing structural and major motility disorders are excluded.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/32769426/"
+        },
+        {
+          "part": "right",
+          "statement": "Total exposure and symptom timing answer different questions. The study shows neither excessive acid time nor excess reflux frequency, but many reported symptoms closely follow recorded reflux. This pattern favors heightened perception rather than a larger reflux burden.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9468980/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Acid exposure is within the normal range, and reported episodes are temporally associated with events rather than independent of them.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9468980/"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Normal sphincter relaxation and preserved peristalsis argue against impaired clearance from achalasia.",
+          "page": 383
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The recorded number of events and total acid exposure are physiologic. Their temporal relation to pain, rather than excess frequency, distinguishes this case.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/32769426/"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This would fit a negative relationship between symptoms and reflux. The formal association is positive, including for weakly acidic events.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/32769426/"
+        }
+      ]
+    },
+    {
+      "id": "q4074",
+      "questionHash": "aefa7d1afd2ea5c40f96a48cbbde4f5358d3c69361eb39892106a4584be3525f",
+      "parts": {
+        "point": "The cysts of E. histolytica and E. dispar cannot be reliably distinguished by routine light microscopy. Antibodies following invasive amebiasis may persist for years; they do not identify the species currently being passed in stool. A species-specific stool test can resolve that question.",
+        "right": "Detection of E. dispar alone in repeat cyst-positive specimens directly links the current intestinal finding to a different species. The earlier abscess can explain the persistent serum antibody. The clinical cause of his present diarrhea still requires separate assessment.",
+        "wrong": {
+          "B": "Finding E. dispar establishes carriage by a nonpathogenic intestinal species. It does not establish tissue invasion or that this organism caused his symptoms.",
+          "C": "Antibody can remain positive for years after invasive E. histolytica infection. It is not equivalent to current identification of that organism in the intestine.",
+          "D": "Serology does not localize new disease, and the repeat imaging is normal. Persistence of antibody is compatible with his previous infection.",
+          "E": "Separate infections or carriage at different times can involve different species. A current intestinal result cannot invalidate the earlier documented invasive episode."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The cysts of E. histolytica and E. dispar cannot be reliably distinguished by routine light microscopy. Antibodies following invasive amebiasis may persist for years; they do not identify the species currently being passed in stool. A species-specific stool test can resolve that question.",
+          "page": null,
+          "note": "https://www.cdc.gov/dpdx/amebiasis/index.html"
+        },
+        {
+          "part": "right",
+          "statement": "Detection of E. dispar alone in repeat cyst-positive specimens directly links the current intestinal finding to a different species. The earlier abscess can explain the persistent serum antibody. The clinical cause of his present diarrhea still requires separate assessment.",
+          "page": null,
+          "note": "https://www.cdc.gov/dpdx/amebiasis/index.html"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Finding E. dispar establishes carriage by a nonpathogenic intestinal species. It does not establish tissue invasion or that this organism caused his symptoms.",
+          "page": null,
+          "note": "https://www.cdc.gov/dpdx/amebiasis/index.html"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Antibody can remain positive for years after invasive E. histolytica infection. It is not equivalent to current identification of that organism in the intestine.",
+          "page": null,
+          "note": "https://www.cdc.gov/dpdx/amebiasis/index.html"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Serology does not localize new disease, and the repeat imaging is normal. Persistence of antibody is compatible with his previous infection.",
+          "page": null,
+          "note": "https://www.cdc.gov/dpdx/amebiasis/index.html"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Separate infections or carriage at different times can involve different species. A current intestinal result cannot invalidate the earlier documented invasive episode.",
+          "page": null,
+          "note": "https://www.cdc.gov/dpdx/amebiasis/index.html"
+        }
+      ]
+    },
+    {
+      "id": "q4075",
+      "questionHash": "6b09c3a6cca9580440357c183a8f84ae763977e53f4b5a8e1084c205244196b6",
+      "parts": {
+        "point": "Allergen immunotherapy can induce allergen-specific IgG, including IgG4, that competes for allergen and reduces its ability to engage IgE. A preserved response to direct receptor cross-linking helps distinguish interception of allergen from generalized loss of signaling capacity.",
+        "right": "The test fixes cell-bound IgE and shows that receptor signaling remains functional when the allergen is bypassed. The extra pollen-binding IgG can intercept available antigen before it bridges adjacent IgE molecules on the cell surface.",
+        "wrong": {
+          "B": "The experiment uses matched reporter-cell preparations, not a count of the patient's resident mast cells. Soluble IgG reproduces the result.",
+          "C": "Direct receptor cross-linking elicits a normal response, showing that this part of the pathway remains functional.",
+          "D": "Both reporter-cell conditions begin with equal receptor-bound IgE and respond to direct cross-linking.",
+          "E": "The pollen-specific IgE values are similar, and purified IgG is sufficient to reduce cell activation. Degradation of all IgE is not required."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Allergen immunotherapy can induce allergen-specific IgG, including IgG4, that competes for allergen and reduces its ability to engage IgE. A preserved response to direct receptor cross-linking helps distinguish interception of allergen from generalized loss of signaling capacity.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/30445057/ https://pubmed.ncbi.nlm.nih.gov/14610480/"
+        },
+        {
+          "part": "right",
+          "statement": "The test fixes cell-bound IgE and shows that receptor signaling remains functional when the allergen is bypassed. The extra pollen-binding IgG can intercept available antigen before it bridges adjacent IgE molecules on the cell surface.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/30445057/"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The experiment uses matched reporter-cell preparations, not a count of the patient's resident mast cells. Soluble IgG reproduces the result.",
+          "page": null,
+          "note": "Case reporter comparison."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Direct receptor cross-linking elicits a normal response, showing that this part of the pathway remains functional.",
+          "page": null,
+          "note": "Case control response."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Both reporter-cell conditions begin with equal receptor-bound IgE and respond to direct cross-linking.",
+          "page": null,
+          "note": "Case control comparison."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The pollen-specific IgE values are similar, and purified IgG is sufficient to reduce cell activation. Degradation of all IgE is not required.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/14610480/"
+        }
+      ]
+    },
+    {
+      "id": "q4076",
+      "questionHash": "be89a0942540c9936fa217eda35aae26cf3a32b79c96ebbe45dc2e7f37fa80c7",
+      "parts": {
+        "point": "Improvement in regional systolic thickening with low-dose dobutamine demonstrates contractile reserve. Deterioration at higher demand suggests inducible ischemia in still-viable myocardium and supports the possibility of recovery with restored perfusion.",
+        "right": "The anterior segment can contract more strongly when modestly stimulated, unlike the fixed scar. At a higher workload its restricted blood supply becomes insufficient. This biphasic response distinguishes viable, ischemia-prone tissue from uniformly absent contraction.",
+        "wrong": {
+          "A": "A completely nonviable segment would not recover near-normal active thickening at the lower workload.",
+          "B": "This would maintain or increase thickening as demand rises. The segment instead deteriorates at higher workload with angina.",
+          "C": "Dobutamine ordinarily increases inotropy, and the finding is a regional biphasic response rather than a global decline at both stages.",
+          "D": "The segment improves during low-dose stimulation. The test does not establish that new infarction occurred during it."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Improvement in regional systolic thickening with low-dose dobutamine demonstrates contractile reserve. Deterioration at higher demand suggests inducible ischemia in still-viable myocardium and supports the possibility of recovery with restored perfusion.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/8339406/ https://www.asecho.org/wp-content/uploads/2020/01/Stress-Echo-2020.pdf"
+        },
+        {
+          "part": "right",
+          "statement": "The anterior segment can contract more strongly when modestly stimulated, unlike the fixed scar. At a higher workload its restricted blood supply becomes insufficient. This biphasic response distinguishes viable, ischemia-prone tissue from uniformly absent contraction.",
+          "page": null,
+          "note": "https://www.jacc.org/doi/full/10.1016/S0735-1097%2898%2900067-9"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A completely nonviable segment would not recover near-normal active thickening at the lower workload.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/8339406/"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This would maintain or increase thickening as demand rises. The segment instead deteriorates at higher workload with angina.",
+          "page": null,
+          "note": "https://www.asecho.org/wp-content/uploads/2020/01/Stress-Echo-2020.pdf"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Dobutamine ordinarily increases inotropy, and the finding is a regional biphasic response rather than a global decline at both stages.",
+          "page": 241,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/8339406/"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The segment improves during low-dose stimulation. The test does not establish that new infarction occurred during it.",
+          "page": null,
+          "note": "Case time course."
+        }
+      ]
+    },
+    {
+      "id": "q4077",
+      "questionHash": "93e6723d72b826825bfe63f5334498da532dc23cf3262d16e39a6d426e1c74aa",
+      "parts": {
+        "point": "Intensive beta-2 agonist treatment can increase circulating lactate during an asthma exacerbation even as airflow improves. The resulting metabolic acid load can sustain tachypnea, so respiratory rate alone may overstate residual airway obstruction.",
+        "right": "Airflow nearly doubles while oxygenation and perfusion remain adequate. Systemic beta-adrenergic stimulation can promote glycolytic lactate production. Compensation for the resulting acidosis helps explain the persistent rapid breathing despite better measured airflow.",
+        "wrong": {
+          "A": "Hypoventilation causes a respiratory acidosis with rising carbon dioxide. It does not explain the observed lactate increase and falling bicarbonate as airflow improves.",
+          "C": "Normal blood pressure alone cannot exclude shock, but the warm perfused examination, stable oxygenation and improvement during treatment favor a medication-associated effect.",
+          "D": "Respiratory work can contribute to lactate, but measured flow, air entry and ability to speak are improving while lactate rises after repeated doses.",
+          "E": "This would favor hypoventilation rather than persistent tachypnea and does not account for the lactate rise."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Intensive beta-2 agonist treatment can increase circulating lactate during an asthma exacerbation even as airflow improves. The resulting metabolic acid load can sustain tachypnea, so respiratory rate alone may overstate residual airway obstruction.",
+          "page": 241,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/23949578/ First Aid 2026 p. 241 for beta agonist pharmacology; human study for the lactate response."
+        },
+        {
+          "part": "right",
+          "statement": "Airflow nearly doubles while oxygenation and perfusion remain adequate. Systemic beta-adrenergic stimulation can promote glycolytic lactate production. Compensation for the resulting acidosis helps explain the persistent rapid breathing despite better measured airflow.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/23949578/ https://pubmed.ncbi.nlm.nih.gov/15911945/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Hypoventilation causes a respiratory acidosis with rising carbon dioxide. It does not explain the observed lactate increase and falling bicarbonate as airflow improves.",
+          "page": 609
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Normal blood pressure alone cannot exclude shock, but the warm perfused examination, stable oxygenation and improvement during treatment favor a medication-associated effect.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/23949578/"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Respiratory work can contribute to lactate, but measured flow, air entry and ability to speak are improving while lactate rises after repeated doses.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/15911945/"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This would favor hypoventilation rather than persistent tachypnea and does not account for the lactate rise.",
+          "page": 241
+        }
+      ]
+    },
+    {
+      "id": "q4078",
+      "questionHash": "69579d51dfec80cd97e9c60b156f52d092cae596e300ec8645cb9115bb41ab57",
+      "parts": {
+        "point": "Recognizing a food's flavor depends on volatile compounds reaching olfactory receptors from the mouth as well as on tongue-mediated taste. Age-associated olfactory impairment can make foods seem indistinct even when basic taste qualities and trigeminal sensations are preserved.",
+        "right": "Salty, sweet, sour, and bitter are recognized, and pepper and mint still produce their characteristic somatic sensations. The deficit affects aroma during eating and ordinary odor identification, implicating olfaction rather than the tongue's gustatory afferents.",
+        "wrong": {
+          "B": "This would affect basic taste qualities on the affected territory; it would not account for poor identification of odors presented through the nostrils.",
+          "C": "Detection of pepper heat and mint cooling demonstrates preserved oral somatic chemical sensation.",
+          "D": "His performance with pure tastants is preserved. The main error is distinguishing flavor identities that depend on volatile aroma.",
+          "E": "The samples have matching texture, and the deficit also appears when he smells familiar substances presented without oral contact."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Recognizing a food's flavor depends on volatile compounds reaching olfactory receptors from the mouth as well as on tongue-mediated taste. Age-associated olfactory impairment can make foods seem indistinct even when basic taste qualities and trigeminal sensations are preserved.",
+          "page": null,
+          "note": "https://www.nia.nih.gov/health/teeth-and-mouth/how-smell-and-taste-change-you-age https://pubmed.ncbi.nlm.nih.gov/10587500/"
+        },
+        {
+          "part": "right",
+          "statement": "Salty, sweet, sour, and bitter are recognized, and pepper and mint still produce their characteristic somatic sensations. The deficit affects aroma during eating and ordinary odor identification, implicating olfaction rather than the tongue's gustatory afferents.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/10587500/ https://pubmed.ncbi.nlm.nih.gov/23999595/"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This would affect basic taste qualities on the affected territory; it would not account for poor identification of odors presented through the nostrils.",
+          "page": null,
+          "note": "https://www.nia.nih.gov/health/teeth-and-mouth/how-smell-and-taste-change-you-age"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Detection of pepper heat and mint cooling demonstrates preserved oral somatic chemical sensation.",
+          "page": null,
+          "note": "https://www.nia.nih.gov/health/teeth-and-mouth/how-smell-and-taste-change-you-age"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "His performance with pure tastants is preserved. The main error is distinguishing flavor identities that depend on volatile aroma.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/10587500/"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The samples have matching texture, and the deficit also appears when he smells familiar substances presented without oral contact.",
+          "page": null,
+          "note": "Case sensory comparison."
+        }
+      ]
+    },
+    {
+      "id": "q4079",
+      "questionHash": "ea2fd25c553fbd446f4d151a48ef6f7ec2cabf2fa193390cbef89f037cc75ebe",
+      "parts": {
+        "point": "Fruit juice can lower oral fexofenadine exposure by inhibiting uptake transport in the intestine. Inhibiting a transporter that normally helps drug enter intestinal cells has the opposite directional effect from inhibiting an apical efflux transporter.",
+        "right": "Less drug reaches the circulation, so less appears in urine even with normal renal clearance once drug is in plasma. The route, clearance measurements, and unchanged control drug support impaired absorptive uptake rather than enhanced renal removal or reduced first-pass metabolism.",
+        "wrong": {
+          "A": "Fexofenadine undergoes little metabolism. Directly reduced absorptive entry provides a better explanation in this comparison.",
+          "B": "This would alter the measured renal clearance and could increase the fraction recovered in urine. Clearance is unchanged.",
+          "C": "Blocking a dominant efflux path would tend to increase, not reduce, systemic oral exposure.",
+          "D": "Reduced systemic elimination would tend to increase plasma exposure, rather than produce the observed fall."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Fruit juice can lower oral fexofenadine exposure by inhibiting uptake transport in the intestine. Inhibiting a transporter that normally helps drug enter intestinal cells has the opposite directional effect from inhibiting an apical efflux transporter.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5351340/ https://pubmed.ncbi.nlm.nih.gov/24903351/"
+        },
+        {
+          "part": "right",
+          "statement": "Less drug reaches the circulation, so less appears in urine even with normal renal clearance once drug is in plasma. The route, clearance measurements, and unchanged control drug support impaired absorptive uptake rather than enhanced renal removal or reduced first-pass metabolism.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5351340/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Fexofenadine undergoes little metabolism. Directly reduced absorptive entry provides a better explanation in this comparison.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/24903351/"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This would alter the measured renal clearance and could increase the fraction recovered in urine. Clearance is unchanged.",
+          "page": null,
+          "note": "Case clearance comparison."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Blocking a dominant efflux path would tend to increase, not reduce, systemic oral exposure.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2997304/"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Reduced systemic elimination would tend to increase plasma exposure, rather than produce the observed fall.",
+          "page": null,
+          "note": "Pharmacokinetic direction from the case."
+        }
+      ]
+    },
+    {
+      "id": "q4080",
+      "questionHash": "f2139930b1ca2dfdebe516f00a05c45500eb3ff59e19490b2e4b932cd50990fe",
+      "parts": {
+        "point": "Early after BTK inhibition, CLL cells can leave lymphoid tissue and enter the circulation as tissue retention and trafficking signals are disrupted. A transient blood lymphocytosis can thus accompany a decrease in nodal disease.",
+        "right": "The earliest blood rise occurs as tissue burden falls and consists of the same mature clone. The reciprocal direction and subsequent spontaneous fall favor redistribution of preexisting cells at treatment onset rather than sustained production of a more aggressive population.",
+        "wrong": {
+          "A": "Transformation would more often produce enlarging aggressive disease, rising LDH, or a new cellular appearance. The original mature clone rises transiently while the nodes shrink.",
+          "B": "The cells have the same restricted light chain and mature leukemic phenotype, rather than a mixed reactive population.",
+          "C": "Blood contains mature clonal B cells rather than blasts or a new precursor population.",
+          "E": "This would tend to enlarge nodal compartments and lower circulating numbers, the reverse of the observed early changes."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Early after BTK inhibition, CLL cells can leave lymphoid tissue and enter the circulation as tissue retention and trafficking signals are disrupted. A transient blood lymphocytosis can thus accompany a decrease in nodal disease.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/24829205/"
+        },
+        {
+          "part": "right",
+          "statement": "The earliest blood rise occurs as tissue burden falls and consists of the same mature clone. The reciprocal direction and subsequent spontaneous fall favor redistribution of preexisting cells at treatment onset rather than sustained production of a more aggressive population.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/24829205/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Transformation would more often produce enlarging aggressive disease, rising LDH, or a new cellular appearance. The original mature clone rises transiently while the nodes shrink.",
+          "page": 437
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The cells have the same restricted light chain and mature leukemic phenotype, rather than a mixed reactive population.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/24829205/"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Blood contains mature clonal B cells rather than blasts or a new precursor population.",
+          "page": 437
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This would tend to enlarge nodal compartments and lower circulating numbers, the reverse of the observed early changes.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/24829205/"
+        }
+      ]
+    },
+    {
+      "id": "q4081",
+      "questionHash": "f865ec47543e864d94fc5c74f3c7b090187812ac45cfe9b20c5f7a46b4c2e7c0",
+      "parts": {
+        "point": "Change in body mass measures net fluid balance, not sweat alone. Under the stated assumptions, sweat loss equals body mass lost plus fluid consumed minus urine produced. Dividing by session duration gives the hourly rate.",
+        "right": "The athlete lost 0.60 L of net body water while adding 0.90 L and losing 0.15 L in urine. Thus 0.60 + 0.90 − 0.15 = 1.35 L was lost as sweat over 1.5 hours, or 0.90 L/hour.",
+        "wrong": {
+          "A": "This subtracts urine from the observed mass loss and divides by 1.5 hours without replacing the ingested water in the balance.",
+          "B": "This uses only the scale change and ignores both drinking and urine production.",
+          "D": "This adds ingested water to the scale loss but counts urine as part of sweat.",
+          "E": "This adds urine to the other losses in the rearranged equation; urine is a separate output that must be subtracted to isolate sweat."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Change in body mass measures net fluid balance, not sweat alone. Under the stated assumptions, sweat loss equals body mass lost plus fluid consumed minus urine produced. Dividing by session duration gives the hourly rate.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/"
+        },
+        {
+          "part": "right",
+          "statement": "The athlete lost 0.60 L of net body water while adding 0.90 L and losing 0.15 L in urine. Thus 0.60 + 0.90 − 0.15 = 1.35 L was lost as sweat over 1.5 hours, or 0.90 L/hour.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/ Direct mass balance."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This subtracts urine from the observed mass loss and divides by 1.5 hours without replacing the ingested water in the balance.",
+          "page": null,
+          "note": "Case arithmetic."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This uses only the scale change and ignores both drinking and urine production.",
+          "page": null,
+          "note": "Case arithmetic."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This adds ingested water to the scale loss but counts urine as part of sweat.",
+          "page": null,
+          "note": "Case arithmetic."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This adds urine to the other losses in the rearranged equation; urine is a separate output that must be subtracted to isolate sweat.",
+          "page": null,
+          "note": "Case arithmetic."
+        }
+      ]
+    },
+    {
+      "id": "q4082",
+      "questionHash": "9a800e6ebf1722ce13033f6da17cde296804b99b8e85e0fa9ba2a989c707a754",
+      "parts": {
+        "point": "Increased femoral anteversion increases available internal hip rotation and limits external rotation. Both the patella and foot turn inward when the femur rotates internally during gait; a normal outward thigh-foot angle argues against internal tibial torsion.",
+        "right": "The patellae point inward with the feet, localizing the rotation proximal to the knee. The hip examination is strongly biased toward internal rotation. Normal tibial alignment and straight forefeet make a distal source less likely.",
+        "wrong": {
+          "A": "This tends to turn the feet outward relative to the knees. The measured thigh-foot angles are within an outward range.",
+          "B": "This can cause intoeing but would produce an inward thigh-foot angle and often leave the patellae pointing ahead.",
+          "D": "Metatarsus adductus produces a curved forefoot. Both forefeet here are straight, and it would not explain the altered hip rotation profile.",
+          "E": "Femoral retroversion favors external hip rotation and out-toeing, the opposite rotational pattern.",
+          "F": "A unilateral dislocation would cause asymmetry and would not fit the bilateral rotational profile with a painless, otherwise normal gait."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Increased femoral anteversion increases available internal hip rotation and limits external rotation. Both the patella and foot turn inward when the femur rotates internally during gait; a normal outward thigh-foot angle argues against internal tibial torsion.",
+          "page": null,
+          "note": "https://posna.org/physician-education/study-guide/torsional-problems"
+        },
+        {
+          "part": "right",
+          "statement": "The patellae point inward with the feet, localizing the rotation proximal to the knee. The hip examination is strongly biased toward internal rotation. Normal tibial alignment and straight forefeet make a distal source less likely.",
+          "page": null,
+          "note": "https://www.orthoinfo.org/bodypart/foot-ankle/intoeing/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This tends to turn the feet outward relative to the knees. The measured thigh-foot angles are within an outward range.",
+          "page": null,
+          "note": "https://posna.org/physician-education/study-guide/torsional-problems"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This can cause intoeing but would produce an inward thigh-foot angle and often leave the patellae pointing ahead.",
+          "page": null,
+          "note": "https://posna.org/physician-education/study-guide/torsional-problems"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Metatarsus adductus produces a curved forefoot. Both forefeet here are straight, and it would not explain the altered hip rotation profile.",
+          "page": null,
+          "note": "https://www.orthoinfo.org/bodypart/foot-ankle/intoeing/"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Femoral retroversion favors external hip rotation and out-toeing, the opposite rotational pattern.",
+          "page": null,
+          "note": "https://posna.org/physician-education/study-guide/torsional-problems"
+        },
+        {
+          "part": "wrong.F",
+          "statement": "A unilateral dislocation would cause asymmetry and would not fit the bilateral rotational profile with a painless, otherwise normal gait.",
+          "page": null,
+          "note": "https://posna.org/physician-education/study-guide/torsional-problems"
+        }
+      ]
+    },
+    {
+      "id": "q4083",
+      "questionHash": "fa016c005ed3baa5979b0e491b96c543cfad136e48294f3f5467abb49063b0d1",
+      "parts": {
+        "point": "Uterine carcinosarcoma can show heterologous cartilaginous differentiation. Cartilage contains a hydrated extracellular matrix rich in sulfated glycosaminoglycan-bearing proteoglycans, including aggrecan.",
+        "right": "The upper field shows separated round and oval cells, some in lacuna-like spaces, surrounded by pale chondroid material. This contrasts with the densely cellular region below. Cartilage ground substance is rich in aggrecan with chondroitin sulfate and keratan sulfate chains.",
+        "wrong": {
+          "B": "Bone formation would show osteoid or mineralized trabecular architecture. The upper field instead shows a pale matrix with separated, lacuna-associated cells.",
+          "C": "Squamous differentiation can form dense eosinophilic whorls of keratin. No keratin pearls surround the separate cells in this region.",
+          "D": "Glandular secretion accumulates within spaces bounded by polarized epithelium. In the upper field the cells are scattered through the matrix, rather than lining mucin-containing glands.",
+          "E": "Dense tendon shows aligned coarse collagen bundles separated by elongated cells. The pale chondroid material and lacuna-like spaces are a different architecture."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Uterine carcinosarcoma can show heterologous cartilaginous differentiation. Cartilage contains a hydrated extracellular matrix rich in sulfated glycosaminoglycan-bearing proteoglycans, including aggrecan.",
+          "page": null,
+          "note": "https://www.nature.com/articles/modpathol2015137 https://www.ncbi.nlm.nih.gov/books/NBK557576/"
+        },
+        {
+          "part": "right",
+          "statement": "The upper field shows separated round and oval cells, some in lacuna-like spaces, surrounded by pale chondroid material. This contrasts with the densely cellular region below. Cartilage ground substance is rich in aggrecan with chondroitin sulfate and keratan sulfate chains.",
+          "page": null,
+          "note": "https://commons.wikimedia.org/wiki/File:Histopathology_of_carcinosarcoma_with_chondroid_matrix.jpg https://www.ncbi.nlm.nih.gov/books/NBK557576/"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Bone formation would show osteoid or mineralized trabecular architecture. The upper field instead shows a pale matrix with separated, lacuna-associated cells.",
+          "page": null,
+          "note": "https://www.ncbi.nlm.nih.gov/books/NBK557576/ Tissue comparison with the original section."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Squamous differentiation can form dense eosinophilic whorls of keratin. No keratin pearls surround the separate cells in this region.",
+          "page": null,
+          "note": "https://www.nature.com/articles/modpathol2015137 Differential epithelial morphology."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Glandular secretion accumulates within spaces bounded by polarized epithelium. In the upper field the cells are scattered through the matrix, rather than lining mucin-containing glands.",
+          "page": null,
+          "note": "https://commons.wikimedia.org/wiki/File:Histopathology_of_carcinosarcoma_with_chondroid_matrix.jpg"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Dense tendon shows aligned coarse collagen bundles separated by elongated cells. The pale chondroid material and lacuna-like spaces are a different architecture.",
+          "page": null,
+          "note": "https://www.ncbi.nlm.nih.gov/books/NBK557576/ Cartilage tissue comparison."
+        }
+      ]
+    },
+    {
+      "id": "q4084",
+      "questionHash": "afc874473276f7314a1de423ebc0e6d7a6b071821218b344b9c544d253d5b587",
+      "parts": {
+        "point": "Acute ureteral obstruction can raise collecting-system pressure enough to rupture a calyceal fornix. Excreted contrast entering a perinephric collection on delayed imaging identifies urine extravasation and formation of a urinoma.",
+        "right": "The timing of opacification links the collection to urine in the collecting system. The distal stone provides a pressure source; partial decompression after the leak can transiently ease pain even when the stone remains.",
+        "wrong": {
+          "A": "Acute blood is usually denser on an unenhanced scan. Active arterial bleeding would be expected to enhance in a vascular phase rather than only as the collecting system fills.",
+          "B": "An abscess may form within infected renal tissue, but a fluid pocket filling directly with excreted contrast through a calyceal tract is a urinary leak.",
+          "C": "Lymphatic fluid can be low attenuation but should not acquire excreted contrast through a tract from the collecting system.",
+          "D": "A simple cyst can lie beside a calyx, but its contents should remain separate from excreted contrast."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Acute ureteral obstruction can raise collecting-system pressure enough to rupture a calyceal fornix. Excreted contrast entering a perinephric collection on delayed imaging identifies urine extravasation and formation of a urinoma.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5308037/ https://pmc.ncbi.nlm.nih.gov/articles/PMC7803266/"
+        },
+        {
+          "part": "right",
+          "statement": "The timing of opacification links the collection to urine in the collecting system. The distal stone provides a pressure source; partial decompression after the leak can transiently ease pain even when the stone remains.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5308037/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Acute blood is usually denser on an unenhanced scan. Active arterial bleeding would be expected to enhance in a vascular phase rather than only as the collecting system fills.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8882435/"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "An abscess may form within infected renal tissue, but a fluid pocket filling directly with excreted contrast through a calyceal tract is a urinary leak.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8882435/"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Lymphatic fluid can be low attenuation but should not acquire excreted contrast through a tract from the collecting system.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8882435/"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A simple cyst can lie beside a calyx, but its contents should remain separate from excreted contrast.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8882435/"
+        }
+      ]
+    },
+    {
+      "id": "q4085",
+      "questionHash": "add12daf7816e624739ea4baf80f063055b946cf723ef612284061b12c65ba2d",
+      "parts": {
+        "point": "Longstanding secondary lymphedema can enlarge the subcutaneous adipose and fibrotic tissue compartments in addition to accumulating interstitial fluid. Compression can reduce the fluid fraction while part of the limb enlargement persists.",
+        "right": "Early pitting and a response to elevation indicate mobile fluid. Years later, MRI distinguishes a smaller water component after compression from persistent fat volume. This identifies tissue expansion in chronic lymph stasis as a contributor to residual swelling.",
+        "wrong": {
+          "A": "Arterial patency, a chronic painless course, and normal muscle volume do not support infarction or explain the fat-selective change.",
+          "C": "This cannot explain why the fat-selective signal remains increased after the water-sensitive signal decreases.",
+          "D": "Muscle volume and strength are similar. The dominant persistent MRI difference is in the subcutaneous compartment.",
+          "E": "A systemic mechanism would not account well for the marked unilateral tissue excess after local lymphatic injury."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Longstanding secondary lymphedema can enlarge the subcutaneous adipose and fibrotic tissue compartments in addition to accumulating interstitial fluid. Compression can reduce the fluid fraction while part of the limb enlargement persists.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/19231988/"
+        },
+        {
+          "part": "right",
+          "statement": "Early pitting and a response to elevation indicate mobile fluid. Years later, MRI distinguishes a smaller water component after compression from persistent fat volume. This identifies tissue expansion in chronic lymph stasis as a contributor to residual swelling.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/19231988/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Arterial patency, a chronic painless course, and normal muscle volume do not support infarction or explain the fat-selective change.",
+          "page": null,
+          "note": "Case anatomy and MRI comparison."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This cannot explain why the fat-selective signal remains increased after the water-sensitive signal decreases.",
+          "page": null,
+          "note": "https://pubmed.ncbi.nlm.nih.gov/19231988/"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Muscle volume and strength are similar. The dominant persistent MRI difference is in the subcutaneous compartment.",
+          "page": null,
+          "note": "Case MRI localization."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A systemic mechanism would not account well for the marked unilateral tissue excess after local lymphatic injury.",
+          "page": null,
+          "note": "Case distribution."
+        }
+      ]
+    },
+    {
+      "id": "q4086",
+      "questionHash": "e09ae5057925dcd21c192f87937e454d02ae0c24c81c78867e1e5d7f39da2a78",
+      "parts": {
+        "point": "In staphylococcal scalded skin syndrome, superficial epidermal keratinocytes lose desmoglein 1-dependent adhesion. Greater overlapping expression of desmoglein 3 in mucosa can preserve cell-to-cell cohesion even when desmoglein 1 is affected.",
+        "right": "The biopsy identifies separation within epithelium rather than detachment at the basement membrane. Oral keratinocytes have an additional desmosomal adhesion protein available across the vulnerable levels, whereas superficial skin relies more heavily on desmoglein 1.",
+        "wrong": {
+          "B": "Type IV collagen supports the basal interface; it cannot replace lateral adhesion between neighboring keratinocytes at a superficial level.",
+          "C": "Much of the oral mucosa is nonkeratinized. Filaggrin-dependent barrier formation is not a substitute for desmosomal adhesion.",
+          "D": "Hemidesmosomes anchor basal cells to the underlying matrix. The cleavage plane and spared function involve cell-to-cell adhesion higher in the epithelium.",
+          "E": "Gap junctions transmit small molecules between cells; they do not supply the mechanical cohesion lost when desmosomal cadherins fail."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In staphylococcal scalded skin syndrome, superficial epidermal keratinocytes lose desmoglein 1-dependent adhesion. Greater overlapping expression of desmoglein 3 in mucosa can preserve cell-to-cell cohesion even when desmoglein 1 is affected.",
+          "page": null,
+          "note": "https://dermnetnz.org/topics/staphylococcal-scalded-skin-syndrome"
+        },
+        {
+          "part": "right",
+          "statement": "The biopsy identifies separation within epithelium rather than detachment at the basement membrane. Oral keratinocytes have an additional desmosomal adhesion protein available across the vulnerable levels, whereas superficial skin relies more heavily on desmoglein 1.",
+          "page": null,
+          "note": "https://dermnetnz.org/topics/staphylococcal-scalded-skin-syndrome https://onlinelibrary.wiley.com/doi/full/10.1111/apa.17462"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Type IV collagen supports the basal interface; it cannot replace lateral adhesion between neighboring keratinocytes at a superficial level.",
+          "page": 48
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Much of the oral mucosa is nonkeratinized. Filaggrin-dependent barrier formation is not a substitute for desmosomal adhesion.",
+          "page": null,
+          "note": "https://dermnetnz.org/topics/staphylococcal-scalded-skin-syndrome"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Hemidesmosomes anchor basal cells to the underlying matrix. The cleavage plane and spared function involve cell-to-cell adhesion higher in the epithelium.",
+          "page": 482
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Gap junctions transmit small molecules between cells; they do not supply the mechanical cohesion lost when desmosomal cadherins fail.",
+          "page": 482,
+          "note": "https://dermnetnz.org/topics/staphylococcal-scalded-skin-syndrome Clinical tissue comparison."
+        }
+      ]
+    },
+    {
+      "id": "q4087",
+      "questionHash": "86569c24e061a7771dc73fad788234638bb72890a2c950eacefbf945c269e9a0",
+      "parts": {
+        "point": "Midodrine's active metabolite stimulates peripheral alpha-1 adrenergic receptors. A pressor effect that improves standing pressure can cause substantial supine hypertension, particularly when taken close to lying down.",
+        "right": "The rapid effect on blood pressure and simultaneous contraction of pilomotor and urinary outlet smooth muscle support direct alpha-1 stimulation. The positional headache is consistent with the measured supine hypertension.",
+        "wrong": {
+          "A": "This norepinephrine precursor can also cause supine hypertension, but the combined scalp pruritus, piloerection and urinary hesitancy after a short-acting dose particularly suggest midodrine.",
+          "B": "Mineralocorticoid-mediated sodium retention expands volume over time. That mechanism does not readily account for piloerection and rapid urinary hesitancy soon after individual doses.",
+          "D": "Increasing cholinergic transmission can improve orthostatic symptoms but more commonly produces cholinergic gastrointestinal or secretory effects. The cluster here points to alpha-1 stimulation.",
+          "E": "Alpha-1 blockade can ease urinary outflow and worsen orthostatic symptoms. It produces the opposite pattern from this pressor with urinary hesitancy."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Midodrine's active metabolite stimulates peripheral alpha-1 adrenergic receptors. A pressor effect that improves standing pressure can cause substantial supine hypertension, particularly when taken close to lying down.",
+          "page": null,
+          "note": "Placebo-controlled clinical trials of midodrine in neurogenic orthostatic hypotension https://pubmed.ncbi.nlm.nih.gov/9091692/ and https://pubmed.ncbi.nlm.nih.gov/7687093/. First Aid 2026 p. 241 for midodrine. FDA pharmacology and adverse effects https://www.accessdata.fda.gov/drugsatfda_docs/nda/2003/076577.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The rapid effect on blood pressure and simultaneous contraction of pilomotor and urinary outlet smooth muscle support direct alpha-1 stimulation. The positional headache is consistent with the measured supine hypertension.",
+          "page": null,
+          "note": "Placebo-controlled clinical trials of midodrine in neurogenic orthostatic hypotension https://pubmed.ncbi.nlm.nih.gov/9091692/ and https://pubmed.ncbi.nlm.nih.gov/7687093/. First Aid 2026 p. 241 for midodrine. FDA pharmacology and adverse effects https://www.accessdata.fda.gov/drugsatfda_docs/nda/2003/076577.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This norepinephrine precursor can also cause supine hypertension, but the combined scalp pruritus, piloerection and urinary hesitancy after a short-acting dose particularly suggest midodrine.",
+          "page": null,
+          "note": "FDA clinical pharmacology of the related agent https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/203202lbl.pdf and controlled midodrine trial https://pubmed.ncbi.nlm.nih.gov/9091692/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Mineralocorticoid-mediated sodium retention expands volume over time. That mechanism does not readily account for piloerection and rapid urinary hesitancy soon after individual doses.",
+          "page": 360
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Increasing cholinergic transmission can improve orthostatic symptoms but more commonly produces cholinergic gastrointestinal or secretory effects. The cluster here points to alpha-1 stimulation.",
+          "page": null,
+          "note": "Controlled trial https://pubmed.ncbi.nlm.nih.gov/16476804/ and midodrine trial https://pubmed.ncbi.nlm.nih.gov/9091692/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Alpha-1 blockade can ease urinary outflow and worsen orthostatic symptoms. It produces the opposite pattern from this pressor with urinary hesitancy.",
+          "page": 243
+        }
+      ]
+    },
+    {
+      "id": "q4088",
+      "questionHash": "ca515fc5bab577dc0e56bf76a06912e346df274ebcf26ef7ca9b065bfc2ad62d",
+      "parts": {
+        "point": "When a family changes routines to avoid triggering a child's rituals, attendance or punctuality can improve even if the child remains unable to tolerate the feared situation. Function during ordinary, unaccommodated activities helps distinguish the two.",
+        "right": "Using previously opened food in a normal setting, without another person's checks or reassurance, tests the actual source of avoidance. The child need not report a complete absence of intrusive thoughts to demonstrate improved function.",
+        "wrong": {
+          "A": "This is an improvement in punctuality without a parent present, but the intact seal removes the particular feared exposure. It does not test handling opened food.",
+          "B": "He handles the object, but a family member still performs the safety check and provides reassurance. His ability to proceed without that support remains unclear.",
+          "D": "Less time on a different ritual may matter, but his parents still remove the packages that provoke the specific avoidance being assessed.",
+          "E": "Remaining near the bag can be a step toward exposure. He has not yet independently eaten food from the feared kind of package, which better tests the change in function at issue."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When a family changes routines to avoid triggering a child's rituals, attendance or punctuality can improve even if the child remains unable to tolerate the feared situation. Function during ordinary, unaccommodated activities helps distinguish the two.",
+          "page": 580,
+          "note": "First Aid 2026 p. 580 covers OCD symptoms. Pediatric accommodation observations https://pubmed.ncbi.nlm.nih.gov/24677578/ and controlled family cognitive behavioral therapy trial https://pubmed.ncbi.nlm.nih.gov/22024003/. Interpretation of matched situations is a case inference."
+        },
+        {
+          "part": "right",
+          "statement": "Using previously opened food in a normal setting, without another person's checks or reassurance, tests the actual source of avoidance. The child need not report a complete absence of intrusive thoughts to demonstrate improved function.",
+          "page": 580,
+          "note": "First Aid 2026 p. 580 covers OCD symptoms. Pediatric accommodation observations https://pubmed.ncbi.nlm.nih.gov/24677578/ and controlled family cognitive behavioral therapy trial https://pubmed.ncbi.nlm.nih.gov/22024003/. Interpretation of matched situations is a case inference."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This is an improvement in punctuality without a parent present, but the intact seal removes the particular feared exposure. It does not test handling opened food.",
+          "page": 580,
+          "note": "First Aid 2026 p. 580 covers OCD symptoms. Pediatric accommodation observations https://pubmed.ncbi.nlm.nih.gov/24677578/ and controlled family cognitive behavioral therapy trial https://pubmed.ncbi.nlm.nih.gov/22024003/. Interpretation of matched situations is a case inference."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "He handles the object, but a family member still performs the safety check and provides reassurance. His ability to proceed without that support remains unclear.",
+          "page": 580,
+          "note": "First Aid 2026 p. 580 covers OCD symptoms. Pediatric accommodation observations https://pubmed.ncbi.nlm.nih.gov/24677578/ and controlled family cognitive behavioral therapy trial https://pubmed.ncbi.nlm.nih.gov/22024003/. Interpretation of matched situations is a case inference."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Less time on a different ritual may matter, but his parents still remove the packages that provoke the specific avoidance being assessed.",
+          "page": 580,
+          "note": "First Aid 2026 p. 580 covers OCD symptoms. Pediatric accommodation observations https://pubmed.ncbi.nlm.nih.gov/24677578/ and controlled family cognitive behavioral therapy trial https://pubmed.ncbi.nlm.nih.gov/22024003/. Interpretation of matched situations is a case inference."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Remaining near the bag can be a step toward exposure. He has not yet independently eaten food from the feared kind of package, which better tests the change in function at issue.",
+          "page": 580,
+          "note": "First Aid 2026 p. 580 covers OCD symptoms. Pediatric accommodation observations https://pubmed.ncbi.nlm.nih.gov/24677578/ and controlled family cognitive behavioral therapy trial https://pubmed.ncbi.nlm.nih.gov/22024003/. Interpretation of matched situations is a case inference."
+        }
+      ]
+    },
+    {
+      "id": "q4089",
+      "questionHash": "a604c2cead162f732e3f6dd6f8b8e46671a5412a42771fdf3a1b6745590ab315",
+      "parts": {
+        "point": "Later pregnancy can accelerate the switch to fat oxidation during interrupted carbohydrate intake. Significant ketonemia and anion-gap acidosis can develop after a comparatively short fast even with low or normal glucose.",
+        "right": "Little carbohydrate intake, advanced pregnancy, low glucose, normal lactate and rapid correction with carbohydrate alone point to starvation ketoacidosis. Vomiting may coexist, but gastric acid loss cannot explain the ketotic high-gap acidosis.",
+        "wrong": {
+          "A": "Pregnancy can lower glucose during diabetic ketoacidosis. Here preserved glycemic control before and after the episode and suppression of ketogenesis by carbohydrate without exogenous insulin support starvation.",
+          "B": "Bicarbonate loss usually produces a normal-gap acidosis. The major accumulating anion here is a ketone, and the history is dominated by vomiting and poor intake.",
+          "C": "Dehydration can cause hypoperfusion, but the measured lactate is normal and ketones are markedly elevated.",
+          "D": "Vomiting can cause alkalosis in isolation. It does not explain the low pH, severe bicarbonate depletion and ketotic anion gap."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Later pregnancy can accelerate the switch to fat oxidation during interrupted carbohydrate intake. Significant ketonemia and anion-gap acidosis can develop after a comparatively short fast even with low or normal glucose.",
+          "page": null,
+          "note": "Human late-pregnancy starvation ketoacidosis with normal glucose and response to carbohydrate https://pmc.ncbi.nlm.nih.gov/articles/PMC4055099/ and recent clinical case https://pubmed.ncbi.nlm.nih.gov/39156003/."
+        },
+        {
+          "part": "right",
+          "statement": "Little carbohydrate intake, advanced pregnancy, low glucose, normal lactate and rapid correction with carbohydrate alone point to starvation ketoacidosis. Vomiting may coexist, but gastric acid loss cannot explain the ketotic high-gap acidosis.",
+          "page": null,
+          "note": "Human late-pregnancy starvation ketoacidosis with normal glucose and response to carbohydrate https://pmc.ncbi.nlm.nih.gov/articles/PMC4055099/ and recent clinical case https://pubmed.ncbi.nlm.nih.gov/39156003/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Pregnancy can lower glucose during diabetic ketoacidosis. Here preserved glycemic control before and after the episode and suppression of ketogenesis by carbohydrate without exogenous insulin support starvation.",
+          "page": null,
+          "note": "Human late-pregnancy starvation ketoacidosis with normal glucose and response to carbohydrate https://pmc.ncbi.nlm.nih.gov/articles/PMC4055099/ and recent clinical case https://pubmed.ncbi.nlm.nih.gov/39156003/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Bicarbonate loss usually produces a normal-gap acidosis. The major accumulating anion here is a ketone, and the history is dominated by vomiting and poor intake.",
+          "page": 610
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Dehydration can cause hypoperfusion, but the measured lactate is normal and ketones are markedly elevated.",
+          "page": 610
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Vomiting can cause alkalosis in isolation. It does not explain the low pH, severe bicarbonate depletion and ketotic anion gap.",
+          "page": 610
+        }
+      ]
+    },
+    {
+      "id": "q4090",
+      "questionHash": "dc1202d50391a10720525779613492b704bc79fbd2a81c01a249a3e442fe8aa8",
+      "parts": {
+        "point": "In a double-chambered right ventricle, hypertrophied muscle bundles obstruct flow within the right ventricle, separating a high-pressure proximal chamber from a low-pressure distal chamber. A ventricular septal defect often coexists.",
+        "right": "The systolic pressure falls by 50 mm Hg before blood reaches the final outflow segment. The distal outflow and pulmonary artery have nearly equal systolic pressures, so the main obstruction lies inside the ventricle rather than across the pulmonary valve.",
+        "wrong": {
+          "A": "This would produce a pressure difference within the pulmonary artery and elevate pressure in the ventricle upstream. It would not explain a large gradient between two right ventricular positions.",
+          "B": "Valvar pulmonary stenosis produces a pressure drop between the ventricular outflow immediately below the valve and the pulmonary artery. That gradient is only 2 mm Hg.",
+          "C": "Left atrial obstruction can raise pulmonary vascular pressures but does not divide the right ventricular cavity into regions with different systolic pressures.",
+          "E": "Tricuspid stenosis restricts inflow during diastole, causing a right atrial–ventricular diastolic gradient. It does not create a systolic pressure drop within the ventricle."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In a double-chambered right ventricle, hypertrophied muscle bundles obstruct flow within the right ventricle, separating a high-pressure proximal chamber from a low-pressure distal chamber. A ventricular septal defect often coexists.",
+          "page": null,
+          "note": "Human anatomic series on obstructing muscle bundles and associated ventricular septal defects https://pubmed.ncbi.nlm.nih.gov/18377435/. The catheter readings are illustrative."
+        },
+        {
+          "part": "right",
+          "statement": "The systolic pressure falls by 50 mm Hg before blood reaches the final outflow segment. The distal outflow and pulmonary artery have nearly equal systolic pressures, so the main obstruction lies inside the ventricle rather than across the pulmonary valve.",
+          "page": null,
+          "note": "Human anatomic series on obstructing muscle bundles and associated ventricular septal defects https://pubmed.ncbi.nlm.nih.gov/18377435/. The catheter readings are illustrative."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This would produce a pressure difference within the pulmonary artery and elevate pressure in the ventricle upstream. It would not explain a large gradient between two right ventricular positions.",
+          "page": null,
+          "note": "Human anatomic series on obstructing muscle bundles and associated ventricular septal defects https://pubmed.ncbi.nlm.nih.gov/18377435/. The catheter readings are illustrative."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Valvar pulmonary stenosis produces a pressure drop between the ventricular outflow immediately below the valve and the pulmonary artery. That gradient is only 2 mm Hg.",
+          "page": null,
+          "note": "Human anatomic series on obstructing muscle bundles and associated ventricular septal defects https://pubmed.ncbi.nlm.nih.gov/18377435/. The catheter readings are illustrative."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Left atrial obstruction can raise pulmonary vascular pressures but does not divide the right ventricular cavity into regions with different systolic pressures.",
+          "page": null,
+          "note": "Human anatomic series on obstructing muscle bundles and associated ventricular septal defects https://pubmed.ncbi.nlm.nih.gov/18377435/. The catheter readings are illustrative."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Tricuspid stenosis restricts inflow during diastole, causing a right atrial–ventricular diastolic gradient. It does not create a systolic pressure drop within the ventricle.",
+          "page": null,
+          "note": "Human anatomic series on obstructing muscle bundles and associated ventricular septal defects https://pubmed.ncbi.nlm.nih.gov/18377435/. The catheter readings are illustrative."
+        }
+      ]
+    },
+    {
+      "id": "q4091",
+      "questionHash": "96e116318a177465b0688523c875fff35710fa3aef82252c84370a0ed81caa23",
+      "parts": {
+        "point": "When a published cell is suppressed under a known rule, its eligible counts can be combined with the visible counts to bound the pooled observed rate. This range describes missing numerical detail, not sampling uncertainty around the underlying disease rate.",
+        "right": "At least 8 + 1 and at most 8 + 4 cases occurred. Dividing 9 and 12 by 250,000 child-years and multiplying by 100,000 gives 3.6 and 4.8. The actual rate is one of the values permitted within those bounds.",
+        "wrong": {
+          "A": "Those bounds use only the 1–4 hidden cases. They omit the county's 8 known cases.",
+          "B": "This treats the asterisk as zero. The registry explicitly prints zero separately and suppresses positive counts.",
+          "C": "This wider range includes the correct rates but admits zero cases in the suppressed cell. A narrower lower bound is justified.",
+          "E": "This includes the rates for hidden counts of 2 and 3 but excludes the permitted values of 1 and 4."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When a published cell is suppressed under a known rule, its eligible counts can be combined with the visible counts to bound the pooled observed rate. This range describes missing numerical detail, not sampling uncertainty around the underlying disease rate.",
+          "page": null,
+          "note": "CDC technical explanation of suppressed cancer surveillance counts https://www.cdc.gov/united-states-cancer-statistics/technical-notes/suppression.html. This teaching registry's explicitly stated 1–4 rule is hypothetical and its numbers and bounds are calculated from the case."
+        },
+        {
+          "part": "right",
+          "statement": "At least 8 + 1 and at most 8 + 4 cases occurred. Dividing 9 and 12 by 250,000 child-years and multiplying by 100,000 gives 3.6 and 4.8. The actual rate is one of the values permitted within those bounds.",
+          "page": null,
+          "note": "CDC technical explanation of suppressed cancer surveillance counts https://www.cdc.gov/united-states-cancer-statistics/technical-notes/suppression.html. This teaching registry's explicitly stated 1–4 rule is hypothetical and its numbers and bounds are calculated from the case."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Those bounds use only the 1–4 hidden cases. They omit the county's 8 known cases.",
+          "page": null,
+          "note": "CDC technical explanation of suppressed cancer surveillance counts https://www.cdc.gov/united-states-cancer-statistics/technical-notes/suppression.html. This teaching registry's explicitly stated 1–4 rule is hypothetical and its numbers and bounds are calculated from the case."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This treats the asterisk as zero. The registry explicitly prints zero separately and suppresses positive counts.",
+          "page": null,
+          "note": "CDC technical explanation of suppressed cancer surveillance counts https://www.cdc.gov/united-states-cancer-statistics/technical-notes/suppression.html. This teaching registry's explicitly stated 1–4 rule is hypothetical and its numbers and bounds are calculated from the case."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This wider range includes the correct rates but admits zero cases in the suppressed cell. A narrower lower bound is justified.",
+          "page": null,
+          "note": "CDC technical explanation of suppressed cancer surveillance counts https://www.cdc.gov/united-states-cancer-statistics/technical-notes/suppression.html. This teaching registry's explicitly stated 1–4 rule is hypothetical and its numbers and bounds are calculated from the case."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This includes the rates for hidden counts of 2 and 3 but excludes the permitted values of 1 and 4.",
+          "page": null,
+          "note": "CDC technical explanation of suppressed cancer surveillance counts https://www.cdc.gov/united-states-cancer-statistics/technical-notes/suppression.html. This teaching registry's explicitly stated 1–4 rule is hypothetical and its numbers and bounds are calculated from the case."
+        }
+      ]
+    },
+    {
+      "id": "q4092",
+      "questionHash": "2c09f49094cd19cec7df579c46c37c690b922d1b5cd1be02f9d44fa835386708",
+      "parts": {
+        "point": "Thrombocytopenia–absent radius syndrome combines bilateral radial absence with preserved thumbs and episodic hypomegakaryocytic thrombocytopenia. Cow's milk intolerance can worsen thrombocytopenia in affected infants.",
+        "right": "The abnormal platelet production predates the formula and therefore cannot be attributed solely to the current gastrointestinal illness. Preserved thumbs despite absent radii distinguish this syndrome from many other radial-ray disorders. The feeding-associated decline is a recognized complication.",
+        "wrong": {
+          "B": "Progressive pancytopenia would raise concern for an inherited marrow-failure syndrome such as Fanconi anemia. Preserved thumbs, selective episodic thrombocytopenia and milk-associated exacerbation favor TAR, in which episodes commonly improve with age.",
+          "C": "Improvement of the platelet disorder fits TAR. Its characteristic long-bone defect involves the radius, which explains radial deviation despite the preserved thumbs.",
+          "D": "An MPL-related congenital amegakaryocytic disorder can evolve to broader marrow failure, but it does not explain the radial limb phenotype and specific feeding-associated exacerbation.",
+          "E": "Milk protein intolerance can explain gastrointestinal bleeding. The earlier severe thrombocytopenia and paucity of megakaryocytes predated that exposure and identify a primary platelet-production problem."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Thrombocytopenia–absent radius syndrome combines bilateral radial absence with preserved thumbs and episodic hypomegakaryocytic thrombocytopenia. Cow's milk intolerance can worsen thrombocytopenia in affected infants.",
+          "page": null,
+          "note": "Clinical phenotype series https://pubmed.ncbi.nlm.nih.gov/2590101/. Documented feeding-associated exacerbations https://pubmed.ncbi.nlm.nih.gov/947152/ and GeneReviews https://www.ncbi.nlm.nih.gov/books/NBK23758/."
+        },
+        {
+          "part": "right",
+          "statement": "The abnormal platelet production predates the formula and therefore cannot be attributed solely to the current gastrointestinal illness. Preserved thumbs despite absent radii distinguish this syndrome from many other radial-ray disorders. The feeding-associated decline is a recognized complication.",
+          "page": null,
+          "note": "Clinical phenotype series https://pubmed.ncbi.nlm.nih.gov/2590101/. Documented feeding-associated exacerbations https://pubmed.ncbi.nlm.nih.gov/947152/ and GeneReviews https://www.ncbi.nlm.nih.gov/books/NBK23758/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Progressive pancytopenia would raise concern for an inherited marrow-failure syndrome such as Fanconi anemia. Preserved thumbs, selective episodic thrombocytopenia and milk-associated exacerbation favor TAR, in which episodes commonly improve with age.",
+          "page": null,
+          "note": "Clinical phenotype series https://pubmed.ncbi.nlm.nih.gov/2590101/. Documented feeding-associated exacerbations https://pubmed.ncbi.nlm.nih.gov/947152/ and GeneReviews https://www.ncbi.nlm.nih.gov/books/NBK23758/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Improvement of the platelet disorder fits TAR. Its characteristic long-bone defect involves the radius, which explains radial deviation despite the preserved thumbs.",
+          "page": null,
+          "note": "Clinical phenotype series https://pubmed.ncbi.nlm.nih.gov/2590101/. Documented feeding-associated exacerbations https://pubmed.ncbi.nlm.nih.gov/947152/ and GeneReviews https://www.ncbi.nlm.nih.gov/books/NBK23758/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "An MPL-related congenital amegakaryocytic disorder can evolve to broader marrow failure, but it does not explain the radial limb phenotype and specific feeding-associated exacerbation.",
+          "page": null,
+          "note": "Clinical phenotype series https://pubmed.ncbi.nlm.nih.gov/2590101/. Documented feeding-associated exacerbations https://pubmed.ncbi.nlm.nih.gov/947152/ and GeneReviews https://www.ncbi.nlm.nih.gov/books/NBK23758/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Milk protein intolerance can explain gastrointestinal bleeding. The earlier severe thrombocytopenia and paucity of megakaryocytes predated that exposure and identify a primary platelet-production problem.",
+          "page": null,
+          "note": "Clinical phenotype series https://pubmed.ncbi.nlm.nih.gov/2590101/. Documented feeding-associated exacerbations https://pubmed.ncbi.nlm.nih.gov/947152/ and GeneReviews https://www.ncbi.nlm.nih.gov/books/NBK23758/."
+        }
+      ]
+    },
+    {
+      "id": "q4093",
+      "questionHash": "e4c1c1203972f848a93b46a3110bef30b586ebd877ff1d68d9c0b46f67442ff4",
+      "parts": {
+        "point": "Abrupt interruption of chronic intrathecal baclofen can produce rebound spasticity, itching, delirium, hyperthermia and rhabdomyolysis. The pump's programmed dose and reservoir volume do not prove that drug is reaching spinal fluid.",
+        "right": "Loss of baclofen's inhibitory effects in the spinal cord explains the striking rebound in tone after a possible catheter injury. Intense sustained contraction can raise creatine kinase. Excess intrathecal baclofen more often suppresses consciousness, respiration and muscle tone.",
+        "wrong": {
+          "A": "Overdelivery more typically causes hypotonia and CNS or respiratory depression. It does not explain the explosive rebound of stimulus-induced spasticity.",
+          "B": "Tolerance can reduce efficacy over time. A sudden systemic syndrome with pruritus, hyperthermia and escalating spasms immediately after trauma is more consistent with loss of delivery.",
+          "D": "A peripheral block would cause weakness and reduced contraction. The examination instead shows an exaggerated spinal motor response.",
+          "E": "Accumulation would favor toxicity and depressed motor tone. It does not fit the clinical direction of change."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Abrupt interruption of chronic intrathecal baclofen can produce rebound spasticity, itching, delirium, hyperthermia and rhabdomyolysis. The pump's programmed dose and reservoir volume do not prove that drug is reaching spinal fluid.",
+          "page": null,
+          "note": "Human pump interruption and withdrawal https://pubmed.ncbi.nlm.nih.gov/15301690/, catheter failure with hyperthermia and rhabdomyolysis https://pubmed.ncbi.nlm.nih.gov/9523793/, and intrathecal toxicity comparator https://pmc.ncbi.nlm.nih.gov/articles/PMC1864812/."
+        },
+        {
+          "part": "right",
+          "statement": "Loss of baclofen's inhibitory effects in the spinal cord explains the striking rebound in tone after a possible catheter injury. Intense sustained contraction can raise creatine kinase. Excess intrathecal baclofen more often suppresses consciousness, respiration and muscle tone.",
+          "page": null,
+          "note": "Human pump interruption and withdrawal https://pubmed.ncbi.nlm.nih.gov/15301690/, catheter failure with hyperthermia and rhabdomyolysis https://pubmed.ncbi.nlm.nih.gov/9523793/, and intrathecal toxicity comparator https://pmc.ncbi.nlm.nih.gov/articles/PMC1864812/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Overdelivery more typically causes hypotonia and CNS or respiratory depression. It does not explain the explosive rebound of stimulus-induced spasticity.",
+          "page": null,
+          "note": "Human pump interruption and withdrawal https://pubmed.ncbi.nlm.nih.gov/15301690/, catheter failure with hyperthermia and rhabdomyolysis https://pubmed.ncbi.nlm.nih.gov/9523793/, and intrathecal toxicity comparator https://pmc.ncbi.nlm.nih.gov/articles/PMC1864812/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Tolerance can reduce efficacy over time. A sudden systemic syndrome with pruritus, hyperthermia and escalating spasms immediately after trauma is more consistent with loss of delivery.",
+          "page": null,
+          "note": "Human pump interruption and withdrawal https://pubmed.ncbi.nlm.nih.gov/15301690/, catheter failure with hyperthermia and rhabdomyolysis https://pubmed.ncbi.nlm.nih.gov/9523793/, and intrathecal toxicity comparator https://pmc.ncbi.nlm.nih.gov/articles/PMC1864812/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A peripheral block would cause weakness and reduced contraction. The examination instead shows an exaggerated spinal motor response.",
+          "page": null,
+          "note": "Human pump interruption and withdrawal https://pubmed.ncbi.nlm.nih.gov/15301690/, catheter failure with hyperthermia and rhabdomyolysis https://pubmed.ncbi.nlm.nih.gov/9523793/, and intrathecal toxicity comparator https://pmc.ncbi.nlm.nih.gov/articles/PMC1864812/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Accumulation would favor toxicity and depressed motor tone. It does not fit the clinical direction of change.",
+          "page": null,
+          "note": "Documented intrathecal intoxication https://pmc.ncbi.nlm.nih.gov/articles/PMC1864812/; renal impairment as a toxicity context is distinct from this clinical inference."
+        }
+      ]
+    },
+    {
+      "id": "q4094",
+      "questionHash": "0e23a177f3e0eb7dc9c4e10981d6c70607238558e023482f573b179d47d6a2ed",
+      "parts": {
+        "point": "High zinc in normal citrate-secreting prostate epithelium inhibits mitochondrial aconitase, limiting citrate oxidation and favoring secretion. Lower zinc can increase the fraction of citrate entering the next reactions in the cycle.",
+        "right": "The difference persists when citrate is supplied directly and the amount of enzyme is matched. Less zinc inhibition of aconitase should increase conversion of labeled citrate to isocitrate through cis-aconitate.",
+        "wrong": {
+          "B": "These downstream conversions may respond to substrate supply, but they do not directly account for faster disappearance of citrate before the isomerization step.",
+          "C": "ATP citrate lyase can perform this cleavage after citrate export. The difference here is observed with isolated mitochondria, and the zinc-sensitive mechanism concerns aconitase.",
+          "D": "Citrate synthase produces rather than consumes citrate, and its synthesis is matched. This cannot be the immediate route for disappearance of supplied labeled citrate.",
+          "E": "This feeds substrate to citrate synthesis. It does not explain greater disappearance of labeled citrate that is supplied directly.",
+          "F": "More inhibition would slow citrate consumption and favor retention. The low-zinc preparation shows the opposite kinetic change."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "High zinc in normal citrate-secreting prostate epithelium inhibits mitochondrial aconitase, limiting citrate oxidation and favoring secretion. Lower zinc can increase the fraction of citrate entering the next reactions in the cycle.",
+          "page": null,
+          "note": "Mitochondrial aconitase inhibition by zinc https://pubmed.ncbi.nlm.nih.gov/9360955/ and primary human prostate tissue comparisons https://pubmed.ncbi.nlm.nih.gov/16595004/."
+        },
+        {
+          "part": "right",
+          "statement": "The difference persists when citrate is supplied directly and the amount of enzyme is matched. Less zinc inhibition of aconitase should increase conversion of labeled citrate to isocitrate through cis-aconitate.",
+          "page": null,
+          "note": "Mitochondrial aconitase inhibition by zinc https://pubmed.ncbi.nlm.nih.gov/9360955/ and primary human prostate tissue comparisons https://pubmed.ncbi.nlm.nih.gov/16595004/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "These downstream conversions may respond to substrate supply, but they do not directly account for faster disappearance of citrate before the isomerization step.",
+          "page": null,
+          "note": "Citrate isomerization and its control https://pubmed.ncbi.nlm.nih.gov/9360955/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "ATP citrate lyase can perform this cleavage after citrate export. The difference here is observed with isolated mitochondria, and the zinc-sensitive mechanism concerns aconitase.",
+          "page": null,
+          "note": "Mitochondrial aconitase inhibition by zinc https://pubmed.ncbi.nlm.nih.gov/9360955/ and primary human prostate tissue comparisons https://pubmed.ncbi.nlm.nih.gov/16595004/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Citrate synthase produces rather than consumes citrate, and its synthesis is matched. This cannot be the immediate route for disappearance of supplied labeled citrate.",
+          "page": null,
+          "note": "Mitochondrial aconitase inhibition by zinc https://pubmed.ncbi.nlm.nih.gov/9360955/ and primary human prostate tissue comparisons https://pubmed.ncbi.nlm.nih.gov/16595004/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This feeds substrate to citrate synthesis. It does not explain greater disappearance of labeled citrate that is supplied directly.",
+          "page": null,
+          "note": "Aconitase flux and its position in citrate oxidation https://pubmed.ncbi.nlm.nih.gov/9360955/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "More inhibition would slow citrate consumption and favor retention. The low-zinc preparation shows the opposite kinetic change.",
+          "page": null,
+          "note": "Mitochondrial aconitase inhibition by zinc https://pubmed.ncbi.nlm.nih.gov/9360955/ and primary human prostate tissue comparisons https://pubmed.ncbi.nlm.nih.gov/16595004/."
+        }
+      ]
+    },
+    {
+      "id": "q4095",
+      "questionHash": "45c3b4a4306efb2d8acd6f2d40bf09e68070d70d8a3c04323a6acae45e458328",
+      "parts": {
+        "point": "Excess plasma proteins can cause rouleaux that mimic agglutination. Saline replacement disperses protein-dependent stacking but generally preserves a true ABO antibody reaction.",
+        "right": "The forward type is A, so her expected plasma antibody is anti-B. Extra protein explains the unexpected aggregation with A1 cells and the positive autocontrol. A1 cells should disperse after saline replacement, while anti-B should keep the B cells agglutinated.",
+        "wrong": {
+          "A": "Both might disperse if both reactions reflected rouleaux alone. Her group A plasma is expected to have genuine anti-B activity against the B cells.",
+          "C": "This would favor a genuine antibody against the A1 cells with protein-dependent aggregation of B cells. It reverses the expected result for her forward group.",
+          "D": "This would require persistent antibody-mediated reactivity against both populations. The autocontrol and stacked appearance support an additional protein-mediated component."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Excess plasma proteins can cause rouleaux that mimic agglutination. Saline replacement disperses protein-dependent stacking but generally preserves a true ABO antibody reaction.",
+          "page": 411,
+          "note": "First Aid 2026 p. 411 for ABO antigen and serum antibody patterns. Validated blood-bank distinction between true agglutination and rouleaux https://pubmed.ncbi.nlm.nih.gov/30295502/."
+        },
+        {
+          "part": "right",
+          "statement": "The forward type is A, so her expected plasma antibody is anti-B. Extra protein explains the unexpected aggregation with A1 cells and the positive autocontrol. A1 cells should disperse after saline replacement, while anti-B should keep the B cells agglutinated.",
+          "page": 411,
+          "note": "First Aid 2026 p. 411 for ABO antigen and serum antibody patterns. Validated blood-bank distinction between true agglutination and rouleaux https://pubmed.ncbi.nlm.nih.gov/30295502/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Both might disperse if both reactions reflected rouleaux alone. Her group A plasma is expected to have genuine anti-B activity against the B cells.",
+          "page": 411,
+          "note": "First Aid 2026 p. 411 for ABO antigen and serum antibody patterns. Validated blood-bank distinction between true agglutination and rouleaux https://pubmed.ncbi.nlm.nih.gov/30295502/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This would favor a genuine antibody against the A1 cells with protein-dependent aggregation of B cells. It reverses the expected result for her forward group.",
+          "page": 411,
+          "note": "First Aid 2026 p. 411 for ABO antigen and serum antibody patterns. Validated blood-bank distinction between true agglutination and rouleaux https://pubmed.ncbi.nlm.nih.gov/30295502/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This would require persistent antibody-mediated reactivity against both populations. The autocontrol and stacked appearance support an additional protein-mediated component.",
+          "page": 411,
+          "note": "First Aid 2026 p. 411 for ABO antigen and serum antibody patterns. Validated blood-bank distinction between true agglutination and rouleaux https://pubmed.ncbi.nlm.nih.gov/30295502/."
+        }
+      ]
+    },
+    {
+      "id": "q4096",
+      "questionHash": "43c5144ec72ddaeb257a8d40a17ce846b5de75f4c76fbf16dd51eaaf596c525c",
+      "parts": {
+        "point": "Periocular sebaceous carcinoma can extend away from the primary eyelid mass as atypical sebaceous cells interspersed within conjunctival epithelium. A clinically flat area can therefore contain tumor without a separate subepithelial nodule.",
+        "right": "Cells matching the primary tumor among conjunctival epithelial cells, above the local basement membrane, establish intraepithelial involvement. This pattern differs from tumor in stromal vessels or a mass invading up from below.",
+        "wrong": {
+          "A": "This would demonstrate lymphatic involvement, a different pathway from extension within the conjunctival epithelial layer.",
+          "B": "A stromal deposit may be malignant but would not establish involvement of the epithelial compartment.",
+          "D": "A lipogranulomatous inflammatory response is possible after release of meibomian lipids. The cells would be macrophages rather than intraepithelial carcinoma.",
+          "E": "This would support direct invasion of the surface from deeper tissue. The question concerns epithelial involvement at a separate flat focus."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Periocular sebaceous carcinoma can extend away from the primary eyelid mass as atypical sebaceous cells interspersed within conjunctival epithelium. A clinically flat area can therefore contain tumor without a separate subepithelial nodule.",
+          "page": null,
+          "note": "Human comparative analysis of pagetoid spread in 130 periocular sebaceous carcinomas https://pubmed.ncbi.nlm.nih.gov/33323987/ and histologic growth patterns in 214 cases https://pubmed.ncbi.nlm.nih.gov/34656986/. Histologic compartments for competitors are contrasted with the reported disease pattern."
+        },
+        {
+          "part": "right",
+          "statement": "Cells matching the primary tumor among conjunctival epithelial cells, above the local basement membrane, establish intraepithelial involvement. This pattern differs from tumor in stromal vessels or a mass invading up from below.",
+          "page": null,
+          "note": "Human comparative analysis of pagetoid spread in 130 periocular sebaceous carcinomas https://pubmed.ncbi.nlm.nih.gov/33323987/ and histologic growth patterns in 214 cases https://pubmed.ncbi.nlm.nih.gov/34656986/. Histologic compartments for competitors are contrasted with the reported disease pattern."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This would demonstrate lymphatic involvement, a different pathway from extension within the conjunctival epithelial layer.",
+          "page": null,
+          "note": "Human comparative analysis of pagetoid spread in 130 periocular sebaceous carcinomas https://pubmed.ncbi.nlm.nih.gov/33323987/ and histologic growth patterns in 214 cases https://pubmed.ncbi.nlm.nih.gov/34656986/. Histologic compartments for competitors are contrasted with the reported disease pattern."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A stromal deposit may be malignant but would not establish involvement of the epithelial compartment.",
+          "page": null,
+          "note": "Human comparative analysis of pagetoid spread in 130 periocular sebaceous carcinomas https://pubmed.ncbi.nlm.nih.gov/33323987/ and histologic growth patterns in 214 cases https://pubmed.ncbi.nlm.nih.gov/34656986/. Histologic compartments for competitors are contrasted with the reported disease pattern."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A lipogranulomatous inflammatory response is possible after release of meibomian lipids. The cells would be macrophages rather than intraepithelial carcinoma.",
+          "page": null,
+          "note": "Human comparative analysis of pagetoid spread in 130 periocular sebaceous carcinomas https://pubmed.ncbi.nlm.nih.gov/33323987/ and histologic growth patterns in 214 cases https://pubmed.ncbi.nlm.nih.gov/34656986/. Histologic compartments for competitors are contrasted with the reported disease pattern."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This would support direct invasion of the surface from deeper tissue. The question concerns epithelial involvement at a separate flat focus.",
+          "page": null,
+          "note": "Human comparative analysis of pagetoid spread in 130 periocular sebaceous carcinomas https://pubmed.ncbi.nlm.nih.gov/33323987/ and histologic growth patterns in 214 cases https://pubmed.ncbi.nlm.nih.gov/34656986/. Histologic compartments for competitors are contrasted with the reported disease pattern."
+        }
+      ]
+    },
+    {
+      "id": "q4097",
+      "questionHash": "fcf906ec3f23ddcb664266c78028380888f373e02ded7abc9b759fe4926ef4a3",
+      "parts": {
+        "point": "A calcified cysticercus is a nonviable remnant, yet intermittent local inflammation and edema can develop around it and accompany recurrent focal seizures.",
+        "right": "The abnormality appears around one known calcification in the cortex corresponding to the seizure and then recedes without disappearance of that focus. A localized inflammatory response accounts for this course without requiring a new viable cyst.",
+        "wrong": {
+          "A": "A new infarct would not usually form a reversible rim centered on an unchanged old calcification. No diffusion restriction or residual new tissue loss is described.",
+          "B": "A viable cyst has a fluid-containing stage. The findings are transient peri-calcification edema with persistence of the same solid calcified remnant.",
+          "C": "An evolving abscess would more often form an enlarging cavity, often with restricted central diffusion. That course is absent here.",
+          "E": "Hemorrhage would generate blood products on imaging. The observed transient finding is edema and enhancement without hemorrhage."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A calcified cysticercus is a nonviable remnant, yet intermittent local inflammation and edema can develop around it and accompany recurrent focal seizures.",
+          "page": null,
+          "note": "Prospective cohort with nested case-control comparison https://pubmed.ncbi.nlm.nih.gov/18986841/ and inflammatory imaging of symptomatic calcified lesions https://pubmed.ncbi.nlm.nih.gov/24058514/. IDSA/ASTMH guidance on calcified parenchymal neurocysticercosis https://www.idsociety.org/practice-guideline/neurocysticercosis/."
+        },
+        {
+          "part": "right",
+          "statement": "The abnormality appears around one known calcification in the cortex corresponding to the seizure and then recedes without disappearance of that focus. A localized inflammatory response accounts for this course without requiring a new viable cyst.",
+          "page": null,
+          "note": "Prospective cohort with nested case-control comparison https://pubmed.ncbi.nlm.nih.gov/18986841/ and inflammatory imaging of symptomatic calcified lesions https://pubmed.ncbi.nlm.nih.gov/24058514/. IDSA/ASTMH guidance on calcified parenchymal neurocysticercosis https://www.idsociety.org/practice-guideline/neurocysticercosis/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A new infarct would not usually form a reversible rim centered on an unchanged old calcification. No diffusion restriction or residual new tissue loss is described.",
+          "page": null,
+          "note": "Prospective cohort with nested case-control comparison https://pubmed.ncbi.nlm.nih.gov/18986841/ and inflammatory imaging of symptomatic calcified lesions https://pubmed.ncbi.nlm.nih.gov/24058514/. IDSA/ASTMH guidance on calcified parenchymal neurocysticercosis https://www.idsociety.org/practice-guideline/neurocysticercosis/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A viable cyst has a fluid-containing stage. The findings are transient peri-calcification edema with persistence of the same solid calcified remnant.",
+          "page": null,
+          "note": "Prospective cohort with nested case-control comparison https://pubmed.ncbi.nlm.nih.gov/18986841/ and inflammatory imaging of symptomatic calcified lesions https://pubmed.ncbi.nlm.nih.gov/24058514/. IDSA/ASTMH guidance on calcified parenchymal neurocysticercosis https://www.idsociety.org/practice-guideline/neurocysticercosis/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "An evolving abscess would more often form an enlarging cavity, often with restricted central diffusion. That course is absent here.",
+          "page": null,
+          "note": "Prospective cohort with nested case-control comparison https://pubmed.ncbi.nlm.nih.gov/18986841/ and inflammatory imaging of symptomatic calcified lesions https://pubmed.ncbi.nlm.nih.gov/24058514/. IDSA/ASTMH guidance on calcified parenchymal neurocysticercosis https://www.idsociety.org/practice-guideline/neurocysticercosis/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Hemorrhage would generate blood products on imaging. The observed transient finding is edema and enhancement without hemorrhage.",
+          "page": null,
+          "note": "Prospective cohort with nested case-control comparison https://pubmed.ncbi.nlm.nih.gov/18986841/ and inflammatory imaging of symptomatic calcified lesions https://pubmed.ncbi.nlm.nih.gov/24058514/. IDSA/ASTMH guidance on calcified parenchymal neurocysticercosis https://www.idsociety.org/practice-guideline/neurocysticercosis/."
+        }
+      ]
+    },
+    {
+      "id": "q4098",
+      "questionHash": "77c2879dba3800dc9978df2ad308da6976c6bdfb5f013162e94b2350d4be7cce",
+      "parts": {
+        "point": "A small effusion can blunt the posterior costophrenic recess on an upright lateral film. Free pleural liquid redistributes to the dependent pleural space when the patient turns, while fixed pleural thickening stays in place.",
+        "right": "The posterior recess is blunted in the supplied film. Fluid that spreads along the dependent inner chest wall in a decubitus view would explain the upright opacity and distinguish it from a fixed postoperative scar.",
+        "wrong": {
+          "A": "Layering would fit free fluid, but the abnormal blunting on the upright film is at the posterior base rather than anteriorly.",
+          "B": "The location does not fit the visible contour. Persistence in a fixed location would also favor pleural thickening or loculation.",
+          "C": "Loculated fluid can remain fixed in a fissure. It does not explain redistribution of free liquid producing blunting at a basal costophrenic recess.",
+          "D": "The upright location is correct. A new nondependent lucent band would represent air rather than redistribution of opaque pleural liquid.",
+          "F": "The upright location is correct, but a fixed appearance across patient positions would favor scarring or a loculated collection rather than freely mobile fluid."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A small effusion can blunt the posterior costophrenic recess on an upright lateral film. Free pleural liquid redistributes to the dependent pleural space when the patient turns, while fixed pleural thickening stays in place.",
+          "page": 699,
+          "note": "First Aid 2026 p. 699 provides pleural effusion context. Position-dependent radiographic assessment https://pubmed.ncbi.nlm.nih.gov/29723854/ and https://doi.org/10.1148/radiology.150.1.6359265. Original radiograph has documented pleural fluid in the individual acquisition record."
+        },
+        {
+          "part": "right",
+          "statement": "The posterior recess is blunted in the supplied film. Fluid that spreads along the dependent inner chest wall in a decubitus view would explain the upright opacity and distinguish it from a fixed postoperative scar.",
+          "page": 699,
+          "note": "First Aid 2026 p. 699 provides pleural effusion context. Position-dependent radiographic assessment https://pubmed.ncbi.nlm.nih.gov/29723854/ and https://doi.org/10.1148/radiology.150.1.6359265. Original radiograph has documented pleural fluid in the individual acquisition record."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Layering would fit free fluid, but the abnormal blunting on the upright film is at the posterior base rather than anteriorly.",
+          "page": 699,
+          "note": "First Aid 2026 p. 699 provides pleural effusion context. Position-dependent radiographic assessment https://pubmed.ncbi.nlm.nih.gov/29723854/ and https://doi.org/10.1148/radiology.150.1.6359265. Original radiograph has documented pleural fluid in the individual acquisition record."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The location does not fit the visible contour. Persistence in a fixed location would also favor pleural thickening or loculation.",
+          "page": 699,
+          "note": "First Aid 2026 p. 699 provides pleural effusion context. Position-dependent radiographic assessment https://pubmed.ncbi.nlm.nih.gov/29723854/ and https://doi.org/10.1148/radiology.150.1.6359265. Original radiograph has documented pleural fluid in the individual acquisition record."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Loculated fluid can remain fixed in a fissure. It does not explain redistribution of free liquid producing blunting at a basal costophrenic recess.",
+          "page": 699,
+          "note": "First Aid 2026 p. 699 provides pleural effusion context. Position-dependent radiographic assessment https://pubmed.ncbi.nlm.nih.gov/29723854/ and https://doi.org/10.1148/radiology.150.1.6359265. Original radiograph has documented pleural fluid in the individual acquisition record."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The upright location is correct. A new nondependent lucent band would represent air rather than redistribution of opaque pleural liquid.",
+          "page": 699,
+          "note": "First Aid 2026 p. 699 provides pleural effusion context. Position-dependent radiographic assessment https://pubmed.ncbi.nlm.nih.gov/29723854/ and https://doi.org/10.1148/radiology.150.1.6359265. Original radiograph has documented pleural fluid in the individual acquisition record."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "The upright location is correct, but a fixed appearance across patient positions would favor scarring or a loculated collection rather than freely mobile fluid.",
+          "page": 699,
+          "note": "First Aid 2026 p. 699 provides pleural effusion context. Position-dependent radiographic assessment https://pubmed.ncbi.nlm.nih.gov/29723854/ and https://doi.org/10.1148/radiology.150.1.6359265. Original radiograph has documented pleural fluid in the individual acquisition record."
+        }
+      ]
+    },
+    {
+      "id": "q4099",
+      "questionHash": "a47bf0d0d1a7543d1b5040b2fd306a6545a510f03dd260e9c604a1f5a188db3d",
+      "parts": {
+        "point": "The far temporal crescent is visible to the ipsilateral eye alone. Its representation lies in the contralateral far anterior calcarine cortex. The more central binocular visual field is represented farther posteriorly.",
+        "right": "The extreme right of visual space falls beyond the nasal field of the left eye. Damage to the anterior left visual cortex can therefore remove this right-eye-only crescent without a corresponding measurable defect in the left eye.",
+        "wrong": {
+          "B": "The right visual cortex represents the left side of visual space and would affect the opposite temporal crescent.",
+          "C": "The occipital pole disproportionately represents central or macular vision, which is preserved. The lesion must involve the peripheral representation.",
+          "D": "Higher-order injury can impair recognition of visual features. A reproducible endpoint for detection of the far peripheral target fits its primary visual field representation more closely.",
+          "E": "This would affect central left visual space. Both side and eccentricity are incorrect for this isolated far-right defect."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The far temporal crescent is visible to the ipsilateral eye alone. Its representation lies in the contralateral far anterior calcarine cortex. The more central binocular visual field is represented farther posteriorly.",
+          "page": null,
+          "note": "Clinical patients with isolated temporal crescent loss https://pubmed.ncbi.nlm.nih.gov/7741877/ and primary functional mapping of the monocular crescent in human V1 https://pmc.ncbi.nlm.nih.gov/articles/PMC7056564/."
+        },
+        {
+          "part": "right",
+          "statement": "The extreme right of visual space falls beyond the nasal field of the left eye. Damage to the anterior left visual cortex can therefore remove this right-eye-only crescent without a corresponding measurable defect in the left eye.",
+          "page": null,
+          "note": "Clinical patients with isolated temporal crescent loss https://pubmed.ncbi.nlm.nih.gov/7741877/ and primary functional mapping of the monocular crescent in human V1 https://pmc.ncbi.nlm.nih.gov/articles/PMC7056564/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The right visual cortex represents the left side of visual space and would affect the opposite temporal crescent.",
+          "page": null,
+          "note": "Clinical patients with isolated temporal crescent loss https://pubmed.ncbi.nlm.nih.gov/7741877/ and primary functional mapping of the monocular crescent in human V1 https://pmc.ncbi.nlm.nih.gov/articles/PMC7056564/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The occipital pole disproportionately represents central or macular vision, which is preserved. The lesion must involve the peripheral representation.",
+          "page": null,
+          "note": "Clinical patients with isolated temporal crescent loss https://pubmed.ncbi.nlm.nih.gov/7741877/ and primary functional mapping of the monocular crescent in human V1 https://pmc.ncbi.nlm.nih.gov/articles/PMC7056564/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Higher-order injury can impair recognition of visual features. A reproducible endpoint for detection of the far peripheral target fits its primary visual field representation more closely.",
+          "page": null,
+          "note": "Clinical patients with isolated temporal crescent loss https://pubmed.ncbi.nlm.nih.gov/7741877/ and primary functional mapping of the monocular crescent in human V1 https://pmc.ncbi.nlm.nih.gov/articles/PMC7056564/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This would affect central left visual space. Both side and eccentricity are incorrect for this isolated far-right defect.",
+          "page": null,
+          "note": "Clinical patients with isolated temporal crescent loss https://pubmed.ncbi.nlm.nih.gov/7741877/ and primary functional mapping of the monocular crescent in human V1 https://pmc.ncbi.nlm.nih.gov/articles/PMC7056564/."
+        }
+      ]
+    },
+    {
+      "id": "q4100",
+      "questionHash": "74451439e2895705835ffc70cd82b346055abe7a2160416e4cb12376b5544f64",
+      "parts": {
+        "point": "A prescribed texture must apply to the food as it is prepared and served. Practicing an appropriate texture and bite-size check on familiar dishes can help the family maintain nutrition and shared meals within the swallowing plan.",
+        "right": "The daughter understands the prescribed category; her uncertainty is how to judge her variable home recipe. Working through the actual meal, with the swallowing clinician or dietitian as appropriate, can identify a suitable preparation and demonstrate that she can assess it.",
+        "wrong": {
+          "A": "Cooking alone does not establish the prescribed texture or bite size. Absence of coughing also cannot establish safe swallowing.",
+          "B": "The sample meal is familiar to the daughter but does not address the patient's low intake or the family's stated barrier.",
+          "C": "A single apparently tolerated bite does not check the texture or size throughout a dish, and this approach bypasses the individualized recommendation.",
+          "D": "An additional guide may help later, but photographs alone do not teach the daughter how to assess the variable firmness of the actual dish she brought.",
+          "F": "Menu choices could be helpful, but the family has brought its own dish and is specifically asking how to judge it. Practicing the check addresses that need more directly."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A prescribed texture must apply to the food as it is prepared and served. Practicing an appropriate texture and bite-size check on familiar dishes can help the family maintain nutrition and shared meals within the swallowing plan.",
+          "page": null,
+          "note": "International Dysphagia Diet Standardisation Initiative adult consumer guidance, including individualized prescribed levels and texture checks https://www.iddsi.org/images/Publications-Resources/PatientHandouts/English/Adults/HR/consumer_handouts_for_adults_all_levels.pdf. The response applies the existing individualized swallowing plan."
+        },
+        {
+          "part": "right",
+          "statement": "The daughter understands the prescribed category; her uncertainty is how to judge her variable home recipe. Working through the actual meal, with the swallowing clinician or dietitian as appropriate, can identify a suitable preparation and demonstrate that she can assess it.",
+          "page": null,
+          "note": "International Dysphagia Diet Standardisation Initiative adult consumer guidance, including individualized prescribed levels and texture checks https://www.iddsi.org/images/Publications-Resources/PatientHandouts/English/Adults/HR/consumer_handouts_for_adults_all_levels.pdf. The response applies the existing individualized swallowing plan."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cooking alone does not establish the prescribed texture or bite size. Absence of coughing also cannot establish safe swallowing.",
+          "page": null,
+          "note": "International Dysphagia Diet Standardisation Initiative adult consumer guidance, including individualized prescribed levels and texture checks https://www.iddsi.org/images/Publications-Resources/PatientHandouts/English/Adults/HR/consumer_handouts_for_adults_all_levels.pdf. The response applies the existing individualized swallowing plan."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The sample meal is familiar to the daughter but does not address the patient's low intake or the family's stated barrier.",
+          "page": null,
+          "note": "International Dysphagia Diet Standardisation Initiative adult consumer guidance, including individualized prescribed levels and texture checks https://www.iddsi.org/images/Publications-Resources/PatientHandouts/English/Adults/HR/consumer_handouts_for_adults_all_levels.pdf. The response applies the existing individualized swallowing plan."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A single apparently tolerated bite does not check the texture or size throughout a dish, and this approach bypasses the individualized recommendation.",
+          "page": null,
+          "note": "International Dysphagia Diet Standardisation Initiative adult consumer guidance, including individualized prescribed levels and texture checks https://www.iddsi.org/images/Publications-Resources/PatientHandouts/English/Adults/HR/consumer_handouts_for_adults_all_levels.pdf. The response applies the existing individualized swallowing plan."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "An additional guide may help later, but photographs alone do not teach the daughter how to assess the variable firmness of the actual dish she brought.",
+          "page": null,
+          "note": "International Dysphagia Diet Standardisation Initiative adult consumer guidance, including individualized prescribed levels and texture checks https://www.iddsi.org/images/Publications-Resources/PatientHandouts/English/Adults/HR/consumer_handouts_for_adults_all_levels.pdf. The response applies the existing individualized swallowing plan."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Menu choices could be helpful, but the family has brought its own dish and is specifically asking how to judge it. Practicing the check addresses that need more directly.",
+          "page": null,
+          "note": "International Dysphagia Diet Standardisation Initiative adult consumer guidance, including individualized prescribed levels and texture checks https://www.iddsi.org/images/Publications-Resources/PatientHandouts/English/Adults/HR/consumer_handouts_for_adults_all_levels.pdf. The response applies the existing individualized swallowing plan."
+        }
+      ]
+    },
+    {
+      "id": "q4101",
+      "questionHash": "25e0f5f6d9f7adfbdf9d5d86f8a65c448c51a4fa1fed8c5eda75bb037ee1cd5c",
+      "parts": {
+        "point": "Individual interval coverage and simultaneous coverage differ. Under independent sampling, the chance that every interval covers its separate true parameter is the product of their individual coverage probabilities.",
+        "right": "Each interval covers with probability 0.95 under the repeated-sampling design. The probability of four simultaneous successes is 0.95⁴ = 0.8145, or about 81%. The statement concerns the procedure across repetitions.",
+        "wrong": {
+          "A": "This is the miss probability for one interval. It is not the probability that all four intervals cover.",
+          "B": "About 19% is the complementary probability that at least one interval misses. The question asks for all four to cover.",
+          "D": "This is close to the joint coverage of two such independent intervals. Requiring four simultaneous successes reduces the percentage further.",
+          "E": "This is the coverage of any one marginal procedure. Requiring success from all four reduces joint coverage.",
+          "F": "Combining separate intervals does not make simultaneous coverage larger than the marginal 95%. Every interval must succeed."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Individual interval coverage and simultaneous coverage differ. Under independent sampling, the chance that every interval covers its separate true parameter is the product of their individual coverage probabilities.",
+          "page": null,
+          "note": "NIST/SEMATECH statistical handbook on multiple comparisons and simultaneous limits https://www.itl.nist.gov/div898/handbook/prc/section4/prc47.htm. Independence and exact marginal coverage are supplied; the calculation follows the multiplication rule."
+        },
+        {
+          "part": "right",
+          "statement": "Each interval covers with probability 0.95 under the repeated-sampling design. The probability of four simultaneous successes is 0.95⁴ = 0.8145, or about 81%. The statement concerns the procedure across repetitions.",
+          "page": null,
+          "note": "NIST/SEMATECH statistical handbook on multiple comparisons and simultaneous limits https://www.itl.nist.gov/div898/handbook/prc/section4/prc47.htm. Independence and exact marginal coverage are supplied; the calculation follows the multiplication rule."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This is the miss probability for one interval. It is not the probability that all four intervals cover.",
+          "page": null,
+          "note": "NIST/SEMATECH statistical handbook on multiple comparisons and simultaneous limits https://www.itl.nist.gov/div898/handbook/prc/section4/prc47.htm. Independence and exact marginal coverage are supplied; the calculation follows the multiplication rule."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "About 19% is the complementary probability that at least one interval misses. The question asks for all four to cover.",
+          "page": null,
+          "note": "NIST/SEMATECH statistical handbook on multiple comparisons and simultaneous limits https://www.itl.nist.gov/div898/handbook/prc/section4/prc47.htm. Independence and exact marginal coverage are supplied; the calculation follows the multiplication rule."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This is close to the joint coverage of two such independent intervals. Requiring four simultaneous successes reduces the percentage further.",
+          "page": null,
+          "note": "NIST/SEMATECH statistical handbook on multiple comparisons and simultaneous limits https://www.itl.nist.gov/div898/handbook/prc/section4/prc47.htm. Independence and exact marginal coverage are supplied; the calculation follows the multiplication rule."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This is the coverage of any one marginal procedure. Requiring success from all four reduces joint coverage.",
+          "page": null,
+          "note": "NIST/SEMATECH statistical handbook on multiple comparisons and simultaneous limits https://www.itl.nist.gov/div898/handbook/prc/section4/prc47.htm. Independence and exact marginal coverage are supplied; the calculation follows the multiplication rule."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Combining separate intervals does not make simultaneous coverage larger than the marginal 95%. Every interval must succeed.",
+          "page": null,
+          "note": "NIST/SEMATECH statistical handbook on multiple comparisons and simultaneous limits https://www.itl.nist.gov/div898/handbook/prc/section4/prc47.htm. Independence and exact marginal coverage are supplied; the calculation follows the multiplication rule."
+        }
+      ]
+    },
+    {
+      "id": "q4102",
+      "questionHash": "d43405556fd6df747ef00e58c849c8bc62ba0284fd56169d967fe0184a4a4f0d",
+      "parts": {
+        "point": "In healthy men undergoing a short fast, falling leptin can contribute to suppression of pulsatile TSH secretion. Restoring leptin can partly preserve central thyroid-axis output without reversing the fasting-related changes in serum T3 and reverse T3.",
+        "right": "Matched fasting conditions isolate the leptin intervention. A substantial difference in TSH output with similar T3 and reverse T3 argues against restoration of peripheral T4-to-T3 conversion as the sole mediator. The measurements do not localize the action within the hypothalamus–pituitary unit.",
+        "wrong": {
+          "A": "Serum T3 remains below the fed value in both conditions. T3 generally supplies negative feedback to the axis, not the positive feedback proposed.",
+          "C": "Restoration of conversion sufficient to normalize circulating T3 is not seen. Both fasting arms retain similar low T3 and high reverse T3.",
+          "D": "Reverse T3 is similar during both fasts despite markedly different integrated TSH. Its measured concentration cannot explain the contrast.",
+          "E": "Iodine intake was identical during the two fasts. This difference in TSH cannot be assigned to unequal iodine intake."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In healthy men undergoing a short fast, falling leptin can contribute to suppression of pulsatile TSH secretion. Restoring leptin can partly preserve central thyroid-axis output without reversing the fasting-related changes in serum T3 and reverse T3.",
+          "page": null,
+          "note": "Controlled crossover fasting/leptin study in healthy men https://pubmed.ncbi.nlm.nih.gov/12727933/ and full text https://www.jci.org/articles/view/17490. This case uses illustrative normalized values; the human study does not distinguish hypothalamic from direct pituitary effects."
+        },
+        {
+          "part": "right",
+          "statement": "Matched fasting conditions isolate the leptin intervention. A substantial difference in TSH output with similar T3 and reverse T3 argues against restoration of peripheral T4-to-T3 conversion as the sole mediator. The measurements do not localize the action within the hypothalamus–pituitary unit.",
+          "page": null,
+          "note": "Controlled crossover fasting/leptin study in healthy men https://pubmed.ncbi.nlm.nih.gov/12727933/ and full text https://www.jci.org/articles/view/17490. This case uses illustrative normalized values; the human study does not distinguish hypothalamic from direct pituitary effects."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Serum T3 remains below the fed value in both conditions. T3 generally supplies negative feedback to the axis, not the positive feedback proposed.",
+          "page": null,
+          "note": "Controlled crossover fasting/leptin study in healthy men https://pubmed.ncbi.nlm.nih.gov/12727933/ and full text https://www.jci.org/articles/view/17490. This case uses illustrative normalized values; the human study does not distinguish hypothalamic from direct pituitary effects."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Restoration of conversion sufficient to normalize circulating T3 is not seen. Both fasting arms retain similar low T3 and high reverse T3.",
+          "page": null,
+          "note": "Controlled crossover fasting/leptin study in healthy men https://pubmed.ncbi.nlm.nih.gov/12727933/ and full text https://www.jci.org/articles/view/17490. This case uses illustrative normalized values; the human study does not distinguish hypothalamic from direct pituitary effects."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Reverse T3 is similar during both fasts despite markedly different integrated TSH. Its measured concentration cannot explain the contrast.",
+          "page": null,
+          "note": "Controlled crossover fasting/leptin study in healthy men https://pubmed.ncbi.nlm.nih.gov/12727933/ and full text https://www.jci.org/articles/view/17490. This case uses illustrative normalized values; the human study does not distinguish hypothalamic from direct pituitary effects."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Iodine intake was identical during the two fasts. This difference in TSH cannot be assigned to unequal iodine intake.",
+          "page": null,
+          "note": "Controlled crossover fasting/leptin study in healthy men https://pubmed.ncbi.nlm.nih.gov/12727933/ and full text https://www.jci.org/articles/view/17490. This case uses illustrative normalized values; the human study does not distinguish hypothalamic from direct pituitary effects."
+        }
+      ]
+    },
+    {
+      "id": "q4103",
+      "questionHash": "96399651610539a1422b1bb24579b59552899fb8211429f473ffd6893ea6fcb3",
+      "parts": {
+        "point": "Multicentric reticulohistiocytosis can cause a rapidly destructive polyarthritis involving distal finger joints and papulonodular skin lesions, including periungual papules. Histiocytes and multinucleated cells with finely granular, ground-glass eosinophilic cytoplasm are characteristic.",
+        "right": "The coincident erosive distal arthritis and firm periungual and auricular papules point to one systemic process. The tissue infiltrate favors reticulohistiocytosis over psoriatic disease or crystal deposition.",
+        "wrong": {
+          "A": "Tophi can involve fingers and ears, but the dermal cellular pattern described is not that of a tophus with crystal spaces and an adjacent foreign-body response.",
+          "B": "Gottron papules can overlie hand joints, but the expected skin pathology is an interface dermatitis. Destructive distal erosions with a histiocytic giant-cell infiltrate point elsewhere.",
+          "D": "Psoriatic arthritis often affects distal joints, sometimes before psoriasis is obvious. The firm papules and specific histiocytic pathology do not represent psoriatic plaques or nail disease.",
+          "E": "Rheumatoid nodules classically contain central fibrinoid material surrounded by palisading histiocytes. Prominent distal interphalangeal destruction and this dermal infiltrate are atypical."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Multicentric reticulohistiocytosis can cause a rapidly destructive polyarthritis involving distal finger joints and papulonodular skin lesions, including periungual papules. Histiocytes and multinucleated cells with finely granular, ground-glass eosinophilic cytoplasm are characteristic.",
+          "page": null,
+          "note": "Mayo Clinic cohort with clinical and histopathological correlation https://pubmed.ncbi.nlm.nih.gov/31742640/ and clinical case with erosive polyarthritis https://pubmed.ncbi.nlm.nih.gov/41786636/."
+        },
+        {
+          "part": "right",
+          "statement": "The coincident erosive distal arthritis and firm periungual and auricular papules point to one systemic process. The tissue infiltrate favors reticulohistiocytosis over psoriatic disease or crystal deposition.",
+          "page": null,
+          "note": "Mayo Clinic cohort with clinical and histopathological correlation https://pubmed.ncbi.nlm.nih.gov/31742640/ and clinical case with erosive polyarthritis https://pubmed.ncbi.nlm.nih.gov/41786636/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Tophi can involve fingers and ears, but the dermal cellular pattern described is not that of a tophus with crystal spaces and an adjacent foreign-body response.",
+          "page": 473
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Gottron papules can overlie hand joints, but the expected skin pathology is an interface dermatitis. Destructive distal erosions with a histiocytic giant-cell infiltrate point elsewhere.",
+          "page": 477,
+          "note": "Human histopathology of Gottron papules https://pubmed.ncbi.nlm.nih.gov/4056162/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Psoriatic arthritis often affects distal joints, sometimes before psoriasis is obvious. The firm papules and specific histiocytic pathology do not represent psoriatic plaques or nail disease.",
+          "page": 475
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Rheumatoid nodules classically contain central fibrinoid material surrounded by palisading histiocytes. Prominent distal interphalangeal destruction and this dermal infiltrate are atypical.",
+          "page": 472
+        }
+      ]
+    },
+    {
+      "id": "q4104",
+      "questionHash": "35ec41ff4bc96e84c92f50e5e1c54760cf829d22fef2863e9a42a8539ed0c625",
+      "parts": {
+        "point": "The median arcuate ligament can compress the proximal celiac artery more on expiration and less during deep inspiration. Imaging compression alone can be incidental; a compatible postprandial syndrome and respiratory hemodynamic changes support clinical relevance.",
+        "right": "The focal superior impression and marked respiratory change in celiac flow velocity favor a moving extrinsic structure at the diaphragmatic hiatus. Fixed plaque and downstream mesenteric disease would not account for the selective reversible narrowing.",
+        "wrong": {
+          "A": "Postprandial pain and food avoidance fit, but fixed atherosclerotic stenosis does not usually change this much with respiration. The other mesenteric vessels and arterial walls are unremarkable.",
+          "B": "A dissection can compromise celiac flow but typically shows an intimal flap, mural hematoma or another wall abnormality. A smooth external impression with respiratory variation favors compression.",
+          "D": "This involves compression of the left renal vein, often with hematuria or pelvic venous symptoms. It would not produce a respiration-dependent stenosis at the celiac origin.",
+          "E": "Compression of the duodenum between the superior mesenteric artery and aorta causes proximal intestinal obstruction. The measured lesion is in the celiac artery rather than the duodenal lumen."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The median arcuate ligament can compress the proximal celiac artery more on expiration and less during deep inspiration. Imaging compression alone can be incidental; a compatible postprandial syndrome and respiratory hemodynamic changes support clinical relevance.",
+          "page": null,
+          "note": "Original sonographic comparison using respiratory maneuvers https://pubmed.ncbi.nlm.nih.gov/32675404/ and imaging study of end-expiratory compression as an incidental pitfall https://pubmed.ncbi.nlm.nih.gov/12893901/. Clinical correlation is required."
+        },
+        {
+          "part": "right",
+          "statement": "The focal superior impression and marked respiratory change in celiac flow velocity favor a moving extrinsic structure at the diaphragmatic hiatus. Fixed plaque and downstream mesenteric disease would not account for the selective reversible narrowing.",
+          "page": null,
+          "note": "Original sonographic comparison using respiratory maneuvers https://pubmed.ncbi.nlm.nih.gov/32675404/ and imaging study of end-expiratory compression as an incidental pitfall https://pubmed.ncbi.nlm.nih.gov/12893901/. Clinical correlation is required."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Postprandial pain and food avoidance fit, but fixed atherosclerotic stenosis does not usually change this much with respiration. The other mesenteric vessels and arterial walls are unremarkable.",
+          "page": null,
+          "note": "Original sonographic comparison using respiratory maneuvers https://pubmed.ncbi.nlm.nih.gov/32675404/ and imaging study of end-expiratory compression as an incidental pitfall https://pubmed.ncbi.nlm.nih.gov/12893901/. Clinical correlation is required."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A dissection can compromise celiac flow but typically shows an intimal flap, mural hematoma or another wall abnormality. A smooth external impression with respiratory variation favors compression.",
+          "page": null,
+          "note": "Original sonographic comparison using respiratory maneuvers https://pubmed.ncbi.nlm.nih.gov/32675404/ and imaging study of end-expiratory compression as an incidental pitfall https://pubmed.ncbi.nlm.nih.gov/12893901/. Clinical correlation is required."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This involves compression of the left renal vein, often with hematuria or pelvic venous symptoms. It would not produce a respiration-dependent stenosis at the celiac origin.",
+          "page": 370
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Compression of the duodenum between the superior mesenteric artery and aorta causes proximal intestinal obstruction. The measured lesion is in the celiac artery rather than the duodenal lumen.",
+          "page": null,
+          "note": "Celiac imaging comparison https://pubmed.ncbi.nlm.nih.gov/12893901/; First Aid 2026 p. 370 for duodenal vascular compression."
+        }
+      ]
+    },
+    {
+      "id": "q4105",
+      "questionHash": "383475a496f18f2e7c976db3eb496f8345d048823ebe54c668e63abba19a11db",
+      "parts": {
+        "point": "An initial tuberculin test can boost waning delayed-type hypersensitivity from remote sensitization. The second baseline response may reveal preexisting immune memory and does not by itself date infection to the interval between tests.",
+        "right": "The brief interval and absence of a new exposure fit a boosted response. The first encounter with the test antigen can recruit previously sensitized T cells, producing a larger delayed induration at the subsequent test site.",
+        "wrong": {
+          "A": "Immune-complex deposition is a type III process. Tuberculin induration reflects delayed cellular recall rather than a circulating complex reaction.",
+          "B": "IgE can cause a rapid wheal-and-flare reaction. The measured delayed induration is mediated by sensitized T cells.",
+          "C": "Purified protein derivative contains antigen rather than viable organisms. Administration can boost recall but cannot transmit tuberculosis.",
+          "E": "The short baseline interval can uncover waning recall. This result warrants evaluation for TB infection but by itself cannot date when sensitization occurred."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An initial tuberculin test can boost waning delayed-type hypersensitivity from remote sensitization. The second baseline response may reveal preexisting immune memory and does not by itself date infection to the interval between tests.",
+          "page": null,
+          "note": "CDC clinical guidance explains remote sensitization and boosted reactions during two-step baseline testing https://www.cdc.gov/tb/hcp/testing-diagnosis/tuberculin-skin-test.html and https://www.cdc.gov/tb-healthcare-settings/hcp/screening-testing/baseline-testing.html. First Aid 2026 p. 111 provides type IV hypersensitivity background."
+        },
+        {
+          "part": "right",
+          "statement": "The brief interval and absence of a new exposure fit a boosted response. The first encounter with the test antigen can recruit previously sensitized T cells, producing a larger delayed induration at the subsequent test site.",
+          "page": null,
+          "note": "CDC clinical guidance explains remote sensitization and boosted reactions during two-step baseline testing https://www.cdc.gov/tb/hcp/testing-diagnosis/tuberculin-skin-test.html and https://www.cdc.gov/tb-healthcare-settings/hcp/screening-testing/baseline-testing.html. First Aid 2026 p. 111 provides type IV hypersensitivity background."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Immune-complex deposition is a type III process. Tuberculin induration reflects delayed cellular recall rather than a circulating complex reaction.",
+          "page": 111
+        },
+        {
+          "part": "wrong.B",
+          "statement": "IgE can cause a rapid wheal-and-flare reaction. The measured delayed induration is mediated by sensitized T cells.",
+          "page": 110
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Purified protein derivative contains antigen rather than viable organisms. Administration can boost recall but cannot transmit tuberculosis.",
+          "page": null,
+          "note": "CDC test composition and interpretation https://www.cdc.gov/tb/hcp/testing-diagnosis/tuberculin-skin-test.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The short baseline interval can uncover waning recall. This result warrants evaluation for TB infection but by itself cannot date when sensitization occurred.",
+          "page": null,
+          "note": "CDC tuberculin skin test guidance https://www.cdc.gov/tb/hcp/testing-diagnosis/tuberculin-skin-test.html."
+        }
+      ]
+    },
+    {
+      "id": "q4106",
+      "questionHash": "708d9e340448c631502a8e30280f3170b3886cec2e3be2706356149ce040d312",
+      "parts": {
+        "point": "Intestinal epithelium can become displaced deep into the wall in a Peutz–Jeghers polyp. Associated lamina propria and a nondestructive pattern help distinguish this phenomenon from deeply invasive adenocarcinoma.",
+        "right": "Depth alone is insufficient in this setting. The glands resemble the surface epithelium, remain associated with lamina propria and show none of the infiltrative architecture expected of an invasive malignancy. Local hemorrhage is compatible with mechanical displacement.",
+        "wrong": {
+          "B": "Gastrointestinal stromal tumors are mesenchymal and do not generate mature intestinal crypts surrounded by lamina propria.",
+          "C": "An invasive glandular carcinoma can extend to this depth, but the orderly glands with their own lamina propria and nondestructive borders favor displacement.",
+          "D": "This would produce tumor in endothelial-lined spaces. The described glands retain benign mucosal architecture and are not located in lymphatic lumina.",
+          "E": "Neuroendocrine tumors usually form nests or trabeculae of relatively uniform cells. The deep structures here are ordinary intestinal glands accompanied by lamina propria."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Intestinal epithelium can become displaced deep into the wall in a Peutz–Jeghers polyp. Associated lamina propria and a nondestructive pattern help distinguish this phenomenon from deeply invasive adenocarcinoma.",
+          "page": null,
+          "note": "Primary pathological description of epithelial misplacement and its diagnostic traps in Peutz–Jeghers polyps https://pubmed.ncbi.nlm.nih.gov/10632485/. First Aid 2026 p. 394 covers hamartomatous polyps and First Aid 2026 p. 395 provides hereditary polyposis context."
+        },
+        {
+          "part": "right",
+          "statement": "Depth alone is insufficient in this setting. The glands resemble the surface epithelium, remain associated with lamina propria and show none of the infiltrative architecture expected of an invasive malignancy. Local hemorrhage is compatible with mechanical displacement.",
+          "page": null,
+          "note": "Primary pathological description of epithelial misplacement and its diagnostic traps in Peutz–Jeghers polyps https://pubmed.ncbi.nlm.nih.gov/10632485/. First Aid 2026 p. 394 covers hamartomatous polyps and First Aid 2026 p. 395 provides hereditary polyposis context."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Gastrointestinal stromal tumors are mesenchymal and do not generate mature intestinal crypts surrounded by lamina propria.",
+          "page": 386,
+          "note": "First Aid 2026 p. 386 for GIST and the primary misplacement study https://pubmed.ncbi.nlm.nih.gov/10632485/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "An invasive glandular carcinoma can extend to this depth, but the orderly glands with their own lamina propria and nondestructive borders favor displacement.",
+          "page": null,
+          "note": "Primary pathological description of epithelial misplacement and its diagnostic traps in Peutz–Jeghers polyps https://pubmed.ncbi.nlm.nih.gov/10632485/. First Aid 2026 p. 394 covers hamartomatous polyps and First Aid 2026 p. 395 provides hereditary polyposis context."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This would produce tumor in endothelial-lined spaces. The described glands retain benign mucosal architecture and are not located in lymphatic lumina.",
+          "page": null,
+          "note": "Primary pathological description of epithelial misplacement and its diagnostic traps in Peutz–Jeghers polyps https://pubmed.ncbi.nlm.nih.gov/10632485/. First Aid 2026 p. 394 covers hamartomatous polyps and First Aid 2026 p. 395 provides hereditary polyposis context."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Neuroendocrine tumors usually form nests or trabeculae of relatively uniform cells. The deep structures here are ordinary intestinal glands accompanied by lamina propria.",
+          "page": 357
+        }
+      ]
+    }
+  ]
 }
