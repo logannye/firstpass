@@ -11399,6 +11399,39 @@ function build5168() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 249"><rect width="440" height="249" fill="white"/><g fill="#222" font-family="Arial,sans-serif" font-size="13"><text x="220" y="17" text-anchor="middle">Red-cell suspensions at equal hematocrit</text><path d="M65 25v158h334" fill="none" stroke="#222"/>' + [0, 2, 4, 6].map(v => '<path d="M65 ' + y(v) + 'h-4" stroke="#222"/><text x="55" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>').join('') + x.map((v, i) => '<path d="M' + v + ' 183v5" stroke="#222"/><text x="' + v + '" y="204" text-anchor="middle">' + [1, 2, 4, 8, 16][i] + '</text>').join('') + '<text x="227" y="231" text-anchor="middle">Shear rate (s⁻¹, logarithmic scale)</text><text transform="translate(17 108) rotate(-90)" text-anchor="middle">Apparent viscosity (mPa·s)</text>' + curve([6.9, 5.2, 4, 3.35, 3.1], 'Patient plasma', false, 31) + curve([4.15, 3.75, 3.4, 3.15, 3.05], 'Control plasma', true, 119) + '</g></svg>';
 }
 
+function diaphragmPressure5220() {
+  const width = 585,
+    height = 345;
+  const x = v => 96 + 136 * v,
+    y = v => 258 - 10 * v;
+  const labels = ['<text x="304" y="316" text-anchor="middle">Evoked diaphragm response (mV)</text>', '<text transform="translate(27,158) rotate(-90)" text-anchor="middle">Transdiaphragmatic pressure</text>', '<text transform="translate(47,158) rotate(-90)" text-anchor="middle">(cm H₂O)</text>'];
+  const strokes = ['<path d="M96 51V258H520" fill="none" stroke="#222" stroke-width="2"/>'];
+  for (const v of [0, 5, 10, 15, 20]) {
+    strokes.push('<path d="M90 ' + y(v) + 'h6" stroke="#222"/>');
+    labels.push('<text text-anchor="end" x="83" y="' + (y(v) + 5) + '">' + v + '</text>');
+  }
+  for (const v of [0, 1, 2, 3]) {
+    strokes.push('<path d="M' + x(v) + ' 258v6" stroke="#222"/>');
+    labels.push('<text text-anchor="middle" x="' + x(v) + '" y="282">' + v + '</text>');
+  }
+  for (const line of [{
+    vals: [0, 3, 6, 9],
+    name: 'Before repletion',
+    dash: '5 4',
+    y: 229
+  }, {
+    vals: [0, 6, 12, 18],
+    name: 'After repletion',
+    dash: 'none',
+    y: 68
+  }]) {
+    strokes.push('<polyline fill="none" stroke="#222" stroke-width="2.4" stroke-dasharray="' + line.dash + '" points="' + line.vals.map((n, i) => x(i) + ',' + y(n)).join(' ') + '"/>');
+    line.vals.forEach((n, i) => strokes.push('<circle cx="' + x(i) + '" cy="' + y(n) + '" r="3.5" fill="' + (line.dash === 'none' ? '#222' : 'white') + '" stroke="#222" stroke-width="1.5"/>'));
+    labels.push('<text x="493" y="' + line.y + '" text-anchor="end">' + line.name + '</text>');
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + width + ' ' + height + '"><rect width="100%" height="100%" fill="white"/>' + strokes.join('') + '<g fill="#181818" font-family="Arial,sans-serif" font-size="16">' + labels.join('') + '</g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11851,6 +11884,7 @@ export const FIGURES = {
   'q5113-risk.svg': riskGroups5113,
   'q5133-pitch.svg': build5133,
   'q5168-shear.svg': build5168,
+  'q5220-pressure.svg': diaphragmPressure5220,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
