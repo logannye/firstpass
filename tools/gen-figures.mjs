@@ -10811,6 +10811,14 @@ function build4250() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 565 285"><rect width="565" height="285" fill="#fff"/><g font-family="Arial,sans-serif" font-size="14" fill="#111"><rect x="105" y="15" width="15" height="15" fill="#fff" stroke="#222" stroke-width="2"/><text x="128" y="28">Bulk liquid cleared</text><rect x="310" y="15" width="15" height="15" fill="#333"/><text x="334" y="28">Surface pH recovered</text><text x="123" y="102" text-anchor="end">Usual saliva</text><text x="123" y="187" text-anchor="end">Reduced saliva</text><path d="M140 55V222H528" fill="none" stroke="#222" stroke-width="2"/>' + bars + ticks + '<text x="332" y="272" text-anchor="middle">Time after reflux (seconds)</text></g></svg>';
 }
 
+function build4294() {
+  const values = [[2, 26], [5, 14], [10, 6], [20, 4], [50, 3], [100, 3]];
+  const yy = value => 220 - value * 6;
+  const points = values.map(([x, y], i) => '<circle cx="' + (88 + 72 * i) + '" cy="' + yy(y) + '" r="5" fill="#1c1c1c"/><text text-anchor="middle" x="' + (88 + 72 * i) + '" y="' + (yy(y) - 11) + '">' + y + '</text><text text-anchor="middle" x="' + (88 + 72 * i) + '" y="240">' + x + '</text>').join('');
+  const ticks = [0, 5, 10, 15, 20, 25, 30].map(y => '<path d="M60 ' + yy(y) + 'H478" stroke="#ddd"/><text x="50" y="' + (yy(y) + 5) + '" text-anchor="end">' + y + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 285"><rect width="510" height="285" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#111">' + ticks + '<path d="M60 36V220H478" fill="none" stroke="#222" stroke-width="2"/>' + points + '<text transform="translate(19 128) rotate(-90)" text-anchor="middle">Fecal fat (g/day)</text><text x="267" y="269" text-anchor="middle">Visit by stimulated lipase output (% of reference)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11223,6 +11231,7 @@ export const FIGURES = {
   'q4178-clot-initiation.svg': build4178,
   'q4203-action.svg': cortical4203,
   'q4250-esophageal-recovery.svg': build4250,
+  'q4294-fat-balance.svg': build4294,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
