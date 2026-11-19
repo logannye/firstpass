@@ -11358,6 +11358,19 @@ function build5053() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 465 222"><rect width="465" height="222" fill="white"/><g fill="#222" font-family="Arial,sans-serif" font-size="13"><text x="236" y="20" text-anchor="middle">Temporary lobar bronchial occlusion</text><path d="M75 46v124h325 M70 53h5 M70 112h5 M70 170h5 M75 170v5 M235 170v5 M395 170v5" fill="none" stroke="#222"/><text x="63" y="58" text-anchor="end">100</text><text x="63" y="116" text-anchor="end">50</text><text x="63" y="174" text-anchor="end">0</text><text x="75" y="191" text-anchor="middle">0</text><text x="235" y="191" text-anchor="middle">45</text><text x="395" y="191" text-anchor="middle">90</text><text x="232" y="214" text-anchor="middle">Time after occlusion (s)</text><text transform="translate(23 114) rotate(-90)" text-anchor="middle">Outflow (mL/min)</text><polyline points="' + pointsJ + '" fill="none" stroke="#222" stroke-width="2.3"/><polyline points="' + pointsK + '" fill="none" stroke="#222" stroke-width="2.3" stroke-dasharray="7 4"/><text x="403" y="108">K</text><text x="403" y="169">J</text></g></svg>';
 }
 
+function handgripPressure5083() {
+  const x = t => 66 + (t + 30) * 2.5,
+    y = p => 214 - (p - 80) * 4;
+  const coords = points => points.map(([t, p]) => x(t) + ',' + y(p)).join(' ');
+  const common = [[-30, 90], [-25, 94], [-20, 101], [-15, 105], [-10, 110], [-5, 113], [0, 115]];
+  const occluded = common.concat([[5, 112], [15, 111], [30, 112], [45, 111], [60, 110], [65, 99], [75, 92], [90, 90]]);
+  const free = common.concat([[5, 102], [15, 94], [30, 91], [45, 90], [60, 90], [65, 90], [75, 90], [90, 90]]);
+  const tx = (a, b, s, anchor = 'middle') => '<text x="' + a + '" y="' + b + '" text-anchor="' + anchor + '">' + s + '</text>';
+  const xt = [-30, 0, 30, 60, 90].map(t => '<path d="M' + x(t) + ' 214v5"/>' + tx(x(t), 237, t)).join('');
+  const yt = [80, 90, 100, 110, 120].map(p => '<path d="M61 ' + y(p) + 'h5"/>' + tx(54, y(p) + 5, p, 'end')).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280"><rect width="420" height="280" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#222">' + tx(101, 28, 'Handgrip') + tx(216, 28, 'Cuff inflated in trial 2') + '<g stroke="#555" stroke-width="1.2"><path d="M66 41v-6h75v6M143 41v-6h148v6" fill="none"/><path d="M66 48v166h305" fill="none"/>' + xt + yt + '</g><g fill="none" stroke="#222" stroke-width="2.2"><polyline points="' + coords(occluded) + '"/><polyline points="' + coords(free) + '" stroke-dasharray="6 4"/></g>' + tx(246, 79, 'Trial 2') + tx(246, 189, 'Trial 1') + tx(216, 266, 'Time relative to release of handgrip (s)') + '<text transform="translate(15 134) rotate(-90)" text-anchor="middle">Mean arterial pressure (mm Hg)</text></g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -11806,6 +11819,7 @@ export const FIGURES = {
   'q5009-location-error.svg': build5009,
   'q5024-bundles.svg': utricularBundles5024,
   'q5053-flow.svg': build5053,
+  'q5083-pressure.svg': handgripPressure5083,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
