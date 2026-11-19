@@ -2,5 +2,2107 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q5224",
+      "questionHash": "106640cd5136fa21d2ce6f5a886e24894d4e130f42a7dfd37b0119274d49fd5a",
+      "parts": {
+        "point": "Some transplant recipients with severe hypertension and vascular rejection have antibodies that activate the angiotensin II type 1 receptor. Receptor stimulation can then persist independently of circulating angiotensin II.",
+        "right": "Losartan antagonizes the type 1 receptor on vascular smooth muscle. Loss of the response in receptor-deficient cells, together with activity of purified IgG in ligand-depleted medium, localizes the response to an agonistic antibody at that receptor.",
+        "wrong": {
+          "A": "Direct renin inhibition reduces formation of angiotensin I. It does not prevent an antibody from stimulating a receptor in the absence of angiotensin II.",
+          "B": "ACE inhibition reduces conversion of angiotensin I to angiotensin II. The IgG response persists after free angiotensin II has been removed.",
+          "C": "Mineralocorticoid receptor blockade reduces renal responses to aldosterone. This experiment measures a direct smooth muscle response to the patient's IgG.",
+          "E": "Alpha-1 blockade can prevent a smooth muscle response to norepinephrine. The preserved norepinephrine response is a control for contractile function, not the pathway activated by IgG.",
+          "F": "Beta blockade can decrease renin release from juxtaglomerular cells. Renin secretion is unnecessary for the antibody response in this preparation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Some transplant recipients with severe hypertension and vascular rejection have antibodies that activate the angiotensin II type 1 receptor. Receptor stimulation can then persist independently of circulating angiotensin II.",
+          "page": 628,
+          "note": "First Aid 2026 p. 628, angiotensin receptor blockers. Primary transplant study with receptor activation by recipient IgG and blockade by losartan: https://pubmed.ncbi.nlm.nih.gov/15703421/."
+        },
+        {
+          "part": "right",
+          "statement": "Losartan antagonizes the type 1 receptor on vascular smooth muscle. Loss of the response in receptor-deficient cells, together with activity of purified IgG in ligand-depleted medium, localizes the response to an agonistic antibody at that receptor.",
+          "page": 628,
+          "note": "First Aid 2026 p. 628, angiotensin receptor blockers. Primary transplant study with receptor activation by recipient IgG and blockade by losartan: https://pubmed.ncbi.nlm.nih.gov/15703421/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Direct renin inhibition reduces formation of angiotensin I. It does not prevent an antibody from stimulating a receptor in the absence of angiotensin II.",
+          "page": 628,
+          "note": "First Aid 2026 p. 628, angiotensin receptor blockers. Primary transplant study with receptor activation by recipient IgG and blockade by losartan: https://pubmed.ncbi.nlm.nih.gov/15703421/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "ACE inhibition reduces conversion of angiotensin I to angiotensin II. The IgG response persists after free angiotensin II has been removed.",
+          "page": 628,
+          "note": "First Aid 2026 p. 628, angiotensin receptor blockers. Primary transplant study with receptor activation by recipient IgG and blockade by losartan: https://pubmed.ncbi.nlm.nih.gov/15703421/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Mineralocorticoid receptor blockade reduces renal responses to aldosterone. This experiment measures a direct smooth muscle response to the patient's IgG.",
+          "page": 628,
+          "note": "First Aid 2026 p. 628, angiotensin receptor blockers. Primary transplant study with receptor activation by recipient IgG and blockade by losartan: https://pubmed.ncbi.nlm.nih.gov/15703421/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Alpha-1 blockade can prevent a smooth muscle response to norepinephrine. The preserved norepinephrine response is a control for contractile function, not the pathway activated by IgG.",
+          "page": 628,
+          "note": "First Aid 2026 p. 628, angiotensin receptor blockers. Primary transplant study with receptor activation by recipient IgG and blockade by losartan: https://pubmed.ncbi.nlm.nih.gov/15703421/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Beta blockade can decrease renin release from juxtaglomerular cells. Renin secretion is unnecessary for the antibody response in this preparation.",
+          "page": 628,
+          "note": "First Aid 2026 p. 628, angiotensin receptor blockers. Primary transplant study with receptor activation by recipient IgG and blockade by losartan: https://pubmed.ncbi.nlm.nih.gov/15703421/."
+        }
+      ]
+    },
+    {
+      "id": "q5225",
+      "questionHash": "2b00a9310802d54cead5909d0bd50c6453c05fd733da9b6508b6f539d1a48150",
+      "parts": {
+        "point": "Functional diarrhea in toddlers causes painless, frequent loose stools during a period of normal growth. Excess juice and a low-fat diet can contribute to this pattern.",
+        "right": "The child continues to grow and has no evidence of inflammation. Symptoms resolve after a change in juice and fat intake despite continued exposure to lactose and gluten. Recognizable food fragments can occur when stool passes rapidly.",
+        "wrong": {
+          "A": "Gluten-sensitive enteropathy would not predictably resolve while the child continues eating wheat. Nutrient deficiency and growth deceleration would add support.",
+          "B": "Fat maldigestion produces bulky, oily stools and can impair growth. Increasing dietary fat without enzyme replacement would tend to aggravate steatorrhea.",
+          "D": "Recurrent abdominal pain associated with changes in defecation is central to this diagnosis. The child's diarrhea has been painless throughout.",
+          "E": "Transient lactase loss causes symptoms after lactose ingestion, often with gas or distention. The symptoms resolve despite unchanged dairy intake."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Functional diarrhea in toddlers causes painless, frequent loose stools during a period of normal growth. Excess juice and a low-fat diet can contribute to this pattern.",
+          "page": null,
+          "note": "Rome Foundation, functional diarrhea in infants and toddlers: https://theromefoundation.org/rome-iv/rome-iv-criteria/. American Academy of Pediatrics, fruit juice and diarrhea: https://publications.aap.org/pediatrics/article/139/6/e20170967/38764/."
+        },
+        {
+          "part": "right",
+          "statement": "The child continues to grow and has no evidence of inflammation. Symptoms resolve after a change in juice and fat intake despite continued exposure to lactose and gluten. Recognizable food fragments can occur when stool passes rapidly.",
+          "page": null,
+          "note": "Rome Foundation, functional diarrhea in infants and toddlers: https://theromefoundation.org/rome-iv/rome-iv-criteria/. American Academy of Pediatrics, fruit juice and diarrhea: https://publications.aap.org/pediatrics/article/139/6/e20170967/38764/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Gluten-sensitive enteropathy would not predictably resolve while the child continues eating wheat. Nutrient deficiency and growth deceleration would add support.",
+          "page": null,
+          "note": "Rome Foundation, functional diarrhea in infants and toddlers: https://theromefoundation.org/rome-iv/rome-iv-criteria/. American Academy of Pediatrics, fruit juice and diarrhea: https://publications.aap.org/pediatrics/article/139/6/e20170967/38764/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Fat maldigestion produces bulky, oily stools and can impair growth. Increasing dietary fat without enzyme replacement would tend to aggravate steatorrhea.",
+          "page": null,
+          "note": "Rome Foundation, functional diarrhea in infants and toddlers: https://theromefoundation.org/rome-iv/rome-iv-criteria/. American Academy of Pediatrics, fruit juice and diarrhea: https://publications.aap.org/pediatrics/article/139/6/e20170967/38764/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Recurrent abdominal pain associated with changes in defecation is central to this diagnosis. The child's diarrhea has been painless throughout.",
+          "page": null,
+          "note": "Rome Foundation, functional diarrhea in infants and toddlers: https://theromefoundation.org/rome-iv/rome-iv-criteria/. American Academy of Pediatrics, fruit juice and diarrhea: https://publications.aap.org/pediatrics/article/139/6/e20170967/38764/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Transient lactase loss causes symptoms after lactose ingestion, often with gas or distention. The symptoms resolve despite unchanged dairy intake.",
+          "page": null,
+          "note": "Rome Foundation, functional diarrhea in infants and toddlers: https://theromefoundation.org/rome-iv/rome-iv-criteria/. American Academy of Pediatrics, fruit juice and diarrhea: https://publications.aap.org/pediatrics/article/139/6/e20170967/38764/."
+        }
+      ]
+    },
+    {
+      "id": "q5226",
+      "questionHash": "fd15c5c0412653864c2efb81f70e6d93ebc3bfe3d707f483928acd0b36b76c4a",
+      "parts": {
+        "point": "Parvovirus B19 transiently interrupts erythropoiesis during viremia. The exanthem of erythema infectiosum typically appears later, as antibody develops and viremia declines.",
+        "right": "Loss of even a few days of erythropoiesis is conspicuous in hereditary spherocytosis because red cell survival is short. The early reticulocyte nadir reflects injury to erythroid precursors. The convalescent rash is associated with the host antibody response as marrow production resumes.",
+        "wrong": {
+          "A": "Hemolysis with functioning marrow increases reticulocytes. This child has profound early reticulocytopenia, and the rash appears as viremia declines.",
+          "B": "Granulocyte loss does not explain cessation of red cell production. The early change specifically affects reticulocytes.",
+          "D": "The early marrow effect fits, but viral DNA is already falling as the rash appears and antibody becomes detectable.",
+          "E": "The characteristic sudden interruption in red cell production reflects infection of marrow precursors. The lacy eruption does not represent erythrocyte formation in skin."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Parvovirus B19 transiently interrupts erythropoiesis during viremia. The exanthem of erythema infectiosum typically appears later, as antibody develops and viremia declines.",
+          "page": 177,
+          "note": "First Aid 2026 p. 177, parvovirus B19, erythema infectiosum and transient aplastic crisis. CDC disease course: https://www.cdc.gov/parvovirus-b19/about/."
+        },
+        {
+          "part": "right",
+          "statement": "Loss of even a few days of erythropoiesis is conspicuous in hereditary spherocytosis because red cell survival is short. The early reticulocyte nadir reflects injury to erythroid precursors. The convalescent rash is associated with the host antibody response as marrow production resumes.",
+          "page": 177,
+          "note": "First Aid 2026 p. 177, parvovirus B19, erythema infectiosum and transient aplastic crisis. CDC disease course: https://www.cdc.gov/parvovirus-b19/about/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Hemolysis with functioning marrow increases reticulocytes. This child has profound early reticulocytopenia, and the rash appears as viremia declines.",
+          "page": 177,
+          "note": "First Aid 2026 p. 177, parvovirus B19, erythema infectiosum and transient aplastic crisis. CDC disease course: https://www.cdc.gov/parvovirus-b19/about/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Granulocyte loss does not explain cessation of red cell production. The early change specifically affects reticulocytes.",
+          "page": 177,
+          "note": "First Aid 2026 p. 177, parvovirus B19, erythema infectiosum and transient aplastic crisis. CDC disease course: https://www.cdc.gov/parvovirus-b19/about/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The early marrow effect fits, but viral DNA is already falling as the rash appears and antibody becomes detectable.",
+          "page": 177,
+          "note": "First Aid 2026 p. 177, parvovirus B19, erythema infectiosum and transient aplastic crisis. CDC disease course: https://www.cdc.gov/parvovirus-b19/about/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The characteristic sudden interruption in red cell production reflects infection of marrow precursors. The lacy eruption does not represent erythrocyte formation in skin.",
+          "page": 177,
+          "note": "First Aid 2026 p. 177, parvovirus B19, erythema infectiosum and transient aplastic crisis. CDC disease course: https://www.cdc.gov/parvovirus-b19/about/."
+        }
+      ]
+    },
+    {
+      "id": "q5227",
+      "questionHash": "9fd5ea35ff526c49e5b034ec7a8fea960323b25d24d3c245c08a20de5e97e7da",
+      "parts": {
+        "point": "The human placenta can take up maternal 25-hydroxyvitamin D and hydroxylate it at the 1-alpha position. Placental metabolism can supply vitamin D metabolites to the fetal circulation.",
+        "right": "The substrate already has a hydroxyl group at carbon 25. The new labeled product retains that group and acquires another at carbon 1. A functioning maternal or fetal kidney is unnecessary for the conversion in this isolated preparation.",
+        "wrong": {
+          "B": "This reaction produces 24,25-dihydroxyvitamin D, which carries its second hydroxyl group at a different carbon.",
+          "C": "This generates the monohydroxy precursor already supplied to the maternal circuit. It does not account for the hydroxyl group at carbon 1.",
+          "D": "Releasing a protein-bound metabolite could facilitate its transfer but cannot add a hydroxyl group to the labeled molecule.",
+          "E": "This is an early step in cutaneous vitamin D production and does not convert the labeled monohydroxy substrate to calcitriol."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The human placenta can take up maternal 25-hydroxyvitamin D and hydroxylate it at the 1-alpha position. Placental metabolism can supply vitamin D metabolites to the fetal circulation.",
+          "page": 68,
+          "note": "First Aid 2026 p. 68, hydroxylation and metabolism of vitamin D. Primary human placental perfusion and isotope study: https://pmc.ncbi.nlm.nih.gov/articles/PMC8903835/. Measurements are illustrative."
+        },
+        {
+          "part": "right",
+          "statement": "The substrate already has a hydroxyl group at carbon 25. The new labeled product retains that group and acquires another at carbon 1. A functioning maternal or fetal kidney is unnecessary for the conversion in this isolated preparation.",
+          "page": 68,
+          "note": "First Aid 2026 p. 68, hydroxylation and metabolism of vitamin D. Primary human placental perfusion and isotope study: https://pmc.ncbi.nlm.nih.gov/articles/PMC8903835/. Measurements are illustrative."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This reaction produces 24,25-dihydroxyvitamin D, which carries its second hydroxyl group at a different carbon.",
+          "page": 68,
+          "note": "First Aid 2026 p. 68, hydroxylation and metabolism of vitamin D. Primary human placental perfusion and isotope study: https://pmc.ncbi.nlm.nih.gov/articles/PMC8903835/. Measurements are illustrative."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This generates the monohydroxy precursor already supplied to the maternal circuit. It does not account for the hydroxyl group at carbon 1.",
+          "page": 68,
+          "note": "First Aid 2026 p. 68, hydroxylation and metabolism of vitamin D. Primary human placental perfusion and isotope study: https://pmc.ncbi.nlm.nih.gov/articles/PMC8903835/. Measurements are illustrative."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Releasing a protein-bound metabolite could facilitate its transfer but cannot add a hydroxyl group to the labeled molecule.",
+          "page": 68,
+          "note": "First Aid 2026 p. 68, hydroxylation and metabolism of vitamin D. Primary human placental perfusion and isotope study: https://pmc.ncbi.nlm.nih.gov/articles/PMC8903835/. Measurements are illustrative."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This is an early step in cutaneous vitamin D production and does not convert the labeled monohydroxy substrate to calcitriol.",
+          "page": 68,
+          "note": "First Aid 2026 p. 68, hydroxylation and metabolism of vitamin D. Primary human placental perfusion and isotope study: https://pmc.ncbi.nlm.nih.gov/articles/PMC8903835/. Measurements are illustrative."
+        }
+      ]
+    },
+    {
+      "id": "q5228",
+      "questionHash": "1fa774320f81b96432ca1b3e0535dd89009e11176b0e654aba723ca8394e641f",
+      "parts": {
+        "point": "A TSH receptor binding assay detects receptor recognition but does not distinguish stimulation from blockade. Assays of cAMP generation can show the functional effect of a patient's antibody mixture.",
+        "right": "First-visit IgG increases receptor signaling without TSH. At the later visit that autonomous activity has disappeared, and the response to added TSH is much smaller than with control IgG. This pattern supports an initial predominance of stimulating activity followed by a predominance of blocking activity.",
+        "wrong": {
+          "A": "First-visit IgG raises cAMP without TSH. Later IgG suppresses the response to the same TSH dose compared with control.",
+          "B": "Blockade fits the later visit, but the first sample clearly stimulates cAMP production without exogenous TSH.",
+          "D": "Loss of stimulation explains the low basal value at the later visit. It does not explain the diminished response to fixed TSH.",
+          "E": "Weaker stimulation alone would not explain why receptor activation by the fixed TSH dose is substantially lower than with control IgG."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A TSH receptor binding assay detects receptor recognition but does not distinguish stimulation from blockade. Assays of cAMP generation can show the functional effect of a patient's antibody mixture.",
+          "page": 346,
+          "note": "First Aid 2026 p. 346, Graves disease and stimulation of the TSH receptor. Primary clinical studies of changes in stimulatory and blocking activity: https://pubmed.ncbi.nlm.nih.gov/1637398/. Figure values are original illustrative data."
+        },
+        {
+          "part": "right",
+          "statement": "First-visit IgG increases receptor signaling without TSH. At the later visit that autonomous activity has disappeared, and the response to added TSH is much smaller than with control IgG. This pattern supports an initial predominance of stimulating activity followed by a predominance of blocking activity.",
+          "page": 346,
+          "note": "First Aid 2026 p. 346, Graves disease and stimulation of the TSH receptor. Primary clinical studies of changes in stimulatory and blocking activity: https://pubmed.ncbi.nlm.nih.gov/1637398/. Figure values are original illustrative data."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "First-visit IgG raises cAMP without TSH. Later IgG suppresses the response to the same TSH dose compared with control.",
+          "page": 346,
+          "note": "First Aid 2026 p. 346, Graves disease and stimulation of the TSH receptor. Primary clinical studies of changes in stimulatory and blocking activity: https://pubmed.ncbi.nlm.nih.gov/1637398/. Figure values are original illustrative data."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Blockade fits the later visit, but the first sample clearly stimulates cAMP production without exogenous TSH.",
+          "page": 346,
+          "note": "First Aid 2026 p. 346, Graves disease and stimulation of the TSH receptor. Primary clinical studies of changes in stimulatory and blocking activity: https://pubmed.ncbi.nlm.nih.gov/1637398/. Figure values are original illustrative data."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Loss of stimulation explains the low basal value at the later visit. It does not explain the diminished response to fixed TSH.",
+          "page": 346,
+          "note": "First Aid 2026 p. 346, Graves disease and stimulation of the TSH receptor. Primary clinical studies of changes in stimulatory and blocking activity: https://pubmed.ncbi.nlm.nih.gov/1637398/. Figure values are original illustrative data."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Weaker stimulation alone would not explain why receptor activation by the fixed TSH dose is substantially lower than with control IgG.",
+          "page": 346,
+          "note": "First Aid 2026 p. 346, Graves disease and stimulation of the TSH receptor. Primary clinical studies of changes in stimulatory and blocking activity: https://pubmed.ncbi.nlm.nih.gov/1637398/. Figure values are original illustrative data."
+        }
+      ]
+    },
+    {
+      "id": "q5229",
+      "questionHash": "74e79208d8f5841c1e3379231d15c7fce8b71017a633951b1730f538576aa1a3",
+      "parts": {
+        "point": "A carotid sinus reflex can cause both cardioinhibition and withdrawal of sympathetic vasoconstrictor activity. Pacing can prevent the bradycardia while leaving the vasodepressor component intact.",
+        "right": "The characteristic neck trigger and previous sinus pause establish a cardioinhibitory response. Now the paced heart rate is maintained, but resistance and pressure still fall. Residual reflex vasodilation explains recurrent symptoms despite effective pacing.",
+        "wrong": {
+          "A": "Loss of pressure buffering causes labile blood pressure, often with stress-triggered hypertension. It does not explain reproducible neck-triggered vasodilation with a previous cardioinhibitory pause.",
+          "B": "Capture failure would produce missing ventricular responses or bradycardia during symptoms. Ventricular capture is preserved throughout.",
+          "C": "Autonomic failure causes hypotension with standing. The episodes here occur with a specific neck stimulus, and orthostatic measurements are normal.",
+          "D": "Pacemaker syndrome can cause hypotension from mistimed atrial contraction. The rhythm retains atrioventricular capture, and loss of timing would not explain a reproducible fall in resistance with a neck trigger."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A carotid sinus reflex can cause both cardioinhibition and withdrawal of sympathetic vasoconstrictor activity. Pacing can prevent the bradycardia while leaving the vasodepressor component intact.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, reflex syncope and carotid sinus hypersensitivity. Direct hemodynamic study of residual hypotension during pacing: https://pubmed.ncbi.nlm.nih.gov/7073901/. Clinical review of the mixed syndrome: https://pubmed.ncbi.nlm.nih.gov/24762808/."
+        },
+        {
+          "part": "right",
+          "statement": "The characteristic neck trigger and previous sinus pause establish a cardioinhibitory response. Now the paced heart rate is maintained, but resistance and pressure still fall. Residual reflex vasodilation explains recurrent symptoms despite effective pacing.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, reflex syncope and carotid sinus hypersensitivity. Direct hemodynamic study of residual hypotension during pacing: https://pubmed.ncbi.nlm.nih.gov/7073901/. Clinical review of the mixed syndrome: https://pubmed.ncbi.nlm.nih.gov/24762808/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Loss of pressure buffering causes labile blood pressure, often with stress-triggered hypertension. It does not explain reproducible neck-triggered vasodilation with a previous cardioinhibitory pause.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, reflex syncope and carotid sinus hypersensitivity. Direct hemodynamic study of residual hypotension during pacing: https://pubmed.ncbi.nlm.nih.gov/7073901/. Clinical review of the mixed syndrome: https://pubmed.ncbi.nlm.nih.gov/24762808/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Capture failure would produce missing ventricular responses or bradycardia during symptoms. Ventricular capture is preserved throughout.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, reflex syncope and carotid sinus hypersensitivity. Direct hemodynamic study of residual hypotension during pacing: https://pubmed.ncbi.nlm.nih.gov/7073901/. Clinical review of the mixed syndrome: https://pubmed.ncbi.nlm.nih.gov/24762808/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Autonomic failure causes hypotension with standing. The episodes here occur with a specific neck stimulus, and orthostatic measurements are normal.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, reflex syncope and carotid sinus hypersensitivity. Direct hemodynamic study of residual hypotension during pacing: https://pubmed.ncbi.nlm.nih.gov/7073901/. Clinical review of the mixed syndrome: https://pubmed.ncbi.nlm.nih.gov/24762808/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Pacemaker syndrome can cause hypotension from mistimed atrial contraction. The rhythm retains atrioventricular capture, and loss of timing would not explain a reproducible fall in resistance with a neck trigger.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, reflex syncope and carotid sinus hypersensitivity. Direct hemodynamic study of residual hypotension during pacing: https://pubmed.ncbi.nlm.nih.gov/7073901/. Clinical review of the mixed syndrome: https://pubmed.ncbi.nlm.nih.gov/24762808/."
+        }
+      ]
+    },
+    {
+      "id": "q5230",
+      "questionHash": "08462d9a297c70ca74829a1d16f02ce7d1e7fffabc540333a4e653956a96e3d8",
+      "parts": {
+        "point": "With cleavage-resistant FGF23, iron deficiency can convert increased hormone production into an excess of intact, phosphaturic hormone. Correcting iron deficiency can allow renal phosphate conservation.",
+        "right": "Iron repletion removes a stimulus for FGF23 production. With less intact FGF23 reaching the kidney, proximal tubular sodium-phosphate cotransport can increase. The inherited resistance to cleavage persists even when the biochemical phenotype improves.",
+        "wrong": {
+          "B": "Reduced absorption would worsen phosphate balance. The measured intact FGF23 level falls.",
+          "C": "Reducing free phosphate available for filtration would not account for recovery of the low serum phosphate or the decrease in intact FGF23.",
+          "D": "This would sustain phosphaturia and drive serum phosphate lower.",
+          "E": "Iron replacement changes the stimulus to hormone production. It does not repair the inherited amino acid substitution at the cleavage site."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "With cleavage-resistant FGF23, iron deficiency can convert increased hormone production into an excess of intact, phosphaturic hormone. Correcting iron deficiency can allow renal phosphate conservation.",
+          "page": 621,
+          "note": "First Aid 2026 p. 621, FGF23 and phosphate excretion. Prospective human study of oral iron therapy in autosomal dominant hypophosphatemic rickets: https://pubmed.ncbi.nlm.nih.gov/31652009/."
+        },
+        {
+          "part": "right",
+          "statement": "Iron repletion removes a stimulus for FGF23 production. With less intact FGF23 reaching the kidney, proximal tubular sodium-phosphate cotransport can increase. The inherited resistance to cleavage persists even when the biochemical phenotype improves.",
+          "page": 621,
+          "note": "First Aid 2026 p. 621, FGF23 and phosphate excretion. Prospective human study of oral iron therapy in autosomal dominant hypophosphatemic rickets: https://pubmed.ncbi.nlm.nih.gov/31652009/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Reduced absorption would worsen phosphate balance. The measured intact FGF23 level falls.",
+          "page": 621,
+          "note": "First Aid 2026 p. 621, FGF23 and phosphate excretion. Prospective human study of oral iron therapy in autosomal dominant hypophosphatemic rickets: https://pubmed.ncbi.nlm.nih.gov/31652009/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Reducing free phosphate available for filtration would not account for recovery of the low serum phosphate or the decrease in intact FGF23.",
+          "page": 621,
+          "note": "First Aid 2026 p. 621, FGF23 and phosphate excretion. Prospective human study of oral iron therapy in autosomal dominant hypophosphatemic rickets: https://pubmed.ncbi.nlm.nih.gov/31652009/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This would sustain phosphaturia and drive serum phosphate lower.",
+          "page": 621,
+          "note": "First Aid 2026 p. 621, FGF23 and phosphate excretion. Prospective human study of oral iron therapy in autosomal dominant hypophosphatemic rickets: https://pubmed.ncbi.nlm.nih.gov/31652009/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Iron replacement changes the stimulus to hormone production. It does not repair the inherited amino acid substitution at the cleavage site.",
+          "page": 621,
+          "note": "First Aid 2026 p. 621, FGF23 and phosphate excretion. Prospective human study of oral iron therapy in autosomal dominant hypophosphatemic rickets: https://pubmed.ncbi.nlm.nih.gov/31652009/."
+        }
+      ]
+    },
+    {
+      "id": "q5231",
+      "questionHash": "e1b1f63e0822db67be908ec10f652345c18e6efc13d837467cca3cee84da818c",
+      "parts": {
+        "point": "Some rapidly proliferating lymphomas consume large quantities of glucose and release lactate even when oxygen is available. This aerobic glycolysis can cause both hypoglycemia and type B lactic acidosis.",
+        "right": "Reduction of pyruvate to lactate regenerates cytosolic NAD+ for continued glycolysis. Delivering more glucose can increase lactate production as long as the metabolically active tumor persists. The paired response to cytoreduction supports the tumor as the metabolic sink.",
+        "wrong": {
+          "A": "This pathway consumes lactate and produces glucose, the opposite of the changes observed.",
+          "B": "Complete oxidation can consume glucose, but it does not account for a large lactate output when glucose delivery increases.",
+          "C": "Increasing the use of fatty acids as fuel would spare glucose. It does not explain worsening lactate accumulation as more glucose becomes available.",
+          "E": "An insulin-secreting tumor would produce inappropriately high insulin during hypoglycemia. Both insulin and C-peptide are suppressed."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Some rapidly proliferating lymphomas consume large quantities of glucose and release lactate even when oxygen is available. This aerobic glycolysis can cause both hypoglycemia and type B lactic acidosis.",
+          "page": 217,
+          "note": "First Aid 2026 p. 217, the Warburg effect. Primary clinical case with lactic acidosis and hypoglycemia in lymphoma: https://pubmed.ncbi.nlm.nih.gov/23055548/."
+        },
+        {
+          "part": "right",
+          "statement": "Reduction of pyruvate to lactate regenerates cytosolic NAD+ for continued glycolysis. Delivering more glucose can increase lactate production as long as the metabolically active tumor persists. The paired response to cytoreduction supports the tumor as the metabolic sink.",
+          "page": 217,
+          "note": "First Aid 2026 p. 217, the Warburg effect. Primary clinical case with lactic acidosis and hypoglycemia in lymphoma: https://pubmed.ncbi.nlm.nih.gov/23055548/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This pathway consumes lactate and produces glucose, the opposite of the changes observed.",
+          "page": 217,
+          "note": "First Aid 2026 p. 217, the Warburg effect. Primary clinical case with lactic acidosis and hypoglycemia in lymphoma: https://pubmed.ncbi.nlm.nih.gov/23055548/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Complete oxidation can consume glucose, but it does not account for a large lactate output when glucose delivery increases.",
+          "page": 217,
+          "note": "First Aid 2026 p. 217, the Warburg effect. Primary clinical case with lactic acidosis and hypoglycemia in lymphoma: https://pubmed.ncbi.nlm.nih.gov/23055548/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Increasing the use of fatty acids as fuel would spare glucose. It does not explain worsening lactate accumulation as more glucose becomes available.",
+          "page": 217,
+          "note": "First Aid 2026 p. 217, the Warburg effect. Primary clinical case with lactic acidosis and hypoglycemia in lymphoma: https://pubmed.ncbi.nlm.nih.gov/23055548/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An insulin-secreting tumor would produce inappropriately high insulin during hypoglycemia. Both insulin and C-peptide are suppressed.",
+          "page": 217,
+          "note": "First Aid 2026 p. 217, the Warburg effect. Primary clinical case with lactic acidosis and hypoglycemia in lymphoma: https://pubmed.ncbi.nlm.nih.gov/23055548/."
+        }
+      ]
+    },
+    {
+      "id": "q5232",
+      "questionHash": "74f96a7b4e5693347edea773cbfdb42f6e4eb18933b044c56bad4d5247eccdec",
+      "parts": {
+        "point": "Gastric acid can cause acute chemical injury with hypoxemia, fever and leukocytosis soon after aspiration. Secondary bacterial pneumonia can emerge after initial improvement.",
+        "right": "The minute-to-hour onset and prompt recovery without antibiotics support direct injury from aspirate. The subsequent fever, new focal consolidation, and concordant respiratory and blood isolates identify superimposed invasive pneumococcal infection.",
+        "wrong": {
+          "A": "Organizing pneumonia can follow infection but would not account for the new concordant pneumococcal bacteremia and lobar consolidation.",
+          "B": "Pneumococcal infection explains the later episode. It is a poor explanation for hypoxemia within an hour of gastric aspiration and rapid initial improvement without antimicrobial therapy.",
+          "D": "Colonization might account for a sputum isolate. It does not explain two positive blood culture sets with new focal consolidation.",
+          "E": "An obstructed bronchus can cause focal volume loss, but the initial opacities are bilateral. Infarction does not explain concordant invasive pneumococcal infection."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Gastric acid can cause acute chemical injury with hypoxemia, fever and leukocytosis soon after aspiration. Secondary bacterial pneumonia can emerge after initial improvement.",
+          "page": 701,
+          "note": "First Aid 2026 p. 701, aspiration of gastric and oropharyngeal contents. Primary clinical cohort distinguishing early pneumonitis and subsequent pneumonia: https://pubmed.ncbi.nlm.nih.gov/29438467/."
+        },
+        {
+          "part": "right",
+          "statement": "The minute-to-hour onset and prompt recovery without antibiotics support direct injury from aspirate. The subsequent fever, new focal consolidation, and concordant respiratory and blood isolates identify superimposed invasive pneumococcal infection.",
+          "page": 701,
+          "note": "First Aid 2026 p. 701, aspiration of gastric and oropharyngeal contents. Primary clinical cohort distinguishing early pneumonitis and subsequent pneumonia: https://pubmed.ncbi.nlm.nih.gov/29438467/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Organizing pneumonia can follow infection but would not account for the new concordant pneumococcal bacteremia and lobar consolidation.",
+          "page": 701,
+          "note": "First Aid 2026 p. 701, aspiration of gastric and oropharyngeal contents. Primary clinical cohort distinguishing early pneumonitis and subsequent pneumonia: https://pubmed.ncbi.nlm.nih.gov/29438467/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Pneumococcal infection explains the later episode. It is a poor explanation for hypoxemia within an hour of gastric aspiration and rapid initial improvement without antimicrobial therapy.",
+          "page": 701,
+          "note": "First Aid 2026 p. 701, aspiration of gastric and oropharyngeal contents. Primary clinical cohort distinguishing early pneumonitis and subsequent pneumonia: https://pubmed.ncbi.nlm.nih.gov/29438467/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Colonization might account for a sputum isolate. It does not explain two positive blood culture sets with new focal consolidation.",
+          "page": 701,
+          "note": "First Aid 2026 p. 701, aspiration of gastric and oropharyngeal contents. Primary clinical cohort distinguishing early pneumonitis and subsequent pneumonia: https://pubmed.ncbi.nlm.nih.gov/29438467/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An obstructed bronchus can cause focal volume loss, but the initial opacities are bilateral. Infarction does not explain concordant invasive pneumococcal infection.",
+          "page": 701,
+          "note": "First Aid 2026 p. 701, aspiration of gastric and oropharyngeal contents. Primary clinical cohort distinguishing early pneumonitis and subsequent pneumonia: https://pubmed.ncbi.nlm.nih.gov/29438467/."
+        }
+      ]
+    },
+    {
+      "id": "q5233",
+      "questionHash": "728a0781369ff2a40701ff6a7b3e3278956daca72a98d8fd2a05ee2fb14c1433",
+      "parts": {
+        "point": "Systemic oxygen delivery equals cardiac output multiplied by arterial oxygen content. Mixed venous oxygen falls when tissue extraction increases to sustain consumption during a decrease in delivery.",
+        "right": "Oxygen delivery falls from 875 to 592 mL/min after accounting for 10 dL per liter. The improvement in arterial oxygen content is smaller than the proportional fall in flow. Extraction must therefore increase to maintain the same oxygen consumption.",
+        "wrong": {
+          "A": "Arterial oxygen content has improved with recruitment. A decline in arterial loading cannot account for the measured direction of change.",
+          "C": "Measured oxygen consumption is stable. A fall in consumption alone would leave more oxygen in venous blood.",
+          "D": "With a fixed content difference, increasing arterial content would also increase venous content. A larger difference is needed at the lower flow.",
+          "E": "Impaired extraction would raise venous oxygen at a given arterial content. Delivery has decreased because cardiac output has fallen."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Systemic oxygen delivery equals cardiac output multiplied by arterial oxygen content. Mixed venous oxygen falls when tissue extraction increases to sustain consumption during a decrease in delivery.",
+          "page": 687,
+          "note": "First Aid 2026 p. 687, oxygen content and transport. Direct clinical study of oxygen transport during PEEP in ARDS: https://pubmed.ncbi.nlm.nih.gov/6430647/. Patient measurements are illustrative."
+        },
+        {
+          "part": "right",
+          "statement": "Oxygen delivery falls from 875 to 592 mL/min after accounting for 10 dL per liter. The improvement in arterial oxygen content is smaller than the proportional fall in flow. Extraction must therefore increase to maintain the same oxygen consumption.",
+          "page": 687,
+          "note": "First Aid 2026 p. 687, oxygen content and transport. Direct clinical study of oxygen transport during PEEP in ARDS: https://pubmed.ncbi.nlm.nih.gov/6430647/. Patient measurements are illustrative."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Arterial oxygen content has improved with recruitment. A decline in arterial loading cannot account for the measured direction of change.",
+          "page": 687,
+          "note": "First Aid 2026 p. 687, oxygen content and transport. Direct clinical study of oxygen transport during PEEP in ARDS: https://pubmed.ncbi.nlm.nih.gov/6430647/. Patient measurements are illustrative."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Measured oxygen consumption is stable. A fall in consumption alone would leave more oxygen in venous blood.",
+          "page": 687,
+          "note": "First Aid 2026 p. 687, oxygen content and transport. Direct clinical study of oxygen transport during PEEP in ARDS: https://pubmed.ncbi.nlm.nih.gov/6430647/. Patient measurements are illustrative."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "With a fixed content difference, increasing arterial content would also increase venous content. A larger difference is needed at the lower flow.",
+          "page": 687,
+          "note": "First Aid 2026 p. 687, oxygen content and transport. Direct clinical study of oxygen transport during PEEP in ARDS: https://pubmed.ncbi.nlm.nih.gov/6430647/. Patient measurements are illustrative."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Impaired extraction would raise venous oxygen at a given arterial content. Delivery has decreased because cardiac output has fallen.",
+          "page": 687,
+          "note": "First Aid 2026 p. 687, oxygen content and transport. Direct clinical study of oxygen transport during PEEP in ARDS: https://pubmed.ncbi.nlm.nih.gov/6430647/. Patient measurements are illustrative."
+        }
+      ]
+    },
+    {
+      "id": "q5234",
+      "questionHash": "b1a544d2b61133e21bcb955dfe5b4828a13c2ed2106a43c6b0e6c4deed8574d2",
+      "parts": {
+        "point": "Brief disuse can blunt the stimulation of myofibrillar protein synthesis by amino acids. Comparing limbs within the same individual helps separate a local change in responsiveness from a difference in systemic nutrient supply.",
+        "right": "The rise above each leg's own fasting rate is 0.03 percentage points per hour for active muscle and 0.01 for immobilized muscle. Comparing those increments gives a 0.02-point smaller response to amino acids in the immobilized leg. The 0.03-point difference between the two fed rates also includes their preexisting fasting difference.",
+        "wrong": {
+          "A": "Although both limbs are exposed to the same circulating nutrients, their measured synthesis increments differ.",
+          "B": "This is the difference between the fasting rates, or the feeding increment in the immobilized leg alone. Neither compares the increments in both legs.",
+          "D": "This is the active leg’s increment or the difference between the two fed rates. The disused muscle still increases synthesis above its own baseline.",
+          "E": "This is the immobilized leg’s fed synthesis rate. It includes synthesis already present during fasting."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Brief disuse can blunt the stimulation of myofibrillar protein synthesis by amino acids. Comparing limbs within the same individual helps separate a local change in responsiveness from a difference in systemic nutrient supply.",
+          "page": null,
+          "note": "Human unilateral immobilization and feeding study: https://pubmed.ncbi.nlm.nih.gov/26578714/ and amino acid infusion study: https://pubmed.ncbi.nlm.nih.gov/18955382/."
+        },
+        {
+          "part": "right",
+          "statement": "The rise above each leg's own fasting rate is 0.03 percentage points per hour for active muscle and 0.01 for immobilized muscle. Comparing those increments gives a 0.02-point smaller response to amino acids in the immobilized leg. The 0.03-point difference between the two fed rates also includes their preexisting fasting difference.",
+          "page": null,
+          "note": "Human unilateral immobilization and feeding study: https://pubmed.ncbi.nlm.nih.gov/26578714/ and amino acid infusion study: https://pubmed.ncbi.nlm.nih.gov/18955382/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Although both limbs are exposed to the same circulating nutrients, their measured synthesis increments differ.",
+          "page": null,
+          "note": "Human unilateral immobilization and feeding study: https://pubmed.ncbi.nlm.nih.gov/26578714/ and amino acid infusion study: https://pubmed.ncbi.nlm.nih.gov/18955382/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This is the difference between the fasting rates, or the feeding increment in the immobilized leg alone. Neither compares the increments in both legs.",
+          "page": null,
+          "note": "Human unilateral immobilization and feeding study: https://pubmed.ncbi.nlm.nih.gov/26578714/ and amino acid infusion study: https://pubmed.ncbi.nlm.nih.gov/18955382/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This is the active leg’s increment or the difference between the two fed rates. The disused muscle still increases synthesis above its own baseline.",
+          "page": null,
+          "note": "Human unilateral immobilization and feeding study: https://pubmed.ncbi.nlm.nih.gov/26578714/ and amino acid infusion study: https://pubmed.ncbi.nlm.nih.gov/18955382/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This is the immobilized leg’s fed synthesis rate. It includes synthesis already present during fasting.",
+          "page": null,
+          "note": "Human unilateral immobilization and feeding study: https://pubmed.ncbi.nlm.nih.gov/26578714/ and amino acid infusion study: https://pubmed.ncbi.nlm.nih.gov/18955382/."
+        }
+      ]
+    },
+    {
+      "id": "q5235",
+      "questionHash": "0bdfa2baf37dcd045213d363fa5e22a4e032c899c3d94aa66dfad0542b853c46",
+      "parts": {
+        "point": "Hereditary neuropathy with liability to pressure palsies commonly results from loss of one PMP22 copy. Reduced myelin protein dosage makes peripheral nerves particularly vulnerable to ordinary mechanical compression.",
+        "right": "The dominant family pattern and recurrent focal nerve palsies at different pressure points suggest dosage-sensitive peripheral myelin. A deletion reduces PMP22 expression; duplication of the same region more often causes a chronic diffuse demyelinating neuropathy.",
+        "wrong": {
+          "B": "Dystrophin deficiency causes primary myopathy. It does not explain focal conduction slowing and repeated isolated palsies in compressed nerves.",
+          "C": "Increased dosage is associated with Charcot-Marie-Tooth type 1A, typically a more diffuse and slowly progressive demyelinating neuropathy.",
+          "D": "A junctional disorder causes fatigable transmission failure, rather than focal sensory and motor nerve conduction abnormalities at compression sites.",
+          "E": "The affected sites are peripheral nerves myelinated by Schwann cells, not central tracts myelinated by oligodendrocytes."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Hereditary neuropathy with liability to pressure palsies commonly results from loss of one PMP22 copy. Reduced myelin protein dosage makes peripheral nerves particularly vulnerable to ordinary mechanical compression.",
+          "page": 538,
+          "note": "First Aid 2026 p. 538, PMP22 duplication in CMT1A. Reciprocal deletion and pressure-sensitive neuropathy: https://www.ncbi.nlm.nih.gov/books/NBK1392/."
+        },
+        {
+          "part": "right",
+          "statement": "The dominant family pattern and recurrent focal nerve palsies at different pressure points suggest dosage-sensitive peripheral myelin. A deletion reduces PMP22 expression; duplication of the same region more often causes a chronic diffuse demyelinating neuropathy.",
+          "page": 538,
+          "note": "First Aid 2026 p. 538, PMP22 duplication in CMT1A. Reciprocal deletion and pressure-sensitive neuropathy: https://www.ncbi.nlm.nih.gov/books/NBK1392/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Dystrophin deficiency causes primary myopathy. It does not explain focal conduction slowing and repeated isolated palsies in compressed nerves.",
+          "page": 538,
+          "note": "First Aid 2026 p. 538, PMP22 duplication in CMT1A. Reciprocal deletion and pressure-sensitive neuropathy: https://www.ncbi.nlm.nih.gov/books/NBK1392/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Increased dosage is associated with Charcot-Marie-Tooth type 1A, typically a more diffuse and slowly progressive demyelinating neuropathy.",
+          "page": 538,
+          "note": "First Aid 2026 p. 538, PMP22 duplication in CMT1A. Reciprocal deletion and pressure-sensitive neuropathy: https://www.ncbi.nlm.nih.gov/books/NBK1392/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A junctional disorder causes fatigable transmission failure, rather than focal sensory and motor nerve conduction abnormalities at compression sites.",
+          "page": 538,
+          "note": "First Aid 2026 p. 538, PMP22 duplication in CMT1A. Reciprocal deletion and pressure-sensitive neuropathy: https://www.ncbi.nlm.nih.gov/books/NBK1392/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The affected sites are peripheral nerves myelinated by Schwann cells, not central tracts myelinated by oligodendrocytes.",
+          "page": 538,
+          "note": "First Aid 2026 p. 538, PMP22 duplication in CMT1A. Reciprocal deletion and pressure-sensitive neuropathy: https://www.ncbi.nlm.nih.gov/books/NBK1392/."
+        }
+      ]
+    },
+    {
+      "id": "q5236",
+      "questionHash": "6fab5acb816d39d567559e8219c08afe9840b790b1880ef7a08c378739cdebc9",
+      "parts": {
+        "point": "The Fick relationship divides oxygen consumption by the arterial-minus-mixed-venous oxygen content difference. At a given measured content difference, an assumed consumption below the true consumption underestimates cardiac output.",
+        "right": "The content difference is 5 mL/dL, or 50 mL/L. The monitor reports 250/50 = 5 L/min, whereas the measured consumption gives 350/50 = 7 L/min. The assumption produces an underestimate of 2 L/min.",
+        "wrong": {
+          "A": "The arteriovenous content difference is 50 mL of oxygen per liter of blood. Dividing 250 by 50 gives 5 L/min.",
+          "B": "The numerical monitor result is correct, but use of the larger measured consumption increases the calculated output to 7 L/min.",
+          "D": "Seven liters per minute is the result using measured consumption, not the monitor's assumed value.",
+          "E": "The assumed consumption belongs in the numerator of the monitor's calculation. Its result is smaller than 7 L/min."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The Fick relationship divides oxygen consumption by the arterial-minus-mixed-venous oxygen content difference. At a given measured content difference, an assumed consumption below the true consumption underestimates cardiac output.",
+          "page": 289,
+          "note": "First Aid 2026 p. 289, Fick principle. Human comparison using assumed versus measured oxygen consumption: https://pubmed.ncbi.nlm.nih.gov/9554760/."
+        },
+        {
+          "part": "right",
+          "statement": "The content difference is 5 mL/dL, or 50 mL/L. The monitor reports 250/50 = 5 L/min, whereas the measured consumption gives 350/50 = 7 L/min. The assumption produces an underestimate of 2 L/min.",
+          "page": 289,
+          "note": "First Aid 2026 p. 289, Fick principle. Human comparison using assumed versus measured oxygen consumption: https://pubmed.ncbi.nlm.nih.gov/9554760/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The arteriovenous content difference is 50 mL of oxygen per liter of blood. Dividing 250 by 50 gives 5 L/min.",
+          "page": 289,
+          "note": "First Aid 2026 p. 289, Fick principle. Human comparison using assumed versus measured oxygen consumption: https://pubmed.ncbi.nlm.nih.gov/9554760/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The numerical monitor result is correct, but use of the larger measured consumption increases the calculated output to 7 L/min.",
+          "page": 289,
+          "note": "First Aid 2026 p. 289, Fick principle. Human comparison using assumed versus measured oxygen consumption: https://pubmed.ncbi.nlm.nih.gov/9554760/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Seven liters per minute is the result using measured consumption, not the monitor's assumed value.",
+          "page": 289,
+          "note": "First Aid 2026 p. 289, Fick principle. Human comparison using assumed versus measured oxygen consumption: https://pubmed.ncbi.nlm.nih.gov/9554760/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The assumed consumption belongs in the numerator of the monitor's calculation. Its result is smaller than 7 L/min.",
+          "page": 289,
+          "note": "First Aid 2026 p. 289, Fick principle. Human comparison using assumed versus measured oxygen consumption: https://pubmed.ncbi.nlm.nih.gov/9554760/."
+        }
+      ]
+    },
+    {
+      "id": "q5237",
+      "questionHash": "1f1924c4b522dd0bf3e03eda709244477e863560cad1df5114c1490a71e14625",
+      "parts": {
+        "point": "A reassuring imaging result and the patient's experience of illness can have very different meanings. Naming the mismatch and inviting the patient to describe what matters supports both emotional understanding and subsequent symptom assessment.",
+        "right": "She directly signals that loss of function is being overlooked. Acknowledging that loss before explaining the scan again lets her set the immediate agenda without dismissing the information the scan provides.",
+        "wrong": {
+          "A": "A family account may help later. Turning first to the sister bypasses the patient's direct request to be heard.",
+          "B": "Repeating the favorable interpretation would miss the functional loss she has just identified.",
+          "C": "An immediate referral offers a solution before clarifying the cause of her difficulty or what she is asking for now.",
+          "E": "Normalizing can be supportive, but the response shifts toward others' experiences and presumes the reason for her distress."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A reassuring imaging result and the patient's experience of illness can have very different meanings. Naming the mismatch and inviting the patient to describe what matters supports both emotional understanding and subsequent symptom assessment.",
+          "page": null,
+          "note": "ASCO consensus guideline on patient–clinician communication: https://ascopubs.org/doi/10.1200/JCO.2017.75.2311."
+        },
+        {
+          "part": "right",
+          "statement": "She directly signals that loss of function is being overlooked. Acknowledging that loss before explaining the scan again lets her set the immediate agenda without dismissing the information the scan provides.",
+          "page": null,
+          "note": "ASCO consensus guideline on patient–clinician communication: https://ascopubs.org/doi/10.1200/JCO.2017.75.2311."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A family account may help later. Turning first to the sister bypasses the patient's direct request to be heard.",
+          "page": null,
+          "note": "ASCO consensus guideline on patient–clinician communication: https://ascopubs.org/doi/10.1200/JCO.2017.75.2311."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Repeating the favorable interpretation would miss the functional loss she has just identified.",
+          "page": null,
+          "note": "ASCO consensus guideline on patient–clinician communication: https://ascopubs.org/doi/10.1200/JCO.2017.75.2311."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "An immediate referral offers a solution before clarifying the cause of her difficulty or what she is asking for now.",
+          "page": null,
+          "note": "ASCO consensus guideline on patient–clinician communication: https://ascopubs.org/doi/10.1200/JCO.2017.75.2311."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Normalizing can be supportive, but the response shifts toward others' experiences and presumes the reason for her distress.",
+          "page": null,
+          "note": "ASCO consensus guideline on patient–clinician communication: https://ascopubs.org/doi/10.1200/JCO.2017.75.2311."
+        }
+      ]
+    },
+    {
+      "id": "q5238",
+      "questionHash": "761ab4366d943e121b88c8d461b52bc1e2fe89e6334ad472a5f042ddbe047fc0",
+      "parts": {
+        "point": "Postinfectious scarring can block sperm passage through the epididymis while leaving testicular production and distal accessory gland secretions intact. Normal semen volume and fructose help distinguish this from bilateral ejaculatory duct obstruction.",
+        "right": "Sperm are present in testicular tissue but absent from the ejaculate. Bilateral epididymal disease and dilation on the testicular side of the suspected blockage favor epididymal obstruction; seminal vesicle fluid still reaches the ejaculate.",
+        "wrong": {
+          "B": "A distal obstruction also limits entry of seminal vesicle fluid, usually producing smaller-volume acidic semen with little fructose.",
+          "C": "Leydig injury would decrease testosterone. It would not account for proximal epididymal dilation and preserved testicular sperm.",
+          "D": "With an open reproductive tract, immotile sperm would still be present in the ejaculate. The reported abnormality is absence of sperm.",
+          "E": "Extensive primary failure would prevent recovery of mature sperm from testicular tissue and is often accompanied by elevated FSH."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Postinfectious scarring can block sperm passage through the epididymis while leaving testicular production and distal accessory gland secretions intact. Normal semen volume and fructose help distinguish this from bilateral ejaculatory duct obstruction.",
+          "page": null,
+          "note": "Primary series of infectious obstructive azoospermia and epididymal obstruction: https://pmc.ncbi.nlm.nih.gov/articles/PMC5000800/."
+        },
+        {
+          "part": "right",
+          "statement": "Sperm are present in testicular tissue but absent from the ejaculate. Bilateral epididymal disease and dilation on the testicular side of the suspected blockage favor epididymal obstruction; seminal vesicle fluid still reaches the ejaculate.",
+          "page": null,
+          "note": "Primary series of infectious obstructive azoospermia and epididymal obstruction: https://pmc.ncbi.nlm.nih.gov/articles/PMC5000800/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A distal obstruction also limits entry of seminal vesicle fluid, usually producing smaller-volume acidic semen with little fructose.",
+          "page": null,
+          "note": "Primary series of infectious obstructive azoospermia and epididymal obstruction: https://pmc.ncbi.nlm.nih.gov/articles/PMC5000800/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Leydig injury would decrease testosterone. It would not account for proximal epididymal dilation and preserved testicular sperm.",
+          "page": null,
+          "note": "Primary series of infectious obstructive azoospermia and epididymal obstruction: https://pmc.ncbi.nlm.nih.gov/articles/PMC5000800/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "With an open reproductive tract, immotile sperm would still be present in the ejaculate. The reported abnormality is absence of sperm.",
+          "page": null,
+          "note": "Primary series of infectious obstructive azoospermia and epididymal obstruction: https://pmc.ncbi.nlm.nih.gov/articles/PMC5000800/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Extensive primary failure would prevent recovery of mature sperm from testicular tissue and is often accompanied by elevated FSH.",
+          "page": null,
+          "note": "Primary series of infectious obstructive azoospermia and epididymal obstruction: https://pmc.ncbi.nlm.nih.gov/articles/PMC5000800/."
+        }
+      ]
+    },
+    {
+      "id": "q5239",
+      "questionHash": "615bac94bdec9b6d785132252a1c47d0703b60d0daa0d2e03f50ce1c0d08aa6e",
+      "parts": {
+        "point": "A primary pulmonary artery intimal sarcoma can mimic embolic obstruction. Interval enlargement of an enhancing, lobulated intraluminal mass that expands a central pulmonary artery favors tumor.",
+        "right": "The soft tissue increases in volume despite anticoagulation and expands its parent artery. Enhancement within the obstruction is evidence of perfused tissue. These findings together are more characteristic of intravascular tumor than of a bland embolus.",
+        "wrong": {
+          "A": "Organized thrombi may persist, but webs, stenoses and eccentric mural obstruction are more typical than an enlarging lobulated mass that expands its vessel and enhances internally.",
+          "B": "Mediastinal fibrosis can compress pulmonary vessels from outside. The expanding lesion is within the artery.",
+          "D": "Proliferation of capillary-sized vessels affects the pulmonary microvasculature and does not create a growing central arterial filling defect.",
+          "E": "New emboli could worsen dyspnea but would not readily explain internal enhancement and progressive expansion of the same lobulated intravascular mass."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A primary pulmonary artery intimal sarcoma can mimic embolic obstruction. Interval enlargement of an enhancing, lobulated intraluminal mass that expands a central pulmonary artery favors tumor.",
+          "page": null,
+          "note": "Comparative clinical and imaging series: https://pubmed.ncbi.nlm.nih.gov/29962886/ and https://pubmed.ncbi.nlm.nih.gov/38415125/."
+        },
+        {
+          "part": "right",
+          "statement": "The soft tissue increases in volume despite anticoagulation and expands its parent artery. Enhancement within the obstruction is evidence of perfused tissue. These findings together are more characteristic of intravascular tumor than of a bland embolus.",
+          "page": null,
+          "note": "Comparative clinical and imaging series: https://pubmed.ncbi.nlm.nih.gov/29962886/ and https://pubmed.ncbi.nlm.nih.gov/38415125/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Organized thrombi may persist, but webs, stenoses and eccentric mural obstruction are more typical than an enlarging lobulated mass that expands its vessel and enhances internally.",
+          "page": null,
+          "note": "Comparative clinical and imaging series: https://pubmed.ncbi.nlm.nih.gov/29962886/ and https://pubmed.ncbi.nlm.nih.gov/38415125/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Mediastinal fibrosis can compress pulmonary vessels from outside. The expanding lesion is within the artery.",
+          "page": null,
+          "note": "Comparative clinical and imaging series: https://pubmed.ncbi.nlm.nih.gov/29962886/ and https://pubmed.ncbi.nlm.nih.gov/38415125/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Proliferation of capillary-sized vessels affects the pulmonary microvasculature and does not create a growing central arterial filling defect.",
+          "page": null,
+          "note": "Comparative clinical and imaging series: https://pubmed.ncbi.nlm.nih.gov/29962886/ and https://pubmed.ncbi.nlm.nih.gov/38415125/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "New emboli could worsen dyspnea but would not readily explain internal enhancement and progressive expansion of the same lobulated intravascular mass.",
+          "page": null,
+          "note": "Comparative clinical and imaging series: https://pubmed.ncbi.nlm.nih.gov/29962886/ and https://pubmed.ncbi.nlm.nih.gov/38415125/."
+        }
+      ]
+    },
+    {
+      "id": "q5240",
+      "questionHash": "25e1a87b75f967aa558ab3140eecde76b2e1535c8fbb240f24cc1f7d064f33bf",
+      "parts": {
+        "point": "Ovotesticular difference of sex development is defined by the presence of both ovarian and testicular tissue in one individual. A single gonad can contain both ovarian follicles and seminiferous tubules.",
+        "right": "The documented Sertoli-lined tubules establish testicular differentiation. Organized ovarian follicles containing oocytes would independently establish ovarian tissue within the same gonad. A uterus, karyotype or isolated cell marker cannot substitute for that histologic distinction.",
+        "wrong": {
+          "A": "Dense fibrous tissue may occur in an underdeveloped or streak gonad without functional ovarian follicles.",
+          "B": "Leydig cells in testicular tissue produce steroids. Their presence does not show ovarian differentiation.",
+          "D": "Immature germ cells and primitive cords can occur in a dysgenetic gonad and do not establish formation of ovarian follicles.",
+          "E": "Anti-Müllerian hormone indicates Sertoli cell activity. It supports the testicular component already demonstrated."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Ovotesticular difference of sex development is defined by the presence of both ovarian and testicular tissue in one individual. A single gonad can contain both ovarian follicles and seminiferous tubules.",
+          "page": 655,
+          "note": "First Aid 2026 p. 655, ovotesticular differences of sex development. Human histologic series: https://pubmed.ncbi.nlm.nih.gov/38218629/."
+        },
+        {
+          "part": "right",
+          "statement": "The documented Sertoli-lined tubules establish testicular differentiation. Organized ovarian follicles containing oocytes would independently establish ovarian tissue within the same gonad. A uterus, karyotype or isolated cell marker cannot substitute for that histologic distinction.",
+          "page": 655,
+          "note": "First Aid 2026 p. 655, ovotesticular differences of sex development. Human histologic series: https://pubmed.ncbi.nlm.nih.gov/38218629/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Dense fibrous tissue may occur in an underdeveloped or streak gonad without functional ovarian follicles.",
+          "page": 655,
+          "note": "First Aid 2026 p. 655, ovotesticular differences of sex development. Human histologic series: https://pubmed.ncbi.nlm.nih.gov/38218629/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Leydig cells in testicular tissue produce steroids. Their presence does not show ovarian differentiation.",
+          "page": 655,
+          "note": "First Aid 2026 p. 655, ovotesticular differences of sex development. Human histologic series: https://pubmed.ncbi.nlm.nih.gov/38218629/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Immature germ cells and primitive cords can occur in a dysgenetic gonad and do not establish formation of ovarian follicles.",
+          "page": 655,
+          "note": "First Aid 2026 p. 655, ovotesticular differences of sex development. Human histologic series: https://pubmed.ncbi.nlm.nih.gov/38218629/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Anti-Müllerian hormone indicates Sertoli cell activity. It supports the testicular component already demonstrated.",
+          "page": 655,
+          "note": "First Aid 2026 p. 655, ovotesticular differences of sex development. Human histologic series: https://pubmed.ncbi.nlm.nih.gov/38218629/."
+        }
+      ]
+    },
+    {
+      "id": "q5241",
+      "questionHash": "ec143baedbd2569d3af63529fc3cf016ed5ca003ea0d3b926173922d494c18c9",
+      "parts": {
+        "point": "Inactive ingredients can influence whether a patient is willing to use a medication. Asking about the individual's own preferences and checking the exact formulation with a pharmacist can preserve both treatment and informed choice.",
+        "right": "Her concern is specific to the capsule material, and she wants iron treatment. Clarifying which ingredients she wishes to avoid allows the clinician and pharmacist to verify the product or identify an acceptable alternative formulation.",
+        "wrong": {
+          "A": "A spiritual adviser can participate if she wishes. Another person's general rule cannot substitute for her own preference and verification of the product.",
+          "B": "Appearance and branding do not identify the source of an excipient. The concern would still be unresolved.",
+          "C": "Intravenous treatment could be considered in appropriate circumstances, but it bypasses the opportunity to identify an acceptable oral preparation she wants to use.",
+          "D": "Pharmacologic inactivity does not resolve a preference about ingredient origin. Deferring the conversation risks continued nonuse."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Inactive ingredients can influence whether a patient is willing to use a medication. Asking about the individual's own preferences and checking the exact formulation with a pharmacist can preserve both treatment and informed choice.",
+          "page": null,
+          "note": "Patient reports of nonadherence related to medication excipients: https://pubmed.ncbi.nlm.nih.gov/14766995/. AMA informed consent: https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent."
+        },
+        {
+          "part": "right",
+          "statement": "Her concern is specific to the capsule material, and she wants iron treatment. Clarifying which ingredients she wishes to avoid allows the clinician and pharmacist to verify the product or identify an acceptable alternative formulation.",
+          "page": null,
+          "note": "Patient reports of nonadherence related to medication excipients: https://pubmed.ncbi.nlm.nih.gov/14766995/. AMA informed consent: https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A spiritual adviser can participate if she wishes. Another person's general rule cannot substitute for her own preference and verification of the product.",
+          "page": null,
+          "note": "Patient reports of nonadherence related to medication excipients: https://pubmed.ncbi.nlm.nih.gov/14766995/. AMA informed consent: https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Appearance and branding do not identify the source of an excipient. The concern would still be unresolved.",
+          "page": null,
+          "note": "Patient reports of nonadherence related to medication excipients: https://pubmed.ncbi.nlm.nih.gov/14766995/. AMA informed consent: https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Intravenous treatment could be considered in appropriate circumstances, but it bypasses the opportunity to identify an acceptable oral preparation she wants to use.",
+          "page": null,
+          "note": "Patient reports of nonadherence related to medication excipients: https://pubmed.ncbi.nlm.nih.gov/14766995/. AMA informed consent: https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Pharmacologic inactivity does not resolve a preference about ingredient origin. Deferring the conversation risks continued nonuse.",
+          "page": null,
+          "note": "Patient reports of nonadherence related to medication excipients: https://pubmed.ncbi.nlm.nih.gov/14766995/. AMA informed consent: https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent."
+        }
+      ]
+    },
+    {
+      "id": "q5242",
+      "questionHash": "7651bd8b24bc02b14130f9fbae551a39dd9d91084c1876676b59828e4d85e222",
+      "parts": {
+        "point": "Exposure to a parasite and immune-complex glomerular disease can coexist. Identifying the parasite's antigens within glomerular immunoglobulin deposits supports an antigen-specific connection between them.",
+        "right": "Soluble schistosome antigens can participate in immune-complex deposition in the glomerulus without intact parasites or eggs in the kidney. Colocalization with the renal immune deposits ties the organism to the lesion more directly than exposure markers or evidence of hepatosplenic disease.",
+        "wrong": {
+          "A": "These support prior or current exposure but cannot establish that the kidney deposits contain the relevant parasite-derived material.",
+          "B": "This supports intestinal infection with S. mansoni. Either proposed explanation for the new renal disease is compatible with this finding.",
+          "C": "These findings characterize hepatosplenic disease and can contribute to edema. They do not identify the antigen in the glomerular deposits.",
+          "E": "Albuminuria supports glomerular filtration-barrier injury, which is common to both proposed mechanisms."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Exposure to a parasite and immune-complex glomerular disease can coexist. Identifying the parasite's antigens within glomerular immunoglobulin deposits supports an antigen-specific connection between them.",
+          "page": 157,
+          "note": "First Aid 2026 p. 157, intestinal and hepatosplenic schistosomiasis. Direct identification of parasite antigen in human renal glomeruli: https://pubmed.ncbi.nlm.nih.gov/65811/ and https://pubmed.ncbi.nlm.nih.gov/3108566/."
+        },
+        {
+          "part": "right",
+          "statement": "Soluble schistosome antigens can participate in immune-complex deposition in the glomerulus without intact parasites or eggs in the kidney. Colocalization with the renal immune deposits ties the organism to the lesion more directly than exposure markers or evidence of hepatosplenic disease.",
+          "page": 157,
+          "note": "First Aid 2026 p. 157, intestinal and hepatosplenic schistosomiasis. Direct identification of parasite antigen in human renal glomeruli: https://pubmed.ncbi.nlm.nih.gov/65811/ and https://pubmed.ncbi.nlm.nih.gov/3108566/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "These support prior or current exposure but cannot establish that the kidney deposits contain the relevant parasite-derived material.",
+          "page": 157,
+          "note": "First Aid 2026 p. 157, intestinal and hepatosplenic schistosomiasis. Direct identification of parasite antigen in human renal glomeruli: https://pubmed.ncbi.nlm.nih.gov/65811/ and https://pubmed.ncbi.nlm.nih.gov/3108566/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This supports intestinal infection with S. mansoni. Either proposed explanation for the new renal disease is compatible with this finding.",
+          "page": 157,
+          "note": "First Aid 2026 p. 157, intestinal and hepatosplenic schistosomiasis. Direct identification of parasite antigen in human renal glomeruli: https://pubmed.ncbi.nlm.nih.gov/65811/ and https://pubmed.ncbi.nlm.nih.gov/3108566/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "These findings characterize hepatosplenic disease and can contribute to edema. They do not identify the antigen in the glomerular deposits.",
+          "page": 157,
+          "note": "First Aid 2026 p. 157, intestinal and hepatosplenic schistosomiasis. Direct identification of parasite antigen in human renal glomeruli: https://pubmed.ncbi.nlm.nih.gov/65811/ and https://pubmed.ncbi.nlm.nih.gov/3108566/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Albuminuria supports glomerular filtration-barrier injury, which is common to both proposed mechanisms.",
+          "page": 157,
+          "note": "First Aid 2026 p. 157, intestinal and hepatosplenic schistosomiasis. Direct identification of parasite antigen in human renal glomeruli: https://pubmed.ncbi.nlm.nih.gov/65811/ and https://pubmed.ncbi.nlm.nih.gov/3108566/."
+        }
+      ]
+    },
+    {
+      "id": "q5243",
+      "questionHash": "71250a6ed444ee1adae742771db3849f8bd59e459282fc8a2d235c8cbea6ca7e",
+      "parts": {
+        "point": "Marchiafava-Bignami disease is a toxic-nutritional disorder prominently affecting the corpus callosum, often in severe malnutrition associated with alcohol use. Callosal injury can disconnect tactile and motor information from the dominant hemisphere's language systems.",
+        "right": "The arrow identifies the corpus callosum. Left-hand tactile anomia despite preserved nonverbal recognition indicates failed transfer of information to the language-dominant hemisphere. A symmetric callosal lesion in this nutritional setting favors Marchiafava-Bignami disease.",
+        "wrong": {
+          "A": "This primarily affects the pons, often after a rapid osmotic change. Neither the indicated anatomy nor the stable sodium course supports that localization.",
+          "B": "Traumatic axonal injury can involve the corpus callosum but usually follows substantial acceleration-deceleration trauma and affects other characteristic sites.",
+          "C": "A glioblastoma can cross the corpus callosum but usually forms an infiltrating mass. The symmetric nonexpansile central-layer lesion and marked nutritional risk favor another process.",
+          "E": "A focal posterior circulation lesion can affect a portion of the callosum, but it would not usually produce symmetric involvement along the central callosal layers outside an arterial distribution.",
+          "F": "Thiamine deficiency can cause confusion and ataxia in this setting. Its typical MRI pattern involves regions such as the medial thalami, periaqueductal region and mammillary bodies rather than predominantly the indicated callosal structure."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Marchiafava-Bignami disease is a toxic-nutritional disorder prominently affecting the corpus callosum, often in severe malnutrition associated with alcohol use. Callosal injury can disconnect tactile and motor information from the dominant hemisphere's language systems.",
+          "page": null,
+          "note": "Clinical MRI series and reports: https://pmc.ncbi.nlm.nih.gov/articles/PMC2914367/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC7733096/."
+        },
+        {
+          "part": "right",
+          "statement": "The arrow identifies the corpus callosum. Left-hand tactile anomia despite preserved nonverbal recognition indicates failed transfer of information to the language-dominant hemisphere. A symmetric callosal lesion in this nutritional setting favors Marchiafava-Bignami disease.",
+          "page": null,
+          "note": "Clinical MRI series and reports: https://pmc.ncbi.nlm.nih.gov/articles/PMC2914367/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC7733096/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This primarily affects the pons, often after a rapid osmotic change. Neither the indicated anatomy nor the stable sodium course supports that localization.",
+          "page": null,
+          "note": "Clinical MRI series and reports: https://pmc.ncbi.nlm.nih.gov/articles/PMC2914367/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC7733096/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Traumatic axonal injury can involve the corpus callosum but usually follows substantial acceleration-deceleration trauma and affects other characteristic sites.",
+          "page": null,
+          "note": "Clinical MRI series and reports: https://pmc.ncbi.nlm.nih.gov/articles/PMC2914367/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC7733096/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A glioblastoma can cross the corpus callosum but usually forms an infiltrating mass. The symmetric nonexpansile central-layer lesion and marked nutritional risk favor another process.",
+          "page": null,
+          "note": "Clinical MRI series and reports: https://pmc.ncbi.nlm.nih.gov/articles/PMC2914367/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC7733096/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A focal posterior circulation lesion can affect a portion of the callosum, but it would not usually produce symmetric involvement along the central callosal layers outside an arterial distribution.",
+          "page": null,
+          "note": "Clinical MRI series and reports: https://pmc.ncbi.nlm.nih.gov/articles/PMC2914367/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC7733096/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Thiamine deficiency can cause confusion and ataxia in this setting. Its typical MRI pattern involves regions such as the medial thalami, periaqueductal region and mammillary bodies rather than predominantly the indicated callosal structure.",
+          "page": null,
+          "note": "Clinical MRI series and reports: https://pmc.ncbi.nlm.nih.gov/articles/PMC2914367/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC7733096/."
+        }
+      ]
+    },
+    {
+      "id": "q5244",
+      "questionHash": "66ef34269bd2b17d453178b77c309a42da546c56ac75f2b93d95ba170ee13307",
+      "parts": {
+        "point": "Cutaneous diphtheria can involve a preexisting skin injury and present as a chronic ulcer, sometimes with other organisms present. Pharyngeal symptoms may be absent.",
+        "right": "The central area has a visible tissue defect with an exposed irregular base, indicating ulceration. The indolent course and repeated recovery of coryneform rods in a returning traveler support evaluating for cutaneous diphtheria. The wound's appearance alone is insufficient to determine its microbial cause.",
+        "wrong": {
+          "A": "A bulla is an intact fluid-filled space. The central portion of this lesion has an open tissue defect, and the repeatedly recovered rods are not staphylococci.",
+          "B": "The microbiology deserves consideration, but a vesicle has an intact epidermal roof over fluid. The photographed center is open and extends below the surface.",
+          "D": "A chronic ulcer after travel can suggest leishmaniasis, but the characteristic organisms in tissue are intracellular protozoal forms, not irregular gram-positive rods.",
+          "E": "A furuncle usually begins as a tender follicular nodule with suppuration. A few staphylococci in a chronic polymicrobial lesion do not explain the repeatedly observed angled rods."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Cutaneous diphtheria can involve a preexisting skin injury and present as a chronic ulcer, sometimes with other organisms present. Pharyngeal symptoms may be absent.",
+          "page": 109,
+          "note": "First Aid 2026 p. 109, diphtheria immunization and toxin-mediated disease. Clinical cases of ulcerative and polymicrobial cutaneous infection in returning travelers: https://www.cdc.gov/mmwr/volumes/68/wr/mm6812a2.htm. Clinical photograph: https://phil.cdc.gov/Details.aspx?pid=1941."
+        },
+        {
+          "part": "right",
+          "statement": "The central area has a visible tissue defect with an exposed irregular base, indicating ulceration. The indolent course and repeated recovery of coryneform rods in a returning traveler support evaluating for cutaneous diphtheria. The wound's appearance alone is insufficient to determine its microbial cause.",
+          "page": 109,
+          "note": "First Aid 2026 p. 109, diphtheria immunization and toxin-mediated disease. Clinical cases of ulcerative and polymicrobial cutaneous infection in returning travelers: https://www.cdc.gov/mmwr/volumes/68/wr/mm6812a2.htm. Clinical photograph: https://phil.cdc.gov/Details.aspx?pid=1941."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A bulla is an intact fluid-filled space. The central portion of this lesion has an open tissue defect, and the repeatedly recovered rods are not staphylococci.",
+          "page": 109,
+          "note": "First Aid 2026 p. 109, diphtheria immunization and toxin-mediated disease. Clinical cases of ulcerative and polymicrobial cutaneous infection in returning travelers: https://www.cdc.gov/mmwr/volumes/68/wr/mm6812a2.htm. Clinical photograph: https://phil.cdc.gov/Details.aspx?pid=1941."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The microbiology deserves consideration, but a vesicle has an intact epidermal roof over fluid. The photographed center is open and extends below the surface.",
+          "page": 109,
+          "note": "First Aid 2026 p. 109, diphtheria immunization and toxin-mediated disease. Clinical cases of ulcerative and polymicrobial cutaneous infection in returning travelers: https://www.cdc.gov/mmwr/volumes/68/wr/mm6812a2.htm. Clinical photograph: https://phil.cdc.gov/Details.aspx?pid=1941."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A chronic ulcer after travel can suggest leishmaniasis, but the characteristic organisms in tissue are intracellular protozoal forms, not irregular gram-positive rods.",
+          "page": 109,
+          "note": "First Aid 2026 p. 109, diphtheria immunization and toxin-mediated disease. Clinical cases of ulcerative and polymicrobial cutaneous infection in returning travelers: https://www.cdc.gov/mmwr/volumes/68/wr/mm6812a2.htm. Clinical photograph: https://phil.cdc.gov/Details.aspx?pid=1941."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A furuncle usually begins as a tender follicular nodule with suppuration. A few staphylococci in a chronic polymicrobial lesion do not explain the repeatedly observed angled rods.",
+          "page": 109,
+          "note": "First Aid 2026 p. 109, diphtheria immunization and toxin-mediated disease. Clinical cases of ulcerative and polymicrobial cutaneous infection in returning travelers: https://www.cdc.gov/mmwr/volumes/68/wr/mm6812a2.htm. Clinical photograph: https://phil.cdc.gov/Details.aspx?pid=1941."
+        }
+      ]
+    },
+    {
+      "id": "q5245",
+      "questionHash": "1a8c54016f5eab2e0a82094f73577e819d6517ef415afc8ca6b260e39dfe0e6a",
+      "parts": {
+        "point": "Most absorbed long-chain dietary fat enters intestinal lacteals as chylomicrons and reaches central lymph through mesenteric vessels and intestinal lymphatic trunks. An inguinal injection primarily traces the lower-extremity and lumbar route.",
+        "right": "The injured tributary carries meal-derived chyle independently of the two intact lumbar trunks. These streams normally join near the cisterna chyli, so the selective leak can remain invisible to a groin-node injection.",
+        "wrong": {
+          "B": "This trunk is directly opacified by a groin injection without extravasation. It primarily drains lower-body rather than intestinal lymph.",
+          "C": "Most long-chain dietary fat leaves enterocytes in chylomicrons that enter lymph. Entry into the portal circulation would not explain leakage of milky chyle from a lymphatic tributary.",
+          "D": "This duct normally drains the right upper quadrant of the body. It does not carry intestinal chyle into the abdominal lymphatic reservoir.",
+          "E": "A leak here would be downstream from convergence. Both the groin contrast and intestinal label would have passed into the injured conduit."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Most absorbed long-chain dietary fat enters intestinal lacteals as chylomicrons and reaches central lymph through mesenteric vessels and intestinal lymphatic trunks. An inguinal injection primarily traces the lower-extremity and lumbar route.",
+          "page": 90,
+          "note": "First Aid 2026 p. 90, lymphatic transport of dietary triglycerides. Postoperative lymphatic imaging and meal-dependent visualization: https://pubmed.ncbi.nlm.nih.gov/39507888/ and https://pubmed.ncbi.nlm.nih.gov/35212572/."
+        },
+        {
+          "part": "right",
+          "statement": "The injured tributary carries meal-derived chyle independently of the two intact lumbar trunks. These streams normally join near the cisterna chyli, so the selective leak can remain invisible to a groin-node injection.",
+          "page": 90,
+          "note": "First Aid 2026 p. 90, lymphatic transport of dietary triglycerides. Postoperative lymphatic imaging and meal-dependent visualization: https://pubmed.ncbi.nlm.nih.gov/39507888/ and https://pubmed.ncbi.nlm.nih.gov/35212572/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This trunk is directly opacified by a groin injection without extravasation. It primarily drains lower-body rather than intestinal lymph.",
+          "page": 90,
+          "note": "First Aid 2026 p. 90, lymphatic transport of dietary triglycerides. Postoperative lymphatic imaging and meal-dependent visualization: https://pubmed.ncbi.nlm.nih.gov/39507888/ and https://pubmed.ncbi.nlm.nih.gov/35212572/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Most long-chain dietary fat leaves enterocytes in chylomicrons that enter lymph. Entry into the portal circulation would not explain leakage of milky chyle from a lymphatic tributary.",
+          "page": 90,
+          "note": "First Aid 2026 p. 90, lymphatic transport of dietary triglycerides. Postoperative lymphatic imaging and meal-dependent visualization: https://pubmed.ncbi.nlm.nih.gov/39507888/ and https://pubmed.ncbi.nlm.nih.gov/35212572/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This duct normally drains the right upper quadrant of the body. It does not carry intestinal chyle into the abdominal lymphatic reservoir.",
+          "page": 90,
+          "note": "First Aid 2026 p. 90, lymphatic transport of dietary triglycerides. Postoperative lymphatic imaging and meal-dependent visualization: https://pubmed.ncbi.nlm.nih.gov/39507888/ and https://pubmed.ncbi.nlm.nih.gov/35212572/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A leak here would be downstream from convergence. Both the groin contrast and intestinal label would have passed into the injured conduit.",
+          "page": 90,
+          "note": "First Aid 2026 p. 90, lymphatic transport of dietary triglycerides. Postoperative lymphatic imaging and meal-dependent visualization: https://pubmed.ncbi.nlm.nih.gov/39507888/ and https://pubmed.ncbi.nlm.nih.gov/35212572/."
+        }
+      ]
+    },
+    {
+      "id": "q5246",
+      "questionHash": "5722e5e94849c0dbfc815ade178e35e434c5213953d6d9eabd84567f5134f14c",
+      "parts": {
+        "point": "Persistent coronary aneurysms after Kawasaki vasculitis can develop local thrombi. Sluggish exchange near an aneurysmal wall can prolong the residence of blood even when the distal artery remains patent.",
+        "right": "Region P retains substantially more marked blood after each cycle. Slow exchange favors local accumulation of activated clotting factors in the aneurysmal pocket. Region Q is rapidly washed out.",
+        "wrong": {
+          "A": "The curves show that local exchange differs despite a shared systemic supply of coagulation factors.",
+          "C": "Slow washout reduces removal. Rapid clearance would oppose the proposed thrombogenic effect.",
+          "D": "Fresh blood does bring circulating proteins, but rapid exchange also removes activated factors and limits their local accumulation. Stasis is the relevant difference between these regions.",
+          "E": "The Q curve approaches zero early. The marked blood leaves this region more rapidly than the other sampled region."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Persistent coronary aneurysms after Kawasaki vasculitis can develop local thrombi. Sluggish exchange near an aneurysmal wall can prolong the residence of blood even when the distal artery remains patent.",
+          "page": 478,
+          "note": "First Aid 2026 p. 478, Kawasaki disease and coronary aneurysms. Patient-derived coronary flow models: https://pubmed.ncbi.nlm.nih.gov/22120599/ and https://pubmed.ncbi.nlm.nih.gov/24722951/."
+        },
+        {
+          "part": "right",
+          "statement": "Region P retains substantially more marked blood after each cycle. Slow exchange favors local accumulation of activated clotting factors in the aneurysmal pocket. Region Q is rapidly washed out.",
+          "page": 478,
+          "note": "First Aid 2026 p. 478, Kawasaki disease and coronary aneurysms. Patient-derived coronary flow models: https://pubmed.ncbi.nlm.nih.gov/22120599/ and https://pubmed.ncbi.nlm.nih.gov/24722951/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The curves show that local exchange differs despite a shared systemic supply of coagulation factors.",
+          "page": 478,
+          "note": "First Aid 2026 p. 478, Kawasaki disease and coronary aneurysms. Patient-derived coronary flow models: https://pubmed.ncbi.nlm.nih.gov/22120599/ and https://pubmed.ncbi.nlm.nih.gov/24722951/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Slow washout reduces removal. Rapid clearance would oppose the proposed thrombogenic effect.",
+          "page": 478,
+          "note": "First Aid 2026 p. 478, Kawasaki disease and coronary aneurysms. Patient-derived coronary flow models: https://pubmed.ncbi.nlm.nih.gov/22120599/ and https://pubmed.ncbi.nlm.nih.gov/24722951/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Fresh blood does bring circulating proteins, but rapid exchange also removes activated factors and limits their local accumulation. Stasis is the relevant difference between these regions.",
+          "page": 478,
+          "note": "First Aid 2026 p. 478, Kawasaki disease and coronary aneurysms. Patient-derived coronary flow models: https://pubmed.ncbi.nlm.nih.gov/22120599/ and https://pubmed.ncbi.nlm.nih.gov/24722951/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The Q curve approaches zero early. The marked blood leaves this region more rapidly than the other sampled region.",
+          "page": 478,
+          "note": "First Aid 2026 p. 478, Kawasaki disease and coronary aneurysms. Patient-derived coronary flow models: https://pubmed.ncbi.nlm.nih.gov/22120599/ and https://pubmed.ncbi.nlm.nih.gov/24722951/."
+        }
+      ]
+    },
+    {
+      "id": "q5247",
+      "questionHash": "940b100e61c26ed10c4a50416daf598269cb84327a4ebe142c606b07c66bf8b2",
+      "parts": {
+        "point": "Rifampin induces hepatic drug-metabolizing enzymes and can increase cortisol clearance. A previously adequate replacement dose may become insufficient, precipitating adrenal crisis.",
+        "right": "The hypotension, hyponatremia and hypoglycemia occur after an enzyme-inducing antimicrobial is added despite observed replacement dosing. Improving respiratory illness and normal liver studies further support loss of glucocorticoid effect.",
+        "wrong": {
+          "B": "New pulmonary findings and hypoxemia would support this complication. His respiratory illness is improving and the dominant findings are metabolic and hemodynamic.",
+          "C": "Hepatitis can cause nausea but typically raises aminotransferases. It does not best explain these findings with preserved liver tests and preexisting adrenal dependence.",
+          "D": "Hyperuricemia can cause painful joint inflammation during therapy. It does not account for severe hypotension and hypoglycemia.",
+          "E": "Inappropriate antidiuresis can lower serum sodium but does not usually cause shock or profound hypoglycemia. Cortisol deficiency can produce all three."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Rifampin induces hepatic drug-metabolizing enzymes and can increase cortisol clearance. A previously adequate replacement dose may become insufficient, precipitating adrenal crisis.",
+          "page": 192,
+          "note": "First Aid 2026 p. 192, rifamycin enzyme induction. Direct clinical measurements in patients receiving steroid replacement: https://pubmed.ncbi.nlm.nih.gov/6490796/."
+        },
+        {
+          "part": "right",
+          "statement": "The hypotension, hyponatremia and hypoglycemia occur after an enzyme-inducing antimicrobial is added despite observed replacement dosing. Improving respiratory illness and normal liver studies further support loss of glucocorticoid effect.",
+          "page": 192,
+          "note": "First Aid 2026 p. 192, rifamycin enzyme induction. Direct clinical measurements in patients receiving steroid replacement: https://pubmed.ncbi.nlm.nih.gov/6490796/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "New pulmonary findings and hypoxemia would support this complication. His respiratory illness is improving and the dominant findings are metabolic and hemodynamic.",
+          "page": 192,
+          "note": "First Aid 2026 p. 192, rifamycin enzyme induction. Direct clinical measurements in patients receiving steroid replacement: https://pubmed.ncbi.nlm.nih.gov/6490796/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hepatitis can cause nausea but typically raises aminotransferases. It does not best explain these findings with preserved liver tests and preexisting adrenal dependence.",
+          "page": 192,
+          "note": "First Aid 2026 p. 192, rifamycin enzyme induction. Direct clinical measurements in patients receiving steroid replacement: https://pubmed.ncbi.nlm.nih.gov/6490796/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Hyperuricemia can cause painful joint inflammation during therapy. It does not account for severe hypotension and hypoglycemia.",
+          "page": 192,
+          "note": "First Aid 2026 p. 192, rifamycin enzyme induction. Direct clinical measurements in patients receiving steroid replacement: https://pubmed.ncbi.nlm.nih.gov/6490796/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Inappropriate antidiuresis can lower serum sodium but does not usually cause shock or profound hypoglycemia. Cortisol deficiency can produce all three.",
+          "page": 192,
+          "note": "First Aid 2026 p. 192, rifamycin enzyme induction. Direct clinical measurements in patients receiving steroid replacement: https://pubmed.ncbi.nlm.nih.gov/6490796/."
+        }
+      ]
+    },
+    {
+      "id": "q5248",
+      "questionHash": "00fc8bf383512c75aa2ab9c53f78e66eaaeb6264d8588502b5ff05c64fb256f6",
+      "parts": {
+        "point": "An overlapping family and clinical relationship can affect a patient's comfort with care. A private discussion can identify her preference, verify what accommodations are feasible and allow an informed choice about proceeding.",
+        "right": "She has two concerns: participation by her relative and loss of the operation date. Checking whether the staff member is assigned and whether alternative staffing is available addresses both without disclosing her information to family or promising an unverified outcome.",
+        "wrong": {
+          "A": "Staff confidentiality is important, but it does not address her concern about the relative's access or participation.",
+          "B": "Bringing the relative into the conversation before obtaining her permission can itself reveal information she wants to keep private.",
+          "D": "Postponement might be an option, but the physician has not yet checked whether the relative is assigned or an accommodation is available today.",
+          "E": "Speaking directly to the relative could disclose the planned operation unnecessarily and leaves the patient's own preference unexplored."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An overlapping family and clinical relationship can affect a patient's comfort with care. A private discussion can identify her preference, verify what accommodations are feasible and allow an informed choice about proceeding.",
+          "page": 270,
+          "note": "First Aid 2026 p. 270, confidentiality. AMA Code of Medical Ethics, confidentiality of patient information and access to needed information: https://code-medical-ethics.ama-assn.org/ethics-opinions/confidentiality and https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent."
+        },
+        {
+          "part": "right",
+          "statement": "She has two concerns: participation by her relative and loss of the operation date. Checking whether the staff member is assigned and whether alternative staffing is available addresses both without disclosing her information to family or promising an unverified outcome.",
+          "page": 270,
+          "note": "First Aid 2026 p. 270, confidentiality. AMA Code of Medical Ethics, confidentiality of patient information and access to needed information: https://code-medical-ethics.ama-assn.org/ethics-opinions/confidentiality and https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Staff confidentiality is important, but it does not address her concern about the relative's access or participation.",
+          "page": 270,
+          "note": "First Aid 2026 p. 270, confidentiality. AMA Code of Medical Ethics, confidentiality of patient information and access to needed information: https://code-medical-ethics.ama-assn.org/ethics-opinions/confidentiality and https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Bringing the relative into the conversation before obtaining her permission can itself reveal information she wants to keep private.",
+          "page": 270,
+          "note": "First Aid 2026 p. 270, confidentiality. AMA Code of Medical Ethics, confidentiality of patient information and access to needed information: https://code-medical-ethics.ama-assn.org/ethics-opinions/confidentiality and https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Postponement might be an option, but the physician has not yet checked whether the relative is assigned or an accommodation is available today.",
+          "page": 270,
+          "note": "First Aid 2026 p. 270, confidentiality. AMA Code of Medical Ethics, confidentiality of patient information and access to needed information: https://code-medical-ethics.ama-assn.org/ethics-opinions/confidentiality and https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Speaking directly to the relative could disclose the planned operation unnecessarily and leaves the patient's own preference unexplored.",
+          "page": 270,
+          "note": "First Aid 2026 p. 270, confidentiality. AMA Code of Medical Ethics, confidentiality of patient information and access to needed information: https://code-medical-ethics.ama-assn.org/ethics-opinions/confidentiality and https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent."
+        }
+      ]
+    },
+    {
+      "id": "q5249",
+      "questionHash": "9c4101d515b64780f3dbc2f7685724bc2ac54691e6c52434d2be2bc2cd2d1deb",
+      "parts": {
+        "point": "Germline RUNX1 variants can cause dominantly inherited thrombocytopenia with impaired platelet function and predisposition to myeloid malignancy. The platelet disorder can precede leukemia by decades.",
+        "right": "The shared childhood platelet phenotype, vertical transmission and later myeloid leukemia support RUNX1 familial platelet disorder. Demonstrating the variant in fibroblasts supports a constitutional predisposition rather than a mutation confined to the leukemic clone.",
+        "wrong": {
+          "A": "A somatic clone restricted to blood does not explain the variant in fibroblasts or the multigenerational childhood platelet disorder. She also has overt leukemia now.",
+          "B": "GPIb deficiency impairs adhesion and classically produces large platelets. Familial predisposition to myeloid leukemia is not a defining feature.",
+          "D": "The classic disorder impairs platelet aggregation with a usually normal count. It does not account for dominant thrombocytopenia with myeloid malignancy.",
+          "E": "Peripheral immune platelet destruction can cause bleeding but does not explain this constitutional transcription-factor variant or the shared inherited malignancy pattern.",
+          "F": "This dominant disorder typically produces giant platelets, often with neutrophil inclusions and sometimes renal or hearing disease. It lacks the characteristic familial myeloid malignancy association."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Germline RUNX1 variants can cause dominantly inherited thrombocytopenia with impaired platelet function and predisposition to myeloid malignancy. The platelet disorder can precede leukemia by decades.",
+          "page": 432,
+          "note": "First Aid 2026 p. 432, disorders of platelet number and function. RUNX1 disease-specific human cohort: https://pubmed.ncbi.nlm.nih.gov/37738626/ and https://pubmed.ncbi.nlm.nih.gov/39822584/."
+        },
+        {
+          "part": "right",
+          "statement": "The shared childhood platelet phenotype, vertical transmission and later myeloid leukemia support RUNX1 familial platelet disorder. Demonstrating the variant in fibroblasts supports a constitutional predisposition rather than a mutation confined to the leukemic clone.",
+          "page": 432,
+          "note": "First Aid 2026 p. 432, disorders of platelet number and function. RUNX1 disease-specific human cohort: https://pubmed.ncbi.nlm.nih.gov/37738626/ and https://pubmed.ncbi.nlm.nih.gov/39822584/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A somatic clone restricted to blood does not explain the variant in fibroblasts or the multigenerational childhood platelet disorder. She also has overt leukemia now.",
+          "page": 432,
+          "note": "First Aid 2026 p. 432, disorders of platelet number and function. RUNX1 disease-specific human cohort: https://pubmed.ncbi.nlm.nih.gov/37738626/ and https://pubmed.ncbi.nlm.nih.gov/39822584/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "GPIb deficiency impairs adhesion and classically produces large platelets. Familial predisposition to myeloid leukemia is not a defining feature.",
+          "page": 432,
+          "note": "First Aid 2026 p. 432, disorders of platelet number and function. RUNX1 disease-specific human cohort: https://pubmed.ncbi.nlm.nih.gov/37738626/ and https://pubmed.ncbi.nlm.nih.gov/39822584/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The classic disorder impairs platelet aggregation with a usually normal count. It does not account for dominant thrombocytopenia with myeloid malignancy.",
+          "page": 432,
+          "note": "First Aid 2026 p. 432, disorders of platelet number and function. RUNX1 disease-specific human cohort: https://pubmed.ncbi.nlm.nih.gov/37738626/ and https://pubmed.ncbi.nlm.nih.gov/39822584/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Peripheral immune platelet destruction can cause bleeding but does not explain this constitutional transcription-factor variant or the shared inherited malignancy pattern.",
+          "page": 432,
+          "note": "First Aid 2026 p. 432, disorders of platelet number and function. RUNX1 disease-specific human cohort: https://pubmed.ncbi.nlm.nih.gov/37738626/ and https://pubmed.ncbi.nlm.nih.gov/39822584/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "This dominant disorder typically produces giant platelets, often with neutrophil inclusions and sometimes renal or hearing disease. It lacks the characteristic familial myeloid malignancy association.",
+          "page": 432,
+          "note": "First Aid 2026 p. 432, disorders of platelet number and function. RUNX1 disease-specific human cohort: https://pubmed.ncbi.nlm.nih.gov/37738626/ and https://pubmed.ncbi.nlm.nih.gov/39822584/."
+        }
+      ]
+    },
+    {
+      "id": "q5250",
+      "questionHash": "9efb12574101357a84abf44ae5058a479982ec5a59c6d1b1e3fba8576bab0f9f",
+      "parts": {
+        "point": "In type II refractory celiac disease, an abnormal clonal population of intraepithelial lymphocytes can give rise to enteropathy-associated T-cell lymphoma. A shared clonotypic T-cell receptor rearrangement can link populations across time and sites.",
+        "right": "Individual T cells acquire distinctive junctional sequences during receptor gene rearrangement. Finding the same dominant rearranged junction in the prior aberrant cells and the tumor supports common ancestry more directly than shared lineage markers, location or inherited genotype.",
+        "wrong": {
+          "A": "This supports T-cell lineage. Independent T-cell populations can share this marker.",
+          "B": "The inherited allele is shared by the patient's nucleated cells and cannot distinguish independent clones.",
+          "D": "Epithelial localization can occur in reactive and neoplastic conditions and does not establish descent from the same T cell.",
+          "E": "High proliferative activity does not identify the ancestor of the dividing population."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In type II refractory celiac disease, an abnormal clonal population of intraepithelial lymphocytes can give rise to enteropathy-associated T-cell lymphoma. A shared clonotypic T-cell receptor rearrangement can link populations across time and sites.",
+          "page": 388,
+          "note": "First Aid 2026 p. 388, celiac enteropathy and lymphoma risk. Paired cellular and molecular data: https://pubmed.ncbi.nlm.nih.gov/42459126/ and https://pubmed.ncbi.nlm.nih.gov/19996326/."
+        },
+        {
+          "part": "right",
+          "statement": "Individual T cells acquire distinctive junctional sequences during receptor gene rearrangement. Finding the same dominant rearranged junction in the prior aberrant cells and the tumor supports common ancestry more directly than shared lineage markers, location or inherited genotype.",
+          "page": 388,
+          "note": "First Aid 2026 p. 388, celiac enteropathy and lymphoma risk. Paired cellular and molecular data: https://pubmed.ncbi.nlm.nih.gov/42459126/ and https://pubmed.ncbi.nlm.nih.gov/19996326/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This supports T-cell lineage. Independent T-cell populations can share this marker.",
+          "page": 388,
+          "note": "First Aid 2026 p. 388, celiac enteropathy and lymphoma risk. Paired cellular and molecular data: https://pubmed.ncbi.nlm.nih.gov/42459126/ and https://pubmed.ncbi.nlm.nih.gov/19996326/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The inherited allele is shared by the patient's nucleated cells and cannot distinguish independent clones.",
+          "page": 388,
+          "note": "First Aid 2026 p. 388, celiac enteropathy and lymphoma risk. Paired cellular and molecular data: https://pubmed.ncbi.nlm.nih.gov/42459126/ and https://pubmed.ncbi.nlm.nih.gov/19996326/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Epithelial localization can occur in reactive and neoplastic conditions and does not establish descent from the same T cell.",
+          "page": 388,
+          "note": "First Aid 2026 p. 388, celiac enteropathy and lymphoma risk. Paired cellular and molecular data: https://pubmed.ncbi.nlm.nih.gov/42459126/ and https://pubmed.ncbi.nlm.nih.gov/19996326/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "High proliferative activity does not identify the ancestor of the dividing population.",
+          "page": 388,
+          "note": "First Aid 2026 p. 388, celiac enteropathy and lymphoma risk. Paired cellular and molecular data: https://pubmed.ncbi.nlm.nih.gov/42459126/ and https://pubmed.ncbi.nlm.nih.gov/19996326/."
+        }
+      ]
+    },
+    {
+      "id": "q5251",
+      "questionHash": "2ee7e7fda233e676590fe1357b2524579f8087197765a9ebc8c0237b14fd601e",
+      "parts": {
+        "point": "Bupropion or its metabolites can cross-react in some amphetamine screening immunoassays. A specific confirmatory chemical assay can distinguish this interference from the presence of amphetamine.",
+        "right": "A class-screening antibody may recognize a medication-related molecule in the urine. Confirmation on the same specimen fails to identify either specific stimulant, making assay cross-reactivity more plausible than a change in drug excretion between collections.",
+        "wrong": {
+          "A": "Amphetamine is not a normal product of dopamine metabolism. Actual formation of amphetamine would favor detection on the confirmatory assay.",
+          "C": "Both tests use the same specimen, so there is no intervening collection or change in dilution.",
+          "D": "Mass spectrometry identifies particular chemical analytes. It does not measure symptoms or sympathetic activity.",
+          "E": "Altered renal excretion after collection cannot change the contents of an already collected specimen used for both analyses."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Bupropion or its metabolites can cross-react in some amphetamine screening immunoassays. A specific confirmatory chemical assay can distinguish this interference from the presence of amphetamine.",
+          "page": 594,
+          "note": "First Aid 2026 p. 594, bupropion. Primary drug-screen confirmation series: https://pubmed.ncbi.nlm.nih.gov/21191682/ and https://pubmed.ncbi.nlm.nih.gov/17529897/."
+        },
+        {
+          "part": "right",
+          "statement": "A class-screening antibody may recognize a medication-related molecule in the urine. Confirmation on the same specimen fails to identify either specific stimulant, making assay cross-reactivity more plausible than a change in drug excretion between collections.",
+          "page": 594,
+          "note": "First Aid 2026 p. 594, bupropion. Primary drug-screen confirmation series: https://pubmed.ncbi.nlm.nih.gov/21191682/ and https://pubmed.ncbi.nlm.nih.gov/17529897/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Amphetamine is not a normal product of dopamine metabolism. Actual formation of amphetamine would favor detection on the confirmatory assay.",
+          "page": 594,
+          "note": "First Aid 2026 p. 594, bupropion. Primary drug-screen confirmation series: https://pubmed.ncbi.nlm.nih.gov/21191682/ and https://pubmed.ncbi.nlm.nih.gov/17529897/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Both tests use the same specimen, so there is no intervening collection or change in dilution.",
+          "page": 594,
+          "note": "First Aid 2026 p. 594, bupropion. Primary drug-screen confirmation series: https://pubmed.ncbi.nlm.nih.gov/21191682/ and https://pubmed.ncbi.nlm.nih.gov/17529897/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Mass spectrometry identifies particular chemical analytes. It does not measure symptoms or sympathetic activity.",
+          "page": 594,
+          "note": "First Aid 2026 p. 594, bupropion. Primary drug-screen confirmation series: https://pubmed.ncbi.nlm.nih.gov/21191682/ and https://pubmed.ncbi.nlm.nih.gov/17529897/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Altered renal excretion after collection cannot change the contents of an already collected specimen used for both analyses.",
+          "page": 594,
+          "note": "First Aid 2026 p. 594, bupropion. Primary drug-screen confirmation series: https://pubmed.ncbi.nlm.nih.gov/21191682/ and https://pubmed.ncbi.nlm.nih.gov/17529897/."
+        }
+      ]
+    },
+    {
+      "id": "q5252",
+      "questionHash": "b8fcdd885d08b5761bf66d6c3d18150387e9bf4ec099c86f1bd4eb36b7259902",
+      "parts": {
+        "point": "Continuous enteral nutrition can reduce absorption of orally or enterally administered phenytoin in some patients. Suspending feeds while continuing a dose increased during feeding can raise free exposure and produce concentration-dependent toxicity.",
+        "right": "The patient's free level fell when continuous feeds began and recovered only after the dose was raised. When the feeding-associated reduction in absorption is removed, the higher dose can yield excessive exposure, producing nystagmus and ataxia.",
+        "wrong": {
+          "A": "His prior response indicates that the feed period reduced exposure. Removing that influence while maintaining the increased dose favors the opposite change.",
+          "C": "Albumin and other medicines are unchanged, and it was the free concentration that varied with his feeding regimen.",
+          "D": "A gastric tube bypasses swallowing; the medication must still reach and be absorbed from the gastrointestinal tract.",
+          "E": "Chronic phenytoin can affect folate, but that does not explain the concentration changes or the immediate effect of interrupting feeds."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Continuous enteral nutrition can reduce absorption of orally or enterally administered phenytoin in some patients. Suspending feeds while continuing a dose increased during feeding can raise free exposure and produce concentration-dependent toxicity.",
+          "page": 230,
+          "note": "First Aid 2026 p. 230, concentration-dependent phenytoin elimination. Patient studies of discontinuation and initiation of enteral feeding: https://pubmed.ncbi.nlm.nih.gov/6803191/ and https://pubmed.ncbi.nlm.nih.gov/6438282/."
+        },
+        {
+          "part": "right",
+          "statement": "The patient's free level fell when continuous feeds began and recovered only after the dose was raised. When the feeding-associated reduction in absorption is removed, the higher dose can yield excessive exposure, producing nystagmus and ataxia.",
+          "page": 230,
+          "note": "First Aid 2026 p. 230, concentration-dependent phenytoin elimination. Patient studies of discontinuation and initiation of enteral feeding: https://pubmed.ncbi.nlm.nih.gov/6803191/ and https://pubmed.ncbi.nlm.nih.gov/6438282/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "His prior response indicates that the feed period reduced exposure. Removing that influence while maintaining the increased dose favors the opposite change.",
+          "page": 230,
+          "note": "First Aid 2026 p. 230, concentration-dependent phenytoin elimination. Patient studies of discontinuation and initiation of enteral feeding: https://pubmed.ncbi.nlm.nih.gov/6803191/ and https://pubmed.ncbi.nlm.nih.gov/6438282/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Albumin and other medicines are unchanged, and it was the free concentration that varied with his feeding regimen.",
+          "page": 230,
+          "note": "First Aid 2026 p. 230, concentration-dependent phenytoin elimination. Patient studies of discontinuation and initiation of enteral feeding: https://pubmed.ncbi.nlm.nih.gov/6803191/ and https://pubmed.ncbi.nlm.nih.gov/6438282/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A gastric tube bypasses swallowing; the medication must still reach and be absorbed from the gastrointestinal tract.",
+          "page": 230,
+          "note": "First Aid 2026 p. 230, concentration-dependent phenytoin elimination. Patient studies of discontinuation and initiation of enteral feeding: https://pubmed.ncbi.nlm.nih.gov/6803191/ and https://pubmed.ncbi.nlm.nih.gov/6438282/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Chronic phenytoin can affect folate, but that does not explain the concentration changes or the immediate effect of interrupting feeds.",
+          "page": 230,
+          "note": "First Aid 2026 p. 230, concentration-dependent phenytoin elimination. Patient studies of discontinuation and initiation of enteral feeding: https://pubmed.ncbi.nlm.nih.gov/6803191/ and https://pubmed.ncbi.nlm.nih.gov/6438282/."
+        }
+      ]
+    },
+    {
+      "id": "q5253",
+      "questionHash": "1f24a10f0fcc922771b11edac7772f4c703cdf149a6026f1d8dcccd634d512c9",
+      "parts": {
+        "point": "Severe obstructive sleep apnea can mimic dream enactment. Behaviors that occur during arousal after airway obstruction with preserved muscle atonia during uninterrupted REM differ from true REM sleep behavior disorder.",
+        "right": "The movements track termination of obstructive events across sleep stages and resolve when the arousal trigger is removed. Preserved REM atonia on both nights argues against loss of the brainstem motor inhibition characteristic of REM sleep behavior disorder.",
+        "wrong": {
+          "B": "A delayed sleep phase changes sleep timing. It does not explain movements repeatedly linked to the ends of apneas across sleep stages.",
+          "C": "This would typically cause REM sleep without atonia. The patient retains the normal reduction in tone during adequately sampled REM.",
+          "D": "Periodic limb movements recur in stereotyped sequences. They do not best explain complex movements tied to the termination of obstructive events.",
+          "E": "Loss of waking muscle tone may occur in cataplexy. It differs from active shouting and striking during respiratory arousals."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Severe obstructive sleep apnea can mimic dream enactment. Behaviors that occur during arousal after airway obstruction with preserved muscle atonia during uninterrupted REM differ from true REM sleep behavior disorder.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, REM and sleep-stage physiology. Videopolysomnographic clinical series: https://pubmed.ncbi.nlm.nih.gov/16171244/."
+        },
+        {
+          "part": "right",
+          "statement": "The movements track termination of obstructive events across sleep stages and resolve when the arousal trigger is removed. Preserved REM atonia on both nights argues against loss of the brainstem motor inhibition characteristic of REM sleep behavior disorder.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, REM and sleep-stage physiology. Videopolysomnographic clinical series: https://pubmed.ncbi.nlm.nih.gov/16171244/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A delayed sleep phase changes sleep timing. It does not explain movements repeatedly linked to the ends of apneas across sleep stages.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, REM and sleep-stage physiology. Videopolysomnographic clinical series: https://pubmed.ncbi.nlm.nih.gov/16171244/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This would typically cause REM sleep without atonia. The patient retains the normal reduction in tone during adequately sampled REM.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, REM and sleep-stage physiology. Videopolysomnographic clinical series: https://pubmed.ncbi.nlm.nih.gov/16171244/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Periodic limb movements recur in stereotyped sequences. They do not best explain complex movements tied to the termination of obstructive events.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, REM and sleep-stage physiology. Videopolysomnographic clinical series: https://pubmed.ncbi.nlm.nih.gov/16171244/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Loss of waking muscle tone may occur in cataplexy. It differs from active shouting and striking during respiratory arousals.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, REM and sleep-stage physiology. Videopolysomnographic clinical series: https://pubmed.ncbi.nlm.nih.gov/16171244/."
+        }
+      ]
+    },
+    {
+      "id": "q5254",
+      "questionHash": "aa7a2d3dac6e1ba0f64c43953dfe0625a354bf1ee9bac31bc644145e57f72d1b",
+      "parts": {
+        "point": "An avascular piece of necrotic bone, the sequestrum, can sustain chronic osteomyelitis. Viable periosteum can lay down a surrounding bony shell called the involucrum.",
+        "right": "The separated dense fragment identifies bone that has lost its vascular supply. Antibiotics and host phagocytes reach it poorly even when the organism is susceptible. The surrounding new bone marks the host response to the older injury.",
+        "wrong": {
+          "A": "The opening drains the infection. Its vascular granulation tissue does not account for the isolated dense bone fragment.",
+          "B": "Continuity with viable cortex characterizes the reparative shell. The separated fragment is the region deprived of normal vascular access.",
+          "C": "Marrow receives blood through sinusoidal vessels. Erythroid hyperplasia cannot account for a discrete isolated fragment of cortex.",
+          "E": "Periosteal osteoblasts make the new shell around the infected site. The focus shielded from systemic drug delivery lies within that shell."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An avascular piece of necrotic bone, the sequestrum, can sustain chronic osteomyelitis. Viable periosteum can lay down a surrounding bony shell called the involucrum.",
+          "page": 176,
+          "note": "First Aid 2026 p. 176, clinical causes of osteomyelitis. Chronic osteomyelitis patient images, including a sequestrum surrounded by new bone: https://pmc.ncbi.nlm.nih.gov/articles/PMC4858469/."
+        },
+        {
+          "part": "right",
+          "statement": "The separated dense fragment identifies bone that has lost its vascular supply. Antibiotics and host phagocytes reach it poorly even when the organism is susceptible. The surrounding new bone marks the host response to the older injury.",
+          "page": 176,
+          "note": "First Aid 2026 p. 176, clinical causes of osteomyelitis. Chronic osteomyelitis patient images, including a sequestrum surrounded by new bone: https://pmc.ncbi.nlm.nih.gov/articles/PMC4858469/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The opening drains the infection. Its vascular granulation tissue does not account for the isolated dense bone fragment.",
+          "page": 176,
+          "note": "First Aid 2026 p. 176, clinical causes of osteomyelitis. Chronic osteomyelitis patient images, including a sequestrum surrounded by new bone: https://pmc.ncbi.nlm.nih.gov/articles/PMC4858469/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Continuity with viable cortex characterizes the reparative shell. The separated fragment is the region deprived of normal vascular access.",
+          "page": 176,
+          "note": "First Aid 2026 p. 176, clinical causes of osteomyelitis. Chronic osteomyelitis patient images, including a sequestrum surrounded by new bone: https://pmc.ncbi.nlm.nih.gov/articles/PMC4858469/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Marrow receives blood through sinusoidal vessels. Erythroid hyperplasia cannot account for a discrete isolated fragment of cortex.",
+          "page": 176,
+          "note": "First Aid 2026 p. 176, clinical causes of osteomyelitis. Chronic osteomyelitis patient images, including a sequestrum surrounded by new bone: https://pmc.ncbi.nlm.nih.gov/articles/PMC4858469/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Periosteal osteoblasts make the new shell around the infected site. The focus shielded from systemic drug delivery lies within that shell.",
+          "page": 176,
+          "note": "First Aid 2026 p. 176, clinical causes of osteomyelitis. Chronic osteomyelitis patient images, including a sequestrum surrounded by new bone: https://pmc.ncbi.nlm.nih.gov/articles/PMC4858469/."
+        }
+      ]
+    },
+    {
+      "id": "q5255",
+      "questionHash": "fc5f9d3210fe01b24f7770e3585bbe1d02cbe80b5d1ced0aa85a01e09111afeb",
+      "parts": {
+        "point": "Antibodies to a platelet antigen can reach a recipient in a plasma-containing blood product. If the recipient expresses the antigen, severe immune thrombocytopenia can develop within hours.",
+        "right": "This recipient had a normal platelet count immediately before receiving plasma. He expresses a platelet antigen the previously pregnant donor lacks. Transfer of an existing donor alloantibody explains rapid clearance of platelets already circulating in the recipient.",
+        "wrong": {
+          "B": "Production by transferred lymphocytes requires time. A fall within 90 minutes points to removal of circulating platelets by preformed antibody.",
+          "C": "Plasma provides few donor platelets. Removing these cannot lower the recipient's previously normal platelet count to 8,000/mm³.",
+          "D": "This would impair the activity of that factor. It does not specifically clear the recipient's circulating platelets.",
+          "E": "A primary response takes days. The recipient also already expresses the antigen implicated by the donor-recipient comparison."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Antibodies to a platelet antigen can reach a recipient in a plasma-containing blood product. If the recipient expresses the antigen, severe immune thrombocytopenia can develop within hours.",
+          "page": null,
+          "note": "Acute thrombocytopenia following transfusion of donor plasma containing anti-HPA-1a: https://pubmed.ncbi.nlm.nih.gov/18564398/."
+        },
+        {
+          "part": "right",
+          "statement": "This recipient had a normal platelet count immediately before receiving plasma. He expresses a platelet antigen the previously pregnant donor lacks. Transfer of an existing donor alloantibody explains rapid clearance of platelets already circulating in the recipient.",
+          "page": null,
+          "note": "Acute thrombocytopenia following transfusion of donor plasma containing anti-HPA-1a: https://pubmed.ncbi.nlm.nih.gov/18564398/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Production by transferred lymphocytes requires time. A fall within 90 minutes points to removal of circulating platelets by preformed antibody.",
+          "page": null,
+          "note": "Acute thrombocytopenia following transfusion of donor plasma containing anti-HPA-1a: https://pubmed.ncbi.nlm.nih.gov/18564398/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Plasma provides few donor platelets. Removing these cannot lower the recipient's previously normal platelet count to 8,000/mm³.",
+          "page": null,
+          "note": "Acute thrombocytopenia following transfusion of donor plasma containing anti-HPA-1a: https://pubmed.ncbi.nlm.nih.gov/18564398/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This would impair the activity of that factor. It does not specifically clear the recipient's circulating platelets.",
+          "page": null,
+          "note": "Acute thrombocytopenia following transfusion of donor plasma containing anti-HPA-1a: https://pubmed.ncbi.nlm.nih.gov/18564398/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A primary response takes days. The recipient also already expresses the antigen implicated by the donor-recipient comparison.",
+          "page": null,
+          "note": "Acute thrombocytopenia following transfusion of donor plasma containing anti-HPA-1a: https://pubmed.ncbi.nlm.nih.gov/18564398/."
+        }
+      ]
+    },
+    {
+      "id": "q5256",
+      "questionHash": "4c133bc8f97a94c9d0241168931ff8dc196f88cd9ab1ae1e9608f753094dd008",
+      "parts": {
+        "point": "Infection can disrupt the junction between a prosthetic sewing ring and the native annulus. A gap at a mitral ring allows regurgitation from the left ventricle into the left atrium during systole.",
+        "right": "Normal leaflet travel with a new gap at the attachment localizes the leak to the perimeter of the prosthesis. The left ventricular systolic pressure exceeds left atrial pressure, driving blood backward through that gap.",
+        "wrong": {
+          "A": "This describes forward mitral inflow. Stenosis could accelerate it, but the leaflets open normally and the new murmur is systolic.",
+          "B": "This route would fit a failure of the leaflets to seal. The new anatomical defect is outside the prosthetic orifice.",
+          "C": "The location fits, but the systolic pressure gradient runs from ventricle to atrium.",
+          "E": "A septal defect can produce a systolic jet into the right ventricle. It would not explain the visible gap beside the mitral sewing ring."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Infection can disrupt the junction between a prosthetic sewing ring and the native annulus. A gap at a mitral ring allows regurgitation from the left ventricle into the left atrium during systole.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, endocardial infection. European Society of Cardiology, prosthetic valve endocarditis and dehiscence: https://www.escardio.org/communities/councils/cardiology-practice/scientific-documents-and-publications/ejournal/volume-20/prosthetic-heart-valves-part-4-complications-and-dysfunction-pregnancy/."
+        },
+        {
+          "part": "right",
+          "statement": "Normal leaflet travel with a new gap at the attachment localizes the leak to the perimeter of the prosthesis. The left ventricular systolic pressure exceeds left atrial pressure, driving blood backward through that gap.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, endocardial infection. European Society of Cardiology, prosthetic valve endocarditis and dehiscence: https://www.escardio.org/communities/councils/cardiology-practice/scientific-documents-and-publications/ejournal/volume-20/prosthetic-heart-valves-part-4-complications-and-dysfunction-pregnancy/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This describes forward mitral inflow. Stenosis could accelerate it, but the leaflets open normally and the new murmur is systolic.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, endocardial infection. European Society of Cardiology, prosthetic valve endocarditis and dehiscence: https://www.escardio.org/communities/councils/cardiology-practice/scientific-documents-and-publications/ejournal/volume-20/prosthetic-heart-valves-part-4-complications-and-dysfunction-pregnancy/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This route would fit a failure of the leaflets to seal. The new anatomical defect is outside the prosthetic orifice.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, endocardial infection. European Society of Cardiology, prosthetic valve endocarditis and dehiscence: https://www.escardio.org/communities/councils/cardiology-practice/scientific-documents-and-publications/ejournal/volume-20/prosthetic-heart-valves-part-4-complications-and-dysfunction-pregnancy/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The location fits, but the systolic pressure gradient runs from ventricle to atrium.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, endocardial infection. European Society of Cardiology, prosthetic valve endocarditis and dehiscence: https://www.escardio.org/communities/councils/cardiology-practice/scientific-documents-and-publications/ejournal/volume-20/prosthetic-heart-valves-part-4-complications-and-dysfunction-pregnancy/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A septal defect can produce a systolic jet into the right ventricle. It would not explain the visible gap beside the mitral sewing ring.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, endocardial infection. European Society of Cardiology, prosthetic valve endocarditis and dehiscence: https://www.escardio.org/communities/councils/cardiology-practice/scientific-documents-and-publications/ejournal/volume-20/prosthetic-heart-valves-part-4-complications-and-dysfunction-pregnancy/."
+        }
+      ]
+    },
+    {
+      "id": "q5257",
+      "questionHash": "a541735160ca4d1668bdece8fff91c4a9e04992aadd7d66cc0ec4f7bb9832ae3",
+      "parts": {
+        "point": "The patellar ligament connects the inferior patella to the tibial tuberosity. An avulsion at the tuberosity involves the tibial attachment of the knee extensor apparatus.",
+        "right": "The fragment lies in front of the proximal tibia below the joint line. Force generated by the quadriceps reaches this site through the patella and the patellar ligament. The patella itself remains intact on this view.",
+        "wrong": {
+          "A": "Its tibial attachment lies on the intercondylar surface within the joint. Avulsion there would produce a fragment at the tibial eminence.",
+          "B": "This hamstring inserts on the fibular head at the lateral knee. Its insertion is separate from the anterior tibial prominence.",
+          "C": "Its superficial distal attachment is on the medial proximal tibia. It resists valgus stress and does not carry quadriceps traction.",
+          "E": "Its tibial attachment lies posteriorly below the intercondylar area. Traction there could displace a posterior fragment.",
+          "F": "This tendon inserts on the superior patella. The fragment shown is below the patella on the tibial side of the extensor chain."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The patellar ligament connects the inferior patella to the tibial tuberosity. An avulsion at the tuberosity involves the tibial attachment of the knee extensor apparatus.",
+          "page": 466,
+          "note": "First Aid 2026 p. 466, tibial tuberosity traction and extensor anatomy. Image author's description of older avulsion in an adolescent: https://commons.wikimedia.org/wiki/File:Avulsion_fracture_of_tibial_tuberosity.jpg."
+        },
+        {
+          "part": "right",
+          "statement": "The fragment lies in front of the proximal tibia below the joint line. Force generated by the quadriceps reaches this site through the patella and the patellar ligament. The patella itself remains intact on this view.",
+          "page": 466,
+          "note": "First Aid 2026 p. 466, tibial tuberosity traction and extensor anatomy. Image author's description of older avulsion in an adolescent: https://commons.wikimedia.org/wiki/File:Avulsion_fracture_of_tibial_tuberosity.jpg."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Its tibial attachment lies on the intercondylar surface within the joint. Avulsion there would produce a fragment at the tibial eminence.",
+          "page": 466,
+          "note": "First Aid 2026 p. 466, tibial tuberosity traction and extensor anatomy. Image author's description of older avulsion in an adolescent: https://commons.wikimedia.org/wiki/File:Avulsion_fracture_of_tibial_tuberosity.jpg."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This hamstring inserts on the fibular head at the lateral knee. Its insertion is separate from the anterior tibial prominence.",
+          "page": 466,
+          "note": "First Aid 2026 p. 466, tibial tuberosity traction and extensor anatomy. Image author's description of older avulsion in an adolescent: https://commons.wikimedia.org/wiki/File:Avulsion_fracture_of_tibial_tuberosity.jpg."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Its superficial distal attachment is on the medial proximal tibia. It resists valgus stress and does not carry quadriceps traction.",
+          "page": 466,
+          "note": "First Aid 2026 p. 466, tibial tuberosity traction and extensor anatomy. Image author's description of older avulsion in an adolescent: https://commons.wikimedia.org/wiki/File:Avulsion_fracture_of_tibial_tuberosity.jpg."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Its tibial attachment lies posteriorly below the intercondylar area. Traction there could displace a posterior fragment.",
+          "page": 466,
+          "note": "First Aid 2026 p. 466, tibial tuberosity traction and extensor anatomy. Image author's description of older avulsion in an adolescent: https://commons.wikimedia.org/wiki/File:Avulsion_fracture_of_tibial_tuberosity.jpg."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "This tendon inserts on the superior patella. The fragment shown is below the patella on the tibial side of the extensor chain.",
+          "page": 466,
+          "note": "First Aid 2026 p. 466, tibial tuberosity traction and extensor anatomy. Image author's description of older avulsion in an adolescent: https://commons.wikimedia.org/wiki/File:Avulsion_fracture_of_tibial_tuberosity.jpg."
+        }
+      ]
+    },
+    {
+      "id": "q5258",
+      "questionHash": "1eba74317274da03bc0f1319b8337caf88a9710dcb3dfc7481a94b2ee0f2d7f7",
+      "parts": {
+        "point": "A urease-producing organism can raise urinary pH and generate ammonium, favoring precipitation of magnesium ammonium phosphate. The crystals can coat damaged urothelium in encrusted urinary infection.",
+        "right": "Hydrolysis of urea releases ammonia, which raises the pH as it accepts a proton. Urease activity thus supplies ammonium as well as the alkaline environment that permits struvite precipitation. The surface-following plaques localize the deposit to the urothelium.",
+        "wrong": {
+          "A": "Oxalate supersaturation can cause stones after enteric fat malabsorption or excess oxalate production. It is not a direct product of bacterial urea hydrolysis.",
+          "B": "Cystine precipitation follows defective renal reabsorption of dibasic amino acids. It is favored by acidic urine.",
+          "D": "Urea hydrolysis supplies ammonium and elevates pH. Urate deposition does not specifically follow that reaction.",
+          "E": "Xanthine can accumulate with xanthine oxidase deficiency. That purine pathway does not use the ammonium generated by a urease-positive organism."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A urease-producing organism can raise urinary pH and generate ammonium, favoring precipitation of magnesium ammonium phosphate. The crystals can coat damaged urothelium in encrusted urinary infection.",
+          "page": 617,
+          "note": "First Aid 2026 p. 617, infection-related stone composition. Patient series of encrusted urinary infection: https://pmc.ncbi.nlm.nih.gov/articles/PMC7783559/."
+        },
+        {
+          "part": "right",
+          "statement": "Hydrolysis of urea releases ammonia, which raises the pH as it accepts a proton. Urease activity thus supplies ammonium as well as the alkaline environment that permits struvite precipitation. The surface-following plaques localize the deposit to the urothelium.",
+          "page": 617,
+          "note": "First Aid 2026 p. 617, infection-related stone composition. Patient series of encrusted urinary infection: https://pmc.ncbi.nlm.nih.gov/articles/PMC7783559/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Oxalate supersaturation can cause stones after enteric fat malabsorption or excess oxalate production. It is not a direct product of bacterial urea hydrolysis.",
+          "page": 617,
+          "note": "First Aid 2026 p. 617, infection-related stone composition. Patient series of encrusted urinary infection: https://pmc.ncbi.nlm.nih.gov/articles/PMC7783559/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Cystine precipitation follows defective renal reabsorption of dibasic amino acids. It is favored by acidic urine.",
+          "page": 617,
+          "note": "First Aid 2026 p. 617, infection-related stone composition. Patient series of encrusted urinary infection: https://pmc.ncbi.nlm.nih.gov/articles/PMC7783559/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Urea hydrolysis supplies ammonium and elevates pH. Urate deposition does not specifically follow that reaction.",
+          "page": 617,
+          "note": "First Aid 2026 p. 617, infection-related stone composition. Patient series of encrusted urinary infection: https://pmc.ncbi.nlm.nih.gov/articles/PMC7783559/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Xanthine can accumulate with xanthine oxidase deficiency. That purine pathway does not use the ammonium generated by a urease-positive organism.",
+          "page": 617,
+          "note": "First Aid 2026 p. 617, infection-related stone composition. Patient series of encrusted urinary infection: https://pmc.ncbi.nlm.nih.gov/articles/PMC7783559/."
+        }
+      ]
+    },
+    {
+      "id": "q5259",
+      "questionHash": "0141a569aab0bd39483f702f4203fe8c4419cf5561359cace56c5c152de19eb3",
+      "parts": {
+        "point": "Time-stratified case-crossover studies can match event and control days within the same calendar month and day of the week. Each patient also serves as their own control for characteristics fixed across those days.",
+        "right": "The other Wednesdays in July match the weekly traffic pattern and restrict the comparison to a narrow part of the seasonal cycle. Control dates can be listed before consulting the pollution measurements.",
+        "wrong": {
+          "A": "Selecting controls for low exposure would favor an apparent association even if pollution had no effect.",
+          "B": "These days are close in season but are drawn from different portions of the weekly traffic cycle.",
+          "D": "Matching weekday retains large seasonal differences between the case day and many of these controls.",
+          "E": "These days are near the event but span the entire weekly cycle. A single Wednesday case day would be compared mainly with other weekdays."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Time-stratified case-crossover studies can match event and control days within the same calendar month and day of the week. Each patient also serves as their own control for characteristics fixed across those days.",
+          "page": null,
+          "note": "Referent selection methods for environmental case-crossover studies: https://pubmed.ncbi.nlm.nih.gov/16222160/."
+        },
+        {
+          "part": "right",
+          "statement": "The other Wednesdays in July match the weekly traffic pattern and restrict the comparison to a narrow part of the seasonal cycle. Control dates can be listed before consulting the pollution measurements.",
+          "page": null,
+          "note": "Referent selection methods for environmental case-crossover studies: https://pubmed.ncbi.nlm.nih.gov/16222160/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Selecting controls for low exposure would favor an apparent association even if pollution had no effect.",
+          "page": null,
+          "note": "Referent selection methods for environmental case-crossover studies: https://pubmed.ncbi.nlm.nih.gov/16222160/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "These days are close in season but are drawn from different portions of the weekly traffic cycle.",
+          "page": null,
+          "note": "Referent selection methods for environmental case-crossover studies: https://pubmed.ncbi.nlm.nih.gov/16222160/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Matching weekday retains large seasonal differences between the case day and many of these controls.",
+          "page": null,
+          "note": "Referent selection methods for environmental case-crossover studies: https://pubmed.ncbi.nlm.nih.gov/16222160/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "These days are near the event but span the entire weekly cycle. A single Wednesday case day would be compared mainly with other weekdays.",
+          "page": null,
+          "note": "Referent selection methods for environmental case-crossover studies: https://pubmed.ncbi.nlm.nih.gov/16222160/."
+        }
+      ]
+    },
+    {
+      "id": "q5260",
+      "questionHash": "376a4ca329d398977c7ed6dc8176f94fe3e1cc98a576bd53d33ec6541f4fa6a3",
+      "parts": {
+        "point": "The amount of iron listed as a food fortificant and the amount available for intestinal uptake can differ. Iron must enter an absorbable, soluble pool before it can reach the brush-border transporter.",
+        "right": "The difference is present with the original gastric digests and disappears when the dissolved ferrous concentrations are matched. That localizes the limitation to release of soluble iron from the fortificant. The cell comparison bypasses systemic transport and red cell utilization.",
+        "wrong": {
+          "A": "Transferrin binding follows intestinal uptake. The difference is already present in an experiment that compares entry into duodenal cells.",
+          "B": "Recycling concerns iron recovered from old red cells. The two digests differ before either reaches macrophages.",
+          "C": "Heme synthesis is downstream of absorption. It cannot account for a difference that disappears when soluble iron is matched at the intestinal surface.",
+          "E": "When both preparations supply the same concentration of soluble ferrous iron, uptake is equal. The transport capacity at that concentration therefore cannot explain the earlier difference."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The amount of iron listed as a food fortificant and the amount available for intestinal uptake can differ. Iron must enter an absorbable, soluble pool before it can reach the brush-border transporter.",
+          "page": null,
+          "note": "Human study of elemental iron powder in wheat bread: https://pubmed.ncbi.nlm.nih.gov/14985696/. WHO, iron compounds used for food fortification and their solubility: https://www.who.int/docs/default-source/micronutrients/gff-part-3-en.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The difference is present with the original gastric digests and disappears when the dissolved ferrous concentrations are matched. That localizes the limitation to release of soluble iron from the fortificant. The cell comparison bypasses systemic transport and red cell utilization.",
+          "page": null,
+          "note": "Human study of elemental iron powder in wheat bread: https://pubmed.ncbi.nlm.nih.gov/14985696/. WHO, iron compounds used for food fortification and their solubility: https://www.who.int/docs/default-source/micronutrients/gff-part-3-en.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Transferrin binding follows intestinal uptake. The difference is already present in an experiment that compares entry into duodenal cells.",
+          "page": null,
+          "note": "Human study of elemental iron powder in wheat bread: https://pubmed.ncbi.nlm.nih.gov/14985696/. WHO, iron compounds used for food fortification and their solubility: https://www.who.int/docs/default-source/micronutrients/gff-part-3-en.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Recycling concerns iron recovered from old red cells. The two digests differ before either reaches macrophages.",
+          "page": null,
+          "note": "Human study of elemental iron powder in wheat bread: https://pubmed.ncbi.nlm.nih.gov/14985696/. WHO, iron compounds used for food fortification and their solubility: https://www.who.int/docs/default-source/micronutrients/gff-part-3-en.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Heme synthesis is downstream of absorption. It cannot account for a difference that disappears when soluble iron is matched at the intestinal surface.",
+          "page": null,
+          "note": "Human study of elemental iron powder in wheat bread: https://pubmed.ncbi.nlm.nih.gov/14985696/. WHO, iron compounds used for food fortification and their solubility: https://www.who.int/docs/default-source/micronutrients/gff-part-3-en.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "When both preparations supply the same concentration of soluble ferrous iron, uptake is equal. The transport capacity at that concentration therefore cannot explain the earlier difference.",
+          "page": null,
+          "note": "Human study of elemental iron powder in wheat bread: https://pubmed.ncbi.nlm.nih.gov/14985696/. WHO, iron compounds used for food fortification and their solubility: https://www.who.int/docs/default-source/micronutrients/gff-part-3-en.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q5261",
+      "questionHash": "78b39d7c66e6329c74adcd3d773e57ed35c5ac2f8d6aeb0ea9bc22fb37b45f31",
+      "parts": {
+        "point": "Early follicle recruitment can occur before effective FSH-dependent maturation. Severe ovarian FSH resistance can therefore leave small follicles present despite low estradiol and absent ovulation.",
+        "right": "Elevated FSH indicates loss of ovarian feedback, and the familial defect lies in the ovarian response. Small follicles can persist, while growth into large preovulatory follicles is impaired. This distinguishes resistance from complete exhaustion of the ovarian reserve.",
+        "wrong": {
+          "A": "Complete follicle depletion can also cause elevated FSH. The receptor defect can preserve early follicles while preventing later growth.",
+          "B": "Corpora lutea require recent ovulation. Severe failure of FSH-dependent growth makes repeated ovulation unlikely.",
+          "C": "Dominant follicle growth and granulosa estradiol production require effective gonadotropin stimulation. This finding conflicts with the measured low estradiol."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Early follicle recruitment can occur before effective FSH-dependent maturation. Severe ovarian FSH resistance can therefore leave small follicles present despite low estradiol and absent ovulation.",
+          "page": 648,
+          "note": "First Aid 2026 p. 648, gonadotropin action in the ovary. Clinical and histologic findings in affected families: https://pubmed.ncbi.nlm.nih.gov/8855829/."
+        },
+        {
+          "part": "right",
+          "statement": "Elevated FSH indicates loss of ovarian feedback, and the familial defect lies in the ovarian response. Small follicles can persist, while growth into large preovulatory follicles is impaired. This distinguishes resistance from complete exhaustion of the ovarian reserve.",
+          "page": 648,
+          "note": "First Aid 2026 p. 648, gonadotropin action in the ovary. Clinical and histologic findings in affected families: https://pubmed.ncbi.nlm.nih.gov/8855829/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Complete follicle depletion can also cause elevated FSH. The receptor defect can preserve early follicles while preventing later growth.",
+          "page": 648,
+          "note": "First Aid 2026 p. 648, gonadotropin action in the ovary. Clinical and histologic findings in affected families: https://pubmed.ncbi.nlm.nih.gov/8855829/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Corpora lutea require recent ovulation. Severe failure of FSH-dependent growth makes repeated ovulation unlikely.",
+          "page": 648,
+          "note": "First Aid 2026 p. 648, gonadotropin action in the ovary. Clinical and histologic findings in affected families: https://pubmed.ncbi.nlm.nih.gov/8855829/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Dominant follicle growth and granulosa estradiol production require effective gonadotropin stimulation. This finding conflicts with the measured low estradiol.",
+          "page": 648,
+          "note": "First Aid 2026 p. 648, gonadotropin action in the ovary. Clinical and histologic findings in affected families: https://pubmed.ncbi.nlm.nih.gov/8855829/."
+        }
+      ]
+    },
+    {
+      "id": "q5262",
+      "questionHash": "cfef490533359cd577d59f8276989c84c410b74211ea7998de22972fb607fe2d",
+      "parts": {
+        "point": "Resting energy expenditure depends in part on body composition. In these measurements, absolute resting expenditure and fat-free mass decline in proportion even though total body weight is unchanged.",
+        "right": "Dividing expenditure by fat-free mass gives 30 kcal/kg/day at both visits. Fat-free tissue makes up a smaller proportion of the same body weight at age 75. These data support a descriptive comparison in this individual and do not resolve the metabolic rate of each organ or the person's total daily energy requirement.",
+        "wrong": {
+          "B": "The measurements were obtained during quiet rest. They do not quantify the energy cost or duration of activity.",
+          "C": "Both ratios are 30 kcal/kg/day. The absolute decline does not imply an increase in the ratio.",
+          "D": "Total mass stayed constant while fat-free mass fell from 54 to 48 kg. The fat fraction therefore increased.",
+          "E": "The numerator fell and total body weight remained constant. Expenditure per kilogram of total weight consequently fell."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Resting energy expenditure depends in part on body composition. In these measurements, absolute resting expenditure and fat-free mass decline in proportion even though total body weight is unchanged.",
+          "page": null,
+          "note": "First Aid 2026 p. 225, normal changes with age. Life-course study measuring energy expenditure relative to fat-free mass: https://gurven.anth.ucsb.edu/sites/default/files/sitefiles/papers/pontzeretal2021.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "Dividing expenditure by fat-free mass gives 30 kcal/kg/day at both visits. Fat-free tissue makes up a smaller proportion of the same body weight at age 75. These data support a descriptive comparison in this individual and do not resolve the metabolic rate of each organ or the person's total daily energy requirement.",
+          "page": null,
+          "note": "First Aid 2026 p. 225, normal changes with age. Life-course study measuring energy expenditure relative to fat-free mass: https://gurven.anth.ucsb.edu/sites/default/files/sitefiles/papers/pontzeretal2021.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The measurements were obtained during quiet rest. They do not quantify the energy cost or duration of activity.",
+          "page": null,
+          "note": "First Aid 2026 p. 225, normal changes with age. Life-course study measuring energy expenditure relative to fat-free mass: https://gurven.anth.ucsb.edu/sites/default/files/sitefiles/papers/pontzeretal2021.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Both ratios are 30 kcal/kg/day. The absolute decline does not imply an increase in the ratio.",
+          "page": null,
+          "note": "First Aid 2026 p. 225, normal changes with age. Life-course study measuring energy expenditure relative to fat-free mass: https://gurven.anth.ucsb.edu/sites/default/files/sitefiles/papers/pontzeretal2021.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Total mass stayed constant while fat-free mass fell from 54 to 48 kg. The fat fraction therefore increased.",
+          "page": null,
+          "note": "First Aid 2026 p. 225, normal changes with age. Life-course study measuring energy expenditure relative to fat-free mass: https://gurven.anth.ucsb.edu/sites/default/files/sitefiles/papers/pontzeretal2021.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The numerator fell and total body weight remained constant. Expenditure per kilogram of total weight consequently fell.",
+          "page": null,
+          "note": "First Aid 2026 p. 225, normal changes with age. Life-course study measuring energy expenditure relative to fat-free mass: https://gurven.anth.ucsb.edu/sites/default/files/sitefiles/papers/pontzeretal2021.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q5263",
+      "questionHash": "74283878eeaa0a6cb99098945fb077334f92a8ded18421bb586a25818b17ae86",
+      "parts": {
+        "point": "Exercise can accelerate absorption of subcutaneous insulin near an exercising muscle. Earlier delivery of a mealtime dose to the circulation can produce hypoglycemia during the activity.",
+        "right": "The glucose fall is associated with the combination of leg exercise and a thigh injection. A local acceleration of absorption predicts faster loss of labeled insulin from the thigh depot during cycling than during rest. Identical meals and workouts make a difference in carbohydrate intake or overall workload an inadequate explanation for the injection-site effect.",
+        "wrong": {
+          "A": "C-peptide reflects endogenous insulin secretion. An injected dose does not contain C-peptide, and the question concerns the local behavior of the labeled dose.",
+          "B": "Equal absorption and greater elimination would tend to lower the circulating insulin exposure. Renal clearance would not localize the effect to tissue near working muscle.",
+          "D": "Slower release from this site would delay the action of the dose and does not fit the earlier fall in glucose.",
+          "E": "Lower systemic insulin exposure would oppose the earlier hypoglycemia. It also supplies no evidence of a local change in absorption."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Exercise can accelerate absorption of subcutaneous insulin near an exercising muscle. Earlier delivery of a mealtime dose to the circulation can produce hypoglycemia during the activity.",
+          "page": null,
+          "note": "Human crossover experiment comparing subcutaneous insulin disappearance from leg, arm and abdominal sites during bicycle exercise: https://www.nejm.org/doi/full/10.1056/NEJM197801122980205."
+        },
+        {
+          "part": "right",
+          "statement": "The glucose fall is associated with the combination of leg exercise and a thigh injection. A local acceleration of absorption predicts faster loss of labeled insulin from the thigh depot during cycling than during rest. Identical meals and workouts make a difference in carbohydrate intake or overall workload an inadequate explanation for the injection-site effect.",
+          "page": null,
+          "note": "Human crossover experiment comparing subcutaneous insulin disappearance from leg, arm and abdominal sites during bicycle exercise: https://www.nejm.org/doi/full/10.1056/NEJM197801122980205."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "C-peptide reflects endogenous insulin secretion. An injected dose does not contain C-peptide, and the question concerns the local behavior of the labeled dose.",
+          "page": null,
+          "note": "Human crossover experiment comparing subcutaneous insulin disappearance from leg, arm and abdominal sites during bicycle exercise: https://www.nejm.org/doi/full/10.1056/NEJM197801122980205."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Equal absorption and greater elimination would tend to lower the circulating insulin exposure. Renal clearance would not localize the effect to tissue near working muscle.",
+          "page": null,
+          "note": "Human crossover experiment comparing subcutaneous insulin disappearance from leg, arm and abdominal sites during bicycle exercise: https://www.nejm.org/doi/full/10.1056/NEJM197801122980205."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Slower release from this site would delay the action of the dose and does not fit the earlier fall in glucose.",
+          "page": null,
+          "note": "Human crossover experiment comparing subcutaneous insulin disappearance from leg, arm and abdominal sites during bicycle exercise: https://www.nejm.org/doi/full/10.1056/NEJM197801122980205."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Lower systemic insulin exposure would oppose the earlier hypoglycemia. It also supplies no evidence of a local change in absorption.",
+          "page": null,
+          "note": "Human crossover experiment comparing subcutaneous insulin disappearance from leg, arm and abdominal sites during bicycle exercise: https://www.nejm.org/doi/full/10.1056/NEJM197801122980205."
+        }
+      ]
+    }
+  ]
 }

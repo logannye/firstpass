@@ -4051,6 +4051,63 @@
       "width": 528,
       "height": 640,
       "bytes": 40858
+    },
+    {
+      "file": "img/q5243-brain.jpg",
+      "group": "pd-author",
+      "author": "X.Compagnion",
+      "commonsTitle": "File:Corps calleux Sagittal.JPG",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Corps_calleux_Sagittal.JPG",
+      "originUrl": null,
+      "changes": "Cropped peripheral scanner labels and the blank lower margin, then added a neutral white arrow to the body of the corpus callosum on the reference acquisition. Re-encoded as JPEG and removed metadata.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition, explicitly released by the copyright holder.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Corps_calleux_Sagittal.JPG",
+        "basis": "The individual file credits the image to the uploader and documents the copyright holder’s worldwide public-domain dedication and unconditional fallback grant."
+      },
+      "sha256": "06b18fa2e06d858cd751bfaba8ad221ef34cd0a6ed48b33745c923d812fca6cf",
+      "originalSha256": "54594d417ab37de7c7409da8d3da0208e9f0aa75f5d3dc8c2b3b502e5a415718",
+      "width": 472,
+      "height": 458,
+      "bytes": 57774
+    },
+    {
+      "file": "img/q5244-skin.jpg",
+      "sha256": "d035131b86756d97f41a9ecce5f777c7430f7c47a581fbfa2e4b348e10a1e029",
+      "originalSha256": "a33069ba79aa633e2ed67dab51e1b4e2df58149c7b3d794cce737edbc192a179",
+      "bytes": 65905,
+      "width": 700,
+      "height": 500,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 1941",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=1941",
+      "contentProvider": "CDC",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q5257-knee.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Avulsion fracture of tibial tuberosity.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Avulsion_fracture_of_tibial_tuberosity.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "2dee1fef841c1e1df5765eee6bb4a95c309d4ba16c6e2910ad33cfab50f972c7",
+      "originalSha256": "7a8c27151085fa22b960dd288c5ad2d609081bc070729e2d94f9f4f0656632a5",
+      "width": 459,
+      "height": 569,
+      "bytes": 52094
     }
   ]
 }
