@@ -1,0 +1,1326 @@
+{
+  "range": [
+    5704,
+    5743
+  ],
+  "reviewedRevision": "901ab181667f9bbfd3bf18c12031645aa5eff8c8",
+  "reviewedAt": "2026-11-19T22:56:06Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "e18fd9362a65edca479b4e4b4d5962f820f22ccfe5c71d6036ae321c485d9e82",
+  "sourceChecks": {
+    "total": 221,
+    "printedFirstAidPage": 129,
+    "caseOrSupplementalSource": 92
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 34,
+    "quartiles": [
+      60,
+      87,
+      127
+    ],
+    "maximum": 144,
+    "optionMedian": 9,
+    "choices": {
+      "4": 21,
+      "5": 17,
+      "6": 2
+    },
+    "figures": 6,
+    "tables": 1,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 28,
+      "communication": 3,
+      "patient-care-diagnosis": 7,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "respiratory-renal": 5,
+      "social-sciences": 3,
+      "human-development": 1,
+      "cardiovascular": 4,
+      "msk-skin": 3,
+      "reproductive-endocrine": 5,
+      "blood-immune": 5,
+      "multisystem": 4,
+      "behavioral-nervous": 5,
+      "biostat-epi": 2,
+      "gastrointestinal": 3
+    },
+    "licensedClinicalImages": 6,
+    "originalDrawings": 0
+  },
+  "blindReview": [
+    {
+      "id": "q5704",
+      "selected": "B",
+      "reason": "Calcium can screen or bridge negatively charged mucin segments and reduce their mutual repulsion. Reversible compaction at constant protein, water and pH supports an electrostatic effect rather than covalent synthesis, carbohydrate removal or secretion."
+    },
+    {
+      "id": "q5705",
+      "selected": "B",
+      "reason": "Acknowledge the practical burden and look for the center's accessible escort or suitable alternatives before exposing the patient to sedation. A waiver, unaided cab ride or decision deferred until after sedation cannot satisfy the actual post-sedation plan."
+    },
+    {
+      "id": "q5706",
+      "selected": "D",
+      "reason": "At equal transmission retinal illumination depends on external light times area. An external intensity ratio of 5 squared over 3 squared is 25/9, approximately 2.78."
+    },
+    {
+      "id": "q5707",
+      "selected": "D",
+      "reason": "Exclude the atrialized portion at both phases: functional end-diastolic and end-systolic volumes are 100 and 57 mL. Their difference divided by the functional end-diastolic volume yields 43%."
+    },
+    {
+      "id": "q5708",
+      "selected": "A",
+      "reason": "The studied original upper arm photograph shows many small follicle-centered red papules without pustules, blisters or purpura. The chronic extensor eruption suggests keratosis pilaris, with keratin plugging the follicular infundibulum."
+    },
+    {
+      "id": "q5709",
+      "selected": "A",
+      "reason": "A clinical biopsy and optional storage of residual material for research are separate choices. Document the refusal of research storage without altering clinical handling, discarding required tissue or making care conditional on research consent."
+    },
+    {
+      "id": "q5710",
+      "selected": "A",
+      "reason": "Equal independently demonstrated dilution means both measured fivefold increases reflect left-sided output. Excess ipsilateral cortisol raises the normalization denominator and masks genuine aldosterone lateralization. More right-side dilution or decreased left cortisol would not do so."
+    },
+    {
+      "id": "q5711",
+      "selected": "C",
+      "reason": "The ovaries were outside the radiation field and ovulation is documented. Childhood radiation can limit uterine muscular and vascular development, explaining the later small poorly perfused uterus and impaired capacity for pregnancy despite functioning ovaries."
+    },
+    {
+      "id": "q5712",
+      "selected": "C",
+      "reason": "Diffuse edema with fixed follicles produces peau d'orange after dermal lymphatic obstruction. Focal tethering over a mass in the first patient is the ligament process, as opposed to the diffuse second appearance."
+    },
+    {
+      "id": "q5713",
+      "selected": "D",
+      "reason": "Platelets lack RhD. Residual RhD-positive erythrocyte material in donor platelet units can evoke a rising anti-D titer in a D-negative recipient. Passive antibody, platelet HLA and platelet glycoproteins do not account for the specificity and persistence described."
+    },
+    {
+      "id": "q5714",
+      "selected": "A",
+      "reason": "Rapid sunburn-like local erythema with a sharp opaque-band boundary after doxycycline supports light activation of drug and oxidative tissue injury. The timing and distribution do not fit IgE, immune complexes or allergy to the material that spared the skin."
+    },
+    {
+      "id": "q5715",
+      "selected": "D",
+      "reason": "The response requires existing erythroblasts completing terminal maturation. Selective erythroid aplasia removes those cells, whereas the other processes leave a marrow precursor population."
+    },
+    {
+      "id": "q5716",
+      "selected": "E",
+      "reason": "Covalent cleaved topo-II intermediates that can finish after drug removal localize the block to resealing DNA before enzyme release."
+    },
+    {
+      "id": "q5717",
+      "selected": "C",
+      "reason": "At unchanged coronary blood flow, a new positive venous-minus-arterial concentration difference means that the heart added norepinephrine locally following an indirect terminal-releasing challenge. Increased sensitivity to an unchanged circulating level would not generate that gradient."
+    },
+    {
+      "id": "q5718",
+      "selected": "B",
+      "reason": "Low free thyroxine with high TSH is primary hypothyroidism rather than central suppression, isolated binding-protein change or depression alone. Lithium can inhibit thyroid hormone production and release at a therapeutic concentration."
+    },
+    {
+      "id": "q5719",
+      "selected": "D",
+      "reason": "Cord betamethasone is an active glucocorticoid omitted by the cortisol-specific assay. It can raise reporter signaling while negative feedback lowers fetal endogenous cortisol; low measured cortisol therefore does not imply low total agonist activity."
+    },
+    {
+      "id": "q5720",
+      "selected": "E",
+      "reason": "Cyclic cyst changes, estradiol rise, FSH feedback and difficult piecemeal oophorectomy support residual functional follicles at the operative site."
+    },
+    {
+      "id": "q5721",
+      "selected": "B",
+      "reason": "A thin perfused subcapsular rim despite complete lack of antegrade main renal artery contrast indicates collateral inflow via capsular arteries from surrounding vessels. Central parenchymal and medullary vessels would not yield the isolated peripheral pattern."
+    },
+    {
+      "id": "q5722",
+      "selected": "A",
+      "reason": "The genuine tracing shows narrow similar QRS complexes in a repeating short-long pattern with small preceding atrial deflections changing shape around premature beats. Conducted premature atrial complexes in bigeminy best fit, unlike ventricular ectopy, fibrillation or dropped conduction."
+    },
+    {
+      "id": "q5723",
+      "selected": "C",
+      "reason": "The cells make the precursor, and basolateral add-back restores magnesium uptake. This locates the defect upstream of the responsive receptor/channel, in delivery of the ligand to the basolateral membrane."
+    },
+    {
+      "id": "q5724",
+      "selected": "A",
+      "reason": "The descending motor tracts remain ipsilateral through the lower medulla in this congenital wiring pattern. A left internal capsule infarct can therefore cause upper motor neuron weakness and an extensor plantar response on the left."
+    },
+    {
+      "id": "q5725",
+      "selected": "A",
+      "reason": "All ECGs from a given patient must go to the same partition to assess first-time patients. Record-wise splits leak stable within-person features even if labels, demographics, geography and device distribution are balanced."
+    },
+    {
+      "id": "q5726",
+      "selected": "C",
+      "reason": "The capable patient's current wish to delay details for a few days governs when no urgent decision is needed. Explain that waiting is reasonable, arrange the requested time, and ask whom he wishes included without presuming permission for separate disclosure to his sister."
+    },
+    {
+      "id": "q5727",
+      "selected": "A",
+      "reason": "After ophthalmic zoster, corneal hypoesthesia and a persistent relatively painless epithelial defect with full lid closure support neurotrophic keratopathy. Loss of sensory trophic support impairs epithelial repair despite intact protection by the lids."
+    },
+    {
+      "id": "q5728",
+      "selected": "C",
+      "reason": "The attenuated BCG lineage derives from M. bovis, which characteristically has intrinsic pyrazinamide resistance. The other listed drugs are not intrinsically excluded by that species identity alone."
+    },
+    {
+      "id": "q5729",
+      "selected": "D",
+      "reason": "The actual tangential film shows lateral displacement of the patella relative to the groove. The medial patellofemoral ligament provides a major static restraint to translation in that direction near extension."
+    },
+    {
+      "id": "q5730",
+      "selected": "D",
+      "reason": "Persistently low alkaline phosphatase with fragility fractures, early tooth loss and high PLP supports hypophosphatasia. Reduced tissue-nonspecific alkaline phosphatase prevents normal extracellular dephosphorylation of PLP."
+    },
+    {
+      "id": "q5731",
+      "selected": "A",
+      "reason": "A response in a patient with residual alanine:glyoxylate aminotransferase protein is compatible with cofactor responsiveness; B6 cannot provide a missing enzyme protein. The unchanged intake and filtration and total excretion outcome oppose dilution and renal retention alternatives."
+    },
+    {
+      "id": "q5732",
+      "selected": "A",
+      "reason": "The abnormality follows factor Va rather than the inactivating protein C. Most circulating factor V is produced by liver, so donor hepatic tissue can carry an inherited variant despite normal recipient leukocyte DNA before and after transplantation."
+    },
+    {
+      "id": "q5733",
+      "selected": "A",
+      "reason": "Tiny intramural flask-shaped contrast collections with pinhole mucus-containing openings are characteristic of dilated esophageal submucosal gland ducts. Large full-wall or pulsion diverticula and contrast-filled veins have different anatomy."
+    },
+    {
+      "id": "q5734",
+      "selected": "A",
+      "reason": "The prior binge-purge disorder at normal weight is bulimia nervosa. A current or prior bulimia diagnosis contraindicates bupropion because of seizure risk even with current normal electrolytes."
+    },
+    {
+      "id": "q5735",
+      "selected": "C",
+      "reason": "Multiple small sharply red punctate telangiectases on the lips together with a brain abscess of oral origin and hypoxemia suggest an HHT-associated pulmonary AV communication bypassing the normal pulmonary filter."
+    },
+    {
+      "id": "q5736",
+      "selected": "E",
+      "reason": "Recurrent short sterile meningitic episodes specifically after IVIg, with neutrophilic pleocytosis and preserved glucose, favor IVIg-associated aseptic meningitis."
+    },
+    {
+      "id": "q5737",
+      "selected": "E",
+      "reason": "Recurrent isolated HSV encephalitis with average screening immune studies fits impaired TLR3-dependent antiviral protection of the CNS."
+    },
+    {
+      "id": "q5738",
+      "selected": "A",
+      "reason": "Control newly synthesized output is 4.0 × 0.05 = 0.20 g. After ethanol it is 2.0 × 0.15 = 0.30 g, for an increase of 0.10 g."
+    },
+    {
+      "id": "q5739",
+      "selected": "A",
+      "reason": "At fixed driving pressure and position, reciprocal unilateral airflow changes with stable total flow imply a change in resistance in opposite directions. Alternating vascular congestion of turbinate tissue produces the physiological nasal cycle."
+    },
+    {
+      "id": "q5740",
+      "selected": "C",
+      "reason": "The cardiac slice shows gray-white scar along the posterior LV free wall. Fibrosis expands extracellular space for contrast and produces late enhancement."
+    },
+    {
+      "id": "q5741",
+      "selected": "E",
+      "reason": "The stool micrograph shows an intensely stained elongated pointed bipyramidal crystal with no internal parasite structures. Charcot-Leyden crystals arise from eosinophil galectin-10."
+    },
+    {
+      "id": "q5742",
+      "selected": "C",
+      "reason": "Both collections have a pathogen-to-fecal ratio of 0.20 despite halved volume-normalized concentrations. The ratios support dilution as an explanation without proving identical numbers of infected people."
+    },
+    {
+      "id": "q5743",
+      "selected": "B",
+      "reason": "Orthostatic headache, brain sag, meningeal enhancement and spinal extradural CSF imply low cranial CSF volume from a leak. Recumbent opening pressure can fall within its reference range on a single measurement."
+    }
+  ],
+  "styleComparison": {
+    "packet": 18,
+    "first": "q5704",
+    "last": "q5743",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 17,
+        "77to96": 5,
+        "97to127": 8,
+        "atLeast128": 10
+      },
+      "renderedStemBands": {
+        "atMost76": 18,
+        "77to96": 6,
+        "97to127": 7,
+        "atLeast128": 9
+      },
+      "answerOptions": {
+        "4": 21,
+        "5": 17,
+        "6": 2,
+        "7": 0
+      },
+      "authenticAcquisition": 6,
+      "originalRelationshipFigure": 0,
+      "inlineGraph": 0,
+      "stemResultsPanel": 4,
+      "multiColumnAnswer": 1,
+      "sectionedPatientChart": 0
+    },
+    "commissionedTargets": {
+      "packet": 18,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 31,
+        "6": 5,
+        "7": 0
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 1,
+        "standaloneStudyOrPopulation": 4
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 2
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5704",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "1fcb0f26daf3d56a137f8028f3aa5143f3cecbbeb368b96ab243e3bc668d6721",
+      "explanationDigest": "b3e366944bb4919dc91a23a08c900f617f25e7f8374d00ff81857f87e97ee1b3",
+      "sourceChecksDigest": "1f45b880a2bc89b69909d34556b5a83259641ff029db1a8d1350082586353bc6",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Calcium can screen or bridge negatively charged mucin segments and reduce their mutual repulsion. Reversible compaction at constant protein, water and pH supports an electrostatic effect rather than covalent synthesis, carbohydrate removal or secretion.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        54
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Reversibility under unchanged hydration and protein quantity isolates noncovalent ionic packing, consistent with the airway calcium chelation and postsecretory maturation studies. Cleavage and secretion could not promptly reverse in this cell-free system."
+    },
+    {
+      "id": "q5705",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "52c364bcb4957ca823701cb736352cc7869f68432c0653d7ec43926407373ef9",
+      "explanationDigest": "55e1c653cf7201696e19724e833fd7b83b49fdd08d04dcb6075a38098edab1ad",
+      "sourceChecksDigest": "52d79e31b40d92b6d8331c782796c62827c1d77fcdf4d5d3f9b2335a9e0d5f5b",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Acknowledge the practical burden and look for the center's accessible escort or suitable alternatives before exposing the patient to sedation. A waiver, unaided cab ride or decision deferred until after sedation cannot satisfy the actual post-sedation plan.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The facility specifies an escort distinct from transport. The options appropriately separate a waiver, a ride, premature sedation and a discussion of feasible approved alternatives with the patient and procedure team."
+    },
+    {
+      "id": "q5706",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "f71fdc65d4fb63e55e94b644e400637db4491fd32169512a697102b2641ab91a",
+      "explanationDigest": "bf37b751f551c83924015933fe5664d71a8710e48f0ce33eda988c486398a011",
+      "sourceChecksDigest": "2c3e9b00b7b9c68eb19416789e417079d52673abd03a0752431f18799828098f",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "At equal transmission retinal illumination depends on external light times area. An external intensity ratio of 5 squared over 3 squared is 25/9, approximately 2.78.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        237
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Checked compensation independently as (5/3)²=2.78 at constant transmission. The distractor values correspond to original and reciprocal diameter and area ratios, and ocular cohort references establish the relevance of the change."
+    },
+    {
+      "id": "q5707",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "e1915dfb513ca38b8792b3cfdcacf97d4c3cf8abaf02099f9d491f39fb981eac",
+      "explanationDigest": "ef2b830ff6a420b59ea1570ebd97a7ff816bc62277d1788b15b4b6d48e3a4bdc",
+      "sourceChecksDigest": "283b7376c84f57847d386f7b00cce8cc3fc8ab69129c65c5b2fed9dc95946c8f",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Exclude the atrialized portion at both phases: functional end-diastolic and end-systolic volumes are 100 and 57 mL. Their difference divided by the functional end-diastolic volume yields 43%.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        300
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Subtracting the atrialized segment in both phases gives an end-diastolic 100 mL and systolic 57 mL, hence 43%. The MRI evidence supports the functional boundary and the explanation properly distinguishes forward from volumetric output."
+    },
+    {
+      "id": "q5708",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "731a519f78aea858e84ef3fc7fc9595c9932b33dc115a5b441837ec16ab934af",
+      "explanationDigest": "fdd55f80e3a3cbf2552dbee5090311e3e692653d3899220e33be6990abb5decb",
+      "sourceChecksDigest": "3fd4ca8c4a2faa40178efc498d5d156bfa507b84baff53d462abebbf1f1b4e7b",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The studied original upper arm photograph shows many small follicle-centered red papules without pustules, blisters or purpura. The chronic extensor eruption suggests keratosis pilaris, with keratin plugging the follicular infundibulum.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        481
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I examined the real follicle-centered papules. Repeated discrete plugged papules without visible pustules, vesicles, bruising, or confluent eczema fit the cutaneous histology study. The photo has observable evidence for distinguishing the options."
+    },
+    {
+      "id": "q5709",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "0c9c5452707ff95652b54a45ed55af197ba92e80624284cb434c84904ce7a35a",
+      "explanationDigest": "d84d5893e5d1c53d73e57d6b8184381c0a54e2da112bae18a0159a2c5b62cef4",
+      "sourceChecksDigest": "1387639d40c69c4eec0397b0f372bf53d8971f4511a7569e543419875b22ff55",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "A clinical biopsy and optional storage of residual material for research are separate choices. Document the refusal of research storage without altering clinical handling, discarding required tissue or making care conditional on research consent.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        269
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The patient accepts clinical retention and expressly declines optional research storage. Consent and banking guidance support recording and following that choice; research, clinical retention and tissue destruction are appropriately distinguished."
+    },
+    {
+      "id": "q5710",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "bd3eca39a2fe211a5884f8b839334e03a7d05c5c09d588083613915956aa9f1a",
+      "explanationDigest": "d9333110e6cb28c07c8d928e97a01b92d0670064cdeb963158cf1578261d8b27",
+      "sourceChecksDigest": "24d6ad1a653eea31071457ff8a93219ebe2a33b61b6f3e3d9092b8551e0a1b12",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Equal independently demonstrated dilution means both measured fivefold increases reflect left-sided output. Excess ipsilateral cortisol raises the normalization denominator and masks genuine aldosterone lateralization. More right-side dilution or decreased left cortisol would not do so.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        354
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A second marker removes dilution as the cause of the discrepancy. A fivefold ipsilateral increase in both steroids masks aldosterone lateralization. The alternative-marker studies support this distinct limitation of the more familiar corrected ratio."
+    },
+    {
+      "id": "q5711",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "48dbe536cb7cc18c2904d8e7701ac650d06b705ce6a5bbe7b17ba23979c2a85c",
+      "explanationDigest": "7e6fb7cc20b22d747466884e13d706b95c2dd47d2596a4ee9f108f8fa8dd4c3b",
+      "sourceChecksDigest": "c806d392fddcddec974964bbec37c5dcbd290514321fd830b17b7a1dcb57d403",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The ovaries were outside the radiation field and ovulation is documented. Childhood radiation can limit uterine muscular and vascular development, explaining the later small poorly perfused uterus and impaired capacity for pregnancy despite functioning ovaries.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        634
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Documented ovarian activity with persistently reduced uterine volume and regional perfusion localizes the issue to the irradiated uterus. Childhood treatment cohorts support that separation; the other choices misplace the anatomic or hormonal defect."
+    },
+    {
+      "id": "q5712",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "0717630b7311d1b279f972a6272b741766ac11206b94b29aa0e275aab7bbb560",
+      "explanationDigest": "2796bb4ee5e26dd219bb61cf6c6cfdb2e17c542afdb1e8127d477c81cfacb4f0",
+      "sourceChecksDigest": "3c4aeada489a86520141706a9d41f577f9b293a7adcc2772877e6df1b12b5e6c",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Diffuse edema with fixed follicles produces peau d'orange after dermal lymphatic obstruction. Focal tethering over a mass in the first patient is the ligament process, as opposed to the diffuse second appearance.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        668
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Dermal lymphatic invasion explains broad edema tethered at follicles and ligament contraction explains localized dimpling. NCI and the breast pathology chapter support why ducts, nerve involvement and nipple fibrosis yield different findings."
+    },
+    {
+      "id": "q5713",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "f464128e61ded6dab753059e9abb300bd52791b98bacd264283d493fcb05d3c8",
+      "explanationDigest": "10e430a3105151fb72b4b809054131343624448ab2f93dcb46ecd38e4743019f",
+      "sourceChecksDigest": "cb5184370ac534c491e3716a371e3363c5290d4ee7d632e6641f0672242e2e25",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Platelets lack RhD. Residual RhD-positive erythrocyte material in donor platelet units can evoke a rising anti-D titer in a D-negative recipient. Passive antibody, platelet HLA and platelet glycoproteins do not account for the specificity and persistence described.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        411
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "D antigen can enter via red-cell contaminants in platelet components, a clinical exposure established by the ADAPT study. Rising de novo anti-D is distinct from passive antibody, anti-HLA and platelet-specific responses."
+    },
+    {
+      "id": "q5714",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "094cd434698d3d34a585d263f2b01c233e16c9201ea1b9ad59098f3d075ea0c0",
+      "explanationDigest": "d11b6ffb306e188b2797783bb9e92386365aebf9c76f0777635f6be2e221c047",
+      "sourceChecksDigest": "9c790c9a67c973ecfb3a5ccfd20640244ae737f0d27035440017b2881737f2f7",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Rapid sunburn-like local erythema with a sharp opaque-band boundary after doxycycline supports light activation of drug and oxidative tissue injury. The timing and distribution do not fit IgE, immune complexes or allergy to the material that spared the skin.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        188
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Prompt burning at light-exposed borders on the initial course fits drug phototoxicity; the spared wristband contact area distinguishes contact allergy. Human phototesting and the tetracycline adverse-effect entry support the keyed mechanism."
+    },
+    {
+      "id": "q5715",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "f09578aca757782f59f39fbb252678a863d5f942187406a472ec11c039a37746",
+      "explanationDigest": "3f93a49df11b097d0cf260934ec74e5393b49f911eaad4a563ef6e01b2d29bb1",
+      "sourceChecksDigest": "207b36fde70ac176c4600c07d45577e015ba27a72129507a191ee95c9f765fd0",
+      "independentSolves": [
+        {
+          "report": "late-cells-report.json",
+          "reason": "The response requires existing erythroblasts completing terminal maturation. Selective erythroid aplasia removes those cells, whereas the other processes leave a marrow precursor population.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The final precursor-stage comparison identifies a marrow missing the very cells required for a late maturation response. Normal or expanded late precursors permit a response in principle; the ligand-trap experiment supports the distinction."
+    },
+    {
+      "id": "q5716",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "607b0f5d30f2699b11fd71c6a87f11a2e5ec0eee6bfabd6c90f772733148f628",
+      "explanationDigest": "a149297280c50311a0ab105991343e97ae1efe11ec5fb11f63fbea10a01fccd7",
+      "sourceChecksDigest": "7aaf1b4ef9e8dbcbe99d775deeea1b3f604b737828526ba918c1e1741a129209",
+      "independentSolves": [
+        {
+          "report": "changed-two-report.json",
+          "reason": "Covalent cleaved topo-II intermediates that can finish after drug removal localize the block to resealing DNA before enzyme release.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        445
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Covalent drug-stabilized topoisomerase-linked ends already demonstrate cleavage. Removing drug permits resealing. The agent-specific DNA-break evidence and printed drug mechanism distinguish the alternative replication or strand-binding mechanisms. The added final enzyme-release alternative would retain enzyme on already rejoined DNA. Stabilized still-severed DNA establishes failure of religation."
+    },
+    {
+      "id": "q5717",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "23f2f724db0e83d268d85a87b05b9f8a4b8920dd15424140b1dce8b06539688e",
+      "explanationDigest": "3a5eb3bd1066d9e4e560c2c9c3ad33e2a655e2d37b4900d0a4494088d5ac54a4",
+      "sourceChecksDigest": "7bd89c718dd6503f75a76e4a01637541f458da8ae7a3d0e162790ed561057d67",
+      "independentSolves": [
+        {
+          "report": "final-three-changes-report.json",
+          "reason": "At unchanged coronary blood flow, a new positive venous-minus-arterial concentration difference means that the heart added norepinephrine locally following an indirect terminal-releasing challenge. Increased sensitivity to an unchanged circulating level would not generate that gradient.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The revised transcardiac concentration result depends on local net norepinephrine release. Systemic input, net extraction and heart rate alone cannot establish donor-heart nerve recovery. The human post-transplant challenge supports the contrast."
+    },
+    {
+      "id": "q5718",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "d8fde5486f95bc944f3610a02411f164789824f59e173437983d923450c42453",
+      "explanationDigest": "e2237c03bf40e5ebac2032be31ae0898a0aa32d26eee1b0d5ab61b87d95faf03",
+      "sourceChecksDigest": "06ac472aace989312c136f2e56f9a2c0511a730f3122efcabe8e288e82d1725e",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Low free thyroxine with high TSH is primary hypothyroidism rather than central suppression, isolated binding-protein change or depression alone. Lithium can inhibit thyroid hormone production and release at a therapeutic concentration.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        592
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Low free T4 with high TSH indicates a primary thyroid defect, supported by longitudinal lithium cohorts. A therapeutic concentration does not exclude chronic endocrine effects. Binding protein, central failure and mood recurrence do not explain the pair."
+    },
+    {
+      "id": "q5719",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "629ccd68166f00e0c0ba860e2dda8f1bb1ea3f39adf1db347a9264522925ba4d",
+      "explanationDigest": "1e72e3a10a1f374c63044f233a1df03137af318dddd375d0d243be61f6db55ff",
+      "sourceChecksDigest": "c9458e0b40bb1878ea28c37298bb7eacd3ad8c781dc526f19fdaff4f992ab452",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Cord betamethasone is an active glucocorticoid omitted by the cortisol-specific assay. It can raise reporter signaling while negative feedback lowers fetal endogenous cortisol; low measured cortisol therefore does not imply low total agonist activity.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        353
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Placental transfer of the synthetic steroid separates a cortisol-specific measurement from total functional glucocorticoid activity. Placental and cord studies support ligand exposure with reduced endogenous hormone, while receptor loss fails the data."
+    },
+    {
+      "id": "q5720",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "8cef68d23edb6ef5450fc9a5c1964a36fe322b6c743624908182627e610ca77d",
+      "explanationDigest": "a76a8ef8447c3ae05629c4e0d074aec96b253e42753de5b0778ab262803e4c83",
+      "sourceChecksDigest": "68cdb8833797f7dd5527bd3d2eafcb0ca482ae017790feadf402b543870fd9db",
+      "independentSolves": [
+        {
+          "report": "changed-two-report.json",
+          "reason": "Cyclic cyst changes, estradiol rise, FSH feedback and difficult piecemeal oophorectomy support residual functional follicles at the operative site.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        648
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Periodic follicular imaging with reciprocally changing FSH after difficult incomplete removal supports functional ovarian tissue. The ovarian remnant ultrasound series supports this, whereas lymph, adrenal hormone and ectopic endometrial tissue do not explain it all. The added mature teratoma alternative could persist as a mass but does not reproduce follicle-like cycling in concert with estradiol and reciprocal FSH."
+    },
+    {
+      "id": "q5721",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "3b68e47aa175f27d59d98fb1555835a968f51b0199f0d1ba4eee42b5e574b9f4",
+      "explanationDigest": "077f2a710769e56de08b8b5d9354519c4f7400521470c8bd5ad64f5d1649020d",
+      "sourceChecksDigest": "2aad85782a5ccb83a96e6fee62476b1dac4472bbf7b0d83a5eefe333d752d48e",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "A thin perfused subcapsular rim despite complete lack of antegrade main renal artery contrast indicates collateral inflow via capsular arteries from surrounding vessels. Central parenchymal and medullary vessels would not yield the isolated peripheral pattern.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Global loss of renal perfusion with a thin viable capsular rim is explained by capsular collateral inflow, documented on CT. Downstream glomerular and medullary vessels cannot explain preservation around only the surface."
+    },
+    {
+      "id": "q5722",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "02f19b83f5b2ecf3e0a48f4f7aa0e1b42722369748af754b7d20a13b6274a5a0",
+      "explanationDigest": "791f63f9900e0d17f863c3238e743bb1eb8f49532359d886a0e2eedac87d71d4",
+      "sourceChecksDigest": "9bd167458e5eb1aa82b960d924308db83211ade454a969d07ed41c78a697efb4",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The genuine tracing shows narrow similar QRS complexes in a repeating short-long pattern with small preceding atrial deflections changing shape around premature beats. Conducted premature atrial complexes in bigeminy best fit, unlike ventricular ectopy, fibrillation or dropped conduction.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the atrial deflections before the early narrow beats. Regularly recurring conducted PACs explain the alternating intervals; irregular atrial fibrillation, independent atrial activity, dropped beats and ventricular ectopy have different timing."
+    },
+    {
+      "id": "q5723",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "e8aa74632af270b57d4ab5efaf77d6ed56e504e5612d7b66235c6a806f22a6be",
+      "explanationDigest": "730a663429ae54175d6b4f550865f52b2f3614e1aa88d49aa00bc876af9b9be1",
+      "sourceChecksDigest": "170a006587974118d7ba32817fa740ff49bd2ad348821b87a142c41ff3dd95e2",
+      "independentSolves": [
+        {
+          "report": "final-three-changes-report.json",
+          "reason": "The cells make the precursor, and basolateral add-back restores magnesium uptake. This locates the defect upstream of the responsive receptor/channel, in delivery of the ligand to the basolateral membrane.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Basolateral ligand restores magnesium transport despite the abnormal endogenous sided secretion. The family and epithelial studies support sorting failure with intact receptor and transport capacity; the intestinal, absent channel and global synthesis alternatives fail."
+    },
+    {
+      "id": "q5724",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "5ddc517a7883b5db3855e9311c60abbae7095a6353af8af94e25bfaaac06dffa",
+      "explanationDigest": "bfa3940eba62cabedefb0cf6f6dcdcca03dac49db190d81eb0b699597ed0e33c",
+      "sourceChecksDigest": "4d4263a594f486832c5ea0b7dc17575a519c672d06fbb163c12683778775fa7b",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The descending motor tracts remain ipsilateral through the lower medulla in this congenital wiring pattern. A left internal capsule infarct can therefore cause upper motor neuron weakness and an extensor plantar response on the left.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        522
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The specific tractogram establishes absence of the normal descending crossover. An ipsilateral upper motor neuron syndrome can follow a left capsular lesion, matching the documented clinical case. The other signs misplace the tract or use conventional crossing."
+    },
+    {
+      "id": "q5725",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "6bcad1cf671167ca9ea9bd3e6a3b36d3640d622b85e74f3f6fa15035f98104d5",
+      "explanationDigest": "ccbebb2c506346e1d7cdb8050984cf19741193afaff9c82e0abfa9c1e58fc805",
+      "sourceChecksDigest": "b5954639626e3a59564420af87326731ea56b54cbb39dd000a48aa10068cee95",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "All ECGs from a given patient must go to the same partition to assess first-time patients. Record-wise splits leak stable within-person features even if labels, demographics, geography and device distribution are balanced.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Allocation by whole patient addresses identity leakage across repeated tracings when the target is a new person. Class balance and rigor of the reference method cannot remove duplicate people, and the recording-level split guarantees overlap."
+    },
+    {
+      "id": "q5726",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "c2def963839559a8da587db1a15436cb7d5616ad8ffb2bd51a87e6fb939ed6dd",
+      "explanationDigest": "2780627546ff10f3068841b48c540c1a70634b91a989ff400e69a309be1a6067",
+      "sourceChecksDigest": "428170f900e9364d64cf907da9cae0959c075c149d9f979e138e87fec0a966cf",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The capable patient's current wish to delay details for a few days governs when no urgent decision is needed. Explain that waiting is reasonable, arrange the requested time, and ask whom he wishes included without presuming permission for separate disclosure to his sister.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        268
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "AMA guidance recognizes the capable patient's present request to defer nonurgent news, with a defined plan and revisiting urgent information. Prior routine and family interest do not authorize immediate discussion with others."
+    },
+    {
+      "id": "q5727",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "b286ebc6e3c4cad8ca84a6991ed4da17ca6c9fd549adaaf5d4ecb53d6d47e35c",
+      "explanationDigest": "9df111e3a43c2b88d36815dec902c59037681948e2c35932691c42b8f429e4a8",
+      "sourceChecksDigest": "ef069eacf471d8317c841297e79f4ff5fd996e96b223766959910d3008f2b081",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "After ophthalmic zoster, corneal hypoesthesia and a persistent relatively painless epithelial defect with full lid closure support neurotrophic keratopathy. Loss of sensory trophic support impairs epithelial repair despite intact protection by the lids.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "After zoster, underperception of a substantial nonhealing corneal epithelial defect despite complete closure supports sensory trophic failure, documented in human cohorts. Bacterial infiltration, exposure and pupillary innervation do not fit."
+    },
+    {
+      "id": "q5728",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "30c1c3686a081b9aeef65575a769fd8757dbe019be49ffab6314baa32f11231e",
+      "explanationDigest": "224dd834140634a463a40ea96e0941e07f649aa6952e594b912c87d3e5da89f2",
+      "sourceChecksDigest": "d5f113b8229e07347ca2a88d94762ea2662212086971b4d838caa97bed16fb7c",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The attenuated BCG lineage derives from M. bovis, which characteristically has intrinsic pyrazinamide resistance. The other listed drugs are not intrinsically excluded by that species identity alone.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The delayed vaccine-associated osteitis and characteristic baseline pyrazinamide nonsusceptibility are consistent with the pediatric clinical reports. The broader proposed intrinsic resistance claims for the other drugs do not follow from identifying the lineage."
+    },
+    {
+      "id": "q5729",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "49b155e1ee8773eb2a785c18f0e85b7bdcb336e595da342952b1457abb5972cb",
+      "explanationDigest": "b8ff70efa637b0c9ca6a6ab406d3da3cc2874094ce0db96957da69ed32036ecc",
+      "sourceChecksDigest": "b4c9369e6de9cb95bdf33317a3b4793382f5df9f038097fa5230a17f70150107",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The actual tangential film shows lateral displacement of the patella relative to the groove. The medial patellofemoral ligament provides a major static restraint to translation in that direction near extension.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I located the displaced patella and trochlea on the actual axial acquisition using the stated side orientation. The ligament restraining lateral displacement is the medial patellofemoral ligament. Cadaveric ligament studies and functional distinctions support each exclusion."
+    },
+    {
+      "id": "q5730",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "6d744e15e7b070a1ce3d1460fb48a722456126b7922d422c2c6904e89878b9c3",
+      "explanationDigest": "b965f4dfc5d5298b975fb4eabc4c97177f24cf7faee2d9a64317f0f9f697a6f9",
+      "sourceChecksDigest": "866dff9324d2d96e8202552c5a4e032395ade136f3945e695bb1ba56513bbbfb",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Persistently low alkaline phosphatase with fragility fractures, early tooth loss and high PLP supports hypophosphatasia. Reduced tissue-nonspecific alkaline phosphatase prevents normal extracellular dephosphorylation of PLP.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Persistently depressed alkaline phosphatase plus characteristic dental and fracture history supports hypophosphatasia. Decreased extracellular dephosphorylation fits raised PLP; the other proposed directions predict a lower substrate or contradict the documented activity."
+    },
+    {
+      "id": "q5731",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "90f7cf8f486e33b3a89327bfd58c6eea12a6327f18ef75cf1da75603db8fe332",
+      "explanationDigest": "4f89dd0f011bbc8bb7e0a4105aaa1c86dc71c7294759520e47f5024272f89d24",
+      "sourceChecksDigest": "6b7b5ec8d6746ce5b8253d92062fdb3a45d6e93864f4ae2cb8a03b3667d90daf",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "A response in a patient with residual alanine:glyoxylate aminotransferase protein is compatible with cofactor responsiveness; B6 cannot provide a missing enzyme protein. The unchanged intake and filtration and total excretion outcome oppose dilution and renal retention alternatives.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        66
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Human primary hyperoxaluria data support a variable B6 response when residual responsive protein remains. The distinct comparison asks about restoring effective enzyme function, while timed total output, diet controls and stable filtration exclude proposed alternatives."
+    },
+    {
+      "id": "q5732",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "fc7c033074b29164894b14c307ec1cdf214e098fabb6f6d7bcade9a942941ab2",
+      "explanationDigest": "264e84bfc60ec0cf0278d80a53d39bb2628dc0a5dc97cecf62fb97204a20ba5f",
+      "sourceChecksDigest": "2121cdbea7598b4111029970d82f35dff3efc913deeee3f98831e5c4e4d1dc0b",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The abnormality follows factor Va rather than the inactivating protein C. Most circulating factor V is produced by liver, so donor hepatic tissue can carry an inherited variant despite normal recipient leukocyte DNA before and after transplantation.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        419
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The abnormality follows the factor V substrate, not the anticoagulant. The transplanted liver produces the new circulating protein; two reports document graft-acquired resistance. Hair and leukocyte DNA need not match the liver allograft."
+    },
+    {
+      "id": "q5733",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "5c64e0c873d450ccea4976fa5ff22c6fd50e90df6386b10dc54bf43b59cff0ca",
+      "explanationDigest": "a87237c5d86d097349f00201767eb369bdb6d944fd0a249a3c3fc6b2a85dabe0",
+      "sourceChecksDigest": "55db47a3e53d2bae7b5441e7ee711af87b06959f76f82a352cd21ec0530176d0",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Tiny intramural flask-shaped contrast collections with pinhole mucus-containing openings are characteristic of dilated esophageal submucosal gland ducts. Large full-wall or pulsion diverticula and contrast-filled veins have different anatomy.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Multiple small contrast-filled intramural flask-like outpouchings at openings containing mucus correspond to dilated submucosal gland ducts. Radiographic/pathologic evidence distinguishes them from varices, a large traction pouch or a Zenker diverticulum."
+    },
+    {
+      "id": "q5734",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "5bfc33844bca39d82ddc94128c7ace7c98d98878a8af5a4e9b3b2dbe920ec0b6",
+      "explanationDigest": "70084e20162fa1c83e138180b811491bd05751d783db59b1e23b0a9e49a0a881",
+      "sourceChecksDigest": "529380207846e63db1fbe957417e8adc4a8a86313aa31e28ad80ea9339bdb163",
+      "independentSolves": [
+        {
+          "report": "final-three-report.json",
+          "reason": "The prior binge-purge disorder at normal weight is bulimia nervosa. A current or prior bulimia diagnosis contraindicates bupropion because of seizure risk even with current normal electrolytes.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        584
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The FDA label includes prior as well as active bulimia. The remote characteristic binge–purge history thus matters despite normal current electrolytes. The SSRI and weight-change distractors do not have this same contraindication."
+    },
+    {
+      "id": "q5735",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "da15e15f37e99682815f64fcfe21477560087e08bbc3871239d9ae211d60bd5c",
+      "explanationDigest": "b9f327a8acb870fba5bc2fdc098dc51b09851e124fe08e7798caab89b8218790",
+      "sourceChecksDigest": "01082eea0cd497be123ae3e29878961fb7ed9e228572e89e23280c3e157d3e4a",
+      "independentSolves": [
+        {
+          "report": "final-three-report.json",
+          "reason": "The photograph shows multiple punctate red telangiectatic lesions on the vermilion and adjacent skin. Together with otherwise unexplained brain abscess and hypoxemia these suggest a pulmonary arteriovenous malformation in hereditary hemorrhagic telangiectasia. The intrapulmonary shunt bypasses capillary filtration of circulating oral bacteria.",
+          "pick": "C"
+        },
+        {
+          "report": "options-clinical-report.json",
+          "reason": "Multiple small sharply red punctate telangiectases on the lips together with a brain abscess of oral origin and hypoxemia suggest an HHT-associated pulmonary AV communication bypassing the normal pulmonary filter.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        320
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the genuine lip telangiectasias. An associated pulmonary arterial-to-venous connection can bypass pulmonary filtration and embolize into the brain, documented clinically. The alternative intracardiac and pulmonary processes do not explain the lesion pattern."
+    },
+    {
+      "id": "q5736",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "bab8b3a32b5bd797cf7283d9bd8ec5046a6d031e171bcbaad46471fcf2ae591a",
+      "explanationDigest": "280bc28bbf0339e413e4ebae59fd3bb58e3f2076738630748a1fe53e8f014126",
+      "sourceChecksDigest": "debf8953a632c08c0e132400695efef3bf4a9499e5e671b82362035e4a72cba2",
+      "independentSolves": [
+        {
+          "report": "options-clinical-report.json",
+          "reason": "Recurrent short sterile meningitic episodes specifically after IVIg, with neutrophilic pleocytosis and preserved glucose, favor IVIg-associated aseptic meningitis.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Repeated sterile pre-antibiotic neutrophilic meningitis shortly after separate IVIG doses supports an infusion-associated aseptic reaction. The series documents the syndrome. The distractors fail the time course or the inflammatory meningeal findings. The new enterovirus option is clinically plausible even with early neutrophils. Current viral tests and recurrence tightly coupled to two infusions favor drug-associated meningeal inflammation."
+    },
+    {
+      "id": "q5737",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "93c06ca1f28f2bf7c8df67a8558561a674c5213eda110ce81bb97f10e84b801b",
+      "explanationDigest": "5289d5b7761c0a428e8df89d44f7fbedc8ab3dcd686ff2d871ed88699b701e2b",
+      "sourceChecksDigest": "1a6abf3255e17925913d0b59087790c332f680b104477bc0d8db709b36904acb",
+      "independentSolves": [
+        {
+          "report": "options-clinical-report.json",
+          "reason": "Recurrent isolated HSV encephalitis with average screening immune studies fits impaired TLR3-dependent antiviral protection of the CNS.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        97
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Recurrent virologically confirmed HSV encephalitis with an otherwise narrow infectious phenotype matches human TLR3 deficiency reports. The alternatives imply broader adaptive, oxidative or terminal complement defects inconsistent with the immunologic findings. The revised TLR3 wording fits its narrow human HSV susceptibility and the alternatives describe broader adaptive, oxidative or complement deficits incompatible with the panel."
+    },
+    {
+      "id": "q5738",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "84f279d3bfd09c9e5bcfb50bc319062d0a4ffe52c42c7f749ff37e759e915036",
+      "explanationDigest": "66fc59d3ffb873ccee53332949195c9191fb14948fdf664756f9a7edccc86e1e",
+      "sourceChecksDigest": "4c3ac0438b3882506b332996c440662eac7b416f4a880725ff1a04e8c5ab9098",
+      "independentSolves": [
+        {
+          "report": "final-three-report.json",
+          "reason": "Control newly synthesized output is 4.0 × 0.05 = 0.20 g. After ethanol it is 2.0 × 0.15 = 0.30 g, for an increase of 0.10 g.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Independent calculation yields 0.30 minus 0.20 g, or 0.10 g, after separately accounting for each period’s total secretion. The alternative calculations confuse fraction, final quantity and change, consistent with the distinctions made by the tracer study."
+    },
+    {
+      "id": "q5739",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "f3c0cc5f3dbbeca22519d46acdc9d25d5614c2e3c27fdf498611fd66fcfd4826",
+      "explanationDigest": "86bfd5f110e321098219b5930d7d069bc1924f1d5fbfcde01f2b16a3a9cd7859",
+      "sourceChecksDigest": "21bc8003fcdc6ff16624a021890743dbb3f76657952a809408c6f7507526754d",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "At fixed driving pressure and position, reciprocal unilateral airflow changes with stable total flow imply a change in resistance in opposite directions. Alternating vascular congestion of turbinate tissue produces the physiological nasal cycle.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "At constant imposed pressure, reciprocal cyclic flows indicate alternating resistance. Human nasal cycle observations support changing mucosal congestion; fixed asymmetry, a bilateral process and a common driving-pressure change do not explain reversal."
+    },
+    {
+      "id": "q5740",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "ad976dde6569400bdbca6b1cae55e2cc55a417f2eef738881e9631f2715f1413",
+      "explanationDigest": "4cc2cd33841c8881c7d5ce2b940d03c93e0303a18b1d6dee021b2138d5ba7758",
+      "sourceChecksDigest": "0fb40faed439443a28da3687eaa9044db5a16d13f39949dc68c560da114226d9",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "In the actual transverse slice a pale region interrupts posterior LV muscle below the left-sided cavity. Fibrous replacement expands extracellular distribution volume of contrast, generating delayed enhancement. This determines both a location and a tissue property.",
+          "pick": "C"
+        },
+        {
+          "report": "options-clinical-report.json",
+          "reason": "The cardiac slice shows gray-white scar along the posterior LV free wall. Fibrosis expands extracellular space for contrast and produces late enhancement.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        308
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I examined the section and localized pale scar to the posterior thick ventricular wall. Extracellular contrast has greater distribution volume in replacement fibrosis, supported by chronic infarct comparisons; other combinations are wrong in site or compartment."
+    },
+    {
+      "id": "q5741",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "4506ed951a835de5a6c614bb4cf586e49d4c0cfb1bd8fb9f4e2a2cd7a7cdc572",
+      "explanationDigest": "eb9e54a1f21bf30f047619ef0d871a01dfedf3a4c0116b9217146241f06b195d",
+      "sourceChecksDigest": "4b0032d421d962fb33f805a2ada4a002a80e12ef6aaa541c29bf66f6434b98a6",
+      "independentSolves": [
+        {
+          "report": "options-clinical-report.json",
+          "reason": "The stool micrograph shows an intensely stained elongated pointed bipyramidal crystal with no internal parasite structures. Charcot-Leyden crystals arise from eosinophil galectin-10.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The actual CDC field contains a solid bipyramidal Charcot–Leyden crystal, distinct from a cyst or egg with internal structures. Evidence of eosinophil breakdown supports a host product and does not establish a particular parasitic diagnosis. The added plant cellulose alternative lacks the regular sharply bipyramidal outline present in this actual micrograph. Galectin-rich eosinophil crystallization remains supported."
+    },
+    {
+      "id": "q5742",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "4db50e8ae3b063e4a84c0644a9446526546101c9335d3d15f865b2061277fc64",
+      "explanationDigest": "c978ac55b3550dfe9aa95f08dfbab5b63f4eec6261e4bf2cd8562cdef969ff99",
+      "sourceChecksDigest": "11a71487d31e8cc971bfc54063839556cd3607feab06df14de96e7555a1ec94f",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Both collections have a pathogen-to-fecal ratio of 0.20 despite halved volume-normalized concentrations. The ratios support dilution as an explanation without proving identical numbers of infected people.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Both marker and target concentration are halved, keeping their ratio at 0.20. The human-waste-normalization report supports interpreting dilution, while population size, infection prevalence and individual shedding are not separately identified."
+    },
+    {
+      "id": "q5743",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "100b08d1c72eaca587dc8ae75a104fcc311529eadd87f678f890ee226d42a65f",
+      "explanationDigest": "7eb8f4826ef454121e9e295f8a9573699bac22ce06c80120ccdc7428b4b687fa",
+      "sourceChecksDigest": "97cf8a7d57072f4d0736c0af6bfd9255dfacb1e45bed7b4ba114c1ebaf9a12de",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Symptoms and sagging with a spinal extradural CSF collection indicate a spinal leak; tissue displacement is related to diminished CSF volume. A single recumbent opening pressure may be in range and does not negate that evidence.",
+          "pick": "B"
+        },
+        {
+          "report": "options-clinical-report.json",
+          "reason": "Orthostatic headache, brain sag, meningeal enhancement and spinal extradural CSF imply low cranial CSF volume from a leak. Recumbent opening pressure can fall within its reference range on a single measurement.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Orthostatic symptoms, brain sag and an extradural collection support spinal CSF volume loss. The clinical cohort documents conventionally normal opening pressures in established cases; one recumbent pressure cannot disprove this mechanism."
+    }
+  ]
+}
