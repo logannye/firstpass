@@ -1,0 +1,259 @@
+{
+  "range": [
+    4227,
+    4266
+  ],
+  "reviewedRevision": "d5212feeb6130b1d1ce83a6ff0f331877d2e3ae3",
+  "reviewedAt": "2026-11-19T07:13:54Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "dc54bbd17aecc099d9db1e0768bafab0c712443306701e3261e29026f44f3671",
+  "sourceChecks": {
+    "total": 237,
+    "printedFirstAidPage": 155,
+    "caseOrSupplementalSource": 82
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 60,
+    "quartiles": [
+      94,
+      110,
+      132
+    ],
+    "maximum": 177,
+    "optionMedian": 9,
+    "choices": {
+      "5": 31,
+      "4": 6,
+      "6": 3
+    },
+    "figures": 3,
+    "tables": 5,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "multisystem": 4,
+      "reproductive-endocrine": 5,
+      "human-development": 1,
+      "biostat-epi": 2,
+      "respiratory-renal": 5,
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "social-sciences": 3,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "gastrointestinal": 3
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q4227",
+      "selected": "D",
+      "reason": "The matched untreated lot establishes 100 units initially, so 20 are lost before milling after parboiling. Untreated milling retains 22%, which would give 17.6 units from 80. Actual edible recovery of 52 therefore exceeds that prediction by 34.4 units."
+    },
+    {
+      "id": "q4228",
+      "selected": "C",
+      "reason": "Placental Fc-receptor transport favors intact IgG1. The PEGylated Fab lacks the Fc region, so neonatal infliximab far exceeds certolizumab relative to their abundant maternal levels."
+    },
+    {
+      "id": "q4229",
+      "selected": "B",
+      "reason": "I traced the dark squamous surface into a rounded tongue contiguous with one wall of the folded pale glandular lumen. There is no irregular infiltration into the adjacent stroma. Upper-level mitoses distinguish HSIL from metaplasia."
+    },
+    {
+      "id": "q4230",
+      "selected": "B",
+      "reason": "The back falls from 400/100=4 to 300/100=3 units per gland. Thigh output remains 240/80=180/60=3."
+    },
+    {
+      "id": "q4231",
+      "selected": "C",
+      "reason": "X retains 50 pressures above threshold. All four values round to 140 and qualify at Y, yielding 100 positive results and an excess of 50."
+    },
+    {
+      "id": "q4232",
+      "selected": "C",
+      "reason": "Bilateral peripheral cortical collections and high-grade staphylococcal bacteremia after a skin infection favor bloodborne renal seeding, with abscess drainage into urine."
+    },
+    {
+      "id": "q4233",
+      "selected": "D",
+      "reason": "Local ipratropium blocks the left pupillary sphincter muscarinic receptors, preventing constriction after pilocarpine, while the normal control eye constricts."
+    },
+    {
+      "id": "q4234",
+      "selected": "B",
+      "reason": "Isolated abrupt hypotension that resolves promptly with discontinuation, potentiated by ACE inhibition, fits a hypotensive reaction without fever, hemolysis or pulmonary infiltrates."
+    },
+    {
+      "id": "q4235",
+      "selected": "C",
+      "reason": "Glomerular loss of iron-bound transferrin can exceed the measured increase in hepatic synthesis and deplete iron stores over time."
+    },
+    {
+      "id": "q4236",
+      "selected": "E",
+      "reason": "Brief triggered shuddering with preserved interaction and immediate recovery suggests benign shuddering attacks, with muscle artifact but no ictal EEG change."
+    },
+    {
+      "id": "q4237",
+      "selected": "D",
+      "reason": "A1c reflects preceding glycemia and does not require fasting. Explaining this resolves the avoidable bus and meal conflict while preserving the intended test."
+    },
+    {
+      "id": "q4238",
+      "selected": "C",
+      "reason": "The clinic's authorized assignment to an appointment system and the individual patient's voluntary blood donation have separate consent arrangements. Her ordinary appointments may continue if she declines the optional draw. Neither the director's signature, deidentification, nor an opt-out substitutes for her component-specific choice."
+    },
+    {
+      "id": "q4239",
+      "selected": "A",
+      "reason": "IL-6 receptor blockade diminishes hepatocyte induction of acute-phase proteins and explains low CRP despite culture-confirmed infection. A brief exposure does not target the separate C5a receptor-mediated neutrophil chemotaxis pathway."
+    },
+    {
+      "id": "q4240",
+      "selected": "D",
+      "reason": "The actual yellowish mound is on the nasal conjunctiva and stops short of corneal extension. A pterygium can extend over the limbus and distort curvature."
+    },
+    {
+      "id": "q4241",
+      "selected": "A",
+      "reason": "Absolute LV mass and BSA each fall 10%, keeping their quotient at ~81.8 g/m² at both visits. Adult height is fixed so a height-based index falls."
+    },
+    {
+      "id": "q4242",
+      "selected": "C",
+      "reason": "A fixed false belief emerged after raising pramipexole and resolved on reduction, with otherwise stable neurologic status, supporting medication-related psychosis."
+    },
+    {
+      "id": "q4243",
+      "selected": "C",
+      "reason": "With MCP extension the intrinsics are stretched, restricting passive PIP flexion. MCP flexion relaxes them and restores the arc, unlike a fixed PIP capsular contracture."
+    },
+    {
+      "id": "q4244",
+      "selected": "C",
+      "reason": "At 1.20-fold secretion and 1.60-fold peripheral AUC, effective clearance is 1.20/1.60=0.75 of baseline, a 25% decrease."
+    },
+    {
+      "id": "q4245",
+      "selected": "D",
+      "reason": "Summer painful ankle ulceration with atrophie blanche and small vessel hyaline change plus fibrin thrombi and little inflammation is livedoid vasculopathy."
+    },
+    {
+      "id": "q4246",
+      "selected": "E",
+      "reason": "At 275 ms after beat 1 only Y has recovered (250 ms), whereas after beat 2 only X has (245 ms), reversing the available site from beat to beat."
+    },
+    {
+      "id": "q4247",
+      "selected": "D",
+      "reason": "Each folded Fab keeps its monovalent affinity, but two separate Fab molecules cannot bridge antigen-bearing beads like a covalently connected bivalent antibody."
+    },
+    {
+      "id": "q4248",
+      "selected": "A",
+      "reason": "ENaC blockade reduces electrogenic sodium uptake, making the lumen less negative and decreasing the electrical drive for potassium secretion under matched delivery and aldosterone."
+    },
+    {
+      "id": "q4249",
+      "selected": "A",
+      "reason": "Terminal loss with progressive, head-to-head regional amplification and absent telomere favors breakage–fusion–bridge cycles; a dicentric chromatid bridge during anaphase supports that mechanism."
+    },
+    {
+      "id": "q4250",
+      "selected": "D",
+      "reason": "Both white bars reach 15 seconds; surface pH normalizes at 75 versus 180 seconds. Exchanging equal volumes with more bicarbonate should shorten the post-clearance acid interval through buffering."
+    },
+    {
+      "id": "q4251",
+      "selected": "E",
+      "reason": "The central bone bridge tethers growth locally. The untreated open portions of the plate can still elongate after excess retinol exposure ends, but correction of the exposure will not restore cartilage across the existing bridge."
+    },
+    {
+      "id": "q4252",
+      "selected": "C",
+      "reason": "Opposed-phase signal drops in the mediastinum while muscle remains 100. Fat and water coexist microscopically in rebound thymic tissue, which also fits the shape and timing."
+    },
+    {
+      "id": "q4253",
+      "selected": "B",
+      "reason": "After the somatic cremaster pathway is impaired, scrotal wrinkling persists through sympathetic contraction of dartos smooth muscle."
+    },
+    {
+      "id": "q4254",
+      "selected": "D",
+      "reason": "The patient explicitly relies on a tracing of her own heart rate. Correcting that misunderstanding and communicating the confirmed death clearly and compassionately directly answers her."
+    },
+    {
+      "id": "q4255",
+      "selected": "C",
+      "reason": "Willingness to leave with an unfamiliar adult without checking back despite a secure selective attachment is inappropriate social approach after deprivation."
+    },
+    {
+      "id": "q4256",
+      "selected": "E",
+      "reason": "About 14% weight loss, oliguria, concentrated sodium-poor urine and hypernatremia indicate markedly inadequate milk transfer rather than ongoing renal or GI losses."
+    },
+    {
+      "id": "q4257",
+      "selected": "E",
+      "reason": "The serpiginous veins coincide with the smooth biliary indentations. Chronic portal vein occlusion can recruit peribiliary collaterals that obstruct the extrahepatic ducts."
+    },
+    {
+      "id": "q4258",
+      "selected": "D",
+      "reason": "The matched incremental glucose curves compare the magnitude and duration of the excursion. Hemolysis shortens the glycated erythrocyte averaging period and neither glycated protein can resolve a single meal."
+    },
+    {
+      "id": "q4259",
+      "selected": "A",
+      "reason": "The typed genital lesion plus interval HSV-1 seroconversion support a first episode of newly acquired genital HSV-1. HSV-2 IgG was already present at the first visit. The tests cannot identify which partner transmitted the virus."
+    },
+    {
+      "id": "q4260",
+      "selected": "C",
+      "reason": "A left lateral medullary graviceptive deficit produces an ipsiversive ocular tilt reaction and a leftward tilt of perceived vertical even with the head upright."
+    },
+    {
+      "id": "q4261",
+      "selected": "C",
+      "reason": "Single cells and clusters of up to four at the invasive front qualify as buds, giving X twelve and Y three. The larger clusters and central gland percentage do not enter the count."
+    },
+    {
+      "id": "q4262",
+      "selected": "C",
+      "reason": "Unfortified goat milk with little complementary food, megaloblastosis, elevated homocysteine and normal methylmalonic acid fit folate deficiency and impaired dTMP production."
+    },
+    {
+      "id": "q4263",
+      "selected": "C",
+      "reason": "Predicted spending can be low because barriers limit healthcare use despite high clinical need. This explains the score and offers an immediate review based on her symptoms and access."
+    },
+    {
+      "id": "q4264",
+      "selected": "A",
+      "reason": "The muscle relaxes slowly after electrical activity has stopped, especially after rapid effort or cold. This points to impaired calcium reuptake in Brody myopathy, with preserved glycolysis and electrically silent contractures."
+    },
+    {
+      "id": "q4265",
+      "selected": "A",
+      "reason": "A reproducibly alkaline, low-glucose neutrophilic effusion points to local generation of base in an infected space. Proteus produces urease; increased pleural ammonia relative to plasma would fit the direction of the pH change."
+    },
+    {
+      "id": "q4266",
+      "selected": "C",
+      "reason": "The inhibitor that cannot attach to fibrin washes out. It still inhibits soluble plasmin normally but supplies less local inhibition when plasmin is later added to the washed clot."
+    }
+  ]
+}
