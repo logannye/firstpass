@@ -1,0 +1,259 @@
+{
+  "range": [
+    4107,
+    4146
+  ],
+  "reviewedRevision": "7e4d2b989fe8fbe7c020bf56bcb498c5aeaa90e5",
+  "reviewedAt": "2026-11-19T06:09:54Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "ed7058035f0c3bebf187d7a828af71b8f6ddd1027d6eb8de59d7e8db8dafefa4",
+  "sourceChecks": {
+    "total": 240,
+    "printedFirstAidPage": 111,
+    "caseOrSupplementalSource": 129
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 52,
+    "quartiles": [
+      73,
+      86,
+      111
+    ],
+    "maximum": 145,
+    "optionMedian": 9.0,
+    "choices": {
+      "4": 3,
+      "5": 34,
+      "6": 3
+    },
+    "figures": 4,
+    "tables": 1,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 28,
+      "patient-care-diagnosis": 7,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "respiratory-renal": 5,
+      "behavioral-nervous": 6,
+      "social-sciences": 3,
+      "multisystem": 4,
+      "gastrointestinal": 2,
+      "reproductive-endocrine": 6,
+      "msk-skin": 3,
+      "blood-immune": 4,
+      "biostat-epi": 2,
+      "cardiovascular": 4,
+      "human-development": 1
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 3
+  },
+  "blindReview": [
+    {
+      "id": "q4107",
+      "selected": "B",
+      "reason": "Under comparable measured flow the left pressure drop is 31 mm Hg versus 6 mm Hg on the right, implying higher effective left resistance despite the visual diameters."
+    },
+    {
+      "id": "q4108",
+      "selected": "C",
+      "reason": "Bilateral paramedian thalamic strokes with a small rostral midbrain extension fit occlusion of a single artery of Percheron arising from one proximal posterior cerebral artery. Preserved basilar apex and deep venous opacification, plus absence of a broader posterior circulation distribution, support that local perforator territory."
+    },
+    {
+      "id": "q4109",
+      "selected": "D",
+      "reason": "Direction-changing geotropic horizontal nystagmus on supine roll suggests horizontal-canal canalithiasis. The excitatory, stronger right-ear-down response localizes the involved side."
+    },
+    {
+      "id": "q4110",
+      "selected": "B",
+      "reason": "Observed survival is relative survival times expected survival, 0.80 × 0.90 = 0.72."
+    },
+    {
+      "id": "q4111",
+      "selected": "A",
+      "reason": "Recurrent bacteremia with new focal aortic wall bulging and inflammation in a diseased atherosclerotic artery identifies persistent endovascular infection."
+    },
+    {
+      "id": "q4112",
+      "selected": "D",
+      "reason": "The expected count is 30 × .60 + 50 × .24 + 20 × .05 = 31."
+    },
+    {
+      "id": "q4113",
+      "selected": "A",
+      "reason": "In the actual trichrome field broad branching blue fibrous bands enclose islands of liver parenchyma. Similar architecture across two cores favors advanced remodeling with nodules; normal albumin, INR and platelets do not rule this out. This looks neither like isolated fatty change nor nodular regeneration without scar."
+    },
+    {
+      "id": "q4114",
+      "selected": "D",
+      "reason": "A current clear refusal of an optional research interview should stop the procedure despite surrogate permission and prior assent."
+    },
+    {
+      "id": "q4115",
+      "selected": "D",
+      "reason": "The anterior pocket drains while a discordant, culture-positive, low-pH posterior pocket persists, indicating loculation and restricted communication."
+    },
+    {
+      "id": "q4116",
+      "selected": "C",
+      "reason": "Severe growth restriction, very early nonketotic insulin-deficient hyperglycemia, macroglossia and umbilical hernia followed by remission are classic for transient neonatal diabetes due to 6q24 overexpression. An activating potassium-channel variant is a relevant neonatal differential, but the onset, syndromic clues and spontaneous remission favor 6q24."
+    },
+    {
+      "id": "q4117",
+      "selected": "C",
+      "reason": "A proximal ulnar lesion also weakens the medial FDP, reducing distal interphalangeal flexion in the ring and little fingers and thereby reducing the claw despite broader injury."
+    },
+    {
+      "id": "q4118",
+      "selected": "E",
+      "reason": "The actual active-force curves reach the same force maximum, but the lengthened-position fiber must be about 50 mm rather than 40 mm long at that maximum. Equal peak sarcomere lengths imply more sarcomeres end to end. Parallel addition would change force, and the isolated-fiber, passive-subtracted measurement does not support tendon stiffness."
+    },
+    {
+      "id": "q4119",
+      "selected": "D",
+      "reason": "Lacunar enlargement deep in cortex followed by new mineral on the same walls indicates perilacunar remodeling by resident osteocytes rather than surface-only osteoclastic resorption."
+    },
+    {
+      "id": "q4120",
+      "selected": "C",
+      "reason": "The office’s earlier notification is documented. Acknowledge the specific error, take responsibility for correcting reminders and offer to confirm the correction rather than asking the widow to troubleshoot."
+    },
+    {
+      "id": "q4121",
+      "selected": "C",
+      "reason": "The capillary-to-airspace pressure gradients are 25, 20, 40, 25 and 10 mm Hg. The 30 minus minus-10 condition maximizes transmural stress at matched lung volume and is most likely to disrupt the alveolar capillary barrier."
+    },
+    {
+      "id": "q4122",
+      "selected": "E",
+      "reason": "The neoplastic cells have B-cell identity, while CD31 marks the lining around them. Predominantly intraluminal large B-cell growth can cause skin lesions and cerebral ischemia without bulky nodal disease."
+    },
+    {
+      "id": "q4123",
+      "selected": "B",
+      "reason": "En-face mapping directly covers more inked marginal surface and can capture a tongue between negative spaced perpendicular planes."
+    },
+    {
+      "id": "q4124",
+      "selected": "C",
+      "reason": "CD138-positive cells in endometrial stroma with eccentrically placed nuclei and a perinuclear hof are plasma cells and support chronic endometritis. Glandular CD138 alone is insufficient."
+    },
+    {
+      "id": "q4125",
+      "selected": "D",
+      "reason": "Antibody interaction occurs, but the ABO-incompatible graft remains functional without microvascular injury. Isolated C4d positivity is consistent with accommodation."
+    },
+    {
+      "id": "q4126",
+      "selected": "E",
+      "reason": "At unchanged GFR, clearance/GFR falls from 0.24 to 0.15; thus the reabsorbed fraction rises from 0.76 to 0.85 when tubular secretion is negligible."
+    },
+    {
+      "id": "q4127",
+      "selected": "D",
+      "reason": "Initial attrition contributes 30; among 170 tolerators another 170 × 10/85 = 20 would discontinue, so 50/200, or 25%."
+    },
+    {
+      "id": "q4128",
+      "selected": "C",
+      "reason": "The 40-percentage-point difference in smoking prevalence contributes 0.4 × 4 = 1.6 percentage points. Removing this from observed 5 leaves 3.4 points."
+    },
+    {
+      "id": "q4129",
+      "selected": "B",
+      "reason": "The randomized trial observed fewer recurrences among previously ill patients in remission. Its participants were not unaffected relatives and its endpoint was relapse, so it cannot establish the effect on first-episode risk in a healthy sibling. Comparable injection attendance does not establish a particular component mechanism."
+    },
+    {
+      "id": "q4130",
+      "selected": "E",
+      "reason": "The infant’s epithelial cells and granulocytes have allele 3, whereas CD3 cells carry noninherited maternal allele 2. Maternal engraftment reconciles measured T-cell numbers with low neonatal output."
+    },
+    {
+      "id": "q4131",
+      "selected": "B",
+      "reason": "Marked inspiratory tracheobronchomegaly with recesses between rings, expiratory collapse and secretion retention supports Mounier–Kuhn syndrome."
+    },
+    {
+      "id": "q4132",
+      "selected": "C",
+      "reason": "Replacing monounsaturated oleate with arachidonate adds double bonds and vulnerable bis-allylic links capable of sustaining peroxidation."
+    },
+    {
+      "id": "q4133",
+      "selected": "C",
+      "reason": "Matching the number of reported urges isolates their frequency, while a lower proportion followed by motion isolates reduced expression conditional on an urge."
+    },
+    {
+      "id": "q4134",
+      "selected": "E",
+      "reason": "After recovery from treated HSV disease, the subacute choreoathetoid/behavioral relapse with repeat negative viral testing and nonictal movements is characteristic of secondary neuronal surface autoimmunity."
+    },
+    {
+      "id": "q4135",
+      "selected": "B",
+      "reason": "The initial nonsuppression coincides with low measured dexamethasone, while matched adequate exposure suppresses cortisol. Phenytoin-induced metabolism accounts for a false positive initial test."
+    },
+    {
+      "id": "q4136",
+      "selected": "C",
+      "reason": "In the rendered graph maximal flow remains 2.8 but rest flow rises from 0.8 to 1.4; fractional flow used at rest rises, cutting flow reserve from 3.5 to 2."
+    },
+    {
+      "id": "q4137",
+      "selected": "A",
+      "reason": "The elevated measurement four hours after dosing and normal predose measurement are compatible with a transient calcium rise after an intermittent PTH analog."
+    },
+    {
+      "id": "q4138",
+      "selected": "A",
+      "reason": "The visual shows both sets of chordae converging on the same papillary muscle, restricting mitral opening. Flow during filling requires a higher atrial than ventricular pressure; little regurgitation and a normal aortic outflow argue against systolic alternatives."
+    },
+    {
+      "id": "q4139",
+      "selected": "D",
+      "reason": "Labeled cholic acid is no longer efficiently transformed in the colon, but supplied secondary bile acid still returns to bile. Decreased microbial dehydroxylation accounts for the specific loss."
+    },
+    {
+      "id": "q4140",
+      "selected": "D",
+      "reason": "At fixed regional flow fractions, higher SVC oxygen and unchanged coronary oxygen can coexist with lower mixed venous oxygen only if IVC oxygen decreases sufficiently."
+    },
+    {
+      "id": "q4141",
+      "selected": "B",
+      "reason": "The artery to the anterior and lateral LV originates from a slit near the other coronary ostium in the aorta, with an intramural/interarterial course. This identifies an anomalous left coronary from the right sinus."
+    },
+    {
+      "id": "q4142",
+      "selected": "D",
+      "reason": "Hemoglobin concentration falls despite increased total hemoglobin mass and intact iron stores; blood volume, specifically plasma volume, must have increased disproportionately."
+    },
+    {
+      "id": "q4143",
+      "selected": "A",
+      "reason": "An intact permeability barrier as cells cross and a transient doubly bounded compartment require assembly of the new basal seal before release of the existing luminal junctions."
+    },
+    {
+      "id": "q4144",
+      "selected": "A",
+      "reason": "Catecholamine-induced, adenosine-sensitive ventricular outflow tachycardia despite AV dissociation is consistent with triggered activity from delayed calcium-dependent afterdepolarizations."
+    },
+    {
+      "id": "q4145",
+      "selected": "E",
+      "reason": "An enlarged cystic placenta with thick-walled dilated fetal vessels, edematous stem villi, a diploid fetus and absence of trophoblastic hyperplasia favors placental mesenchymal dysplasia."
+    },
+    {
+      "id": "q4146",
+      "selected": "D",
+      "reason": "Labeled wound-edge cells enter the defect despite mitotic inhibition while dermal edges remain fixed. This directly demonstrates early coverage by migration of existing keratinocytes."
+    }
+  ]
+}
