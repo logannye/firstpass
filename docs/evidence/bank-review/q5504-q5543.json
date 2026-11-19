@@ -1,0 +1,1345 @@
+{
+  "range": [
+    5504,
+    5543
+  ],
+  "reviewedRevision": "767584706ef3b7e55ec73d6a1cf5f071f909d3d5",
+  "reviewedAt": "2026-11-19T21:30:29Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "890f81e67ced28f48b0b10e3619632fa40f4fe796a28ea1c28b02da1ae5653e3",
+  "sourceChecks": {
+    "total": 249,
+    "printedFirstAidPage": 160,
+    "caseOrSupplementalSource": 89
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 65,
+    "quartiles": [
+      94,
+      113,
+      132
+    ],
+    "maximum": 176,
+    "optionMedian": 7,
+    "choices": {
+      "5": 29,
+      "6": 10,
+      "4": 1
+    },
+    "figures": 2,
+    "tables": 0,
+    "labs": 0,
+    "competencies": {
+      "communication": 3,
+      "medical-knowledge": 25,
+      "practice-based-learning": 2,
+      "patient-care-diagnosis": 10
+    },
+    "systems": {
+      "social-sciences": 3,
+      "behavioral-nervous": 5,
+      "cardiovascular": 2,
+      "reproductive-endocrine": 7,
+      "biostat-epi": 2,
+      "blood-immune": 4,
+      "respiratory-renal": 6,
+      "human-development": 1,
+      "gastrointestinal": 4,
+      "multisystem": 4,
+      "msk-skin": 2
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q5504",
+      "selected": "C",
+      "reason": "When self-report cannot be obtained, note that fact and assess reproducible pain behaviors during rest and turning with a consistent instrument and family knowledge of baseline behavior."
+    },
+    {
+      "id": "q5505",
+      "selected": "B",
+      "reason": "Starting height rises from 3 to 4 mm. Relative decline equals (3−2.4)/3 and (4−3.2)/4, each 20%, so treatment improves initial amplitude without correcting the sequence decrement."
+    },
+    {
+      "id": "q5506",
+      "selected": "C",
+      "reason": "A non-length-dependent, partly asymmetric pure sensory deficit with reduced peripheral sensory potentials points to dorsal-root ganglia in pyridoxine toxicity. Isolated posterior column disease preserves sensory potentials."
+    },
+    {
+      "id": "q5507",
+      "selected": "C",
+      "reason": "A persists without acoustic transmission and remains at 0.2 ms; the acoustically dependent B moves by the measured additional 0.8 ms from 1.4 to 2.2."
+    },
+    {
+      "id": "q5508",
+      "selected": "D",
+      "reason": "F=Fa×Fg×Fh. With complete uptake and unchanged Fh=0.40, gut-wall escape increases from 0.20/0.40=0.50 to 0.32/0.40=0.80."
+    },
+    {
+      "id": "q5509",
+      "selected": "A",
+      "reason": "Preserved virilization and Müllerian remnants indicate AMH pathway failure. Reproducibly absent hormone suggests secretion failure in A, whereas active ligand on control cells suggests a target response defect in B."
+    },
+    {
+      "id": "q5510",
+      "selected": "B",
+      "reason": "Polymicrogyria is a cortical folding malformation produced during prenatal cortical development. A CMV urine result first obtained at 7 weeks cannot independently date infection."
+    },
+    {
+      "id": "q5511",
+      "selected": "E",
+      "reason": "With the 70 fully nested in the 90, union=90; disjoint lists give union=160, below the population ceiling of 200. No independence assumption is needed."
+    },
+    {
+      "id": "q5512",
+      "selected": "D",
+      "reason": "After many four-minute half-lives both intervals are effectively at steady state at a fixed clearance, so secretion is proportional to concentration. Remaining secretion is 80/200=40%."
+    },
+    {
+      "id": "q5513",
+      "selected": "A",
+      "reason": "The equal-volume pools yield 6, 10, 11, and 12 µg/mL, respectively. Only the first is below the positive cutoff; the second equals the inclusive cutoff and is therefore positive."
+    },
+    {
+      "id": "q5514",
+      "selected": "A",
+      "reason": "Mucosal wounds such as the tooth socket have high local fibrinolytic activity. Tranexamic acid limits plasminogen-dependent dissolution of a newly formed fibrin clot."
+    },
+    {
+      "id": "q5515",
+      "selected": "C",
+      "reason": "The smaller connector reduces per-breath apparatus dead space by 30 mL; at 20 breaths per minute effective ventilation rises by 600 mL per minute."
+    },
+    {
+      "id": "q5516",
+      "selected": "B",
+      "reason": "A shared junction in both newborn blood specimens but neither fibroblast line supports transfer of an ancestral hematopoietic clone in utero. Different later deletions support separate evolution before the two diagnoses."
+    },
+    {
+      "id": "q5517",
+      "selected": "B",
+      "reason": "Soft diffuse tissue flattening when supine, without a subareolar firm disk or change in height velocity, indicates adipose deposition and not thelarche."
+    },
+    {
+      "id": "q5518",
+      "selected": "D",
+      "reason": "Posterior to the bladder and anterior to the rectum, cranial to the prostate and lateral to the vas ampulla, the coiled gland is the seminal vesicle. Persistent focal ejaculatory pain and a rim-enhancing collection localize the complication there."
+    },
+    {
+      "id": "q5519",
+      "selected": "A",
+      "reason": "Methimazole reaches the fetal gland, blocking synthesis, whereas maternal replacement does not reliably compensate. Fetal pituitary TSH rises and drives gland enlargement."
+    },
+    {
+      "id": "q5520",
+      "selected": "C",
+      "reason": "The three portions contain 0.8, 1.6 and 1.2 grams of fat, totaling 3.6 grams. The proposed 2-g estimate misses 1.6 grams or 14.4 kcal."
+    },
+    {
+      "id": "q5521",
+      "selected": "A",
+      "reason": "The mother's platelets lack the relevant paternal antigen but her plasma contains the pathogenic IgG. Washing removes plasma before her compatible platelets are transfused. Irradiation targets donor lymphocytes as a separate precaution."
+    },
+    {
+      "id": "q5522",
+      "selected": "E",
+      "reason": "Persistent foul, intermittently bloody prepubertal discharge with mixed flora and transient antibiotic response suggests a retained foreign body. Normal transabdominal imaging need not reveal small vaginal material."
+    },
+    {
+      "id": "q5523",
+      "selected": "C",
+      "reason": "Oxyntic atrophy limits acid response to direct stimulants by reducing parietal cell mass. Reduced acid feedback explains the compensatory hypergastrinemia without restored output."
+    },
+    {
+      "id": "q5524",
+      "selected": "B",
+      "reason": "Proteus urease generates urinary ammonia. Alkaline stagnant urine and retention facilitate absorption into vesical veins draining to systemic venous blood, bypassing hepatic first-pass detoxification."
+    },
+    {
+      "id": "q5525",
+      "selected": "A",
+      "reason": "Thin liquid crosses the posterior interarytenoid laryngeal inlet despite mobile vocal folds, consistent with a laryngeal cleft to the level of the vocal folds rather than a tracheoesophageal fistula below the cricoid."
+    },
+    {
+      "id": "q5526",
+      "selected": "A",
+      "reason": "Immediate recoil at harvest precedes any wound-healing response; delayed secondary contraction of a viable graft can result from myofibroblast traction on extracellular matrix."
+    },
+    {
+      "id": "q5527",
+      "selected": "A",
+      "reason": "Before surgery compliance was (90−30)/(14−8)=10 mL/mm Hg, now (60−30)/(20−8)=2.5. The reconstructed reservoir is fourfold less compliant despite preserved sphincter measurements."
+    },
+    {
+      "id": "q5528",
+      "selected": "A",
+      "reason": "Excess imidodipeptides revealed only after hydrolysis, particularly C-terminal proline/hydroxyproline, support deficient prolidase; collagen hydroxylation and free proline use are preserved."
+    },
+    {
+      "id": "q5529",
+      "selected": "B",
+      "reason": "The chart shows more mass in lower-molecular-weight material during the flare. At equal polymer masses the chain counts are proportional to 0.70/1+0.30/4 versus 0.20/1+0.80/4, yielding more reducing ends during flare."
+    },
+    {
+      "id": "q5530",
+      "selected": "E",
+      "reason": "Prolapse with straining plus fibromuscular obliteration of the rectal lamina propria identifies solitary rectal ulcer syndrome."
+    },
+    {
+      "id": "q5531",
+      "selected": "C",
+      "reason": "I inspected the throat photo showing adherent pale contiguous pharyngeal patches. Delayed nasal regurgitation and hypernasal speech indicate loss of velopharyngeal closure with palatal neuropathy."
+    },
+    {
+      "id": "q5532",
+      "selected": "B",
+      "reason": "Stable Hb and arterial saturation imply similar arterial content per mL but lower stroke volume delivers less per beat. Reduced erythrocyte 2,3-BPG shifts affinity left, increasing saturation at the specified tissue PO2."
+    },
+    {
+      "id": "q5533",
+      "selected": "A",
+      "reason": "The impaired cellular responses to externally supplied IL-12 and IL-23, normal ligand release and preserved response to interferon-gamma localize the defect to their shared IL-12 receptor beta-1 subunit."
+    },
+    {
+      "id": "q5534",
+      "selected": "D",
+      "reason": "Her concern is abandonment if the donation window closes. The agreed comfort plan remains the responsibility of the treating team, who can continue treating discomfort and support family presence regardless of whether recovery of organs is possible."
+    },
+    {
+      "id": "q5535",
+      "selected": "E",
+      "reason": "Familial pulmonary fibrosis with premature graying and macrocytosis/marrow failure across relatives supports an inherited telomere biology disorder over isolated familial surfactant disease."
+    },
+    {
+      "id": "q5536",
+      "selected": "D",
+      "reason": "A steadily drifting main sleep onset with preserved duration and a parallel biological marker shift in a blind patient indicates non-24-hour rhythm, rather than a consistently delayed phase."
+    },
+    {
+      "id": "q5537",
+      "selected": "E",
+      "reason": "Retinoid-related hyperostosis produces bone at anterior spinal ligaments and extra-spinal tendon entheses with preserved discs and sacroiliac joints, a DISH-like pattern."
+    },
+    {
+      "id": "q5538",
+      "selected": "C",
+      "reason": "Explain each recovery circuit and document the patient's specific choices with the operative team; religious affiliation alone or a generic transfusion refusal does not establish which autologous processes she accepts."
+    },
+    {
+      "id": "q5539",
+      "selected": "D",
+      "reason": "A transient lesion after a kitten scratch followed by prolonged fever, splenomegaly and focal necrotizing granulomas involving the liver and spleen supports hepatosplenic cat-scratch disease. Peliosis has blood-filled spaces; hepatosplenic candidiasis is unusual in an otherwise immunocompetent child."
+    },
+    {
+      "id": "q5540",
+      "selected": "D",
+      "reason": "Monoclonal IgG-kappa, parallel hollow microtubules around 40 nm and Congo-red negativity identify immunotactoid glomerulopathy, rather than randomly arranged fibrils or nonorganized light-chain deposits."
+    },
+    {
+      "id": "q5541",
+      "selected": "B",
+      "reason": "Continued renal potassium and magnesium wasting despite improved filtration implicates amphotericin-related tubular membrane injury; a perfusion defect alone does not explain it."
+    },
+    {
+      "id": "q5542",
+      "selected": "C",
+      "reason": "The distal bowel absorbs 8 minus 3, or 5 g; total absorption is 20 minus 3, or 17 g. The downstream share is 5/17, approximately 29%."
+    },
+    {
+      "id": "q5543",
+      "selected": "A",
+      "reason": "The distressing checking rituals repeatedly appear after clozapine escalation and decline when the dose falls. The psychotic symptoms follow the opposite course, strongly supporting an adverse medication effect."
+    }
+  ],
+  "styleComparison": {
+    "packet": 13,
+    "first": "q5504",
+    "last": "q5543",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 4,
+        "77to96": 7,
+        "97to127": 16,
+        "atLeast128": 13
+      },
+      "renderedStemBands": {
+        "atMost76": 5,
+        "77to96": 9,
+        "97to127": 17,
+        "atLeast128": 9
+      },
+      "answerOptions": {
+        "4": 1,
+        "5": 29,
+        "6": 10,
+        "7": 0
+      },
+      "authenticAcquisition": 1,
+      "originalRelationshipFigure": 1,
+      "inlineGraph": 0,
+      "stemResultsPanel": 8,
+      "multiColumnAnswer": 0,
+      "sectionedPatientChart": 0
+    },
+    "commissionedTargets": {
+      "packet": 13,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 31,
+        "6": 5,
+        "7": 0
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 1,
+        "standaloneStudyOrPopulation": 4
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 2
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5504",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "3f68b14b8a28a1a9d0a8c2bd46a5ee040cf0898a22d234989a3cbac9c5011157",
+      "explanationDigest": "bc9170973ea4b072669f9d2ae7460523f301298463b31a199c61a2f20f471f6d",
+      "sourceChecksDigest": "1996e7cb6f16518987fc2e66113e456c03fa4fd798f8d63b58f3c306a7059ac8",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "When self-report cannot be obtained, note that fact and assess reproducible pain behaviors during rest and turning with a consistent instrument and family knowledge of baseline behavior.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "PAINAD validation supports observing dementia-related pain behavior under different conditions; the explanation accurately limits the role of proxy numeric scoring and nonspecific autonomic signs."
+    },
+    {
+      "id": "q5505",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "5adc6f75e4aa83b8c8c7db08afdf4d2daab1b636e3f53bfbae340f765637522e",
+      "explanationDigest": "e5eb7a0b83c355698aeeb6fa9a98519546c44154d97e62bcf8323c28a53fe6d7",
+      "sourceChecksDigest": "a8b35d9172e64e34db9013d405f477c01beb5b5b7da757ac5234beb55cac3cf4",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Starting height rises from 3 to 4 mm. Relative decline equals (3−2.4)/3 and (4−3.2)/4, each 20%, so treatment improves initial amplitude without correcting the sequence decrement.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        534
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The measured relative decrement is 20% both times, despite improved starting size and different raw millimeters. Levodopa micrographia studies and the printed Parkinson chapter support that distinction."
+    },
+    {
+      "id": "q5506",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "a505af83b40bc13141da73b2b81ba6a4db4425d973f5e0ec0c9ec27f0e8f677c",
+      "explanationDigest": "fd625cbdf6d1aae1a5531ce42c603670424f0bca6b825929078f31e1770742bc",
+      "sourceChecksDigest": "1008e64aebb78315ec82d1611b869e0252260501422a43e67f011b37e5588135",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "A non-length-dependent, partly asymmetric pure sensory deficit with reduced peripheral sensory potentials points to dorsal-root ganglia in pyridoxine toxicity. Isolated posterior column disease preserves sensory potentials.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        66
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The published pyridoxine neuronopathy case supports the sensory responses and atypical length pattern. Unlike q931, this form gives the exposure and asks for anatomical localization; motor and purely central alternatives fail."
+    },
+    {
+      "id": "q5507",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "bc6005e117e372a60d4100a3faf82dd264580c5f9a13780c1be7acbfea08bf7a",
+      "explanationDigest": "4d441a4dc139e53afea64135ccc055f4817e3975b39e8c2f73c2ca6c16d1762d",
+      "sourceChecksDigest": "9d4419d9d37d7359511a23ddc8cfec9cc6a31ea33f576f025b8e0af31328229a",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "A persists without acoustic transmission and remains at 0.2 ms; the acoustically dependent B moves by the measured additional 0.8 ms from 1.4 to 2.2.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        547
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The BSA blocked-tube method distinguishes electrical pickup from acoustic cochlear response; the stipulated 0.8-ms travel increment shifts only the latter. All proposed paired timings were checked."
+    },
+    {
+      "id": "q5508",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "445f2c59fe0322c56701ac1f751fae14788f7390c04452c5ad8dd38e3d827fc9",
+      "explanationDigest": "5b3f273ffa3f03ba436e57d61987338d8a48e736105adbf1b0cae2c6906ea68c",
+      "sourceChecksDigest": "ee6ce0ff2554882fb73aca9e92be952d76129b896b37544009b15dda81f73a0a",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "F=Fa×Fg×Fh. With complete uptake and unchanged Fh=0.40, gut-wall escape increases from 0.20/0.40=0.50 to 0.32/0.40=0.80.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        229
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Two human crossover/intestinal CYP studies support the mechanism. Recalculation with constant hepatic escape yields portal fractions 0.50/0.80; q797 instead asks overall systemic absolute availability."
+    },
+    {
+      "id": "q5509",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "e02e2f84fda9ee12614b26f90a8efb4acfe19875ec12233d3546db50540a7c1a",
+      "explanationDigest": "3b4832936b5ac74a0e934ebfe1e395759ee71c4ce88af925a2820a91963fc94c",
+      "sourceChecksDigest": "33035d1675fc13d0df49414354b77a8dfd1e23046ebc5ec30c29de6f74f650da",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Preserved virilization and Müllerian remnants indicate AMH pathway failure. Reproducibly absent hormone suggests secretion failure in A, whereas active ligand on control cells suggests a target response defect in B.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        639
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Two persistent Müllerian duct cohorts and embryology support the deliberately paired ligand concentration/bioactivity interpretation. The data distinguish secretion loss from response failure beyond q754's hormone identification."
+    },
+    {
+      "id": "q5510",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "adde4c361d268b8ea45cd54d50a51af7772bd7410fd46fec6d356f35ca496c06",
+      "explanationDigest": "fcd3218a03b1f652994a5cd3afd2066ba60c7e59b68897b2c104093feac0b644",
+      "sourceChecksDigest": "2e24e2a3cc348d9c92b274dc30df9807ff85f90434af15d98c231dcff1bd5903",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Polymicrogyria is a cortical folding malformation produced during prenatal cortical development. A CMV urine result first obtained at 7 weeks cannot independently date infection.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        180
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The day-one malformation dates a developmental insult; fetal MRI studies support the association while a later positive urine result does not establish congenital infection or identify the causal insult."
+    },
+    {
+      "id": "q5511",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "b30014f2f48a6ca9abd260ba0ae70014c7065e089ea2e8fe18413e2be79ddc66",
+      "explanationDigest": "1070b647412b46a68ff78883f30f458356fe57339286e8d480a2e638c9929b12",
+      "sourceChecksDigest": "918277ccf758b430631c00a36ed5a7fdb834d0c6f2651eaf53eae3ce3bbf5298",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "With the 70 fully nested in the 90, union=90; disjoint lists give union=160, below the population ceiling of 200. No independence assumption is needed.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The two observed margins imply a 90-person lower bound and 160-person upper bound independently of ascertainment overlap. Each rejected range excludes feasible configurations or admits impossible ones."
+    },
+    {
+      "id": "q5512",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "d5311760c321755a10be498c9708082c4af97dd5201a403d1b03b02080af1174",
+      "explanationDigest": "dd7f4a02e3a86f4c10893522bd42dc8417a3b4eda88b0ca2371ea7048715bbae",
+      "sourceChecksDigest": "f80ed38708f15734a5974e70bae5ee9b2deb1ff5659901a72e4e9c79a0de6e18",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "After many four-minute half-lives both intervals are effectively at steady state at a fixed clearance, so secretion is proportional to concentration. Remaining secretion is 80/200=40%.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        336
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The human PTH kinetics studies document rapid clearance, while ≥7.5 half-lives distinguish the plateau from q1231. Constant clearance makes remaining secretion 80/200, not the proportion removed or a half-life in minutes."
+    },
+    {
+      "id": "q5513",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "c90c819bfbbec6d9a154e54ac6d094d7a8ccc206201c7aa0d947789ef8c62080",
+      "explanationDigest": "6f5609604b6f984775139dc976476960c71f611b26c8ee306bde3eeb59c96d15",
+      "sourceChecksDigest": "d0d3ddc5e47a81bc956b07a1dfa269c48a44b3f84aaaa818ece6c7e0e6859690",
+      "independentSolves": [
+        {
+          "report": "matched-samples-report.json",
+          "reason": "The equal-volume pools yield 6, 10, 11, and 12 µg/mL, respectively. Only the first is below the positive cutoff; the second equals the inclusive cutoff and is therefore positive.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        259
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I computed all four final pooled concentrations as 6, 10, 11 and 12, including equality at the positive cutoff. The final four single-pair answers fix the original grammar clue. The laboratory group-testing paper supports dilutional losses."
+    },
+    {
+      "id": "q5514",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "16c992580207258720e6ebf17647f376c88cf0e2081f7aba7551524c8d31d331",
+      "explanationDigest": "ef918b9695c951e2ee50b3378be9f995348aaf2b10abe321c7a9758e53f1fc57",
+      "sourceChecksDigest": "f62951e665757ad5f38e84f8032e66cb37888c0ea940d8982cfb1cb176a6b7b5",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Mucosal wounds such as the tooth socket have high local fibrinolytic activity. Tranexamic acid limits plasminogen-dependent dissolution of a newly formed fibrin clot.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        431
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The severe factor XI surgical series supports site-dependent bleeding. An antifibrinolytic preserves locally formed fibrin and does not restore vitamin K modification, VWF, platelet contents or adhesion."
+    },
+    {
+      "id": "q5515",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "5366af78582c79e2c30ae09f7bb23503c2a5696bff7b3b4d3780b0acb8ed9cb7",
+      "explanationDigest": "1988e7368c15ba8bda47cf3ab395305eb5ab7082d5a384eae880bbcf071e9e89",
+      "sourceChecksDigest": "cbe485e020f3b5096e792bdb5543db6287b3aa7f7ba6c06ce73bd7028fa89a4b",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The smaller connector reduces per-breath apparatus dead space by 30 mL; at 20 breaths per minute effective ventilation rises by 600 mL per minute.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        682
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A 30-mL reduction in apparatus dead space at twenty breaths per minute adds 0.6 L/min alveolar ventilation without changing minute ventilation; the measured dead-space study supports direction."
+    },
+    {
+      "id": "q5516",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "53533251d0f3634839e5b49dadc79f22002d843acca478badb712f5e22189c9a",
+      "explanationDigest": "526252ea5a65618179a44d3f763d9d85684d651726314879bddb1d803ee4af4c",
+      "sourceChecksDigest": "a443d4cc823d5f4844b7de2c5f4ed4aaff759b1e67148379b798244fadd87ce8",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "A shared junction in both newborn blood specimens but neither fibroblast line supports transfer of an ancestral hematopoietic clone in utero. Different later deletions support separate evolution before the two diagnoses.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        437
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Twin genome data support a prenatal common somatic blood-cell ancestor with distinct later changes. The matched unusual junction at birth and absence in fibroblasts distinguish ordinary germline inheritance from clonal sharing."
+    },
+    {
+      "id": "q5517",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "a3bc853d015888c66dfe919cb7a7c9c33776cc14229087ea943f23f3ee695803",
+      "explanationDigest": "9d55dd33f2bc526370dcc66d6f7243cb58df014ea07ceb2d3b6b241a80310708",
+      "sourceChecksDigest": "1a8baefdbeb9a3798de0f2b8ca815baf9a8004afbc6b4375d1a8ba52532fed9b",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Soft diffuse tissue flattening when supine, without a subareolar firm disk or change in height velocity, indicates adipose deposition and not thelarche.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        654
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The pediatric society report directly distinguishes palpated adipose tissue from a true breast bud. The growth curve and lack of other signs also fit lipomastia; stable isolated thelarche still requires glandular tissue."
+    },
+    {
+      "id": "q5518",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "54c1e3e644c6fab6cb5f34d4892408b2fd41ad6cbbb5a1e41a1c4d90001ee7d6",
+      "explanationDigest": "7915e32fb98757d881794f6ab91434a5fdd8fd1fb2f3de733b8c0b85bcc76290",
+      "sourceChecksDigest": "342e1e491b00e1e8a635b232f9336a329343853d4ef839b0602d64283126e61f",
+      "independentSolves": [
+        {
+          "report": "two-components-report.json",
+          "reason": "Posterior to the bladder and anterior to the rectum, cranial to the prostate and lateral to the vas ampulla, the coiled gland is the seminal vesicle. Persistent focal ejaculatory pain and a rim-enhancing collection localize the complication there.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I checked the clinical abscess imaging report and final retrovesical/above-prostate anatomy. This replaced the duplicated GU-TB case, and the alternate male structures each have a different anatomic relationship."
+    },
+    {
+      "id": "q5519",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "53e519c552e688d4fa032392580593015fbe5f4a199fa55739f1f722c0889444",
+      "explanationDigest": "0037ef0b15397a179b4bdea020d27795da93ec0b730dc6073e2f9c17f423239a",
+      "sourceChecksDigest": "326b123637b722cf597ca284f23a2d93393f567c1590d1d7fec1e8eb8c63b50e",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Methimazole reaches the fetal gland, blocking synthesis, whereas maternal replacement does not reliably compensate. Fetal pituitary TSH rises and drives gland enlargement.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        346
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "ATA pregnancy guidance supports inadequate fetal T4 replacement during maternal block-and-replace therapy. The pattern fits fetal pituitary TSH stimulation after thionamide exposure without passive maternal TSH transfer."
+    },
+    {
+      "id": "q5520",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "613fe08276fd54d43e2416c0b03488726477609ceea58e842a5775ae654ef2b3",
+      "explanationDigest": "82df7b3dc1f233460836bfe36054c89973a87006ac5a9d0e0a80bb4bb0fb3ed2",
+      "sourceChecksDigest": "6376f3580cf3ce717a21a8ca31daab9f8d4ddd60b58880331129d8c01c569685",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The three portions contain 0.8, 1.6 and 1.2 grams of fat, totaling 3.6 grams. The proposed 2-g estimate misses 1.6 grams or 14.4 kcal.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Clinical milk sampling studies support rising fat through a feed. I independently computed 3.6 actual versus 2.0 predicted grams, a 14.4-kcal difference, and checked that alternate estimates report different quantities."
+    },
+    {
+      "id": "q5521",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "9895a44e41cacea740ced681990efa494b337eb2c7f5ff1111b031f05a3536a6",
+      "explanationDigest": "b0cc31131243333c0938b222573a2c4273ffddc3b42e6befad0ea82556f46b82",
+      "sourceChecksDigest": "8595a24d9781c40446e663b4a7a5949f40474a3f7e30ffd808b0befefc538bfe",
+      "independentSolves": [
+        {
+          "report": "two-components-report.json",
+          "reason": "The mother's platelets lack the relevant paternal antigen but her plasma contains the pathogenic IgG. Washing removes plasma before her compatible platelets are transfused. Irradiation targets donor lymphocytes as a separate precaution.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        411
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The transfusion handbook and PubMed-linked review distinguish washed maternal compatible platelets from irradiation of donor lymphocytes. Washing removes donor plasma antibody, without stripping HPA antigen or treating the recipient directly."
+    },
+    {
+      "id": "q5522",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "4e34541c9831a816839d535cccad30cb6ab9e562e327442e5abf647257522dfc",
+      "explanationDigest": "7ea9338ecf6517c161ce4c60c529723db4b6b6c3e66601b988b42eb49b8c2061",
+      "sourceChecksDigest": "59133d0bef6dbbf32422e3ecdf18dc6fa77683f3e38c15587905a310f7012b0b",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Persistent foul, intermittently bloody prepubertal discharge with mixed flora and transient antibiotic response suggests a retained foreign body. Normal transabdominal imaging need not reveal small vaginal material.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Pediatric vaginoscopy findings support a retained object despite negative ultrasound. Vaginal localization, prolonged odor and blood distinguish all the proposed urinary, hormonal, infectious and urethral explanations."
+    },
+    {
+      "id": "q5523",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c4865399e9f21995e2c6fa8874cf6fb3f44ab4e029ead5c4a2966f771b5db070",
+      "explanationDigest": "19b1ddc54af8215a1cbb0927d5a37f8faa3bbfc3f511d96a3767b41fb0f319fb",
+      "sourceChecksDigest": "fa259e43a118ecefdc818e7a39c1903e03b9e155336a50312655be6270897d88",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Oxyntic atrophy limits acid response to direct stimulants by reducing parietal cell mass. Reduced acid feedback explains the compensatory hypergastrinemia without restored output.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        386
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The acid output study supports low maximal stimulated secretion with oxyntic atrophy. High gastrin fits loss of acid feedback; neither low endogenous gastrin nor isolated neural drive loss explains direct stimulation failure."
+    },
+    {
+      "id": "q5524",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "d5a8e41a95fe965962c6aa6ddc978829d636b85f0ad3cb7cf57cadd79937d0c3",
+      "explanationDigest": "5e18241ffaef97c6494aaed96bdc6316ff488c38c08340aafe33595d37d2cbec",
+      "sourceChecksDigest": "ff1f3b35c40516b40a6d92a52c908e64dce07bab23ebf71fba1e2a50862cb0e4",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Proteus urease generates urinary ammonia. Alkaline stagnant urine and retention facilitate absorption into vesical veins draining to systemic venous blood, bypassing hepatic first-pass detoxification.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        143
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The obstruction case/clinical UTI cohort support urine residence, ammonia generation and systemic drainage. Preserved hepatic function and relief after drainage distinguish hepatic and portal alternatives; hydrolysis rather than retained urea alone is essential."
+    },
+    {
+      "id": "q5525",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "51acefd953397e87c9194309340693b1226ed2b229c81ea9336203d0adc368af",
+      "explanationDigest": "cdd812f591e4effc08be248dc146f824b22d062c871b5da2cc5bece9129de442",
+      "sourceChecksDigest": "7e58248c236abfe22df726285d0729241cb72008eb1930f4627099b8b4110e64",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Thin liquid crosses the posterior interarytenoid laryngeal inlet despite mobile vocal folds, consistent with a laryngeal cleft to the level of the vocal folds rather than a tracheoesophageal fistula below the cricoid.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The two pediatric laryngeal-cleft series support a posterior interarytenoid defect permitting thin-liquid aspiration. Preserved fold movement and the actual contrast entry level distinguish fistula, vocal palsy and external compression."
+    },
+    {
+      "id": "q5526",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ccf68c25fe86d03d532bc04a9f248218926ba09d2995b73a0d793fe199f9fd2a",
+      "explanationDigest": "1838fcd876b743deac7020557e0445c9d5f6861bba93a86ba681645a8d6004ef",
+      "sourceChecksDigest": "6bb1abd8e7ff70af26baadede2753dabf8c09ec77e55229b353e97b961cb056b",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Immediate recoil at harvest precedes any wound-healing response; delayed secondary contraction of a viable graft can result from myofibroblast traction on extracellular matrix.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        212
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The primary graft-contraction and wound-bed reports support immediate passive dermal recoil followed by active myofibroblast contraction. The graft shrinks ex vivo before recipient cell access, while later coverage is viable."
+    },
+    {
+      "id": "q5527",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "f52923f91dc9f5f5f4dc719859a2e84e2cfeff34c57e979b866cd9548cc3f467",
+      "explanationDigest": "a003dd37f68e388fb6cf14302235d30b8aa8fd0d7f0c87eab51add77bd20adcb",
+      "sourceChecksDigest": "dcd4138ec72a3428780df65db40f0535ab4a78c4299573ce935943098284e1f6",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Before surgery compliance was (90−30)/(14−8)=10 mL/mm Hg, now (60−30)/(20−8)=2.5. The reconstructed reservoir is fourfold less compliant despite preserved sphincter measurements.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Human balloon manometry studies support reduced reservoir compliance with preserved closure pressure. Recalculated 10 versus 2.5 mL/mm Hg; equal resting pressure alone does not set the pressure-volume slope."
+    },
+    {
+      "id": "q5528",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "e474c80b4eb6aa9b8420c739c9940f393bc42ebd29e14847ca8b9ae558b12b8c",
+      "explanationDigest": "04b08125f98964fd2d8962701b4347beeca83c8cba30672e01852d8bf2d4f6e9",
+      "sourceChecksDigest": "4019c479fc9960b53c5fdbcea0d8ad9ac16943d418a96381905fe65476b89fa6",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Excess imidodipeptides revealed only after hydrolysis, particularly C-terminal proline/hydroxyproline, support deficient prolidase; collagen hydroxylation and free proline use are preserved.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The prolidase-deficient siblings study supports terminal proline/hydroxyproline in urinary peptides. Hydrolysis exposes the hidden residues, separating peptide recycling failure from free transport, tRNA charging, hydroxylation and cross-linking."
+    },
+    {
+      "id": "q5529",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "91b2c25b09e45122f3b507574405c6f6b15c6c1e078c613a787245573991b4e1",
+      "explanationDigest": "f5b99d38357632879afa7678a6a208486255805327513e494b4c9dde5b63f0b4",
+      "sourceChecksDigest": "dea15c5d2df6fc1a93c05b13bcb438d9489805c026139e14903d77d6a865fc90",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The chart shows more mass in lower-molecular-weight material during the flare. At equal polymer masses the chain counts are proportional to 0.70/1+0.30/4 versus 0.20/1+0.80/4, yielding more reducing ends during flare.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the full chain-size exhibit and confirmed assayed masses/repeat structure are matched. A greater short-chain mass fraction means more molecules and reducing ends at fixed mass, distinct from more repeat units; joint-fluid studies anchor distribution."
+    },
+    {
+      "id": "q5530",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "2ee479350257b75606ad344486c81cd4dd415c55e657fd8e34812d6dbd700110",
+      "explanationDigest": "32d3b2de13b52f6df49a55cce23ae7daea44275d981ede7f4e58376e4d6d9b23",
+      "sourceChecksDigest": "04a0d648632448c8a0193c6bc08a3651cf6178ecedb881e3977061b5a9954946",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Prolapse with straining plus fibromuscular obliteration of the rectal lamina propria identifies solitary rectal ulcer syndrome.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Pediatric histopathology studies support mucosal prolapse/solitary rectal ulcer syndrome in the straining child. Focal fibromuscular obliteration distinguishes this from IBD crypt distortion, a venous hemorrhoid and juvenile polyp glands."
+    },
+    {
+      "id": "q5531",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c74f38d55daeb9659880ecbcec709f78c9119a5c433222e326816b3660865a55",
+      "explanationDigest": "285aae0479d62d2dd62e9a60ea7988cb2bf14e40dcb5cd3ea5195b014637f324",
+      "sourceChecksDigest": "274dba078b9c811e61cc70f0d0918c487943fccd3a21841ccd80ce1cb5ec0fff",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "I inspected the throat photo showing adherent pale contiguous pharyngeal patches. Delayed nasal regurgitation and hypernasal speech indicate loss of velopharyngeal closure with palatal neuropathy.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        182
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the actual pharyngeal photograph; membrane appearance plus nasal regurgitation and nasal speech picks palatal rather than laryngeal or lingual palsy. The clinical cohorts document delayed bulbar neuropathy."
+    },
+    {
+      "id": "q5532",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "e30236f75c148fbd754caf9525e1023761aa5712b55bb56d399cbc481dc59f92",
+      "explanationDigest": "acb6f15066e959b42f26ccc70c258dfde68ba4cffcf6b43a6357ad4222520b77",
+      "sourceChecksDigest": "e06bef2a66500ccdb783e83d07fa1b9db4223b62127af98624b0e8f763f2be79",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Stable Hb and arterial saturation imply similar arterial content per mL but lower stroke volume delivers less per beat. Reduced erythrocyte 2,3-BPG shifts affinity left, increasing saturation at the specified tissue PO2.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        687
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The myocardial performance and erythrocyte DPG studies support the two independent predictions: a lower stroke volume drops per-beat oxygen delivery and reduced BPG raises saturation at matched tissue PO2. Arterial oxygen content is held fixed."
+    },
+    {
+      "id": "q5533",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "cc1a180512981d59eeff4ed7b697d873fd69c6106a9d11bfe4a48589461eb448",
+      "explanationDigest": "5142dd6d1944f755b4dcd5d84c16caaf74b12391a23416e94406fce3f9619b47",
+      "sourceChecksDigest": "f7e015ef3e4dab3325f3020b2326d5c46ef1b6bb77a163a6c27c2b978530cfa3",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The impaired cellular responses to externally supplied IL-12 and IL-23, normal ligand release and preserved response to interferon-gamma localize the defect to their shared IL-12 receptor beta-1 subunit.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        114
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The two human receptor-deficiency reports support a common IL-12Rβ1 chain. Exogenous IL-12 and IL-23 each fail while IFNγ signaling works, excluding isolated ligand-production, a specific receptor chain or IFNγ receptor defect."
+    },
+    {
+      "id": "q5534",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "1c5b007195670e35628e802c35736868690458e676a24f954fae8c744a21fe14",
+      "explanationDigest": "04effcd96fb32e5ddf4bb7d2695dc9bdc28c98dc81b8706c274273fa224745e0",
+      "sourceChecksDigest": "83d524c93368860ca4531e470f757e31be7dc339ec95d1fc2ed17d2f5fdd3f7b",
+      "independentSolves": [
+        {
+          "report": "continuing-care-report.json",
+          "reason": "Her concern is abandonment if the donation window closes. The agreed comfort plan remains the responsibility of the treating team, who can continue treating discomfort and support family presence regardless of whether recovery of organs is possible.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The exact second communication revision was independently solved. Transplant guidance confirms care and family support continue if donation timing expires; the revised alternatives address distinct questions without answering the wife's fear of abandonment."
+    },
+    {
+      "id": "q5535",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "c0988d1ce1f790f96b91d85dd80f74dddbb0403f268f1521aff90d3ee13d35d8",
+      "explanationDigest": "98e023c97425aa912561f6eb901af12ef5551533fc0d7c23266fa6d2f96996b9",
+      "sourceChecksDigest": "99072b94fb7adab3b283558d0fcd1e3923b174b2fd66964ae44dd6c03556e33d",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Familial pulmonary fibrosis with premature graying and macrocytosis/marrow failure across relatives supports an inherited telomere biology disorder over isolated familial surfactant disease.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        36
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The TERT kindred study supports pulmonary fibrosis with premature graying and marrow involvement. Familial fibrotic lung disease alone could fit surfactant disease, but the extrasystemic pattern distinguishes the key."
+    },
+    {
+      "id": "q5536",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "4559755728f465a4f52f858225b9c41db2ec5677df462b6d3882613851d0bf45",
+      "explanationDigest": "a06bfd1997a85f051d2eed272b3c3e0d44cf57cad22fd06c02072f9838313b6d",
+      "sourceChecksDigest": "8d5eeb2fa5b8300d6a50959c858cf37f82939ace036e912c0603f96b8bad3bed",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "A steadily drifting main sleep onset with preserved duration and a parallel biological marker shift in a blind patient indicates non-24-hour rhythm, rather than a consistently delayed phase.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A serial consolidated schedule and phase marker drift distinguish absent entrainment in a person without light perception from stable delayed phase, disorganization and shift work. The cited clinical non-24 review supports this pattern."
+    },
+    {
+      "id": "q5537",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "ef6b10cc9aa2f75d5f1768e1c038caabcb11c4769c97c8430057c5a568a49b18",
+      "explanationDigest": "53c84162f39c6095a1e065d72972533dbdcfbc3fb3e88917f68169c81320a08b",
+      "sourceChecksDigest": "23430c99a6c871dd83755ef7b1df1bbbe30a4b1e484312cab581c5cfd0ad4c53",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Retinoid-related hyperostosis produces bone at anterior spinal ligaments and extra-spinal tendon entheses with preserved discs and sacroiliac joints, a DISH-like pattern.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        64
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The serial retinoid radiography study supports ligamentous and enthesopathic bone formation over long exposure. Mineral studies and joint/disc preservation separate osteomalacia, calcified cartilage, sacroiliitis and ordinary degeneration."
+    },
+    {
+      "id": "q5538",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "54c404e4545e7843d41951286efd4acc7690184309b69e2a43cf9149d99ae678",
+      "explanationDigest": "49aea691dd2ffb0e89c2d4a04d4c7dd51d5ff491456db610046836a80700c3c1",
+      "sourceChecksDigest": "660772ebf8996199d139d6e42c48b8c0e2ab3582fa630f485cf4b787d4f87bbb",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Explain each recovery circuit and document the patient's specific choices with the operative team; religious affiliation alone or a generic transfusion refusal does not establish which autologous processes she accepts.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        268
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Perioperative transfusion-refusal guidance supports eliciting individual preferences about cell recovery and documenting a capable patient's boundaries. Patient membership or even ownership of autologous blood does not settle acceptability."
+    },
+    {
+      "id": "q5539",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "5f277dccdfccc778300f0990ae66038dca9d667edd6f3fd1be9adc7cf345f69f",
+      "explanationDigest": "bfcfda132e9496ad759b529fc324c430e3977d91e9b32a1e120cbe56eccbf2e1",
+      "sourceChecksDigest": "f30a56676a751cd998a5775e791038b48df87358a9a30f73b2635d40e1e96654",
+      "independentSolves": [
+        {
+          "report": "four-observations-report.json",
+          "reason": "A transient lesion after a kitten scratch followed by prolonged fever, splenomegaly and focal necrotizing granulomas involving the liver and spleen supports hepatosplenic cat-scratch disease. Peliosis has blood-filled spaces; hepatosplenic candidiasis is unusual in an otherwise immunocompetent child.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        213
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Pediatric systemic cat-scratch series supports hepatosplenic granulomatous disease presenting as prolonged fever, sometimes without lymphadenopathy. Inoculation history and lesions distinguish the named alternatives, including blood-filled peliosis."
+    },
+    {
+      "id": "q5540",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "dab491186277413c1d48e424c7df6d99955d8f05b92081329c36e4977dedf193",
+      "explanationDigest": "4d364a63204b6ffc017ae2a685a4729185e5d29464fc12033c4553bbdd2811b3",
+      "sourceChecksDigest": "8c351643350bb0a8b399b1e7c560ce5ac9605218144cbcf02b867dcc8e36b375",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Monoclonal IgG-kappa, parallel hollow microtubules around 40 nm and Congo-red negativity identify immunotactoid glomerulopathy, rather than randomly arranged fibrils or nonorganized light-chain deposits.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The monoclonal ITG cohort supports the hollow, parallel microtubular deposits and matching clonal products. Amyloid, fibrillary GN, powdery deposition, direct tumor infiltration and minimal change have different microscopy."
+    },
+    {
+      "id": "q5541",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c6e6ad1c9eeb39406783729180b1d10bdac0e3dc5f4fb36253b23cdf6ddf6780",
+      "explanationDigest": "ffff156643e1dfeb87e16ea9857f1f3fb9a6e29c9de5bfdd3482b869b7428061",
+      "sourceChecksDigest": "ffa78b6dc6534461e4e7e31fd083b5dc1f897b1723f78f4a8dda882ddf64581d",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Continued renal potassium and magnesium wasting despite improved filtration implicates amphotericin-related tubular membrane injury; a perfusion defect alone does not explain it.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        194
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Amphotericin nephrotoxicity data and pharmacology support the separation of reversible decreased filtration from persisting tubular potassium/magnesium leaks. The competing potassium-shift, hypoaldosterone and decreased filtered-load predictions conflict with urinary wasting."
+    },
+    {
+      "id": "q5542",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "b7361d4198e2464e97dd08f244ccdf9cebefbfc9a6d99cb9633dfca2e6ea486d",
+      "explanationDigest": "bebf2cad6891444db46dbe5d85911f183f374f6c03d6d67286bb38eee27366e0",
+      "sourceChecksDigest": "4f8edfa53f824a96f0c8bcdf0a7ac0a36e8a59e25f8f808970fe96ae8be8629a",
+      "independentSolves": [
+        {
+          "report": "four-observations-report.json",
+          "reason": "The distal bowel absorbs 8 minus 3, or 5 g; total absorption is 20 minus 3, or 17 g. The downstream share is 5/17, approximately 29%.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The chyme-reinfusion clinical series anchors the constructed mass balance. I independently obtained 5/17 ≈29% as the distal share of actual absorption, distinct from percent of oral dose or percent of downstream load; each numerical foil maps correctly."
+    },
+    {
+      "id": "q5543",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "7f7dd07d914721106248abbde1fea702ae98166b01ebee8cad498ae0348c2976",
+      "explanationDigest": "8835c1a4753318bfdc27c508d9ba5760c4f6e8f69b59f3d4e6a4225da29537b8",
+      "sourceChecksDigest": "489e7eb998de038163892e7d47f4e727d0a5024c46c36286999a4ca274066189",
+      "independentSolves": [
+        {
+          "report": "four-observations-report.json",
+          "reason": "The distressing checking rituals repeatedly appear after clozapine escalation and decline when the dose falls. The psychotic symptoms follow the opposite course, strongly supporting an adverse medication effect.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        580
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Clozapine clinical observations support new obsessive checking with dose increases while psychosis improves. The final paired course/dechallenge strengthens attribution without asserting medication causality in every case; akathisia, mania and psychosis explanations conflict with the chronology."
+    }
+  ]
+}
