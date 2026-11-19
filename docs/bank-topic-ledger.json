@@ -35550,5 +35550,325 @@
   "diagnosis": "Small-duct primary sclerosing cholangitis with normal cholangiography",
   "concept": "Distinguish injury to ducts below cholangiographic resolution from the absence of cholangiopathy by integrating liver histology and large-duct imaging.",
   "asks": "diagnose persistent cholestasis despite a normal cholangiogram"
+ },
+ {
+  "id": "q4467",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Solvent extraction of renal arterial cholesterol crystals",
+  "concept": "Predict how a focal intravascular lesion will differ in an unfixed frozen section and a matched routine paraffin section",
+  "asks": "effect of tissue processing on a vascular lesion"
+ },
+ {
+  "id": "q4468",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Apparent exotropia from temporal macular displacement after prematurity",
+  "concept": "Reconcile a nasal corneal reflection and preserved binocular fixation with a change in the angle between the visual and pupillary axes",
+  "asks": "anatomic basis of apparent eye misalignment"
+ },
+ {
+  "id": "q4469",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Independent confirmation of low-positive genital herpes serology",
+  "concept": "Distinguish reproducibility of a low-index type-specific EIA from confirmation by an independent antibody method",
+  "asks": "interpretation of a serologic result"
+ },
+ {
+  "id": "q4470",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "External duodenal compression by a preduodenal portal vein",
+  "concept": "Reconstruct splanchnic venous anatomy from the origins and hepatic destination of a vessel crossing an obstructed duodenum",
+  "asks": "identity of an anomalously positioned vessel"
+ },
+ {
+  "id": "q4471",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Matching a mixed meal to a prescribed carbohydrate-to-insulin ratio",
+  "concept": "Use the amount consumed from two multi-serving packages and distinguish total carbohydrate from total sugar in estimating a prescribed meal bolus",
+  "asks": "prandial insulin requirement"
+ },
+ {
+  "id": "q4472",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sodium content of a recovery drink and net retention after exertion",
+  "concept": "Calculate residual fluid deficit from equal drink volumes but differing urinary loss after rehydration",
+  "asks": "restoration of water balance"
+ },
+ {
+  "id": "q4473",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient iron loading after extravascular clearance of stored red cells",
+  "concept": "Predict a paired iron and hemolysis profile after rapid macrophage processing of some transfused erythrocytes",
+  "asks": "laboratory response to clearance of transfused cells"
+ },
+ {
+  "id": "q4474",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acquired gastroduodenal fistula producing double pylorus",
+  "concept": "Compare two endoscopies to distinguish a penetrating prepyloric ulcer from congenital duplication or a separate outflow disorder",
+  "asks": "diagnosis of an additional gastroduodenal channel"
+ },
+ {
+  "id": "q4475",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Host precursors and donor epithelium in a transplanted thymus",
+  "concept": "Predict the origin of newly produced naive circulating T cells and the thymic cells that support their maturation",
+  "asks": "lineage after transplantation of thymic tissue"
+ },
+ {
+  "id": "q4476",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing true actinomycotic granules from noninfectious pseudogranules",
+  "concept": "Compare stained material in independent tissue samples to decide which specimen contains organized bacterial growth",
+  "asks": "interpretation of granules in a pelvic specimen"
+ },
+ {
+  "id": "q4477",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Behavioral response to sustained inadequate energy intake",
+  "concept": "Use within-person observations before, during and after dietary restriction to assess whether preoccupation with food is state-dependent",
+  "asks": "interpretation of a behavioral change"
+ },
+ {
+  "id": "q4478",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reversible acquired sideroblastic anemia during linezolid therapy",
+  "concept": "Determine the cause of a new ineffective erythropoiesis pattern from the treatment interval, prior blood counts and response to withdrawal",
+  "asks": "diagnosis of anemia during prolonged antimicrobial treatment"
+ },
+ {
+  "id": "q4479",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Plasma skimming at a small-vessel bifurcation",
+  "concept": "Use paired erythrocyte and volumetric flow fractions to distinguish local hematocrits when daughter vessels receive different proportions of cells and plasma",
+  "asks": "distribution of circulating cells in parallel microvessels"
+ },
+ {
+  "id": "q4480",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Electrically isolated recipient atrial activity after biatrial transplantation",
+  "concept": "Distinguish a nonconducting residual atrial cuff from atrioventricular block by tracing two P-wave populations and their relation to donor ventricular activation",
+  "asks": "diagnosis of an apparent conduction abnormality"
+ },
+ {
+  "id": "q4481",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Additive optical interference by hydroxocobalamin",
+  "concept": "Infer how a fixed spectral bias affects the absolute and relative change in serial creatinine measurements",
+  "asks": "interpretation of a drug-associated laboratory artifact"
+ },
+ {
+  "id": "q4482",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Intrathoracic renal ectopia presenting as a basal chest mass",
+  "concept": "Identify a thoracic opacity with functioning renal parenchyma by relating its contrast excretion, ureteral course and vacant abdominal fossa",
+  "asks": "origin of a posterior thoracic mass"
+ },
+ {
+  "id": "q4483",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "False-localizing hemiparesis from compression of the opposite cerebral peduncle",
+  "concept": "Infer the side and level of corticospinal compression when a hemispheric mass and postoperative upper motor neuron weakness affect the same side",
+  "asks": "localization of persistent motor weakness"
+ },
+ {
+  "id": "q4484",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Reclassification of predictive value by an independent clinical reference",
+  "concept": "Determine how false-positive and false-negative errors in an initial comparator change the positive predictive value of an unchanged diagnostic test",
+  "asks": "recalculation of diagnostic performance"
+ },
+ {
+  "id": "q4485",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying a patient's meaning when she fears being a burden",
+  "concept": "Explore the patient's priorities before assigning an assumed role to her family or selecting a discharge service",
+  "asks": "response to a patient's concern"
+ },
+ {
+  "id": "q4486",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Herpetic lumbosacral radiculitis presenting with urinary retention",
+  "concept": "Distinguish an acute inflammatory sacral root syndrome from cystitis, compression, and generalized peripheral demyelination using sphincter, sensory, imaging and CSF findings",
+  "asks": "cause of acute bladder dysfunction and saddle sensory change"
+ },
+ {
+  "id": "q4487",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating uncertainty about overlapping procedure complications",
+  "concept": "Use the bounds on the risk of either complication to address a threshold the patient chose",
+  "asks": "explain whether uncertainty about overlap could change a choice"
+ },
+ {
+  "id": "q4488",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Parathyroid hormone fragments in advanced kidney disease",
+  "concept": "Use the recognition sites of two assays to identify the portion of a hormone signal arising from fragments",
+  "asks": "identify a change in fragment immunoreactivity despite unchanged full-length hormone"
+ },
+ {
+  "id": "q4489",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressure-flow evaluation of upper urinary tract dilatation",
+  "concept": "Distinguish increased upstream pressure from a pressure gradient across the upper tract",
+  "asks": "identify which dilated collecting system offers greater flow resistance"
+ },
+ {
+  "id": "q4490",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nutrient composition of a mixer and the early blood alcohol response",
+  "concept": "Use a gastric bypass comparison and a matched-concentration performance test to distinguish exposure from sensitivity",
+  "asks": "predict findings when gastric delivery and blood alcohol concentration are separately controlled"
+ },
+ {
+  "id": "q4491",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Patient disagreement with an accurate clinical record",
+  "concept": "Preserve an accurate historical account while enabling the patient to formally dispute its interpretation",
+  "asks": "respond after a denied amendment request"
+ },
+ {
+  "id": "q4492",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Zinner syndrome",
+  "concept": "Recognize the unilateral combination of renal and seminal-tract anomalies from a shared embryologic duct",
+  "asks": "diagnose a lateral retrovesical lesion and renal anomaly"
+ },
+ {
+  "id": "q4493",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localized ionizing radiation exposure during interventional imaging",
+  "concept": "Identify the highest local skin dose when two entrance fields partially overlap",
+  "asks": "locate the region at greatest risk from accumulated local dose"
+ },
+ {
+  "id": "q4494",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endogenous circadian modulation of fibrinolysis",
+  "concept": "Distinguish circadian from waking-related influence on tPA-mediated clot lysis",
+  "asks": "predict the response to neutralizing a circulating inhibitor"
+ },
+ {
+  "id": "q4495",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Overnight cystine supersaturation in cystinuria",
+  "concept": "Use interval cystine mass and urine volume to compare hydration schedules with an identical daily average",
+  "asks": "identify which drinking schedule conceals an interval of supersaturation"
+ },
+ {
+  "id": "q4496",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contralateral strength gain with unilateral training",
+  "concept": "Distinguish increased voluntary activation from growth of the untrained muscle",
+  "asks": "interpret a change in strength across two modes of activation"
+ },
+ {
+  "id": "q4497",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Polyethylene liner wear in a fixed hip replacement",
+  "concept": "Use serial component positions and the cellular tissue response to distinguish liner wear from migration of the implanted shell",
+  "asks": "identify the mechanical source of progressive periprosthetic osteolysis"
+ },
+ {
+  "id": "q4498",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Plant sterols in intravenous lipid and cholestasis",
+  "concept": "Compare sterol depletion and add-back across matched parenteral lipid backgrounds to separate a sterol effect from differences in fatty acid composition",
+  "asks": "interpret nutrient-related changes in conjugated bilirubin"
+ },
+ {
+  "id": "q4499",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "A new retrotransposed insertion interrupting factor VIII",
+  "concept": "Recognize integration of a processed mobile-element sequence by its polyadenylated end and short duplicated host sequences",
+  "asks": "identify the mechanism generating a new pathogenic allele"
+ },
+ {
+  "id": "q4500",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fatty-acid feedback on stimulated growth hormone release",
+  "concept": "Use lipid add-back during unchanged inhibition of lipolysis to separate a fatty-acid effect from a direct effect of the inhibitor on pituitary responses",
+  "asks": "interpret growth hormone responses under three metabolic conditions"
+ },
+ {
+  "id": "q4501",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Melorheostosis involving the tibia",
+  "concept": "Recognize the distribution and contour of a chronic sclerosing bone dysplasia on an authentic leg radiograph",
+  "asks": "identify the diagnosis of unilateral progressive stiffness"
+ },
+ {
+  "id": "q4502",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Unequal opportunities to detect a transient adverse event",
+  "concept": "Predict how different numbers of scheduled draws distort a participant-level endpoint despite identical biological probabilities at each draw",
+  "asks": "calculate the apparent risk ratio produced by surveillance alone"
+ },
+ {
+  "id": "q4503",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Sarcoid-like granulomatous reaction during checkpoint blockade",
+  "concept": "Recognize a treatment-associated inflammatory cause of new avid nodes and skin nodules while established malignant lesions regress",
+  "asks": "identify the diagnosis explaining discordant imaging and biopsies"
+ },
+ {
+  "id": "q4504",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ductal origin of a discontinuous branch pulmonary artery",
+  "concept": "Infer the vascular connection of one lung from selective loss of branch perfusion during postnatal ductal constriction",
+  "asks": "identify the connection required by serial echocardiography"
+ },
+ {
+  "id": "q4505",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Segmental spinal myoclonus",
+  "concept": "Use the distribution, temporal recruitment, and absence of time-locked cortical activity to distinguish a generator in adjacent spinal segments from a cortical discharge",
+  "asks": "localize the generator of rhythmic muscle jerks"
+ },
+ {
+  "id": "q4506",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tuberculous mastitis involving breast and regional nodes",
+  "concept": "Use evidence from deep breast and nodal tissue to identify extrapulmonary infection despite a normal chest radiograph",
+  "asks": "diagnose a persistent breast mass and draining sinus"
  }
 ]

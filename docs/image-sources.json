@@ -3228,6 +3228,42 @@
       "contentProvider": "CDC",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4476-tissue-field.jpg",
+      "sha256": "d7049f54a9ce78e7dedc5f706746d0999621e4e1b07da83ff33486235b757c9f",
+      "originalSha256": "439a47901b65109c4f94b78cc317ef6df76822a458fea3eedc1ae5aeeb1be06d",
+      "bytes": 110299,
+      "width": 700,
+      "height": 460,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. Lucille K. Georg",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 20430",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=20430",
+      "contentProvider": "CDC/Dr. Lucille K. Georg",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q4501-leg-radiograph.jpg",
+      "group": "us-government",
+      "author": "National Institutes of Health",
+      "commonsTitle": "File:Melorheostosis Bone Disease (27874857608).jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Melorheostosis_Bone_Disease_(27874857608).jpg",
+      "originUrl": "https://www.nih.gov/news-events/news-releases/nih-researchers-crack-mystery-behind-rare-bone-disorder",
+      "changes": "Trimmed the empty black side margins, retaining the complete radiographic field from knee to ankle, then proportionally scaled and re-encoded with metadata removed.",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "origin": "NIH Image Gallery record 27874857608 and the NIH release identify this patient radiograph as an NIH image. Its individual file record documents federal work status and credits the National Institutes of Health.",
+      "sha256": "bbd7fc234ac826fc4654b5ac2d07e699d388facf648b7270776a197dc2a3aee6",
+      "originalSha256": "e1aa68f96ea3ea195279c8b68648891303e253987ef5cf1441df4ca88be1a9b3",
+      "width": 499,
+      "height": 907,
+      "bytes": 34665
     }
   ]
 }
