@@ -11617,6 +11617,13 @@ function field5698() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 263"><rect width="470" height="263" fill="white"/><g fill="#171717" font-family="Arial,sans-serif" font-size="18"><text x="18" y="28">Screen distance</text><path d="M88 48v139h320" fill="none" stroke="#171717" stroke-width="1.8"/>' + rows + ticks + '<text x="248" y="247" text-anchor="middle">Reported field diameter (cm)</text></g></svg>\n';
 }
 
+function coronary5780() {
+  const x = n => 314 + n * 6.5;
+  const ticks = [-15, -10, -5, 0, 5, 10, 15, 20].map(n => '<path d="M' + x(n) + ' 220v5" stroke="#222"/><text x="' + x(n) + '" y="246" text-anchor="middle">' + n + '</text>').join('');
+  const bars = [[65, 8], [98, -12], [161, 20], [194, 10]].map(([y, n], i) => '<text x="193" y="' + (y + 6) + '" text-anchor="end">' + (i % 2 ? 'Former aneurysm' : 'Adjacent') + '</text><path d="M314 ' + y + 'H' + x(n) + '" stroke="' + (i % 2 ? '#222' : '#777') + '" stroke-width="13"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 285"><rect width="480" height="285" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#161616"><text x="14" y="35" font-weight="bold">Acetylcholine</text><text x="14" y="134" font-weight="bold">Nitrate</text><path d="M314 43v177M216.5 220H444" stroke="#303030" fill="none"/>' + bars + ticks + '<text x="292" y="274" text-anchor="middle">Change in coronary diameter (%)</text></g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12088,6 +12095,7 @@ export const FIGURES = {
   'q5581-filling.svg': fillingRecord5581,
   'q5651-profiles.svg': wallProfiles,
   'q5698-field.svg': field5698,
+  'q5780-coronary.svg': coronary5780,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

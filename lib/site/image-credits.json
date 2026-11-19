@@ -1,7 +1,7 @@
 {
-  "total": 282,
+  "total": 287,
   "cdc": {
-    "count": 89,
+    "count": 90,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -17,6 +17,7 @@
       "Dr. George R. Healy",
       "Dr. H.G. Scott",
       "Dr. Hardin",
+      "Dr. Irving G. Kagan",
       "Dr. James H. Nakano",
       "Dr. Leanor Haley",
       "Dr. Libero Ajello",
@@ -50,7 +51,7 @@
     ]
   },
   "usGovernment": {
-    "count": 17,
+    "count": 18,
     "agencies": [
       "Armed Forces Institute of Pathology",
       "CDC/Nutrition Program",
@@ -66,12 +67,13 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 27,
+    "count": 28,
     "authors": [
       "Ann McGrath",
       "anonyme973",
       "Bizorsilva",
       "Crohnie",
+      "Danielpercy",
       "Displaced",
       "DRPEDS",
       "Ellisbjohns",
@@ -97,13 +99,14 @@
     ]
   },
   "cc0": {
-    "count": 137,
+    "count": 139,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
       "Banane.c.l",
       "Catherine A. Bautista, Hee Jun Park, Courtney M. Mazur, Roy K. Aaron, Bahar Bilgen",
       "Daniel J. Drew",
+      "Elipongo",
       "Fulvio314",
       "Jmarchn",
       "Lord of Konrad",
