@@ -10559,6 +10559,21 @@ function solidBreakfastGlucoseProfile() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 438 260" width="438" height="260"><rect width="438" height="260" fill="#fff"/><g font-family="Arial,sans-serif" font-size="14" fill="#111"><path d="M70 28v174h334" fill="none" stroke="#333" stroke-width="1.4"/><g stroke="#333" stroke-width="1">' + xTicks.replaceAll('<text ', '<text stroke="none" ') + yTicks.replaceAll('<text ', '<text stroke="none" ') + '</g><text x="235" y="250" text-anchor="middle">Time after solid breakfast (hours)</text><text x="18" y="122" text-anchor="middle" transform="rotate(-90 18 122)">Glucose (mg/dL)</text><polyline points="' + points + '" fill="none" stroke="#222" stroke-width="2.6"/></g></svg>';
 }
 
+function anklePressures3318() {
+  const labels = ['Rest', '1 min', '3 min', '8 min'];
+  const right = [1.11, 1.08, 1.10, 1.12],
+    left = [1.09, 0.54, 0.79, 1.06];
+  const x = i => 92 + 105 * i,
+    y = v => 185 - (v - 0.4) * 157;
+  const line = (x1, y1, x2, y2, color) => '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + color + '"/>';
+  const txt = (a, b, v) => '<text x="' + a + '" y="' + b + '" text-anchor="middle">' + v + '</text>';
+  const ticks = [0.4, 0.6, 0.8, 1.0, 1.2].map(v => line(76, y(v), 421, y(v), '#dedede') + txt(55, y(v) + 5, v.toFixed(1))).join('');
+  function series(rows, open) {
+    return '<polyline points="' + rows.map((v, i) => x(i) + ',' + y(v)).join(' ') + '" fill="none" stroke="#222" stroke-width="2" ' + (open ? 'stroke-dasharray="4 4"' : '') + '/>' + rows.map((v, i) => '<circle cx="' + x(i) + '" cy="' + y(v) + '" r="4.5" stroke="#222" fill="' + (open ? 'white' : '#222') + '"/>').join('');
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="455" height="248" viewBox="0 0 455 248"><rect width="455" height="248" fill="white"/><g font-family="Arial,sans-serif" font-size="14" fill="#222">' + ticks + line(76, y(1.2), 76, 185, '#333') + line(76, 185, 422, 185, '#333') + labels.map((v, i) => txt(x(i), 206, v)).join('') + series(left, false) + series(right, true) + '<text transform="translate(20,126) rotate(-90)" text-anchor="middle">Ankle–brachial index</text>' + txt(256, 231, 'Time after exercise') + '<circle cx="122" cy="29" r="4.5" fill="#222"/><text x="133" y="34">Left leg</text><circle cx="245" cy="29" r="4.5" fill="white" stroke="#222"/><text x="256" y="34">Right leg</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -10953,6 +10968,7 @@ export const FIGURES = {
   'q3199-calcium-course.svg': reoxygenationCalciumCourse,
   'q3228-protein-response.svg': muscleProteinDoseResponse,
   'q3248-meal-profile.svg': solidBreakfastGlucoseProfile,
+  'q3318-exercise-response.svg': anklePressures3318,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
