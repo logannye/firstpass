@@ -1,7 +1,7 @@
 {
-  "total": 169,
+  "total": 172,
   "cdc": {
-    "count": 41,
+    "count": 42,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "CDC",
@@ -62,7 +62,7 @@
     ]
   },
   "cc0": {
-    "count": 94,
+    "count": 96,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
