@@ -1,0 +1,1323 @@
+{
+  "range": [
+    5064,
+    5103
+  ],
+  "reviewedRevision": "3a0cb667e2a692ca50e5dbce940f905797109a2d",
+  "reviewedAt": "2026-11-19T18:30:30Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "bd62758dfcd165d7ef1b87daa323ca82ec76641d80d2d7bb4072240c5fdffde4",
+  "sourceChecks": {
+    "total": 239,
+    "printedFirstAidPage": 115,
+    "caseOrSupplementalSource": 124
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 50,
+    "quartiles": [
+      70,
+      88,
+      111
+    ],
+    "maximum": 160,
+    "optionMedian": 6,
+    "choices": {
+      "5": 33,
+      "4": 4,
+      "6": 3
+    },
+    "figures": 5,
+    "tables": 5,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "respiratory-renal": 6,
+      "behavioral-nervous": 4,
+      "cardiovascular": 4,
+      "blood-immune": 4,
+      "msk-skin": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3,
+      "gastrointestinal": 3,
+      "multisystem": 3,
+      "human-development": 2,
+      "reproductive-endocrine": 5
+    },
+    "licensedClinicalImages": 4,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q5064",
+      "selected": "D",
+      "reason": "Matched light-chain delivery and concentration of the luminal thick-limb protein isolate impaired complex formation between uromodulin and light chains."
+    },
+    {
+      "id": "q5065",
+      "selected": "B",
+      "reason": "An ipsilateral pupil that constricts specifically on recovered adduction of a distant target after third-nerve injury indicates aberrant reinnervation or synkinesis."
+    },
+    {
+      "id": "q5066",
+      "selected": "E",
+      "reason": "The return time must be shorter than the refractory period for the returning wave to block. At 80 cm/s return takes 150 ms, shorter than 180 ms; each other row lets the ring recover."
+    },
+    {
+      "id": "q5067",
+      "selected": "B",
+      "reason": "I inspected the genuine marrow field: both adjacent large granular cells have round, hypolobated nuclei. Persistent pancytopenia and 7% marrow blasts without an AML-defining lesion support MDS with increased blasts."
+    },
+    {
+      "id": "q5068",
+      "selected": "C",
+      "reason": "The red-cell shunt skips the ATP-producing phosphoglycerate kinase step once per diverted molecule; 50 diverted molecules therefore forgo 50 ATP."
+    },
+    {
+      "id": "q5069",
+      "selected": "B",
+      "reason": "Marked neutral-position varus tilt with a torn anterior talofibular ligament and stable syndesmosis indicates additional injury of the calcaneofibular ligament."
+    },
+    {
+      "id": "q5070",
+      "selected": "B",
+      "reason": "The distribution of broad erosions and response to fecal barrier care favor irritant moisture-associated injury. A discrete persistent sacral nonblanching lesion fits pressure."
+    },
+    {
+      "id": "q5071",
+      "selected": "D",
+      "reason": "An aortic cusp can prolapse into an outlet VSD, reducing shunt size while making the aortic valve incompetent. Normal pulmonary pressure and unchanged shunt direction argue against pulmonary vascular reversal."
+    },
+    {
+      "id": "q5072",
+      "selected": "B",
+      "reason": "Chondroprogenitors in inner perichondrium add new cartilage from its outer surface. Labeled chondrocytes in new peripheral lacunae demonstrate that origin."
+    },
+    {
+      "id": "q5073",
+      "selected": "A",
+      "reason": "Neuronal reuptake clears extracellular norepinephrine but is also the route by which tyramine enters the terminal to release stored transmitter. Inhibiting uptake predicts the opposite changes in the two pressor responses."
+    },
+    {
+      "id": "q5074",
+      "selected": "D",
+      "reason": "Only normal aliquots immediately after the high specimen are spuriously high, and added washing prevents this. Sample-to-sample carryover explains the sequence."
+    },
+    {
+      "id": "q5075",
+      "selected": "E",
+      "reason": "The patient consented to clinical photography while explicitly declining a personal device. Fetching the institutional camera honors the terms and preserves the intended wound comparison."
+    },
+    {
+      "id": "q5076",
+      "selected": "C",
+      "reason": "An involuntary contralateral grasp triggered by palmar touch, reinforced by traction but absent between tests, is a frontal release sign consistent with medial frontal damage."
+    },
+    {
+      "id": "q5077",
+      "selected": "C",
+      "reason": "Increased systemic recovery occurs with oral tracer only. Unchanged IV handling separates increased intestinal availability in low iron stores from altered systemic clearance or distribution."
+    },
+    {
+      "id": "q5078",
+      "selected": "B",
+      "reason": "Reversible renal descent with upright dilatation and impaired collecting-system drainage despite preserved perfusion suggests positional kinking of the proximal ureter."
+    },
+    {
+      "id": "q5079",
+      "selected": "B",
+      "reason": "The vaccinated union is 600+550−400=750 out of 1000. The remaining 250, or 25%, have no vaccine in either campaign."
+    },
+    {
+      "id": "q5080",
+      "selected": "A",
+      "reason": "Surfactant can inactivate daptomycin locally in alveolar infection despite susceptibility on a standard laboratory assay."
+    },
+    {
+      "id": "q5081",
+      "selected": "C",
+      "reason": "Both luminal boundary pressures increase by 4 relative to a fixed surrounding pressure while the driving difference across the segment remains 6. The passive valve opens further; its resistance decreases and the same pressure drop drives more flow."
+    },
+    {
+      "id": "q5082",
+      "selected": "D",
+      "reason": "The child demonstrates size discrimination and correct chair function but invokes an action from a usual-sized object despite the miniature's incompatibility with her own body."
+    },
+    {
+      "id": "q5083",
+      "selected": "A",
+      "reason": "I inspected the time plot; after force stops only the occluded arm's trial retains a systemic pressor response until reperfusion. Trapped metabolites can maintain muscle afferent input after central command and tendon load cease."
+    },
+    {
+      "id": "q5084",
+      "selected": "C",
+      "reason": "Persistent solid impactions and low distensibility despite histologic response and intact peristalsis favor fixed subepithelial fibrosis."
+    },
+    {
+      "id": "q5085",
+      "selected": "C",
+      "reason": "Recurrent hypoxemia and bilateral edema during cold immersion, rapid clearance and absence of submersion or cardiac disease fit immersion pulmonary edema."
+    },
+    {
+      "id": "q5086",
+      "selected": "C",
+      "reason": "Clot-associated thrombin cleaves the introduced fibrinogen despite unfractionated heparin and antithrombin. Direct thrombin inhibition by argatroban can block that residual enzyme. Factor Xa inhibition cannot undo existing thrombin, and platelet and fibrinolytic targets are peripheral to peptide cleavage."
+    },
+    {
+      "id": "q5087",
+      "selected": "B",
+      "reason": "A neutrophil C5a receptor antagonist interrupts chemotaxis while leaving serum complement available to assemble a membrane attack complex on coated erythrocytes."
+    },
+    {
+      "id": "q5088",
+      "selected": "D",
+      "reason": "I inspected the initial film: the marked visceral pleural line and absent peripheral vessels identify a large left pneumothorax. New ipsilateral alveolar opacification after drainage, with peripheral vascular markings restored, favors re-expansion edema."
+    },
+    {
+      "id": "q5089",
+      "selected": "A",
+      "reason": "A tumor receptor that turns on a reporter with bicalutamide alone has acquired ligand-dependent agonist signaling; it is silent in untreated medium, and stopping the drug removes stimulation."
+    },
+    {
+      "id": "q5090",
+      "selected": "D",
+      "reason": "Her ability to state goals supports documenting preferences now and revisiting appointment of a surrogate when she is ready."
+    },
+    {
+      "id": "q5091",
+      "selected": "C",
+      "reason": "Frequent recurrent strictly sleep-related headaches lasting about an hour in an older adult without autonomic activation, agitation, or sleep-disordered breathing meet the clinical picture of hypnic headache."
+    },
+    {
+      "id": "q5092",
+      "selected": "D",
+      "reason": "The left thyroid lobe is structurally absent on ultrasound as well as functionally absent on scintigraphy; the unoperated euthyroid woman has thyroid hemiagenesis."
+    },
+    {
+      "id": "q5093",
+      "selected": "B",
+      "reason": "Asking the patient what her expression means in the context of her physical symptoms addresses her concern and avoids substituting a presumed cultural interpretation."
+    },
+    {
+      "id": "q5094",
+      "selected": "D",
+      "reason": "A non-glucose reducing substance that darkens urine on standing is homogentisic acid, which oxidizes and polymerizes upon exposure to air."
+    },
+    {
+      "id": "q5095",
+      "selected": "C",
+      "reason": "The true E-cadherin image has brown internal-control glands at the lower margin but intervening pale cells without membrane staining. Noncohesive lobular cells may infiltrate between retained structures beyond an imaging boundary."
+    },
+    {
+      "id": "q5096",
+      "selected": "A",
+      "reason": "Abruptly falling exogenous insulin requirements at matched glucose and absent C-peptide after placental delivery point to withdrawal of placental insulin-antagonistic signals."
+    },
+    {
+      "id": "q5097",
+      "selected": "D",
+      "reason": "Perfusion of the antimesenteric ileal pouch depends on a separate vessel in a mesenteric band. A persistent vitelline arterial branch can supply a Meckel diverticulum and form a band above a trapped intestinal loop."
+    },
+    {
+      "id": "q5098",
+      "selected": "D",
+      "reason": "Swallow pressure and bolus clearance remain intact while maximal pressure falls markedly; the difference between maximal and ordinary task pressure has narrowed."
+    },
+    {
+      "id": "q5099",
+      "selected": "D",
+      "reason": "The right atrial oxygen step-up and continuous jet from an aortic sinus pouch demonstrate a ruptured sinus of Valsalva aneurysm communicating with the right atrium."
+    },
+    {
+      "id": "q5100",
+      "selected": "B",
+      "reason": "Regression of the ipsilateral paramesonephric duct implies greater local anti-Müllerian hormone activity on the side with testicular tissue."
+    },
+    {
+      "id": "q5101",
+      "selected": "D",
+      "reason": "The photograph shows chronic deforming, symmetric inflammatory disease of the hands. Dynamic atlantodental widening with erosive peri-odontoid soft tissue and bilateral corticospinal signs localizes the new lesion to rheumatoid atlantoaxial instability and cord compression. Median neuropathy cannot cause the gait and leg findings."
+    },
+    {
+      "id": "q5102",
+      "selected": "B",
+      "reason": "Transient hearing loss accompanies the higher short-infusion peak while total exposure is comparable, electrolyte values are normal and natriuresis is actually lower."
+    },
+    {
+      "id": "q5103",
+      "selected": "A",
+      "reason": "Day-seven cough, new pink wound drainage, and bowel beyond the fascial suture plane under intact superficial closure indicate a fresh fascial separation."
+    }
+  ],
+  "styleComparison": {
+    "packet": 2,
+    "first": "q5064",
+    "last": "q5103",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 14,
+        "77to96": 9,
+        "97to127": 9,
+        "atLeast128": 8
+      },
+      "renderedStemBands": {
+        "atMost76": 15,
+        "77to96": 9,
+        "97to127": 10,
+        "atLeast128": 6
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 33,
+        "6": 3,
+        "7": 0
+      },
+      "authenticAcquisition": 4,
+      "originalRelationshipFigure": 1,
+      "inlineGraph": 0,
+      "stemResultsPanel": 4,
+      "multiColumnAnswer": 5,
+      "sectionedPatientChart": 2
+    },
+    "commissionedTargets": {
+      "packet": 2,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 31,
+        "6": 5,
+        "7": 0
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 2,
+        "standaloneStudyOrPopulation": 3
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 1
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5064",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "3b5b03e1e62c1edefe75a2931c1302192af0febf552f09af5117005868077ddd",
+      "explanationDigest": "1350b453c7d32ea7a2b05aa80c2496ecee470c11bb73bda65872d8dcd713ff5e",
+      "sourceChecksDigest": "aab39383cfa23f152aeec4a9900dfcf404a240fcbe8648f9066ffce40df11ba2",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Matched light-chain delivery and concentration of the luminal thick-limb protein isolate impaired complex formation between uromodulin and light chains.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        436
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Distal light-chain delivery and excretion of the altered protein are held constant. The altered binding affinity explains cast aggregation and separates it from altered filtration and proximal uptake. The JCI model demonstrates a uromodulin–light-chain interaction; FA 436 supports myeloma light chains."
+    },
+    {
+      "id": "q5065",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "634df8a48b745c26e526af5448e0a66f11811f23e54d6ff5039265c534131948",
+      "explanationDigest": "1d75a5c035df82f204c1d03575955a44f783e6ca8e2c2c7cb2f95dee25db4724",
+      "sourceChecksDigest": "f599ea9d16d24fc490399f6eddf1baa982db8f812f99583eaaf9d956427777eb",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "An ipsilateral pupil that constricts specifically on recovered adduction of a distant target after third-nerve injury indicates aberrant reinnervation or synkinesis.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        557
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A fixed-distance conjugate eye movement triggers isolated transient miosis, unlike the bilateral near response or a fixed sympathetic deficit. PMID 37043635 documents adduction-associated pupillary constriction after third-nerve injury. Checked the motor and sensory distinctions for each option."
+    },
+    {
+      "id": "q5066",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "cdf69de7b9874dac82b2dcb3f0d59154a6d1f2f5b00cd014803a87f8b3e31ecf",
+      "explanationDigest": "2e220d149d3ef62aae01842c02a30c86f89b383184c817c28b07dc064a48b36e",
+      "sourceChecksDigest": "366f1f22f04f1f419d5b5922f8387bd027d54c01c32f092fadf20fc3071b84d9",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The return time must be shorter than the refractory period for the returning wave to block. At 80 cm/s return takes 150 ms, shorter than 180 ms; each other row lets the ring recover.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        310
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Recomputed all return times as 300, 300, 200, 150 and 150 ms. Only 150 falls inside its paired 180-ms refractory period. The isolated atrial study supports the refractory-wavelength concept; the given numbers describe a hypothetical uniform circuit."
+    },
+    {
+      "id": "q5067",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "f578d4590897cedf229a9a4b3f444afc77e24103bc4a9c46a15c9a5cf05864c4",
+      "explanationDigest": "d8dd4f8741bf53eb0ef4089a94ffda60a9f8c57abf605482d180124fbd6ae15f",
+      "sourceChecksDigest": "ac2865647a022b0f450550d3137e1a75b52e08c15a3973c94f78e8632837115c",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "I inspected the genuine marrow field: both adjacent large granular cells have round, hypolobated nuclei. Persistent pancytopenia and 7% marrow blasts without an AML-defining lesion support MDS with increased blasts.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        425
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Verified the two single-lobed megakaryocytes on the actual aspirate. Seven percent blasts and absent AML-defining genetics support WHO increased-blast MDS over low-blast disease; pancytopenia and morphology argue against peripheral isolated platelet loss. Read WHO myeloid classification."
+    },
+    {
+      "id": "q5068",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "8097147caeb2086e141e6d14111d80ff4480c6a85a6b8377455926927fac29d1",
+      "explanationDigest": "81f505b5bb17c2317ddde0428c24dc7f9ca44c97ba02ff771647c08552697a30",
+      "sourceChecksDigest": "65fc504f3f312f5342a8ec7233f3e7dc916018b3e014c92801bd23b42b69698e",
+      "independentSolves": [
+        {
+          "report": "energy-and-uptake-report.json",
+          "reason": "The red-cell shunt skips the ATP-producing phosphoglycerate kinase step once per diverted molecule; 50 diverted molecules therefore forgo 50 ATP.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        72
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I followed the Rapoport–Luebering branch from 1,3-BPG to 3-phosphoglycerate. Diversion of 50 individual three-carbon intermediates forfeits exactly 50 substrate-level ATP transfers; pyruvate kinase still acts. The alternative counts mistake glucose equivalents or skip the subsequent shared step."
+    },
+    {
+      "id": "q5069",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "b0da555777f9671dae191c6544961484b9ddba258eead53d7fa308962ed1a490",
+      "explanationDigest": "a98a33e6b25cb9e778b0083d6eed3a6a01dc529828cc14e925ddb3c04c4d49c5",
+      "sourceChecksDigest": "addbc96524d2ae92a1f90341a1af7396ad960abbb7900b90bc7ec76a74c0eb27",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Marked neutral-position varus tilt with a torn anterior talofibular ligament and stable syndesmosis indicates additional injury of the calcaneofibular ligament.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        458
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Cadaveric ligament data support increased lateral laxity after combined ATFL/CFL injury. The direction and neutral ankle position distinguish the added calcaneofibular injury from syndesmotic, medial collateral or spring ligament disease."
+    },
+    {
+      "id": "q5070",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "319ca87e1e33900df341779a2a51d7eb166cad8f8beba6ca45d8979c281f9ba4",
+      "explanationDigest": "06c4ef1b4ec3d194f6d610e07c3801145a6c01e8168487482d6f95e039db4af8",
+      "sourceChecksDigest": "63b38a6ea46ab46f1215fdc0c5b0e4b4d75a5891c969c8aadf9be40c2b9f8b97",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The distribution of broad erosions and response to fecal barrier care favor irritant moisture-associated injury. A discrete persistent sacral nonblanching lesion fits pressure.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A stool-exposed distribution and response to barrier care distinguish irritant dermatitis from a localized nonblanching bony pressure lesion. Checked the venous and arterial alternatives for expected location. NPIAP definitions and the IAD consensus support both entities."
+    },
+    {
+      "id": "q5071",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "1490be6710dbf60ef642157b629dc788b0dbc06c060732b59bd7e751212bb910",
+      "explanationDigest": "702c7ec7de346ee6d4ad0b6261a68562fda450921a88cc1310f83085720c0b3d",
+      "sourceChecksDigest": "8202abcc4fd365c516961abb800031ac2dcb080379052c49b04f6211be005e72",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "An aortic cusp can prolapse into an outlet VSD, reducing shunt size while making the aortic valve incompetent. Normal pulmonary pressure and unchanged shunt direction argue against pulmonary vascular reversal.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        294
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Aortic cusp prolapse can narrow an outlet VSD while causing aortic reflux. The alternatives explain only the new diastolic leak or shunt reduction and pulmonary pressure remains normal. PMID 12236923 follows aortic complications of subarterial VSDs."
+    },
+    {
+      "id": "q5072",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "a96ae13639f72eb4741e0e92a39fc09d63e97921f9af9a2c1998679c1b8cb1ba",
+      "explanationDigest": "aa081be95302f11ca6502aebefa21b30b5bc3cf030a5ec7a5f2cc8d7c349913d",
+      "sourceChecksDigest": "04589024d98325802060836cadfcf34549f26da6a905d8fba054cdbe2f87f342",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Chondroprogenitors in inner perichondrium add new cartilage from its outer surface. Labeled chondrocytes in new peripheral lacunae demonstrate that origin.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The lineage tag identifies new peripheral cartilage produced by perichondrial progenitors. Deep unlabeled changes are interstitial; labeled cells only in covering do not demonstrate cartilage. The perichondrial fate and ultrastructure studies support that interpretation."
+    },
+    {
+      "id": "q5073",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c9b4db11e362339782f7a7dd893f528131c2737a135c3337d911753244b1ffe5",
+      "explanationDigest": "3245f828fba17b76b5529a85da0a2e85a652d3e4355179e0f1a34edbc430ba0a",
+      "sourceChecksDigest": "b2ab9a5b453f38041fd62bd5e0a5d22d4dc0616e53f568b6ca96288e611ea7a4",
+      "independentSolves": [
+        {
+          "report": "energy-and-uptake-report.json",
+          "reason": "Neuronal reuptake clears extracellular norepinephrine but is also the route by which tyramine enters the terminal to release stored transmitter. Inhibiting uptake predicts the opposite changes in the two pressor responses.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The two pressor responses separate blockade of neuronal reuptake from postsynaptic receptor sensitivity or vesicular depletion: norepinephrine persists, while tyramine's access to stores is impaired. The healthy-volunteer studies examine opposing direct and indirect responses."
+    },
+    {
+      "id": "q5074",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "3966304c88f0f20caea9fe6905a7d5ca7e1997c87a8f83b0a94466e06c3c77c1",
+      "explanationDigest": "5902c4163ee0aa581926be25c0f98918c76af1dda933a54f36260cb12865107a",
+      "sourceChecksDigest": "b8ee8ce7eaf0b350f2a908d35c3ce11b3a2d025487c6f020c01b30a7741d8bd5",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Only normal aliquots immediately after the high specimen are spuriously high, and added washing prevents this. Sample-to-sample carryover explains the sequence.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Counts of 295 and 298 occur immediately after high specimens while repeated normal-to-normal counts return to baseline. The extra-rinse response establishes sample carryover. Clumping, drift and stable bias are incompatible with the observed sequence. ICSH guidance covers analyzer carryover."
+    },
+    {
+      "id": "q5075",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "095ed33f8c20b9e7653fd3a5547985e143b31a5ff8067e75e97532ece0e5a148",
+      "explanationDigest": "f5234f28a73b33b7ccbe76caf1388abc969a791a2f0bb78292503dc5673849bc",
+      "sourceChecksDigest": "94d1e442f4f924f0eb2cbc1e6fededce036bfce9c868c7fe7416f85bfb27c0fd",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The patient consented to clinical photography while explicitly declining a personal device. Fetching the institutional camera honors the terms and preserves the intended wound comparison.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The patient explicitly authorizes chart photography and refuses the personal camera. Every competing response disregards either the stated limit or the available institutional device. Clinical image guidance supports attending to how images are obtained and stored."
+    },
+    {
+      "id": "q5076",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "d667bbf271824f9603942d31a287312de7b6b4bdad1b184c62e576a50d3398f9",
+      "explanationDigest": "e70c17e3090d352c52907b52f4c77035cfcb456d9e053ce88dcde42095b03212",
+      "sourceChecksDigest": "58fd357c18339dcda48ae7b93106c48358049d0a686f53d20aabc525f59d68ec",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "An involuntary contralateral grasp triggered by palmar touch, reinforced by traction but absent between tests, is a frontal release sign consistent with medial frontal damage.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A stimulus-bound grasp with intact voluntary movement is a frontal release sign. The alternative lesions produce peripheral weakness, deficient somatosensation or a field cut. Primary lesion localization data support contralateral frontal dysfunction."
+    },
+    {
+      "id": "q5077",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "136138fe2cc5b30e46c2d67fcdf682fbdbdb315dda844c390d95c78fd787d3e9",
+      "explanationDigest": "02d18103f786a5783cbfb94a9ab849a2bf0276ba53fa57e221b1439bc43f96d8",
+      "sourceChecksDigest": "c71c8e463fee2069b83a78d1f0d3ffccaffb25f7017bcaeb600543d27a7f77e4",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Increased systemic recovery occurs with oral tracer only. Unchanged IV handling separates increased intestinal availability in low iron stores from altered systemic clearance or distribution.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The oral/IV route comparison distinguishes increased dietary availability from disposal and retention. Endogenous unlabeled metal cannot add labeled atoms. The ferritin/tracer study supports increased fractional absorption at low iron stores; the IV result is a stated experimental control."
+    },
+    {
+      "id": "q5078",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ddcebfee9732e4e692f42730f875c644e890a4863a2daca30d8cdc96aa6f3b5c",
+      "explanationDigest": "95844e1e4a11ca3006b911e412d59367603103352da27152aee368cfb4b3aeb1",
+      "sourceChecksDigest": "42038ec21e1a62572b17b735d729bc72372d91a0a51bb3a1ee7871048b2dd9d7",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Reversible renal descent with upright dilatation and impaired collecting-system drainage despite preserved perfusion suggests positional kinking of the proximal ureter.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I checked the direction of movement, normal perfusion and rapid postural normalization of the renal pelvis. Fixed outlet or ureteral obstruction, arterial insufficiency, and vesical reflux do not explain this dynamic outflow pattern. The nephroptosis scintigraphy report supports the interpretation."
+    },
+    {
+      "id": "q5079",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "db5d729e1b16c12077608e314624744af8582a7def5a3196b991797c2aa005ad",
+      "explanationDigest": "fc8353f7b449729d91e118e1db815c51307c954b17f70b84897d3e8933a17509",
+      "sourceChecksDigest": "9c292872e8bd0deb150379c9acba4ef23d2f841dd048be6d8b87b16da2178efb",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The vaccinated union is 600+550−400=750 out of 1000. The remaining 250, or 25%, have no vaccine in either campaign.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I calculated both-year recipients 400, new second-year recipients 150, ever vaccinated 750 and never vaccinated 250. The four distractors are defined counts or complements of only one season. CDC denominator definitions are consistent with the fixed roster."
+    },
+    {
+      "id": "q5080",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "e433d85736bc5c9fec9bdaac2a66b14584d11425aa321f25a5d2ed8157402f4e",
+      "explanationDigest": "5984f9b441ed247c1744e8e4a560efe8bcfd16a410ff5db2cc290f8044bf9114",
+      "sourceChecksDigest": "3a14a4975252af70086d0913f993a03f0b9138da502c02b9ece0e182dbf1bd05",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Surfactant can inactivate daptomycin locally in alveolar infection despite susceptibility on a standard laboratory assay.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        191
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "FA 191 and the surfactant study support loss of daptomycin activity in the pulmonary lining fluid despite susceptible laboratory testing. The explanations correctly distinguish antifolates, altered PBP, anaerobic activation and host-cell activation from daptomycin."
+    },
+    {
+      "id": "q5081",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "a8bdd77a9cff14cf3933f952ab1dc9f9b1f5cdca5328c732e991b79d22e604ee",
+      "explanationDigest": "a8e0fa970fdad538d3a4f2b069e029db77eb134684f6d84c9de3e55a555b422f",
+      "sourceChecksDigest": "2db5f8062edec628f43affad5fc096ffc52c6e9feefa9f345b6715ec0e3255a5",
+      "independentSolves": [
+        {
+          "report": "valve-comparison-report.json",
+          "reason": "Both luminal boundary pressures increase by 4 relative to a fixed surrounding pressure while the driving difference across the segment remains 6. The passive valve opens further; its resistance decreases and the same pressure drop drives more flow.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The final comparative model raises both intraluminal pressures by 4 cm H2O while preserving the axial difference of 6. Relative to fixed external pressure the compliant segment is more open, so its resistance falls and airflow rises. I checked all area/flow rows. The primary rhinomanometry report supports inspiratory collapse and resistance."
+    },
+    {
+      "id": "q5082",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "a82f1e76eecef4a2927875b4b3d5f0c11eef4a755ea3fe9111c3ca5c37607cde",
+      "explanationDigest": "858639c3a2c851b43cefd5d8b8672ae897fff1b1c0aa1b8411960a3b1d3699c1",
+      "sourceChecksDigest": "f61ade73944bf6f42904581eea648539fe870b7a93ff1b997a8b9fc6199d393d",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The child demonstrates size discrimination and correct chair function but invokes an action from a usual-sized object despite the miniature's incompatibility with her own body.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The toddler discriminates sizes and understands the object's purpose while trying the wrong body-scaled action. This is an overgeneralized familiar motor action, not failed transfer. The original scale-error experiment supports the inference."
+    },
+    {
+      "id": "q5083",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "8b1e5eb41701d00802cf077a864f82f682dbff05571075af28c848035bc953b8",
+      "explanationDigest": "3a9901c2505fd20ef4f38d577f71e28f1104feb0bf0cc0090e96a5a0fab4b861",
+      "sourceChecksDigest": "eb5d733f31d445583b1bec3e2614d977013d68dbb02ef446b57b8672b7455f6e",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "I inspected the time plot; after force stops only the occluded arm's trial retains a systemic pressor response until reperfusion. Trapped metabolites can maintain muscle afferent input after central command and tendon load cease.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the plot showing persistent pressure only from 0 to 60 seconds under postexercise occlusion. Grip force stops in both trials; blockade of venous return and resting control oppose the alternatives. The human microneurography study supports maintained metabolite-sensitive afferent drive."
+    },
+    {
+      "id": "q5084",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c2af7bb9bb98e7cd4aef9f972c7fcfffe24ab28577c4fedf8a13a0447ec70c73",
+      "explanationDigest": "133aeb8edba133a8bf2480a385064e2e17a51f84512e41c471b63d4785d847a4",
+      "sourceChecksDigest": "87d7fc86fdf4ef78acef2e1a24445898d75dae61bea0af71f73c7197e1f414ab",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Persistent solid impactions and low distensibility despite histologic response and intact peristalsis favor fixed subepithelial fibrosis.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        383,
+        384
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Persistent passive distensibility limitation despite histologic eosinophil suppression distinguishes fixed remodeling from refractory inflammation, sphincter nonrelaxation or distal weakness. The primary distensibility cohorts support this distinction. q867 instead asks only recognition of the disease."
+    },
+    {
+      "id": "q5085",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "90b78ca6e92688ae26bfd25927430d3e6b04e8c8e8e8f86e21c3296b844377f5",
+      "explanationDigest": "96b602300f2104e23966915ad969e3cb38ef2a8951001c3cc4aeb2f7aa433c08",
+      "sourceChecksDigest": "8e28ba07ea94f71d7f16890880571ca76ae3ea028f398c18442c0e2defb0814c",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Recurrent hypoxemia and bilateral edema during cold immersion, rapid clearance and absence of submersion or cardiac disease fit immersion pulmonary edema.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Transient hypoxemia, crackles and bilateral B lines occur specifically in cold-water immersion without aspiration and clear rapidly afterward. Those details weigh against embolus or bronchoconstriction. The swimming-induced edema study supports this phenotype."
+    },
+    {
+      "id": "q5086",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "245f598fdfdf76e55f6f29a885226c808be47929c71b42e82546bfc61936f146",
+      "explanationDigest": "3dabe6095b44bfdec40061f9a56d169e9b3bab610688f3cf0e9e288fe3ddb104",
+      "sourceChecksDigest": "f0200c46590dd1520415528974a3df901432b39ed5913058be08ee5d3cc0eeeb",
+      "independentSolves": [
+        {
+          "report": "bound-enzyme-report.json",
+          "reason": "Clot-associated thrombin cleaves the introduced fibrinogen despite unfractionated heparin and antithrombin. Direct thrombin inhibition by argatroban can block that residual enzyme. Factor Xa inhibition cannot undo existing thrombin, and platelet and fibrinolytic targets are peripheral to peptide cleavage.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        418,
+        420
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The washed clot is the residual source of already active thrombin. With no added prothrombin or platelets, factor Xa and GPIIb/IIIa inhibition cannot stop the observed fibrinopeptide release. The clot-bound thrombin paper supports antithrombin-independent active-site inhibition."
+    },
+    {
+      "id": "q5087",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "73ec748e09f8db28ede719ffd94524379f68353543316e66fb8d986f9d561f7d",
+      "explanationDigest": "c9eab99e0e1453ca9c5a5002a2fb01e7f75bd907ba2512a766fa3db33ab8486e",
+      "sourceChecksDigest": "f8faed094717d4f04e399777a75deab236fdb8b486a934494e9cb534c4e7976b",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "A neutrophil C5a receptor antagonist interrupts chemotaxis while leaving serum complement available to assemble a membrane attack complex on coated erythrocytes.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        104
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A selective C5a receptor antagonist suppresses cellular migration toward supplied ligand. Terminal complement can still lyse sensitized red cells in the acellular serum assay. The alternative matrix rows inappropriately change lysis or restore chemotaxis."
+    },
+    {
+      "id": "q5088",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "7d729360112dcbca190f65cdc1c8fdcf7c97e8740f1d03afdda909a72bb5a4b4",
+      "explanationDigest": "7e0589359273255e3074f0d2755fd3515c2924c41bb19ac76ff6cea586b6fc8f",
+      "sourceChecksDigest": "123f167ca94dd3407a138f56a72959c8cb38f16bead2f0a6a2e5377af38f6723",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "I inspected the initial film: the marked visceral pleural line and absent peripheral vessels identify a large left pneumothorax. New ipsilateral alveolar opacification after drainage, with peripheral vascular markings restored, favors re-expansion edema.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The clinical image shows a left visceral pleural line and marked peripheral lucency. Unilateral opacities after successful re-expansion with restored peripheral vascular markings distinguish edema from residual pleural air, localized collapse, blood or cardiogenic edema. Primary case PMID 17903268 supports this sequence."
+    },
+    {
+      "id": "q5089",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "4dc02bbd20e9584e2b42a53e324c9c5fc5f886608ece5ecae985bb2458f66208",
+      "explanationDigest": "056862fce5d132853c55b0e44c8b36ad9e4750866e854dfbe6fab6e734cb023f",
+      "sourceChecksDigest": "87fc27a91cac92a9d5afe7e4934f271d1d8a736e6d5224da59e5930b6659b1e1",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "A tumor receptor that turns on a reporter with bicalutamide alone has acquired ligand-dependent agonist signaling; it is silent in untreated medium, and stopping the drug removes stimulation.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        676
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "No ligand yields no reporter activation, whereas tumor receptor plus bicalutamide yields activation in otherwise matched cells. The alternatives do not explain ligand-dependent signaling in that isolated preparation. The bicalutamide withdrawal and receptor mutation studies support the conclusion."
+    },
+    {
+      "id": "q5090",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "bdd9b64ebb0922b8df2b88dc17cf5397546d53a02933a07e1a7af7cfeee95c0d",
+      "explanationDigest": "3b6db04a4a243a88c7fbad2e1664044485210b0691967e9d135e8de03a0c88ba",
+      "sourceChecksDigest": "4c640133e3650ae75455026c9872a00cf02e37a4fde1f95dcfe2abca9a22886f",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Her ability to state goals supports documenting preferences now and revisiting appointment of a surrogate when she is ready.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        269
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The capable woman wants her values recorded now and explicitly defers a surrogate choice. Delaying instructions or designating or excluding family overinterprets this. Advance directive guidance permits values documentation and subsequent appointment."
+    },
+    {
+      "id": "q5091",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "56fde095a18dc18d5acfb54ff63b75f8365adb41c862edb67eecabdeb68815a3",
+      "explanationDigest": "10bd61f4f3f11f29456209d2833b5d9f624cee487e72e5448fe12b9b562a5d1a",
+      "sourceChecksDigest": "3c854a87db7ba887ddd7b59c31bd034cd7b9ff160615a63a80853288b93d3eb1",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Frequent recurrent strictly sleep-related headaches lasting about an hour in an older adult without autonomic activation, agitation, or sleep-disordered breathing meet the clinical picture of hypnic headache.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Checked ICHD-3 sleep-only onset, frequent headaches over months, duration and lack of autonomic symptoms or restlessness. Polysomnography during an episode distinguishes apnea-attributed pain. The timing and clinical pattern distinguish cluster, migraine, paroxysmal hemicrania and tension-type pain."
+    },
+    {
+      "id": "q5092",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "67cd04a0b47a41f19c477b98c21c7e48c708c3a3fd149a247fc9f2de1ff56eba",
+      "explanationDigest": "c5160b638d3e1b089b34cf36df7bbee2597506e2ce85cf3238e945d4f6e7649d",
+      "sourceChecksDigest": "b3d97a4599ec5a09ed57901c2fcb4bab871f2d13b75b4100306223cfe634938e",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The left thyroid lobe is structurally absent on ultrasound as well as functionally absent on scintigraphy; the unoperated euthyroid woman has thyroid hemiagenesis.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Unilateral absence on both anatomical and functional imaging, normal TSH and uniform remaining tissue distinguish congenital hemiagenesis from suppressed uptake in an existing lobe. Ultrasound and scintiscanning studies support the comparison."
+    },
+    {
+      "id": "q5093",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "b713bd3c4c33446a288d03b9ee3c400973dc679d3db63f6cba9cd59f25d4accc",
+      "explanationDigest": "1babe8a60348b40a394ac1748ea2a01c8c95d2145317cb80d7872d3c8959ae32",
+      "sourceChecksDigest": "3dac24ca2d7065bd603bd7d2a013d929ccc22d9266fdb2180071ef510de56127",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Asking the patient what her expression means in the context of her physical symptoms addresses her concern and avoids substituting a presumed cultural interpretation.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        273
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A literal interpretation alone cannot define the patient's illness idiom. Asking her directly through the interpreter about stomach symptoms corrects the premature grief assumption; community stereotypes and delegating the explanation to an interpreter miss her own account. The APA Cultural Formulation Interview supports this."
+    },
+    {
+      "id": "q5094",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "2752a59b2ccb7a689f136a7c89546d51130852583ace96d4e43df6d2f8ccbfa1",
+      "explanationDigest": "fc984e95a65659050d0f8a3ec9e891f25c80b2ddcc808f496dff41dce5404439",
+      "sourceChecksDigest": "91ddc58437b6eb364a52703a10960d40bb8888ddb64e9bd159d02d0a407af479",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "A non-glucose reducing substance that darkens urine on standing is homogentisic acid, which oxidizes and polymerizes upon exposure to air.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        82
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The enzymatic glucose test and copper-reduction assay have different analytes. Delayed darkening on air exposure separately selects homogentisic acid over other reducing sugars or bilirubin. FA 82 supports oxidation and the related older case tests an enzyme conversion instead."
+    },
+    {
+      "id": "q5095",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "001c79606cb122f6933ac34c8a09551389ab1a3c2377774e9fd31ec58defc691",
+      "explanationDigest": "affe72501ab1cc6bd12b647c4376733f1384bbccc1c4ff2523b39318586e193e",
+      "sourceChecksDigest": "a490ccc984b893edcca573aaf27a54692e4a643e6bb6ee51632bfc23ef8d09fa",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The true E-cadherin image has brown internal-control glands at the lower margin but intervening pale cells without membrane staining. Noncohesive lobular cells may infiltrate between retained structures beyond an imaging boundary.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        668
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Inspected E-cadherin loss in the pale dispersed cells relative to stained control glands. This explains occult lateral extension between preserved structures; other options describe bounded, intraductal, intravascular or acellular processes. The primary imaging study documents the underestimated extent in invasive lobular carcinoma."
+    },
+    {
+      "id": "q5096",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "2554ae99c27aafca19d3d1bbe191b5f70a06e2ac67c7972bfab8cfa3a3712943",
+      "explanationDigest": "2c11ce4d12bcdd6bfff5f12c20d44a2b087bf0b04cdc03d83224269f509364b9",
+      "sourceChecksDigest": "5107c95719c4a430563fa9ec80969a42f3c4b08664cc0436d33b40e7c5a22b02",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Abruptly falling exogenous insulin requirements at matched glucose and absent C-peptide after placental delivery point to withdrawal of placental insulin-antagonistic signals.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        652
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "At constant glucose delivery, less infused insulin after placental separation supports reduced insulin antagonism. Undetectable C-peptide excludes secretory recovery; faster clearance or lower sensitivity would increase requirements. FA 652 supports the endocrine physiology."
+    },
+    {
+      "id": "q5097",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "fc3dbc69ee44996d7debb6d239ae578228baa5aaf7f8063bb60aae5367bf0ef3",
+      "explanationDigest": "10980cc16c66e81f8d5e4c9a84be3a405ab8862b06770ce3f58d741ef8dd97b8",
+      "sourceChecksDigest": "17a6f201bc938fff0703f199269f9c963daf639d0d44863bc39f5de0847c8440",
+      "independentSolves": [
+        {
+          "report": "spring-review-report.json",
+          "reason": "Perfusion of the antimesenteric ileal pouch depends on a separate vessel in a mesenteric band. A persistent vitelline arterial branch can supply a Meckel diverticulum and form a band above a trapped intestinal loop.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        391
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I distinguished the avascular umbilical duct remnant from the separately demonstrated vascular pedicle from mesentery to pouch. Loss of local supply upon occlusion favors residual vitelline artery. The operative report specifically identifies the separate mesenteric pedicle and discusses the mesodiverticular band."
+    },
+    {
+      "id": "q5098",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "fd6a3cccb216ba655aec1067fa412393e2ac67569692579ef7ac67af67ca042b",
+      "explanationDigest": "e19cd8329d3614280f23108e00b982ef6caabe136f4f67ddf217a612b9f02a4d",
+      "sourceChecksDigest": "33a94de3eded91ee48663f7480dff772dd20bb4bc82e5b74b328ef1236382d51",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Swallow pressure and bolus clearance remain intact while maximal pressure falls markedly; the difference between maximal and ordinary task pressure has narrowed.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Recalculated oral force reserve as 68−31=37 versus 44−30=14 kPa. Stable swallow pressure and absence of aspiration distinguish diminished reserve from lost ordinary function. The age-related tongue-pressure study supports this distinction."
+    },
+    {
+      "id": "q5099",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "202b4e22a9f71b0347b5362a3e10ac2ff406b718a3ca150a04fed750c51e8382",
+      "explanationDigest": "392b1726193346281c2b1ec3071c8c0ae3a104746315b4f728a03d88f5bd707e",
+      "sourceChecksDigest": "f852a79ed6d81c871eb5be88bc0a5b72359d97c4a029ed6f710c76535eb0d320",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The right atrial oxygen step-up and continuous jet from an aortic sinus pouch demonstrate a ruptured sinus of Valsalva aneurysm communicating with the right atrium.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Oxygen saturation first rises on arrival in the right atrium. A continuous jet from above the aortic cusp identifies a ruptured aortic sinus aneurysm, versus Gerbode flow in systole from beneath the valve or a PDA step-up in the PA. The cited imaging case supports this anatomy."
+    },
+    {
+      "id": "q5100",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "080625d144386f8407badbae7099a6e57a243db373bb57e0310985bd8cbe15d3",
+      "explanationDigest": "dc4c866bad41d8575e1b37e3fbb7656eaf461fd1b8f58ec89c03580fc4d6fbb9",
+      "sourceChecksDigest": "a2cd53b600eee9548adb88d61592534ea9df18ed0943ad8ff2a30f88839ed36a",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Regression of the ipsilateral paramesonephric duct implies greater local anti-Müllerian hormone activity on the side with testicular tissue.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I traced paramesonephric regression on the testicular side separately from adjacent androgen-dependent epididymal tissue. The contralateral tube and unilateral testicular tissue are consistent with unequal local anti-Müllerian action in gonadal dysgenesis; none of the androgen choices causes tube regression."
+    },
+    {
+      "id": "q5101",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "0a4bf198f0b0759a7f05dd20a3835fbb62364cd8d9500fd734c5cc195ba3d3d2",
+      "explanationDigest": "b376cec733c29d8a22e48c40848efdd5047229b2fdb83c8019f543905d5936e8",
+      "sourceChecksDigest": "c93b9e7c6123be7842282a2081dc43a030f1f6e14424b2e497e1394a14546842",
+      "independentSolves": [
+        {
+          "report": "upper-review-report.json",
+          "reason": "The photograph shows chronic deforming, symmetric inflammatory disease of the hands. Dynamic atlantodental widening with erosive peri-odontoid soft tissue and bilateral corticospinal signs localizes the new lesion to rheumatoid atlantoaxial instability and cord compression. Median neuropathy cannot cause the gait and leg findings.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The authentic photograph shows bilateral deforming inflammatory arthropathy. Flexion widens the atlantodental interval while cord compression accounts for both legs. The added same-level causes (congenital ossicle and nonunion) each lack their bony correlate. Mild median neuropathy cannot explain myelopathy. The cited RA imaging report documents dynamic instability."
+    },
+    {
+      "id": "q5102",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ca0b5804012d90553365e7ce356f87a06e119bdabb6b1f55cfec2c9c00b317cb",
+      "explanationDigest": "1882eada91fe88f2d106fa4e19ccde905176cddc27a350e5d51004a98ddbc517",
+      "sourceChecksDigest": "77409a244950f0e68fa590485b20d2651e89b3fe33dbe7e420b2a64424f6af85",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Transient hearing loss accompanies the higher short-infusion peak while total exposure is comparable, electrolyte values are normal and natriuresis is actually lower.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        626
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Reconciled peak drug levels, similar total exposure, paradoxically greater sodium output on the asymptomatic day and normal electrolytes during the shift. This supports peak-dependent loop ototoxicity rather than cumulative sodium depletion. FA 626 and the controlled infusion comparison support the explanation."
+    },
+    {
+      "id": "q5103",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ececbc1c39d4f3738145be5ac14bfdf68b121ce3baeafe029100ec79bbd08778",
+      "explanationDigest": "a6f9df61622e0f95df239d766b68e9d2d1fd188421106646bd821bb989115bd6",
+      "sourceChecksDigest": "4b1576f1358752b484a03d8e6997c766b8b5b9205c6a8a1976cf57f34bc4619d",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Day-seven cough, new pink wound drainage, and bowel beyond the fascial suture plane under intact superficial closure indicate a fresh fascial separation.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Cough-associated serosanguineous drainage, fascial discontinuity and bowel lying above the fascia but beneath intact skin identify deep wound dehiscence. Fluid collections and fistulization cannot account for this new fascial gap. Risk-model and surgical references support the clinical presentation."
+    }
+  ]
+}

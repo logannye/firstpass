@@ -1,5 +1,7 @@
 # Approved explanation content
 
+**5,080 of 5,080 approved.** FirstPass editorial review (Codex) reviewed q5064–q5103 under the owner’s unattended release authorization. Each question has a teaching point, a rationale for the key, and an explanation for every distractor. The 239 source checks include 115 printed First Aid pages or page references. The exact reviewed revision and individual blind readings are in [the batch review](evidence/bank-review/q5064-q5103.json).
+
 **5,040 of 5,040 approved.** FirstPass editorial review (Codex) reviewed q5024–q5063 under the owner’s unattended release authorization. Each question has a teaching point, a rationale for the key, and an explanation for every distractor. The 233 source checks include 144 printed First Aid pages or page references. The exact reviewed revision and individual blind readings are in [the batch review](evidence/bank-review/q5024-q5063.json).
 
 The reviewed successors for the 5,000-question expansion retain their preceding question and explanation records for previously dealt blocks. See `reference/step1-5000-supersession-reviews.json`.
