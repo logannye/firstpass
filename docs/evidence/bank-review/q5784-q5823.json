@@ -1,0 +1,1352 @@
+{
+  "range": [
+    5784,
+    5823
+  ],
+  "reviewedRevision": "3caeaa2f70e430f98e97c8cad8b4cdc6acc37148",
+  "reviewedAt": "2026-11-19T23:29:29Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "60840cf3a1d6c6cb67234ee7857e2932d6d792f2a4a70ac0f1b329a448608970",
+  "sourceChecks": {
+    "total": 234,
+    "printedFirstAidPage": 216,
+    "caseOrSupplementalSource": 18
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 38,
+    "quartiles": [
+      62,
+      100,
+      126
+    ],
+    "maximum": 139,
+    "optionMedian": 9.0,
+    "choices": {
+      "5": 24,
+      "4": 11,
+      "6": 5
+    },
+    "figures": 8,
+    "tables": 0,
+    "labs": 0,
+    "competencies": {
+      "patient-care-diagnosis": 10,
+      "medical-knowledge": 26,
+      "communication": 3,
+      "practice-based-learning": 1
+    },
+    "systems": {
+      "multisystem": 3,
+      "msk-skin": 4,
+      "social-sciences": 3,
+      "blood-immune": 4,
+      "cardiovascular": 4,
+      "reproductive-endocrine": 6,
+      "respiratory-renal": 5,
+      "human-development": 2,
+      "behavioral-nervous": 5,
+      "gastrointestinal": 3,
+      "biostat-epi": 1
+    },
+    "licensedClinicalImages": 6,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q5784",
+      "selected": "B",
+      "reason": "Chronic and recently increased bismuth exposure, progressive confusion, gait impairment and myoclonus with eventual recovery after withdrawal fit bismuth encephalopathy. The salicylate syndrome, CJD and ongoing seizure activity fit the course less well."
+    },
+    {
+      "id": "q5785",
+      "selected": "B",
+      "reason": "The actual bone section shows larger central Haversian canals encircled by lamellae, distinct from smaller lacunae. At equal axial force, reducing the solid load-bearing area increases its average compressive stress."
+    },
+    {
+      "id": "q5786",
+      "selected": "C",
+      "reason": "The two scans date the lesion only to the intervening three-year interval. Acknowledge the patient's worry, explain the temporal uncertainty and review symptoms and prevention without unsupported reassurance or blame."
+    },
+    {
+      "id": "q5787",
+      "selected": "D",
+      "reason": "The entire normal chain is followed by in-frame residues encoded downstream of its usual terminator. A stop-to-sense substitution permits extension until another stop and the reduced transcript stability accounts for low abundance."
+    },
+    {
+      "id": "q5788",
+      "selected": "C",
+      "reason": "At the aortic reference the wire reads 97 versus 100, an additive error of −3. Correcting distal 79 to 82 gives a fraction of 0.82, above the prespecified abnormal threshold, as shown on the original graph."
+    },
+    {
+      "id": "q5789",
+      "selected": "B",
+      "reason": "A perineal testis with its own ipsilateral cord has followed the left canal but deviated into an ectopic location after the superficial ring. An abdominal arrest, transverse ectopia or retractile normal testis does not account for the route."
+    },
+    {
+      "id": "q5790",
+      "selected": "B",
+      "reason": "Explain the intended full term, acknowledge how it presented in the patient's note and offer to clarify it while checking the actual symptom history. Retaining portal access and correcting the record address the injury better than defending the abbreviation."
+    },
+    {
+      "id": "q5791",
+      "selected": "E",
+      "reason": "The recipient has X and lacks Y. Donors 1 and 3 react with the X-only reference cell, independently of donor 1's additional reactivity against Y. The table supports compatibility with recognition rather than proof of causation."
+    },
+    {
+      "id": "q5792",
+      "selected": "B",
+      "reason": "Actual gross specimens show smaller separated dark deposits at left and larger confluent areas at right. The change from discrete airway-centered pigment to confluent fibrotic masses fits progression of dust-related pneumoconiosis; the reverse assignment is inconsistent with the exhibit."
+    },
+    {
+      "id": "q5793",
+      "selected": "A",
+      "reason": "Thiazide reduces NaCl reabsorption in the relatively water-impermeable early distal convoluted tubule. Thus less solute is removed without water and minimum urine osmolality rises at the same delivery and collecting-duct water permeability."
+    },
+    {
+      "id": "q5794",
+      "selected": "A",
+      "reason": "Same perfusion pressure and unilateral exercise history isolate a local contribution to lower resistance during recovery. Measurements in recovery cannot establish necessity during exercise."
+    },
+    {
+      "id": "q5795",
+      "selected": "E",
+      "reason": "Persistent early preference with ipsilateral hyperreflexia and arm plus leg spasticity and no regression fits unilateral spastic cerebral palsy."
+    },
+    {
+      "id": "q5796",
+      "selected": "E",
+      "reason": "Left injection fills the coronary sinus before either atrium, then enters both through separate exits. A left SVC explains the route, and an unroofed segment accounts for the abnormal left-atrial exit."
+    },
+    {
+      "id": "q5797",
+      "selected": "B",
+      "reason": "The anterior and posterior meniscofemoral ligaments straddle the PCL, connecting the posterior horn of the lateral meniscus with the medial femoral condyle. Neither is a tibial meniscal root."
+    },
+    {
+      "id": "q5798",
+      "selected": "C",
+      "reason": "The real photograph shows geographic areas of smooth red dorsal tongue contrasting with neighboring textured areas, consistent with benign migratory glossitis. The center of such a patch has focal loss of filiform papillae."
+    },
+    {
+      "id": "q5799",
+      "selected": "C",
+      "reason": "Minutes in REM rise from 15% to 20% of sleep; REM density falls from six eye movements/minute to five."
+    },
+    {
+      "id": "q5800",
+      "selected": "B",
+      "reason": "Restricted kappa crystal deposits in CD68-positive lysosomal compartments come from the separate clonal plasma-cell population, unlike extracellular amyloid or immunoglobulin retained within plasma cells."
+    },
+    {
+      "id": "q5801",
+      "selected": "B",
+      "reason": "Placental thermal flux is blood flow times the temperature difference times heat capacity. At half the flow and initially unchanged other losses, heat production exceeds loss."
+    },
+    {
+      "id": "q5802",
+      "selected": "D",
+      "reason": "The patient sees and matches buildings but cannot attach their learned identity. Maps, verbal routes, faces and written material are preserved, localizing the recognition deficit to landmarks."
+    },
+    {
+      "id": "q5803",
+      "selected": "A",
+      "reason": "Removing carboxyterminal lysine docking sites reduces surface plasminogen and local plasmin generation, delaying lysis despite the matched free enzyme and cross-linking."
+    },
+    {
+      "id": "q5804",
+      "selected": "D",
+      "reason": "Fluid removal restores the diaphragm's curvature and caudal inspiratory excursion, reducing wasted effort. Stable saturation and only a small vital-capacity change are consistent with better mechanical coupling."
+    },
+    {
+      "id": "q5805",
+      "selected": "B",
+      "reason": "The genuine stool image shows a barrel-shaped thick brown egg with two pale polar plugs. Whipworm adults embed their slender anterior ends in cecal/colonic mucosa."
+    },
+    {
+      "id": "q5806",
+      "selected": "E",
+      "reason": "The sharp geographic abnormality crosses vascular territories but aligns with prior radiation, and the branches remain patent. Systemic drugs, reflux and obstructive injury do not fit this field geometry."
+    },
+    {
+      "id": "q5807",
+      "selected": "A",
+      "reason": "Congenital portal-to-systemic shunting can bypass first hepatic passage, linking abnormal ammonia, bile acids and galactose handling to postprandial hyperinsulinemic hypoglycemia despite preserved conventional synthetic markers."
+    },
+    {
+      "id": "q5808",
+      "selected": "B",
+      "reason": "The competent ileocecal boundary in patient 2 traps distention in the colon. At matched pressure the greatest radius confers the greatest wall tension, here at the cecum."
+    },
+    {
+      "id": "q5809",
+      "selected": "A",
+      "reason": "Arm elevation in the presence of a substernal goiter abruptly congests the face and neck while peripheral pulses remain intact, indicating transient obstruction of the upper central veins at the thoracic inlet."
+    },
+    {
+      "id": "q5810",
+      "selected": "E",
+      "reason": "Local damage can persist while tissue-bound extravasated anthracycline remains active despite systemic clearance. Contiguous extension, sterile cultures and preserved perfusion are against infection or arterial occlusion."
+    },
+    {
+      "id": "q5811",
+      "selected": "E",
+      "reason": "Pretransplant antibody against a podocyte antigen, native antigen-positive subepithelial deposits and new deposits after a negative donor baseline support recurrence of membranous nephropathy rather than preexisting donor disease or rejection."
+    },
+    {
+      "id": "q5812",
+      "selected": "E",
+      "reason": "Prodrome, bradycardia, needle trigger and prompt supine recovery without respiratory or skin signs favor vasovagal syncope. Document the witnessed episode and plan seated/supine immunization with observation."
+    },
+    {
+      "id": "q5813",
+      "selected": "B",
+      "reason": "Reconstitution of a painless arch on toe rise and unloading, with mobile hindfeet, supports flexible childhood flatfoot, often with increasing arch height through growth."
+    },
+    {
+      "id": "q5814",
+      "selected": "C",
+      "reason": "Matching twins addresses shared genetics, household, and age. Recreational noise that differs within pairs can affect occupation choice and later thresholds."
+    },
+    {
+      "id": "q5815",
+      "selected": "B",
+      "reason": "The authentic smear shows a large mature squamous cell with relative abundance of cytoplasm, perinuclear clearing and irregular enlarged nuclei. Low-grade squamous morphology predicts basal-third atypia with maturation above."
+    },
+    {
+      "id": "q5816",
+      "selected": "A",
+      "reason": "A high triene-to-tetraene ratio after predominantly medium-chain fat plus scaly dermatitis indicates essential fatty acid depletion. Both linoleic and alpha-linolenic acid are necessary preformed."
+    },
+    {
+      "id": "q5817",
+      "selected": "D",
+      "reason": "Wall thickening nearly resolves within weeks after lymphocytic myocarditis, consistent with interstitial edema. Parallel sarcomere growth, replacement scar and deposits would persist longer."
+    },
+    {
+      "id": "q5818",
+      "selected": "E",
+      "reason": "A urethrovaginal common channel in front of a separately patent normal anus establishes persistent urogenital sinus. Cloaca includes rectal drainage."
+    },
+    {
+      "id": "q5819",
+      "selected": "D",
+      "reason": "The rendered graph preserves nearly all the initial a-wave but markedly reduces the b-wave. Relative loss of the electrical signal downstream of photoreceptors implicates ON bipolar circuitry."
+    },
+    {
+      "id": "q5820",
+      "selected": "B",
+      "reason": "The authentic image shows target lesions, and the timing points to HSV-associated erythema multiforme with delayed cell-mediated keratinocyte injury rather than local productive infection. Suppressing the labial trigger can reduce secondary episodes."
+    },
+    {
+      "id": "q5821",
+      "selected": "A",
+      "reason": "Matched protein and saturating substrate give near-normal initial variant activity; its selective loss on removal of free FAD and recovery on FAD readdition support reversible loss of functionally bound flavin. Neither irreversible denaturation nor fixed substrate failure explains the recovery."
+    },
+    {
+      "id": "q5822",
+      "selected": "C",
+      "reason": "Waning alpha rhythm, slow rolling eyes and mixed-frequency EEG without spindles or K complexes marks initiation of N1. An isolated hypnic jerk fits."
+    },
+    {
+      "id": "q5823",
+      "selected": "C",
+      "reason": "Leaving bed while awake and returning when sleepy is stimulus control, breaking the learned pairing of bed with prolonged wakefulness rather than chiefly restricting sleep opportunity."
+    }
+  ],
+  "styleComparison": {
+    "packet": 20,
+    "first": "q5784",
+    "last": "q5823",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 19,
+        "77to96": 1,
+        "97to127": 11,
+        "atLeast128": 9
+      },
+      "renderedStemBands": {
+        "atMost76": 19,
+        "77to96": 2,
+        "97to127": 12,
+        "atLeast128": 7
+      },
+      "answerOptions": {
+        "4": 11,
+        "5": 24,
+        "6": 5,
+        "7": 0
+      },
+      "authenticAcquisition": 6,
+      "originalRelationshipFigure": 2,
+      "inlineGraph": 0,
+      "stemResultsPanel": 4,
+      "multiColumnAnswer": 0,
+      "sectionedPatientChart": 0
+    },
+    "commissionedTargets": {
+      "packet": 20,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 30,
+        "6": 5,
+        "7": 1
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 2,
+        "standaloneStudyOrPopulation": 3
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 1
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5784",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1041487d7e24e312e7a564643e06eccc52897f6c8b2daafb2136744a8a8c3d60",
+      "explanationDigest": "4c6d37741455f9ebbb4ecfaa89f533adfe7363a13fefd134d69d40e175fb56bc",
+      "sourceChecksDigest": "e10562c94c71675825b82b7ed62c6271f99411b766ea4eca6fdfd8ebb1465270",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Chronic and recently increased bismuth exposure, progressive confusion, gait impairment and myoclonus with eventual recovery after withdrawal fit bismuth encephalopathy. The salicylate syndrome, CJD and ongoing seizure activity fit the course less well.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        406
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Progressive myoclonic encephalopathy after chronic bismuth and durable recovery on withdrawal fit both clinical reports. The salicylate physiology, nonconvulsive status, hydrocephalus and prion disease alternatives conflict with the course or measured findings."
+    },
+    {
+      "id": "q5785",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "ea84e3314700f1c23660c4114322bb05a5c238569ae73449c3af1ad4e2025854",
+      "explanationDigest": "55a26523551c67bb291b56a2d3a7e849de0bc29ffd598a549f443e0b4c271520",
+      "sourceChecksDigest": "a7a34fdad5830766cb80bda5fc8583d7535b08870daaac35498e31bad6672d5e",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The actual bone section shows larger central Haversian canals encircled by lamellae, distinct from smaller lacunae. At equal axial force, reducing the solid load-bearing area increases its average compressive stress.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        467
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the primary bone field and identified central osteonal canals rather than small osteocyte lacunae. At the fixed load and outer dimensions, a lower solid area raises average stress. Human cortical porosity data support the structural comparison."
+    },
+    {
+      "id": "q5786",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "b10a4d81ab6cada41ef84cfc4239736f51d9ff0e0a531b5edd7dc9a1988b4e30",
+      "explanationDigest": "053a27049ee694b0719ce564b7cae364f702e0510a2c494fb6a8f1c0a5b58610",
+      "sourceChecksDigest": "c6f5636b95a03f1f4e4b71ed67b019cb579ec68585db0d19fd1ba2c146d81618",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The two scans date the lesion only to the intervening three-year interval. Acknowledge the patient's worry, explain the temporal uncertainty and review symptoms and prevention without unsupported reassurance or blame.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Two scans bound when an old infarct arose without assigning it to a nonspecific past symptom. The reply validates concern, gives a defensible interval and makes room for prevention; the other replies claim unwarranted exactness or dismiss the patient."
+    },
+    {
+      "id": "q5787",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "6456b40303848cecfd286d267bd1d5c11c84ebe1b561dc81c80d505736308f89",
+      "explanationDigest": "b6b42fae079ffa2baad46099e24e236b56c6be89bee44c5a1ece526c95644c16",
+      "sourceChecksDigest": "deb2f5ea510f33b0aff51dcea831b24a0fd843e395d45ce95047c05489afec37",
+      "independentSolves": [
+        {
+          "report": "paired-results-report.json",
+          "reason": "The entire normal chain is followed by in-frame residues encoded downstream of its usual terminator. A stop-to-sense substitution permits extension until another stop and the reduced transcript stability accounts for low abundance.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        42
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The preserved normal globin chain with downstream in-frame residues localizes a stop-loss extension. Mature transcript instability explains reduced abundance. Direct Constant Spring molecular work distinguishes truncation, intron-derived sequence, missense change and downstream initiation."
+    },
+    {
+      "id": "q5788",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "e972e4d75d1ca1bbf165cd95ef6be636fda6ba40e8c060f08b4d53d7074332b4",
+      "explanationDigest": "b70c2d20f61138835e07c23c33029efff5309d86ac73b7f00e581385839da087",
+      "sourceChecksDigest": "74a8d07b3e949a9ea1c80fae277b39787c6627066ce49da86fa6b15b8307ab6e",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "At the aortic reference the wire reads 97 versus 100, an additive error of −3. Correcting distal 79 to 82 gives a fraction of 0.82, above the prespecified abnormal threshold, as shown on the original graph.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        289
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The actual graph establishes a wire reading three below its reference, so 79 must be corrected upward to 82 and the ratio to 0.82. Pressure-wire studies support the classification consequence; other choices apply the sign or location incorrectly."
+    },
+    {
+      "id": "q5789",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "a99946f201496aa4d06284b7ab608fa4290d83acc19e770d92e834a75b694baf",
+      "explanationDigest": "bb55d38b7737dc646c48a5b7b9d275750e1ed300c9fbc1265ff24b2503148424",
+      "sourceChecksDigest": "3da115df81671f538ac418f2e082439488a9af80bae4e53acbe950ad1a622685",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "A perineal testis with its own ipsilateral cord has followed the left canal but deviated into an ectopic location after the superficial ring. An abdominal arrest, transverse ectopia or retractile normal testis does not account for the route.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        377
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Observed passage through the correct canal and superficial ring with subsequent perineal diversion identifies an ectopic testis. Clinical series support that route; retractility and opposite canal descent do not explain the documented cord trajectory."
+    },
+    {
+      "id": "q5790",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "4bbf418a71b4a30915aa1dbfa2faf375d68baa70d6741e1f94af161af1e1a56c",
+      "explanationDigest": "b89df73d5532c3724535914f07e00ca5b32d134ef7ef3fa10bb426fb7e0e043b",
+      "sourceChecksDigest": "a97cf5635f88f087c50a4ac035940ed4e84336053707ddca752437460e36eb04",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Explain the intended full term, acknowledge how it presented in the patient's note and offer to clarify it while checking the actual symptom history. Retaining portal access and correcting the record address the injury better than defending the abbreviation.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The original chart phrase can be interpreted differently in ordinary language. Acknowledging concern and asking what the patient understood allows correction without excluding the patient from the portal or dismissing the complaint."
+    },
+    {
+      "id": "q5791",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "6996a3afd9c08f9ca9ef588f62ac98999601247f6e292b171caebfafba6ff177",
+      "explanationDigest": "35fc3286c200b0c9d68db5bbe3301232208dfd6e9e72e1427f0ca40854f7ee83",
+      "sourceChecksDigest": "de2f4308862f0f75a054305594a42328073baecebe8ee0d712e07d9c7fad45c1",
+      "independentSolves": [
+        {
+          "report": "paired-results-report.json",
+          "reason": "The recipient has X and lacks Y. Donors 1 and 3 react with the X-only reference cell, independently of donor 1's additional reactivity against Y. The table supports compatibility with recognition rather than proof of causation.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        104
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The native panel shows X-specific binding in donors 1 and 3; donor 2 recognizes Y and the recipient lacks it. TRALI lookback research supports distinguishing plausible antibody–antigen compatibility from proof that a particular unit caused the episode."
+    },
+    {
+      "id": "q5792",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1bbb062784bfa8d259ccf80266f1aec74eeb378b6db66810959265cd77e87323",
+      "explanationDigest": "1893955b7b6e466a0f3cfbeb12337cc18526020c3e30b8dea5028b7b3b6cfb66",
+      "sourceChecksDigest": "bf1a892c516d1f19a2b44823226a4ad0a93e2a38ad27a98e87d8f03606653a73",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Actual gross specimens show smaller separated dark deposits at left and larger confluent areas at right. The change from discrete airway-centered pigment to confluent fibrotic masses fits progression of dust-related pneumoconiosis; the reverse assignment is inconsistent with the exhibit.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        696
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I compared the true paired lung fields. Discrete black macules on the left versus broad confluent lesions on the right support progression to massive fibrosis. Airspace hemorrhage, pleural plaques, caseation and reversing the fields fail their morphology."
+    },
+    {
+      "id": "q5793",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "877e0bf028b438052b4b4f601c7c2ee1eca2dfdd009476011bcc0138f39f63f4",
+      "explanationDigest": "d5a17218d692f745e9074d96f0aee819ea11e97044503990e75b0e89016a8775",
+      "sourceChecksDigest": "f8969e6f16a59ff12407fe4322138416f47aef6a64512f42cead18401e700d20",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Thiazide reduces NaCl reabsorption in the relatively water-impermeable early distal convoluted tubule. Thus less solute is removed without water and minimum urine osmolality rises at the same delivery and collecting-duct water permeability.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        603
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Matched distal delivery and collecting-duct water permeability isolate inhibition of NaCl removal in the dilution segment. Higher minimal urine osmolality is consistent with human water-loading work; opposing transport directions and altered filtration are excluded."
+    },
+    {
+      "id": "q5794",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "ffe3ec934dcda4bdc3c6b472599d0854a8733631c7a853b425669adc4941e8b6",
+      "explanationDigest": "b7e885a6d31939c9641c871601043516d56ea4479e4202d271d5a030b12f5c99",
+      "sourceChecksDigest": "0e3f1a3f942b8cb6cd31aff8365ff4920989609f5749360aa2242ff0655d05db",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Same perfusion pressure and unilateral exercise history isolate a local contribution to lower resistance during recovery. Measurements in recovery cannot establish necessity during exercise.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        704
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Local histamine blockade attenuating the previously active limb's recovery hyperemia at matched arterial pressure implies local resistance rose. Controlled human experiments support a contribution, without establishing sole necessity during exercise."
+    },
+    {
+      "id": "q5795",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "6d17e15f18ecd4a0acd370585d28b3caa43416003ef19168836b9a5da5eaeda4",
+      "explanationDigest": "c1e1225c859f7896e248065170eec32bd9634235a6d1b769f1da0173bb1370b6",
+      "sourceChecksDigest": "aff1a9b603e601f1cf0e0d1f2c847584d8711ca740fe29fe122d34355b431824",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Persistent early preference with ipsilateral hyperreflexia and arm plus leg spasticity and no regression fits unilateral spastic cerebral palsy.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        499
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Persistent early unilateral preference combined with pyramidal signs in both ipsilateral limbs supports unilateral spastic cerebral palsy. A plexus lesion, normal handedness, generalized developmental delay and dystrophy do not account for the distribution."
+    },
+    {
+      "id": "q5796",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "cf1bd69b56f6ac6ae7066f9e1999083becc7ffa73bfee0f1f93bb0559c12bb7f",
+      "explanationDigest": "f26272ea906287fb05366029d3a141cbf464fff7ea9d8e0d3874d1f970daa2f5",
+      "sourceChecksDigest": "d186f263c41f1d5c8af74516741834c70bd9f68b8f20c27ffe54dbb2cfcbe440",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Left injection fills the coronary sinus before either atrium, then enters both through separate exits. A left SVC explains the route, and an unroofed segment accounts for the abnormal left-atrial exit.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        285
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Two exits from the contrast-filled coronary sinus specifically require an unroofed segment in addition to anomalous left-arm venous return. The earlier q1898 had no direct left-atrial bubbles and an intact roof. Human cases support the compound arrangement."
+    },
+    {
+      "id": "q5797",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "278568ee7902e43fe6018e5e60696047bc8807e60075df0b431a41c50720dda9",
+      "explanationDigest": "58b789ec860a997d700102e402a8b6c0adba3fcf7f23ecc10087d44be3e7959d",
+      "sourceChecksDigest": "c297356ea7c198c84cb2f7b6129df647e34853f2476c7cbad150b12689eae417",
+      "independentSolves": [
+        {
+          "report": "anatomy-surfaces-report.json",
+          "reason": "The anterior and posterior meniscofemoral ligaments straddle the PCL, connecting the posterior horn of the lateral meniscus with the medial femoral condyle. Neither is a tibial meniscal root.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        454
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The final item asks where to reconstruct two bands lying on either side of the PCL. They join posterior horn of lateral meniscus to medial femoral condyle; the other endpoint combinations are wrong, as confirmed in the anatomical study."
+    },
+    {
+      "id": "q5798",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "bfc469e7e861ed6e5fa5ac9dfc882d4c96d060daaf47472208faf58de1aa38ab",
+      "explanationDigest": "f2fb91a1d6f16ba5920d99314f627d6e61206fe9242b6cf0a62fc0bdd71627f9",
+      "sourceChecksDigest": "abff0a7093bb163ff53d0c0384089cdf30471d35cb7ba0a494245c5a6f2d63e2",
+      "independentSolves": [
+        {
+          "report": "anatomy-surfaces-report.json",
+          "reason": "The real photograph shows geographic areas of smooth red dorsal tongue contrasting with neighboring textured areas, consistent with benign migratory glossitis. The center of such a patch has focal loss of filiform papillae.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        65
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Genuine dorsolingual photo demonstrates focal smooth, erythematous zones flanked by more textured papillae. Loss of filiform papillae fits the direct clinical/microscopic evidence better than elongation, plaques, carcinomatous growth or a blister."
+    },
+    {
+      "id": "q5799",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "1614ef323ce4b213cb025a3521f2cf46780da55b4579f0d19954a48838117625",
+      "explanationDigest": "50376d7dbd83a2f7c7278cea5477e3cb32b0c4b0258b2beac947f29252bb1b04",
+      "sourceChecksDigest": "c4bc3f9f12e16a024b9752b4211a8d5ba331070b7d33f4b2d91bee223bf3ce3d",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Minutes in REM rise from 15% to 20% of sleep; REM density falls from six eye movements/minute to five.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        507
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The native values give REM fractions 60/400 and 80/400 but eye movements per REM minute 360/60 and 400/80. The PSG study confirms the appropriate stage-specific denominator; absolute counts would give the wrong density comparison."
+    },
+    {
+      "id": "q5800",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ec734d6b449dabbe974f2a7480dbd1bd909cd77c560c06d11a64182c924c4e8f",
+      "explanationDigest": "77d96aa4616ea751f35b7f841f02a547b1c62739109ccca848b3ed23a6ae3fd2",
+      "sourceChecksDigest": "299bd62876f9bbca059b3a37e98f2d4dbbf8dea0af992e4639abde0e8a725ffb",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Restricted kappa crystal deposits in CD68-positive lysosomal compartments come from the separate clonal plasma-cell population, unlike extracellular amyloid or immunoglobulin retained within plasma cells.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        208
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Monoclonal light-chain inclusions in CD68-positive cells place the crystals in histiocytes. The marrow case series distinguishes such intracellular storage from extracellular amyloid, unrelated lipid stores, plasma-cell Russell bodies and myeloid Auer rods."
+    },
+    {
+      "id": "q5801",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "16873c288178c03d08e3a395859360b075d1400085023db0a990942092d1f399",
+      "explanationDigest": "1a643519fc0cdf3a3ce875c00290a6bbc42d5b93ed3dd46482df359ec9f2c89c",
+      "sourceChecksDigest": "f703298d2a5be493fde5eaeba53aed09e3d4b1f95832aefbf1b69fefacc8c0eb",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Placental thermal flux is blood flow times the temperature difference times heat capacity. At half the flow and initially unchanged other losses, heat production exceeds loss.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        634
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Arterial-to-venous cooling demonstrates heat loss to placenta at baseline. Flow reduction halves heat loss along this route while production and alternative routes are fixed; fetal heat content initially rises. Animal placental heat-transfer studies support the setup."
+    },
+    {
+      "id": "q5802",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "772953ae2aba780825cfb162629c9b65db02af0ff0625f7d64a9737ee9e168f8",
+      "explanationDigest": "d3180cda462202fbdb34a6c8582fbc1241231238b5008a45e4e108d51df8e46e",
+      "sourceChecksDigest": "d07becda04b988307ad4c859fa0dc6eedfab7c3ecbb4bed7ce3d0d4b7fb95f8d",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The patient sees and matches buildings but cannot attach their learned identity. Maps, verbal routes, faces and written material are preserved, localizing the recognition deficit to landmarks.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        512
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The ability to match visual forms and retrieve route information verbally isolates an impairment in recognition of familiar landmarks. Clinical landmark agnosia and wayfinding reports distinguish this from prosopagnosia, field loss, alexia and global memory loss."
+    },
+    {
+      "id": "q5803",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "aebc63bbc77af478bb2b09c92b6bc1f9db9eca6d2e90721f641b635b91cb014a",
+      "explanationDigest": "cb23ffd95cb8fa406a2c73e1fcdc699d27a9e3a5a32c52fdfafa43da2457f8aa",
+      "sourceChecksDigest": "acaecb2daf170fc92fef4355cf4db5841f61c08c6789aec85d27cca78b9aaa7d",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Removing carboxyterminal lysine docking sites reduces surface plasminogen and local plasmin generation, delaying lysis despite the matched free enzyme and cross-linking.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        418
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Removal of newly exposed C-terminal lysine sites reduces local plasminogen recruitment and prolongs fibrinolysis despite matched free plasmin. This antifibrinolytic carboxypeptidase mechanism differs from the native factor XIII/inhibitor incorporation and alteplase questions."
+    },
+    {
+      "id": "q5804",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "10c49b13fb2ee7bba698ecfa122107b81761979da1f2e2685975a4736ad368be",
+      "explanationDigest": "f12faf4b68aec2c9ec40cac0c088c7f068addb3072490c45ac696b2354114261",
+      "sourceChecksDigest": "4c66d85773dc8670b5372de31e750e7ce841e27d818daf2435b708def109a12b",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Fluid removal restores the diaphragm's curvature and caudal inspiratory excursion, reducing wasted effort. Stable saturation and only a small vital-capacity change are consistent with better mechanical coupling.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        698
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Reversal of paradoxical diaphragm excursion after drainage improves the conversion of inspiratory effort to useful thoracic expansion despite small volumes and stable saturation. The prospective PLEASE study supports this distinction from bronchodilation or increased oxygen binding."
+    },
+    {
+      "id": "q5805",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1d8953ab5b008853bfe950093ceef8d268978aa387e5c552f6468d9cb1811be8",
+      "explanationDigest": "44b84279eb93cbd7d3327c8bfbd88a6f076316a5c87935d896090c2935eb44ea",
+      "sourceChecksDigest": "6a21f75d6a26d64451eb436153be2737941ffc81a376ce527afe7b04e5994bb0",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The genuine stool image shows a barrel-shaped thick brown egg with two pale polar plugs. Whipworm adults embed their slender anterior ends in cecal/colonic mucosa.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        156
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The true stool micrograph shows polar plugs at both tapered ends, discriminating Trichuris from hookworm or a spined, operculated or cestode egg. The CDC clinical record supports attachment of the slender anterior worm to cecal or colonic mucosa."
+    },
+    {
+      "id": "q5806",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "49c8fc6f9b3860ff15b341afcb32abfb7382a240df0114cf26353d20e2d3c7c8",
+      "explanationDigest": "a1ac63620f6b19d16d0c5118daad5e7bb722f074ea48a6605a9c81c74471fdb9",
+      "sourceChecksDigest": "e89f34a3a1ca9ee4de5316c18a7ac2fe488a9e61566ed47b5263be18aac22a27",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The sharp geographic abnormality crosses vascular territories but aligns with prior radiation, and the branches remain patent. Systemic drugs, reflux and obstructive injury do not fit this field geometry.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        598
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The sharply bounded cortical defect crosses patent arterial territories and follows the radiation field. Individual renal functional imaging studies distinguish field injury from systemic chemotherapy, infarction, obstructed outflow or reflux scarring."
+    },
+    {
+      "id": "q5807",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "6ce5abdb438672501446f87cb4e3bf17f0932eb0e39d7355b857953aa809a3ea",
+      "explanationDigest": "a07da21ee7f857d0efab377345729708bacb77c05364b087fd4bd67654f7ddf4",
+      "sourceChecksDigest": "dacacafdae5ca0bd68c462ce0d1cd956ac4b5891408b0303bec6a9d65640ce7d",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Congenital portal-to-systemic shunting can bypass first hepatic passage, linking abnormal ammonia, bile acids and galactose handling to postprandial hyperinsulinemic hypoglycemia despite preserved conventional synthetic markers.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        368
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Portosystemic diversion can combine abnormal handling of meal-derived glucose and insulin with raised bile acids, ammonia and galactose despite preserved liver synthesis. The clinical reports distinguish it from isolated insulin excess, rapid emptying and individual metabolic defects."
+    },
+    {
+      "id": "q5808",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "3239cf66bd2594dce8935f2697b5d1183318c1faebe3928c89846685d29f1030",
+      "explanationDigest": "ce17d871d3dc65ba266c80b06b2ef0e0e04cafde124670fcae7b6f141b07b75d",
+      "sourceChecksDigest": "453cec458a8f66b5efbac136dcf991fb6a02b0e1a5928699cd4afc1b4b9a571a",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The competent ileocecal boundary in patient 2 traps distention in the colon. At matched pressure the greatest radius confers the greatest wall tension, here at the cecum.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        391
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A narrow distal ileum with trapped large-bowel distention supports a competent ileocecal valve. At matched luminal pressure, tension increases with radius; the cecum is explicitly the widest segment of this trapped colon, consistent with human imaging."
+    },
+    {
+      "id": "q5809",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "a3049797ce0e8e5fc66a7abfcd294cda10e041e812f090952b721a62f4bc2a95",
+      "explanationDigest": "94ed3da363ffa8f4447d1a7c3b21f2b82e4b894d5d7b2e060a3a0312759ac45a",
+      "sourceChecksDigest": "e925301fb941d2aa266ff8d96484019349d583494a690a936ea571242ab66704",
+      "independentSolves": [
+        {
+          "report": "position-test-report.json",
+          "reason": "Arm elevation in the presence of a substernal goiter abruptly congests the face and neck while peripheral pulses remain intact, indicating transient obstruction of the upper central veins at the thoracic inlet.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        346
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The final thyroid case reproduces facial and jugular congestion with arm elevation, with preserved radial pulses and legs. Pemberton-sign MRA supports positional obstruction of brachiocephalic venous outflow, distinct from carotid/subclavian inflow, inferior caval, aortic or lymphatic obstruction."
+    },
+    {
+      "id": "q5810",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "2d6c5b77b3729db58186fe6a5d122c9f195c62f08644b3920fd0a8a9afbb0f70",
+      "explanationDigest": "0047b600d473f376054549636b3fc6b5386aa743d1473e0ff313cc5402087727",
+      "sourceChecksDigest": "0f4b354eaffff9b5d4233e82b1aedf0991dd39afc6838cd9ee89de991d26ea42",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Local damage can persist while tissue-bound extravasated anthracycline remains active despite systemic clearance. Contiguous extension, sterile cultures and preserved perfusion are against infection or arterial occlusion.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        444
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "After venous extravasation, progressive sterile injury persists locally despite clearing the agent from blood. Human tissue studies directly document prolonged doxorubicin retention; a dressing reaction, systemic cytopenia, arterial precipitate or septic focus does not fit."
+    },
+    {
+      "id": "q5811",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "51147b805a8e0b6ed18775d5c8f12ced9d4803c1d5c450478c9e6f04ce60d413",
+      "explanationDigest": "811910ba6f3f9f75c33ab6e6858093f269c0d2fca1e856b7e1c3d90bc89ab04f",
+      "sourceChecksDigest": "17fb80ec318feaa2e243c71a3aa7bac7b8d48cab98bda97b39e45a6cad6da277",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Pretransplant antibody against a podocyte antigen, native antigen-positive subepithelial deposits and new deposits after a negative donor baseline support recurrence of membranous nephropathy rather than preexisting donor disease or rejection.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        613
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Biopsy-proven new subepithelial deposits and matching recipient pretransplant podocyte antibody support early recurrent membranous nephropathy. Linear anti-GBM, mesangial IgA, endothelial rejection and donor-transmitted disease have different evidence."
+    },
+    {
+      "id": "q5812",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "0c5307c274d6153614c0748aa420b66d0cf65af27a5b29f35c60d89c242203e5",
+      "explanationDigest": "6ba5b3242de65d9d6389ae831b0dcf8006f098678f894d18f68ad72862b9e0a7",
+      "sourceChecksDigest": "70e32a33957d04e5e050734776fb2fcf76b3883e7eaf7c8b2049b1e4c0f2e431",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Prodrome, bradycardia, needle trigger and prompt supine recovery without respiratory or skin signs favor vasovagal syncope. Document the witnessed episode and plan seated/supine immunization with observation.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Bradycardia, pallor, prodrome and quick supine recovery without allergic features fit immunization-associated syncope. CDC immunization guidance supports an accurate record and preventing injury through appropriate positioning and observation."
+    },
+    {
+      "id": "q5813",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "f78430d794cb418a8d7c1885eddf8d439e0c2947ad3efbbba9c2575f06045492",
+      "explanationDigest": "e7af05d4b5dfab2bb59e4aa1abf4dfdd6c4fcfcdeb3e91403bed41e06121a835",
+      "sourceChecksDigest": "d37a7cd41a606de9df40fe21db52da391c40d9edbb3ae7dc783a6040a6ff7866",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Reconstitution of a painless arch on toe rise and unloading, with mobile hindfeet, supports flexible childhood flatfoot, often with increasing arch height through growth.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "An arch that reappears on heel raise and unloading with supple, painless hindfeet suggests flexible childhood flatfoot. Foot-development and footwear studies support observation of growth-related improvement; coalition, obligatory stiffness and acquired tendon failure do not fit."
+    },
+    {
+      "id": "q5814",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "4465de8407f35583ef80ed4bfe981372eeec629b5b8c0d73813ee654a5ce329d",
+      "explanationDigest": "421cf7f7caf722d0c831aea9510a8872ad23f68ba1080218f5a7750c90cf77e0",
+      "sourceChecksDigest": "c5dca939cf5503e6bc7b5294dfb9f620914d7c761f504931a5ee4edf2cac816c",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Matching twins addresses shared genetics, household, and age. Recreational noise that differs within pairs can affect occupation choice and later thresholds.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        264
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Cotwin matching handles age and shared early environment but not later nonshared noise that affects workplace selection and hearing. A normal baseline test does not equate continuing individual exposures or make audiometer brand a common cause."
+    },
+    {
+      "id": "q5815",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "fd85fe0f99462d8cb802eaa0b0b1b7cf4cc7481258a33277805748b2cd818fe0",
+      "explanationDigest": "578092e7e5fbc6c89ce2882ec5d6198fb0c21dcf9da40471ed03bff2975c2c18",
+      "sourceChecksDigest": "490b2c6e3669745aca11b1d6070babe250f107350a54d20b8ee0170a9986f604",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The authentic smear shows a large mature squamous cell with relative abundance of cytoplasm, perinuclear clearing and irregular enlarged nuclei. Low-grade squamous morphology predicts basal-third atypia with maturation above.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        663
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The actual CDC smear contains a mature squamous cell with enlarged irregular nuclei and perinuclear clearing. This low-grade cytologic pattern favors lower-third atypia and surface maturation; smear cytology alone cannot assess basement membrane invasion."
+    },
+    {
+      "id": "q5816",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "b65a19f3a3870c81b865abd5e6012ac917d26e56d01c2ad860f3bd4d8f52db4a",
+      "explanationDigest": "9a49b71a837a758db63ebabd74501829aa547f1503399de11fb3f684444ec024",
+      "sourceChecksDigest": "8cb1753037bcd076d362b25a4effaea0b3ca7d664d0e44cc3e4291afbd3cd44c",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "A high triene-to-tetraene ratio after predominantly medium-chain fat plus scaly dermatitis indicates essential fatty acid depletion. Both linoleic and alpha-linolenic acid are necessary preformed.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        63
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "MCT calories can support weight gain in cholestasis without supplying linoleic and alpha-linolenic acids. The pediatric MCT case series supports the biochemical ratio and dermatitis; cholesterol, oleate, carbohydrates and more MCT cannot supply those essential double-bond series."
+    },
+    {
+      "id": "q5817",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "a347ec20eb0c9c4734c5f8a8e9b666bd40b0e05aea57266017b56e18846d75fc",
+      "explanationDigest": "db744b4c34ecc64c632bc4bf5c576c1c93428caa66e78be3191910b54268c0aa",
+      "sourceChecksDigest": "51ef2db17df8cff703e7502f9ee58db9ee703299479ad344d6588f9a301c72b3",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Wall thickening nearly resolves within weeks after lymphocytic myocarditis, consistent with interstitial edema. Parallel sarcomere growth, replacement scar and deposits would persist longer.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        320
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Rapid reversible thickening from baseline during biopsy-supported myocarditis favors interstitial water rather than persistent amyloid, fibrosis, storage material or myocyte hypertrophy. The serial clinical/histologic series directly establishes this phenomenon."
+    },
+    {
+      "id": "q5818",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "b5ddcb0ec1e26e2a147beee8aa3cb8b8fae76013cfea19e82e4a226507d6ad52",
+      "explanationDigest": "52ad637500435ade51e71d667255766807392a004c06cba62a4924dfd3968331",
+      "sourceChecksDigest": "756dc0104d72ab7264b57e3f24a96601c6ea28b1af6760b003d0a18cb5839ac6",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "A urethrovaginal common channel in front of a separately patent normal anus establishes persistent urogenital sinus. Cloaca includes rectal drainage.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        639
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "One shared urethral and vaginal distal channel with an independently patent anus identifies persistent urogenital sinus. Endoscopic anatomy rules out a cloaca containing rectum, isolated hymenal outflow obstruction, ectopic ureter or a vaginal septum."
+    },
+    {
+      "id": "q5819",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "0161d645fa35884cf61b78d3ef008e0c5dff96fa5b44fce932d47c4d05140c13",
+      "explanationDigest": "5492ee0be77e7148ad493860ac093a7757438234ca452cfe945b2fa5dabb109d",
+      "sourceChecksDigest": "41debee6ca57668acbbbadab54502d3ff59ec14041e1a9b179bd315a81d17530",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The rendered graph preserves nearly all the initial a-wave but markedly reduces the b-wave. Relative loss of the electrical signal downstream of photoreceptors implicates ON bipolar circuitry.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The plotted ordinary a-wave and strongly reduced b-wave isolate a disproportionately postreceptoral defect within ON bipolar pathways. The human retinoschisis study supports localization; media disease, optic nerve or cortex do not produce selective retinal b-wave loss."
+    },
+    {
+      "id": "q5820",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "2286df59895b4e0c73fe0c6a880d226f03fdd61a31e30296b6d5a14fb4da8cfa",
+      "explanationDigest": "37178919e433fe712ac3b7cf348ee1ea0d7e3c70494a093128b2f8f3b557e495",
+      "sourceChecksDigest": "c8365def31758ec92d366f6af9d3618616825b878d6d79ea396ec879ad606156",
+      "independentSolves": [
+        {
+          "report": "revised-two-report.json",
+          "reason": "The authentic image shows target lesions, and the timing points to HSV-associated erythema multiforme with delayed cell-mediated keratinocyte injury rather than local productive infection. Suppressing the labial trigger can reduce secondary episodes.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        490
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The actual palmar image identifies concentric fixed targets, essential in the updated comparison with vasculitis, histamine wheals, direct viral infection, and bacterial crusting. The HSV-associated immunopathology paper supports the lymphocytic keratinocyte injury."
+    },
+    {
+      "id": "q5821",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "a127c937fe5b715b9276b78e541ef2028cc7538fe45b7fbaa66dfd7a4bcdfbe9",
+      "explanationDigest": "0d1c8925402e40643155d67c82b5c9f04ceff03039e6620ce44d3393c7d7d246",
+      "sourceChecksDigest": "f307285db4b9827e248f9f7a74aa79fb2802c942be55d85aed49a53411061e77",
+      "independentSolves": [
+        {
+          "report": "final-flavin-report.json",
+          "reason": "Matched protein and saturating substrate give near-normal initial variant activity; its selective loss on removal of free FAD and recovery on FAD readdition support reversible loss of functionally bound flavin. Neither irreversible denaturation nor fixed substrate failure explains the recovery.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        65
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "In the final measured panel, the variant's activity recovers with restoration of flavin in the same preparation. That rescue disfavors protein loss, substrate depletion, uniform inactivity and altered product sensitivity; clinical B2 intervention and biochemical work support the cofactor link."
+    },
+    {
+      "id": "q5822",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "98a57f626bf97e0e490e34aa2718d8b4d43353fd5f8a6867c53eb31bee3d0b63",
+      "explanationDigest": "6cb5c426b4a56e270111c1b86f31f605ff75344b910ddfcdee01701e6f7d7838",
+      "sourceChecksDigest": "b8c522078db3ad6e2602bbd992ef4f33fe3a2a8c1bfaeeab68cd09bb93c9cada",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Waning alpha rhythm, slow rolling eyes and mixed-frequency EEG without spindles or K complexes marks initiation of N1. An isolated hypnic jerk fits.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        507
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Waning alpha, rolling eyes and low-amplitude mixed activity without spindles or K complexes identify entry to N1 at the isolated jerk. This is distinct from deep slow-wave arousal, REM atonia and N2 onset and fits hypnic jerk PSG evidence."
+    },
+    {
+      "id": "q5823",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "678efb13966505c5561ddfb8caf3b8db88b1fb9bba70febd1e2ce3681126858d",
+      "explanationDigest": "97c2de5d29b0e5a373f876e061ce1d97e1148ee89f7b47aff952c20a638fe516",
+      "sourceChecksDigest": "78661a14dd7b7a6cc29415d088dc4b189801f03d14d42bd40745504ba7af8b63",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Leaving bed while awake and returning when sleepy is stimulus control, breaking the learned pairing of bed with prolonged wakefulness rather than chiefly restricting sleep opportunity.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Selective conditioned arousal in bed, with sleepiness elsewhere, identifies stimulus control. Leaving while awake and returning when sleepy targets that association. The randomized component trial separates it from restricting sleep opportunity or changing circadian input."
+    }
+  ]
+}
