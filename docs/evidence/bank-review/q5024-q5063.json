@@ -1,0 +1,1339 @@
+{
+  "range": [
+    5024,
+    5063
+  ],
+  "reviewedRevision": "3f463f4f004acef4190d5c67f13271d351af320b",
+  "reviewedAt": "2026-11-19T18:18:32Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "a7b83ddcde53067c2463175a4d1824a3f4f64826b23913c6ac479ab510909c60",
+  "sourceChecks": {
+    "total": 233,
+    "printedFirstAidPage": 144,
+    "caseOrSupplementalSource": 89
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 67,
+    "quartiles": [
+      74,
+      80,
+      95
+    ],
+    "maximum": 139,
+    "optionMedian": 6,
+    "choices": {
+      "5": 29,
+      "4": 9,
+      "6": 2
+    },
+    "figures": 7,
+    "tables": 3,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "practice-based-learning": 2,
+      "patient-care-diagnosis": 9,
+      "communication": 3
+    },
+    "systems": {
+      "behavioral-nervous": 5,
+      "blood-immune": 4,
+      "cardiovascular": 4,
+      "biostat-epi": 2,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "gastrointestinal": 3,
+      "respiratory-renal": 5,
+      "social-sciences": 3,
+      "msk-skin": 4
+    },
+    "licensedClinicalImages": 5,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q5024",
+      "selected": "D",
+      "reason": "The diagram places the tall end to the right at P and left at Q. A rightward deflection opens channels at P and closes them at Q, increasing and decreasing afferent firing respectively."
+    },
+    {
+      "id": "q5025",
+      "selected": "D",
+      "reason": "REM atonia reduces intercostal and accessory drive and increases dependence on the impaired diaphragm. Sustained reduced effort and flow with rising carbon dioxide fit hypoventilation rather than upper airway collapse."
+    },
+    {
+      "id": "q5026",
+      "selected": "D",
+      "reason": "Only donor B cells retain the drug target CD20. A reagent blocking the rituximab antigen-binding site abolishes the signal while preserving class II alloantibody binding. The drug therefore accounts for the observed crossmatch."
+    },
+    {
+      "id": "q5027",
+      "selected": "D",
+      "reason": "Nearly identical mean rates before and after ablation, reversal of remodeling and the large reduction in ectopy implicate inefficient or dyssynchronous premature contractions."
+    },
+    {
+      "id": "q5028",
+      "selected": "A",
+      "reason": "The composite is met by 90/200 versus 84/200 randomized participants, yielding 45% minus 42%, or +3 points. Dividing by the number surviving would answer a different question."
+    },
+    {
+      "id": "q5029",
+      "selected": "B",
+      "reason": "The vas and seminal vesicle develop from mesonephric duct derivatives. A developmental defect on the left can disrupt ipsilateral ureteric bud and kidney formation despite fertility from the right."
+    },
+    {
+      "id": "q5030",
+      "selected": "A",
+      "reason": "The CT crosshairs mark focal sclerosis in the left ilium and the fused image shows tracer uptake. Blastic deposition permits net local mineral gain while inhibiting osteoclasts reduces the collagen resorption marker."
+    },
+    {
+      "id": "q5031",
+      "selected": "D",
+      "reason": "Delayed loss of speech with preserved comprehension and spontaneous vocalization, emotional lability, dysphagia and ataxia follows posterior fossa surgery in cerebellar mutism."
+    },
+    {
+      "id": "q5032",
+      "selected": "A",
+      "reason": "Acylation imparts reversible albumin binding even after injection-site conditions are bypassed. Charge-induced precipitation would prolong absorption without explaining the plasma fraction."
+    },
+    {
+      "id": "q5033",
+      "selected": "C",
+      "reason": "Anti-N identifies natural infection independently of spike immunization. Perfect specificity and sensitivity 0.75 imply approximately 120/0.75=160 infections among 800 participants."
+    },
+    {
+      "id": "q5034",
+      "selected": "B",
+      "reason": "No clot with thrombin plus defective aggregation restored by normal plasma supports absence of the common soluble substrate and platelet bridge fibrinogen."
+    },
+    {
+      "id": "q5035",
+      "selected": "C",
+      "reason": "The external iliac artery lies above the inguinal ligament, where bleeding after a high access puncture can expand retroperitoneally without a visible groin hematoma."
+    },
+    {
+      "id": "q5036",
+      "selected": "D",
+      "reason": "The mucosal field shows benign-appearing glandular spaces in the vaginal wall. The mucinous lining, absence of malignant cells and prenatal DES exposure support adenosis."
+    },
+    {
+      "id": "q5037",
+      "selected": "A",
+      "reason": "Hyperdense nonenhancing aortic-wall blood displacing intimal calcium inward localizes an intramural hematoma. A patent false channel should opacify."
+    },
+    {
+      "id": "q5038",
+      "selected": "D",
+      "reason": "The drug-associated increase persists when sucrose is confined to the stomach and removed before jejunal exposure. Stable recovery after IV delivery rules against altered renal recovery, leaving increased permeability to intact sucrose at the gastric mucosa."
+    },
+    {
+      "id": "q5039",
+      "selected": "E",
+      "reason": "Four ducts in eighteen adequate portal tracts indicates severe acquired ductopenia following cholestatic drug injury. Loss of small ducts accounts for cholestasis with normal large duct imaging."
+    },
+    {
+      "id": "q5040",
+      "selected": "A",
+      "reason": "Inappropriately low aldosterone despite elevated renin, hyperkalemia and preserved cortisol localizes selective impaired glomerulosa production during heparin exposure."
+    },
+    {
+      "id": "q5041",
+      "selected": "A",
+      "reason": "With active hemorrhagic shock and an unresolved ABO mismatch one can immediately transfuse available emergency group O blood while independently identifying the patient and obtaining a fresh specimen."
+    },
+    {
+      "id": "q5042",
+      "selected": "B",
+      "reason": "Reduced activity per recovered drug protein follows exposure to the post-treatment serum, supporting acquired neutralization. Intact-drug clearance or increased substrate production cannot transfer impaired catalytic activity to an identical fresh lot at equal enzyme amount."
+    },
+    {
+      "id": "q5043",
+      "selected": "A",
+      "reason": "On a common 100-person denominator the absolute changes are four fewer attacks and one extra serious adverse effect over one year. These distinct outcomes require the patient's weighting, not cancellation."
+    },
+    {
+      "id": "q5044",
+      "selected": "D",
+      "reason": "Reduced repetition after reward and less switching after punishment indicate that outcomes have less impact on subsequent decisions. A general novelty preference would also favor switching after a loss."
+    },
+    {
+      "id": "q5045",
+      "selected": "B",
+      "reason": "Normal synthesis and entry into granular cell organelles with accumulation just beneath the membrane separates defective lamellar body release from defective lipid loading."
+    },
+    {
+      "id": "q5046",
+      "selected": "E",
+      "reason": "The photograph shows a sharp, nonswollen disc and no retinal pallor; the postoperative afferent defect, subsequent atrophy and prolonged prone hypotensive surgery favor ischemia behind the disc."
+    },
+    {
+      "id": "q5047",
+      "selected": "B",
+      "reason": "Lung aeration lowers pulmonary vascular resistance, increases lung flow and supplies pulmonary venous preload to the left atrium before umbilical venous return is removed."
+    },
+    {
+      "id": "q5048",
+      "selected": "B",
+      "reason": "Early remnant contrast while both the jejunojejunal junction and duodenum are still clear is incompatible with retrograde filling through the intact biliopancreatic limb. A short direct communication from the pouch accounts for that timing."
+    },
+    {
+      "id": "q5049",
+      "selected": "B",
+      "reason": "Duct persistence follows the source of mesenchyme in reciprocal preparations exposed to identical AMH. Control mesenchyme can induce regression of the affected epithelium."
+    },
+    {
+      "id": "q5050",
+      "selected": "B",
+      "reason": "The team needs accurate information about practical caregiver capacity. Offering a joint conversation about the transfer limitation lets the husband keep his own cancer diagnosis confidential and permits timely alternative arrangements."
+    },
+    {
+      "id": "q5051",
+      "selected": "B",
+      "reason": "B and A are both off active treatment at assessment, but only B previously received immunotherapy. C and B shared the initial year, so their difference isolates the incremental effect of continuing during months 13–15."
+    },
+    {
+      "id": "q5052",
+      "selected": "C",
+      "reason": "Painless lateral PIP soft-tissue enlargement, spared dorsal skin, repetitive rubbing, and a normal joint on ultrasound favor pachydermodactyly over knuckle pads or inflammatory arthritis."
+    },
+    {
+      "id": "q5053",
+      "selected": "C",
+      "reason": "On the plotted trial J empties to nearly zero while K continues to expel roughly 55 mL/min despite bronchial occlusion. Persistent airflow indicates collateral refilling and makes durable valve-induced collapse less likely."
+    },
+    {
+      "id": "q5054",
+      "selected": "E",
+      "reason": "The symptomatic foot image shows a separately ossified medial navicular region; the corresponding opposite prominence is continuous. Posterior tibialis pulls on this region with inversion."
+    },
+    {
+      "id": "q5055",
+      "selected": "C",
+      "reason": "Similar receptor occupancy with preserved resting rate but strong exercise antagonism fits partial agonism: X supplies some stimulation at low tone and competes with high endogenous agonist during exertion."
+    },
+    {
+      "id": "q5056",
+      "selected": "D",
+      "reason": "Arterial oxygen tension is much lower with pulmonary disease. Matched oxygen content and arterial acid-base variables do not remove this hypoxic carotid-body stimulus."
+    },
+    {
+      "id": "q5057",
+      "selected": "B",
+      "reason": "Partial endobronchial obstruction allows inspiratory entry. Expiratory narrowing about the food impedes emptying, giving unilateral retained volume and contralateral mediastinal displacement."
+    },
+    {
+      "id": "q5058",
+      "selected": "D",
+      "reason": "The defect is below the tibial plafond on the articular surface of the talus in both CT and radiographic views. Marrow stimulation usually repairs such defects predominantly with fibrocartilage."
+    },
+    {
+      "id": "q5059",
+      "selected": "D",
+      "reason": "At steady state disposal matches combined infused and endogenous entry, 5 before and 6 during treatment. Endogenous production drops from 2 to 1 while disposal increases."
+    },
+    {
+      "id": "q5060",
+      "selected": "D",
+      "reason": "Equal early uptake and equal injury at fixed exposure shift attention to active drug persistence. Liver forms more inactive deamidated product, favoring lower bleomycin hydrolase activity in lung."
+    },
+    {
+      "id": "q5061",
+      "selected": "A",
+      "reason": "Delayed filling to urine density and retention imply a narrow communication with a calyx. Changing position shifts the sediment in this urine-containing outpouching."
+    },
+    {
+      "id": "q5062",
+      "selected": "E",
+      "reason": "Calcium-stimulated peptide disappears after thyroid removal despite retained PTH suppression. This identifies calcitonin from parafollicular C cells."
+    },
+    {
+      "id": "q5063",
+      "selected": "C",
+      "reason": "Severe hypoxia, hypercapnia and acidosis in the rigid, painful corpora demonstrate trapped ischemic blood. Trazodone can block alpha-adrenergic contraction needed for detumescence; trauma-induced arterial shunting would have oxygenated blood."
+    }
+  ],
+  "styleComparison": {
+    "packet": 1,
+    "first": "q5024",
+    "last": "q5063",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 14,
+        "77to96": 16,
+        "97to127": 4,
+        "atLeast128": 6
+      },
+      "renderedStemBands": {
+        "atMost76": 14,
+        "77to96": 16,
+        "97to127": 4,
+        "atLeast128": 6
+      },
+      "answerOptions": {
+        "4": 9,
+        "5": 29,
+        "6": 2,
+        "7": 0
+      },
+      "authenticAcquisition": 5,
+      "originalRelationshipFigure": 2,
+      "inlineGraph": 0,
+      "stemResultsPanel": 0,
+      "multiColumnAnswer": 3,
+      "sectionedPatientChart": 0
+    },
+    "commissionedTargets": {
+      "packet": 1,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 31,
+        "6": 5,
+        "7": 0
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 1,
+        "standaloneStudyOrPopulation": 4
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 2
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5024",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "685da5ab66d92eeff4dd6e276787aff9710c0ced02efe5d426a7b67b4fe4f353",
+      "explanationDigest": "10dba4dd288320aaf63aba61bf73b6ba1f107efcf626a55a6ad3260d1e23564c",
+      "sourceChecksDigest": "8a94ac48b4720187ce1e1ffd77fc47ed5a7abcd54444c9e04f8a076da0588937",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The diagram places the tall end to the right at P and left at Q. A rightward deflection opens channels at P and closes them at Q, increasing and decreasing afferent firing respectively.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The marked kinocilia point in opposite directions. Baseline tonic activity permits both increases and decreases. I verified each ordered pair against the diagram. The two utricular studies document the reversal in orientation, whereas the numeric response magnitude is an explicit illustration."
+    },
+    {
+      "id": "q5025",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "b7a0825da9915903ec79acf2b19033521d00bb7b0bac99f87763f0f71de263ac",
+      "explanationDigest": "d4fdfc422a6ea47fc7e97c44f4eb47c785ee36cc11be9ff673d7b670cb678b1c",
+      "sourceChecksDigest": "7d7389e6b9078059512108b468fcbd378e8ec3b378daa165f7de4aa3b0899510",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "REM atonia reduces intercostal and accessory drive and increases dependence on the impaired diaphragm. Sustained reduced effort and flow with rising carbon dioxide fit hypoventilation rather than upper airway collapse.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        507
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I checked the parallel fall in respiratory movement and airflow and absence of flow limitation, against REM hypoventilation in diaphragm weakness. The revised explanation distinguishes normal fall in intercostal activity from retained accessory recruitment documented in the patient cohort. Both clinical series and p507 support the qualified teaching point."
+    },
+    {
+      "id": "q5026",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "e88f795e18b5b20bac7249d2b8f928fcba321b51b4a07be6cb7ae9a5f79f5576",
+      "explanationDigest": "d4c48a7b6f12673c680a48254cb5f22c2c7c656ff3c0e9b8e2130bffe2de3afb",
+      "sourceChecksDigest": "f7512e0910cce345242a54af884926aaaf98934cd008ad1a8c7659c898d4f3d4",
+      "independentSolves": [
+        {
+          "report": "binding-and-function-report.json",
+          "reason": "Only donor B cells retain the drug target CD20. A reagent blocking the rituximab antigen-binding site abolishes the signal while preserving class II alloantibody binding. The drug therefore accounts for the observed crossmatch.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        446
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The neutralizing fragment leaves class II control activity intact, which distinguishes a CD20-binding drug from class II alloantibody. The no-serum and specificity controls also address the remaining proposed sources of signal. PMID 29157993 describes the drug interference."
+    },
+    {
+      "id": "q5027",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "3754ee618fdc2daf799f315c9036285aa4cab02b9afff8427bb94f4028d614b9",
+      "explanationDigest": "3b7f020c7696c03e66220ef6675b31046ba4f0d78cf2a9f365f24f461be9f2d6",
+      "sourceChecksDigest": "2451384dabdcb8f41446672e970ad1102b3dbc2523ed1f5bea49fdf884681753",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Nearly identical mean rates before and after ablation, reversal of remodeling and the large reduction in ectopy implicate inefficient or dyssynchronous premature contractions.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I checked the near-unchanged mean rate, marked fall in PVC burden and timing of systolic recovery. None of the proposed structural diseases tracks the electrical intervention. The ablation cohort supports a reversible association without implying recovery in every patient."
+    },
+    {
+      "id": "q5028",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "99d187d868ccf6d97213a307c28a8b59b95fca1890864a2986a80db88631ff68",
+      "explanationDigest": "3caeabab64801cc2f135d56377d1cb9dba83bb79d1182e44ec78474e440bbfac",
+      "sourceChecksDigest": "c27150ff05c7a1734b43a22b2ed645d36995f80c64576689c4e1bd42a8d03ab8",
+      "independentSolves": [
+        {
+          "report": "binding-and-function-report.json",
+          "reason": "The composite is met by 90/200 versus 84/200 randomized participants, yielding 45% minus 42%, or +3 points. Dividing by the number surviving would answer a different question.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        263
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Independently recalculated 90/200 minus 84/200 = +3 points. The relative, survival-alone, conditional-on-survival and sign errors give the competing choices. BMJ j5748 describes why survivor and composite analyses differ."
+    },
+    {
+      "id": "q5029",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "25337bf58659adc70b52c4b94c8eb67abb5700c6eabb04ba921021870abf8145",
+      "explanationDigest": "9a6a25dd56fd8c863f385171df4878ecd69bcc5136448371b767a213487836d8",
+      "sourceChecksDigest": "c0ef091e3d0c0b56781754257096781be8969e2846649ffbc70573c2c80b0e59",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The vas and seminal vesicle develop from mesonephric duct derivatives. A developmental defect on the left can disrupt ipsilateral ureteric bud and kidney formation despite fertility from the right.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        639
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Guide pages 596 and 639 support common ipsilateral embryonic origin. Palpable opposite vas and absent ipsilateral kidney distinguish congenital absence from obstruction, torsion and cryptorchidism. The CUAVD series supports the association. The older Zinner case retains both palpable vasa."
+    },
+    {
+      "id": "q5030",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "be4c0d378c16b6a28a80cb208e517eba3f780a8ea8e25366a05c1d54ba3e6b48",
+      "explanationDigest": "bfcd0df3e82c8bb5debaeda0de7012a922218e591f0e82b64f0a1744e84db761",
+      "sourceChecksDigest": "e580edb820c500fb34759cbc8e59509bb66208bb72e5eb725506d7c98d89ed92",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The CT crosshairs mark focal sclerosis in the left ilium and the fused image shows tracer uptake. Blastic deposition permits net local mineral gain while inhibiting osteoclasts reduces the collagen resorption marker.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        467
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The arrow points to a dense focal skeletal lesion on authentic PET/CT. I checked each radiodensity/marker combination. Concurrent osteoclast remodeling can sustain a degradation marker during net bone gain. The histopathology study supports coexistence, while guide 672 supports the tumor association."
+    },
+    {
+      "id": "q5031",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "5f6f2722ab63f5600fc01007a24afecb65dc778c4e33ede6100e614de6e59151",
+      "explanationDigest": "f6c8750ea003d79cdf79d5da3ef5a5b3dec274850c5846094b6bd7bd80be1066",
+      "sourceChecksDigest": "1b7052621df8f16589df70e9ead4ad899bd99d6c4f17752443eb0289f056c8bb",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Delayed loss of speech with preserved comprehension and spontaneous vocalization, emotional lability, dysphagia and ataxia follows posterior fossa surgery in cerebellar mutism.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Delayed postoperative speech arrest with preserved language comprehension, gestures, loud crying and emotional lability is coherent. The wrong-choice explanations distinguish initiation, phonation, intracranial pressure and comprehension from the observed phenotype. The pediatric postoperative studies describe this syndrome."
+    },
+    {
+      "id": "q5032",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "7a873eeb5ab7581800dc0f262be0b1a6255aba18f70b01dd05ad5be23f3492b6",
+      "explanationDigest": "92382ea8de570d46460076a2c5a350ff7bcf03b82c1a3f55b608e50a833662c8",
+      "sourceChecksDigest": "d64e5b4831466006ab04483499040b697fe305b16cd1761f1f680b9cbbd84b54",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Acylation imparts reversible albumin binding even after injection-site conditions are bypassed. Charge-induced precipitation would prolong absorption without explaining the plasma fraction.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        358
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Retention in purified albumin after IV administration distinguishes fatty acyl binding from local precipitation, dimerization, and zinc-dependent association. The detemir primary study demonstrates both depot and circulating components of protraction."
+    },
+    {
+      "id": "q5033",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "be01e30040d8839175471c83b4b24403753712201d1ccf743674e81bc4333961",
+      "explanationDigest": "3ce118948391fd5320cf43c72451681156e1cd4840c5dc67069b4208706e5bc2",
+      "sourceChecksDigest": "26617c9bac3f6396d8be26bf74702c7c6b2127eca366b31fc6b11d84d95f7323",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Anti-N identifies natural infection independently of spike immunization. Perfect specificity and sensitivity 0.75 imply approximately 120/0.75=160 infections among 800 participants.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        260
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "With the stated near-perfect specificity and assigned sensitivity, 120/0.75/800 gives 20%. Checked each alternative calculation and the spike-vaccine trap. The serosurveillance paper supports the distinction between antigens, rather than claiming a universal assay sensitivity."
+    },
+    {
+      "id": "q5034",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "a2df4f663136f7ba350a1856ab9c1fa39a867842bf9a726184c8adf89534ce97",
+      "explanationDigest": "08f62fb94ebfea47ac1164d69ec126fe8971b93456f615977e393a84cb89bcb1",
+      "sourceChecksDigest": "74bf0f1bf4d58706faca47eac34469283e0761d49942bfb365d824f2e2a9a206",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "No clot with thrombin plus defective aggregation restored by normal plasma supports absence of the common soluble substrate and platelet bridge fibrinogen.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        417,
+        432,
+        434
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I checked the washed platelet rescue and inability of added thrombin to clot plasma. These two compartments distinguish absent plasma fibrinogen from defective platelet receptors, vWF or factor XIII. PMID 1111662 corroborates plasma cross-correction."
+    },
+    {
+      "id": "q5035",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "500627ee1ece01d364d9aa575dcfeace7797748ed7c7e8911b1b9f63404ea2a1",
+      "explanationDigest": "de4b877bc08f88e077cde7e024bef8336eb67fad651774da2545caeae33a0755",
+      "sourceChecksDigest": "b635564ab07665f73a340ec478fbb2794062989a1ad362f4e8cbd9d101786b20",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The external iliac artery lies above the inguinal ligament, where bleeding after a high access puncture can expand retroperitoneally without a visible groin hematoma.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        375
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A puncture above the inguinal ligament gives access to the external iliac artery without the usual femoral-head compression point. Primary access-site studies support the retroperitoneal complication. The different distal thigh branches do not fit the dominant compartment."
+    },
+    {
+      "id": "q5036",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "50f8b689ebbb33a525711a929953c4533c18e969060261014a7adcb1a18ad026",
+      "explanationDigest": "13e7af794b762bdc8ddbac2f8a104dd2d19de8b3dba3131078799d4f8a469345",
+      "sourceChecksDigest": "b21be64986449ace6f6f0310506e9754b6cdd49c55b4ef7614a44fd3a0f27a32",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The mucosal field shows benign-appearing glandular spaces in the vaginal wall. The mucinous lining, absence of malignant cells and prenatal DES exposure support adenosis.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        662
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Direct inspection shows bland gland-lined spaces in vaginal wall. The DES primary series and actual slide support adenosis; an exposure association alone cannot diagnose carcinoma. I checked squamous dysplasia, ectropion and endometrial stroma against the described sampling site and histology."
+    },
+    {
+      "id": "q5037",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "f86d4affaf10f9a76db4f393e6fb62d5dfcad9d4e16c587f12ee4c9ae6869427",
+      "explanationDigest": "8d445c7cb339abf38d63168b50d25c29cb1f4b519dfe321b91405dc383a704e1",
+      "sourceChecksDigest": "35138d503e89ff2af7036cae6074782c90699081560309564c16aa89abd6f536",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Hyperdense nonenhancing aortic-wall blood displacing intimal calcium inward localizes an intramural hematoma. A patent false channel should opacify.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        304
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The noncontrast crescent deep to displaced intimal calcium is in the wall, not the lumen. Lack of enhancement and absence of a crater distinguish uncomplicated intramural hematoma from a patent dissection or penetrating ulcer. The ACC/AHA guideline supports the radiologic distinctions."
+    },
+    {
+      "id": "q5038",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "adfe53d045d6b36470502af216eb3a3dd0119aa2b4823acf6d661c7ac825221c",
+      "explanationDigest": "9eb2bc6936161b593f7b07120270b789bad6613790f39dd952b64d2095393207",
+      "sourceChecksDigest": "c7dae4efeca0f476bd832bafe686aad07583ee1380732a1536ec36401660931d",
+      "independentSolves": [
+        {
+          "report": "local-independent-report.json",
+          "reason": "The drug-associated increase persists when sucrose is confined to the stomach and removed before jejunal exposure. Stable recovery after IV delivery rules against altered renal recovery, leaving increased permeability to intact sucrose at the gastric mucosa.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The final form uses a human aspirin challenge unlike prior bile salt and alpha-1-antitrypsin forms. Pyloric occlusion and aspiration exclude intestinal transit, and unchanged IV recovery controls for renal handling. Digestion and uptake of free glucose cannot explain intact urinary sucrose. PMID 8977334 directly reports the localization experiment."
+    },
+    {
+      "id": "q5039",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "faf1d4a6671979708e1ae4713372b0feddf06322de95c5e543cb2cfe5a4d47b9",
+      "explanationDigest": "df39f096eb6a8d867809daec3e11fdfa4f8414a7ac5677518d7bba0a60a3c71c",
+      "sourceChecksDigest": "c1fa36547c0002ac7e2d125682d0f66721df65156bb98bb8a4afb9490cafcac6",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Four ducts in eighteen adequate portal tracts indicates severe acquired ductopenia following cholestatic drug injury. Loss of small ducts accounts for cholestasis with normal large duct imaging.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        397
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Portal artery profiles without companion bile ducts in most adequate tracts establish ductopenia. This can persist after an acute cholestatic drug reaction despite normal large ducts. The alternatives concern different anatomic levels and the DILIN series supports this complication."
+    },
+    {
+      "id": "q5040",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "98b1115b3a54a7651a4f17720dc7f168a911067902fed92252bf30970d1fd350",
+      "explanationDigest": "a5e5e7fb583d83feab44d1a138e728372d5235a16ca4cb3aaadb7fd05ace131d",
+      "sourceChecksDigest": "8ab6071c3c9fbefa4b008ec9704a3eecb12f8d4346cce5f8650fb0e52d481548",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Inappropriately low aldosterone despite elevated renin, hyperkalemia and preserved cortisol localizes selective impaired glomerulosa production during heparin exposure.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        339
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The exposure–withdrawal sequence, rising renin and potassium, falling aldosterone and preserved cortisol localize a selective mineralocorticoid effect. PMID 7778574 covers the mechanism; the enoxaparin cohort separately supports occurrence of hyperkalemia. Renal resistance would drive aldosterone up."
+    },
+    {
+      "id": "q5041",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "65443eba026f1a1bd89cc750fda45b936f45ffc2f89611ccd465c66bb445954e",
+      "explanationDigest": "40afd2a22efd20916fdb0d319305e401559c74d04f35e3804eb6cdfd1a4d61dc",
+      "sourceChecksDigest": "4b4e683302054c8d1bcfaa9b36169653f80081ac82a0a6fe8b7e8b645a890374",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "With active hemorrhagic shock and an unresolved ABO mismatch one can immediately transfuse available emergency group O blood while independently identifying the patient and obtaining a fresh specimen.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Group O emergency-release RBCs plus independently identified recollection are compatible concurrent steps for immediate exsanguination. A historical result or repeat on the same tube cannot resolve specimen identity. Verified the response against Lifeblood emergency provision and pretransfusion guidance."
+    },
+    {
+      "id": "q5042",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ff9ca500fe8c53fe6b363769645d8e0d3cfbb799d31b8d1679ea0e3b0e113d96",
+      "explanationDigest": "3d2cae577d87a4050155a36293e7db22431f81db1db2cc990e671655e30ec5cc",
+      "sourceChecksDigest": "c96d871238ad4bf4a79694359371b694c26a4dd4cee8c10b12116c6937a9403a",
+      "independentSolves": [
+        {
+          "report": "fractions-and-activity-report.json",
+          "reason": "Reduced activity per recovered drug protein follows exposure to the post-treatment serum, supporting acquired neutralization. Intact-drug clearance or increased substrate production cannot transfer impaired catalytic activity to an identical fresh lot at equal enzyme amount.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Equal recovered enzyme protein, identical challenge substrate, and transfer with the later serum distinguish acquired functional inactivation from renal elimination, substrate abundance, blast dependence or a bad lot. Expert consensus recognizes clinically silent asparaginase inactivation."
+    },
+    {
+      "id": "q5043",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "23727e4ccfc1f79c637147ce618779d56939c377ef7c89ad7029d1ef8f3c0d5b",
+      "explanationDigest": "01eb0c1906cbab69674ae024de72f096d2a969663a11af68431ff82eda5645eb",
+      "sourceChecksDigest": "e37ded7e7a77ca895c1e5db3b36d9328ebf2289119f66a31c5188d510af2d420",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "On a common 100-person denominator the absolute changes are four fewer attacks and one extra serious adverse effect over one year. These distinct outcomes require the patient's weighting, not cancellation.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        258
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I recalculated the two one-year absolute changes, four fewer attacks and one additional adverse effect per 100. They cannot be treated as a joint preference-weighted event. NICE NG197 recommendations 1.4.7–10 back matched absolute frequencies and time horizons."
+    },
+    {
+      "id": "q5044",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "bbe006b4b8928ca78042af342770866a9ee0032ba328af8938bbceef0b8dbaf4",
+      "explanationDigest": "847c4957952ac4cbd15779cc80977bbed9a2bab606e8cd427882a7cb90f17149",
+      "sourceChecksDigest": "ae827ac42063c2f1f40e1fe9ef1948e5cce27b0a72a17da11011c9431b51c9de",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Reduced repetition after reward and less switching after punishment indicate that outcomes have less impact on subsequent decisions. A general novelty preference would also favor switching after a loss.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        593
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Less win-stay and less lose-shift indicate reduced influence of recent outcomes. Stable memory and speed, opposite effects on switching by valence and reduced response to losses rule out the distractors. PMID 36683090 reports an effect on reinforcement sensitivity in healthy volunteers."
+    },
+    {
+      "id": "q5045",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1cd4e389d8226bf241daa09dcb03edb59683024cf475d835b215a817d9976cef",
+      "explanationDigest": "e6b9bbd88e49ae9dc26f69ef9636e695ead83e52bf9b4539ce37be38623b72f9",
+      "sourceChecksDigest": "e251b7c9e8c04323c79d4144943509d22af2855baca235b6747c9281c3a84b78",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Normal synthesis and entry into granular cell organelles with accumulation just beneath the membrane separates defective lamellar body release from defective lipid loading.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        481
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Lipid incorporation into lamellar bodies remains intact but apical accumulation and deficient extracellular material localize defective release. Desmosomes, humectants, production and loading do not explain that combination. Checked primary secretion data and guide skin architecture."
+    },
+    {
+      "id": "q5046",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "7e5988a1b94392a23ce829bede21ec621a3d6254a2464d4dbbfd1d1d9bf1f618",
+      "explanationDigest": "f300a89eff2a9f0af3dca7453ddfa91fe6ef00dcff58156f740d37a2f69d7a2e",
+      "sourceChecksDigest": "62c02d34c6578a50fd51e5772fdb1394ed93cc4c98cf88e078549a499e05670a",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The photograph shows a sharp, nonswollen disc and no retinal pallor; the postoperative afferent defect, subsequent atrophy and prolonged prone hypotensive surgery favor ischemia behind the disc.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        478,
+        537,
+        552
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The initial actual fundus has a sharp disc margin and preserved retinal appearance. Sudden postoperative loss with an afferent defect and later pallor supports posterior ischemia. Anterior ischemia, arterial occlusion, optic neuritis and occipital damage each have a discriminating mismatch in the rationale."
+    },
+    {
+      "id": "q5047",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "7a37651f6b9779b6171ab740649ed49016efb7454599b03bf09ad40f1ed42d9e",
+      "explanationDigest": "bd32fe547056aa86bfabdd763a0089a6b32a5b13184c65ebe9397e8fbf416c11",
+      "sourceChecksDigest": "eb63e6720b1f5b061343cec73f6e9b078ebfe7506ad8c63106322dea656e6ec8",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Lung aeration lowers pulmonary vascular resistance, increases lung flow and supplies pulmonary venous preload to the left atrium before umbilical venous return is removed.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        286
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Ventilation can supply pulmonary venous return before removing the placental preload. The timing in the lamb experiment specifically supports the difference between the groups. Ductal flow to the aorta and systemic capacitance are not alternative paths to LA filling."
+    },
+    {
+      "id": "q5048",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "47d98396fa6c7033ab7e3895ba98ee3e28b0951b69f2b61fd666104c7ab106f7",
+      "explanationDigest": "1efae644eafe6e5c3e4fd3ba7599d77fe020fbfe2008e3925399a7bf35c284bf",
+      "sourceChecksDigest": "c75f4ae602a7a8d0746c7012609fa9fdb6b3800b138beffbbba2600742897f53",
+      "independentSolves": [
+        {
+          "report": "sequence-and-withdrawal-report.json",
+          "reason": "Early remnant contrast while both the jejunojejunal junction and duodenum are still clear is incompatible with retrograde filling through the intact biliopancreatic limb. A short direct communication from the pouch accounts for that timing.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Mapped both intestinal limbs and the order of filling. Early remnant contrast before the return path opacifies supports a direct tract; late contrast in the remnant alone cannot exclude reflux. The postoperative imaging studies support this distinction."
+    },
+    {
+      "id": "q5049",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "132e3b785658dc1b07785fe421b4e8f26324fd48d838b883c9a979d34eafadbd",
+      "explanationDigest": "a2ee3b5e4a4423926f7784c8c23d8be31f2ce06924deb3e99c9e714c53f90f71",
+      "sourceChecksDigest": "e9e37e0c7e2e52bfccb9279819417a433187f980af724622441e5d38c3ee64c8",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Duct persistence follows the source of mesenchyme in reciprocal preparations exposed to identical AMH. Control mesenchyme can induce regression of the affected epithelium.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        639
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Reciprocal mesenchymal/epithelial recombination localizes the functional dependence to mesenchyme in the presence of equal added AMH. The choices involving absolute hormone availability, androgen or epithelial failure conflict with at least one recombination. The cited laboratory work locates mesenchymal signaling."
+    },
+    {
+      "id": "q5050",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "4e15b3b81b433e2607e9411c88b5aedaafe06f654b82f14c82c32742fdec8961",
+      "explanationDigest": "7111fbe03803011b23cfd85b2b120e20e7b57eb5240cef169131fe4ad3ed0130",
+      "sourceChecksDigest": "919ef9a9669a216c90f33fb1b65505249906639c9366889b378faeb66f3b5da1",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The team needs accurate information about practical caregiver capacity. Offering a joint conversation about the transfer limitation lets the husband keep his own cancer diagnosis confidential and permits timely alternative arrangements.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        270
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The patient can share his practical caregiving limit without revealing his diagnosis, which he expressly wants kept private. Each competing response delays safe discharge, discloses private information or assumes facts. First Aid confidentiality pages and AMA Opinion 3.2.1 support this distinction."
+    },
+    {
+      "id": "q5051",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "95a8bdba2d587f928be6efffafeb4706c5bd227b2e1892a3a7a0bc16a4fbe165",
+      "explanationDigest": "05c87cb9a03a698ffe28e82f0faf93328539cc5308c8724f93f702c7c69fab84",
+      "sourceChecksDigest": "292e8df8ae89ea677512d06b529f8ff298d590dc833d8a16490dd652a9256587",
+      "independentSolves": [
+        {
+          "report": "sequence-and-withdrawal-report.json",
+          "reason": "B and A are both off active treatment at assessment, but only B previously received immunotherapy. C and B shared the initial year, so their difference isolates the incremental effect of continuing during months 13–15.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        110
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "B versus A measures prior therapy after withdrawal, and C versus B measures continued maintenance in equally pretreated groups. I checked both ordered contrasts and the arm histories for every row. POISED supports the distinction between on-treatment desensitization and persistence after stopping."
+    },
+    {
+      "id": "q5052",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "002d22057b4dba8666de47df3693116cd54523850820b7e37b37e594a81ea982",
+      "explanationDigest": "33e7f1c5fcb5f85357055940564cfe756ca8eb4abf3bdf821df90a7479a879dc",
+      "sourceChecksDigest": "2b08522cc5e314ca3233bef5410e112dbca6c81facd07edba99ee0f41f2b18e1",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Painless lateral PIP soft-tissue enlargement, spared dorsal skin, repetitive rubbing, and a normal joint on ultrasound favor pachydermodactyly over knuckle pads or inflammatory arthritis.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        472
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Lateral bilateral PIP skin thickening with normal synovium and tendons matches pachydermodactyly. The sonographic primary study separates the cutaneous site from inflammatory joint and tendon disease. Knuckle pads and nodules have different extent and distribution."
+    },
+    {
+      "id": "q5053",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "e80484ad6295b7f88194b63ba80c2a60dbfed851ab61679a86bba60f11e08302",
+      "explanationDigest": "663a1c14424cf20560e10d8219fc6ebe1e8208676ae12dacfd15929649a0bc4a",
+      "sourceChecksDigest": "b3b52cc1faf022d7a2f52a4058e7b471758881aabf83ab9dc01765d76985a2fd",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "On the plotted trial J empties to nearly zero while K continues to expel roughly 55 mL/min despite bronchial occlusion. Persistent airflow indicates collateral refilling and makes durable valve-induced collapse less likely.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the two flow traces. Only sustained outflow after initial decompression with a sealed bronchus requires inflow by a collateral route. The competing readings confuse stored gas or outflow occlusion with replenishment. Valve trial selection is based on the absence of substantial collateral ventilation."
+    },
+    {
+      "id": "q5054",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "2339352a4ab94d1019a7a78e01dc1fb7225e59d1ca3cdbdd2673da00a5c445c1",
+      "explanationDigest": "d588759027b456c635cea21df0c9afd798aff703490f274d34dfde55ba20d11d",
+      "sourceChecksDigest": "89887415966bb3f4a8e2c0ad23a814949fd9f3b795818eac20c9e3b04b900416",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The symptomatic foot image shows a separately ossified medial navicular region; the corresponding opposite prominence is continuous. Posterior tibialis pulls on this region with inversion.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The real films locate a separate ossicle at the navicular tuberosity. Checked each tendon course and attachment against the medial lesion. MRI and surgical correlation support posterior tibial tendon traction at a painful type II synchondrosis."
+    },
+    {
+      "id": "q5055",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "643d39fe20c79743c97bae21ed931078373873bb0f02c678f01c75e314247e20",
+      "explanationDigest": "84c013f0502bc727953c2517aeab144bc01bfbd0b391995554ca877a563dd126",
+      "sourceChecksDigest": "713123aea49b098daf306cfd59e1d19aade289b7bb1eafe857f5af4e1a0030ca",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Similar receptor occupancy with preserved resting rate but strong exercise antagonism fits partial agonism: X supplies some stimulation at low tone and competes with high endogenous agonist during exertion.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        232
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "At comparable occupancy in the two doses, relative preservation at rest combined with reduced exercise response implies competitive partial agonism. Full agonism, signal amplification and reduced endogenous stores do not explain both settings. The human pindolol comparison and guide p232 support the inference."
+    },
+    {
+      "id": "q5056",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "ca74ff62ffd77df22c6edf97245eccbc25f9e0b56fe66818587a5b0a7d63d443",
+      "explanationDigest": "84ccdda142e2e6fde7a539a56751097016805aef767ba6ad35b490f21b006922",
+      "sourceChecksDigest": "0e607a3d68c6badc93edbaa1830a7fde019a5109632eb2cac5dc763751da9998",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Arterial oxygen tension is much lower with pulmonary disease. Matched oxygen content and arterial acid-base variables do not remove this hypoxic carotid-body stimulus.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        687
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The two patients have similar oxygen content but different dissolved tensions. Verified the p687 formula and anemia column, the carotid afferent anatomy and the direct chemoreceptor study. I checked each alternative against the measured PaO2 and preserved carotid perfusion."
+    },
+    {
+      "id": "q5057",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ef8599a7a7eb7e44d56ff2c9dad99551739ba6eddc6e526c3fb4f43edf17456e",
+      "explanationDigest": "f78298b27c6c5206aa295225a201fcb1dc100098edda37b436a221b5675a7ca0",
+      "sourceChecksDigest": "3b1478898c09b898db58c7d1b5a235ee836d4627d2f4dd869c4b97518efa0f40",
+      "independentSolves": [
+        {
+          "report": "independent-second-set-report.json",
+          "reason": "Partial endobronchial obstruction allows inspiratory entry. Expiratory narrowing about the food impedes emptying, giving unilateral retained volume and contralateral mediastinal displacement.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        685
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The foreign body is already localized. The new decision turns on why unilateral volume persists on expiration and displaces the mediastinum. ESPR practice recommendations specify bronchovalve air trapping, whereas total obstruction favors collapse. q160 tests which main bronchus is anatomically favored."
+    },
+    {
+      "id": "q5058",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "811a4027858e421db14ac7e717e3a056220d35412719e628e3c0a2b3443d4e0b",
+      "explanationDigest": "65254f0285bc13226834a271ab5403565933a1aced80c9008e6a0cdbfd11e9b1",
+      "sourceChecksDigest": "50ce6aa6692b3af6433c9129dd450d9957967c618ed527ee1028a25d0468db71",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The defect is below the tibial plafond on the articular surface of the talus in both CT and radiographic views. Marrow stimulation usually repairs such defects predominantly with fibrocartilage.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The actual radiographic defect lies on the talar side of the joint. Perforation into marrow favors a fibrocartilaginous repair with a different collagen profile from native articular cartilage. The distractors independently vary side of joint and product of repair."
+    },
+    {
+      "id": "q5059",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "fb0409fb032ea03d9d42ae96d1d6c06e68effc87b1ec236ad268a2117cd6fb6f",
+      "explanationDigest": "199531a0d8099dbb8e1136862793a4d69323327cc9c55c8c2a3e8fd0d8d293a0",
+      "sourceChecksDigest": "919f1139011fd58883b45c3a59ed70fc279b1f7e305a52fec3fb2759af816850",
+      "independentSolves": [
+        {
+          "report": "independent-second-set-report.json",
+          "reason": "At steady state disposal matches combined infused and endogenous entry, 5 before and 6 during treatment. Endogenous production drops from 2 to 1 while disposal increases.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Recomputed total entry/disposal as 3+2=5 before versus 5+1=6 during treatment. Each wrong option misassigns at least one component or its magnitude. The controlled-feeding JCI study was checked. q2395 has zero production throughout and cannot test partitioning between production and disposal."
+    },
+    {
+      "id": "q5060",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "d4690eeba9e12d8e66e7db5578ea9021500b2513fb0518d00d55fb15edba7e5c",
+      "explanationDigest": "96df0a441ad529a84d66c6d9df3c5d32a0affae33bb7b19f97ac3e62bf6a4349",
+      "sourceChecksDigest": "9634ead6334e840578fe938c9b9b5d29bd3a01e31399456840f8c76081e88c3c",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Equal early uptake and equal injury at fixed exposure shift attention to active drug persistence. Liver forms more inactive deamidated product, favoring lower bleomycin hydrolase activity in lung.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        444
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Matched initial uptake and damage at matched active concentration place the intertissue difference in conversion to the less toxic derivative. Checked the sign of the metabolite changes in each alternative. PMID 6190169 tests tissue metabolism of bleomycin."
+    },
+    {
+      "id": "q5061",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "72c9f81e7cc71d91da313289541628dcb9cd4b2c2c7795b313d9163ea5a2eb01",
+      "explanationDigest": "d2de5ff942177d735dc5199cf5c45d61f062dda1b75b7ec764a994e0f7bb63a5",
+      "sourceChecksDigest": "40469c8fabd578f8b4caaf65d5971173ca381e8c643ddcd6fd9ec6857830f434",
+      "independentSolves": [
+        {
+          "report": "independent-second-set-report.json",
+          "reason": "Delayed filling to urine density and retention imply a narrow communication with a calyx. Changing position shifts the sediment in this urine-containing outpouching.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The sequence of delayed excretory filling, prolonged retention and mobile dependent sediment fits a communicating calyceal diverticulum rather than a closed cyst or obstructed collecting system. I compared the normal pelvis and solitary cavity with the alternatives and the cited imaging report."
+    },
+    {
+      "id": "q5062",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "9281efc0ce17b1763696e4578bc79ae65ac3dc412199098a21f9172ce0edec3f",
+      "explanationDigest": "8e82188e769c430796aae3ccbd0d95b1d0dc41b8a5acd2c10c3d526bad3d10ae",
+      "sourceChecksDigest": "76999aa4b7509d55b8417f91d575b4e2c7347b0df460b42706ed7b09a8c3f77b",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Calcium-stimulated peptide disappears after thyroid removal despite retained PTH suppression. This identifies calcitonin from parafollicular C cells.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        335,
+        336,
+        337,
+        607
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The rapid calcium-stimulated peptide disappears after thyroidectomy, but PTH still falls normally. Verified C-cell origin and opposing calcium regulation on guide pp336–337 and in calcium stimulation studies. Follicular cells, pituitary, parathyroid and JG cells each secrete different hormones."
+    },
+    {
+      "id": "q5063",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ef862bdcefb42d44e2b1754ab5e08dc15ead0484bf71160696294cb9b214d18f",
+      "explanationDigest": "6280c82a253b71b83a2e93757754127bced02d325bdf2ed56bbc339f6f8e4805",
+      "sourceChecksDigest": "efd0b5227d1de0e5da7b630fc2c900b47f09a56d8687e8cfdca306128d77b69e",
+      "independentSolves": [
+        {
+          "report": "independent-second-set-report.json",
+          "reason": "Severe hypoxia, hypercapnia and acidosis in the rigid, painful corpora demonstrate trapped ischemic blood. Trazodone can block alpha-adrenergic contraction needed for detumescence; trauma-induced arterial shunting would have oxygenated blood.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        594
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Painful rigidity with hypoxic acidotic cavernosal blood favors trazodone-associated ischemic priapism over posttraumatic arterial fistula. The receptor study supports impaired adrenergic detumescence. The prior detumescence item asks normal smooth muscle and venous changes without drug or blood-gas interpretation."
+    }
+  ]
+}

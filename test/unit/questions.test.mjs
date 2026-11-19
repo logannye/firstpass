@@ -82,8 +82,8 @@ const countBy = (field, items = QUESTIONS) => items.reduce((acc, q) => {
 // The bank, not a block. js/blockplan.js draws blocks of 10/20/30/40 from it;
 // what is asserted here is that the BANK itself is proportioned, so that every
 // draw starts from a conformant population.
-test('the bank is 5000 items', () => {
-  assert.equal(QUESTIONS.length, 5000);
+test('the bank is 5040 items', () => {
+  assert.equal(QUESTIONS.length, 5040);
 });
 
 // Every system must hold enough items to fill its seats in the largest block,
@@ -576,7 +576,7 @@ test('the next 996 commissioned questions preserve historical IDs and match the 
     assert.equal(slot.id, 'q' + (plan.baselineHighestRecordedId + i + 1));
     assert.ok(SPEC.systems[slot.system] && SPEC.competencies[slot.competency] && slot.topicFamily);
   }
-  const released = QUESTIONS.slice(plan.baseline);
+  const released = QUESTIONS.slice(plan.baseline, plan.finalActive);
   assert.ok(released.length > 0 && released.length <= plan.assignments.length);
   assert.ok(released.length % plan.packetSize === 0 || released.length === plan.assignments.length);
   for (const [i, q] of released.entries()) {
@@ -595,5 +595,27 @@ test('the second expansion successors retain their predecessors in historical re
     assert.ok(retired.has(oldId) && !active.has(oldId));
     assert.ok(!retired.has(newId) && active.has(newId));
     assert.ok(Object.hasOwn(record.first, oldId) && Object.hasOwn(record.first, newId));
+  }
+});
+
+const sixThousandPlan = JSON.parse(readFileSync(join(root, 'reference/step1-expansion-6000.json'), 'utf8'));
+
+test('the 5,000 to 6,000 expansion releases original slots in complete batches', () => {
+  const plan = sixThousandPlan;
+  assert.equal(plan.baseline, 5000);
+  assert.equal(plan.baselineHighestRecordedId, 5023);
+  assert.equal(plan.finalActive, 6000);
+  assert.equal(plan.packetSize, 40);
+  assert.equal(plan.assignments.length, plan.finalActive - plan.baseline);
+  for (const [i, slot] of plan.assignments.entries()) {
+    assert.equal(slot.id, 'q' + (plan.baselineHighestRecordedId + i + 1));
+    assert.ok(SPEC.systems[slot.system] && SPEC.competencies[slot.competency] && slot.topicFamily);
+  }
+  const released = QUESTIONS.slice(plan.baseline);
+  assert.ok(released.length > 0 && released.length <= plan.assignments.length);
+  assert.equal(released.length % plan.packetSize, 0);
+  for (const [i, q] of released.entries()) {
+    const slot = plan.assignments[i];
+    assert.deepEqual([q.id, q.system, q.competency], [slot.id, slot.system, slot.competency], q.id);
   }
 });

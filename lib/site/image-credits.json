@@ -1,5 +1,5 @@
 {
-  "total": 208,
+  "total": 213,
   "cdc": {
     "count": 64,
     "library": "https://phil.cdc.gov/",
@@ -40,11 +40,12 @@
     ]
   },
   "usGovernment": {
-    "count": 11,
+    "count": 12,
     "agencies": [
       "Armed Forces Institute of Pathology",
       "Isaac Brownell",
       "National Cancer Institute",
+      "National Cancer Institute, NIH",
       "National Eye Institute",
       "National Eye Institute, National Institutes of Health",
       "National Institutes of Health",
@@ -52,13 +53,14 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 12,
+    "count": 13,
     "authors": [
       "Ann McGrath",
       "anonyme973",
       "Bizorsilva",
       "Crohnie",
       "Displaced",
+      "Hg6996",
       "James Heilman, MD",
       "JeffyP",
       "Kilbad",
@@ -69,7 +71,7 @@
     ]
   },
   "cc0": {
-    "count": 109,
+    "count": 112,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
