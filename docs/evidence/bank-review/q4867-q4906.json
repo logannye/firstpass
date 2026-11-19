@@ -1,0 +1,258 @@
+{
+  "range": [
+    4867,
+    4906
+  ],
+  "reviewedRevision": "21d5fbc297e1d3a6d21a991a08825b91843f92dc",
+  "reviewedAt": "2026-11-19T10:19:13Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 5,000 active questions in batches of 40 and a final batch of 36, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "8e26ee40c311e3db265a7c542ae9c4f3440aed99c7c0f745bf1c3227ecf0f7a8",
+  "sourceChecks": {
+    "total": 239,
+    "printedFirstAidPage": 128,
+    "caseOrSupplementalSource": 111
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 79,
+    "quartiles": [
+      102,
+      116,
+      134
+    ],
+    "maximum": 155,
+    "optionMedian": 8,
+    "choices": {
+      "5": 37,
+      "4": 2,
+      "6": 1
+    },
+    "figures": 3,
+    "tables": 9,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "behavioral-nervous": 6,
+      "respiratory-renal": 5,
+      "cardiovascular": 3,
+      "multisystem": 5,
+      "biostat-epi": 2,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "blood-immune": 4,
+      "msk-skin": 4,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q4867",
+      "selected": "E",
+      "reason": "With adequate opportunity to sleep she still sleeps only three hours, feels rested, and takes on additional goal-directed activities. Shift scheduling and exhaustion cannot explain that pattern."
+    },
+    {
+      "id": "q4868",
+      "selected": "C",
+      "reason": "Bilateral bowing and incomplete closure despite preserved mobility, absence of candidal lesions, and improvement when local steroid exposure is reduced point to inhaled-steroid-associated laryngeal dysfunction."
+    },
+    {
+      "id": "q4869",
+      "selected": "E",
+      "reason": "Collateral blood reaches the anomalous right coronary artery retrogradely from the left coronary circulation and exits into the pulmonary artery. Lower pulmonary pressure increases the driving gradient."
+    },
+    {
+      "id": "q4870",
+      "selected": "C",
+      "reason": "Failure of the synthetase step blocks tracer entry into argininosuccinate, so little labeled intermediate is available for conversion to arginine. A lyase defect would likewise lower labeled arginine but allow labeled argininosuccinate to accumulate."
+    },
+    {
+      "id": "q4871",
+      "selected": "D",
+      "reason": "Failed myocardial tracer uptake even in the normal perfusion reference makes the fasting scan inconclusive. Uptake within the underperfused region after adequate preparation demonstrates residual metabolic viability without guaranteeing complete functional recovery."
+    },
+    {
+      "id": "q4872",
+      "selected": "B",
+      "reason": "Recent scopolamine exposure, dry mouth, urinary retention, mydriasis, fluctuating attention and recovery after withdrawal favor central antimuscarinic delirium."
+    },
+    {
+      "id": "q4873",
+      "selected": "A",
+      "reason": "Calibration to untreated risk requires outcomes without treatment in comparable patients with predictors recorded before events. Prevention after high-risk alerts can reverse the observed event ordering."
+    },
+    {
+      "id": "q4874",
+      "selected": "E",
+      "reason": "A displaced, enlarged, poorly perfused middle lobe with linked hilar vascular and airway distortion after right upper lobectomy indicates lobar torsion."
+    },
+    {
+      "id": "q4875",
+      "selected": "A",
+      "reason": "The observed small egg has a striated shell and flattened, inconspicuous plugs rather than projecting whipworm plugs. High fecal alpha-1-antitrypsin clearance with little urinary protein and adequate intake indicates intestinal protein loss."
+    },
+    {
+      "id": "q4876",
+      "selected": "E",
+      "reason": "First-bite pain after parapharyngeal surgery points to loss of sympathetic input to the retained parotid gland along the external carotid plexus. There is no aberrant sweating or duct obstruction."
+    },
+    {
+      "id": "q4877",
+      "selected": "A",
+      "reason": "Branching avascular channels confined near the mediastinum of the testis, bilateral and stable, support benign tubular ectasia of the rete, distinct from the separate epididymal cyst."
+    },
+    {
+      "id": "q4878",
+      "selected": "B",
+      "reason": "Later lower peak with equal AUC, elimination slope and urinary recovery indicates slower systemic appearance after the meal with similar overall bioavailability."
+    },
+    {
+      "id": "q4879",
+      "selected": "E",
+      "reason": "Control produces 3 ng per 100,000 cells and the affected culture produces 6 ng per 100,000. At a matched 200,000 cells it makes 12 ng versus 6 ng from controls. The label measures new protein independently of previously stored tryptase."
+    },
+    {
+      "id": "q4880",
+      "selected": "D",
+      "reason": "Both cultures suppress PTH when intracellular calcium is raised directly. Extracellular calcium and cinacalcet suppress secretion only usefully in X, placing the difference in receptor-mediated signaling without proving absent receptor protein in Y."
+    },
+    {
+      "id": "q4881",
+      "selected": "D",
+      "reason": "Valine is a dietary source of propionyl-CoA, as are the terminal carbons of odd-chain fatty acids. Condensation of excess propionyl-CoA with oxaloacetate forms methylcitrate. Normal mutase bypass places the bottleneck upstream."
+    },
+    {
+      "id": "q4882",
+      "selected": "D",
+      "reason": "Transient anticardiolipin during a febrile infection with no thrombus differs from a documented proximal thrombus with high-titer antibody still detectable more than twelve weeks later. The second warrants assessment for APS and clinical contributors."
+    },
+    {
+      "id": "q4883",
+      "selected": "B",
+      "reason": "The largest share of particle-centered granulomas maps to small arteries, not bronchioles. Embolic deposition in the pulmonary vascular bed explains both the pattern and higher vascular resistance."
+    },
+    {
+      "id": "q4884",
+      "selected": "D",
+      "reason": "In the classic model the right supracardinal channel normally forms the infrarenal cava. Persistence of the more ventral right posterior cardinal channel instead can leave the ureter coursing behind the reconstructed cava, accounting for this right-sided external obstruction."
+    },
+    {
+      "id": "q4885",
+      "selected": "A",
+      "reason": "Diabetes, waxy dorsal skin, painless passive restriction, inability to oppose palms or flatten them and lack of synovitis or cords identify diabetic limited joint mobility."
+    },
+    {
+      "id": "q4886",
+      "selected": "A",
+      "reason": "PMS2 loss in tissues outside both tumors with valid external controls supports constitutional mismatch-repair deficiency, consistent with biallelic PMS2 loss and childhood brain/colon tumors. Heterozygous parents retain staining."
+    },
+    {
+      "id": "q4887",
+      "selected": "B",
+      "reason": "Removing TG2-only and dual-reactive IgA eliminates all TG2 binding; the TG3-only component remains and dual-reactive antibody no longer contributes to TG3 signal."
+    },
+    {
+      "id": "q4888",
+      "selected": "B",
+      "reason": "Cells occupy the intervillous space rather than the villous stroma. The CD68-rich recurrent infiltrate, little fibrin and absence of an acute membrane process identify chronic histiocytic intervillositis."
+    },
+    {
+      "id": "q4889",
+      "selected": "C",
+      "reason": "At constant plasma flow the uptake ratio is (8 × 0.10)/(2 × 0.25) = 1.6. The numerator is the delivery times extraction, rather than the extraction fraction alone."
+    },
+    {
+      "id": "q4890",
+      "selected": "E",
+      "reason": "The plot shows opposite shifts to about 11 and 9.2 degrees late with lenses, persistence to 10.8 and 9.3 after lens removal during monocular recording, and later convergence. That favors retained differential calibration."
+    },
+    {
+      "id": "q4891",
+      "selected": "E",
+      "reason": "Slow dissolution follows the donor of the washed fibrin substrate, independently of which lytic fraction is supplied. Soluble substrate hydrolysis and initial fibrin mass are matched."
+    },
+    {
+      "id": "q4892",
+      "selected": "E",
+      "reason": "The sag and extreme posterior translation implicate PCL. Excess external rotation with the tibia reduced at both 30 and 90 degrees supports additional posterolateral stabilizer injury."
+    },
+    {
+      "id": "q4893",
+      "selected": "B",
+      "reason": "The four epinephrine-treated reactions are included among the eighteen. A supervised baked-product challenge informs the specific preparation tested and cannot establish fresh-milk tolerance."
+    },
+    {
+      "id": "q4894",
+      "selected": "E",
+      "reason": "Renewed fever and a focal seizure accompany conversion to a restricting extraaxial crescent. Pus in the subdural compartment explains this better than a simple effusion."
+    },
+    {
+      "id": "q4895",
+      "selected": "B",
+      "reason": "Loss of left preview most impairs right-to-left Arabic, and the measured left-mask experiment reproduces that asymmetry. A right retrochiasmal lesion removes the left homonymous field."
+    },
+    {
+      "id": "q4896",
+      "selected": "B",
+      "reason": "Confirmed methylation abnormalities in independent imprinted loci outside chromosome 11 would directly demonstrate broader involvement. Studying more genes or tissues only at the original locus will not demonstrate that."
+    },
+    {
+      "id": "q4897",
+      "selected": "D",
+      "reason": "The two spiked controls show a positive linear cross-reaction to the product. With a fixed parent level and less product, immunoassay signal declines toward but remains above the chromatographic value."
+    },
+    {
+      "id": "q4898",
+      "selected": "C",
+      "reason": "Removing the sulfate group creates free estrone upstream of estradiol. Restoration of estradiol from free estrone despite the second inhibitor places its action before that free precursor."
+    },
+    {
+      "id": "q4899",
+      "selected": "D",
+      "reason": "The request does not yet establish the intended use or whose question the slides would answer. Clarify both before arranging a second opinion or genetics consultation."
+    },
+    {
+      "id": "q4900",
+      "selected": "D",
+      "reason": "Smiling does not distinguish responses, sign meanings are unknown, and he already chooses between visual alternatives. Validate a reliable patient-selected response system and use it directly for teach-back."
+    },
+    {
+      "id": "q4901",
+      "selected": "D",
+      "reason": "Approximately 80 original units remain with A and 50 with B. Subtracting from 120 leaves final newly added pools of 40 and 70 units, respectively, a difference of 30."
+    },
+    {
+      "id": "q4902",
+      "selected": "C",
+      "reason": "On the figure A has the narrower interval around the mean, about 5 to 7 versus 4 to 8; only B has its entire prediction interval, about 3 to 9, above 2."
+    },
+    {
+      "id": "q4903",
+      "selected": "A",
+      "reason": "IgG/C3 subepithelial deposits establish a membranous pattern; onset after allogeneic stem-cell transplant and FAT1-enriched deposits support a transplant-associated form over endothelial injury, lupus or minimal change."
+    },
+    {
+      "id": "q4904",
+      "selected": "E",
+      "reason": "Persistent S aureus bacteremia after line removal, ipsilateral swelling, an inflamed venous thrombus in the exact catheter track and no other deep source favor an infected thrombus."
+    },
+    {
+      "id": "q4905",
+      "selected": "D",
+      "reason": "Stable plaques of orderly thickened squamous epithelium containing diastase-sensitive glycogen fit glycogenic acanthosis. No fungus, papillary architecture or atypical keratinizing lesion is described."
+    },
+    {
+      "id": "q4906",
+      "selected": "C",
+      "reason": "The erythroid marrow continues generating metal-free protoporphyrin in erythropoietic protoporphyria, so replacing liver cannot remove its main source. In acute intermittent porphyria a functioning donor liver corrects the principal source of excess urinary porphobilinogen."
+    }
+  ]
+}
