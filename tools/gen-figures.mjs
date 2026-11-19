@@ -11610,6 +11610,13 @@ function wallProfiles() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 486 260"><rect width="486" height="260" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#222">' + ticksY + ticksX + '<path d="M82 47 V195 H355" fill="none" stroke="#222"/>' + line([0, .50, 1], false) + line([0, .20, .40], true) + '<text x="195" y="246" text-anchor="middle">Distance inward from wall (mm)</text><text x="19" y="125" transform="rotate(-90 19 125)" text-anchor="middle">Axial velocity (m/s)</text><path d="M359 78 h38" stroke="#222" stroke-width="3"/><text x="403" y="84">Site A</text><path d="M359 109 h38" stroke="#222" stroke-width="3" stroke-dasharray="8 5"/><text x="403" y="115">Site B</text></g></svg>';
 }
 
+function field5698() {
+  const x = value => 88 + value * 8;
+  const ticks = [0, 10, 20, 30, 40].map(value => '<path d="M' + x(value) + ' 187v6" stroke="#171717"/><text x="' + x(value) + '" y="214" text-anchor="middle">' + value + '</text>').join('');
+  const rows = [[78, 30, '1 m'], [138, 31, '2 m']].map(([y, value, label]) => '<text x="73" y="' + (y + 6) + '" text-anchor="end">' + label + '</text><path d="M88 ' + y + 'H' + x(value) + '" stroke="#333" stroke-width="8"/><text x="' + (x(value) + 12) + '" y="' + (y + 6) + '">' + value + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 263"><rect width="470" height="263" fill="white"/><g fill="#171717" font-family="Arial,sans-serif" font-size="18"><text x="18" y="28">Screen distance</text><path d="M88 48v139h320" fill="none" stroke="#171717" stroke-width="1.8"/>' + rows + ticks + '<text x="248" y="247" text-anchor="middle">Reported field diameter (cm)</text></g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12080,6 +12087,7 @@ export const FIGURES = {
   'q5529-chain-sizes.svg': chainSizes,
   'q5581-filling.svg': fillingRecord5581,
   'q5651-profiles.svg': wallProfiles,
+  'q5698-field.svg': field5698,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
