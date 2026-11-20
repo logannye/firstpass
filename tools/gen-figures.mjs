@@ -12994,6 +12994,29 @@ function breathCompartments7575() {
   return out.join('');
 }
 
+function compartmentPorts7597() {
+  const header = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"650\" height=\"335\" viewBox=\"0 0 650 335\"><title>Anterior, deep posterior and lateral compartment pressures</title><rect width=\"650\" height=\"335\" fill=\"#fff\"/><g font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#20323d\">";
+  const axis = "<text x=\"18\" y=\"143\" transform=\"rotate(-90 18 143)\" text-anchor=\"middle\">Tissue pressure (mm Hg)</text>";
+  const legend = "<rect x=\"166\" y=\"298\" width=\"14\" height=\"14\" fill=\"#254c65\"/><text x=\"189\" y=\"311\">9 cm proximal</text><rect x=\"342\" y=\"298\" width=\"14\" height=\"14\" fill=\"#ad5a32\"/><text x=\"365\" y=\"311\">Beside fracture</text></g></svg>\n";
+  const elements = [header];
+  const yForPressure = value => 240 - value * 4;
+  for (let pressure = 0; pressure <= 50; pressure += 10) {
+    const y = yForPressure(pressure);
+    elements.push(`<line x1="78" x2="620" y1="${y}" y2="${y}" stroke="#d9dfe4"/><text x="63" y="${y + 5}" text-anchor="end">${pressure}</text>`);
+  }
+  elements.push(axis);
+  const sites = [["Anterior", 24, 19], ["Deep posterior", 12, 44], ["Lateral", 27, 27]];
+  sites.forEach(([name, proximal, local], index) => {
+    const base = 140 + index * 187;
+    for (const [x, pressure, color] of [[base, proximal, "#254c65"], [base + 46, local, "#ad5a32"]]) {
+      const y = yForPressure(pressure);
+      elements.push(`<rect x="${x - 19}" y="${y}" width="38" height="${240 - y}" fill="${color}"/><text x="${x}" y="${y - 7}" text-anchor="middle">${pressure}</text>`);
+    }
+    elements.push(`<text x="${base + 23}" y="267" text-anchor="middle">${name}</text>`);
+  });
+  return elements.join('') + legend;
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13527,6 +13550,7 @@ export const FIGURES = {
   'q7542-pressures.svg': voidingPressures7542,
   'q7561-lipids.svg': () => supervisedMenuLipids7561().replace(/\n$/, '') + '\n',
   'q7575-volumes.svg': breathCompartments7575,
+  'q7597-ports.svg': () => compartmentPorts7597().replace(/\n$/, '') + '\n',
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
