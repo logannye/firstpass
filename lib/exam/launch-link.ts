@@ -29,5 +29,5 @@ export const EXAM_LINKS = {
   day: '/exam',
   // Study Mode first.
   study: '/exam?start=study',
-  quickStudy: '/exam?size=10&start=study',
+  quickStudy: '/exam/index.html?size=10&start=study',
 } as const;

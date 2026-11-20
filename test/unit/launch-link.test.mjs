@@ -34,7 +34,7 @@ test('nothing else is carried over', () => {
 });
 
 test('the links the dashboard uses are ones the redirect carries whole', () => {
-  assert.deepEqual(EXAM_LINKS, { day: '/exam', study: '/exam?start=study', quickStudy: '/exam?size=10&start=study' });
+  assert.deepEqual(EXAM_LINKS, { day: '/exam', study: '/exam?start=study', quickStudy: '/exam/index.html?size=10&start=study' });
   for (const href of Object.values(EXAM_LINKS)) {
     const query = href.includes('?') ? href.slice(href.indexOf('?')) : '';
     assert.equal(launchQuery(new URLSearchParams(query)), query, href);
@@ -49,7 +49,7 @@ test('an exam GET or prefetch only redirects to the exam document', async () => 
     '@/lib/exam/launch-link': { launchQuery },
   });
   for (const headers of [{}, { purpose: 'prefetch' }]) {
-    const request = new Request('https://example.test' + EXAM_LINKS.quickStudy, { headers });
+    const request = new Request('https://example.test/exam?size=10&start=study', { headers });
     const response = await GET(request, { params: Promise.resolve({}) });
     assert.equal(response.status, 307);
     assert.equal(response.headers.get('Location'), '/exam/index.html?size=10&start=study');

@@ -161,6 +161,7 @@ test('dashboard quick start opens ten questions once and a revisited URL only re
   await page.waitForSelector('.ITSStemText');
   const id = await page.evaluate(() => S1.state.get().blockId);
   assert.equal((await examState()).items, 10);
+  assert.equal(await page.evaluate(() => window.__resumeReads || 0), 0, 'start does not make a preliminary resume request');
   assert.equal(await page.evaluate(() => window.__availabilityReads || 0), 0, 'one-click mixed does not wait for topic selection');
   assert.deepEqual(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock')),
     [{ call: 'createBlock', size: 10 }]);
@@ -195,8 +196,8 @@ test('quick start resumes a different-sized study block and preserves its answer
   await page.waitForSelector('.ITSStemText');
   assert.deepEqual(await page.evaluate(() => ({
     id: S1.state.get().blockId, size: S1.state.count(), answers: Object.values(S1.state.get().answers),
-    starts: window.__stubCalls.filter((x) => x.call === 'createBlock').length,
-  })), { id, size: 20, answers: ['B'], starts: 0 });
+    startOrResumeRequests: window.__stubCalls.filter((x) => x.call === 'createBlock').length,
+  })), { id, size: 20, answers: ['B'], startOrResumeRequests: 1 });
 });
 
 test('quick start resumes an exam tutorial without starting a separate study block', async () => {
@@ -204,8 +205,32 @@ test('quick start resumes an exam tutorial without starting a separate study blo
   await page.waitForSelector('[data-session-action="finish-tutorial"]');
   await openDashboardQuickStart();
   await page.waitForSelector('[data-session-action="finish-tutorial"]');
-  assert.equal(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock').length), 0);
+  assert.equal(await page.evaluate(() => window.__resumeReads), 1, 'recover the tutorial after the Study POST is refused');
+  assert.equal(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock').length), 1);
+  assert.equal(await page.evaluate(async () => (await S1.api.activeBlock()).blockId), null);
   assert.equal(await page.isVisible('#launcher'), false);
+});
+
+test('a quick activation restores the active exam block and, after submission, its break', async () => {
+  await page.click('#beginExam');
+  await page.click('[data-session-action="finish-tutorial"]');
+  await page.click('.ITSMCOptionMarker[value="B"]');
+  const blockId = await page.evaluate(() => S1.state.get().blockId);
+  await openDashboardQuickStart();
+  await page.waitForSelector('.ITSStemText');
+  assert.deepEqual(await page.evaluate(() => ({
+    id: S1.state.get().blockId, mode: S1.state.get().mode, answers: Object.values(S1.state.get().answers),
+    requests: window.__stubCalls, reads: window.__resumeReads || 0,
+  })), { id: blockId, mode: 'exam', answers: ['B'], requests: [{ call: 'createBlock', size: 10 }], reads: 0 });
+
+  await page.click('#EndBlock');
+  await page.click('#modal button[data-action="end"]');
+  await page.waitForSelector('.sessionBreak');
+  await openDashboardQuickStart();
+  await page.waitForSelector('.sessionBreak');
+  assert.deepEqual(await page.evaluate(async () => ({
+    id: (await S1.api.activeBlock()).blockId, requests: window.__stubCalls, reads: window.__resumeReads,
+  })), { id: null, requests: [{ call: 'createBlock', size: 10 }], reads: 1 });
 });
 
 for (const asked of ['15', '0', '400', 'ten', '10.5', '']) {

@@ -1081,7 +1081,7 @@ The dashboard actions use the exam addresses defined in `lib/exam/launch-link.ts
 
 | Button | Address | Where it leads |
 |---|---|---|
-| Start 10 questions | `/exam?size=10&start=study` | Starts ten questions on an ordinary dashboard activation in the same tab |
+| Start 10 questions | `/exam/index.html?size=10&start=study` | Starts ten questions on an ordinary dashboard activation in the same tab |
 | Customize block, Resume your block | `/exam?start=study` | Study Mode setup or the open study block |
 | Sit a full exam day, Open the exam | `/exam` | Exam Mode first |
 

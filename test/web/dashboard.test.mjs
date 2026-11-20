@@ -159,7 +159,7 @@ test('a new account is told where to start, and has no figures', { skip }, async
   ]) {
     assert.ok(text.includes(expected), `a new account's dashboard does not say "${expected}". It says: ${text.slice(0, 1200)}`);
   }
-  assert.ok(html.includes('href="/exam?size=10&amp;start=study"'), 'the quick start address is missing');
+  assert.ok(html.includes('href="/exam/index.html?size=10&amp;start=study"'), 'the direct quick start address is missing');
   assert.doesNotMatch(text, /\d+ of \d+/, 'a new account is shown a count');
   assert.doesNotMatch(text, /By subject|Recent study blocks|Week by week|New to you/);
 });
