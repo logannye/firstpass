@@ -50878,5 +50878,325 @@
   "diagnosis": "Local catch-up growth after transient growth-plate inhibition",
   "concept": "A plate whose progression toward proliferative exhaustion has been delayed can retain greater capacity for subsequent chondrocyte divisions. Paired tissue measurements can test this local mechanism.",
   "asks": "Separate a growth plate’s own history of suppression from systemic changes using opposite limbs of the same growing animal."
+ },
+ {
+  "id": "q6384",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contrasting vascular resistance changes at liver graft reperfusion",
+  "concept": "Use matched pressure and flow measurements from both circulations to localize the dominant cause of hypotension after graft reperfusion.",
+  "asks": "Identify the changes in pulmonary and systemic vascular resistance."
+ },
+ {
+  "id": "q6385",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of diastolic balloon augmentation on an incompetent aortic valve",
+  "concept": "Predict the direction of a change in backward valvular flow during a controlled diastolic pressure augmentation.",
+  "asks": "Identify which abnormal flow should increase during the assisted beats."
+ },
+ {
+  "id": "q6386",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent glomerular C3 deposition during terminal complement inhibition",
+  "concept": "Use serial pathway measurements to distinguish effective blockade of C5 from persistence of upstream alternative pathway activity.",
+  "asks": "Identify the process that remains active despite disappearance of terminal complement activity."
+ },
+ {
+  "id": "q6387",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Subperiosteal bleeding as a cause of apparent lower limb weakness in a child with a restricted diet",
+  "concept": "Use anatomic localization of hemorrhage and preserved muscle tests to recognize a nutritional cause of pseudoparalysis.",
+  "asks": "Identify the most likely cause of the child's refusal to stand."
+ },
+ {
+  "id": "q6388",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "A transient post-gaze ocular deviation after skull-base irradiation",
+  "concept": "Use the direction of the earlier gaze and the residual position of a single eye to identify which extraocular muscle remains active.",
+  "asks": "Identify the persistently contracted muscle."
+ },
+ {
+  "id": "q6389",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent selective CD4 depletion without HIV or a secondary cause",
+  "concept": "Interpret reproducibly low CD4 numbers outside acute illness and preserved other lymphocyte populations in an adult with opportunistic infection.",
+  "asks": "Determine the most likely immune disorder."
+ },
+ {
+  "id": "q6390",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preserving index-finger extension after an extensor tendon transfer to the thumb",
+  "concept": "Trace the remaining tendon capable of extending the index metacarpophalangeal joint after the independent index extensor is used for thumb reconstruction.",
+  "asks": "Identify the tendon that still extends the index with the other fingers."
+ },
+ {
+  "id": "q6391",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing a formulation-dependent cholecalciferol overdose in a breastfed infant",
+  "concept": "Reconstruct delivered international units after a liquid preparation changes from units per milliliter to units per drop, and reconcile the exposure with the metabolite profile.",
+  "asks": "Identify the diagnosis explaining the infant's hypercalcemia."
+ },
+ {
+  "id": "q6392",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating two electrophysiologic actions of sotalol using its enantiomers",
+  "concept": "Compare sinus sympathetic responsiveness with repolarization at a fixed paced rate to distinguish beta blockade from class III activity.",
+  "asks": "Identify the actions shared by or largely restricted to the two preparations."
+ },
+ {
+  "id": "q6393",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying maternal insulin in the fetal circulation when it is carried by antibody",
+  "concept": "Use a distinguishable maternal insulin preparation and fractionation of maternal and cord sera to infer the route of an atypical placental transfer.",
+  "asks": "Identify the most likely carrier of the detected insulin."
+ },
+ {
+  "id": "q6394",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Selecting a pretreatment modifier in a randomized trial of iron supplementation",
+  "concept": "Distinguish pretreatment iron stores from a treatment-induced biomarker when assessing whether benefit varies with baseline nutritional status.",
+  "asks": "Select the best analysis of the stated subgroup question."
+ },
+ {
+  "id": "q6395",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Noninflammatory bullae appearing on rapidly edematous dependent skin",
+  "concept": "Relate the location and short time course of clear blisters to a change in tissue fluid balance during acute venous congestion.",
+  "asks": "Identify the process producing the blisters."
+ },
+ {
+  "id": "q6396",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Direct thrombin inhibitor interference with a functional fibrinogen measurement",
+  "concept": "Compare paired clot-based and antigenic results in the same plasma to distinguish drug-related assay delay from true loss of fibrinogen.",
+  "asks": "Identify why the functional estimate falls in one reagent."
+ },
+ {
+  "id": "q6397",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Quantifying net disappearance of ammonium during residence in an ileal urinary reservoir",
+  "concept": "Use both absolute input and output over a closed collection period to distinguish what the kidneys delivered from what left the body.",
+  "asks": "Estimate net ammonium loss from reservoir fluid during the test."
+ },
+ {
+  "id": "q6398",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal calcium conservation during sustained parathyroid hormone replacement",
+  "concept": "Interpret a decline in urine calcium during replacement when the measured filtered calcium load is unchanged.",
+  "asks": "Determine which renal handling change occurred during the pump period."
+ },
+ {
+  "id": "q6399",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different postexposure needs after prior passive versus active rabies immunization",
+  "concept": "Use documented treatment history to distinguish prior transfer of antibody from priming of a recall response when planning prophylaxis after a confirmed exposure.",
+  "asks": "Identify who requires rabies immune globulin as part of the current regimen."
+ },
+ {
+  "id": "q6400",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ipsilateral tongue and vocal fold weakness after an airway procedure with the palate spared",
+  "concept": "Use separate cranial motor findings and preserved functions to localize a peripheral dual injury after prolonged intubation.",
+  "asks": "Identify the two injured structures."
+ },
+ {
+  "id": "q6401",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using body-composition-specific reference data for a stimulated growth hormone result",
+  "concept": "Recognize that increased adiposity can blunt a stimulated GH peak and alter the specificity of a single threshold in adults.",
+  "asks": "Identify how to interpret an intermediate stimulated GH concentration using the provided reference distributions."
+ },
+ {
+  "id": "q6402",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Choosing a diagnostic test that can cross a specified posttest probability threshold",
+  "concept": "Convert prior and required posterior probabilities to odds and compare the needed likelihood ratio with the tests' operating characteristics.",
+  "asks": "Select the only test whose positive result reaches the prespecified action threshold."
+ },
+ {
+  "id": "q6403",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of a measured age-related difference in body water on ethanol distribution",
+  "concept": "Separate the early concentration change due to body water from differences in absorption or elimination in two weight-matched adults.",
+  "asks": "Estimate the relative postdistribution concentration from the measured body-water spaces."
+ },
+ {
+  "id": "q6404",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Separating two simultaneous visual tasks during interpreted instruction",
+  "concept": "An interpreter and an equipment demonstration can compete for the same visual attention. Sequence the interpretation and demonstration, then invite the patient to show each step.",
+  "asks": "Adapt a hands-on demonstration so a signing patient can see both the interpretation and the equipment and then show how to use it."
+ },
+ {
+  "id": "q6405",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Blastic plasmacytoid dendritic-cell differentiation in a skin and marrow neoplasm",
+  "concept": "Coexpression of TCF4, CD123, and plasmacytoid dendritic markers supports blastic plasmacytoid dendritic cell neoplasm in a compatible skin and marrow presentation.",
+  "asks": "Use a lineage-specific nuclear/surface antigen combination when broad markers shared by lymphoid populations suggest competing diagnoses."
+ },
+ {
+  "id": "q6406",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible esophageal outflow and timing abnormalities during opioid exposure",
+  "concept": "Opioids can produce a reversible esophageal motor pattern with impaired junctional relaxation and spastic contractions. On-treatment measurements can therefore resemble primary spastic motor disease.",
+  "asks": "Use serial motility studies and stable structural findings to identify a drug effect mimicking a primary motor disorder."
+ },
+ {
+  "id": "q6407",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A bronchodilator volume response with reduced residual gas",
+  "concept": "Bronchodilator responsiveness can be demonstrated by FVC even when the FEV₁ change does not reach a criterion based on predicted values. Falling residual volume at unchanged total capacity supports more complete emptying.",
+  "asks": "Distinguish a qualifying change in FVC from a subthreshold change in FEV1 using reference values and the independent residual volume measurement."
+ },
+ {
+  "id": "q6408",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dominant persistent sciatic artery as arterial supply to the leg",
+  "concept": "A complete persistent sciatic artery can remain the main conduit to the popliteal artery when the superficial femoral artery is hypoplastic. A gluteal aneurysm in this configuration threatens distal perfusion.",
+  "asks": "Trace the continuous posterior pelvic-to-popliteal artery when anterior femoral inflow ends above the knee."
+ },
+ {
+  "id": "q6409",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redox limitation of glycolysis in muscle lactate dehydrogenase deficiency",
+  "concept": "When pyruvate reduction to lactate is impaired, cytosolic NAD⁺ regeneration can limit oxidation of glyceraldehyde 3-phosphate during high glycolytic demand.",
+  "asks": "Infer the glycolytic reaction limited by impaired NAD+ regeneration during short intense exertion despite preserved generation of pyruvate."
+ },
+ {
+  "id": "q6410",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diversion inflammation in a sigmoid neovagina",
+  "concept": "A sigmoid segment used to fashion a neovagina retains colonic mucosa but is excluded from the fecal stream. It can develop localized diversion inflammation with discharge and contact bleeding.",
+  "asks": "Determine the source of contact bleeding from reconstructed anatomy, endocrine function, and a paired examination of native bowel."
+ },
+ {
+  "id": "q6411",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Planning a complete timed specimen around the patient’s work",
+  "concept": "A feasible collection plan must preserve both the prescribed interval and completeness. Identify a time when storage and collection are practical, then agree on the start and end with the patient.",
+  "asks": "Distinguish modifiable scheduling of a 24-hour collection from collection conditions the laboratory needs to interpret the result."
+ },
+ {
+  "id": "q6412",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rebound cataplexy after withdrawal of an anticataplectic medication",
+  "concept": "Abrupt withdrawal of a medication that suppresses cataplexy can provoke rebound attacks, occasionally producing prolonged or nearly continuous cataplexy. Awareness can remain intact during the loss of muscle tone.",
+  "asks": "Explain unusually prolonged clusters of preserved-awareness atonia after abrupt withdrawal of a drug suppressing cataplexy."
+ },
+ {
+  "id": "q6413",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Measuring immune-cell loss during nutritional management of chylothorax",
+  "concept": "When chyle is drained, total lymphocyte loss depends on both output volume and cell concentration. Lower intestinal lymph flow can reduce total loss despite a higher concentration in the collected fluid.",
+  "asks": "Distinguish the concentration of cells in chyle from the daily number physically lost as nutrition alters lymph flow."
+ },
+ {
+  "id": "q6414",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nonvascular branching channels on hepatic Doppler sonography",
+  "concept": "Intrahepatic bile ducts can become visible as enlarged channels alongside portal venous branches. Unlike the accompanying vessels, their lumen does not contain detectable flowing blood.",
+  "asks": "Distinguish dilated intrahepatic ducts from nearby flow-bearing vessels without localizing an unseen distal cause from one field."
+ },
+ {
+  "id": "q6415",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selection-induced earlier apparent onset in affected parent–child pairs",
+  "concept": "Requiring both generations to be affected by a common closing date can preferentially select early-onset offspring, producing apparent genetic anticipation.",
+  "asks": "Recognize how requiring a diagnosis before one common closing date excludes children whose symptoms would appear late."
+ },
+ {
+  "id": "q6416",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Regional interruption of a pulmonary wedge pressure column",
+  "concept": "A pulmonary wedge measurement approximates left atrial pressure only if a continuous column of blood connects the occluded branch to the pulmonary veins. Alveolar pressure can interrupt that column in a poorly perfused region.",
+  "asks": "Identify which local pressure replaces left atrial back pressure when the catheter tip lies in a poorly perfused nondependent lung region."
+ },
+ {
+  "id": "q6417",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bilirubin-rich peritoneal fluid after abdominal surgery",
+  "concept": "When bilirubin in peritoneal fluid substantially exceeds the simultaneous serum value, direct leakage of bile into the peritoneum is an important explanation.",
+  "asks": "Use the fluid-to-serum bilirubin gradient to identify the material reaching the peritoneum despite only mild serum bilirubin elevation."
+ },
+ {
+  "id": "q6418",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Physiologic shunt without passage of vascular tracer",
+  "concept": "Blood crossing ordinary pulmonary capillaries beside unventilated alveoli remains poorly oxygenated but still passes through a capillary filter. An anatomic vascular bypass can admit both deoxygenated blood and suitably sized particles.",
+  "asks": "Reconcile oxygen-content admixture and systemic passage of intravenously delivered particles by distinguishing absent ventilation from bypass of pulmonary capillaries."
+ },
+ {
+  "id": "q6419",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Semantic substitutions during reading after dominant-hemisphere stroke",
+  "concept": "Deep dyslexia includes semantic errors in reading aloud together with prominent difficulty reading unfamiliar nonwords. A response may preserve meaning even while substituting a different spoken word.",
+  "asks": "Identify deep dyslexia using semantic reading errors in addition to impaired conversion of unfamiliar letter strings to sounds."
+ },
+ {
+  "id": "q6420",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed generation of alkali from a transfused anticoagulant",
+  "concept": "Citrate in blood components can bind ionized calcium during rapid transfusion. Subsequent metabolism of the citrate anion supplies bicarbonate equivalents.",
+  "asks": "Connect hypocalcemia during the anhepatic phase with a bicarbonate rise after graft perfusion."
+ },
+ {
+  "id": "q6421",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Subacute motor transmission failure after accidental poisoning",
+  "concept": "Intermediate syndrome after organophosphate poisoning produces weakness of neck flexors, proximal limbs, and respiratory muscles after the acute cholinergic manifestations subside.",
+  "asks": "Localize new proximal and respiratory weakness after an initial cholinergic episode has resolved."
+ },
+ {
+  "id": "q6422",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressure gradient when proximal outflow velocity is appreciable",
+  "concept": "The Doppler estimate of the pressure difference is four times the difference between the squares of the downstream and upstream velocities. A sizable upstream velocity cannot be ignored.",
+  "asks": "Incorporate velocity on both sides of a stenotic aortic valve in its peak instantaneous pressure drop."
+ },
+ {
+  "id": "q6423",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpretation of low urinary D-xylose with reduced renal function",
+  "concept": "Urinary D-xylose recovery depends on both intestinal absorption and renal excretion. A dose-normalized oral-to-intravenous plasma exposure ratio helps distinguish these processes.",
+  "asks": "Use the intravenous comparison and preserved exposure ratio to distinguish slow renal excretion from impaired intestinal uptake."
  }
 ]
