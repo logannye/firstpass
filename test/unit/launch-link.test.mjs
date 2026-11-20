@@ -43,7 +43,7 @@ test('the links the dashboard uses are ones the redirect carries whole', () => {
 
 test('an exam GET or prefetch only redirects to the exam document', async () => {
   const { GET } = loadTypeScript(new URL('../../app/exam/[[...path]]/route.ts', import.meta.url), {
-    'node:fs/promises': {},
+    '@/lib/exam-shell': { readExamShellFile: () => assert.fail('A redirect must not read the exam shell') },
     'next/server': { NextResponse: Response },
     '@/lib/exam-assets': {},
     '@/lib/exam/launch-link': { launchQuery },
