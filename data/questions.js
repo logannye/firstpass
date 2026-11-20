@@ -49916,7 +49916,7 @@ window.STEP1_QUESTIONS = [
     id: "q3253",
     system: "cardiovascular",
     competency: "patient-care-diagnosis",
-    disciplines: ["pharmacology", "physiology"],
+    disciplines: ["pharmacology"],
     stem: "A 73-year-old woman with well-controlled hypertension and intermittent asthma has felt faint on three mornings in the past week. Her home pulse readings during these episodes were 42–47/min. Each morning she also noticed mild chest tightness and wheezing. A clinic ECG obtained between episodes shows sinus rhythm at 65/min without conduction disease. Her only oral prescription is amlodipine, which she has taken for four years. When asked about nonoral medications, she reports starting a second glaucoma drop two weeks ago. Symptoms occur within an hour of using it. Which medication is the most likely cause?",
     options: [
       { label: "A", text: "Amlodipine" },
@@ -110119,7 +110119,7 @@ window.STEP1_QUESTIONS = [
     id: "q7216",
     system: "cardiovascular",
     competency: "medical-knowledge",
-    disciplines: ["nutrition", "physiology"],
+    disciplines: ["nutrition"],
     stem: "A 56-year-old woman with elevated LDL cholesterol is reviewing breakfasts with her dietitian. Her current breakfast already contains plenty of wheat bran, so she asks whether she can simply increase the same cereal. They agree on a daily goal of at least 3 g of oat beta-glucan. Her usual lunch already supplies 1 g. She wants breakfast to provide the rest while adding no more than 5 g of sugar. The table gives amounts per labeled serving. She will prepare the cereal with water and will eat no other oat products during the day.\n\nBreakfast labels\nCereal | Total fiber (g) | Oat beta-glucan (g) | Added sugar (g)\nBran flakes | 6 | 0.2 | 1\nGranola | 5 | 2.5 | 7\nOat squares | 3 | 1.2 | 3\nOatmeal | 5 | 2.2 | 4\n\nWhich breakfast meets both goals?",
     stemBlocks: [{"type": "paragraph", "text": "A 56-year-old woman with elevated LDL cholesterol is reviewing breakfasts with her dietitian. Her current breakfast already contains plenty of wheat bran, so she asks whether she can simply increase the same cereal. They agree on a daily goal of at least 3 g of oat beta-glucan. Her usual lunch already supplies 1 g. She wants breakfast to provide the rest while adding no more than 5 g of sugar. The table gives amounts per labeled serving. She will prepare the cereal with water and will eat no other oat products during the day."}, {"type": "table", "caption": "Breakfast labels", "headers": ["Cereal", "Total fiber (g)", "Oat beta-glucan (g)", "Added sugar (g)"], "rows": [["Bran flakes", "6", "0.2", "1"], ["Granola", "5", "2.5", "7"], ["Oat squares", "3", "1.2", "3"], ["Oatmeal", "5", "2.2", "4"]]}, {"type": "paragraph", "text": "Which breakfast meets both goals?"}],
     options: [
