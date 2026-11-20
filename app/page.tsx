@@ -75,7 +75,7 @@ export default function Home() {
                     <h2 className="text-xl font-semibold text-ink">{SIGNED_IN.welcome}</h2>
                     <SignedInAs className="mt-1 break-words text-muted" />
                     <div className="mt-6">
-                      <DashboardLink quickPractice className={`${buttonPrimary} w-full`}>{SIGNED_IN.go}</DashboardLink>
+                      <DashboardLink className={`${buttonPrimary} w-full`}>{SIGNED_IN.go}</DashboardLink>
                     </div>
                   </div>
                   {/* A form may not sit inside a paragraph, so this line is a div. */}
@@ -239,7 +239,7 @@ export default function Home() {
             </div>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
               <ForViewer
-                signedIn={<DashboardLink quickPractice className={onChromeButton}>{SIGNED_IN.go}</DashboardLink>}
+                signedIn={<DashboardLink className={onChromeButton}>{SIGNED_IN.go}</DashboardLink>}
                 signedOut={<>
                   <Link href="/signup" className={onChromeButton}>
                     Create account

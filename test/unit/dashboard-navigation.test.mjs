@@ -9,9 +9,12 @@ const load = (relative, edges) => loadTypeScript(new URL(relative, import.meta.u
 const link = ({ children, href }) => React.createElement('a', { href }, children);
 
 test('dashboard navigation immediately offers a real practice link without guessing account state', () => {
-  const { default: Loading } = load('../../app/dashboard/(overview)/loading.tsx', {
+  const { DashboardEntry } = load('../../components/site/DashboardEntry.tsx', {
     'react/jsx-runtime': jsx, '@/components/site/Wordmark': { Wordmark: props => link({...props, children:'FirstPass'}) },
-    '@/components/site/SiteChrome': { buttonPrimary: 'primary' }, '@/lib/exam/launch-link': { EXAM_LINKS: { study:'/exam?start=study' } },
+    './buttons': { buttonPrimary: 'primary' }, '@/lib/exam/launch-link': { EXAM_LINKS: { study:'/exam?start=study' } },
+  });
+  const { default: Loading } = load('../../app/dashboard/(overview)/loading.tsx', {
+    'react/jsx-runtime': jsx, '@/components/site/DashboardEntry': { DashboardEntry },
   });
   const html = renderToStaticMarkup(React.createElement(Loading));
   assert.match(html, /<h1[^>]*>Your dashboard<\/h1>/);
@@ -93,16 +96,24 @@ test('student dashboard reads start together only after the authoritative sign-i
   assert.ok(await finished);
 });
 
-test('the dashboard CTA acknowledges a pending navigation and offers direct entry into practice', () => {
-  let pending = false;
+test('only a pending client navigation replaces the current page; cancelling releases it', () => {
+  let pending = false, visits = 0, cleanup;
+  const activatingLink = {};
+  const begin = element => {
+    assert.equal(element, activatingLink);
+    visits++;
+    return () => { visits--; };
+  };
   const { DashboardLink } = load('../../components/site/DashboardLink.tsx', {
-    'react/jsx-runtime': jsx, 'next/link': { __esModule: true, default:link, useLinkStatus: () => ({ pending }) },
-    '@/lib/exam/launch-link': { EXAM_LINKS: { study:'/exam?start=study' } },
+    react: { useRef: () => ({ current:activatingLink }), useLayoutEffect: effect => { cleanup = effect(); } },
+    'react/jsx-runtime': jsx, 'next/link': { __esModule:true, default:link, useLinkStatus: () => ({ pending }) },
+    './DashboardTransition': { useDashboardTransition: () => begin },
   });
-  const render = () => renderToStaticMarkup(React.createElement(DashboardLink, { className:'primary', quickPractice:true }, 'Go to your dashboard'));
-  assert.match(render(), /Go to your dashboard/);
-  assert.doesNotMatch(render(), /data-dashboard-pending/);
-  pending = true;
-  assert.match(render(), /data-dashboard-pending="true">Opening dashboard…/);
-  assert.match(render(), /href="\/exam\?start=study"[^>]*>Open practice/);
+  const render = () => renderToStaticMarkup(React.createElement(DashboardLink, { className:'primary' }, 'Go to your dashboard'));
+  assert.match(render(), /href="\/dashboard"/);
+  assert.equal(visits, 0);
+  pending = true; render();
+  assert.equal(visits, 1);
+  cleanup();
+  assert.equal(visits, 0);
 });

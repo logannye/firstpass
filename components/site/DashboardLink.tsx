@@ -1,33 +1,25 @@
 'use client';
 
-import type { ReactNode } from 'react';
+import { useLayoutEffect, useRef, type ReactNode, type RefObject } from 'react';
 import Link, { useLinkStatus } from 'next/link';
-import { EXAM_LINKS } from '@/lib/exam/launch-link';
+import { useDashboardTransition } from './DashboardTransition';
 
-function DashboardLinkLabel({ children }: { children: ReactNode }) {
+function DashboardLinkLabel({ children, anchor }: {
+  children: ReactNode; anchor: RefObject<HTMLAnchorElement | null>;
+}) {
   const { pending } = useLinkStatus();
-  return (
-    <span aria-live="polite" data-dashboard-pending={pending || undefined}>
-      {pending ? 'Opening dashboard…' : children}
-    </span>
-  );
+  const begin = useDashboardTransition();
+  useLayoutEffect(() => {
+    if (pending && begin && anchor.current) return begin(anchor.current);
+  }, [pending, begin, anchor]);
+  return children;
 }
 
-// Next tracks real navigation pending state; opening a new tab, reprising
-// history, and cancellable transitions retain the native Link behavior.
-export function DashboardLink({ children, className, quickPractice = false }: {
-  children: ReactNode; className: string; quickPractice?: boolean;
-}) {
+export function DashboardLink({ children, className }: { children: ReactNode; className: string }) {
+  const anchor = useRef<HTMLAnchorElement>(null);
   return (
-    <>
-      <Link href="/dashboard" className={`dashboard-link ${className}`}>
-        <DashboardLinkLabel>{children}</DashboardLinkLabel>
-      </Link>
-      {quickPractice && (
-        <a href={EXAM_LINKS.study} className="dashboard-practice text-sm font-semibold underline underline-offset-4">
-          Open practice
-        </a>
-      )}
-    </>
+    <Link ref={anchor} href="/dashboard" className={className}>
+      <DashboardLinkLabel anchor={anchor}>{children}</DashboardLinkLabel>
+    </Link>
   );
 }

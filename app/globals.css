@@ -112,15 +112,3 @@ body { font-family: var(--font-sans); }
   .xp-foot .xp-two { font-size: 13px; }
   .xp-option { gap: 8px; }
 }
-
-/* A very early click can precede the dashboard's partial route prefetch.
-   The normal study link is immediately usable while that navigation runs. */
-.dashboard-practice {
-  display: none;
-}
-
-.dashboard-link:has([data-dashboard-pending]) + .dashboard-practice {
-  display: inline-flex;
-  align-items: center;
-  min-height: 2.75rem;
-}
