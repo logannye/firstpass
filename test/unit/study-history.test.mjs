@@ -8,6 +8,7 @@ import { readFileSync } from 'node:fs';
 import * as nodeModule from 'node:module';
 import * as nodePath from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { planningRoster } from '../../lib/exam/planning-roster.ts';
 import { loadTypeScript } from '../load-typescript.mjs';
 import { startDecision } from '../../lib/billing/start-decision.ts';
 import { blocksGiven, HISTORY_BLOCKS } from '../../lib/exam/history.ts';
@@ -86,39 +87,26 @@ for (const [what, result] of [
 function route({
   history = [['old-1', 'old-2']], planFails = false, mode = 'study',
   items = Array.from({ length: 10 }, (_, n) => ({ id: `q${n}`, stem: 'stem', options: [], status: 'live' })),
-  pageSize = 1000, badPage = null,
+  badRoster = null,
 } = {}) {
-  const calls = { planned: [], history: [], pages: [], inserts: [] };
+  const calls = { planned: [], history: [], rosters: [], inserts: [] };
+  const live = items.filter(q => q.status === 'live');
+  const meta = q => ({ id: q.id, system: 'system', competency: 'task', disciplines: [] });
   const db = {
-    from(table) {
-      let after = '', status, limit = Infinity;
+    async rpc(name, args) {
+      assert.equal(name, 'live_block_planning_roster');
+      calls.rosters.push(args.p_study);
+      return badRoster ?? { data: { total: live.length, groups: [{
+        system: 'system', competency: 'task', disciplines: [], needs_check: false, ids: live.map(q => q.id),
+      }] } };
+    },
+    from() {
       const query = {
-        select(columns, options) {
-          if (table === 'items') {
-            assert.equal(columns, '*');
-            assert.equal(options.count, 'exact');
-          }
-          return query;
-        },
-        eq(column, value) { if (column === 'status') status = value; return query; },
-        order(column, options) {
-          if (table === 'items') assert.deepEqual([column, options.ascending], ['id', true]);
-          return query;
-        },
-        gt(column, value) { assert.equal(column, 'id'); after = value; return query; },
-        limit(value) { limit = value; return query; },
+        select() { return query; }, eq() { return query; }, order() { return query; },
         insert(row) { calls.inserts.push(row); return query; },
         async maybeSingle() { return { data: null }; },
         async single() { return { data: { id: 'new-block' } }; },
-        then(resolve) {
-          if (table !== 'items') return resolve({ data: [] });
-          assert.equal(status, 'live');
-          calls.pages.push(after);
-          if (badPage && calls.pages.length === 2) return resolve(badPage);
-          const matches = items.filter(q => q.status === status && q.id > after)
-            .sort((a, b) => a.id.localeCompare(b.id));
-          resolve({ data: matches.slice(0, Math.min(limit, pageSize)), count: matches.length });
-        },
+        then(resolve) { resolve({ data: [] }); },
       };
       return query;
     },
@@ -139,8 +127,11 @@ function route({
         return history;
       },
     },
+    '@/lib/exam/planning-roster': {
+      planningRoster, chosenRows: async (_db, planned) => planned.map(q => items.find(row => row.id === q.id)),
+    },
     '@/lib/exam/plan': {
-      planBlock: (...args) => {
+      planEligibleStudyBlock: (...args) => {
         calls.planned.push(args);
         if (planFails) throw new Error('blockplan.plan: system x needs 2 items for a block of 10, bank has 1');
         return args[0].slice(-args[1]);
@@ -153,7 +144,7 @@ function route({
     '@/lib/billing/start-decision': { startDecision },
     '@/lib/billing/membership': { accessFor: async () => ({ full: false }), weeklyFor: async () => ({ allowed: true, served: 0, left: 100 }) },
   });
-  return { calls, items, run: () => POST(new Request('http://localhost/api/block', { method: 'POST', body: JSON.stringify({ mode, size: 10 }) })) };
+  return { calls, items: items.map(meta), run: () => POST(new Request('http://localhost/api/block', { method: 'POST', body: JSON.stringify({ mode, size: 10 }) })) };
 }
 
 test('a new study block is planned from the live bank, its size, and the student\'s earlier blocks', async () => {
@@ -176,23 +167,24 @@ for (const mode of ['study', 'exam']) {
   }));
   const items = [...live, { id: 'z', status: 'retired' }].reverse();
   test(`${mode} serves questions beyond row 1000 from the complete live bank`, async () => {
-    const r = route({ mode, items, pageSize: 450 });
+    const r = route({ mode, items });
     const response = await r.run();
     assert.equal(response.status, 200);
-    assert.deepEqual(r.calls.pages, ['', 'q0449', 'q0899']);
-    assert.deepEqual(r.calls.planned[0][0], live);
+    assert.deepEqual(r.calls.rosters, [mode === 'study']);
+    assert.deepEqual(r.calls.planned[0][0].map(q => q.id), live.map(q => q.id));
+    assert.doesNotMatch(JSON.stringify(r.calls.planned[0][0]), /"stem"|"answer"|"explanation"/);
     const body = await response.json();
     assert.deepEqual(body.items.map(row => row.id), live.slice(mode === 'study' ? -10 : -20).map(row => row.id));
     assert.deepEqual(r.calls.inserts[0].item_ids, body.items.map(row => row.id));
     assert.doesNotMatch(JSON.stringify(body), /"answer"|"explanation"|private/);
   });
 
-  for (const [failure, badPage] of [
-    ['failed page', { data: null, error: { message: 'unavailable' }, count: null }],
-    ['missing rows', { data: [], count: 581 }],
+  for (const [failure, badRoster] of [
+    ['failed roster', { data: null, error: { message: 'unavailable' }, count: null }],
+    ['missing rows', { data: { groups: [], total: 581 } }],
   ]) {
     test(`${mode} does not create a block from a partial bank (${failure})`, async () => {
-      const r = route({ mode, items, pageSize: 450, badPage });
+      const r = route({ mode, items, badRoster });
       const { value: response } = await quietly(() => r.run());
       assert.equal(response.status, 503);
       assert.deepEqual(await response.json(), { error: 'could not load item bank' });
@@ -338,5 +330,23 @@ test('the wrapper, run for real on the shipped bank, deals only explained questi
     const block = planBlock(bank, size, []);
     assert.equal(block.length, size);
     assert.ok(block.every((q) => approved.has(q.id)));
+  }
+});
+
+test('compact metadata deals the identical ordered block for every size and the same history and randomness', () => {
+  const questions = loadBank();
+  const approved = validateManifest(questions, loadExplanations());
+  const bank = questions.map(q => ({ ...q, explanation: approved.get(q.id) ?? null }))
+    .sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+  const allocator = nodeModule.createRequire(import.meta.url)('../../js/blockplan.js');
+  const { planBlock, planEligibleStudyBlock, studyBank } = planWith({
+    ...allocator,
+    planStudyBlock: (bank, history, size, spec) => allocator.planStudyBlock(bank, history, size, spec, allocator.seededRng(79)),
+  });
+  const compact = studyBank(bank).map(({ id, system, competency, disciplines }) => ({ id, system, competency, disciplines }));
+  const ids = rows => rows.map(q => q.id);
+  const history = [ids(compact.slice(0, 12)), ids(compact.slice(60, 88))];
+  for (const size of [10, 20, 30, 40]) {
+    assert.deepEqual(ids(planEligibleStudyBlock(compact, size, history)), ids(planBlock(bank, size, history)));
   }
 });
