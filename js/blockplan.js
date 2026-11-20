@@ -503,8 +503,8 @@
 
     // Project the final full blocks of the first pass as well. A choice two
     // blocks earlier can leave both later blocks needing six items of a task
-    // with a ceiling of five. Only use this horizon if the published ranges
-    // could cover the remaining fresh supply at this block size.
+    // with a ceiling of five. The last two blocks can include an unavoidable
+    // repeat in one system while another system still has fresh choices.
     var n = chosen.length, available = 0, freshTasks = countBy(chosen, "competency");
     systems.forEach(function (k) {
       available += remaining[k].length;
@@ -513,11 +513,12 @@
       });
     });
     var blocks = Math.floor(available / n), tail = available % n, finalSeats;
+    var finalPair = blocks === 2;
     if (blocks > 1 && chosen.every(function (q) { return !ctx.cost(q); }) &&
-        ctx.taskKeys.every(function (task) {
+        (finalPair || ctx.taskKeys.every(function (task) {
           var window = ctx.taskBounds[task], count = freshTasks[task] || 0;
           return !window || (count >= window.lo * (blocks + 1) && count - tail <= window.hi * (blocks + 1));
-        })) {
+        }))) {
       var served = Object.assign({}, servedAfter), seats = nextSeats;
       finalSeats = {};
       for (var block = 0; block < blocks; block++) {
@@ -527,9 +528,9 @@
         });
         if (block + 1 < blocks) seats = seatsAfter(served);
       }
-      // Once a system must repeat, the next block's exact calculation below
-      // still applies. Beyond it an item may be used again in different blocks.
-      if (systems.some(function (k) { return finalSeats[k] > remaining[k].length; })) finalSeats = null;
+      // rangeMiss accounts for seen and unseen supply separately. Use both
+      // for the final pair. Longer projections assume a single fresh pass.
+      if (!finalPair && systems.some(function (k) { return finalSeats[k] > remaining[k].length; })) finalSeats = null;
     }
 
     function rangeMiss(seats, length) {

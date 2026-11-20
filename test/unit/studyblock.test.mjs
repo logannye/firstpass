@@ -520,6 +520,41 @@ test('equivalent fresh choices leave both this block and the following block ins
   }
 });
 
+test('the final two blocks keep fresh items in one system while another must repeat', () => {
+  const exact = pct => ({ min: pct, max: pct });
+  const spec = {
+    systems: { a: exact(50), b: exact(25), c: exact(25) },
+    competencies: { diagnosis: exact(50), knowledge: exact(50) },
+  };
+  const bank = [], previous = [];
+  // Across the next three blocks A needs six seats with three fresh items,
+  // B needs three with two, and C needs three with seven. Six of C's fresh
+  // items are diagnosis; its single knowledge item must be available when
+  // the other systems cannot supply two knowledge items between them.
+  for (const [system, previouslySeen, supply, diagnoses] of [['a', 2, 3, 1], ['b', 1, 2, 2], ['c', 1, 7, 6]]) {
+    for (let i = 0; i < previouslySeen; i++) {
+      const id = system + 'seen' + i;
+      previous.push(id);
+      bank.push({ id, system, competency: i === 0 ? 'diagnosis' : 'knowledge' });
+    }
+    for (let i = 0; i < supply; i++) {
+      bank.push({ id: system + i, system, competency: i < diagnoses ? 'diagnosis' : 'knowledge' });
+    }
+  }
+  const history = [previous], met = new Set(previous), rng = blockplan.seededRng(1);
+  for (let b = 0; b < 3; b++) {
+    const block = blockplan.planStudyBlock(bank, history, 4, spec, rng);
+    assert.deepEqual(countBy(block, 'competency'), { diagnosis: 2, knowledge: 2 });
+    for (const system of ['a', 'b', 'c']) {
+      const picks = block.filter(q => q.system === system);
+      const unseen = bank.filter(q => q.system === system && !met.has(q.id)).length;
+      assert.equal(picks.filter(q => met.has(q.id)).length, Math.max(0, picks.length - unseen));
+    }
+    history.push(block.map(q => q.id));
+    for (const q of block) met.add(q.id);
+  }
+});
+
 test('use room inside the task range to keep the remaining full study blocks fresh', () => {
   const spec = {
     systems: { clinical: { min: 100, max: 100 } },

@@ -1,4 +1,4 @@
-// A 6040-item BANK whose content mix matches the published USMLE Step 1 test
+// A 6080-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        119   1.97%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   654  10.83%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       713  11.80%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              595   9.85%  8-12
-//   Cardiovascular System                                    536   8.87%  7-11
-//   Respiratory & Renal/Urinary Systems                      774  12.81%  11-15
-//   Gastrointestinal System                                  476   7.88%  6-10
-//   Reproductive & Endocrine Systems                         834  13.81%  12-16
-//   Multisystem Processes & Disorders                        595   9.85%  8-12
-//   Biostatistics & Epidemiology/Population Health           298   4.93%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  446   7.38%  6-9
+//   Human Development                                        120   1.97%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   658  10.82%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       719  11.83%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              599   9.85%  8-12
+//   Cardiovascular System                                    539   8.87%  7-11
+//   Respiratory & Renal/Urinary Systems                      779  12.81%  11-15
+//   Gastrointestinal System                                  480   7.89%  6-10
+//   Reproductive & Endocrine Systems                         839  13.80%  12-16
+//   Multisystem Processes & Disorders                        598   9.84%  8-12
+//   Biostatistics & Epidemiology/Population Health           300   4.93%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  449   7.38%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 3937  65.18%  60-70
-//   Patient Care: Diagnosis                                   1359  22.50%  20-25
-//   Communication and Interpersonal Skills                     446   7.38%  6-9
-//   Practice-based Learning & Improvement                      298   4.93%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 3961  65.15%  60-70
+//   Patient Care: Diagnosis                                   1370  22.53%  20-25
+//   Communication and Interpersonal Skills                     449   7.38%  6-9
+//   Practice-based Learning & Improvement                      300   4.93%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -92480,5 +92480,603 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Reduced ventricular contractility" }
     ],
     answer: "B"
+  },
+  {
+    id: "q6064",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pharmacology"],
+    stem: "A 55-year-old woman has recurrent confusion before breakfast. At the onset of one episode, plasma glucose is 37 mg/dL, insulin and C-peptide are inappropriately elevated, and ketones are suppressed. Dextrose relieves her symptoms. An assay for a short-acting sulfonylurea is negative in a fresh serum sample obtained the next day. The laboratory still has aliquots of earlier samples. Which test would best distinguish recent drug-induced insulin secretion from autonomous secretion by a pancreatic tumor?",
+    options: [
+      { label: "A", text: "C-peptide during hypoglycemia" },
+      { label: "B", text: "Glucagon after recovery" },
+      { label: "C", text: "Insulin after dextrose" },
+      { label: "D", text: "Ketones after recovery" },
+      { label: "E", text: "Sulfonylurea during hypoglycemia" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6065",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "Four days after hip replacement, a 70-year-old man develops abrupt dyspnea and intermittent presyncope. A new deep venous thrombosis is present in the operated leg. During echocardiography, a long, narrow, mobile structure curls within the right atrium and intermittently passes through the tricuspid orifice. No attachment to the septum, valve, or vena caval wall can be identified. His blood pressure falls during the periods of inflow obstruction. Which diagnosis best explains the echocardiographic finding?",
+    options: [
+      { label: "A", text: "Atrial myxoma" },
+      { label: "B", text: "Chiari network" },
+      { label: "C", text: "Papillary fibroelastoma" },
+      { label: "D", text: "Thrombus in transit" },
+      { label: "E", text: "Tricuspid vegetation" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6066",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "pharmacology"],
+    stem: "An adult being treated for a dermatophyte infection takes oral griseofulvin. A pharmacokinetic study compares two preparations containing the same dose of the drug. In the fasting state, much less of the preparation containing larger crystals reaches the circulation. Reducing crystal size improves exposure, as does taking the larger-crystal preparation with a fat-containing meal. Drug elimination after entry into the blood is unchanged. Which process most directly accounts for the advantage of smaller crystals?",
+    options: [
+      { label: "A", text: "Biliary secretion" },
+      { label: "B", text: "Dissolution in intestinal fluid" },
+      { label: "C", text: "Glomerular filtration" },
+      { label: "D", text: "Hepatic enzyme induction" },
+      { label: "E", text: "Plasma albumin binding" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6067",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 52-year-old woman with cirrhosis notices veins spreading out from her umbilicus. Doppler ultrasonography shows a venous channel running within the falciform ligament toward the umbilicus, where it joins superficial abdominal wall veins. Blood in the channel flows away from the liver. Which vessel supplies the portal end of this collateral?",
+    options: [
+      { label: "A", text: "Inferior mesenteric vein" },
+      { label: "B", text: "Left gastric vein" },
+      { label: "C", text: "Left portal vein" },
+      { label: "D", text: "Middle hepatic vein" },
+      { label: "E", text: "Splenic vein" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6068",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "physiology", "gross-anatomy-embryology"],
+    stem: "A 45-year-old woman is evaluated for frequent bulky, greasy stools 14 months after bariatric surgery. According to her operative report, the stomach was reduced in size and connected to a segment of ileum. The intestine draining the pancreatic and bile ducts empties into that segment 50 cm before the ileocecal valve. Over the past 6 months she has continued losing weight despite eating the supervised meals recommended by her dietitian. On a controlled diet containing 100 g of fat per day, fecal fat averages 24 g/day (reference, less than 7). Pancreatic elastase in a formed stool sample is normal. Biopsy of the alimentary limb shows intact villi, and quantitative urine protein is normal. Which of the following best accounts for her fat loss?",
+    options: [
+      { label: "A", text: "Decreased pancreatic enzyme production" },
+      { label: "B", text: "Diffuse villous injury" },
+      { label: "C", text: "Impaired intestinal lymphatic drainage" },
+      { label: "D", text: "Limited contact with digestive secretions" },
+      { label: "E", text: "Rapid delivery of hyperosmolar carbohydrate" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6069",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "physiology", "pharmacology"],
+    stem: "A 17-year-old boy has hypertension, hypokalemia, and low plasma renin and aldosterone. His mother developed the same findings as a teenager. Amiloride lowers his blood pressure. In epithelial cells carrying his sodium channel variant, surface-labeled channel proteins disappear from the apical membrane unusually slowly after production of new channels is stopped. Single-channel conductance is normal. Which process is most likely impaired?",
+    options: [
+      { label: "A", text: "Aldosterone synthesis" },
+      { label: "B", text: "Apical channel endocytosis" },
+      { label: "C", text: "Basolateral potassium uptake" },
+      { label: "D", text: "Channel gene transcription" },
+      { label: "E", text: "Luminal sodium binding" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6070",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A healthy 27-year-old woman travels from sea level to a mountain observatory. The morning after arrival she has mild breathlessness while carrying equipment. At rest she is alert, with clear lungs and no edema. She breathes room air. The local barometric pressure is markedly below sea-level pressure. Her alveolar oxygen pressure is estimated at 63 mm Hg and her arterial oxygen pressure is 58 mm Hg. Arterial carbon dioxide pressure is 29 mm Hg. Which mechanism accounts for most of the reduction in arterial oxygen pressure?",
+    options: [
+      { label: "A", text: "Alveolar hypoventilation" },
+      { label: "B", text: "Diffusion impairment" },
+      { label: "C", text: "Intrapulmonary shunt" },
+      { label: "D", text: "Low inspired oxygen pressure" },
+      { label: "E", text: "Ventilation-perfusion mismatch" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6071",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "genetics", "pathology"],
+    stem: "A 4-year-old boy has recurrent bacterial skin infections, severe gingivitis, poor linear growth, and persistent neutrophilia. A recent infected wound contained few neutrophils despite an absolute blood neutrophil count of 21,000/mm³. Neutrophil oxidative burst and surface expression of CD18 are normal. Testing shows deficient fucosylation of the carbohydrate ligands used by neutrophils to roll along inflamed venules. Which disorder best explains these findings?",
+    options: [
+      { label: "A", text: "Chediak–Higashi syndrome" },
+      { label: "B", text: "Chronic granulomatous disease" },
+      { label: "C", text: "Leukocyte adhesion deficiency type I" },
+      { label: "D", text: "Leukocyte adhesion deficiency type II" },
+      { label: "E", text: "Myeloperoxidase deficiency" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6072",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 15-year-old girl comes with her father for a routine examination before soccer season. He answers most of the physician's questions because, he says, his daughter is shy. When the physician asks how school is going, the girl looks at her father and says, “Fine.” No immediate safety concern has emerged. The physician wants to give her an opportunity to speak privately. Which statement is most appropriate now?",
+    options: [
+      { label: "A", text: "“Could you tell her it is all right to speak freely here?”" },
+      { label: "B", text: "“Do you think she might have something she is hiding?”" },
+      { label: "C", text: "“I spend part of every teen visit with the teen alone.”" },
+      { label: "D", text: "“Let’s wait until she has a question she wants to ask alone.”" },
+      { label: "E", text: "“Would you answer the school questions first and let her add details?”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6073",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "physiology", "nutrition"],
+    stem: "A woman who delivered at term 2 days ago asks about protective components of the yellow fluid her newborn receives while nursing. The pediatrician explains that, in addition to antibodies, the fluid contains a high-affinity iron-binding protein. By reducing the amount of free ferric iron available in the infant's intestinal lumen, it helps limit iron acquisition by some microorganisms. Which component provides this form of protection?",
+    options: [
+      { label: "A", text: "Alpha-lactalbumin" },
+      { label: "B", text: "Casein" },
+      { label: "C", text: "Lactoferrin" },
+      { label: "D", text: "Lysozyme" },
+      { label: "E", text: "Secretory IgA" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6074",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["behavioral-sciences", "nutrition"],
+    stem: "Two hundred adults with iron deficiency are assigned at random to receive standard dietary counseling or counseling plus weekly meal deliveries. The outcome is persistent deficiency at 6 months. In the meal-delivery group, 18 people with persistent fatigue stop attending before the final blood draw. An independent clinic obtained results showing that every one of these 18 remained iron deficient. All other participants have results, and some participants in each group have recovered. The investigators compare only participants with a final study blood draw and ignore the independent results. Which effect will this exclusion have on the estimated benefit of meal delivery?",
+    options: [
+      { label: "A", text: "Benefit is overestimated" },
+      { label: "B", text: "Benefit is underestimated" },
+      { label: "C", text: "Confounding is eliminated" },
+      { label: "D", text: "Only precision changes" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q6075",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "histology-cell-biology", "nutrition"],
+    stem: "A full-term newborn begins passing large volumes of watery stool on the third day of life. The output continues while she receives intravenous fluids and no enteral feeds. Stool sodium is 105 mmol/L and stool potassium is 24 mmol/L. Substituting a formula without lactose produces no sustained improvement. Duodenal biopsy shows short, sparse microvilli at the luminal surface. Within many absorptive cells there are membrane-lined vacuoles with small projections extending into the vacuolar lumen. A protein normally confined to the brush border stains the vacuolar lining, whereas a marker of the basolateral membrane retains its normal distribution. Impairment of which process best accounts for these findings?",
+    options: [
+      { label: "A", text: "Apical membrane trafficking" },
+      { label: "B", text: "Basolateral membrane insertion" },
+      { label: "C", text: "Chylomicron assembly" },
+      { label: "D", text: "Disaccharidase synthesis" },
+      { label: "E", text: "Pancreatic protease activation" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q6076",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology", "histology-cell-biology"],
+    stem: "A 7-year-old child is brought to the clinic because of new lesions on the lower legs. A photograph of the ankle is shown. The child is active, has no fever, and has no oral lesions or generalized skin tenderness. Culture of fluid from a newly opened blister grows Staphylococcus aureus. Which structure is most directly disrupted in this form of skin injury?",
+    options: [
+      { label: "A", text: "Anchoring fibrils" },
+      { label: "B", text: "Desmosomes" },
+      { label: "C", text: "Gap junctions" },
+      { label: "D", text: "Hemidesmosomes" },
+      { label: "E", text: "Type I collagen fibers" }
+    ],
+    answer: "B",
+    media: { src: "img/q6076-ankle.jpg", alt: "A rounded, translucent blister projects from the skin of the ankle. Several nearby circular areas have a broken surface with a thin rim around the edge." }
+  },
+  {
+    id: "q6077",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 53-year-old man returns to the office after the laboratory portal reported an abnormal result. He slept poorly because he thought he had kidney failure. The laboratory has since confirmed that another patient's result was linked to his chart. A repeat specimen was obtained and is normal. The physician sits down with the patient, who asks, “What happened to my first test?” Which reply is most appropriate?",
+    options: [
+      { label: "A", text: "“Another result was put in your chart by mistake. I’m sorry this frightened you.”" },
+      { label: "B", text: "“I can ask the laboratory to call you because they handled the original sample.”" },
+      { label: "C", text: "“Let’s focus on your repeat result and what it tells us about your kidneys.”" },
+      { label: "D", text: "“Sometimes a second test looks different once we check under better conditions.”" },
+      { label: "E", text: "“The important thing is that you did the right thing by coming back today.”" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q6078",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 62-year-old woman with advanced ovarian cancer invites her partner to join an oncology visit. When the physician explains that the tumor has grown, her partner asks for an estimate of how long she will live. The patient looks down and says, “I need to know enough to plan, but some days numbers are all I can think about.” She is alert and makes her own medical decisions. What should the physician say next?",
+    options: [
+      { label: "A", text: "“Let’s discuss the numbers with your partner while you take a short break.”" },
+      { label: "B", text: "“Most people find it easier to plan once they hear the full estimate.”" },
+      { label: "C", text: "“Should we postpone this conversation until the treatment plan is settled?”" },
+      { label: "D", text: "“What would help you plan today without giving you more detail than you want?”" },
+      { label: "E", text: "“Would your partner like to share the questions you discussed before coming in?”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6079",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology", "gross-anatomy-embryology"],
+    stem: "A 62-year-old man has fever and blood cultures repeatedly positive for Streptococcus sanguinis. Echocardiography shows mobile masses attached to the mitral and aortic valves and new regurgitation. Worsening heart failure leads to valve surgery. Each excised valve has friable vegetations at its line of closure. Which surfaces of the mitral and aortic valves, respectively, most commonly bear these lesions?",
+    optionHeaders: ["Mitral valve surface", "Aortic valve surface"],
+    options: [
+      { label: "A", text: "Atrial, Aortic", cells: ["Atrial", "Aortic"] },
+      { label: "B", text: "Atrial, Ventricular", cells: ["Atrial", "Ventricular"] },
+      { label: "C", text: "Ventricular, Aortic", cells: ["Ventricular", "Aortic"] },
+      { label: "D", text: "Ventricular, Ventricular", cells: ["Ventricular", "Ventricular"] }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6080",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 64-year-old man has had repeated vomiting for 2 days before developing abdominal sepsis. His usual serum sodium, chloride, and bicarbonate concentrations were 140, 104, and 24 mEq/L. Current concentrations are 140, 90, and 24 mEq/L. Lactate is markedly elevated and albumin is unchanged. Arterial pH is 7.40 and carbon dioxide pressure is 40 mm Hg. Which additional primary disorder best explains why bicarbonate has remained at its usual concentration despite the rise in the anion gap?",
+    options: [
+      { label: "A", text: "Chronic respiratory acidosis" },
+      { label: "B", text: "Chronic respiratory alkalosis" },
+      { label: "C", text: "Metabolic alkalosis" },
+      { label: "D", text: "Normal-anion-gap metabolic acidosis" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6081",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences", "genetics", "physiology"],
+    stem: "Three generations of a family have difficulty staying awake beyond early evening and awaken spontaneously around 3:30 am. On vacation, affected adults spend 7 to 8 hours asleep and feel rested as long as they follow their preferred schedule. They have no cataplexy, snoring, or repetitive leg movements. Dim-light melatonin onset occurs several hours earlier than in unaffected relatives. Genetic testing identifies a variant in PER2 that segregates with the symptoms. Which process is most directly altered?",
+    options: [
+      { label: "A", text: "Circadian clock feedback" },
+      { label: "B", text: "Orexin-mediated wake stabilization" },
+      { label: "C", text: "Pharyngeal muscle activation" },
+      { label: "D", text: "REM motor inhibition" },
+      { label: "E", text: "Spinal sensory gating" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q6082",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 31-year-old woman at 26 weeks' gestation is seen for intermittent headaches. Before pregnancy she was treated for a prolactin-secreting pituitary tumor. Her last MRI showed a small residual lesion extending just below the optic chiasm. Formal visual fields were normal at the start of pregnancy. Her blood pressure is normal. She has noticed breast enlargement and occasionally expresses a drop of colostrum. A prolactin value obtained elsewhere is three times her prepregnancy concentration but similar to a value measured six weeks ago. The endocrinologist is evaluating whether the sellar lesion is now affecting adjacent structures. Which additional finding would be most specific for this complication?",
+    options: [
+      { label: "A", text: "Bilateral loss of superior temporal visual field on repeat testing" },
+      { label: "B", text: "Brief visual dimming in both eyes immediately after standing" },
+      { label: "C", text: "Further rise in prolactin without a change in visual function" },
+      { label: "D", text: "Increase in breast fullness and spontaneous colostrum production" },
+      { label: "E", text: "Intermittent shimmering zigzag lines followed by unilateral headache" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q6083",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology", "physiology"],
+    stem: "A 59-year-old man from rural Bolivia presents because of presyncope. Two distinct serologic tests confirm chronic Trypanosoma cruzi infection. The ECG shows a widened QRS complex with a terminal positive deflection in V1 and a broad terminal S wave in lead I. Compared with a tracing 2 years ago, the frontal axis is now −65°, with qR complexes in lead aVL and rS complexes in the inferior leads. Which combination of conduction abnormalities best accounts for the current tracing?",
+    options: [
+      { label: "A", text: "AV nodal delay and left anterior fascicular block" },
+      { label: "B", text: "AV nodal delay and right bundle branch block" },
+      { label: "C", text: "Left bundle branch block and sinus node dysfunction" },
+      { label: "D", text: "Right bundle and left anterior fascicular block" },
+      { label: "E", text: "Right bundle and left posterior fascicular block" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6084",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["microbiology"],
+    stem: "A hospital follows 160 adults from admission to its burn unit until their first invasive wound infection, death or day 30. All patients remain under observation, and cultures obtained because of clinical findings are adjudicated without knowledge of treatment. Each patient has only one outcome listed in the table. The deaths occurred on day 5 and the first infections on day 20. An analyst censors deaths before estimating infection risk.\n\nFirst observed outcome by day 30\nOutcome | Patients\nDeath before infection | 40\nFirst wound infection | 16\nAlive without infection | 104\n\nWhat is the observed probability at admission of experiencing a first wound infection within 30 days and before death?",
+    stemBlocks: [{"type": "paragraph", "text": "A hospital follows 160 adults from admission to its burn unit until their first invasive wound infection, death or day 30. All patients remain under observation, and cultures obtained because of clinical findings are adjudicated without knowledge of treatment. Each patient has only one outcome listed in the table. The deaths occurred on day 5 and the first infections on day 20. An analyst censors deaths before estimating infection risk."}, {"type": "table", "caption": "First observed outcome by day 30", "headers": ["Outcome", "Patients"], "rows": [["Death before infection", "40"], ["First wound infection", "16"], ["Alive without infection", "104"]], "rowHeaders": true}, {"type": "paragraph", "text": "What is the observed probability at admission of experiencing a first wound infection within 30 days and before death?"}],
+    options: [
+      { label: "A", text: "8.0%" },
+      { label: "B", text: "10.0%" },
+      { label: "C", text: "13.3%" },
+      { label: "D", text: "25.0%" },
+      { label: "E", text: "35.0%" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6085",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "Ultrasonography in a 7-year-old girl shows an empty right renal fossa. A single, elongated mass in the left renal fossa has two fused portions, each with an independent collecting system. On MR urography, the upper portion drains into the left side of the bladder. The ureter from the lower portion crosses in front of the spine and enters the right side of the bladder. Which structure represents the kidney that migrated to the opposite side during development?",
+    options: [
+      { label: "A", text: "Both renal portions" },
+      { label: "B", text: "Lower renal portion" },
+      { label: "C", text: "Neither renal portion" },
+      { label: "D", text: "Upper renal portion" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6086",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences", "physiology"],
+    stem: "A 62-year-old woman with a left cerebral infarction is learning a new card game during rehabilitation. She reads the familiar directions but cannot pronounce several newly invented names printed on the cards. During testing she can identify individual letters and read familiar words aloud, including words with irregular spellings such as “yacht.” When shown an invented, pronounceable string of letters, she often substitutes a visually similar real word. She repeats the invented sounds correctly when the examiner speaks them and can copy the printed strings without omitting letters. Which operation is most impaired?",
+    options: [
+      { label: "A", text: "Articulating unfamiliar sounds" },
+      { label: "B", text: "Decoding letters into sounds" },
+      { label: "C", text: "Identifying individual visual symbols" },
+      { label: "D", text: "Retrieving familiar word pronunciations" },
+      { label: "E", text: "Understanding spoken words" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6087",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "During a study, a volunteer holds a strong isometric contraction of the calf. Arterial pressure is stable. Oxygen tension in the contracting muscle declines, and local blood flow is low. The investigator asks the volunteer to relax for 2 seconds and then resume the same force. Flow rises abruptly when force is released and falls again with the next contraction. The same pattern recurs several times. The concentration of vasodilator metabolites in the muscle changes little during each brief pause. Which mechanism best explains the rapid changes in flow?",
+    options: [
+      { label: "A", text: "Episodic loss of sympathetic outflow" },
+      { label: "B", text: "Increased capillary density" },
+      { label: "C", text: "Increased oxygen use during relaxation" },
+      { label: "D", text: "Intermittent compression of intramuscular vessels" },
+      { label: "E", text: "Rapid clearance of vasodilator metabolites" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6088",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 35-year-old woman recovered good visual acuity after right optic neuritis. She says that moving vehicles sometimes seem farther away than they really are. With either eye alone, a pendulum swinging from left to right looks as if it travels along a straight line. With both eyes open, it appears to trace an ellipse, moving toward and away from her. A filter that slightly delays the visual response from the left eye restores the apparent straight path. Her eyes are aligned and ocular movements are full. Which property of the signals reaching visual cortex originally produced the illusion?",
+    options: [
+      { label: "A", text: "Different image magnifications" },
+      { label: "B", text: "Different pupil diameters" },
+      { label: "C", text: "Failure of right-eye abduction" },
+      { label: "D", text: "Loss of retinal correspondence at rest" },
+      { label: "E", text: "Unequal arrival times" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6089",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "immunology"],
+    stem: "An 8-year-old girl with a lytic skull lesion undergoes biopsy. Large cells with grooved nuclei are interspersed with eosinophils. The large cells express CD1a and langerin. Her parents ask why the pathologist mentioned a cell normally present in skin when describing a bone specimen. Which function is characteristic of the normal epidermal cell with this pattern of markers?",
+    options: [
+      { label: "A", text: "Antibody secretion" },
+      { label: "B", text: "Cutaneous antigen presentation" },
+      { label: "C", text: "Histamine release" },
+      { label: "D", text: "Melanosome transfer" },
+      { label: "E", text: "Type I collagen synthesis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6090",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "biochemistry", "pathology"],
+    stem: "A 3-year-old boy has episodic apnea during febrile illnesses and mild ptosis between episodes. His brother had similar spells in infancy. After rest, a short train of motor-nerve stimuli produces nearly normal muscle responses. Following several minutes of sustained activation, the responses decline markedly and take many minutes to recover. A specialized study finds that after the prolonged train the amount of acetylcholine released per vesicle has fallen. The release of vesicles and the postsynaptic response to applied acetylcholine are preserved. Which defect best fits this pattern?",
+    options: [
+      { label: "A", text: "Acetylcholine receptor blockade" },
+      { label: "B", text: "Acetylcholinesterase deficiency" },
+      { label: "C", text: "Deficient acetylcholine synthesis" },
+      { label: "D", text: "Impaired synaptic vesicle fusion" },
+      { label: "E", text: "Reduced muscle sodium conductance" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6091",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "At 23 weeks, a monochorionic diamniotic pregnancy is complicated by markedly discordant fluid volumes. Twin A has a persistently small bladder and very little amniotic fluid. Twin B has a distended bladder and excess fluid. Both kidneys are structurally normal in each fetus. The placenta contains vascular connections between the fetuses. Which finding is most likely when renin expression within the two kidneys is compared at this stage?",
+    options: [
+      { label: "A", text: "Equal enhancement in both twins" },
+      { label: "B", text: "Equal suppression in both twins" },
+      { label: "C", text: "Greater expression in twin A" },
+      { label: "D", text: "Greater expression in twin B" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6092",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 29-year-old woman falls onto her extended hand. Two weeks later she has ulnar-sided wrist pain and clicking during pronation and supination. Plain films show no fracture. Contrast injected into the radiocarpal joint enters the distal radioulnar joint. It does not enter the midcarpal joint. Which structure has most likely been disrupted?",
+    options: [
+      { label: "A", text: "Extensor carpi ulnaris subsheath" },
+      { label: "B", text: "Lunotriquetral ligament" },
+      { label: "C", text: "Scapholunate ligament" },
+      { label: "D", text: "Triangular fibrocartilage disc" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6093",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A 7-year-old boy with persistent bilateral middle-ear effusions undergoes assessment of a vestibular reflex. A brief tone can activate vestibular sensory cells and produce a short-latency change in the activity of a tensed neck muscle. Tone bursts delivered through earphones produce no measurable responses. Skull vibration produces reproducible responses on both sides, with comparable background muscle tension. After the effusions clear, the earphone responses return at the same stimulus intensity. Which step had been impaired?",
+    options: [
+      { label: "A", text: "Action potential propagation in vestibular nerves" },
+      { label: "B", text: "Activation of neck motor units" },
+      { label: "C", text: "Central transmission of vestibulocollic signals" },
+      { label: "D", text: "Transmission through the middle ear" },
+      { label: "E", text: "Transmitter release by vestibular hair cells" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6094",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "biochemistry", "pathology"],
+    stem: "Two unrelated adults carry the same number of repeats in a shortened DNA array near the end of chromosome 4. One developed difficulty closing his eyes tightly as a teenager and now has prominent scapular winging. The other has normal facial and shoulder strength. In their skeletal muscle, shortening of the array permits transcription of the same neighboring gene. Newly initiated transcripts are detectable in both individuals. Only in the affected man, however, do abundant stable transcripts accumulate and direct protein synthesis. Sequencing identifies different versions of the chromosome immediately beyond the terminal repeat. In the affected man, this adjacent sequence contains a functional signal for addition of a poly(A) tail to the transcript. The other individual lacks the signal at this site. Which step best explains why the same repeat count has different effects?",
+    options: [
+      { label: "A", text: "DNA origin licensing" },
+      { label: "B", text: "Initiation of transcription" },
+      { label: "C", text: "Recognition of the start codon" },
+      { label: "D", text: "Stabilization of the mature transcript" },
+      { label: "E", text: "Termination of DNA replication" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6095",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 44-year-old kidney transplant recipient develops severe pain with swallowing. Endoscopy shows several long, shallow ulcers in the lower esophagus. There are no adherent plaques, rings or fixed luminal narrowing. A sample limited to squamous epithelium at an ulcer margin is nondiagnostic. The physician suspects cytomegalovirus and requests another biopsy. Which site is most likely to contain cells with the viral cytopathic changes sought?",
+    options: [
+      { label: "A", text: "Intact proximal squamous epithelium" },
+      { label: "B", text: "Myenteric plexus beneath normal mucosa" },
+      { label: "C", text: "Surface exudate alone" },
+      { label: "D", text: "Ulcer-base granulation tissue" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6096",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 61-year-old man is receiving mechanical ventilation after emergency surgery for a perforated colon complicated by septic shock. In the morning, his arterial oxygen tension is 84 mm Hg on an inspired oxygen fraction of 0.30. Six hours later it is 80 mm Hg on 0.50. Shortly before a plasma transfusion for bleeding, it is 76 mm Hg on 0.65. His positive end-expiratory pressure has also been increased twice. A summary of the morning nursing observations describes his oxygen saturation as “stable at 94%–96%.” Halfway through the transfusion, it falls to 84%, and a chest radiograph shows new diffuse bilateral opacities. Echocardiography and fluid balance do not suggest elevated left-sided filling pressures. There is no hemolysis or urticaria. When the preceding respiratory measurements are considered, which classification best fits this event?",
+    options: [
+      { label: "A", text: "Acute hemolytic transfusion reaction" },
+      { label: "B", text: "Acute respiratory distress syndrome from sepsis" },
+      { label: "C", text: "Transfusion-associated circulatory overload" },
+      { label: "D", text: "Transfusion-related acute lung injury type I" },
+      { label: "E", text: "Transfusion-related acute lung injury type II" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6097",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 60-year-old former smoker reports that she has gradually stopped walking uphill because she runs out of air. She has no wheezing at rest. On two visits she makes a full inspiration and maintains an adequate expiratory effort by the technician’s criteria. Her FEV₁ is 2.4 L and her forced vital capacity is 3.1 L, giving an FEV₁/FVC of 0.77. The laboratory lower limit for the expiratory ratio is 0.70. On each visit she then inhales to the same level and exhales slowly as far as she can. The slow vital capacity is 3.8 L. Plethysmography shows a normal total lung capacity. The inspiratory flow-volume limbs have normal contours on repeat testing. Which mechanism best explains why the ratio calculated from the forced maneuver can conceal a limitation to expiration?",
+    options: [
+      { label: "A", text: "Failure to reach total lung capacity" },
+      { label: "B", text: "Increased inspiratory airway resistance" },
+      { label: "C", text: "Loss of chest wall compliance" },
+      { label: "D", text: "Premature airway closure during forced expiration" },
+      { label: "E", text: "Reduced oxygen transfer across alveoli" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6098",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "histology-cell-biology"],
+    stem: "An investigator tracks fluorescent immune complexes in the spleen after they enter the circulation. Within minutes they are bound to B cells in the marginal zone. Later, intact complexes appear on follicular dendritic cells within the white pulp. In a second group of animals, the marginal-zone B cells retain their receptors for complement fragments and bind the circulating complexes normally. The cells are prevented from entering the follicles. The complexes accumulate at the margin, with markedly less label reaching follicular dendritic cells. Which step has been interrupted?",
+    options: [
+      { label: "A", text: "Antibody secretion into venous sinuses" },
+      { label: "B", text: "Complement deposition in plasma" },
+      { label: "C", text: "Destruction of erythrocytes in red pulp" },
+      { label: "D", text: "Peptide loading onto MHC class II" },
+      { label: "E", text: "Shuttling of surface-bound antigen" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6099",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "After extending his neck to install a ceiling fixture, a 52-year-old man develops pain from the right scapula into the middle finger. Examination shows weakness of right elbow extension and wrist flexion toward the radial side. The right triceps reflex is reduced. The biceps and brachioradialis reflexes are symmetric, as are shoulder abduction and finger abduction. Which localization fits the combined findings?",
+    options: [
+      { label: "A", text: "Median nerve at the elbow" },
+      { label: "B", text: "Radial nerve at the spiral groove" },
+      { label: "C", text: "Right C5 root" },
+      { label: "D", text: "Right C7 root" },
+      { label: "E", text: "Right T1 root" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6100",
+    system: "human-development",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences", "physiology"],
+    stem: "A 73-year-old retired teacher says he can hear his grandchildren talking but misses parts of their words when they speak quickly. An audiologist compares his responses with those of a younger adult who has the same pure-tone thresholds at the frequencies used. Each participant hears pairs of sounds at the same comfortable level. Both can reliably detect a single sound and distinguish a small change in its pitch. When tested with two sounds of identical pitch and intensity, the younger adult hears a brief silence separating them. The older adult often hears one continuous sound unless the silent interval is made longer. Increasing the level of both sounds does little to change his result. Which function is most directly reduced in the older adult?",
+    options: [
+      { label: "A", text: "Absolute tone detection" },
+      { label: "B", text: "Binaural sound localization" },
+      { label: "C", text: "Frequency discrimination" },
+      { label: "D", text: "Temporal resolution" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6101",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pharmacology"],
+    stem: "A 55-year-old woman with primary hyperparathyroidism begins a drug that increases the sensitivity of the parathyroid calcium-sensing receptor to extracellular calcium. Serum PTH falls. Her glomerular filtration rate, dietary phosphate intake and plasma phosphate concentration are initially unchanged. Considering the loss of PTH stimulation at the proximal tubule, which early change is expected?",
+    options: [
+      { label: "A", text: "Decreased apical phosphate transport" },
+      { label: "B", text: "Decreased filtered phosphate load" },
+      { label: "C", text: "Increased proximal phosphate reclamation" },
+      { label: "D", text: "Increased urinary phosphate fraction" },
+      { label: "E", text: "Net phosphate secretion into the lumen" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6102",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 58-year-old man with paraplegia is seen for an ischial wound that developed after prolonged sitting. Because he does not feel pain at this site, he first noticed drainage on his clothing. The wound is shown in the photograph. At debridement the material in the yellow square is hard and continuous with the structure beneath the wound. A surface swab grows several organisms also present on the surrounding skin. MRI shows adjacent edema that the radiologist says could reflect pressure-related remodeling or inflammation. Several separately collected deep specimens are sent for histologic examination. The physician wants to distinguish infection of the highlighted structure from colonization of the open wound and from remodeling caused by repeated pressure. Which combination identifies that structure and the finding that most directly supports acute infection of it?",
+    optionHeaders: ["Marked structure", "Histologic finding"],
+    options: [
+      { label: "A", text: "Bone, Marrow fibrosis without leukocytes", cells: ["Bone", "Marrow fibrosis without leukocytes"] },
+      { label: "B", text: "Bone, Neutrophils within marrow spaces", cells: ["Bone", "Neutrophils within marrow spaces"] },
+      { label: "C", text: "Fascia, Edema between collagen bundles", cells: ["Fascia", "Edema between collagen bundles"] },
+      { label: "D", text: "Fascia, Neutrophils beneath the epidermis", cells: ["Fascia", "Neutrophils beneath the epidermis"] },
+      { label: "E", text: "Tendon, Fibroblasts along collagen fascicles", cells: ["Tendon", "Fibroblasts along collagen fascicles"] }
+    ],
+    answer: "B",
+    media: { src: "img/q6102-wound.jpg", alt: "An open crater over the ischial region has a red and moist base with pale irregular material extending into the defect. A yellow square marks a pale angular projection rising from the base." }
+  },
+  {
+    id: "q6103",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "microbiology"],
+    stem: "A child with hereditary spherocytosis develops acute parvovirus B19 infection. Before the episode his hemoglobin was 10.1 g/dL with persistent reticulocytosis. Because he is stable he receives supportive care and no transfusion. Blood counts are repeated while the fever subsides.\n\nSerial results\nTiming | Hemoglobin (g/dL) | Absolute reticulocytes (×10⁹/L)\nBefore illness | 10.1 | 220\nDay 4 | 7.4 | 5\nDay 8 | 6.9 | 70\nDay 11 | 7.8 | 190\n\nWhat process best accounts for the increase in the absolute reticulocyte count between days 4 and 8 despite the further fall in hemoglobin?",
+    stemBlocks: [{"type": "paragraph", "text": "A child with hereditary spherocytosis develops acute parvovirus B19 infection. Before the episode his hemoglobin was 10.1 g/dL with persistent reticulocytosis. Because he is stable he receives supportive care and no transfusion. Blood counts are repeated while the fever subsides."}, {"type": "table", "caption": "Serial results", "headers": ["Timing", "Hemoglobin (g/dL)", "Absolute reticulocytes (×10⁹/L)"], "rows": [["Before illness", "10.1", "220"], ["Day 4", "7.4", "5"], ["Day 8", "6.9", "70"], ["Day 11", "7.8", "190"]], "rowHeaders": true}, {"type": "paragraph", "text": "What process best accounts for the increase in the absolute reticulocyte count between days 4 and 8 despite the further fall in hemoglobin?"}],
+    options: [
+      { label: "A", text: "Concentration of reticulocytes by dehydration" },
+      { label: "B", text: "Destruction of circulating precursors" },
+      { label: "C", text: "Normalization of membrane structure" },
+      { label: "D", text: "Passive transfer of donor reticulocytes" },
+      { label: "E", text: "Resumption of marrow erythropoiesis" }
+    ],
+    answer: "E"
   }
 ];

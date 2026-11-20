@@ -5674,6 +5674,46 @@
       "width": 802,
       "height": 754,
       "bytes": 90705
+    },
+    {
+      "file": "img/q6076-ankle.jpg",
+      "sha256": "e133a289b886c700e6629b8569495fa16337eac9ae82b7125a36c89d377c71f3",
+      "originalSha256": "fb2bea24ffb8bc3d7089edc355ee4c77bd42c6a02870b17a39517deab6089f51",
+      "bytes": 93943,
+      "width": 670,
+      "height": 980,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 5153",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=5153",
+      "contentProvider": "CDC",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q6102-wound.jpg",
+      "group": "pd-author",
+      "author": "Noles1984",
+      "commonsTitle": "File:Decubitus ulcer stage 4.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Decubitus_ulcer_stage_4.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG with file metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition of the named photographer, released into the public domain on the individual file record.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Decubitus_ulcer_stage_4.jpg",
+        "basis": "The uploader explicitly identifies their own acquisition and supplied the worldwide public-domain dedication with an unconditional fallback grant."
+      },
+      "originalSha256": "1a0781a48e2b5d34e78af5a9bd3565d33e0e7819a3fde2be6534ab81b8a071c6",
+      "sha256": "771c21c80557017481403507958a908f6550f8636e4b2b8c9fd33caaa85acae1",
+      "width": 738,
+      "height": 716,
+      "bytes": 101030
     }
   ]
 }
