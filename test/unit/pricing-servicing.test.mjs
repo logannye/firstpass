@@ -128,6 +128,7 @@ test('live release-off rendering hides paid offers while retaining earned access
     '@/components/site/Wordmark': { Mark: () => null }, '@/lib/site/signed-in-copy': signedInCopy, './PlanHeld': planStandIn(),
   });
   const { SiteFooter } = loadTypeScript(new URL('../../components/site/SiteChrome.tsx', import.meta.url), {
+    '@/components/site/DashboardLink': { DashboardLink: ({ children, className }) => jsx.jsx('a', { href: '/dashboard', className, children }) },
     'react/jsx-runtime': jsx, 'next/link': Link, '@/lib/billing/runtime': runtime,
     '@/lib/site/guides': { GUIDES }, './Wordmark': { Wordmark: empty },
     '@/lib/site/signed-in-copy': signedInCopy, './Viewer': viewerStandIn(), './buttons': { buttonPrimary: '', buttonQuiet: '' },

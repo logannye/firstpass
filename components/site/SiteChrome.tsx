@@ -1,5 +1,6 @@
 import { billingOffersLive } from '@/lib/billing/runtime';
 import Link from 'next/link';
+import { DashboardLink } from '@/components/site/DashboardLink';
 import { GUIDES } from '@/lib/site/guides';
 import { SIGNED_IN } from '@/lib/site/signed-in-copy';
 import { buttonPrimary, buttonQuiet } from './buttons';
@@ -21,7 +22,7 @@ export function SignedInLinks() {
   return (
     <div className="flex min-w-0 items-center gap-3 sm:gap-4">
       <ViewerEmail className="hidden max-w-[16rem] truncate text-[0.9375rem] text-muted sm:inline-block md:max-w-[24rem]" />
-      <Link href="/dashboard" className={`${buttonPrimary} !px-3 !py-2 text-[0.9375rem] sm:!px-4`}>{SIGNED_IN.nav}</Link>
+      <DashboardLink className={`${buttonPrimary} !px-3 !py-2 text-[0.9375rem] sm:!px-4`}>{SIGNED_IN.nav}</DashboardLink>
     </div>
   );
 }
@@ -84,7 +85,7 @@ export function SiteFooter() {
           <div className="flex flex-wrap gap-x-6 gap-y-2">
             <ForViewer
               signedIn={<>
-                <Link href="/dashboard" className="hover:text-ink">{SIGNED_IN.nav}</Link>
+                <DashboardLink className="hover:text-ink">{SIGNED_IN.nav}</DashboardLink>
                 <SignOut className="cursor-pointer hover:text-ink" />
               </>}
               signedOut={<>

@@ -37,6 +37,7 @@ export function visitorRegions(root = HERE) {
   const wordmark = loadTypeScript(file('components/site/Wordmark.tsx'), { 'react/jsx-runtime': jsx, 'next/link': Link });
   // The real header file, with the real buttons, so a class name is compared too.
   const chrome = loadTypeScript(file('components/site/SiteChrome.tsx'), {
+    '@/components/site/DashboardLink': { DashboardLink: ({ children, className }) => jsx.jsx('a', { href: '/dashboard', className, children }) },
     'react/jsx-runtime': jsx, 'next/link': Link,
     '@/lib/billing/runtime': { billingOffersLive: () => true },
     '@/lib/site/guides': guides, '@/lib/site/signed-in-copy': copy,
@@ -58,6 +59,7 @@ export function visitorRegions(root = HERE) {
     '@/components/site/Wordmark': wordmark, '@/lib/site/signed-in-copy': copy,
   });
   const { default: Home } = loadTypeScript(file('app/page.tsx'), {
+    '@/components/site/DashboardLink': { DashboardLink: ({ children, className }) => jsx.jsx('a', { href: '/dashboard', className, children }) },
     'react/jsx-runtime': jsx, 'next/link': Link,
     '@/lib/billing/runtime': { billingLive: () => true, billingOffersLive: () => true },
     '@/lib/site/pricing-copy': pricingCopy,

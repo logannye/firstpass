@@ -35,6 +35,7 @@ const chrome = {
 };
 
 const { default: Home } = loadTypeScript(new URL('../../app/page.tsx', import.meta.url), {
+    '@/components/site/DashboardLink': { DashboardLink: ({ children, className }) => jsx.jsx('a', { href: '/dashboard', className, children }) },
   'react/jsx-runtime': jsx, 'next/link': Link,
   '@/lib/billing/runtime': { billingLive: () => true, billingOffersLive: () => true },
   '@/lib/site/pricing-copy': pricingCopy,
