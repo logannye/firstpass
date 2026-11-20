@@ -5640,6 +5640,40 @@
       "contentProvider": "CDC",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q6037-placenta.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Gross pathology of placental abruption, original.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Gross_pathology_of_placental_abruption,_original.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG with file metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own clinical acquisition of the credited photographer, expressly dedicated under CC0 on the individual file record.",
+      "originalSha256": "930b1c709156a0b9a3f752ae8eecec71c6c3309ef8557447eff344c621ad6414",
+      "sha256": "124ccb64021926d3b0f8d08fb73cb07eb124a704643f557314c3af14326003fb",
+      "width": 980,
+      "height": 735,
+      "bytes": 178666
+    },
+    {
+      "file": "img/q6060-papilla.jpg",
+      "group": "cc0",
+      "author": "Jmarchn",
+      "commonsTitle": "File:Choledochal stent, ERCP of cholangiocarcinoma.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Choledochal_stent,_ERCP_of_cholangiocarcinoma.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG with file metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own clinical acquisition of the credited photographer, expressly dedicated under CC0 on the individual file record.",
+      "originalSha256": "d550b9c0c9603c8f0c6bcbdb8414ae87e6c1af464d0c91cea52fd6e29d99f3c9",
+      "sha256": "bc3d336b73e5b7a0a85a946c9eeb20d1d944f5fada94688e0a8cc55a3aa8b2f2",
+      "width": 802,
+      "height": 754,
+      "bytes": 90705
     }
   ]
 }

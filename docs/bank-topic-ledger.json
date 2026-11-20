@@ -47998,5 +47998,325 @@
   "diagnosis": "Dependence of del(5q) marrow cells on residual casein kinase 1 alpha",
   "concept": "Use a target-restoration experiment to explain why further degradation of a normal protein selectively harms a clone with one remaining gene copy.",
   "asks": "identify the basis of clone-selective growth suppression"
+ },
+ {
+  "id": "q6024",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Junctional visual field loss at the optic nerve–chiasm interface",
+  "concept": "Localize a lesion from central loss in one eye and a superior temporal defect confined to the other eye.",
+  "asks": "localize a visual pathway lesion"
+ },
+ {
+  "id": "q6025",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to a parent's fear after a recurrence",
+  "concept": "Recognize the concern a parent has volunteered and invite elaboration before addressing the practical problem.",
+  "asks": "choose the physician's next words"
+ },
+ {
+  "id": "q6026",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Presynaptic action of amifampridine in Lambert-Eaton syndrome",
+  "concept": "Use paired terminal and muscle measurements to determine the ion current whose inhibition restores transmitter release.",
+  "asks": "identify a drug-sensitive ionic current"
+ },
+ {
+  "id": "q6027",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Abrupt intrapulmonary shunting after patient repositioning under anesthesia",
+  "concept": "Identify displaced tracheal tube as the cause of new unilateral loss of ventilation despite persistent exhaled carbon dioxide.",
+  "asks": "identify the cause of hypoxemia"
+ },
+ {
+  "id": "q6028",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Source of isolated left-sided carcinoid valve disease",
+  "concept": "Infer the site of a mediator-secreting primary from fibrotic left valves, unaffected right valves and absence of a right-to-left shunt or hepatic metastases.",
+  "asks": "identify the most likely primary tumor site"
+ },
+ {
+  "id": "q6029",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating blood-borne lymphocyte homing from afferent lymphatic traffic",
+  "concept": "Identify which vascular entry site loses naive T-cell traffic after selective L-selectin blockade with preserved dendritic-cell entry from skin.",
+  "asks": "identify the disrupted route into a lymph node"
+ },
+ {
+  "id": "q6030",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Sequence interruptions and stability of an FMR1 premutation",
+  "concept": "Use matched maternal repeat lengths and differing interruption patterns to identify what changes the risk of expansion on transmission.",
+  "asks": "identify the feature associated with repeat instability"
+ },
+ {
+  "id": "q6031",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sleep-related natriuresis in obstructive apnea",
+  "concept": "Infer how abolishing marked inspiratory pressure swings changes the atrial signal for renal sodium and water excretion during sleep.",
+  "asks": "identify the source of nocturnal sodium loss"
+ },
+ {
+  "id": "q6032",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Developmental regression despite correction for preterm birth",
+  "concept": "Distinguish failure to acquire a milestone from loss of a demonstrated skill when prematurity changes the expected age of acquisition.",
+  "asks": "interpret a developmental trajectory"
+ },
+ {
+  "id": "q6033",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognition of exertional muscle breakdown after urinary pigment clears",
+  "concept": "Interpret differently timed urine and serum findings to identify muscle injury despite a later negative urine heme test.",
+  "asks": "diagnose the source of transient dark urine"
+ },
+ {
+  "id": "q6034",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Changing ovarian sources of circulating inhibin",
+  "concept": "Use a late-cycle rise in inhibin A to identify the ovarian tissue responsible for a separate pituitary feedback signal.",
+  "asks": "Identify the source of a luteal inhibin A peak."
+ },
+ {
+  "id": "q6035",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impaired hypothalamic growth hormone drive after cranial irradiation",
+  "concept": "Compare an integrated physiologic stimulus with a direct pituitary stimulus to identify preserved somatotroph reserve.",
+  "asks": "Localize impaired endogenous growth hormone release."
+ },
+ {
+  "id": "q6036",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ureteral obstruction at the pelvic inlet",
+  "concept": "Use the level of a sudden ureteral caliber change to identify a nearby artery.",
+  "asks": "Locate a structure at the point where the ureter enters the pelvis."
+ },
+ {
+  "id": "q6037",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localization of a placental blood collection",
+  "concept": "Use the cord-bearing surface and cut uterine wall to distinguish a retroplacental collection from blood on the fetal surface.",
+  "asks": "Identify the tissue plane occupied by the specimen's dark collection."
+ },
+ {
+  "id": "q6038",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Exercise-induced distal conduction block",
+  "concept": "Use an increase in atrial rate to localize impaired conduction when the resting tracing is indeterminate.",
+  "asks": "Identify the most likely region of conduction failure."
+ },
+ {
+  "id": "q6039",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Global oxygen extraction in distributive shock",
+  "concept": "Use paired arterial and mixed venous oxygen content to identify a change in extraction despite persistent hyperlactatemia.",
+  "asks": "Predict the paired changes in systemic oxygen delivery and consumption."
+ },
+ {
+  "id": "q6040",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital sucrase-isomaltase deficiency after weaning",
+  "concept": "Distinguish an impaired brush-border hydrolytic step from failure of monosaccharide uptake using selective dietary substitutions.",
+  "asks": "Identify the cause of the child's carbohydrate-dependent symptoms."
+ },
+ {
+  "id": "q6041",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "First central auditory relay after loss of cochlear nerve function",
+  "concept": "Trace the normal cochlear afferent pathway to identify the brainstem relay that can be stimulated when the nerve no longer conducts.",
+  "asks": "Identify the neural target that bypasses both cochlear hair cells and the injured eighth nerves."
+ },
+ {
+  "id": "q6042",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Marrow recovery after erythropoietin replacement",
+  "concept": "Connect a selective early reticulocyte response to a direct survival signal in developing erythroid cells.",
+  "asks": "Identify the cellular change underlying the reticulocyte increase."
+ },
+ {
+  "id": "q6043",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sodium balance in the first days of nutritional rehabilitation",
+  "concept": "Distinguish early extracellular volume restoration from tissue accretion using measured sodium intake and output.",
+  "asks": "Identify the principal contributor to rapid early weight gain."
+ },
+ {
+  "id": "q6044",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Specimen-dependent change in ionized calcium after carbon dioxide escapes",
+  "concept": "Hydrogen ions compete with calcium for negatively charged sites on albumin. Alkalinization of a specimen after collection increases the bound fraction and lowers measured ionized calcium.",
+  "asks": "Predict how calcium shifts between the bound and free pools as a serum specimen becomes more alkaline."
+ },
+ {
+  "id": "q6045",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Functional inhibition of a donor platelet receptor after repeated platelet transfusions",
+  "concept": "An antibody against a platelet receptor absent in the recipient can inhibit the same receptor on transfused cells while those cells remain in circulation.",
+  "asks": "Distinguish inhibition of donor platelet function from accelerated clearance of donor platelets."
+ },
+ {
+  "id": "q6046",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "A proximal fracture accompanying disruption of the ankle mortise",
+  "concept": "External rotation of the foot relative to the leg can disrupt the medial ankle and distal tibiofibular syndesmosis and produce a spiral fracture high in the fibula.",
+  "asks": "Identify the remote site of injury after external rotation forces separate the distal tibia and fibula."
+ },
+ {
+  "id": "q6047",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Loss of growth response after initially successful hormone replacement",
+  "concept": "In a child who produces no endogenous growth hormone, replacement can elicit neutralizing antibodies and an acquired loss of the initial growth response.",
+  "asks": "Identify a newly acquired loss of hormone bioactivity in a child who had a documented initial response."
+ },
+ {
+  "id": "q6048",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partitioning oxygen uptake per heartbeat during exercise with pulmonary vascular disease",
+  "concept": "Dividing whole-body oxygen uptake by heart rate gives stroke volume multiplied by the arterial–mixed venous oxygen content difference.",
+  "asks": "Use two exercise measurements to distinguish a change in stroke volume from a change in peripheral oxygen extraction."
+ },
+ {
+  "id": "q6049",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Subgroup composition at which opposing absolute effects cancel",
+  "concept": "When effects differ across strata, the overall absolute risk difference depends on the proportions in the target population.",
+  "asks": "Find a target population mix that makes the overall risk difference equal to zero."
+ },
+ {
+  "id": "q6050",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prolonged esophageal acid clearance with impaired distal peristalsis",
+  "concept": "Use impedance and pH information to distinguish frequent entry of refluxate from impaired transport after entry.",
+  "asks": "identify the impaired esophageal motor function"
+ },
+ {
+  "id": "q6051",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Proportion remaining between two clinical decision thresholds after testing",
+  "concept": "After applying decision thresholds to the probability of disease given each test result, count everyone whose result falls in the intermediate group.",
+  "asks": "Combine the probability following each possible result with how often that result occurs."
+ },
+ {
+  "id": "q6052",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Deep pressure injury despite little initial skin disruption",
+  "concept": "Distinguish deformation close to a bony support point from superficial skin friction or moisture injury.",
+  "asks": "identify the site where sustained sitting can produce occult damage"
+ },
+ {
+  "id": "q6053",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Access to speechreading when facial movement is obscured",
+  "concept": "People who use speechreading need access to the speaker’s facial movements. Adapt the conversation to the communication method the patient describes.",
+  "asks": "Adapt a masked conversation to the patient’s stated way of understanding speech."
+ },
+ {
+  "id": "q6054",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Choosing a feasible follow-up plan after a schedule change",
+  "concept": "Ask about a newly identified constraint before choosing among practical alternatives for follow-up.",
+  "asks": "respond to an obstacle to follow-up"
+ },
+ {
+  "id": "q6055",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redistribution of serum IgG after removal of intravascular antibody",
+  "concept": "Distinguish rapid return of intact antibody from outside the vascular space from new antibody synthesis or transfer during plasma exchange.",
+  "asks": "identify the source of recovered antibody"
+ },
+ {
+  "id": "q6056",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Orbital apex localization after sequential ocular deficits",
+  "concept": "Localize a process that first affects ocular motor and forehead sensory nerves and then the ipsilateral optic nerve.",
+  "asks": "identify the anatomic site"
+ },
+ {
+  "id": "q6057",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of mitochondrial potential after reoxygenation",
+  "concept": "Identify the electrochemical consequence of inner mitochondrial membrane permeability during reperfusion from a controlled time series.",
+  "asks": "interpret a reoxygenation experiment"
+ },
+ {
+  "id": "q6058",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A functional obstructed rudimentary uterine horn",
+  "concept": "Use a single patent cervix, a unilateral functional cavity and a separate blood-filled uterine remnant to identify the anatomic cause of cyclic pain.",
+  "asks": "diagnose a reproductive tract anomaly"
+ },
+ {
+  "id": "q6059",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Role of capsular oncotic pressure in glomerular filtration",
+  "concept": "Predict filtration when a retained macromolecule is introduced on the filtrate side while hydrostatic pressure and barrier properties are held fixed.",
+  "asks": "predict the effect of a change in oncotic force"
+ },
+ {
+  "id": "q6060",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intestinal nutrient absorption after restoration of bile flow",
+  "concept": "Infer from the fluid leaving a transpapillary stent which nutrient regains efficient absorption after relief of obstruction.",
+  "asks": "link an endoscopic finding to nutrient uptake"
+ },
+ {
+  "id": "q6061",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retrograde collateral perfusion of an excluded aortic aneurysm",
+  "concept": "Trace blood into an excluded aneurysm sac through collateral branches when both ends of an aortic endograft remain sealed.",
+  "asks": "identify the vessel feeding an excluded aneurysm"
+ },
+ {
+  "id": "q6062",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Age-dependent transphyseal extension of hematogenous bone infection",
+  "concept": "Relate epiphyseal extension of metaphyseal infection in early infancy to the fetal vascular connections that may persist across the physis.",
+  "asks": "identify the anatomic basis of the imaging distribution"
+ },
+ {
+  "id": "q6063",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Changing flow distribution from a common arterial trunk after birth",
+  "concept": "Explain how falling pulmonary resistance can improve measured arterial saturation while worsening pulmonary congestion in an infant with a common outlet.",
+  "asks": "predict the redistribution of ventricular output"
  }
 ]
