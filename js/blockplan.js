@@ -519,7 +519,9 @@
     systems.forEach(function (k) { available += remaining[k].length; });
     var fullBlocks = Math.floor(available / n);
     var blocks = Math.ceil(available / n), finalSeats, fullBlockSeats;
-    if (blocks > 1 && chosen.every(function (q) { return !ctx.cost(q); })) {
+    // A forced repeat in one system does not exhaust the fresh choices in
+    // other systems. They still need reservations across future blocks.
+    if (blocks > 1) {
       var served = Object.assign({}, servedAfter), seats = nextSeats;
       finalSeats = {};
       for (var block = 0; block < blocks; block++) {
@@ -537,7 +539,7 @@
     }
 
     function rangeMiss(seats, length) {
-      var miss = 0;
+      var miss = 0, tight = 0;
       ctx.taskKeys.forEach(function (task) {
         var window = ctx.taskBounds[task];
         if (!window) return;
@@ -551,9 +553,15 @@
           minCount += Math.max(0, freshSeats - (fresh - freshTask)) + Math.max(0, repeatSeats - (seen - seenTask));
           maxCount += Math.min(freshSeats, freshTask) + Math.min(repeatSeats, seenTask);
         });
-        miss += Math.max(0, minCount - window.hi * length) + Math.max(0, window.lo * length - maxCount);
+        var ceiling = window.hi * length, floor = window.lo * length;
+        miss += Math.max(0, minCount - ceiling) + Math.max(0, floor - maxCount);
+        // If every future block must hit the same end of a flexible range,
+        // a later system seat can leave no legal fresh choice. Use room in
+        // today's block to keep one task seat flexible when possible.
+        if (length > 1 && window.lo < window.hi && (minCount >= ceiling || maxCount <= floor)) tight++;
       });
-      return miss;
+      // One out-of-range question outweighs all tied-at-the-limit tasks.
+      return miss * (ctx.taskKeys.length + 1) + tight;
     }
     function nextRangeMiss() {
       var immediate = rangeMiss(nextSeats, 1);
@@ -561,7 +569,7 @@
       // Protect tomorrow first, then all remaining full blocks, then the last
       // partly fresh block. A miss at an earlier boundary outweighs every
       // possible miss at the next boundary.
-      var weight = 1 + available * ctx.taskKeys.length;
+      var weight = 1 + (available + n) * ctx.taskKeys.length * (ctx.taskKeys.length + 1) + ctx.taskKeys.length;
       var terminal = rangeMiss(finalSeats, blocks);
       if (!fullBlockSeats) return immediate * weight + terminal;
       return (immediate * weight + rangeMiss(fullBlockSeats, fullBlocks)) * weight + terminal;
