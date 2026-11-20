@@ -80,8 +80,9 @@
   }
 
   function focusQuestion(focusOnDesktop) {
-    var onPhone = compact();
-    if (!onPhone && !focusOnDesktop) return false;
+    if (!viewport || !document.documentElement.classList.contains("study-session")) return false;
+    var onPhone = viewport.matches;
+    if (!onPhone && focusOnDesktop === false) return false;
     closeCompactPanels();
     var stem = node("itemBody").querySelector(".ITSStemText");
     if (!stem) return false;

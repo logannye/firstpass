@@ -802,7 +802,9 @@
 
     els.rail.addEventListener("click", function (e) {
       var li = e.target.closest("li[data-index]");
-      if (li) go(Number(li.dataset.index));
+      // Enter/Space activates the rail through a zero-detail click. rail.js
+      // returns focus to its replacement row for continued keyboard navigation.
+      if (li) go(Number(li.dataset.index), e.detail > 0);
     });
 
     // One option row's strikeout, repainted from state IN PLACE. Never

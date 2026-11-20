@@ -441,6 +441,9 @@ test('in Exam Mode the last question\'s button ends the block the same way', asy
   await page.waitForSelector('.sessionTutorial');
   await page.click('[data-session-action="finish-tutorial"]');
   await page.waitForSelector('.ITSStemText');
+  assert.equal(await page.locator('.ITSMCOptionMarker').first().evaluate((radio) => radio === document.activeElement), true);
+  await page.click('#Next');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'Next');
   await page.click('#leftnav li[data-index="19"]');
   assert.equal(await page.textContent('#ProceedBtn'), 'End Block');
   await page.click('#ProceedBtn');
@@ -1558,6 +1561,64 @@ test('letter shortcuts answer from non-item focus through the exam-level handler
   assert.deepEqual(answered, { answer: 'B', checked: true, focused: 'B' });
 });
 
+test('laptop Study starts and resumes at the vignette, and answer keys follow the question on screen', async () => {
+  await page.setViewportSize({ width: 1366, height: 768 });
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  const firstThreeAnswers = () => page.evaluate(() => S1.state.railItems().slice(0, 3)
+    .map((item) => S1.state.get().answers[item.id] ?? null));
+  const checkVignette = async (number) => {
+    const stem = page.getByRole('region', { name: 'Question ' + number + ' of 10', exact: true });
+    await stem.waitFor();
+    assert.deepEqual(await stem.evaluate((el) => ({
+      active: document.activeElement === el,
+      stem: el.classList.contains('ITSStemText'), tabIndex: el.tabIndex,
+      position: S1.state.get().currentIndex + 1, scroll: document.getElementById('itemPane').scrollTop,
+    })), { active: true, stem: true, tabIndex: -1, position: number, scroll: 0 });
+  };
+  await checkVignette(1);
+  assert.equal(await page.locator('#itemBody input:checked').count(), 0);
+  await page.keyboard.press('a');
+  await page.click('#Next');
+  await checkVignette(2);
+  assert.deepEqual(await firstThreeAnswers(), ['A', null, null]);
+  await page.keyboard.press('b');
+  await page.locator('#ProceedBtn').press('Enter');
+  await checkVignette(3);
+  await page.keyboard.press('c');
+  await page.locator('#Previous').press('Enter');
+  await checkVignette(2);
+  assert.equal(await page.isChecked('.ITSMCOptionMarker[value="B"]'), true);
+  await page.keyboard.press('d');
+  assert.deepEqual(await firstThreeAnswers(), ['A', 'D', 'C']);
+  const id = await page.evaluate(() => S1.state.get().blockId);
+  await page.reload();
+  await checkVignette(2);
+  assert.equal(await page.evaluate(() => S1.state.get().blockId), id);
+  assert.deepEqual(await firstThreeAnswers(), ['A', 'D', 'C']);
+  assert.equal(await page.isChecked('.ITSMCOptionMarker[value="D"]'), true);
+  await page.keyboard.press('b');
+  assert.deepEqual(await firstThreeAnswers(), ['A', 'B', 'C']);
+});
+
+test('desktop Study preserves rail keyboard traversal while a pointer jump focuses the vignette', async () => {
+  await page.setViewportSize({ width: 1366, height: 768 });
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.locator('.ITSStemText').waitFor();
+  const row = (n) => page.locator('#leftnav [data-index="' + (n - 1) + '"]');
+  await row(4).press('Enter');
+  assert.equal(await row(4).evaluate((el) => el === document.activeElement && el.getAttribute('aria-current') === 'true'), true);
+  await page.keyboard.press('Tab');
+  assert.equal(await row(5).evaluate((el) => el === document.activeElement), true);
+  await page.keyboard.press('Space');
+  assert.equal(await row(5).evaluate((el) => el === document.activeElement && el.getAttribute('aria-current') === 'true'), true);
+  await row(6).click();
+  const stem = page.getByRole('region', { name: 'Question 6 of 10', exact: true });
+  assert.equal(await stem.evaluate((el) => el === document.activeElement), true);
+  assert.equal(await page.evaluate(() => Object.keys(S1.state.get().answers).length), 0);
+});
+
 test('navigating away from a media item pauses the viewer before its host is detached', async () => {
   await page.check('#size10');
   await page.click('#beginBlock');
@@ -1576,10 +1637,10 @@ test('navigating away from a media item pauses the viewer before its host is det
     audio.pause = () => { pauses++; };
     document.getElementById('Next').focus();
     S1.app.go(1);
-    return { pauses, oldConnected: oldHost.isConnected, focused: document.activeElement.id };
+    return { pauses, oldConnected: oldHost.isConnected, stemFocused: document.activeElement === document.querySelector('.ITSStemText') };
   });
 
-  assert.deepEqual(result, { pauses: 1, oldConnected: false, focused: 'Next' });
+  assert.deepEqual(result, { pauses: 1, oldConnected: false, stemFocused: true });
 });
 
 test('End Block stays blocking while pending, remains retryable on failure, and unlocks on success', async () => {
