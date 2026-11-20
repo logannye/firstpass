@@ -76825,12 +76825,12 @@ window.STEP1_QUESTIONS = [
     system: "social-sciences",
     competency: "communication",
     disciplines: ["behavioral-sciences"],
-    stem: "A 29-year-old woman has uncontrolled postpartum hemorrhage and signs of shock. The team has activated the massive hemorrhage protocol. The blood bank calls because the admission tube types as group A positive but a separately recorded prior result is group B positive. No verified explanation for the discrepancy is available. The hospital has emergency-release group O RhD-negative red cells. The nurse asks which blood to bring while hemorrhage control continues. Which instruction is most appropriate?",
+    stem: "A 29-year-old woman has uncontrolled postpartum hemorrhage and signs of shock. The team has activated the massive hemorrhage protocol. Her admission tube types as group A positive, but a prior record shows group B positive. The discrepancy is unexplained. The blood bank has released emergency group O RhD-negative red cells for immediate use. Two nurses, Alex and Sam, are at the bedside. Which instruction should the team leader give while hemorrhage control continues?",
     options: [
-      { label: "A", text: "“Bring emergency-release group O red cells now. Have a second team member identify her at the bedside and draw a new sample.”" },
-      { label: "B", text: "“Bring group A red cells now and ask the laboratory to repeat testing on the admission tube.”" },
-      { label: "C", text: "“Bring group B red cells now. Ask the laboratory to reconcile the admission result afterward.”" },
-      { label: "D", text: "“Obtain a new sample first and bring crossmatched type-specific cells after the two results agree.”" }
+      { label: "A", text: "“Alex, bring the released units. Sam, verify her identity at the bedside and draw a fresh sample while Alex gets them.”" },
+      { label: "B", text: "“Alex, collect the released units. Sam, ask the laboratory to repeat typing on the admission tube and call us with the result.”" },
+      { label: "C", text: "“Alex, get the released units. Sam, find the nurse who drew the first tube and ask her to confirm whose sample it was.”" },
+      { label: "D", text: "“Alex, wait for the laboratory’s call before collecting the released units. Sam, verify her identity and send a fresh sample so they can confirm her group.”" }
     ],
     answer: "A"
   },
@@ -76856,10 +76856,10 @@ window.STEP1_QUESTIONS = [
     disciplines: ["behavioral-sciences"],
     stem: "A patient deciding about preventive medication says, “It halves my chance of one attack but doubles my chance of a serious side effect. So the two changes cancel each other out?” In one year among 100 people similar to her, 8 have an attack without the medication and 4 with it. One has the serious side effect without medication and 2 with it. Which response best helps her use this information?",
     options: [
-      { label: "A", text: "“Among 100 people like you over a year, about four avoid an attack and one extra has the side effect. How do you weigh those outcomes?”" },
+      { label: "A", text: "“Among 100 people treated for a year, four fewer have an attack and one more has the side effect. Which matters more to you?”" },
       { label: "B", text: "“An attack is still more common with the medicine than a side effect is, so your priority should be preventing the attack.”" },
-      { label: "C", text: "“Four people benefit for every one harmed, so your overall chance of feeling better rises by four percentage points.”" },
-      { label: "D", text: "“Halving and doubling are equally large changes. Which of the two outcomes worries you more?”" },
+      { label: "C", text: "“Four attacks are prevented for each extra side effect. I’d use that four-to-one figure as your chance of feeling better on treatment.”" },
+      { label: "D", text: "“Halving one risk and doubling the other looks like a tie. Would it help to talk about which outcome worries you more?”" },
       { label: "E", text: "“Your chance of a side effect on treatment is two in 100, so the increase in risk is too small to affect the decision.”" }
     ],
     answer: "A"
@@ -76961,7 +76961,7 @@ window.STEP1_QUESTIONS = [
     stem: "A physician is arranging home care for a patient who will need help transferring from bed to a wheelchair. The patient's husband, who is also the physician's patient, asks to talk privately. He says, “My cancer is back. I don't want her to know yet. I've told everyone I'll do the lifting, but I just can't.” His wife is expecting to leave tomorrow. Which response best addresses his concern and the discharge plan?",
     options: [
       { label: "A", text: "“Could you try helping with transfers for a few days while we see how well she manages?”" },
-      { label: "B", text: "“How would you feel about telling her together that you can't help with transfers, so we can arrange help without discussing your diagnosis?”" },
+      { label: "B", text: "“How about telling her together you’ll need another person for transfers, without sharing your diagnosis?”" },
       { label: "C", text: "“I can document your recurrence in her discharge summary so her home-care team understands why she needs assistance.”" },
       { label: "D", text: "“Let's wait until you're ready to talk about the cancer before we involve the discharge team.”" },
       { label: "E", text: "“Would you like me to tell her about the cancer so you don't have to carry that burden?”" }
@@ -77573,7 +77573,7 @@ window.STEP1_QUESTIONS = [
       { label: "A", text: "“Could we choose which sister knows you best before we put your instructions in your chart?”" },
       { label: "B", text: "“May I ask your sisters to discuss who would take the lead and let us know what they decide?”" },
       { label: "C", text: "“Should we document that you would prefer us to make decisions without consulting your family?”" },
-      { label: "D", text: "“Tell me which situations and treatments matter to you. We can record those wishes now and revisit whom you might choose.”" },
+      { label: "D", text: "“Tell me which outcomes matter to you. We can record them now and discuss a spokesperson later.”" },
       { label: "E", text: "“Would you like to leave the decisions open until we know exactly which complication has arisen?”" }
     ],
     answer: "D"
@@ -78268,9 +78268,9 @@ window.STEP1_QUESTIONS = [
     stemBlocks: [{"type": "heading", "text": "Telephone encounter"}, {"type": "paragraph", "text": "A 32-year-old man calls after his pharmacy declines to fill a prescription because his chart lists a severe penicillin allergy. He has previously taken penicillin without difficulty. The physician and the hospital identity team verify that an emergency department documented another patient's immediate allergic reaction under this man's record. The two patients have similar names, different dates of birth, and different medical record numbers."}, {"type": "heading", "text": "Record review"}, {"type": "paragraph", "text": "The erroneous entry has already reached the pharmacy. The pharmacy tells the physician that its software imports the hospital list and that replacing the prescription alone will not remove the entry. The team confirms that the patient who experienced the reaction has no allergy alert in the correct chart. The caller asks, “Can you just take that off my list so I can pick up the medicine?” Which response is most appropriate?"}],
     options: [
       { label: "A", text: "“I can document today that you tolerate penicillin. Your pharmacy can use this visit's note until your lists are updated at your next appointments.”" },
-      { label: "B", text: "“I can tell you whose reaction this was so you can explain the mistake directly when you go back to the pharmacy.”" },
+      { label: "B", text: "“I can give you the other patient's name to take to the pharmacy so they know exactly which allergy entry belongs to whom.”" },
       { label: "C", text: "“I'll correct your list and have the pharmacy dispense it. I will leave the emergency record as it stands because that visit has ended.”" },
-      { label: "D", text: "“Your record contains an entry made in error. I'll work with the emergency team to correct the affected records and confirm the correction with your pharmacy today.”" }
+      { label: "D", text: "“Your allergy entry was a mistake. I'll contact the emergency team to correct both records and verify the change with your pharmacy today.”" }
     ],
     answer: "D"
   },
@@ -78361,7 +78361,7 @@ window.STEP1_QUESTIONS = [
     options: [
       { label: "A", text: "“I can ask genetics to meet with your children. Let's wait until the investigation is over to discuss why the tissue result is missing.”" },
       { label: "B", text: "“I wish the result were clearer. Sometimes even a complete postmortem study cannot establish whether a disease is inherited.”" },
-      { label: "C", text: "“The lab discarded the sample before it was tested. I'm sorry we lost that chance for your family. Can we talk about what this leaves unanswered and agree when I'll update you?”" },
+      { label: "C", text: "“The lab discarded the sample before testing. I’m sorry. Let’s discuss what this leaves unanswered and when I’ll update you.”" },
       { label: "D", text: "“The sample was discarded and another clinician must have entered the wrong instructions. I'll give you the name once we confirm who it was.”" }
     ],
     answer: "C"
@@ -78522,10 +78522,10 @@ window.STEP1_QUESTIONS = [
     disciplines: ["behavioral-sciences"],
     stem: "A patient comfortably discusses a new asthma medication with her physician in English. As discharge papers are printed, she says, “I use English at work, but I learned to read in Vietnamese. I would like to read the instructions myself when I get home.” The clinic has validated Vietnamese medication instructions available. Which response is most appropriate?",
     options: [
-      { label: "A", text: "“I can explain the English handout twice now. That will give you a chance to ask about each line.”" },
+      { label: "A", text: "“I can go through the English instructions twice with you now. You can mark any lines you’d like me to explain again.”" },
       { label: "B", text: "“I'll ask someone in your family to translate the English instructions once you get home.”" },
       { label: "C", text: "“I'll change your chart to Vietnamese for all future conversations and instructions.”" },
-      { label: "D", text: "“Let's get the Vietnamese instructions. We can review your inhaler plan in English and have you show me how you'll use it.”" }
+      { label: "D", text: "“Let's get the Vietnamese instructions. We can keep talking in English. Could you show me how you’ll use the inhaler?”" }
     ],
     answer: "D"
   },
@@ -78877,9 +78877,9 @@ window.STEP1_QUESTIONS = [
     stem: "A man with advanced cancer previously asked to receive comfort-focused care in the final hours of life. His daughter understood that he did not want further invasive procedures. She has been sitting with him and watching his oxygen saturation. The nurse turns off the audible alarm so that the room can be quiet and continues to assess him at the bedside. The daughter says, “Now that I can't hear it, how will anyone know if he's suffering?” Which response is most appropriate?",
     options: [
       { label: "A", text: "“His oxygen will probably keep falling. Would it help you to write the numbers down so we can look at them together later?”" },
-      { label: "B", text: "“I can ask the nurse to turn it back on so everyone will know immediately if his oxygen is low.”" },
-      { label: "C", text: "“It sounds frightening to lose that signal. Let's look at his breathing and face together. What changes have worried you? We'll keep checking him and treating discomfort.”" },
-      { label: "D", text: "“The alarm was turned off because he decided against intensive care. Is there someone else in the family who can explain his decision to you?”" }
+      { label: "B", text: "“I can ask the nurse to restore the alarm. Would it help to hear when the oxygen level drops again?”" },
+      { label: "C", text: "“It sounds frightening. We’ll watch his breathing and expression here at the bedside and treat signs of discomfort. What changes have you noticed?”" },
+      { label: "D", text: "“The alarm was silenced as part of his comfort plan. Would it help to ask your family what he told them about that decision?”" }
     ],
     answer: "C"
   },
@@ -79270,8 +79270,8 @@ window.STEP1_QUESTIONS = [
     stem: "A patient comes for follow-up of an abnormal potassium result from this morning. One record lists his current surname and medications but contains no result. Another under a former surname contains a potassium result and different listed allergies. Both show his date of birth. He says, “Both of those names are mine. Can you just combine the lists so we can get on with the visit?” The clinic has a patient-identification team that can reconcile records. Which response is most appropriate?",
     options: [
       { label: "A", text: "“Because the result is under your old name, we'll wait to assess it until the identification team has finished its review.”" },
-      { label: "B", text: "“I can copy both allergy lists here now; if they turn out to differ, we can fix the chart another day.”" },
-      { label: "C", text: "“Let's confirm your identifying details and current medicines and allergies, then verify the result with the lab now while our records team investigates the two charts.”" },
+      { label: "B", text: "“I can copy the allergies from both records into today's note so you have one list to show the next person you see.”" },
+      { label: "C", text: "“Let's confirm your identifiers, medicines and allergies. I'll check the result with the lab while our team reconciles the charts.”" },
       { label: "D", text: "“The dates of birth match and you recognize the old name, so I'll merge the records myself before we discuss the result.”" }
     ],
     answer: "C"
@@ -79346,7 +79346,7 @@ window.STEP1_QUESTIONS = [
     options: [
       { label: "A", text: "“Could you list the three grains we talked about before I give you the handout?”" },
       { label: "B", text: "“Do you feel confident now, or should I repeat the list of ingredients?”" },
-      { label: "C", text: "“Let's use these two labels. To see how clearly I explained it, would you show me how you'd decide which one to use?”" },
+      { label: "C", text: "“Let's try two labels. How would you use what I explained to choose a sauce?”" },
       { label: "D", text: "“Would it be simplest to choose a plain meal every day until your next visit?”" },
       { label: "E", text: "“Would you like me to choose a brand now and write down its name?”" }
     ],
@@ -79517,8 +79517,8 @@ window.STEP1_QUESTIONS = [
     stem: "An 83-year-old woman is returning home after a fall. She manages her medications, understands the discharge plan and wishes to live alone. Her daughter has purchased a package that includes an emergency pendant and a camera that can stream the living room to the daughter's telephone. The woman says, “A button to call for help makes sense. I didn't know about anyone watching me.” The pendant can operate without the camera. Her daughter says she has already set up the account and would like to show the live feed to two other relatives who plan to help with meals. The patient has previously asked to make her own decisions about sharing information with family members. Which response is most appropriate?",
     options: [
       { label: "A", text: "“Because you are going home alone, let's run the whole system for a week before you decide which parts you want.”" },
-      { label: "B", text: "“Let's go through what the pendant and camera each send, and to whom. You can choose the parts you want before anything is switched on.”" },
-      { label: "C", text: "“Since the camera is your daughter's equipment, she can decide when to look as long as she tells you first.”" },
+      { label: "B", text: "“Let's review what each device shares and with whom. Which, if either, would you like to turn on?”" },
+      { label: "C", text: "“Since your daughter set up the account, she can choose which relatives have access and let you know who will be looking in.”" },
       { label: "D", text: "“We can cancel the monitoring package. It sounds as though you would prefer to return home without any devices.”" }
     ],
     answer: "B"
@@ -79825,7 +79825,7 @@ window.STEP1_QUESTIONS = [
       { label: "A", text: "“Could your sister tell me how much walking she has seen you do recently?”" },
       { label: "B", text: "“Let's review the images together so you can see why the result is encouraging.”" },
       { label: "C", text: "“Since walking is important, I'll send you to physical therapy and we can discuss the scan next time.”" },
-      { label: "D", text: "“The scan hasn't changed, but your day has. Tell me what happens when you try to walk with your daughter.”" },
+      { label: "D", text: "“The scan hasn't changed what mornings are like for you. Tell me about walking your daughter to school.”" },
       { label: "E", text: "“Would it help to hear that many patients feel discouraged even when treatment is working?”" }
     ],
     answer: "D"
@@ -80361,7 +80361,7 @@ window.STEP1_QUESTIONS = [
     stem: "After an operation, the pathology laboratory calls about an excised mass. The container has no patient identifiers, and another patient's specimen arrived from the same operating suite at nearly the same time. The operation cannot be repeated to obtain the same tissue. A resident who first saw the container when it arrived in the laboratory is asked to sign a statement identifying the patient from whom it came. The surgical team expects a preliminary interpretation to guide another procedure. Which response by the resident is most appropriate?",
     options: [
       { label: "A", text: "“Ask the laboratory to discard the tissue immediately and tell the team the specimen was unsuitable for examination.”" },
-      { label: "B", text: "“Ask the laboratory to preserve the tissue, alert the surgeon and pathologist to the uncertainty, and help trace its handling before a result is attributed.”" },
+      { label: "B", text: "“Ask the laboratory to preserve the specimen. Alert the surgeon and pathologist while we trace who handled it.”" },
       { label: "C", text: "“Give the surgical team a preliminary result under the expected patient's name and correct it if the other specimen proves inconsistent.”" },
       { label: "D", text: "“Sign the statement because the operative schedule identifies the patient most likely to have provided the specimen.”" },
       { label: "E", text: "“Wait for the final histologic diagnosis and identify the patient by whichever preoperative diagnosis matches it most closely.”" }
@@ -80642,9 +80642,9 @@ window.STEP1_QUESTIONS = [
     stem: "At follow-up after a successful kidney transplant, a patient says, “Everyone is celebrating how well I am doing. I know someone died, though. Some mornings I don't know how I'm supposed to feel about being well.” She takes her medication as prescribed and says she is glad to be alive. Which response is most appropriate next?",
     options: [
       { label: "A", text: "“Could writing a thank-you letter to the donor's family help you put this behind you?”" },
-      { label: "B", text: "“Many people recover from surgery with low mood; I think we should start by treating depression.”" },
+      { label: "B", text: "“Many transplant recipients have low moods after surgery. Would you like to talk about starting treatment for depression at this visit?”" },
       { label: "C", text: "“The donor's family would want you to enjoy your recovery, so you needn't be concerned.”" },
-      { label: "D", text: "“You sound glad to be better and still troubled by what the transplant means. What comes to mind on those mornings?”" },
+      { label: "D", text: "“You sound glad to be well and troubled that someone died. What are those mornings like for you?”" },
       { label: "E", text: "“Your kidney function looks excellent. Let's concentrate on the things you can do to keep it that way.”" }
     ],
     answer: "D"
@@ -80938,8 +80938,8 @@ window.STEP1_QUESTIONS = [
     options: [
       { label: "A", text: "“Ask the caregiver to ride along and answer all questions for you until the tablet arrives.”" },
       { label: "B", text: "“I will ask rehabilitation staff to order a new communication evaluation once you arrive.”" },
-      { label: "C", text: "“Let's work with you and the transport team to keep the tablet usable, practice a backup signal, and tell the receiving team what works.”" },
-      { label: "D", text: "“Since the paramedics can monitor oxygen saturation, they can tell when you need help before the device is returned.”" },
+      { label: "C", text: "“Let’s position your tablet for eye gaze during the ride and try it and a backup signal with the crew.”" },
+      { label: "D", text: "“Since the crew can watch your oxygen level throughout the trip, I’ll ask them to check you if the reading falls.”" },
       { label: "E", text: "“Take the letter board and let the transport team work out how you use it if a problem occurs.”" }
     ],
     answer: "C"
@@ -81088,10 +81088,10 @@ window.STEP1_QUESTIONS = [
     stem: "A 36-year-old woman with a lifelong intellectual disability is choosing between two medically reasonable procedures. She asked her sister to help her understand the options, and the team used plain-language materials and extra discussion time. In private the patient accurately describes the benefits, risks and alternatives, explains how the shorter recovery of one procedure fits her priorities, and consistently chooses it. She asks to bring her sister back to discuss the plan. Her sister prefers the other procedure and tells the surgeon, “She usually relies on me. I can't agree to the one she picked.” The patient has no court-appointed guardian. Which response by the surgeon is most appropriate?",
     options: [
       { label: "A", text: "“Because you asked your sister to help, we need her agreement before either operation can proceed.”" },
-      { label: "B", text: "“I'd like to hear your sister's concerns with your permission. You have explained your reasons, and the choice remains yours.”" },
+      { label: "B", text: "“I'd welcome your sister’s thoughts if you like. You’ve explained your choice, and it’s yours to make.”" },
       { label: "C", text: "“I'll ask the hospital to appoint someone independent to choose because you and your sister disagree.”" },
       { label: "D", text: "“Let's postpone the procedure until you persuade your sister that yours is the better choice.”" },
-      { label: "E", text: "“Your sister should leave now so that no one else influences the decision you already made.”" }
+      { label: "E", text: "“Your sister should wait outside while we finish. That way I can record your decision without anyone else influencing it.”" }
     ],
     answer: "B"
   },
@@ -81447,9 +81447,9 @@ window.STEP1_QUESTIONS = [
     stem: "At a new-patient visit, a physician asks a woman about alcohol and nonprescribed drugs. She puts down the intake form and says, “At my last clinic they saw my address and decided I must be using. Is that why you're asking me this?” This practice offers the same questions to every new adult patient. Which response by the physician is most appropriate?",
     options: [
       { label: "A", text: "“Could you tell me which substances you've tried? Then we can discuss whether the earlier clinic's questions were appropriate.”" },
-      { label: "B", text: "“I hear why that experience would make you wonder. We offer these questions to everyone because the answers can affect care. Would you like to talk about them today?”" },
-      { label: "C", text: "“I'll mark these questions as negative so that your record here won't cause you any problems.”" },
-      { label: "D", text: "“Since our forms are standardized, bias cannot have played a role. Would you mind completing the remaining questions?”" },
+      { label: "B", text: "“I understand why you'd ask after that experience. Everyone is offered these questions because the answers can affect care. Is it okay to continue?”" },
+      { label: "C", text: "“I'll mark these questions as negative today so you don't have to worry about an unanswered question being misread in your record.”" },
+      { label: "D", text: "“Since the questions are printed on everyone’s form, let’s finish this part first. Then we can talk about what happened at your other clinic.”" },
       { label: "E", text: "“You can skip the form. People with your concerns often prefer that I go straight to the physical exam.”" }
     ],
     answer: "B"
@@ -81832,7 +81832,7 @@ window.STEP1_QUESTIONS = [
       { label: "A", text: "“Children usually appreciate seeing their grandparents again later. Would you record just a short message for him today?”" },
       { label: "B", text: "“I can help your daughter make the decision since she knows her son best.”" },
       { label: "C", text: "“I'll let your daughter know cameras are inappropriate in hospice so this won't come up again.”" },
-      { label: "D", text: "“What would you like your grandson to remember? We can talk about whether a recording, another way of sharing, or simply time together feels right to you.”" },
+      { label: "D", text: "“What would you like him to remember? We can explore ways to share that, with or without a recording.”" },
       { label: "E", text: "“Why don't we make it now and let your daughter decide later whether anyone should see it?”" }
     ],
     answer: "D"
@@ -81957,7 +81957,7 @@ window.STEP1_QUESTIONS = [
     options: [
       { label: "A", text: "“Bring the booklet to your next appointment with the sections you don't understand marked. We can start there then.”" },
       { label: "B", text: "“I can write down which treatment I think is best, so you won't have to remember both alternatives.”" },
-      { label: "C", text: "“Let's take one option at a time. I'll pause while you write, and we can compare what you've put down with what I meant.”" },
+      { label: "C", text: "“Let's go one option at a time. While you take notes, we can check together what each one means.”" },
       { label: "D", text: "“Since the booklet already explains the options, let me tell you the new laboratory results while you copy its summary.”" },
       { label: "E", text: "“Would you prefer that I ask a family member to take notes next time so you can just listen today?”" }
     ],
@@ -82494,7 +82494,7 @@ window.STEP1_QUESTIONS = [
       { label: "B", text: "“How about we ask a counselor to speak with you separately so that your bedside visits can focus on your daughter?”" },
       { label: "C", text: "“I'm glad you can see that your daughter is doing well. Would another update about her weight be reassuring right now?”" },
       { label: "D", text: "“People may be worried they'll upset you by mentioning your son. Would it be easier to avoid talking about him here for a few days?”" },
-      { label: "E", text: "“You are their mother, and we can make room for both of them here. Would you like to tell me about your son and how you'd like us to speak about him?”" }
+      { label: "E", text: "“You're the mother of both children. Would you like to tell me about your son and how you'd like us to remember him here?”" }
     ],
     answer: "E"
   },
@@ -82539,7 +82539,7 @@ window.STEP1_QUESTIONS = [
     options: [
       { label: "A", text: "“Can your sister keep the used needles on a high shelf overnight and package them once the pharmacy opens?”" },
       { label: "B", text: "“Let's repeat the injection demonstration before deciding whether you're ready to manage this at home.”" },
-      { label: "C", text: "“Take this container home. Where could you keep it away from the child? Let's also choose a local site that accepts it when it's filled to the marked line.”" },
+      { label: "C", text: "“Take this container. Where could you keep it safely? Let’s choose a drop-off site for when needles reach the fill line.”" },
       { label: "D", text: "“Would you put each needle back into its wrapper, then bring the wrappers in a bag to your next appointment?”" },
       { label: "E", text: "“Would you skip tonight's injection and buy a container tomorrow, just until we know you can dispose of everything properly?”" }
     ],
@@ -83147,7 +83147,7 @@ window.STEP1_QUESTIONS = [
       { label: "B", text: "“Given how much your independence matters, I would avoid surgery. That is the clearest way to stay out of rehabilitation.”" },
       { label: "C", text: "“Let's go through the survival estimate once more and ask your family which option sounds best after they've heard the numbers.”" },
       { label: "D", text: "“Some patients get back home quickly. Would it help to talk to someone who recovered well after the same operation?”" },
-      { label: "E", text: "“We can compare how things might go with and without surgery, including help you might need and the chance of getting home. Then we can talk about which outcomes matter most to you.”" }
+      { label: "E", text: "“We can compare what getting home and caring for your dog might look like with each option. Which changes worry you most?”" }
     ],
     answer: "E"
   },
@@ -83648,7 +83648,7 @@ window.STEP1_QUESTIONS = [
     options: [
       { label: "A", text: "“I can ask your wife which conversations have been hardest at home so we can find a device that handles them.”" },
       { label: "B", text: "“Let’s find the keyboard you type on fastest. Being able to answer right away will help you keep up with her.”" },
-      { label: "C", text: "“Tell me about those moments with her. Would you like to choose some things to record in your own voice while speaking is still easy?”" },
+      { label: "C", text: "“Tell me what you'd like your daughter to hear. Would you like to record those words in your voice?”" },
       { label: "D", text: "“The device has several voices. We could ask your daughter to choose the one she likes best.”" }
     ],
     answer: "C"
@@ -83756,7 +83756,7 @@ window.STEP1_QUESTIONS = [
     options: [
       { label: "A", text: "“Camp may be easier next year. What other activities could you do together this summer?”" },
       { label: "B", text: "“Could the camp nurse take over every pouch change so your father can stay home?”" },
-      { label: "C", text: "“How about practicing a leak change together? You can show us what you can handle, and we can plan whom you’ll call if you need help.”" },
+      { label: "C", text: "“How about practicing a pouch change for a leak? Then we can plan who could help at camp.”" },
       { label: "D", text: "“Since you already empty the pouch, ask your father to let you handle the rest on your own at camp.”" },
       { label: "E", text: "“Would your father agree to attend the first half of camp and let you try the second half without him?”" }
     ],
@@ -83960,7 +83960,7 @@ window.STEP1_QUESTIONS = [
     options: [
       { label: "A", text: "“Ask her relative for the numerical rating to enter. Family members usually recognize exactly how much pain a loved one has.”" },
       { label: "B", text: "“Enter a high pain score whenever she resists care, then carry that score forward until she accepts turning.”" },
-      { label: "C", text: "“Her response to movement is important. Let's record that she couldn't rate it and use the same behavioral assessment at rest and during the next turn.”" },
+      { label: "C", text: "“Her grimace matters. Document that she couldn’t rate her pain. Use the same behavioral scale at rest and during turning.”" },
       { label: "D", text: "“Keep zero for the times she is quiet and record the turning episodes only as agitation.”" },
       { label: "E", text: "“Wait until she can answer consistently. For now we should rely on her heart rate to tell us whether she is hurting.”" }
     ],
@@ -84425,7 +84425,7 @@ window.STEP1_QUESTIONS = [
       { label: "A", text: "“Before we go further, would you like to revisit his donation decision so you don’t have to worry about that deadline?”" },
       { label: "B", text: "“Different organs can be recovered over different time intervals. I can ask the coordinator to explain those intervals to you again.”" },
       { label: "C", text: "“I can ask our chaplain to be with you during the wait and help you prepare for how uncertain the timing can feel.”" },
-      { label: "D", text: "“Our team will keep caring for him and treating any discomfort. If the organs can no longer be recovered as planned, you can still be with him as his illness takes its course.”" },
+      { label: "D", text: "“Our team will keep him comfortable, and you can stay with him, even if donation is no longer possible.”" },
       { label: "E", text: "“Tell me again what outcomes he valued most so we can decide what to do if he lives longer than expected.”" }
     ],
     answer: "D"
@@ -84486,7 +84486,7 @@ window.STEP1_QUESTIONS = [
     options: [
       { label: "A", text: "“Because the blood is yours, the transfusion refusal already allows us to return it with either setup.”" },
       { label: "B", text: "“I can ask someone from your congregation which setup is approved and use that as our order.”" },
-      { label: "C", text: "“Let’s go through how each setup handles your blood, identify what you would accept, and document that choice with the surgical team.”" },
+      { label: "C", text: "“Let’s look at both circuits and record which, if either, you would accept for surgery.”" },
       { label: "D", text: "“The safest way to respect your refusal is to mark all forms of blood recovery as declined.”" },
       { label: "E", text: "“We can leave the choice to the surgeons once they see how much bleeding there is.”" }
     ],
@@ -84882,7 +84882,7 @@ window.STEP1_QUESTIONS = [
     stem: "After an unexplained stillbirth, a woman and her partner meet with the physician. They would like to know whether another pregnancy could be affected. After hearing what a full autopsy involves, both say firmly that they do not consent to incisions on their baby's body. They do consent to examination of the placenta and ask if pictures of the baby's organs could help. The hospital offers postmortem imaging through its perinatal pathology service. What is the best response?",
     options: [
       { label: "A", text: "“Imaging is usually enough to predict the risk in another pregnancy, so we can give you a definite answer without an autopsy.”" },
-      { label: "B", text: "“Let’s ask the pathology team what placental examination and imaging can tell us, and what they may miss. We will respect the limit you have set.”" },
+      { label: "B", text: "“Let’s discuss what imaging and placental examination can tell us without incisions, including which questions might remain unanswered.”" },
       { label: "C", text: "“May I ask you to leave the full autopsy consent open until we receive the placenta results?”" },
       { label: "D", text: "“The placenta can be examined. I suggest we wait until you are considering another pregnancy to talk about imaging.”" }
     ],
@@ -85021,10 +85021,10 @@ window.STEP1_QUESTIONS = [
     disciplines: ["behavioral-sciences"],
     stem: "A 48-year-old hospital custodian works nights. At his visit, a clinician sees that nearly all the high home blood pressure values are marked “morning,” while the “evening” values are lower. The patient says the pattern reverses on his days off. He has brought his monitor, whose readings agree with the clinic device. The physician starts to describe a change in the timing of his medication, but the patient says, “I put them in the boxes you gave me. I’m not sure we call the same thing morning.” What is the most appropriate next response?",
     options: [
-      { label: "A", text: "“Could you show me two actual days, including when you slept, took the pill and checked the pressure? Then we can decide how to label the readings.”" },
+      { label: "A", text: "“Could we walk through a workday and a day off together, including sleep, pills and pressure checks, before relabeling the readings?”" },
       { label: "B", text: "“Do you think taking your pill in the evening would prevent the high values at the end of your shift?”" },
       { label: "C", text: "“I’ll interpret morning as the first reading after you wake up. Is that a reasonable definition for your next log?”" },
-      { label: "D", text: "“The numbers on days off probably best represent your usual pressure. Could we use just those to choose a dose time?”" }
+      { label: "D", text: "“The days off follow a more familiar schedule. Could we use those readings to choose a dose time and set the workdays aside for now?”" }
     ],
     answer: "A"
   },
@@ -85241,7 +85241,7 @@ window.STEP1_QUESTIONS = [
     stem: "After radiation to a painful pelvic metastasis from lung cancer, a man reports that he can again walk to the store. He has a separate appointment to discuss treatment for multiple liver and lung lesions. At today's visit he says, “It worked better than anyone expected. I canceled that appointment because the pain is gone.” He understands that the radiation was aimed at the pelvis. He has previously said that he wants to consider treatment elsewhere if it could help him remain independent. Which initial response best helps him make this decision?",
     options: [
       { label: "A", text: "“Being able to walk again is wonderful. We can wait for pain elsewhere before deciding whether another appointment would be useful.”" },
-      { label: "B", text: "“Being able to walk again matters. The radiation treated the painful spot in your pelvis. What does knowing that it didn’t treat the other spots mean for the visit you canceled?”" },
+      { label: "B", text: "“Being able to walk again matters. Pain relief doesn’t tell us how the other spots are doing. What does that mean for your visit?”" },
       { label: "C", text: "“Getting to the store was your goal. Would you like me to cancel the rest of your cancer appointments while you’re doing well?”" },
       { label: "D", text: "“You’ve seen the benefit of radiation. I’ll ask the team to schedule radiation to the other spots so you can keep walking.”" }
     ],
@@ -85271,7 +85271,7 @@ window.STEP1_QUESTIONS = [
     options: [
       { label: "A", text: "“A positive receptor result usually helps us select treatment, so you should focus on that benefit while we schedule your next visit.”" },
       { label: "B", text: "“Because only the breast was biopsied, we can reassure you today that the cancer is confined to the breast.”" },
-      { label: "C", text: "“Both results came from the same breast sample. This one tells us the cells have a receptor that can guide treatment. It does not test whether the cancer is anywhere else.”" },
+      { label: "C", text: "“Both results use the same breast sample. This receptor test guides treatment. It doesn’t tell us whether the cancer has spread.”" },
       { label: "D", text: "“The laboratory will put all the findings together eventually. Let’s avoid interpreting any individual entry until then.”" }
     ],
     answer: "C"
@@ -85425,8 +85425,8 @@ window.STEP1_QUESTIONS = [
     disciplines: ["behavioral-sciences"],
     stem: "A pregnant patient chooses cell-free DNA screening for the common autosomal trisomies after counseling. She wants to read her results in the patient portal but does not want to learn the fetal sex. Her partner would like to know and asks the physician to tell him separately. The laboratory order has an optional field for reporting fetal sex, separate from the chosen autosomal screen. The patient says, “I didn't realize it could show up in the report I open at home.” Which response is most appropriate?",
     options: [
-      { label: "A", text: "“Before I place the order, let’s review the option to leave fetal sex off your report. We can also discuss what, if anything, you want shared with your partner.”" },
-      { label: "B", text: "“I can leave it in the report and ask your partner to read it first and summarize the trisomy results for you.”" },
+      { label: "A", text: "“Before ordering, let's review how to omit fetal sex from your report. What, if anything, may I share with your partner?”" },
+      { label: "B", text: "“I can keep fetal sex in the report and have your partner check it first, so he can pass along just the trisomy results.”" },
       { label: "C", text: "“I can order all the fields now and decide which parts to discuss after the report appears.”" },
       { label: "D", text: "“If you prefer not to know fetal sex, the safest choice is to defer the screen for all three trisomies.”" }
     ],
@@ -86306,7 +86306,7 @@ window.STEP1_QUESTIONS = [
     stem: "A patient who uses a power wheelchair is scheduled for an infusion whose dose requires a current measured body weight. She cannot safely stand and asks to stay in her chair. A calibrated roll-on scale is available. Earlier today the rehabilitation team weighed her empty chair with its usual cushion and battery. A detachable shopping bag has since been added. Which response is most appropriate?",
     options: [
       { label: "A", text: "“Could we ask a family member to recall your last weight and use that for today’s dose?”" },
-      { label: "B", text: "“Could we remove the bag and weigh you on the roll-on scale, then subtract the weight of your chair from this morning?”" },
+      { label: "B", text: "“Could we remove the bag, weigh you on the roll-on scale, and subtract this morning’s empty-chair weight?”" },
       { label: "C", text: "“Could we use the manufacturer’s weight for this model and leave your chair exactly as it is?”" },
       { label: "D", text: "“Would you be comfortable postponing the infusion until you can transfer onto a standard scale?”" }
     ],
@@ -86424,7 +86424,7 @@ window.STEP1_QUESTIONS = [
     disciplines: ["behavioral-sciences"],
     stem: "A woman who had surgery for an oral tumor takes a medicine that comes as an orally disintegrating tablet. Her condition has been stable. A pharmacy message asks the physician to approve an immediate switch to an intact tablet at the same dose because her insurance no longer covers the current form. The woman is present for a routine visit. She brings the unopened letter that announced the change and says, “The pharmacy told me these contain the same medicine. I want to do what costs less, but I had trouble with pills right after my operation.” The chart does not document which textures she currently tolerates. She has several days of the existing prescription left. The pharmacy can discuss alternatives with the office that afternoon. Which response by the physician is most appropriate?",
     options: [
-      { label: "A", text: "“Can you tell me how you take the current tablet and which pills you can swallow now? We can use that information when we call the pharmacist about covered options.”" },
+      { label: "A", text: "“Can you show me how you take your medicine and tell me which tablets you can swallow? Then we’ll call the pharmacist about cost.”" },
       { label: "B", text: "“Could you ask the pharmacist to show you how to crush the lower-cost tablet? That would let us make the switch today.”" },
       { label: "C", text: "“Let’s agree on the covered tablet today and check in after a few doses to see whether the swallowing problem comes back.”" },
       { label: "D", text: "“Would you like me to request an exception to keep the disintegrating form? We can work out what other tablets you can take after the insurer responds.”" }
@@ -86561,8 +86561,8 @@ window.STEP1_QUESTIONS = [
     disciplines: ["behavioral-sciences"],
     stem: "An 81-year-old man reports several episodes of blood mixed with his stool. A test also shows new iron-deficiency anemia. A year ago, after discussing his health and preferences with his physician, he decided to stop routine colorectal cancer screening. He says, “My last doctor and I already agreed I was done with these tests. It feels like nobody here read what we decided.” He has no unstable vital signs or ongoing heavy bleeding. He has not yet discussed what information he would want about the bleeding or how he feels about possible evaluations. Which response would best address his concern?",
     options: [
-      { label: "A", text: "“Because the bleeding is new, I’ll arrange a colonoscopy today. You can cancel it after reading about the procedure.”" },
-      { label: "B", text: "“I see that you chose to stop routine screening. The bleeding raises a different question about its cause. Could we talk about what you would want to know and how you feel about evaluating it?”" },
+      { label: "A", text: "“Because you're now bleeding, I’ll book a colonoscopy and send the details home. You can cancel if you decide you would prefer another approach.”" },
+      { label: "B", text: "“I see your decision about screening. The bleeding raises a new question. What would you want to learn about its cause?”" },
       { label: "C", text: "“Should we repeat the screening questionnaire? It will tell us whether your age and health still make you eligible for a colonoscopy.”" },
       { label: "D", text: "“Since your earlier choice is documented, I’ll leave the decision in place and we can discuss the anemia if it gets worse.”" }
     ],
@@ -86784,7 +86784,7 @@ window.STEP1_QUESTIONS = [
     stem: "A woman recovering from a left hemispheric stroke cannot reliably name the relatives who visit. With a board containing pictures and words, she makes consistent choices about meals and visitors. During a family meeting her son says, “My mother looks at me, but she can't say my name. I think she doesn't know me anymore.” He begins to cry. The patient turns toward him and reaches for the board. A nurse starts to take it away to make room on the table. The son says that he has stopped bringing family photographs because asking her to name the people seemed to upset them both. The patient had used that same board earlier in the meeting to indicate that she wanted her son to stay. Which response best addresses his concern while including the patient in the conversation?",
     options: [
       { label: "A", text: "“Could you give me a moment to see whether she can name you when no one else is in the room?”" },
-      { label: "B", text: "“How upsetting that must be. Saying a name can be hard after a stroke. Let's leave the board with her and see how she'd like to respond to you.”" },
+      { label: "B", text: "“How upsetting. Difficulty saying your name can follow a stroke. Let’s keep her board here so she can answer you.”" },
       { label: "C", text: "“I can refer you to our family group so you can hear how other people adjust when a parent no longer recognizes them.”" },
       { label: "D", text: "“Try repeating your name whenever you visit. When she can repeat it back, you'll know she recognizes you.”" },
       { label: "E", text: "“Would you like me to ask the speech therapist to come back another day and assess her naming before we discuss this further?”" }
@@ -87022,7 +87022,7 @@ window.STEP1_QUESTIONS = [
     stem: "A patient arrives for outpatient upper endoscopy with planned sedation. He has already completed the preparation and taken a day off work. Before any sedative is given he says, “My brother was going to take me home, but he had to go to work. I don't want to waste the appointment. I can call a cab and get myself upstairs.” The center requires a responsible adult after this type of sedation and has a program that sometimes arranges trained escorts. The schedule also permits discussion with the endoscopist about other approaches if appropriate. The patient has no urgent indication for the procedure. He says he has not been able to reach anyone else and is worried that rescheduling will cost another day's wages. Which response is most appropriate?",
     options: [
       { label: "A", text: "“Could you sign a note that you understand the risks of going home alone? Then we can keep the original plan.”" },
-      { label: "B", text: "“Let’s check whether the center can arrange an escort or whether another approach would work for you. The sedative can affect you after the procedure, so we need a workable plan first.”" },
+      { label: "B", text: "“Let’s check on an escort before giving the sedative. If none is available, we can discuss other options with the endoscopist.”" },
       { label: "C", text: "“We can give the sedative now and see whether your brother or a trained escort is available when you wake up.”" },
       { label: "D", text: "“You have already prepared, so I’ll let the cab driver know to wait until you are inside your building.”" }
     ],
@@ -87331,8 +87331,8 @@ window.STEP1_QUESTIONS = [
     options: [
       { label: "A", text: "“Because you usually want reports immediately, I'll summarize the important changes now and explain the details on Monday.”" },
       { label: "B", text: "“I can give your sister the complete report today so she can decide what you should hear before the wedding.”" },
-      { label: "C", text: "“I'll arrange to speak Monday. There is no decision you need to make before then. Is that how you'd like to handle it, and whom would you like there?”" },
-      { label: "D", text: "“Let's wait until your sister and you agree on whether postponing the discussion will ease your anxiety.”" }
+      { label: "C", text: "“I’ll arrange a Monday visit. Waiting until then won’t change your options. Would you like your sister there or a private visit?”" },
+      { label: "D", text: "“Let's give you and your sister a little time to agree on when you'd both be comfortable hearing the results.”" }
     ],
     answer: "C"
   },
@@ -87944,7 +87944,7 @@ window.STEP1_QUESTIONS = [
     options: [
       { label: "A", text: "“A benign result means the cardiomyopathy in your relatives was unrelated to inheritance, so your son no longer needs a family history review.”" },
       { label: "B", text: "“Because the laboratory once called it uncertain, we should continue treating this change as the family's cause until someone becomes ill.”" },
-      { label: "C", text: "“I hear how much worry this caused. New evidence indicates this particular change is benign. Let's review your family's history separately before changing what we recommend for either of you.”" },
+      { label: "C", text: "“I hear how worried you’ve been. New evidence shows this variant is benign. Your family history still matters. Let’s review follow-up together.”" },
       { label: "D", text: "“The older report was based on different information. Before discussing what this means, let's wait for the laboratory to retest your son's DNA for the benign variant.”" }
     ],
     answer: "C"
@@ -87999,13 +87999,13 @@ window.STEP1_QUESTIONS = [
     system: "social-sciences",
     competency: "communication",
     disciplines: ["behavioral-sciences"],
-    stem: "A man with type 1 diabetes has been evacuated to a shelter. He has his usual insulin pens but no private refrigerator, and the shelter's common refrigerator cannot be accessed overnight. He has been skipping evening insulin to make his refrigerated supply last. The pens were transported indoors without freezing or direct heat. He knows his prescribed doses and has glucose-monitoring supplies. The pharmacist identifies the exact in-use pen and confirms that its label permits storage at the measured shelter temperature for four weeks. It was first removed from refrigeration five days ago. The shelter can provide a secure individual lockbox that he can open at any hour. He asks, “Do I have to choose between missing insulin and leaving it where it will spoil?” Which response is most appropriate?",
+    stem: "A man with type 1 diabetes has been evacuated to a shelter. He has his usual insulin pens but no private refrigerator, and the shelter's common refrigerator cannot be accessed overnight. He has missed evening doses because he believes his opened pen must stay in the locked refrigerator overnight. The pens were transported indoors without freezing or direct heat. He knows his prescribed doses and has glucose-monitoring supplies. The pharmacist identifies the exact in-use pen and confirms that its label permits storage at the measured shelter temperature for four weeks. It was first removed from refrigeration five days ago. The shelter can provide a secure individual lockbox that he can open at any hour. He asks, “Do I have to choose between missing insulin and leaving it where it will spoil?” Which response is most appropriate?",
     options: [
       { label: "A", text: "“Could staff deliver the refrigerated pen each night? We can rely on that arrangement until a daytime visit is possible.”" },
       { label: "B", text: "“Keep all the pens in the locked refrigerator. We can consolidate injections into the hours when shelter staff can open it.”" },
-      { label: "C", text: "“Since the pens were indoors, you can use every pen until its printed expiration date regardless of when it came out of the refrigerator.”" },
+      { label: "C", text: "“Since the pens have stayed indoors and have never frozen, you can keep using each one until the expiration date on its label, even outside the refrigerator.”" },
       { label: "D", text: "“Use smaller evening doses for now. We can review the exact storage requirements when you're back home.”" },
-      { label: "E", text: "“Your in-use pen can be kept at the temperature here for the rest of its labeled interval. Would the lockbox work for tonight and future doses? We can mark the replacement date and plan how to store your reserve.”" }
+      { label: "E", text: "“Your opened pen can stay in the lockbox another 23 days. Let’s check your blood sugar now and go over which doses you missed.”" }
     ],
     answer: "E"
   },
@@ -88223,10 +88223,10 @@ window.STEP1_QUESTIONS = [
     disciplines: ["behavioral-sciences"],
     stem: "An older patient has a brain MRI for unilateral hearing loss. It incidentally shows a small chronic infarct, absent from an MRI obtained 3 years ago. The radiologist can say that it is old but cannot determine when during those 3 years it occurred. There is no acute lesion and the patient's neurologic examination is unchanged. After hearing the result, the patient recalls a brief dizzy spell at a family wedding 18 months earlier. “I didn't call anyone because I didn't want to interrupt the wedding. Was that the day I had the stroke? I keep thinking I should have known.” The record contains no examination or imaging from the episode. The clinician plans to review vascular risk factors and the history in greater detail. Which response best addresses the patient's question?",
     options: [
-      { label: "A", text: "“Because the earlier scan was normal, the dizzy spell was probably the warning you missed. Let's focus on prevention now.”" },
-      { label: "B", text: "“Dizziness is common, so we can confidently separate the wedding episode from this finding.”" },
-      { label: "C", text: "“I hear that you're worried you missed something. The scans place it within the last three years, but they can't tell us whether it happened that day. We can go through what you felt and discuss how to lower your risk now.”" },
-      { label: "D", text: "“The scan has already told us everything we can learn about it, so it may be easier not to revisit that day.”" }
+      { label: "A", text: "“Because the earlier scan was normal and the date fits, I think the dizzy spell was probably the warning. Let’s talk about preventing another stroke.”" },
+      { label: "B", text: "“Dizziness has so many causes that I'd treat the wedding spell as unrelated. We can focus on the stroke risk the scan uncovered.”" },
+      { label: "C", text: "“I understand why you’re worried. Neither scan can date the infarct to that day. Let’s review the spell and ways to lower your risk.”" },
+      { label: "D", text: "“The scans have already given us the information we need. Would it help to focus on prevention instead of going back over that day?”" }
     ],
     answer: "C"
   },
@@ -88279,12 +88279,12 @@ window.STEP1_QUESTIONS = [
     system: "social-sciences",
     competency: "communication",
     disciplines: ["behavioral-sciences"],
-    stem: "A man opens his clinical note and finds “SOB while walking to bus stop.” He returns visibly angry and says, “I told you I was out of breath. I didn't insult you. Why did you put something like that in my chart?” The clinician used the abbreviation to mean shortness of breath. The note was written for a busy handoff, and the clinician recognizes that the same letters read differently in ordinary conversation. The patient says he has otherwise found the portal helpful and wants to continue using it. The clinician can clarify the wording for the patient and the next person reading the note. Which reply would best address what happened?",
+    stem: "A man opens his clinical note and finds “SOB while walking to bus stop.” He returns visibly angry and says, “I told you I was out of breath. Why did you call me that in my chart?” The clinician used the abbreviation to mean shortness of breath. The note was written for a busy handoff, and the clinician recognizes that the same letters read differently in ordinary conversation. The patient says he has otherwise found the portal helpful and wants to continue using it. The clinician can clarify the wording for the patient and the next person reading the note. Which reply would best address what happened?",
     options: [
-      { label: "A", text: "“I can turn off the note notification so you won't run across similar shorthand in future.”" },
-      { label: "B", text: "“I meant shortness of breath. I can see why it read as an insult, and I’m sorry I wrote it that way. I’ll spell it out. Does the description of when you get breathless sound right?”" },
-      { label: "C", text: "“It’s standard medical shorthand, so your next clinician will know I was describing a symptom.”" },
-      { label: "D", text: "“Would you like a copy of the hospital’s abbreviation list so you can look up the terms we use?”" }
+      { label: "A", text: "“I can turn off the notification that opens visit notes so you can still use the portal to check your results.”" },
+      { label: "B", text: "“I meant shortness of breath. I’m sorry it read that way. I’ll spell it out. Was the description accurate?”" },
+      { label: "C", text: "“It’s standard shorthand for shortness of breath. In a medical handoff, other clinicians will understand the abbreviation as I intended.”" },
+      { label: "D", text: "“Would it help if I printed our list of common abbreviations so you have it beside you when you read your notes?”" }
     ],
     answer: "B"
   },
@@ -88619,7 +88619,7 @@ window.STEP1_QUESTIONS = [
       { label: "B", text: "“Because someone in the family reacted to an injection, we'll list this vaccine as an allergy until he can have skin testing.”" },
       { label: "C", text: "“He recovered quickly, so there is no need to put the event in his chart. We can give the next dose in the usual standing line.”" },
       { label: "D", text: "“His symptoms may recur, so switch vaccine brands and give an antihistamine before the next dose.”" },
-      { label: "E", text: "“Seeing him collapse was frightening. His slow pulse and rapid recovery fit a faint. Let's record exactly what happened and plan his next dose lying down, with time for observation.”" }
+      { label: "E", text: "“That was frightening. His slow pulse and quick recovery fit a faint. Let’s document it and give his next dose lying down, with observation afterward.”" }
     ],
     answer: "E"
   },
@@ -89069,11 +89069,11 @@ window.STEP1_QUESTIONS = [
     disciplines: ["behavioral-sciences"],
     stem: "A woman contacts a fertility clinic several months after her wife dies. They created embryos together using her wife's oocytes and donor sperm. She says, “We talked about raising a child, and I want to carry one of our embryos now.” She asks the clinician to schedule a transfer. Both signed storage documents years ago, but neither the available chart summary nor the surviving partner identifies what they selected for use after death. The embryos remain safely stored, and there is time to obtain the original forms. Her wife received fertility treatment at a different office within the same network. The clinician has not previously met the patient and does not know whether the couple discussed this particular situation. Which response best supports her while respecting both partners' reproductive choices?",
     options: [
-      { label: "A", text: "“Because you both signed the storage agreement, we can begin preparing for transfer now and verify the selections before implantation.”" },
-      { label: "B", text: "“Children were part of your shared plans, so your account is enough for me to promise that you can use the embryos.”" },
-      { label: "C", text: "“Let's ask the person who handled your wife's estate to decide; that is the quickest way to find out what the clinic should do.”" },
-      { label: "D", text: "“Several months may be too soon to know how you feel. We should postpone even reviewing the paperwork until you have finished grieving.”" },
-      { label: "E", text: "“Tell me what you and your wife discussed. Let's review the original forms together so we can understand her wishes and talk about what choices are open to you.”" }
+      { label: "A", text: "“Because you both signed the storage agreement, we can begin preparing for transfer now and verify the selections before transfer.”" },
+      { label: "B", text: "“Children were part of the future you planned together. I think we can take that conversation as her permission to proceed with a transfer.”" },
+      { label: "C", text: "“Let's ask the person handling your wife's estate to decide whether we can proceed, since that person can speak for her now.”" },
+      { label: "D", text: "“Several months have passed, but arranging a transfer is a major step. Would you wait until our next visit before we look at the paperwork?”" },
+      { label: "E", text: "“Tell me what you discussed together. Let's review the original consent forms before deciding what options are open to you.”" }
     ],
     answer: "E"
   },
@@ -89891,7 +89891,7 @@ window.STEP1_QUESTIONS = [
     stem: "A man with a pacemaker dies in the intensive care unit. His physician has examined him and confirmed death after permanent cessation of circulation. His daughter was present. She points to small regular spikes on the bedside screen and says, “I saw those marks even after you told me Dad died. Did we stop too soon?” Which response is most appropriate?",
     options: [
       { label: "A", text: "“I can ask the company to check the battery before we discuss whether your father died.”" },
-      { label: "B", text: "“I see why that troubled you. His pacemaker could still send signals after his heart stopped pumping blood. We can go over what we checked together.”" },
+      { label: "B", text: "“I understand. His pacemaker could still signal after circulation stopped. Would you like to review what we checked?”" },
       { label: "C", text: "“It is common to question a loss. Which family member would you like us to call first?”" },
       { label: "D", text: "“The spikes tell us his heart was still pumping a little. They do not tell us how awake he was.”" },
       { label: "E", text: "“Those marks are part of the hospital monitor's test cycle. We can switch off the screen now.”" }
@@ -90061,8 +90061,8 @@ window.STEP1_QUESTIONS = [
       { label: "A", text: "“Cancer starts when cells grow abnormally. Your mother can explain the rest once she is feeling stronger.”" },
       { label: "B", text: "“Do you remember exactly what you said? Then we can work out why the two events happened together.”" },
       { label: "C", text: "“It sounds like you love your mother. Let's make a plan for being especially helpful at home.”" },
-      { label: "D", text: "“Let's ask your mother whether she forgives you for the argument.”" },
-      { label: "E", text: "“You didn't make your mom sick by yelling. Nothing you said caused her cancer. What else have you been wondering about?”" }
+      { label: "D", text: "“Let's ask your mother if she forgives you for yelling. Would you like to tell her how you feel about it now?”" },
+      { label: "E", text: "“You didn't make your mom sick by yelling. What else have you wondered about since she got sick?”" }
     ],
     answer: "E"
   },
@@ -90334,9 +90334,9 @@ window.STEP1_QUESTIONS = [
     stem: "A woman whose bladder was removed has an ileal conduit. She calls the clinic with new flank discomfort. At a visit yesterday she was handed instructions for a midstream urine sample. She emptied urine from her overnight drainage bag into the cup. The laboratory reported mixed organisms. She says, “They told me I did it wrong. I have a stoma. How else was I supposed to do it?” Which response is most appropriate?",
     options: [
       { label: "A", text: "“Could you bring the overnight bag in as well? Two samples collected from the same bag will tell us whether the mixed growth is significant.”" },
-      { label: "B", text: "“Let's repeat the instructions together. If you stop the flow halfway through emptying your bag, the second half should be a midstream sample.”" },
+      { label: "B", text: "“Let's have you collect from the bag again after emptying the first part of the stream, as you would for a midstream sample.”" },
       { label: "C", text: "“Mixed growth is common with a conduit. Keep a record of the discomfort for your next scheduled visit.”" },
-      { label: "D", text: "“The usual instructions didn't fit your anatomy. Let's assess the flank pain today and arrange for someone familiar with your stoma to collect a fresh sample with you.”" },
+      { label: "D", text: "“Those instructions didn’t fit your stoma. Let’s assess the flank pain today and have the ostomy nurse help collect fresh urine.”" },
       { label: "E", text: "“Would you call the laboratory to find a collection method they will accept and then call us back with the result?”" }
     ],
     answer: "D"
@@ -90478,7 +90478,7 @@ window.STEP1_QUESTIONS = [
       { label: "B", text: "“Could your mother call you during future fire drills? A family check-in might avoid any need to alter the apartment.”" },
       { label: "C", text: "“Let's ask the building manager to give you the dates of future drills so you can plan to be awake.”" },
       { label: "D", text: "“Shall we start with communication training for emergency conversations with firefighters and work on the nighttime alarm later?”" },
-      { label: "E", text: "“You want a warning that will wake you. We can look at an alarm with a bed shaker and a flashing signal and discuss what would work in your apartment.”" }
+      { label: "E", text: "“You want an alarm that wakes you. Would a bed shaker with a flashing light work in your apartment?”" }
     ],
     answer: "E"
   },
@@ -90658,7 +90658,7 @@ window.STEP1_QUESTIONS = [
       { label: "B", text: "“Let's record both products as active. A clinician can remove one at the next visit.”" },
       { label: "C", text: "“Since the patient recalls the name, let us use its closest English spelling and continue the list.”" },
       { label: "D", text: "“The tablet is not urgent, so we can omit it from the history and review the other medicines.”" },
-      { label: "E", text: "“Would you show us the package photo so we can check the name and ingredient together? I'll mark it as unconfirmed until we verify it.”" }
+      { label: "E", text: "“Would you show us the package photo? Let’s leave the entry unconfirmed until we check the ingredient together.”" }
     ],
     answer: "E"
   },
@@ -91168,11 +91168,11 @@ window.STEP1_QUESTIONS = [
     disciplines: ["behavioral-sciences", "genetics"],
     stem: "Several years ago a woman underwent sequencing for an inherited muscle disease. She chose to have the laboratory analyze only genes related to her weakness. The report explicitly states that unrelated cancer-risk genes were not analyzed. After her sister's diagnosis of ovarian cancer, she asks whether the old report means she has already tested negative for inherited cancer risk. She says, “I didn't want to go into that before, but I do now.” Which response is most appropriate?",
     options: [
-      { label: "A", text: "“Because you declined those results originally, the decision is binding unless the laboratory contacts you first.”" },
-      { label: "B", text: "“Cancer-risk genes weren't examined then, so we don't have a result for them. Let's review your sister's history and discuss what testing could answer your question now.”" },
-      { label: "C", text: "“Having your genome sequenced means that no reported cancer variant is equivalent to a negative cancer-risk test.”" },
-      { label: "D", text: "“Since your sister has cancer, you can assume you carry an inherited cancer variant until your old report is amended.”" },
-      { label: "E", text: "“The absence of an amended report means the laboratory has continued to check those genes and found no concerning changes.”" }
+      { label: "A", text: "“Because you signed the original form declining those results, we'd need to wait for the laboratory to reopen the consent process.”" },
+      { label: "B", text: "“Cancer-risk genes weren’t examined in your earlier test. Let’s review your sister’s history and what new testing could tell you now.”" },
+      { label: "C", text: "“Having your DNA sequenced makes a negative cancer result likely, even if the laboratory only reported findings about your muscle condition.”" },
+      { label: "D", text: "“Since your sister has ovarian cancer, I’d consider you a carrier while we wait for an updated report on those genes.”" },
+      { label: "E", text: "“The original laboratory would have sent an amended report if it found a concerning cancer variant, so I'd take some reassurance from that.”" }
     ],
     answer: "B"
   },
@@ -91458,11 +91458,11 @@ window.STEP1_QUESTIONS = [
     disciplines: ["behavioral-sciences", "pharmacology"],
     stem: "A woman with persistent asthma says, “Every time I stop my daily inhaler, the wheeze comes back after a while. I don't crave it or take more than prescribed, but doesn't that mean I'm addicted?” She is referring to her inhaled corticosteroid. She would like to use as little medication as she can safely use. Which response is most appropriate?",
     options: [
-      { label: "A", text: "“Any symptoms after stopping a drug prove physical addiction. We should record that diagnosis before discussing dosing.”" },
-      { label: "B", text: "“Because you use the inhaler as prescribed, we can leave your concern for a future visit after checking your technique.”" },
-      { label: "C", text: "“If your symptoms improve on the inhaler, you should assume the asthma is cured and stop it whenever you wish.”" },
-      { label: "D", text: "“The wheeze really does return. This medicine controls airway inflammation, and symptoms can come back when that protection fades. Let's discuss the lowest treatment that keeps you well.”" },
-      { label: "E", text: "“You should take extra doses whenever you worry about becoming dependent, even if your asthma plan doesn't call for them.”" }
+      { label: "A", text: "“A return of symptoms can make it feel as though you need the medicine. Should we put dependence on your problem list?”" },
+      { label: "B", text: "“Before we discuss what happens when you stop it, could you show me how you use the inhaler each morning?”" },
+      { label: "C", text: "“If you feel well while using the inhaler, perhaps the asthma has settled. Would you like to stop until the wheeze returns?”" },
+      { label: "D", text: "“The wheeze returns as airway inflammation comes back. That’s different from addiction. Let’s discuss the lowest dose that keeps you well.”" },
+      { label: "E", text: "“Would taking an extra dose on days you worry about the wheeze make you feel more comfortable staying on the inhaler?”" }
     ],
     answer: "D"
   },
@@ -91727,7 +91727,7 @@ window.STEP1_QUESTIONS = [
       { label: "B", text: "“Could your brother decide what your father needs most? That might spare you the burden of making this decision.”" },
       { label: "C", text: "“Family meetings are for resolving conflict. Let's make forgiveness the goal so everyone understands what the meeting is for.”" },
       { label: "D", text: "“If you aren't ready to see him, it may be best to set aside what you hoped to tell him until after his death.”" },
-      { label: "E", text: "“You want him to know you care, and you also want to feel safe. Would it help to talk about what kind of contact, if any, would feel right to you?”" }
+      { label: "E", text: "“You want him to know you care, and you’re afraid of seeing him. What contact, if any, would feel right to you?”" }
     ],
     answer: "E"
   },

@@ -292801,49 +292801,49 @@
     {
       "id": "q5041",
       "status": "approved",
-      "questionHash": "6d80acf03dbd25a14c93a6c4dfe1fe80e05247c9fa41018d7f80814270917667",
-      "text": "An unresolved ABO discrepancy precludes choosing a type-specific red-cell unit from the conflicting results. Emergency-release red cells permit immediate resuscitation while the team verifies identity and obtains a new sample.\n\nWhy A is correct: The patient needs blood now. Requesting emergency-release group O cells addresses that need while independently recollecting a correctly identified specimen allows the blood bank to resolve the discrepancy before switching to type-specific units.\n\nWhy B is not correct: Repeating an assay on the same tube can confirm what is in the tube, but cannot establish that it came from this patient. Selecting A red cells could cause an incompatible transfusion.\n\nWhy C is not correct: A previous result is valuable evidence of a discrepancy, but neither record can safely establish the current recipient's group by itself.\n\nWhy D is not correct: Recollection is necessary but need not delay emergency red-cell support in life-threatening hemorrhage. The two actions can proceed in parallel.",
+      "questionHash": "aa170e8ff16bd995ed892b91de1a95d84bc2e9773f9275fcddb4b0267c4138f9",
+      "text": "When two blood types conflict during life-threatening hemorrhage, the team can obtain emergency-release red cells and investigate the discrepancy at the same time. Assigning each task to a named person makes responsibility clear.\n\nWhy A is correct: The team leader gives each nurse a specific job. Alex can collect the released units immediately while Sam independently identifies the patient and obtains a fresh specimen before transfusion. The laboratory can investigate the discrepancy without holding up emergency blood delivery.\n\nWhy B is not correct: Repeating the test on the admission tube may confirm its contents. It cannot establish whose blood was originally drawn, and neither nurse is assigned to obtain an independently identified specimen.\n\nWhy C is not correct: The first collector’s recollection may help the investigation. It does not replace confirming the patient's identity at the bedside and collecting a new specimen.\n\nWhy D is not correct: This instruction makes delivery of already released emergency blood depend on the new result. The second nurse can collect the specimen while the first brings the units.",
       "parts": {
-        "point": "An unresolved ABO discrepancy precludes choosing a type-specific red-cell unit from the conflicting results. Emergency-release red cells permit immediate resuscitation while the team verifies identity and obtains a new sample.",
-        "right": "The patient needs blood now. Requesting emergency-release group O cells addresses that need while independently recollecting a correctly identified specimen allows the blood bank to resolve the discrepancy before switching to type-specific units.",
+        "point": "When two blood types conflict during life-threatening hemorrhage, the team can obtain emergency-release red cells and investigate the discrepancy at the same time. Assigning each task to a named person makes responsibility clear.",
+        "right": "The team leader gives each nurse a specific job. Alex can collect the released units immediately while Sam independently identifies the patient and obtains a fresh specimen before transfusion. The laboratory can investigate the discrepancy without holding up emergency blood delivery.",
         "wrong": {
-          "B": "Repeating an assay on the same tube can confirm what is in the tube, but cannot establish that it came from this patient. Selecting A red cells could cause an incompatible transfusion.",
-          "C": "A previous result is valuable evidence of a discrepancy, but neither record can safely establish the current recipient's group by itself.",
-          "D": "Recollection is necessary but need not delay emergency red-cell support in life-threatening hemorrhage. The two actions can proceed in parallel."
+          "B": "Repeating the test on the admission tube may confirm its contents. It cannot establish whose blood was originally drawn, and neither nurse is assigned to obtain an independently identified specimen.",
+          "C": "The first collector’s recollection may help the investigation. It does not replace confirming the patient's identity at the bedside and collecting a new specimen.",
+          "D": "This instruction makes delivery of already released emergency blood depend on the new result. The second nurse can collect the specimen while the first brings the units."
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T18:18:32Z",
-      "source": "Owner-authorized unattended batch q5024–q5063. Review 3f463f4f004acef4190d5c67f13271d351af320b. docs/evidence/bank-review/q5024-q5063.json. Sheet SHA-256 a7b83ddcde53067c2463175a4d1824a3f4f64826b23913c6ac479ab510909c60.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5024–q5063. Review 3f463f4f004acef4190d5c67f13271d351af320b. docs/evidence/bank-review/q5024-q5063.json. Sheet SHA-256 a7b83ddcde53067c2463175a4d1824a3f4f64826b23913c6ac479ab510909c60. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
           "part": "point",
-          "statement": "An unresolved ABO discrepancy precludes choosing a type-specific red-cell unit from the conflicting results. Emergency-release red cells permit immediate resuscitation while the team verifies identity and obtains a new sample.",
+          "statement": "When two blood types conflict during life-threatening hemorrhage, the team can obtain emergency-release red cells and investigate the discrepancy at the same time. Assigning each task to a named person makes responsibility clear.",
           "page": null,
           "note": "Emergency-release red cells and pretransfusion identification protocols: https://professionaleducation.blood.ca/en/transfusion/clinical-guide/pre-transfusion-testing and https://www.lifeblood.com.au/health-professionals/inventory-management/emergency-provision-of-red-cells."
         },
         {
           "part": "right",
-          "statement": "The patient needs blood now. Requesting emergency-release group O cells addresses that need while independently recollecting a correctly identified specimen allows the blood bank to resolve the discrepancy before switching to type-specific units.",
+          "statement": "The team leader gives each nurse a specific job. Alex can collect the released units immediately while Sam independently identifies the patient and obtains a fresh specimen before transfusion. The laboratory can investigate the discrepancy without holding up emergency blood delivery.",
           "page": null,
           "note": "Emergency-release red cells and pretransfusion identification protocols: https://professionaleducation.blood.ca/en/transfusion/clinical-guide/pre-transfusion-testing and https://www.lifeblood.com.au/health-professionals/inventory-management/emergency-provision-of-red-cells."
         },
         {
           "part": "wrong.B",
-          "statement": "Repeating an assay on the same tube can confirm what is in the tube, but cannot establish that it came from this patient. Selecting A red cells could cause an incompatible transfusion.",
+          "statement": "Repeating the test on the admission tube may confirm its contents. It cannot establish whose blood was originally drawn, and neither nurse is assigned to obtain an independently identified specimen.",
           "page": null,
           "note": "Emergency-release red cells and pretransfusion identification protocols: https://professionaleducation.blood.ca/en/transfusion/clinical-guide/pre-transfusion-testing and https://www.lifeblood.com.au/health-professionals/inventory-management/emergency-provision-of-red-cells."
         },
         {
           "part": "wrong.C",
-          "statement": "A previous result is valuable evidence of a discrepancy, but neither record can safely establish the current recipient's group by itself.",
+          "statement": "The first collector’s recollection may help the investigation. It does not replace confirming the patient's identity at the bedside and collecting a new specimen.",
           "page": null,
           "note": "Emergency-release red cells and pretransfusion identification protocols: https://professionaleducation.blood.ca/en/transfusion/clinical-guide/pre-transfusion-testing and https://www.lifeblood.com.au/health-professionals/inventory-management/emergency-provision-of-red-cells."
         },
         {
           "part": "wrong.D",
-          "statement": "Recollection is necessary but need not delay emergency red-cell support in life-threatening hemorrhage. The two actions can proceed in parallel.",
+          "statement": "This instruction makes delivery of already released emergency blood depend on the new result. The second nurse can collect the specimen while the first brings the units.",
           "page": null,
           "note": "Emergency-release red cells and pretransfusion identification protocols: https://professionaleducation.blood.ca/en/transfusion/clinical-guide/pre-transfusion-testing and https://www.lifeblood.com.au/health-professionals/inventory-management/emergency-provision-of-red-cells."
         }
@@ -292910,7 +292910,7 @@
     {
       "id": "q5043",
       "status": "approved",
-      "questionHash": "15edaf42d4d60a1837f6f7647f0dc8887eeacd28b63fe7433f425696ab5d9f53",
+      "questionHash": "8c1e9dc4fd60cfe1346bb74d1f1acf8437b6db2841cfeb8da355124ca962bf19",
       "text": "Relative changes in two different outcomes cannot be balanced without their baseline frequencies and the patient's valuation of each outcome. Comparable absolute frequencies make the tradeoff easier to judge.\n\nWhy A is correct: For every 100 comparable people treated for one year, about four fewer have an attack and one more has the side effect. The physician can clarify both differences, then learn how the patient weighs the two experiences.\n\nWhy B is not correct: Comparing the frequencies during treatment alone omits untreated risks. It also assumes how she values two different outcomes.\n\nWhy C is not correct: The counts describe changes in separate outcomes. They do not establish a combined probability of feeling better or how the same individuals experience them.\n\nWhy D is not correct: Asking about preferences is appropriate, but this leaves the mistaken interpretation of the relative changes in place. The absolute differences are unequal.\n\nWhy E is not correct: Two in 100 is the treated risk, not the increase. The patient's values determine how important a one-per-100 increase is to her.",
       "parts": {
         "point": "Relative changes in two different outcomes cannot be balanced without their baseline frequencies and the patient's valuation of each outcome. Comparable absolute frequencies make the tradeoff easier to judge.",
@@ -292923,8 +292923,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T18:18:32Z",
-      "source": "Owner-authorized unattended batch q5024–q5063. Review 3f463f4f004acef4190d5c67f13271d351af320b. docs/evidence/bank-review/q5024-q5063.json. Sheet SHA-256 a7b83ddcde53067c2463175a4d1824a3f4f64826b23913c6ac479ab510909c60.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5024–q5063. Review 3f463f4f004acef4190d5c67f13271d351af320b. docs/evidence/bank-review/q5024-q5063.json. Sheet SHA-256 a7b83ddcde53067c2463175a4d1824a3f4f64826b23913c6ac479ab510909c60. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -293297,7 +293297,7 @@
     {
       "id": "q5050",
       "status": "approved",
-      "questionHash": "ddd77a7b9754c4a1eb5ccdd8c9f3cd20ed3b43eb2fbcd024b92834b35480b304",
+      "questionHash": "0b089c8e5aeff9bbc58ca5d2e1d3fb3c9dc1ab123995cab6a4e16b7c86f02cbd",
       "text": "A caregiver can set limits on the support they provide while keeping their own health information private. The clinical team needs an accurate assessment of the help available at home to arrange a safe discharge.\n\nWhy B is correct: The husband's ability to assist and the diagnosis explaining his limitation are separate pieces of information. Asking him to agree on how to convey the practical limit addresses the immediate safety issue and gives him control over sharing his personal diagnosis.\n\nWhy A is not correct: He has already said he cannot provide that assistance. A trial based on an unavailable caregiver leaves the discharge plan unsafe.\n\nWhy C is not correct: The team needs to know that transfer assistance is unavailable, but recording his diagnosis in her chart discloses his private information.\n\nWhy D is not correct: The availability of help must be addressed before discharge. It can be discussed without waiting for disclosure of his cancer.\n\nWhy E is not correct: Offering to facilitate disclosure could be appropriate if he wanted it. He has asked to keep it private and needs help communicating a practical limitation.",
       "parts": {
         "point": "A caregiver can set limits on the support they provide while keeping their own health information private. The clinical team needs an accurate assessment of the help available at home to arrange a safe discharge.",
@@ -293310,8 +293310,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T18:18:32Z",
-      "source": "Owner-authorized unattended batch q5024–q5063. Review 3f463f4f004acef4190d5c67f13271d351af320b. docs/evidence/bank-review/q5024-q5063.json. Sheet SHA-256 a7b83ddcde53067c2463175a4d1824a3f4f64826b23913c6ac479ab510909c60.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5024–q5063. Review 3f463f4f004acef4190d5c67f13271d351af320b. docs/evidence/bank-review/q5024-q5063.json. Sheet SHA-256 a7b83ddcde53067c2463175a4d1824a3f4f64826b23913c6ac479ab510909c60. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -295584,7 +295584,7 @@
     {
       "id": "q5090",
       "status": "approved",
-      "questionHash": "d463ac1cd770064e66d5e54ac486cbfdcd752554154b15b93ab549f4cb28f464",
+      "questionHash": "6d78e3ab458d9e452f03488e85dd30e5a6858bb8565f8002428028a8eb27ba68",
       "text": "A patient with decision-making capacity can record preferences for future care and decide separately whether to designate a surrogate. Exploring specific outcomes and revisiting preferences helps the care team interpret those wishes.\n\nWhy D is correct: The patient has asked to communicate her preferences and has given a reason to defer naming a representative. Offering to document the circumstances and care she values honors both choices and allows later revision.\n\nWhy A is not correct: Choosing a surrogate may be helpful later. Making it precede documentation delays the step the patient wants now.\n\nWhy B is not correct: This shifts appointment to the relatives despite the patient's decision to defer it. Family input can be invited if she wants it.\n\nWhy C is not correct: Reluctance to name one sister does not imply that the patient wants all family participation excluded.\n\nWhy E is not correct: Future uncertainty calls for clarifying values and acceptable outcomes now. If she later loses capacity, she may be unable to express those values.",
       "parts": {
         "point": "A patient with decision-making capacity can record preferences for future care and decide separately whether to designate a surrogate. Exploring specific outcomes and revisiting preferences helps the care team interpret those wishes.",
@@ -295597,8 +295597,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T18:30:30Z",
-      "source": "Owner-authorized unattended batch q5064–q5103. Review 3a0cb667e2a692ca50e5dbce940f905797109a2d. docs/evidence/bank-review/q5064-q5103.json. Sheet SHA-256 bd62758dfcd165d7ef1b87daa323ca82ec76641d80d2d7bb4072240c5fdffde4.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5064–q5103. Review 3a0cb667e2a692ca50e5dbce940f905797109a2d. docs/evidence/bank-review/q5064-q5103.json. Sheet SHA-256 bd62758dfcd165d7ef1b87daa323ca82ec76641d80d2d7bb4072240c5fdffde4. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -298215,7 +298215,7 @@
     {
       "id": "q5135",
       "status": "approved",
-      "questionHash": "7f565feb858a8f5e0febd678ae2ca2aa88d455ca7cb6dcbf13b4bc50595262b2",
+      "questionHash": "e00a6373a6f6fca1cb22c7d2f6badbba3dbdb5af738af5056e13b3af2c7e0bee",
       "text": "A verified wrong-patient entry can create risk for both the person with an incorrect alert and the person whose true allergy is missing. Correction should reach the originating service, affected records and downstream clinicians while preserving confidentiality.\n\nWhy D is correct: A coordinated correction addresses the caller's immediate prescription and the second patient's risk. The physician can explain the error and ensure follow-up without disclosing the identity or private history of the other patient.\n\nWhy A is not correct: A new note leaves a verified false alert in place, leaves the other record incomplete and offers no active correction of the pharmacy's information.\n\nWhy B is not correct: Naming another patient breaches privacy and shifts responsibility for a verified clinical information error to the caller.\n\nWhy C is not correct: The originating record can propagate the error again, and the person who had the reaction still lacks an alert. The correction needs to reach both pathways.",
       "parts": {
         "point": "A verified wrong-patient entry can create risk for both the person with an incorrect alert and the person whose true allergy is missing. Correction should reach the originating service, affected records and downstream clinicians while preserving confidentiality.",
@@ -298227,8 +298227,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T18:44:44Z",
-      "source": "Owner-authorized unattended batch q5104–q5143. Review 1b03d8dd8487766daf17bbd7e998ca5478af455d. docs/evidence/bank-review/q5104-q5143.json. Sheet SHA-256 29955b33e30b056aafb4874203db67a617a595624bc6f924b28fbbdfe43dea11.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5104–q5143. Review 1b03d8dd8487766daf17bbd7e998ca5478af455d. docs/evidence/bank-review/q5104-q5143.json. Sheet SHA-256 29955b33e30b056aafb4874203db67a617a595624bc6f924b28fbbdfe43dea11. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -298563,7 +298563,7 @@
     {
       "id": "q5141",
       "status": "approved",
-      "questionHash": "9a93017b6d4f7ff2883ccbb89c4987f686ba65b2ee92225bb787fd5ffaf0a118",
+      "questionHash": "793e8014918e61eec84bff43b27bf82a315c3019439f4243d2764f8a3533e547",
       "text": "Disclosure should begin with the known facts, the consequence for the family and acknowledgment of the harm. Uncertainty about how an error occurred can be stated honestly while arranging continued contact.\n\nWhy C is correct: The loss itself and the inability to perform this test are already known. The spouse deserves those facts now, expressed directly and compassionately, with a time to discuss findings and possible alternative routes to family assessment.\n\nWhy A is not correct: Family assessment may be appropriate, but delaying the known explanation leaves her without an honest answer to her question.\n\nWhy B is not correct: This is generally true but implies an inconclusive test. The test was never performed because the specimen was lost.\n\nWhy D is not correct: The cause and individual responsibility have not been established. Speculation shifts attention from the known harm and the family's questions.",
       "parts": {
         "point": "Disclosure should begin with the known facts, the consequence for the family and acknowledgment of the harm. Uncertainty about how an error occurred can be stated honestly while arranging continued contact.",
@@ -298575,8 +298575,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T18:44:44Z",
-      "source": "Owner-authorized unattended batch q5104–q5143. Review 1b03d8dd8487766daf17bbd7e998ca5478af455d. docs/evidence/bank-review/q5104-q5143.json. Sheet SHA-256 29955b33e30b056aafb4874203db67a617a595624bc6f924b28fbbdfe43dea11.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5104–q5143. Review 1b03d8dd8487766daf17bbd7e998ca5478af455d. docs/evidence/bank-review/q5104-q5143.json. Sheet SHA-256 29955b33e30b056aafb4874203db67a617a595624bc6f924b28fbbdfe43dea11. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -299173,11 +299173,11 @@
     {
       "id": "q5152",
       "status": "approved",
-      "questionHash": "f7043a9689ea3b39beaa5dc406cd131da4160e3bbf21aa381d33539f402be178",
-      "text": "Spoken and written language preferences can differ in the same person. Asking about each allows clinicians to provide understandable information without overriding the patient's stated preference for how to converse.\n\nWhy D is correct: Providing the requested written material supports independent use at home. Reviewing the inhaler plan in the patient's preferred conversational language and inviting her to demonstrate it verifies understanding without making assumptions about English literacy.\n\nWhy A is not correct: Repetition in English does not provide written instructions she can independently use at home in her preferred reading language.\n\nWhy B is not correct: The clinic can supply validated instructions directly. Relying on family delays access and disregards her wish to read the instructions herself.\n\nWhy C is not correct: She asked to change the language of written instructions. Changing every communication preference assumes she also wants to stop conversing in English.",
+      "questionHash": "da35d7a3817601372d5f8735d244000e67cc00da75f89112ca836e4e3260da17",
+      "text": "Spoken and written language preferences can differ in the same person. Asking about each allows clinicians to provide understandable information without overriding the patient's stated preference for how to converse.\n\nWhy D is correct: Vietnamese instructions give her something she can read independently at home. She is comfortable talking in English. Inviting her to demonstrate the inhaler checks what she understood in the visit.\n\nWhy A is not correct: Repetition in English does not provide written instructions she can independently use at home in her preferred reading language.\n\nWhy B is not correct: The clinic can supply validated instructions directly. Relying on family delays access and disregards her wish to read the instructions herself.\n\nWhy C is not correct: She asked to change the language of written instructions. Changing every communication preference assumes she also wants to stop conversing in English.",
       "parts": {
         "point": "Spoken and written language preferences can differ in the same person. Asking about each allows clinicians to provide understandable information without overriding the patient's stated preference for how to converse.",
-        "right": "Providing the requested written material supports independent use at home. Reviewing the inhaler plan in the patient's preferred conversational language and inviting her to demonstrate it verifies understanding without making assumptions about English literacy.",
+        "right": "Vietnamese instructions give her something she can read independently at home. She is comfortable talking in English. Inviting her to demonstrate the inhaler checks what she understood in the visit.",
         "wrong": {
           "A": "Repetition in English does not provide written instructions she can independently use at home in her preferred reading language.",
           "B": "The clinic can supply validated instructions directly. Relying on family delays access and disregards her wish to read the instructions herself.",
@@ -299185,8 +299185,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T18:57:17Z",
-      "source": "Owner-authorized unattended batch q5144–q5183. Review 9dd14815d0ddc62f8025750b8d13338e35a25854. docs/evidence/bank-review/q5144-q5183.json. Sheet SHA-256 d748e2f640bb1db9150aaec83507552de991505dc6a0b9c2ff76cf614b1be220.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5144–q5183. Review 9dd14815d0ddc62f8025750b8d13338e35a25854. docs/evidence/bank-review/q5144-q5183.json. Sheet SHA-256 d748e2f640bb1db9150aaec83507552de991505dc6a0b9c2ff76cf614b1be220. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -299197,7 +299197,7 @@
         },
         {
           "part": "right",
-          "statement": "Providing the requested written material supports independent use at home. Reviewing the inhaler plan in the patient's preferred conversational language and inviting her to demonstrate it verifies understanding without making assumptions about English literacy.",
+          "statement": "Vietnamese instructions give her something she can read independently at home. She is comfortable talking in English. Inviting her to demonstrate the inhaler checks what she understood in the visit.",
           "page": null,
           "note": "U.S. Pharmacopeia patient-centered prescription labeling guidance: https://www.access-board.gov/rx/pharma-convention.html."
         },
@@ -300507,7 +300507,7 @@
     {
       "id": "q5175",
       "status": "approved",
-      "questionHash": "d4ed6eb537a10905641f32bc6834ff1db408a5df2e992512c396d0de4ac8fb37",
+      "questionHash": "b2a61b34ddc2719d0283c268ebb9d4005827abf002095eefd49f3d636a804ef7",
       "text": "When monitoring changes during comfort-focused care, relatives may fear that clinicians have stopped observing the patient. Acknowledge the specific fear and explain how the team will assess and treat symptoms.\n\nWhy C is correct: The daughter is asking how suffering will be recognized. A bedside description of what the team observes, an invitation to point out anything worrying her and a commitment to respond address her concern directly.\n\nWhy A is not correct: Recording numbers may increase her focus on a surrogate without explaining how distress is recognized or relieved.\n\nWhy B is not correct: Low oxygen saturation alone does not establish suffering. Restoring an alarm without exploring the concern misses the opportunity to explain symptom care.\n\nWhy D is not correct: She already understands his treatment preference. Directing her elsewhere fails to address her question about ongoing comfort.",
       "parts": {
         "point": "When monitoring changes during comfort-focused care, relatives may fear that clinicians have stopped observing the patient. Acknowledge the specific fear and explain how the team will assess and treat symptoms.",
@@ -300519,8 +300519,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T18:57:17Z",
-      "source": "Owner-authorized unattended batch q5144–q5183. Review 9dd14815d0ddc62f8025750b8d13338e35a25854. docs/evidence/bank-review/q5144-q5183.json. Sheet SHA-256 d748e2f640bb1db9150aaec83507552de991505dc6a0b9c2ff76cf614b1be220.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5144–q5183. Review 9dd14815d0ddc62f8025750b8d13338e35a25854. docs/evidence/bank-review/q5144-q5183.json. Sheet SHA-256 d748e2f640bb1db9150aaec83507552de991505dc6a0b9c2ff76cf614b1be220. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -301987,20 +301987,20 @@
     {
       "id": "q5201",
       "status": "approved",
-      "questionHash": "e403c5d906c766a62335832ac0d2c7f957b7f64289131932bffe3528bca17127",
-      "text": "Potential duplicate records require identity verification and controlled reconciliation. An urgent clinical concern still needs timely assessment while conflicting information is investigated.\n\nWhy C is correct: The patient can help verify identifiers and current medications and allergies. The clinician can confirm the laboratory result with its source, act on verified clinical information, and obtain formal reconciliation without an unverified merge.\n\nWhy A is not correct: Waiting delays attention to a potentially urgent abnormality. The laboratory can help verify the result and identity while record reconciliation proceeds.\n\nWhy B is not correct: Copying unverified information can perpetuate a wrong-patient entry. Divergent allergies deserve direct verification during the visit.\n\nWhy D is not correct: These clues make duplication plausible but do not verify every entry. The formal process helps prevent combining records from different people.",
+      "questionHash": "5c16a8f3f71412e05ef81d28bb50e4aaf3641a1d107d3aa522e349bf01603dbc",
+      "text": "Potential duplicate records require identity verification and controlled reconciliation. An urgent clinical concern still needs timely assessment while conflicting information is investigated.\n\nWhy C is correct: The patient can help verify identifiers and current medications and allergies. The clinician can confirm the laboratory result with its source, act on verified clinical information, and obtain formal reconciliation without an unverified merge.\n\nWhy A is not correct: Waiting delays attention to a potentially urgent abnormality. The laboratory can help verify the result and identity while record reconciliation proceeds.\n\nWhy B is not correct: Copying unverified entries can perpetuate allergies belonging to someone else. The records need formal reconciliation, and the current potassium result needs verification now.\n\nWhy D is not correct: These clues make duplication plausible but do not verify every entry. The formal process helps prevent combining records from different people.",
       "parts": {
         "point": "Potential duplicate records require identity verification and controlled reconciliation. An urgent clinical concern still needs timely assessment while conflicting information is investigated.",
         "right": "The patient can help verify identifiers and current medications and allergies. The clinician can confirm the laboratory result with its source, act on verified clinical information, and obtain formal reconciliation without an unverified merge.",
         "wrong": {
           "A": "Waiting delays attention to a potentially urgent abnormality. The laboratory can help verify the result and identity while record reconciliation proceeds.",
-          "B": "Copying unverified information can perpetuate a wrong-patient entry. Divergent allergies deserve direct verification during the visit.",
+          "B": "Copying unverified entries can perpetuate allergies belonging to someone else. The records need formal reconciliation, and the current potassium result needs verification now.",
           "D": "These clues make duplication plausible but do not verify every entry. The formal process helps prevent combining records from different people."
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T19:22:14Z",
-      "source": "Owner-authorized unattended batch q5184–q5223. Review 9d4a4ec38e6dc3f15096e7474e85ab7d4f06248c. docs/evidence/bank-review/q5184-q5223.json. Sheet SHA-256 76d414708aa355d400a96529a2761b99108fdbf19524fd510744bf01ecd90f0a.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5184–q5223. Review 9d4a4ec38e6dc3f15096e7474e85ab7d4f06248c. docs/evidence/bank-review/q5184-q5223.json. Sheet SHA-256 76d414708aa355d400a96529a2761b99108fdbf19524fd510744bf01ecd90f0a. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -302023,7 +302023,7 @@
         },
         {
           "part": "wrong.B",
-          "statement": "Copying unverified information can perpetuate a wrong-patient entry. Divergent allergies deserve direct verification during the visit.",
+          "statement": "Copying unverified entries can perpetuate allergies belonging to someone else. The records need formal reconciliation, and the current potassium result needs verification now.",
           "page": null,
           "note": "Office of the National Coordinator for Health Information Technology, SAFER guide on patient identification: https://www.healthit.gov/wp-content/uploads/2025/06/Safer-Guide-6.-Patient-Identification-Final.pdf."
         },
@@ -302270,7 +302270,7 @@
     {
       "id": "q5206",
       "status": "approved",
-      "questionHash": "bf5076974e516350d9ce9685d0b28470d7ccef768ca902cf91f9122565494536",
+      "questionHash": "6205a5bc350ad46a62d2a8f7c3ddfe07af332ecf2b0471e11c39e755ec5821c4",
       "text": "Teach-back can ask the patient to apply guidance to a realistic choice. Framing it as a check on the clinician's explanation invites correction without making the patient responsible for reciting terminology.\n\nWhy C is correct: Looking together at two example labels lets the physician observe how the patient uses the information and correct a specific gap. This addresses the practical uncertainty she has identified.\n\nWhy A is not correct: Recall of grain names does not show how she interprets the competing package claims that concern her.\n\nWhy B is not correct: A confidence question or repetition can miss a specific misunderstanding in how the information is applied.\n\nWhy D is not correct: This sidesteps the practical decision the patient wants to learn and does not assess understanding.\n\nWhy E is not correct: Selecting one product could solve today's choice. It would not show whether she can interpret a different label later.",
       "parts": {
         "point": "Teach-back can ask the patient to apply guidance to a realistic choice. Framing it as a check on the clinician's explanation invites correction without making the patient responsible for reciting terminology.",
@@ -302283,8 +302283,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T19:22:14Z",
-      "source": "Owner-authorized unattended batch q5184–q5223. Review 9d4a4ec38e6dc3f15096e7474e85ab7d4f06248c. docs/evidence/bank-review/q5184-q5223.json. Sheet SHA-256 76d414708aa355d400a96529a2761b99108fdbf19524fd510744bf01ecd90f0a.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5184–q5223. Review 9d4a4ec38e6dc3f15096e7474e85ab7d4f06248c. docs/evidence/bank-review/q5184-q5223.json. Sheet SHA-256 76d414708aa355d400a96529a2761b99108fdbf19524fd510744bf01ecd90f0a. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -302915,20 +302915,20 @@
     {
       "id": "q5217",
       "status": "approved",
-      "questionHash": "e94d4a7933d5b41911d8fd207743e2e399bd739041ad92e68cb3d942e533ce33",
-      "text": "Agreement to one form of remote monitoring does not establish informed consent to other devices, data collection or recipients. A capable patient can decide which components serve her goals.\n\nWhy B is correct: The patient identified a benefit she wants and a form of observation she did not expect. Clarifying what each device transmits and who has access allows her to choose whether to use the pendant, the camera, both or neither.\n\nWhy A is not correct: A trial of live video would begin the privacy intrusion before she has chosen it.\n\nWhy C is not correct: Ownership of a device does not grant consent to observing a capable patient in her home.\n\nWhy D is not correct: She explicitly wants an emergency button. Rejecting every component would also disregard her stated preference.",
+      "questionHash": "98f93d484ddbd81406c3e15baee75ed5895400971da1c311879bb33c2a8e2c32",
+      "text": "Agreement to one form of remote monitoring does not establish informed consent to other devices, data collection or recipients. A capable patient can decide which components serve her goals.\n\nWhy B is correct: The patient identified a benefit she wants and a form of observation she did not expect. Clarifying what each device transmits and who has access allows her to choose whether to use the pendant, the camera, both or neither.\n\nWhy A is not correct: A trial of live video would begin the privacy intrusion before she has chosen it.\n\nWhy C is not correct: Ownership of a device does not grant consent to observing a capable patient in her home.\n\nWhy D is not correct: She sees a benefit in the emergency button and is concerned about the camera. Canceling both devices assumes that her preferences are the same for both.",
       "parts": {
         "point": "Agreement to one form of remote monitoring does not establish informed consent to other devices, data collection or recipients. A capable patient can decide which components serve her goals.",
         "right": "The patient identified a benefit she wants and a form of observation she did not expect. Clarifying what each device transmits and who has access allows her to choose whether to use the pendant, the camera, both or neither.",
         "wrong": {
           "A": "A trial of live video would begin the privacy intrusion before she has chosen it.",
           "C": "Ownership of a device does not grant consent to observing a capable patient in her home.",
-          "D": "She explicitly wants an emergency button. Rejecting every component would also disregard her stated preference."
+          "D": "She sees a benefit in the emergency button and is concerned about the camera. Canceling both devices assumes that her preferences are the same for both."
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T19:22:14Z",
-      "source": "Owner-authorized unattended batch q5184–q5223. Review 9d4a4ec38e6dc3f15096e7474e85ab7d4f06248c. docs/evidence/bank-review/q5184-q5223.json. Sheet SHA-256 76d414708aa355d400a96529a2761b99108fdbf19524fd510744bf01ecd90f0a.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5184–q5223. Review 9d4a4ec38e6dc3f15096e7474e85ab7d4f06248c. docs/evidence/bank-review/q5184-q5223.json. Sheet SHA-256 76d414708aa355d400a96529a2761b99108fdbf19524fd510744bf01ecd90f0a. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -302957,7 +302957,7 @@
         },
         {
           "part": "wrong.D",
-          "statement": "She explicitly wants an emergency button. Rejecting every component would also disregard her stated preference.",
+          "statement": "She sees a benefit in the emergency button and is concerned about the camera. Canceling both devices assumes that her preferences are the same for both.",
           "page": null,
           "note": "AMA Code of Medical Ethics on informed consent and privacy in remote sensing and monitoring: https://code-medical-ethics.ama-assn.org/ethics-opinions/use-remote-sensing-monitoring-devices."
         }
@@ -304075,7 +304075,7 @@
     {
       "id": "q5237",
       "status": "approved",
-      "questionHash": "1f1924c4b522dd0bf3e03eda709244477e863560cad1df5114c1490a71e14625",
+      "questionHash": "206006ea313d22af932e1849733ca07116a5f732e9156e2286c3f81e95291993",
       "text": "A reassuring imaging result and the patient's experience of illness can have very different meanings. Naming the mismatch and inviting the patient to describe what matters supports both emotional understanding and subsequent symptom assessment.\n\nWhy D is correct: She directly signals that loss of function is being overlooked. Acknowledging that loss before explaining the scan again lets her set the immediate agenda without dismissing the information the scan provides.\n\nWhy A is not correct: A family account may help later. Turning first to the sister bypasses the patient's direct request to be heard.\n\nWhy B is not correct: Repeating the favorable interpretation would miss the functional loss she has just identified.\n\nWhy C is not correct: An immediate referral offers a solution before clarifying the cause of her difficulty or what she is asking for now.\n\nWhy E is not correct: Normalizing can be supportive, but the response shifts toward others' experiences and presumes the reason for her distress.",
       "parts": {
         "point": "A reassuring imaging result and the patient's experience of illness can have very different meanings. Naming the mismatch and inviting the patient to describe what matters supports both emotional understanding and subsequent symptom assessment.",
@@ -304088,8 +304088,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T19:34:58Z",
-      "source": "Owner-authorized unattended batch q5224–q5263. Review 7f12f97ba4e0f0d504505956362c93e1f0b7665f. docs/evidence/bank-review/q5224-q5263.json. Sheet SHA-256 97c4d7b2469de382c2815d373a709196ead714dc855a4b4af3e5db27bce7d04f.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5224–q5263. Review 7f12f97ba4e0f0d504505956362c93e1f0b7665f. docs/evidence/bank-review/q5224-q5263.json. Sheet SHA-256 97c4d7b2469de382c2815d373a709196ead714dc855a4b4af3e5db27bce7d04f. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -306126,7 +306126,7 @@
     {
       "id": "q5272",
       "status": "approved",
-      "questionHash": "bf55ea0cb8b7c6b73aa05a5e60ad5995816fc526e2a416a079d38433bdfa09f6",
+      "questionHash": "b1cc4a8d8238ae8dd4da38b1f96aefbc0376db3fed7f0b88e16ad479813dcc06",
       "text": "An irreplaceable specimen with uncertain identity requires immediate communication with the responsible clinicians and the laboratory's documented exception process. A clinician can attest only to events that they can verify.\n\nWhy B is correct: Preserving the tissue keeps a valid investigation possible. The surgeon and pathologist need to know promptly that its identity has not been established and that an unverified attribution must not guide another procedure. Documented evidence from those who handled the tissue can then be assessed.\n\nWhy A is not correct: Immediate disposal loses an irreplaceable specimen and prevents investigation of its identity.\n\nWhy C is not correct: The clinical team might act on a result belonging to another patient before the attribution can be corrected.\n\nWhy D is not correct: The schedule is indirect evidence. The resident did not witness collection and cannot certify the patient's identity.\n\nWhy E is not correct: Histology can overlap between patients and is not reliable evidence of specimen identity. Delay also leaves the team unaware of a critical uncertainty.",
       "parts": {
         "point": "An irreplaceable specimen with uncertain identity requires immediate communication with the responsible clinicians and the laboratory's documented exception process. A clinician can attest only to events that they can verify.",
@@ -306139,8 +306139,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T19:53:45Z",
-      "source": "Owner-authorized unattended batch q5264–q5303. Review 14042a73e8318f67430eb8dae1d612e47501e04d. docs/evidence/bank-review/q5264-q5303.json. Sheet SHA-256 bcf5d7a1ceb8a72648af37a0fa27fda8610c7a8bb63ce24927afea9828f7bbed.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5264–q5303. Review 14042a73e8318f67430eb8dae1d612e47501e04d. docs/evidence/bank-review/q5264-q5303.json. Sheet SHA-256 bcf5d7a1ceb8a72648af37a0fa27fda8610c7a8bb63ce24927afea9828f7bbed. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -307212,21 +307212,21 @@
     {
       "id": "q5290",
       "status": "approved",
-      "questionHash": "c8159799193c8e8d6f1d1b9978590c062d71ea1bc2beccc574028d92d1e1120b",
-      "text": "Gratitude, grief and uncertainty can coexist after transplantation. Acknowledging the recipient's experience and asking what thoughts trouble her creates room for discussion of support.\n\nWhy D is correct: Her statement raises a personal conflict rather than a request for the donor's details. Inviting her to describe what being well means to her is a better starting point than assigning a cause, offering reassurance on another family's behalf or prescribing an action.\n\nWhy A is not correct: A letter may suit some recipients, but proposing an obligation or a resolution before understanding her feelings can add pressure.\n\nWhy B is not correct: Her words warrant exploration. They do not establish a depressive disorder or its treatment.\n\nWhy C is not correct: The clinician cannot speak for the donor's family, and reassurance alone could close the conversation.\n\nWhy E is not correct: Excellent graft function does not address her distress about the circumstances of recovery.",
+      "questionHash": "b0e4922980e57c04cf4e8b67010fd50b280e8340a47270db1f4a5aa027a69891",
+      "text": "Gratitude, grief and uncertainty can coexist after transplantation. Acknowledging the recipient's experience and asking what thoughts trouble her creates room for discussion of support.\n\nWhy D is correct: Her statement raises a personal conflict rather than a request for the donor's details. Inviting her to describe what being well means to her is a better starting point than assigning a cause, offering reassurance on another family's behalf or prescribing an action.\n\nWhy A is not correct: A thank-you letter may appeal to some recipients. Suggesting it as a way to put the experience behind her assumes what would help before asking what the transplant has meant to her.\n\nWhy B is not correct: Her words warrant exploration. They do not establish a depressive disorder or its treatment.\n\nWhy C is not correct: The clinician cannot speak for the donor's family, and reassurance alone could close the conversation.\n\nWhy E is not correct: Excellent graft function does not address her distress about the circumstances of recovery.",
       "parts": {
         "point": "Gratitude, grief and uncertainty can coexist after transplantation. Acknowledging the recipient's experience and asking what thoughts trouble her creates room for discussion of support.",
         "right": "Her statement raises a personal conflict rather than a request for the donor's details. Inviting her to describe what being well means to her is a better starting point than assigning a cause, offering reassurance on another family's behalf or prescribing an action.",
         "wrong": {
-          "A": "A letter may suit some recipients, but proposing an obligation or a resolution before understanding her feelings can add pressure.",
+          "A": "A thank-you letter may appeal to some recipients. Suggesting it as a way to put the experience behind her assumes what would help before asking what the transplant has meant to her.",
           "B": "Her words warrant exploration. They do not establish a depressive disorder or its treatment.",
           "C": "The clinician cannot speak for the donor's family, and reassurance alone could close the conversation.",
           "E": "Excellent graft function does not address her distress about the circumstances of recovery."
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T19:53:45Z",
-      "source": "Owner-authorized unattended batch q5264–q5303. Review 14042a73e8318f67430eb8dae1d612e47501e04d. docs/evidence/bank-review/q5264-q5303.json. Sheet SHA-256 bcf5d7a1ceb8a72648af37a0fa27fda8610c7a8bb63ce24927afea9828f7bbed.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5264–q5303. Review 14042a73e8318f67430eb8dae1d612e47501e04d. docs/evidence/bank-review/q5264-q5303.json. Sheet SHA-256 bcf5d7a1ceb8a72648af37a0fa27fda8610c7a8bb63ce24927afea9828f7bbed. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -307243,7 +307243,7 @@
         },
         {
           "part": "wrong.A",
-          "statement": "A letter may suit some recipients, but proposing an obligation or a resolution before understanding her feelings can add pressure.",
+          "statement": "A thank-you letter may appeal to some recipients. Suggesting it as a way to put the experience behind her assumes what would help before asking what the transplant has meant to her.",
           "page": 271,
           "note": "First Aid 2026 p. 271, patient-centered communication. Recipient-reported emotional responses: https://pubmed.ncbi.nlm.nih.gov/27274840/."
         },
@@ -308328,11 +308328,11 @@
     {
       "id": "q5309",
       "status": "approved",
-      "questionHash": "0e8ad6d7daf6e24cc9cf99d6f755f4e992b7401c3a94ab3ca1055a4728b00752",
-      "text": "A person's communication equipment and a verified backup method are part of a safe transition. The patient should participate directly in planning how to communicate urgent needs during transport.\n\nWhy C is correct: The immediate issue is access to a reliable means of communication before and during transfer. Help transport staff secure and position the device, establish with the patient how to signal an urgent need if it fails, and hand off that information to rehabilitation staff.\n\nWhy A is not correct: A caregiver can help, but should not replace a capable patient's accessible way of expressing symptoms and preferences.\n\nWhy B is not correct: A later assessment does not provide a way to report symptoms during transport.\n\nWhy D is not correct: Physiologic monitors cannot communicate discomfort, suction needs, preferences or other messages.\n\nWhy E is not correct: A backup should be tested with the patient and communication partner before it is needed during an emergency.",
+      "questionHash": "d2d7bc936ec17229bbbc1b09590bd12809e81daf31a63544d1a3ae54f056a2bd",
+      "text": "A person's communication equipment and a verified backup method are part of a safe transition. The patient should participate directly in planning how to communicate urgent needs during transport.\n\nWhy C is correct: He needs a reliable way to signal an urgent need en route. Keeping the tablet accessible and practicing a backup with the crew preserve his ability to communicate. The receiving team should learn what works as part of the handoff.\n\nWhy A is not correct: A caregiver can help, but should not replace a capable patient's accessible way of expressing symptoms and preferences.\n\nWhy B is not correct: A later assessment does not provide a way to report symptoms during transport.\n\nWhy D is not correct: Physiologic monitors cannot communicate discomfort, suction needs, preferences or other messages.\n\nWhy E is not correct: A backup should be tested with the patient and communication partner before it is needed during an emergency.",
       "parts": {
         "point": "A person's communication equipment and a verified backup method are part of a safe transition. The patient should participate directly in planning how to communicate urgent needs during transport.",
-        "right": "The immediate issue is access to a reliable means of communication before and during transfer. Help transport staff secure and position the device, establish with the patient how to signal an urgent need if it fails, and hand off that information to rehabilitation staff.",
+        "right": "He needs a reliable way to signal an urgent need en route. Keeping the tablet accessible and practicing a backup with the crew preserve his ability to communicate. The receiving team should learn what works as part of the handoff.",
         "wrong": {
           "A": "A caregiver can help, but should not replace a capable patient's accessible way of expressing symptoms and preferences.",
           "B": "A later assessment does not provide a way to report symptoms during transport.",
@@ -308341,8 +308341,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T20:07:52Z",
-      "source": "Owner-authorized unattended batch q5304–q5343. Review f1e42bd0c255466099c1e2a6af77ef6de1a20ac8. docs/evidence/bank-review/q5304-q5343.json. Sheet SHA-256 b21292bdc7d0bee7fb990cd7c76b093d2d6392c84a8cf2a1ba4792faf09ba0bd.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5304–q5343. Review f1e42bd0c255466099c1e2a6af77ef6de1a20ac8. docs/evidence/bank-review/q5304-q5343.json. Sheet SHA-256 b21292bdc7d0bee7fb990cd7c76b093d2d6392c84a8cf2a1ba4792faf09ba0bd. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -308353,7 +308353,7 @@
         },
         {
           "part": "right",
-          "statement": "The immediate issue is access to a reliable means of communication before and during transfer. Help transport staff secure and position the device, establish with the patient how to signal an urgent need if it fails, and hand off that information to rehabilitation staff.",
+          "statement": "He needs a reliable way to signal an urgent need en route. Keeping the tablet accessible and practicing a backup with the crew preserve his ability to communicate. The receiving team should learn what works as part of the handoff.",
           "page": 271,
           "note": "First Aid 2026 p. 271, disability accommodations and patient preference. ASHA practice guidance on augmentative and alternative communication and partner training: https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/."
         },
@@ -308901,7 +308901,7 @@
     {
       "id": "q5319",
       "status": "approved",
-      "questionHash": "ec4af5530639d1cc8589d2af0833d3ce5e69f51537a4dc68813c0c1557c4198d",
+      "questionHash": "ef2e10df2246f5ce901419f1778a06023ad78d6959edced4d39c0dd9c3fda8ed",
       "text": "A patient who can make the specific decision retains authority even when a trusted supporter helps weigh options. A supporter can raise concerns without acquiring authority to veto the choice.\n\nWhy B is correct: The patient demonstrates understanding, appreciation, reasoning and a stable choice. Address her directly, invite the discussion she requested, and make clear that the final decision is hers. Her disability and her sister's disagreement are not evidence of incapacity.\n\nWhy A is not correct: A request for support does not give the supporter authority to consent or withhold consent for a capable adult.\n\nWhy C is not correct: Disagreement does not justify displacing a patient who demonstrates decision-making capacity.\n\nWhy D is not correct: Requiring family consensus would allow a supporter to veto the patient's choice.\n\nWhy E is not correct: The patient has asked to include her sister. Supported decision-making can respect this preference while protecting the patient's authority.",
       "parts": {
         "point": "A patient who can make the specific decision retains authority even when a trusted supporter helps weigh options. A supporter can raise concerns without acquiring authority to veto the choice.",
@@ -308914,8 +308914,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T20:07:52Z",
-      "source": "Owner-authorized unattended batch q5304–q5343. Review f1e42bd0c255466099c1e2a6af77ef6de1a20ac8. docs/evidence/bank-review/q5304-q5343.json. Sheet SHA-256 b21292bdc7d0bee7fb990cd7c76b093d2d6392c84a8cf2a1ba4792faf09ba0bd.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5304–q5343. Review f1e42bd0c255466099c1e2a6af77ef6de1a20ac8. docs/evidence/bank-review/q5304-q5343.json. Sheet SHA-256 b21292bdc7d0bee7fb990cd7c76b093d2d6392c84a8cf2a1ba4792faf09ba0bd. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -310242,21 +310242,21 @@
     {
       "id": "q5342",
       "status": "approved",
-      "questionHash": "62e8fa3de07b5e27bab059fb1586084fd340245d7c868044ce87d3f81a8fb905",
-      "text": "A prior experience of bias can change how routine screening is received. A clinician can address the patient's concern directly, explain the purpose and consistent use of the questions, and leave room for the patient to decide how to proceed.\n\nWhy B is correct: She asks why she is being singled out. A response that acknowledges the earlier experience and explains the practice's routine approach answers that question while preserving trust and choice. The visit can proceed according to her preferences.\n\nWhy A is not correct: This continues the screening before answering why the questions are being asked. It also makes the earlier experience contingent on her disclosure.\n\nWhy C is not correct: Recording a negative answer that the patient has not given makes the record inaccurate.\n\nWhy D is not correct: A standardized form does not erase the effect of prior experiences. The response dismisses the reason she paused.\n\nWhy E is not correct: She asked why the screening was being offered. Assuming her preference and moving on leaves that concern unaddressed.",
+      "questionHash": "a8791e98714985a8969144e5a45aaf40c8dc3eea2a6f8f61a720e9820a54bac9",
+      "text": "A prior experience of bias can change how routine screening is received. A clinician can address the patient's concern directly, explain the purpose and consistent use of the questions, and leave room for the patient to decide how to proceed.\n\nWhy B is correct: She wants to know whether she is being singled out. Acknowledging her earlier experience, explaining the routine offer of these questions and asking permission give her an informed choice about continuing.\n\nWhy A is not correct: Asking for a substance-use history first postpones both the explanation she requested and discussion of her previous experience until after she discloses personal information.\n\nWhy C is not correct: Recording a negative answer that the patient has not given makes the record inaccurate.\n\nWhy D is not correct: A standardized form does not erase the effect of prior experiences. The response dismisses the reason she paused.\n\nWhy E is not correct: She asked why the screening was being offered. Assuming her preference and moving on leaves that concern unaddressed.",
       "parts": {
         "point": "A prior experience of bias can change how routine screening is received. A clinician can address the patient's concern directly, explain the purpose and consistent use of the questions, and leave room for the patient to decide how to proceed.",
-        "right": "She asks why she is being singled out. A response that acknowledges the earlier experience and explains the practice's routine approach answers that question while preserving trust and choice. The visit can proceed according to her preferences.",
+        "right": "She wants to know whether she is being singled out. Acknowledging her earlier experience, explaining the routine offer of these questions and asking permission give her an informed choice about continuing.",
         "wrong": {
-          "A": "This continues the screening before answering why the questions are being asked. It also makes the earlier experience contingent on her disclosure.",
+          "A": "Asking for a substance-use history first postpones both the explanation she requested and discussion of her previous experience until after she discloses personal information.",
           "C": "Recording a negative answer that the patient has not given makes the record inaccurate.",
           "D": "A standardized form does not erase the effect of prior experiences. The response dismisses the reason she paused.",
           "E": "She asked why the screening was being offered. Assuming her preference and moving on leaves that concern unaddressed."
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T20:07:52Z",
-      "source": "Owner-authorized unattended batch q5304–q5343. Review f1e42bd0c255466099c1e2a6af77ef6de1a20ac8. docs/evidence/bank-review/q5304-q5343.json. Sheet SHA-256 b21292bdc7d0bee7fb990cd7c76b093d2d6392c84a8cf2a1ba4792faf09ba0bd.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5304–q5343. Review f1e42bd0c255466099c1e2a6af77ef6de1a20ac8. docs/evidence/bank-review/q5304-q5343.json. Sheet SHA-256 b21292bdc7d0bee7fb990cd7c76b093d2d6392c84a8cf2a1ba4792faf09ba0bd. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -310267,13 +310267,13 @@
         },
         {
           "part": "right",
-          "statement": "She asks why she is being singled out. A response that acknowledges the earlier experience and explains the practice's routine approach answers that question while preserving trust and choice. The visit can proceed according to her preferences.",
+          "statement": "She wants to know whether she is being singled out. Acknowledging her earlier experience, explaining the routine offer of these questions and asking permission give her an informed choice about continuing.",
           "page": null,
           "note": "First Aid 2026 p. 271, acknowledging emotions and discussing the patient's preferences. CDC, respectful conversations about substance use, asking permission and providing options: https://www.cdc.gov/overdose-prevention/media/pdfs/2024/04/Conversation-Starter_Empathy_FINAL_4_11_2024.pdf. AAFP alcohol screening implementation manual, routine universal screening: https://www.aafp.org/assets/image/upload/v1746725466/alcohol-practice-manual-2023_eokiw1.pdf."
         },
         {
           "part": "wrong.A",
-          "statement": "This continues the screening before answering why the questions are being asked. It also makes the earlier experience contingent on her disclosure.",
+          "statement": "Asking for a substance-use history first postpones both the explanation she requested and discussion of her previous experience until after she discloses personal information.",
           "page": null,
           "note": "First Aid 2026 p. 271, acknowledging emotions and discussing the patient's preferences. CDC, respectful conversations about substance use, asking permission and providing options: https://www.cdc.gov/overdose-prevention/media/pdfs/2024/04/Conversation-Starter_Empathy_FINAL_4_11_2024.pdf. AAFP alcohol screening implementation manual, routine universal screening: https://www.aafp.org/assets/image/upload/v1746725466/alcohol-practice-manual-2023_eokiw1.pdf."
         },
@@ -311685,7 +311685,7 @@
     {
       "id": "q5367",
       "status": "approved",
-      "questionHash": "f597c2f5a1106517b308689adb8597970408d41de858a23e4ab035993da29afc",
+      "questionHash": "42c6ea945a8e0aaa1bfe0cfbef0b46288d9a6483262d6d7809a03d788e5e0ef2",
       "text": "A recording or written message can be meaningful to some patients approaching death. Participation and the form of any message should reflect the patient's wishes, including a preference for ordinary time together.\n\nWhy D is correct: The patient raises a specific concern about how he will be remembered. Exploring it and offering him control over whether and how to communicate respects his decision and acknowledges the family's intent.\n\nWhy A is not correct: This response presses for the recording on the basis of an assumed benefit before understanding the patient's own concern.\n\nWhy B is not correct: She can explain her hopes for her child, but the choice to be recorded belongs to the patient.\n\nWhy C is not correct: A blanket prohibition does not reflect the patient's expressed uncertainty and would foreclose an option he may choose.\n\nWhy E is not correct: Making the recording is itself the decision about which he is uncertain. Deferring the viewing decision does not provide consent.",
       "parts": {
         "point": "A recording or written message can be meaningful to some patients approaching death. Participation and the form of any message should reflect the patient's wishes, including a preference for ordinary time together.",
@@ -311698,8 +311698,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T20:23:57Z",
-      "source": "Owner-authorized unattended batch q5344–q5383. Review ae52f4def182310fb67e4e0264297080a25f3cd0. docs/evidence/bank-review/q5344-q5383.json. Sheet SHA-256 82bf1287cfcf60b9c0c76dff54ba7b372434840e20c9796b01cd485dc487204d.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5344–q5383. Review ae52f4def182310fb67e4e0264297080a25f3cd0. docs/evidence/bank-review/q5344-q5383.json. Sheet SHA-256 82bf1287cfcf60b9c0c76dff54ba7b372434840e20c9796b01cd485dc487204d. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -312156,7 +312156,7 @@
     {
       "id": "q5375",
       "status": "approved",
-      "questionHash": "7675158657c850772e85e3134dc58cec22d069c8acc77bf799d240549ccd634e",
+      "questionHash": "db8b1658ef470ba1bff07f31ed7da568213c27bdc67a007aa24392e572085cb7",
       "text": "Patients may want to organize information themselves even when printed educational material is available. Discussing one option at a time and reviewing the patient's own summary can reveal discrepancies that a generic handout would miss.\n\nWhy C is correct: She identifies a problem applying general written information to her own choices and specifies how she would like to work through it. Pausing as she writes and checking meaning together allows her to take part in organizing the decision.\n\nWhy A is not correct: She has asked to review two specific choices during this visit. Deferring leaves her present confusion unresolved.\n\nWhy B is not correct: She wants to understand both options in her own words before choosing. Recommending one does not meet that aim.\n\nWhy D is not correct: This divides her attention and repeats the general information she already finds hard to apply.\n\nWhy E is not correct: She has asked to take her own notes now and has not requested a relative's involvement.",
       "parts": {
         "point": "Patients may want to organize information themselves even when printed educational material is available. Discussing one option at a time and reviewing the patient's own summary can reveal discrepancies that a generic handout would miss.",
@@ -312169,8 +312169,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T20:23:57Z",
-      "source": "Owner-authorized unattended batch q5344–q5383. Review ae52f4def182310fb67e4e0264297080a25f3cd0. docs/evidence/bank-review/q5344-q5383.json. Sheet SHA-256 82bf1287cfcf60b9c0c76dff54ba7b372434840e20c9796b01cd485dc487204d.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5344–q5383. Review ae52f4def182310fb67e4e0264297080a25f3cd0. docs/evidence/bank-review/q5344-q5383.json. Sheet SHA-256 82bf1287cfcf60b9c0c76dff54ba7b372434840e20c9796b01cd485dc487204d. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -314200,7 +314200,7 @@
     {
       "id": "q5410",
       "status": "approved",
-      "questionHash": "399f9f7bb91bfb1036096c282560117e867ac57b64e14dfb295a9e4d9d02340c",
+      "questionHash": "5ee6aacc23a9813dcba23bf968c0a7998885c454b0a155f979689e61a8838439",
       "text": "After a co-twin dies, a parent may grieve the child who died while also taking joy in the living child's progress. Recognizing both children and asking what the parent wants from the team can support both experiences.\n\nWhy E is correct: The mother has said that attention to the surviving baby has displaced recognition of her son. Naming that concern, inviting her to talk about him and asking how she wishes the team to acknowledge him respond to her own priorities.\n\nWhy A is not correct: This assumes that grief and participation in her daughter's care must happen sequentially, although she has described wanting room for both.\n\nWhy B is not correct: A counselor can help if desired. Restricting recognition of her son to a separate appointment perpetuates the concern she raised.\n\nWhy C is not correct: A further update redirects the conversation to the surviving infant just as the mother describes missing recognition of her son.\n\nWhy D is not correct: The mother has indicated that avoidance is painful. The response again assumes that silence would help.",
       "parts": {
         "point": "After a co-twin dies, a parent may grieve the child who died while also taking joy in the living child's progress. Recognizing both children and asking what the parent wants from the team can support both experiences.",
@@ -314213,8 +314213,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T20:38:11Z",
-      "source": "Owner-authorized unattended batch q5384–q5423. Review dcfe93944dfd945eb31ce1f3af2e7ef3424ff5cc. docs/evidence/bank-review/q5384-q5423.json. Sheet SHA-256 cd405389cf9849dfbadb71753e6b98bd0b5ca770d83d13a519b860f1df605d6d.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5384–q5423. Review dcfe93944dfd945eb31ce1f3af2e7ef3424ff5cc. docs/evidence/bank-review/q5384-q5423.json. Sheet SHA-256 cd405389cf9849dfbadb71753e6b98bd0b5ca770d83d13a519b860f1df605d6d. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -314374,11 +314374,11 @@
     {
       "id": "q5413",
       "status": "approved",
-      "questionHash": "c29f1de8f93e33d4b3b8ea1efdc791e89ecfe8cc892c12a77835b6500af06c87",
-      "text": "A home sharps plan needs an immediately available puncture-resistant container, storage beyond children's reach, and a local disposal route. A brief practical conversation can resolve an access barrier without delaying needed treatment.\n\nWhy C is correct: The patient already knows the injection technique and has explained why his proposed disposal method is unsafe. Offering the available container and planning placement and eventual disposal with him directly address the household risk.\n\nWhy A is not correct: Elevation does not substitute for immediate puncture-resistant containment. It also exposes another person to handling loose sharps.\n\nWhy B is not correct: His demonstrated injection skill is intact. The difficulty he has identified is access to appropriate disposal, which can be addressed directly.\n\nWhy D is not correct: A wrapper or bag can be punctured. This would also require handling used needles more than necessary.\n\nWhy E is not correct: Needed treatment need not be interrupted. An appropriate free container and a local disposal route are available now.",
+      "questionHash": "1fdb4544fcc7cf6f60dea130842b1867b263ded4d90a2e6e186474742793202b",
+      "text": "A home sharps plan needs an immediately available puncture-resistant container, storage beyond children's reach, and a local disposal route. A brief practical conversation can resolve an access barrier without delaying needed treatment.\n\nWhy C is correct: He has demonstrated the injection and explained why he lacks a sharps container tonight. Giving him the available container and planning safe placement, closure at the marked fill line and local drop-off directly address the risk in his home.\n\nWhy A is not correct: Elevation does not substitute for immediate puncture-resistant containment. It also exposes another person to handling loose sharps.\n\nWhy B is not correct: His demonstrated injection skill is intact. The difficulty he has identified is access to appropriate disposal, which can be addressed directly.\n\nWhy D is not correct: A wrapper or bag can be punctured. This would also require handling used needles more than necessary.\n\nWhy E is not correct: Needed treatment need not be interrupted. An appropriate free container and a local disposal route are available now.",
       "parts": {
         "point": "A home sharps plan needs an immediately available puncture-resistant container, storage beyond children's reach, and a local disposal route. A brief practical conversation can resolve an access barrier without delaying needed treatment.",
-        "right": "The patient already knows the injection technique and has explained why his proposed disposal method is unsafe. Offering the available container and planning placement and eventual disposal with him directly address the household risk.",
+        "right": "He has demonstrated the injection and explained why he lacks a sharps container tonight. Giving him the available container and planning safe placement, closure at the marked fill line and local drop-off directly address the risk in his home.",
         "wrong": {
           "A": "Elevation does not substitute for immediate puncture-resistant containment. It also exposes another person to handling loose sharps.",
           "B": "His demonstrated injection skill is intact. The difficulty he has identified is access to appropriate disposal, which can be addressed directly.",
@@ -314387,8 +314387,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T20:38:11Z",
-      "source": "Owner-authorized unattended batch q5384–q5423. Review dcfe93944dfd945eb31ce1f3af2e7ef3424ff5cc. docs/evidence/bank-review/q5384-q5423.json. Sheet SHA-256 cd405389cf9849dfbadb71753e6b98bd0b5ca770d83d13a519b860f1df605d6d.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5384–q5423. Review dcfe93944dfd945eb31ce1f3af2e7ef3424ff5cc. docs/evidence/bank-review/q5384-q5423.json. Sheet SHA-256 cd405389cf9849dfbadb71753e6b98bd0b5ca770d83d13a519b860f1df605d6d. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -314399,7 +314399,7 @@
         },
         {
           "part": "right",
-          "statement": "The patient already knows the injection technique and has explained why his proposed disposal method is unsafe. Offering the available container and planning placement and eventual disposal with him directly address the household risk.",
+          "statement": "He has demonstrated the injection and explained why he lacks a sharps container tonight. Giving him the available container and planning safe placement, closure at the marked fill line and local drop-off directly address the risk in his home.",
           "page": null,
           "note": "FDA guidance on home sharps containment and local disposal: https://www.fda.gov/medical-devices/consumer-products/safely-using-sharps-needles-and-syringes-home-work-and-travel and https://www.fda.gov/medical-devices/safely-using-sharps-needles-and-syringes-home-work-and-travel/dos-and-donts-proper-sharps-disposal."
         },
@@ -316692,21 +316692,21 @@
     {
       "id": "q5452",
       "status": "approved",
-      "questionHash": "a7c974150b58137260e1893faed7127eb9513f5eae0af0ae112de8083130c3e6",
-      "text": "When outcomes are uncertain, concrete descriptions of likely daily life can make treatment alternatives easier to compare. Describing better and worse plausible courses and eliciting which outcomes the patient could live with can support a recommendation grounded in his goals.\n\nWhy E is correct: The patient understands mortality risk but asks about recovering independence. Discussing recovery, possible need for assistance and the expected course without surgery addresses the missing information. His priorities can then guide both deliberation and a clinical recommendation.\n\nWhy A is not correct: Rehabilitation input can help, but this addresses only one option and assumes postoperative recovery will follow a predictable trajectory.\n\nWhy B is not correct: Avoiding surgery does not guarantee independent living either. This recommendation assumes the relative trajectories without discussing them with the patient.\n\nWhy C is not correct: The patient already understands the survival estimate and is asking about function. Family can participate if he wishes, but he is the decision maker.\n\nWhy D is not correct: A peer account may be helpful, but one favorable case cannot provide a balanced comparison of plausible paths for this patient.",
+      "questionHash": "1ae724801f7c9678186046e55b4abcb12fa0f453684937b32318f796e0869b80",
+      "text": "When outcomes are uncertain, concrete descriptions of likely daily life can make treatment alternatives easier to compare. Describing better and worse plausible courses and eliciting which outcomes the patient could live with can support a recommendation grounded in his goals.\n\nWhy E is correct: The patient understands mortality risk but asks about recovering independence. Discussing recovery, possible need for assistance and the expected course without surgery addresses the missing information. His priorities can then guide both deliberation and a clinical recommendation.\n\nWhy A is not correct: An estimate from rehabilitation could help with the surgical choice. It addresses stair climbing after surgery alone, while he wants to compare how his daily life could change with either option.\n\nWhy B is not correct: Avoiding surgery does not guarantee independent living either. This recommendation assumes the relative trajectories without discussing them with the patient.\n\nWhy C is not correct: The patient already understands the survival estimate and is asking about function. Family can participate if he wishes, but he is the decision maker.\n\nWhy D is not correct: A peer account may be helpful, but one favorable case cannot provide a balanced comparison of plausible paths for this patient.",
       "parts": {
         "point": "When outcomes are uncertain, concrete descriptions of likely daily life can make treatment alternatives easier to compare. Describing better and worse plausible courses and eliciting which outcomes the patient could live with can support a recommendation grounded in his goals.",
         "right": "The patient understands mortality risk but asks about recovering independence. Discussing recovery, possible need for assistance and the expected course without surgery addresses the missing information. His priorities can then guide both deliberation and a clinical recommendation.",
         "wrong": {
-          "A": "Rehabilitation input can help, but this addresses only one option and assumes postoperative recovery will follow a predictable trajectory.",
+          "A": "An estimate from rehabilitation could help with the surgical choice. It addresses stair climbing after surgery alone, while he wants to compare how his daily life could change with either option.",
           "B": "Avoiding surgery does not guarantee independent living either. This recommendation assumes the relative trajectories without discussing them with the patient.",
           "C": "The patient already understands the survival estimate and is asking about function. Family can participate if he wishes, but he is the decision maker.",
           "D": "A peer account may be helpful, but one favorable case cannot provide a balanced comparison of plausible paths for this patient."
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T20:55:23Z",
-      "source": "Owner-authorized unattended batch q5424–q5463. Review 88d0e6e68ceb509ad98f2d2daf3a9b0146e6e87a. docs/evidence/bank-review/q5424-q5463.json. Sheet SHA-256 58f13485cd9698f610f914115098b235c54a7d1f1ffefcedc9fc409b0838985a.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5424–q5463. Review 88d0e6e68ceb509ad98f2d2daf3a9b0146e6e87a. docs/evidence/bank-review/q5424-q5463.json. Sheet SHA-256 58f13485cd9698f610f914115098b235c54a7d1f1ffefcedc9fc409b0838985a. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -316723,7 +316723,7 @@
         },
         {
           "part": "wrong.A",
-          "statement": "Rehabilitation input can help, but this addresses only one option and assumes postoperative recovery will follow a predictable trajectory.",
+          "statement": "An estimate from rehabilitation could help with the surgical choice. It addresses stair climbing after surgery alone, while he wants to compare how his daily life could change with either option.",
           "page": 269,
           "note": "First Aid 2026 p. 269, informed consent and alternatives. Prospective evaluation of best-case/worst-case communication in high-risk surgery: https://pubmed.ncbi.nlm.nih.gov/28146230/. Patient perspectives on important outcomes: https://pubmed.ncbi.nlm.nih.gov/36519912/."
         },
@@ -318618,7 +318618,7 @@
     {
       "id": "q5484",
       "status": "approved",
-      "questionHash": "efa7f3c8c9d84a9a44dbae3587b9cf90ded8fafccfa554508d66d63ed1b31196",
+      "questionHash": "908771bf7fb7cb3ceac538bf75d0b5ca69d531af052d22b066738dae3d105ca9",
       "text": "Communication has personal meaning beyond transmitting information. A patient facing progressive dysarthria can choose to record personally meaningful phrases, stories or other messages for later playback in his own voice while his speech is clear.\n\nWhy C is correct: He is worried about losing a particular connection with his daughter. Acknowledging that loss and asking which words or sounds he wants to preserve allows the team to offer timely message recording in keeping with his priorities.\n\nWhy A is not correct: His wife may be a valuable partner, but he has just identified what matters to him. Beginning with her assessment overlooks that concern.\n\nWhy B is not correct: Typing speed is a functional goal, but the patient specifically distinguishes speaking in his own voice from conveying information.\n\nWhy D is not correct: Choosing a synthetic voice may help later, but it does not explore or preserve the personal phrases and vocal qualities he values.",
       "parts": {
         "point": "Communication has personal meaning beyond transmitting information. A patient facing progressive dysarthria can choose to record personally meaningful phrases, stories or other messages for later playback in his own voice while his speech is clear.",
@@ -318630,8 +318630,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T21:15:21Z",
-      "source": "Owner-authorized unattended batch q5464–q5503. Review 2a32dd88a47599b3bf2c8382858b78aeeda47033. docs/evidence/bank-review/q5464-q5503.json. Sheet SHA-256 cbc01ec67e26bd4421225e18c5e9655f7dba569bf9e1d234633d34b32c039ea9.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5464–q5503. Review 2a32dd88a47599b3bf2c8382858b78aeeda47033. docs/evidence/bank-review/q5464-q5503.json. Sheet SHA-256 cbc01ec67e26bd4421225e18c5e9655f7dba569bf9e1d234633d34b32c039ea9. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -319031,8 +319031,8 @@
     {
       "id": "q5491",
       "status": "approved",
-      "questionHash": "e12e621340db5a354fc3580f80d10114045efeb7207850803823b72c53aa80cb",
-      "text": "Transition to independent self-care can proceed one skill at a time. Eliciting the adolescent’s goals, assessing actual skills and agreeing on a backup plan protect safety while giving the patient meaningful responsibility.\n\nWhy C is correct: The boy already manages one task but lacks practice with a specific foreseeable problem. Guided practice and a jointly chosen backup address his father’s concern while allowing the boy to work toward attending camp.\n\nWhy A is not correct: This closes off the boy's goal before testing whether the missing skill can be learned in the available time.\n\nWhy B is not correct: A nurse may be useful as backup, but arranging full substitution first overlooks the adolescent’s stated desire for greater independence.\n\nWhy D is not correct: Emptying the pouch does not establish competency in replacing a leaking appliance. A supported practice trial addresses that gap.\n\nWhy E is not correct: Bargaining over attendance leaves the specific skill gap unassessed. A later backup arrangement should follow assessment and practice.",
+      "questionHash": "d2d041a9cf0b793fa8567c5dd0d59a61e0dfc15b2310d9156b3a4c74105035b0",
+      "text": "Transition to independent self-care can proceed one skill at a time. Eliciting the adolescent’s goals, assessing actual skills and agreeing on a backup plan protect safety while giving the patient meaningful responsibility.\n\nWhy C is correct: The boy already manages one task but lacks practice with a specific foreseeable problem. Guided practice and a jointly chosen backup address his father’s concern while allowing the boy to work toward attending camp.\n\nWhy A is not correct: This closes off the boy's goal before testing whether the missing skill can be learned in the available time.\n\nWhy B is not correct: A nurse may be useful as backup, but arranging full substitution first overlooks the adolescent’s stated desire for greater independence.\n\nWhy D is not correct: Emptying the pouch does not establish competency in replacing a leaking appliance. A supported practice trial addresses that gap.\n\nWhy E is not correct: Splitting the camp stay does not address the specific skill he has yet to practice. Practicing a pouch change can inform a backup plan that works for him.",
       "parts": {
         "point": "Transition to independent self-care can proceed one skill at a time. Eliciting the adolescent’s goals, assessing actual skills and agreeing on a backup plan protect safety while giving the patient meaningful responsibility.",
         "right": "The boy already manages one task but lacks practice with a specific foreseeable problem. Guided practice and a jointly chosen backup address his father’s concern while allowing the boy to work toward attending camp.",
@@ -319040,12 +319040,12 @@
           "A": "This closes off the boy's goal before testing whether the missing skill can be learned in the available time.",
           "B": "A nurse may be useful as backup, but arranging full substitution first overlooks the adolescent’s stated desire for greater independence.",
           "D": "Emptying the pouch does not establish competency in replacing a leaking appliance. A supported practice trial addresses that gap.",
-          "E": "Bargaining over attendance leaves the specific skill gap unassessed. A later backup arrangement should follow assessment and practice."
+          "E": "Splitting the camp stay does not address the specific skill he has yet to practice. Practicing a pouch change can inform a backup plan that works for him."
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T21:15:21Z",
-      "source": "Owner-authorized unattended batch q5464–q5503. Review 2a32dd88a47599b3bf2c8382858b78aeeda47033. docs/evidence/bank-review/q5464-q5503.json. Sheet SHA-256 cbc01ec67e26bd4421225e18c5e9655f7dba569bf9e1d234633d34b32c039ea9.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5464–q5503. Review 2a32dd88a47599b3bf2c8382858b78aeeda47033. docs/evidence/bank-review/q5464-q5503.json. Sheet SHA-256 cbc01ec67e26bd4421225e18c5e9655f7dba569bf9e1d234633d34b32c039ea9. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -319080,7 +319080,7 @@
         },
         {
           "part": "wrong.E",
-          "statement": "Bargaining over attendance leaves the specific skill gap unassessed. A later backup arrangement should follow assessment and practice.",
+          "statement": "Splitting the camp stay does not address the specific skill he has yet to practice. Practicing a pouch change can inform a backup plan that works for him.",
           "page": 272,
           "note": "First Aid 2026 p. 272, communication with pediatric patients. AAP guidance on supported transition and shared self-management: https://publications.aap.org/pediatrics/article/142/5/e20182587/38577/Supporting-the-Health-Care-Transition-From."
         }
@@ -319813,7 +319813,7 @@
     {
       "id": "q5504",
       "status": "approved",
-      "questionHash": "ac80519817791a24caf0c029652b14631729bc6f2ab0b874c864a5faf413649a",
+      "questionHash": "af9b7def6b6c05b85df0305a8820558db552c1ff568ce5f0a7f01c48ffa9303d",
       "text": "When reliable self-report is unavailable, inability to answer does not establish absence of pain. Observe behavior in context, use a structured assessment and reassess after a change in care.\n\nWhy C is correct: Her consistent reaction to moving an injured hip warrants assessment. A structured behavioral observation at rest and during movement helps the team document what it actually sees and consider pain alongside other explanations for distress.\n\nWhy A is not correct: Family can describe usual behavior and important changes, but cannot supply the patient's own numerical pain rating.\n\nWhy B is not correct: Resistance may reflect pain or another cause. An assigned high number and automatic carryforward obscure changes and context.\n\nWhy D is not correct: Quiet behavior does not rule out pain, and classifying all movement-related distress as agitation prematurely closes the assessment.\n\nWhy E is not correct: Reliable self-report may remain unavailable, and heart rate alone has limited specificity for pain.",
       "parts": {
         "point": "When reliable self-report is unavailable, inability to answer does not establish absence of pain. Observe behavior in context, use a structured assessment and reassess after a change in care.",
@@ -319826,8 +319826,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T21:30:29Z",
-      "source": "Owner-authorized unattended batch q5504–q5543. Review 767584706ef3b7e55ec73d6a1cf5f071f909d3d5. docs/evidence/bank-review/q5504-q5543.json. Sheet SHA-256 890f81e67ced28f48b0b10e3619632fa40f4fe796a28ea1c28b02da1ae5653e3.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5504–q5543. Review 767584706ef3b7e55ec73d6a1cf5f071f909d3d5. docs/evidence/bank-review/q5504-q5543.json. Sheet SHA-256 890f81e67ced28f48b0b10e3619632fa40f4fe796a28ea1c28b02da1ae5653e3. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -321595,7 +321595,7 @@
     {
       "id": "q5534",
       "status": "approved",
-      "questionHash": "33615c68bb96a58255f054228a28b43b2e031adcc69cc7b63760885837cc052c",
+      "questionHash": "9380d24c34cb1457e31761c5d26e3c8327cd06e5e206bf073a979b65447711c0",
       "text": "A planned donation window depends on organ suitability and does not set a time limit on the care of the patient. Symptom relief and support for the family continue if the planned recovery cannot proceed.\n\nWhy D is correct: She is asking whether the treating team will abandon her husband if donation becomes impossible. A clear response distinguishes organ viability from the continuing commitment to his comfort and her opportunity to be present.\n\nWhy A is not correct: Reconsidering authorization is possible, but she has asked who will care for him if donation cannot proceed. This response leaves her concern unanswered.\n\nWhy B is not correct: More detail on organ viability does not explain what happens to her husband or the team's continuing role.\n\nWhy C is not correct: Spiritual support may be valuable, but this response does not answer the question about continuing clinical care.\n\nWhy E is not correct: His goals and comfort plan are already established. Asking the family to reopen them misses her immediate fear of abandonment.",
       "parts": {
         "point": "A planned donation window depends on organ suitability and does not set a time limit on the care of the patient. Symptom relief and support for the family continue if the planned recovery cannot proceed.",
@@ -321608,8 +321608,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T21:30:29Z",
-      "source": "Owner-authorized unattended batch q5504–q5543. Review 767584706ef3b7e55ec73d6a1cf5f071f909d3d5. docs/evidence/bank-review/q5504-q5543.json. Sheet SHA-256 890f81e67ced28f48b0b10e3619632fa40f4fe796a28ea1c28b02da1ae5653e3.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5504–q5543. Review 767584706ef3b7e55ec73d6a1cf5f071f909d3d5. docs/evidence/bank-review/q5504-q5543.json. Sheet SHA-256 890f81e67ced28f48b0b10e3619632fa40f4fe796a28ea1c28b02da1ae5653e3. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -321834,7 +321834,7 @@
     {
       "id": "q5538",
       "status": "approved",
-      "questionHash": "715e16fc5edbf8e5a7195f6077c3f1aef7d188ffb0f3b8781ada5bfde0a85a95",
+      "questionHash": "a25820948b5f5a1e274ada80ee2eef7904213fdfb8baaab919f2b31a88ba3ff1",
       "text": "A refusal of allogeneic transfusion does not establish a patient's position on autologous blood recovery. Individual preferences can depend on details of the procedure and should be clarified and communicated before surgery.\n\nWhy C is correct: Explaining exactly how available setups handle blood allows her to decide which, if any, are acceptable. Recording and sharing her limits gives the operative team a usable plan.\n\nWhy A is not correct: Ownership alone does not address the feature she explicitly says matters to her.\n\nWhy B is not correct: Outside advice may be welcome if she asks for it, but her own informed decision determines what is acceptable.\n\nWhy D is not correct: This would rule out an option the patient may accept before she can evaluate it.\n\nWhy E is not correct: Deferral gives the team discretion over a personal limit that the capable patient wants settled in advance.",
       "parts": {
         "point": "A refusal of allogeneic transfusion does not establish a patient's position on autologous blood recovery. Individual preferences can depend on details of the procedure and should be clarified and communicated before surgery.",
@@ -321847,8 +321847,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T21:30:29Z",
-      "source": "Owner-authorized unattended batch q5504–q5543. Review 767584706ef3b7e55ec73d6a1cf5f071f909d3d5. docs/evidence/bank-review/q5504-q5543.json. Sheet SHA-256 890f81e67ced28f48b0b10e3619632fa40f4fe796a28ea1c28b02da1ae5653e3.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5504–q5543. Review 767584706ef3b7e55ec73d6a1cf5f071f909d3d5. docs/evidence/bank-review/q5504-q5543.json. Sheet SHA-256 890f81e67ced28f48b0b10e3619632fa40f4fe796a28ea1c28b02da1ae5653e3. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -323321,7 +323321,7 @@
     {
       "id": "q5564",
       "status": "approved",
-      "questionHash": "08c2d38c74bf24023b3e74b10b6dd768dec630b1f185428f81ba47f46fc5fb68",
+      "questionHash": "5f19069f1d8d0a7eacbf62a4b8f9a12e4b07f298ffa12b49f7ca6239731386c8",
       "text": "Consent for postmortem investigation can be limited. Clinicians can honor a specific boundary while discussing the information that placental examination, external assessment or imaging might provide and the findings those methods may miss.\n\nWhy B is correct: The parents have clearly stated their limit and asked a specific question. Offering a conversation about available nonincisional investigations answers that question, permits meaningful consent and avoids implying that imaging can answer every recurrence question.\n\nWhy A is not correct: Nonincisional methods can add information, but recurrence risk can remain uncertain even after a full evaluation.\n\nWhy C is not correct: They have made a decision about incisions. There is no need to defer or leave that permission open to discuss the procedures they do want.\n\nWhy D is not correct: Postmortem imaging is time-sensitive, and the family is asking about it now. Deferral might remove an option they would choose.",
       "parts": {
         "point": "Consent for postmortem investigation can be limited. Clinicians can honor a specific boundary while discussing the information that placental examination, external assessment or imaging might provide and the findings those methods may miss.",
@@ -323333,8 +323333,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T21:47:57Z",
-      "source": "Owner-authorized unattended batch q5544–q5583. Review f1b6fd8688c6124d444688ca96d385455c911cd7. docs/evidence/bank-review/q5544-q5583.json. Sheet SHA-256 287331ccd2e5e8de5de7b58e048e40ffe7afd514a179bd6f65839c1f25c3afae.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5544–q5583. Review f1b6fd8688c6124d444688ca96d385455c911cd7. docs/evidence/bank-review/q5544-q5583.json. Sheet SHA-256 287331ccd2e5e8de5de7b58e048e40ffe7afd514a179bd6f65839c1f25c3afae. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -323843,7 +323843,7 @@
     {
       "id": "q5573",
       "status": "approved",
-      "questionHash": "ebff152be60244923dee85fef15b07c554fe357a36fd3e06b753a16a5fd5a596",
+      "questionHash": "d12374cc4d920f64f530808bf61eed95e30069d2c4db2ca132f6ce470fd469ed",
       "text": "Time labels on a recording sheet can mean clock time, time after waking or a point in a changing work schedule. Before interpreting the pattern, clinicians should establish how each reading relates to sleep, work, meals and medication in the patient's own routine.\n\nWhy A is correct: The verified device does not resolve the meaning of the entries. Walking through actual readings from a workday and a day off can reveal what the apparent pattern represents and allow the patient and clinician to choose clearer labels together.\n\nWhy B is not correct: This assigns the high measurements to the end of a shift before learning how the patient used the labels.\n\nWhy C is not correct: That might work prospectively, but imposing a new definition does not establish what the existing entries mean.\n\nWhy D is not correct: Ignoring working days loses important information before the difference between the two sets of measurements is understood.",
       "parts": {
         "point": "Time labels on a recording sheet can mean clock time, time after waking or a point in a changing work schedule. Before interpreting the pattern, clinicians should establish how each reading relates to sleep, work, meals and medication in the patient's own routine.",
@@ -323855,8 +323855,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T21:47:57Z",
-      "source": "Owner-authorized unattended batch q5544–q5583. Review f1b6fd8688c6124d444688ca96d385455c911cd7. docs/evidence/bank-review/q5544-q5583.json. Sheet SHA-256 287331ccd2e5e8de5de7b58e048e40ffe7afd514a179bd6f65839c1f25c3afae.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5544–q5583. Review f1b6fd8688c6124d444688ca96d385455c911cd7. docs/evidence/bank-review/q5544-q5583.json. Sheet SHA-256 287331ccd2e5e8de5de7b58e048e40ffe7afd514a179bd6f65839c1f25c3afae. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -324669,7 +324669,7 @@
     {
       "id": "q5587",
       "status": "approved",
-      "questionHash": "68f63318d73502778c6406b0a95e8938073226b88b944c0a06446bb774277e29",
+      "questionHash": "5ebf0417838999ac605eb61924cc57e2b1fbd3df6f0120de4db5ee11db687adb",
       "text": "A local treatment can relieve the symptom that matters most to a patient without establishing the status of disease elsewhere. Explain that distinction and revisit how it affects the patient's own treatment preference.\n\nWhy B is correct: The patient's decision appears to rely on pain relief as evidence about untreated lesions. Acknowledging the benefit, clarifying its scope and checking the consequence for his decision supports an informed choice.\n\nWhy A is not correct: This lets recurrence of symptoms stand in for a discussion of disease elsewhere and leaves his apparent inference unexamined.\n\nWhy C is not correct: The patient canceled one visit. This broadens the decision without clarifying what the local response means.\n\nWhy D is not correct: This assumes preferences and selects a treatment before reviewing options for disease elsewhere.",
       "parts": {
         "point": "A local treatment can relieve the symptom that matters most to a patient without establishing the status of disease elsewhere. Explain that distinction and revisit how it affects the patient's own treatment preference.",
@@ -324681,8 +324681,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T22:08:01Z",
-      "source": "Owner-authorized unattended batch q5584–q5623. Review ff69fd763cf6a6fb3df5fcbd946099a54e01df94. docs/evidence/bank-review/q5584-q5623.json. Sheet SHA-256 4aae8344e49c8ed2fdabee33729c8259468a7ddfb355e3761622887e72c3ad4c.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5584–q5623. Review ff69fd763cf6a6fb3df5fcbd946099a54e01df94. docs/evidence/bank-review/q5584-q5623.json. Sheet SHA-256 4aae8344e49c8ed2fdabee33729c8259468a7ddfb355e3761622887e72c3ad4c. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -324778,7 +324778,7 @@
     {
       "id": "q5589",
       "status": "approved",
-      "questionHash": "64ae00d72ef16fa8c1f36da3335eb4ce5708c19615a2194cc46f2cc0ffbcbe03",
+      "questionHash": "4184362f38c15a1cb1a7a845e4fb50bb51a67459e001a4c6a793cabdc4f24dae",
       "text": "A positive biomarker test describes a characteristic of the tissue tested. A new result in the record does not establish that another site was sampled or that the disease has spread.\n\nWhy C is correct: The patient is interpreting a second entry as a second location. Identify the tissue the laboratory used, explain what the receptor result can help decide, and avoid inferring stage from a test that did not assess it.\n\nWhy A is not correct: This mentions a potential benefit without answering whether another site was tested.\n\nWhy B is not correct: The specimen alone cannot establish the absence of disease at other sites.\n\nWhy D is not correct: The source and meaning of this result are already known and directly answer the patient's immediate concern.",
       "parts": {
         "point": "A positive biomarker test describes a characteristic of the tissue tested. A new result in the record does not establish that another site was sampled or that the disease has spread.",
@@ -324790,8 +324790,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T22:08:01Z",
-      "source": "Owner-authorized unattended batch q5584–q5623. Review ff69fd763cf6a6fb3df5fcbd946099a54e01df94. docs/evidence/bank-review/q5584-q5623.json. Sheet SHA-256 4aae8344e49c8ed2fdabee33729c8259468a7ddfb355e3761622887e72c3ad4c.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5584–q5623. Review ff69fd763cf6a6fb3df5fcbd946099a54e01df94. docs/evidence/bank-review/q5584-q5623.json. Sheet SHA-256 4aae8344e49c8ed2fdabee33729c8259468a7ddfb355e3761622887e72c3ad4c. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -325372,7 +325372,7 @@
     {
       "id": "q5599",
       "status": "approved",
-      "questionHash": "f6d7ed6cb5f5af1eb63f9b38795f2a1d1c7f6001ff9d5b6c64b8d6f448ed1c5a",
+      "questionHash": "c5184191a1f8da8e39dd2cfae9e8f83f743bf623893577a5ac25174d7f919daf",
       "text": "Patients can make distinct choices about prenatal screening and the optional information it reports. Clinicians should clarify the patient's preference before selecting a reporting option or disclosing a result to another person.\n\nWhy A is correct: Discussing the report field directly enables the patient to receive the screening information she wants. Whether anything is shared with the partner is a separate decision for her to authorize.\n\nWhy B is not correct: This unnecessarily makes the patient dependent on the partner and exposes her to the optional result when she opens the portal herself.\n\nWhy C is not correct: By then the portal could already display information the patient wished to avoid.\n\nWhy D is not correct: The reporting field is optional, so deferral of the desired autosomal screening is unnecessary.",
       "parts": {
         "point": "Patients can make distinct choices about prenatal screening and the optional information it reports. Clinicians should clarify the patient's preference before selecting a reporting option or disclosing a result to another person.",
@@ -325384,8 +325384,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T22:08:01Z",
-      "source": "Owner-authorized unattended batch q5584–q5623. Review ff69fd763cf6a6fb3df5fcbd946099a54e01df94. docs/evidence/bank-review/q5584-q5623.json. Sheet SHA-256 4aae8344e49c8ed2fdabee33729c8259468a7ddfb355e3761622887e72c3ad4c.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5584–q5623. Review ff69fd763cf6a6fb3df5fcbd946099a54e01df94. docs/evidence/bank-review/q5584-q5623.json. Sheet SHA-256 4aae8344e49c8ed2fdabee33729c8259468a7ddfb355e3761622887e72c3ad4c. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -328666,7 +328666,7 @@
     {
       "id": "q5657",
       "status": "approved",
-      "questionHash": "13ef2e6f8f0bcbcac5090387fb5303551153262dd874d0e96028ab4204cd91cb",
+      "questionHash": "fd72cfa11b1d186d72fc3ca1c60b47fb207b87d1097422a629fcbdf397f80322",
       "text": "An accessible platform scale permits direct measurement of the patient and wheelchair together. Subtracting the measured weight of the same empty chair in the same configuration gives the patient’s weight.\n\nWhy B is correct: The patient can stay seated. Removing the added bag with permission matches the current configuration to the verified tare and allows the team to obtain the required measurement today.\n\nWhy A is not correct: A reported past weight does not provide the current measurement required for dosing.\n\nWhy C is not correct: A model specification can exclude accessories and the new bag. A measured tare in a reproducible configuration is already available.\n\nWhy D is not correct: The accessible scale allows an accurate weight today without requiring a potentially unsafe transfer.",
       "parts": {
         "point": "An accessible platform scale permits direct measurement of the patient and wheelchair together. Subtracting the measured weight of the same empty chair in the same configuration gives the patient’s weight.",
@@ -328678,8 +328678,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T22:22:54Z",
-      "source": "Owner-authorized unattended batch q5624–q5663. Review 8b2a51878474329cd2ee214cab5837e587a1990d. docs/evidence/bank-review/q5624-q5663.json. Sheet SHA-256 93abd177b2baaf558594961d18e6f594966801dfee36b37496cb42c05d57aa56.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5624–q5663. Review 8b2a51878474329cd2ee214cab5837e587a1990d. docs/evidence/bank-review/q5624-q5663.json. Sheet SHA-256 93abd177b2baaf558594961d18e6f594966801dfee36b37496cb42c05d57aa56. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -329102,20 +329102,20 @@
     {
       "id": "q5665",
       "status": "approved",
-      "questionHash": "b18d6e82954a4a5be556f77e81010e14f5f43dfe8ab41f5adcffe1a1c2919d2a",
-      "text": "An affordable medication remains inaccessible if the available dosage form cannot be administered safely. Ask how the patient actually takes it, then use this information to coordinate a feasible option with the pharmacy.\n\nWhy A is correct: The patient values affordability and also raises a concrete administration problem. Understanding her current swallowing ability is necessary before authorizing a switch, trying to modify a tablet or pursuing coverage of a particular alternative.\n\nWhy B is not correct: Crushing may be inappropriate for the formulation or the patient's swallowing pattern. Those issues must be clarified before adopting this solution.\n\nWhy C is not correct: Testing the substitution at home first overlooks a foreseeable administration problem that the patient has already raised.\n\nWhy D is not correct: An exception may eventually help, but this defers evaluating her present abilities and assumes no safe covered option would meet her goals.",
+      "questionHash": "228f3c82f33da7c804f581003e54fa6fe1f6392c31406b28d665174dd0f7eed3",
+      "text": "An affordable medication remains inaccessible if the available dosage form cannot be administered safely. Ask how the patient actually takes it, then use this information to coordinate a feasible option with the pharmacy.\n\nWhy A is correct: The patient values affordability and also raises a concrete administration problem. Understanding her current swallowing ability is necessary before authorizing a switch, trying to modify a tablet or pursuing coverage of a particular alternative.\n\nWhy B is not correct: Crushing may be inappropriate for the formulation or the patient's swallowing pattern. Those issues must be clarified before adopting this solution.\n\nWhy C is not correct: Testing the substitution at home first overlooks a foreseeable administration problem that the patient has already raised.\n\nWhy D is not correct: An exception request may be useful. Waiting for the insurer before asking what the patient can swallow delays assessing whether an affordable, safe formulation is already available.",
       "parts": {
         "point": "An affordable medication remains inaccessible if the available dosage form cannot be administered safely. Ask how the patient actually takes it, then use this information to coordinate a feasible option with the pharmacy.",
         "right": "The patient values affordability and also raises a concrete administration problem. Understanding her current swallowing ability is necessary before authorizing a switch, trying to modify a tablet or pursuing coverage of a particular alternative.",
         "wrong": {
           "B": "Crushing may be inappropriate for the formulation or the patient's swallowing pattern. Those issues must be clarified before adopting this solution.",
           "C": "Testing the substitution at home first overlooks a foreseeable administration problem that the patient has already raised.",
-          "D": "An exception may eventually help, but this defers evaluating her present abilities and assumes no safe covered option would meet her goals."
+          "D": "An exception request may be useful. Waiting for the insurer before asking what the patient can swallow delays assessing whether an affordable, safe formulation is already available."
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T22:39:44Z",
-      "source": "Owner-authorized unattended batch q5664–q5703. Review 494b9dd8b86595611015e239fbbee7a527d73c36. docs/evidence/bank-review/q5664-q5703.json. Sheet SHA-256 b309d3295b590b706fb702f50a94701b54f7f05ee8342371897d3e9c00af15c8.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5664–q5703. Review 494b9dd8b86595611015e239fbbee7a527d73c36. docs/evidence/bank-review/q5664-q5703.json. Sheet SHA-256 b309d3295b590b706fb702f50a94701b54f7f05ee8342371897d3e9c00af15c8. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -329144,7 +329144,7 @@
         },
         {
           "part": "wrong.D",
-          "statement": "An exception may eventually help, but this defers evaluating her present abilities and assumes no safe covered option would meet her goals.",
+          "statement": "An exception request may be useful. Waiting for the insurer before asking what the patient can swallow delays assessing whether an affordable, safe formulation is already available.",
           "page": 271,
           "note": "First Aid 2026 p. 271, patient-centered interviewing and partnership; NHS Specialist Pharmacy Service formulation selection: https://sps.nhs.uk/articles/choosing-medicines-formulations-in-swallowing-difficulties/."
         }
@@ -329624,7 +329624,7 @@
     {
       "id": "q5674",
       "status": "approved",
-      "questionHash": "72010824e2ba29e5196ca0db21b1a92e1426170f96e8aad7c251e8928303eafd",
+      "questionHash": "88b036aea832e37c41f7456f90b79449dade1298f7b3fda29adbe721c8319c5d",
       "text": "A documented choice about screening applies to tests offered in the absence of symptoms. When new symptoms change the reason for testing, acknowledge the previous decision, explain the changed purpose and ask what the patient wants.\n\nWhy B is correct: The patient's concern centers on whether the team understands his earlier choice. An explanation of why the question arose again invites a new decision without assuming he now consents to a procedure.\n\nWhy A is not correct: Scheduling assumes agreement before addressing his concern and discussing his goals.\n\nWhy C is not correct: Screening eligibility does not address the cause of new symptoms or explore what the patient wants.\n\nWhy D is not correct: This assumes declining asymptomatic screening meant declining evaluation of new bleeding and leaves his concern unexplored.",
       "parts": {
         "point": "A documented choice about screening applies to tests offered in the absence of symptoms. When new symptoms change the reason for testing, acknowledge the previous decision, explain the changed purpose and ask what the patient wants.",
@@ -329636,8 +329636,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T22:39:44Z",
-      "source": "Owner-authorized unattended batch q5664–q5703. Review 494b9dd8b86595611015e239fbbee7a527d73c36. docs/evidence/bank-review/q5664-q5703.json. Sheet SHA-256 b309d3295b590b706fb702f50a94701b54f7f05ee8342371897d3e9c00af15c8.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5664–q5703. Review 494b9dd8b86595611015e239fbbee7a527d73c36. docs/evidence/bank-review/q5664-q5703.json. Sheet SHA-256 b309d3295b590b706fb702f50a94701b54f7f05ee8342371897d3e9c00af15c8. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -330459,7 +330459,7 @@
     {
       "id": "q5689",
       "status": "approved",
-      "questionHash": "36355f4e68cc6cd360d6fcefa4774906abd8202d91f75a65514a18154462de70",
+      "questionHash": "c94f96a816c51c399b0ef293dc20a3708c62c8338bdfe4a33b715a838b189bef",
       "text": "A naming deficit after stroke can conceal abilities that remain intact. Respond to the family's grief, retain the patient's communication aid and offer a way for her to participate that uses an established response channel.\n\nWhy B is correct: Naming alone does not establish recognition or its absence. The son has identified a distressing interaction and his mother is trying to communicate. Acknowledging him and giving her access to the board allows a meaningful response without predicting what she will demonstrate.\n\nWhy A is not correct: This still makes spoken naming the measure of recognition and removes the relative at the moment he needs support.\n\nWhy C is not correct: Peer support may help later, but this statement assumes the very loss the son fears and overlooks the patient's attempt to participate.\n\nWhy D is not correct: Repetition can occur without recognition, and recognition can persist without the ability to say a name.\n\nWhy E is not correct: Assessment can help characterize aphasia but need not delay addressing the family's distress and the patient's immediate communication.",
       "parts": {
         "point": "A naming deficit after stroke can conceal abilities that remain intact. Respond to the family's grief, retain the patient's communication aid and offer a way for her to participate that uses an established response channel.",
@@ -330472,8 +330472,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T22:39:44Z",
-      "source": "Owner-authorized unattended batch q5664–q5703. Review 494b9dd8b86595611015e239fbbee7a527d73c36. docs/evidence/bank-review/q5664-q5703.json. Sheet SHA-256 b309d3295b590b706fb702f50a94701b54f7f05ee8342371897d3e9c00af15c8.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5664–q5703. Review 494b9dd8b86595611015e239fbbee7a527d73c36. docs/evidence/bank-review/q5664-q5703.json. Sheet SHA-256 b309d3295b590b706fb702f50a94701b54f7f05ee8342371897d3e9c00af15c8. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -331352,7 +331352,7 @@
     {
       "id": "q5705",
       "status": "approved",
-      "questionHash": "f1876acfc8479457a392a9628ab38c7e2c57e20fcf5c07294af2f926ac2561ca",
+      "questionHash": "719834899cabae6e4c972da6c8fc89b0316198661b77d80e54be4f49ae22121e",
       "text": "When an escort becomes unavailable, a patient should hear the safety reason for the requirement and be included in finding a feasible alternative before sedation. An ordinary ride and a responsible postoperative escort provide different support.\n\nWhy B is correct: The patient has disclosed a concrete access barrier before treatment. Coordinating with the procedural team about an approved escort or a clinically appropriate alternative addresses his concern and avoids giving sedation before a discharge plan exists.\n\nWhy A is not correct: A waiver does not supply the monitoring and assistance required during recovery.\n\nWhy C is not correct: This delays solving a foreseeable discharge problem until after the patient has received sedation.\n\nWhy D is not correct: Transportation to the door does not meet the specified escort requirement.",
       "parts": {
         "point": "When an escort becomes unavailable, a patient should hear the safety reason for the requirement and be included in finding a feasible alternative before sedation. An ordinary ride and a responsible postoperative escort provide different support.",
@@ -331364,8 +331364,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T22:56:06Z",
-      "source": "Owner-authorized unattended batch q5704–q5743. Review 901ab181667f9bbfd3bf18c12031645aa5eff8c8. docs/evidence/bank-review/q5704-q5743.json. Sheet SHA-256 e18fd9362a65edca479b4e4b4d5962f820f22ccfe5c71d6036ae321c485d9e82.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5704–q5743. Review 901ab181667f9bbfd3bf18c12031645aa5eff8c8. docs/evidence/bank-review/q5704-q5743.json. Sheet SHA-256 e18fd9362a65edca479b4e4b4d5962f820f22ccfe5c71d6036ae321c485d9e82. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -332500,7 +332500,7 @@
     {
       "id": "q5726",
       "status": "approved",
-      "questionHash": "4c96eec85c8f4f775e5ec496220e04b0aa8b66646ad17bc2d89067bd1734c38a",
+      "questionHash": "a648c5311dd2e67236e9f720a4d3e660d15f7ee129ade9882a873def162ce7a8",
       "text": "A capable patient can revise when and how to receive information. A finite delay requested by the patient can be honored when immediate action is unnecessary; it helps to agree when and with whom to revisit the information.\n\nWhy C is correct: Acknowledge his stated preference, confirm the limited delay is clinically feasible and arrange follow-up. His sister's concern can be heard without overriding him or sharing information without permission.\n\nWhy A is not correct: His current capable preference supersedes his earlier routine.\n\nWhy B is not correct: He has not delegated control or given permission for this disclosure.\n\nWhy D is not correct: Agreement among relatives is unnecessary for a capable patient's choice and leaves follow-up unresolved.",
       "parts": {
         "point": "A capable patient can revise when and how to receive information. A finite delay requested by the patient can be honored when immediate action is unnecessary; it helps to agree when and with whom to revisit the information.",
@@ -332512,8 +332512,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T22:56:06Z",
-      "source": "Owner-authorized unattended batch q5704–q5743. Review 901ab181667f9bbfd3bf18c12031645aa5eff8c8. docs/evidence/bank-review/q5704-q5743.json. Sheet SHA-256 e18fd9362a65edca479b4e4b4d5962f820f22ccfe5c71d6036ae321c485d9e82.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5704–q5743. Review 901ab181667f9bbfd3bf18c12031645aa5eff8c8. docs/evidence/bank-review/q5704-q5743.json. Sheet SHA-256 e18fd9362a65edca479b4e4b4d5962f820f22ccfe5c71d6036ae321c485d9e82. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -334780,7 +334780,7 @@
     {
       "id": "q5767",
       "status": "approved",
-      "questionHash": "ab87d405a519a6ae6d6e6de1e2b0f7029ceeecd9e595c076691a802c46882ce9",
+      "questionHash": "8c9338cb4bdba6ba9533df46b2bf5cd9d1267f9ebc817b94a49c01335ff9d503",
       "text": "Genetic variant classifications can change when better evidence becomes available. Removing a variant as a likely explanation does not remove a clinically significant family history or establish that no inherited predisposition exists.\n\nWhy C is correct: Acknowledge the years of worry and explain what new evidence changed. The updated report reduces concern about this particular variant. Review the family history separately before changing surveillance or advice to relatives.\n\nWhy A is not correct: Reclassification of one variant does not resolve the origin of the disease in both relatives.\n\nWhy B is not correct: An uncertain result was not proof of causation, and the newer evidence should inform interpretation.\n\nWhy D is not correct: Testing a relative for a benign variant will not establish the family's unexplained risk and need not delay the present conversation.",
       "parts": {
         "point": "Genetic variant classifications can change when better evidence becomes available. Removing a variant as a likely explanation does not remove a clinically significant family history or establish that no inherited predisposition exists.",
@@ -334792,8 +334792,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T23:12:45Z",
-      "source": "Owner-authorized unattended batch q5744–q5783. Review a3183e78968b7ed9ae608f4835017e0a81aed047. docs/evidence/bank-review/q5744-q5783.json. Sheet SHA-256 244af54bc2d321fbb971a9132cba5f702081b8c9bc9028130044f3a685252681.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5744–q5783. Review a3183e78968b7ed9ae608f4835017e0a81aed047. docs/evidence/bank-review/q5744-q5783.json. Sheet SHA-256 244af54bc2d321fbb971a9132cba5f702081b8c9bc9028130044f3a685252681. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -334991,21 +334991,21 @@
     {
       "id": "q5771",
       "status": "approved",
-      "questionHash": "9a7ef12bd9573e6bb786124a4af58b0d8f4bca2806d4c9f64a876a8c34b96b24",
-      "text": "Emergency insulin planning should take account of the exact product, whether it is in use, its temperature exposure and its labeled room-temperature interval. A pharmacist and shelter staff can help arrange both appropriate storage and access when doses are due.\n\nWhy E is correct: Applying the pharmacist-verified interval to the five days already elapsed and arranging accessible storage can protect the patient from unnecessary missed doses. A workable plan must include access at the time of administration and replacement of pens that no longer meet the product's storage conditions.\n\nWhy A is not correct: Staff previously confirmed they cannot open the store at the needed time. A proposed delivery should not supersede an immediately workable label-consistent option.\n\nWhy B is not correct: Moving prescribed insulin doses solely to fit refrigerator access could disrupt treatment and assumes every in-use pen requires refrigeration.\n\nWhy C is not correct: Room-temperature limits are product and condition dependent and can precede the printed expiration date.\n\nWhy D is not correct: Reducing basal insulin does not address storage or reliable access and risks metabolic decompensation.",
+      "questionHash": "d803a0f31f6ba9412c8691cdc229a701de7d52ad1dcf3bd41128c64b21f49a2c",
+      "text": "Emergency insulin planning should take account of the exact product, whether it is in use, its temperature exposure and its labeled room-temperature interval. A pharmacist and shelter staff can help arrange both appropriate storage and access when doses are due.\n\nWhy E is correct: Checking his glucose now and reviewing the omitted doses helps assess the immediate risk of insulin deficiency. Symptoms of ketoacidosis or marked hyperglycemia warrant checking ketones and assessing the need for urgent care. At the verified shelter temperature the opened pen has 23 days remaining. The lockbox gives him access when his doses are due, and the team can mark the replacement date and arrange appropriate storage for his other pens.\n\nWhy A is not correct: The common refrigerator cannot be accessed overnight. Asking him to rely on it would still leave evening insulin out of reach.\n\nWhy B is not correct: Moving prescribed insulin doses solely to fit refrigerator access could disrupt treatment and assumes every in-use pen requires refrigeration.\n\nWhy C is not correct: Room-temperature limits are product and condition dependent and can precede the printed expiration date.\n\nWhy D is not correct: Reducing prescribed evening insulin does not solve the access problem and could worsen hyperglycemia.",
       "parts": {
         "point": "Emergency insulin planning should take account of the exact product, whether it is in use, its temperature exposure and its labeled room-temperature interval. A pharmacist and shelter staff can help arrange both appropriate storage and access when doses are due.",
-        "right": "Applying the pharmacist-verified interval to the five days already elapsed and arranging accessible storage can protect the patient from unnecessary missed doses. A workable plan must include access at the time of administration and replacement of pens that no longer meet the product's storage conditions.",
+        "right": "Checking his glucose now and reviewing the omitted doses helps assess the immediate risk of insulin deficiency. Symptoms of ketoacidosis or marked hyperglycemia warrant checking ketones and assessing the need for urgent care. At the verified shelter temperature the opened pen has 23 days remaining. The lockbox gives him access when his doses are due, and the team can mark the replacement date and arrange appropriate storage for his other pens.",
         "wrong": {
-          "A": "Staff previously confirmed they cannot open the store at the needed time. A proposed delivery should not supersede an immediately workable label-consistent option.",
+          "A": "The common refrigerator cannot be accessed overnight. Asking him to rely on it would still leave evening insulin out of reach.",
           "B": "Moving prescribed insulin doses solely to fit refrigerator access could disrupt treatment and assumes every in-use pen requires refrigeration.",
           "C": "Room-temperature limits are product and condition dependent and can precede the printed expiration date.",
-          "D": "Reducing basal insulin does not address storage or reliable access and risks metabolic decompensation."
+          "D": "Reducing prescribed evening insulin does not solve the access problem and could worsen hyperglycemia."
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T23:12:45Z",
-      "source": "Owner-authorized unattended batch q5744–q5783. Review a3183e78968b7ed9ae608f4835017e0a81aed047. docs/evidence/bank-review/q5744-q5783.json. Sheet SHA-256 244af54bc2d321fbb971a9132cba5f702081b8c9bc9028130044f3a685252681.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5744–q5783. Review a3183e78968b7ed9ae608f4835017e0a81aed047. docs/evidence/bank-review/q5744-q5783.json. Sheet SHA-256 244af54bc2d321fbb971a9132cba5f702081b8c9bc9028130044f3a685252681. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -335016,13 +335016,13 @@
         },
         {
           "part": "right",
-          "statement": "Applying the pharmacist-verified interval to the five days already elapsed and arranging accessible storage can protect the patient from unnecessary missed doses. A workable plan must include access at the time of administration and replacement of pens that no longer meet the product's storage conditions.",
+          "statement": "Checking his glucose now and reviewing the omitted doses helps assess the immediate risk of insulin deficiency. Symptoms of ketoacidosis or marked hyperglycemia warrant checking ketones and assessing the need for urgent care. At the verified shelter temperature the opened pen has 23 days remaining. The lockbox gives him access when his doses are due, and the team can mark the replacement date and arrange appropriate storage for his other pens.",
           "page": null,
-          "note": "FDA patient and clinician emergency storage guidance: https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency."
+          "note": "FDA patient and clinician emergency storage guidance: https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency. CDC guidance on missed insulin, ketone testing and symptoms of diabetic ketoacidosis: https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html."
         },
         {
           "part": "wrong.A",
-          "statement": "Staff previously confirmed they cannot open the store at the needed time. A proposed delivery should not supersede an immediately workable label-consistent option.",
+          "statement": "The common refrigerator cannot be accessed overnight. Asking him to rely on it would still leave evening insulin out of reach.",
           "page": null,
           "note": "FDA patient and clinician emergency storage guidance: https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency."
         },
@@ -335040,7 +335040,7 @@
         },
         {
           "part": "wrong.D",
-          "statement": "Reducing basal insulin does not address storage or reliable access and risks metabolic decompensation.",
+          "statement": "Reducing prescribed evening insulin does not solve the access problem and could worsen hyperglycemia.",
           "page": null,
           "note": "FDA patient and clinician emergency storage guidance: https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency."
         }
@@ -335805,20 +335805,20 @@
     {
       "id": "q5786",
       "status": "approved",
-      "questionHash": "e192d533b8350ece542dead7edda1688421096d3db5d30e59189abda6de77bd1",
-      "text": "When a patient seeks a precise date that the evidence cannot supply, explain the actual bounds and address the clinical and emotional concern. A remote nonspecific symptom cannot establish when an incidental old lesion occurred.\n\nWhy C is correct: The two scans constrain the interval but cannot tie the lesion to the wedding. Acknowledging the uncertainty allows discussion of the dizzy spell and prevention without implying that the patient missed a recognizable stroke.\n\nWhy A is not correct: The earlier normal study narrows the interval to three years, not to the day of the symptom.\n\nWhy B is not correct: A nonspecific symptom does not establish or exclude a link. The certainty expressed is unsupported.\n\nWhy D is not correct: The history and risk assessment remain worthwhile, and the reply dismisses the patient's concern.",
+      "questionHash": "eae8d258543036c56f7101c2b801a7b76a36287ba9077b263410c1ac8242ac84",
+      "text": "When a patient seeks a precise date that the evidence cannot supply, explain the actual bounds and address the clinical and emotional concern. A remote nonspecific symptom cannot establish when an incidental old lesion occurred.\n\nWhy C is correct: The two scans constrain the interval but cannot tie the lesion to the wedding. Acknowledging the uncertainty allows discussion of the dizzy spell and prevention without implying that the patient missed a recognizable stroke.\n\nWhy A is not correct: The prior scan showed no lesion at this site. The two scans narrow the interval to three years. They cannot date the infarct to the wedding or establish that the dizzy spell was a warning.\n\nWhy B is not correct: A nonspecific symptom does not establish or exclude a link. The certainty expressed is unsupported.\n\nWhy D is not correct: The history and risk assessment remain worthwhile, and the reply dismisses the patient's concern.",
       "parts": {
         "point": "When a patient seeks a precise date that the evidence cannot supply, explain the actual bounds and address the clinical and emotional concern. A remote nonspecific symptom cannot establish when an incidental old lesion occurred.",
         "right": "The two scans constrain the interval but cannot tie the lesion to the wedding. Acknowledging the uncertainty allows discussion of the dizzy spell and prevention without implying that the patient missed a recognizable stroke.",
         "wrong": {
-          "A": "The earlier normal study narrows the interval to three years, not to the day of the symptom.",
+          "A": "The prior scan showed no lesion at this site. The two scans narrow the interval to three years. They cannot date the infarct to the wedding or establish that the dizzy spell was a warning.",
           "B": "A nonspecific symptom does not establish or exclude a link. The certainty expressed is unsupported.",
           "D": "The history and risk assessment remain worthwhile, and the reply dismisses the patient's concern."
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T23:29:29Z",
-      "source": "Owner-authorized unattended batch q5784–q5823. Review 3caeaa2f70e430f98e97c8cad8b4cdc6acc37148. docs/evidence/bank-review/q5784-q5823.json. Sheet SHA-256 60840cf3a1d6c6cb67234ee7857e2932d6d792f2a4a70ac0f1b329a448608970.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5784–q5823. Review 3caeaa2f70e430f98e97c8cad8b4cdc6acc37148. docs/evidence/bank-review/q5784-q5823.json. Sheet SHA-256 60840cf3a1d6c6cb67234ee7857e2932d6d792f2a4a70ac0f1b329a448608970. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -335835,7 +335835,7 @@
         },
         {
           "part": "wrong.A",
-          "statement": "The earlier normal study narrows the interval to three years, not to the day of the symptom.",
+          "statement": "The prior scan showed no lesion at this site. The two scans narrow the interval to three years. They cannot date the infarct to the wedding or establish that the dizzy spell was a warning.",
           "page": 271,
           "note": "First Aid 2026 p. 271, validation and patient-centered communication. American College of Radiology guidance on communicating diagnostic imaging findings: https://www.acr.org/-/media/acr/files/practice-parameters/communicationdiag.pdf."
         },
@@ -336016,20 +336016,20 @@
     {
       "id": "q5790",
       "status": "approved",
-      "questionHash": "451cbf8c777b0e8ba35cbdee9a3b605fe6c8897ac481d83496e4ef1c7524dcf1",
-      "text": "A patient may read a common clinical abbreviation as a different word or phrase. Acknowledging the impact and giving its exact intended meaning can restore shared understanding of the clinical record.\n\nWhy B is correct: The patient's interpretation is understandable. Plain language resolves the ambiguity and checking the underlying description gives him an opportunity to correct the record if needed.\n\nWhy A is not correct: He wants to continue using the portal. Changing notifications neither explains the phrase nor fixes its ambiguity.\n\nWhy C is not correct: Explaining the professional convention alone fails to state the intended words or address the patient's experience.\n\nWhy D is not correct: A glossary may later help, but this shifts the burden onto the patient and leaves this specific concern unanswered.",
+      "questionHash": "06aca16decf7b99eb2f93a7dde7fa8e7d6cf591038410c0ce4b123a159b2952f",
+      "text": "A patient may read a common clinical abbreviation as a different word or phrase. Acknowledging the impact and giving its exact intended meaning can restore shared understanding of the clinical record.\n\nWhy B is correct: The patient's interpretation is understandable. Plain language resolves the ambiguity and checking the underlying description gives him an opportunity to correct the record if needed.\n\nWhy A is not correct: He wants to continue using the portal. Changing notifications neither explains the phrase nor fixes its ambiguity.\n\nWhy C is not correct: Defining the abbreviation is helpful. Emphasizing that clinicians understand it overlooks why the wording felt insulting and leaves the ambiguous wording in the record.\n\nWhy D is not correct: A glossary may later help, but this shifts the burden onto the patient and leaves this specific concern unanswered.",
       "parts": {
         "point": "A patient may read a common clinical abbreviation as a different word or phrase. Acknowledging the impact and giving its exact intended meaning can restore shared understanding of the clinical record.",
         "right": "The patient's interpretation is understandable. Plain language resolves the ambiguity and checking the underlying description gives him an opportunity to correct the record if needed.",
         "wrong": {
           "A": "He wants to continue using the portal. Changing notifications neither explains the phrase nor fixes its ambiguity.",
-          "C": "Explaining the professional convention alone fails to state the intended words or address the patient's experience.",
+          "C": "Defining the abbreviation is helpful. Emphasizing that clinicians understand it overlooks why the wording felt insulting and leaves the ambiguous wording in the record.",
           "D": "A glossary may later help, but this shifts the burden onto the patient and leaves this specific concern unanswered."
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T23:29:29Z",
-      "source": "Owner-authorized unattended batch q5784–q5823. Review 3caeaa2f70e430f98e97c8cad8b4cdc6acc37148. docs/evidence/bank-review/q5784-q5823.json. Sheet SHA-256 60840cf3a1d6c6cb67234ee7857e2932d6d792f2a4a70ac0f1b329a448608970.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5784–q5823. Review 3caeaa2f70e430f98e97c8cad8b4cdc6acc37148. docs/evidence/bank-review/q5784-q5823.json. Sheet SHA-256 60840cf3a1d6c6cb67234ee7857e2932d6d792f2a4a70ac0f1b329a448608970. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -336052,7 +336052,7 @@
         },
         {
           "part": "wrong.C",
-          "statement": "Explaining the professional convention alone fails to state the intended words or address the patient's experience.",
+          "statement": "Defining the abbreviation is helpful. Emphasizing that clinicians understand it overlooks why the wording felt insulting and leaves the ambiguous wording in the record.",
           "page": 271,
           "note": "First Aid 2026 p. 271, acknowledging concerns and establishing partnership. Primary qualitative study on patient-centered documentation in open notes: https://pmc.ncbi.nlm.nih.gov/articles/PMC11791454/."
         },
@@ -337285,7 +337285,7 @@
     {
       "id": "q5812",
       "status": "approved",
-      "questionHash": "6770bb3e3e30faddff315c3de8ca0707c4ebe2846896badfa101dc474b75bd80",
+      "questionHash": "3e38d4a8cdbc2db9edff252fb5344f52d434e9b443ecbf573ccf6896e3115fe4",
       "text": "Vasovagal syncope can occur during injections, particularly in adolescents. Discuss the observed signs, document the event accurately and offer seated or supine administration and observation to reduce injury risk during future vaccinations.\n\nWhy E is correct: The prodrome, bradycardia, pallor and rapid recovery when supine support fainting. Recognizing the mother's concern and recording what occurred preserves an accurate history and makes the next visit safer.\n\nWhy A is not correct: The event can be documented now on its observable features. An allergy test is not required to document an injection-related faint.\n\nWhy B is not correct: A relative's experience does not establish an allergic reaction in this patient. This plan gives undue weight to family experience over his observed signs.\n\nWhy C is not correct: Omitting the event loses history that can help prevent a fall. Seated or supine vaccination is appropriate.\n\nWhy D is not correct: Changing brands or premedicating does not address a vasovagal response to injection and would reinforce an unsupported allergic mechanism.",
       "parts": {
         "point": "Vasovagal syncope can occur during injections, particularly in adolescents. Discuss the observed signs, document the event accurately and offer seated or supine administration and observation to reduce injury risk during future vaccinations.",
@@ -337298,8 +337298,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T23:29:29Z",
-      "source": "Owner-authorized unattended batch q5784–q5823. Review 3caeaa2f70e430f98e97c8cad8b4cdc6acc37148. docs/evidence/bank-review/q5784-q5823.json. Sheet SHA-256 60840cf3a1d6c6cb67234ee7857e2932d6d792f2a4a70ac0f1b329a448608970.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5784–q5823. Review 3caeaa2f70e430f98e97c8cad8b4cdc6acc37148. docs/evidence/bank-review/q5784-q5823.json. Sheet SHA-256 60840cf3a1d6c6cb67234ee7857e2932d6d792f2a4a70ac0f1b329a448608970. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -339004,7 +339004,7 @@
     {
       "id": "q5842",
       "status": "approved",
-      "questionHash": "a24fdafff55e6c73ff517421e3e278bad368749d5a692c329a778556f1626da9",
+      "questionHash": "5df3543b697552ecdf7ca9e97ce6066a1646cf860594e6a6ee2635851ca7b3d9",
       "text": "Decisions about posthumous reproductive use require attention to the deceased person's expressed wishes and the relevant consent documentation. A clinician can support the surviving partner and clarify the authorization before making a commitment about transfer.\n\nWhy E is correct: The immediate task is to hear what the couple discussed and obtain their original instructions. Their past wish to parent together is important context, but by itself does not settle whether posthumous use was intended.\n\nWhy A is not correct: Signing for storage establishes neither selection for posthumous use nor authorization to begin a specific reproductive plan.\n\nWhy B is not correct: The desire to raise a child together does not specifically establish a decision about reproduction after death.\n\nWhy C is not correct: Another person's independent preference would not supersede the partner's own documented instructions; these can first be retrieved.\n\nWhy D is not correct: Support can be offered now without judging the patient's grief or delaying retrieval of the relevant information.",
       "parts": {
         "point": "Decisions about posthumous reproductive use require attention to the deceased person's expressed wishes and the relevant consent documentation. A clinician can support the surviving partner and clarify the authorization before making a commitment about transfer.",
@@ -339017,8 +339017,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T23:45:20Z",
-      "source": "Owner-authorized unattended batch q5824–q5863. Review 8c87e5948f353ddd6efe2afaf91ca699d342338c. docs/evidence/bank-review/q5824-q5863.json. Sheet SHA-256 b955d4f39d294a241109ade8f80bdfc7452d03cb569dfc2e764584b5bc79b2cb.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5824–q5863. Review 8c87e5948f353ddd6efe2afaf91ca699d342338c. docs/evidence/bank-review/q5824-q5863.json. Sheet SHA-256 b955d4f39d294a241109ade8f80bdfc7452d03cb569dfc2e764584b5bc79b2cb. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -342162,7 +342162,7 @@
     {
       "id": "q5895",
       "status": "approved",
-      "questionHash": "f3185ae4f16ecb8ec58156ad7d69ce376a1600b20c3b25fd7fb985fc0b0fb3ea",
+      "questionHash": "be57335348534c5999f482bd688a32e0bf89d163275c30278d188e65303182d0",
       "text": "After a death, address the family's concrete observation in ordinary language and allow time for questions. A pacemaker may still deliver electrical impulses when the heart can no longer pump blood.\n\nWhy B is correct: The daughter's question is about a mismatch between the screen and the death declaration. Acknowledging what she saw, explaining the signals and offering to review how circulation was assessed directly addresses her uncertainty.\n\nWhy A is not correct: A battery assessment is unnecessary to explain why pacing signals can persist after loss of circulation and would introduce avoidable uncertainty.\n\nWhy C is not correct: Offering support can help, but this response changes the subject before answering her specific concern.\n\nWhy D is not correct: Electrical pacing signals do not establish mechanical pumping or perfusion.\n\nWhy E is not correct: The physician has no basis for attributing the observed pacing spikes to a monitor test, and turning off the display leaves the concern unresolved.",
       "parts": {
         "point": "After a death, address the family's concrete observation in ordinary language and allow time for questions. A pacemaker may still deliver electrical impulses when the heart can no longer pump blood.",
@@ -342175,8 +342175,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T23:59:57Z",
-      "source": "Owner-authorized unattended batch q5864–q5903. Review 84183154d80746fc7e4a7ab709530a2cd8c99693. docs/evidence/bank-review/q5864-q5903.json. Sheet SHA-256 c850885db61e990f8b6e5d81e7908d9c4a4cfb20e68fb35325d85961dbb01cd6.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5864–q5903. Review 84183154d80746fc7e4a7ab709530a2cd8c99693. docs/evidence/bank-review/q5864-q5903.json. Sheet SHA-256 c850885db61e990f8b6e5d81e7908d9c4a4cfb20e68fb35325d85961dbb01cd6. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -342800,7 +342800,7 @@
     {
       "id": "q5906",
       "status": "approved",
-      "questionHash": "19991c5880b61ee8941cd3c32930afe29bc370c794cab6402450e0364961cce5",
+      "questionHash": "01547ba3b6e33f7ba981caab70f1fea8c958d773b71f3397931d4c8420f9f247",
       "text": "Children may attribute a parent's illness to something they thought, said or did. A concrete, truthful response can relieve guilt while allowing further questions and preserving room for emotion.\n\nWhy E is correct: The child's immediate concern is responsibility for causing the illness. Directly stating that the argument did not cause the cancer, then asking what else she has been worrying about, addresses that belief in language she can understand.\n\nWhy A is not correct: The mechanism alone does not answer the child's fear that her argument caused it.\n\nWhy B is not correct: Asking for the argument's details can reinforce a causal link that does not exist.\n\nWhy C is not correct: This validates affection but leaves the causal belief uncorrected and may reinforce guilt.\n\nWhy D is not correct: Forgiveness is separate from causation and would imply that blame for the illness is still at issue.",
       "parts": {
         "point": "Children may attribute a parent's illness to something they thought, said or did. A concrete, truthful response can relieve guilt while allowing further questions and preserving room for emotion.",
@@ -342813,8 +342813,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-20T00:15:55Z",
-      "source": "Owner-authorized unattended batch q5904–q5943. Review 870b4b09f901d0f7852de2111a6a0ffe917947e0. docs/evidence/bank-review/q5904-q5943.json. Sheet SHA-256 2054e93d109c46a8f66295e2394ab88857098c7ec130d785ba01bdaf33ff060e.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5904–q5943. Review 870b4b09f901d0f7852de2111a6a0ffe917947e0. docs/evidence/bank-review/q5904-q5943.json. Sheet SHA-256 2054e93d109c46a8f66295e2394ab88857098c7ec130d785ba01bdaf33ff060e. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -343851,11 +343851,11 @@
     {
       "id": "q5924",
       "status": "approved",
-      "questionHash": "a7f1f6432475bada6d92a29581865f99c3ca3c73d00380758385ae0996421d8b",
-      "text": "Instructions for voided urine do not fit a patient with an ileal conduit. Recognize the mismatch, assess the symptom promptly and arrange a fresh specimen using a collection method appropriate to the diversion.\n\nWhy D is correct: The patient followed instructions that assumed she still voided. Urine sitting in a used drainage system can be contaminated. A trained clinician can collect fresh urine dripping from the cleansed stoma or use another validated conduit collection method.\n\nWhy A is not correct: Repeated specimens from the same used drainage system share its contamination risk.\n\nWhy B is not correct: Interrupting flow from the bag does not change how or where the urine accumulated.\n\nWhy C is not correct: Colonization is common, but new flank discomfort warrants an assessment for symptomatic disease.\n\nWhy E is not correct: This shifts responsibility for solving a clinical collection problem to the patient and delays assessment.",
+      "questionHash": "b68ff3f8805046973aaa63e0f5398e4870f0f22cad8f93b4f284ed8c5cdedca5",
+      "text": "Instructions for voided urine do not fit a patient with an ileal conduit. Recognize the mismatch, assess the symptom promptly and arrange a fresh specimen using a collection method appropriate to the diversion.\n\nWhy D is correct: The midstream instructions did not fit her urinary diversion, so she improvised with a used collection bag. Urine from that bag can be contaminated. Assess her flank pain now and arrange a fresh specimen from the cleansed stoma using a validated collection method.\n\nWhy A is not correct: Repeated specimens from the same used drainage system share its contamination risk.\n\nWhy B is not correct: Interrupting flow from the bag does not change how or where the urine accumulated.\n\nWhy C is not correct: Colonization is common, but new flank discomfort warrants an assessment for symptomatic disease.\n\nWhy E is not correct: This shifts responsibility for solving a clinical collection problem to the patient and delays assessment.",
       "parts": {
         "point": "Instructions for voided urine do not fit a patient with an ileal conduit. Recognize the mismatch, assess the symptom promptly and arrange a fresh specimen using a collection method appropriate to the diversion.",
-        "right": "The patient followed instructions that assumed she still voided. Urine sitting in a used drainage system can be contaminated. A trained clinician can collect fresh urine dripping from the cleansed stoma or use another validated conduit collection method.",
+        "right": "The midstream instructions did not fit her urinary diversion, so she improvised with a used collection bag. Urine from that bag can be contaminated. Assess her flank pain now and arrange a fresh specimen from the cleansed stoma using a validated collection method.",
         "wrong": {
           "A": "Repeated specimens from the same used drainage system share its contamination risk.",
           "B": "Interrupting flow from the bag does not change how or where the urine accumulated.",
@@ -343864,8 +343864,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-20T00:15:55Z",
-      "source": "Owner-authorized unattended batch q5904–q5943. Review 870b4b09f901d0f7852de2111a6a0ffe917947e0. docs/evidence/bank-review/q5904-q5943.json. Sheet SHA-256 2054e93d109c46a8f66295e2394ab88857098c7ec130d785ba01bdaf33ff060e.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5904–q5943. Review 870b4b09f901d0f7852de2111a6a0ffe917947e0. docs/evidence/bank-review/q5904-q5943.json. Sheet SHA-256 2054e93d109c46a8f66295e2394ab88857098c7ec130d785ba01bdaf33ff060e. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -343876,7 +343876,7 @@
         },
         {
           "part": "right",
-          "statement": "The patient followed instructions that assumed she still voided. Urine sitting in a used drainage system can be contaminated. A trained clinician can collect fresh urine dripping from the cleansed stoma or use another validated conduit collection method.",
+          "statement": "The midstream instructions did not fit her urinary diversion, so she improvised with a used collection bag. Urine from that bag can be contaminated. Assess her flank pain now and arrange a fresh specimen from the cleansed stoma using a validated collection method.",
           "page": 271,
           "note": "First Aid 2026 p. 271, patient-centered interviewing. Randomized comparison of urine collection methods in ileal conduit patients: https://pubmed.ncbi.nlm.nih.gov/29300289/."
         },
@@ -344401,7 +344401,7 @@
     {
       "id": "q5933",
       "status": "approved",
-      "questionHash": "b293306831cfa271903e04d17774ffcf84d175f0f111aa2e58426b9d878adbef",
+      "questionHash": "ddd7241e536088f718b2ee817aa529e0ada571ce12532187ee5544a15a2878d6",
       "text": "Clarify and address the functional problem the patient identifies. Visual and vibrating alerts can communicate environmental warnings without requiring an operation or a change in the person's preferred language.\n\nWhy E is correct: This patient wants reliable nighttime warning. Discussing a bed-shaking alert and visual alarm directly addresses that need while respecting her informed preference and permitting further discussion on her terms.\n\nWhy A is not correct: This makes the patient's requested safety discussion contingent on an unwanted evaluation.\n\nWhy B is not correct: Calling depends on another person knowing there is an event and does not supply an immediate warning during sleep.\n\nWhy C is not correct: The patient needs an immediate, reliable signal during an unannounced real fire as well as a drill.\n\nWhy D is not correct: That addresses a possible subsequent need but leaves the problem of waking to an emergency unresolved.",
       "parts": {
         "point": "Clarify and address the functional problem the patient identifies. Visual and vibrating alerts can communicate environmental warnings without requiring an operation or a change in the person's preferred language.",
@@ -344414,8 +344414,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-20T00:15:55Z",
-      "source": "Owner-authorized unattended batch q5904–q5943. Review 870b4b09f901d0f7852de2111a6a0ffe917947e0. docs/evidence/bank-review/q5904-q5943.json. Sheet SHA-256 2054e93d109c46a8f66295e2394ab88857098c7ec130d785ba01bdaf33ff060e.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5904–q5943. Review 870b4b09f901d0f7852de2111a6a0ffe917947e0. docs/evidence/bank-review/q5904-q5943.json. Sheet SHA-256 2054e93d109c46a8f66295e2394ab88857098c7ec130d785ba01bdaf33ff060e. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -345097,7 +345097,7 @@
     {
       "id": "q5945",
       "status": "approved",
-      "questionHash": "7fbda2706dc2436efc7217384cc2078aaa28e903f05b6a1bcf2ad504df6d0d88",
+      "questionHash": "bf13999ece3da32075da26899926de92bb6f19ed5909c0c85f45cc7cb1f30a54",
       "text": "An interpreter's stated uncertainty is clinical information. When a medication's identity affects care and source material is available, the clinician should involve the patient in confirming it and document uncertainty until it is verified.\n\nWhy E is correct: The package photograph offers an independent way to check the exact product and active ingredient. Asking the patient to share it via the interpreter avoids choosing a translation based on prevalence or sound alone.\n\nWhy A is not correct: The interpreter's experience does not identify this patient's actual product.\n\nWhy B is not correct: Recording both converts uncertainty into two potentially false medication exposures.\n\nWhy C is not correct: A phonetic match cannot distinguish the active ingredients.\n\nWhy D is not correct: Omitting the exposure loses information despite an immediate way to check it.",
       "parts": {
         "point": "An interpreter's stated uncertainty is clinical information. When a medication's identity affects care and source material is available, the clinician should involve the patient in confirming it and document uncertainty until it is verified.",
@@ -345110,8 +345110,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-20T00:33:51Z",
-      "source": "Owner-authorized unattended batch q5944–q5983. Review 15f87605dfef9c4d5e48c519ac6878560e89921f. docs/evidence/bank-review/q5944-q5983.json. Sheet SHA-256 4b9e4959387391764573ccaf6cf2b323a3fe84d1dd6f7d802a4e3c12de0e4d66.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5944–q5983. Review 15f87605dfef9c4d5e48c519ac6878560e89921f. docs/evidence/bank-review/q5944-q5983.json. Sheet SHA-256 4b9e4959387391764573ccaf6cf2b323a3fe84d1dd6f7d802a4e3c12de0e4d66. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -347039,7 +347039,7 @@
     {
       "id": "q5978",
       "status": "approved",
-      "questionHash": "7446d1cd34018b683f74618a7265496fda69bd1f7fb8463638764a4163ccf7aa",
+      "questionHash": "3140e5ff349a1b40ee43d719de385116e4a97605d7f189f152f33778a35645ea",
       "text": "A patient's preferences about learning genetic risks can change. An earlier report limited to selected genes gives no negative result for genes that were never analyzed. New family history and current wishes should guide counseling about appropriate testing.\n\nWhy B is correct: The patient is asking both what her prior report means and whether she can reconsider. Explaining the actual scope and discussing her sister's history and testing options addresses both questions without promising that the prior specimen can answer them.\n\nWhy A is not correct: A prior preference does not prevent a patient from seeking counseling or testing later.\n\nWhy C is not correct: Generating sequence data is not equivalent to analyzing and interpreting every gene.\n\nWhy D is not correct: Her sister's diagnosis can warrant assessment but does not establish a specific familial variant or the patient's carrier status.\n\nWhy E is not correct: The original scope explicitly excluded these genes. Nothing establishes ongoing analysis.",
       "parts": {
         "point": "A patient's preferences about learning genetic risks can change. An earlier report limited to selected genes gives no negative result for genes that were never analyzed. New family history and current wishes should guide counseling about appropriate testing.",
@@ -347052,8 +347052,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-20T00:33:51Z",
-      "source": "Owner-authorized unattended batch q5944–q5983. Review 15f87605dfef9c4d5e48c519ac6878560e89921f. docs/evidence/bank-review/q5944-q5983.json. Sheet SHA-256 4b9e4959387391764573ccaf6cf2b323a3fe84d1dd6f7d802a4e3c12de0e4d66.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5944–q5983. Review 15f87605dfef9c4d5e48c519ac6878560e89921f. docs/evidence/bank-review/q5944-q5983.json. Sheet SHA-256 4b9e4959387391764573ccaf6cf2b323a3fe84d1dd6f7d802a4e3c12de0e4d66. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -348141,21 +348141,21 @@
     {
       "id": "q5997",
       "status": "approved",
-      "questionHash": "d7d658c4c3ab1313f3a0fa23cc751ea480ebc9e143402cad4f4e412b4a49bd76",
-      "text": "A patient's use of the word dependence may refer to return of illness when treatment stops. Explain the preventive action in plain language, distinguish that experience from addiction and discuss the patient's treatment goal.\n\nWhy D is correct: She has already described what she means by addiction and why she worries. A response can validate the observation, explain recurrence of inflammation and invite a plan to assess the least treatment needed for control.\n\nWhy A is not correct: Returning airway symptoms are not sufficient evidence of addiction and this mislabels the patient's concern.\n\nWhy B is not correct: Technique can matter but does not address her stated reason for wanting to stop.\n\nWhy C is not correct: Symptom control during preventive treatment does not establish that the underlying disease has resolved.\n\nWhy E is not correct: Unplanned extra corticosteroid doses do not address the concern and may conflict with her regimen.",
+      "questionHash": "4d15949092599072ef4b18f349298eda0d943f8df61bf1e645fa82a77b2eb812",
+      "text": "A patient's use of the word dependence may refer to return of illness when treatment stops. Explain the preventive action in plain language, distinguish that experience from addiction and discuss the patient's treatment goal.\n\nWhy D is correct: She has already described what she means by addiction and why she worries. A response can validate the observation, explain recurrence of inflammation and invite a plan to assess the least treatment needed for control.\n\nWhy A is not correct: Recurrence of wheeze after stopping anti-inflammatory treatment does not justify adding a diagnosis of dependence. It is more helpful to explain why the symptoms return.\n\nWhy B is not correct: Checking inhaler technique may help her use it effectively, but it does not explain why wheeze returns when she stops or address her question about addiction.\n\nWhy C is not correct: Control while taking preventive therapy does not establish that the asthma has resolved. Stopping and waiting for wheeze does not address her worry or establish a plan for control.\n\nWhy E is not correct: Unplanned extra corticosteroid doses do not address the concern and may conflict with her regimen.",
       "parts": {
         "point": "A patient's use of the word dependence may refer to return of illness when treatment stops. Explain the preventive action in plain language, distinguish that experience from addiction and discuss the patient's treatment goal.",
         "right": "She has already described what she means by addiction and why she worries. A response can validate the observation, explain recurrence of inflammation and invite a plan to assess the least treatment needed for control.",
         "wrong": {
-          "A": "Returning airway symptoms are not sufficient evidence of addiction and this mislabels the patient's concern.",
-          "B": "Technique can matter but does not address her stated reason for wanting to stop.",
-          "C": "Symptom control during preventive treatment does not establish that the underlying disease has resolved.",
+          "A": "Recurrence of wheeze after stopping anti-inflammatory treatment does not justify adding a diagnosis of dependence. It is more helpful to explain why the symptoms return.",
+          "B": "Checking inhaler technique may help her use it effectively, but it does not explain why wheeze returns when she stops or address her question about addiction.",
+          "C": "Control while taking preventive therapy does not establish that the asthma has resolved. Stopping and waiting for wheeze does not address her worry or establish a plan for control.",
           "E": "Unplanned extra corticosteroid doses do not address the concern and may conflict with her regimen."
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-20T00:50:46Z",
-      "source": "Owner-authorized unattended batch q5984–q6023. Review 83e07e307c76e7dbcfe5ddc5f7554e7137b062c1. docs/evidence/bank-review/q5984-q6023.json. Sheet SHA-256 ff03b0412863365d3cc547aef9fe881b4328996a79a3cd046f65820c35451dab.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5984–q6023. Review 83e07e307c76e7dbcfe5ddc5f7554e7137b062c1. docs/evidence/bank-review/q5984-q6023.json. Sheet SHA-256 ff03b0412863365d3cc547aef9fe881b4328996a79a3cd046f65820c35451dab. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -348172,19 +348172,19 @@
         },
         {
           "part": "wrong.A",
-          "statement": "Returning airway symptoms are not sufficient evidence of addiction and this mislabels the patient's concern.",
+          "statement": "Recurrence of wheeze after stopping anti-inflammatory treatment does not justify adding a diagnosis of dependence. It is more helpful to explain why the symptoms return.",
           "page": 271,
           "note": "First Aid 2026 p. 271, responding to patient concerns and eliciting goals. Primary study of patient beliefs about inhaled corticosteroids: https://pubmed.ncbi.nlm.nih.gov/27187172/."
         },
         {
           "part": "wrong.B",
-          "statement": "Technique can matter but does not address her stated reason for wanting to stop.",
+          "statement": "Checking inhaler technique may help her use it effectively, but it does not explain why wheeze returns when she stops or address her question about addiction.",
           "page": 271,
           "note": "First Aid 2026 p. 271, responding to patient concerns and eliciting goals. Primary study of patient beliefs about inhaled corticosteroids: https://pubmed.ncbi.nlm.nih.gov/27187172/."
         },
         {
           "part": "wrong.C",
-          "statement": "Symptom control during preventive treatment does not establish that the underlying disease has resolved.",
+          "statement": "Control while taking preventive therapy does not establish that the asthma has resolved. Stopping and waiting for wheeze does not address her worry or establish a plan for control.",
           "page": 271,
           "note": "First Aid 2026 p. 271, responding to patient concerns and eliciting goals. Primary study of patient beliefs about inhaled corticosteroids: https://pubmed.ncbi.nlm.nih.gov/27187172/."
         },
@@ -349148,11 +349148,11 @@
     {
       "id": "q6014",
       "status": "approved",
-      "questionHash": "ac32f486ac65d7597da3a92a03242475bc5941f9ec75c08ebba2414a05369ca0",
-      "text": "Family members can want connection near the end of life while maintaining a boundary that protects them. Acknowledge both concerns and help the person choose whether and how to communicate.\n\nWhy E is correct: She has expressed a wish to convey care and a fear of being pressured into a meeting. Exploring the meaning of contact for her permits options such as sending a note, talking by phone, arranging support for a visit or declining contact.\n\nWhy A is not correct: Although accompaniment might be an option she chooses, committing to a visit before exploring her wishes still imposes contact.\n\nWhy B is not correct: Her brother can relay information but cannot determine what contact she wants or feels safe having.\n\nWhy C is not correct: Forgiveness is a goal she explicitly does not want others to impose.\n\nWhy D is not correct: This overlooks ways to convey a message within the limits she chooses while he is still alive.",
+      "questionHash": "a6edde225af0e5e4d99929a167cfadcb0a4d8ea2b47ec4c89acd956ac4f37209",
+      "text": "Family members can want connection near the end of life while maintaining a boundary that protects them. Acknowledge both concerns and help the person choose whether and how to communicate.\n\nWhy E is correct: She wants to convey care while avoiding a situation where she feels unsafe or pressured to forgive. Asking what contact feels right lets her consider a note, a call, a supported visit or no contact.\n\nWhy A is not correct: Although accompaniment might be an option she chooses, committing to a visit before exploring her wishes still imposes contact.\n\nWhy B is not correct: Her brother can relay information but cannot determine what contact she wants or feels safe having.\n\nWhy C is not correct: Forgiveness is a goal she explicitly does not want others to impose.\n\nWhy D is not correct: This overlooks ways to convey a message within the limits she chooses while he is still alive.",
       "parts": {
         "point": "Family members can want connection near the end of life while maintaining a boundary that protects them. Acknowledge both concerns and help the person choose whether and how to communicate.",
-        "right": "She has expressed a wish to convey care and a fear of being pressured into a meeting. Exploring the meaning of contact for her permits options such as sending a note, talking by phone, arranging support for a visit or declining contact.",
+        "right": "She wants to convey care while avoiding a situation where she feels unsafe or pressured to forgive. Asking what contact feels right lets her consider a note, a call, a supported visit or no contact.",
         "wrong": {
           "A": "Although accompaniment might be an option she chooses, committing to a visit before exploring her wishes still imposes contact.",
           "B": "Her brother can relay information but cannot determine what contact she wants or feels safe having.",
@@ -349161,8 +349161,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-20T00:50:46Z",
-      "source": "Owner-authorized unattended batch q5984–q6023. Review 83e07e307c76e7dbcfe5ddc5f7554e7137b062c1. docs/evidence/bank-review/q5984-q6023.json. Sheet SHA-256 ff03b0412863365d3cc547aef9fe881b4328996a79a3cd046f65820c35451dab.",
+      "reviewedAt": "2026-11-19T22:50:25Z",
+      "source": "Owner-authorized unattended batch q5984–q6023. Review 83e07e307c76e7dbcfe5ddc5f7554e7137b062c1. docs/evidence/bank-review/q5984-q6023.json. Sheet SHA-256 ff03b0412863365d3cc547aef9fe881b4328996a79a3cd046f65820c35451dab. Communication response wording independently reviewed. docs/evidence/bank-review/6000-communication-choices.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -349173,7 +349173,7 @@
         },
         {
           "part": "right",
-          "statement": "She has expressed a wish to convey care and a fear of being pressured into a meeting. Exploring the meaning of contact for her permits options such as sending a note, talking by phone, arranging support for a visit or declining contact.",
+          "statement": "She wants to convey care while avoiding a situation where she feels unsafe or pressured to forgive. Asking what contact feels right lets her consider a note, a call, a supported visit or no contact.",
           "page": 271,
           "note": "First Aid 2026 p. 271, acknowledging emotion and exploring the patient's perspective."
         },
