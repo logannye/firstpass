@@ -13232,6 +13232,22 @@ function inertGasDisappearance7845() {
   return elements.join('');
 }
 
+function graftResponse7882() {
+  const svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="680" height="320" viewBox="0 0 680 320"><title>Systemic intact PTH during exclusion of graft-arm circulation</title><rect width="680" height="320" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#263743">'];
+  const x = t => 110 + 16.8 * (t + 5);
+  const y = p => 235 - p * 0.153;
+  svg.push('<rect x="' + x(0) + '" y="52" width="' + (x(20) - x(0)) + '" height="183" fill="#e1eef4"/><text x="' + x(10) + '" y="32" text-anchor="middle">Graft-arm circulation excluded</text>');
+  for (const value of [0, 300, 600, 900, 1200]) {
+    svg.push('<path d="M93 ' + y(value) + 'H635" fill="none" stroke="#c6d2d7"/><text x="83" y="' + (y(value) + 5) + '" text-anchor="end">' + value + '</text>');
+  }
+  const values = [[-5, 1080], [0, 1080], [4, 690], [8, 410], [12, 270], [20, 190], [25, 820]];
+  svg.push('<polyline points="' + values.map(([t, p]) => x(t) + ',' + y(p)).join(' ') + '" fill="none" stroke="#225476" stroke-width="3.5"/>');
+  for (const [t, p] of values) svg.push('<circle cx="' + x(t) + '" cy="' + y(p) + '" r="4.5" fill="#225476"/>');
+  for (const t of [-5, 0, 5, 10, 15, 20, 25]) svg.push('<text x="' + x(t) + '" y="258" text-anchor="middle">' + t + '</text>');
+  svg.push('<text x="360" y="294" text-anchor="middle">Time (minutes)</text><text transform="translate(28 144) rotate(-90)" text-anchor="middle">Systemic PTH (pg/mL)</text></g></svg>\n');
+  return svg.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13778,6 +13794,7 @@ export const FIGURES = {
   'q7804-conversion.svg': () => fattyAcidConversion7804().replace(/\n$/, '') + '\n',
   'q7835-context.svg': () => contextResponses7835().replace(/\n$/, '') + '\n',
   'q7845-rebreathing.svg': () => inertGasDisappearance7845().replace(/\n$/, '') + '\n',
+  'q7882-graft.svg': () => graftResponse7882().replace(/\n$/, '') + '\n',
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
