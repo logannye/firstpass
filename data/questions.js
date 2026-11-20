@@ -76669,7 +76669,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Loss, Increase", cells: ["Loss", "Increase"] }
     ],
     answer: "A",
-    media: { src: "img/q5030-pelvis.jpg", alt: "Axial CT, PET and fused views with crosshairs over the left iliac bone, beside a whole-body projection." }
+    media: { src: "img/q5030-pelvis.jpg", alt: "The crosshairs mark a small area of greater density than adjacent cancellous bone in the left ilium. A focus of increased tracer uptake is present at that site on the PET and fused images." }
   },
   {
     id: "q5031",
@@ -77088,7 +77088,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Talus with hyaline cartilage" }
     ],
     answer: "D",
-    media: { src: "img/q5058-ankle.jpg", alt: "Three CT views and a frontal radiograph of an ankle show an irregularity on one of the opposing joint surfaces." }
+    media: { src: "img/q5058-ankle.jpg", alt: "Three CT sections and a frontal ankle radiograph show a shallow defect with a separate small fragment on the medial portion of the curved, dome-shaped surface below the distal tibia. The opposing tibial surface is smooth." }
   },
   {
     id: "q5059",
@@ -78574,7 +78574,7 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Suppurative destruction of marrow by neutrophils" }
     ],
     answer: "C",
-    media: { src: "img/q5155-specimen.jpg", alt: "Two H&E fields from an excised femoral head show different appearances of trabecular bone and adjacent tissue." }
+    media: { src: "img/q5155-specimen.jpg", alt: "In the upper field, pale fibers and spindle-shaped nuclei border angular, deeply pink bands of bone. Most small spaces within the bands have no visible nucleus. The lower field is pale pink with scattered nuclei and a small, darker pink fragment." }
   },
   {
     id: "q5156",

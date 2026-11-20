@@ -292182,7 +292182,7 @@
     {
       "id": "q5030",
       "status": "approved",
-      "questionHash": "be874906588fc4cba20dcff5b23f39fb8dae23a176d4bd3357a53455d7ba4dc2",
+      "questionHash": "395cd0227dd745892bcf070475bcb78c1976edc16930f750dcaa65fe46f4eb8f",
       "text": "Bone formation and bone resorption can both increase in prostate cancer metastases. Radiodensity reflects their net local effect. RANK ligand blockade suppresses osteoclast-mediated degradation of type I collagen.\n\nWhy A is correct: The focal density and tracer activity support an active bone-forming metastasis, while the high N-telopeptide concentration indicates ongoing collagen breakdown. Inhibition of osteoclast formation and activity reduces release of this degradation marker; a rapid disappearance of existing mineral on CT is not required.\n\nWhy B is not correct: The image is consistent with net mineral gain, but that gain can coexist with active osteoclasts. Inhibiting their development and activity should reduce the collagen breakdown marker.\n\nWhy C is not correct: Density reflects net remodeling over time. The elevated baseline marker indicates ongoing matrix breakdown, which is sensitive to osteoclast inhibition even where formation predominates.\n\nWhy D is not correct: Reduced osteoclast activity should lower N-telopeptide. A lesion dominated by mineral loss, however, would be less dense than adjacent cancellous bone at the marked focus on CT.\n\nWhy E is not correct: The CT focus is sclerotic, and effective RANK ligand blockade reduces osteoclast-mediated breakdown of type I collagen. Both predictions run opposite to these findings.",
       "parts": {
         "point": "Bone formation and bone resorption can both increase in prostate cancer metastases. Radiodensity reflects their net local effect. RANK ligand blockade suppresses osteoclast-mediated degradation of type I collagen.",
@@ -292195,8 +292195,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T18:18:32Z",
-      "source": "Owner-authorized unattended batch q5024–q5063. Review 3f463f4f004acef4190d5c67f13271d351af320b. docs/evidence/bank-review/q5024-q5063.json. Sheet SHA-256 a7b83ddcde53067c2463175a4d1824a3f4f64826b23913c6ac479ab510909c60.",
+      "reviewedAt": "2026-11-20T01:20:16.959Z",
+      "source": "Owner-authorized unattended batch q5024–q5063. Review 3f463f4f004acef4190d5c67f13271d351af320b. docs/evidence/bank-review/q5024-q5063.json. Sheet SHA-256 a7b83ddcde53067c2463175a4d1824a3f4f64826b23913c6ac479ab510909c60. Accessible exhibit description independently reviewed. docs/evidence/bank-review/6000-exhibit-descriptions.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -293744,7 +293744,7 @@
     {
       "id": "q5058",
       "status": "approved",
-      "questionHash": "16ed08eff731b640f3401c9dcdbc2c9ff549b5cc45e1e6358e8aa211b40d246c",
+      "questionHash": "e42cc5e45637a44dfeff5cfb6145ffd935d1f315bf853518b7549d7f25c9c60b",
       "text": "Marrow stimulation of a focal articular defect can produce a fibrocartilaginous repair containing more type I collagen than the original hyaline articular cartilage. Its material properties differ from those of the native surface.\n\nWhy D is correct: The defect and separated fragment are on the superior articular surface of the talus, below the tibial plafond. The perforations admit marrow cells and a clot to that surface. The resulting tissue is usually fibrocartilaginous rather than fully restored native hyaline cartilage.\n\nWhy A is not correct: Fibrocartilage is a plausible repair after marrow stimulation, but the calcaneus is below the talus. The altered surface is at the tibiotalar joint.\n\nWhy B is not correct: The repair tissue is plausible, but the tibial plafond forms the smooth opposing surface. The defect lies on the bone below it.\n\nWhy C is not correct: Neither the side of the joint nor the usual repair tissue fits. The tibial plafond is opposed to, rather than occupied by, the visible defect.\n\nWhy E is not correct: The bone is correct, but durable restoration of normal hyaline architecture is uncommon after marrow stimulation alone.",
       "parts": {
         "point": "Marrow stimulation of a focal articular defect can produce a fibrocartilaginous repair containing more type I collagen than the original hyaline articular cartilage. Its material properties differ from those of the native surface.",
@@ -293757,8 +293757,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T18:18:32Z",
-      "source": "Owner-authorized unattended batch q5024–q5063. Review 3f463f4f004acef4190d5c67f13271d351af320b. docs/evidence/bank-review/q5024-q5063.json. Sheet SHA-256 a7b83ddcde53067c2463175a4d1824a3f4f64826b23913c6ac479ab510909c60.",
+      "reviewedAt": "2026-11-20T01:20:16.959Z",
+      "source": "Owner-authorized unattended batch q5024–q5063. Review 3f463f4f004acef4190d5c67f13271d351af320b. docs/evidence/bank-review/q5024-q5063.json. Sheet SHA-256 a7b83ddcde53067c2463175a4d1824a3f4f64826b23913c6ac479ab510909c60. Accessible exhibit description independently reviewed. docs/evidence/bank-review/6000-exhibit-descriptions.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -299340,7 +299340,7 @@
     {
       "id": "q5155",
       "status": "approved",
-      "questionHash": "78884dccad2d2d50975593f240b451dd2a9d14cc98e384f786149357052f65ad",
+      "questionHash": "a492acf36fa8175f53050fe2fbb255b5230d0919c9672ab6f6e1be6657f81a04",
       "text": "At the border of an osteonecrotic focus, viable reparative tissue can grow around dead trabeculae. Fibrosis and deposition of new bone on old scaffolding produce a repair zone, even while mechanical failure progresses.\n\nWhy C is correct: The upper field shows an irregular bone trabecula with numerous empty lacunae surrounded by spindle-cell fibrous tissue. This is a reparative interface around nonviable bone. Inflammatory synovial pannus would arise at the joint margin and erode inward from the synovium.\n\nWhy A is not correct: A tophus tends to have clefts with a surrounding inflammatory reaction. The image shows marrow fibrosis next to a trabecula containing empty lacunae.\n\nWhy B is not correct: Pannus tracks from inflamed synovium over articular surfaces. The field is within bone at the edge of an ischemic focus.\n\nWhy D is not correct: Osteosarcoma produces tumor osteoid among atypical malignant cells. The reparative spindle tissue and empty lacunae have a different pattern.\n\nWhy E is not correct: A pus-forming infection would produce neutrophil-rich inflammation. The visible response at the interface is fibrous rather than suppurative.",
       "parts": {
         "point": "At the border of an osteonecrotic focus, viable reparative tissue can grow around dead trabeculae. Fibrosis and deposition of new bone on old scaffolding produce a repair zone, even while mechanical failure progresses.",
@@ -299353,8 +299353,8 @@
         }
       },
       "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T18:57:17Z",
-      "source": "Owner-authorized unattended batch q5144–q5183. Review 9dd14815d0ddc62f8025750b8d13338e35a25854. docs/evidence/bank-review/q5144-q5183.json. Sheet SHA-256 d748e2f640bb1db9150aaec83507552de991505dc6a0b9c2ff76cf614b1be220.",
+      "reviewedAt": "2026-11-20T01:20:16.959Z",
+      "source": "Owner-authorized unattended batch q5144–q5183. Review 9dd14815d0ddc62f8025750b8d13338e35a25854. docs/evidence/bank-review/q5144-q5183.json. Sheet SHA-256 d748e2f640bb1db9150aaec83507552de991505dc6a0b9c2ff76cf614b1be220. Accessible exhibit description independently reviewed. docs/evidence/bank-review/6000-exhibit-descriptions.json.",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {

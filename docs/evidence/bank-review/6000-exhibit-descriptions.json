@@ -1,0 +1,44 @@
+{
+  "base": "dbff68c0fafd6a7bf083548940ee599f0102450a",
+  "reviewedAt": "2026-11-20T01:20:16.959Z",
+  "reviewedBy": "FirstPass independent editorial review (Codex)",
+  "scope": "Three question exhibits received equivalent alternative descriptions. Their images, questions, answer choices, keys, and teaching text are unchanged.",
+  "cases": [
+    {
+      "id": "q5030",
+      "previousHash": "be874906588fc4cba20dcff5b23f39fb8dae23a176d4bd3357a53455d7ba4dc2",
+      "questionHash": "395cd0227dd745892bcf070475bcb78c1976edc16930f750dcaa65fe46f4eb8f",
+      "assetSHA256": "2d3590e1533a43157e6acdc3d4c9e0bd56feb0880b37d1e509307448a65ec621",
+      "previousDescription": "Axial CT, PET and fused views with crosshairs over the left iliac bone, beside a whole-body projection.",
+      "description": "The crosshairs mark a small area of greater density than adjacent cancellous bone in the left ilium. A focus of increased tracer uptake is present at that site on the PET and fused images.",
+      "independentPick": "A",
+      "reason": "The marked iliac lesion is denser than neighboring cancellous bone and accumulates tracer. This supports net mineral gain. Anti-RANKL therapy reduces osteoclastic type I collagen degradation and urinary N-telopeptide. The description reports the radiographic and PET observations neutrally.",
+      "studentFormSHA256": "1ad795dc37ecd8c19d7f13ba884cffece13545940f754de398bca3f740f51d6e",
+      "reportSHA256": "9ec2e560ef43d78a73201ed2b82ba98a9ffdd9e90415605d6f826fbb196d610d"
+    },
+    {
+      "id": "q5058",
+      "previousHash": "16ed08eff731b640f3401c9dcdbc2c9ff549b5cc45e1e6358e8aa211b40d246c",
+      "questionHash": "e42cc5e45637a44dfeff5cfb6145ffd935d1f315bf853518b7549d7f25c9c60b",
+      "assetSHA256": "179d4292d63693d924f3ffbc5ac639c60c4dad34a022743fb8cd32fa5727cd8b",
+      "previousDescription": "Three CT views and a frontal radiograph of an ankle show an irregularity on one of the opposing joint surfaces.",
+      "description": "Three CT sections and a frontal ankle radiograph show a shallow defect with a separate small fragment on the medial portion of the curved, dome-shaped surface below the distal tibia. The opposing tibial surface is smooth.",
+      "independentPick": "D",
+      "reason": "The defect lies on the dome articulating with the distal tibia, localizing it to the talus. Marrow stimulation typically produces predominantly fibrocartilaginous repair. The nonvisual account preserves the same joint relation without naming the bone.",
+      "studentFormSHA256": "0a3433cb65949784bb0811c1421dded872499a703f1d08461e2d2997491d4af3",
+      "reportSHA256": "c29510cd04f80d8b68435a2f9b92d61cf7370fd81d638b3aaf203c98729f695f"
+    },
+    {
+      "id": "q5155",
+      "previousHash": "78884dccad2d2d50975593f240b451dd2a9d14cc98e384f786149357052f65ad",
+      "questionHash": "a492acf36fa8175f53050fe2fbb255b5230d0919c9672ab6f6e1be6657f81a04",
+      "assetSHA256": "bae1d65f7e528f0c5d3d00087da409e2c1293cfd5de88d1516db97a4f6ff38e8",
+      "previousDescription": "Two H&E fields from an excised femoral head show different appearances of trabecular bone and adjacent tissue.",
+      "description": "In the upper field, pale fibers and spindle-shaped nuclei border angular, deeply pink bands of bone. Most small spaces within the bands have no visible nucleus. The lower field is pale pink with scattered nuclei and a small, darker pink fragment.",
+      "independentPick": "C",
+      "reason": "In the upper field, spindle-cell fibrous tissue surrounds deeply pink trabeculae with empty osteocyte lacunae. This is repair at the edge of osteonecrosis, consistent with glucocorticoid exposure and collapse of the weight-bearing femoral head. The description captures these visible features and distinguishes them from the paler lower field.",
+      "studentFormSHA256": "b74fb8453ea7fc9027f9f1846d997ac9367d2551694ade039d677b7437ac51b1",
+      "reportSHA256": "98ab3da5fe1ce724db44c30b7185c41fdeafa71d54f85bd20a4cdcaf4fdf8bd3"
+    }
+  ]
+}
