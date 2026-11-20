@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380" role="img" aria-labelledby="t d">
+<title id="t">Dominant follicle diameter by cycle day</title><desc id="d">In the recent cycle diameters of 10, 14 and 20 mm occur at days 5, 7 and 10. In the earlier cycle these values occur at days 9, 11 and 14.</desc>
+<rect width="640" height="380" fill="white"/>
+<g stroke="#d6dade" stroke-width="1"><path d="M83 278H577 M83 213H577 M83 148H577 M83 83H577"/></g>
+<path d="M83 42V305H577" fill="none" stroke="#25292c" stroke-width="2"/>
+<g fill="#202428" font-family="Arial,sans-serif" font-size="16" text-anchor="end"><text x="69" y="284">5</text><text x="69" y="219">10</text><text x="69" y="154">15</text><text x="69" y="89">20</text></g>
+<g stroke="#25292c" stroke-width="1.5"><path d="M83 305v6 M165 305v6 M247 305v6 M329 305v6 M411 305v6 M493 305v6 M575 305v6"/></g>
+<g fill="#202428" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"><text x="83" y="331">4</text><text x="165" y="331">6</text><text x="247" y="331">8</text><text x="329" y="331">10</text><text x="411" y="331">12</text><text x="493" y="331">14</text><text x="575" y="331">16</text><text x="329" y="362" font-size="18">Cycle day</text><text transform="translate(25 177) rotate(-90)" font-size="18">Follicle diameter (mm)</text></g>
+<path d="M124 213L206 161 329 83" fill="none" stroke="#151719" stroke-width="3"/>
+<g fill="#151719"><circle cx="124" cy="213" r="5"/><circle cx="206" cy="161" r="5"/><circle cx="329" cy="83" r="5"/></g>
+<path d="M288 213L370 161 493 83" fill="none" stroke="#3f4951" stroke-width="3" stroke-dasharray="8 5"/>
+<g fill="white" stroke="#313a41" stroke-width="2.5"><rect x="284" y="209" width="8" height="8"/><rect x="366" y="157" width="8" height="8"/><rect x="489" y="79" width="8" height="8"/></g>
+<g fill="#202428" font-family="Arial,sans-serif" font-size="17" text-anchor="middle"><text x="310" y="60">Recent cycle</text><text x="502" y="60">Earlier cycle</text></g>
+</svg>
