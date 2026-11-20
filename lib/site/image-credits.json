@@ -1,5 +1,5 @@
 {
-  "total": 303,
+  "total": 306,
   "cdc": {
     "count": 101,
     "library": "https://phil.cdc.gov/",
@@ -103,7 +103,7 @@
     ]
   },
   "cc0": {
-    "count": 143,
+    "count": 146,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -114,6 +114,7 @@
       "Elipongo",
       "Fulvio314",
       "Jmarchn",
+      "Ktkvtsh",
       "Lord of Konrad",
       "MAKY.OREL",
       "Makysm",

@@ -1,0 +1,1366 @@
+{
+  "range": [
+    5904,
+    5943
+  ],
+  "reviewedRevision": "870b4b09f901d0f7852de2111a6a0ffe917947e0",
+  "reviewedAt": "2026-11-20T00:15:55Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "2054e93d109c46a8f66295e2394ab88857098c7ec130d785ba01bdaf33ff060e",
+  "sourceChecks": {
+    "total": 245,
+    "printedFirstAidPage": 239,
+    "caseOrSupplementalSource": 6
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 36,
+    "quartiles": [
+      71,
+      84,
+      103
+    ],
+    "maximum": 126,
+    "optionMedian": 9,
+    "choices": {
+      "5": 36,
+      "6": 3,
+      "7": 1
+    },
+    "figures": 4,
+    "tables": 1,
+    "labs": 0,
+    "competencies": {
+      "patient-care-diagnosis": 8,
+      "medical-knowledge": 27,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "gastrointestinal": 3,
+      "msk-skin": 3,
+      "social-sciences": 3,
+      "multisystem": 4,
+      "blood-immune": 5,
+      "reproductive-endocrine": 6,
+      "behavioral-nervous": 5,
+      "biostat-epi": 2,
+      "respiratory-renal": 5,
+      "cardiovascular": 4
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 1
+  },
+  "blindReview": [
+    {
+      "id": "q5904",
+      "selected": "B",
+      "reason": "Molded intraluminal material retaining a branching biliary contour with restoration of patency after extraction identifies a biliary cast, not fixed scar, intrinsic tumor or external compression."
+    },
+    {
+      "id": "q5905",
+      "selected": "C",
+      "reason": "K1 remains intact in K10-deficient cells and can form a functional palmoplantar K1/K9 pair. Loss of shared K1 removes the partner of K9 as well as K10 under the stipulated model."
+    },
+    {
+      "id": "q5906",
+      "selected": "E",
+      "reason": "The child directly asks whether angry words caused cancer. Correct the causal guilt plainly, avoid suggesting an apology or helpful acts are curative, and invite further questions."
+    },
+    {
+      "id": "q5907",
+      "selected": "A",
+      "reason": "Matched truly internal particle counts exclude a sole uptake defect; identical dye calibration controls fluorescence performance. Fewer acid-positive particles specifically localize the difference to post-engulfment compartment maturation or acidification."
+    },
+    {
+      "id": "q5908",
+      "selected": "C",
+      "reason": "Multiple underbiotinylated apoenzymes and slow incorporation of free labeled biotin in extracts despite normal recycling identify impaired attachment by holocarboxylase synthetase."
+    },
+    {
+      "id": "q5909",
+      "selected": "E",
+      "reason": "At matched distribution volume, slower decay of an existing labeled pool measures reduced clearance independently of new endogenous IL-6 production. Repeat concentration measurements and downstream CRP do not distinguish these processes."
+    },
+    {
+      "id": "q5910",
+      "selected": "B",
+      "reason": "The actual pulmonary vascular field contains a compact aggregate of many nucleated hematopoietic cells interspersed with round fat spaces. The combination distinguishes embolized marrow from isolated chest-wall fat, thrombus or septic material."
+    },
+    {
+      "id": "q5911",
+      "selected": "D",
+      "reason": "Low cortisol with high ACTH and simultaneous high renin/low aldosterone localizes disease to adrenal cortex; demonstration of identical lymphoma in the bilaterally enlarged glands identifies infiltration."
+    },
+    {
+      "id": "q5912",
+      "selected": "E",
+      "reason": "A simultaneous preserved near-source potential and attenuated abdominal signal supports altered volume conduction external to the generator. Parallel changes at both sites would not isolate that explanation."
+    },
+    {
+      "id": "q5913",
+      "selected": "B",
+      "reason": "The crossover table localizes the improvement mainly to plasma. Equal vWF antigen and common platelets while varying the multimer distribution isolate the causal contribution of multimer size."
+    },
+    {
+      "id": "q5914",
+      "selected": "E",
+      "reason": "Intracytoplasmic apical eosinophilic granules at the crypt base identify Paneth cells. In the sigmoid colon they indicate metaplasia in chronic inflammation."
+    },
+    {
+      "id": "q5915",
+      "selected": "A",
+      "reason": "A low CSF-to-blood glucose ratio with a normal noninflammatory CSF, exercise-induced paroxysmal dystonia and childhood seizures suggests GLUT1 deficiency. Isolated muscle or blood glucose defects do not explain the central substrate deficit."
+    },
+    {
+      "id": "q5916",
+      "selected": "B",
+      "reason": "Particle-specific chemical spectra directly distinguish injected steroid from endogenous calcium pyrophosphate. Both can be birefringent and intracellular during an inflammatory flare."
+    },
+    {
+      "id": "q5917",
+      "selected": "B",
+      "reason": "Common positives cancel in the sensitivity difference. (36−10)/200 = 0.13, or 13 percentage points."
+    },
+    {
+      "id": "q5918",
+      "selected": "D",
+      "reason": "Native elimination falls from 200 to 140 mL/min after subtracting the membrane's share. With unchanged PaCO₂ at steady state the required alveolar ventilation falls to 140/200 = 70%."
+    },
+    {
+      "id": "q5919",
+      "selected": "E",
+      "reason": "Leydig testosterone supports the neighboring Wolffian/mesonephric duct forming the epididymis and vas deferens. AMH targets Müllerian structures instead and DHT predominantly affects the external genitalia."
+    },
+    {
+      "id": "q5920",
+      "selected": "E",
+      "reason": "Posterior-third taste reaches the brainstem via IX. An isolated right chorda tympani lesion cannot explain impaired posterior taste, whereas right anterior taste or salivary deficits are compatible."
+    },
+    {
+      "id": "q5921",
+      "selected": "D",
+      "reason": "The monthly score both responds to earlier therapy and influences future therapy/outcome. Ordinary adjustment may remove part of mediation while failing to correctly handle treatment-confounder feedback across visits."
+    },
+    {
+      "id": "q5922",
+      "selected": "D",
+      "reason": "The actual four bars per group yield A excess (30+20+10+0)×0.25=15 mL and B excess (20+20+15+15)×0.25=17.5 mL. Their difference is 2.5 mL."
+    },
+    {
+      "id": "q5923",
+      "selected": "C",
+      "reason": "Prenatal ascites, serosal and capsular calcification and a meconium-containing extraluminal collection mark a healed fetal perforation with chemical meconium peritonitis, unlike lesions arising only during postnatal feeding."
+    },
+    {
+      "id": "q5924",
+      "selected": "D",
+      "reason": "A drainage bag can produce mixed growth and standard midstream instructions do not fit a functioning ileal conduit. Address new flank symptoms promptly and arrange a fresh, appropriate collection without blaming the patient."
+    },
+    {
+      "id": "q5925",
+      "selected": "E",
+      "reason": "Abrupt volume loss, upright low-flow alarms and rapid recovery on leg elevation suggest underfilling with intermittent suction of the LV wall onto an inflow cannula rather than a fixed obstruction or chronic thrombosis."
+    },
+    {
+      "id": "q5926",
+      "selected": "E",
+      "reason": "Individually selected dysmorphic neurons from the densest focus enrich DNA from affected cells and increase the expected mosaic allele fraction. Additional normal blood or pooled unaffected tissue dilutes it."
+    },
+    {
+      "id": "q5927",
+      "selected": "D",
+      "reason": "AR blockade alone can remove androgen feedback, allowing greater LH-dependent testicular androgen and estradiol generation through aromatization, whereas a GnRH antagonist lowers gonadotropins and substrate."
+    },
+    {
+      "id": "q5928",
+      "selected": "D",
+      "reason": "Chronic staghorn/infectious irritation, a renal pelvic mass and invasive keratinizing nests without another urothelial component support primary renal pelvic squamous carcinoma."
+    },
+    {
+      "id": "q5929",
+      "selected": "D",
+      "reason": "Complex II, succinate dehydrogenase/ubiquinone oxidoreductase, is nuclear encoded. Mitochondrial genome depletion impairs complexes I, III, IV and V that require mitochondrially encoded components."
+    },
+    {
+      "id": "q5930",
+      "selected": "C",
+      "reason": "Total body sodium depletion limits distal Na delivery despite high aldosterone. Sodium replacement restores electrogenic uptake and the luminal electrical drive for potassium secretion, improving hyperkalemia."
+    },
+    {
+      "id": "q5931",
+      "selected": "C",
+      "reason": "The actual fundus image places P in a pale atrophic RPE region and Q outside it. Decreased attenuating pigment permits increased OCT transmission into choroid at P, with preserved signal at Q."
+    },
+    {
+      "id": "q5932",
+      "selected": "D",
+      "reason": "Microvascular injury and C4d with donor-specific endothelial binding absorbed by donor but not recipient MICA indicate alloantibody to a donor non-HLA antigen. Negative conventional anti-HLA testing does not exclude this pathway."
+    },
+    {
+      "id": "q5933",
+      "selected": "E",
+      "reason": "The patient has directly stated her preference and asked for a waking alarm. Discussing tactile and visual alerts addresses nighttime safety while maintaining autonomy; family pressure to consider surgery does not determine her goal."
+    },
+    {
+      "id": "q5934",
+      "selected": "D",
+      "reason": "A proliferating beard-distribution vascular plaque and biphasic fixed stridor with a normal supraglottis and mobile cords localize a subglottic infantile hemangioma."
+    },
+    {
+      "id": "q5935",
+      "selected": "E",
+      "reason": "A postoperative posterior collection compressing the left atrium restricts pulmonary venous inflow to the ventricle, causing congestion despite an underfilled hyperdynamic LV and little systemic venous hypertension."
+    },
+    {
+      "id": "q5936",
+      "selected": "A",
+      "reason": "Fever, gastrointestinal and respiratory symptoms, malaise and rash recurring after recent abacavir doses indicate systemic drug hypersensitivity. Preserved oxygen saturation and a clear localized chest image oppose pneumonia."
+    },
+    {
+      "id": "q5937",
+      "selected": "D",
+      "reason": "Low solubility at physiologic pH and comparable intravenous disappearance support a gradually redissolving extracellular subcutaneous depot."
+    },
+    {
+      "id": "q5938",
+      "selected": "B",
+      "reason": "The esophageal channel is the only proximal luminal continuity of the isolated lobe. Dividing it prevents drainage of secretions; the named circulation, lymphatics and cellular surfactant production remain."
+    },
+    {
+      "id": "q5939",
+      "selected": "B",
+      "reason": "The same X-inactivation fraction becomes nearly uniform across erythroid, granulocytic and megakaryocytic cells, supporting expansion of a shared upstream myeloid-capable progenitor. An isolated mature lineage cannot produce the three outputs."
+    },
+    {
+      "id": "q5940",
+      "selected": "D",
+      "reason": "Wrist flexion with ulnar deviation identifies FCU; isolated PIP flexion with other fingers held extended specifically tests FDS."
+    },
+    {
+      "id": "q5941",
+      "selected": "E",
+      "reason": "A live cell losing its Heinz body and adjacent membrane is splenic pitting, producing a bite cell. Whole-cell phagocytosis would remove that red cell entirely."
+    },
+    {
+      "id": "q5942",
+      "selected": "B",
+      "reason": "Willingness to work selectively less for food, despite similar reported hunger and unchanged work for money, supports lower reinforcing value of food."
+    },
+    {
+      "id": "q5943",
+      "selected": "E",
+      "reason": "Near-continuous RV apical pacing replaces His–Purkinje activation with delayed regional recruitment, producing dyssynchrony and adverse remodeling. Stable rate and a narrowed QRS under conduction-system pacing oppose rate-related or ischemic mechanisms."
+    }
+  ],
+  "styleComparison": {
+    "packet": 23,
+    "first": "q5904",
+    "last": "q5943",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 14,
+        "77to96": 15,
+        "97to127": 11,
+        "atLeast128": 0
+      },
+      "renderedStemBands": {
+        "atMost76": 14,
+        "77to96": 15,
+        "97to127": 11,
+        "atLeast128": 0
+      },
+      "answerOptions": {
+        "4": 0,
+        "5": 36,
+        "6": 3,
+        "7": 1
+      },
+      "authenticAcquisition": 3,
+      "originalRelationshipFigure": 1,
+      "inlineGraph": 0,
+      "stemResultsPanel": 1,
+      "multiColumnAnswer": 1,
+      "sectionedPatientChart": 0
+    },
+    "commissionedTargets": {
+      "packet": 23,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 31,
+        "6": 5,
+        "7": 0
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 1,
+        "standaloneStudyOrPopulation": 4
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 2
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5904",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "86cc71ffcb3326da3c8e66efaae7f17e8feaac475855c7ebe6680c4188254187",
+      "explanationDigest": "7087c451da33faf13162e24f8d8b4645c1f3316ac0faa71c36dea36d2bc4a0ae",
+      "sourceChecksDigest": "8a57fc6f47fd2d0440e8e0ec247e9dfd6aa534d946e600e8465708ed30c3362c",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Molded intraluminal material retaining a branching biliary contour with restoration of patency after extraction identifies a biliary cast, not fixed scar, intrinsic tumor or external compression.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        402
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Removable dark branching material molded to intrahepatic ducts and restored flow after extraction support biliary cast syndrome after transplant. A focal anastomotic stricture or extrinsic obstruction would remain after extraction, consistent with the cholangiographic studies."
+    },
+    {
+      "id": "q5905",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "03ffc0b46889d751c9a026311c2468afd9b25f7f5980d087d2b51c8febfb631f",
+      "explanationDigest": "e34c26f78662ffe8ba25484615731b834e8565fa16a9f05a9ccb67f5f34b103d",
+      "sourceChecksDigest": "0606b34061714b8bf2bb93265820c3253e60ff404759bebc358e4afc6fbca9ad",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "K1 remains intact in K10-deficient cells and can form a functional palmoplantar K1/K9 pair. Loss of shared K1 removes the partner of K9 as well as K10 under the stipulated model.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        46
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "K1 can use K9 instead of K10 in palmoplantar skin, but K9 cannot replace K1 in this pairing. Human keratin genotype–phenotype studies support variable site-specific consequences without promising universal sparing."
+    },
+    {
+      "id": "q5906",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "5d6056837716cef439e5031bfb17718135c0474d3518b1fcb9549c5ee89660af",
+      "explanationDigest": "ef8dc99fcb9fd7ed26cbd4519cef8c26796f4c6bfc0c3388f7eb542e69d19468",
+      "sourceChecksDigest": "3a12da5b5fb0e1e4f15827ecd571724b63033ee740db8eca615845a16f064b94",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The child directly asks whether angry words caused cancer. Correct the causal guilt plainly, avoid suggesting an apology or helpful acts are curative, and invite further questions.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        572
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The child believes an argument caused a parent's cancer. Directly correcting that specific false belief in developmentally appropriate language and inviting further worries addresses guilt more effectively than discussing only mechanism or forgiveness."
+    },
+    {
+      "id": "q5907",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "d4edab6642c2211799d9155a3d718a76b7d7dc349bb54c46f8c9ff59104aeb44",
+      "explanationDigest": "f011e72bca8048a13ec94c3595daed96ff0d0667ce49c16619ccb958a3630c02",
+      "sourceChecksDigest": "e22474e569d6253abd4d9ff87365da5f6bb4f3cfa58ace35487c117006debedb",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Matched truly internal particle counts exclude a sole uptake defect; identical dye calibration controls fluorescence performance. Fewer acid-positive particles specifically localize the difference to post-engulfment compartment maturation or acidification.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        44
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Independent counts establish comparable uptake while the internal cargo differs by pH-dependent signal and the probe has matching calibration. Dual-marker efferocytosis studies support impaired acidification without assigning a specific enzyme or fusion step."
+    },
+    {
+      "id": "q5908",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "f081516537aa15650d23e232e6cd9920f9d8e9d2976507458357f0be5396ff9f",
+      "explanationDigest": "c8562dc23047ada808323dd0ef9cd83ba5cbabdc0b069d4d3f4234ff6185e0b2",
+      "sourceChecksDigest": "12d3a1f3967855ecb36501820f6337880b6bb166a4ee29e65feb32a93dccc861",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Multiple underbiotinylated apoenzymes and slow incorporation of free labeled biotin in extracts despite normal recycling identify impaired attachment by holocarboxylase synthetase.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        63
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Free-biotin exposure in cell extract bypasses uptake and biotin recycling. Impaired attachment across multiple apocarboxylases supports holocarboxylase synthetase dysfunction, distinct from a single carboxylase mutation or biotinidase deficiency."
+    },
+    {
+      "id": "q5909",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "8d72f8e158b46d68d4f0e7d883558aec90a9e0cbc7cfb80a985c36e5efda781f",
+      "explanationDigest": "b3d1f3ae0ab3c7b6044efe8b9038b812504ef9c0e218fd8969b560c9c69ce329",
+      "sourceChecksDigest": "5e9436461514ce220df9c897fb804e017745b5d0c2009f0976ddadc2967c6edf",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "At matched distribution volume, slower decay of an existing labeled pool measures reduced clearance independently of new endogenous IL-6 production. Repeat concentration measurements and downstream CRP do not distinguish these processes.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        106
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A labeled cytokine washout can identify slower removal despite ongoing production of unlabeled cytokine. The human anti-IL6R and experimental clearance reports support the distinction; reduced signaling alone cannot resolve turnover."
+    },
+    {
+      "id": "q5910",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "2da9e51be10fe722d33a6fb9fe660d9e1fd13e245d210ebdc3870a79b2f30482",
+      "explanationDigest": "f6fd55b468ffcd9984485b714be387025721f70eca0a01d4a94736f8f67f4aa3",
+      "sourceChecksDigest": "6ce2f8d68505ace27cc118e4c679382fede67959d8db8d035c82aded710150c9",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The actual pulmonary vascular field contains a compact aggregate of many nucleated hematopoietic cells interspersed with round fat spaces. The combination distinguishes embolized marrow from isolated chest-wall fat, thrombus or septic material.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        691
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The genuine pulmonary artery field contains both lipid spaces and clustered marrow precursors. Prior fracture supports marrow embolization, distinct from a pure fat source or ordinary thrombus. The explanation correctly avoids assigning death causality from histology alone."
+    },
+    {
+      "id": "q5911",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "3269746ef0c83b4564dccd66f129eac92a27856df7010c0312fafe06528690db",
+      "explanationDigest": "d2c77a963eedff433ea2aa2cc82772aa0db37a754ff18e6b176f62db9d74a7d8",
+      "sourceChecksDigest": "e76d33e723633eb3f1983857edbdf4c62105a3252756a35638b7a75aaea6d873",
+      "independentSolves": [
+        {
+          "report": "courses-and-mixing-report.json",
+          "reason": "Low cortisol with high ACTH and simultaneous high renin/low aldosterone localizes disease to adrenal cortex; demonstration of identical lymphoma in the bilaterally enlarged glands identifies infiltration.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        353
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Concordant high ACTH/low cortisol and high renin/low aldosterone localize both deficits to adrenal cortex, with biopsy-proven lymphomatous replacement. Central suppression and aldosterone resistance cannot account for both hormone pairs."
+    },
+    {
+      "id": "q5912",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "0fddbdaf1a20125d6e9b4703a3f2b01d46f8a76d34f8b99b26ada93e008e046f",
+      "explanationDigest": "86d1c66d0714c36399d2aba2b8fcb743e9cb80b5ef3a633507d59d41bba7e126",
+      "sourceChecksDigest": "4680ce959dbce93c879efa77970a26246bc465c34818eb99b781ea98adb02de3",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "A simultaneous preserved near-source potential and attenuated abdominal signal supports altered volume conduction external to the generator. Parallel changes at both sites would not isolate that explanation.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        286
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Persistence of a near-source fetal electrical signal while a remote signal attenuates favors changing intervening conductivity. Human measurements support the comparison; the computational vernix source remains explicitly distinguished from the recordings."
+    },
+    {
+      "id": "q5913",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "42c8eae1847917eb78f7a5a5a32d212e3524d9df855055d872a87e83be417b6d",
+      "explanationDigest": "1bc7eeeb5f91bee1a4732982da8aaa39050e34e35ab66e00a19058e67430e33e",
+      "sourceChecksDigest": "c831b94b8f83a6dc74ae8869442440935d1c5f342f0e5948a102e1f9f68204cd",
+      "independentSolves": [
+        {
+          "report": "courses-and-mixing-report.json",
+          "reason": "The crossover table localizes the improvement mainly to plasma. Equal vWF antigen and common platelets while varying the multimer distribution isolate the causal contribution of multimer size.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        417
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Matched total VWF with isolated manipulation of multimer sizes directly tests size-dependent adhesion after plasma exchange. Mixing untreated and treated unfractionated plasma changes multiple variables and cannot isolate that effect."
+    },
+    {
+      "id": "q5914",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "b390914889d70704a6fbf4888d7d45cde44b52ea2d4396d2ce73b134a8e4ce25",
+      "explanationDigest": "b5a96162743b8405e5dd2dc28f7b8c238426f767373ab173cfd372cb2367f5a7",
+      "sourceChecksDigest": "b099c60f85df0c8ca2280378389730403298f87e948f94d5dba3bb55797033be",
+      "independentSolves": [
+        {
+          "report": "sampling-locations-report.json",
+          "reason": "Intracytoplasmic apical eosinophilic granules at the crypt base identify Paneth cells. In the sigmoid colon they indicate metaplasia in chronic inflammation.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        369
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The revised sigmoid tissue item depends on seeing coarse intracellular granules at the crypt base. This supports Paneth cell metaplasia, whereas luminal neutrophils, extracellular deposits and pale mucin have different localization. Primary pediatric studies support measured conclusions."
+    },
+    {
+      "id": "q5915",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "1d67868491dc25866f944854360291b8575485e6538ee954dfd04fd75c463aa2",
+      "explanationDigest": "31fac8d7081860091d3225e9b8914d45f77a5da877ef731202c39da72fb1e308",
+      "sourceChecksDigest": "552ee3dd46836c31e377307a11516b4b0603cc55b245806d6464b09a7808f7c3",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "A low CSF-to-blood glucose ratio with a normal noninflammatory CSF, exercise-induced paroxysmal dystonia and childhood seizures suggests GLUT1 deficiency. Isolated muscle or blood glucose defects do not explain the central substrate deficit.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        338
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Paroxysmal exertion-induced dyskinesia plus a low CSF-to-blood glucose ratio with no inflammation favors GLUT1 deficiency. The transporter diagnosis differs from a ketogenic diet or blood–brain endothelial cell localization, and is supported by familial series."
+    },
+    {
+      "id": "q5916",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "204232299a4da45b04525837f6434d869f7b4c5e9e3ae5f34a1d2409f551cbfd",
+      "explanationDigest": "c21b3b7e9c839ec870116283cabbb74db41f74473e128dd12cf8ad39716bffa6",
+      "sourceChecksDigest": "89b77ee67f9ca322a0d3f7bd5298a398e7f9165e8f7df11122027b09dc30717d",
+      "independentSolves": [
+        {
+          "report": "sampling-locations-report.json",
+          "reason": "Particle-specific chemical spectra directly distinguish injected steroid from endogenous calcium pyrophosphate. Both can be birefringent and intracellular during an inflammatory flare.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        479
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "For unknown crystals after steroid injection, matching spectra to the drug, urate and pyrophosphate standards tests material identity. Phagocytosis, a declining leukocyte count or nonspecific birefringence do not. Clinical steroid-crystal and spectroscopy reports support the comparison."
+    },
+    {
+      "id": "q5917",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "b6ecb54da0457b1e6ee0d26f33ea3885ffa4316b35a29f06c85be37cbafa5c3d",
+      "explanationDigest": "36622c6fd2b903ce88444e1f73d5dd28760bdbfd6c5bd790b35f77d2e53b8e77",
+      "sourceChecksDigest": "d0c988fa5812844a4f21aaed342e65b54c21a8eac14c1c59173fc3bebd8b1313",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Common positives cancel in the sensitivity difference. (36−10)/200 = 0.13, or 13 percentage points.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        260
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The paired sensitivity difference uses all 200 diseased subjects and subtracts the discordant counts: 26/200 or 13 percentage points. Using only discordances answers another question; the primary paired-methods references apply."
+    },
+    {
+      "id": "q5918",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "3907a4baa891e1e23c455d2951fb70fb76781b62b33c437192eb35048373ad32",
+      "explanationDigest": "bef4ac04c8ddbdf1e3026d5229d6f61a93b34a4b53bd9578642c0323dfbcc9cc",
+      "sourceChecksDigest": "c90259258733768ed5dd1b7d43f70854214f6ab7e9f56f91246b14419c146d60",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Native elimination falls from 200 to 140 mL/min after subtracting the membrane's share. With unchanged PaCO₂ at steady state the required alveolar ventilation falls to 140/200 = 70%.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        685
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "At matched PCO₂ and stable stores, native CO₂ loads fall from 200 to 140 after membrane subtraction. Required alveolar ventilation is 70% of its previous value; the tracer-free arithmetic is explicit and the membrane studies support the physiology."
+    },
+    {
+      "id": "q5919",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "c2fdeebb7c21c199d08841ef421dc0e22be2cabb467dbbb510b1d77f136d42d6",
+      "explanationDigest": "77687d4b27665ec1301485deb1dcc7073762fbb1033eb4321f65b2a62d33a2e7",
+      "sourceChecksDigest": "246cfa6db5b59de055312c926b2447fa57b9a956c2f4e60dfae9988a19aae991",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Leydig testosterone supports the neighboring Wolffian/mesonephric duct forming the epididymis and vas deferens. AMH targets Müllerian structures instead and DHT predominantly affects the external genitalia.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        636
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The coiled epididymal duct and vas identify an ipsilateral mesonephric derivative supported by testicular androgen. The conclusion does not rely on the fetal regression of Müllerian tissue; animal local-androgen and human asymmetry studies supply context."
+    },
+    {
+      "id": "q5920",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "e56c6d67ea8e16eac7d85968cfb82a8a16de2fba00c63558494d5d857f006022",
+      "explanationDigest": "c3c06d9f07fa5a9e568c97a1d3b68b8247d995108e00f21c7cfb391cc7850277",
+      "sourceChecksDigest": "4814691d07ce8fe82732e38c59187b3934bc3984aa98643f165a846090979e17",
+      "independentSolves": [
+        {
+          "report": "sampling-locations-report.json",
+          "reason": "Posterior-third taste reaches the brainstem via IX. An isolated right chorda tympani lesion cannot explain impaired posterior taste, whereas right anterior taste or salivary deficits are compatible.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        511
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The revised task asks which observed deficit is outside an isolated old chorda tympani lesion. Posterior-third gustatory impairment provides that distinction; olfaction, anterior taste and local parasympathetic effects do not establish it."
+    },
+    {
+      "id": "q5921",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "de61bb05ad475773f659926db2ae9eadfc5ebbb0f6e9d1d90f34e8f4568983f1",
+      "explanationDigest": "9d23f9856378152161b3c974ca4a1608c858c398c3e655865b2d9912c1d20d56",
+      "sourceChecksDigest": "67946308ae84d07dd00aff5ead5cb4aaea223e19ab3828e26b5dead7f84df0a6",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The monthly score both responds to earlier therapy and influences future therapy/outcome. Ordinary adjustment may remove part of mediation while failing to correctly handle treatment-confounder feedback across visits.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        264
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "An intermediate score affected by past treatment also confounds later treatment–outcome relationships. The longitudinal methods source supports approaches that preserve the whole treatment history under assumptions, avoiding automatic endorsement of ordinary time-updated adjustment."
+    },
+    {
+      "id": "q5922",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "76b30363f4a30c30a0eb949f2fdd7462b9bfd1b5d0ee55e4498a2e29dacd0493",
+      "explanationDigest": "d3ceea0b7b442a79084029f7110200df0c72b57a0c0634cc040a9ebf90b3545b",
+      "sourceChecksDigest": "4cb403504a436603f1953ec49bf42f8b12843c0fcfdf3633587661eee0400d2b",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The actual four bars per group yield A excess (30+20+10+0)×0.25=15 mL and B excess (20+20+15+15)×0.25=17.5 mL. Their difference is 2.5 mL.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        289
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "After subtracting baseline, the bars sum to 15 vs 17.5 mL over four 0.25-minute intervals. The original graph thus requires area rather than initial peak; the hyperemia reference supplies physiology rather than those instructional numbers."
+    },
+    {
+      "id": "q5923",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "d0210b1b59432f4c0e3f25307f4a85244d59f216f58f0f10a1f6fc62290b0ede",
+      "explanationDigest": "82a7026506f3e4acc3e847a84f40d11314ad9a7e99e800508cf214bfb8a909f3",
+      "sourceChecksDigest": "ca68f0f273462032037dd46e24e9d9104528709cea0bae7bac59a386af46f69a",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Prenatal ascites, serosal and capsular calcification and a meconium-containing extraluminal collection mark a healed fetal perforation with chemical meconium peritonitis, unlike lesions arising only during postnatal feeding.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        58
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Antenatal onset with peritoneal surface calcifications and extraluminal meconium supports prenatal bowel perforation and meconium peritonitis. Congenital intraparenchymal calcification and an isolated intraluminal plug do not explain the pattern."
+    },
+    {
+      "id": "q5924",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "49dedb914dd569ba8f660c61f0f2a8b3d3586551b8e29fa4821d4a109ab97c75",
+      "explanationDigest": "4db4cd50a13e72723e39ca841bca5b6b28596df4d37a2b753b3853ffb32a8bf5",
+      "sourceChecksDigest": "baf875bcdafce02a24f8cea67475014b4ee1b0c926910d51eb4321179ec7df0a",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "A drainage bag can produce mixed growth and standard midstream instructions do not fit a functioning ileal conduit. Address new flank symptoms promptly and arrange a fresh, appropriate collection without blaming the patient.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Instructions assumed a urethral stream despite an ileal conduit. Acknowledgment, prompt symptom evaluation and an appropriate fresh stoma specimen address both the collection error and possible symptomatic disease. The randomized collection study supports the technique."
+    },
+    {
+      "id": "q5925",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "ffb531da699f7a70df9c8fb05de2bd41f6fdeddc53d2004c089403c4d010d029",
+      "explanationDigest": "e06973a1cb2ce0b84a1b5001e3cbd6a58177eb355f0cdf093254c3b478a38e15",
+      "sourceChecksDigest": "e01bc0ece6edffb788cbf6e40ac58eb7c3cca454370f6274d2a9112358ba8ca4",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Abrupt volume loss, upright low-flow alarms and rapid recovery on leg elevation suggest underfilling with intermittent suction of the LV wall onto an inflow cannula rather than a fixed obstruction or chronic thrombosis.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        288
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Diuresis, low filling pressure and rapidly posture-dependent low flow suggest intermittent inflow suction during ventricular underfilling. The human outpatient suction study supports this category and the explanation distinguishes fixed graft obstruction from reversible preload effects."
+    },
+    {
+      "id": "q5926",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "a38dd78f9e0993c07ac0c47aa52f43817075a038ef3a476ddd6c0db10253972a",
+      "explanationDigest": "fd7cb758b7892c5cc8b19f4bdcffde43beca2fed0c4e03f7e6c3ccd2168eae1f",
+      "sourceChecksDigest": "58cad2e0c2f9aab09b02b09e8e5b781b1b7c308d21b74a831fd7de210d161b99",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Individually selected dysmorphic neurons from the densest focus enrich DNA from affected cells and increase the expected mosaic allele fraction. Additional normal blood or pooled unaffected tissue dilutes it.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        55
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Deep sequencing at unchanged depth is more likely to detect a brain-confined somatic variant after enrichment for dysmorphic lesional neurons. Dilution with normal tissue and a new blood draw would not solve tissue-restricted mosaicism."
+    },
+    {
+      "id": "q5927",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "130d752f7f9e187367400589e021f1090827f85f36263959c2218499605a99c5",
+      "explanationDigest": "c5af2452e737613186712896300b7af1f662fcd419b10585115be2470971e5b3",
+      "sourceChecksDigest": "7705c6dfbe3dbcf531eaeb50757baa9d93ceb7685dfb3b0284c2b224d5352123",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "AR blockade alone can remove androgen feedback, allowing greater LH-dependent testicular androgen and estradiol generation through aromatization, whereas a GnRH antagonist lowers gonadotropins and substrate.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        676
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Androgen receptor blockade leaves more testosterone available for aromatization than pituitary GnRH antagonism. The human bicalutamide endocrine profiles support a comparison of estradiol substrate rather than CYP17, aromatase, or DHT formation."
+    },
+    {
+      "id": "q5928",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "9e78a503176fff3c8daf46d48b34a29661c168e24ec44cf46b32d441108e9ad6",
+      "explanationDigest": "7367bfb6df16fe5cbc2717e44bd8387462987335b1230fc14307738d06b4e9e6",
+      "sourceChecksDigest": "8b55318d89f784dd4aee384bad38f7326cce379cd9d0e529b638dbea00a9bbbb",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Chronic staghorn/infectious irritation, a renal pelvic mass and invasive keratinizing nests without another urothelial component support primary renal pelvic squamous carcinoma.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        617
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Invasive keratinizing nests and pearls in the chronically irritated renal pelvis with no parallel urothelial component favor primary squamous carcinoma. Xanthogranulomatous infection can mimic a mass, but its tissue morphology differs."
+    },
+    {
+      "id": "q5929",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "74e334ea985eb7db9c6f7d2d743a272d57d233e30340fdd8b0813dc2790c85bf",
+      "explanationDigest": "0f5381e23a4973eb8e947ff72be55c51e6492b1933b5311bc0623becffd3dd8f",
+      "sourceChecksDigest": "ef9a71aa2ed40d5ecd21d8c5a4d4fdc7e92a91692eda0d2cb63e595e51e5fd6c",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Complex II, succinate dehydrogenase/ubiquinone oxidoreductase, is nuclear encoded. Mitochondrial genome depletion impairs complexes I, III, IV and V that require mitochondrially encoded components.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        60
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Complex II is assembled entirely from nuclear-encoded subunits, while I/III/IV/V all use components encoded in mtDNA. The DGUOK study supports the depletion phenotype and the printed respiratory-complex material supports the predicted relative sparing."
+    },
+    {
+      "id": "q5930",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "5646fc6ee63c01822cfd997385992da4a703b714d753ebc53d52de1cfcab7213",
+      "explanationDigest": "6cfecce67583e08fa03cc919186ae568e07dbe0ac6c3c73a219781c45fe21f97",
+      "sourceChecksDigest": "ae1f21e89d926869cb7f369522d479db26ce57c89619bf6c87a944e6fab49024",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Total body sodium depletion limits distal Na delivery despite high aldosterone. Sodium replacement restores electrogenic uptake and the luminal electrical drive for potassium secretion, improving hyperkalemia.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        603
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Severe sodium loss can limit delivery to the aldosterone-sensitive distal nephron despite high aldosterone. Sodium replacement promotes electrogenic uptake and potassium secretion; the ileostomy report supports this network of observations."
+    },
+    {
+      "id": "q5931",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "27face021ba9c73d61123d5ba1ed4f33ab25a7f44a31cd13c808961c070c7a19",
+      "explanationDigest": "a5da2fa1c35aeaf8224076d59e8dc55e6edbd656acfd33a164d792f9acea11ae",
+      "sourceChecksDigest": "7b7148f8ef37c9038fd7010c2f45cb94022448a8fa39d0e93a516a613e02f190",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The actual fundus image places P in a pale atrophic RPE region and Q outside it. Decreased attenuating pigment permits increased OCT transmission into choroid at P, with preserved signal at Q.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        552
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "P is inside the actual patch of RPE loss and Q is outside its edge. Reduced attenuation at P increases choroidal OCT signal while Q remains comparatively preserved; the consensus imaging definition supports hypertransmission at sites of atrophy."
+    },
+    {
+      "id": "q5932",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F",
+        "G"
+      ],
+      "studentPresentationDigest": "eb63a1e837c8dddbfb7406bf36593258c83d373f5c82807c222f7a038b945c65",
+      "explanationDigest": "038b00508c6fdc69ad71fe8e6277249d1ef3c52c98ea70c7d7dd29910e8d3364",
+      "sourceChecksDigest": "e6ac52d1fa19b1fdf474182a537875d38668fddbd8fd1309cf39b29b155bde7b",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Microvascular injury and C4d with donor-specific endothelial binding absorbed by donor but not recipient MICA indicate alloantibody to a donor non-HLA antigen. Negative conventional anti-HLA testing does not exclude this pathway.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        117
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Binding to donor endothelium and selective absorption by the donor MICA variant localize rejection to a non-HLA donor antigen. This is an additional inference beyond the baseline C4d-positive anti-HLA case, grounded in the clinical anti-MICA reports."
+    },
+    {
+      "id": "q5933",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "6d3a4c3dd47a09693592a0cbd8e9ba02ef3ff9944330412f2af4156ac2bdaf23",
+      "explanationDigest": "9b1942d9b9514b8a80e21212b2cb2b9e1cfa7468df4444a7aadc925ef037e3d3",
+      "sourceChecksDigest": "409559e0c53829c7cdbc0fdfd46a41822aa89608ec185a60aec23aa36be0913c",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The patient has directly stated her preference and asked for a waking alarm. Discussing tactile and visual alerts addresses nighttime safety while maintaining autonomy; family pressure to consider surgery does not determine her goal.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        269
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A bed-shaking and visual alarm addresses the patient's stated goal of awakening during an emergency without making her mother's preferred implant evaluation a condition of support. The NIDCD reference directly addresses these assistive technologies."
+    },
+    {
+      "id": "q5934",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "ce6be91e67bcbc7c12f247a286e278f80505a17db51101e6d4e03b56a7286ac3",
+      "explanationDigest": "59aef0988c0ee60d7d74e0f787fedd2a3434ee75824c102ccf24066571d1c62c",
+      "sourceChecksDigest": "fb2812640e2b63e512976596e13e36adccd66032571fa9cd7ce226495d96c2af",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "A proliferating beard-distribution vascular plaque and biphasic fixed stridor with a normal supraglottis and mobile cords localize a subglottic infantile hemangioma.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        486
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Biphasic stridor with mobile vocal folds and a proliferating beard-distribution lesion points below the glottis to an infantile hemangioma. The clinical series supports the association without claiming all cutaneous lesions imply airway disease."
+    },
+    {
+      "id": "q5935",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "b76890e1d0c0bb63c1341eadbb9f8b105c5d137e345ebce522702ffa3aeac3bd",
+      "explanationDigest": "e362afc3a110cab786c5e8d94067705178bdc6047e04d1b432a674e69f6fcf07",
+      "sourceChecksDigest": "16890109cf199710ee1cf885c23530f9613fae2a799441336f25719c0f9a628a",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "A postoperative posterior collection compressing the left atrium restricts pulmonary venous inflow to the ventricle, causing congestion despite an underfilled hyperdynamic LV and little systemic venous hypertension.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        292
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A loculated retroatrial collection can compress the left atrium, causing pulmonary edema and an underfilled hyperdynamic LV without diffuse right-sided tamponade. The published post-PCI case in a prior CABG patient independently illustrates that mechanism."
+    },
+    {
+      "id": "q5936",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "883d9fce70251c49d686c385ff96975a42e15361e248b2458f08f098f3e72e4c",
+      "explanationDigest": "182f434a96bbcfda6671fc60fcf19e1865a1f200021217633a2fbb15577b848e",
+      "sourceChecksDigest": "054516759cda7de5100047f71887a5ab30c78d1ce21e9a356ccaba25cc20e6cf",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Fever, gastrointestinal and respiratory symptoms, malaise and rash recurring after recent abacavir doses indicate systemic drug hypersensitivity. Preserved oxygen saturation and a clear localized chest image oppose pneumonia.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        198
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Abacavir exposure followed by dose-related multisystem illness supports a hypersensitivity syndrome; mucosal necrosis, a focal bacterial process or an isolated exanthem do not explain the combined course. A primary clinical cohort supports the association."
+    },
+    {
+      "id": "q5937",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "a0f2f0e2d0b2b84699acc8f13ac285d5cf4dddf383870aa5a802414410c6c964",
+      "explanationDigest": "dbc9aeb87bfe9e6c3ac0d263a2cc8d576cadb52ed71cd3253089241377c92d9e",
+      "sourceChecksDigest": "38626a816c85988ac05f3ed6340d948e31d961cbd5ee2d334560e9697e83b172",
+      "independentSolves": [
+        {
+          "report": "physiology-followup-report.json",
+          "reason": "Low solubility at physiologic pH and comparable intravenous disappearance support a gradually redissolving extracellular subcutaneous depot.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        358
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The revised insulin item separates persistence of intact drug at neutral injection-site pH from altered clearance, receptor affinity or metabolic activation. FDA labeling supports a slowly dissolving glargine depot after subcutaneous delivery."
+    },
+    {
+      "id": "q5938",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "307422bf6746f49c415bc2fce1013d6bcff0c4e7368b68bc6fcb0f7be6d55a7c",
+      "explanationDigest": "0be1933573ab8d2fae6889a32919d174fc3f9b86db802e0ea72e9f4c1752f84e",
+      "sourceChecksDigest": "96eb6b2caab5c649cfcc1c169a2e316212124d817eca732b855b5c1152f264a0",
+      "independentSolves": [
+        {
+          "report": "physiology-followup-report.json",
+          "reason": "The esophageal channel is the only proximal luminal continuity of the isolated lobe. Dividing it prevents drainage of secretions; the named circulation, lymphatics and cellular surfactant production remain.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        366
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "An isolated lobe with no alternate normal bronchus cannot drain secretions proximally after the esophageal communication is closed. The remaining arterial, venous and lymphatic options are not directly removed by isolated airway division; the clinical foregut series support this anatomy."
+    },
+    {
+      "id": "q5939",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "0e5e6818e02c66a137e16a11008a4dd51ccf650457ebb80796d54c752b965082",
+      "explanationDigest": "21e40f7bddc4c59b024ffd77d6bce7a7c9f6b458833c146d2c04c96a4e59ac75",
+      "sourceChecksDigest": "6ef4719f193549fc11db573cef623898e4ed977cc5b014fd8966839bc48379f3",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The same X-inactivation fraction becomes nearly uniform across erythroid, granulocytic and megakaryocytic cells, supporting expansion of a shared upstream myeloid-capable progenitor. An isolated mature lineage cannot produce the three outputs.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        438
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The same X-inactivation marker in megakaryocytic, granulocytic and erythroid outputs, with earlier mixed samples and mixed lymphocytes, supports a common myeloid progenitor. An isolated single mature lineage would not account for all marked outputs."
+    },
+    {
+      "id": "q5940",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "6c4a25a157ebd50377c9edc1976a15f6de83a4419dc44b92d78c2a0d6389abc0",
+      "explanationDigest": "fbed9669e729bf89c82f6887de70103df6953de4607dfae8b1be1a252631de99",
+      "sourceChecksDigest": "07b162cb707858463cbacc8678641fb8f39c5357eecf94d0889cd9200b73ead7",
+      "independentSolves": [
+        {
+          "report": "physiology-followup-report.json",
+          "reason": "Wrist flexion with ulnar deviation identifies FCU; isolated PIP flexion with other fingers held extended specifically tests FDS.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Ulnar-deviating wrist flexion selects FCU, and isolated PIP flexion distinguishes FDS from FDP. The alternative flexor pairings now require anatomy and the human biomechanical study supports dynamic resistance to valgus opening."
+    },
+    {
+      "id": "q5941",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "bcba8f9e5a500f5d8d0b58da230ee2e2ae0d82bbdc47af47293a34576c28f0d8",
+      "explanationDigest": "ee48921b93bc4f02a4f4a5995b6083020eb2d155ed99f9759f6b2c4fd7c3421c",
+      "sourceChecksDigest": "23ef5287371faa745d5c9cd922c321c5908d7ff4888ca3e1a102511850c93efe",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "A live cell losing its Heinz body and adjacent membrane is splenic pitting, producing a bite cell. Whole-cell phagocytosis would remove that red cell entirely.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        420
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Following the same viable erythrocyte through splenic tissue distinguishes pitting of a pre-existing Heinz inclusion from wholesale ingestion. Partial membrane removal yields a bite cell; the primary pitting report supports this inference."
+    },
+    {
+      "id": "q5942",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "25a42e76b42035c2093ecb586f7f6567acb5bd15397ecd2af9660d7076df62c7",
+      "explanationDigest": "d8788e51d40a5ae7d8232e2c493fb9a362b4c9c23353477f3ef5e584ed587103",
+      "sourceChecksDigest": "db36c386b25aab9e6c777b7c037094c366cf043f3bbf5cd3f42895b1f7b14621",
+      "independentSolves": [
+        {
+          "report": "physiology-followup-report.json",
+          "reason": "Willingness to work selectively less for food, despite similar reported hunger and unchanged work for money, supports lower reinforcing value of food.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        238
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Intact willingness to work for money on a matched schedule argues against generalized motor suppression. Less effort for food at comparable reported hunger supports a change in food reinforcement; the adult crossover report directly examined that mechanism."
+    },
+    {
+      "id": "q5943",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "b525f559273c23ec315e284b49de99c847e37a396bbcc3dfbb42b81448841869",
+      "explanationDigest": "274e004c3f16ce8ffaa55169cf2ba8771b953d60f2b18c571b57115254144019",
+      "sourceChecksDigest": "50db0059df0dd77dc5e5d4a6ff0fda593b3555448bd54ee001aa6bbbe587538a",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Near-continuous RV apical pacing replaces His–Purkinje activation with delayed regional recruitment, producing dyssynchrony and adverse remodeling. Stable rate and a narrowed QRS under conduction-system pacing oppose rate-related or ischemic mechanisms.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        297
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Fixed atrial tracking and ventricular rate with broad QRS on chronic apical pacing and narrowing on alternate-site pacing support activation dyssynchrony. The PACE trial's structural outcomes support subsequent remodeling rather than tachycardia, noncapture or ischemia."
+    }
+  ]
+}

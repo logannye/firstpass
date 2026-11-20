@@ -47038,5 +47038,325 @@
   "diagnosis": "Solid pseudopapillary neoplasm of the pancreatic tail",
   "concept": "Integrate histologic architecture and nuclear beta-catenin with pancreatic location to classify a solid tumor with hemorrhagic degeneration.",
   "asks": "identify the most likely tumor"
+ },
+ {
+  "id": "q5904",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Obstructing biliary casts in a liver transplant recipient",
+  "concept": "Distinguish branching material molded inside the ducts from a focal anastomotic or mural lesion using cholangiography and material recovered from the duct.",
+  "asks": "diagnose the cause of posttransplant biliary obstruction"
+ },
+ {
+  "id": "q5905",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional compensation for a suprabasal keratin defect",
+  "concept": "Use distinct keratin pairings across skin sites to predict where an intact alternative pairing can preserve mechanical resilience.",
+  "asks": "predict which mutation would preferentially spare palmoplantar epidermis"
+ },
+ {
+  "id": "q5906",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to a child's belief that an argument caused a parent's cancer",
+  "concept": "Answer a developmentally appropriate question directly, correct self-blame and invite further discussion with the family's permission.",
+  "asks": "respond to a school-age child's causal belief during a family meeting"
+ },
+ {
+  "id": "q5907",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating engulfment of apoptotic cells from subsequent acidification of the phagosome",
+  "concept": "Use a persistent intracellular cargo marker and an independent pH-sensitive marker to distinguish entry from processing after entry.",
+  "asks": "localize a defect during clearance of dying cells"
+ },
+ {
+  "id": "q5908",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Defective attachment of biotin to multiple apocarboxylases despite normal biotin recycling",
+  "concept": "Use paired assays of cofactor liberation and incorporation to localize a multiple-carboxylase defect.",
+  "asks": "identify the failed cofactor-handling step"
+ },
+ {
+  "id": "q5909",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impaired clearance of interleukin-6 during receptor blockade",
+  "concept": "Use decay of previously labeled ligand to distinguish prolonged ligand persistence from new production when serum concentrations rise during treatment.",
+  "asks": "identify evidence for reduced cytokine removal"
+ },
+ {
+  "id": "q5910",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying embolized hematopoietic tissue within a pulmonary arterial fat embolus",
+  "concept": "Use the composition of intravascular material to distinguish marrow from other sources of fat and cellular material in the lung.",
+  "asks": "identify the tissue source of the embolic material"
+ },
+ {
+  "id": "q5911",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Primary adrenal insufficiency from bilateral lymphomatous replacement",
+  "concept": "Unify bilateral adrenal enlargement, primary hormone loss and a local clonal lymphoid infiltrate.",
+  "asks": "diagnose the disease producing bilateral adrenal insufficiency"
+ },
+ {
+  "id": "q5912",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of the intervening volume conductor on the noninvasive fetal electrocardiogram",
+  "concept": "Distinguish attenuation of an electrical signal on its route to abdominal electrodes from failure of fetal ventricular depolarization.",
+  "asks": "identify the explanation for different signal changes across two fetal recording methods"
+ },
+ {
+  "id": "q5913",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of high-molecular-weight von Willebrand factor during extreme thrombocytosis",
+  "concept": "Distinguish a platelet-count-dependent acquired qualitative von Willebrand defect from isolated low factor synthesis or intrinsic platelet deficiency.",
+  "asks": "identify the hemostatic abnormality that resolves when platelet count falls"
+ },
+ {
+  "id": "q5914",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting granular crypt-base cells in a distal colonic biopsy",
+  "concept": "Combine the appearance and location of specialized epithelial cells to distinguish metaplastic differentiation from an acute crypt abscess.",
+  "asks": "identify the epithelial change in a biopsy from the sigmoid colon"
+ },
+ {
+  "id": "q5915",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Brain glucose transport deficiency causing exertional dystonia with seizures",
+  "concept": "Use paired cerebrospinal-fluid and plasma glucose in a child with paroxysmal motor symptoms to distinguish impaired brain substrate delivery from peripheral energy failure.",
+  "asks": "diagnose episodic leg dystonia related to a cerebral fuel transport defect"
+ },
+ {
+  "id": "q5916",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "An inflammatory response to depot corticosteroid crystals after joint injection",
+  "concept": "Compare crystalline material from the injectate and serial synovial fluid samples before attributing a new birefringent particle to a disease-associated crystal.",
+  "asks": "identify the newly appearing particles after an intra-articular injection"
+ },
+ {
+  "id": "q5917",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Paired comparison of sensitivity in patients who receive both diagnostic tests",
+  "concept": "Use the two discordant cells among reference-positive patients to determine the difference in sensitivity while preserving the within-patient comparisons.",
+  "asks": "calculate the difference between two sensitivities from the paired results"
+ },
+ {
+  "id": "q5918",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partitioning carbon dioxide elimination between native lungs and an extracorporeal membrane",
+  "concept": "Apply the alveolar ventilation relationship to the carbon dioxide load remaining after extracorporeal clearance.",
+  "asks": "predict the relative native alveolar ventilation required after a change in membrane clearance"
+ },
+ {
+  "id": "q5919",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local androgen effects on mesonephric duct differentiation",
+  "concept": "Use asymmetric duct derivatives under the same systemic hormonal conditions to infer the contribution of ipsilateral fetal gonadal signaling.",
+  "asks": "explain why the duct adjacent to one gonad developed into an epididymis"
+ },
+ {
+  "id": "q5920",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of gustatory discrimination after an insular cortical lesion",
+  "concept": "Separate a primary taste deficit from reduced food flavor due to olfactory loss using basic tastants and controlled odor testing.",
+  "asks": "localize the impairment in a patient reporting altered flavor after stroke"
+ },
+ {
+  "id": "q5921",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Recognizing a time-varying confounder influenced by preceding treatment",
+  "concept": "Use the order of treatment, biomarker and outcome to identify why ordinary adjustment for a posttreatment measurement can undermine estimation of a sustained treatment effect.",
+  "asks": "identify the role of a biomarker in an observational comparison of long-term treatment strategies"
+ },
+ {
+  "id": "q5922",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Quantifying repayment of a temporary regional blood-flow deficit",
+  "concept": "Integrate excess flow over equal time intervals to distinguish the duration and peak of reactive hyperemia.",
+  "asks": "compare the volume of excess flow delivered during recovery"
+ },
+ {
+  "id": "q5923",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Meconium peritonitis from prenatal intestinal perforation",
+  "concept": "Distinguish calcification on peritoneal surfaces and a fetal bowel leak from infection producing organ parenchymal calcifications.",
+  "asks": "diagnose neonatal abdominal findings that began before birth"
+ },
+ {
+  "id": "q5924",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Adapting urine-collection instructions to a patient's urinary diversion",
+  "concept": "Address the difference between the requested specimen and the patient's anatomy while arranging a reliable collection and timely clinical evaluation.",
+  "asks": "respond to a patient's concern about collecting a specimen"
+ },
+ {
+  "id": "q5925",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preload-dependent LVAD inflow obstruction during standing after diuresis",
+  "concept": "Use pump speed, a postural ventricular dimension change and independent signs of filling to distinguish intermittent suction from mechanical or thrombotic pump failure.",
+  "asks": "predict a change in cardiac geometry during a low-flow alarm"
+ },
+ {
+  "id": "q5926",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tissue selection for detecting a postzygotic cortical malformation variant",
+  "concept": "Infer how dilution of a somatic variant by unaffected cells changes the yield of sequencing across tissues from a person with focal cortical dysplasia.",
+  "asks": "select the specimen most likely to reveal a causal variant"
+ },
+ {
+  "id": "q5927",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gynecomastia during androgen-receptor antagonist monotherapy",
+  "concept": "Distinguish blockade of androgen action from suppression of testicular androgen synthesis when predicting the substrate available for peripheral estrogen formation.",
+  "asks": "explain contrasting breast effects of two prostate cancer therapies"
+ },
+ {
+  "id": "q5928",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Squamous carcinoma arising in a chronically irritated renal pelvis",
+  "concept": "Distinguish a malignant process arising in an infected, stone-bearing collecting system from a parenchymal tumor or residual inflammation.",
+  "asks": "identify a renal pelvic lesion persisting after treatment of infection"
+ },
+ {
+  "id": "q5929",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective preservation of respiratory complex II in hepatocerebral mitochondrial DNA depletion",
+  "concept": "Relate the genomic origins of respiratory-chain subunits to the expected enzyme activities in tissue with profound mitochondrial DNA depletion.",
+  "asks": "predict a spared mitochondrial enzyme activity"
+ },
+ {
+  "id": "q5930",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distal sodium delivery during total-body sodium depletion from an infant's ileostomy",
+  "concept": "Integrate urinary sodium conservation, potassium loss and response to dietary sodium repletion to explain hyperkalemia despite increased aldosterone.",
+  "asks": "explain a change in potassium excretion with sodium repletion"
+ },
+ {
+  "id": "q5931",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Optical transmission through a photographed zone of geographic macular atrophy",
+  "concept": "Use the location of pigment epithelial loss on a genuine fundus photograph to predict the distribution and direction of optical transmission into the choroid on a different imaging modality.",
+  "asks": "predict the location and direction of an optical coherence tomography finding"
+ },
+ {
+  "id": "q5932",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Endothelial alloantibody injury with a negative resting lymphocyte crossmatch",
+  "concept": "Combine antibody binding restricted to donor endothelium, negative anti-HLA testing and graft microvascular inflammation to recognize alloantibody directed at a non-HLA endothelial antigen.",
+  "asks": "identify the immune injury best supported by tissue and crossmatching"
+ },
+ {
+  "id": "q5933",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Respecting a Deaf patient's communication identity when addressing home safety",
+  "concept": "Separate a patient's concrete safety goals from family assumptions about hearing restoration and offer assistive alerting technologies consistent with the patient's stated preferences.",
+  "asks": "respond to differing patient and family goals for hearing-related care"
+ },
+ {
+  "id": "q5934",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fixed subglottic obstruction associated with a segmental infantile hemangioma",
+  "concept": "Use the timing of progressive stridor, the phase of breathing affected and the distribution of a skin lesion to predict the location of an airway lesion.",
+  "asks": "identify the abnormality most likely on airway examination"
+ },
+ {
+  "id": "q5935",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Regional left atrial tamponade following cardiac surgery",
+  "concept": "Use a discrepancy between pulmonary venous congestion and right-sided filling findings to recognize compression of an individual heart chamber.",
+  "asks": "identify the process responsible for the new circulatory failure"
+ },
+ {
+  "id": "q5936",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Multisystem hypersensitivity after abacavir exposure",
+  "concept": "Use the pattern across skin, gastrointestinal tract and respiratory system together with dose-related recurrence to recognize a potentially severe drug reaction.",
+  "asks": "identify the diagnosis that best accounts for the syndrome"
+ },
+ {
+  "id": "q5937",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "pH-dependent release of basal insulin from the subcutaneous space",
+  "concept": "Use local and intravenous observations to distinguish slow absorption of a basal analog from prolonged action caused by altered systemic elimination.",
+  "asks": "identify what sustains drug delivery between meals"
+ },
+ {
+  "id": "q5938",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Esophageal origin of the bronchus supplying an isolated pulmonary lobe",
+  "concept": "Distinguish a lobar bronchus arising from the foregut from a fistula entering an otherwise normally connected airway.",
+  "asks": "predict the consequence of disconnecting the isolated lobe without reconstructing its airway"
+ },
+ {
+  "id": "q5939",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lineage tracing in essential thrombocythemia using an X-linked enzyme marker",
+  "concept": "Use cell-specific isoform distributions to identify the earliest progenitor needed to account for a predominantly platelet phenotype.",
+  "asks": "identify the cellular origin supported by the marker pattern"
+ },
+ {
+  "id": "q5940",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dynamic muscular stabilization of the medial elbow under valgus stress",
+  "concept": "Identify the muscles whose contraction supports the medial elbow when a throwing injury weakens its passive valgus restraint.",
+  "asks": "identify the muscle pair contributing to the observed stabilization"
+ },
+ {
+  "id": "q5941",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Formation of bite cells by splenic removal of oxidized hemoglobin",
+  "concept": "Use paired erythrocyte findings before and after splenic passage to distinguish formation of an inclusion from removal of an existing inclusion.",
+  "asks": "identify the process that accounts for the change within surviving red cells"
+ },
+ {
+  "id": "q5942",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Food reinforcement during short-acting stimulant exposure",
+  "concept": "Distinguish a change in willingness to work for food from changes in hunger or general task persistence using a matched nonfood reward.",
+  "asks": "identify the stimulant effect supported by the cross-over"
+ },
+ {
+  "id": "q5943",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ventricular remodeling during frequent right ventricular apical pacing",
+  "concept": "Distinguish the effect of a chronically altered activation sequence from excessive rate or loss of atrioventricular tracking.",
+  "asks": "identify the mechanism of the fall in systolic performance"
  }
 ]

@@ -5419,6 +5419,56 @@
       "width": 980,
       "height": 651,
       "bytes": 275605
+    },
+    {
+      "file": "img/q5910-vessel.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of a pulmonary artery with fat embolism and a bone marrow fragment.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_a_pulmonary_artery_with_fat_embolism_and_a_bone_marrow_fragment.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "af65eb76178ddc85a8f71449ade486b60104b5009327bf971eebfc0469eeb41f",
+      "originalSha256": "beaf5a44ffe0b1867280fe2c349361e3e525b83933a140cc68091d9bd3eaea8c",
+      "width": 980,
+      "height": 685,
+      "bytes": 259252
+    },
+    {
+      "file": "img/q5914-crypt.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology Paneth cell metaplasia.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_Paneth_cell_metaplasia.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own work of the photographer on the individual file record.",
+      "sha256": "762e4209b4113e686741d5cf4d4da162da4b4b4f28c80516e18e7c645c0fcf74",
+      "originalSha256": "3afdcee823a3622bf4d1d9448fa5247fd8e7ba3340628cbbb0a3701d5eeff06f",
+      "width": 980,
+      "height": 733,
+      "bytes": 168404
+    },
+    {
+      "file": "img/q5931-retina.jpg",
+      "sha256": "209a3a6aa54a339ba3cb40f773345aaacd9ef18f3d91f9a84bd8bc357c7d4782",
+      "bytes": 145705,
+      "width": 980,
+      "height": 978,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Ktkvtsh",
+      "commonsTitle": "File:Fundus geographic atrophy.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Fundus_geographic_atrophy.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Added neutral reference letters and arrows to the original acquisition; proportionately resized as needed and re-encoded without patient metadata."
     }
   ]
 }
