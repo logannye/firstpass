@@ -416,16 +416,29 @@ export function BlockReviewReader({ id, review, initialShow, initialQuestion, in
     : 'Study block | firstpass';
   useEffect(() => {
     document.title = title;
-    if (summary) return;
-    // History links can land without a fragment. Returning to a different item
-    // with Back can restore its evidence fragment after the reader re-renders.
-    const destination = window.location.hash.slice(1) || QUESTION;
-    if (![QUESTION, 'decisive-finding', 'review-reasoning', 'answer-matrix'].includes(destination)) return;
-    const section = document.getElementById(destination);
-    if (!section) return;
-    const focus = destination === QUESTION ? document.getElementById('question-title') ?? section : section;
-    focus.focus({ preventScroll: true });
-    section.scrollIntoView({ behavior: 'instant', block: 'start' });
+    const { pathname, search: renderedSearch } = window.location;
+    function focusDestination(scroll: boolean) {
+      const destination = window.location.hash.slice(1) || QUESTION;
+      if (![QUESTION, 'decisive-finding', 'review-reasoning', 'answer-matrix'].includes(destination)) return;
+      const section = document.getElementById(destination);
+      if (!section) return;
+      const focus = destination === QUESTION ? document.getElementById('question-title') ?? section : section;
+      focus.focus({ preventScroll: true });
+      if (scroll) section.scrollIntoView({ behavior: 'instant', block: 'start' });
+    }
+    if (!summary) focusDestination(true);
+
+    function onPopState(event: PopStateEvent) {
+      if (window.location.pathname !== pathname || !window.location.hash) return;
+      // Native fragment links create entries with no router state. Sync that
+      // entry in place so Back from a later question can restore this one.
+      if (event.state === null) window.history.replaceState(null, '', window.location.href);
+      // A different question receives focus after it renders. Within this
+      // question, preserve the browser's scroll position on Back and Forward.
+      if (!summary && window.location.search === renderedSearch) focusDestination(false);
+    }
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
   }, [title, show, q, summary]);
 
   function followQuestion(event: MouseEvent<HTMLElement>) {

@@ -73,7 +73,7 @@ const edges = (world) => ({
 function blockPage(world) {
   const reader = loadTypeScript(new URL('../../app/dashboard/blocks/[id]/BlockReviewReader.tsx', import.meta.url), {
     ...edges(world),
-    react: React,
+    react: world.useEffect ? { ...React, useEffect: world.useEffect } : React,
     'next/navigation': { useSearchParams: () => null },
     '@/lib/exam/block-review-core': core,
     '@/lib/exam/launch-link': { EXAM_LINKS },
@@ -648,6 +648,42 @@ test('an editorial finding links to the specific original evidence and only its 
   assert.match(figure, /<img[^>]*alt="Recorded readout"/);
   assert.match(figure, /left:2%;top:4%;width:10%;height:15%/);
   assert.doesNotMatch(figure, /When would my answer be right/);
+});
+
+test('browser traversal through a native finding link restores its question without adding a history entry', async () => {
+  const saved = { window: globalThis.window, document: globalThis.document };
+  const visit = suffix => new URL(at(BLOCK_ID, suffix), 'https://example.test');
+  const writes = [], focused = [], scrolled = [];
+  const listeners = new Map();
+  let cleanup;
+  globalThis.window = {
+    location: visit('?show=wrong&q=2#question'),
+    history: { replaceState: (data, title, href) => writes.push([data, title, href]) },
+    addEventListener: (name, fn) => listeners.set(name, fn),
+    removeEventListener: (name, fn) => { if (listeners.get(name) === fn) listeners.delete(name); },
+  };
+  globalThis.document = { getElementById: id => ({
+    focus: () => focused.push(id), scrollIntoView: () => scrolled.push(id),
+  }) };
+  try {
+    const page = blockPage(world({ review: IN_PARTS, useEffect: effect => { cleanup = effect(); } }));
+    await page({ show: 'wrong', q: '2' });
+    window.location.hash = '#decisive-finding';
+    listeners.get('popstate')({ state: null });
+    assert.deepEqual(writes, [[null, '', window.location.href]]);
+    assert.deepEqual(focused, ['question-title', 'decisive-finding']);
+    assert.deepEqual(scrolled, ['question']);
+    window.location = visit('?show=wrong&q=3#review-reasoning');
+    listeners.get('popstate')({ state: null });
+    assert.equal(writes[1][2], window.location.href);
+    assert.equal(focused.length, 2, 'wait for the restored question to render before moving focus');
+    listeners.get('popstate')({ state: { router: true } });
+    assert.equal(writes.length, 2, 'leave router-managed entries intact');
+  } finally {
+    cleanup?.();
+    Object.assign(globalThis, saved);
+  }
+  assert.equal(listeners.size, 0);
 });
 
 test('one miss can finish immediately, and a perfect block can return to all questions', async () => {
