@@ -82,8 +82,8 @@ const countBy = (field, items = QUESTIONS) => items.reduce((acc, q) => {
 // The bank, not a block. js/blockplan.js draws blocks of 10/20/30/40 from it;
 // what is asserted here is that the BANK itself is proportioned, so that every
 // draw starts from a conformant population.
-test('the bank is 7000 items', () => {
-  assert.equal(QUESTIONS.length, 7000);
+test('the bank is 7040 items', () => {
+  assert.equal(QUESTIONS.length, 7040);
 });
 
 // Every system must hold enough items to fill its seats in the largest block,
@@ -633,6 +633,29 @@ test('the 6,000 to 7,000 expansion follows the commissioned system and physician
     assert.equal(slot.id, 'q' + (plan.baselineHighestRecordedId + i + 1));
     assert.ok(SPEC.systems[slot.system] && SPEC.competencies[slot.competency]);
     assert.ok(slot.topicFamily && slot.targetDecision);
+  }
+  const released = QUESTIONS.slice(plan.baseline, plan.finalActive);
+  assert.ok(released.length > 0 && released.length <= plan.assignments.length);
+  assert.equal(released.length % plan.packetSize, 0);
+  for (const [i, q] of released.entries()) {
+    const slot = plan.assignments[i];
+    assert.deepEqual([q.id, q.system, q.competency], [slot.id, slot.system, slot.competency], q.id);
+  }
+});
+
+test('the 7,000 to 8,000 expansion follows its reviewed system and physician-task assignments', () => {
+  const plan = JSON.parse(readFileSync(join(root, 'reference/step1-expansion-8000.json'), 'utf8'));
+  assert.equal(plan.baseline, 7000);
+  assert.equal(plan.baselineHighestRecordedId, 7023);
+  assert.equal(plan.finalActive, 8000);
+  assert.equal(plan.packetSize, 40);
+  assert.match(plan.verifiedMilestoneSHA256, /^[a-f0-9]{64}$/);
+  assert.match(plan.manualMilestoneReviewSHA256, /^[a-f0-9]{64}$/);
+  assert.equal(plan.assignments.length, plan.finalActive - plan.baseline);
+  for (const [i, slot] of plan.assignments.entries()) {
+    assert.equal(slot.id, 'q' + (plan.baselineHighestRecordedId + i + 1));
+    assert.ok(SPEC.systems[slot.system] && SPEC.competencies[slot.competency]);
+    assert.ok(slot.topicFamily && slot.targetDecision && slot.firstAidPagesToCheck.length);
   }
   const released = QUESTIONS.slice(plan.baseline, plan.finalActive);
   assert.ok(released.length > 0 && released.length <= plan.assignments.length);

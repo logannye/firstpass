@@ -55998,5 +55998,325 @@
   "diagnosis": "Fecal buoyancy without excessive fecal fat",
   "concept": "Interpret a controlled change in stool density together with measured fecal fat to distinguish the source of stool flotation after a dietary change.",
   "asks": "identify the cause of stool flotation"
+ },
+ {
+  "id": "q7024",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hard stools and poor tolerance of an abrupt fiber increase during low fluid intake",
+  "concept": "Choose a fiber and hydration adjustment from the observed tolerance of two amounts and the patient’s persistent hard stools.",
+  "asks": "Select the initial fiber and fluid plan most likely to improve tolerability and stool form."
+ },
+ {
+  "id": "q7025",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discordant renal and motor response to urate lowering in severe HPRT deficiency",
+  "concept": "Explain improvement in urate-related manifestations despite persistent dystonia after xanthine oxidase inhibition.",
+  "asks": "Reconcile the different responses of the urinary and motor findings."
+ },
+ {
+  "id": "q7026",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Neonatal disinhibition identified from the motor examination",
+  "concept": "Distinguish axial extensor spasm in a clinical photograph from the flaccidity of peripheral cholinergic blockade in an infant with acquired poor feeding.",
+  "asks": "Localize the neural dysfunction that accounts for the photographed motor finding."
+ },
+ {
+  "id": "q7027",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Interpreting an adolescent laboratory value against age-specific percentiles",
+  "concept": "Choose the appropriate reference population and use the two reported percentiles bracketing the result to bound the proportion above it.",
+  "asks": "Estimate the fraction of comparable healthy reference participants with a higher alkaline phosphatase value."
+ },
+ {
+  "id": "q7028",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oximetry before and after repair of postinfarction ventricular septal rupture",
+  "concept": "Compare right ventricular oxygen enrichment above incoming venous blood across repair, even when both absolute right-sided saturations increase.",
+  "asks": "Identify the change that directly tracks a smaller ventricular left-to-right shunt."
+ },
+ {
+  "id": "q7029",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prevention of coronary vasospasm in the setting of impaired AV conduction",
+  "concept": "Select a coronary vasodilator that has little AV nodal depressant effect in a patient with prior symptomatic block on diltiazem.",
+  "asks": "Select an antianginal medication compatible with the patient’s conduction history."
+ },
+ {
+  "id": "q7030",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Spontaneous unilateral single-duct blood in a patient with preexisting galactorrhea",
+  "concept": "Choose age-appropriate initial breast imaging for unilateral spontaneous bloody discharge despite concurrent medication-related bilateral galactorrhea.",
+  "asks": "Select the first diagnostic test for the new focal breast finding."
+ },
+ {
+  "id": "q7031",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing beverage labels after milk avoidance during adolescence",
+  "concept": "Use the consumed volume and unequal label serving sizes to calculate which beverage reaches the adolescent daily calcium intake target.",
+  "asks": "Identify the beverage that provides enough calcium at the volume she drinks."
+ },
+ {
+  "id": "q7032",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Infant feeding during active unilateral breast HSV",
+  "concept": "Identify the safe source of milk during active unilateral breast HSV, accounting for lesion contact during pumping as well as direct nursing.",
+  "asks": "Select which breast may supply milk while unilateral lesions heal."
+ },
+ {
+  "id": "q7033",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Phosphaturic compensation as glomerular filtration falls in advanced CKD",
+  "concept": "Interpret higher fractional phosphate excretion against falling filtered load and persistent endocrine stimulation in advanced CKD.",
+  "asks": "Identify the change that outweighs greater fractional phosphate excretion."
+ },
+ {
+  "id": "q7034",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intrapartum prophylaxis for a clindamycin-resistant group B streptococcal isolate",
+  "concept": "Combine a convincing immediate penicillin allergy with the actual colonizing organism’s clindamycin result to select intrapartum prophylaxis.",
+  "asks": "Select an intravenous antibiotic appropriate to this mother and her isolate."
+ },
+ {
+  "id": "q7035",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective capture of scarce soluble antigen by a B cell",
+  "concept": "Use the fluid-phase uptake control and rescue by matched intravesicular delivery to localize a low-dose advantage to receptor-mediated capture of intact antigen.",
+  "asks": "Identify the B-cell function that explains the selective advantage at low extracellular antigen concentrations."
+ },
+ {
+  "id": "q7036",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cardiac beriberi after prolonged vomiting following bariatric surgery",
+  "concept": "Diagnose a nutritional cause of high-output congestive failure by connecting restricted intake and impaired oxidative metabolism to systemic vasodilation.",
+  "asks": "Identify the disorder producing the hemodynamic and metabolic changes."
+ },
+ {
+  "id": "q7037",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Indirect bilirubin production during resorption of a large soft-tissue hematoma",
+  "concept": "Use the photographed site of extravasated blood and stable hemoglobin to identify the source of an increased bilirubin load without ongoing destruction of circulating red cells.",
+  "asks": "Identify where the heme responsible for the bilirubin increase came from."
+ },
+ {
+  "id": "q7038",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bullous pemphigoid with epidermal-side IgG binding",
+  "concept": "Distinguish the autoimmune cause of a subepidermal blister using the immunoglobulin class and side of salt-split binding alongside the evolving eruption.",
+  "asks": "Identify the blistering disorder."
+ },
+ {
+  "id": "q7039",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent pertussis paroxysms after effective antimicrobial therapy",
+  "concept": "Separate the effect of timely treatment on transmission from the time course of airway symptoms once paroxysms have begun.",
+  "asks": "Predict communicability and the subsequent course of the cough."
+ },
+ {
+  "id": "q7040",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Habitual preformed vitamin A exposure from mixed dietary sources",
+  "concept": "Convert the retinol dose to RAE, average intermittent preformed intake over the week and exclude food-derived carotenoids from the preformed vitamin A upper level.",
+  "asks": "Calculate the mean daily preformed vitamin A exposure."
+ },
+ {
+  "id": "q7041",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Confirming an ambiguous communication-board response",
+  "concept": "Verify a specific apparent choice using a demonstrated independent channel after decision-specific understanding and a usable communication aid have already been established.",
+  "asks": "Choose the response that verifies the patient’s own intended selection."
+ },
+ {
+  "id": "q7042",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Splenic histoplasmosis during evaluation for hemophagocytosis",
+  "concept": "Separate the cellular location of wall-stained fungal forms from histologic evidence that host blood cells have been engulfed.",
+  "asks": "Interpret the location and contents of the larger cells in the actual splenic tissue field."
+ },
+ {
+  "id": "q7043",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Recalibrated risk predictions and a fixed service capacity",
+  "concept": "Apply a fixed eligibility threshold to recalibrated risks, count patients newly and previously eligible, and compare total projected workload with finite appointment capacity.",
+  "asks": "Calculate the additional capacity required after recalibration."
+ },
+ {
+  "id": "q7044",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recurrent invasive bacterial disease despite a vaccine response",
+  "concept": "Antibody binding can be preserved while clearance of encapsulated organisms remains defective. Deposition of C3 fragments on their surfaces provides a second signal for recognition and ingestion by phagocytes.",
+  "asks": "Localize the missing protective function using the contrast between local airway disease and recurrent bacteremia."
+ },
+ {
+  "id": "q7045",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Uveitis and a palmar eruption during pregnancy",
+  "concept": "Syphilitic uveitis can occur during early infection even when cerebrospinal fluid studies are normal. A compatible new mucocutaneous illness helps distinguish an active episode from remote seropositivity.",
+  "asks": "Distinguish infectious uveitis with normal cerebrospinal fluid from other causes of ocular inflammation and skin lesions during prenatal assessment."
+ },
+ {
+  "id": "q7046",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Late asthmatic response to a single occupational exposure",
+  "concept": "One allergen exposure can produce an immediate asthmatic response and a second episode hours later. Recruitment of inflammatory cells, including eosinophils, contributes to the later airflow obstruction.",
+  "asks": "Recognize the second episode of reversible airflow obstruction despite the absence of renewed exposure."
+ },
+ {
+  "id": "q7047",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Exploration after reunion with a familiar caregiver",
+  "concept": "A young child can seek reassurance from a familiar caregiver and resume exploration once comforted. This sequence illustrates use of the caregiver as a secure base.",
+  "asks": "Infer the function of proximity to a caregiver from a change in exploration during reunion."
+ },
+ {
+  "id": "q7048",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Packaged dietary lipid in postoperative drain output",
+  "concept": "Enterocytes secrete absorbed long-chain dietary fat in chylomicrons containing apolipoprotein B-48. Finding that protein on triglyceride-rich particles distinguishes processed intestinal lipid from the fat emulsion that was administered.",
+  "asks": "Identify the lipid carrier that establishes enterocyte processing before a meal-derived fat reached a collection."
+ },
+ {
+  "id": "q7049",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Core and peripheral temperatures during early rewarming",
+  "concept": "Core temperature measures one thermal compartment. During early rewarming, heat can pass from the warmer central compartment to colder tissues even while the body as a whole gains heat.",
+  "asks": "Infer how core temperature can fall temporarily after net heat loss has ended using two simultaneous temperature measurements."
+ },
+ {
+  "id": "q7050",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient analytical interference after fosphenytoin administration",
+  "concept": "A prodrug structurally related to its active drug can contribute signal in an antibody-based assay before conversion is complete. A method that separates the compounds can distinguish interference from a true elevation.",
+  "asks": "Distinguish assay cross-reactivity with a prodrug from true changes in free concentration or clearance by comparing two methods on the same sample."
+ },
+ {
+  "id": "q7051",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Helping a patient document a privacy breach without disclosing the diagnosis",
+  "concept": "A patient can authorize a specific disclosure for an employment purpose. Establish the information, recipient and purpose with the patient, and give her control over how the necessary facts are conveyed.",
+  "asks": "Respect the specific scope of a requested employer communication after confirmed unauthorized access."
+ },
+ {
+  "id": "q7052",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Shared nutritional exposure in siblings with PTH-independent hypercalcemia",
+  "concept": "Excess oral vitamin D can produce hypercalcemia, hypercalciuria and marked elevation of 25-hydroxyvitamin D. Suppressed parathyroid hormone does not require an elevated circulating 1,25-dihydroxyvitamin D concentration.",
+  "asks": "Combine the exposure pattern with the regulatory response and the specific vitamin D metabolite affected."
+ },
+ {
+  "id": "q7053",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nighttime carbohydrate requirements after afternoon exercise",
+  "concept": "After exercise, glucose disposal can remain elevated for hours. At a stable glucose concentration, the sum of endogenous production and infused glucose equals disposal when intestinal absorption and urinary loss are negligible.",
+  "asks": "Infer the relative changes in glucose disposal and glucose production during a delayed nutritional requirement in type 1 diabetes."
+ },
+ {
+  "id": "q7054",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Constipation during ketogenic therapy for epilepsy",
+  "concept": "When constipation develops during ketogenic therapy, water and fiber can be increased while preserving the prescribed ratio of fat to protein plus available carbohydrate.",
+  "asks": "Select a weighed snack that restores fiber while preserving the prescribed ketogenic ratio."
+ },
+ {
+  "id": "q7055",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute multifocal staphylococcal osteomyelitis in a child",
+  "concept": "Separate marrow-centered lesions in nonadjacent growing bones during bacteremia favor hematogenous osteomyelitis.",
+  "asks": "Infer how bacteria reached two nonadjacent sites of marrow infection."
+ },
+ {
+  "id": "q7056",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing the matrix in a dermal nodule and predicting its trichrome appearance",
+  "concept": "Use the H&E section to localize the dominant abnormal material beneath the epidermis, distinguish broad collagen bundles from pigment, mucin, amyloid and elastic fibers, and predict the corresponding stain.",
+  "asks": "Predict the stain appearance of the material that dominates the supplied section."
+ },
+ {
+  "id": "q7057",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Free perforation of a peptic ulcer",
+  "concept": "Sudden generalized peritoneal irritation and free intraperitoneal gas in a patient with ulcer symptoms indicate perforation of a hollow viscus.",
+  "asks": "Diagnose the complication causing the abrupt conversion of localized dyspepsia to generalized peritonitis."
+ },
+ {
+  "id": "q7058",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "New parkinsonism in a patient with longstanding action tremor",
+  "concept": "Bradykinesia with rigidity establishes motor parkinsonism, including in a patient who already has a different type of tremor.",
+  "asks": "Classify a new asymmetric movement syndrome despite an unchanged longstanding action tremor."
+ },
+ {
+  "id": "q7059",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Variable extrathoracic airway obstruction on a flow-volume loop",
+  "concept": "A reproducible inspiratory flow plateau with a preserved expiratory limb suggests variable extrathoracic obstruction. Falling luminal pressure can narrow a compliant airway segment in the neck.",
+  "asks": "Localize a pressure-sensitive airway narrowing using the phase selectively limited on a reproducible loop."
+ },
+ {
+  "id": "q7060",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Revisiting a patient’s requested order of disclosure",
+  "concept": "A capable patient may choose another person to hear results first and may later change that sequence. When the old plan and a new question point in different directions, a brief clarification allows the patient to direct the conversation.",
+  "asks": "Respond to the patient’s direct question before her previously chosen first recipient has heard the result."
+ },
+ {
+  "id": "q7061",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isocaloric substitution using the portion actually eaten",
+  "concept": "The saturated fat removed by a recipe substitution depends on the difference between the two oils and how much of the recipe the patient eats.",
+  "asks": "Compare the reduction in saturated fat per portion for competing household oil substitutions."
+ },
+ {
+  "id": "q7062",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nongonococcal urethritis with unrevealing routine urine cultures",
+  "concept": "Neutrophilic urethral discharge without intracellular gram-negative diplococci supports a working diagnosis of nongonococcal urethritis in a symptomatic man. Organism-specific testing can then identify a cause.",
+  "asks": "Diagnose a urethral syndrome before assigning its specific microbial cause."
+ },
+ {
+  "id": "q7063",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Water diuresis during correction of thiazide-associated hyponatremia",
+  "concept": "During a brisk water diuresis, desmopressin increases collecting-duct water permeability and limits ongoing urinary water loss. Administered water can then replace water already lost and lower serum sodium under close monitoring.",
+  "asks": "Distinguish prevention of further urinary water loss from replacement of previously lost water."
  }
 ]

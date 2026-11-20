@@ -1,7 +1,7 @@
 {
-  "total": 421,
+  "total": 426,
   "cdc": {
-    "count": 137,
+    "count": 140,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -124,10 +124,11 @@
     ]
   },
   "cc0": {
-    "count": 205,
+    "count": 207,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
+      "Akecheta1068",
       "Banane.c.l",
       "Berkshire Community College Bioscience Image Library",
       "Catherine A. Bautista, Hee Jun Park, Courtney M. Mazur, Roy K. Aaron, Bahar Bilgen",
