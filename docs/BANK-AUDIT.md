@@ -89,7 +89,7 @@ Also counted: 265 items whose vignette contains a tabular block (laboratory valu
 | The closing question is the last sentence | every item |
 | No negative closing question (EXCEPT / NOT / LEAST) | none |
 | Closed "which of the following" form | 1041 of 6000 |
-| The key is not cued by length | key is the longest option in 1403 items (23.4%) and the shortest in 657 (10.9%); chance is about 20% each for five options. On average the key is 1.06× the length of its item's other options (1.00 would be no cue) |
+| The key is not cued by length | key is the longest option in 1362 items (22.7%) and the shortest in 664 (11.1%); chance is about 20% each for five options. On average the key is 1.05× the length of its item's other options (1.00 would be no cue) |
 | Keyed letters are spread | A 1105, B 1393, C 1447, D 1233, E 760, F 61, G 1 |
 
 Not checkable by machine: cover-the-options and option homogeneity. Those need a reader.
@@ -1780,7 +1780,7 @@ Unclassified closing questions:
 - Which interaction is responsible for the positive crossmatch in this patient?
 - Which modification of insulin most likely contributes to this behavior of X?
 - Assuming these results apply to the cohort, approximately what proportion experienced infection during the year?
-- Which instruction is most appropriate?
+- Which instruction should the team leader give while hemorrhage control continues?
 - Which observation on the new study would most strongly support a fistula between the two parts of the stomach?
 - Which defect is most consistent with the observations?
 - Which comparisons of challenge pass rates address these two questions, respectively?
@@ -2316,7 +2316,7 @@ Closing questions used verbatim more than once:
 
 ## 5. Vignettes — descriptive
 
-Stem length in words: minimum 28, lower quartile 78, median 96, upper quartile 122, maximum 188 (mean 99). Option length in words: median 6, upper quartile 9, maximum 42.
+Stem length in words: minimum 28, lower quartile 78, median 96, upper quartile 122, maximum 188 (mean 99). Option length in words: median 6, upper quartile 9, maximum 38.
 
 ### Kind
 

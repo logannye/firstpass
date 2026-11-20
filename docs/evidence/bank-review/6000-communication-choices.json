@@ -1,0 +1,841 @@
+{
+  "base": "f6b9cdcd5e9535e8ea1ec7ed8ac6078fab053cda",
+  "reviewedAt": "2026-11-19T22:50:25Z",
+  "reviewedBy": "FirstPass independent editorial review (Codex)",
+  "scope": "Revised response wording and associated teaching after a length-cue audit of the added communication questions. The explicitly reviewed student stems clarify their original communication tasks. All question IDs and answer letters are preserved.",
+  "changesSHA256": "7f26180e637c709d33243725d683692632069552e5161bb1cfdc28a394d24761",
+  "reviewSealSHA256": "dc45e63367f83a6599e5d1d2d130000792073f5f8db8cda3ab3de5dd7eaf2679",
+  "teachingInputSHA256": "b6c5cbf869ba03638003aa54b318cb41f4dbc1f496799811e3b8d66cc614c333",
+  "teachingReviewSHA256": "c2bd45fcf4f4f5aa87ac60a339647c90e67c7a44f557af78cfdeeb937252d517",
+  "teachingClaimsReviewed": 291,
+  "reviewed": 52,
+  "correctOptionsReworded": 52,
+  "cueBefore": {
+    "questions": 71,
+    "uniqueLongest": 64,
+    "uniqueShortest": 0,
+    "chooseLongestWithTiesSplit": 0.9154929577464789,
+    "chooseUniformly": 0.21760563380281678
+  },
+  "cueAfter": {
+    "questions": 71,
+    "uniqueLongest": 16,
+    "uniqueShortest": 8,
+    "chooseLongestWithTiesSplit": 0.2746478873239437,
+    "chooseUniformly": 0.21760563380281678
+  },
+  "cases": [
+    {
+      "id": "q5041",
+      "previousHash": "6d80acf03dbd25a14c93a6c4dfe1fe80e05247c9fa41018d7f80814270917667",
+      "questionHash": "aa170e8ff16bd995ed892b91de1a95d84bc2e9773f9275fcddb4b0267c4138f9",
+      "stemUpdated": true,
+      "changedOptions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "changedTeaching": [
+        "point",
+        "right",
+        "wrong.B",
+        "wrong.C",
+        "wrong.D"
+      ],
+      "key": "A",
+      "independentReason": "Alex can collect the emergency-release red cells immediately while Sam independently verifies the patient’s identity and obtains a new specimen. Retyping the original tube cannot resolve a possible specimen identification error.",
+      "studentFormSHA256": "18857871dc466bdeb1b2b1bf48aa0250ad69c96a7273fdecd2be742236202515",
+      "reviewSHA256": "940ad12cc98b5902b6def4c52e3d586eef4a220a24ae4927abfc351a2cce4c01"
+    },
+    {
+      "id": "q5043",
+      "previousHash": "15edaf42d4d60a1837f6f7647f0dc8887eeacd28b63fe7433f425696ab5d9f53",
+      "questionHash": "8c1e9dc4fd60cfe1346bb74d1f1acf8437b6db2841cfeb8da355124ca962bf19",
+      "stemUpdated": false,
+      "changedOptions": [
+        "A",
+        "C",
+        "D"
+      ],
+      "changedTeaching": [],
+      "key": "A",
+      "independentReason": "Over the same year and denominator, treatment changes attacks from eight to four and serious adverse effects from one to two. Stating both absolute differences lets her decide how to value the different outcomes.",
+      "studentFormSHA256": "62095327a268f825972da53e7058b59368bcfee80aab902584f895d8822b1849",
+      "reviewSHA256": "a65586f7c4767ed00c098786b86ba4c76798deb413b1b5bdf56f300b9e46d55d"
+    },
+    {
+      "id": "q5050",
+      "previousHash": "ddd77a7b9754c4a1eb5ccdd8c9f3cd20ed3b43eb2fbcd024b92834b35480b304",
+      "questionHash": "0b089c8e5aeff9bbc58ca5d2e1d3fb3c9dc1ab123995cab6a4e16b7c86f02cbd",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B"
+      ],
+      "changedTeaching": [],
+      "key": "B",
+      "independentReason": "A safe transfer plan depends on knowing that the husband cannot provide lifting assistance. Helping him communicate that practical limit leaves his own diagnosis confidential and gives the team time to arrange help.",
+      "studentFormSHA256": "7e71d6ee54152c1220ca3d04b8b41a1122312e8bd5debbcb68da33c63183a3f5",
+      "reviewSHA256": "c21926ed1321267733dc45e0ae8f8aaa4f814dee84bcb0776abd506fcbf142a9"
+    },
+    {
+      "id": "q5090",
+      "previousHash": "d463ac1cd770064e66d5e54ac486cbfdcd752554154b15b93ab549f4cb28f464",
+      "questionHash": "6d78e3ab458d9e452f03488e85dd30e5a6858bb8565f8002428028a8eb27ba68",
+      "stemUpdated": false,
+      "changedOptions": [
+        "D"
+      ],
+      "changedTeaching": [],
+      "key": "D",
+      "independentReason": "She can describe outcomes she would accept and wants those preferences recorded now. She can defer choosing a spokesperson and still give the team meaningful guidance.",
+      "studentFormSHA256": "94db8576ff0a8b893e8641087833b627ced4b0260614817dad65ac83959ade38",
+      "reviewSHA256": "d5439e1b273afa52a5da4f31b610e874138d09d34cb70baddd078b20a0f177a9"
+    },
+    {
+      "id": "q5135",
+      "previousHash": "7f565feb858a8f5e0febd678ae2ca2aa88d455ca7cb6dcbf13b4bc50595262b2",
+      "questionHash": "e00a6373a6f6fca1cb22c7d2f6badbba3dbdb5af738af5056e13b3af2c7e0bee",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B",
+        "D"
+      ],
+      "changedTeaching": [],
+      "key": "D",
+      "independentReason": "The misidentification leaves one patient with a false allergy and another without a needed warning. The physician acknowledges the error, works with the originating team to correct both charts, and verifies the external pharmacy update without identifying the other patient.",
+      "studentFormSHA256": "8d494c701ae7125a2b03ca62d68b16f7336c133ea2d2d46642dc763f462f631d",
+      "reviewSHA256": "d2cec32d5133b27e1ce7e4072cd2f87629eacf3c15b1edfd2505e1ba60767495"
+    },
+    {
+      "id": "q5141",
+      "previousHash": "9a93017b6d4f7ff2883ccbb89c4987f686ba65b2ee92225bb787fd5ffaf0a118",
+      "questionHash": "793e8014918e61eec84bff43b27bf82a315c3019439f4243d2764f8a3533e547",
+      "stemUpdated": false,
+      "changedOptions": [
+        "C"
+      ],
+      "changedTeaching": [],
+      "key": "C",
+      "independentReason": "The loss of the tissue is confirmed, the cause is under investigation, and the missing sample prevents this analysis. The wife deserves timely disclosure, an apology and a plan for updates that avoids speculation about who caused it.",
+      "studentFormSHA256": "8213ac85afda7bbd7522d555950261b74cbbf60a73c9b2299e52fb31b84c7aef",
+      "reviewSHA256": "696640630c5134c899455fa04d8ef00be6f94874b8d4ca62ce1635d17b689473"
+    },
+    {
+      "id": "q5152",
+      "previousHash": "f7043a9689ea3b39beaa5dc406cd131da4160e3bbf21aa381d33539f402be178",
+      "questionHash": "da35d7a3817601372d5f8735d244000e67cc00da75f89112ca836e4e3260da17",
+      "stemUpdated": false,
+      "changedOptions": [
+        "D",
+        "A"
+      ],
+      "changedTeaching": [
+        "right"
+      ],
+      "key": "D",
+      "independentReason": "Her stated preference concerns reading. Offering validated Vietnamese written instructions while continuing the conversation in English respects that distinction, and a demonstration checks how she will use the inhaler.",
+      "studentFormSHA256": "46264d1820f0730d702962da4e261f5713692ed160e9f6f17e663639c7a87cf8",
+      "reviewSHA256": "c8ed17f4380c4ac63a69f2e43fea02e13145ce0865fb675599f753a2f92ec583"
+    },
+    {
+      "id": "q5175",
+      "previousHash": "d4ed6eb537a10905641f32bc6834ff1db408a5df2e992512c396d0de4ac8fb37",
+      "questionHash": "b2a61b34ddc2719d0283c268ebb9d4005827abf002095eefd49f3d636a804ef7",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B",
+        "C",
+        "D"
+      ],
+      "changedTeaching": [],
+      "key": "C",
+      "independentReason": "The daughter is worried that suffering will go unnoticed. Naming the bedside signs the team will watch and treat, and asking what she sees, addresses that fear directly.",
+      "studentFormSHA256": "3371086276be70d273c9ebe9b7805b9e40f1a2a5487514dfd66570d6a4b67a5a",
+      "reviewSHA256": "8c34335d4264532a071247af7be5d946d092cdb995f731877677f5ed4ab4b257"
+    },
+    {
+      "id": "q5201",
+      "previousHash": "e403c5d906c766a62335832ac0d2c7f957b7f64289131932bffe3528bca17127",
+      "questionHash": "5c16a8f3f71412e05ef81d28bb50e4aaf3641a1d107d3aa522e349bf01603dbc",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B",
+        "C"
+      ],
+      "changedTeaching": [
+        "wrong.B"
+      ],
+      "key": "C",
+      "independentReason": "Matching birth dates and recognized names do not resolve conflicting clinical data. Verify identity and the result with the lab while checking medications and allergies with the patient and pursuing formal reconciliation.",
+      "studentFormSHA256": "c59c4d9e67bf34f870269baae3ce4977f6a9cfb5393901a50a93088cdbb40cc7",
+      "reviewSHA256": "a4953bf33c9fc072409f159d6cfef5b2be224fb46b35499bd1ddcf91af7e7ccd"
+    },
+    {
+      "id": "q5206",
+      "previousHash": "bf5076974e516350d9ce9685d0b28470d7ccef768ca902cf91f9122565494536",
+      "questionHash": "6205a5bc350ad46a62d2a8f7c3ddfe07af332ecf2b0471e11c39e755ec5821c4",
+      "stemUpdated": false,
+      "changedOptions": [
+        "C"
+      ],
+      "changedTeaching": [],
+      "key": "C",
+      "independentReason": "Choosing between actual labels tests whether she can transfer the explanation to the decision she finds difficult at the cafeteria. Reciting grains or rating her confidence would miss that practical skill.",
+      "studentFormSHA256": "83b6a273a26891ffd10b72420a52b686882b910383495370ac09a960ea726676",
+      "reviewSHA256": "96732f627dd60e1eea986d92e872be9a8e957244e5ba911733b765422e00ce80"
+    },
+    {
+      "id": "q5217",
+      "previousHash": "e94d4a7933d5b41911d8fd207743e2e399bd739041ad92e68cb3d942e533ce33",
+      "questionHash": "98f93d484ddbd81406c3e15baee75ed5895400971da1c311879bb33c2a8e2c32",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B",
+        "C"
+      ],
+      "changedTeaching": [
+        "wrong.D"
+      ],
+      "key": "B",
+      "independentReason": "She can decide separately about emergency calls, video surveillance and who may receive information. Explaining each setting before seeking permission respects that she expressed interest only in the pendant.",
+      "studentFormSHA256": "77c5c49f5a40ebb13e66f5abe11472d98eb64d094e691febbfb9a836b0847386",
+      "reviewSHA256": "24c6dd78ea40f40c359fa3d1966c028f7dfdd52cc884deb32aa19eaa63000027"
+    },
+    {
+      "id": "q5237",
+      "previousHash": "1f1924c4b522dd0bf3e03eda709244477e863560cad1df5114c1490a71e14625",
+      "questionHash": "206006ea313d22af932e1849733ca07116a5f732e9156e2286c3f81e95291993",
+      "stemUpdated": false,
+      "changedOptions": [
+        "D"
+      ],
+      "changedTeaching": [],
+      "key": "D",
+      "independentReason": "Her ability to walk her daughter to school is the outcome causing distress. Reflecting the gap between the scan and her lived experience and inviting her account repairs the missed connection.",
+      "studentFormSHA256": "b62bac1346843150af644f2dfb1bf49a1cb802867e8730615fe4c78456aa7e11",
+      "reviewSHA256": "9469be0e7fbd366a39b77163adc745a3473151de3eca4854ba1610130a68b155"
+    },
+    {
+      "id": "q5272",
+      "previousHash": "bf55ea0cb8b7c6b73aa05a5e60ad5995816fc526e2a416a079d38433bdfa09f6",
+      "questionHash": "b1cc4a8d8238ae8dd4da38b1f96aefbc0376db3fed7f0b88e16ad479813dcc06",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B"
+      ],
+      "changedTeaching": [],
+      "key": "B",
+      "independentReason": "The resident never saw the tissue collected and cannot attest to its origin. Preserving the irreplaceable sample and promptly involving pathology and surgery allows investigation before anyone acts on a misattributed result.",
+      "studentFormSHA256": "cbf73c044a82d3c49bad68da0b58f38d0acfca1c1271ae97c2695337b951d3a2",
+      "reviewSHA256": "ddf9d0634d0e281dfc663be9064c15c2790918ff381a13fe4529d5152b49ea07"
+    },
+    {
+      "id": "q5290",
+      "previousHash": "c8159799193c8e8d6f1d1b9978590c062d71ea1bc2beccc574028d92d1e1120b",
+      "questionHash": "b0e4922980e57c04cf4e8b67010fd50b280e8340a47270db1f4a5aa027a69891",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B",
+        "D"
+      ],
+      "changedTeaching": [
+        "wrong.A"
+      ],
+      "key": "D",
+      "independentReason": "She expresses gratitude and distress about the donor’s death. Reflecting both feelings and exploring the difficult mornings gives her room to describe them before the clinician proposes a diagnosis or a remedy.",
+      "studentFormSHA256": "c59b954e430528d6610b7546dbd91df7f4f6600f813d90562bda693995be036c",
+      "reviewSHA256": "468e553c499815a29b3e4a55667a299aad2e95de78f288aa5b47a0be5afad6f4"
+    },
+    {
+      "id": "q5309",
+      "previousHash": "0e8ad6d7daf6e24cc9cf99d6f755f4e992b7401c3a94ab3ca1055a4728b00752",
+      "questionHash": "d2d7bc936ec17229bbbc1b09590bd12809e81daf31a63544d1a3ae54f056a2bd",
+      "stemUpdated": false,
+      "changedOptions": [
+        "C",
+        "D"
+      ],
+      "changedTeaching": [
+        "right"
+      ],
+      "key": "C",
+      "independentReason": "The patient identifies a specific need during transport. Positioning his usual device and testing both it and a backup with the crew before departure lets him alert the crew himself.",
+      "studentFormSHA256": "9e02f41fa8aca77c1b445066c3e284b3d53cc7645d4ff643f04fbf3960dd3bf8",
+      "reviewSHA256": "5d64d55072e560972b3e45e0f439b16806cb1d3d24c32514401bc712fe224bc5"
+    },
+    {
+      "id": "q5319",
+      "previousHash": "ec4af5530639d1cc8589d2af0833d3ce5e69f51537a4dc68813c0c1557c4198d",
+      "questionHash": "ef2e10df2246f5ce901419f1778a06023ad78d6959edced4d39c0dd9c3fda8ed",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B",
+        "E"
+      ],
+      "changedTeaching": [],
+      "key": "B",
+      "independentReason": "The patient understands the alternatives, connects the choice to her priorities and communicates a stable decision. She can invite her sister into the conversation without conferring a veto.",
+      "studentFormSHA256": "556c5a416518ef19b39fd2dd8ab536eac59a4857191f09062a51fa3adcf8f38f",
+      "reviewSHA256": "40c0b1740b3b51858a37ebfef989b5a6ddc2668ccbe11781d438d050556fe096"
+    },
+    {
+      "id": "q5342",
+      "previousHash": "62e8fa3de07b5e27bab059fb1586084fd340245d7c868044ce87d3f81a8fb905",
+      "questionHash": "a8791e98714985a8969144e5a45aaf40c8dc3eea2a6f8f61a720e9820a54bac9",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B",
+        "C",
+        "D"
+      ],
+      "changedTeaching": [
+        "right",
+        "wrong.A"
+      ],
+      "key": "B",
+      "independentReason": "The patient sees the question through a prior experience of profiling. Acknowledging that experience, explaining the universal offer and asking permission addresses her concern and preserves her choice.",
+      "studentFormSHA256": "a8002f9857441f07e1382be19448b0d3cfe85dad5503bb500f0b614856841a50",
+      "reviewSHA256": "5accb4d74934c21f7ea38d2ed19017f4ea1d1fb203f9e739d46e3ea28a7f6ea4"
+    },
+    {
+      "id": "q5367",
+      "previousHash": "f597c2f5a1106517b308689adb8597970408d41de858a23e4ab035993da29afc",
+      "questionHash": "42c6ea945a8e0aaa1bfe0cfbef0b46288d9a6483262d6d7809a03d788e5e0ef2",
+      "stemUpdated": false,
+      "changedOptions": [
+        "D"
+      ],
+      "changedTeaching": [],
+      "key": "D",
+      "independentReason": "He can decide whether to be filmed and has voiced a specific worry about his grandson's memories. Asking what he wants to leave his grandson opens alternatives without pressure to record him.",
+      "studentFormSHA256": "afb004915ef22a9782c5c8ad46e5ab549347b5eb7b0f2a2c41c6bd05501518ae",
+      "reviewSHA256": "b50f08b0e5a51e381b0a4e1901451d0a7b37e4e1ffabf81db9e973c983aa25f1"
+    },
+    {
+      "id": "q5375",
+      "previousHash": "7675158657c850772e85e3134dc58cec22d069c8acc77bf799d240549ccd634e",
+      "questionHash": "db8b1658ef470ba1bff07f31ed7da568213c27bdc67a007aa24392e572085cb7",
+      "stemUpdated": false,
+      "changedOptions": [
+        "C"
+      ],
+      "changedTeaching": [],
+      "key": "C",
+      "independentReason": "She wants help applying two options to her own situation and has identified taking notes as helpful. Going through them individually lets her capture her understanding and check it with the physician.",
+      "studentFormSHA256": "1a67c5fe92e02bc9f16eacc96ad08ade1e892107c6923a529c01e40cdfdee19c",
+      "reviewSHA256": "40e287bb692b38a5380f3b1294bef9c9095a19dc922d254934fba1c22bf7fbe0"
+    },
+    {
+      "id": "q5410",
+      "previousHash": "399f9f7bb91bfb1036096c282560117e867ac57b64e14dfb295a9e4d9d02340c",
+      "questionHash": "5ee6aacc23a9813dcba23bf968c0a7998885c454b0a155f979689e61a8838439",
+      "stemUpdated": false,
+      "changedOptions": [
+        "E"
+      ],
+      "changedTeaching": [],
+      "key": "E",
+      "independentReason": "The mother says attention to her surviving daughter has crowded out discussion of her son. Recognizing both children and asking how she would like him remembered supports her grief on her terms.",
+      "studentFormSHA256": "1a0c79f9fb94977a9b8f6a44ac12ab0cd751eb77845435c22115de926c840e78",
+      "reviewSHA256": "c3e1779580371334c8b5a927b30b447a6d07c911d157483900abf33f0274ca99"
+    },
+    {
+      "id": "q5413",
+      "previousHash": "c29f1de8f93e33d4b3b8ea1efdc791e89ecfe8cc892c12a77835b6500af06c87",
+      "questionHash": "1fdb4544fcc7cf6f60dea130842b1867b263ded4d90a2e6e186474742793202b",
+      "stemUpdated": false,
+      "changedOptions": [
+        "C"
+      ],
+      "changedTeaching": [
+        "right"
+      ],
+      "key": "C",
+      "independentReason": "The available sharps container allows immediate disposal after the next injection. Asking where he can store it safely and choosing a collection site address the risks to his household and the eventual disposal of the container.",
+      "studentFormSHA256": "28d9384fff38c8a556c718e48b53eb191688e1aef90d632b3e0efb43d64d51ec",
+      "reviewSHA256": "ff31691df38b790f227a5499f7cfa10cd907cec2f93b7d9b0619839424e2fa4a"
+    },
+    {
+      "id": "q5452",
+      "previousHash": "a7c974150b58137260e1893faed7127eb9513f5eae0af0ae112de8083130c3e6",
+      "questionHash": "1ae724801f7c9678186046e55b4abcb12fa0f453684937b32318f796e0869b80",
+      "stemUpdated": false,
+      "changedOptions": [
+        "E"
+      ],
+      "changedTeaching": [
+        "wrong.A"
+      ],
+      "key": "E",
+      "independentReason": "He is asking about life after either course, particularly independence at home. Comparing plausible functional outcomes for both approaches gives him a way to weigh the tradeoffs he cares about.",
+      "studentFormSHA256": "9c3a7774c77b5c6fbbd1f81a71692c255e2964ab7397881b14a4c7642aa0cf09",
+      "reviewSHA256": "6c9eb811328e1173e49f422dd98b82b55c93ce3054df56daf38bbe66825a1353"
+    },
+    {
+      "id": "q5484",
+      "previousHash": "efa7f3c8c9d84a9a44dbae3587b9cf90ded8fafccfa554508d66d63ed1b31196",
+      "questionHash": "908771bf7fb7cb3ceac538bf75d0b5ca69d531af052d22b066738dae3d105ca9",
+      "stemUpdated": false,
+      "changedOptions": [
+        "C"
+      ],
+      "changedTeaching": [],
+      "key": "C",
+      "independentReason": "He worries that an intimate family phrase will lose the sound of his own voice. Exploring what he wants to say and offering to record it while he can speak addresses the concern he actually raised.",
+      "studentFormSHA256": "dfca68fc1ae931d3017efa8f821ddb4844af6a605116ed613419b7bed43f8958",
+      "reviewSHA256": "e6622280fea3e893ba429d000e19864c189718161d9dc7f8cdf575ab30e41313"
+    },
+    {
+      "id": "q5491",
+      "previousHash": "e12e621340db5a354fc3580f80d10114045efeb7207850803823b72c53aa80cb",
+      "questionHash": "d2d041a9cf0b793fa8567c5dd0d59a61e0dfc15b2310d9156b3a4c74105035b0",
+      "stemUpdated": false,
+      "changedOptions": [
+        "C"
+      ],
+      "changedTeaching": [
+        "wrong.E"
+      ],
+      "key": "C",
+      "independentReason": "He can empty the pouch and has two months to learn what to do about a leak. Practicing that task and arranging backup at camp support his wish for independence while addressing his father’s concern.",
+      "studentFormSHA256": "80c2045d41daa91023d865352b5c04a58c67b9a4f56f1995cd1dfd937e5d8e54",
+      "reviewSHA256": "6defd0d231a34df3bffea449f0473c08c8cd5933dabe65e4d46b29c658390cf8"
+    },
+    {
+      "id": "q5504",
+      "previousHash": "ac80519817791a24caf0c029652b14631729bc6f2ab0b874c864a5faf413649a",
+      "questionHash": "af9b7def6b6c05b85df0305a8820558db552c1ff568ce5f0a7f01c48ffa9303d",
+      "stemUpdated": false,
+      "changedOptions": [
+        "C"
+      ],
+      "changedTeaching": [],
+      "key": "C",
+      "independentReason": "She cannot provide a reliable self-rating, and turning elicits a change from her baseline. A consistent observational measure in comparable conditions lets the team track whether movement becomes more tolerable.",
+      "studentFormSHA256": "5655682b592c111d85057302edb6254de05d167d287e76b8357476b5d271eeff",
+      "reviewSHA256": "b2a10207c4f6b73b5687fe16cac6e546636a04442cea83668ba180bcee821604"
+    },
+    {
+      "id": "q5534",
+      "previousHash": "33615c68bb96a58255f054228a28b43b2e031adcc69cc7b63760885837cc052c",
+      "questionHash": "9380d24c34cb1457e31761c5d26e3c8327cd06e5e206bf073a979b65447711c0",
+      "stemUpdated": false,
+      "changedOptions": [
+        "D"
+      ],
+      "changedTeaching": [],
+      "key": "D",
+      "independentReason": "The donation window determines organ suitability. The treating team continues comfort care if that window closes, and the wife’s opportunity to remain with him addresses her fear that they will be abandoned.",
+      "studentFormSHA256": "aa6d16770f45bace210cda95fb843a308b261bcf172ff451510d218cae87f696",
+      "reviewSHA256": "1a6265d552564aa28c403f4a2832e4f90359f47cc707d25495cc3cb37cbb6486"
+    },
+    {
+      "id": "q5538",
+      "previousHash": "715e16fc5edbf8e5a7195f6077c3f1aef7d188ffb0f3b8781ada5bfde0a85a95",
+      "questionHash": "a25820948b5f5a1e274ada80ee2eef7904213fdfb8baaab919f2b31a88ba3ff1",
+      "stemUpdated": false,
+      "changedOptions": [
+        "C"
+      ],
+      "changedTeaching": [],
+      "key": "C",
+      "independentReason": "Acceptability depends on both the actual circuit and this patient’s personal preferences. Reviewing possible configurations before consent allows the team to document precisely which she would agree to.",
+      "studentFormSHA256": "336a5ee3ed2e0debfe3b0176cc20b1b0aa5c80cec7848cc8d11e86d4b660c68a",
+      "reviewSHA256": "2c0b048ad787b3c18b8cc5c2122281cbd1b31ae77fd5cd04ea820abb4fd6e390"
+    },
+    {
+      "id": "q5564",
+      "previousHash": "08c2d38c74bf24023b3e74b10b6dd768dec630b1f185428f81ba47f46fc5fb68",
+      "questionHash": "5f19069f1d8d0a7eacbf62a4b8f9a12e4b07f298ffa12b49f7ca6239731386c8",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B"
+      ],
+      "changedTeaching": [],
+      "key": "B",
+      "independentReason": "The parents have set a clear limit and specifically ask about imaging. The physician can discuss imaging and placental findings within that limit while explaining uncertainty about cause and recurrence.",
+      "studentFormSHA256": "5e7a14051f69d669659caba15c9ec9b1f8e612b3bb02d2cd74a3a10935cf81e2",
+      "reviewSHA256": "335cb9923a05e2800bed4426fe6c9d44a08cd2efda08dd51493877e2976a17da"
+    },
+    {
+      "id": "q5573",
+      "previousHash": "ebff152be60244923dee85fef15b07c554fe357a36fd3e06b753a16a5fd5a596",
+      "questionHash": "d12374cc4d920f64f530808bf61eed95e30069d2c4db2ca132f6ce470fd469ed",
+      "stemUpdated": false,
+      "changedOptions": [
+        "A",
+        "D"
+      ],
+      "changedTeaching": [],
+      "key": "A",
+      "independentReason": "Work shifts and days off may attach different clock times and behaviors to the same log labels. Reconstructing each schedule alongside doses and measurements is necessary before drawing a timing conclusion.",
+      "studentFormSHA256": "a55d54ec5b102a25f978321f0ea49ebc1889fb96f2b4c7e165000e5e39cb1b6a",
+      "reviewSHA256": "640471b5204f0d9d7e22fc1e25c2f8e81698cf1cb78be1d419f02a9e0a8e0840"
+    },
+    {
+      "id": "q5587",
+      "previousHash": "68f63318d73502778c6406b0a95e8938073226b88b944c0a06446bb774277e29",
+      "questionHash": "5ebf0417838999ac605eb61924cc57e2b1fbd3df6f0120de4db5ee11db687adb",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B"
+      ],
+      "changedTeaching": [],
+      "key": "B",
+      "independentReason": "Walking again is a meaningful benefit of pelvic radiation. Relief of pelvic pain cannot establish the response of distant lesions, and asking how that information affects his decision gives him room to reconsider the appointment.",
+      "studentFormSHA256": "ea9322b75549964a8c157be89eae589b0434776da05a7ef9bae0496b7aa0eded",
+      "reviewSHA256": "3c31ba91fd3009ffa46b5f397a8804b4992a992f4b9e163864e8fc322089a0fb"
+    },
+    {
+      "id": "q5589",
+      "previousHash": "64ae00d72ef16fa8c1f36da3335eb4ce5708c19615a2194cc46f2cc0ffbcbe03",
+      "questionHash": "4184362f38c15a1cb1a7a845e4fb50bb51a67459e001a4c6a793cabdc4f24dae",
+      "stemUpdated": false,
+      "changedOptions": [
+        "C"
+      ],
+      "changedTeaching": [],
+      "key": "C",
+      "independentReason": "Both reports refer to one specimen. Explaining what receptor staining measures resolves the apparent second diagnosis while preserving uncertainty about disease at unsampled sites.",
+      "studentFormSHA256": "8c910f6cff4a8daf33ca69e4d4e98c9d3a5d5e47274f7ceb23d94ff05ac1789a",
+      "reviewSHA256": "bc07471cdd8d74487a76902da97e4f9d529f3473f8a84634dae93ccf058db952"
+    },
+    {
+      "id": "q5599",
+      "previousHash": "f6d7ed6cb5f5af1eb63f9b38795f2a1d1c7f6001ff9d5b6c64b8d6f448ed1c5a",
+      "questionHash": "c5184191a1f8da8e39dd2cfae9e8f83f743bf623893577a5ac25174d7f919daf",
+      "stemUpdated": false,
+      "changedOptions": [
+        "A",
+        "B"
+      ],
+      "changedTeaching": [],
+      "key": "A",
+      "independentReason": "The optional field can be omitted while the chosen trisomy screen proceeds. The patient controls how her report is configured and what information the clinician may disclose to her partner.",
+      "studentFormSHA256": "085a807de15df0710761cf9138823dd260bcea62ead718a2a57fc847630c1def",
+      "reviewSHA256": "61a78fccd8904cbab392a090cea902ac26f32b52a15892f28e6c9a4cc2c601f0"
+    },
+    {
+      "id": "q5657",
+      "previousHash": "13ef2e6f8f0bcbcac5090387fb5303551153262dd874d0e96028ab4204cd91cb",
+      "questionHash": "fd72cfa11b1d186d72fc3ca1c60b47fb207b87d1097422a629fcbdf397f80322",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B"
+      ],
+      "changedTeaching": [],
+      "key": "B",
+      "independentReason": "Removing the added bag restores the chair’s measured configuration. The difference between the combined weight and the same chair’s empty weight yields a current patient weight without an unsafe transfer.",
+      "studentFormSHA256": "402591b93051f3ab10bc295b1a3d03bf90c3a8072b4a6410d25e1f25fd900c47",
+      "reviewSHA256": "c6bdde2c996758dbc633213fb42b9364e9194cffc15930157d0bd0eec06533f7"
+    },
+    {
+      "id": "q5665",
+      "previousHash": "b18d6e82954a4a5be556f77e81010e14f5f43dfe8ab41f5adcffe1a1c2919d2a",
+      "questionHash": "228f3c82f33da7c804f581003e54fa6fe1f6392c31406b28d665174dd0f7eed3",
+      "stemUpdated": false,
+      "changedOptions": [
+        "A"
+      ],
+      "changedTeaching": [
+        "wrong.D"
+      ],
+      "key": "A",
+      "independentReason": "Ingredient and dose equivalence do not establish that she can safely swallow the covered formulation. Eliciting her present abilities before checking affordable formulations with the pharmacist addresses both safety and cost.",
+      "studentFormSHA256": "94bd777efa01643a1b70f9e02a1e8262048d14eb59d7689a2ae3fa336b178e96",
+      "reviewSHA256": "23d7e72a09590eae14dad46f9a1c7b6b56d35442c5b9975da59427d44cc72c4d"
+    },
+    {
+      "id": "q5674",
+      "previousHash": "72010824e2ba29e5196ca0db21b1a92e1426170f96e8aad7c251e8928303eafd",
+      "questionHash": "88b036aea832e37c41f7456f90b79449dade1298f7b3fda29adbe721c8319c5d",
+      "stemUpdated": false,
+      "changedOptions": [
+        "A",
+        "B"
+      ],
+      "changedTeaching": [],
+      "key": "B",
+      "independentReason": "The old agreement addressed screening in the absence of symptoms. Bleeding and new iron deficiency raise a diagnostic question that calls for discussion of what he wants to learn and how he feels about evaluation.",
+      "studentFormSHA256": "9656ac0158feb6dbdb5b1797e6fa5a88522654850e6fd9ceec0aa779dc49788e",
+      "reviewSHA256": "a244fa55f14a4b017c970fdb6428a5b0500eabd6cdf0e1f3ccec232df93beddd"
+    },
+    {
+      "id": "q5689",
+      "previousHash": "36355f4e68cc6cd360d6fcefa4774906abd8202d91f75a65514a18154462de70",
+      "questionHash": "c94f96a816c51c399b0ef293dc20a3708c62c8338bdfe4a33b715a838b189bef",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B"
+      ],
+      "changedTeaching": [],
+      "key": "B",
+      "independentReason": "Impaired naming after stroke does not establish loss of recognition. Acknowledge the son’s distress and keep the patient’s familiar communication board available so that she can take part herself.",
+      "studentFormSHA256": "a40e3ed0b8efd455ab0bc0d8a31811f760beb113b01def7a9f5f51e079ef863e",
+      "reviewSHA256": "1298e6bda06041443ed071ddb49bd250c7158142962a7dd3fa894c28d59aa5c2"
+    },
+    {
+      "id": "q5705",
+      "previousHash": "f1876acfc8479457a392a9628ab38c7e2c57e20fcf5c07294af2f926ac2561ca",
+      "questionHash": "719834899cabae6e4c972da6c8fc89b0316198661b77d80e54be4f49ae22121e",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B"
+      ],
+      "changedTeaching": [],
+      "key": "B",
+      "independentReason": "The unit requires a responsible adult after sedation. Checking the escort service before medication preserves the opportunity to discuss other appropriate approaches if the original plan cannot proceed.",
+      "studentFormSHA256": "d7f13862e33368cabd592d20da44b98d8b886fb0626fe00fc0a838c1b53fe63c",
+      "reviewSHA256": "fae13901456073dd7f9aebb548ea4eed077f9c092288f3373261ace1736cae93"
+    },
+    {
+      "id": "q5726",
+      "previousHash": "4c96eec85c8f4f775e5ec496220e04b0aa8b66646ad17bc2d89067bd1734c38a",
+      "questionHash": "a648c5311dd2e67236e9f720a4d3e660d15f7ee129ade9882a873def162ce7a8",
+      "stemUpdated": false,
+      "changedOptions": [
+        "C",
+        "D"
+      ],
+      "changedTeaching": [],
+      "key": "C",
+      "independentReason": "The patient has capacity and has revised when he wants the information for a specific reason. The physician can answer his timing question, arrange Monday disclosure and let him choose whether his sister attends.",
+      "studentFormSHA256": "ff8ffa80135ae0a420e4ac66a9a0c5ee474862639e490415d27e2e161b509678",
+      "reviewSHA256": "72fe327e454f3dbe237df63c0e52bac31208cffd90d25659da235276b08af511"
+    },
+    {
+      "id": "q5767",
+      "previousHash": "ab87d405a519a6ae6d6e6de1e2b0f7029ceeecd9e595c076691a802c46882ce9",
+      "questionHash": "8c9338cb4bdba6ba9533df46b2bf5cd9d1267f9ebc817b94a49c01335ff9d503",
+      "stemUpdated": false,
+      "changedOptions": [
+        "C"
+      ],
+      "changedTeaching": [],
+      "key": "C",
+      "independentReason": "The new evidence removes this variant as a disease explanation. The pedigree independently supported surveillance, so the plan should be reviewed on the basis of that history while addressing her worry about her son.",
+      "studentFormSHA256": "a64948a66c2f8dfdc96201fd281f69eb3bc83b4d8863af4ea4818b947978810d",
+      "reviewSHA256": "d98d7c3b25d55245a6c2fc7c5ba424e192e03f94698caf0994e392db701bf31d"
+    },
+    {
+      "id": "q5771",
+      "previousHash": "9a7ef12bd9573e6bb786124a4af58b0d8f4bca2806d4c9f64a876a8c34b96b24",
+      "questionHash": "d803a0f31f6ba9412c8691cdc229a701de7d52ad1dcf3bd41128c64b21f49a2c",
+      "stemUpdated": true,
+      "changedOptions": [
+        "E",
+        "C"
+      ],
+      "changedTeaching": [
+        "right",
+        "wrong.A",
+        "wrong.D"
+      ],
+      "key": "E",
+      "independentReason": "The pharmacist verified a 28-day storage period for this specific pen at the shelter temperature. Five days have elapsed, leaving 23 days. The patient can reach the pen in his lockbox at any hour, and checking his glucose and reviewing missed doses addresses the immediate concern.",
+      "studentFormSHA256": "e322144aa7091e5434ec9f0ab7bde24276d02f37deb907316d83a4f443eb1d65",
+      "reviewSHA256": "9055463d69f12b11441079666ff738d50b2980efd407a636b181708401f83780"
+    },
+    {
+      "id": "q5786",
+      "previousHash": "e192d533b8350ece542dead7edda1688421096d3db5d30e59189abda6de77bd1",
+      "questionHash": "eae8d258543036c56f7101c2b801a7b76a36287ba9077b263410c1ac8242ac84",
+      "stemUpdated": false,
+      "changedOptions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "changedTeaching": [
+        "wrong.A"
+      ],
+      "key": "C",
+      "independentReason": "The two scans establish an interval of three years without tying the lesion to a particular day. The physician can acknowledge the patient’s worry, explore the prior symptoms and review risk reduction without assigning blame or unwarranted certainty.",
+      "studentFormSHA256": "b24d612d26f3a66558c1de2f35c2bf6e40174aceb8b9fe30fbd9275658d6e586",
+      "reviewSHA256": "c2de0d6ec552d70dc801fb191d5fce8b888189913bd8b88253c6cc22859f3c6e"
+    },
+    {
+      "id": "q5790",
+      "previousHash": "451cbf8c777b0e8ba35cbdee9a3b605fe6c8897ac481d83496e4ef1c7524dcf1",
+      "questionHash": "06aca16decf7b99eb2f93a7dde7fa8e7d6cf591038410c0ce4b123a159b2952f",
+      "stemUpdated": true,
+      "changedOptions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "changedTeaching": [
+        "wrong.C"
+      ],
+      "key": "B",
+      "independentReason": "The reply explains the abbreviation, acknowledges how it came across, and commits to clear wording. Inviting the patient to check the symptom description also helps ensure the note reflects his experience.",
+      "studentFormSHA256": "c1b12de456a94b368b17278d285372c81687dca6a0bfc0753b4cb29d0330b571",
+      "reviewSHA256": "7cde149e8077f6d18cd287e500121c8a87db0c8df1885143b18995978dc91612"
+    },
+    {
+      "id": "q5812",
+      "previousHash": "6770bb3e3e30faddff315c3de8ca0707c4ebe2846896badfa101dc474b75bd80",
+      "questionHash": "3e38d4a8cdbc2db9edff252fb5344f52d434e9b443ecbf573ccf6896e3115fe4",
+      "stemUpdated": false,
+      "changedOptions": [
+        "E"
+      ],
+      "changedTeaching": [],
+      "key": "E",
+      "independentReason": "The needle trigger, autonomic prodrome, bradycardia and rapid recovery while supine favor vasovagal syncope. Documenting the observed episode and vaccinating him lying down with observation directly addresses future safety.",
+      "studentFormSHA256": "0ba535c951f1eb6311249aa1f767517b4c047f634bc0898e9bdb448d40acb74d",
+      "reviewSHA256": "485d54e3f247847aff1880edef5e8c4609ef19ab35902f1bbd396f7e3d307621"
+    },
+    {
+      "id": "q5842",
+      "previousHash": "a24fdafff55e6c73ff517421e3e278bad368749d5a692c329a778556f1626da9",
+      "questionHash": "5df3543b697552ecdf7ca9e97ce6066a1646cf860594e6a6ee2635851ca7b3d9",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "A"
+      ],
+      "changedTeaching": [],
+      "key": "E",
+      "independentReason": "Asking what the couple discussed respects the surviving partner’s account. Reviewing the original forms can clarify the deceased partner’s recorded wishes about use after death before the clinic and patient consider transfer.",
+      "studentFormSHA256": "c3ccff9733d4004834c5bf98b40a29a46d94e90282d2bbb16cf176532533ad06",
+      "reviewSHA256": "92e7e855e8513b9b381b905a6ec220fe85bd63d7f2d5c95888b9468ac494a030"
+    },
+    {
+      "id": "q5895",
+      "previousHash": "f3185ae4f16ecb8ec58156ad7d69ce376a1600b20c3b25fd7fb985fc0b0fb3ea",
+      "questionHash": "be57335348534c5999f482bd688a32e0bf89d163275c30278d188e65303182d0",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B"
+      ],
+      "changedTeaching": [],
+      "key": "B",
+      "independentReason": "The pacemaker can continue producing electrical stimuli after circulation permanently ceases. Explaining the distinction and offering to review the findings used to confirm death directly addresses the daughter’s fear.",
+      "studentFormSHA256": "d09547d825c0f46b12db6b5eedd01bb53005748790f87c8f75ca4c034baa36f7",
+      "reviewSHA256": "797ccff06d6ceadb0197d37d51ce58257a4a393acf63ed9a69149303fbf3cd57"
+    },
+    {
+      "id": "q5906",
+      "previousHash": "19991c5880b61ee8941cd3c32930afe29bc370c794cab6402450e0364961cce5",
+      "questionHash": "01547ba3b6e33f7ba981caab70f1fea8c958d773b71f3397931d4c8420f9f247",
+      "stemUpdated": false,
+      "changedOptions": [
+        "E",
+        "D"
+      ],
+      "changedTeaching": [],
+      "key": "E",
+      "independentReason": "The child believes her yelling caused the cancer. Clear reassurance in familiar language relieves misplaced responsibility and gives her room to ask what else is worrying her.",
+      "studentFormSHA256": "403a87a35bfaefff4028e26756e3734f9e89cc47a433d6ef0a9cac484e91213b",
+      "reviewSHA256": "9b21632468d41db7d03cc8f89db97135783b22ef764d2b1cf91566d59153555a"
+    },
+    {
+      "id": "q5924",
+      "previousHash": "a7f1f6432475bada6d92a29581865f99c3ca3c73d00380758385ae0996421d8b",
+      "questionHash": "b68ff3f8805046973aaa63e0f5398e4870f0f22cad8f93b4f284ed8c5cdedca5",
+      "stemUpdated": false,
+      "changedOptions": [
+        "B",
+        "D"
+      ],
+      "changedTeaching": [
+        "right"
+      ],
+      "key": "D",
+      "independentReason": "The generic instruction was unusable for a conduit, and an overnight bag is a poor source for a fresh diagnostic specimen. Acknowledge the mismatch, assess the new flank symptoms promptly and help obtain an appropriate fresh sample.",
+      "studentFormSHA256": "e84ea4f1d37969d3aae69736d1b18a374091e2cddcf893f8a7f3c9f3a34c9ae1",
+      "reviewSHA256": "356961daec5351f4414ebf1103b330525eed764724a6e85d2c0b3d1f64202233"
+    },
+    {
+      "id": "q5933",
+      "previousHash": "b293306831cfa271903e04d17774ffcf84d175f0f111aa2e58426b9d878adbef",
+      "questionHash": "ddd7241e536088f718b2ee817aa529e0ada571ce12532187ee5544a15a2878d6",
+      "stemUpdated": false,
+      "changedOptions": [
+        "E"
+      ],
+      "changedTeaching": [],
+      "key": "E",
+      "independentReason": "She wants a nighttime evacuation alert she can perceive while asleep and has declined surgery. Discussing an appropriate tactile and visual alarm respects her stated goal and autonomy.",
+      "studentFormSHA256": "5e7fe78fe82fc64a179ff04f8c152fb7af6043dc91b657b9bee4c006406b77d9",
+      "reviewSHA256": "e6f5b119983d77aba8b296f08f28c6f0da86f63262436b54a03f574f9d45b87d"
+    },
+    {
+      "id": "q5945",
+      "previousHash": "7fbda2706dc2436efc7217384cc2078aaa28e903f05b6a1bcf2ad504df6d0d88",
+      "questionHash": "bf13999ece3da32075da26899926de92bb6f19ed5909c0c85f45cc7cb1f30a54",
+      "stemUpdated": false,
+      "changedOptions": [
+        "E"
+      ],
+      "changedTeaching": [],
+      "key": "E",
+      "independentReason": "The interpreter identified a genuine ambiguity with two different active ingredients. The patient can help verify the package, and the record should reflect uncertainty until the ingredient is confirmed.",
+      "studentFormSHA256": "dfb6b1666ce3aa47a91a126992f8530cd82356f7b3ac8b22dc54b73e6ea5d9eb",
+      "reviewSHA256": "b3d40cfbf1349e102ab2a8e20d48ea096a3c6dac0000ea92e7ccb19185b5ade8"
+    },
+    {
+      "id": "q5978",
+      "previousHash": "7446d1cd34018b683f74618a7265496fda69bd1f7fb8463638764a4163ccf7aa",
+      "questionHash": "3140e5ff349a1b40ee43d719de385116e4a97605d7f189f152f33778a35645ea",
+      "stemUpdated": false,
+      "changedOptions": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "changedTeaching": [],
+      "key": "B",
+      "independentReason": "The earlier test did not analyze the cancer-risk genes. Her family history and current preference justify discussing the appropriate cancer-risk evaluation, including which relative might be most informative to test.",
+      "studentFormSHA256": "19c75a967f96e897fd9f4470c5f51929cfd4091899321ce9cad86ad632f40ce1",
+      "reviewSHA256": "5b5db2c30ca89b6413fe3542645d0421c3bf2475ab8d0586fdeea2027b6bbdaf"
+    },
+    {
+      "id": "q5997",
+      "previousHash": "d7d658c4c3ab1313f3a0fa23cc751ea480ebc9e143402cad4f4e412b4a49bd76",
+      "questionHash": "4d15949092599072ef4b18f349298eda0d943f8df61bf1e645fa82a77b2eb812",
+      "stemUpdated": false,
+      "changedOptions": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "changedTeaching": [
+        "wrong.A",
+        "wrong.C",
+        "wrong.B"
+      ],
+      "key": "D",
+      "independentReason": "Symptoms returning after withdrawal of an anti-inflammatory controller are consistent with recurrent asthma activity. Explaining that mechanism and discussing the minimum effective regimen addresses both the addiction fear and the treatment preference.",
+      "studentFormSHA256": "8196efb9496194e0d6bdfe43a115acf36e8eff2b29e3dee753c296d116dba88d",
+      "reviewSHA256": "b3f4dadd39af4ed3d9eb0c91a5860e41a68d14a37d66577deecb6c02c7257de6"
+    },
+    {
+      "id": "q6014",
+      "previousHash": "ac32f486ac65d7597da3a92a03242475bc5941f9ec75c08ebba2414a05369ca0",
+      "questionHash": "a6edde225af0e5e4d99929a167cfadcb0a4d8ea2b47ec4c89acd956ac4f37209",
+      "stemUpdated": false,
+      "changedOptions": [
+        "E"
+      ],
+      "changedTeaching": [
+        "right"
+      ],
+      "key": "E",
+      "independentReason": "She has reasons to seek contact and reasons to fear it. Reflecting both and allowing her to decide what contact feels acceptable respects her safety, agency and relationship history.",
+      "studentFormSHA256": "e8350736bd3028349a120b6d8fa7b3b40a09a4541d776e68445eba66cac90069",
+      "reviewSHA256": "6d1cc707f6c118c2bb7d9ce159a303b767545522a7b0bb3ed0c2b267cf157993"
+    }
+  ]
+}
