@@ -517,7 +517,8 @@
     // as possible with fresh items; its other seats may use seen items.
     var n = chosen.length, available = 0;
     systems.forEach(function (k) { available += remaining[k].length; });
-    var blocks = Math.ceil(available / n), finalSeats;
+    var fullBlocks = Math.floor(available / n);
+    var blocks = Math.ceil(available / n), finalSeats, fullBlockSeats;
     if (blocks > 1 && chosen.every(function (q) { return !ctx.cost(q); })) {
       var served = Object.assign({}, servedAfter), seats = nextSeats;
       finalSeats = {};
@@ -526,6 +527,11 @@
           finalSeats[k] = (finalSeats[k] || 0) + seats[k];
           served[k] += seats[k];
         });
+        // A partly fresh final block can use already-seen items to meet its
+        // task ranges. Those extra choices cannot help an earlier full block.
+        if (fullBlocks > 1 && block + 1 === fullBlocks && fullBlocks < blocks) {
+          fullBlockSeats = Object.assign({}, finalSeats);
+        }
         if (block + 1 < blocks) seats = seatsAfter(served);
       }
     }
@@ -552,8 +558,13 @@
     function nextRangeMiss() {
       var immediate = rangeMiss(nextSeats, 1);
       if (!finalSeats) return immediate;
-      // A single violation next time outweighs all the final-horizon misses.
-      return immediate * (1 + available * ctx.taskKeys.length) + rangeMiss(finalSeats, blocks);
+      // Protect tomorrow first, then all remaining full blocks, then the last
+      // partly fresh block. A miss at an earlier boundary outweighs every
+      // possible miss at the next boundary.
+      var weight = 1 + available * ctx.taskKeys.length;
+      var terminal = rangeMiss(finalSeats, blocks);
+      if (!fullBlockSeats) return immediate * weight + terminal;
+      return (immediate * weight + rangeMiss(fullBlockSeats, fullBlocks)) * weight + terminal;
     }
     var shortfall = nextRangeMiss();
     if (!shortfall) return;

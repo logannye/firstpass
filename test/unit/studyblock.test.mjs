@@ -522,12 +522,16 @@ test('equivalent fresh choices leave both this block and the following block ins
 
 // Both systems A and B eventually exhaust their fresh pool. The student
 // can still finish each block without a premature repeat in system C.
-for (const [blocks, inventory] of [
+for (const [blocks, inventory, seed = 1] of [
   [3, [['a', 2, 3, 1], ['b', 1, 2, 2], ['c', 1, 7, 6]]],
   [4, [['a', 2, 4, 1], ['b', 1, 2, 2], ['c', 1, 10, 1]]],
   // Thirteen unseen items span three full blocks and part of a fourth.
   // Spending C's sole diagnosis item in the first block causes it to repeat.
   [4, [['a', 2, 4, 1], ['b', 1, 1, 1], ['c', 1, 8, 1]]],
+  // Twenty-two unseen questions fill five blocks and half of a sixth.
+  // The two flexible seats in block six cannot cover a missed task in block
+  // five. Preserve enough knowledge and diagnosis options for the full blocks.
+  [6, [['a', 2, 10, 4], ['b', 1, 6, 1], ['c', 1, 6, 5]], 8],
 ]) {
   test(`reserve remaining ${inventory.reduce((sum, row) => sum + row[2], 0)} fresh choices across ${blocks} blocks`, () => {
     const exact = pct => ({ min: pct, max: pct });
@@ -546,7 +550,7 @@ for (const [blocks, inventory] of [
         bank.push({ id: system + i, system, competency: i < diagnoses ? 'diagnosis' : 'knowledge' });
       }
     }
-    const history = [previous], met = new Set(previous), rng = blockplan.seededRng(1);
+    const history = [previous], met = new Set(previous), rng = blockplan.seededRng(seed);
     for (let b = 0; b < blocks; b++) {
       const block = blockplan.planStudyBlock(bank, history, 4, spec, rng);
       assert.deepEqual(countBy(block, 'competency'), { diagnosis: 2, knowledge: 2 });
