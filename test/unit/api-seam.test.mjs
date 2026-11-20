@@ -48,6 +48,18 @@ test('activeBlock gets /api/block', async () => {
   assert.equal(calls[0].method, 'GET');
 });
 
+test('Study availability and a focused start use distinct authenticated block requests', async () => {
+  const { calls, fake } = recorder();
+  const api = loadApi(fake);
+  const focus = { kind: 'system', key: 'cardiovascular' };
+  await api.studyAvailability();
+  await api.createBlock(10, focus);
+  assert.deepEqual(calls, [
+    { url: '/api/block?availability=study', method: 'GET', body: null },
+    { url: '/api/block', method: 'POST', body: { size: 10, focus } },
+  ]);
+});
+
 test('Exam Mode session methods use the session routes and versioned transition payload', async () => {
   const { calls, fake } = recorder({ ok: true, json: { session: { sessionId: 's1' } } });
   const api = loadApi(fake);

@@ -73,7 +73,12 @@
   }
 
   function activeBlock() { return request("/api/block", "GET"); }
-  function createBlock(size) { return request("/api/block", "POST", { size: size }); }
+  function studyAvailability() { return request("/api/block?availability=study", "GET"); }
+  function createBlock(size, focus) {
+    var body = { size: size };
+    if (focus) body.focus = focus;
+    return request("/api/block", "POST", body);
+  }
   function activeExamSession() { return request("/api/exam-session", "GET"); }
   function startExamSession() { return request("/api/exam-session", "POST"); }
   function transitionExamSession(id, action, expectedVersion) {
@@ -272,7 +277,7 @@
   }
 
   var api = {
-    activeBlock: activeBlock, createBlock: createBlock, syncResponse: syncResponse,
+    activeBlock: activeBlock, studyAvailability: studyAvailability, createBlock: createBlock, syncResponse: syncResponse,
     syncActivity: syncActivity, flushActivity: flushActivity,
     activeExamSession: activeExamSession, startExamSession: startExamSession,
     transitionExamSession: transitionExamSession, createExamBlock: createExamBlock,

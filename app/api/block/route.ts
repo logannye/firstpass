@@ -1,8 +1,11 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { serviceClient } from '@/lib/exam/db';
-import { planBlock, planExamBlock, blockSeconds, EXAM_BLOCK_SIZE } from '@/lib/exam/plan';
-import { blocksGiven } from '@/lib/exam/history';
+import {
+  planBlock, planExamBlock, blockSeconds, EXAM_BLOCK_SIZE, isStudyFocus,
+  unseenStudyBank, studyAvailability, planFocusedBlock, type StudyFocus,
+} from '@/lib/exam/plan';
+import { allSeenItems, blocksGiven } from '@/lib/exam/history';
 import {
   examSessionSnapshot,
   findActiveExamSession,
@@ -15,6 +18,10 @@ import { billingLive, billingOffersLive } from '@/lib/billing/runtime';
 import { startDecision } from '@/lib/billing/start-decision';
 
 const SIZES = [10, 20, 30, 40];
+
+function focusedStartConflict() {
+  return NextResponse.json({ code: 'active_block', error: 'resume your active session before starting a focused block' }, { status: 409 });
+}
 
 // The ONLY shape that reaches the browser. `answer` is absent by construction
 // rather than deleted afterwards — there is no code path that could forget.
@@ -53,13 +60,15 @@ async function itemsFor(db: any, ids: string[]) {
 
 // The database caps rows per response. Keep the whole live row for Study's
 // explanation check, and advance by the last primary key actually returned.
-async function liveBank(db: any): Promise<any[] | null> {
+async function liveBank(db: any, focus?: StudyFocus): Promise<any[] | null> {
   const bank: any[] = [];
   let remaining: number | undefined;
   try {
     for (;;) {
       let query = db.from('items').select('*', { count: 'exact' })
         .eq('status', 'live').order('id', { ascending: true }).limit(1000);
+      if (focus?.kind === 'system') query = query.eq('system', focus.key);
+      if (focus?.kind === 'discipline') query = query.contains('disciplines', [focus.key]);
       if (bank.length) query = query.gt('id', bank[bank.length - 1].id);
       const { data, error, count } = await query;
       if (error) throw error;
@@ -108,11 +117,23 @@ async function examBlockPayload(db: any, userId: string, block: any) {
   };
 }
 
-export async function GET() {
+export async function GET(request?: Request) {
   const user = await currentUser();
   if (!user) return NextResponse.json({ error: 'unauthenticated' }, { status: 401 });
 
   const db = serviceClient();
+  if (request && new URL(request.url).searchParams.get('availability') === 'study') {
+    try {
+      const [bank, seen] = await Promise.all([liveBank(db), allSeenItems(db, user.id)]);
+      if (!bank) throw new Error('incomplete live bank');
+      return NextResponse.json(studyAvailability(unseenStudyBank(bank, seen)), {
+        headers: { 'Cache-Control': 'private, no-store' },
+      });
+    } catch (problem) {
+      console.error('could not count unseen study questions', problem);
+      return NextResponse.json({ error: 'could not count unseen questions; try again' }, { status: 503 });
+    }
+  }
   const block = await activeBlock(db, user.id);
   if (!block) return NextResponse.json({ blockId: null });
 
@@ -134,13 +155,18 @@ export async function POST(request: Request) {
 
   const db = serviceClient();
 
-  const body = await request.json().catch(() => ({}));
+  const body = await request.json().catch(() => ({})) ?? {};
   const requestedMode = body.mode === 'exam' ? 'exam' : 'study';
+  const focus = body.focus;
+  if (focus !== undefined && (requestedMode !== 'study' || !isStudyFocus(focus))) {
+    return NextResponse.json({ error: 'unknown study focus' }, { status: 400 });
+  }
 
   // Resume rather than create a second block. Matches the behaviour
   // test/launcher-flow.test.mjs already gates: a reload resumes.
   const existing = await activeBlock(db, user.id);
   if (existing) {
+    if (focus) return focusedStartConflict();
     if (existing.mode === 'exam') {
       const payload = await examBlockPayload(db, user.id, existing);
       return NextResponse.json(payload ?? { blockId: null });
@@ -255,6 +281,7 @@ export async function POST(request: Request) {
   if (activeExam) {
     const normalizedExam = await normalizeExamSession(db, activeExam);
     if (['tutorial', 'block', 'break'].includes(normalizedExam.status)) {
+      if (focus) return focusedStartConflict();
       return NextResponse.json(
         { error: 'finish or abandon the active Exam Mode session first' },
         { status: 409 }
@@ -293,9 +320,9 @@ export async function POST(request: Request) {
     return NextResponse.json(refusal.body, { status: refusal.status, headers: refusal.headers });
   }
 
-  const bank = await liveBank(db);
+  const bank = await liveBank(db, focus);
   if (!bank) return NextResponse.json({ error: 'could not load item bank' }, { status: 503 });
-  if (!bank.length) {
+  if (!focus && !bank.length) {
     return NextResponse.json({ error: 'no items' }, { status: 500 });
   }
 
@@ -304,17 +331,26 @@ export async function POST(request: Request) {
   // read of those blocks is logged there and plans as for a new student.
   // planBlock deals only the questions that have an explanation to show
   // (studyBank in lib/exam/plan.ts), which is why the rows are read whole.
-  let chosen;
-  try {
-    chosen = planBlock(bank, size, await blocksGiven(db, user.id));
-  } catch (problem) {
-    // Only reachable when the live questions that have an explanation are
-    // fewer in some system than a block of this size must take from it.
-    console.error(`study block of ${size} for ${user.id}: the bank cannot fill it`, problem);
-    return NextResponse.json(
-      { error: 'item bank cannot satisfy a block of this size' },
-      { status: 409 }
-    );
+  let chosen: any[];
+  if (focus) {
+    try {
+      const unseen = unseenStudyBank(bank, await allSeenItems(db, user.id));
+      const { items, available } = planFocusedBlock(unseen, focus, size);
+      if (available < size) {
+        return NextResponse.json({ code: 'insufficient_unseen', available, error: 'not enough unseen questions in this topic' }, { status: 409 });
+      }
+      chosen = items;
+    } catch (problem) {
+      console.error('could not plan a focused study block', problem);
+      return NextResponse.json({ error: 'could not check unseen questions; try again' }, { status: 503 });
+    }
+  } else {
+    try {
+      chosen = planBlock(bank, size, await blocksGiven(db, user.id));
+    } catch (problem) {
+      console.error(`study block of ${size} for ${user.id}: the bank cannot fill it`, problem);
+      return NextResponse.json({ error: 'item bank cannot satisfy a block of this size' }, { status: 409 });
+    }
   }
   const seconds = blockSeconds(size);
 
@@ -348,6 +384,7 @@ export async function POST(request: Request) {
   }
 
   if (insErr || !inserted) {
+    if (focus && (insErr?.code === '23505' || insErr?.code === 'P0001')) return focusedStartConflict();
     if (insErr?.code === 'P0001') {
       return NextResponse.json({ error: 'finish or abandon the active Exam Mode session first' }, { status: 409 });
     }

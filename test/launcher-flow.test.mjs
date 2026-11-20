@@ -118,6 +118,7 @@ test('dashboard quick start opens ten questions once and a revisited URL only re
   await page.waitForSelector('.ITSStemText');
   const id = await page.evaluate(() => S1.state.get().blockId);
   assert.equal((await examState()).items, 10);
+  assert.equal(await page.evaluate(() => window.__availabilityReads || 0), 0, 'one-click mixed does not wait for topic selection');
   assert.deepEqual(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock')),
     [{ call: 'createBlock', size: 10 }]);
   assert.equal(await page.evaluate(() => sessionStorage.getItem('firstpass.quick-study')), null);
@@ -334,6 +335,61 @@ test('a link to a study block with no size opens on Study Mode at the usual size
   const seen = await startScreen();
   assert.deepEqual([seen.focus, seen.first, seen.card, seen.button], ['beginBlock', 'study', 'studyModeHeading', 'Begin 40-question block']);
   assert.deepEqual(await checkedSize(), ['40']);
+});
+
+test('Customize shows the personal count and starts the selected ten new cardiovascular questions', async () => {
+  await page.setViewportSize({ width: 1280, height: 720 });
+  const cdp = await context.newCDPSession(page);
+  await cdp.send('Page.setFontSizes', { fontSizes: { standard: 20 } });
+  await open('?start=study');
+  const focus = page.getByLabel('Organ system or subject', { exact: true });
+  await focus.selectOption('system:cardiovascular');
+  assert.match(await page.textContent('#studyAvailability'), /\b28\b.*unseen/i);
+  assert.deepEqual(await checkedSize(), ['10']);
+  assert.equal(await page.textContent('#beginBlock'), 'Begin 10 new questions');
+  assert.equal(await focus.evaluate((el) => getComputedStyle(el).fontSize), '20px');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  assert.deepEqual(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock')),
+    [{ call: 'createBlock', size: 10, focus: { kind: 'system', key: 'cardiovascular' } }]);
+  assert.equal((await examState()).items, 10);
+});
+
+test('a changed unseen count keeps the selected topic and does not silently start mixed practice', async () => {
+  await open('?start=study');
+  await page.selectOption('#studyFocus', 'system:cardiovascular');
+  await page.evaluate(() => {
+    S1.api.studyAvailability = async () => ({
+      unseen: 65, systems: [{ key: 'cardiovascular', label: 'Cardiovascular System', unseen: 8 }], disciplines: [],
+    });
+    S1.api.createBlock = async () => {
+      throw Object.assign(new Error('insufficient unseen'), { status: 409, body: { code: 'insufficient_unseen', available: 8 } });
+    };
+  });
+  await page.click('#beginBlock');
+  await page.waitForFunction(() => document.querySelector('#studyAvailability')?.textContent.includes('8 unseen'));
+  assert.equal(await page.inputValue('#studyFocus'), 'system:cardiovascular');
+  assert.equal(await page.isDisabled('#beginBlock'), true);
+  assert.deepEqual(await screens(), { launcher: true, exam: false });
+});
+
+test('a subject with too few unseen questions requires an explicit smaller size or a new topic', async () => {
+  await open('?size=20&start=study');
+  const focus = page.locator('#studyFocus');
+  await focus.selectOption('discipline:physiology');
+  assert.match(await page.textContent('#studyAvailability'), /\b17\b.*unseen/i);
+  assert.deepEqual(await checkedSize(), ['20'], 'an explicitly requested size is preserved');
+  assert.equal(await page.isDisabled('#beginBlock'), true);
+  await page.check('#size10');
+  assert.equal(await page.isEnabled('#beginBlock'), true);
+  await focus.selectOption('discipline:pharmacology');
+  assert.match(await page.textContent('#studyAvailability'), /\b6\b.*unseen/i);
+  assert.equal(await page.isDisabled('#beginBlock'), true);
+  await focus.selectOption('');
+  assert.equal(await page.isEnabled('#beginBlock'), true);
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  assert.deepEqual(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock')), [{ call: 'createBlock', size: 10 }]);
 });
 
 for (const query of ['?start=exam', '?start=', '?start=studyhall', '?restart=study', '?size=15']) {
@@ -1409,7 +1465,7 @@ test('one shared launcher lock prevents Exam and Study starts from racing', asyn
 
   assert.deepEqual(await page.evaluate(() => ({
     examDisabled: document.getElementById('beginExam').disabled,
-    studyDisabled: document.getElementById('beginBlock').disabled,
+    studyDisabled: document.getElementById('beginBlock').matches(':disabled'),
     heldExamCalls: window.__stubCalls.filter((c) => c.call === 'heldStartExamSession').length,
     studyCalls: window.__stubCalls.filter((c) => c.call === 'createBlock').length,
   })), {

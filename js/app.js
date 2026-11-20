@@ -155,7 +155,7 @@
   // sale, so the message ends with the way to it. /full-access is the
   // purchase itself, one screen and then Stripe; the link is always that
   // fixed path, never an address taken from the server's reply.
-  function launchMessage(text, purchaseLink) {
+  function launchMessage(text, purchaseLink, resumeLink) {
     var launcher = document.getElementById("launcher");
     if (!launcher || !launcher.querySelector) return;
     var message = launcher.querySelector(".launchError");
@@ -167,10 +167,10 @@
       if (sheet) sheet.insertBefore(message, sheet.firstChild);
     }
     message.textContent = text;
-    if (purchaseLink) {
+    if (purchaseLink || resumeLink) {
       var link = document.createElement("a");
-      link.href = "/full-access";
-      link.textContent = "Get full access";
+      link.href = resumeLink ? "/exam?start=study" : "/full-access";
+      link.textContent = resumeLink ? "Resume session" : "Get full access";
       message.appendChild(document.createTextNode(" "));
       message.appendChild(link);
     }
@@ -203,7 +203,11 @@
 
   function setLaunchBusy(busy) {
     launchStarting = !!busy;
-    ["beginBlock", "beginExam"].forEach(function (id) {
+    // Disabling the fieldset locks the topic, size and Begin button together.
+    // The Begin button keeps its own disabled state for a short unseen pool.
+    var studyControls = document.getElementById("studyBlockSettings");
+    if (studyControls) studyControls.disabled = !!busy;
+    (studyControls ? ["beginExam"] : ["beginBlock", "beginExam"]).forEach(function (id) {
       var button = document.getElementById(id);
       if (button) button.disabled = !!busy;
     });
@@ -520,7 +524,7 @@
     el.hidden = false;
     var st = S1.state.get();
     S1.launcher.render(el, spec(), sizeAskedFor || (st && st.blockSize) || S1.launcher.DEFAULT_SIZE,
-      { lead: studyAskedFor ? "study" : "exam" });
+      { lead: studyAskedFor ? "study" : "exam", presetSize: sizeAskedFor });
     sizeAskedFor = null;
     setShellBusy(false);
     // The keyboard starts on the button of the half that leads.
@@ -566,8 +570,8 @@
   // published content specification (js/blockplan.js), and the clock is that
   // module's 90 seconds an item — the rate the real exam uses under both of
   // its published formats.
-  function begin(size) {
-    return S1.api.createBlock(size).then(function (block) {
+  function begin(size, focus) {
+    return S1.api.createBlock(size, focus).then(function (block) {
       // A different tab can start an exam day between the resume check and
       // this POST. Its existing session wins, as it does on a fresh load.
       if (block && block.mode === "exam" && block.session) return installExamBlock(block, Date.now());
@@ -615,16 +619,20 @@
     return true;
   }
 
-  function startStudy(size, quick) {
+  function startStudy(size, quick, focus) {
     if (launchStarting) return Promise.resolve(false);
     setLaunchBusy(true);
-    return begin(size).catch(function (error) {
+    return begin(size, focus).catch(function (error) {
       var detail = error && error.body || {};
       var limit = limitMessage(error);
       var purchase = detail.code === "weekly_allowance" && detail.pricing === "/pricing";
       if (!quick) {
         if (limit) launchMessage(limit, purchase);
-        else S1.modals.serverUnreachable();
+        else if (focus && detail.code === "insufficient_unseen") {
+          document.getElementById("studyBlockSettings").dispatchEvent(new CustomEvent("s1:refreshcounts"));
+        } else if (focus && detail.code === "active_block") {
+          launchMessage("You already have a session in progress.", false, true);
+        } else S1.modals.serverUnreachable();
         return false;
       }
       // A lost POST response can hide a committed block. Read the active
@@ -951,7 +959,7 @@
     if (S1.timewarning) S1.timewarning.mount();
 
     document.addEventListener("s1:begin", function (e) {
-      return startStudy(e.detail.size, false);
+      return startStudy(e.detail.size, false, e.detail.focus);
     });
 
     document.addEventListener("s1:beginexam", function () {

@@ -173,9 +173,20 @@ export async function installApiStub(page, options = {}) {
         active = load();
         return active ?? { blockId: null };
       },
-      createBlock: async (size) => {
+      studyAvailability: async () => {
+        window.__availabilityReads = (window.__availabilityReads || 0) + 1;
+        return {
+          unseen: 80,
+          systems: [{ key: 'cardiovascular', label: 'Cardiovascular System', unseen: 28 }],
+          disciplines: [
+            { key: 'physiology', label: 'Physiology', unseen: 17 },
+            { key: 'pharmacology', label: 'Pharmacology', unseen: 6 },
+          ],
+        };
+      },
+      createBlock: async (size, focus) => {
         if (!kept) await ready();
-        window.__stubCalls.push({ call: 'createBlock', size });
+        window.__stubCalls.push(focus ? { call: 'createBlock', size, focus } : { call: 'createBlock', size });
         active = { blockId: 'stub-block-' + window.__stubCalls.length, seconds: size * 90, items: mkItems(size) };
         store(active);
         return active;

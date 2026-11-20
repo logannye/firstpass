@@ -10,7 +10,8 @@ import * as nodePath from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadTypeScript } from '../load-typescript.mjs';
 import { startDecision } from '../../lib/billing/start-decision.ts';
-import { blocksGiven, HISTORY_BLOCKS } from '../../lib/exam/history.ts';
+import { allSeenItems, blocksGiven, HISTORY_BLOCKS } from '../../lib/exam/history.ts';
+import { LABELS } from '../../lib/exam/report-labels.ts';
 import { loadSpec } from '../../lib/exam/spec.ts';
 import * as explanations from '../../lib/exam/explanations.ts';
 import { loadBank } from '../../tools/right-answers.mjs';
@@ -81,17 +82,37 @@ for (const [what, result] of [
   });
 }
 
+test('unseen history includes blocks beyond the mixed planner cap and rejects an incomplete page', async () => {
+  const rows = Array.from({ length: 1002 }, (_, n) => ({ item_ids: [`q${n}`] }));
+  rows[500].item_ids.push('q0');
+  function paged(fail) {
+    return { from(table) {
+      assert.equal(table, 'blocks');
+      return {
+        select(columns, options) { assert.equal(columns, 'item_ids'); assert.equal(options.count, 'exact'); return this; },
+        eq(column, owner) { assert.deepEqual([column, owner], ['user_id', 'student']); return this; },
+        order(column) { assert.equal(column, 'id'); return this; },
+        range(from) { return { count: rows.length, data: fail && from > 0 ? [] : rows.slice(from, from + 450) }; },
+      };
+    } };
+  }
+  const seen = await allSeenItems(paged(false), 'student');
+  assert.equal(seen.size, rows.length);
+  assert.ok(seen.has('q0') && seen.has('q1001'));
+  await assert.rejects(allSeenItems(paged(true), 'student'), /incomplete study history/);
+});
+
 // --- the route ----------------------------------------------------------------
 
 function route({
   history = [['old-1', 'old-2']], planFails = false, mode = 'study',
   items = Array.from({ length: 10 }, (_, n) => ({ id: `q${n}`, stem: 'stem', options: [], status: 'live' })),
-  pageSize = 1000, badPage = null,
+  pageSize = 1000, badPage = null, historyError = false, active = null, activeExam = null, insertError = null, user = { id: 'owner' },
 } = {}) {
   const calls = { planned: [], history: [], pages: [], inserts: [] };
   const db = {
     from(table) {
-      let after = '', status, limit = Infinity;
+      let after = '', status, system, disciplines, limit = Infinity;
       const query = {
         select(columns, options) {
           if (table === 'items') {
@@ -100,7 +121,8 @@ function route({
           }
           return query;
         },
-        eq(column, value) { if (column === 'status') status = value; return query; },
+        eq(column, value) { if (column === 'status') status = value; if (column === 'system') system = value; return query; },
+        contains(column, values) { assert.equal(column, 'disciplines'); disciplines = values; return query; },
         order(column, options) {
           if (table === 'items') assert.deepEqual([column, options.ascending], ['id', true]);
           return query;
@@ -108,14 +130,15 @@ function route({
         gt(column, value) { assert.equal(column, 'id'); after = value; return query; },
         limit(value) { limit = value; return query; },
         insert(row) { calls.inserts.push(row); return query; },
-        async maybeSingle() { return { data: null }; },
-        async single() { return { data: { id: 'new-block' } }; },
+        async maybeSingle() { return { data: active }; },
+        async single() { return insertError ? { error: insertError } : { data: { id: 'new-block' } }; },
         then(resolve) {
           if (table !== 'items') return resolve({ data: [] });
           assert.equal(status, 'live');
           calls.pages.push(after);
           if (badPage && calls.pages.length === 2) return resolve(badPage);
-          const matches = items.filter(q => q.status === status && q.id > after)
+          const matches = items.filter(q => q.status === status && q.id > after &&
+            (!system || q.system === system) && (!disciplines || disciplines.every(key => q.disciplines.includes(key))))
             .sort((a, b) => a.id.localeCompare(b.id));
           resolve({ data: matches.slice(0, Math.min(limit, pageSize)), count: matches.length });
         },
@@ -123,23 +146,30 @@ function route({
       return query;
     },
   };
-  const { POST } = loadTypeScript(new URL('../../app/api/block/route.ts', import.meta.url), {
+  const { GET, POST } = loadTypeScript(new URL('../../app/api/block/route.ts', import.meta.url), {
     'next/server': { NextResponse: Response },
-    '@/lib/supabase/server': { createClient: async () => ({ auth: { getUser: async () => ({ data: { user: { id: 'owner' } } }) } }) },
+    '@/lib/supabase/server': { createClient: async () => ({ auth: { getUser: async () => ({ data: { user } }) } }) },
     '@/lib/exam/db': { serviceClient: () => db },
     '@/lib/exam/session': {
-      findActiveExamSession: async () => mode === 'exam' ? { id: 'day', status: 'block', current_block_index: 0 } : null,
+      findActiveExamSession: async () => mode === 'exam' ? { id: 'day', status: 'block', current_block_index: 0 } : activeExam,
       normalizeExamSession: async (_db, session) => session,
       examSessionSnapshot: () => ({ block: { durationSeconds: 1800, secondsRemaining: 1800 } }),
     },
     '@/lib/exam/limits': { allowanceFor: async () => ({ allowed: true }) },
     '@/lib/exam/history': {
+      allSeenItems: async (givenDb, userId) => {
+        assert.equal(givenDb, db);
+        assert.equal(userId, 'owner');
+        if (historyError) throw new Error('failed history read');
+        return new Set(history.flat());
+      },
       blocksGiven: async (givenDb, userId) => {
         calls.history.push([givenDb === db, userId]);
         return history;
       },
     },
     '@/lib/exam/plan': {
+      ...planWith({ EXAM_DAY: { blocks: 14, blockSize: 20 }, shuffle: list => list.reverse() }),
       planBlock: (...args) => {
         calls.planned.push(args);
         if (planFails) throw new Error('blockplan.plan: system x needs 2 items for a block of 10, bank has 1');
@@ -153,7 +183,11 @@ function route({
     '@/lib/billing/start-decision': { startDecision },
     '@/lib/billing/membership': { accessFor: async () => ({ full: false }), weeklyFor: async () => ({ allowed: true, served: 0, left: 100 }) },
   });
-  return { calls, items, run: () => POST(new Request('http://localhost/api/block', { method: 'POST', body: JSON.stringify({ mode, size: 10 }) })) };
+  return {
+    calls, items,
+    run: (focus) => POST(new Request('http://localhost/api/block', { method: 'POST', body: JSON.stringify({ mode, size: 10, focus }) })),
+    counts: () => GET(new Request('http://localhost/api/block?availability=study')),
+  };
 }
 
 test('a new study block is planned from the live bank, its size, and the student\'s earlier blocks', async () => {
@@ -221,6 +255,7 @@ function planWith(blockplan) {
     'node:path': nodePath,
     './spec': { loadSpec },
     './explanations': explanations,
+    './report-labels': { LABELS },
     '../../reference/step1-specifications.json': REFERENCE,
   });
 }
@@ -236,6 +271,71 @@ function explained(id, change = {}) {
   };
   return { ...q, explanation, ...change };
 }
+
+test('availability and focused deals use the same live, approved, unseen questions', async () => {
+  const topic = { kind: 'system', key: 'cardiovascular' };
+  const subject = { kind: 'discipline', key: 'physiology' };
+  const items = Array.from({ length: 11 }, (_, n) => explained(`cv${n}`, { status: 'live', disciplines: ['pathology', 'physiology'] }));
+  items.push(explained('gi', { status: 'live', system: 'gastrointestinal', disciplines: ['nutrition'] }),
+    explained('draft', { status: 'draft', disciplines: [] }),
+    explained('reworded', { status: 'live', stem: 'Changed after review.', disciplines: [] }));
+  const fixture = { items, history: [['cv0']], pageSize: 4 };
+  const r = route(fixture);
+  const counts = await r.counts();
+  assert.equal(counts.headers.get('cache-control'), 'private, no-store');
+  const availability = await counts.json();
+  assert.equal(availability.unseen, 11);
+  assert.deepEqual(availability.systems.find(o => o.key === topic.key),
+    { key: 'cardiovascular', label: 'Cardiovascular System', unseen: 10 });
+  assert.equal(availability.disciplines.find(o => o.key === subject.key).unseen, 10);
+  assert.equal(availability.disciplines.find(o => o.key === 'genetics').unseen, 0);
+  assert.equal(JSON.stringify(availability).includes('cv0'), false);
+  assert.deepEqual(r.calls.inserts, []);
+  for (const focus of [topic, subject]) {
+    const response = await r.run(focus);
+    assert.equal(response.status, 200);
+    const payload = await response.json();
+    assert.deepEqual(new Set(payload.items.map(q => q.id)), new Set(items.slice(1, 11).map(q => q.id)));
+    assert.ok(payload.items.every(q => !('answer' in q) && !('explanation' in q) && !('system' in q)));
+    assert.deepEqual(r.calls.inserts.at(-1).item_ids, payload.items.map(q => q.id));
+  }
+  const depleted = route({ ...fixture, history: [['cv0', 'cv1']] });
+  const shortage = await depleted.run(topic);
+  assert.equal(shortage.status, 409);
+  assert.equal((await shortage.json()).available, 9);
+  assert.deepEqual(depleted.calls.inserts, []);
+  for (const invalid of [null, 'cardiovascular', { kind: 'system', key: '__proto__' }, { kind: 'system', key: 'physiology' }]) {
+    assert.equal((await r.run(invalid)).status, 400);
+  }
+  const failed = route({ ...fixture, historyError: true });
+  assert.equal((await quietly(() => failed.counts())).value.status, 503);
+  assert.equal((await quietly(() => failed.run(topic))).value.status, 503);
+  assert.deepEqual(failed.calls.inserts, []);
+  const closed = route({ ...fixture, user: null });
+  assert.equal((await closed.counts()).status, 401);
+  assert.equal((await closed.run(topic)).status, 401);
+  assert.deepEqual(closed.calls.pages, []);
+  for (const conflict of [{ active: { id: 'other', mode: 'study' } }, { insertError: { code: '23505' } }]) {
+    const response = await route({ ...fixture, ...conflict }).run(topic);
+    assert.equal(response.status, 409);
+    assert.equal((await response.json()).code, 'active_block');
+  }
+});
+
+test('an ongoing exam day or its concurrent creation is a recoverable focused-start conflict', async () => {
+  const focus = { kind: 'system', key: 'cardiovascular' };
+  for (const status of ['tutorial', 'break']) {
+    const r = route({ activeExam: { id: 'exam', status } });
+    const response = await r.run(focus);
+    assert.equal(response.status, 409);
+    assert.equal((await response.json()).code, 'active_block');
+    assert.deepEqual(r.calls.pages, []);
+  }
+  const items = Array.from({ length: 10 }, (_, n) => explained(`cv${n}`, { status: 'live' }));
+  const raced = await route({ items, insertError: { code: 'P0001' } }).run(focus);
+  assert.equal(raced.status, 409);
+  assert.equal((await raced.json()).code, 'active_block');
+});
 
 test('the planner is handed the history and the published discipline ranges', () => {
   const seen = [];
@@ -316,6 +416,7 @@ test('the wrapper, run for real on the shipped bank, deals only explained questi
   const { planBlock } = loadTypeScript(new URL('../../lib/exam/plan.ts', import.meta.url), {
     'node:module': nodeModule, 'node:path': nodePath, './spec': { loadSpec },
     './explanations': explanations,
+    './report-labels': { LABELS },
     '../../reference/step1-specifications.json': REFERENCE,
   });
   assert.ok(approved.size >= 120, 'the manifest held 120 when this was written');
