@@ -167,13 +167,14 @@
     } catch (e) { /* private browsing or quota — session simply is not persisted */ }
   }
 
-  function load() {
+  function load(blockId) {
     var raw;
     try { raw = localStorage.getItem(KEY); } catch (e) { return false; }
     if (!raw) return false;
     var parsed;
     try { parsed = JSON.parse(raw); } catch (e) { return false; }
     if (!parsed || !parsed.ids || !parsed.state) return false;
+    if (blockId && (parsed.state.blockId !== blockId || parsed.state.mode !== "study" || !parsed.state.blockStarted)) return false;
     // Refuse a session saved against a different question set.
     var mine = questionIds();
     if (parsed.ids.length !== mine.length) return false;
@@ -227,10 +228,14 @@
   // built on create() (which installs a blank state) rather than mutating the
   // current one: beginning a block must not inherit answers, marks, notes or a
   // part-spent clock from whatever came before it.
-  function beginBlock(qs, seconds) {
+  function beginBlock(qs, seconds, blockId) {
     var prefs = capturePrefs();
     create(qs);
+    // Both a fresh request and a reload can return an already-active block.
+    // Restore its work only when its server ID and ordered question set match.
+    if (blockId && load(blockId)) return s;
     restorePrefs(prefs);
+    s.blockId = blockId || null;
     s.mode = "study";
     s.strictProctoring = false;
     s.examSession = null;

@@ -27,6 +27,31 @@
 }
 #launcher[hidden] { display: none; }
 
+/* A dashboard start waits here for its block without flashing the size picker. */
+.quickStudyLoading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  min-height: 45vh;
+  margin: 0;
+  padding-inline: 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+.quickStudyLoading::before {
+  content: "";
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  border: 2px solid #c2d2dc;
+  border-top-color: currentColor;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .quickStudyLoading::before { animation: quickStudySpin .85s linear infinite; }
+  @keyframes quickStudySpin { to { transform: rotate(1turn); } }
+}
+
 .launchSheet { max-width: 1024px; margin: 0 auto; padding: 56px 0 0; }
 
 /* The link back to the dashboard (js/launcher.js). It is not in the driver's

@@ -8,6 +8,7 @@ import type { DayList, DayListRow } from '@/lib/exam/report';
 import { percentOf, type Tally } from '@/lib/exam/report-core';
 import { LABELS } from '@/lib/exam/report-labels';
 import { tallyWords } from '@/lib/exam/report-words';
+import { StartTenQuestions } from './StartTenQuestions';
 
 // The parts of the dashboard that say how a student is doing. Every word of
 // them is in this file. The numbers and what they mean are in
@@ -26,12 +27,7 @@ type Running = Extract<DayListRow, { kind: 'running' }>;
 // block yet, and everyone else. `started` is null when the figures could not
 // be read; the way into the exam is still here then.
 //
-// Each button opens the exam's start screen on the half it names: a study
-// block arrives with Study Mode first and its button under the keyboard, an
-// exam day with Exam Mode first (lib/exam/launch-link.ts). The start screen
-// is where the block is begun, so no button here starts a clock.
-//
-// The buttons are plain links: /exam is the exam shell, served by a route
+// The buttons use native links: /exam is the exam shell, served by a route
 // handler, and not a page the router can move to. As a router link it was
 // fetched ahead of time on every visit here, and that request never finished.
 export function Today({ running, open, started }: {
@@ -70,31 +66,16 @@ export function Today({ running, open, started }: {
       </>
     );
   }
-  if (started === false) {
-    return (
-      <>
-        <h1 className={heading}>Start with 10 questions.</h1>
-        <p className={lead}>
-          A study block of ten takes about fifteen minutes. End it to see your score and the answer key,
-          and your numbers start here.
-        </p>
-        <div className="mt-8 flex flex-wrap items-center gap-x-2 gap-y-3">
-          <a href={EXAM_LINKS.firstBlock} className={buttonPrimary}>Start a question block</a>
-          <a href={EXAM_LINKS.day} className={buttonQuiet}>Sit a full exam day</a>
-        </div>
-      </>
-    );
-  }
   return (
     <>
-      <h1 className={heading}>Ready when you are.</h1>
-      <p className={lead}>
-        The exam opens on its start screen, where you choose a study block of 10, 20, 30 or 40 questions,
-        or a full exam day.
+      <h1 className={heading}>{started === false ? 'Start with 10 questions.' : 'Ready when you are.'}</h1>
+      <p id="study-block-timing" className={lead}>
+        The 15-minute timer starts when you begin. Review your answers and explanations after you submit.
       </p>
-      <div className="mt-8 flex flex-wrap items-center gap-x-2 gap-y-3">
-        <a href={EXAM_LINKS.study} className={buttonPrimary}>Start a study block</a>
-        <a href={EXAM_LINKS.day} className={buttonQuiet}>Sit a full exam day</a>
+      <div className="mt-6 flex flex-col items-stretch gap-1 sm:flex-row sm:flex-wrap sm:items-center sm:gap-2">
+        <StartTenQuestions />
+        <a href={EXAM_LINKS.study} className={buttonQuiet}>Customize block</a>
+        <a href={EXAM_LINKS.day} className="inline-flex min-h-11 items-center justify-center px-3 text-sm font-semibold text-muted underline-offset-4 hover:text-chrome hover:underline">Sit a full exam day</a>
       </div>
     </>
   );

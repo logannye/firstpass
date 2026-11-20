@@ -4,6 +4,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { launchQuery, EXAM_LINKS } from '../../lib/exam/launch-link.ts';
+import { loadTypeScript } from '../load-typescript.mjs';
 
 const ask = (query) => launchQuery(new URLSearchParams(query));
 
@@ -15,8 +16,9 @@ test('a reader who came for a study block, with no size, is carried over as that
   assert.equal(ask('start=study'), '?start=study');
 });
 
-test('a size already says "a study block", so it is carried alone', () => {
-  assert.equal(ask('size=10&start=study'), '?size=10');
+test('the quick-study address is preserved only for the ten-question size', () => {
+  assert.equal(ask('size=10&start=study'), '?size=10&start=study');
+  assert.equal(ask('start=study&size=10&unused=1'), '?size=10&start=study');
   assert.equal(ask('start=study&size=30'), '?size=30');
 });
 
@@ -32,9 +34,24 @@ test('nothing else is carried over', () => {
 });
 
 test('the links the dashboard uses are ones the redirect carries whole', () => {
-  assert.deepEqual(EXAM_LINKS, { day: '/exam', study: '/exam?start=study', firstBlock: '/exam?size=10' });
+  assert.deepEqual(EXAM_LINKS, { day: '/exam', study: '/exam?start=study', quickStudy: '/exam?size=10&start=study' });
   for (const href of Object.values(EXAM_LINKS)) {
     const query = href.includes('?') ? href.slice(href.indexOf('?')) : '';
     assert.equal(launchQuery(new URLSearchParams(query)), query, href);
+  }
+});
+
+test('an exam GET or prefetch only redirects to the exam document', async () => {
+  const { GET } = loadTypeScript(new URL('../../app/exam/[[...path]]/route.ts', import.meta.url), {
+    'node:fs/promises': {},
+    'next/server': { NextResponse: Response },
+    '@/lib/exam-assets': {},
+    '@/lib/exam/launch-link': { launchQuery },
+  });
+  for (const headers of [{}, { purpose: 'prefetch' }]) {
+    const request = new Request('https://example.test' + EXAM_LINKS.quickStudy, { headers });
+    const response = await GET(request, { params: Promise.resolve({}) });
+    assert.equal(response.status, 307);
+    assert.equal(response.headers.get('Location'), '/exam/index.html?size=10&start=study');
   }
 });

@@ -481,7 +481,7 @@
   // A link can ask for a block size: /exam?size=10, from the dashboard's
   // first button. It chooses the size on the start screen and starts nothing.
   // It is followed once: after that the start screen shows the last size used.
-  var addressQuery = (typeof window !== "undefined" && window.location && window.location.search) || "";
+  var addressQuery = (root.location && root.location.search) || "";
   var sizeAskedFor = (function () {
     var m = /[?&]size=(10|20|30|40)(?:&|$)/.exec(addressQuery);
     return m ? Number(m[1]) : null;
@@ -493,6 +493,20 @@
   // the size, this holds for as long as the page is open: back on the start
   // screen after a block, the reader is still someone who came to study.
   var studyAskedFor = sizeAskedFor !== null || /[?&]start=study(?:&|$)/.test(addressQuery);
+
+  // A plain URL only chooses a size. The dashboard writes a tab-local intent
+  // on an actual activation, and the exam consumes it before any network wait.
+  function takeQuickStudyIntent() {
+    if (S1.sample) return false;
+    try {
+      var key = "firstpass.quick-study";
+      var requested = root.sessionStorage.getItem(key);
+      root.sessionStorage.removeItem(key);
+      return requested === "10" && sizeAskedFor === 10 && /[?&]start=study(?:&|$)/.test(addressQuery);
+    } catch (error) {
+      return false;
+    }
+  }
 
   function enterLauncher() {
     if (S1.studyLayout) S1.studyLayout.setSession(null);
@@ -555,11 +569,14 @@
   // its published formats.
   function begin(size) {
     return S1.api.createBlock(size).then(function (block) {
-      S1.state.beginBlock(block.items, block.seconds);
-      S1.state.setBlockId(block.blockId);
-    // beginBlock() carries theme/zoom/strikeout across, but the menu's own
-    // rendered state (which row is ticked) is rebuilt from state, so it has
-    // to be re-applied against the state that now exists.
+      // A different tab can start an exam day between the resume check and
+      // this POST. Its existing session wins, as it does on a fresh load.
+      if (block && block.mode === "exam" && block.session) return installExamBlock(block, Date.now());
+      if (!block || !block.blockId || !Array.isArray(block.items)) throw new Error("study block was not returned");
+      S1.state.beginBlock(block.items, block.seconds, block.blockId);
+      // beginBlock() carries theme/zoom/strikeout across, but the menu's own
+      // rendered state (which row is ticked) is rebuilt from state, so it has
+      // to be re-applied against the state that now exists.
       S1.tools.apply(S1.state.get());
       S1.tools.render(document.getElementById("toolsAnchor"));
       enterExam();
@@ -597,18 +614,44 @@
           prepareExamBlock(block, Date.now());
           return { kind: "exam" };
         }
-        S1.state.create(block.items);
-        var restored = S1.state.load();
-        if (!restored) S1.state.beginBlock(block.items, block.seconds);
-        S1.state.setBlockId(block.blockId);
+        S1.state.beginBlock(block.items, block.seconds, block.blockId);
         return { kind: "study" };
       });
     }).catch(function () { return "unreachable"; });
   }
 
+  function openResumed(resumable) {
+    if (resumable.kind === "session") return routeExamSession(resumable.session, Date.now());
+    enterExam();
+    return true;
+  }
+
+  function startStudy(size, quick) {
+    if (launchStarting) return Promise.resolve(false);
+    setLaunchBusy(true);
+    return begin(size).catch(function (error) {
+      var detail = error && error.body || {};
+      var limit = limitMessage(error);
+      var purchase = detail.code === "weekly_allowance" && detail.pricing === "/pricing";
+      if (!quick) {
+        if (limit) launchMessage(limit, purchase);
+        else S1.modals.serverUnreachable();
+        return false;
+      }
+      // A lost POST response can hide a committed block. Read the active
+      // session once before offering a retry without issuing another POST.
+      return resume().then(function (saved) {
+        if (saved && saved.kind) return openResumed(saved);
+        enterLauncher();
+        launchMessage(limit || "Couldn’t open your study block. Check your connection and try again.", purchase);
+        return false;
+      });
+    }).finally(function () { setLaunchBusy(false); });
+  }
+
   // The old synchronous start() body. Split out, rather than reindented, so
   // start() can await the server's answer about what block is in progress.
-  function boot(resumable) {
+  function boot(resumable, quick) {
     S1.header.render(document.getElementById("InfoPanelFrameID"));
     S1.footer.render(document.getElementById("ControlPanelFrameID"));
 
@@ -917,24 +960,7 @@
     if (S1.timewarning) S1.timewarning.mount();
 
     document.addEventListener("s1:begin", function (e) {
-      // One shared lock covers both launcher modes. Without it a rapid Exam +
-      // Study cross-click could start one row in each server table.
-      if (launchStarting) return Promise.resolve(false);
-      setLaunchBusy(true);
-      // Returned so tests can await it. addEventListener ignores the value.
-      return begin(e.detail.size).then(function (out) {
-        setLaunchBusy(false);
-        return out;
-      }).catch(function (error) {
-        setLaunchBusy(false);
-        var limit = limitMessage(error);
-        // A spent weekly allowance is the moment a free account wants more.
-        // The server says whether full access is on sale; the daily limit
-        // applies to every plan and is never an offer.
-        var detail = (error && error.body) || {};
-        if (limit) launchMessage(limit, detail.code === "weekly_allowance" && detail.pricing === "/pricing");
-        else S1.modals.serverUnreachable();
-      });
+      return startStudy(e.detail.size, false);
     });
 
     document.addEventListener("s1:beginexam", function () {
@@ -1005,19 +1031,30 @@
     // Values and Calculator buttons run after the ones that open them.
     if (S1.activity) S1.activity.start();
 
-    if (resumable && resumable.kind === "session") {
-      routeExamSession(resumable.session, Date.now());
-    } else if (resumable && (resumable.kind === "study" || resumable.kind === "exam")) {
-      enterExam();
-    } else {
-      enterLauncher();
+    if (resumable && resumable.kind) return openResumed(resumable);
+    if (quick && resumable === false) return startStudy(10, true);
+    enterLauncher();
+    if (resumable === "unreachable") {
+      if (quick) launchMessage("Couldn’t open your study block. Check your connection and try again.");
+      else S1.modals.serverUnreachable();
     }
   }
 
   function start() {
+    // An agent speculatively rendering the link has not activated it yet.
+    if (document.prerendering) {
+      document.addEventListener("prerenderingchange", start, { once: true });
+      return;
+    }
     els.rail = document.getElementById("leftnav");
     els.item = document.getElementById("itemBody");
 
+    var quick = takeQuickStudyIntent();
+    if (quick) {
+      var launcher = document.getElementById("launcher");
+      launcher.innerHTML = '<p class="quickStudyLoading" role="status">Opening your study block…</p>';
+      launcher.hidden = false;
+    }
     return resume().then(function (resumable) {
       // Nothing to resume: install a blank state over an empty block so every
       // module below (tools.apply, footer, modals) has a state to read while
@@ -1026,8 +1063,7 @@
       // but header/tools still need a state object before boot routes to that
       // phase screen.
       if (!S1.state.get()) S1.state.create([]);
-      boot(resumable === "unreachable" ? false : resumable);
-      if (resumable === "unreachable") S1.modals.serverUnreachable();
+      return boot(resumable, quick);
     });
   }
 

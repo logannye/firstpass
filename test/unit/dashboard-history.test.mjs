@@ -14,6 +14,7 @@ const { HowYouAreDoing } = loadTypeScript(new URL('../../app/dashboard/Progress.
   '@/lib/exam/report-core': { percentOf: () => null },
   '@/lib/exam/report-labels': { LABELS: {} },
   '@/lib/exam/report-words': { tallyWords: () => '0 of 0' },
+  './StartTenQuestions': { StartTenQuestions: () => null },
 });
 const progress = { started: true, allTime: { given: 0 }, last7Days: { given: 0 }, weeks: [] };
 function render(more) {

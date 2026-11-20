@@ -107,6 +107,62 @@ test('a link that asks for a size opens the launcher with that size chosen', asy
   assert.deepEqual(await screens(), { launcher: true, exam: false }, 'the link chooses a size and starts nothing');
 });
 
+async function openDashboardQuickStart() {
+  await page.evaluate(() => sessionStorage.setItem('firstpass.quick-study', '10'));
+  await page.goto('file://' + join(root, 'index.html') + '?size=10&start=study');
+}
+
+test('dashboard quick start opens ten questions once and a revisited URL only restores active work', async () => {
+  await openDashboardQuickStart();
+  await page.waitForSelector('.ITSStemText');
+  const id = await page.evaluate(() => S1.state.get().blockId);
+  assert.equal((await examState()).items, 10);
+  assert.deepEqual(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock')),
+    [{ call: 'createBlock', size: 10 }]);
+  assert.equal(await page.evaluate(() => sessionStorage.getItem('firstpass.quick-study')), null);
+  await page.click('.ITSMCOptionMarker[value="B"]');
+  await page.click('#Next');
+  await page.reload();
+  await page.waitForSelector('.ITSStemText');
+  assert.deepEqual(await page.evaluate(() => ({
+    id: S1.state.get().blockId, index: S1.state.get().currentIndex, answers: Object.values(S1.state.get().answers),
+    starts: window.__stubCalls.filter((x) => x.call === 'createBlock').length,
+  })), { id, index: 1, answers: ['B'], starts: 0 });
+
+  await page.click('#Tools');
+  await page.click('.tools-menu__item[data-action="restart"]');
+  await page.waitForSelector('#beginBlock');
+  await page.goBack();
+  await page.goForward();
+  await page.waitForSelector('#beginBlock');
+  assert.deepEqual(await screens(), { launcher: true, exam: false });
+  assert.deepEqual(await checkedSize(), ['10']);
+  assert.equal(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock').length), 0);
+});
+
+test('quick start resumes a different-sized study block and preserves its answers', async () => {
+  await page.check('#size20');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  const id = await page.evaluate(() => S1.state.get().blockId);
+  await page.click('.ITSMCOptionMarker[value="B"]');
+  await openDashboardQuickStart();
+  await page.waitForSelector('.ITSStemText');
+  assert.deepEqual(await page.evaluate(() => ({
+    id: S1.state.get().blockId, size: S1.state.count(), answers: Object.values(S1.state.get().answers),
+    starts: window.__stubCalls.filter((x) => x.call === 'createBlock').length,
+  })), { id, size: 20, answers: ['B'], starts: 0 });
+});
+
+test('quick start resumes an exam tutorial without starting a separate study block', async () => {
+  await page.click('#beginExam');
+  await page.waitForSelector('[data-session-action="finish-tutorial"]');
+  await openDashboardQuickStart();
+  await page.waitForSelector('[data-session-action="finish-tutorial"]');
+  assert.equal(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock').length), 0);
+  assert.equal(await page.isVisible('#launcher'), false);
+});
+
 for (const asked of ['15', '0', '400', 'ten', '10.5', '']) {
   test(`a link that asks for the size "${asked}" is not followed: 40 stays chosen`, async () => {
     await page.goto('file://' + join(root, 'index.html') + '?size=' + asked);
