@@ -3,7 +3,7 @@
 // page, and this is all of the address it carries over.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { launchQuery, EXAM_LINKS } from '../../lib/exam/launch-link.ts';
+import { launchQuery, EXAM_LINKS, reportPracticeHref } from '../../lib/exam/launch-link.ts';
 import { loadTypeScript } from '../load-typescript.mjs';
 
 const ask = (query) => launchQuery(new URLSearchParams(query));
@@ -20,6 +20,16 @@ test('the quick-study address is preserved only for the ten-question size', () =
   assert.equal(ask('size=10&start=study'), '?size=10&start=study');
   assert.equal(ask('start=study&size=10&unused=1'), '?size=10&start=study');
   assert.equal(ask('start=study&size=30'), '?size=30');
+});
+
+test('a report link preserves its one selected topic across the exam redirect', () => {
+  for (const [kind, key] of [['system', 'cardiovascular'], ['discipline', 'physiology']]) {
+    const href = reportPracticeHref(kind, key);
+    const url = new URL(href, 'https://example.test');
+    assert.equal(url.pathname, '/exam/index.html');
+    assert.deepEqual([...url.searchParams], [['size', '10'], ['start', 'study'], [kind, key]]);
+    assert.equal(launchQuery(url.searchParams), url.search);
+  }
 });
 
 test('nothing else is carried over', () => {

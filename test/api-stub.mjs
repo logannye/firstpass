@@ -92,6 +92,10 @@ export async function installApiStub(page, options = {}) {
     // nothing here.
     const KEY = '__s1_stub_active';
     const EXAM_KEY = '__s1_stub_exam';
+    const unseenFor = (focus) => {
+      const counts = { cardiovascular: 28, physiology: 17, pharmacology: 6, 'cardiovascular/physiology': 12 };
+      return counts[[focus.system, focus.discipline].filter(Boolean).join('/')] ?? 0;
+    };
     let kept = null;
     let asking = null;
     const read = (key) => JSON.parse(kept[key] ?? null);
@@ -181,9 +185,7 @@ export async function installApiStub(page, options = {}) {
       },
       studyAvailability: async (focus) => {
         window.__availabilityReads = (window.__availabilityReads || 0) + 1;
-        const counts = { cardiovascular: 28, physiology: 17, pharmacology: 6, 'cardiovascular/physiology': 12 };
-        const key = [focus.system, focus.discipline].filter(Boolean).join('/');
-        return { unseen: counts[key] ?? 0 };
+        return { unseen: unseenFor(focus) };
       },
       createBlock: async (size, focus, feedbackMode) => {
         if (!kept) await ready();
@@ -194,6 +196,9 @@ export async function installApiStub(page, options = {}) {
         const examRunning = exam && ['tutorial', 'block', 'break'].includes(exam.phase);
         if (focus && (active || examRunning)) {
           throw Object.assign(Error('active work'), { status: 409, body: { code: 'active_block' } });
+        }
+        if (focus && unseenFor(focus) < size) {
+          throw Object.assign(Error('insufficient unseen'), { status: 409, body: { code: 'insufficient_unseen', available: unseenFor(focus) } });
         }
         if (active) return active;
         if (examRunning) throw Object.assign(Error('finish the active exam first'), { status: 409 });

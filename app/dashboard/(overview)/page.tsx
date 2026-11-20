@@ -145,7 +145,7 @@ export default async function Dashboard({
         {offersLive && plan?.canCheckout && <FullAccessPrompt offer={plan.offer} />}
 
         <HowYouAreDoing progress={progress} examDays={examDays} />
-        <BySubject progress={progress} />
+        <BySubject progress={progress} canPractice={examDays !== null && !running && !open} />
         <RecentBlocks progress={progress} />
         {!attention && planSection}
 

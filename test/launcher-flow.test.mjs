@@ -156,6 +156,62 @@ async function openDashboardQuickStart() {
   await page.goto('file://' + join(root, 'index.html') + '?size=10&start=study');
 }
 
+async function openReportPractice(field, key, marker) {
+  const query = '?size=10&start=study&' + field + '=' + key;
+  await page.evaluate(intent => sessionStorage.setItem('firstpass.quick-study', intent),
+    marker ?? '/exam/index.html' + query);
+  await page.goto('file://' + join(root, 'index.html') + query);
+}
+
+for (const [field, key] of [['system', 'cardiovascular'], ['discipline', 'physiology']]) {
+  test(`a report activation starts ten unseen questions for its ${field} in one request`, async () => {
+    await openReportPractice(field, key);
+    await page.waitForSelector('.ITSStemText');
+    assert.deepEqual(await page.evaluate(() => window.__stubCalls.filter(x => x.call === 'createBlock')),
+      [{ call: 'createBlock', size: 10, focus: { [field]: key } }]);
+    assert.deepEqual(await page.evaluate(() => [window.__availabilityReads || 0, window.__resumeReads || 0]), [0, 0]);
+    assert.equal((await examState()).items, 10);
+    await page.reload();
+    await page.waitForSelector('.ITSStemText');
+    assert.equal(await page.evaluate(() => window.__stubCalls.filter(x => x.call === 'createBlock').length), 0);
+  });
+}
+
+test('a report link with a mismatched intent opens its own topic in setup', async () => {
+  await openReportPractice('system', 'cardiovascular', '10');
+  await page.waitForSelector('#beginBlock:enabled');
+  assert.equal(await page.inputValue('#studySystem'), 'cardiovascular');
+  assert.equal(await page.inputValue('#studySubject'), '');
+  assert.deepEqual(await checkedSize(), ['10']);
+  assert.equal(await page.evaluate(() => window.__stubCalls.filter(x => x.call === 'createBlock').length), 0);
+});
+
+test('a report link with an unknown topic offers a way back without starting a mixed block', async () => {
+  await openReportPractice('discipline', 'unrecognized');
+  await page.getByRole('alert').filter({ hasText: 'unknown topic' }).waitFor();
+  assert.equal(await page.getByRole('link', { name: 'Back to your dashboard' }).getAttribute('href'), '/dashboard');
+  assert.equal(await page.evaluate(() => window.__stubCalls.filter(x => x.call === 'createBlock').length), 0);
+});
+
+test('a report start with fewer than ten unseen keeps the exact topic and reports the shortage', async () => {
+  await openReportPractice('discipline', 'pharmacology');
+  await page.locator('#studyAvailability').filter({ hasText: '6 unseen' }).waitFor();
+  assert.equal(await page.inputValue('#studySubject'), 'pharmacology');
+  assert.equal(await page.isDisabled('#beginBlock'), true);
+  assert.deepEqual(await page.evaluate(() => window.__stubCalls.filter(x => x.call === 'createBlock')),
+    [{ call: 'createBlock', size: 10, focus: { discipline: 'pharmacology' } }]);
+});
+
+test('a report start with a concurrent active block offers Resume without presenting it as new practice', async () => {
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  const original = await page.evaluate(() => S1.state.get().blockId);
+  await openReportPractice('system', 'cardiovascular');
+  await page.getByRole('link', { name: 'Resume session' }).waitFor();
+  assert.deepEqual(await screens(), { launcher: true, exam: false });
+  assert.equal(await page.evaluate(async () => (await S1.api.activeBlock()).blockId), original);
+});
+
 test('dashboard quick start opens ten questions once and a revisited URL only restores active work', async () => {
   await openDashboardQuickStart();
   await page.waitForSelector('.ITSStemText');

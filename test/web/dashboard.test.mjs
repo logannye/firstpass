@@ -65,7 +65,7 @@ const studyBlock = (userId, questions, start, over = {}) => ({
 });
 const words = (correct, given) => {
   const percent = percentOf(correct, given);
-  return percent === null ? `${correct} of ${given}` : `${correct} of ${given} (${percent}%)`;
+  return `${correct} of ${given} correct${percent === null ? '' : ` ${percent}%`}`;
 };
 
 const fixture = {};

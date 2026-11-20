@@ -564,6 +564,21 @@
   // the size, this holds for as long as the page is open: back on the start
   // screen after a block, the reader is still someone who came to study.
   var studyAskedFor = sizeAskedFor !== null || /[?&]start=study(?:&|$)/.test(addressQuery);
+  var launchParams = new URLSearchParams(addressQuery);
+  var hasReportTopic = (launchParams.has("system") || launchParams.has("discipline")) && !S1.sample;
+  var reportFocus = null;
+  if (hasReportTopic) {
+    var topicField = launchParams.has("system") ? "system" : "discipline";
+    var topicKey = launchParams.get(topicField);
+    var labels = topicField === "system" ? spec().systems : spec().disciplineLabels;
+    if (sizeAskedFor === 10 && launchParams.get("start") === "study" &&
+        launchParams.getAll("system").length + launchParams.getAll("discipline").length === 1 &&
+        Object.hasOwn(labels, topicKey)) {
+      reportFocus = {};
+      reportFocus[topicField] = topicKey;
+    }
+  }
+  var presetFocus = reportFocus;
 
   // A plain URL only chooses a size. The dashboard writes a tab-local intent
   // on an actual activation, and the exam consumes it before any network wait.
@@ -573,6 +588,7 @@
       var key = "firstpass.quick-study";
       var requested = root.sessionStorage.getItem(key);
       root.sessionStorage.removeItem(key);
+      if (hasReportTopic) return !!reportFocus && requested === "/exam/index.html" + addressQuery;
       return requested === "10" && sizeAskedFor === 10 && /[?&]start=study(?:&|$)/.test(addressQuery);
     } catch (error) {
       return false;
@@ -590,10 +606,17 @@
     if (sessionScreen) sessionScreen.hidden = true;
     var el = document.getElementById("launcher");
     el.hidden = false;
+    if (hasReportTopic && !reportFocus) {
+      el.innerHTML = '<div class="launchSheet"><p class="launchError" role="alert">This practice link has an unknown topic.</p>' +
+        '<a href="/dashboard">Back to your dashboard</a></div>';
+      setShellBusy(false);
+      return;
+    }
     var st = S1.state.get();
     S1.launcher.render(el, spec(), sizeAskedFor || (st && st.blockSize) || S1.launcher.DEFAULT_SIZE,
-      { lead: studyAskedFor ? "study" : "exam", presetSize: sizeAskedFor });
+      { lead: studyAskedFor ? "study" : "exam", presetSize: sizeAskedFor, focus: presetFocus });
     sizeAskedFor = null;
+    presetFocus = null;
     setShellBusy(false);
     // Keep the requested mode one Enter away when its action is visible.
     // A stacked chooser should open at its heading rather than jump past the settings.
@@ -658,6 +681,7 @@
       // The server returns its existing block before considering a new one.
       if (block && block.mode === "exam" && block.session) return installExamBlock(block, Date.now());
       if (!block || !block.blockId || !Array.isArray(block.items)) throw new Error("study block was not returned");
+      presetFocus = null;
       S1.state.beginBlock(block.items, block.seconds, block.blockId);
       if (block.feedbackMode === "item" || S1.state.get().feedbackMode === "item") S1.state.installStudyFeedback(block);
       // beginBlock() carries theme/zoom/strikeout across, but the menu's own
@@ -712,20 +736,26 @@
       var detail = error && error.body || {};
       var limit = limitMessage(error);
       var purchase = detail.code === "weekly_allowance" && detail.pricing === "/pricing";
+      if (focus && (detail.code === "insufficient_unseen" || detail.code === "active_block")) {
+        if (quick) enterLauncher();
+        if (detail.code === "active_block") launchMessage("You already have a session in progress.", false, true);
+        else if (!quick) document.getElementById("studyBlockSettings").dispatchEvent(new CustomEvent("s1:refreshcounts"));
+        return false;
+      }
       if (!quick) {
         if (limit) launchMessage(limit, purchase);
-        else if (focus && detail.code === "insufficient_unseen") {
-          document.getElementById("studyBlockSettings").dispatchEvent(new CustomEvent("s1:refreshcounts"));
-        } else if (focus && detail.code === "active_block") {
-          launchMessage("You already have a session in progress.", false, true);
-        } else S1.modals.serverUnreachable();
+        else S1.modals.serverUnreachable();
         return false;
       }
       // A lost POST response can hide a committed block. Read the active
       // session once before offering a retry without issuing another POST.
       return resume().then(function (saved) {
-        if (saved && saved.kind) return openResumed(saved);
+        if (saved && saved.kind && !focus) return openResumed(saved);
         enterLauncher();
+        if (saved && saved.kind) {
+          launchMessage("You already have a session in progress.", false, true);
+          return false;
+        }
         launchMessage(limit || "Couldn’t open your study block. Check your connection and try again.", purchase);
         return false;
       });
@@ -1123,7 +1153,7 @@
     // Values and Calculator buttons run after the ones that open them.
     if (S1.activity) S1.activity.start();
 
-    if (quick) return startStudy(10, true);
+    if (quick) return startStudy(10, true, reportFocus);
     if (resumable && resumable.kind) return openResumed(resumable);
     enterLauncher();
     if (resumable === "unreachable") S1.modals.serverUnreachable();
