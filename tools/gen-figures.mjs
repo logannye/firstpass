@@ -12894,6 +12894,60 @@ function digitalLatencies7498() {
   return elements.join('');
 }
 
+function serialSolutes7525() {
+  const elements = ['<svg xmlns="http://www.w3.org/2000/svg" width="650" height="390" viewBox="0 0 650 390"><title>Plasma solutes over four hours</title><rect width="650" height="390" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#1e2b38">'];
+  const xs = [133, 328, 523];
+  function text(x, y, value, align = 'middle') {
+    elements.push('<text x="' + x + '" y="' + y + '" text-anchor="' + align + '">' + value + '</text>');
+  }
+  function line(x1, y1, x2, y2, stroke, width) {
+    elements.push('<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + stroke + '" stroke-width="' + width + '"/>');
+  }
+  function panel(title, top, lo, hi, values, ticks) {
+    const y = v => top + 96 - 96 * (v - lo) / (hi - lo);
+    text(25, top - 14, title, 'start');
+    for (const tick of ticks) {
+      line(87, y(tick), 583, y(tick), '#dce3ea', 1);
+      text(72, y(tick) + 5, tick, 'end');
+    }
+    for (let i = 1; i < 3; i++) line(xs[i - 1], y(values[i - 1]), xs[i], y(values[i]), '#27567e', 3);
+    for (let i = 0; i < 3; i++) {
+      elements.push('<circle cx="' + xs[i] + '" cy="' + y(values[i]) + '" r="5" fill="#27567e"/>');
+      text(xs[i] + 13, y(values[i]) - 7, values[i], 'start');
+    }
+  }
+  panel('Plasma sodium (mmol/L)', 44, 138, 150, [140, 146, 147], [138, 144, 150]);
+  panel('Plasma glucose (mmol/L)', 215, 20, 56, [50, 38, 26], [20, 32, 44, 56]);
+  for (let i = 0; i < 3; i++) text(xs[i], 343, [0, 2, 4][i]);
+  text(328, 374, 'Hours from first blood draw');
+  elements.push('</g></svg>');
+  return elements.join('');
+}
+
+function voidingPressures7542() {
+  const elements = ['<svg xmlns="http://www.w3.org/2000/svg" width="620" height="330" viewBox="0 0 620 330"><title>Pressures at maximum urinary flow</title><rect width="620" height="330" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#202830">'];
+  const y = pressure => 238 - 2.75 * pressure;
+  function text(x, baseline, value, anchor = 'middle') {
+    elements.push('<text x="' + x + '" y="' + baseline + '" text-anchor="' + anchor + '">' + value + '</text>');
+  }
+  for (let tick = 0; tick <= 70; tick += 10) {
+    elements.push('<line x1="92" x2="574" y1="' + y(tick) + '" y2="' + y(tick) + '" stroke="#d4d9dc"/>');
+    text(80, y(tick) + 5, tick, 'end');
+  }
+  elements.push('<text transform="translate(32 150) rotate(-90)" text-anchor="middle">Pressure (cm H₂O)</text>');
+  for (const [center, abdominal, label] of [[214, 10, 'Before treatment'], [456, 40, 'After treatment']]) {
+    elements.push('<rect x="' + (center - 44) + '" y="' + y(60) + '" width="40" height="' + (238 - y(60)) + '" fill="#314c61"/>');
+    elements.push('<rect x="' + (center + 4) + '" y="' + y(abdominal) + '" width="40" height="' + (238 - y(abdominal)) + '" fill="#fff" stroke="#263945" stroke-width="2"/>');
+    text(center, 263, label);
+  }
+  elements.push('<rect x="136" y="289" width="17" height="17" fill="#314c61"/>');
+  text(161, 304, 'Vesical pressure', 'start');
+  elements.push('<rect x="322" y="289" width="17" height="17" fill="white" stroke="#263945" stroke-width="2"/>');
+  text(347, 304, 'Abdominal pressure', 'start');
+  elements.push('</g></svg>');
+  return elements.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13423,6 +13477,8 @@ export const FIGURES = {
   'q7471-pathways.svg': repairedVenousPressure7471,
   'q7490-branch.svg': mesentericPressure7490,
   'q7498-latencies.svg': digitalLatencies7498,
+  'q7525-solutes.svg': serialSolutes7525,
+  'q7542-pressures.svg': voidingPressures7542,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

@@ -59838,5 +59838,325 @@
   "diagnosis": "Identifying retained accessory placental tissue despite an intact main placental disc",
   "concept": "An accessory placental lobe can remain behind when the main disc separates. Connecting fetal vessels may run through membranes between the two sites.",
   "asks": "Which diagnosis best accounts for the continued maternal bleeding?"
+ },
+ {
+  "id": "q7504",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing a deep motor stroke syndrome from aphasia and interpreting a separate deep-brain specimen",
+  "concept": "Impaired articulation with preserved language and face-hand motor findings can reflect injury to deep descending motor pathways. Multiple irregular areas of parenchymal rarefaction in a deep tissue section are compatible with prior small infarcts.",
+  "asks": "Use lateralized motor signs and preserved language to localize a likely lesion, then characterize the actual tissue appearance independent of that localization."
+ },
+ {
+  "id": "q7505",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isolating loss of pancreatic secretory response after partial resection",
+  "concept": "After matching the glucose stimulus and C-peptide clearance, a smaller C-peptide response indicates less endogenous insulin secretion. The intravenous challenge bypasses intestinal digestion and absorption.",
+  "asks": "Interpret paired intravenous glucose challenges with matched stimuli and measured C-peptide disappearance when oral absorption has also changed."
+ },
+ {
+  "id": "q7506",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a negative delayed pertussis PCR in a symptomatic household contact",
+  "concept": "Pertussis PCR sensitivity falls late in the cough course and further testing after effective antibiotics can have little yield. Adequate specimen controls cannot restore bacterial DNA no longer present in the sampled compartment.",
+  "asks": "Separate the information in a late posttreatment test from the likelihood of an earlier symptomatic infection."
+ },
+ {
+  "id": "q7507",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing initial drink osmolality from the fermentable substrate delivered to the colon",
+  "concept": "Unabsorbed fermentable carbohydrate can reach the intact colon after extensive small bowel resection. Drink osmolality and the mass of fermentable carbohydrate reaching bacteria are distinct measurements.",
+  "asks": "Use measured precolonic absorption to evaluate a proposed carbohydrate reduction in short bowel syndrome."
+ },
+ {
+  "id": "q7508",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Bounding symptom relief without major bleeding from separate trial outcome counts",
+  "concept": "When overlap is unknown, the smallest number with benefit without harm occurs when as many harmed patients as possible also benefited. The largest occurs when the two groups are disjoint, provided their totals permit it.",
+  "asks": "Determine whether the direction of a between-group difference is established despite unreported overlap between relief and bleeding."
+ },
+ {
+  "id": "q7509",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting a pretreatment urine specimen according to whether the catheter is still needed",
+  "concept": "An unnecessary catheter can be removed and a voided specimen collected before treatment. When drainage remains necessary, replacing a long-standing catheter allows sampling from the new device instead of its established biofilm.",
+  "asks": "Distinguish appropriate sources for a symptomatic patient able to void after catheter removal and a symptomatic patient who still requires long-term drainage."
+ },
+ {
+  "id": "q7510",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting bladder wall morphology separately from the timing of a residual-volume estimate",
+  "concept": "Postvoid residual is the urine remaining when voiding ends. A later measurement can include new renal urine. Bladder wall trabeculation may accompany chronic emptying difficulties but does not by itself determine their cause.",
+  "asks": "Describe a prevoid bladder ultrasound and identify how much urine actually remained immediately after voiding."
+ },
+ {
+  "id": "q7511",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining the significance of a nuchal cord after stillbirth",
+  "concept": "A nuchal cord is common in live births. Attribution of a stillbirth to cord entrapment requires corroborating evidence that blood flow was compromised; the delivery-room observation alone does not establish causation.",
+  "asks": "Distinguish a true delivery-room observation from evidence that the cord interrupted fetal circulation when discussing the cause of a stillbirth."
+ },
+ {
+  "id": "q7512",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a measured shortfall relative to a nutrient Adequate Intake after weight recovery",
+  "concept": "An Adequate Intake provides a planning target when a population requirement distribution cannot be established. Intake below it calls for reviewing the diet but does not supply an individual probability of inadequacy.",
+  "asks": "Distinguish a measured dietary planning gap from an individually diagnosed deficiency or computed probability of inadequacy."
+ },
+ {
+  "id": "q7513",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying a previously unrecognized glucocorticoid exposure during evaluation of central adrenal insufficiency",
+  "concept": "An agent prescribed for another purpose can exert glucocorticoid receptor activity. Prolonged megestrol acetate exposure can suppress ACTH and endogenous cortisol, leaving a patient vulnerable to adrenal insufficiency during treatment or withdrawal.",
+  "asks": "Trace low ACTH and cortisol after withdrawal to an appetite treatment whose secondary receptor activity can suppress the pituitary-adrenal axis."
+ },
+ {
+  "id": "q7514",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing a new disturbance of attention during an established psychomotor syndrome",
+  "concept": "Catatonia and delirium can coexist. Distinct onset and resolution of the attentional and motor findings help recognize a superimposed delirium rather than assigning all signs to one syndrome.",
+  "asks": "Distinguish two syndromes from a single cause by following when their signs occur and resolve."
+ },
+ {
+  "id": "q7515",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting early neurologic progression after discontinuation of excessive vitamin B6",
+  "concept": "Established sensory neurotoxicity from excessive pyridoxine may progress briefly after exposure stops. Falling circulating vitamin levels and short-term worsening of sensory findings can coexist.",
+  "asks": "Distinguish the time courses of circulating exposure and established sensory injury after withdrawal."
+ },
+ {
+  "id": "q7516",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing diffuse aspiration bronchiolitis in recurrent presumed pulmonary infection",
+  "concept": "Repeated occult aspiration of small particles can cause diffuse aspiration bronchiolitis. Foreign material with a bronchiolocentric giant-cell reaction links airway-centered nodules to inhaled contents.",
+  "asks": "Integrate an airway-centered imaging and biopsy pattern to distinguish occult repeated aspiration from infectious or interstitial causes."
+ },
+ {
+  "id": "q7517",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing whether a passive antibody dose can account for all of the measured circulating antibody",
+  "concept": "A passive antibody dose puts an upper bound on how much measured antibody can be attributed to that injection. More activity in the circulating plasma than in the entire dose requires another contribution.",
+  "asks": "Bound the contribution of a first immune-globulin dose without mistaking a positive serum measurement for newly induced immunity."
+ },
+ {
+  "id": "q7518",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Normalizing packed red-cell dose to recipient circulating volume",
+  "concept": "Donor erythrocyte volume equals the volume of product multiplied by its hematocrit. Scaling this amount to recipient blood volume permits comparison across body sizes.",
+  "asks": "Compare absolute erythrocyte volume delivered per liter of pretransfusion blood."
+ },
+ {
+  "id": "q7519",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to conflicting laboratory classifications before an irreversible hereditary cancer decision",
+  "concept": "Two laboratories can agree that a variant is present while differing about its clinical significance. Reassessment of the classification evidence can clarify the disagreement before an irreversible decision.",
+  "asks": "Distinguish agreement that a variant is present from agreement on its clinical interpretation."
+ },
+ {
+  "id": "q7520",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using the morphology of a recurrent lower-leg eruption to select a representative biopsy site",
+  "concept": "Biopsy selection starts by recognizing the current lesion. A fresh representative purpuric papule allows histologic evaluation of affected dermal vessels, whereas the active edge is a different target in an ulcerative process.",
+  "asks": "Distinguish an intact purpuric eruption from an ulcer and select an active lesion for histologic evaluation."
+ },
+ {
+  "id": "q7521",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Determining when lactational amenorrhea no longer meets contraceptive criteria",
+  "concept": "The lactational amenorrhea method requires amenorrhea, an infant younger than six months, and frequent full or nearly full breastfeeding. A prolonged daily interval can end eligibility before menses resume.",
+  "asks": "Use feeding pattern, return of menses and postpartum interval together."
+ },
+ {
+  "id": "q7522",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reassessing thyroid replacement after the introduction of growth hormone",
+  "concept": "Growth hormone replacement can uncover or worsen biochemical central hypothyroidism. Free T4 guides thyroid replacement in patients whose TSH feedback is unreliable.",
+  "asks": "Decide how to interpret a new low free T4 in treated central hypothyroidism despite suppressed TSH and preserved T3."
+ },
+ {
+  "id": "q7523",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating early from total cyclosporine exposure after a change in vitamin E formulation",
+  "concept": "An increase in early exposure to a coadministered drug does not establish an increase in systemic exposure over the full dosing interval. Each time-window mean must be weighted by its duration.",
+  "asks": "Weight each mean concentration by the duration of its interval to estimate early and total coadministered-drug exposure."
+ },
+ {
+  "id": "q7524",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Overflow soiling in a child with stool withholding",
+  "concept": "Reconcile repeated small, loose smears with painful infrequent evacuation, withholding postures and a full rectum.",
+  "asks": "Identify the mechanism of the loose material between large bowel movements."
+ },
+ {
+  "id": "q7525",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tonicity during two stages of treatment for hyperosmolar hyperglycemia",
+  "concept": "A rising sodium need not mean increasing tonicity as glucose falls. Compare the sum of their osmotic contributions in each treatment interval.",
+  "asks": "Predict the immediate osmotic water shift in each interval."
+ },
+ {
+  "id": "q7526",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "A cardiac-synchronous pleural signal during inadvertent one-lung intubation",
+  "concept": "Distinguish a nonventilated lung that transmits the heartbeat to the pleural line from local separation of pleural surfaces by gas.",
+  "asks": "Infer the local relation of the pleural surfaces from absent respiratory sliding with a lung pulse."
+ },
+ {
+  "id": "q7527",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hard-tick relapsing fever meningoencephalitis during B-cell depletion",
+  "concept": "Combine Ixodes exposure, relapsing-fever-group spirochetes in CSF and a compatible neurologic presentation in an antibody-depleted host.",
+  "asks": "Identify the hard-tick relapsing-fever spirochete."
+ },
+ {
+  "id": "q7528",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing an osmotic cause of net jejunal water secretion while preserving glucose substrate",
+  "concept": "Isolate the effect of a luminal osmotic load from changes in sodium or transportable glucose in a segment exposed to a hypertonic feed.",
+  "asks": "Select the change that tests whether extra particles can reverse water absorption independently of extra glucose."
+ },
+ {
+  "id": "q7529",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Opposing record-linkage errors in estimating total disease cases from two surveillance lists",
+  "concept": "Repair the overlap by removing false links and adding missed true links before comparing the original and corrected capture–recapture estimates.",
+  "asks": "Determine how an audit of cross-list identities changes the estimated total number of cases."
+ },
+ {
+  "id": "q7530",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partitioning increased fecal sterol loss between dietary and endogenous cholesterol",
+  "concept": "Subtract the measured increase in unabsorbed food cholesterol from the total increase in fecal cholesterol-derived neutral sterols to isolate the change from body sources.",
+  "asks": "Quantify the increased endogenous contribution to fecal cholesterol-derived neutral sterols."
+ },
+ {
+  "id": "q7531",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a bilateral simultaneous-tone response in reported profound unilateral hearing loss",
+  "concept": "The disappearance of a response to a clearly audible better-ear tone when a louder tone is added on the reportedly deaf side is inconsistent with the original behavioral threshold.",
+  "asks": "Identify the limited inference the paired-tone result permits."
+ },
+ {
+  "id": "q7532",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating changes in stimulated plateau force from residual passive tension after active stretch",
+  "concept": "Compare two matched final-position trials in each patient to decide whether the increase in stimulated force exceeds the concurrently observed increase in residual tension.",
+  "asks": "Identify in whom the post-stretch plateau gain cannot be fully accounted for by the measured residual tension gain."
+ },
+ {
+  "id": "q7533",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting a second specimen by the appearance of the posterior scalp after a negative culture from a kerion",
+  "concept": "Distinguish a second dry, scaly area with local hair loss from uniformly clipped, unaffected scalp before selecting an alternative to drainage from a kerion.",
+  "asks": "Interpret the photographed scalp and choose a specimen after a negative culture from a separate inflammatory nodule."
+ },
+ {
+  "id": "q7534",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying transient neonatal blistering from a maternal basement-membrane antibody",
+  "concept": "Maternal IgG against a component of hemidesmosomes can cross the placenta and cause transient neonatal blistering. The maternal pregnancy-associated eruption and the infant’s subepidermal split point to the same process.",
+  "asks": "Which diagnosis best explains the infant’s skin findings?"
+ },
+ {
+  "id": "q7535",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reading the local tissue response after an intralesional glucocorticoid",
+  "concept": "An intralesional glucocorticoid can produce dermal atrophy adjacent to the treated scar. Glucocorticoids suppress production of dermal collagen.",
+  "asks": "Which combination of a local finding and an underlying tissue change best fits the central treated area in the photograph?"
+ },
+ {
+  "id": "q7536",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Applying one ferritin definition to both arms before estimating absolute benefit",
+  "concept": "An outcome threshold must be applied consistently across trial arms. Differences in laboratory flags can create an apparent treatment effect even when the prespecified event risks are equal.",
+  "asks": "What is the absolute risk reduction attributable to assignment to the fortified cereal when the prespecified outcome is used?"
+ },
+ {
+  "id": "q7537",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying who controls the instruments during a robot-assisted operation",
+  "concept": "When a patient’s choice rests on a mistaken belief about who makes operative decisions, explain how the proposed system works and revisit the patient’s preference between feasible options.",
+  "asks": "Which response best addresses the patient’s concern?"
+ },
+ {
+  "id": "q7538",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing selective retention of a dietary plant sterol after its entry into hepatocytes",
+  "concept": "Intravenous tracer delivery bypasses intestinal absorption. Retention of free sitosterol in hepatocytes despite preserved bile flow and bile salt secretion localizes impaired clearance to the sterol export step.",
+  "asks": "Which defect best explains the tracer results?"
+ },
+ {
+  "id": "q7539",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Attributing a postdiarrheal thrombotic microangiopathy after delayed stool testing",
+  "concept": "A negative late stool result does not exclude an antecedent Shiga toxin–producing E coli infection. Serologic evidence of a recent response to the outbreak serogroup can strengthen etiologic attribution.",
+  "asks": "Which finding would most strongly support a link between this child’s illness and the infection documented in the other child?"
+ },
+ {
+  "id": "q7540",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing unilateral catheter-associated venous obstruction using two inflow routes",
+  "concept": "The subclavian vein conveys blood from the arm to its union with the internal jugular vein. Normal drainage from the ipsilateral jugular pathway localizes an arm outflow lesion upstream of that union.",
+  "asks": "Which vein is most likely narrowed?"
+ },
+ {
+  "id": "q7541",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating maternal tissue nitrogen balance from net retention by mother and conceptus",
+  "concept": "A positive nitrogen balance for mother and conceptus combined can coexist with maternal tissue protein loss. Nitrogen deposited in the fetus and placenta must be accounted for separately.",
+  "asks": "Which interpretation best describes the change in nitrogen stored in her own tissues during the study?"
+ },
+ {
+  "id": "q7542",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing abdominal compensation for impaired detrusor contraction",
+  "concept": "Intravesical pressure includes active detrusor pressure and transmitted abdominal pressure. An increase in abdominal effort can mask weaker detrusor contraction if only bladder pressure is considered.",
+  "asks": "What accounts for the unchanged intravesical pressure at maximum flow after treatment?"
+ },
+ {
+  "id": "q7543",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Linking nonimmune hemolysis with acute liver failure due to disordered copper handling",
+  "concept": "Acute liver failure from Wilson disease can present with Coombs-negative intravascular hemolysis. Copper released into the circulation can injure erythrocytes through oxidative stress.",
+  "asks": "Which process best explains the acute red-cell destruction?"
  }
 ]
