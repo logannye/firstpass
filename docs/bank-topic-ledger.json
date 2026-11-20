@@ -51198,5 +51198,325 @@
   "diagnosis": "Interpretation of low urinary D-xylose with reduced renal function",
   "concept": "Urinary D-xylose recovery depends on both intestinal absorption and renal excretion. A dose-normalized oral-to-intravenous plasma exposure ratio helps distinguish these processes.",
   "asks": "Use the intravenous comparison and preserved exposure ratio to distinguish slow renal excretion from impaired intestinal uptake."
+ },
+ {
+  "id": "q6424",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early insulin secretion before nutrient absorption",
+  "concept": "Distinguish a neural response to sensory exposure to a meal from an insulin response driven by absorbed carbohydrate or by gut hormones.",
+  "asks": "identify the stimulus for a preabsorptive rise in insulin"
+ },
+ {
+  "id": "q6425",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Changing composition of diuresis after relief of urinary obstruction",
+  "concept": "Distinguish falling solute excretion from continued water loss using two timed urine collections.",
+  "asks": "compare the predominant urine loss across two intervals"
+ },
+ {
+  "id": "q6426",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Change in air and bone conduction after sealing a labyrinthine window",
+  "concept": "Interpret a narrowed air-bone gap after surgery by comparing the direction of the changes in both thresholds.",
+  "asks": "identify the auditory changes responsible for a smaller threshold gap"
+ },
+ {
+  "id": "q6427",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent pupil constriction with severe outer retinal degeneration",
+  "concept": "Identify a retinal source of a sustained blue-light pupillary response despite minimal rod and cone function.",
+  "asks": "identify the surviving light-sensitive cell population"
+ },
+ {
+  "id": "q6428",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Platelet distribution during splenic enlargement",
+  "concept": "Infer the expected peripheral platelet count from a measured exchangeable pool and a change in splenic sequestration.",
+  "asks": "calculate circulating platelet concentration under an explicit two-compartment model"
+ },
+ {
+  "id": "q6429",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hydronephrosis from advanced pelvic organ prolapse",
+  "concept": "Use bladder emptying and response to temporary pelvic support to distinguish ureteral obstruction from outlet retention.",
+  "asks": "identify the cause of bilateral hydroureteronephrosis"
+ },
+ {
+  "id": "q6430",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognition of nephritis associated with a chronically infected vascular shunt",
+  "concept": "Distinguish an ongoing device-associated source of nephritis from a renal illness following an infection that has already resolved.",
+  "asks": "identify the diagnosis that unifies intermittent bacteremia and new glomerular disease"
+ },
+ {
+  "id": "q6431",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Patellar leverage and quadriceps force at a fixed knee angle",
+  "concept": "Use the effective moment arm to estimate the force needed to maintain knee extension after patellectomy.",
+  "asks": "calculate the change in required quadriceps force"
+ },
+ {
+  "id": "q6432",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Territorial ischemia after the neonatal arterial switch",
+  "concept": "Relate a coronary perfusion territory to the vessels reimplanted during repair of transposition.",
+  "asks": "localize a postoperative flow limitation"
+ },
+ {
+  "id": "q6433",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Late hyporegenerative anemia following intrauterine transfusions",
+  "concept": "Use serial absolute reticulocyte counts to distinguish a production deficit from hemolysis as the principal contributor to late neonatal anemia.",
+  "asks": "identify the process dominating the delayed hemoglobin decline"
+ },
+ {
+  "id": "q6434",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating the combined response of brushite saturation to dietary alkali citrate",
+  "concept": "Use the measured activities of calcium and hydrogen phosphate to distinguish an isolated change in free calcium from the net saturation of a calcium phosphate salt.",
+  "asks": "Determine the change in brushite ion activity product during citrate supplementation."
+ },
+ {
+  "id": "q6435",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Why the same nasal oxygen flow yields different inspired concentrations at different inspiratory demands",
+  "concept": "Use measured inspired oxygen and breathing data to avoid attributing an oxygen fall from an open delivery system to a new barrier to gas exchange.",
+  "asks": "Identify what changes at the nose during rapid inspiration."
+ },
+ {
+  "id": "q6436",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Comparing sensitivities when all participants positive on either test receive disease verification",
+  "concept": "Determine which accuracy contrast remains identifiable despite missing disease status in all double-negative participants.",
+  "asks": "Calculate the ratio of sensitivities of two paired tests."
+ },
+ {
+  "id": "q6437",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing ischemia of subcutaneous arterioles in a painful hypertensive leg ulcer",
+  "concept": "Use the distribution, intact large-vessel perfusion and a deep biopsy to distinguish a local small-vessel ischemic ulcer from more common causes of skin breakdown.",
+  "asks": "Determine the diagnosis responsible for the ulcer."
+ },
+ {
+  "id": "q6438",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting recessive birth prevalence before and after random mixing of two populations",
+  "concept": "Apply Hardy–Weinberg expectations within initially separate mating groups and then to a single randomly mating generation with unchanged allele frequency.",
+  "asks": "Compare the expected fraction of affected births under the two mating patterns."
+ },
+ {
+  "id": "q6439",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing an ovulation trigger from new trophoblastic hCG production",
+  "concept": "Use a decline and subsequent confirmed rise after a single injection to identify the first positive result that cannot be explained by drug clearance alone.",
+  "asks": "Identify when new endogenous hormone production first becomes evident."
+ },
+ {
+  "id": "q6440",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing motor impersistence from intermittent release of an otherwise strong contraction",
+  "concept": "Distinguish loss of a sustained motor act in a patient with chorea from decremental weakness or delayed muscle relaxation.",
+  "asks": "Identify the clinical motor phenomenon."
+ },
+ {
+  "id": "q6441",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing analyzer undercount in congenital macrothrombocytopenia",
+  "concept": "Compare platelet size thresholds with platelet-specific counting to separate a true mild deficit from an exaggerated automated count.",
+  "asks": "Identify which analytic feature explains the discordant platelet counts."
+ },
+ {
+  "id": "q6442",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A free-floating left atrial ball thrombus in long-standing mitral stenosis",
+  "concept": "Use the relationship of a mobile atrial mass to the septum, atrial stasis and the mitral orifice to identify the cause of positional obstruction.",
+  "asks": "Determine the most likely diagnosis."
+ },
+ {
+  "id": "q6443",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Separating risk of an intervening nonfatal event from current occupancy of the postevent state",
+  "concept": "Use the sequence of diagnoses and deaths to distinguish ever having had a complication from being alive with a history of it at follow-up.",
+  "asks": "Calculate the two probabilities using the original cohort."
+ },
+ {
+  "id": "q6444",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ventricular timing of sinus-cycle variation during complete block",
+  "concept": "In complete AV block, a sinus cycle that contains a ventricular contraction can be slightly shorter than a cycle without one. This is ventriculophasic sinus arrhythmia.",
+  "asks": "Distinguish modulation of the atrial clock by ventricular activity from transmission of a beat through the AV node."
+ },
+ {
+  "id": "q6445",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Permitted direction of sequential human antibody class switching",
+  "concept": "Deletional class switching moves the expressed variable region next to a downstream constant region. An individual lineage can switch again only to a suitable constant region that remains on the productive chromosome.",
+  "asks": "Use heavy-chain gene order to identify a residual constant region after switching has deleted intervening DNA."
+ },
+ {
+  "id": "q6446",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Coverage notices as a source of disclosure for an adult dependent",
+  "concept": "Privacy planning for a dependent adult may need to address health-plan claims communications as well as the clinician’s calls, records, and patient portal.",
+  "asks": "Address the specific privacy risk created by submitting a claim on a family insurance policy."
+ },
+ {
+  "id": "q6447",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute relative hypoventilation from a pregnant baseline",
+  "concept": "Normal pregnancy produces chronic respiratory alkalosis with renal reduction of plasma bicarbonate. A rapid rise in carbon dioxide from that baseline can cause acute respiratory acidemia even at a PCO₂ near 40 mm Hg.",
+  "asks": "Interpret a carbon dioxide tension in the nonpregnant reference interval in light of the patient’s preceding gestational acid–base state."
+ },
+ {
+  "id": "q6448",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of a shared releasing-hormone response in two anterior pituitary cell types",
+  "concept": "Thyrotropin-releasing hormone stimulates both thyrotrophs and lactotrophs. Loss of its pituitary receptor can blunt both responses while a lactotroph remains capable of responding to removal of dopamine inhibition.",
+  "asks": "Localize a selective receptor defect when both TSH and prolactin fail to respond to one hypothalamic signal but a different prolactin stimulus remains effective."
+ },
+ {
+  "id": "q6449",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Black pigment gallstones after terminal ileal disease",
+  "concept": "Bile salts that escape an injured or resected ileum can increase the solubility and uptake of unconjugated bilirubin in the colon. Reabsorbed bilirubin can return to the liver for reconjugation and secretion into bile.",
+  "asks": "Identify the source of increased biliary pigment by tracking intestinal bilirubin reabsorption after interruption of normal bile salt uptake."
+ },
+ {
+  "id": "q6450",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Accelerated villous maturation in a preterm growth-restricted delivery",
+  "concept": "Accelerated villous maturation consists of terminal villi that appear unusually mature for gestational age, often with increased syncytial knotting. It is associated with maternal vascular malperfusion.",
+  "asks": "Classify placental villous maturation by integrating gestational age, the distribution across blocks and the photographed villous surface."
+ },
+ {
+  "id": "q6451",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Disclosing a wrong-patient information error without creating another disclosure",
+  "concept": "An error involving another person’s information calls for acknowledgment and an appropriate response for everyone affected. The clinician can take responsibility for that follow-up while protecting the other patient’s identity.",
+  "asks": "Respond to a request for the identity of another patient during disclosure of a verified privacy error."
+ },
+ {
+  "id": "q6452",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redistribution of wrist loading after distal radial physeal arrest",
+  "concept": "When distal radial growth stops while the ulna continues to grow, positive ulnar variance increases axial loading through the ulnar side of the wrist, including the triangular fibrocartilage complex.",
+  "asks": "Use longitudinal paired wrist films to localize the cartilage interface newly overloaded by progressive relative ulnar lengthening."
+ },
+ {
+  "id": "q6453",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Bereavement follow-up with the team that treated a child",
+  "concept": "After a child’s death, families may want to reconstruct events with clinicians who were present. A planned bereavement follow-up meeting can address their questions and acknowledge what is still uncertain.",
+  "asks": "Respond when bereaved parents want to revisit a course of care they could not absorb during resuscitation."
+ },
+ {
+  "id": "q6454",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fractional dietary calcium absorption after gastric bypass",
+  "concept": "When oral and intravenous calcium tracers are given in equal amounts and share systemic handling, the ratio of their urinary recoveries estimates fractional absorption of the oral dose.",
+  "asks": "Use simultaneous intravenous tracer recovery as the systemic reference rather than the oral dose or the presurgical result."
+ },
+ {
+  "id": "q6455",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Urinary solute wasting discovered during nutritional rehabilitation",
+  "concept": "Refeeding can lower serum phosphate by driving it into cells, but marked urinary phosphate loss during hypophosphatemia suggests another mechanism. Glycosuria without hyperglycemia and aminoaciduria localize this loss to the proximal tubule.",
+  "asks": "Distinguish renal phosphate loss from an isolated feeding-related intracellular shift using concurrent proximal solute losses."
+ },
+ {
+  "id": "q6456",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible membrane lipid redistribution during myocardial ischemia",
+  "concept": "Temporary exposure of phosphatidylserine at the cell surface can accompany reversible ischemic stress. Surface binding alone does not establish that a cell completed apoptosis.",
+  "asks": "Use serial observations of the same cells to interpret an early phosphatidylserine signal after reflow."
+ },
+ {
+  "id": "q6457",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endoscopic landmark needed to interpret a squamocolumnar junction biopsy",
+  "concept": "The squamocolumnar junction is the epithelial boundary. Its position relative to the proximal extent of the gastric folds estimates the length of visible columnar-lined esophagus.",
+  "asks": "Relate the normal histologic transition to endoscopic landmarks before assigning a length of columnar-lined esophagus."
+ },
+ {
+  "id": "q6458",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Latency of reflex attenuation of sound in the middle ear",
+  "concept": "The sound-evoked stapedius response has a latency. It can reduce transmission of an ongoing sound after contraction begins, but it cannot attenuate energy that has already passed through the middle ear.",
+  "asks": "Use the measured onset of a normal acoustic reflex to compare transmission of the first few milliseconds and a later segment of a sustained tone."
+ },
+ {
+  "id": "q6459",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postinfusion plasma decline depends on the duration of tissue loading",
+  "concept": "The time for plasma drug concentration to halve after stopping an infusion can depend on how long the infusion ran. Peripheral tissues accumulate more drug during prolonged administration and can return it to plasma as the central concentration falls.",
+  "asks": "Distinguish concentration decline after an infusion from an intrinsic change in systemic clearance."
+ },
+ {
+  "id": "q6460",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Decelerating growth and delayed puberty with refractory iron deficiency",
+  "concept": "Celiac disease can present with poor linear growth, delayed puberty, and micronutrient deficiencies without chronic diarrhea. A family history of late puberty does not explain nutrient malabsorption.",
+  "asks": "Use longitudinal growth, iron response and gastrointestinal evidence to distinguish malabsorptive growth failure from constitutional delay."
+ },
+ {
+  "id": "q6461",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting an absent hydrogen signal after a nonabsorbed carbohydrate control",
+  "concept": "Hydrogen breath testing requires enough hydrogen to reach the breath when fermentable carbohydrate enters the colon. A patient who fails to produce an adequate signal after a nonabsorbed control can have a false-negative lactose hydrogen test.",
+  "asks": "Use a negative control-substrate response to assess whether a hydrogen-only test can exclude lactose malabsorption in an individual patient."
+ },
+ {
+  "id": "q6462",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting a lesion for structural mapping in inherited skin fragility",
+  "concept": "Structural protein mapping for an inherited blistering disorder uses the edge of a fresh blister together with adjacent intact skin. Keeping the roof and floor attached at the transition allows the level of separation to be identified.",
+  "asks": "Use intact and denuded lesions in the actual photograph to choose tissue that preserves both sides of the original cleavage."
+ },
+ {
+  "id": "q6463",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulsatile glucocorticoid signaling at a target gene",
+  "concept": "Ligand-dependent binding of the glucocorticoid receptor at responsive DNA can drive pulses of transcription. Newly synthesized primary RNA can reflect those pulses before processing and protein turnover smooth the signal.",
+  "asks": "Explain why matching integrated hormone concentration does not guarantee the same time course of primary transcription."
  }
 ]
