@@ -11866,6 +11866,12 @@ function audiogram6378() {
   return a.join('') + '</g></svg>\n';
 }
 
+function inflow6408() {
+  const labels = [[201, 23, 'Common iliac'], [27, 62, 'Anterior thigh'], [317, 62, 'Posterior thigh'], [16, 115, 'External iliac'], [330, 108, 'Internal iliac'], [336, 187, 'Gluteal dilation'], [18, 217, 'Femoral branches'], [322, 307, 'Popliteal']];
+  const text = labels.map(([x, y, t]) => '<text x="' + x + '" y="' + y + '">' + t + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 485 330"><rect width="485" height="330" fill="white"/><g fill="none" stroke="#414141" stroke-linecap="round" stroke-linejoin="round"><path d="M238 31V64L154 109C148 138 149 164 157 197" stroke-width="10"/><path d="M157 197L147 224M157 197L165 216M157 197L180 208" stroke-width="3"/><path d="M238 64L296 100Q314 124 305 153V267Q305 286 307 304" stroke-width="11"/><path d="M307 304L292 320M307 304L320 319" stroke-width="5"/><path d="M302 161Q316 156 320 174Q323 191 305 199Q294 194 291 182Q287 167 302 161Z" fill="#414141" stroke-width="2"/></g><g font-family="Arial,sans-serif" font-size="15" fill="#161616">' + text + '</g><g fill="none" stroke="#777" stroke-width="1.1"><path d="M110 111h34M328 105h-21M336 182h-14M140 210h-11M320 303h-9"/></g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12356,6 +12362,7 @@ export const FIGURES = {
   'q6351-uptake.svg': () => exerciseOxygen6351().replace(/\n$/, '') + '\n',
   'q6364-grid.svg': () => field6364().replace(/\n$/, '') + '\n',
   'q6378-thresholds.svg': () => audiogram6378().replace(/\n$/, '') + '\n',
+  'q6408-inflow.svg': () => inflow6408().replace(/\n$/, '') + '\n',
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

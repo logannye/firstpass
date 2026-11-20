@@ -6042,6 +6042,23 @@
       "width": 794,
       "height": 980,
       "bytes": 131432
+    },
+    {
+      "file": "img/q6414-hepatic.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Ultrasonography of dilated bile ducts.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Ultrasonography_of_dilated_bile_ducts.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG with file metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own clinical acquisition of the credited photographer, expressly dedicated under CC0 on the individual file record.",
+      "originalSha256": "68bdec8b84c0990122c59b30c4d217e873424b7cd1517201b5ea4ae35c9c7846",
+      "sha256": "0cc1862f8559662780376a60c1e9852f0d51e6ef2e63ffae75735114849441c0",
+      "width": 813,
+      "height": 558,
+      "bytes": 101375
     }
   ]
 }
