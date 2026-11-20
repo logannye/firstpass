@@ -12607,6 +12607,68 @@ function treatmentRisks7256() {
   return output.join('');
 }
 
+function hormoneSampling7276() {
+  const canvas = ['<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380"><title>Growth hormone concentration in one overnight record</title><rect width="760" height="380" fill="white"/><g font-family="Arial, sans-serif" font-size="15" fill="#171717">'];
+  const x = minutes => 78 + minutes * 2.66;
+  const y = level => 280 - level * 20;
+  const mark = (tag, attrs) => '<' + tag + ' ' + attrs + '/>';
+  const label = (xx, yy, txt, anchor = 'middle') => canvas.push('<text x="' + xx + '" y="' + yy + '" text-anchor="' + anchor + '">' + txt + '</text>');
+  const line = (x1, y1, x2, y2, color) => canvas.push(mark('line', 'x1="' + x1 + '" x2="' + x2 + '" y1="' + y1 + '" y2="' + y2 + '" stroke="' + color + '"'));
+  const circle = (xx, yy) => canvas.push(mark('circle', 'cx="' + xx + '" cy="' + yy + '" r="6" fill="white" stroke="#005c6a" stroke-width="3"'));
+  const square = (xx, yy) => canvas.push(mark('rect', 'x="' + (xx - 5) + '" y="' + (yy - 5) + '" width="10" height="10" fill="#8a3815" stroke="white"'));
+  label(30, 26, 'Growth hormone (ng/mL)', 'start');
+  for (const v of [0, 2, 4, 6, 8, 10, 12]) {
+    line(x(0), y(v), x(240), y(v), v ? '#d6d6d6' : '#222');
+    label(x(0) - 12, y(v) + 5, v, 'end');
+  }
+  line(x(0), y(0), x(0), y(12), '#222');
+  for (const t of [0, 40, 80, 120, 160, 200, 240]) {
+    line(x(t), y(0), x(t), y(0) + 5, '#222');
+    label(x(t), y(0) + 23, t);
+  }
+  label(402, 327, 'Minutes after the start of collection');
+  const levels = [1, 1, 1.3, 2, 5, 10, 7, 4, 2, 1.2, 1, 1, 1, 1.2, 2, 4.5, 8, 6, 3.7, 2.1, 1.2, 1, 1, 1, 1];
+  const points = levels.map((v, i) => x(i * 10) + ',' + y(v)).join(' ');
+  canvas.push(mark('polyline', 'points="' + points + '" fill="none" stroke="#232323" stroke-width="3" stroke-linejoin="round"'));
+  [5, 16].forEach(i => circle(x(i * 10), y(levels[i])));
+  [10, 22].forEach(i => square(x(i * 10), y(levels[i])));
+  circle(175, 355);
+  label(192, 360, 'Investigator A', 'start');
+  square(420, 355);
+  label(437, 360, 'Investigator B', 'start');
+  canvas.push('</g></svg>');
+  return canvas.join('');
+}
+
+function maternalPressure7287() {
+  const width = 720,
+    height = 315;
+  const svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="720" height="315" viewBox="0 0 720 315"><title>Maternal arterial pressure by position</title><rect width="720" height="315" fill="white"/><g fill="#222" font-family="Arial, sans-serif" font-size="16">'];
+  const y = pressure => 244 - (pressure - 60) * 2.7;
+  const label = (x, yy, value, anchor = 'middle') => svg.push('<text x="' + x + '" y="' + yy + '" text-anchor="' + anchor + '">' + value + '</text>');
+  const line = (x1, y1, x2, y2, color) => svg.push('<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + color + '" stroke-width="1.2"/>');
+  label(28, 24, 'Arterial pressure (mm Hg)', 'start');
+  for (const [start, heading, peak] of [[88, 'Supine', 105], [409, 'Left lateral', 120]]) {
+    const end = start + 234;
+    label((start + end) / 2, 55, heading);
+    for (const pressure of [60, 75, 90, 105, 120]) {
+      line(start, y(pressure), end, y(pressure), '#c3c7cc');
+      label(start - 10, y(pressure) + 5, pressure, 'end');
+    }
+    line(start, y(120), start, y(60), '#444');
+    const points = [];
+    for (let beat = 0; beat < 3; beat++) {
+      for (const [phase, fraction] of [[0, 0], [0.075, 0.68], [0.15, 1], [0.22, 0.91], [0.34, 0.61], [0.41, 0.48], [0.45, 0.54], [0.54, 0.39], [0.75, 0.17], [1, 0]]) {
+        points.push((start + 78 * (beat + phase)).toFixed(1) + ',' + y(75 + (peak - 75) * fraction).toFixed(1));
+      }
+    }
+    svg.push('<polyline points="' + points.join(' ') + '" fill="none" stroke="#263b52" stroke-linejoin="round" stroke-width="2.8"/>');
+    label((start + end) / 2, 278, 'Three consecutive beats');
+  }
+  svg.push('</g></svg>');
+  return svg.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13126,6 +13188,8 @@ export const FIGURES = {
   'q7209-flow.svg': venousFlow7209,
   'q7224-progestin.svg': ovarianResponse7224,
   'q7256-trial.svg': treatmentRisks7256,
+  'q7276-sampling.svg': hormoneSampling7276,
+  'q7287-pressure.svg': maternalPressure7287,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

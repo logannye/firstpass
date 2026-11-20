@@ -1,7 +1,7 @@
 {
-  "total": 452,
+  "total": 458,
   "cdc": {
-    "count": 148,
+    "count": 152,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -35,6 +35,7 @@
       "Dr. M. F. Rein; Susan Lindsley",
       "Dr. M.F. Rein",
       "Dr. Mae Melvin",
+      "Dr. Mae Melvin; Earl Wert, MD, Mobile, AL",
       "Dr. Martin Hicklin",
       "Dr. N.J. Fiumara",
       "Dr. Philip S. Brachman",
@@ -131,7 +132,7 @@
     ]
   },
   "cc0": {
-    "count": 218,
+    "count": 220,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

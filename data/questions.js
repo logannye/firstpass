@@ -1,4 +1,4 @@
-// A 7240-item BANK whose content mix matches the published USMLE Step 1 test
+// A 7280-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        143   1.98%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   785  10.84%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       856  11.82%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              714   9.86%  8-12
-//   Cardiovascular System                                    642   8.87%  7-11
-//   Respiratory & Renal/Urinary Systems                      927  12.80%  11-15
-//   Gastrointestinal System                                  572   7.90%  6-10
-//   Reproductive & Endocrine Systems                         998  13.78%  12-16
-//   Multisystem Processes & Disorders                        711   9.82%  8-12
-//   Biostatistics & Epidemiology/Population Health           357   4.93%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  535   7.39%  6-9
+//   Human Development                                        145   1.99%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   790  10.85%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       860  11.81%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              718   9.86%  8-12
+//   Cardiovascular System                                    646   8.87%  7-11
+//   Respiratory & Renal/Urinary Systems                      932  12.80%  11-15
+//   Gastrointestinal System                                  575   7.90%  6-10
+//   Reproductive & Endocrine Systems                         1003  13.78%  12-16
+//   Multisystem Processes & Disorders                        715   9.82%  8-12
+//   Biostatistics & Epidemiology/Population Health           359   4.93%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  537   7.38%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 4706  65.00%  60-70
-//   Patient Care: Diagnosis                                   1642  22.68%  20-25
-//   Communication and Interpersonal Skills                     535   7.39%  6-9
-//   Practice-based Learning & Improvement                      357   4.93%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 4733  65.01%  60-70
+//   Patient Care: Diagnosis                                   1651  22.68%  20-25
+//   Communication and Interpersonal Skills                     537   7.38%  6-9
+//   Practice-based Learning & Improvement                      359   4.93%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -110851,5 +110851,618 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Return of secreted serum antibodies into the cells that produced them" }
     ],
     answer: "A"
+  },
+  {
+    id: "q7264",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A woman with chronic kidney disease wants to reduce the sodium she adds to her lunch. She eats one bowl of soup made with three servings of a broth labeled 180 mg sodium per serving. She also stirs 1.2 g of table salt into her bowl. One gram of table salt contains approximately 400 mg sodium. Which source adds more sodium to the bowl, and by approximately how much?",
+    options: [
+      { label: "A", text: "Broth, 60 mg" },
+      { label: "B", text: "Broth, 180 mg" },
+      { label: "C", text: "Broth, 360 mg" },
+      { label: "D", text: "Salt, 60 mg" },
+      { label: "E", text: "Salt, 360 mg" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7265",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "physiology"],
+    stem: "A 31-year-old man with previously documented neurocysticercosis reports several episodes of intense headache, vertigo and vomiting over the past week. The first began when he looked sharply upward to reach a shelf. A second occurred as he turned in bed. During each attack he remains conscious, without rhythmic movements or new weakness. Between attacks he can walk and work without headache. CT obtained during a longer episode shows enlarged ventricles compared with a scan from a month earlier. High-resolution MRI identifies a thin-walled cyst surrounded by cerebrospinal fluid in the fourth ventricle. On a second acquisition for operative planning, the cyst is closer to the ventricular outlet. The old calcified lesions in the cerebral hemispheres are unchanged and have no surrounding edema. Which mechanism best explains why moving his head precipitates the attacks?",
+    options: [
+      { label: "A", text: "Decreased CSF absorption" },
+      { label: "B", text: "Increased CSF production" },
+      { label: "C", text: "Intermittent CSF obstruction" },
+      { label: "D", text: "Perilesional cortical edema" },
+      { label: "E", text: "Persistent aqueductal stenosis" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7266",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A man with bladder outlet obstruction has 1.5 L of retained urine drained when a catheter is placed. Immediately afterward he weighs 4.0 kg above his usual postvoid weight. His chart counts the initial drainage in a total catheter output of 6.0 L by the same time the next day. From the first postvoid weight onward, fluid intake exceeds nonurinary losses by 2.0 L. Assuming acute weight change reflects water and 1 kg corresponds to 1 L, what is his estimated fluid balance now relative to his usual postvoid weight?",
+    options: [
+      { label: "A", text: "At baseline" },
+      { label: "B", text: "1.5 L deficit" },
+      { label: "C", text: "1.5 L excess" },
+      { label: "D", text: "2.5 L excess" },
+      { label: "E", text: "4.0 L excess" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7267",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences"],
+    stem: "At a preschool visit the parent of a 3-year-old marks “no” beside a question asking whether the child walks up a flight of stairs using the railing. The family lives in a single-story apartment. On the rare occasions they visit a building with stairs, the parent carries the child while an older sibling holds the door. The child runs easily down the clinic hallway, gets up from the floor unaided and climbs onto a low chair. The parent reports no change in these abilities and cannot recall anyone having watched the child on stairs. In the therapy room the child takes the rail, walks to the top of four steps without physical help and repeats the ascent after a short break. Which interpretation of the parent’s original answer is best supported?",
+    options: [
+      { label: "A", text: "Difficulty generating leg strength against gravity" },
+      { label: "B", text: "Difficulty maintaining balance despite the railing" },
+      { label: "C", text: "Limited opportunity to demonstrate stair climbing" },
+      { label: "D", text: "Loss of a previously acquired skill" },
+      { label: "E", text: "Reliance on an adult for physical assistance" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7268",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A child with a large ventricular septal defect and pulmonary vascular disease undergoes catheterization. Synchronized tracings show that early in systole the left ventricular pressure exceeds the right by 14 mm Hg. Late in the same systole the right ventricular pressure exceeds the left by 9 mm Hg. There is no obstruction within either ventricle. Which sequence of shunt directions is favored by the pressure differences at those two instants?",
+    options: [
+      { label: "A", text: "Left to right at both instants" },
+      { label: "B", text: "Left to right, then right to left" },
+      { label: "C", text: "Right to left at both instants" },
+      { label: "D", text: "Right to left, then left to right" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7269",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 64-kg woman on maintenance hemodialysis has cut back on meat and dairy after several high predialysis phosphorus measurements. She now frequently leaves meals unfinished. Her dietitian prescribes at least 1 g of protein per kilogram per day and wants to minimize absorbable phosphorus while meeting that target. For tomorrow, breakfast, lunch and snacks will provide a total of 40 g of protein. Each dinner below provides similar energy. The phosphorus estimates already account for the ingredients and their expected absorption.\n\nNutrients in one complete dinner\nDinner | Protein (g) | Absorbable phosphorus (mg)\nBean soup | 16 | 55\nCheese sandwich | 22 | 105\nEgg omelet | 25 | 90\nFish casserole | 28 | 145\nTurkey wrap | 31 | 170\n\nWhich dinner best meets the dietitian’s goals?",
+    stemBlocks: [{"type": "paragraph", "text": "A 64-kg woman on maintenance hemodialysis has cut back on meat and dairy after several high predialysis phosphorus measurements. She now frequently leaves meals unfinished. Her dietitian prescribes at least 1 g of protein per kilogram per day and wants to minimize absorbable phosphorus while meeting that target. For tomorrow, breakfast, lunch and snacks will provide a total of 40 g of protein. Each dinner below provides similar energy. The phosphorus estimates already account for the ingredients and their expected absorption."}, {"type": "table", "caption": "Nutrients in one complete dinner", "headers": ["Dinner", "Protein (g)", "Absorbable phosphorus (mg)"], "rows": [["Bean soup", "16", "55"], ["Cheese sandwich", "22", "105"], ["Egg omelet", "25", "90"], ["Fish casserole", "28", "145"], ["Turkey wrap", "31", "170"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which dinner best meets the dietitian’s goals?"}],
+    options: [
+      { label: "A", text: "Bean soup" },
+      { label: "B", text: "Cheese sandwich" },
+      { label: "C", text: "Egg omelet" },
+      { label: "D", text: "Fish casserole" },
+      { label: "E", text: "Turkey wrap" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7270",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A woman returns to the orthopedic clinic after hip replacement. The frontal radiograph is shown. Her surgeon will compare it with the original postoperative study. She has brought one frontal view and no lateral view. The radiologist can compare the heights of the two threaded implants and their positions relative to the joint on this film. Their depth from front to back cannot be assessed from this projection alone. Which bone do their tips project over, and which implant has the more superior tip on this image?",
+    optionHeaders: ["Bone at tips", "Implant with higher tip"],
+    options: [
+      { label: "A", text: "Ilium, More oblique", cells: ["Ilium", "More oblique"] },
+      { label: "B", text: "Ilium, More vertical", cells: ["Ilium", "More vertical"] },
+      { label: "C", text: "Ischium, More oblique", cells: ["Ischium", "More oblique"] },
+      { label: "D", text: "Ischium, More vertical", cells: ["Ischium", "More vertical"] },
+      { label: "E", text: "Pubis, More oblique", cells: ["Pubis", "More oblique"] },
+      { label: "F", text: "Pubis, More vertical", cells: ["Pubis", "More vertical"] }
+    ],
+    answer: "B",
+    media: { src: "img/q7270-hip.jpg", alt: "Frontal hip film with a round metal head under a curved metal shell. Two threaded pieces project from the shell into bone above the socket. The piece slanting up and left ends below the tip of the nearly upright piece beside it." }
+  },
+  {
+    id: "q7271",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 23-year-old man undergoes appendectomy after developing fever and focal right lower quadrant pain. The surgeon sends the intact specimen for pathologic examination. The photograph shows its external surface before sectioning. At the dissection bench, the pathologist records the changes visible on the surface before taking sections for microscopy. The body of the specimen varies in color along its length, so the description must specify the region examined. Which gross finding best accounts for the pattern on the pale portion of the specimen at the upper left, immediately below the yellow fat?",
+    options: [
+      { label: "A", text: "Fibrinous coating" },
+      { label: "B", text: "Focal perforation" },
+      { label: "C", text: "Gelatinous mucin deposits" },
+      { label: "D", text: "Segmental gangrene" },
+      { label: "E", text: "Serosal vascular congestion" }
+    ],
+    answer: "E",
+    media: { src: "img/q7271-specimen.jpg", alt: "A curved tubular specimen has yellow fat along its inner border. On the pale upper-left segment, narrow dark reddish lines divide repeatedly into finer branches across a continuous smooth surface; background tissue is visible between the lines." }
+  },
+  {
+    id: "q7272",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 74-year-old woman suddenly developed left calf and foot pain two hours ago. She has atrial fibrillation and stopped her anticoagulant several weeks ago. Both feet had palpable pulses at an office examination last month. Her left foot is now pale and cooler than the right. A handheld Doppler detects a venous signal at the ankle but no arterial signal. She can still feel light touch at the heel, but pinprick sensation is reduced across the toes and forefoot. She has new weakness of ankle dorsiflexion and toe extension that persists when the examiner supports the painful leg. On the right, strength, sensation and Doppler signals are normal. There is no fixed mottling or muscle rigidity. The vascular surgeon asks for an assessment of limb viability while preparing for revascularization. How should the left limb be classified now?",
+    options: [
+      { label: "A", text: "Immediately threatened" },
+      { label: "B", text: "Irreversibly ischemic" },
+      { label: "C", text: "Marginally threatened" },
+      { label: "D", text: "Viable" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7273",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A fertility laboratory evaluates a urine pregnancy test after recombinant hCG is used to trigger oocyte maturation. The injected hormone can still be detectable during the first 10 days. The laboratory uses stored specimens from oocyte donors who had no embryo transfer and whose nonpregnant status was established independently. Each donor contributes one specimen. Among 120 donors tested during days 6 through 9, 24 test positive. Among 240 donors tested after day 14, 12 test positive. For a patient tested on day 8, which estimate of the test’s specificity for pregnancy is most directly applicable?",
+    options: [
+      { label: "A", text: "12/240" },
+      { label: "B", text: "24/120" },
+      { label: "C", text: "96/120" },
+      { label: "D", text: "324/360" },
+      { label: "E", text: "228/240" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7274",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences", "pharmacology"],
+    stem: "A unit pharmacist reviews a near miss with the nurse who discovered it. At the bedside the package barcode did not match the order, and the nurse stopped before administering anything. Two medications with similar names come in the same size carton. The dispensing cabinet opens one large drawer for either order. Inside, both cartons can be reached from the same uncovered bin. The refill record shows the correct total package count, but the product codes of the individual cartons were never checked. The nurse explains that the bedside scan has caught the same selection error twice this month. Staff on both shifts routinely use the scanner. The team wants to prevent the wrong carton from reaching the nurse at the cabinet. Which recommendation best addresses the failure observed during dispensing?",
+    options: [
+      { text: "Add a second signature after bedside scanning", label: "A" },
+      { text: "Audit bedside overrides at monthly staff meetings", label: "B" },
+      { text: "Display both names in larger print on the drawer", label: "C" },
+      { text: "Require a second reading of the package by the bedside nurse", label: "D" },
+      { text: "Use separate locked pockets with barcode-verified individual refills", label: "E" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7275",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "biochemistry"],
+    stem: "A teenager with pancreatic insufficiency begins treatment for vitamin E deficiency. Immediately before the first supplement, investigators place a durable nontransferring surface tag on a sample of her mature circulating erythrocytes and return them to her. They then give an oral dose containing a distinguishable stable isotope of alpha-tocopherol. There was no isotope in her blood beforehand. Two days later her reticulocyte count has risen, and the investigators want to know whether any supplemented vitamin reached erythrocytes that had already matured before treatment. The laboratory can separate the tagged cells and exclude residual plasma from their washed membrane preparations. Where would detection of the vitamin isotope most directly answer this question?",
+    options: [
+      { text: "In newly released untagged reticulocytes", label: "A" },
+      { text: "In plasma immediately after the oral dose", label: "B" },
+      { text: "In tagged mature erythrocyte membranes", label: "C" },
+      { text: "In the complete unseparated blood sample", label: "D" },
+      { text: "In the stool collected after supplementation", label: "E" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7276",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "An adult undergoes overnight evaluation of growth hormone secretion. The laboratory analyzes specimens every 10 minutes for four hours. Two investigators then use different schedules to choose just two of these stored specimens apiece. They use the same assay results on the same underlying record. Their selected times are shown on the graph. What change in the two-sample mean would result if the laboratory used the specimens selected by B instead of those selected by A?",
+    options: [
+      { text: "Falls by about 2 ng/mL", label: "A" },
+      { text: "Falls by about 8 ng/mL", label: "B" },
+      { text: "Increases by about 2 ng/mL", label: "C" },
+      { text: "Increases by about 8 ng/mL", label: "D" },
+      { text: "Remains similar", label: "E" }
+    ],
+    answer: "B",
+    media: { src: "img/q7276-sampling.svg", alt: "The open circles for investigator A mark concentrations of 10 and 8 ng/mL. The filled squares for investigator B both lie at about 1 ng/mL on the same tracing." }
+  },
+  {
+    id: "q7277",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A postmenopausal woman sees blood on toilet paper after voiding. A clean-catch sample contains erythrocytes. During the evaluation, hysteroscopy shows an endometrial focus bleeding into the uterine cavity. Fresh blood is visible at the cervical os. Urine obtained directly from the bladder by gentle catheterization is also visibly bloody. A second atraumatic catheter sample collected after vaginal bleeding has stopped again contains numerous erythrocytes. Neither catheter insertion produced urethral bleeding, and contrast cystography shows no communication between the bladder and genital tract. Which localization best fits the combined evidence?",
+    options: [
+      { text: "Bleeding from the lower genital tract alone", label: "A" },
+      { text: "Bleeding from the urinary tract alone", label: "B" },
+      { text: "Both uterine and urinary tract bleeding", label: "C" },
+      { text: "Upper urinary tract bleeding from both kidneys alone", label: "D" },
+      { text: "Uterine blood entering the bladder through a fistula", label: "E" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7278",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pharmacology"],
+    stem: "A previously healthy child receives a live attenuated measles-mumps-rubella vaccine and an inactivated hepatitis A vaccine at a well-child visit. Six days later she receives a high dose of intravenous immunoglobulin for Kawasaki disease. The immunoglobulin product contains measles-neutralizing antibody. She has no congenital immunodeficiency and later recovers. Records confirm that both vaccines were stored and administered correctly. The immunization clinic is deciding which of the earlier doses should be repeated after the recommended waiting interval for this immunoglobulin dose. A clinic protocol calls for repeat vaccination when an antibody-containing product is given fewer than 14 days after a relevant live injected vaccine, unless a protective response has been documented. No such testing is available. Which of the earlier doses should the clinic repeat because of the immunoglobulin?",
+    options: [
+      { text: "Both the hepatitis A and measles-mumps-rubella doses", label: "A" },
+      { text: "Neither dose", label: "B" },
+      { text: "Only the hepatitis A dose", label: "C" },
+      { text: "Only the measles-mumps-rubella dose", label: "D" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7279",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "physiology", "pathology"],
+    stem: "A child with leukocyte adhesion deficiency type 1 has mixed donor and recipient neutrophils after transplantation. During a gingival infection, a research team genotypes neutrophils in blood entering the affected region and in newly formed exudate from that region. The incoming proportions are stable throughout collection. Each passing cell has one opportunity to enter the tissue. The exudate contains only cells recruited during the collection, with equal survival and recovery for cells of both origins.\n\nNeutrophil origin by specimen\nSpecimen | Donor | Recipient\nPeripheral blood the previous day | 25% | 75%\nIncoming blood during collection | 30% | 70%\nNew gingival exudate | 75% | 25%\n\nPer neutrophil passing through the inflamed region, approximately how many times as likely is a donor cell as a recipient cell to enter the exudate?",
+    stemBlocks: [{"type": "paragraph", "text": "A child with leukocyte adhesion deficiency type 1 has mixed donor and recipient neutrophils after transplantation. During a gingival infection, a research team genotypes neutrophils in blood entering the affected region and in newly formed exudate from that region. The incoming proportions are stable throughout collection. Each passing cell has one opportunity to enter the tissue. The exudate contains only cells recruited during the collection, with equal survival and recovery for cells of both origins."}, {"type": "table", "caption": "Neutrophil origin by specimen", "headers": ["Specimen", "Donor", "Recipient"], "rows": [["Peripheral blood the previous day", "25%", "75%"], ["Incoming blood during collection", "30%", "70%"], ["New gingival exudate", "75%", "25%"]], "rowHeaders": true}, {"type": "paragraph", "text": "Per neutrophil passing through the inflamed region, approximately how many times as likely is a donor cell as a recipient cell to enter the exudate?"}],
+    options: [
+      { label: "A", text: "0.14 times" },
+      { label: "B", text: "2.5 times" },
+      { label: "C", text: "3 times" },
+      { label: "D", text: "7 times" },
+      { label: "E", text: "9 times" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7280",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "microbiology"],
+    stem: "A man with a painful knee prosthesis is evaluated for infection. At revision, the team obtains a small sample of native synovial fluid. Before any antibiotics are given, a portion is set aside and mixed gently until the cells are uniformly suspended. One aliquot is analyzed directly. A second aliquot from the same fluid is mixed with three times its volume of sterile, cell-free isotonic saline and analyzed immediately on the same instrument. The analyzer detects all suspended cells, and microscopy shows no aggregation or cell lysis. Compared with the undiluted sample, which pattern should be expected in the second sample?",
+    options: [
+      { text: "Lower leukocyte count per microliter and lower neutrophil percentage", label: "A" },
+      { text: "Lower leukocyte count per microliter and similar neutrophil percentage", label: "B" },
+      { text: "Similar leukocyte count per microliter and higher neutrophil percentage", label: "C" },
+      { text: "Similar leukocyte count per microliter and lower neutrophil percentage", label: "D" },
+      { text: "Similar leukocyte count per microliter and similar neutrophil percentage", label: "E" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7281",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "An older adult reports lightheadedness after carbohydrate-rich meals. To study the effect of delivery rate, identical 120-kcal glucose loads are given directly into the duodenum on separate mornings over either 40 or 120 minutes. Both sessions use the same glucose concentration and supply the same total water and sodium. The person remains supine. At 30 minutes the faster infusion produces a greater fall in systolic blood pressure. Gastric emptying was bypassed. Which exposure was greater during the first 30 minutes of the faster session?",
+    options: [
+      { text: "Daily sodium intake", label: "A" },
+      { text: "Glucose delivered to the small bowel per minute", label: "B" },
+      { text: "Glycemic energy in the entire study meal", label: "C" },
+      { text: "Meal sodium concentration", label: "D" },
+      { text: "Rate of gastric emptying", label: "E" },
+      { text: "Total water in the entire study meal", label: "F" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7282",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "Clinical record\n\nA man with falciparum malaria is admitted after returning from a region with ongoing transmission. The laboratory is quantifying asexual parasitemia on the pretreatment blood film. The clinician requests a percentage of erythrocytes rather than the total number of visible parasite forms.\n\nMicroscopy worksheet\n\nThe microscopist examined 1,000 erythrocytes. Twenty cells contained a single ring and ten others contained two rings apiece. A separate group of twenty cells contained only the type of parasite in the photograph. The photograph shows a representative preparation of this third group. No erythrocyte belonged to more than one of these groups. All remaining erythrocytes had no visible parasites. A second microscopist confirms the cell count and verifies that each cell in the third group contained no rings.\n\nWhat percentage of examined erythrocytes should the laboratory report as containing asexual parasites?",
+    stemBlocks: [{"type": "heading", "text": "Clinical record"}, {"type": "paragraph", "text": "A man with falciparum malaria is admitted after returning from a region with ongoing transmission. The laboratory is quantifying asexual parasitemia on the pretreatment blood film. The clinician requests a percentage of erythrocytes rather than the total number of visible parasite forms."}, {"type": "heading", "text": "Microscopy worksheet"}, {"type": "paragraph", "text": "The microscopist examined 1,000 erythrocytes. Twenty cells contained a single ring and ten others contained two rings apiece. A separate group of twenty cells contained only the type of parasite in the photograph. The photograph shows a representative preparation of this third group. No erythrocyte belonged to more than one of these groups. All remaining erythrocytes had no visible parasites. A second microscopist confirms the cell count and verifies that each cell in the third group contained no rings."}, {"type": "paragraph", "text": "What percentage of examined erythrocytes should the laboratory report as containing asexual parasites?"}],
+    options: [
+      { text: "2.0%", label: "A" },
+      { text: "3.0%", label: "B" },
+      { text: "4.0%", label: "C" },
+      { text: "5.0%", label: "D" },
+      { text: "6.0%", label: "E" }
+    ],
+    answer: "B",
+    media: { src: "img/q7282-blood.jpg", alt: "The stained field contains elongated, curved purple structures with darker pigment among many pale round cells." }
+  },
+  {
+    id: "q7283",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A woman with a dense cataract has limited central acuity at baseline. After she develops flashes and a new superior field defect, B-scan ultrasonography identifies a retinal detachment in the inferior fundus. The cataract precludes direct fundus inspection, and a repeat visual acuity measurement remains difficult to interpret. The specialist wants to know whether the detachment has already involved the center of fine vision. Which anatomic relationship must be assessed to answer this question?",
+    options: [
+      { text: "Attachment of the ciliary processes to the lens", label: "A" },
+      { text: "Continuity of the foveal retina with the underlying pigment epithelium", label: "B" },
+      { text: "Continuity of the optic nerve with the chiasm", label: "C" },
+      { text: "Position of the lens relative to the iris", label: "D" },
+      { text: "Separation of the posterior hyaloid from the optic disc", label: "E" },
+      { text: "Thickness of the sclera near the equator", label: "F" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7284",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A man undergoing a fertility evaluation previously had his prostate and seminal vesicles removed for localized cancer. The testes were preserved, and he received no hormonal treatment or radiation. He can still experience orgasm but produces no visible ejaculate. No sperm are detected in urine collected immediately afterward. A testicular aspirate contains mature sperm. Which consequence of his operation explains why sperm can be retrieved despite his dry orgasm?",
+    options: [
+      { label: "A", text: "Failure of Leydig cells to produce testosterone" },
+      { label: "B", text: "Failure of the bladder neck to close during emission" },
+      { label: "C", text: "Interruption of sperm transport with loss of seminal fluid sources" },
+      { label: "D", text: "Loss of germ cells with preservation of ductal continuity" },
+      { label: "E", text: "Obstruction of the urethra distal to the bladder" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7285",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "pathology"],
+    stem: "An older woman recovering from a low-trauma hip fracture has biopsy-confirmed nutritional osteomalacia. She begins vitamin D and calcium replacement. At follow-up her pain and proximal strength are improving. Adherence is confirmed, and there is no new fracture. The laboratory confirms that the elevated alkaline phosphatase is predominantly bone-derived. Her bilirubin, aminotransferases and kidney function remain normal.\n\nFollow-up measurements\nMeasurement | Before treatment | Week 6 | Week 24\n25-hydroxyvitamin D (ng/mL) | 7 | 32 | 37\nCalcium (mg/dL) | 7.8 | 9.0 | 9.2\nBone alkaline phosphatase (upper-limit multiples) | 2.6 | 3.4 | 1.8\n\nWhich interpretation best accounts for the alkaline phosphatase course?",
+    stemBlocks: [{"type": "paragraph", "text": "An older woman recovering from a low-trauma hip fracture has biopsy-confirmed nutritional osteomalacia. She begins vitamin D and calcium replacement. At follow-up her pain and proximal strength are improving. Adherence is confirmed, and there is no new fracture. The laboratory confirms that the elevated alkaline phosphatase is predominantly bone-derived. Her bilirubin, aminotransferases and kidney function remain normal."}, {"type": "table", "caption": "Follow-up measurements", "headers": ["Measurement", "Before treatment", "Week 6", "Week 24"], "rows": [["25-hydroxyvitamin D (ng/mL)", "7", "32", "37"], ["Calcium (mg/dL)", "7.8", "9.0", "9.2"], ["Bone alkaline phosphatase (upper-limit multiples)", "2.6", "3.4", "1.8"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which interpretation best accounts for the alkaline phosphatase course?"}],
+    options: [
+      { label: "A", text: "A bone response that can lag behind correction of the vitamin deficit" },
+      { label: "B", text: "A new biliary obstruction beginning after replacement" },
+      { label: "C", text: "A progressive loss of all osteoblast activity" },
+      { label: "D", text: "An inability to raise circulating 25-hydroxyvitamin D" },
+      { label: "E", text: "Complete skeletal recovery before the week-six visit" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7286",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A woman with low-grade gastric MALT lymphoma undergoes successful eradication of Helicobacter pylori. Follow-up endoscopies show healing, and serial biopsies from the prior lesion and surrounding stomach show no histologic evidence of lymphoma. She has no symptoms or lymphadenopathy. A sensitive assay on one follow-up biopsy still detects the same rearranged immunoglobulin sequence that marked the original B-cell clone. What can be concluded from the molecular result alone?",
+    options: [
+      { label: "A", text: "A gastric adenocarcinoma has replaced the original lymphoma" },
+      { label: "B", text: "A population bearing the original clonal marker remains detectable" },
+      { label: "C", text: "Antibiotic-resistant H. pylori remains in the sampled mucosa" },
+      { label: "D", text: "Histologic relapse has already occurred" },
+      { label: "E", text: "Transformation to an aggressive lymphoma has occurred" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7287",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A woman near term undergoes brief radial arterial monitoring while supine and after turning onto her left side. Heart rate and arterial compliance are stable. The tracing in each position is shown. For this comparison, assume pulse pressure equals stroke volume divided by arterial compliance. Relative to the supine position, by approximately what percentage does estimated stroke volume increase after she turns?",
+    options: [
+      { label: "A", text: "15%" },
+      { label: "B", text: "25%" },
+      { label: "C", text: "33%" },
+      { label: "D", text: "50%" },
+      { label: "E", text: "75%" }
+    ],
+    answer: "D",
+    media: { src: "img/q7287-pressure.svg", alt: "The supine trace rises from 75 to 105 mm Hg. The left lateral trace rises from 75 to 120 mm Hg on the same scale." }
+  },
+  {
+    id: "q7288",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A patient in intensive care after abdominal trauma receives crystalloid resuscitation. The team follows bladder pressure because bowel edema can increase intra-abdominal pressure. At 8 AM the reading is 14 mm Hg with the patient supine. At noon the monitor shows 21 mm Hg with the head of the bed elevated 45 degrees. The same transducer, small bladder instillation and end-expiratory timing were used. Urine output, ventilator pressures and abdominal examination have not changed. Which step would best determine whether intra-abdominal pressure truly increased over the interval?",
+    options: [
+      { label: "A", text: "Average the two previously measured pressures" },
+      { label: "B", text: "Compare the noon pressure with central venous pressure" },
+      { label: "C", text: "Obtain another measurement in the original supine position" },
+      { label: "D", text: "Repeat the noon measurement during a sustained inspiration" },
+      { label: "E", text: "Use a larger volume of saline for the next bladder measurement" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7289",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "immunology"],
+    stem: "A hospitalized patient has fever, erythroderma, shock and multisystem illness from a localized Staphylococcus aureus wound infection. The team begins treatment for toxic shock syndrome and reports the case to public health. The acute findings meet all surveillance requirements except the later cutaneous feature. At discharge on day five, the erythema has faded. A public health nurse asks when to examine her palms and soles for the characteristic subsequent desquamation. Which interval after the onset of the original rash is most appropriate?",
+    options: [
+      { label: "A", text: "0–12 hours" },
+      { label: "B", text: "1–2 days" },
+      { label: "C", text: "3–4 days" },
+      { label: "D", text: "7–14 days" },
+      { label: "E", text: "6–8 weeks" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7290",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A patient with urinary retention has a catheter placed at noon. The first 700 mL drains immediately from the distended bladder. The team then plans a two-hour creatinine clearance collection. Instead of discarding the initial drainage, a trainee includes it in the noon-to-2 PM container. All urine that actually entered the bladder during the next two hours is collected. The laboratory measures the mixed urine concentration and total volume accurately, and plasma creatinine is stable. What is the effect of this error on the calculated clearance?",
+    options: [
+      { label: "A", text: "Decreased because residual urine dilutes the plasma creatinine" },
+      { label: "B", text: "Decreased because the collection omits newly produced urine" },
+      { label: "C", text: "Increased because the numerator includes creatinine excreted before noon" },
+      { label: "D", text: "Unchanged because mixing preserves the urine creatinine concentration" },
+      { label: "E", text: "Unchanged because the plasma creatinine is stable" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7291",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A runner recovering from a tibial stress injury plans to replace the whey in a nutrition drink with the same mass of unfortified collagen peptides. Her dietitian notes that this preserves the labeled grams of protein but changes the amino acid profile. The particular whey preparation contains all indispensable amino acids. The collagen preparation contains abundant glycine and proline but none of one indispensable amino acid. If this drink became her only source of protein, which amino acid would be missing altogether?",
+    options: [
+      { label: "A", text: "Histidine" },
+      { label: "B", text: "Isoleucine" },
+      { label: "C", text: "Leucine" },
+      { label: "D", text: "Lysine" },
+      { label: "E", text: "Tryptophan" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7292",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A patient with invasive intestinal amebiasis undergoes bowel resection. The photograph shows part of the opened surgical specimen, with the mucosal surface facing the camera. A pathologist asks which additional feature can be documented from the large lesion on the right. Which finding is visible?",
+    options: [
+      { label: "A", text: "A blind-ending tract confined to the submucosa" },
+      { label: "B", text: "A circumferential stricture narrowing an intact lumen" },
+      { label: "C", text: "A contained abscess with a complete tissue wall" },
+      { label: "D", text: "A full-thickness defect communicating with the exterior" },
+      { label: "E", text: "An intact wall beneath a shallow mucosal erosion" }
+    ],
+    answer: "D",
+    media: { src: "img/q7292-bowel.jpg", alt: "The uneven reddish mucosa surrounds a broad irregular gap on the right. The green surface behind the specimen is visible within that gap." }
+  },
+  {
+    id: "q7293",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences"],
+    stem: "A woman with bipolar I disorder recalls that a voice accused her of being dangerous during her last manic episode. For six months she has slept normally and has had no depression, elevated mood or functional decline. Occasionally the exact words return to mind when she walks past the hospital. She says, “I remember how it sounded then. Right now the words are just in my thoughts. I’m not hearing anyone speaking.” She has no current belief that someone is accusing her and reports no external sound to misinterpret. How should the experience she describes today be documented?",
+    options: [
+      { label: "A", text: "A current auditory hallucination" },
+      { label: "B", text: "A current persecutory delusion" },
+      { label: "C", text: "An auditory illusion" },
+      { label: "D", text: "An involuntary recollection of a past hallucination" },
+      { label: "E", text: "Thought broadcasting" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7294",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 47-year-old man leaks a few drops when he pulls up his trousers after urinating. He has a strong stream and no urgency, nocturnal leakage, dysuria or incontinence during exercise. Bladder ultrasound immediately after voiding shows 8 mL of urine. On a second observed void he gently presses the midline perineum just behind the scrotum and sweeps forward once. Several drops emerge at the meatus, and his clothing stays dry afterward. Examination shows no palpable mass or evidence of previous surgery. Where was the fluid displaced by this maneuver most likely held?",
+    options: [
+      { label: "A", text: "Bladder diverticulum" },
+      { label: "B", text: "Bulbar urethra" },
+      { label: "C", text: "Distal ureter" },
+      { label: "D", text: "Prostatic utricle" },
+      { label: "E", text: "Renal pelvis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7295",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 29-year-old woman with iron deficiency is developing a meat-free menu with her dietitian. Their goal is to retain the average amount of iron absorbed from her previous menu while keeping total iron intake at 12 mg per day. Separate measurements on the previous menu gave the values shown. All 12 mg in the new menu will be nonheme iron. No estimate of its absorption is available yet.\n\nPrevious menu\nIron source | Daily intake | Fraction absorbed\nHeme | 3 mg | 30%\nNonheme | 9 mg | 10%\n\nWhat minimum percentage of the iron in the new menu must she absorb to meet their goal?",
+    stemBlocks: [{"type": "paragraph", "text": "A 29-year-old woman with iron deficiency is developing a meat-free menu with her dietitian. Their goal is to retain the average amount of iron absorbed from her previous menu while keeping total iron intake at 12 mg per day. Separate measurements on the previous menu gave the values shown. All 12 mg in the new menu will be nonheme iron. No estimate of its absorption is available yet."}, {"type": "table", "caption": "Previous menu", "headers": ["Iron source", "Daily intake", "Fraction absorbed"], "rows": [["Heme", "3 mg", "30%"], ["Nonheme", "9 mg", "10%"]], "rowHeaders": true}, {"type": "paragraph", "text": "What minimum percentage of the iron in the new menu must she absorb to meet their goal?"}],
+    options: [
+      { label: "A", text: "7.5%" },
+      { label: "B", text: "10%" },
+      { label: "C", text: "15%" },
+      { label: "D", text: "20%" },
+      { label: "E", text: "30%" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7296",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 72-year-old man with complete heart block has a dual-chamber pacemaker. His underlying ventricular escape rhythm is 28/min. During a device check, each atrial pacing pulse causes atrial capture. Immediately afterward, the ventricular channel sometimes registers a brief signal at a fixed interval from the atrial pulse. No corresponding QRS appears on the surface ECG, and the device ordinarily waits considerably longer before delivering its scheduled ventricular pulse. A protective feature instead delivers a ventricular stimulus at a short, fixed delay after the atrial pulse. This stimulus consistently produces a QRS. What potentially harmful event is this feature designed to prevent?",
+    options: [
+      { label: "A", text: "A ventricular pacing pulse being withheld after detection of an atrial pacing artifact" },
+      { label: "B", text: "An atrial pacing stimulus being delivered during an intrinsic atrial depolarization" },
+      { label: "C", text: "Excessive ventricular pacing caused by tracking a rapid intrinsic atrial rhythm" },
+      { label: "D", text: "Failure of ventricular capture because of an increased stimulation threshold" },
+      { label: "E", text: "Retrograde conduction initiating a sustained pacemaker-mediated tachycardia" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7297",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 24-year-old woman with type 1 diabetes begins intensive insulin therapy after several years with glycated hemoglobin above 11%. Retinal photographs at entry show mild nonproliferative retinopathy without macular edema. Four months later her glycated hemoglobin is 7.3%. She has taken no additional medications, is not pregnant, and has normal blood pressure and kidney function. Repeat photographs show more intraretinal hemorrhages and several new cotton-wool spots. Her ophthalmologist confirms the changes by comparing the original photographs and schedules closer follow-up. She asks what these changes mean for her prospects over the next several years. Compared with conventional therapy, which pattern of retinopathy risk has been observed in similar patients receiving intensive insulin therapy?",
+    optionHeaders: ["Worsening in the first year", "Progression over several years"],
+    options: [
+      { label: "A", text: "Higher, Higher", cells: ["Higher", "Higher"] },
+      { label: "B", text: "Higher, Lower", cells: ["Higher", "Lower"] },
+      { label: "C", text: "Lower, Higher", cells: ["Lower", "Higher"] },
+      { label: "D", text: "Lower, Lower", cells: ["Lower", "Lower"] }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7298",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "pathology"],
+    stem: "A 36-year-old woman mentions that the shape of several fingernails has changed gradually over the past year. She works in a commercial kitchen and often has her hands in water. She has no finger pain, dyspnea or joint symptoms. The photograph shows her hands during examination. Which additional bedside observation would corroborate the nail abnormality shown?",
+    options: [
+      { label: "A", text: "A bead rests centrally on the level nail" },
+      { label: "B", text: "A fine probe passes beneath a detached distal nail plate" },
+      { label: "C", text: "The window disappears when opposing nails are placed together" },
+      { label: "D", text: "White transverse bands disappear with pressure on the nail plate" }
+    ],
+    answer: "A",
+    media: { src: "img/q7298-nails.jpg", alt: "Both hands are shown with the fingers bent. Several nail plates dip toward the center, with the free and side edges turning upward around the depression." }
+  },
+  {
+    id: "q7299",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 31-year-old man who has been doing well on buprenorphine has his last dose today. His usual pharmacy is across the street. At the end of the visit he tells his clinician, “Please don’t send it there. Last month someone at the counter said something about people like me in front of everyone. I almost walked out without my medicine.” He can make one stop on his way to work today. He does not want the clinician to contact the usual pharmacy about the incident. He wants to continue the same treatment and has no new symptoms. Which response best addresses his concern?",
+    options: [
+      { label: "A", text: "“I’m glad you told me. Could the clinic pharmacist give you a list of other places to try after your shift?”" },
+      { label: "B", text: "“I’m glad you told me. May I speak privately with the manager there to arrange a different person for your pickup today?”" },
+      { label: "C", text: "“That sounds hurtful. If you tell me where you’re headed, I’ll send it to the closest pharmacy on your route.”" },
+      { label: "D", text: "“That sounds hurtful. Which pharmacy on your route would you prefer? We can call together before you leave.”" },
+      { label: "E", text: "“You deserve privacy. Would you like me to ask the pharmacy across the street to have your medicine delivered this afternoon?”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7300",
+    system: "human-development",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology"],
+    stem: "An 18-month-old child frequently reaches with the right arm and keeps the left elbow flexed during play. When the child is relaxed, the examiner can slowly extend either elbow to the same endpoint without discomfort. A rapid passive stretch of the left elbow produces a reproducible catch midway through extension, followed by partial release. The right elbow moves smoothly at both speeds. Which mechanism best explains the limitation on the left?",
+    options: [
+      { label: "A", text: "Enhanced stretch reflex" },
+      { label: "B", text: "Fixed capsular shortening" },
+      { label: "C", text: "Shortened flexor tendon" },
+      { label: "D", text: "Weakness of the elbow extensors alone" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7301",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology"],
+    stem: "A 17-year-old is hospitalized with confirmed meningococcal meningitis. Occupational health reviews contacts before effective antibiotics were started. A vaccinated respiratory therapist received a splash of the patient’s oral secretions in an unprotected eye during urgent airway care. Another clinician wore the recommended protective equipment throughout the procedure without any breach. A food-service worker left a tray at the door. The patient’s roommate shared the same bedroom throughout the week before admission. A classmate sat several seats away during one lecture and had no other contact. Which pair should receive prompt antimicrobial postexposure prophylaxis?",
+    options: [
+      { label: "A", text: "Classmate and food-service worker" },
+      { label: "B", text: "Protected clinician and classmate" },
+      { label: "C", text: "Protected clinician and roommate" },
+      { label: "D", text: "Respiratory therapist and food-service worker" },
+      { label: "E", text: "Respiratory therapist and roommate" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7302",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "In a trial, the reported risk of a first recurrence is 23% by the end of one year in the usual-care group and 36% by the end of two years in the intervention group. Both groups entered follow-up without recurrence. The investigators want to communicate the absolute difference in risk at one year. For this calculation, assume the intervention group has a constant recurrence hazard over both years and no competing events or losses to follow-up. Compared with usual care, what is the one-year recurrence risk with the intervention?",
+    options: [
+      { label: "A", text: "3 percentage points lower" },
+      { label: "B", text: "5 percentage points lower" },
+      { label: "C", text: "7 percentage points higher" },
+      { label: "D", text: "13 percentage points higher" },
+      { label: "E", text: "17 percentage points lower" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7303",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 22-year-old woman develops a symmetric eruption eight days after a familiar cluster of blisters at the lip healed. Individual spots have stayed in place for four days. She has taken no new medications, feels well, and has no mucosal erosions or skin detachment. The photograph shows her hands at the dermatology visit. The clinician wants a routine histologic section through one of the visibly involved sites to clarify the process. Which photographed site would be representative, and which change would be expected there?",
+    optionHeaders: ["Site to sample", "Microscopic change"],
+    options: [
+      { label: "A", text: "Distal dorsal index finger near the nail, Basal injury with apoptotic keratinocytes", cells: ["Distal dorsal index finger near the nail", "Basal injury with apoptotic keratinocytes"] },
+      { label: "B", text: "Distal dorsal index finger near the nail, Subcorneal acantholysis", cells: ["Distal dorsal index finger near the nail", "Subcorneal acantholysis"] },
+      { label: "C", text: "Dorsal wrist, Basal injury with apoptotic keratinocytes", cells: ["Dorsal wrist", "Basal injury with apoptotic keratinocytes"] },
+      { label: "D", text: "Dorsal wrist, Dense dermal neutrophilic abscess", cells: ["Dorsal wrist", "Dense dermal neutrophilic abscess"] },
+      { label: "E", text: "Dorsal wrist, Subcorneal acantholysis", cells: ["Dorsal wrist", "Subcorneal acantholysis"] }
+    ],
+    answer: "C",
+    media: { src: "img/q7303-skin.jpg", alt: "Both hands lie palm down. Numerous raised red spots crowd the backs of the wrists and extend across the proximal backs of the hands. The distal skin next to the index fingernails looks smooth and has the surrounding skin color." }
   }
 ];
