@@ -10,6 +10,7 @@ import { cellWord, clock, filterQuestions, offeredFilters, reviewHref, viewOf,
 import { EXAM_LINKS } from '@/lib/exam/launch-link';
 import { percentOf } from '@/lib/exam/report-core';
 import { LABELS } from '@/lib/exam/report-labels';
+import { MissedReviewWriter } from './MissedReviewWriter';
 import { ReviewKeys } from './ReviewKeys';
 import { reviewParagraph, reviewText } from './ReviewHighlights';
 import type { StudyHighlight } from '@/lib/exam/study-reasoning';
@@ -265,8 +266,8 @@ function AnswerMatrix({ matrix, chosen, answer, target, highlights }: {
   );
 }
 
-function Question({ q, of, progress, next, nextLabel }: {
-  q: BlockQuestion; of: number; progress: string | null; next: string | null; nextLabel: string;
+function Question({ q, of, progress, next, nextLabel, finishMissed }: {
+  q: BlockQuestion; of: number; progress: string | null; next: string | null; nextLabel: string; finishMissed: boolean;
 }) {
   // The bank's own names for what the question is about. A key the names do
   // not know is not printed.
@@ -291,7 +292,7 @@ function Question({ q, of, progress, next, nextLabel }: {
         </div>
         {teaching && (next
           ? <a href={next} className={`inline-flex min-h-8 items-center text-sm ${link}`}>{nextLabel}<span aria-hidden="true" className="ml-1">→</span></a>
-          : <Link href="/dashboard" className={`inline-flex min-h-8 items-center text-sm ${link}`}>Finish this review</Link>)}
+          : <Link href="/dashboard" data-finish-missed={finishMissed || undefined} className={`inline-flex min-h-8 items-center text-sm ${link}`}>Finish this review</Link>)}
       </div>
       {teaching && rationale && (
         <section aria-label="Answer reasoning" id="review-reasoning" tabIndex={-1} className="mt-4 grid min-w-0 scroll-mt-5 rounded-md border border-rule text-ink md:grid-cols-2">
@@ -461,6 +462,33 @@ export function BlockReviewReader({ id, review, initialShow, initialQuestion, in
   const q = search ? search.get('q') : initialQuestion;
   const summary = (search ? search.get('view') : initialScreen) === 'summary';
   const view = viewOf(review, show, q);
+  const [writer] = useState(() => new MissedReviewWriter(id, review.missedReview ?? null));
+  const [saveError, setSaveError] = useState<'place' | 'finish' | 'placeConflict' | 'finishConflict' | null>(null);
+  const leaving = useRef(false);
+  const missedQuestion = !summary && view.filter === 'wrong' ? view.current?.number : undefined;
+
+  // Start the keepalive request before paint. Mouse, keyboard, shared URLs
+  // and browser history all arrive through this same resolved question.
+  useLayoutEffect(() => {
+    setSaveError(null);
+    if (!missedQuestion) return;
+    let active = true;
+    writer.move(missedQuestion).then(outcome => {
+      if (active && outcome === 'conflict' && !leaving.current) setSaveError('placeConflict');
+    }).catch(() => { if (active && !leaving.current) setSaveError('place'); });
+    return () => { active = false; };
+  }, [writer, missedQuestion]);
+
+  useEffect(() => {
+    const retry = () => { void writer.flush().catch(() => {}); };
+    window.addEventListener('pagehide', retry);
+    window.addEventListener('online', retry);
+    return () => {
+      window.removeEventListener('pagehide', retry);
+      window.removeEventListener('online', retry);
+    };
+  }, [writer]);
+
   const percent = percentOf(review.correct, review.given);
   const previous = view.previous ? toQuestion(id, view.filter, view.previous.number) : null;
   const next = view.next ? toQuestion(id, view.filter, view.next.number) : null;
@@ -511,10 +539,54 @@ export function BlockReviewReader({ id, review, initialShow, initialQuestion, in
     if (anchor.href !== location.href) window.history.pushState(null, '', anchor.href);
   }
 
-  if (summary) return <div onClick={followQuestion}><BlockSummary id={id} review={review} /></div>;
+  async function leaveReview(finish: boolean) {
+    if (leaving.current) return;
+    leaving.current = true;
+    try {
+      const outcome = finish && missedQuestion ? await writer.move(missedQuestion, true) : await writer.flush();
+      if (finish && outcome === 'conflict') { setSaveError('finishConflict'); return; }
+      // The previous dashboard may already be in the client router cache.
+      // After a write, request a fresh dashboard with the acknowledged position.
+      window.location.assign('/dashboard');
+    } catch {
+      setSaveError(finish ? 'finish' : 'place');
+    } finally {
+      leaving.current = false;
+    }
+  }
+
+  function followDashboard(event: MouseEvent<HTMLElement>) {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    const anchor = event.target instanceof Element ? event.target.closest('a[href]') : null;
+    if (!(anchor instanceof HTMLAnchorElement) || anchor.origin !== location.origin || anchor.pathname !== '/dashboard' ||
+        anchor.target || anchor.hasAttribute('download') || anchor.hasAttribute('data-leave-unsaved')) return;
+    const finish = !!missedQuestion && anchor.hasAttribute('data-finish-missed');
+    if (!finish && !writer.wrote) return;
+    event.preventDefault();
+    void leaveReview(finish);
+  }
+
+  const problem = saveError && (
+    <div role="alert" className="mb-3 rounded-md border border-rule px-4 py-3 text-sm text-ink">
+      <p>{saveError === 'finishConflict' || saveError === 'placeConflict' ? 'A newer review place was saved in another tab.' : saveError === 'finish'
+        ? 'Your review could not be marked finished.' : 'Your review place could not be saved.'}</p>
+      <div className="mt-1 flex flex-wrap gap-x-4">
+        <button type="button" className={link} onClick={() => {
+          if (saveError === 'finish' || saveError === 'finishConflict') void leaveReview(true);
+          else if (missedQuestion) void writer.move(missedQuestion).then(result => {
+            setSaveError(result === 'conflict' ? 'placeConflict' : null);
+          }).catch(() => setSaveError('place'));
+          else void writer.flush().then(() => setSaveError(null)).catch(() => setSaveError('place'));
+        }}>{saveError === 'placeConflict' ? 'Save this place' : 'Try again'}</button>
+        <a href="/dashboard" data-leave-unsaved className={link}>Return to dashboard</a>
+      </div>
+    </div>
+  );
+
+  if (summary) return <div onClickCapture={followDashboard} onClick={followQuestion}>{problem}<BlockSummary id={id} review={review} /></div>;
 
   return (
-    <div className="min-h-dvh">
+    <div className="min-h-dvh" onClickCapture={followDashboard}>
       <BlockHeader />
       <main onClick={followQuestion} className="mx-auto max-w-5xl px-5 py-5 sm:px-8 sm:py-10">
         <a href={`${reviewHref(id, 'all', null)}?view=summary`} className={link}>Block summary</a>
@@ -564,13 +636,14 @@ export function BlockReviewReader({ id, review, initialShow, initialQuestion, in
             )
             : (
               <div className="min-w-0">
-                <Question key={view.current.number} q={view.current} of={review.questions.length} progress={progress}
+                {problem}
+                <Question key={view.current.number} finishMissed={view.filter === 'wrong'} q={view.current} of={review.questions.length} progress={progress}
                   next={next} nextLabel={view.filter === 'wrong' ? 'Next miss' : view.filter === 'marked' ? 'Next marked' : 'Next question'} />
                 <nav aria-label="Previous and next question" className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-rule pt-4">
                   {previous && <a href={previous} className={`inline-flex min-h-11 items-center ${link}`}>{setName ? `Previous ${setName.toLowerCase()} question` : `Previous: question ${view.previous!.number}`}</a>}
                   {next
                     ? <a href={next} className={`ml-auto ${primary}`}>{setName ? `Next ${setName.toLowerCase()} question` : `Next: question ${view.next!.number}`}</a>
-                    : <Link href="/dashboard" className={`ml-auto ${primary}`}>Finish review</Link>}
+                    : <Link href="/dashboard" data-finish-missed={view.filter === 'wrong' || undefined} className={`ml-auto ${primary}`}>Finish review</Link>}
                 </nav>
                 {(previous || next) && <p className="mt-4 hidden text-sm text-muted sm:block">The left and right arrow keys move between questions.</p>}
               </div>

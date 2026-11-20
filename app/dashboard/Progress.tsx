@@ -24,24 +24,41 @@ const rowLink = 'whitespace-nowrap font-semibold text-chrome underline-offset-4 
 
 type Running = Extract<DayListRow, { kind: 'running' }>;
 
-function LastStudyBlock({ block, marked }: { block: RecentBlock; marked: number }) {
+function StudyReviewRow({ block, marked, earlier = false, hasEarlierResume = false }: {
+  block: RecentBlock; marked: number; earlier?: boolean; hasEarlierResume?: boolean;
+}) {
   const missed = block.given - block.correct;
+  const saved = missed ? block.review : undefined;
   const filter = missed > 0 ? 'wrong' : marked > 0 ? 'marked' : 'all';
   const count = missed || marked;
-  const label = count > 0
+  let label = count > 0
     ? `Review ${count} ${missed ? 'missed' : 'marked'} question${count === 1 ? '' : 's'}`
     : 'Review block';
-  const href = reviewHref(block.id, filter, null) + (block.given ? '#question' : '?view=summary');
+  if (saved?.finished) label = 'Review misses again';
+  else if (saved) label = hasEarlierResume ? 'Review last block' : 'Resume missed review';
+  const question = saved && !saved.finished ? saved.question : null;
+  const href = reviewHref(block.id, filter, question) + (block.given ? '#question' : '?view=summary');
+  const headingId = earlier ? 'earlier-study-block' : 'last-study-block';
 
   return (
-    <section aria-labelledby="last-study-block" className="mt-6 grid max-w-[40rem] gap-x-6 gap-y-2 rounded-md border border-rule bg-mist px-4 py-3 sm:grid-cols-[1fr_auto] sm:items-center">
+    <section aria-labelledby={headingId} className="grid gap-x-6 gap-y-2 px-4 py-3 sm:grid-cols-[1fr_auto] sm:items-center">
       <div>
-        <h2 id="last-study-block" className="text-sm font-medium text-muted">Last study block</h2>
+        <h2 id={headingId} className="text-sm font-medium text-muted">
+          {earlier ? <>Earlier study block · <LocalTime iso={block.endedAt} kind="date" /></> : 'Last study block'}
+        </h2>
         <p className="mt-0.5 text-lg font-semibold tabular-nums text-ink">
           {block.given ? `${block.correct} of ${block.given} correct` : 'No questions scored'}
         </p>
+        {saved && (
+          <p id={`${headingId}-position`} className="mt-0.5 text-sm leading-snug text-muted">
+            {saved.finished
+              ? `Review finished · ${missed} missed question${missed === 1 ? '' : 's'}`
+              : `Missed question ${saved.position} of ${missed}`}
+          </p>
+        )}
       </div>
-      <a href={href} className="inline-flex min-h-11 items-center justify-center justify-self-start rounded-md border border-rule bg-white px-4 text-sm font-semibold text-chrome hover:border-chrome">
+      <a href={href} aria-describedby={saved ? `${headingId}-position` : undefined}
+        className="inline-flex min-h-11 items-center justify-center justify-self-start rounded-md border border-rule bg-white px-4 text-sm font-semibold text-chrome hover:border-chrome">
         {label}
       </a>
     </section>
@@ -56,12 +73,13 @@ function LastStudyBlock({ block, marked }: { block: RecentBlock; marked: number 
 // The buttons use native links: /exam is the exam shell, served by a route
 // handler, and not a page the router can move to. As a router link it was
 // fetched ahead of time on every visit here, and that request never finished.
-export function Today({ running, open, started, latest, latestMarked }: {
+export function Today({ running, open, started, latest, latestMarked, earlierReview }: {
   running: Running | null;
   open: OpenBlock | null;
   started: boolean | null;
   latest: RecentBlock | null;
   latestMarked: number;
+  earlierReview?: RecentBlock | null;
 }) {
   const heading = 'font-display text-[2.5rem] font-medium leading-[1.08] tracking-[-0.015em] text-ink sm:text-5xl';
   const lead = 'mt-4 max-w-[56ch] text-lg leading-relaxed text-muted';
@@ -82,7 +100,13 @@ export function Today({ running, open, started, latest, latestMarked }: {
       </>
     );
   }
-  const review = latest && <LastStudyBlock block={latest} marked={latestMarked} />;
+  const review = latest && (
+    <div className="mt-6 max-w-[40rem] divide-y divide-rule rounded-md border border-rule bg-mist">
+      {earlierReview && <StudyReviewRow block={earlierReview} marked={0} earlier />}
+      <StudyReviewRow block={latest} marked={latestMarked}
+        hasEarlierResume={!!earlierReview?.review && !earlierReview.review.finished} />
+    </div>
+  );
   if (open) {
     return (
       <>

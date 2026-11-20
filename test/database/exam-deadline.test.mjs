@@ -338,3 +338,75 @@ test('Study notes and highlights belong to their block and survive grading and r
   assert.deepEqual(JSON.parse(lines[9]), { note: 'final thought', revision, highlights });
   assert.deepEqual(lines.slice(10), ['B:true', 'f|f', '0', '0']);
 });
+
+test('only the owner can bookmark a genuine miss of a completed Study block', { skip }, () => {
+  const study = '00000000-0000-4000-8000-000000000004';
+  const other = '00000000-0000-4000-8000-000000000005';
+  const save = (target, who, q, finished = false, version = 0) =>
+    `select save_missed_review_position('${target}', '${who}', ${q}, ${finished}, ${version}, '2026-11-13');`;
+  const privilege = 'save_missed_review_position(uuid,uuid,integer,boolean,bigint,timestamptz,uuid,bigint)';
+  const lines = sql(`begin; ${fixture}
+    update blocks set status='ended' where id='${block}'; ${save(block, owner, 2)}
+    delete from exam_sessions where id='${session}';
+    insert into blocks(id,user_id,size,seconds,item_ids,started_at)
+      values ('${study}','${owner}',10,900,'{q1,q2}','2026-11-20');
+    ${save(study, owner, 2)}
+    update blocks set status='ended' where id='${study}';
+    ${save(study, other, 2)} ${save(study, owner, 11)}
+    insert into responses(block_id,item_id,chosen,study_check)
+      values('${study}','q1','B','{"feedback":{"answer":"B"}}');
+    ${save(study, owner, 1)}
+    ${save(study, owner, 2)} ${save(study, owner, 2)} ${save(study, owner, 2, true, 1)}
+    select chosen || ':' || (study_check #>> '{feedback,answer}') from responses where block_id='${study}';
+    select count(*) from responses where block_id='${study}';
+    update blocks set started_at='2026-10-10' where id='${study}'; ${save(study, owner, 2)}
+    select has_function_privilege('anon','${privilege}','EXECUTE'),has_function_privilege('authenticated','${privilege}','EXECUTE'),
+           has_function_privilege('service_role','${privilege}','EXECUTE');
+    grant select on blocks to authenticated; set local role authenticated;
+    select count(*) from blocks where missed_review is not null; reset role;
+    delete from auth.users where id='${owner}'; select count(*) from blocks where id='${study}';
+    rollback;`).split('\n');
+  const results = lines.slice(0, 8).map(line => JSON.parse(line));
+  assert.deepEqual(results.slice(0, 5).map(r => r.status), ['missing', 'missing', 'missing', 'invalid', 'invalid']);
+  assert.equal(results[5].state.question, 2, 'absent response is a miss');
+  assert.equal(results[5].state.finished, false);
+  assert.equal(results[5].state.version, 1);
+  assert.ok(Number.isFinite(Date.parse(results[5].state.updatedAt)));
+  assert.deepEqual(results[6], results[5], 'a retry does not change version or recency');
+  assert.equal(results[7].state.finished, true);
+  assert.equal(results[7].state.version, 2);
+  assert.deepEqual(lines.slice(8, 10), ['B:B', '1'], 'grading and responses remain intact');
+  assert.equal(JSON.parse(lines[10]).status, 'missing');
+  assert.deepEqual(lines.slice(11), ['f|f|t', '0', '0']);
+});
+
+test('an in-flight earlier request cannot rewind a review, finish, or new pass', { skip }, () => {
+  const study = '00000000-0000-4000-8000-000000000004';
+  const writer = '00000000-0000-4000-8000-000000000006';
+  const secondWriter = '00000000-0000-4000-8000-000000000007';
+  const save = (q, finished, version, who, sequence) =>
+    `select save_missed_review_position('${study}','${owner}',${q},${finished},${version},'2026-11-13','${who}',${sequence});`;
+  const lines = sql(`begin; ${fixture}
+    insert into blocks(id,user_id,size,seconds,item_ids,started_at,status)
+      values ('${study}','${owner}',10,900,'{q1,q2}','2026-11-20','ended');
+    ${save(2, false, 0, writer, 2)}
+    ${save(1, false, 0, writer, 1)}
+    ${save(2, false, 0, writer, 2)}
+    ${save(2, true, 0, writer, 3)}
+    ${save(1, false, 0, secondWriter, 1)}
+    ${save(1, false, 2, secondWriter, 1)}
+    ${save(2, true, 2, writer, 4)}
+    ${save(2, false, 3, secondWriter, 3)}
+    ${save(1, false, 3, secondWriter, 2)}
+    select missed_review from blocks where id='${study}'; rollback;`).split('\n').map(line => JSON.parse(line));
+  assert.deepEqual(lines.slice(0, 9).map(r => r.status),
+    ['saved', 'conflict', 'saved', 'saved', 'conflict', 'saved', 'conflict', 'saved', 'conflict']);
+  assert.deepEqual(lines[0].state, lines[1].state);
+  assert.deepEqual(lines[0].state, lines[2].state);
+  assert.equal(lines[3].state.finished, true);
+  assert.deepEqual(lines[3].state, lines[4].state, 'stale tab cannot reset explicit finish');
+  assert.deepEqual(lines[5].state, lines[6].state, 'late previous tab cannot finish the new pass');
+  assert.equal(lines[9].question, 2);
+  assert.equal(lines[9].finished, false);
+  assert.equal(lines[9].version, 4);
+});

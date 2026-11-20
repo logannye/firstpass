@@ -101,6 +101,35 @@ test('the latest completed block opens at its first missed question beside eithe
   assert.ok(links({ latest: { ...latest, correct: 9 } }).some(([label]) => label === 'Review 1 missed question'));
 });
 
+test('an interrupted review names the filtered position and opens the original question in one link', () => {
+  const saved = { ...latest, review: { question: 6, position: 2, finished: false, updatedAt: latest.endedAt } };
+  for (const open of [null, { size: 10, answered: 4, startedAt: latest.endedAt }]) {
+    const props = { latest: saved, open };
+    assert.match(render(props), /7 of 10 correct/);
+    assert.match(render(props), /Missed question 2 of 3/);
+    assert.ok(links(props).some(([label, href]) => label === 'Resume missed review' && href === '/dashboard/blocks/b1?show=wrong&q=6#question'));
+  }
+});
+
+test('a finished review keeps its score and miss count and starts another pass on the first miss', () => {
+  const props = { latest: { ...latest, review: { question: 9, position: 3, finished: true, updatedAt: latest.endedAt } } };
+  assert.match(render(props), /7 of 10 correct/);
+  assert.match(render(props), /Review finished · 3 missed questions/);
+  assert.ok(links(props).some(([label, href]) => label === 'Review misses again' && href === '/dashboard/blocks/b1?show=wrong#question'));
+});
+
+test('an interrupted older block has a single unambiguous resume action alongside the latest block', () => {
+  const interrupted = { ...latest, id: 'old', correct: 6, review: { question: 5, position: 2, finished: false, updatedAt: latest.endedAt } };
+  const props = { latest: { ...latest, review: { question: 4, position: 1, finished: false, updatedAt: latest.endedAt } }, earlierReview: interrupted };
+  assert.match(render(props), /Earlier study block/);
+  assert.match(render(props), /6 of 10 correct/);
+  assert.match(render(props), /7 of 10 correct/);
+  assert.deepEqual(links(props).filter(([label]) => label === 'Resume missed review'), [
+    ['Resume missed review', '/dashboard/blocks/old?show=wrong&q=5#question'],
+  ]);
+  assert.ok(links(props).some(([label, href]) => label === 'Review last block' && href === '/dashboard/blocks/b1?show=wrong&q=4#question'));
+});
+
 test('a perfect latest block opens its marked questions or all questions directly', () => {
   const perfect = { ...latest, correct: 10 };
   for (const [latestMarked, label, href] of [

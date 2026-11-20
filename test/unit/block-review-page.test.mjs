@@ -78,6 +78,7 @@ function blockPage(world) {
     '@/lib/exam/block-review-core': core,
     '@/lib/exam/launch-link': { EXAM_LINKS },
     '@/lib/exam/report-labels': { LABELS },
+    './MissedReviewWriter': loadTypeScript(new URL('../../app/dashboard/blocks/[id]/MissedReviewWriter.ts', import.meta.url), {}),
     './ReviewHighlights': loadTypeScript(new URL('../../app/dashboard/blocks/[id]/ReviewHighlights.tsx', import.meta.url), {
       'react/jsx-runtime': jsx,
     }),
@@ -708,7 +709,7 @@ test('browser traversal through a native finding link restores its question with
   const visit = suffix => new URL(at(BLOCK_ID, suffix), 'https://example.test');
   const writes = [], focused = [], scrolled = [];
   const listeners = new Map();
-  let cleanup;
+  const cleanups = [];
   globalThis.window = {
     location: visit('?show=wrong&q=2#question'),
     history: { replaceState: (data, title, href) => writes.push([data, title, href]) },
@@ -719,7 +720,7 @@ test('browser traversal through a native finding link restores its question with
     focus: () => focused.push(id), scrollIntoView: () => scrolled.push(id),
   }) };
   try {
-    const page = blockPage(world({ review: IN_PARTS, useEffect: effect => { cleanup = effect(); } }));
+    const page = blockPage(world({ review: IN_PARTS, useEffect: effect => { cleanups.push(effect()); } }));
     await page({ show: 'wrong', q: '2' });
     window.location.hash = '#decisive-finding';
     listeners.get('popstate')({ state: null });
@@ -733,10 +734,21 @@ test('browser traversal through a native finding link restores its question with
     listeners.get('popstate')({ state: { router: true } });
     assert.equal(writes.length, 2, 'leave router-managed entries intact');
   } finally {
-    cleanup?.();
+    for (const cleanup of cleanups) cleanup?.();
     Object.assign(globalThis, saved);
   }
   assert.equal(listeners.size, 0);
+});
+
+test('only an explicit Finish on the last missed question ends a missed-review pass', async () => {
+  const page = blockPage(world({ review: IN_PARTS }));
+  const first = await page({ show: 'wrong' });
+  assert.doesNotMatch(first, /data-finish-missed/);
+  const last = await page({ show: 'wrong', q: '3' });
+  assert.equal((last.match(/data-finish-missed="true"/g) ?? []).length, 2, 'top and bottom Finish actions');
+  for (const query of [{ q: '3' }, { show: 'marked' }, { view: 'summary' }]) {
+    assert.doesNotMatch(await page(query), /data-finish-missed/);
+  }
 });
 
 test('one miss can finish immediately, and a perfect block can return to all questions', async () => {

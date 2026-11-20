@@ -49,6 +49,7 @@ function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
           <li>which questions were in each block;</li>
           <li>the answer you chose for each question, and whether you marked it;</li>
           <li>in Study Mode, the notes you write and the passages you highlight for your own question review;</li>
+          <li>your place in missed-question review, when it was last saved, and whether you chose to finish that review;</li>
           <li>where you are in an unfinished exam day, including the time left on its clocks;</li>
           <li>when each question was open and for how long, each change of your answer and of its mark, and when in the block each happened;</li>
           <li>
@@ -119,7 +120,7 @@ function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
             and how you used the clock.
           </li>
           <li>To show you your completed answers and available explanations after a study block or exam day has ended.</li>
-          <li>To return your own note and highlights to the same question when you review a study block.</li>
+          <li>To return your own note and highlights to the same question when you review a study block, and to reopen a missed-question review where you left it.</li>
           <li>
             To show you how you took a finished study block: how long each question was open and the
             answers you chose on the way.

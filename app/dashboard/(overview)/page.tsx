@@ -141,6 +141,7 @@ export default async function Dashboard({
           started={progress === null ? null : progress.started}
           latest={progress?.recent[0] ?? null}
           latestMarked={progress?.latestMarked ?? 0}
+          earlierReview={progress?.earlierReview ?? null}
         />
         {offersLive && plan?.canCheckout && <FullAccessPrompt offer={plan.offer} />}
 

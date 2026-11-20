@@ -13,6 +13,7 @@
 // of subjects. test/web/dashboard.test.mjs holds that against the real
 // database.
 import { ORDER } from './report-labels';
+import { missedReviewState } from './missed-review';
 import { REPORTS_START, inPieces, isOver, readAll, type DayRow } from './report-core';
 import {
   buildProgress, studyBlockLines,
@@ -34,7 +35,7 @@ type StoredBlock = Omit<ProgressBlock, 'dayOver'> & { exam_session_id: string | 
 async function blocksOf(db: Db, userId: string): Promise<StoredBlock[]> {
   const rows = await readAll<any>((from, to) => pageOf(db
     .from('blocks')
-    .select('id, mode, status, size, item_ids, started_at, ended_at, deadline_at, exam_session_id', { count: 'exact' })
+    .select('id, mode, status, size, item_ids, started_at, ended_at, deadline_at, exam_session_id, missed_review', { count: 'exact' })
     .eq('user_id', userId)
     .gte('started_at', REPORTS_START)
     .order('started_at')
@@ -50,6 +51,7 @@ async function blocksOf(db: Db, userId: string): Promise<StoredBlock[]> {
     ended_at: row.ended_at,
     deadline_at: row.deadline_at,
     exam_session_id: row.exam_session_id,
+    missedReview: missedReviewState(row.missed_review),
   }));
 }
 

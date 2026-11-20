@@ -7,6 +7,7 @@
 // (report-core.ts), so the two can never disagree. It is imported with its
 // ending so that the unit tests, which run this file in Node as it is, can
 // follow the import.
+import type { MissedReviewState } from './missed-review.ts';
 import {
   REPORTS_START, percentOf,
   type AnswerRow, type ItemRow, type Tally,
@@ -25,6 +26,7 @@ export type ProgressBlock = {
   deadline_at: string | null;
   // For a block of an exam day: whether that day is over. True for a study block.
   dayOver: boolean;
+  missedReview?: MissedReviewState | null;
 };
 
 // A question that can be dealt today, with the subjects it belongs to.
@@ -34,7 +36,10 @@ export type LiveItem = { system: string; disciplines: string[] | null };
 export type SubjectRow = Tally & { key: string; state: 'scored' | 'few' | 'none' };
 // weekStart is a Monday, as YYYY-MM-DD, in UTC.
 export type WeekRow = Tally & { weekStart: string };
-export type RecentBlock = { id: string; endedAt: string; size: number; correct: number; given: number };
+export type RecentBlock = {
+  id: string; endedAt: string; size: number; correct: number; given: number;
+  review?: { question: number; position: number; finished: boolean; updatedAt: string };
+};
 
 export type Progress = {
   // Whether any block counts yet. Until one does there are no figures to show.
@@ -46,6 +51,7 @@ export type Progress = {
   byDiscipline: SubjectRow[];
   recent: RecentBlock[];
   latestMarked: number;
+  earlierReview: RecentBlock | null;
 };
 
 export const RECENT_LIMIT = 8;
@@ -150,12 +156,22 @@ export function studyBlockLines(input: {
     .sort((a, b) => endOf(b) - endOf(a) || (a.id < b.id ? 1 : -1))
     .map((b): RecentBlock => {
       const outcomes = b.item_ids.map((itemId) => outcomeOf(b, itemId));
+      const saved = b.missedReview;
+      // Recheck the exact question against this block’s scored misses. If a
+      // historical key changed, a stale link must never open the All filter.
+      const review = saved && outcomes[saved.question - 1]?.correct === false ? {
+        question: saved.question,
+        position: outcomes.slice(0, saved.question).filter(o => !o.correct).length,
+        finished: saved.finished,
+        updatedAt: saved.updatedAt,
+      } : null;
       return {
         id: b.id,
         endedAt: new Date(endOf(b)).toISOString(),
         size: b.size,
         correct: outcomes.filter((o) => o.correct).length,
         given: outcomes.length,
+        ...(review ? { review } : {}),
       };
     });
 }
@@ -195,8 +211,16 @@ export function buildProgress(input: {
     .map((weekStart) => ({ weekStart, ...tally(byWeek.get(weekStart)!) }));
 
   // Rule 4.
-  const recent = studyBlockLines(input).slice(0, RECENT_LIMIT);
+  const studyBlocks = studyBlockLines(input);
+  const recent = studyBlocks.slice(0, RECENT_LIMIT);
   const latestId = recent[0]?.id;
+  // A student can revisit a block older than the eight shown in Recent.
+  // An explicitly finished pass offers a repeat until another block is graded.
+  const reviewed = studyBlocks.filter(b => b.review)
+    .sort((a, b) => ms(b.review!.updatedAt) - ms(a.review!.updatedAt));
+  const lastReview = reviewed.find(b => !b.review!.finished)
+    ?? reviewed.find(b => ms(b.review!.updatedAt) >= ms(recent[0].endedAt));
+  const earlierReview = lastReview && lastReview.id !== latestId ? lastReview : null;
   const latestItems = new Set(blocks.find((block) => block.id === latestId)?.item_ids);
   const latestMarked = input.answers.filter((answer) =>
     answer.block_id === latestId && answer.marked && latestItems.has(answer.item_id)).length;
@@ -210,6 +234,6 @@ export function buildProgress(input: {
     weeks,
     bySystem: subjects(firsts, input.live, (q) => [q.system], input.order.systems),
     byDiscipline: subjects(firsts, input.live, (q) => q.disciplines ?? [], input.order.disciplines),
-    recent, latestMarked,
+    recent, latestMarked, earlierReview,
   };
 }
