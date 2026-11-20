@@ -128,6 +128,22 @@ test('the drafts file is not a file the site serves, signed in or not', () => {
   assert.equal(resolveSampleAsset(['data', 'draft-explanations.json']), null);
 });
 
+function unqualifiedPageReference(text, citeAs) {
+  const withoutBookReferences = text
+    .replaceAll(`${citeAs} pp. `, '#')
+    .replaceAll(`${citeAs} p. `, '#');
+  return withoutBookReferences.match(/\b(?:pages?|book|pp?\.) ?\d+/i)?.[0];
+}
+
+test('a node label and a qualified source in separate fields do not form a bare page reference', () => {
+  const book = 'First Aid 2026';
+  assert.equal(unqualifiedPageReference('Q is downstream of P.', book), undefined);
+  assert.equal(unqualifiedPageReference('First Aid 2026 p. 96, lymph nodes.', book), undefined);
+  assert.equal(unqualifiedPageReference('Compare P. First Aid 2026 p. 96.', book), undefined);
+  assert.equal(unqualifiedPageReference('Compare First Aid 2026 pp. 95–96 with p. 110.', book), 'p. 110');
+  assert.equal(unqualifiedPageReference('See page 96.', book), 'page 96');
+});
+
 test('the repository\'s own drafts are valid against its bank and its manifest', () => {
   const file = loadDrafts();
   const bank = loadBank();
@@ -139,8 +155,10 @@ test('the repository\'s own drafts are valid against its bank and its manifest',
   // A page named inside a note or a statement names its book too.
   for (const draft of drafts.values()) {
     for (const check of draft.checks) {
-      const bare = `${check.statement} ${check.note ?? ''}`.replaceAll(`${file.citeAs} pp. `, '').replaceAll(`${file.citeAs} p. `, '').match(/\b(?:pages?|book|pp?\.) ?\d+/i);
-      assert.equal(bare, null, `${draft.id} ${check.part}: "${bare?.[0]}" does not say which book`);
+      for (const text of [check.statement, check.note ?? '']) {
+        const bare = unqualifiedPageReference(text, file.citeAs);
+        assert.equal(bare, undefined, `${draft.id} ${check.part}: "${bare}" does not say which book`);
+      }
     }
   }
 });

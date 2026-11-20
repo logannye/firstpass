@@ -50558,5 +50558,325 @@
   "diagnosis": "Shared downstream obstruction after pancreaticoduodenectomy",
   "concept": "After pancreaticoduodenectomy, a common jejunal segment receives secretions from separately reconstructed biliary and pancreatic outlets. Selective decompression of that segment can also decompress the open pancreatic anastomosis.",
   "asks": "Trace two separately patent duct anastomoses into their reconstructed common drainage segment."
+ },
+ {
+  "id": "q6344",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Loss of directional orientation despite recognition of familiar landmarks",
+  "concept": "Distinguish failure to derive heading from recognizable landmarks from loss of landmark identity or general visual perception after posterior cortical ischemia.",
+  "asks": "Identify the impaired navigation function."
+ },
+ {
+  "id": "q6345",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Loss of resting seroprotection with preserved antigen-specific recall after plasma cell-directed therapy",
+  "concept": "Identify which humoral compartment was affected using falling preexisting titers, a marrow examination and an independently verified recall response.",
+  "asks": "Determine the deficit most consistent with the antibody studies."
+ },
+ {
+  "id": "q6346",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovery of distal conduction after additional proximal delay",
+  "concept": "Use successive atrial and His electrogram timings to explain why an earlier premature atrial beat can reach the ventricles when a later one was blocked.",
+  "asks": "Identify the timing change that permits conduction of the earlier beat."
+ },
+ {
+  "id": "q6347",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pyruvate-sensitive exercise-induced hyperinsulinemic hypoglycemia",
+  "concept": "Identify a familial stimulus-specific form of hyperinsulinism from anaerobic exercise, endogenous insulin during hypoglycemia and preserved fasting adaptation.",
+  "asks": "Identify the mechanism of the inherited glucose disturbance."
+ },
+ {
+  "id": "q6348",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Partial permission for family participation in an adult patient's visit",
+  "concept": "Respect the patient's separate choices about family involvement in medication teaching and a private diagnostic discussion.",
+  "asks": "Select the invitation that fits the patient's stated boundaries."
+ },
+ {
+  "id": "q6349",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient blast increase during growth factor-supported marrow recovery",
+  "concept": "Distinguish recovering precursors from return of the original leukemic population using paired morphology, flow phenotype, serial observations and treatment timing.",
+  "asks": "Determine the explanation for a temporary blast increase."
+ },
+ {
+  "id": "q6350",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Parallel sentinel-node drainage after axillary dissection",
+  "concept": "Trace two independently draining lymphatic channels to distinguish first-echelon nodes from downstream nodes with greater or earlier cumulative activity.",
+  "asks": "Select the pair of nodes receiving direct drainage from the tumor bed."
+ },
+ {
+  "id": "q6351",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Integrated oxygen deficit when cycling begins at a constant workload",
+  "concept": "Compare whole-body oxygen requirement with measured uptake in successive intervals and quantify the nonoxidative contribution in oxygen equivalents.",
+  "asks": "Calculate the oxygen deficit over the first two minutes."
+ },
+ {
+  "id": "q6352",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressure-dependent reflux in a poorly compliant neurogenic bladder",
+  "concept": "Use matched-volume videourodynamics before and after lowering filling pressure to separate secondary reflux from fixed ureteral obstruction.",
+  "asks": "Identify the physiological change that accounts for disappearance of reflux."
+ },
+ {
+  "id": "q6353",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating residual gas transfer after removal of a poorly perfused lung",
+  "concept": "Use quantitative perfusion rather than the number of lungs to estimate postoperative diffusion capacity and distinguish absolute from relative impairment.",
+  "asks": "Estimate the postoperative percent-predicted diffusion capacity."
+ },
+ {
+  "id": "q6354",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Arterial thoracic outlet compression with a distal digital embolus",
+  "concept": "Use an exercise-provoked pressure difference and a focal poststenotic arterial lesion to identify the source of persistent finger ischemia.",
+  "asks": "Determine the most likely diagnosis."
+ },
+ {
+  "id": "q6355",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Assessing recovery of function in a previously torsed ovary",
+  "concept": "Separate evidence of localized follicular function after detorsion from circulating hormones contributed by either ovary.",
+  "asks": "Select the observation that best demonstrates function in the previously affected cortex."
+ },
+ {
+  "id": "q6356",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Estimating the prevalence of folic acid intake above the source-specific upper limit",
+  "concept": "Apply the upper level for synthetic folic acid to actual source-specific micrograms and classify participants whose usual intake exceeds it.",
+  "asks": "Calculate the number of participants with exposure above the upper limit."
+ },
+ {
+  "id": "q6357",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reassessing a destructive joint lesion during recovery from tuberculosis-associated polyarthritis",
+  "concept": "Recognize when a focal joint course departs from a reactive arthritis accompanying proven infection at another site.",
+  "asks": "Identify the follow-up finding that most strongly favors direct articular involvement."
+ },
+ {
+  "id": "q6358",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hip abductor tendon failure with preserved electrical recruitment",
+  "concept": "Use stance testing, muscle activation and tendon continuity to distinguish a mechanical hip abductor lesion from superior gluteal neuropathy.",
+  "asks": "Diagnose the lesion responsible for pelvic instability."
+ },
+ {
+  "id": "q6359",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing interruption of pulmonary inflow after a modified systemic-to-pulmonary shunt",
+  "concept": "Use equal limb pressures, extra atrial communication, a change in murmur and loss of pulmonary perfusion to distinguish graft from parent-artery obstruction.",
+  "asks": "Identify which segment of a palliated circulation most likely lost flow."
+ },
+ {
+  "id": "q6360",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Controlling energy and macronutrient intake when interpreting unconjugated bilirubin in Gilbert syndrome",
+  "concept": "Design a dietary comparison to separate a low-energy interval from the coincident reduction of dietary fat and protein when interpreting bilirubin.",
+  "asks": "Identify the feeding period that tests whether combined macronutrient reductions suffice at maintenance energy."
+ },
+ {
+  "id": "q6361",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reconciling an uncertain account of an interrupted discharge",
+  "concept": "Respond to a patient who disputes a consequential description in an outside note when neither account has yet been independently verified.",
+  "asks": "Choose a response that documents the discrepancy while protecting the patient's present care."
+ },
+ {
+  "id": "q6362",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting compatible therapeutic granulocytes after secondary failure of count increments",
+  "concept": "Infer how to preserve granulocyte recovery when failure tracks a donor's leukocyte antigen rather than plasma volume or cell dose.",
+  "asks": "Choose the change most likely to improve recovery of a subsequent granulocyte unit."
+ },
+ {
+  "id": "q6363",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contrasting mixed and uniform expression of an X-linked neuronal adhesion protein",
+  "concept": "Infer an expression pattern that can reconcile affected heterozygous girls and a boy with a postzygotic variant when a hemizygous transmitting man lacks seizures.",
+  "asks": "Select the expression pattern expected in affected individuals."
+ },
+ {
+  "id": "q6364",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retinal displacement causing monocular metamorphopsia",
+  "concept": "Local displacement of central retinal elements changes the spatial arrangement of perceived points, producing monocular metamorphopsia.",
+  "asks": "Localize distortion of an intact central grid from the pattern under separate-eye testing and tangential traction."
+ },
+ {
+  "id": "q6365",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Circulating citrulline as a measure of intestinal mucosal recovery",
+  "concept": "Small intestinal enterocytes produce circulating citrulline from amino acid precursors. At comparable substrate availability and renal handling, fasting citrulline can reflect functional enterocyte mass.",
+  "asks": "Relate changes in postabsorptive amino-acid output to surviving small intestinal epithelium rather than luminal pancreatic digestive capacity."
+ },
+ {
+  "id": "q6366",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Increased regional aerobic lactate release during epinephrine exposure",
+  "concept": "Catecholamine stimulation can raise skeletal muscle lactate production even when oxygen delivery and measured oxygen uptake remain stable.",
+  "asks": "Use local flow, oxygen extraction, and lactate balance to separate adrenergic substrate flux from reduced regional oxygen delivery."
+ },
+ {
+  "id": "q6367",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "False-negative passive leg raising with intra-abdominal hypertension",
+  "concept": "A flat stroke-volume response to leg raising is difficult to interpret when leg raising produces no effective preload increase. High intra-abdominal pressure can impede the venous transfer on which the test depends.",
+  "asks": "Determine whether a maneuver actually changed preload before using a flat stroke-volume response to infer exhausted ventricular reserve."
+ },
+ {
+  "id": "q6368",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing adrenal responsiveness after a transient postpartum ACTH change",
+  "concept": "A CRH challenge varies both pituitary ACTH secretion and downstream cortisol output. To assess adrenal responsiveness specifically, match the ACTH exposure at the adrenal and compare cortisol production.",
+  "asks": "Design a matched downstream stimulus and output measurement to test adrenal sensitivity separately from pituitary secretion or cortisol binding."
+ },
+ {
+  "id": "q6369",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A nonreducing dietary carbohydrate in osmotic diarrhea",
+  "concept": "Sucrose links the anomeric carbons of glucose and fructose. Intact sucrose is nonreducing even though its products after hydrolysis react as reducing sugars.",
+  "asks": "Identify the unabsorbed dietary substrate from negative direct reducing activity and the identity of the monosaccharides released by hydrolysis."
+ },
+ {
+  "id": "q6370",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Supporting a patient-led disclosure to a chosen family member",
+  "concept": "A patient can invite a family member and a physician into the same conversation while retaining control over what to disclose and who should speak first.",
+  "asks": "Honor an explicit request about the sequence and role of the physician during a family conversation."
+ },
+ {
+  "id": "q6371",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acquired communication between twin amniotic compartments",
+  "concept": "A defect in the dividing membrane of a monochorionic diamniotic pregnancy can create an acquired common amniotic space, with risk of cord entanglement.",
+  "asks": "Use prior confirmed diamnionicity and subsequent cross-compartment movement and cord entanglement to identify a disrupted dividing membrane."
+ },
+ {
+  "id": "q6372",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recirculation from a systemic artery to a pulmonary vein",
+  "concept": "An aortic feeder that returns to a pulmonary vein recirculates a portion of left ventricular output to the left atrium. It can increase left-sided volume load without requiring an intracardiac shunt.",
+  "asks": "Use unequal left and right ventricular outputs to quantify an oxygenated left-to-left circuit supplying an abnormal lung segment."
+ },
+ {
+  "id": "q6373",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressure redistribution across current and previously injured plantar sites",
+  "concept": "Footwear modifications can redistribute plantar pressure. Evaluate pressure at both the region to be offloaded and an adjacent vulnerable site.",
+  "asks": "Match actual plantar wound location to in-shoe pressure changes without shifting load onto a prior ulcer site."
+ },
+ {
+  "id": "q6374",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Urinary loss of recoverable base during ketoacidosis",
+  "concept": "Retained ketoanions can generate bicarbonate equivalents when oxidized. Ketoanion salts excreted in urine are no longer available for this recovery.",
+  "asks": "Explain why disappearance of plasma ketoacids can precede restoration of bicarbonate when their conjugate bases have left the body."
+ },
+ {
+  "id": "q6375",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal calcium mobilization during established lactation",
+  "concept": "Maintenance of a normal serum calcium during lactation does not imply that absorbed calcium matches all external losses. A negative balance must be supplied by internal stores, predominantly the skeleton.",
+  "asks": "Distinguish true dietary absorption from net availability after endogenous fecal, urinary, and milk calcium losses."
+ },
+ {
+  "id": "q6376",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Excess postprandial fatty-acid escape at matched adipose triglyceride hydrolysis",
+  "concept": "Identical triglyceride hydrolysis can yield different fatty acid export if adipocytes re-esterify different amounts of the liberated fatty acids.",
+  "asks": "Distinguish defective intracellular fatty-acid re-esterification from accelerated release of glycerol during a carbohydrate meal."
+ },
+ {
+  "id": "q6377",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Unstable neuromuscular transmission in collateral reinnervation",
+  "concept": "Collateral reinnervation can increase local motor-unit fiber density and produce immature neuromuscular connections with variable transmission. Increased jitter is sensitive to instability but is not specific for autoimmune myasthenia.",
+  "asks": "Interpret abnormal single-fiber jitter in a muscle already showing chronic axonal loss instead of assigning it specifically to autoantibody-mediated transmission failure."
+ },
+ {
+  "id": "q6378",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Frequency-selective conductive loss with a soft-tissue bridge",
+  "concept": "With partial ossicular discontinuity, a soft-tissue bridge can transmit low-frequency sound more effectively than high-frequency sound. The largest conductive gap identifies where improved mechanical transfer has the most room to help.",
+  "asks": "Infer which portion of a transmission deficit would improve most when an incomplete ossicular connection is rigidly restored."
+ },
+ {
+  "id": "q6379",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ureteroureteral reflux between incompletely duplicated collecting systems",
+  "concept": "In incomplete ureteral duplication, urine can pass from one ureteral branch into the other at their junction. This ureteroureteral reflux can occur without retrograde flow from the bladder.",
+  "asks": "Localize retrograde tracer movement above the bladder in two moieties that share one distal ureter."
+ },
+ {
+  "id": "q6380",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Distinguishing follow-up maturity from time to death",
+  "concept": "In the reverse Kaplan–Meier description of follow-up, an observed end of follow-up in someone alive is an event for the follow-up distribution. A death makes the person’s subsequent potential follow-up unobserved and is treated as censored.",
+  "asks": "Identify which observation records a known end of potential follow-up and which one only gives a lower bound when estimating study follow-up."
+ },
+ {
+  "id": "q6381",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing whether reticulocytosis accounts for an increased mean cell volume",
+  "concept": "Reticulocytes are often larger than mature erythrocytes and can raise the whole-blood MCV. The magnitude of their contribution depends on their number as well as their size.",
+  "asks": "Decompose a whole-blood mean using measured immature cell volume and its count fraction before assigning macrocytosis to recovery."
+ },
+ {
+  "id": "q6382",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Progressive familial central diabetes insipidus from precursor retention",
+  "concept": "Some dominant vasopressin precursor variants are retained during folding and progressively impair vasopressin-producing neurons. Residual function can support water balance before the secretory deficit becomes clinically evident.",
+  "asks": "Use age-dependent secretory failure and intact response to desmopressin to identify a folding defect that progressively injures hormone-producing neurons."
+ },
+ {
+  "id": "q6383",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local catch-up growth after transient growth-plate inhibition",
+  "concept": "A plate whose progression toward proliferative exhaustion has been delayed can retain greater capacity for subsequent chondrocyte divisions. Paired tissue measurements can test this local mechanism.",
+  "asks": "Separate a growth plate’s own history of suppression from systemic changes using opposite limbs of the same growing animal."
  }
 ]

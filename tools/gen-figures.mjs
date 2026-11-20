@@ -11816,6 +11816,56 @@ function placentalFlow6310() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 545 273"><rect width="545" height="273" fill="white"/><g font-family="Arial,sans-serif" font-size="18" fill="#222"><text x="272" y="28" text-anchor="middle">Mean arterial flow (mL/min)</text><text x="112" y="58" text-anchor="middle" font-size="16">From fetus</text><text x="425" y="58" text-anchor="middle" font-size="16">Toward placenta</text><path d="M277 110V215" stroke="#393939" stroke-width="5"/>' + vessels + '<text x="292" y="168">X</text></g></svg>\n';
 }
 
+function exerciseOxygen6351() {
+  const values = [0.8, 1.4, 1.8, 2.0];
+  const labels = ['0–30', '30–60', '60–90', '90–120'];
+  const centers = [145, 240, 335, 430];
+  const y = value => 238 - value * 80;
+  const ticks = [0, 0.5, 1.0, 1.5, 2.0, 2.5].map(value => '<path d="M70 ' + y(value) + 'h8" stroke="#222"/><text x="62" y="' + (y(value) + 5) + '" text-anchor="end">' + value.toFixed(1) + '</text>').join('');
+  const bars = values.map((value, i) => '<rect x="' + (centers[i] - 24) + '" y="' + y(value) + '" width="48" height="' + (238 - y(value)) + '" fill="#686868"/><text x="' + centers[i] + '" y="' + (y(value) + 20) + '" fill="white" text-anchor="middle">' + value.toFixed(1) + '</text><text x="' + centers[i] + '" y="263" text-anchor="middle">' + labels[i] + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 310"><rect width="610" height="310" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#222"><path d="M78 34V238h437" fill="none" stroke="#222"/>' + ticks + bars + '<path d="M78 78h440" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/><text x="519" y="73" font-size="14">Required</text><text x="295" y="294" text-anchor="middle">Exercise interval (seconds)</text><text transform="translate(22 138) rotate(-90)" text-anchor="middle">Oxygen uptake (L/min)</text></g></svg>\n';
+}
+
+function field6364() {
+  const spacing = 14,
+    side = 196,
+    y0 = 43,
+    paths = [];
+  function point(x, y, affected) {
+    const weight = affected ? Math.exp(-((x - 115) ** 2 + (y - 98) ** 2) / 630) : 0;
+    return [x + 12 * weight, y - 7 * weight];
+  }
+  for (const [offset, affected] of [[29, false], [255, true]]) {
+    for (let edge = 0; edge <= side; edge += spacing) {
+      for (const vertical of [false, true]) {
+        const pts = [];
+        for (let k = 0; k <= side; k += 2) {
+          const [x, y] = point(vertical ? edge : k, vertical ? k : edge, affected);
+          pts.push((offset + x).toFixed(1) + ',' + (y0 + y).toFixed(1));
+        }
+        paths.push('<polyline points="' + pts.join(' ') + '"/>');
+      }
+    }
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260"><rect width="480" height="260" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#181818" text-anchor="middle"><text x="127" y="28">Right eye</text><text x="353" y="28">Left eye</text></g><g stroke="#242424" stroke-width="1.05" fill="none">' + paths.join('') + '</g><g fill="#111"><circle cx="127" cy="141" r="2.6"/><circle cx="353" cy="141" r="2.6"/></g></svg>\n';
+}
+
+function audiogram6378() {
+  const xs = [84, 154, 224, 294, 364, 434],
+    hz = [250, 500, 1000, 2000, 4000, 8000],
+    air = [10, 10, 15, 35, 50, 55],
+    bone = [5, 5, 5, 10, 10],
+    y = d => 53 + 2.6 * d;
+  const a = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 278"><rect width="495" height="278" fill="white"/><g font-family="Arial,sans-serif" fill="#181818" font-size="13">'];
+  for (let d = 0; d <= 60; d += 10) a.push('<path stroke="#ddd" d="M75 ' + y(d) + 'h368"/><text x="62" y="' + (y(d) + 4) + '" text-anchor="end">' + d + '</text>');
+  xs.forEach((x, i) => a.push('<path stroke="#e0e0e0" d="M' + x + ' 49v165"/><text x="' + x + '" y="236" text-anchor="middle">' + hz[i] + '</text>'));
+  a.push('<text x="246" y="262" text-anchor="middle">Frequency (Hz)</text><text transform="translate(19 137) rotate(-90)" text-anchor="middle">Hearing threshold (dB HL)</text><text x="83" y="25">×  Air conduction</text><text x="255" y="25">]  Masked bone conduction</text>');
+  a.push('<polyline fill="none" stroke="#222" stroke-width="1.5" points="' + xs.map((x, i) => x + ',' + y(air[i])).join(' ') + '"/>');
+  xs.forEach((x, i) => a.push('<path stroke="#111" stroke-width="2" d="M' + (x - 4) + ' ' + (y(air[i]) - 4) + 'l8 8m-8 0l8 -8"/>'));
+  bone.forEach((v, i) => a.push('<path fill="none" stroke="#111" stroke-width="2" d="M' + (xs[i] - 2) + ' ' + (y(v) - 5) + 'h7v10h-7"/>'));
+  return a.join('') + '</g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12303,6 +12353,9 @@ export const FIGURES = {
   'q6273-masking.svg': () => auditoryMasking6273().replace(/\n$/, '') + '\n',
   'q6298-arch.svg': () => arch6298().replace(/\n$/, '') + '\n',
   'q6310-placental-flow.svg': () => placentalFlow6310().replace(/\n$/, '') + '\n',
+  'q6351-uptake.svg': () => exerciseOxygen6351().replace(/\n$/, '') + '\n',
+  'q6364-grid.svg': () => field6364().replace(/\n$/, '') + '\n',
+  'q6378-thresholds.svg': () => audiogram6378().replace(/\n$/, '') + '\n',
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

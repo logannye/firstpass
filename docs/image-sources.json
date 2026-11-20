@@ -6025,6 +6025,23 @@
       "width": 735,
       "height": 980,
       "bytes": 107569
+    },
+    {
+      "file": "img/q6373-foot.jpg",
+      "group": "cc0",
+      "author": "Doctormacias",
+      "commonsTitle": "File:Pie Diabético Temprano.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Pie_Diab%C3%A9tico_Temprano.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG with file metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own clinical acquisition of the credited photographer, expressly dedicated under CC0 on the individual file record.",
+      "originalSha256": "d13c753004a69b8fc54c188c24d50ed366e07c67cd14ebf9a422d9bb88f61704",
+      "sha256": "ecd5e97a8f69e9257765d3f202761a9071640f70f1b9ab01d32e0edc7f2a46c2",
+      "width": 794,
+      "height": 980,
+      "bytes": 131432
     }
   ]
 }

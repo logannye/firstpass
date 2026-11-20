@@ -1,4 +1,4 @@
-// A 6320-item BANK whose content mix matches the published USMLE Step 1 test
+// A 6360-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        125   1.98%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   684  10.82%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       747  11.82%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              623   9.86%  8-12
-//   Cardiovascular System                                    560   8.86%  7-11
-//   Respiratory & Renal/Urinary Systems                      810  12.82%  11-15
-//   Gastrointestinal System                                  498   7.88%  6-10
-//   Reproductive & Endocrine Systems                         872  13.80%  12-16
-//   Multisystem Processes & Disorders                        622   9.84%  8-12
-//   Biostatistics & Epidemiology/Population Health           312   4.94%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  467   7.39%  6-9
+//   Human Development                                        125   1.97%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   689  10.83%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       751  11.81%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              627   9.86%  8-12
+//   Cardiovascular System                                    564   8.87%  7-11
+//   Respiratory & Renal/Urinary Systems                      815  12.81%  11-15
+//   Gastrointestinal System                                  501   7.88%  6-10
+//   Reproductive & Endocrine Systems                         878  13.81%  12-16
+//   Multisystem Processes & Disorders                        626   9.84%  8-12
+//   Biostatistics & Epidemiology/Population Health           314   4.94%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  470   7.39%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 4116  65.13%  60-70
-//   Patient Care: Diagnosis                                   1425  22.55%  20-25
-//   Communication and Interpersonal Skills                     467   7.39%  6-9
-//   Practice-based Learning & Improvement                      312   4.94%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 4142  65.13%  60-70
+//   Patient Care: Diagnosis                                   1434  22.55%  20-25
+//   Communication and Interpersonal Skills                     470   7.39%  6-9
+//   Practice-based Learning & Improvement                      314   4.94%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -96795,6 +96795,627 @@ window.STEP1_QUESTIONS = [
       { label: "C", text: "Main pancreatic duct through the native ampulla" },
       { label: "D", text: "Pancreatic anastomosis into the drained jejunal lumen" },
       { label: "E", text: "Retrograde flow through the gastric outlet" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6344",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 66-year-old postal worker suddenly gets lost while walking a route he has followed for 20 years. At every corner he correctly recognizes the building and states its street address, but he cannot tell which way to turn toward the post office. At the hospital he names familiar locations from photographs taken from unusual angles. Starting at one location, he can list the next three streets in the proper order. When asked to imagine standing outside a particular store, however, he cannot point toward the next street. Visual acuity, visual fields, line cancellation, face recognition, and delayed recall of a word list are intact. MRI shows a small acute infarct near the right posterior cingulate cortex. Which deficit best explains his difficulty?",
+    options: [
+      { label: "A", text: "Anterograde amnesia" },
+      { label: "B", text: "Heading disorientation" },
+      { label: "C", text: "Hemispatial neglect" },
+      { label: "D", text: "Homonymous hemianopia" },
+      { label: "E", text: "Landmark agnosia" },
+      { label: "F", text: "Prosopagnosia" },
+      { label: "G", text: "Simultanagnosia" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6345",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "pathology"],
+    stem: "A 58-year-old woman is in remission after treatment of myeloma with cells directed against an antigen on mature plasma cells. Before therapy, she had protective serum IgG against tetanus from a previous immunization. Over the next year this antibody falls below the laboratory's protective threshold. She has not received intravenous immunoglobulin. Her albumin and urinalysis are normal. A marrow sample now contains few mature plasma cells. In contrast, circulating class-switched B cells that bind tetanus antigen are present. When these cells are stimulated, they give rise to antibody-secreting cells that produce high-affinity tetanus-specific IgG. An unrelated antibody added to her serum has a normal disappearance rate in a validated clearance study. Which deficit best explains the fall in her resting antibody concentration?",
+    options: [
+      { label: "A", text: "Accelerated IgG catabolism" },
+      { label: "B", text: "Defective class switching" },
+      { label: "C", text: "Failure of affinity maturation" },
+      { label: "D", text: "Loss of antigen-specific memory" },
+      { label: "E", text: "Loss of constitutive antibody production" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6346",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 50-year-old man undergoes intracardiac recording during evaluation of intermittent conduction abnormalities. Atrial pacing is followed by a single premature atrial beat. Each trial starts after the same series of normally conducted beats. Time zero is the last normal atrial impulse; its His potential occurs at 90 ms. In the first trial the premature atrial impulse occurs at 320 ms and its His potential at 440 ms, but no ventricular complex follows. In the second trial the premature atrial impulse occurs at 300 ms and its His potential at 480 ms; a normal ventricular complex follows shortly afterward. The same His electrode records both premature responses. There is no evidence of an accessory pathway. Which mechanism explains why the earlier atrial impulse reaches the ventricle?",
+    options: [
+      { label: "A", text: "Earlier activation below the His recording" },
+      { label: "B", text: "Increased atrial refractoriness blocking the premature beat" },
+      { label: "C", text: "Increased delay before His activation" },
+      { label: "D", text: "Recruitment of an extranodal atrioventricular bypass" },
+      { label: "E", text: "Shortening of the atrial-to-His interval" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6347",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["genetics", "physiology", "biochemistry"],
+    stem: "A 17-year-old sprinter twice becomes confused shortly after racing. Venous glucose during an episode is 41 mg/dL, with detectable insulin, elevated C-peptide and low beta-hydroxybutyrate. A screen for insulin secretagogues is negative. Her father recalls similar spells after competitive sprinting as a teenager. She swims long distances at a gentle pace without symptoms and completes a supervised overnight fast with normal glucose and appropriate ketone production. During a metabolic evaluation, a brief rise in circulating pyruvate triggers a large insulin response without a preceding rise in glucose. In unaffected volunteers the same change in pyruvate causes little insulin release. Which abnormality would most directly explain the findings?",
+    options: [
+      { label: "A", text: "Deficient hepatic glycogen synthase" },
+      { label: "B", text: "Deficient muscle glycogen phosphorylase" },
+      { label: "C", text: "Excess beta-cell pyruvate entry" },
+      { label: "D", text: "Excess renal glucose excretion" },
+      { label: "E", text: "Impaired adrenal cortisol synthesis" },
+      { label: "F", text: "Loss of pancreatic alpha cells" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6348",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "While alone with her physician, a 68-year-old woman says her daughter fills her pill organizer and should hear today's new dosing instructions. She adds, “I'm having trouble with urine leakage, too. I don't want her hearing about that.” Her daughter knocks and asks if she can come in to help. The patient has decision-making capacity. Which response to the patient is most appropriate?",
+    options: [
+      { label: "A", text: "“Can she come in now and help us work through everything together?”" },
+      { label: "B", text: "“Could you discuss the dosing with her afterward so we can keep this whole visit private?”" },
+      { label: "C", text: "“May I tell her you have a personal concern that you won't discuss with her?”" },
+      { label: "D", text: "“Shall we talk alone now and bring her in for the dosing instructions?”" },
+      { label: "E", text: "“Would you prefer to come back for the leakage once today's medication visit is over?”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6349",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "pharmacology"],
+    stem: "A 47-year-old man has completed induction chemotherapy for acute myeloid leukemia. At diagnosis the blasts expressed an aberrant combination of CD34 and CD7 and carried a leukemia-specific molecular marker. After a period of profound neutropenia he receives granulocyte colony-stimulating factor. A day-23 marrow contains 11% immature myeloid cells that resemble blasts. The flow laboratory reports a continuous range of maturation from these cells to granulocytes; the original CD34/CD7 population is not detected. There is no increase in the molecular marker. No further antileukemic therapy is given. Ten days after growth factor is stopped, his circulating neutrophils have recovered, the marrow blast count is 2%, and the original molecular marker remains undetectable. Which process best explains the day-23 finding?",
+    options: [
+      { label: "A", text: "Acute lymphoblastic transformation" },
+      { label: "B", text: "Granulocytic regeneration" },
+      { label: "C", text: "Marrow aplasia" },
+      { label: "D", text: "Metastatic marrow infiltration" },
+      { label: "E", text: "Relapse of the original leukemia" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6350",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "immunology"],
+    stem: "A 63-year-old woman has a new left breast lesion nine years after left axillary lymph node dissection. Tracer is injected into the tissue around the lesion. Dynamic imaging follows two separate channels away from the injection site. One runs medially to node P beside the left sternum at 3 minutes. A channel leaving P fills node Q higher in the same chain at 7 minutes. The other channel crosses the anterior chest wall and reaches right axillary node R at 9 minutes, then node S at 14 minutes. The two paths do not join. By the end of the study node Q contains more tracer than any other node. The surgeon plans to sample the first nodal stations that could intercept tumor cells arriving by each lymphatic route. Which pair belongs in that sample?",
+    options: [
+      { label: "A", text: "P and Q" },
+      { label: "B", text: "P and R" },
+      { label: "C", text: "P and S" },
+      { label: "D", text: "Q and R" },
+      { label: "E", text: "Q and S" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6351",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "biochemistry"],
+    stem: "A physiologist studies the transition from rest to steady cycling. At time zero a healthy volunteer begins pedaling at a fixed power and maintains the same cadence and efficiency throughout the test. His eventual steady-state whole-body oxygen uptake is 2.0 L/min. Use that value as the gross oxygen requirement at this power from the start of exercise. The figure shows the measured mean gross oxygen uptake during each of the first four half-minute intervals. The requirement and the measured values both include resting metabolism. What is the accumulated oxygen deficit during those first two minutes?",
+    options: [
+      { label: "A", text: "0.5 L" },
+      { label: "B", text: "0.8 L" },
+      { label: "C", text: "1.0 L" },
+      { label: "D", text: "1.5 L" },
+      { label: "E", text: "2.0 L" },
+      { label: "F", text: "3.0 L" },
+      { label: "G", text: "4.0 L" }
+    ],
+    answer: "C",
+    media: { src: "img/q6351-uptake.svg", alt: "Four successive 30-second exercise intervals have mean measured oxygen uptakes of 0.8, 1.4, 1.8, and 2.0 L/min, respectively. A dashed horizontal line marks the requirement of 2.0 L/min throughout." }
+  },
+  {
+    id: "q6352",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 9-year-old girl with myelomeningocele is evaluated for bilateral dilation of the ureters and renal pelves. During slow filling of her bladder, detrusor pressure rises from 6 to 48 cm H₂O as its volume reaches 150 mL. At that point contrast flows backward into both ureters, before she attempts to void. A catheter drains her bladder freely. Her regimen is changed to regular intermittent catheterization and a drug that reduces involuntary detrusor activity. At repeat testing the same volume is reached at a detrusor pressure of 12 cm H₂O. The ureteral openings have not been operated on, the contrast concentration and filling rate are unchanged, and neither ureter fills retrogradely. Subsequent ultrasound shows less upper tract dilation. Which change best explains the second study?",
+    options: [
+      { label: "A", text: "Decreased bladder compliance" },
+      { label: "B", text: "Higher glomerular filtration" },
+      { label: "C", text: "Improved bladder compliance" },
+      { label: "D", text: "Increased ureteral outlet resistance" },
+      { label: "E", text: "Lengthening of both intramural ureters" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6353",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 67-year-old man with a central left lung tumor is evaluated before possible pneumonectomy. His hemoglobin-corrected carbon monoxide diffusing capacity is 64% of the reference value for a healthy person of his age and height. The central lesion markedly narrows the left pulmonary artery. Quantitative perfusion imaging shows that the left lung receives 25% of total perfusion and the right lung receives 75%. For this estimate, assume each lung contributes to measured resting diffusion capacity in proportion to its share of current perfusion and that function of retained tissue does not change. What postoperative diffusion capacity is predicted after left pneumonectomy, expressed as a percentage of the same healthy reference value?",
+    options: [
+      { label: "A", text: "16%" },
+      { label: "B", text: "32%" },
+      { label: "C", text: "39%" },
+      { label: "D", text: "48%" },
+      { label: "E", text: "64%" },
+      { label: "F", text: "75%" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6354",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 34-year-old electrician has had right forearm fatigue while installing ceiling fixtures for several months. The symptoms usually resolve within minutes of lowering his arm. Today the tip of his right index finger remains painful and dusky. With both arms resting, systolic pressures are 124 mm Hg on the right and 126 mm Hg on the left. Raising the right arm reproduces the fatigue, lowers the right wrist systolic pressure to 76 mm Hg, and leaves the left pressure unchanged. Duplex imaging shows focal narrowing as the right subclavian artery crosses an accessory rib. Just beyond the narrowing is an enlarged arterial segment containing material adherent to its wall. A digital artery ends abruptly on angiography. There is no arm swelling or sensory loss. Which disorder best accounts for the entire presentation?",
+    options: [
+      { label: "A", text: "Arterial thoracic outlet syndrome" },
+      { label: "B", text: "Carpal tunnel syndrome" },
+      { label: "C", text: "Hypothenar hammer syndrome" },
+      { label: "D", text: "Neurogenic thoracic outlet syndrome" },
+      { label: "E", text: "Primary Raynaud phenomenon" },
+      { label: "F", text: "Subclavian vein thrombosis" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q6355",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 15-year-old girl undergoes laparoscopy for sudden right lower abdominal pain and vomiting. The enlarged right ovary is dark blue and its supporting pedicle is twisted. The surgeon untwists the pedicle and leaves the ovary in place. The left ovary appears normal. Eight weeks later she has resumed regular menstrual bleeding and asks whether the right ovary is working again. Menstrual records from before surgery show that she previously had regular cycles. She takes no hormonal medication. Which follow-up finding would provide the strongest evidence that functional follicular tissue remains in the right ovary?",
+    options: [
+      { label: "A", text: "Cyclic thickening of the endometrium" },
+      { label: "B", text: "Detectable flow in the right ovarian artery" },
+      { label: "C", text: "Enlargement of a right antral follicle" },
+      { label: "D", text: "Midcycle rise in urinary luteinizing hormone" },
+      { label: "E", text: "Normal serum antimüllerian hormone" },
+      { label: "F", text: "Postovulatory increase in basal temperature" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6356",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["nutrition", "behavioral-sciences"],
+    stem: "A health department surveys 400 adults aged 25–40. All use supplements on their own rather than under medical supervision. The adult tolerable upper intake level for folic acid is 1,000 µg/day. The table shows usual intakes in actual micrograms of each listed form, before conversion to dietary folate equivalents. How many participants exceed the upper intake level?",
+    stemBlocks: [{"type": "paragraph", "text": "A health department surveys 400 adults aged 25–40. All use supplements on their own rather than under medical supervision. The adult tolerable upper intake level for folic acid is 1,000 µg/day. The table shows usual intakes in actual micrograms of each listed form, before conversion to dietary folate equivalents."}, {"type": "heading", "text": "Usual daily intake"}, {"type": "table", "headers": ["Participants", "Natural food folate (µg/day)", "Added folic acid in food (µg/day)", "Supplemental folic acid (µg/day)"], "rows": [["160", "600", "350", "600"], ["80", "300", "250", "800"], ["40", "800", "0", "1,000"], ["120", "200", "0", "400"]], "rowHeaders": false}, {"type": "paragraph", "text": "How many participants exceed the upper intake level?"}],
+    options: [
+      { label: "A", text: "40 of 400" },
+      { label: "B", text: "80 of 400" },
+      { label: "C", text: "120 of 400" },
+      { label: "D", text: "240 of 400" },
+      { label: "E", text: "280 of 400" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6357",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology", "microbiology"],
+    stem: "A 41-year-old woman develops night sweats, cervical lymphadenopathy, and painful swelling of both ankles and knees. A cervical node specimen confirms tuberculosis. Before treatment, knee fluid is inflammatory and has no crystals. Routine bacterial and mycobacterial cultures of that fluid remain negative. Initial radiographs show small effusions and preserved joint surfaces. She begins appropriate treatment for drug-susceptible tuberculosis. Three weeks later her night sweats have stopped, and the swelling of several joints has resolved without glucocorticoids. The clinician considers a reactive arthritis associated with the nodal infection. Which subsequent finding would create the strongest reason to obtain synovial tissue from one joint to investigate direct mycobacterial involvement?",
+    options: [
+      { label: "A", text: "A falling erythrocyte sedimentation rate" },
+      { label: "B", text: "Brief morning stiffness in both ankles" },
+      { label: "C", text: "Declining effusions without joint-space loss" },
+      { label: "D", text: "Marginal erosions developing in one swollen knee" },
+      { label: "E", text: "Tender nodules over both shins" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6358",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 64-year-old woman has persistent left lateral hip pain after slipping on stairs six weeks ago. Her pelvis drops on the right when she stands on the left leg. Passive hip rotation is painless, but resisted abduction reproduces the pain over the greater trochanter. Needle examination shows normal recruitment in the left gluteus medius and tensor fasciae latae, with no spontaneous denervation activity. Ultrasound shows contraction of the gluteus medius muscle belly during attempted abduction but a fluid-filled gap between the distal tendon and its attachment. Which lesion best explains the loss of pelvic stability?",
+    options: [
+      { label: "A", text: "Femoral neuropathy" },
+      { label: "B", text: "Gluteus medius tendon avulsion" },
+      { label: "C", text: "Greater trochanteric bursitis" },
+      { label: "D", text: "Inferior gluteal neuropathy" },
+      { label: "E", text: "L5 radiculopathy" },
+      { label: "F", text: "Superior gluteal neuropathy" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6359",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 5-month-old infant with pulmonary atresia and a large ventricular septal defect has a tube graft joining the side of the right subclavian artery to the right pulmonary artery. The subclavian artery continues past the connection to supply the arm. The pulmonary branches communicate freely and this graft is the only substantial source of pulmonary arterial inflow. During a prior visit the oxygen saturation was 83%, a continuous murmur was audible below the right clavicle, and both radial pulses were strong. Today the infant develops abrupt cyanosis. Saturation is 56% and the murmur is no longer audible. The radial pulses and the systolic pressures in both arms remain similar. Echocardiography shows preserved ventricular function and an unchanged, widely open ventricular communication. Which site of acute obstruction best accounts for this change?",
+    options: [
+      { label: "A", text: "Ascending aorta" },
+      { label: "B", text: "Distal right subclavian artery beyond the graft" },
+      { label: "C", text: "Interposition graft" },
+      { label: "D", text: "Left pulmonary artery beyond the bifurcation" },
+      { label: "E", text: "Right subclavian artery proximal to the graft" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6360",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A 24-year-old man with Gilbert syndrome participates in a metabolic feeding study. He is well, takes no medications, and has a stable hemoglobin and reticulocyte count throughout. Each feeding period starts after his bilirubin has returned to baseline. All meals are oral. His serum direct bilirubin remains below 0.3 mg/dL. The investigators want to know whether reducing both fat and protein is sufficient to reproduce his bilirubin rise even when he receives his usual total energy intake. Carbohydrate supplies the remaining energy in each diet. Which additional daily diet best tests their hypothesis?",
+    stemBlocks: [{"type": "paragraph", "text": "A 24-year-old man with Gilbert syndrome participates in a metabolic feeding study. He is well, takes no medications, and has a stable hemoglobin and reticulocyte count throughout. Each feeding period starts after his bilirubin has returned to baseline. All meals are oral. His serum direct bilirubin remains below 0.3 mg/dL. The investigators want to know whether reducing both fat and protein is sufficient to reproduce his bilirubin rise even when he receives his usual total energy intake. Carbohydrate supplies the remaining energy in each diet."}, {"type": "heading", "text": "Metabolic feeding study"}, {"type": "table", "headers": ["Energy (kcal/day)", "Fat (g/day)", "Protein (g/day)", "Indirect bilirubin (mg/dL)"], "rows": [["2,200", "55", "80", "1.3"], ["700", "20", "35", "3.6"], ["2,200", "20", "80", "1.4"], ["2,200", "55", "35", "1.3"]], "rowHeaders": false}, {"type": "paragraph", "text": "Which additional daily diet best tests their hypothesis?"}],
+    options: [
+      { label: "A", text: "700 kcal, 20 g fat, 35 g protein" },
+      { label: "B", text: "700 kcal, 55 g fat, 35 g protein" },
+      { label: "C", text: "2,200 kcal, 20 g fat, 35 g protein" },
+      { label: "D", text: "2,200 kcal, 20 g fat, 80 g protein" },
+      { label: "E", text: "2,200 kcal, 55 g fat, 35 g protein" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6361",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 55-year-old man arrives for follow-up after an emergency visit elsewhere for a foot infection. The outside summary says he left before instructions were given, against medical advice. He says the nurse told him he could leave when his ride arrived and that nobody mentioned additional treatment. The physician was not present and cannot reach the emergency team during the visit. The patient asks, “Will everyone think I refused care now?” His foot is examined and a treatment plan is established. Which is the most appropriate response to his concern about the record?",
+    options: [
+      { label: "A", text: "“I can mark the outside summary inaccurate so no one relies on it.”" },
+      { label: "B", text: "“I can note what you recall and ask their team to help clarify what happened.”" },
+      { label: "C", text: "“I should leave your account out until the emergency team agrees with it.”" },
+      { label: "D", text: "“Let’s wait until your next appointment to decide whether the difference matters.”" },
+      { label: "E", text: "“The emergency team signed its note, so I should accept their version.”" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6362",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology"],
+    stem: "A 28-year-old man with prolonged neutropenia receives granulocyte transfusions during treatment of a severe infection. His first several one-hour neutrophil increments are satisfactory. On two later occasions he develops rigors and has almost no one-hour increment. The cell doses and viability of these two units are similar to those of the earlier units. He has no pulmonary infiltrates, hypoxemia, or laboratory evidence of red-cell destruction. His clinical infection and spleen size have remained stable. Reference testing finds a new antibody in his plasma against an inherited variant of a receptor on neutrophils. This variant is present on both poorly recovered units and absent from a recently well-recovered unit. The transfusion team concludes that further granulocyte support is indicated. Which change is most likely to improve the next one-hour increment?",
+    options: [
+      { label: "A", text: "Additional red-cell antigen matching" },
+      { label: "B", text: "Bedside leukocyte filtration" },
+      { label: "C", text: "Donor neutrophil antigen matching" },
+      { label: "D", text: "Irradiation of the cellular component" },
+      { label: "E", text: "Plasma-volume reduction" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6363",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "histology-cell-biology"],
+    stem: "A girl has clusters of seizures beginning in infancy. She carries a loss-of-function variant in a gene on the X chromosome encoding a neuronal adhesion protein. Her father carries the same variant on his only X chromosome and has never had seizures. A second girl with a different loss-of-function variant in this gene has a similar epilepsy. An unrelated boy with the same clinical syndrome has a pathogenic variant that appeared after fertilization; sequencing finds the variant in some sampled cells and the normal allele in others. All four individuals have the expected sex chromosome complement. Which pattern of protein expression in the developing cortex would best account for the affected individuals in both sexes and the absence of epilepsy in the first girl's father?",
+    options: [
+      { label: "A", text: "Complete loss in every neuron" },
+      { label: "B", text: "Expression determined by parental origin" },
+      { label: "C", text: "Mixed populations of expressing and deficient neurons" },
+      { label: "D", text: "Selective absence in all male neurons" },
+      { label: "E", text: "Uniform reduction in protein in each neuron" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6364",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 68-year-old woman notices that print seems uneven when she reads. She wears her usual correction. With each eye tested separately, she looks at the center of a flat square grid; schematics of how she describes the two views are shown. Each eye sees the entire outer border. Ocular alignment is normal, and covering either eye does not shift the fixation position of the other. A thin layer of tissue on the inner surface of the left posterior eye exerts tangential traction, producing shallow folds. Which structure is displaced to account for the change she sees?",
+    options: [
+      { label: "A", text: "Calcarine visual cortex" },
+      { label: "B", text: "Corneal epithelium" },
+      { label: "C", text: "Lateral geniculate relay" },
+      { label: "D", text: "Macular photoreceptor mosaic" },
+      { label: "E", text: "Medial rectus insertion" },
+      { label: "F", text: "Optic chiasm" }
+    ],
+    answer: "D",
+    media: { src: "img/q6364-grid.svg", alt: "The right-eye grid has straight, equally spaced lines. With the left eye, several lines near the central dot bend and bunch together; the outer rows and columns remain straight and visible." }
+  },
+  {
+    id: "q6365",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A woman with severe celiac disease has diarrhea, weight loss, and markedly shortened jejunal villi. After an overnight fast her plasma citrulline is low. A tracer study shows that the small intestine releases little newly formed citrulline from an available glutamine pool. After six months of dietary treatment her weight rises and the villi regain height. The study is repeated after the same fast. Delivery of glutamine to the intestine, urine output, and renal extraction of citrulline are similar on the two visits. Pancreatic elastase and stimulated pancreatic bicarbonate secretion are normal on both occasions. Plasma citrulline and the net amount released by the small intestine are now substantially greater. Which recovery most directly accounts for these findings?",
+    options: [
+      { label: "A", text: "Bile acid uptake by hepatocytes" },
+      { label: "B", text: "Glomerular clearance of citrulline" },
+      { label: "C", text: "Hydrolysis of luminal protein by pancreatic proteases" },
+      { label: "D", text: "Restoration of absorptive enterocyte mass" },
+      { label: "E", text: "Storage of arginine in skeletal muscle" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6366",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "pharmacology"],
+    stem: "Initial shock\nA man with distributive shock receives fluids and vasoactive support. Arterial oxygen content and cardiac output improve, the extremities warm, and urine output resumes. Mixed venous oxygen saturation rises to 74%. Serum lactate has begun to fall.\n\nDuring a change in support\nEpinephrine is added when blood pressure transiently falls. After the pressure recovers, lactate rises again. To examine the source, investigators measure blood flow through one resting leg and obtain paired arterial and femoral venous samples. Blood flow and the arterial–venous oxygen content difference remain near their preceding values, but venous lactate now exceeds arterial lactate by a greater margin. Both arterial oxygen content and hemoglobin are unchanged. When the epinephrine infusion is reduced with pressure held stable by another agent, lactate release by the leg decreases.\n\nWhich process best explains the change within the sampled leg?",
+    stemBlocks: [{"type": "heading", "text": "Initial shock"}, {"type": "paragraph", "text": "A man with distributive shock receives fluids and vasoactive support. Arterial oxygen content and cardiac output improve, the extremities warm, and urine output resumes. Mixed venous oxygen saturation rises to 74%. Serum lactate has begun to fall."}, {"type": "heading", "text": "During a change in support"}, {"type": "paragraph", "text": "Epinephrine is added when blood pressure transiently falls. After the pressure recovers, lactate rises again. To examine the source, investigators measure blood flow through one resting leg and obtain paired arterial and femoral venous samples. Blood flow and the arterial–venous oxygen content difference remain near their preceding values, but venous lactate now exceeds arterial lactate by a greater margin. Both arterial oxygen content and hemoglobin are unchanged. When the epinephrine infusion is reduced with pressure held stable by another agent, lactate release by the leg decreases."}, {"type": "paragraph", "text": "Which process best explains the change within the sampled leg?"}],
+    options: [
+      { label: "A", text: "Decreased delivery of oxygen to the leg" },
+      { label: "B", text: "Decreased hepatic lactate removal alone" },
+      { label: "C", text: "Increased adrenergic glycolytic flux" },
+      { label: "D", text: "Increased extraction of oxygen from each deciliter of blood" },
+      { label: "E", text: "Reversal of muscle lactate release to net uptake" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6367",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A man on mechanical ventilation after emergency abdominal surgery is being assessed for fluid responsiveness. His bladder pressure is 22 mm Hg, consistent with elevated intra-abdominal pressure. In the semirecumbent position the left ventricular end-diastolic volume is 94 mL and the stroke volume is 46 mL. The trunk is lowered and his legs raised passively. Repeat values are 94 and 46 mL. A small intravenous fluid challenge is subsequently given while the ventilator settings, heart rate, and vasoactive infusions are held constant. The end-diastolic volume increases to 112 mL and the stroke volume to 57 mL. No important valvular regurgitation is present. Which conclusion best explains the disagreement between the two maneuvers?",
+    options: [
+      { label: "A", text: "Both maneuvers place the ventricle on a flat Starling curve" },
+      { label: "B", text: "Infused fluid acts mainly by increasing heart rate" },
+      { label: "C", text: "Leg raising and infusion produce equal increases in preload" },
+      { label: "D", text: "Leg raising fails to recruit venous volume centrally" },
+      { label: "E", text: "Leg raising proves poor intrinsic myocardial contractility" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6368",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A longitudinal physiology study follows healthy women after uncomplicated deliveries without postpartum hemorrhage. Participants receive the same standardized pituitary stimulus at three visits. No participant uses glucocorticoids. A comparison group of nonpregnant adults undergoes the same testing. The postpartum participants have no hypotension or hypoglycemia.\n\nChanges after intravenous corticotropin-releasing hormone\nPostpartum visit | ACTH response | Cortisol response\n3 weeks | Below comparison range | Upper normal range\n6 weeks | Below comparison range | Upper normal range\n12 weeks | Within comparison range | Upper normal range\n\nThe investigators ask whether the adrenal cortex produces more cortisol for a given ACTH stimulus at 3 weeks than at 12 weeks. Which comparison would test that explanation most directly?",
+    stemBlocks: [{"type": "paragraph", "text": "A longitudinal physiology study follows healthy women after uncomplicated deliveries without postpartum hemorrhage. Participants receive the same standardized pituitary stimulus at three visits. No participant uses glucocorticoids. A comparison group of nonpregnant adults undergoes the same testing. The postpartum participants have no hypotension or hypoglycemia."}, {"type": "table", "caption": "Changes after intravenous corticotropin-releasing hormone", "headers": ["Postpartum visit", "ACTH response", "Cortisol response"], "rows": [["3 weeks", "Below comparison range", "Upper normal range"], ["6 weeks", "Below comparison range", "Upper normal range"], ["12 weeks", "Within comparison range", "Upper normal range"]], "rowHeaders": true}, {"type": "paragraph", "text": "The investigators ask whether the adrenal cortex produces more cortisol for a given ACTH stimulus at 3 weeks than at 12 weeks. Which comparison would test that explanation most directly?"}],
+    options: [
+      { label: "A", text: "ACTH release after identical CRH infusions" },
+      { label: "B", text: "Basal ACTH after identical overnight fasts" },
+      { label: "C", text: "Cortisol production at matched submaximal ACTH concentrations" },
+      { label: "D", text: "Cortisol-binding protein after identical CRH infusions" },
+      { label: "E", text: "Total cortisol after identical oral hydrocortisone doses" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6369",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A toddler has loose stools soon after certain sweetened foods but tolerates unsweetened milk. Stools become formed when those foods are withheld. During symptoms, the stool osmotic gap is high, but a bedside test for reducing sugars is negative. The laboratory promptly separates a water-soluble disaccharide from the specimen. The purified fraction gives no reaction with the reducing reagent. After hydrolysis, however, equal amounts of glucose and fructose are recovered from the same fraction. Which dietary solute most directly explains the discordance?",
+    options: [
+      { label: "A", text: "Cellobiose" },
+      { label: "B", text: "Isomaltulose" },
+      { label: "C", text: "Lactose" },
+      { label: "D", text: "Maltose" },
+      { label: "E", text: "Sorbitol" },
+      { label: "F", text: "Sucrose" },
+      { label: "G", text: "Trehalose" }
+    ],
+    answer: "F"
+  },
+  {
+    id: "q6370",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A woman is silent for a few moments after learning that her lymphoma has returned. Then she asks the physician to stay while she calls her sister. “I want her to hear the news from me. If I get stuck or she asks about treatment, I’ll ask you to help.” She puts the phone on speaker and introduces the physician. Before the patient can continue, her sister says, “Doctor, please just tell me what happened.” The patient is alert, holds the phone, and takes a breath to speak. Which response best follows the arrangement she requested?",
+    options: [
+      { label: "A", text: "“Before either of us says more, could you tell me what you suspect happened, so I can correct anything inaccurate right away?”" },
+      { label: "B", text: "“I have an update about your sister’s lymphoma. It’s back. I’ll let her tell you how she feels about it.”" },
+      { label: "C", text: "“I should leave the room while the two of you speak. Your sister can arrange another call if you have questions about treatment.”" },
+      { label: "D", text: "“She wants to tell you herself. I’m here if she asks me to help.”" },
+      { label: "E", text: "“Would you like me to explain what the test can show first? Then your sister can tell you the result when she’s ready.”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6371",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "Early ultrasound\nAt 12 weeks a twin pregnancy has a single chorionic sac and a thin intact membrane separating the two amniotic cavities. On repeated examinations each fetus remains on its own side of that membrane.\n\nAfter treatment\nAt 21 weeks the patient undergoes fetoscopic laser treatment for an imbalance of amniotic fluid. Several weeks later the placental vascular findings and the fluid imbalance have improved. During a prolonged scan the examiner follows both cords from their separate fetal insertions. Segments of the cords now loop around each other on one side of the original membrane line. A free, mobile edge of membrane remains attached to the placenta, and one fetus passes through the gap beside it. Neither cord has inserted into the membrane.\n\nWhich new complication best explains the change in anatomy?",
+    stemBlocks: [{"type": "heading", "text": "Early ultrasound"}, {"type": "paragraph", "text": "At 12 weeks a twin pregnancy has a single chorionic sac and a thin intact membrane separating the two amniotic cavities. On repeated examinations each fetus remains on its own side of that membrane."}, {"type": "heading", "text": "After treatment"}, {"type": "paragraph", "text": "At 21 weeks the patient undergoes fetoscopic laser treatment for an imbalance of amniotic fluid. Several weeks later the placental vascular findings and the fluid imbalance have improved. During a prolonged scan the examiner follows both cords from their separate fetal insertions. Segments of the cords now loop around each other on one side of the original membrane line. A free, mobile edge of membrane remains attached to the placenta, and one fetus passes through the gap beside it. Neither cord has inserted into the membrane."}, {"type": "paragraph", "text": "Which new complication best explains the change in anatomy?"}],
+    options: [
+      { label: "A", text: "Amniotic band constricting one fetal limb" },
+      { label: "B", text: "Chorioamniotic separation at the uterine wall" },
+      { label: "C", text: "Disruption of the intertwin amniotic septum" },
+      { label: "D", text: "Recurrent twin-to-twin transfusion" },
+      { label: "E", text: "Velamentous insertion of both cords" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6372",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A child with recurrent infection in a portion of the left lower lobe undergoes cardiac magnetic resonance imaging. A large artery from the descending aorta supplies that segment, and its venous outflow reaches the left atrium through an inferior pulmonary vein. No systemic vein drains into the circuit. There is no intracardiac defect, valvular regurgitation, or other vascular connection. At steady state the left ventricle ejects 2.5 L/min and the right ventricle ejects 1.8 L/min. Ignoring normal small bronchial flows, what fraction of left ventricular output returns to the left heart through the anomalous circuit without first perfusing the rest of the body?",
+    options: [
+      { label: "A", text: "0%" },
+      { label: "B", text: "28%" },
+      { label: "C", text: "39%" },
+      { label: "D", text: "72%" },
+      { label: "E", text: "100%" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6373",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology"],
+    stem: "A man with diabetes has a warm foot with palpable pedal pulses and impaired protective sensation. The plantar photograph is shown. An earlier ulcer beneath the first metatarsal head, proximal to the current skin breakdown, has healed. Following local wound care, the team tests four footwear modifications during otherwise identical supervised walks. The goal is to select the largest reduction in peak pressure at the sites of the current breakdown while avoiding any pressure increase at the previously healed metatarsal site.\n\nChange from baseline peak pressure\nDesign | Distal first through third toe pads | First metatarsal head | Heel\n1 | −10% | −30% | −8%\n2 | −35% | +12% | −4%\n3 | −25% | −5% | +2%\n4 | +5% | −20% | −30%\n\nWhich design best meets both goals?",
+    stemBlocks: [{"type": "paragraph", "text": "A man with diabetes has a warm foot with palpable pedal pulses and impaired protective sensation. The plantar photograph is shown. An earlier ulcer beneath the first metatarsal head, proximal to the current skin breakdown, has healed. Following local wound care, the team tests four footwear modifications during otherwise identical supervised walks. The goal is to select the largest reduction in peak pressure at the sites of the current breakdown while avoiding any pressure increase at the previously healed metatarsal site."}, {"type": "table", "caption": "Change from baseline peak pressure", "headers": ["Design", "Distal first through third toe pads", "First metatarsal head", "Heel"], "rows": [["1", "−10%", "−30%", "−8%"], ["2", "−35%", "+12%", "−4%"], ["3", "−25%", "−5%", "+2%"], ["4", "+5%", "−20%", "−30%"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which design best meets both goals?"}],
+    options: [
+      { label: "A", text: "Design 1" },
+      { label: "B", text: "Design 2" },
+      { label: "C", text: "Design 3" },
+      { label: "D", text: "Design 4" }
+    ],
+    answer: "C",
+    media: { src: "img/q6373-foot.jpg", alt: "Plantar view of the foot shows several defects in thickened skin beneath the distal first, second and third toes. The heel and midfoot are visible farther back." }
+  },
+  {
+    id: "q6374",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "physiology"],
+    stem: "A woman presents with diabetic ketoacidosis after interruption of insulin therapy. Her initial serum bicarbonate is 9 mEq/L and the anion gap is 30 mEq/L. Ketones are abundant in urine passed before treatment. During recovery insulin suppresses further ketone production, circulating beta-hydroxybutyrate becomes low, and the anion gap falls to 12 mEq/L. Bicarbonate, however, has risen only to 17 mEq/L. Kidney function improves, there has been no diarrhea, and measured chloride administration is too small to account for the discrepancy. A pretherapy urine collection contained a large amount of beta-hydroxybutyrate and acetoacetate excreted with sodium and potassium. Which loss helps explain why bicarbonate recovery lags behind closure of the gap?",
+    options: [
+      { label: "A", text: "Acid equivalents normally excreted as ammonium" },
+      { label: "B", text: "Chloride ions exchanged for urinary phosphate" },
+      { label: "C", text: "Glucose available for erythrocyte glycolysis" },
+      { label: "D", text: "Organic anions available for oxidation to bicarbonate equivalents" },
+      { label: "E", text: "Unmeasured plasma proteins during rehydration" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6375",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A woman exclusively breastfeeds her infant eight weeks after delivery. Her serum calcium is within the reference range. During a controlled balance study a stable isotope distinguishes calcium truly absorbed from dietary calcium that remains in the gut. Investigators separately measure endogenous calcium secreted into the bowel and lost in stool. The measured rates remain stable over several days. Sweat and other external losses are negligible, and the extracellular calcium pool does not change.\n\nDaily calcium fluxes\nMeasurement | Calcium\nTrue dietary absorption | 220 mg/day\nEndogenous fecal loss | 30 mg/day\nUrinary loss | 70 mg/day\nMilk export | 280 mg/day\n\nHow much net calcium must come from maternal internal stores each day to sustain the measured losses?",
+    stemBlocks: [{"type": "paragraph", "text": "A woman exclusively breastfeeds her infant eight weeks after delivery. Her serum calcium is within the reference range. During a controlled balance study a stable isotope distinguishes calcium truly absorbed from dietary calcium that remains in the gut. Investigators separately measure endogenous calcium secreted into the bowel and lost in stool. The measured rates remain stable over several days. Sweat and other external losses are negligible, and the extracellular calcium pool does not change."}, {"type": "table", "caption": "Daily calcium fluxes", "headers": ["Measurement", "Calcium"], "rows": [["True dietary absorption", "220 mg/day"], ["Endogenous fecal loss", "30 mg/day"], ["Urinary loss", "70 mg/day"], ["Milk export", "280 mg/day"]], "rowHeaders": true}, {"type": "paragraph", "text": "How much net calcium must come from maternal internal stores each day to sustain the measured losses?"}],
+    options: [
+      { label: "A", text: "0 mg/day" },
+      { label: "B", text: "60 mg/day" },
+      { label: "C", text: "130 mg/day" },
+      { label: "D", text: "160 mg/day" },
+      { label: "E", text: "380 mg/day" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6376",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A patient with hepatic steatosis has unexpectedly high delivery of nonesterified fatty acids to the liver after carbohydrate-containing meals. An adipose flux study compares him with control participants after the same fat-free meal. Tracers distinguish fatty acids and glycerol released from preexisting adipocyte triglyceride from material entering the tissue in blood. Each hydrolyzed triglyceride yields one glycerol and three fatty acids. In both groups, 60 µmol of glycerol from fully hydrolyzed triglyceride leaves the tissue each minute, with negligible reuse of glycerol. Of the fatty acids liberated, 110 µmol/min leaves adipose tissue in controls and 165 µmol/min in the patient. Fatty acid oxidation within the sampled tissue is negligible. Which abnormality best accounts for the excess postmeal fatty acid delivery?",
+    options: [
+      { label: "A", text: "Accelerated hydrolysis of stored adipose triglyceride" },
+      { label: "B", text: "Decreased uptake of meal-derived chylomicron fatty acids" },
+      { label: "C", text: "Diminished adipocyte fatty acid re-esterification" },
+      { label: "D", text: "Increased adipocyte fatty acid oxidation" },
+      { label: "E", text: "Increased hepatic uptake of plasma glycerol" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6377",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pathology"],
+    stem: "A man has slowly progressive hand weakness, atrophy, and fasciculations without diplopia or fluctuation over the day. Needle examination of several muscles shows chronic denervation and large, long-duration motor units. In a weak hand muscle, a single-fiber study finds increased variation in the interval between action potentials from fibers of one motor unit. Some expected potentials are absent during repeated discharges. The number of fibers from one motor unit detected in a small sampling area is also higher than normal. Sensory conduction is preserved. A trainee argues that the timing variability proves a second disease directed against postsynaptic acetylcholine receptors. Which alternative best explains the single-fiber findings as part of the existing motor process?",
+    options: [
+      { label: "A", text: "Conduction failure in cutaneous sensory axons" },
+      { label: "B", text: "Enhanced synchronized central drive" },
+      { label: "C", text: "Immature junctions on collateral axonal sprouts" },
+      { label: "D", text: "Loss of muscle spindle afferents" },
+      { label: "E", text: "Uniform reduction in muscle fiber diameter" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6378",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A man has persistent hearing difficulty in the left ear after blunt temporal trauma. Blood previously visible behind the tympanic membrane has cleared. The canal is open, the membrane is intact, and bone thresholds are measured with appropriate masking. His left-ear audiogram is shown. Exploration reveals that the long process of the incus no longer contacts the stapes directly. A compliant strand of tissue still bridges the gap. If a rigid connection restores transfer through the chain without altering cochlear function, which threshold should show the greatest improvement toward normal?",
+    options: [
+      { label: "A", text: "Air conduction at 4 kHz" },
+      { label: "B", text: "Air conduction at 500 Hz" },
+      { label: "C", text: "Bone conduction at 4 kHz" },
+      { label: "D", text: "Bone conduction at 500 Hz" }
+    ],
+    answer: "A",
+    media: { src: "img/q6378-thresholds.svg", alt: "Left air thresholds are 10, 10, 15, 35, 50, and 55 dB HL at 250, 500, 1000, 2000, 4000, and 8000 Hz. Masked bone thresholds at the first five frequencies are 5, 5, 5, 10, and 10 dB HL." }
+  },
+  {
+    id: "q6379",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A girl with recurrent left flank discomfort has two renal collecting systems on the left. Their ureters join several centimeters above the bladder and then empty through a single orifice. Fluoroscopy during bladder filling and voiding shows no contrast entering the distal ureter from the bladder. After a tracer has been excreted by both renal moieties, a dynamic study shows the upper collecting system emptying while activity increases in the lower collecting system. The increase occurs after the circulating tracer concentration has fallen, without a second injection. Imaging shows a short column of activity moving upward from the ureteral junction into the lower branch. Both systems ultimately drain. Which diagnosis best explains this pattern?",
+    options: [
+      { label: "A", text: "Complete obstruction of the common distal ureter" },
+      { label: "B", text: "Ectopic ureter draining below the external sphincter" },
+      { label: "C", text: "Fixed lower ureteropelvic junction stenosis" },
+      { label: "D", text: "Primary vesicoureteral reflux" },
+      { label: "E", text: "Ureteroureteral reflux" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6380",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A trial report gives median survival but also wants to describe how long participants could have been observed for death. Enrollment was staggered and every living participant could be contacted on the common closing date. One participant died at month 5. Another was alive at her final scheduled contact at month 8 when the study closed. The analyst has each person’s time of death or last contact but cannot assign an exact later duration of observation to someone who died. In a Kaplan–Meier analysis of available follow-up time rather than survival, how should these observations be handled?",
+    options: [
+      { label: "A", text: "Censor both at their recorded times" },
+      { label: "B", text: "Censor the death and count the study closure as an event" },
+      { label: "C", text: "Count both recorded times as events" },
+      { label: "D", text: "Count the death as an event and censor the study closure" },
+      { label: "E", text: "Exclude the participant who died before study closure" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6381",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology"],
+    stem: "A woman is recovering from an episode of hemolytic anemia without a transfusion. Her blood analyzer reports an overall mean erythrocyte volume of 105 fL. Reticulocytes make up 10% of the count and have a measured mean volume of 132 fL. The laboratory calculates overall mean cell volume across both mature erythrocytes and reticulocytes, giving each cell equal weight. Before this illness her mature erythrocytes averaged 90 fL. A trainee suggests that the mature cells have kept their old mean volume and that the larger young cells entirely explain the new result. What is the current mean volume of her mature erythrocytes?",
+    options: [
+      { label: "A", text: "90 fL" },
+      { label: "B", text: "94 fL" },
+      { label: "C", text: "102 fL" },
+      { label: "D", text: "105 fL" },
+      { label: "E", text: "132 fL" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6382",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "histology-cell-biology"],
+    stem: "A girl develops thirst and polyuria at age 5 after normal growth and water balance in infancy. Her father and paternal grandmother developed similar symptoms during childhood. At elevated plasma osmolality her endogenous vasopressin response is small, but desmopressin raises urine osmolality from 128 to 690 mOsm/kg. Anterior pituitary responses are intact. Segregation studies identify a heterozygous change in the portion of the vasopressin precursor encoding its carrier protein, neurophysin II. In an independent cellular model the altered precursor accumulates in the endoplasmic reticulum, and the number of healthy secretory cells falls with age. Which change best explains why symptoms appear after a period of normal water balance?",
+    options: [
+      { label: "A", text: "Age-dependent loss of renal V2 receptors" },
+      { label: "B", text: "Increased degradation by a circulating placental enzyme" },
+      { label: "C", text: "Loss of filtration capacity in both kidneys" },
+      { label: "D", text: "Progressive destruction of anterior pituitary corticotrophs" },
+      { label: "E", text: "Progressive dysfunction of hypothalamic neurosecretory cells" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6383",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["histology-cell-biology", "pathology"],
+    stem: "Two proximal tibial growth plates in the same growing animal elongate at similar rates. A local glucocorticoid preparation is applied at one plate for four weeks; the opposite plate receives vehicle. Longitudinal growth slows only on the exposed side. Both applications then stop. For the next two weeks the previously exposed tibia elongates faster than its untreated partner before their rates converge again. The two plates receive the same circulating growth hormone, IGF-1, and nutrients. There is no fracture, limb immobilization, or detectable difference in regional blood flow. If the investigator next compares samples from the two plates under identical hormone and nutrient conditions, which finding would most specifically support delayed local growth-plate senescence as a mechanism for the catch-up?",
+    options: [
+      { label: "A", text: "A higher mineral density in the previously treated tibial shaft" },
+      { label: "B", text: "A larger transient calcium rise after stimulation in both specimens" },
+      { label: "C", text: "Equal serum growth hormone concentrations in the two limb veins" },
+      { label: "D", text: "More remaining chondrocyte divisions in the previously suppressed plate" },
+      { label: "E", text: "Similar basal collagen staining in the two resting zones" }
     ],
     answer: "D"
   }
