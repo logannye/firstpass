@@ -190,6 +190,31 @@ html.white-on-black #launcher .launchHome + .launchSheet :is(button, select, inp
   outline: 2px solid var(--dark-accent); outline-offset: 2px;
 }
 
+/* A shallow laptop viewport has room for both modes in their original reading
+   order once the gaps between controls, headings and rules are tightened. */
+@media (min-width: 50em) and (max-height: 50em) {
+  .launchHome { height: auto; padding-block: 5px 2px; }
+  .launchHome + .launchSheet {
+    line-height: 1.3;
+    & .launchCard { margin-top: 8px; padding-block: 10px 12px; }
+    & .launchHeading { margin-bottom: 3px; }
+    & .launchStudyLead { margin-bottom: 6px; }
+    & .launchFocus select { margin-top: 2px; min-height: 2em; }
+    & .launchAvailability { margin-top: 2px; }
+    & .studyFeedbackSetting { margin-block: 6px; }
+    & .studyFeedbackSetting select { min-height: 2em; padding-block: .2em; }
+    & .launchLength { margin-top: 5px; }
+    & #studyBlockSettings .launchSizes { margin-top: 2px; }
+    & .launchSizes li { min-height: 24px; padding-block: 1px; }
+    & .launchGo { margin-top: 8px; }
+    & #studyBlockSettings #beginBlock { min-height: 2.2em; }
+    & #beginExam { min-height: 34px; }
+    & .launchExamFormat { margin-block: 3px 5px; }
+    & .launchFacts { margin-top: 5px; }
+    & hr { margin-block: 10px; }
+  }
+}
+
 @media (max-width: 1080px) {
   .launchSheet { width: auto; margin: 0 34px; }
   .launchHome { margin: 0 34px; }
