@@ -1,0 +1,1359 @@
+{
+  "range": [
+    5944,
+    5983
+  ],
+  "reviewedRevision": "15f87605dfef9c4d5e48c519ac6878560e89921f",
+  "reviewedAt": "2026-11-20T00:33:51Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "4b9e4959387391764573ccaf6cf2b323a3fe84d1dd6f7d802a4e3c12de0e4d66",
+  "sourceChecks": {
+    "total": 244,
+    "printedFirstAidPage": 218,
+    "caseOrSupplementalSource": 26
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 35,
+    "quartiles": [
+      76,
+      88,
+      108
+    ],
+    "maximum": 151,
+    "optionMedian": 8.5,
+    "choices": {
+      "5": 36,
+      "6": 4
+    },
+    "figures": 7,
+    "tables": 5,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "communication": 3,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "gastrointestinal": 3,
+      "social-sciences": 3,
+      "respiratory-renal": 6,
+      "msk-skin": 4,
+      "reproductive-endocrine": 5,
+      "multisystem": 3,
+      "biostat-epi": 2,
+      "behavioral-nervous": 5,
+      "blood-immune": 4,
+      "cardiovascular": 4,
+      "human-development": 1
+    },
+    "licensedClinicalImages": 5,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q5944",
+      "selected": "C",
+      "reason": "The mucosa-covered tubular projection into the appendiceal orifice following prior surgery and absence of an external appendix suggest an inverted appendiceal stump, unlike a dysplastic polyp or extrinsic compression."
+    },
+    {
+      "id": "q5945",
+      "selected": "E",
+      "reason": "Clarify the medication with the patient, interpreter and available label, maintaining an explicitly unverified record until product identity and ingredients are confirmed. Guessing and recording two agents falsely both introduce medication errors."
+    },
+    {
+      "id": "q5946",
+      "selected": "C",
+      "reason": "Dry alveolar PO₂ falls from 60.8 to 30.4 mm Hg while incoming blood is 40 mm Hg, reversing the partial-pressure gradient at the capillary entrance."
+    },
+    {
+      "id": "q5947",
+      "selected": "D",
+      "reason": "Islands arising inside hairless denuded palm from surviving dermal tubular openings originate in ductal keratinocytes of eccrine structures; stromal and endothelial cells do not directly reconstitute surface epithelium."
+    },
+    {
+      "id": "q5948",
+      "selected": "B",
+      "reason": "Pointer marks the ductus deferens: an irregular small lumen and very thick smooth muscle wall in the spermatic cord. Bilateral interruption produces obstructive azoospermia while seminal vesicles supply fructose and Leydig cells maintain circulating testosterone."
+    },
+    {
+      "id": "q5949",
+      "selected": "D",
+      "reason": "Equal steroid delivery with age-specific suppression in Sertoli cells and preserved androgen response elsewhere supports developmental acquisition of Sertoli-cell androgen receptor expression/function."
+    },
+    {
+      "id": "q5950",
+      "selected": "E",
+      "reason": "Diffuse childhood osteochondrosis of the capitellar ossification center with spontaneous reconstitution and no focal loose body is Panner disease; adolescent osteochondritis dissecans usually involves a focal osteochondral defect."
+    },
+    {
+      "id": "q5951",
+      "selected": "C",
+      "reason": "Within-protein enrichment is striking only for LECT2 (112 vs 1). Kappa is similar in deposit and adjacent tissue and neither light chain is substantially enriched; the serum clone need not be the amyloid source."
+    },
+    {
+      "id": "q5952",
+      "selected": "C",
+      "reason": "X errs by 0.2 for either outcome and Y by 0.4; squaring and averaging yields 0.04 vs 0.16 despite identical rankings."
+    },
+    {
+      "id": "q5953",
+      "selected": "E",
+      "reason": "Immediate switching to the stimulus-appropriate action supports utilization behavior, whereas perseveration would continue the prior motor act after the object changed."
+    },
+    {
+      "id": "q5954",
+      "selected": "B",
+      "reason": "A homozygous H1 donor presents only H1 to an H1/H2 recipient. The recipient's H2 remains unfamiliar to donor lymphocytes, supporting one-way HLA matching and transfusion GVHD risk."
+    },
+    {
+      "id": "q5955",
+      "selected": "C",
+      "reason": "A competent patient requesting accessible data has deferred her decision, not declined the medicine. Give the requested format, accurately document the pending decision and arrange a specific handoff for the discussion."
+    },
+    {
+      "id": "q5956",
+      "selected": "E",
+      "reason": "Urges are recognized and the competing maneuver works once begun in either setting, but reminders selectively raise home initiation. This points to poor independent deployment rather than failure to learn or execute the action."
+    },
+    {
+      "id": "q5957",
+      "selected": "A",
+      "reason": "Dividing the stomach–transverse-colon portion of greater omentum enters the lesser sac; sparing the gastro-omental arcade protects the greater curvature. Other named folds link different structures."
+    },
+    {
+      "id": "q5958",
+      "selected": "C",
+      "reason": "The actual curve shows a faster drop in aorta–LV gradient at comparable aortic pressure. The constrained filling volume requires a greater LV pressure rise per unit volume, i.e. lower ventricular compliance."
+    },
+    {
+      "id": "q5959",
+      "selected": "D",
+      "reason": "Renal failure can retain inactive carboxyl-terminal PTHrP fragments while amino-terminal PTHrP and calcium normalize. This explains why an elevated C-terminal assay need not indicate persistent receptor-active secretion."
+    },
+    {
+      "id": "q5960",
+      "selected": "B",
+      "reason": "A venous lead passes through the atrial septum and reaches the posterior left ventricle through the mitral valve. Its attached endocardial thrombus can enter the aorta directly. No right-to-left bubble passage is required; an intact ventricular septum and the lead history oppose the competing routes."
+    },
+    {
+      "id": "q5961",
+      "selected": "D",
+      "reason": "Compared with ureteral urine, isolated reservoir fluid gains acid and chloride while blood is hypochloremic and alkalotic. A gastric mucosal patch secreting HCl accounts for both compartment changes."
+    },
+    {
+      "id": "q5962",
+      "selected": "B",
+      "reason": "The actual clinical photograph shows a focal raised red-purple vascular lesion without radial vessels. Its stability for years, additional age-acquired lesions and occasional traumatic bleeding support cherry angioma over rapidly growing pyogenic granuloma."
+    },
+    {
+      "id": "q5963",
+      "selected": "E",
+      "reason": "Preserved architecture with IgD-positive mantle cells infiltrating enlarged reactive germinal centers, polytypy and absent malignant LP cells indicate progressive transformation of germinal centers rather than one of the clonal lymphomas."
+    },
+    {
+      "id": "q5964",
+      "selected": "E",
+      "reason": "CD55 normally accelerates C3 convertase decay. Cells lacking it retain convertases and deposit C3 fragments even when C5 cleavage is stopped."
+    },
+    {
+      "id": "q5965",
+      "selected": "B",
+      "reason": "A quiet prior granuloma with fixed focal tenting at attached strands identifies traction from contracting vitreous scar, rather than fluid leaking through a break."
+    },
+    {
+      "id": "q5966",
+      "selected": "D",
+      "reason": "Orlistat's discontinuation removes the absorption impairment after the cyclosporine dose was raised. Higher trough, tremor and bland renal dysfunction fit arteriolar vasoconstriction."
+    },
+    {
+      "id": "q5967",
+      "selected": "A",
+      "reason": "Unloading central venous and atrial stretch receptors increases sympathetic vasoconstriction in the forearm despite essentially fixed arterial baroreceptor pressures."
+    },
+    {
+      "id": "q5968",
+      "selected": "D",
+      "reason": "Sickle trait, a progressive medullary carcinoma and selective loss of INI1 in malignant cells favor renal medullary carcinoma over ischemic papillary necrosis."
+    },
+    {
+      "id": "q5969",
+      "selected": "D",
+      "reason": "The plotted interface B falls from 37 to 21 as oxygen flow increases despite a fixed sealed end-expiratory reference. The artifact widens arterial-minus-sampled carbon dioxide."
+    },
+    {
+      "id": "q5970",
+      "selected": "C",
+      "reason": "Normal factor VII antigen with almost normal activity using bovine tissue factor distinguishes a reagent-dependent functional defect from protein loss or vitamin K deficiency."
+    },
+    {
+      "id": "q5971",
+      "selected": "D",
+      "reason": "Ten previously identified people move into the intersection. The union remains 60 and the estimated population falls from 120 to 75 as the overlap doubles."
+    },
+    {
+      "id": "q5972",
+      "selected": "D",
+      "reason": "Arrow B terminates on the proximal femoral physis, between the seated head and neck. The neck moves anteriorly relative to the head; A and C identify other interfaces."
+    },
+    {
+      "id": "q5973",
+      "selected": "A",
+      "reason": "Persistent inflammation between serositis attacks provides SAA precursor for renal fibril deposition, explaining progressive albuminuria with bland sediment."
+    },
+    {
+      "id": "q5974",
+      "selected": "E",
+      "reason": "The actual photograph shows elongated bright or opaque arteriolar segments alongside visible darker blood columns. There is no disc neovascular tuft, engorged hemorrhagic venous pattern, focal embolic plaque or discrete aneurysmal dilation."
+    },
+    {
+      "id": "q5975",
+      "selected": "C",
+      "reason": "With identical initial subendothelial labels, 60% of the remnant-associated signal versus 15% of the larger-particle signal remains after washout. These observations establish greater net retention and do not measure initial entry rates."
+    },
+    {
+      "id": "q5976",
+      "selected": "C",
+      "reason": "Persistent oscillatory motion beginning after disembarkation and temporarily relieved by passive car motion meets the characteristic pattern of mal de débarquement. Classic motion sickness occurs during travel rather than resolving then."
+    },
+    {
+      "id": "q5977",
+      "selected": "A",
+      "reason": "Transferred sulfonylurea closes pancreatic beta-cell ATP-sensitive K channels, triggering depolarization and fetal insulin release. Neonatal hypoglycemia with increased endogenous C-peptide supports that mechanism."
+    },
+    {
+      "id": "q5978",
+      "selected": "B",
+      "reason": "An old indication-restricted analysis did not establish a cancer-risk result. Explain the scope, elicit the new family history and current wishes and consider targeted testing under new consent."
+    },
+    {
+      "id": "q5979",
+      "selected": "B",
+      "reason": "Antibody bound to the proximal brush border, tubular basement membrane deposits and proximal solute losses suggest anti-LRP2/megalin nephropathy. Lack of glomerular staining and a monoclonal light chain oppose listed glomerular and light-chain diseases."
+    },
+    {
+      "id": "q5980",
+      "selected": "B",
+      "reason": "Cyclic menstrual blood entering the bladder with amenorrhea and a dry vagina after cesarean delivery indicates a vesicouterine fistula; vaginal leakage would occur with a patent vesicovaginal or ureterovaginal communication."
+    },
+    {
+      "id": "q5981",
+      "selected": "E",
+      "reason": "The reproducible sustained absolute neutrophilia and higher proportion of dividing marrow precursors with unchanged mature-cell survival support enhanced granulopoiesis during lithium exposure."
+    },
+    {
+      "id": "q5982",
+      "selected": "C",
+      "reason": "The authentic image shows confluent raised perianal plaques, not a discrete chancre, consistent with condylomata lata in secondary syphilis. A contact 12 days earlier can be in the seronegative window and is treated presumptively."
+    },
+    {
+      "id": "q5983",
+      "selected": "E",
+      "reason": "An external component of a combined laryngocele from the ventricle can pass through the thyrohyoid membrane beside the internal laryngeal neurovascular bundle. It does not pass through the esophageal wall or cricothyroid membrane."
+    }
+  ],
+  "styleComparison": {
+    "packet": 24,
+    "first": "q5944",
+    "last": "q5983",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 10,
+        "77to96": 15,
+        "97to127": 10,
+        "atLeast128": 5
+      },
+      "renderedStemBands": {
+        "atMost76": 11,
+        "77to96": 16,
+        "97to127": 8,
+        "atLeast128": 5
+      },
+      "answerOptions": {
+        "4": 0,
+        "5": 36,
+        "6": 4,
+        "7": 0
+      },
+      "authenticAcquisition": 5,
+      "originalRelationshipFigure": 2,
+      "inlineGraph": 0,
+      "stemResultsPanel": 4,
+      "multiColumnAnswer": 5,
+      "sectionedPatientChart": 0
+    },
+    "commissionedTargets": {
+      "packet": 24,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 31,
+        "6": 5,
+        "7": 0
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 1,
+        "standaloneStudyOrPopulation": 4
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 1
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5944",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "f250da76de7fa9732105b30cbb6aa064ffabf29bd87bed45046deb4bbda7e31f",
+      "explanationDigest": "270262f047a3ad266527f898403147ef85a7ce10f3ffe89e5c5170a7541cb0e9",
+      "sourceChecksDigest": "ad1d456514bac8c103924c376a4adf84d16b03b77a712da1f108d8ddb267fa2e",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The mucosa-covered tubular projection into the appendiceal orifice following prior surgery and absence of an external appendix suggest an inverted appendiceal stump, unlike a dysplastic polyp or extrinsic compression.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        390
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "An inverted mucosa-covered tubular stump after appendectomy explains the missing external appendix. The two clinical reports support the postoperative interpretation even with normal superficial biopsy."
+    },
+    {
+      "id": "q5945",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "77edb5252613787244e48f5a14c649d207d9d051cfb8379e98d63eead15c1f72",
+      "explanationDigest": "cdbc107186a0179d1fd70d7e2c644f32abb59aca1ef92758d272fb5238f114da",
+      "sourceChecksDigest": "935ceae3d36189b91a1acb4f7fa76387b9dc8230fcdf46f10907d5bef35f8400",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Clarify the medication with the patient, interpreter and available label, maintaining an explicitly unverified record until product identity and ingredients are confirmed. Guessing and recording two agents falsely both introduce medication errors.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        275
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A patient-provided package reconciles an ambiguous drug name with a trained interpreter. The interpretation standards support clarification; a presumed phonetic match enters unsafe false information."
+    },
+    {
+      "id": "q5946",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1db10c314d8672b633bdb3fd4ca83c54cc34cad0507047cca84d4f11b7fa2439",
+      "explanationDigest": "37b3acc93d65858de18609d6ac4ec1a59cf735d8ad21a30843f79f4accd2766c",
+      "sourceChecksDigest": "185f25193ec4476d90a27eea208a23c275245b75d06cf8ed38dcd036cd5f3fbd",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Dry alveolar PO₂ falls from 60.8 to 30.4 mm Hg while incoming blood is 40 mm Hg, reversing the partial-pressure gradient at the capillary entrance.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        687
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The given alveolar partial pressures cross the incoming venous value of 40 only on ascent. The explanation correctly refers to entry into the capillary rather than reversing flux everywhere."
+    },
+    {
+      "id": "q5947",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "489d6d0d480a120f91bdfa390078958e30c7dd519009b090f7bd4816b3a1af16",
+      "explanationDigest": "b9976da3969d39da2324dbaefb480ad961afe4c3cd2ad74645ab26f684660e0d",
+      "sourceChecksDigest": "581f05cdba84f90077de4cc0e0843835f3d6670c011fd8fd856790caa7d50a93",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Islands arising inside hairless denuded palm from surviving dermal tubular openings originate in ductal keratinocytes of eccrine structures; stromal and endothelial cells do not directly reconstitute surface epithelium.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        481
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Direct human wound studies assign epithelial islands in glabrous palm to surviving eccrine ducts. Stromal cells support repair but do not furnish the observed duct-centered keratinocytes."
+    },
+    {
+      "id": "q5948",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "42a09a7f1aad6d01a48a7c31fc098759b7bb947d10c18e56fcf093a5d78f9236",
+      "explanationDigest": "4f60040ea12996396c450c9e3fae5e195c9abe429ec28560e3d44971503d535f",
+      "sourceChecksDigest": "b6b4d054238a70ea405d3bf8005ac314b04cea3c74f0396e93217faf19e0b42b",
+      "independentSolves": [
+        {
+          "report": "native-and-deposit-report.json",
+          "reason": "Pointer marks the ductus deferens: an irregular small lumen and very thick smooth muscle wall in the spermatic cord. Bilateral interruption produces obstructive azoospermia while seminal vesicles supply fructose and Leydig cells maintain circulating testosterone.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        599
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Fresh microscopic read distinguished the thick muscular vas from other pelvic structures. Bilateral vasal injury spares fructose and testosterone while preventing epididymal sperm delivery, consistent with clinical obstruction guidance."
+    },
+    {
+      "id": "q5949",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "72773efd43fb2ca4ec5497efcfbdffdc4c0ada3843d659e46c6a7d41adbe8d08",
+      "explanationDigest": "7425ab59e5ecefee9352bc9060af7157238892c375f26b0e5be2712b4f0cfc2a",
+      "sourceChecksDigest": "04a2007530296efb1f2605b35787b49c9ba473db7143ac972773dca60566450e",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Equal steroid delivery with age-specific suppression in Sertoli cells and preserved androgen response elsewhere supports developmental acquisition of Sertoli-cell androgen receptor expression/function.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        636
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Matching androgen exposure and testing other responsive cells isolate delayed Sertoli receptor expression. Direct human developmental studies document loss of early AMH repression in this setting."
+    },
+    {
+      "id": "q5950",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "85e164e07f4885ae1ea6e866bb121d7b0b17436e0036b2d9886d226d973bc8f1",
+      "explanationDigest": "3eab98c4efd25d3544c2533a4acbef72c03b5d84d35861e05db0e39167eb12c9",
+      "sourceChecksDigest": "c270a548132966a86f651b0e81afaf3696bf88b7ffb3b423a0125d7bb30c215d",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Diffuse childhood osteochondrosis of the capitellar ossification center with spontaneous reconstitution and no focal loose body is Panner disease; adolescent osteochondritis dissecans usually involves a focal osteochondral defect.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        466
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The diffuse recovering capitellum in a young child distinguishes Panner osteochondrosis from a focal unstable fragment. The clinical elbow series directly compares the two disorders."
+    },
+    {
+      "id": "q5951",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ae498e5c9d3be63548dbd215844b23b905801f9b5318aa0dae7ee3ebe4c88e20",
+      "explanationDigest": "2b4aae0492c3b540e8738d6e042e8099741bb5809a99f25589e278d809a247d1",
+      "sourceChecksDigest": "8ba835fb79a14e4f93e08360c4904b225032e02faeb7104ecb6b2283dd72c692",
+      "independentSolves": [
+        {
+          "report": "native-and-deposit-report.json",
+          "reason": "Within-protein enrichment is striking only for LECT2 (112 vs 1). Kappa is similar in deposit and adjacent tissue and neither light chain is substantially enriched; the serum clone need not be the amyloid source.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        208
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "LECT2 is enriched relative to paired background whereas neither light chain is. A monoclonal serum band by itself cannot identify renal fibril composition; the cited renal cohorts support typing the deposit."
+    },
+    {
+      "id": "q5952",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "8c80f7cb4d3771f433f7f9d5f1b2aa6acc6dda6d8d986049b6f8a8a7b1eee9e1",
+      "explanationDigest": "b1cdccbfcac3389e2e8d6f0d1c7243cd702a02d9aac8acd55653f16339d0755c",
+      "sourceChecksDigest": "38d37c3c2fead42279125aafcf12d475d14dc19a7c635d1cb972069a5084797c",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "X errs by 0.2 for either outcome and Y by 0.4; squaring and averaging yields 0.04 vs 0.16 despite identical rankings.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        255
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Equal ordering does not imply equal mean squared probability error. The four binary observations give 0.04 versus 0.16, with absolute error and ranking represented accurately by the alternatives."
+    },
+    {
+      "id": "q5953",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "2802f66eee0a5b4839ab7f2689c44b8f26cea98834bb5770bd0839c82c203f7e",
+      "explanationDigest": "5b2861f3cd4e13ed4f2e75bd75deb47af6997fb6b90dea5b8e9938c88c11b4ed",
+      "sourceChecksDigest": "0ff070b9cd5f9886b72b88947d76e43146f048af99db09d1ab174ba3da3d3e52",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Immediate switching to the stimulus-appropriate action supports utilization behavior, whereas perseveration would continue the prior motor act after the object changed.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        508
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Switching to a newly presented object-specific action distinguishes environmental utilization from perseveration. The original frontal cases and contrasts support this behavioral inference."
+    },
+    {
+      "id": "q5954",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "c7de25f6c91e1ac873230db09bd0ec78b359a2cd0a69067db2b89bbf492172e5",
+      "explanationDigest": "7bfc6fcc01eb251e0f184d31ef4cca456a173204f3352a9a57ca743e30827857",
+      "sourceChecksDigest": "38778adb5d15ea3c5451ad20cea87c1ce4bf76e8eedd19cdd63d4da94a61da88",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "A homozygous H1 donor presents only H1 to an H1/H2 recipient. The recipient's H2 remains unfamiliar to donor lymphocytes, supporting one-way HLA matching and transfusion GVHD risk.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        117
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The recipient recognizes both donor haplotypes as self only in the stated direction; the H1/H1 donor sees H2 as foreign. Transfusion-associated GVHD series support the asymmetric HLA match."
+    },
+    {
+      "id": "q5955",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "641042b0d61d798536ff4183450288dbc6307b74709f60f7f60c58faef4c1541",
+      "explanationDigest": "e7e9cef5a1097f772a50f601ff7da055f3565c8728a2f68f5e5d716b2e13c47e",
+      "sourceChecksDigest": "755b76ff88daf54a726bad848eb67b51383809fdc580763af0289edcc8059452",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "A competent patient requesting accessible data has deferred her decision, not declined the medicine. Give the requested format, accurately document the pending decision and arrange a specific handoff for the discussion.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A patient asking for an accessible explanation has made neither a refusal nor an affirmative choice. The approved explanation accurately separates consent, documentation and handoff responsibilities."
+    },
+    {
+      "id": "q5956",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "f7cb38663e02427c314d049a16fa17f60433ca6962624859109e5e53f81dfe4b",
+      "explanationDigest": "c8e3f1709c30d4881e9e546bed4b2ca1a8f3c415bd9cd4cacf821f95c6d688a4",
+      "sourceChecksDigest": "896dadf3f4be073fd73e8bbd354c263f317f9e02961251e8f0483eee2fc869db",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Urges are recognized and the competing maneuver works once begun in either setting, but reminders selectively raise home initiation. This points to poor independent deployment rather than failure to learn or execute the action.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        580
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Reminders work only on initiation after a recognized urge; the once-started competing response already works outside treatment. The explanations distinguish execution, awareness and reinforcement function."
+    },
+    {
+      "id": "q5957",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "7ebe2e99d35238840549cc180c9a7a83b3992386618133e73d6d17ecf7d0711d",
+      "explanationDigest": "849fd0397aabe03fb96fa0eb2aad73ecb66751ed42826a01dd6d9c4467b5a9c2",
+      "sourceChecksDigest": "3370cb2b6b3e99bc8219c5bc4a8d36f64a2684c3fe0fa3876dc6544d334eeaea",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Dividing the stomach–transverse-colon portion of greater omentum enters the lesser sac; sparing the gastro-omental arcade protects the greater curvature. Other named folds link different structures.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        368
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Stomach-to-transverse-colon landmarks select the gastrocolic approach with the gastro-omental arcade near the gastric border. The primary operative anatomy supports the ligament alternatives."
+    },
+    {
+      "id": "q5958",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "cc10b5e12a45d3bb19f47100bb5e5b0163aee6822b44bfc10fb7fc11ea1db106",
+      "explanationDigest": "9a3fb34f281e0a23afc9e5885f87aa73a8d982aa3cd201096178a4c9d45533cc",
+      "sourceChecksDigest": "7ea2b05e72069ea4b72253eec32ff010ecfb18043d721e7b09e513e97d0109d6",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The actual curve shows a faster drop in aorta–LV gradient at comparable aortic pressure. The constrained filling volume requires a greater LV pressure rise per unit volume, i.e. lower ventricular compliance.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        295
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Pressure half-time halves before any greater volume enters, while aortic pressures overlap. This supports faster LV pressure rise per filling rather than a change in initial pressures or orifice."
+    },
+    {
+      "id": "q5959",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "b05205412c45b660ba0bbe9654e257c91da518ff5d3b67d6d241060ba578f1f9",
+      "explanationDigest": "f71ee0afabb1187dce8e041995c74063cdaa6b8f419c54f619905c83f1edcdac",
+      "sourceChecksDigest": "587862bd1bc85e77f76497a885455c109615b7d54ff90262107ccf14d0b1cad4",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Renal failure can retain inactive carboxyl-terminal PTHrP fragments while amino-terminal PTHrP and calcium normalize. This explains why an elevated C-terminal assay need not indicate persistent receptor-active secretion.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        336
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Normal N-terminal PTHrP and isolated persistent C-terminal elevation in renal failure are documented by the fragment comparison. The separate reversible calcium load supersedes a secretory neoplasm explanation."
+    },
+    {
+      "id": "q5960",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "0ccb7c5f2842e6c3a79a170f824ed318b4f1310bd35d599aca6a6cbde3182356",
+      "explanationDigest": "eaa8efa86fb35d62b8f8478c2a4562b57a1f1682c1d9b4ac07f6d85fe9663a1e",
+      "sourceChecksDigest": "d1e9dbb831a1a0284ce6d5809cea3caee46e817f550c7eeaace6dcab0ef63e02",
+      "independentSolves": [
+        {
+          "report": "posterior-course-report.json",
+          "reason": "A venous lead passes through the atrial septum and reaches the posterior left ventricle through the mitral valve. Its attached endocardial thrombus can enter the aorta directly. No right-to-left bubble passage is required; an intact ventricular septum and the lead history oppose the competing routes.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        286
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The revised venous entry, atrial septal trajectory, posterior lead, paced conduction pattern and visible clot localize the source to the LV side. The two malposition case studies establish the route."
+    },
+    {
+      "id": "q5961",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "190d9a036cdfc4e88a9d752474ce8f23ef2ead7a2e62fc598e63eaa0bdc02702",
+      "explanationDigest": "98a264d14e886436e97b41d6d5d04c726a4ae91c0f6552cce5b8229cf4745bf5",
+      "sourceChecksDigest": "a40442231736cb5ddd7f0860b2831d4878932494744376cc0fb18cd22091fa84",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Compared with ureteral urine, isolated reservoir fluid gains acid and chloride while blood is hypochloremic and alkalotic. A gastric mucosal patch secreting HCl accounts for both compartment changes.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        366
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Ureteral to reservoir acid/chloride difference and systemic alkalosis are explained by gastric parietal cell HCl secretion into the urinary reservoir, supported by gastrocystoplasty clinical reports."
+    },
+    {
+      "id": "q5962",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "2df1503279db05d53d51a03faa2d3b8da7ba77fc8bc5fff48c9f9ccbb1ed705e",
+      "explanationDigest": "3a113e45022918f408e85d6083104d1aa0f42ea7130cd053cc92d3bebc0afec1",
+      "sourceChecksDigest": "2c776344c36e3d238fb241c33beb1d0ca346f19cf69b88424c41bb0b4da083be",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The actual clinical photograph shows a focal raised red-purple vascular lesion without radial vessels. Its stability for years, additional age-acquired lesions and occasional traumatic bleeding support cherry angioma over rapidly growing pyogenic granuloma.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        486
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The actual compact raised papule lacks the central arteriole of a spider and the friability of a new pyogenic granuloma. The pictured morphology and age-pattern support cherry angioma."
+    },
+    {
+      "id": "q5963",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "c4d93fb8127fed4491c10226ff1fd41635c81032f4559194cc6f6650e8ec607d",
+      "explanationDigest": "7b1c587c1ab18012dc24482b89d7524c520589c5c7d91c0001cdc16da47c3ef8",
+      "sourceChecksDigest": "56d6c1859aaed99c434d03b2ec59de5b0729783cac189cf9a195abc922b7bcd2",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Preserved architecture with IgD-positive mantle cells infiltrating enlarged reactive germinal centers, polytypy and absent malignant LP cells indicate progressive transformation of germinal centers rather than one of the clonal lymphomas.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        94
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Polytypic IgD mantle cells partitioning a reactive germinal center with no diagnostic LP tumor cells favor progressive transformation. Both clinicopathologic sources support the distinction."
+    },
+    {
+      "id": "q5964",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "1dde30f81010ce3af0ca6fc60d6dc29a16904d774ea7a7af75e1cac7bfb1dd30",
+      "explanationDigest": "0f98c43ecaf56e627f54de35e4efb878d81b87d13004b3cb8f12650ac388ecb1",
+      "sourceChecksDigest": "f87377ae1af4f844c46945537d2ddc966b3aec89749cf0e5e8270ae912829a7e",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "CD55 normally accelerates C3 convertase decay. Cells lacking it retain convertases and deposit C3 fragments even when C5 cleavage is stopped.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        104
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "CD55 regulates C3 convertase decay at the patient's cell surface despite C5 blockade, distinct from q1447 asking which cells clear C3-coated erythrocytes; the pediatric CD55 cohort supports the syndrome."
+    },
+    {
+      "id": "q5965",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "f50ca1690e4f9d7c38916a4d224bb00f9ddd9b541e15992f12c44ca68f6e62ee",
+      "explanationDigest": "273a49946c09132486d8554296ef95a451487960e2af7b1e1b01da2d35e63bf5",
+      "sourceChecksDigest": "39154eeb687456f2cc39e446760e0d23ec5cc57bb6441963f8b35f7432819440",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "A quiet prior granuloma with fixed focal tenting at attached strands identifies traction from contracting vitreous scar, rather than fluid leaking through a break.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        156
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The clinical ocular toxocariasis study documents chronic traction. Fixed retinal tenting at a scar with a quiet eye, no break and no new fluid supports the mechanism selected."
+    },
+    {
+      "id": "q5966",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "be898fbdc42b8b652d72f601850d407fcec1b8e435c6cbe5ddabbf4a0d77ed72",
+      "explanationDigest": "d124c14311ef6d58338442f94f8322ac0bb19ddefdb7c339d8d3d56e9d24c6e0",
+      "sourceChecksDigest": "31a9b174876c28e11967cdc7ef15f4a94a73bcc3cbabbe3e4cca862d6cafa5fb",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Orlistat's discontinuation removes the absorption impairment after the cyclosporine dose was raised. Higher trough, tremor and bland renal dysfunction fit arteriolar vasoconstriction.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        407
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Clinical interaction reports confirm reduced cyclosporine absorption during orlistat, making continued increased dosage after withdrawal a toxicity risk. Tremor and bland dysfunction fit arteriolar constriction."
+    },
+    {
+      "id": "q5967",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "0112dd699eb6cf28cc3f5761709165f4edbad203b4961526b097b7cd7c9e9b22",
+      "explanationDigest": "59e508471ebcc5d923ab74132075ea8174a0650dd2cdd3b1e0498b826b6b829c",
+      "sourceChecksDigest": "d13e66c27717aab7c6fd7a308e71ac07841889c1f19cf6ada408d97297c7b4ad",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Unloading central venous and atrial stretch receptors increases sympathetic vasoconstriction in the forearm despite essentially fixed arterial baroreceptor pressures.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        298
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Fixed arterial pressure with reduced central filling, increased nerve bursts and constriction outside the chamber supports cardiopulmonary unloading. q3962 asks about local exercising muscle at matched flow."
+    },
+    {
+      "id": "q5968",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "9697fd01b683ea7115b193b2ae5f6c9c3526d38888b757e9faab0d091ba36627",
+      "explanationDigest": "f39db9c716b4c34b2fdec80e35c863caf4664bbd66b524aa8646b32f39c1b0f1",
+      "sourceChecksDigest": "3298fce17541d51eab6e190df6d6be1f6674743bfa0fbd1ac0f0b4f0acb68db0",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Sickle trait, a progressive medullary carcinoma and selective loss of INI1 in malignant cells favor renal medullary carcinoma over ischemic papillary necrosis.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        416
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "SMARCB1-deficient medullary carcinoma in sickle trait is pathology-confirmed in cited cases. Invasive mass and control-positive nuclear staining exclude papillary injury or incidental staining failure."
+    },
+    {
+      "id": "q5969",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "aa8b847534cd81ef592086184cf7e47a185b6a6281da81eb92fe9cb44f389303",
+      "explanationDigest": "c212b7f6c3dbba56ba383157e8f69433b0825fd08bd9b9188c664c43f2f9c577",
+      "sourceChecksDigest": "5d03a3b4130ec59740b88309a274329f8ceac261568b7a0e77fc1d10486cc3a5",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The plotted interface B falls from 37 to 21 as oxygen flow increases despite a fixed sealed end-expiratory reference. The artifact widens arterial-minus-sampled carbon dioxide.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        682
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Actual plot distinguishes low sampled carbon dioxide with B at higher oxygen flows against stable sealed and arterial references. A subtraction error gives the opposite apparent gradient effect."
+    },
+    {
+      "id": "q5970",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "29cc7744e3140eae6053f340b8495c536ba2b4592cf001e21a86ffa97905bacf",
+      "explanationDigest": "9f74766a04b1702e415e7f6d7052dba9ddd27de168745db51804338d51540598",
+      "sourceChecksDigest": "5d328412b283c3cd35ae9823efc2df9912274bab8aac98ea521183026faeed94",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Normal factor VII antigen with almost normal activity using bovine tissue factor distinguishes a reagent-dependent functional defect from protein loss or vitamin K deficiency.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        419
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A reagent-specific factor VII defect with preserved antigen gives near normal bovine activity, supported by the human Padua study. q4008 instead asks which substrate the tissue-factor complex cleaves."
+    },
+    {
+      "id": "q5971",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "d151ac5210487f2bff20a2dab64b4d1720bf4fa999591065f9e717d308167320",
+      "explanationDigest": "a8e422a7e9cc927ba2c7756a6bc2daf1c74c9b16a7d1253090dfb6f510ec8a59",
+      "sourceChecksDigest": "37344d4d01c2c99b05b76a0bcb7d013180765a3359973ba5c7fe3f2643685f9f",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Ten previously identified people move into the intersection. The union remains 60 and the estimated population falls from 120 to 75 as the overlap doubles.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Independent union and two-source calculation give 60 observed at both times and estimated total falling 120 to 75. q3274 calculates unobserved people under independence rather than changing overlap."
+    },
+    {
+      "id": "q5972",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "150131160a7a150fe760efa0c826a75a0eae5727ec3c7d33ef0bacf6ae4e4aaa",
+      "explanationDigest": "3ad0ab11eb92aa366a938d2ee58d0223711dc1aa0a63f7c44d54d7e8af6b1dfe",
+      "sourceChecksDigest": "f550f5f0ca9bd5d814fdbfabbefcca815e152668261dd7a22410f191adb898c3",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Arrow B terminates on the proximal femoral physis, between the seated head and neck. The neck moves anteriorly relative to the head; A and C identify other interfaces.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        466
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The film shows B at the capital physis, with A at the joint and C at the trochanter. Fixing the physis counters relative anterior movement of the neck; q736 tests the physical examination."
+    },
+    {
+      "id": "q5973",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "6d4fbbd82b2906ce8bc96779471ca07528275d0306d7880b3ec9ee722a6b9a68",
+      "explanationDigest": "f7506a9b7d342bf25774e034a6625f7b072447e4aecb992e94566a975aa9630c",
+      "sourceChecksDigest": "57e4943dc4a42ef48bdbfa5e9da8806a0cc83f61d8e412c45149cd217698efc5",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Persistent inflammation between serositis attacks provides SAA precursor for renal fibril deposition, explaining progressive albuminuria with bland sediment.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        208
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Elevated SAA between attacks with renal albumin loss supports secondary amyloidosis without claiming biopsy confirmation. The colchicine outcomes and renal transplant papers support clinical significance."
+    },
+    {
+      "id": "q5974",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "5fad7b109b23e7fd3fc7bde5462a0eac2834fc6d593707aacacef87c70bbdf7b",
+      "explanationDigest": "27d648feb65b5d3ab11c5740ca092647cd678970f1a486294f549fa2a8d6ac26",
+      "sourceChecksDigest": "c4b57278b82f0f28aac2d792a804b28c8a2eb14f47c3e9665ebaa04640bb0d9b",
+      "independentSolves": [
+        {
+          "report": "vessels-and-marrow-report.json",
+          "reason": "The actual photograph shows elongated bright or opaque arteriolar segments alongside visible darker blood columns. There is no disc neovascular tuft, engorged hemorrhagic venous pattern, focal embolic plaque or discrete aneurysmal dilation.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        302
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The actual diffuse reflective arterial segments differ from an embolic plaque or irregular neovessels. The light reflex study and hypertensive retinal population data support arteriolosclerosis."
+    },
+    {
+      "id": "q5975",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "8d1f8abbf5115a72c0987ddd88cd139e93672da1a63367a07333124f1fcb7706",
+      "explanationDigest": "3f8bda0cbbc5056898334838c661ba7a77fa8a2974fa93154563ea207b3e9973",
+      "sourceChecksDigest": "de8a27d3935e54a6f81e23d76a1f9e35ccbb16281fa110c6d4c2009bcdf42584",
+      "independentSolves": [
+        {
+          "report": "vessels-and-marrow-report.json",
+          "reason": "With identical initial subendothelial labels, 60% of the remnant-associated signal versus 15% of the larger-particle signal remains after washout. These observations establish greater net retention and do not measure initial entry rates.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        92
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Common initial labeling and a tracer-free washout distinguish wall retention of 60 versus 15 percent from rates of entry. The intimal perfusion study directly supports remnant retention."
+    },
+    {
+      "id": "q5976",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "025a22514db155e58b012b0461a9b38a372be433251a61a4e95ff6a57e926ba7",
+      "explanationDigest": "1d1bd2ddc8250b771393a0266fffa5ca18f7306172ce5f687ebd73414a2600b8",
+      "sourceChecksDigest": "f2c0b2005787fee1f66018536778730374585dad9851628a5129e90cde548d7c",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Persistent oscillatory motion beginning after disembarkation and temporarily relieved by passive car motion meets the characteristic pattern of mal de débarquement. Classic motion sickness occurs during travel rather than resolving then.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The Bárány diagnostic criteria distinguish spontaneous relief during temporary re-exposure to passive movement from motion sickness, BPPV and PPPD. Timing and duration fit mal de débarquement."
+    },
+    {
+      "id": "q5977",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "a49f86abcd4f467a7f662daf3a1508bc8d7f3095526d31eb1fa3dcfef798aa77",
+      "explanationDigest": "021d9929182e0eb33a5c26808f80b7f5dce8f4e8515d711f4e99d49aade9e574",
+      "sourceChecksDigest": "9437dd4bd985585f5ad4a6838be43e490026a16e8584bc88be109c1ec2bb0063",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Transferred sulfonylurea closes pancreatic beta-cell ATP-sensitive K channels, triggering depolarization and fetal insulin release. Neonatal hypoglycemia with increased endogenous C-peptide supports that mechanism.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        338
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Measured cord glyburide and neonatal C-peptide support direct fetal insulin release by closing beta-cell potassium channels. Matching maternal glucose and the postpartum sampling eliminate residual placental supply."
+    },
+    {
+      "id": "q5978",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "83a021e31fccdff577d32995224b413d81a1b87ba297862e9e6f48249a9cfebc",
+      "explanationDigest": "76c1ae4005ff6d200f8dddd0906fad673a23e388615f8e9e39987eb038c02ff9",
+      "sourceChecksDigest": "8a675bb197149ab0bbc53118504a67b36363fdfb1e988f37b58911697ef1b134",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "An old indication-restricted analysis did not establish a cancer-risk result. Explain the scope, elicit the new family history and current wishes and consider targeted testing under new consent.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A report limited to selected genes conveys no negative result elsewhere. The ACMG policy and consent principles support discussing revised preferences and family history without assuming continuous analysis."
+    },
+    {
+      "id": "q5979",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ebe6b1fa7e49eab2acb490fccbc63abead98b04a0b9728517681a1ff5c6046b4",
+      "explanationDigest": "f7254b537de9d08714ebcebedb50a156491e9abad82d3b43a725ba768ab3a71b",
+      "sourceChecksDigest": "9dda00f2b4d6c12d1c85f1d741a5d3eccea841f79ef9df321590431bfa21d77c",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Antibody bound to the proximal brush border, tubular basement membrane deposits and proximal solute losses suggest anti-LRP2/megalin nephropathy. Lack of glomerular staining and a monoclonal light chain oppose listed glomerular and light-chain diseases.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        603
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Tubular antibody deposits, proximal glycosuria and brush-border serum reactivity point to anti-LRP2. Both primary renal series identify the target; the glomerular alternatives predict different deposits."
+    },
+    {
+      "id": "q5980",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "9cd7877cf597df4151f27e9cdc1a9cec73e1e1551606ad7de2e4b38ef2f99f5c",
+      "explanationDigest": "25966c83752f73bb96e1b69e2e22ef698806e5f66b9fab3a1fb8029557dcfcf3",
+      "sourceChecksDigest": "84f2b3197cb0cf6dea69121781519b92ceebe24de541b5892c33786d8ccd9b2b",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Cyclic menstrual blood entering the bladder with amenorrhea and a dry vagina after cesarean delivery indicates a vesicouterine fistula; vaginal leakage would occur with a patent vesicovaginal or ureterovaginal communication.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Cyclic menouria without continuous vaginal urine after cesarean indicates a vesicouterine connection; the clinical source documents this presentation and the distractors use other connection sites."
+    },
+    {
+      "id": "q5981",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "f844e3d1892081bf6f592fb3aa3ecbc7515464d4717448c3ce5cbdb14d4d9a1d",
+      "explanationDigest": "8c38b1bde42a522b218677a6e73aa985849776d64cc73926ae64556cf576d91f",
+      "sourceChecksDigest": "a8aec13dabee24055c97946cd99485b1c914450c4663548b4e0d1fb08a03604f",
+      "independentSolves": [
+        {
+          "report": "vessels-and-marrow-report.json",
+          "reason": "The reproducible sustained absolute neutrophilia and higher proportion of dividing marrow precursors with unchanged mature-cell survival support enhanced granulopoiesis during lithium exposure.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Repeated exposures, stable neutrophil survival and sustained precursor proliferation separate increased granulopoiesis from acute demargination. The human kinetic and clinical cohort references directly support lithium's effect."
+    },
+    {
+      "id": "q5982",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "e299029de73be9434751c2bc29fa1e60f2b4251142b9b6931eed1bbbc42a0732",
+      "explanationDigest": "4065a006f8eea8a36a66a81a9d6d7f0bb0c5963a8ce171bb332220df85a07cda",
+      "sourceChecksDigest": "949a5263cdea43dbf88f64f7e78366657b6d7d64dc271259c84cdfc4891048f5",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The authentic image shows confluent raised perianal plaques, not a discrete chancre, consistent with condylomata lata in secondary syphilis. A contact 12 days earlier can be in the seronegative window and is treated presumptively.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        145
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The real photograph distinguishes broad moist plaques from a chancre. Recent contact with infectious early syphilis merits presumptive treatment despite negative initial antibody tests per CDC."
+    },
+    {
+      "id": "q5983",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "0526ec435198db3b51166ca5ad0b2ec6eea25ec2bb8f593474f5a4d6d15999d4",
+      "explanationDigest": "081b40103d5cd8ae1099279b22dcc57605d6fcf57bfd9dcd6b4143fa238c3a9a",
+      "sourceChecksDigest": "88b6269119c65f3204e0626f273b8733581fc8281c82bb42057c9bb62deb7b30",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "An external component of a combined laryngocele from the ventricle can pass through the thyrohyoid membrane beside the internal laryngeal neurovascular bundle. It does not pass through the esophageal wall or cricothyroid membrane.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        330
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The pressure-responsive gas-filled lesion from the laryngeal ventricle communicates externally through the thyrohyoid membrane, supported by both clinical cases; a Killian defect opens to the esophagus."
+    }
+  ]
+}
