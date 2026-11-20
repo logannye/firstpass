@@ -58878,5 +58878,325 @@
   "diagnosis": "Timing regional perfusion and contraction in an exercise gated perfusion study",
   "concept": "A stress-injected perfusion tracer and a gated recording acquired later can describe different moments of the same study. The latter cannot reconstruct wall thickening during peak exercise.",
   "asks": "Relative to rest, what can be concluded about this segment at peak exercise?"
+ },
+ {
+  "id": "q7384",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing progressive air trapping from breathing at an already elevated end-expiratory volume",
+  "concept": "Net retention of gas raises the end-expiratory volume across complete breaths. Inspiratory and expiratory volumes can match at an elevated operating volume once the troughs stop rising.",
+  "asks": "Infer net entry of gas across complete breaths from successive end-expiratory points."
+ },
+ {
+  "id": "q7385",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating a drug-suppressed renin denominator from inappropriate aldosterone secretion",
+  "concept": "An aldosterone-to-renin ratio can be high when a medication lowers its denominator, even without inappropriate elevation of aldosterone.",
+  "asks": "Assess whether an apparently abnormal screening ratio represents persistent renin-independent aldosterone production."
+ },
+ {
+  "id": "q7386",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing whether persistent nephrotic sodium retention requires ongoing aldosterone elevation",
+  "concept": "If sodium retention continues while circulating renin and aldosterone are suppressed after documented correction of underfilling, sustained elevation of those hormones is unnecessary to explain the retention during that interval.",
+  "asks": "Interpret a controlled plasma-volume expansion by relating postinfusion hormone suppression to net sodium balance."
+ },
+ {
+  "id": "q7387",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing repeated examination of one day’s stool from sampling separate days",
+  "concept": "Replicate examinations of one bowel movement cannot capture variation in parasite shedding on different days. A negative single-day specimen can occur during continuing giardiasis.",
+  "asks": "Use intermittent Giardia shedding to interpret why repeated examination of a single negative specimen does not resolve a compatible illness."
+ },
+ {
+  "id": "q7388",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Keeping present service demand separate from age-standardized frequency",
+  "concept": "Absolute counts answer a service-volume question. Direct age standardization answers a comparative frequency question by applying the same weights to each district’s age-specific rates.",
+  "asks": "Choose absolute case counts for current appointments and compare age-specific rates under common weights."
+ },
+ {
+  "id": "q7389",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preventing delayed neuroglycopenia after gastric bypass without using the rescue snack as the usual meal",
+  "concept": "After postbariatric hypoglycemia has been documented, smaller amounts of lower-glycemic carbohydrate paired with protein can reduce the early glucose rise and subsequent insulin-driven nadir.",
+  "asks": "Select a sustainable mixed breakfast to reduce recurrent postbypass hypoglycemia."
+ },
+ {
+  "id": "q7390",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing infection superimposed on a known milk-retention cyst",
+  "concept": "A milk-retention cyst can become infected. The contents of an aseptically sampled symptomatic collection identify a process that a culture of the nipple surface cannot localize.",
+  "asks": "Interpret a new deep aspirate separately from earlier milk and intact-skin findings in a lactating patient."
+ },
+ {
+  "id": "q7391",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing whether a stored blood unit can explain a recipient’s entire rise in carboxyhemoglobin",
+  "concept": "The carboxyhemoglobin fraction after passive transfer is weighted by the fraction of total hemoglobin contributed by each source. A unit richer in carboxyhemoglobin can raise the recipient’s result while still failing to explain the full observed rise.",
+  "asks": "Bound the carboxyhemoglobin fraction attributable to passive transfer from a tested donor unit."
+ },
+ {
+  "id": "q7392",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Separating two mechanisms of angioedema in one patient",
+  "concept": "Angioedema can arise from distinct pathways in the same patient. Immediate urticaria and bronchospasm after food favor mast-cell mediators; ACE inhibitors can cause bradykinin-mediated swelling without wheals.",
+  "asks": "Use two distinct episodes to distinguish food-triggered mast-cell activation from swelling associated with ACE inhibition."
+ },
+ {
+  "id": "q7393",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Matching a nutrient-related skin lesion to the bedside distribution that helps distinguish it",
+  "concept": "Pellagrous dermatitis can leave a rough, desquamating, darkened surface in sun-exposed areas. The distribution on skin exposed versus protected from sunlight helps distinguish it from deficiency-related perifollicular bleeding.",
+  "asks": "Use the actual morphology to select the most informative second skin examination in a patient at risk for more than one deficiency."
+ },
+ {
+  "id": "q7394",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Platelet persistence before and after hemostasis",
+  "concept": "An adequate early count increment can coexist with substantial later platelet loss during ongoing hemorrhage. Serial counts interpreted alongside hemostasis help distinguish poor persistence from poor initial recovery.",
+  "asks": "Infer why later platelet increments differ despite similar early recovery."
+ },
+ {
+  "id": "q7395",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Separating medication-amplified hand tremor from performance anxiety",
+  "concept": "An inhaled beta-2 agonist can amplify physiologic tremor independently of the additional tremor associated with a social performance.",
+  "asks": "Identify a drug contribution to a private task separate from a reproducible audience effect."
+ },
+ {
+  "id": "q7396",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing a new pulmonary event from interruption of a parasitological response",
+  "concept": "A change in oxygenation during treatment of pulmonary strongyloidiasis can have another cause. Serial parasitological results and the mechanism of the new respiratory findings need separate assessment.",
+  "asks": "Interpret an acute change in oxygenation during serial examination for clearance from two previously involved sites."
+ },
+ {
+  "id": "q7397",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Duration of functional independence despite matching median recovery times",
+  "concept": "Equal independence at one year and identical median recovery times can conceal different average durations of independent function within that year.",
+  "asks": "Compute the observed between-arm difference in first-year functional months."
+ },
+ {
+  "id": "q7398",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to a repeated concrete question after disclosure of permanent loss",
+  "concept": "A patient can understand a permanent loss and still need the clinician to say its meaning aloud again. A direct answer followed by space for emotion respects both the question and the distress.",
+  "asks": "Answer the question a second time and invite the concern signaled by the repetition."
+ },
+ {
+  "id": "q7399",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mapping persistent digital freezing injury after rewarming",
+  "concept": "Persistent distal skin injury after freezing exposure and thawing can localize to the digits even when initial numbness encompassed a wider area. Describe the visible level before drawing conclusions about ultimate tissue viability.",
+  "asks": "Use the photographed distribution and persistent post-thaw appearance to document the injured region."
+ },
+ {
+  "id": "q7400",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a doubled fasting retinyl ester fraction during an inflammatory illness",
+  "concept": "A circulating retinyl ester fraction depends on both ester concentration and the concentration of unesterified retinol. A larger percentage by itself cannot establish a greater ester concentration or quantify liver vitamin A stores.",
+  "asks": "Determine whether the ester pool increased from its fraction and the sum of both circulating forms."
+ },
+ {
+  "id": "q7401",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconciling residual phenylalanine in a whey-based medical protein substitute",
+  "concept": "In phenylketonuria, a substitute can meet the protein-equivalent prescription yet contribute residual phenylalanine. The dose from the substitute and that from ordinary food both count.",
+  "asks": "Preserve protein equivalent and measured food phenylalanine when a protein substitute changes."
+ },
+ {
+  "id": "q7402",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting CSF culture and cell counts after antibiotic pretreatment",
+  "concept": "Antibiotics can suppress recovery of viable bacteria from cerebrospinal fluid while meningeal inflammatory findings persist. The timing of lumbar puncture affects interpretation of a negative culture.",
+  "asks": "Identify the diagnostic measurement most immediately compromised by antibiotics given before a lumbar puncture."
+ },
+ {
+  "id": "q7403",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting opposite glucose and insulin fluxes across a dialysis membrane",
+  "concept": "Glucose diffusion during hemodialysis follows its instantaneous concentration gradient. Concurrent removal of insulin by a dialyzer can persist when the direction of glucose movement reverses.",
+  "asks": "Determine which direction reverses when incoming blood glucose falls below dialysate glucose while insulin remains subject to removal."
+ },
+ {
+  "id": "q7404",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Calcific limitation of mitral leaflet excursion after commissural splitting",
+  "concept": "Use an actual leaflet section to identify intracuspal mineral and connect reduced leaflet pliability with limited gain in opening after commissural separation.",
+  "asks": "Identify which pictured material property can continue limiting valve excursion after successful mitral commissural splitting."
+ },
+ {
+  "id": "q7405",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting reproducible feed-timed prolactin excursions during lactation",
+  "concept": "Differentiate an acute physiologic feed-linked prolactin response from sustained postpartum hyperprolactinemia or progesterone withdrawal.",
+  "asks": "Explain the repeated within-feed changes in serum prolactin."
+ },
+ {
+  "id": "q7406",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing focal plantar-medial heel pain after a period of rest",
+  "concept": "Combine first-step pain with its precise site to distinguish adult plantar insertional pain from central, posterior or retromalleolar pathology.",
+  "asks": "Identify the symptomatic structure from the loading pattern and site."
+ },
+ {
+  "id": "q7407",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent symptom-focused thoughts and behavior in established osteoarthritis",
+  "concept": "Recognize clinically disruptive, sustained preoccupation with a prominent physical symptom of real disease rather than fear of an occult illness in a minimally symptomatic person.",
+  "asks": "Identify the diagnosis accounting for the added behavioral and social impairment."
+ },
+ {
+  "id": "q7408",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Movement relative to consolidated lung distinguishes a dynamic air bronchogram",
+  "concept": "Distinguish inspiratory motion of air within an affected airway from translation of the lung as a whole and preserve the limited negative value of a static bronchogram.",
+  "asks": "Interpret relative air motion in postoperative consolidation."
+ },
+ {
+  "id": "q7409",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Gallbladder tissue inflammation when bile culture is negative",
+  "concept": "Interpret the segmented leukocytes in a real gallbladder wall section independently of the absence of routine bile culture growth.",
+  "asks": "Identify the tissue process actually visible despite the negative bacterial culture."
+ },
+ {
+  "id": "q7410",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Compartmental accumulation of protein in fluid below a spinal block",
+  "concept": "Infer local cerebrospinal fluid stagnation from discordant ventricular and lumbar fluid in a patient with an infectious spinal lesion, rather than attributing both compartments to recurrent diffuse meningitis.",
+  "asks": "Identify why a protein-rich clotting lumbar specimen can coexist with ordinary ventricular fluid."
+ },
+ {
+  "id": "q7411",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cumulative erythrocyte iron loss during frequent plateletpheresis",
+  "concept": "Identify iron lost in retained red cells and sample tubes during repeated platelet donation despite return of most red cells and recovery of platelet counts.",
+  "asks": "Explain which part of the donation procedure can deplete iron stores over time."
+ },
+ {
+  "id": "q7412",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovering one kidney’s filtration fraction from unequal plasma flow shares",
+  "concept": "Use the lower-flow kidney’s filtration and the measured total to reconstruct the other kidney’s filtration fraction without taking an unweighted average.",
+  "asks": "Calculate a kidney-specific filtered fraction by subtracting local filtration and plasma flow from the totals."
+ },
+ {
+  "id": "q7413",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partitioning a postmeal urinary collagen marker into dietary and nondietary sources",
+  "concept": "Use the labeled fraction of dietary gelatin hydroxyproline and measured urinary recovery to distinguish the change attributable to other sources from the much larger change in total urinary excretion.",
+  "asks": "Calculate the difference in urinary hydroxyproline arising from sources other than the study drinks."
+ },
+ {
+  "id": "q7414",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing usual seasoning portions after hyperkalemia",
+  "concept": "In a person with impaired potassium excretion, replacing a concentrated potassium seasoning requires attention to both the ingredient list and the amount of sodium in the portion actually used.",
+  "asks": "Which seasoning best fits both goals in the amount she actually uses?"
+ },
+ {
+  "id": "q7415",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing expansion of existing pleural gas from a new leak with falling ambient pressure",
+  "concept": "A given quantity of gas occupies a larger volume at lower absolute pressure. Increased pleural gas volume during ascent does not by itself establish that additional gas has entered the pleural space.",
+  "asks": "Which change in the gas pocket would be expected from the pressure change alone?"
+ },
+ {
+  "id": "q7416",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Balancing supplement mixing water against urinary urea from added protein",
+  "concept": "Protein can increase the quantity of water excreted by providing urinary urea. Water used to prepare the supplement must be counted separately.",
+  "asks": "Compared with the previous diet, what is the expected change in daily water balance?"
+ },
+ {
+  "id": "q7417",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing pretreatment gastric-site heterogeneity from resistance acquired during treatment",
+  "concept": "A susceptibility result from one gastric site can miss a resistant population elsewhere in the same stomach. An initially susceptible antral isolate alone cannot date the emergence of resistance.",
+  "asks": "Which laboratory finding would most strongly support the alternative explanation?"
+ },
+ {
+  "id": "q7418",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to a dispensing-label translation error before a first dose",
+  "concept": "Correct teach-back by one patient does not correct an unsafe dispensing label. A demonstrated translation error warrants correcting the current label and working with the pharmacy to prevent the same error on refills.",
+  "asks": "Which response best addresses the risk she has identified?"
+ },
+ {
+  "id": "q7419",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Treating early maternal syphilis with a confirmed immediate penicillin allergy",
+  "concept": "Penicillin is the established treatment for fetal as well as maternal syphilis. Confirmed immediate allergy during pregnancy calls for monitored desensitization followed by the regimen appropriate for the stage.",
+  "asks": "Which plan offers the best established treatment for infection in both patient and fetus?"
+ },
+ {
+  "id": "q7420",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing obstruction after replacement of a stenotic aortic valve",
+  "concept": "An elevated Doppler velocity along the ejection path does not by itself locate an obstruction. A pressure drop within the ventricle with little additional drop across the prosthesis localizes obstruction upstream of the valve.",
+  "asks": "Which abnormality best accounts for the new pressure gradient?"
+ },
+ {
+  "id": "q7421",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying inherited susceptibility to meningococcal infection from two complement pathways and a pedigree",
+  "concept": "Selective impairment of the alternative complement pathway and invasive meningococcal disease among maternally related males suggest X-linked properdin deficiency.",
+  "asks": "Which deficiency is most likely, and which of this patient’s future biological children would inherit his affected allele?"
+ },
+ {
+  "id": "q7422",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reconstructing which symptoms trigger two as-needed migraine medicines",
+  "concept": "Accurate recall of medication names and limits can coexist with difficulty applying symptom-based instructions. Walking through a real episode exposes the decision that needs clarification.",
+  "asks": "Which response would best help the physician find out where the instructions fail?"
+ },
+ {
+  "id": "q7423",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconciling a higher total testosterone with gynecomastia in thyrotoxicosis",
+  "concept": "Protein binding changes how total hormone concentrations relate to free concentrations. An increased concentration of unbound estradiol relative to unbound testosterone favors breast gland proliferation.",
+  "asks": "Which change from his earlier values is most consistent with his new breast findings?"
  }
 ]

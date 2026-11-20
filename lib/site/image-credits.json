@@ -1,7 +1,7 @@
 {
-  "total": 468,
+  "total": 472,
   "cdc": {
-    "count": 155,
+    "count": 157,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -44,6 +44,7 @@
       "Dr. Thomas Hooten",
       "Dr. Wiesner",
       "Edwin P. Ewing",
+      "Emory University, Dr. Thomas F. Sellers",
       "George Hermann",
       "Hilliard F. Hardin",
       "J. Pledger",
@@ -134,7 +135,7 @@
     ]
   },
   "cc0": {
-    "count": 225,
+    "count": 227,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -147,6 +148,7 @@
       "Elipongo",
       "Flibust1er",
       "Fulvio314",
+      "Gerardolagunes",
       "I enjoy sandwiches",
       "Jmarchn",
       "Ktkvtsh",
