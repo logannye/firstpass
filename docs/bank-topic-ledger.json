@@ -61438,5 +61438,325 @@
   "diagnosis": "Interpreting negative localization studies in biochemically established primary hyperparathyroidism",
   "concept": "Parathyroid imaging is used for preoperative localization. Concordant negative studies do not negate a biochemical diagnosis of primary hyperparathyroidism or eliminate an otherwise appropriate surgical referral.",
   "asks": "Distinguish evidence establishing PTH-dependent hypercalcemia from the ability of imaging to guide a focused operation."
+ },
+ {
+  "id": "q7704",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting substrate accumulation during hepatic treatment of primary hyperoxaluria",
+  "concept": "In primary hyperoxaluria type 1, silencing glycolate oxidase lowers hepatic glyoxylate supply for oxalate production. Its upstream substrate, glycolate, accumulates while urinary oxalate falls.",
+  "asks": "Use the upstream hepatic transformation targeted by lumasiran to predict the paired glycolate and oxalate response."
+ },
+ {
+  "id": "q7705",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing superinfection limited to selected lesions of an EGFR-inhibitor eruption",
+  "concept": "EGFR inhibition can cause a follicular inflammatory eruption. A new bacterial superinfection may affect particular lesions and respond to targeted treatment while the original eruption persists.",
+  "asks": "Use the different time courses, direct lesion cultures and treatment responses to identify what the organism explains."
+ },
+ {
+  "id": "q7706",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Applying the postpartum rubella vaccination exception after Rh immune globulin",
+  "concept": "Needed postpartum rubella vaccination should not be delayed for anti-D immune globulin. When feasible, test for rubella immunity at least three months later because passive antibody can affect vaccine response.",
+  "asks": "Plan maternal MMR timing and follow-up after the usual postpartum dose of anti-D immune globulin."
+ },
+ {
+  "id": "q7707",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing response to cognitive behavioral treatment for binge eating when weight is stable",
+  "concept": "For binge-eating disorder, fewer episodes and less distress can represent a response to cognitive behavioral treatment while weight stays stable. The clinician can address a separate concern about weight without making it the measure of this treatment.",
+  "asks": "Distinguish the treatment target from a separate patient goal before deciding whether a useful course should end."
+ },
+ {
+  "id": "q7708",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using documented varicella vaccination despite a negative commercial IgG after exposure in pregnancy",
+  "concept": "Two documented valid varicella vaccine doses constitute evidence of immunity for an adult. Commercial assays can miss vaccine-induced antibody, and a negative result does not override those records.",
+  "asks": "Distinguish accepted evidence of vaccine-induced immunity from a commercial assay that can miss it."
+ },
+ {
+  "id": "q7709",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Determining which ictal EEG recording is anatomically concordant with a destructive cortical lesion",
+  "concept": "An evolving lateralized EEG rhythm at the start of a habitual seizure provides stronger evidence of concordance with a structural lesion than isolated interictal discharges, late bilateral spread or postictal slowing.",
+  "asks": "Read the specimen to identify the affected hemisphere and use the timing of the first evolving rhythm to select the corresponding habitual seizure recording."
+ },
+ {
+  "id": "q7710",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prioritizing a beverage change for recurrent atrial fibrillation in a regular drinker",
+  "concept": "Minimizing or eliminating alcohol can reduce recurrent atrial fibrillation in regular drinkers pursuing rhythm control. Habitual caffeine abstinence is not routinely beneficial in the absence of an individual trigger.",
+  "asks": "Distinguish a supported rhythm-control intervention from routine caffeine avoidance in the absence of a reproducible personal trigger."
+ },
+ {
+  "id": "q7711",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Predicting which component of aspiration may improve after treatment of a pharyngoesophageal pouch",
+  "concept": "Successful septotomy can reduce return of retained pouch contents after a swallow. It does not directly correct a separate delay in initiating the pharyngeal swallow.",
+  "asks": "Use the timing of two airway invasion events to distinguish a problem treatable by septotomy from residual oropharyngeal dysphagia."
+ },
+ {
+  "id": "q7712",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating early amiodarone-related test changes from later overt hypothyroidism",
+  "concept": "An early TSH rise and low T3 can occur during amiodarone exposure with preserved or high-normal free T4. Overt amiodarone-associated primary hypothyroidism requires high TSH with low free T4.",
+  "asks": "Interpret TSH and free T4 together over time because amiodarone can lower T3 even in euthyroidism."
+ },
+ {
+  "id": "q7713",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting an unexpectedly small deflated-cuff leak when a patient otherwise meets extubation criteria",
+  "concept": "A spontaneous breathing trial tests ventilatory readiness while the tube is present. Minimal gas escape around a deflated cuff in a high-risk patient raises concern for postextubation upper-airway obstruction.",
+  "asks": "Distinguish ventilation through the endotracheal tube from reserve airflow around it after cuff deflation."
+ },
+ {
+  "id": "q7714",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Withdrawing a red-cell enzyme activator after a sustained hematologic response",
+  "concept": "Abrupt withdrawal of mitapivat can precipitate acute hemolysis in adults with pyruvate kinase deficiency. Elective discontinuation generally permits a taper with monitoring for worsening anemia and hemolysis.",
+  "asks": "Choose a withdrawal strategy and early monitoring target when a patient with inherited hemolysis electively ends mitapivat therapy."
+ },
+ {
+  "id": "q7715",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sequencing glucose rescue and thiamine in an undernourished patient",
+  "concept": "Severe symptomatic hypoglycemia warrants prompt glucose. A patient at risk for thiamine depletion also needs timely parenteral thiamine; obtaining it should not delay emergency glucose correction.",
+  "asks": "Distinguish a time-critical immediate glucose rescue from thiamine support during continued carbohydrate provision."
+ },
+ {
+  "id": "q7716",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Separating community spillover from the effect of an individual produce voucher",
+  "concept": "When community coverage and individual receipt are separately randomized, the outcomes of nonrecipients at different coverage levels can estimate an indirect effect of the community strategy. Within-community comparisons address direct individual receipt.",
+  "asks": "Identify the coverage comparison that holds personal receipt fixed when a program may also affect the local food market."
+ },
+ {
+  "id": "q7717",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accounting for blood HHV-6 DNA during donor engraftment",
+  "concept": "Whole-blood HHV-6 DNA can increase during engraftment of donor cells with inherited chromosomal integration. For one copy per donor leukocyte, the expected signal depends on both the leukocyte concentration and donor chimerism.",
+  "asks": "Relate changes in leukocyte numbers and donor chimerism to the blood DNA signal from inherited integrated HHV-6."
+ },
+ {
+  "id": "q7718",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Updating a three-diagnosis differential after two negative studies",
+  "concept": "With three competing diagnoses, weight each diagnosis by both its prior probability and the probability of the observed result under that diagnosis. Normalize by the sum of all three weights.",
+  "asks": "Normalize the probability weights of an observed paired result across three competing clinical explanations."
+ },
+ {
+  "id": "q7719",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying the radial component of a thumb-base subluxation",
+  "concept": "Advanced thumb basal-joint osteoarthritis can displace the base of the first metacarpal radially on the trapezium. In the frontal plane a force directed toward the index metacarpal opposes that radial component.",
+  "asks": "Localize the displaced bone on an acquired hand radiograph and select the in-plane force opposite the observed displacement."
+ },
+ {
+  "id": "q7720",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting a mold recovery from a previously treated dystrophic toenail",
+  "concept": "Repeated growth of an environmental mold from independently collected abnormal nail material with microscopic fungal involvement strengthens the causal attribution. Replicate results from subdivisions of one specimen share the same opportunity for contamination.",
+  "asks": "Distinguish reproducible evidence from independent nail samples from multiple culture results obtained from the same original specimen."
+ },
+ {
+  "id": "q7721",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing a collapsed distal reference artery in carotid near-occlusion",
+  "concept": "The conventional NASCET percentage requires an appropriate distal internal carotid reference diameter. When the distal artery itself collapses beyond a severe lesion, division by that small diameter understates the severity.",
+  "asks": "Identify when a standard diameter ratio gives a misleadingly mild estimate despite residual flow through a critically narrowed vessel."
+ },
+ {
+  "id": "q7722",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Explaining symptoms in sweetened dairy despite demonstrable lactose malabsorption",
+  "concept": "Objective lactose malabsorption can be present at a tolerated dose. Another poorly absorbed carbohydrate in the same product may be responsible for the symptoms, as shown by matched substitutions that hold the milk constant.",
+  "asks": "Use matched changes in milk sugar and sweetener to identify the symptom trigger separately from an abnormal lactose breath response."
+ },
+ {
+  "id": "q7723",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing whether antithrombin loss explains excess thrombin generation in nephrosis",
+  "concept": "Nephrotic thrombosis can involve several hemostatic changes. Restoration of measured antithrombin activity without correction of excessive thrombin generation argues that low antithrombin alone does not explain the tested plasma phenotype.",
+  "asks": "Separate correction of an inhibitor activity measurement from correction of the functional hypercoagulable plasma phenotype."
+ },
+ {
+  "id": "q7724",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing oxygen-dependent glucose strip underreading in paired arterial aliquots",
+  "concept": "Some glucose oxidase amperometric strips underread at high oxygen tension even as a second method and laboratory glucose remain stable.",
+  "asks": "Use glucose values from simultaneous aliquots at different oxygen tensions to identify the source of the apparent downward trend."
+ },
+ {
+  "id": "q7725",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconciling increased days of oral iron use with unchanged weekly elemental exposure after a strength change",
+  "concept": "The number of treatment days does not equal the fraction of elemental iron administered when the strength or tablets per day changes.",
+  "asks": "Recover the two-week received-to-prescribed elemental iron ratio across two documented formulations."
+ },
+ {
+  "id": "q7726",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Separating a coincidental postbariatric glucose nadir from documented symptomatic hypoglycemia",
+  "concept": "A low venous glucose must coincide with attributable symptoms that improve as glucose is corrected to demonstrate Whipple’s triad.",
+  "asks": "Adjudicate three independently timed postoperative symptomatic or biochemical events using the symptom-glucose relationship and recovery."
+ },
+ {
+  "id": "q7727",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Detecting a meal-specific decline in enzyme coverage despite a larger evening lipase dose",
+  "concept": "Lipase activity per gram of meal fat can fall despite a higher capsule count and even a higher total activity at that meal.",
+  "asks": "Compare old and new administered lipase units per gram at both meals before attributing steatorrhea to failure of the replacement product."
+ },
+ {
+  "id": "q7728",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mapping an excised aortic cusp to a gross specimen and interpreting bacterial DNA after antimicrobial treatment",
+  "concept": "Bacterial DNA from the affected valve tissue can support etiologic identification despite suppressed cultures, while DNA persistence alone does not establish current viability.",
+  "asks": "Locate the aortic cusp in an opened specimen before interpreting a positive bacterial sequence from that site."
+ },
+ {
+  "id": "q7729",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Comparing equal urine leukocyte counts at different concentrations under an infant laboratory’s validated screen",
+  "concept": "The performance of a leukocyte cutoff on automated urinalysis can depend on urine concentration; a screening classification remains distinct from a culture-confirmed diagnosis.",
+  "asks": "Select a cutoff independently in each concentration stratum before classifying equal observed leukocyte counts in two pretreatment catheter specimens."
+ },
+ {
+  "id": "q7730",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Correcting a combined nucleated-cell count when a superimposed platelet resembles an erythroid nucleus",
+  "concept": "A platelet superimposed on a mature red cell can mimic a nucleus in a smear without contributing a nucleated event to a combined leukocyte/erythroblast count.",
+  "asks": "Compare the central granule with a free platelet in the photograph before calculating the leukocyte fraction of measured nucleated cells."
+ },
+ {
+  "id": "q7731",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining which two documented links establish specimen identity despite a courier transcription error",
+  "concept": "Patient identification at the collection, specimen accession in the laboratory and courier transport serve different functions. A corrected transport entry cannot replace either identification link.",
+  "asks": "Explain the traceable patient-to-tube-to-accession sequence and the separate courier discrepancy to the caller."
+ },
+ {
+  "id": "q7732",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting an infant formula that avoids the known protein trigger and meets the prescribed nutrient contribution",
+  "concept": "Lactose removal does not remove milk proteins. After a reaction to extensive hydrolysate, amino acid formula selection still requires checking nutrient delivery at the actual prepared volume.",
+  "asks": "Identify the tolerated protein source and scale energy, calcium and protein equivalents to the prescribed 600-mL intake."
+ },
+ {
+  "id": "q7733",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bounding native neutrophil oxidative activity after a therapeutic granulocyte transfusion",
+  "concept": "When the measured functional fraction exceeds the maximum possible donor contribution, some native cells must be functional even without paired lineage measurements.",
+  "asks": "Use separately measured donor admixture and functional positivity to bound recipient oxidative-burst activity without assigning every positive cell to a donor."
+ },
+ {
+  "id": "q7734",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing epithelial coverage from a meshed graft from outgrowth around separate pinch grafts",
+  "concept": "Determine whether a graft contains connected strands surrounding gaps or separate skin islands surrounded by an uncovered bed. Both may close a wound by epithelial growth, but the initial arrangement determines the direction of extension.",
+  "asks": "Which description best matches the transferred tissue and the direction in which new epidermis will grow?"
+ },
+ {
+  "id": "q7735",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying when increased evaporation offsets convective heat gain from air warmer than skin",
+  "concept": "Moving air can increase heat transfer toward the skin when air is hotter. Determine the sign of the net fan effect by comparing additional evaporative cooling with additional dry heat gain.",
+  "asks": "With the fan running, in which trial does the fan reduce net heat storage?"
+ },
+ {
+  "id": "q7736",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconstructing an infant’s consumed energy from actual powder mass, final volume and bottle remainder",
+  "concept": "Estimate energy from the concentration in the finished feed and the volume actually consumed. A feeding log can accurately record prepared bottles and still overestimate intake when there is a remainder.",
+  "asks": "Approximately how much energy did the infant ingest from formula that day?"
+ },
+ {
+  "id": "q7737",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing poor retention from a retrieval problem despite the same number of recognition hits",
+  "concept": "Interpret recognition hits together with false alarms. Matched acquisition and free recall can be followed by very different responses to cueing and different abilities to distinguish studied from new material.",
+  "asks": "Which patient shows stronger evidence of impaired retention despite adequate initial learning?"
+ },
+ {
+  "id": "q7738",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating successful use of an instructed aiming strategy from automatic motor adaptation",
+  "concept": "A participant may use an explicit instruction to compensate during training yet retain little automatic recalibration. Removing the strategy and visual feedback tests the remaining aftereffect.",
+  "asks": "Which pair best describes the participant whose results are labeled X?"
+ },
+ {
+  "id": "q7739",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating the limits of a familial carrier result across an unshared parental lineage",
+  "concept": "Trace the confirmed variant through the relatives who share that lineage. A sibling relationship alone does not establish increased risk for a variant inherited from an unshared parent.",
+  "asks": "Which response best addresses what this result means for her sister?"
+ },
+ {
+  "id": "q7740",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating the pressure-dependent and gas-specific effects of distention on colonic wall perfusion",
+  "concept": "To distinguish two mechanisms that change together, compare them while holding the proposed mediator constant. Faster absorption of carbon dioxide can relieve distention, but cannot account for a perfusion difference while distention itself remains matched.",
+  "asks": "Which observation would show that faster decompression cannot entirely explain the difference in blood flow?"
+ },
+ {
+  "id": "q7741",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating antagonist-precipitated benzodiazepine withdrawal from later resedation",
+  "concept": "The same antagonist can abruptly remove agonist signaling in a physically dependent person and later wear off before the original sedative is cleared in another. Use symptom direction, timing and prior exposure to distinguish those processes.",
+  "asks": "Which pair of mechanisms best explains the two events after the initial awakening?"
+ },
+ {
+  "id": "q7742",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing ocular prophylaxis from management of an asymptomatic neonate exposed to untreated gonorrhea",
+  "concept": "Ocular prophylaxis and evaluation of a known exposure have different purposes. A well newborn delivered by a mother with untreated gonorrhea is at high risk even before conjunctivitis appears.",
+  "asks": "Which plan best addresses this infant’s documented exposure?"
+ },
+ {
+  "id": "q7743",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing a reversible renal magnesium loss from the persistent contribution of inadequate intake",
+  "concept": "When magnesium is depleted, assess whether the kidneys conserve it. A change in fractional excretion can show that a renal loss has resolved even though body stores and serum concentration have not yet recovered.",
+  "asks": "Which interpretation of the magnesium findings best fits both visits?"
  }
 ]
