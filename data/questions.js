@@ -1,4 +1,4 @@
-// A 7440-item BANK whose content mix matches the published USMLE Step 1 test
+// A 7480-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        149   2.00%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   808  10.86%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       879  11.81%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              734   9.87%  8-12
-//   Cardiovascular System                                    660   8.87%  7-11
-//   Respiratory & Renal/Urinary Systems                      953  12.81%  11-15
-//   Gastrointestinal System                                  587   7.89%  6-10
-//   Reproductive & Endocrine Systems                         1024  13.76%  12-16
-//   Multisystem Processes & Disorders                        730   9.81%  8-12
-//   Biostatistics & Epidemiology/Population Health           367   4.93%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  549   7.38%  6-9
+//   Human Development                                        150   2.01%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   812  10.86%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       884  11.82%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              738   9.87%  8-12
+//   Cardiovascular System                                    664   8.88%  7-11
+//   Respiratory & Renal/Urinary Systems                      958  12.81%  11-15
+//   Gastrointestinal System                                  591   7.90%  6-10
+//   Reproductive & Endocrine Systems                         1030  13.77%  12-16
+//   Multisystem Processes & Disorders                        733   9.80%  8-12
+//   Biostatistics & Epidemiology/Population Health           368   4.92%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  552   7.38%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 4834  64.97%  60-70
-//   Patient Care: Diagnosis                                   1690  22.72%  20-25
-//   Communication and Interpersonal Skills                     549   7.38%  6-9
-//   Practice-based Learning & Improvement                      367   4.93%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 4862  65.00%  60-70
+//   Patient Care: Diagnosis                                   1698  22.70%  20-25
+//   Communication and Interpersonal Skills                     552   7.38%  6-9
+//   Practice-based Learning & Improvement                      368   4.92%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -113913,6 +113913,616 @@ window.STEP1_QUESTIONS = [
       { label: "C", text: "6 mm Hg" },
       { label: "D", text: "10 mm Hg" },
       { label: "E", text: "12 mm Hg" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7464",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A woman arrives after several days of vomiting with a potassium of 2.8 mEq/L and bicarbonate of 38 mEq/L. She has normal kidney function, no history of hypertension and no diuretic exposure. A urine sample is collected before she receives saline and potassium chloride. The triage specimen contains 7 mmol/L of chloride. That evening, urinary chloride is 54 mmol/L, her blood pressure is unchanged and serum bicarbonate has fallen to 29 mEq/L. A trainee attributes the initial alkalosis to autonomous mineralocorticoid secretion on the basis of the evening urine result. Which interpretation is best supported?",
+    options: [
+      { label: "A", text: "Average the two measurements" },
+      { label: "B", text: "Baseline shows chloride conservation" },
+      { label: "C", text: "Both indicate chloride wasting" },
+      { label: "D", text: "Later excludes gastric losses" },
+      { label: "E", text: "Later proves autonomous aldosterone secretion" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7465",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A woman at 15 weeks of pregnancy had a carefully obtained urine culture growing group B Streptococcus at 8,000 CFU/mL. She had no urinary symptoms, fever or pyuria. There were no other organisms. She now presents at term in spontaneous labor. A vaginal–rectal culture obtained a week ago was negative. There has been no fever or evidence of intraamniotic infection, and she is not allergic to penicillin. Which combination correctly describes the indication for antibiotics for the urinary finding at 15 weeks and for prevention of early-onset neonatal infection during labor?",
+    optionHeaders: ["Treatment at 15 weeks", "Intrapartum prophylaxis"],
+    options: [
+      { label: "A", text: "Indicated, Indicated", cells: ["Indicated", "Indicated"] },
+      { label: "B", text: "Indicated, No indication", cells: ["Indicated", "No indication"] },
+      { label: "C", text: "No indication, Indicated", cells: ["No indication", "Indicated"] },
+      { label: "D", text: "No indication, No indication", cells: ["No indication", "No indication"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7466",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A man with previous calcium oxalate stones retrieves an intact calculus after renal colic. He wonders whether his persistently acidic urine now favors a different mineral. Infrared analysis of small fragments removed from across the calculus detects both calcium oxalate and uric acid. On sectioning, the intact remainder has a central nucleus surrounded by uninterrupted concentric layers. Which additional analysis would most directly test whether uric acid was deposited predominantly after the calcium oxalate?",
+    options: [
+      { label: "A", text: "Bulk infrared spectroscopy" },
+      { label: "B", text: "Current urinary excretion" },
+      { label: "C", text: "Current urinary pH" },
+      { label: "D", text: "Regional infrared spectroscopy" },
+      { label: "E", text: "Total stone mass" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7467",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A patient with chemotherapy-associated pancytopenia is monitored through marrow recovery. There was no major bleeding, consumptive coagulopathy or hemolysis. No granulocyte or platelet growth factor was given. A platelet transfusion was administered immediately before the day-5 specimen and no further blood components were given.\n\nPeripheral counts\nMeasurement | Day 1 | Day 5 | Day 8\nAbsolute neutrophils (×10⁹/L) | 0.10 | 0.45 | 1.8\nAbsolute reticulocytes (×10⁹/L) | 7 | 26 | 88\nPlatelets (×10⁹/L) | 9 | 44 | 16\n\nBy day 8, which lineages have the clearest evidence of resumed effective production independent of the administered blood component?",
+    stemBlocks: [{"type": "paragraph", "text": "A patient with chemotherapy-associated pancytopenia is monitored through marrow recovery. There was no major bleeding, consumptive coagulopathy or hemolysis. No granulocyte or platelet growth factor was given. A platelet transfusion was administered immediately before the day-5 specimen and no further blood components were given."}, {"type": "table", "caption": "Peripheral counts", "headers": ["Measurement", "Day 1", "Day 5", "Day 8"], "rows": [["Absolute neutrophils (×10⁹/L)", "0.10", "0.45", "1.8"], ["Absolute reticulocytes (×10⁹/L)", "7", "26", "88"], ["Platelets (×10⁹/L)", "9", "44", "16"]], "rowHeaders": true}, {"type": "paragraph", "text": "By day 8, which lineages have the clearest evidence of resumed effective production independent of the administered blood component?"}],
+    options: [
+      { label: "A", text: "All three lineages" },
+      { label: "B", text: "Erythroid and megakaryocytic" },
+      { label: "C", text: "Erythroid and neutrophil" },
+      { label: "D", text: "Megakaryocytic and neutrophil" },
+      { label: "E", text: "Neutrophil only" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7468",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "pathology"],
+    stem: "A woman with bilateral ankle wounds has months of limited food intake. After nutritional treatment, her ascorbate concentration returns to normal and stays there. One wound begins to fill in, but the other remains shallow. Oxygen tension at the slow-healing edge is 15 mm Hg, compared with 45 mm Hg at the improving edge. Fibroblasts from each edge are placed in media containing equal, adequate ascorbate, protein substrates and iron. The laboratory measures the collagen deposited per viable cell at two oxygen tensions.\n\nCollagen deposited per viable cell (arbitrary units)\nFibroblast source | 15 mm Hg | 45 mm Hg\nSlow-healing edge | 42 | 97\nImproving edge | 44 | 99\n\nWhich explanation for the difference between the wounds is best supported by the experiment?",
+    stemBlocks: [{"type": "paragraph", "text": "A woman with bilateral ankle wounds has months of limited food intake. After nutritional treatment, her ascorbate concentration returns to normal and stays there. One wound begins to fill in, but the other remains shallow. Oxygen tension at the slow-healing edge is 15 mm Hg, compared with 45 mm Hg at the improving edge. Fibroblasts from each edge are placed in media containing equal, adequate ascorbate, protein substrates and iron. The laboratory measures the collagen deposited per viable cell at two oxygen tensions."}, {"type": "table", "caption": "Collagen deposited per viable cell (arbitrary units)", "headers": ["Fibroblast source", "15 mm Hg", "45 mm Hg"], "rows": [["Slow-healing edge", "42", "97"], ["Improving edge", "44", "99"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which explanation for the difference between the wounds is best supported by the experiment?"}],
+    options: [
+      { label: "A", text: "Different numbers of cells in the cultures" },
+      { label: "B", text: "Intrinsic failure confined to the slow-edge fibroblasts" },
+      { label: "C", text: "Local oxygen limitation after nutritional repletion" },
+      { label: "D", text: "Persistent systemic ascorbate deficiency as the sole cause" },
+      { label: "E", text: "Selective oxygen insensitivity of improving-edge fibroblasts" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7469",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A father preparing to deploy hopes to stay involved in his 12-year-old daughter’s counseling. During his last deployment the girl missed several visits while the family tried to arrange a time when everyone could join. Her mother can bring her to appointments and wants to avoid another gap. The family can exchange private messages between calls, and the girl says she enjoys telling her father about things they have done together in counseling. The father cannot guarantee when he can make video calls and asks to have every session recorded so he can catch up. The daughter says she wants her father involved but stopped talking about school when other people could hear their last call. She asks to keep seeing the counselor at the usual time. Which response best supports the family?",
+    options: [
+      { label: "A", text: "“Could her mother make a recording for home use and stop the recording whenever a difficult subject comes up?”" },
+      { label: "B", text: "“Could we move the next few visits until your work schedule permits you to take part in her regular sessions?”" },
+      { label: "C", text: "“Could you ask the counselor for a written summary of each visit to review whenever you have internet access?”" },
+      { label: "D", text: "“Let’s keep her appointment. What would she like to share with you, and how could you two do that privately?”" },
+      { label: "E", text: "“Would a weekly family call work in place of individual counseling until you’re home?”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7470",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 71-year-old man reports burning pain when his shirt brushes one part of his lower trunk. Four months ago he had both an abdominal operation and a separate painful skin eruption nearby. Both sites healed. The photograph shows the finding four months ago at the precise spot he identifies as painful today. There is no new rash, swelling or drainage. Which pairing best describes the photographed finding and the likely source of today’s pain?",
+    optionHeaders: ["Past finding", "Current pain source"],
+    options: [
+      { label: "A", text: "Clustered vesicles, Neuralgia after zoster", cells: ["Clustered vesicles", "Neuralgia after zoster"] },
+      { label: "B", text: "Clustered vesicles, Painful operative scar", cells: ["Clustered vesicles", "Painful operative scar"] },
+      { label: "C", text: "Linear incision, Neuralgia after zoster", cells: ["Linear incision", "Neuralgia after zoster"] },
+      { label: "D", text: "Linear incision, Painful operative scar", cells: ["Linear incision", "Painful operative scar"] }
+    ],
+    answer: "A",
+    media: { src: "img/q7470-trunk.jpg", alt: "On the lower trunk, small, raised round red lesions, some with lighter blister-like centers, cluster in a band near the waist. Relatively clear areas separate the groups. The skin above the band is largely clear." }
+  },
+  {
+    id: "q7471",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology"],
+    stem: "A teenager returns with exercise intolerance after repair of a pulmonary vein that drained into the superior vena cava. During surgery the upper superior vena cava was connected to the right atrial appendage. The pulmonary vein was directed through a separate channel into the left atrium. The figure shows mean pressures measured at the two ends of each reconstructed pathway shortly after surgery and again during the evaluation. Body position is the same, and the transducer zero and sampling positions have been verified. Which pathway has developed a substantial pressure gradient suggesting a new obstruction?",
+    options: [
+      { label: "A", text: "Both pathways" },
+      { label: "B", text: "Caval connection only" },
+      { label: "C", text: "Neither pathway" },
+      { label: "D", text: "Pulmonary venous channel only" }
+    ],
+    answer: "B",
+    media: { src: "img/q7471-pathways.svg", alt: "Open circles represent the first study and filled squares the current study. Mean pressure, in mm Hg, changes from 6 to 19 in the upper SVC, 5 to 6 in the right atrium, 8 to 14 in the rerouted pulmonary vein and 7 to 13 in the left atrium." }
+  },
+  {
+    id: "q7472",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A woman being treated for mitral valve endocarditis develops transient right hand weakness. Initial imaging shows a small left frontal cortical infarct and occlusion of the distal artery supplying it. One week later she has sudden severe headache. Her weakness had nearly resolved by the time of the headache. Initial angiography had shown no aneurysm at the occluded site or around the circle of Willis. There has been no new trauma or anticoagulant exposure. A new scan shows blood concentrated in the adjacent cortical sulcus. There is little blood in the infarcted tissue itself. The radiologist reviews the two studies side by side because both delayed bleeding into an infarct and bleeding from a diseased artery can follow endocarditis. Angiography now shows renewed flow in the affected artery and an irregular focal outpouching at the former point of occlusion. Which complication most directly accounts for the new hemorrhage?",
+    options: [
+      { label: "A", text: "Circle-of-Willis aneurysm rupture" },
+      { label: "B", text: "Hemorrhagic venous infarction" },
+      { label: "C", text: "Hypertensive perforator hemorrhage" },
+      { label: "D", text: "Infarct hemorrhagic transformation" },
+      { label: "E", text: "Infectious aneurysm rupture" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7473",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A patient agreed to one supervised attempt by a resident to place a nonurgent intravenous line. That attempt failed, and the attending took over as promised. While the resident is outside the room, the patient says, “I’d let her try once more with the ultrasound, as long as you stay right there. I still want you to do it if she misses.” Ultrasound is available, and the resident is qualified to use it under direct supervision. Which reply by the attending best addresses the patient’s new request?",
+    options: [
+      { label: "A", text: "“I can keep trying myself using ultrasound. The agreement we made at the start rules out any more attempts by the resident.”" },
+      { label: "B", text: "“Let’s ask the resident how many ultrasound attempts she needs and use that as our new stopping point.”" },
+      { label: "C", text: "“Since you are willing to use ultrasound, I’ll ask her to return and call me when she is ready for help.”" },
+      { label: "D", text: "“Would you be comfortable telling the resident why you set a limit before we choose who should place the line?”" },
+      { label: "E", text: "“Would you like one more try by her using ultrasound, with me here to take over if it fails, or shall I place it now?”" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7474",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 59-year-old man with an implanted venous port develops fever. Two separately drawn peripheral blood cultures grow methicillin-susceptible Staphylococcus aureus. His nasal screen and removed port tip also yield S aureus. Treatment is started. Another peripheral culture drawn the next morning grows the same organism. When the team asks about other symptoms, he reports several days of deep lumbar pain that he had attributed to lifting boxes. Percussion over L3 reproduces it. MRI shows new inflammatory changes centered on the L3–L4 disk and both adjacent vertebral endplates. There is no drainable collection. His strength and sphincter function are intact. Echocardiography shows no vegetation. The radiologist asks whether he needs a needle biopsy solely to identify the organism in the spine. Which existing result provides the strongest basis for treating the spinal lesion without that additional specimen?",
+    options: [
+      { label: "A", text: "Current nasal screen" },
+      { label: "B", text: "Negative echocardiogram" },
+      { label: "C", text: "Repeated peripheral blood cultures" },
+      { label: "D", text: "Spinal endplate enhancement" },
+      { label: "E", text: "Venous port tip" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7475",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 64-year-old man has increasing trouble swallowing bread and meat. Liquids pass easily. He occasionally takes an antacid and recently began eating smaller meals. His father was treated for esophageal cancer. The distal esophagus is shown during endoscopy. The patient asks whether the endoscopic appearance establishes what caused his difficulty swallowing. Which entry best describes the finding and the investigation that would evaluate its cause?",
+    options: [
+      { label: "A", text: "Nodular mass, directed biopsies" },
+      { label: "B", text: "Nodular mass, reflux monitoring" },
+      { label: "C", text: "Normal lumen, esophageal manometry" },
+      { label: "D", text: "Smooth narrowing, directed biopsies" },
+      { label: "E", text: "Smooth narrowing, reflux monitoring" }
+    ],
+    answer: "D",
+    media: { src: "img/q7475-endoscopy.jpg", alt: "Distal esophageal mucosa slopes from all sides toward a small, dark, roughly circular opening. No thin projecting shelf or protruding mass is visible." }
+  },
+  {
+    id: "q7476",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences", "physiology"],
+    stem: "A rotating-shift worker keeps a sleep diary before and after a change to a stable daytime roster. During the first week she spends 9 hours in bed each night, sleeps for 75% of that time, and takes 45 minutes to fall asleep. During the later week she spends 7.5 hours in bed, sleeps for 90% of that time, and takes 15 minutes to fall asleep. She rises at her final awakening in both weeks. How did her nightly time awake after first falling asleep change?",
+    options: [
+      { label: "A", text: "30 minutes less" },
+      { label: "B", text: "60 minutes less" },
+      { label: "C", text: "90 minutes less" },
+      { label: "D", text: "No change" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7477",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A health system stored serum before beginning a five-year study of recurrent kidney stones. All participants were stone-free at enrollment after an initial episode. At each first recurrence investigators assay the baseline specimen from the patient and those from four people randomly selected among participants still being followed without recurrence on that date. Assay staff do not know the outcomes. Nearly one third of the cohort eventually has a recurrence. With appropriate matching by event time, the estimated exposure odds ratio for a high baseline analyte level is 1.8. Assume a constant ratio over follow-up and no confounding. Which population quantity does 1.8 estimate?",
+    options: [
+      { label: "A", text: "Absolute risk difference" },
+      { label: "B", text: "Five-year risk ratio" },
+      { label: "C", text: "Incidence rate ratio" },
+      { label: "D", text: "Prevalence ratio" },
+      { label: "E", text: "Test likelihood ratio" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7478",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "pharmacology", "physiology"],
+    stem: "A woman receiving maintenance hemodialysis takes sevelamer with her meals. Her pharmacy changes its formulation. She continues the same dietary phosphate intake, takes an equivalent dose of polymer at the same times, and has unchanged predialysis phosphate. Before the switch, predialysis sodium was 140 mmol/L, chloride 103 mmol/L and bicarbonate 24 mmol/L. Four weeks later, just before the same weekly dialysis session, sodium is 140, chloride 110 and bicarbonate 17. Venous pH is 7.30. Albumin is unchanged. Her dialysis bath, schedule and other medications are unchanged, and she has no diarrhea. Which change in the binder best accounts for this pattern?",
+    options: [
+      { label: "A", text: "Carbonate replacing hydrochloride" },
+      { label: "B", text: "Greater binding of dietary chloride" },
+      { label: "C", text: "Hydrochloride replacing carbonate" },
+      { label: "D", text: "Reduced binding of dietary phosphate" },
+      { label: "E", text: "Reduced release of chloride" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7479",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A hospitalized patient receiving treatment for toxin-confirmed Clostridioides difficile colitis passes eight watery stools on Monday and none on Tuesday. On Tuesday her abdomen is more distended, bowel sounds are faint, her pulse is 120/min and her leukocyte count has risen. A radiograph shows gas throughout the dilated colon without a focal transition point. What most likely explains the abrupt drop in stool output?",
+    options: [
+      { label: "A", text: "Accelerated mucosal healing" },
+      { label: "B", text: "Colonic ileus" },
+      { label: "C", text: "Distal fecal impaction" },
+      { label: "D", text: "Lactase recovery" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7480",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences", "physiology"],
+    stem: "A preschooler with fluctuating hearing loss readily follows a speaker’s face. An audiologist wants to test which sound contrasts he can recognize when the room is noisy. Before testing, the child correctly names pictures for all the words in a quiet room. The picture choices are shuffled between trials so that the child cannot use their positions. The audiologist records herself saying the words at the same rate without gestures. In slow-motion video, closing both lips fully at the start looks the same whether her voice begins just before lip release or shortly after it. Contact of the lower lip with the upper teeth and rounding of the lips are readily distinguishable from full closure. Which pair of pictures would best test recognition of an initial consonant difference that this visible closure alone cannot convey?",
+    options: [
+      { label: "A", text: "Bat and fat" },
+      { label: "B", text: "Bear and pear" },
+      { label: "C", text: "Fan and man" },
+      { label: "D", text: "Me and we" },
+      { label: "E", text: "Pie and why" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7481",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 58-year-old bookkeeper develops shaking of her right hand when signing checks. Her coffee cup stays steady, and she can thread a needle without shaking. At examination there is no tremor at rest or with arms extended. She can hold a pen poised over the paper and can trace a continuous spiral. A rhythmic wrist oscillation begins as soon as she starts to write her name, then stops when she pauses even though the grip and wrist position are unchanged. Writing different words brings it back. No sustained finger posturing, rigidity or decrement on repeated tapping is seen. Which diagnosis best describes the observed movement?",
+    options: [
+      { label: "A", text: "Cerebellar intention tremor" },
+      { label: "B", text: "Enhanced physiologic tremor" },
+      { label: "C", text: "Essential tremor" },
+      { label: "D", text: "Parkinsonian rest tremor" },
+      { label: "E", text: "Task-specific writing tremor" },
+      { label: "F", text: "Tonic writer’s cramp" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7482",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pharmacology"],
+    stem: "A woman with palpitations and tremor initially has suppressed TSH and elevations of both free T4 and total T3. An anterior thyroid scan obtained at that visit is shown. Neck ultrasound shows no other lesion of concern. She subsequently receives iodinated contrast for a chest CT and begins methimazole. Four weeks later her free T4 is within the reference interval, her TSH remains suppressed, and she still notices palpitations. She takes no thyroid hormone or biotin. The endocrinologist wants evidence of persistent hormone excess before changing her medication. Which pairing best describes the original pattern of thyroid activity and the additional blood measurement most useful now?",
+    options: [
+      { label: "A", text: "Diffuse activity, thyroglobulin" },
+      { label: "B", text: "Diffuse activity, total T3" },
+      { label: "C", text: "Focal activity, reverse T3" },
+      { label: "D", text: "Focal activity, total T3" },
+      { label: "E", text: "Minimal activity, TSH" }
+    ],
+    answer: "D",
+    media: { src: "img/q7482-scan.jpg", alt: "Anterior grayscale tracer image shows a single dark round focus surrounded by much fainter activity. No matching focus or diffuse outline of the opposite lobe is apparent." }
+  },
+  {
+    id: "q7483",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A family brings two oral rehydration packets with similar packaging to the clinic. Each packet contains glucose and sodium but is designed for a different final volume. A child with diarrhea drank exactly 200 mL from each of two pitchers on successive mornings. The caregiver used a full packet each time. On the first morning she mixed the small-volume packet to its intended final volume of 200 mL. On the second morning she mixed the larger packet to a final volume of 500 mL, although its instructions called for 1 L. The child had no other intake during either observed interval. The clinician reconstructs the sodium dose actually swallowed before interpreting the serum electrolytes.\n\nContents of one dry packet\nPacket | Sodium | Glucose\nSmall-volume packet | 15 mmol | 15 mmol\nLarger packet | 75 mmol | 75 mmol\n\nHow much more sodium did the child swallow on the second morning than on the first?",
+    stemBlocks: [{"type": "paragraph", "text": "A family brings two oral rehydration packets with similar packaging to the clinic. Each packet contains glucose and sodium but is designed for a different final volume. A child with diarrhea drank exactly 200 mL from each of two pitchers on successive mornings. The caregiver used a full packet each time. On the first morning she mixed the small-volume packet to its intended final volume of 200 mL. On the second morning she mixed the larger packet to a final volume of 500 mL, although its instructions called for 1 L. The child had no other intake during either observed interval. The clinician reconstructs the sodium dose actually swallowed before interpreting the serum electrolytes."}, {"type": "table", "caption": "Contents of one dry packet", "headers": ["Packet", "Sodium", "Glucose"], "rows": [["Small-volume packet", "15 mmol", "15 mmol"], ["Larger packet", "75 mmol", "75 mmol"]], "rowHeaders": true}, {"type": "paragraph", "text": "How much more sodium did the child swallow on the second morning than on the first?"}],
+    options: [
+      { label: "A", text: "0 mmol" },
+      { label: "B", text: "15 mmol" },
+      { label: "C", text: "30 mmol" },
+      { label: "D", text: "45 mmol" },
+      { label: "E", text: "60 mmol" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7484",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "pharmacology"],
+    stem: "Two patients with short bowel and end jejunostomies each collect 2.4 L of stoma fluid in 24 hours. Both require some intravenous support. To decide whether reducing gastrointestinal secretions might help, the team repeats the collections on several days with measured meals and drinks. Patient 1 takes in 1.8 L of total fluid by mouth each day, including the water contained in food. Patient 2 takes in 3.1 L by the same accounting. Neither vomits or receives tube feedings; there are no other enteric losses. Their intravenous replacement is adjusted separately to maintain hydration and is not delivered to the gut. The dietitian explains that two people with the same large collection may differ in whether their net movement of water through the digestive tract is outward. Which patient has a net secretory pattern during these observations?",
+    options: [
+      { label: "A", text: "Both patients" },
+      { label: "B", text: "Neither patient" },
+      { label: "C", text: "Patient 1 alone" },
+      { label: "D", text: "Patient 2 alone" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7485",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A woman with bilateral knee osteoarthritis undergoes standing hip-to-ankle radiography. On the right, the center of the knee lies lateral to a straight line drawn from the femoral head to the center of the ankle. On the left, the center of the knee lies medial to this line. Neither knee has undergone meniscectomy. Compared with the earlier films, one tibiofemoral compartment on each side has greater joint-space loss. Which pair of compartments is most consistent with the alignment?",
+    optionHeaders: ["Right knee", "Left knee"],
+    options: [
+      { label: "A", text: "Lateral, Lateral", cells: ["Lateral", "Lateral"] },
+      { label: "B", text: "Lateral, Medial", cells: ["Lateral", "Medial"] },
+      { label: "C", text: "Medial, Lateral", cells: ["Medial", "Lateral"] },
+      { label: "D", text: "Medial, Medial", cells: ["Medial", "Medial"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7486",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A runner develops focal pain over the posteromedial tibial shaft after doubling her weekly distance. She first noticed it only during runs, but walking now hurts. She can identify a sharply localized tender point on the bone. She is afebrile and has not sustained a direct blow. Initial radiographs are normal. Which MRI finding at the painful site would best support an early bone stress injury?",
+    options: [
+      { label: "A", text: "Anterior compartment muscle edema" },
+      { label: "B", text: "Distended bursal sac" },
+      { label: "C", text: "Focal periosteal edema" },
+      { label: "D", text: "Intramedullary abscess cavity" },
+      { label: "E", text: "Longitudinal tendon split" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7487",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A woman with unilateral bloody nipple discharge has a duct excision. The central lesion consists of delicate fibrovascular fronds lined by epithelial and myoepithelial cells. At its edge is a second focus of irregular angular glands scattered individually among adipocytes, in a stroma of newly deposited collagen. The glands contain atypical cells and lack the peripheral myoepithelial staining seen around neighboring normal ducts. No biopsy was performed before the excision. Which diagnosis best describes the second focus?",
+    options: [
+      { label: "A", text: "Atypical ductal hyperplasia" },
+      { label: "B", text: "Ductal carcinoma in situ" },
+      { label: "C", text: "Invasive breast carcinoma" },
+      { label: "D", text: "Sclerosing adenosis" },
+      { label: "E", text: "Solitary intraductal papilloma" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7488",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "histology-cell-biology"],
+    stem: "A traveler with fever has blood collected for malaria microscopy. Two different film preparations are available from the same draw. A representative field from one is shown. The laboratory wants to compare the size and contour of infected red cells with those of neighboring uninfected cells to help characterize the infection. Which preparation is pictured, and can this specimen supply that host-cell comparison?",
+    optionHeaders: ["Preparation", "Host-cell comparison possible"],
+    options: [
+      { label: "A", text: "Thick film, No", cells: ["Thick film", "No"] },
+      { label: "B", text: "Thick film, Yes", cells: ["Thick film", "Yes"] },
+      { label: "C", text: "Thin film, No", cells: ["Thin film", "No"] },
+      { label: "D", text: "Thin film, Yes", cells: ["Thin film", "Yes"] }
+    ],
+    answer: "D",
+    media: { src: "img/q7488-blood.jpg", alt: "Numerous separate, pale pink discs have visible outer edges and lighter centers. A disc just right of center encloses a small purple ring-like profile. Larger, dark purple lobes occupy the upper-left corner." }
+  },
+  {
+    id: "q7489",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A man with hypertriglyceridemia compares recipes for a sweetened beverage. His usual serving contains 40 g of digestible sugar, all as table sugar. His dietitian suggests a specific comparison: keep the total carbohydrate energy per serving unchanged while cutting the amount of fructose delivered by exactly half. The man can change the amounts of three ingredients. Dextrose is glucose. For this calculation, count half the listed mass of table sugar as fructose after digestion; each gram of the listed sugars supplies the same energy. Measurements are for one finished serving.\n\nSugar per serving (g)\nDrink | Table sugar | Free fructose | Dextrose\nA | 20 | 0 | 10\nB | 10 | 0 | 30\nC | 12 | 9 | 19\nD | 16 | 2 | 22\nE | 24 | 8 | 8\n\nWhich drink achieves both targets?",
+    stemBlocks: [{"type": "paragraph", "text": "A man with hypertriglyceridemia compares recipes for a sweetened beverage. His usual serving contains 40 g of digestible sugar, all as table sugar. His dietitian suggests a specific comparison: keep the total carbohydrate energy per serving unchanged while cutting the amount of fructose delivered by exactly half. The man can change the amounts of three ingredients. Dextrose is glucose. For this calculation, count half the listed mass of table sugar as fructose after digestion; each gram of the listed sugars supplies the same energy. Measurements are for one finished serving."}, {"type": "table", "caption": "Sugar per serving (g)", "headers": ["Drink", "Table sugar", "Free fructose", "Dextrose"], "rows": [["A", "20", "0", "10"], ["B", "10", "0", "30"], ["C", "12", "9", "19"], ["D", "16", "2", "22"], ["E", "24", "8", "8"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which drink achieves both targets?"}],
+    options: [
+      { label: "A", text: "Drink A" },
+      { label: "B", text: "Drink B" },
+      { label: "C", text: "Drink C" },
+      { label: "D", text: "Drink D" },
+      { label: "E", text: "Drink E" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7490",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A man with a descending aortic dissection experiences two episodes of abdominal pain during monitored evaluation. The superior mesenteric artery arises from the true lumen. Imaging has shown that the aortic flap can approach its ostium. The artery itself contains no visible thrombus or dissection. In each episode the team records distal mesenteric pressure and the area of the opening at the branch origin. Proximal aortic pressure is stable during both observations. The figure shows the measurements taken before, during and after each episode. During which episode does the record specifically support an intermittent obstruction of the mesenteric origin by the flap?",
+    options: [
+      { label: "A", text: "Both episodes" },
+      { label: "B", text: "Episode 1 alone" },
+      { label: "C", text: "Episode 2 alone" },
+      { label: "D", text: "Neither episode" }
+    ],
+    answer: "B",
+    media: { src: "img/q7490-branch.svg", alt: "Both upper-panel pressure traces fall and return toward baseline. In the lower panel the solid trace with circles falls sharply and recovers, while the dashed trace with squares stays nearly level. The legend identifies the solid trace as episode 1 and the dashed trace as episode 2." }
+  },
+  {
+    id: "q7491",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "behavioral-sciences"],
+    stem: "A 57-year-old woman has taken haloperidol for several years. A clinic video obtained while her hallucinations are controlled shows irregular tongue protrusion, lip smacking and chewing movements. Six months later she experiences a relapse of psychosis and receives a higher daily dose. The hallucinations settle. The previously recorded mouth movements also become difficult to see, and she believes they have resolved. When the dose is gradually returned to its earlier level, similar movements become prominent again. A family video confirms that they were present for months before either change in dose. She remains alert and engaged throughout the observations. There is no new rigidity, tremor, or sustained neck or jaw contraction. Her hallucinations remain controlled as the movements recur. Which interpretation best accounts for the apparent improvement at the higher dose?",
+    options: [
+      { label: "A", text: "Acute dystonia resolution" },
+      { label: "B", text: "Chorea from psychotic relapse" },
+      { label: "C", text: "Drug-induced parkinsonism" },
+      { label: "D", text: "Masked tardive dyskinesia" },
+      { label: "E", text: "New withdrawal dyskinesia" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7492",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "gross-anatomy-embryology"],
+    stem: "One week after a repeat cesarean delivery requiring dissection of dense adhesions, a woman has persistent clear drainage from the lateral edge of the incision. A swab of the skin opening grows mixed skin flora. She has no fever, spreading erythema or uterine tenderness, and the drainage contains few neutrophils. The team considers a postoperative seroma and a collection communicating with the urinary tract. For several hours after a kink in the bladder catheter is relieved, the volume of incisional drainage falls considerably. Paired samples obtained before catheter repositioning show a fluid creatinine concentration of 19 mg/dL and a serum concentration of 0.7 mg/dL. Which process most directly accounts for the wound fluid?",
+    options: [
+      { label: "A", text: "Abscess decompression" },
+      { label: "B", text: "Bladder leakage" },
+      { label: "C", text: "Lymphatic disruption" },
+      { label: "D", text: "Peritoneal transudation" },
+      { label: "E", text: "Subcutaneous seroma formation" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7493",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "immunology"],
+    stem: "A 7-year-old boy with no history of anemia develops worsening pallor and jaundice after an uncomplicated viral illness. He has reticulocytosis, elevated indirect bilirubin and very low haptoglobin. The smear shows spherocytes without schistocytes. He has never been transfused and has not taken an antibiotic or other new medication. Platelets and kidney function are normal. The standard direct antiglobulin test is negative twice, with valid controls. A reference laboratory tests a fresh sample using the same anti-IgG reagent but a method that preserves weak erythrocyte–antibody interactions during processing. This time the patient’s red cells react strongly. Control erythrocytes do not react under either condition. A specialist considers the pattern of antibody binding together with the evidence of accelerated red-cell destruction. Which diagnosis best reconciles the findings?",
+    options: [
+      { label: "A", text: "Cold agglutinin disease" },
+      { label: "B", text: "Delayed transfusion reaction" },
+      { label: "C", text: "Hereditary spherocytosis" },
+      { label: "D", text: "Microangiopathic hemolytic anemia" },
+      { label: "E", text: "Warm autoimmune hemolysis" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7494",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 44-year-old woman avoids seafood and uses noniodized salt. For years she drank several glasses of cow’s milk daily. She switched to a plant beverage that provides the same amounts of protein, calcium and vitamin D. Months later she develops diffuse thyroid enlargement, mildly increased TSH and low-normal free T4. Thyroid antibodies are absent. Her gland takes up an unusually large fraction of a small diagnostic radioiodide dose, and the trapped tracer is incorporated into thyroglobulin normally. Her iron status is normal. The clinician asks whether matching calcium and protein overlooked a nutrient she had been getting from milk. Which difference between the two beverages would best account for the thyroid findings?",
+    options: [
+      { label: "A", text: "Higher calcium concentration" },
+      { label: "B", text: "Higher lactose concentration" },
+      { label: "C", text: "Lower iodine concentration" },
+      { label: "D", text: "Lower protein concentration" },
+      { label: "E", text: "Lower selenium concentration" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7495",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A mother worries that a different breast shield reduces her milk supply because less milk enters the collection bottle. A lactation study tests the two shields on the same breast at separate sessions. The pump settings and session lengths are identical. A validated independent measurement estimates milk present in the breast immediately before each session. New milk production during the short collection interval can be neglected. She reports no leakage outside the bottle.\n\nSingle-breast measurements\nMeasurement | Shield X | Shield Y\nMilk available at start (mL) | 180 | 120\nMilk collected (mL) | 90 | 78\n\nWhat do these results show about milk removal with shield Y compared with shield X?",
+    stemBlocks: [{"type": "paragraph", "text": "A mother worries that a different breast shield reduces her milk supply because less milk enters the collection bottle. A lactation study tests the two shields on the same breast at separate sessions. The pump settings and session lengths are identical. A validated independent measurement estimates milk present in the breast immediately before each session. New milk production during the short collection interval can be neglected. She reports no leakage outside the bottle."}, {"type": "table", "caption": "Single-breast measurements", "headers": ["Measurement", "Shield X", "Shield Y"], "rows": [["Milk available at start (mL)", "180", "120"], ["Milk collected (mL)", "90", "78"]], "rowHeaders": true}, {"type": "paragraph", "text": "What do these results show about milk removal with shield Y compared with shield X?"}],
+    options: [
+      { label: "A", text: "A greater fraction removed despite a smaller initial supply" },
+      { label: "B", text: "A smaller fraction removed and a lower synthesis rate" },
+      { label: "C", text: "A smaller fraction removed and less milk initially available" },
+      { label: "D", text: "An equal fraction removed with a lower synthesis rate" },
+      { label: "E", text: "An equal volume remaining despite a smaller collection" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7496",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A patient arrives for a scheduled iron infusion and learns that the clinic’s reminder sent her to the wrong location. The physician acknowledges the error and explains how it happened. There are two medically equivalent options: a visit at the other site this afternoon or at this site tomorrow morning. The patient says, “Last time I had to arrange a ride for nothing. I can’t keep doing that.” The physician can book either appointment directly. Which response best addresses the patient’s immediate concern?",
+    options: [
+      { label: "A", text: "“I’ll book the other site today. It would be best to keep treatment on the original day.”" },
+      { label: "B", text: "“I’ll reserve tomorrow morning here. That should save you the trip across town today.”" },
+      { label: "C", text: "“Let me explain our reminder system again so this does not happen to you a second time.”" },
+      { label: "D", text: "“The scheduling office handles both sites. I can give you its number to call when you get home.”" },
+      { label: "E", text: "“Which of those trips could work for you? I can book it with you now and confirm the time and location.”" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7497",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "microbiology"],
+    stem: "An older man has a Foley catheter after abdominal surgery. Two days after surgery the collection bag stops filling and he has lower abdominal discomfort. The bladder contains 780 mL by ultrasound, with new bilateral hydronephrosis. A kink is found where the tubing passes under a rail. Repositioning it drains 850 mL; follow-up ultrasound shows resolution of the dilatation and creatinine returns toward baseline. He remains afebrile. A fresh urine wet preparation obtained at the time drainage resumes is shown. No casts are seen in the remaining fields. Which interpretation best accounts for the microscopic and clinical findings?",
+    options: [
+      { label: "A", text: "Crystals with catheter outflow obstruction" },
+      { label: "B", text: "Crystals with intratubular obstruction" },
+      { label: "C", text: "Red cells with glomerular bleeding" },
+      { label: "D", text: "Yeast with catheter outflow obstruction" },
+      { label: "E", text: "Yeast with obstructing renal fungal aggregates" }
+    ],
+    answer: "D",
+    media: { src: "img/q7497-urine.jpg", alt: "Several oval, refractile bodies lie together in the middle of the field. Smaller rounded bodies are attached to larger ones by narrow connections." }
+  },
+  {
+    id: "q7498",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A woman has intermittent nocturnal tingling in the right hand. Sensory fibers from the median and ulnar nerves both reach the ring finger. In each hand an examiner records a sensory response at the same finger after separate stimuli at the median and ulnar wrists. Distances are identical. The fingers are maintained at the same temperature, and forearm conduction in both nerves is normal. The figure shows the latency to the response peak. Within either hand the two nerves ordinarily have similar latencies with this technique. Which interpretation best accounts for the right-sided sensory findings?",
+    options: [
+      { label: "A", text: "Cooling of the right ring finger" },
+      { label: "B", text: "Diffuse distal sensory neuropathy" },
+      { label: "C", text: "Isolated median motor axon loss" },
+      { label: "D", text: "Slowing of right distal median fibers" },
+      { label: "E", text: "Slowing of right distal ulnar fibers" }
+    ],
+    answer: "D",
+    media: { src: "img/q7498-latencies.svg", alt: "A paired dot plot shows left-hand median and ulnar peak latencies of 3.1 and 3.0 ms. On the right the corresponding values are 4.4 and 3.1 ms." }
+  },
+  {
+    id: "q7499",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 73-year-old man loses 10 kg during a calorie-restricted diet. His appendicular lean mass falls from 23 to 21 kg. Before the diet he required 16 seconds for five chair rises without using his arms. At follow-up, the same task takes 12 seconds. When he repeats it wearing a fitted vest that restores the 10 kg, he again takes 16 seconds. The order of the follow-up tests is alternated on a second day with similar results. At a fixed joint angle his maximal knee-extension torque has fallen from 120 to 108 N·m. He has no pain or edema. Which interpretation best reconciles his faster chair rises without the vest with the other findings?",
+    options: [
+      { label: "A", text: "Faster rises demonstrate increased absolute knee-extensor strength" },
+      { label: "B", text: "Loss of lean mass entirely reflects fluid loss" },
+      { label: "C", text: "Moving a smaller load offsets some loss of force" },
+      { label: "D", text: "Restoring body weight unmasks improved maximal torque" },
+      { label: "E", text: "The reduced time establishes preservation of muscle mass" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7500",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology"],
+    stem: "A woman awaiting a kidney transplant has previously received several blood transfusions. Her serum reacts with lymphocytes from a prospective donor in a screening crossmatch. Under the same conditions it reacts equally strongly with her own lymphocytes. The laboratory repeats the tests after selectively disrupting the activity of pentameric IgM. Both reactions disappear. A known anti-HLA IgG control remains reactive after the same treatment. Neither the prospective donor nor the recipient has received antibody-based therapy. Which interpretation of the initial donor-cell reaction is best supported?",
+    options: [
+      { label: "A", text: "Donor antibody bound recipient antigens" },
+      { label: "B", text: "Donor-specific IgG was the predominant signal" },
+      { label: "C", text: "IgM recognizing a target shared with recipient cells contributed" },
+      { label: "D", text: "Previously activated T cells directly lysed the donor lymphocytes" },
+      { label: "E", text: "The donor lacks all antigens foreign to the recipient" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7501",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 31-year-old man has laboratory-confirmed hepatitis A during a community outbreak. His jaundice resolves, and he feels well for three weeks. Six weeks after the first symptoms he again develops dark urine and malaise; ALT, which had nearly normalized, rises to 1,120 U/L. He has used no new drugs or supplements, and an ultrasound shows a normal biliary tree. The public health team is considering a relapse of the original illness. Which statement about the course of his infection is most accurate?",
+    options: [
+      { label: "A", text: "A second episode implies chronic carriage" },
+      { label: "B", text: "Antibody to HAV makes fecal shedding impossible during recurrence" },
+      { label: "C", text: "Reactivation requires an integrated viral genome" },
+      { label: "D", text: "Reinfection with another serotype is required" },
+      { label: "E", text: "Virus can again be shed during this self-limited illness" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7502",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "immunology"],
+    stem: "A term infant develops group B streptococcal meningitis despite measurable maternal anticapsular IgG in cord blood. Investigators study host recognition using inert fluorescent particles coated with the capsular antigen. They use the same healthy neutrophils in every comparison. Four preparations differ in whether they contain purified anticapsular IgG and a source of active complement. The temperature, particle number and time allowed for uptake are identical. The outcome is the percentage of neutrophils with ingested particles.\n\nParticles ingested by neutrophils\nPreparation | Without anticapsular IgG | With anticapsular IgG\nWithout active complement | 4% | 14%\nWith active complement | 12% | 66%\n\nWhich interpretation best describes the contribution of antibody in this experiment?",
+    stemBlocks: [{"type": "paragraph", "text": "A term infant develops group B streptococcal meningitis despite measurable maternal anticapsular IgG in cord blood. Investigators study host recognition using inert fluorescent particles coated with the capsular antigen. They use the same healthy neutrophils in every comparison. Four preparations differ in whether they contain purified anticapsular IgG and a source of active complement. The temperature, particle number and time allowed for uptake are identical. The outcome is the percentage of neutrophils with ingested particles."}, {"type": "table", "caption": "Particles ingested by neutrophils", "headers": ["Preparation", "Without anticapsular IgG", "With anticapsular IgG"], "rows": [["Without active complement", "4%", "14%"], ["With active complement", "12%", "66%"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which interpretation best describes the contribution of antibody in this experiment?"}],
+    options: [
+      { label: "A", text: "Antibody contributes only when complement is absent" },
+      { label: "B", text: "Antibody contributes only when complement is present" },
+      { label: "C", text: "Antibody produces the same absolute gain in both settings" },
+      { label: "D", text: "Complement increases the incremental effect of antibody" },
+      { label: "E", text: "The combination establishes protective killing in the infant" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7503",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A woman has continued uterine bleeding after a vaginal delivery. The fundus firms with massage, but the bleeding persists. Inspection finds no cervical or vaginal tear. The main placental disc appears complete, with no missing maternal cotyledon. Two sizeable fetal vessels leave the edge of this disc, cross several centimeters of membranes and end abruptly at a torn margin. Ultrasound shows a separate 3-cm focus of vascular tissue in the uterine cavity. The newborn is vigorous with a normal hemoglobin concentration. Which diagnosis best accounts for the continued maternal bleeding?",
+    options: [
+      { label: "A", text: "Cervical laceration" },
+      { label: "B", text: "Disseminated intravascular coagulation" },
+      { label: "C", text: "Retained accessory lobe" },
+      { label: "D", text: "Rupture of a fetal vessel" },
+      { label: "E", text: "Uterine inversion" }
     ],
     answer: "C"
   }

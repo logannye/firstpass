@@ -12807,6 +12807,93 @@ function oxygenUptake7427() {
   return s.join('');
 }
 
+function repairedVenousPressure7471() {
+  const content = ['<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330"><title>Mean invasive pressures after repair</title><rect width="720" height="330" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#202428">'];
+  const x = v => 210 + v * 20;
+  function label(a, b, t, k = 'middle') {
+    content.push('<text x="' + a + '" y="' + b + '" text-anchor="' + k + '">' + t + '</text>');
+  }
+  for (const val of [0, 5, 10, 15, 20]) {
+    content.push('<line x1="' + x(val) + '" y1="48" x2="' + x(val) + '" y2="234" stroke="#d0d7dc"/>');
+    label(x(val), 258, val);
+  }
+  const labels = ['Upper SVC', 'Right atrium', 'Rerouted pulmonary vein', 'Left atrium'];
+  const prior = [6, 5, 8, 7],
+    now = [19, 6, 14, 13];
+  labels.forEach((l, i) => {
+    const y = 67 + i * 49;
+    label(193, y + 4, l, 'end');
+    content.push('<line x1="' + x(prior[i]) + '" y1="' + y + '" x2="' + x(now[i]) + '" y2="' + y + '" stroke="#9da5a9"/>', '<circle cx="' + x(prior[i]) + '" cy="' + y + '" r="6" fill="white" stroke="#283039" stroke-width="2"/>', '<rect x="' + (x(now[i]) - 5) + '" y="' + (y - 5) + '" width="10" height="10" fill="#244a6d"/>');
+    label(x(prior[i]) - 9, y - 10, prior[i]);
+    label(x(now[i]) + 9, y + 17, now[i]);
+  });
+  content.push('<circle cx="223" cy="20" r="5" fill="white" stroke="#283039" stroke-width="2"/>', '<rect x="387" y="15" width="10" height="10" fill="#244a6d"/>');
+  label(236, 25, 'After surgery', 'start');
+  label(404, 25, 'Current study', 'start');
+  label(411, 303, 'Mean pressure (mm Hg)');
+  content.push('</g></svg>');
+  return content.join('');
+}
+
+function mesentericPressure7490() {
+  const elements = ['<svg xmlns="http://www.w3.org/2000/svg" width="650" height="430" viewBox="0 0 650 430"><title>Mesenteric measurements during two episodes</title><rect width="650" height="430" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#202830">'];
+  function label(x, y, value, anchor = 'middle') {
+    elements.push('<text x="' + x + '" y="' + y + '" text-anchor="' + anchor + '">' + value + '</text>');
+  }
+  function line(x1, y1, x2, y2, stroke, width, dash = '') {
+    elements.push('<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + stroke + '" stroke-width="' + width + '" stroke-dasharray="' + dash + '"/>');
+  }
+  const xs = [150, 340, 525],
+    colors = ['#174a75', '#944d18'];
+  function panel(title, top, low, high, a, b, ticks) {
+    const y = v => top + 105 - (v - low) * 105 / (high - low);
+    label(20, top - 12, title, 'start');
+    for (const tick of ticks) {
+      line(85, y(tick), 580, y(tick), '#d7dce0', 1);
+      label(72, y(tick) + 5, tick, 'end');
+    }
+    for (const [j, values] of [a, b].entries()) {
+      for (let i = 1; i < 3; i++) line(xs[i - 1], y(values[i - 1]), xs[i], y(values[i]), colors[j], 3, j ? '8 5' : '');
+      for (let i = 0; i < 3; i++) elements.push(j ? '<rect x="' + (xs[i] - 4) + '" y="' + (y(values[i]) - 4) + '" width="8" height="8" fill="' + colors[j] + '"/>' : '<circle cx="' + xs[i] + '" cy="' + y(values[i]) + '" r="5" fill="' + colors[j] + '"/>');
+    }
+  }
+  panel('Distal branch pressure (mm Hg)', 42, 30, 90, [86, 43, 85], [78, 40, 79], [30, 50, 70, 90]);
+  panel('Open area at branch origin (mm²)', 215, 0, 24, [22, 4, 21], [18, 17, 18], [0, 8, 16, 24]);
+  ['Before pain', 'During pain', 'After pain'].forEach((t, i) => label(xs[i], 348, t));
+  line(130, 393, 168, 393, colors[0], 3);
+  label(177, 398, 'Episode 1', 'start');
+  line(365, 393, 403, 393, colors[1], 3, '8 5');
+  label(412, 398, 'Episode 2', 'start');
+  elements.push('</g></svg>');
+  return elements.join('');
+}
+
+function digitalLatencies7498() {
+  const elements = ['<svg xmlns="http://www.w3.org/2000/svg" width="660" height="320" viewBox="0 0 660 320"><title>Sensory peak latency over equal wrist-to-finger distances</title><rect width="660" height="320" fill="white"/><g font-family="Arial,sans-serif" font-size="17" fill="#202830">'];
+  const left = 105,
+    right = 590;
+  const x = latency => left + (latency - 2) * (right - left) / 3;
+  const text = (xx, yy, label, anchor = 'middle') => elements.push('<text x="' + xx + '" y="' + yy + '" text-anchor="' + anchor + '">' + label + '</text>');
+  for (let tick = 2; tick <= 5; tick += .5) {
+    elements.push('<line x1="' + x(tick) + '" x2="' + x(tick) + '" y1="54" y2="207" stroke="#d7dce0"/>');
+    text(x(tick), 231, tick.toFixed(1));
+  }
+  function points(label, y, median, ulnar) {
+    text(91, y + 5, label, 'end');
+    elements.push('<circle cx="' + x(median) + '" cy="' + (y - 8) + '" r="7" fill="#294a66"/>');
+    elements.push('<rect x="' + (x(ulnar) - 6) + '" y="' + (y + 3) + '" width="12" height="12" fill="white" stroke="#202830" stroke-width="2.5"/>');
+  }
+  points('Left hand', 89, 3.1, 3.0);
+  points('Right hand', 164, 4.4, 3.1);
+  text(348, 267, 'Peak latency (ms)');
+  elements.push('<circle cx="213" cy="296" r="7" fill="#294a66"/>');
+  text(227, 302, 'Median nerve', 'start');
+  elements.push('<rect x="386" y="290" width="12" height="12" fill="white" stroke="#202830" stroke-width="2.5"/>');
+  text(408, 302, 'Ulnar nerve', 'start');
+  elements.push('</g></svg>');
+  return elements.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13333,6 +13420,9 @@ export const FIGURES = {
   'q7375-field-projections.svg': monocularFields7375,
   'q7384-volume.svg': exerciseVolumes7384,
   'q7427-uptake.svg': oxygenUptake7427,
+  'q7471-pathways.svg': repairedVenousPressure7471,
+  'q7490-branch.svg': mesentericPressure7490,
+  'q7498-latencies.svg': digitalLatencies7498,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

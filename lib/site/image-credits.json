@@ -1,7 +1,7 @@
 {
-  "total": 476,
+  "total": 481,
   "cdc": {
-    "count": 159,
+    "count": 161,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -51,6 +51,7 @@
       "James Gathany",
       "Joe Millar",
       "Joe Miller",
+      "K.L. Herrmann",
       "Lois Norman",
       "Lucille H. Young",
       "M. Rein",
@@ -86,7 +87,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 56,
+    "count": 57,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -127,6 +128,7 @@
       "Samir (The Scope)",
       "Sapp",
       "Schokohäubchen",
+      "Sincefalastrum",
       "Skleeba",
       "Splarka",
       "Themeparkphoto",
@@ -136,7 +138,7 @@
     ]
   },
   "cc0": {
-    "count": 229,
+    "count": 231,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -159,6 +161,7 @@
       "MAKY.OREL",
       "Makysm",
       "Mdscottis",
+      "Mediocreclementine",
       "Membeth",
       "Micaela E.",
       "Michellescot",

@@ -59518,5 +59518,325 @@
   "diagnosis": "Using an arm-swap comparison to estimate a fixed difference between two pressure monitors",
   "concept": "Swapping instruments between arms reverses the biological interarm difference while preserving a fixed between-instrument offset. Average the two signed A-minus-B differences to isolate that offset.",
   "asks": "By how much does monitor A read above monitor B when the effect of the arm is removed?"
+ },
+ {
+  "id": "q7464",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing which urine chloride measurement characterizes an untreated alkalosis",
+  "concept": "The urine chloride of an untreated patient reflects renal chloride conservation at presentation. A sample collected after administered chloride can answer a different physiologic question.",
+  "asks": "Interpret discrepant urine chloride concentrations in light of the timing of chloride replacement."
+ },
+ {
+  "id": "q7465",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating treatment of low-count GBS bacteriuria from intrapartum prophylaxis",
+  "concept": "Low-count asymptomatic GBS bacteriuria can document colonization without reaching the threshold for antepartum urinary treatment. GBS bacteriuria at any count during the current pregnancy is an indication for intrapartum prophylaxis.",
+  "asks": "Use a finding earlier in the current pregnancy to make two distinct antibiotic decisions."
+ },
+ {
+  "id": "q7466",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Determining the sequence of mineral deposition in a mixed urinary stone",
+  "concept": "The overall composition of a mixed urinary stone can conceal its sequence of growth. Separate analysis of the center and peripheral layers links a mineral to its position within the same stone.",
+  "asks": "Choose a sampling strategy that can distinguish later uric acid overgrowth on a calcium oxalate stone from the opposite order."
+ },
+ {
+  "id": "q7467",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying native marrow recovery despite a transient transfusion-supported platelet rise",
+  "concept": "Absolute reticulocyte and neutrophil recovery can provide evidence of resumed erythroid and granulocytic output. A transient platelet increment immediately after a platelet transfusion does not establish independent platelet recovery.",
+  "asks": "Read three lineage trajectories with the timing of the only transfused component."
+ },
+ {
+  "id": "q7468",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating local oxygen limitation from a persistent defect in collagen-producing wound cells",
+  "concept": "Collagen deposition during repair depends on local tissue conditions as well as nutritional support. Testing cells from both sites under both conditions can distinguish an environmental limitation from a persistent difference in intrinsic cell capacity.",
+  "asks": "Interpret a crossover comparison of fibroblast source and oxygen tension after dietary ascorbate repletion."
+ },
+ {
+  "id": "q7469",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Preserving a child’s access to therapy during a parent’s deployment",
+  "concept": "Continuity for the child and contact with the deployed parent can be planned separately. Ask the child what she wants shared, then choose a feasible way to keep the parent involved.",
+  "asks": "Negotiate meaningful parental participation when a proposed communication channel conflicts with the child’s privacy and the deployment schedule."
+ },
+ {
+  "id": "q7470",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Attributing persistent cutaneous pain after nearby independent skin injuries",
+  "concept": "Postherpetic neuralgia can persist in the affected sensory distribution for months after a vesicular eruption resolves. A surgical scar can also cause focal neuropathic pain, making the original site clinically important.",
+  "asks": "Use the morphology of the prior finding at today’s painful site and the subsequent time course to distinguish pain following zoster from pain arising in a surgical scar."
+ },
+ {
+  "id": "q7471",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Separating two possible venous obstructions after repair of anomalous pulmonary venous drainage",
+  "concept": "An upstream pressure can rise because of obstruction along a pathway or because its downstream chamber pressure has risen. Measuring at both ends distinguishes those possibilities.",
+  "asks": "Compare pressure differences across both surgically created pathways when an upstream pressure has risen in each."
+ },
+ {
+  "id": "q7472",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing the source of delayed intracranial bleeding after a septic cerebral embolus",
+  "concept": "A septic embolus may injure the artery in which it lodges. A new focal dilation at the prior site can bleed into the subarachnoid space when the arterial wall ruptures.",
+  "asks": "Use the distribution of new blood and interval arterial imaging to distinguish two complications of an embolic infarct."
+ },
+ {
+  "id": "q7473",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to a new conditional request after a trainee has reached an agreed stop",
+  "concept": "Consent can be revised by a capable patient and can include conditions about technique, supervision and number of attempts. The clinician should clarify the new limits and allow the patient to decline further trainee involvement.",
+  "asks": "Determine whether and on what terms a capable patient may change a prior limit on trainee participation."
+ },
+ {
+  "id": "q7474",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Establishing the microbiologic cause of a new spinal focus during bacteremia",
+  "concept": "Staphylococcus aureus in multiple blood cultures can establish the microbiologic cause of compatible vertebral osteomyelitis. Its identification can spare a separate spinal biopsy for organism identification.",
+  "asks": "Determine which specimen already provides adequate microbiologic evidence for a compatible hematogenous vertebral infection."
+ },
+ {
+  "id": "q7475",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Characterizing a distal esophageal lesion before assigning the cause of dysphagia",
+  "concept": "The visible contour of an esophageal lesion can be described before its tissue diagnosis is known. Biopsies of an esophageal stricture help exclude neoplasia and other causes before the narrowing is attributed to reflux.",
+  "asks": "Read the contour of a lesion and choose how to establish its tissue diagnosis."
+ },
+ {
+  "id": "q7476",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating sleep maintenance from shorter time to sleep onset",
+  "concept": "Sleep efficiency is the fraction of time in bed spent asleep. Subtracting sleep and initial sleep latency from time in bed gives wakefulness after sleep onset when the patient rises at the final awakening.",
+  "asks": "Use efficiency and sleep opportunity to determine how much waking after sleep onset has changed."
+ },
+ {
+  "id": "q7477",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Interpreting an exposure odds ratio when controls sample person-time at risk",
+  "concept": "When controls are sampled from people at risk at each event time, the exposure odds ratio estimates the event rate ratio. The outcome need not be rare.",
+  "asks": "Infer the estimand from the control sampling mechanism when the outcome is common."
+ },
+ {
+  "id": "q7478",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating acid-base effects of two phosphate-binder salts",
+  "concept": "The hydrochloride and carbonate formulations of sevelamer can achieve similar phosphate control while differing in their effect on acid-base balance.",
+  "asks": "Use a reciprocal bicarbonate and chloride change to identify the effect of a binder formulation while phosphate control is maintained."
+ },
+ {
+  "id": "q7479",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting loss of stool output during toxin-confirmed colitis",
+  "concept": "Severe C difficile colitis can slow or arrest propulsion. A fall in diarrhea accompanied by new distention and systemic deterioration can signal fulminant disease.",
+  "asks": "Decide whether a fall in observed stool frequency represents improvement when systemic and abdominal findings worsen."
+ },
+ {
+  "id": "q7480",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting a speech contrast that visible lip closure alone cannot resolve",
+  "concept": "Consonants can share a visible place of articulation yet differ in acoustic timing. English /b/ and /p/ are both bilabial stops and differ in voicing cues around release.",
+  "asks": "Apply shared bilabial articulation to identify a word contrast requiring additional acoustic information."
+ },
+ {
+  "id": "q7481",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing isolated task-specific writing tremor",
+  "concept": "A task-specific writing tremor can be restricted to actual writing. Testing the same limb and grip during rest, posture and other fine movements demonstrates the specificity.",
+  "asks": "Distinguish tremor restricted to forming written characters from a tremor caused by holding a pen, maintaining posture or approaching any target."
+ },
+ {
+  "id": "q7482",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tracking persistent hormone excess after treatment of focal thyroid autonomy",
+  "concept": "A solitary tracer-avid focus with suppression elsewhere supports focal thyroid autonomy. Early in antithyroid therapy, T3 can remain high despite normal free T4, while TSH may lag behind clinical improvement.",
+  "asks": "Combine the pretreatment distribution of thyroid tracer with the most informative first follow-up hormone result."
+ },
+ {
+  "id": "q7483",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconstructing a sodium dose after incorrect dilution of oral rehydration salts",
+  "concept": "The enteral sodium dose from an oral rehydration packet depends on the quantity in the packet, the actual final volume, and the volume the patient drinks.",
+  "asks": "Use the actual final volume and amount swallowed to calculate the change in enteral sodium load."
+ },
+ {
+  "id": "q7484",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Classifying net secretion at a jejunostomy despite identical stoma collection volumes",
+  "concept": "Compare measured oral water from both food and drink with output to identify a net secretor in whom antisecretory therapy may reduce water losses.",
+  "asks": "Identify which high-output patient has net gastrointestinal water secretion."
+ },
+ {
+  "id": "q7485",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Side-specific tibiofemoral loading in asymmetric knee malalignment",
+  "concept": "Follow the relation of each standing mechanical axis to the knee center to predict the compartment at greater risk of progressive narrowing on each side.",
+  "asks": "Identify the two higher-load tibiofemoral compartments."
+ },
+ {
+  "id": "q7486",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "MRI localization of an early tibial bone stress response",
+  "concept": "Identify the early imaging abnormality at symptomatic bone before plain radiographs show a cortical break.",
+  "asks": "Choose an MRI tissue finding supporting an early tibial bone stress injury."
+ },
+ {
+  "id": "q7487",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing a separate invasive component adjacent to an intraductal papillary lesion",
+  "concept": "Distinguish actual malignant infiltration outside native duct architecture from atypia or loss of myoepithelial staining confined to papillary structures.",
+  "asks": "Identify the histologic evidence of associated stromal invasion."
+ },
+ {
+  "id": "q7488",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing a malaria blood preparation suitable for comparing host red-cell morphology",
+  "concept": "Read an actual patient blood-film image to determine whether erythrocyte boundaries are preserved and whether a host-cell morphologic comparison is possible.",
+  "asks": "Identify the pictured preparation and its diagnostic capability."
+ },
+ {
+  "id": "q7489",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Changing fructose exposure at fixed total carbohydrate energy in a mixed drink",
+  "concept": "Account for both free fructose and the fructose supplied by sucrose while holding carbohydrate energy constant. The best recipe cuts total fructose exposure in half.",
+  "asks": "Choose the recipe that isolates the specified dietary change without a caloric change."
+ },
+ {
+  "id": "q7490",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intermittent aortic flap obstruction of an otherwise intact mesenteric branch",
+  "concept": "Use synchronous changes in branch pressure and the open area between the mobile flap and ostium to distinguish dynamic obstruction from a fixed branch lesion.",
+  "asks": "Identify the mechanism responsible for the measured perfusion changes."
+ },
+ {
+  "id": "q7491",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting transient disappearance of established dyskinesia during stronger dopamine blockade",
+  "concept": "Compare preexisting movements, temporary suppression at a higher dose and reappearance after reduction to distinguish maskable ongoing tardive disease from newly emergent withdrawal movements.",
+  "asks": "Interpret apparent improvement in the chronic movement disorder after increasing antipsychotic exposure."
+ },
+ {
+  "id": "q7492",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying urine as the source of apparent postcesarean wound drainage despite a positive superficial culture",
+  "concept": "Integrate a high wound-fluid to serum creatinine ratio with drainage dependent on bladder decompression to distinguish urinary extravasation from seroma or superficial infection.",
+  "asks": "Identify which process should be investigated as the source of the incisional fluid."
+ },
+ {
+  "id": "q7493",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing low-affinity IgG hemolysis despite a negative routine direct antiglobulin test",
+  "concept": "Distinguish hereditary spherocytosis from immune hemolysis when a valid routine direct antiglobulin test is negative but a modified test preserving weak binding demonstrates erythrocyte-bound IgG.",
+  "asks": "Identify the hemolytic diagnosis supported by the discordant testing methods."
+ },
+ {
+  "id": "q7494",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying a missing thyroid substrate when calcium-fortified beverages replace dairy",
+  "concept": "Matching protein, calcium and vitamin D does not ensure that a milk substitute contains iodine. The gland can capture a greater fraction of available iodide when dietary delivery falls, yet still receive insufficient total substrate for thyroid hormone synthesis.",
+  "asks": "Which difference between the two beverages would best account for the thyroid findings?"
+ },
+ {
+  "id": "q7495",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing absolute milk yield from the fraction of available milk removed by a pump",
+  "concept": "Milk collected during a single pumping session depends on the starting amount as well as the effectiveness of drainage. Comparing the fraction removed can therefore give a different ordering from comparing bottle volume.",
+  "asks": "What do these results show about milk removal with shield Y compared with shield X?"
+ },
+ {
+  "id": "q7496",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Helping a patient recover a missed treatment slot after an acknowledged scheduling error",
+  "concept": "After acknowledging a scheduling error, repair access to treatment by eliciting which available option the patient can use and securing it with her participation.",
+  "asks": "Which response best addresses the patient’s immediate concern?"
+ },
+ {
+  "id": "q7497",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing a urine sediment finding from the cause of acute postoperative obstruction",
+  "concept": "Budding yeast in catheter urine can coexist with obstruction of urinary drainage. Finding yeast in the sediment alone does not demonstrate renal tissue invasion or an obstructing fungal mass.",
+  "asks": "Which interpretation best accounts for the microscopic and clinical findings?"
+ },
+ {
+  "id": "q7498",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using the two sensory supplies of a single finger to test a focal conduction delay",
+  "concept": "Comparing the median and ulnar responses over matched distances to the same digit provides an internal control for common testing conditions. A unilateral delay confined to median fibers supports distal median sensory slowing.",
+  "asks": "Which interpretation best accounts for the right-sided sensory findings?"
+ },
+ {
+  "id": "q7499",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating improved weight-bearing performance from improved muscle force during weight loss",
+  "concept": "Weight-bearing tasks depend on the load being moved and the force the person can generate. A patient can perform an unweighted task faster after weight loss even while losing lean mass and absolute force.",
+  "asks": "Which interpretation best reconciles his faster chair rises without the vest with the other findings?"
+ },
+ {
+  "id": "q7500",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing non-donor-specific reactivity from a donor-specific IgG crossmatch",
+  "concept": "An initial crossmatch can detect reactivity beyond donor-specific IgG. Reactivity against both self and donor cells that is lost after selective disruption of IgM supports an autoreactive IgM component.",
+  "asks": "Which interpretation of the initial donor-cell reaction is best supported?"
+ },
+ {
+  "id": "q7501",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting renewed symptoms after apparent recovery from acute hepatitis A",
+  "concept": "Hepatitis A can follow a relapsing course after an interval of clinical improvement. Virus can be present in stool during the relapse, but HAV does not ordinarily establish chronic infection.",
+  "asks": "Which statement about the course of his infection is most accurate?"
+ },
+ {
+  "id": "q7502",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating antibody-associated uptake from the additional effect of active complement",
+  "concept": "Antibody and complement can cooperate in phagocytic recognition of encapsulated organisms. Detectable capsular antibody alone does not quantify functional uptake.",
+  "asks": "Which interpretation best describes the contribution of antibody in this experiment?"
+ },
+ {
+  "id": "q7503",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying retained accessory placental tissue despite an intact main placental disc",
+  "concept": "An accessory placental lobe can remain behind when the main disc separates. Connecting fetal vessels may run through membranes between the two sites.",
+  "asks": "Which diagnosis best accounts for the continued maternal bleeding?"
  }
 ]
