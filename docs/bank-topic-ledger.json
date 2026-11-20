@@ -52798,5 +52798,325 @@
   "diagnosis": "Survey completion when eligibility is unknown for initial nonrespondents",
   "concept": "A survey completion rate divides completed questionnaires by the eligible sampled population. When eligibility is unknown among nonrespondents, an independent probability subsample can estimate the number who belong in the denominator.",
   "asks": "Distinguish eligibility verification from questionnaire completion and estimate the original response denominator."
+ },
+ {
+  "id": "q6624",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relating regional scarring to oxygenation when blood flow is redistributed",
+  "concept": "Combine the spatial pattern of alveolar scarring with regional distensibility and the consequences of preferential perfusion.",
+  "asks": "Predict the more distensible region and the arterial response to specified redistribution of flow."
+ },
+ {
+  "id": "q6625",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dietary phosphate and the renal excretion of titratable acid",
+  "concept": "Reconcile acidic urine and preserved ammonium excretion with reduced daily net acid excretion after a change in dietary mineral supply.",
+  "asks": "Identify why similar urine pH can accompany different net renal acid losses."
+ },
+ {
+  "id": "q6626",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Loss of reflex sinus slowing during transient dialysis access occlusion",
+  "concept": "Analyze preservation of a pressor response and selective loss of sinus slowing after an antimuscarinic drug.",
+  "asks": "Identify the site at which the drug interrupts the response to access occlusion."
+ },
+ {
+  "id": "q6627",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Insulin exposure varies with resuspension of an NPH cartridge",
+  "concept": "Distinguish an inconsistent delivered insulin concentration from changes in insulin sensitivity or tissue absorption.",
+  "asks": "Identify the cause of unstable insulin exposure from timed observations of an injection device."
+ },
+ {
+  "id": "q6628",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Calculating the pressure that distends the right atrium during positive-pressure ventilation",
+  "concept": "Subtract the surrounding pressure from the intracavitary pressure to compare actual distension across a change in ventilation.",
+  "asks": "Calculate the change in right atrial transmural pressure from paired measurements."
+ },
+ {
+  "id": "q6629",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Disproportionate unilateral deterioration in word recognition as presentation level increases",
+  "concept": "Use speech recognition across several intensities to detect a possible retrocochlear component that pure-tone thresholds do not reveal.",
+  "asks": "Identify the structure most concerning for dysfunction based on an asymmetric speech-performance pattern."
+ },
+ {
+  "id": "q6630",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inferring inherited cancer risk from a lineage-restricted blood finding",
+  "concept": "Recognize that the fraction of sequenced leukocyte alleles carrying a variant cannot be used as the probability of transmission to a child.",
+  "asks": "Determine what a blood variant fraction establishes about offspring risk."
+ },
+ {
+  "id": "q6631",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing prolactin resistance in lactation failure with abundant active hormone",
+  "concept": "Distinguish a defect of target-tissue response from a defect in pituitary release using reciprocal serum and cell observations.",
+  "asks": "Localize the abnormality in prolactin signaling."
+ },
+ {
+  "id": "q6632",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reversible neutrophil motility impairment in severe refeeding hypophosphatemia",
+  "concept": "Link a fall in an essential mineral after carbohydrate reintroduction to reduced ATP-dependent leukocyte movement despite a normal cell count.",
+  "asks": "Identify the mineral deficit linking new muscle and leukocyte findings during refeeding."
+ },
+ {
+  "id": "q6633",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "A uterus initially below the imaging detection threshold during profound pubertal estrogen deficiency",
+  "concept": "Distinguish failure of estrogen-dependent uterine growth from congenital absence of uterine primordia.",
+  "asks": "Account for the change in uterine visibility during treatment for delayed puberty."
+ },
+ {
+  "id": "q6634",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of cohesion at the interface between the granular and cornified epidermis",
+  "concept": "Distinguish failure of cornified-envelope protein cross-linking from disruption of lower epidermal or basement-membrane attachments.",
+  "asks": "Identify the structure selectively impaired in a superficial inherited peeling disorder."
+ },
+ {
+  "id": "q6635",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Correcting an apparent vaccine effect for arm-specific underascertainment",
+  "concept": "Re-estimate incident infection after a surveillance substudy measures different capture fractions in the two trial arms.",
+  "asks": "Determine the infection risk ratio supported by the main study and the independent surveillance data."
+ },
+ {
+  "id": "q6636",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sinus slowing accompanying intermittent vagal AV block",
+  "concept": "Use the atrial and atrioventricular timing immediately before a pause to distinguish vagally mediated block from intrinsic distal conduction failure.",
+  "asks": "Identify the mechanism linking changes at both cardiac pacemaker and conduction sites."
+ },
+ {
+  "id": "q6637",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Carbamazepine aggravation of previously unrecognized generalized myoclonus",
+  "concept": "Recognize when worsening of a particular seizure type reflects a drug-syndrome mismatch despite good adherence and a therapeutic level.",
+  "asks": "Identify the most likely cause of a change in seizure pattern after treatment."
+ },
+ {
+  "id": "q6638",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oropharyngeal swallowing dysfunction associated with an inflammatory hand eruption",
+  "concept": "Use the distribution of an actual hand eruption to distinguish the expected site of dysphagia in inflammatory myopathy from a distal smooth-muscle disorder.",
+  "asks": "Predict the abnormal portion of a swallow study from the cutaneous phenotype."
+ },
+ {
+  "id": "q6639",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acquired platelet dysfunction during prolonged antipseudomonal penicillin exposure",
+  "concept": "Use a drug timeline and separated platelet and plasma findings to localize a new bleeding tendency.",
+  "asks": "Determine the affected component of hemostasis during high-dose penicillin exposure."
+ },
+ {
+  "id": "q6640",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Negotiating a workable gluten-free preparation method in a shared institutional kitchen",
+  "concept": "Respond to a practical cross-contact barrier while preserving the patient's privacy and control over an accommodation.",
+  "asks": "Choose a response that helps the patient test a feasible, acceptable kitchen arrangement."
+ },
+ {
+  "id": "q6641",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Biphasic dysglycemia after alternative treatment for Pneumocystis pneumonia",
+  "concept": "Relate initial insulin release and later loss of beta-cell secretion to a drug used against an opportunistic pulmonary infection.",
+  "asks": "Identify the antimicrobial that best explains the two distinct glucose disturbances."
+ },
+ {
+  "id": "q6642",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recurrent epididymitis from an abnormal upper-tract connection in a boy",
+  "concept": "Trace a congenital route from an infected upper urinary tract segment to the ipsilateral male reproductive tract while preserving continence.",
+  "asks": "Locate the ectopic termination that permits recurrent infection of the seminal tract."
+ },
+ {
+  "id": "q6643",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing increased apical colloid uptake and its link to hormone liberation",
+  "concept": "Use the morphology of an otherwise uncharacterized thyroid specimen to infer follicular activity, then predict the result of interrupting intracellular hormone processing.",
+  "asks": "Identify the direction of colloid retrieval and the response of stored hormone release to a processing block."
+ },
+ {
+  "id": "q6644",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating immediate concentration from subsequent drug accumulation when extracorporeal clearance stops",
+  "concept": "Removing a clearance pathway changes the rate of elimination. With unchanged drug amount and distribution volume, plasma concentration is continuous at that instant. Continued infusion can then raise the concentration toward a new steady state.",
+  "asks": "Follow the time course after removing one elimination pathway while drug input continues."
+ },
+ {
+  "id": "q6645",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distal anteromedial tenderness in an adult with knee pain",
+  "concept": "The pes anserine tendons insert on the anteromedial proximal tibia. Tenderness several centimeters below the medial joint line, aggravated by stairs or resisted flexion, localizes pain to their insertion and the underlying bursa.",
+  "asks": "Localize an extra-articular source of medial knee pain using the site of tenderness and the movement that provokes it."
+ },
+ {
+  "id": "q6646",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing an antigenic grain ingredient in a wheat-free cereal",
+  "concept": "Gluten-directed intestinal immune responses in celiac disease can recognize proteins from barley and rye as well as wheat. Conventional barley malt is a possible exposure even in a product that contains no wheat.",
+  "asks": "Identify a dietary source of peptides that can reactivate celiac enteropathy."
+ },
+ {
+  "id": "q6647",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing epithelial secretory material from glycogen on serial tissue sections",
+  "concept": "Cellular polarity and enzyme digestion help distinguish carbohydrate-rich substances. Secretory mucin in gastric-type duodenal surface cells is concentrated toward the lumen. Its glycoproteins retain PAS reactivity after diastase digests glycogen.",
+  "asks": "Use cellular polarity and digestion before PAS staining to distinguish two carbohydrate-rich materials in a duodenal biopsy."
+ },
+ {
+  "id": "q6648",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relating a photographed renal compartment to its newly filtered glucose concentration",
+  "concept": "Freely filtered glucose enters Bowman space at essentially the concentration in plasma water. Its concentration falls along the proximal tubule as the epithelium reabsorbs glucose.",
+  "asks": "Identify the pale crescent in a cortical section and relate its fluid composition to plasma water."
+ },
+ {
+  "id": "q6649",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Usual sleep timing and interpretation of a daytime nap study",
+  "concept": "The normal timing of sleep and REM propensity depends on circadian phase. A daytime multiple sleep latency test can yield a narcolepsy-like pattern in a shift worker if the test falls within the person’s habitual sleep period.",
+  "asks": "Identify a scheduling-related confound when the patient’s habitual sleep period overlaps the test."
+ },
+ {
+  "id": "q6650",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tracking the origin of persistent antibody after marrow transplantation",
+  "concept": "Long-lived plasma cells can survive reduced-intensity conditioning. The inherited markers on secreted immunoglobulin can distinguish their products from antibody synthesized by donor-derived cells.",
+  "asks": "Use heavy-chain allotype and elapsed half-lives to identify a surviving population that secretes antibody."
+ },
+ {
+  "id": "q6651",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Measuring glucose uptake despite a rise in luminal glucose concentration",
+  "concept": "A nonabsorbed marker can reveal changes in luminal water flow. Net glucose absorption compares the amount entering per unit time with the amount leaving, accounting for both concentration and flow.",
+  "asks": "Use a conserved volume marker to distinguish a glucose concentration change from a change in delivery rate."
+ },
+ {
+  "id": "q6652",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "A patient wants remote emotional support with a restricted view during examination",
+  "concept": "Patients can choose a support person and set limits on what that person sees or hears. A practical arrangement can preserve privacy while retaining the support the patient requests.",
+  "asks": "Translate a patient’s stated preferences into a specific, workable communication arrangement."
+ },
+ {
+  "id": "q6653",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing sustained clonal monocytosis from a response to infection",
+  "concept": "Chronic myelomonocytic leukemia produces persistent absolute and relative monocytosis and commonly shows dysplasia. A marked expansion of the classical monocyte fraction supports the diagnosis in the proper clinical setting.",
+  "asks": "Interpret monocyte subsets in the context of persistent monocytosis and marrow dysplasia."
+ },
+ {
+  "id": "q6654",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Repairing an ambiguous explanation of follow-up responsibility",
+  "concept": "When unclear language contributes to a gap in care, acknowledge the misunderstanding and make responsibility for each outstanding action explicit. Patients should know who will arrange a test and how they will receive the result.",
+  "asks": "Address a misunderstanding about shared care and establish who will act on a pending result."
+ },
+ {
+  "id": "q6655",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Combining a photographed red-cell pattern with the ionic effect of a paraprotein",
+  "concept": "High plasma protein concentrations can favor orderly red-cell stacking. An abundant positively charged monoclonal protein can lower the calculated anion gap because the protein acts as an unmeasured cation. Monoclonal proteins vary in charge.",
+  "asks": "Identify the aggregates in an original peripheral film and determine the charge needed to lower the serum anion gap."
+ },
+ {
+  "id": "q6656",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dissociation of handwriting from spelling and typing after a focal stroke",
+  "concept": "Producing written language requires both the correct sequence of letters and a learned motor program for forming each letter. Apraxic agraphia can disrupt handwriting while preserving spelling and keyboard entry.",
+  "asks": "Identify the impaired step in producing a written word when the same word is readily produced in another modality."
+ },
+ {
+  "id": "q6657",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing failed gastric gas venting from delayed gastric emptying",
+  "concept": "Belching requires retrograde movement of gastric gas across the gastroesophageal junction, usually during transient lower esophageal sphincter relaxation. An antireflux wrap can impair this route of venting even when forward food transit remains adequate.",
+  "asks": "Use direction-specific transit data to localize a symptom after antireflux surgery."
+ },
+ {
+  "id": "q6658",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing a midluteal progesterone measurement to the length of the cycle",
+  "concept": "Serum progesterone typically peaks in the middle of the luteal phase. A sample obtained about one week before the expected next menses is more informative than sampling on the same numbered day for women with different cycle lengths.",
+  "asks": "Use the expected next menses and the observed LH surge to select an informative sampling day."
+ },
+ {
+  "id": "q6659",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "A positive result when the alternative diagnosis is a disease mimic",
+  "concept": "A finding updates the odds of one diagnosis relative to another by its probability under the first divided by its probability under the second. Healthy controls are not the relevant comparison when a particular competing disorder is already known to be present if the first is absent.",
+  "asks": "Select the comparison group that belongs in the denominator of a likelihood ratio."
+ },
+ {
+  "id": "q6660",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "How an intestinal immune response can populate the lactating mammary gland",
+  "concept": "Mucosal lymphocytes activated at one site can home to another. During lactation the mammary gland recruits IgA-secreting cells, including cells primed in gut-associated lymphoid tissue.",
+  "asks": "Distinguish trafficking of antibody-secreting cells from transport of soluble antibody."
+ },
+ {
+  "id": "q6661",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Spectacle-induced vertical diplopia in downgaze",
+  "concept": "Looking away from the optical center of a spectacle lens produces a prismatic effect. With different lens powers, the same downward gaze can shift the two retinal images vertically by different amounts and exceed the patient’s ability to fuse them.",
+  "asks": "Distinguish image displacement through unequal spectacle lenses from ocular motor weakness and differences in image size."
+ },
+ {
+  "id": "q6662",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating daily formula solute intake from water supplied during a preparation error",
+  "concept": "Concentrating infant formula can produce hypernatremic dehydration. Solute concentration per milliliter and total daily solute delivery are different measurements. The latter depends on the total powder consumed.",
+  "asks": "Distinguish an increased concentration per milliliter from an increased total daily amount of solute."
+ },
+ {
+  "id": "q6663",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Propagation of an outflow diameter measurement error into aortic valve area",
+  "concept": "The continuity estimate multiplies outflow tract area by outflow velocity-time integral and divides by valve velocity-time integral. Area is proportional to diameter squared. A pressure gradient measured from the valve velocity recording does not use outflow diameter.",
+  "asks": "Use conservation of flow to distinguish an area estimate based on diameter from a gradient based on measured velocity."
  }
 ]
