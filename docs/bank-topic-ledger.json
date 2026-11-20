@@ -63358,5 +63358,325 @@
   "diagnosis": "Recognizing symptomatic methionine accumulation during treatment of cystathionine beta-synthase deficiency",
   "concept": "Betaine remethylates homocysteine to methionine. In cystathionine beta-synthase deficiency, markedly elevated plasma methionine during betaine treatment has been associated with cerebral edema.",
   "asks": "Identify the metabolite whose marked rise is associated with cerebral edema despite improving homocysteine during betaine therapy."
+ },
+ {
+  "id": "q7944",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diagnosing diabetes from a confirmed abnormal A1c despite subthreshold fasting plasma glucose",
+  "concept": "In an asymptomatic person with discordant A1c and fasting glucose results, the test above the diagnostic cutoff should be repeated. Two valid A1c measurements of at least 6.5% confirm diabetes.",
+  "asks": "Apply the confirmation rule when two different diagnostic tests disagree."
+ },
+ {
+  "id": "q7945",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing a periprosthetic metal-debris reaction from infection in a painful hip replacement",
+  "concept": "Debris from a metal joint bearing or corrosion can produce a destructive local tissue reaction with macrophages, lymphocytic inflammation and a periarticular pseudotumor.",
+  "asks": "Determine the local tissue process causing a new periarticular mass years after implantation."
+ },
+ {
+  "id": "q7946",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing radiation recall pneumonitis after a systemic drug reactivates a healed thoracic field",
+  "concept": "Radiation recall pneumonitis is an inflammatory reaction in previously irradiated lung after a later systemic trigger. Gemcitabine is among the reported triggers.",
+  "asks": "Distinguish treatment-triggered inflammation limited to a prior radiation portal from diffuse drug pneumonitis or renewed infection."
+ },
+ {
+  "id": "q7947",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Attributing hypercalcemia to excess active vitamin D despite a normal storage metabolite",
+  "concept": "Excess exogenous calcitriol can raise calcium and the circulating active vitamin D concentration without greatly expanding the measured 25-hydroxyvitamin D pool. Calcitriol’s biologic effect also dissipates more quickly after withdrawal than the effects of a large stored parent vitamin load.",
+  "asks": "Distinguish an increase in active hormone exposure from excess intake of a vitamin precursor in a patient receiving both."
+ },
+ {
+  "id": "q7948",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying a focal nonthrombotic dural sinus filling defect on venous-phase imaging",
+  "concept": "Arachnoid granulations can protrude into dural venous sinuses, creating a small smooth focal filling defect, especially in the transverse sinus near entering veins. They can mimic thrombosis on a venogram.",
+  "asks": "Use the morphology of an intracranial venous filling defect when headache raises concern for recurrent thrombosis."
+ },
+ {
+  "id": "q7949",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing a switch from crystal growth to dissolution in the solid-phase urinary cystine capacity test",
+  "concept": "In a cystine capacity assay, urine that adds cystine to introduced solid is supersaturated; urine that dissolves part of that solid is undersaturated under the test conditions.",
+  "asks": "Interpret net transfer between dissolved cystine and a standardized solid phase during stone-prevention therapy."
+ },
+ {
+  "id": "q7950",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maintaining expiratory airway patency during bilevel treatment without changing inspiratory assistance",
+  "concept": "In bilevel ventilation, expiratory pressure can splint a dynamically collapsing airway during exhalation. Inspiratory pressure minus expiratory pressure gives the pressure support applied to augment inspiration.",
+  "asks": "Choose bilevel pressures that meet the measured expiratory opening threshold and preserve the established inspiratory pressure support."
+ },
+ {
+  "id": "q7951",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing combined sensory, vestibular and cerebellar disease in adult-onset progressive imbalance",
+  "concept": "RFC1-associated cerebellar ataxia, neuropathy and vestibular areflexia syndrome (CANVAS) combines sensory neuronopathy, bilateral vestibular failure and cerebellar dysfunction. A longstanding spasmodic cough can precede the balance disturbance.",
+  "asks": "Distinguish RFC1-associated CANVAS from isolated peripheral vestibular loss or a single sensory-pathway disorder."
+ },
+ {
+  "id": "q7952",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Attributing antenatal fluid excess to the newborn’s persistent renal losses",
+  "concept": "Renal salt wasting beginning before birth can increase fetal urine delivery to the amniotic cavity, producing severe polyhydramnios. After birth the continuing urinary water and sodium chloride losses can cause neonatal volume depletion.",
+  "asks": "Identify the fetal amniotic-fluid balance process that also explains the neonatal volume and salt losses."
+ },
+ {
+  "id": "q7953",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing an exercise-induced pulmonary venous pressure rise after extensive left atrial ablation",
+  "concept": "After extensive atrial injury or ablation, reduced left atrial compliance can produce large systolic V waves and pulmonary venous hypertension even in the absence of significant mitral regurgitation.",
+  "asks": "Determine which chamber’s loss of compliance explains large wedge V waves with normal LV filling pressure and no important mitral valve lesion."
+ },
+ {
+  "id": "q7954",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Consent to an invasive intervention before death in a planned donation",
+  "concept": "An invasive intervention before death for the benefit of potential transplant recipients requires specific informed consent. A capable patient can decline it while keeping his independently made end-of-life care decision.",
+  "asks": "Distinguish authorization of organ recovery after death from permission for an intervention on the living patient."
+ },
+ {
+  "id": "q7955",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting treatment of acute bleeding after anaphylaxis to factor IX",
+  "concept": "In hemophilia B with an inhibitor and prior factor IX anaphylaxis, recombinant activated factor VII can support hemostasis without re-exposing the patient to factor IX. Activated prothrombin complex concentrate can still contain factor IX.",
+  "asks": "Distinguish two agents that bypass a factor IX inhibitor by the exposure risk of the products themselves."
+ },
+ {
+  "id": "q7956",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anticipating replacement requirements after a formula change in congenital hypothyroidism",
+  "concept": "Soy formula can reduce effective oral levothyroxine absorption in infants with congenital hypothyroidism. Removing soy can increase exposure at a dose previously titrated during soy feeding.",
+  "asks": "Predict the direction of thyroid hormone exposure after discontinuing soy formula in an infant on a previously adjusted dose."
+ },
+ {
+  "id": "q7957",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing the thumb tendon exposed to a rim-specific wrist implant",
+  "concept": "A plate placed on the volar distal radial rim can abrade the flexor pollicis longus. Active flexion of the thumb interphalangeal joint tests that tendon.",
+  "asks": "Use the location of the fractured surface to select the active thumb movement threatened by contact with the planned plate."
+ },
+ {
+  "id": "q7958",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing increased initial drain output from demonstrable clearance of an infected pleural collection",
+  "concept": "In a trial of pleural infection, more early fluid output with fibrinolytic monotherapy did not establish greater radiographic clearance. The combination of tPA and DNase improved the day-seven clearance endpoint.",
+  "asks": "Use separate drainage-volume and residual-opacity endpoints to select the regimen supported for pleural clearance."
+ },
+ {
+  "id": "q7959",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Managing an adherent heel covering when pressure-injury depth remains hidden",
+  "concept": "A dry, adherent, intact heel eschar without signs of infection can serve as a protective covering. Offload pressure, assess perfusion, and monitor it while the depth is obscured.",
+  "asks": "Choose appropriate care for stable heel eschar when disruption would expose a poorly perfused wound."
+ },
+ {
+  "id": "q7960",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating stroke timing when an intervening contact assessed only alertness",
+  "concept": "An unwitnessed stroke can have different times for the last verified baseline and the first observed deficit. An intervening interaction that demonstrates alertness alone may leave speech and limb function unknown.",
+  "asks": "Distinguish the last confirmed baseline from a later contact that did not test the affected functions."
+ },
+ {
+  "id": "q7961",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Classifying a Kidd-specific warm antibody after transfusion for babesiosis",
+  "concept": "A warm autoantibody following babesiosis can show apparent Kidd specificity. Its origin depends on whether the patient expresses the recognized antigen. Recent transfusions make either autoimmune or alloimmune hemolysis clinically plausible.",
+  "asks": "Use recipient and donor Kidd phenotypes and the eluate reactions to discriminate an apparently specific autoantibody from transfusion alloimmunization."
+ },
+ {
+  "id": "q7962",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying a drug-associated vacuolar myoneuropathy during stable renal insufficiency",
+  "concept": "Colchicine can cause proximal vacuolar myopathy with a mild accompanying axonal neuropathy, particularly when renal clearance is impaired.",
+  "asks": "Distinguish colchicine toxicity from an inflammatory myopathy and uremic distal neuropathy using both involved tissues."
+ },
+ {
+  "id": "q7963",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Explaining why a stanol-fortified product can worsen noncholesterol sterol exposure in sitosterolemia",
+  "concept": "Plant stanols can accumulate in patients with biallelic sitosterolemia. Replacing a sterol-fortified food with a stanol-fortified food does not remove the disease-specific risk.",
+  "asks": "Judge the intended substitution of a saturated plant stanol for a plant sterol in a patient with biallelic sterol transporter dysfunction."
+ },
+ {
+  "id": "q7964",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining the scope of disclosure after required occupational surveillance",
+  "concept": "The occupational surveillance exception applies to findings an employer needs to satisfy its workplace duties when the specified conditions and written notice requirement are met.",
+  "asks": "Explain which findings may be disclosed without individual authorization during required workplace surveillance."
+ },
+ {
+  "id": "q7965",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing a sensory injury at the superficial inguinal ring",
+  "concept": "The ilioinguinal nerve passes through internal oblique into the inguinal canal, exits at the superficial ring and supplies skin on the upper medial thigh and anterior external genitalia.",
+  "asks": "Identify the injured nerve from its operative path and contiguous cutaneous territory."
+ },
+ {
+  "id": "q7966",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconciling a size-retention test with a negative IgG-specific depletion test for AST",
+  "concept": "A size-selective separation can reveal a high-molecular-weight enzyme even when an IgG-specific capture method does not remove it. The combination cannot establish which other molecule is attached.",
+  "asks": "Distinguish the evidence for a large circulating enzyme form from the separate evidence for its binding partner."
+ },
+ {
+  "id": "q7967",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing a route-specific zinc exposure after abrupt olfactory loss",
+  "concept": "Some intranasal zinc products have been associated with burning followed by lasting olfactory loss. Oral zinc exposure cannot be substituted for the nasal exposure in that history.",
+  "asks": "Identify the exposure most strongly associated with the timing and route of persistent acquired olfactory loss."
+ },
+ {
+  "id": "q7968",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Correcting a first rabies vaccine dose delivered alongside passive antibody",
+  "concept": "Rabies immune globulin can locally neutralize vaccine antigen. Erroneous administration at the same location requires vaccine readministration at a distant site.",
+  "asks": "Choose the immediate correction for the vaccine component of a documented same-site administration error."
+ },
+ {
+  "id": "q7969",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Estimating a duration-specific contrast during staggered clinic rollout",
+  "concept": "In a staggered rollout, calendar period and time since adoption are separate coordinates. A contemporaneous untreated cohort allows a duration-specific descriptive comparison.",
+  "asks": "Find the same-period difference in review rates for the specified exposure duration using the rollout graph."
+ },
+ {
+  "id": "q7970",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing episodic immune platelet destruction after a shared beverage exposure",
+  "concept": "Quinine in tonic water can provoke severe immune thrombocytopenia after re-exposure. A careful beverage history can identify a trigger missed by a routine medication inventory.",
+  "asks": "Diagnose recurrent isolated profound thrombocytopenia using dietary exposures common to two brief attacks."
+ },
+ {
+  "id": "q7971",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Explaining continuing cervical hemorrhage after selective reduction of a heterotopic gestation",
+  "concept": "Loss of heartbeat at a selectively reduced cervical pregnancy does not establish regression of its implanted trophoblastic tissue. A coexisting viable gestation also makes total serum hCG nonspecific to site.",
+  "asks": "Infer the source of recurrent bleeding at an abnormal implant after selective fetal cardiac arrest with a coexisting viable pregnancy."
+ },
+ {
+  "id": "q7972",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using the upright–supine response in persistent binocular vertical diplopia",
+  "concept": "A marked reduction in a sustained vertical ocular deviation when supine supports skew due to imbalance in vestibulo-ocular graviceptive input.",
+  "asks": "Interpret a reproducible posture-dependent decrease in chronic vertical misalignment."
+ },
+ {
+  "id": "q7973",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying a binucleate intestinal trophozoite in a permanent stool preparation",
+  "concept": "Dientamoeba trophozoites commonly have two nuclei in a rounded or irregular body. No external flagella are visible by routine light microscopy.",
+  "asks": "Identify the observed intestinal organism from its calibrated stained trophozoite morphology."
+ },
+ {
+  "id": "q7974",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Selecting the population whose mean treatment effect remains identifiable with a one-sided eligibility restriction",
+  "concept": "Comparing potential outcomes within a baseline group requires an opportunity to receive both treatments. A prescribing prohibition can leave a treatment outcome completely unobserved in that group.",
+  "asks": "Identify whose average treatment effect can be estimated when an untreated-only stratum prevents an overall population comparison."
+ },
+ {
+  "id": "q7975",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting an adjunct for persistent culture-positive pulmonary MAC",
+  "concept": "Persistently positive sputum cultures after at least six months of appropriate multidrug MAC therapy identify refractory pulmonary disease even when symptoms improve. Inhaled liposomal amikacin added to guideline-based therapy increases culture conversion in selected patients.",
+  "asks": "Determine which regimen modification is supported when symptomatic improvement precedes sustained microbiologic response."
+ },
+ {
+  "id": "q7976",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tracing preserved color flow past an obstructed venous segment",
+  "concept": "Preserved flow from the great saphenous vein into the common femoral outflow can coexist with thrombosis in the femoral vein below the junction. Compression and source of inflow distinguish superficial from deep venous involvement.",
+  "asks": "Interpret the source of flow through a confluence when a nearby branch fails compression."
+ },
+ {
+  "id": "q7977",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting plasma when a recipient and transplanted heart carry different ABO groups",
+  "concept": "After ABO-incompatible infant heart transplantation, plasma should lack antibodies against both donor and recipient ABO antigens. For a group O recipient with a group A heart, group A plasma meets that condition.",
+  "asks": "Identify a non-AB plasma option whose usual isohemagglutinins target neither the recipient’s erythrocytes nor the graft."
+ },
+ {
+  "id": "q7978",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing a drug interaction that can reduce uterine protection during menopausal therapy",
+  "concept": "Inducers of UDP-glucuronosyltransferases can increase metabolism of bazedoxifene. Reduced exposure to this protective component can raise concern about endometrial hyperplasia during fixed-dose conjugated estrogen therapy.",
+  "asks": "Identify the new prescription that accelerates elimination of the protective component of a tissue-selective estrogen complex."
+ },
+ {
+  "id": "q7979",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying the fascial attachment that spares the thigh after a bulbar urethral tear",
+  "concept": "The membranous layer of superficial abdominal fascia is continuous with perineal fascia, but fuses to fascia lata below the inguinal ligament. This limits spread of fluid into the thigh.",
+  "asks": "Localize the boundary that prevents urine from tracking directly down from the lower abdominal wall."
+ },
+ {
+  "id": "q7980",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting preventive therapy for recurrent disabling episodes of Kleine–Levin syndrome",
+  "concept": "Lithium is a possible preventive therapy for adults with frequent disabling Kleine–Levin episodes. Evidence is limited and treatment requires shared decision-making and toxicity monitoring.",
+  "asks": "Distinguish a preventive option supported for adults with frequent episodes from medications targeting wakefulness or other parasomnias."
+ },
+ {
+  "id": "q7981",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing an antiemetic contraindicated during apomorphine rescue",
+  "concept": "Apomorphine and 5-HT3 receptor antagonists are contraindicated together because profound hypotension and loss of consciousness have been reported. A previously tolerated postoperative antiemetic can therefore be unsuitable for Parkinson rescue therapy.",
+  "asks": "Identify the 5-HT3 antagonist contraindicated with subcutaneous apomorphine for off episodes."
+ },
+ {
+  "id": "q7982",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anticipating the thyroid response to isolated selenium repletion during severe iodine deficiency",
+  "concept": "When iodine deficiency severely limits hormone synthesis, selenium repletion alone can further lower circulating thyroxine. Human supplementation studies link this effect to recovery of selenium-dependent hormone metabolism while iodine remains deficient.",
+  "asks": "Use the available thyroid iodine reserve to judge a proposed isolated trace-element replacement."
+ },
+ {
+  "id": "q7983",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Passage of coarse food particles through a symptomatic ileal Crohn stricture",
+  "concept": "At equal meal composition, reducing the size of indigestible plant fragments can improve passage through a narrowed ileal lumen without changing bowel-wall structure.",
+  "asks": "Use the anatomic distribution of dilatation and the matched meal composition to distinguish particle transit at the stricture from gastric, osmotic, mural and colonic mechanisms."
  }
 ]
