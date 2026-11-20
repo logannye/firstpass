@@ -50,7 +50,7 @@ export async function loadBlockReview(db: Db, userId: string, blockId: string): 
       .range(from, to)))),
     readAll<any>((from, to) => pageOf(db
       .from('responses')
-      .select('item_id, chosen, marked', { count: 'exact' })
+      .select('item_id, chosen, marked, study_check', { count: 'exact' })
       .eq('block_id', block.id)
       .order('item_id')
       .range(from, to))),
@@ -62,19 +62,20 @@ export async function loadBlockReview(db: Db, userId: string, blockId: string): 
       .range(from, to))),
   ]);
 
-  const items = rows.map((row): ReviewItem => ({
-    id: row.id,
-    answer: row.answer,
-    stem: typeof row.stem === 'string' ? row.stem : '',
-    options: Array.isArray(row.options) ? row.options : [],
-    stemBlocks: row.stem_blocks,
-    optionHeaders: row.option_headers,
-    media: row.media,
-    explanation: approvedExplanation(row),
-    parts: approvedParts(row),
-    system: row.system,
-    disciplines: row.disciplines,
-  }));
+  const checks = new Map(responses.map(row => [row.item_id, row.study_check]));
+  const items = rows.map((row): ReviewItem => {
+    const checked = checks.get(row.id);
+    if (checked) {
+      return { ...checked.question, answer: checked.feedback.answer, explanation: checked.text,
+        parts: checked.parts, system: row.system, disciplines: row.disciplines };
+    }
+    return {
+      id: row.id, answer: row.answer, stem: typeof row.stem === 'string' ? row.stem : '',
+      options: Array.isArray(row.options) ? row.options : [], stemBlocks: row.stem_blocks,
+      optionHeaders: row.option_headers, media: row.media, explanation: approvedExplanation(row),
+      parts: approvedParts(row), system: row.system, disciplines: row.disciplines,
+    };
+  });
 
   return buildBlockReview({
     // A block the server closed without a stamp ended, as far as anyone can

@@ -190,10 +190,10 @@ const flat = (src) => src.replace(/\s+/g, ' ');
 
 test('no page says an exam day on firstpass has no score, now that it has a report', () => {
   const landing = flat(read('app/page.tsx'));
-  const dashboard = flat(read('app/dashboard/page.tsx'));
+  const dashboard = flat(read('app/dashboard/(overview)/page.tsx'));
   const guide = flat(read('app/step-1-test-day/page.tsx'));
 
-  for (const [file, src] of [['app/page.tsx', landing], ['app/dashboard/page.tsx', dashboard]]) {
+  for (const [file, src] of [['app/page.tsx', landing], ['app/dashboard/(overview)/page.tsx', dashboard]]) {
     assert.doesNotMatch(src, /without a score|no score at the end/, file);
   }
   assert.match(landing, /the day ends the way the real one does, with no score on the last screen\. When the day is over, your dashboard has its report: how many you got right, block by block and subject by subject, and how you used the clock\./);

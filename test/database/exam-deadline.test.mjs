@@ -185,3 +185,114 @@ test('the deadline is checked after waiting for the session lock, not when the r
     sql(`delete from auth.users where id = '${owner}'; delete from items; delete from systems; delete from competencies;`);
   }
 });
+
+const studyOptions = [{ label: 'A', text: 'First' }, { label: 'B', text: 'Second' }];
+const studyApproval = { status: 'approved', questionHash: 'a'.repeat(64), text: 'Reviewed reasoning',
+  reviewedBy: 'Private reviewer', reviewedAt: '2026-11-14T00:00:00Z', source: 'Private source' };
+const feedbackFixture = `${fixture}
+  delete from exam_sessions where id = '${session}';
+  insert into blocks(id, user_id, size, seconds, item_ids, feedback_mode)
+    values ('${block}', '${owner}', 10, 900, '{q1,q2}', 'item');
+  update items set options='${JSON.stringify(studyOptions)}', explanation='${JSON.stringify(studyApproval)}' where id='q1';
+`;
+const check = (chosen, { user = owner, item = 'q1', revision } = {}) => {
+  const feedback = { itemId: item, chosen, answer: 'A', correct: chosen === 'A',
+    point: null, correctRationale: null, chosenRationale: null, explanation: studyApproval.text };
+  const expected = revision || `(select jsonb_build_array(stem, options, answer, stem_blocks,
+    option_headers, media, explanation) from items where id='${item}')`;
+  return `select public.check_study_answer_atomic('${block}','${user}','${item}','${chosen}',
+    ${expected},'${JSON.stringify(feedback)}'::jsonb);`;
+};
+
+test('only an owned opted-in active Study question can be checked against its approved revision', { skip }, () => {
+  const lines = sql(`begin; ${fixture} ${check('A')}
+    delete from exam_sessions where id='${session}';
+    insert into blocks(id,user_id,size,seconds,item_ids) values('${block}','${owner}',10,900,'{q1}');
+    ${check('A')}
+    update blocks set feedback_mode='item' where id='${block}';
+    ${check('A',{user:session})} ${check('A',{item:'q2'})}
+    update items set options='${JSON.stringify(studyOptions)}', explanation='${JSON.stringify(studyApproval)}' where id='q1';
+    ${check('Z')} ${check('A',{revision:"'[]'::jsonb"})}
+    select count(*) from responses where study_check is not null;
+    select has_function_privilege('authenticated', 'public.check_study_answer_atomic(uuid,uuid,text,text,jsonb,jsonb)', 'EXECUTE');
+    select has_function_privilege('anon', 'public.create_item_feedback_block_atomic(uuid,integer,integer,text[])', 'EXECUTE');
+    rollback;`).split('\n');
+  assert.deepEqual(lines.slice(0,6).map(line=>JSON.parse(line).error),
+    ['unavailable_in_block','unavailable_in_block','unknown_block','outside_block','invalid_choice','feedback_unavailable']);
+  assert.deepEqual(lines.slice(6), ['0','f','f']);
+});
+
+test('a checked choice survives delayed saves, repeated commits and a competing final snapshot', { skip }, () => {
+  const lines = sql(`begin; ${feedbackFixture}
+    select save_active_block_response_atomic('${block}', '${owner}','q1','B',false,true,true);
+    ${check('A')}
+    select save_active_block_response_atomic('${block}', '${owner}','q1','B',true,true,true);
+    update items set explanation=null where id='q1';
+    ${check('B')}
+    ${call()} ${saved} ${check('B')}
+    select study_check::text from responses where block_id='${block}' and item_id='q1';
+    rollback;`).split('\n');
+  assert.equal(lines[0], 't');
+  const first = JSON.parse(lines[1]);
+  assert.equal(first.chosen, 'A');
+  assert.equal(first.correct, true);
+  assert.equal(lines[2], 't');
+  assert.deepEqual(JSON.parse(lines[3]), first);
+  assert.equal(JSON.parse(lines[4]).finalized, true);
+  assert.deepEqual(JSON.parse(lines[5]), [{id:'q1',chosen:'A',marked:true},{id:'q2',chosen:'B',marked:true}]);
+  assert.equal(JSON.parse(lines[6]).error, 'unavailable_in_block');
+  assert.deepEqual(JSON.parse(lines[7]).question.options, studyOptions);
+  assert.doesNotMatch(lines[7], /Private reviewer|Private source|questionHash/);
+});
+
+test('weekly free study creation records item feedback atomically and respects previous usage', { skip }, () => {
+  const ids = `array(select 'q'||n from generate_series(1,10) n)`;
+  const create = `select create_item_feedback_block_atomic('${owner}',10,900,${ids});`;
+  const lines = sql(`begin; insert into auth.users(id) values ('${owner}');
+    ${create}
+    select feedback_mode from blocks where user_id='${owner}';
+    update blocks set status='abandoned' where user_id='${owner}';
+    insert into blocks(user_id,size,seconds,item_ids,status)
+      select '${owner}',30,2700,${ids},'ended' from generate_series(1,3);
+    ${create}
+    select count(*) from blocks where user_id='${owner}' and status='active';
+    rollback;`).split('\n');
+  assert.equal(JSON.parse(lines[0]).allowed, true);
+  assert.equal(lines[1], 'item');
+  assert.equal(JSON.parse(lines[2]).allowed, false);
+  assert.equal(lines[3], '0');
+});
+
+test('planning verdicts track editorial revisions, tags, validator versions and live status', { skip }, () => {
+  const result = sql(`begin; ${fixture}
+    update items set status='live';
+    update items set explanation = jsonb_build_object('status','approved','questionHash',repeat('a',64),
+      'text','Example','reviewedBy','Test','reviewedAt','2026-11-01T00:00:00Z','source','Test') where id='q1';
+    create temporary table old_revision as select study_planning_revision from items where id='q1';
+    select live_block_planning_roster(true,1);
+    select record_study_planning_verdicts(1,jsonb_build_array(jsonb_build_object('id','q1','eligible',true,
+      'revision',(select study_planning_revision from old_revision))));
+    update items set disciplines=array['anatomy'] where id='q1';
+    select live_block_planning_roster(true,1);
+    select live_block_planning_roster(true,2);
+    update items set stem='Edited' where id='q1';
+    select record_study_planning_verdicts(1,jsonb_build_array(jsonb_build_object('id','q1','eligible',true,
+      'revision',(select study_planning_revision from old_revision))));
+    select live_block_planning_roster(true,1);
+    update items set status='retired' where id='q1';
+    select live_block_planning_roster(false,1);
+    select has_function_privilege('authenticated', 'live_block_planning_roster(boolean,integer)', 'EXECUTE');
+    rollback;`).split('\n');
+  assert.equal(JSON.parse(result[0]).groups[0].needs_check, true);
+  assert.equal(result[1], '1');
+  const refreshed = JSON.parse(result[2]);
+  assert.equal(refreshed.total, 1);
+  assert.deepEqual(refreshed.groups[0].ids, ['q1']);
+  assert.deepEqual(refreshed.groups[0].disciplines, ['anatomy']);
+  assert.equal(refreshed.groups[0].needs_check, false);
+  assert.equal(JSON.parse(result[3]).groups[0].needs_check, true);
+  assert.equal(result[4], '0');
+  assert.equal(JSON.parse(result[5]).groups[0].needs_check, true);
+  assert.deepEqual(JSON.parse(result[6]).groups[0].ids, ['q2']);
+  assert.equal(result[7], 'f');
+});

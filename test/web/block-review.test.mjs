@@ -391,12 +391,9 @@ test('on a phone, Next and the rail land on their question, and the tab names it
   }
 });
 
-// A link in view is fetched ahead of time, and each such request is a
-// request to the server with a sign-in check in front of it. The rail has a
-// link for every question of the block and is in view the whole time: a block
-// of forty would ask forty times for each question read. Next is the one a
-// reader takes, and it alone is fetched ahead.
-test('the page fetches its next question ahead of time, and no other question', { skip, timeout: 60_000 }, async () => {
+// The authenticated page already has this completed block. Its links stay
+// shareable and keyboard-accessible while navigation uses those same rows.
+test('a completed review changes questions locally and restores the previous question on Back', { skip, timeout: 60_000 }, async () => {
   const context = await browser.newContext({ viewport: { width: 1280, height: 1024 } });
   await context.addCookies(fixture.ownerCookie.split('; ').map((pair) => {
     const at = pair.indexOf('=');
@@ -411,10 +408,14 @@ test('the page fetches its next question ahead of time, and no other question', 
   try {
     await page.goto(`${BASE}/dashboard/blocks/${fixture.finished.id}?q=4`);
     await page.waitForSelector('main nav[aria-label="Questions of this block"] a[aria-current="true"]');
-    // The rail, and Next under the question, are both on the screen.
-    await page.waitForTimeout(2500);
-    const questions = [...new Set(ahead.filter((q) => q !== null))].sort();
-    assert.deepEqual(questions, ['3', '5'], `fetched ahead: questions ${ahead.join(', ')}`);
+    await page.getByRole('link', { name: 'Next: question 5' }).click();
+    await page.waitForFunction(() => document.querySelector('#question-title')?.textContent === 'Question 5 of 10');
+    assert.match(await page.title(), /Question 5 of 10/);
+    await page.keyboard.press('ArrowRight');
+    await page.waitForURL(url => url.searchParams.get('q') === '6' && url.hash === '#question');
+    await page.goBack();
+    await page.waitForFunction(() => document.querySelector('#question-title')?.textContent === 'Question 5 of 10');
+    assert.deepEqual(ahead, [], 'review navigation requested a second copy of the block');
   } finally {
     await context.close();
   }

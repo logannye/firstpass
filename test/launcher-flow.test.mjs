@@ -100,6 +100,49 @@ test('a first load opens on the launcher, with the exam hidden', async () => {
 const checkedSize = () => page.evaluate(() =>
   [...document.querySelectorAll('input[name="blockSize"]')].filter((r) => r.checked).map((r) => r.value));
 
+test('Study answer checks lock only the committed choice and keep the figure beside the paused rationale', async () => {
+  await page.clock.install();
+  await page.setViewportSize({ width: 1280, height: 720 });
+  assert.equal(await page.locator('#studyFeedback').inputValue(), 'block');
+  await page.selectOption('#studyFeedback', 'item');
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.click('#Tools');
+  await page.click('#tools-zoom');
+  await page.click('[data-value="zoom125"]');
+  assert.ok(await page.locator('html.zoom125').count());
+  assert.ok(await page.locator('#checkAnswer').isDisabled());
+  const figure = await page.locator('.s1-media-image').getAttribute('src');
+  await page.check('#opt-stub-001-A');
+  await page.check('#opt-stub-001-B');
+  assert.equal(await page.locator('#studyFeedbackHeading').count(), 0);
+  assert.ok(await page.locator('#opt-stub-001-B').isChecked());
+  await page.click('#checkAnswer');
+  await page.waitForSelector('#studyFeedbackHeading');
+  assert.equal(await page.locator('#studyFeedbackHeading').innerText(), 'Incorrect');
+  const rationale = page.locator('.studyFeedbackCopy');
+  assert.match(await rationale.innerText(), /Your answer\s+B\./);
+  assert.match(await rationale.innerText(), /Correct answer\s+A\./);
+  const image = page.locator('.studyFeedbackExhibit .s1-media-image');
+  assert.equal(await image.getAttribute('src'), figure);
+  await image.evaluate(image => image.decode());
+  const [pic, text] = await Promise.all([image.boundingBox(), rationale.locator('p').first().boundingBox()]);
+  assert.ok(pic && text && pic.width > 100 && pic.height > 80);
+  assert.ok(pic.y >= 0 && pic.y + pic.height <= 720 && text.y >= 0 && text.y + text.height <= 720);
+  assert.ok(pic.x + pic.width <= text.x || text.x + text.width <= pic.x, 'exhibit and rationale overlap');
+  const seconds = await page.locator('#block').innerText();
+  await page.reload();
+  await page.waitForSelector('.studyFeedbackClock');
+  assert.equal(await page.locator('#block').innerText(), seconds);
+  await page.clock.runFor(3500);
+  assert.equal(await page.locator('#block').innerText(), seconds);
+  await page.click('#ProceedBtn');
+  await page.waitForSelector('#opt-stub-002-A');
+  await page.clock.runFor(2500);
+  await page.waitForFunction(before => document.querySelector('#block').innerText !== before, seconds);
+  assert.ok(await page.locator('#opt-stub-002-A').isEnabled());
+});
+
 test('a link that asks for a size opens the launcher with that size chosen', async () => {
   await page.goto('file://' + join(root, 'index.html') + '?size=10');
   await page.waitForSelector('#beginBlock');

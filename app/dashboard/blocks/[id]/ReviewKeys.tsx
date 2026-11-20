@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect } from 'react';
-import { useRouter } from 'next/navigation';
 
 // The left and right arrow keys, as Previous and Next. The page's own links
 // do the same thing and are what a reader without a keyboard uses; this only
@@ -10,7 +9,6 @@ import { useRouter } from 'next/navigation';
 // A key pressed with Shift, Control, Alt or Command is the browser's (Alt
 // with an arrow is Back), and a key pressed in a field is that field's.
 export function ReviewKeys({ previous, next }: { previous: string | null; next: string | null }) {
-  const router = useRouter();
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
@@ -19,10 +17,10 @@ export function ReviewKeys({ previous, next }: { previous: string | null; next: 
       const href = event.key === 'ArrowLeft' ? previous : event.key === 'ArrowRight' ? next : null;
       if (!href) return;
       event.preventDefault();
-      router.push(href);
+      window.history.pushState(null, '', href);
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [router, previous, next]);
+  }, [previous, next]);
   return null;
 }

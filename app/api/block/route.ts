@@ -1,7 +1,8 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { serviceClient } from '@/lib/exam/db';
-import { planBlock, planExamBlock, blockSeconds, EXAM_BLOCK_SIZE } from '@/lib/exam/plan';
+import { planEligibleStudyBlock, planExamBlock, blockSeconds, EXAM_BLOCK_SIZE } from '@/lib/exam/plan';
+import { planningRoster, chosenRows } from '@/lib/exam/planning-roster';
 import { blocksGiven } from '@/lib/exam/history';
 import {
   examSessionSnapshot,
@@ -16,8 +17,7 @@ import { startDecision } from '@/lib/billing/start-decision';
 
 const SIZES = [10, 20, 30, 40];
 
-// The ONLY shape that reaches the browser. `answer` is absent by construction
-// rather than deleted afterwards — there is no code path that could forget.
+// Active questions contain only what the student can see before checking.
 function publicItem(row: any) {
   const out: any = { id: row.id, stem: row.stem, options: row.options };
   if (Array.isArray(row.stem_blocks)) out.stemBlocks = row.stem_blocks;
@@ -35,7 +35,7 @@ async function currentUser() {
 async function activeBlock(db: any, userId: string) {
   const { data, error } = await db
     .from('blocks')
-    .select('id, size, seconds, item_ids, mode, exam_session_id, block_index, started_at, deadline_at')
+    .select('id, size, seconds, item_ids, mode, feedback_mode, exam_session_id, block_index, started_at, deadline_at')
     .eq('user_id', userId)
     .eq('status', 'active')
     .maybeSingle();
@@ -44,37 +44,53 @@ async function activeBlock(db: any, userId: string) {
 }
 
 async function itemsFor(db: any, ids: string[]) {
-  const { data } = await db.from('items').select('*').in('id', ids);
+  const { data } = await db.from('items').select('id,stem,options,stem_blocks,option_headers,media').in('id', ids);
   const byId = Object.fromEntries((data ?? []).map((r: any) => [r.id, r]));
   // Preserve the stored ORDER: the arrangement (no two consecutive items
   // sharing a system) is part of the plan, and `in` does not preserve it.
   return ids.map((id) => byId[id]).filter(Boolean).map(publicItem);
 }
 
-// The database caps rows per response. Keep the whole live row for Study's
-// explanation check, and advance by the last primary key actually returned.
-async function liveBank(db: any): Promise<any[] | null> {
-  const bank: any[] = [];
-  let remaining: number | undefined;
+async function resumeStudy(db: any, block: any) {
+  const items = await itemsFor(db, block.item_ids);
+  const base = { blockId: block.id, seconds: block.seconds, items };
+  if (block.feedback_mode !== 'item') return NextResponse.json(base);
+
+  const { data, error } = await db.from('responses').select('item_id, study_check')
+    .eq('block_id', block.id).not('study_check', 'is', null);
+  const headers = { 'Cache-Control': 'private, no-store' };
+  if (error || !Array.isArray(data)) {
+    return NextResponse.json({ error: 'Could not restore checked answers. Try again.' }, { status: 503, headers });
+  }
+  const checks = new Map<string, any>(data.map((row: any) => [row.item_id, row.study_check] as const));
+  return NextResponse.json({
+    ...base, feedbackMode: 'item',
+    items: items.map((item) => checks.get(item.id)?.question ?? item),
+    checkedAnswers: Object.fromEntries(data.map((row: any) => [row.item_id, row.study_check.feedback])),
+  }, { headers });
+}
+
+async function selectQuestions(db: any, study: boolean, plan: (bank: any[]) => Promise<any[]> | any[]) {
   try {
-    for (;;) {
-      let query = db.from('items').select('*', { count: 'exact' })
-        .eq('status', 'live').order('id', { ascending: true }).limit(1000);
-      if (bank.length) query = query.gt('id', bank[bank.length - 1].id);
-      const { data, error, count } = await query;
-      if (error) throw error;
-      if (!Array.isArray(data) || typeof count !== 'number' || data.length > count ||
-          (remaining !== undefined && remaining !== count) || (!data.length && count > 0)) {
-        throw new Error('incomplete live item bank');
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const bank = await planningRoster(db, study);
+      if (!bank.length) return { refusal: NextResponse.json({ error: 'no items' }, { status: 500 }) };
+      let selected;
+      try { selected = await plan(bank); }
+      catch (error) {
+        console.error('could not fill the requested block', error);
+        return { refusal: NextResponse.json(
+          { error: study ? 'item bank cannot satisfy a block of this size' : 'item bank cannot satisfy the next exam block plan' },
+          { status: 409 },
+        ) };
       }
-      bank.push(...data);
-      remaining = count - data.length;
-      if (remaining === 0) return bank;
+      const chosen = await chosenRows(db, selected, study);
+      if (chosen) return { chosen };
     }
   } catch (error) {
     console.error('could not load the live item bank', error);
-    return null;
   }
+  return { refusal: NextResponse.json({ error: 'could not load item bank' }, { status: 503 }) };
 }
 
 async function ownedExamSession(db: any, userId: string, id: string) {
@@ -88,8 +104,8 @@ async function ownedExamSession(db: any, userId: string, id: string) {
   return data as ExamSessionRow | null;
 }
 
-async function examBlockPayload(db: any, userId: string, block: any) {
-  const found = await ownedExamSession(db, userId, block.exam_session_id);
+async function examBlockPayload(db: any, userId: string, block: any, activeSession?: ExamSessionRow | null) {
+  const found = activeSession?.id === block.exam_session_id ? activeSession : await ownedExamSession(db, userId, block.exam_session_id);
   if (!found) return null;
   const now = Date.now();
   const session = await normalizeExamSession(db, found, now);
@@ -108,24 +124,27 @@ async function examBlockPayload(db: any, userId: string, block: any) {
   };
 }
 
-export async function GET() {
+export async function GET(request?: Request) {
   const user = await currentUser();
   if (!user) return NextResponse.json({ error: 'unauthenticated' }, { status: 401 });
 
   const db = serviceClient();
-  const block = await activeBlock(db, user.id);
-  if (!block) return NextResponse.json({ blockId: null });
+  const resume = request && new URL(request.url).searchParams.get('resume') === '1';
+  const [block, day] = await Promise.all([
+    activeBlock(db, user.id), resume ? findActiveExamSession(db, user.id) : null,
+  ]);
+  if (!block) {
+    if (!day) return NextResponse.json({ blockId: null });
+    const session = await normalizeExamSession(db, day);
+    return NextResponse.json({ blockId: null, mode: 'exam', session: examSessionSnapshot(session) });
+  }
 
   if (block.mode === 'exam') {
-    const payload = await examBlockPayload(db, user.id, block);
+    const payload = await examBlockPayload(db, user.id, block, day);
     return NextResponse.json(payload ?? { blockId: null });
   }
 
-  return NextResponse.json({
-    blockId: block.id,
-    seconds: block.seconds,
-    items: await itemsFor(db, block.item_ids),
-  });
+  return resumeStudy(db, block);
 }
 
 export async function POST(request: Request) {
@@ -136,6 +155,11 @@ export async function POST(request: Request) {
 
   const body = await request.json().catch(() => ({}));
   const requestedMode = body.mode === 'exam' ? 'exam' : 'study';
+  const itemFeedback = body.feedbackMode === 'item';
+  if (body.feedbackMode !== undefined &&
+      (requestedMode !== 'study' || (body.feedbackMode !== 'block' && !itemFeedback))) {
+    return NextResponse.json({ error: 'Unknown feedback mode for this block.' }, { status: 400 });
+  }
 
   // Resume rather than create a second block. Matches the behaviour
   // test/launcher-flow.test.mjs already gates: a reload resumes.
@@ -151,11 +175,7 @@ export async function POST(request: Request) {
         { status: 409 }
       );
     }
-    return NextResponse.json({
-      blockId: existing.id,
-      seconds: existing.seconds,
-      items: await itemsFor(db, existing.item_ids),
-    });
+    return resumeStudy(db, existing);
   }
 
   if (requestedMode === 'exam') {
@@ -170,12 +190,6 @@ export async function POST(request: Request) {
         { error: `exam session is in ${session.status}`, session: view },
         { status: 409 }
       );
-    }
-
-    const bank = await liveBank(db);
-    if (!bank) return NextResponse.json({ error: 'could not load item bank' }, { status: 503 });
-    if (!bank.length) {
-      return NextResponse.json({ error: 'no items' }, { status: 500 });
     }
 
     const { data: prior, error: priorError } = await db
@@ -194,17 +208,8 @@ export async function POST(request: Request) {
       .filter((row: any) => row.block_index < session.current_block_index)
       .map((row: any) => row.item_ids ?? []);
 
-    let chosen;
-    try {
-      chosen = planExamBlock(bank, priorBlocks);
-    } catch {
-      // Only reachable when the bank, less the previous block, cannot fill one
-      // block: fewer than 40 live items.
-      return NextResponse.json(
-        { error: 'item bank cannot satisfy the next exam block plan' },
-        { status: 409 }
-      );
-    }
+    const { chosen, refusal } = await selectQuestions(db, false, bank => planExamBlock(bank, priorBlocks));
+    if (refusal) return refusal;
 
     const { data: inserted, error: insertError } = await db
       .from('blocks')
@@ -293,29 +298,11 @@ export async function POST(request: Request) {
     return NextResponse.json(refusal.body, { status: refusal.status, headers: refusal.headers });
   }
 
-  const bank = await liveBank(db);
-  if (!bank) return NextResponse.json({ error: 'could not load item bank' }, { status: 503 });
-  if (!bank.length) {
-    return NextResponse.json({ error: 'no items' }, { status: 500 });
-  }
-
-  // Planned for this student: questions they have not been given come before
-  // any repeat, and the mix carries over from their earlier blocks. A failed
-  // read of those blocks is logged there and plans as for a new student.
-  // planBlock deals only the questions that have an explanation to show
-  // (studyBank in lib/exam/plan.ts), which is why the rows are read whole.
-  let chosen;
-  try {
-    chosen = planBlock(bank, size, await blocksGiven(db, user.id));
-  } catch (problem) {
-    // Only reachable when the live questions that have an explanation are
-    // fewer in some system than a block of this size must take from it.
-    console.error(`study block of ${size} for ${user.id}: the bank cannot fill it`, problem);
-    return NextResponse.json(
-      { error: 'item bank cannot satisfy a block of this size' },
-      { status: 409 }
-    );
-  }
+  // Read this learner's history while the shared question metadata arrives.
+  const history = blocksGiven(db, user.id);
+  const { chosen, refusal } = await selectQuestions(db, true, async bank =>
+    planEligibleStudyBlock(bank, size, await history));
+  if (refusal) return refusal;
   const seconds = blockSeconds(size);
 
   let inserted: { id: string } | null;
@@ -323,7 +310,7 @@ export async function POST(request: Request) {
   if (requireWeeklyAllowance) {
     // Recheck and insert together: another request may have consumed the
     // allowance while this request planned its items, even if then abandoned.
-    const result = await db.rpc('create_study_block_atomic', {
+    const result = await db.rpc(itemFeedback ? 'create_item_feedback_block_atomic' : 'create_study_block_atomic', {
       p_user_id: user.id, p_size: size, p_seconds: seconds,
       p_item_ids: chosen.map((q: any) => q.id),
     });
@@ -341,7 +328,8 @@ export async function POST(request: Request) {
   } else {
     // Billing-off and full-access accounts do not depend on the new RPC.
     const result = await db.from('blocks')
-      .insert({ user_id: user.id, size, seconds, item_ids: chosen.map((q: any) => q.id) })
+      .insert({ user_id: user.id, size, seconds, item_ids: chosen.map((q: any) => q.id),
+        ...(itemFeedback ? { feedback_mode: 'item' } : {}) })
       .select('id').single();
     inserted = result.data;
     insErr = result.error;
@@ -356,6 +344,7 @@ export async function POST(request: Request) {
 
   return NextResponse.json({
     blockId: inserted.id,
+    ...(itemFeedback ? { feedbackMode: 'item', checkedAnswers: {} } : {}),
     seconds,
     items: chosen.map(publicItem),
   });

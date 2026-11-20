@@ -29,6 +29,7 @@ const viewer = viewerStandIn(() => reader);
 const wordmark = { Wordmark: ({ href = '/' }) => jsx.jsx('a', { href, children: 'firstpass' }) };
 
 const chrome = loadTypeScript(new URL('../../components/site/SiteChrome.tsx', import.meta.url), {
+    '@/components/site/DashboardLink': { DashboardLink: ({ children, className }) => jsx.jsx('a', { href: '/dashboard', className, children }) },
   'react/jsx-runtime': jsx, 'next/link': Link,
   '@/lib/billing/runtime': { billingOffersLive: () => true },
   '@/lib/site/guides': guides,

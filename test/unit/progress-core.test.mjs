@@ -304,3 +304,13 @@ test('no figure depends on how many questions the bank holds', () => {
   assert.equal('newToYou' in small, false);
 });
 
+
+test('the dashboard score uses the key a student saw when they checked a Study answer', () => {
+  const made = block('checked', 1, 'cw', 0);
+  made.answers[0].checked_answer = wrongOf(1);
+  made.answers[1].checked_answer = made.answers[1].chosen;
+  const p = progressOf([made]);
+  assert.deepEqual(p.allTime, tally(1, 2, null));
+  made.answers[1].checked_answer = keyOf(2);
+  assert.deepEqual(progressOf([made]).allTime, tally(0, 2, null));
+});

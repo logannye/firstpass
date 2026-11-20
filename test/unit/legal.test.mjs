@@ -82,7 +82,7 @@ test('"you can delete your account yourself from your dashboard" matches the cod
     'that an account can be deleted by its owner');
   says(TERMS, /you can delete your account from your dashboard/, 'that an account can be deleted by its owner');
   // The link the policy names is on the dashboard, under that name.
-  says(read('app/dashboard/page.tsx'), /<Link href="\/account\/delete"[^>]*> Delete account <\/Link>/, 'the dashboard link');
+  says(read('app/dashboard/(overview)/page.tsx'), /<Link href="\/account\/delete"[^>]*> Delete account <\/Link>/, 'the dashboard link');
   // "Immediately": the action deletes the sign-in record itself, in the same
   // request, and the account it deletes is the session's own.
   const action = read('app/account/delete/actions.ts');
@@ -111,10 +111,10 @@ test('"what a note says, which words and which answers are not sent to us" match
   // and test/unit/api-seam.test.mjs holds that).
   const api = read('js/api.js');
   assert.doesNotMatch(api, /notes|annotations|strikeouts|highlight/i, 'js/api.js now mentions notes, highlights or strikeouts');
-  // Everything the exam puts in a request body: an answer, a mark, and the
-  // exam-day version number that guards against two tabs racing.
+  // Dynamic request fields include the student's selected feedback timing.
+  // Checking an answer sends only its question ID and the chosen letter.
   const sent = [...api.matchAll(/body\.(\w+)\s*=/g)].map((m) => m[1]).sort();
-  assert.deepEqual(sent, ['chosen', 'expectedVersion', 'marked'], 'the fields the exam sends changed');
+  assert.deepEqual(sent, ['chosen', 'expectedVersion', 'feedbackMode', 'marked'], 'the fields the exam sends changed');
   assert.match(read('js/modals.js'), /return \{ itemId: item\.id, chosen: chosen, marked: !!st\.marked\[item\.id\] \};/,
     'what is sent when a block ends changed');
   // And the server has nowhere to keep anything else about a question.

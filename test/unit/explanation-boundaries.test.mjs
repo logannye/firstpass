@@ -13,7 +13,7 @@ test('actual active/resumed item delivery strips explanation content and audit f
     then(resolve,reject){return Promise.resolve({data:table==='items'?[privateItem]:[]}).then(resolve,reject);}};return query;}};
   const { GET, POST }=loadTypeScript(new URL('../../app/api/block/route.ts',import.meta.url),{
     'next/server':{NextResponse:Response},'@/lib/supabase/server':{createClient:async()=>({auth:{getUser:async()=>({data:{user:{id:'owner'}}})}})},
-    '@/lib/exam/db':{serviceClient:()=>db},'@/lib/exam/plan':{},'@/lib/exam/history':{},'@/lib/exam/session':{},'@/lib/exam/limits':{},
+    '@/lib/exam/db':{serviceClient:()=>db},'@/lib/exam/planning-roster': {}, '@/lib/exam/plan':{},'@/lib/exam/history':{},'@/lib/exam/session':{},'@/lib/exam/limits':{},
     '@/lib/billing/membership':{accessFor:()=>{throw Error('resume must not read membership');},weeklyFor:()=>{throw Error('resume must not read allowance');}},
     '@/lib/billing/runtime':{billingLive:()=>{throw Error('resume must not consult new-purchase settings');}},
     '@/lib/billing/start-decision':{startDecision:()=>{throw Error('resume must not admit a new block');}},

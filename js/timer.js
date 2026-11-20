@@ -3,6 +3,7 @@
   var handle = null, expired = false;
 
   function tick(now) {
+    if (root.S1.state.feedbackPaused && root.S1.state.feedbackPaused()) return false;
     var s = root.S1.state.get();
     var wasPositive = s.blockSecondsRemaining > 0;
     // Study Mode is intentionally a local practice clock. Exam Mode is not:
@@ -41,6 +42,7 @@
     if (root.S1.inactivity) root.S1.inactivity.start();
     if (root.S1.timewarning) root.S1.timewarning.start();
     handle = setInterval(function () {
+      if (root.S1.state.feedbackPaused && root.S1.state.feedbackPaused()) return;
       var justExpired = tick();
       var s = root.S1.state.get();
       root.S1.footer.setTimes(s.blockSecondsRemaining, s.daySecondsRemaining);

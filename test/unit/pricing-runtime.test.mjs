@@ -24,6 +24,7 @@ test('the sitemap evaluates the current offer when it is requested', () => {
 test('layout metadata and all footer pages use the current offer, not build-time copy', () => {
   let live = false;
   const route = loadTypeScript(new URL('../../app/layout.tsx', import.meta.url), {
+    '@/components/site/DashboardTransition': { DashboardTransition: ({ children }) => children },
     'react/jsx-runtime': jsx,
     'next/font/google': { Public_Sans: () => ({ variable: 'sans' }), Spectral: () => ({ variable: 'serif' }) },
     './globals.css': {},

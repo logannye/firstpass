@@ -62,7 +62,7 @@ test('every stylesheet and script the exam page names loads from where the page 
     ...[...html.matchAll(/<link[^>]+href="([^"]+)"/g)].map((m) => m[1]),
     ...[...html.matchAll(/<script[^>]+src="([^"]+)"/g)].map((m) => m[1]),
   ];
-  assert.ok(refs.length >= 10, `expected the page to name its assets, found ${refs.length}`);
+  assert.deepEqual(refs, ['css/exam-shell.bundle.css', 'js/exam-shell.bundle.js']);
 
   for (const ref of refs) {
     const url = new URL(ref, page.url);

@@ -51,7 +51,13 @@ export function studyBank(bank: any[]): any[] {
 // repeat, and carries each block's rounding into the next. See "A study
 // block, planned for one student" in js/blockplan.js.
 export function planBlock(bank: any[], size: number, history: string[][] = []): any[] {
-  return blockplan.planStudyBlock(studyBank(bank), history, size, { ...loadSpec(), disciplines: disciplineRanges() });
+  return planEligibleStudyBlock(studyBank(bank), size, history);
+}
+
+// The same allocator accepts the compact metadata once the database roster's
+// verdict has been established with hasShownExplanation.
+export function planEligibleStudyBlock(bank: any[], size: number, history: string[][]): any[] {
+  return blockplan.planStudyBlock(bank, history, size, { ...loadSpec(), disciplines: disciplineRanges() });
 }
 
 export function blockSeconds(size: number): number {
