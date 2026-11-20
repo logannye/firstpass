@@ -525,8 +525,11 @@ test('equivalent fresh choices leave both this block and the following block ins
 for (const [blocks, inventory] of [
   [3, [['a', 2, 3, 1], ['b', 1, 2, 2], ['c', 1, 7, 6]]],
   [4, [['a', 2, 4, 1], ['b', 1, 2, 2], ['c', 1, 10, 1]]],
+  // Thirteen unseen items span three full blocks and part of a fourth.
+  // Spending C's sole diagnosis item in the first block causes it to repeat.
+  [4, [['a', 2, 4, 1], ['b', 1, 1, 1], ['c', 1, 8, 1]]],
 ]) {
-  test(`reserve remaining fresh choices over ${blocks} blocks when another system must repeat`, () => {
+  test(`reserve remaining ${inventory.reduce((sum, row) => sum + row[2], 0)} fresh choices across ${blocks} blocks`, () => {
     const exact = pct => ({ min: pct, max: pct });
     const spec = {
       systems: { a: exact(50), b: exact(25), c: exact(25) },

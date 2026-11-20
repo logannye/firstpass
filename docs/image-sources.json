@@ -6059,6 +6059,63 @@
       "width": 813,
       "height": 558,
       "bytes": 101375
+    },
+    {
+      "file": "img/q6450-villi.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of placenta with increased syncytial knotting of chorionic villi.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_placenta_with_increased_syncytial_knotting_of_chorionic_villi.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG with file metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own clinical acquisition of the credited photographer, expressly dedicated under CC0 on the individual file record.",
+      "originalSha256": "bcfab5d4b55f2663b864aa0dbfe143ecad2136171751d8e9609a8e6237d4a5a6",
+      "sha256": "7388cf5126c92b4b1b037e0335fc3bef17e9d091c8f21aa62d523b3092cb9cd6",
+      "width": 980,
+      "height": 733,
+      "bytes": 238186
+    },
+    {
+      "file": "img/q6457-junction.jpg",
+      "group": "pd-author",
+      "author": "Jpogi",
+      "commonsTitle": "File:Gastro-esophageal jxn.JPG",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Gastro-esophageal_jxn.JPG",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG with file metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition of the named photographer, released into the public domain on the individual file record.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Gastro-esophageal_jxn.JPG",
+        "basis": "The uploader explicitly identifies their own acquisition and supplied the worldwide public-domain dedication with an unconditional fallback grant."
+      },
+      "originalSha256": "904d21eac8f82cf6f236929aca5b6875b6432915b914b692ebd00bd6b4ded953",
+      "sha256": "0c900fb941d384629551a39c8971e09634132e23b96a256570352d8f239452ad",
+      "width": 980,
+      "height": 735,
+      "bytes": 175209
+    },
+    {
+      "file": "img/q6462-hand.jpg",
+      "sha256": "3a286d5bc9120277e33fae2b998c277787271c7fa4eb0668c990411afae340f3",
+      "originalSha256": "4bbd74189c78071f42625164878ed831ed3e522b887a74166b7364be21c4cef5",
+      "bytes": 98280,
+      "width": 645,
+      "height": 980,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Mr. Gust",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 23689",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=23689",
+      "contentProvider": "CDC/Mr. Gust",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }
