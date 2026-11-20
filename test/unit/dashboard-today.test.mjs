@@ -24,6 +24,7 @@ const { Today } = loadTypeScript(new URL('../../app/dashboard/Progress.tsx', imp
   '@/lib/exam/block-review-core': { reviewHref },
   '@/lib/exam/report-labels': { LABELS: {} },
   '@/lib/exam/report-words': { tallyWords: () => '0 of 0' },
+  './ReportPractice': {},
   './StartTenQuestions': quick,
 });
 const render = (props) => renderToStaticMarkup(React.createElement(Today, { running: null, open: null, started: true, latest: null, latestMarked: 0, ...props }));
@@ -120,4 +121,37 @@ test('no review action appears without a finished study block, when progress fai
   for (const props of [{ latest: null, started: false }, { latest: null, started: null }, { latest, running }]) {
     assert.doesNotMatch(render(props), /Last study block|href="\/dashboard\/blocks\//);
   }
+});
+
+test('report actions start only from verified inventory and carry the exact row focus on ordinary activation', (t) => {
+  const writes = [];
+  const original = Object.getOwnPropertyDescriptor(globalThis, 'window');
+  Object.defineProperty(globalThis, 'window', { configurable: true, value: { sessionStorage: { setItem: (key, value) => writes.push([key, value]) } } });
+  t.after(() => {
+    if (original) Object.defineProperty(globalThis, 'window', original);
+    else delete globalThis.window;
+  });
+  let counts = null;
+  let onClick;
+  const { ReportPracticeAction } = loadTypeScript(new URL('../../app/dashboard/ReportPractice.tsx', import.meta.url), {
+    react: { ...React, useContext: () => counts },
+    'next/navigation': {},
+    '@/lib/exam/launch-link': launchLink,
+    'react/jsx-runtime': { ...jsxRuntime, jsx(type, props) {
+      if (type === 'a') onClick = props.onClick;
+      return jsxRuntime.jsx(type, props);
+    } },
+  });
+  const renderAction = (dimension, topic, name) => renderToStaticMarkup(React.createElement(ReportPracticeAction, { dimension, topic, name }));
+  assert.doesNotMatch(renderAction('system', 'cardiovascular', 'Cardiovascular System'), /href=|remaining/);
+  counts = { system: new Map([['cardiovascular', 6]]), discipline: new Map([['physiology', 10]]) };
+  assert.match(renderAction('system', 'cardiovascular', 'Cardiovascular System'), />6 unseen remaining</);
+  assert.doesNotMatch(renderAction('system', 'cardiovascular', 'Cardiovascular System'), /href=/);
+  const eligible = renderAction('discipline', 'physiology', 'Physiology');
+  assert.match(eligible, /aria-label="Practice 10 new questions in Physiology"/);
+  assert.match(eligible, /href="\/exam\/index.html\?size=10&amp;start=study&amp;discipline=physiology"/);
+  onClick({ button: 0, ctrlKey: true });
+  assert.equal(writes.length, 0);
+  onClick({ button: 0 });
+  assert.deepEqual(writes, [['firstpass.quick-study', launchLink.reportPracticeHref('discipline', 'physiology')]]);
 });

@@ -713,6 +713,7 @@ test('the dashboard links each recent block to its page, and the whole list once
     '@/lib/exam/report-core': reportCore,
     '@/lib/exam/report-labels': { LABELS: {} },
     '@/lib/exam/report-words': { tallyWords: () => '' },
+    './ReportPractice': {},
     './StartTenQuestions': { StartTenQuestions: () => null },
   });
   const html = renderToStaticMarkup(React.createElement(RecentBlocks, { progress: { recent: LINES } }));
