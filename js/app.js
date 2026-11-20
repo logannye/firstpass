@@ -966,10 +966,10 @@
       if (S1.activity) S1.activity.hidden();
     });
 
-    // js/modals.js announces the end of a block rather than navigating, so
-    // this is the only place that decides a screen. The finished-block panel
-    // it leaves behind stays up until the reader dismisses it.
-    document.addEventListener("s1:blockended", function () {
+    // Replace the finished exam screen with the owner's saved results. Back
+    // from a question and Reload both return to the receipt without grading
+    // again. A sample or an older grade response uses its local result panel.
+    document.addEventListener("s1:blockended", function (event) {
       if (S1.studyLayout) S1.studyLayout.setSession(null);
       closeTransientTools();
       var back = document.getElementById("backToStart");
@@ -979,6 +979,10 @@
       // no longer exists in state.
       S1.rail.render(els.rail, [], -1);
       setTerminalChrome(true);
+      if (event.detail && event.detail.summary) {
+        root.location.replace(event.detail.summary);
+        return;
+      }
       var nextAction = document.getElementById("reviewBlock") || back;
       if (nextAction && nextAction.focus) nextAction.focus({ preventScroll: true });
     });

@@ -432,8 +432,12 @@ test('in a browser, from the exam screen to the page', { skip, timeout: 120_000 
     return { name: pair.slice(0, at), value: pair.slice(at + 1), url: BASE };
   }));
   const page = await context.newPage();
-  const errors = [];
+  const errors = [], grades = [];
   page.on('pageerror', (error) => errors.push(String(error)));
+  page.on('request', (request) => {
+    const path = new URL(request.url()).pathname;
+    if (request.method() === 'POST' && path.endsWith('/end')) grades.push(path);
+  });
   try {
     await page.goto(`${BASE}/exam?size=10`);
     await page.waitForSelector('#beginBlock');
@@ -456,7 +460,11 @@ test('in a browser, from the exam screen to the page', { skip, timeout: 120_000 
     await page.click('.ITSMCOptionMarker[value="B"]');
     await page.click('#EndBlock');
     await page.click('#modal button[data-action="end"]');
-    await page.waitForSelector('#blockEnded');
+    const review = `/dashboard/blocks/${blockId}`;
+    const receipt = `${BASE}${review}?view=summary`;
+    await page.waitForURL(receipt);
+    const score = await page.getByRole('heading', { level: 1 }).innerText();
+    assert.match(score, /^[01] of 10 correct$/);
 
     // The record is sent as the block ends, and nothing on the screen waits
     // for it. So this waits for the row.
@@ -494,10 +502,21 @@ test('in a browser, from the exam screen to the page', { skip, timeout: 120_000 
     if (process.env.BLOCK_END_SHOT) await page.screenshot({ path: process.env.BLOCK_END_SHOT });
     // Nine blanks guarantee a missed-question set regardless of the random
     // first question's key. The full set still opens the original first item.
-    assert.equal(await page.getAttribute('#reviewBlock', 'href'), `/dashboard/blocks/${blockId}?show=wrong#question`);
-    assert.equal(await page.getAttribute('.answerKey a[aria-label="Review question 2"]', 'href'), `/dashboard/blocks/${blockId}?q=2`);
+    assert.equal(await page.getAttribute('#reviewBlock', 'href'), review + '?show=wrong#question');
+    await page.getByText('Answer key', { exact: true }).first().click();
+    assert.equal(await page.getByRole('link', { name: 'Review question 2', exact: true }).getAttribute('href'), review + '?q=2#question');
     await page.click('#reviewBlock');
-    await page.waitForURL(`${BASE}/dashboard/blocks/${blockId}?show=wrong#question`);
+    await page.waitForURL(`${BASE}${review}?show=wrong#question`);
+    await page.waitForSelector('main article');
+    await page.goBack();
+    await page.waitForURL(receipt);
+    assert.equal(await page.getByRole('heading', { level: 1 }).innerText(), score);
+    await page.reload();
+    assert.equal(page.url(), receipt);
+    assert.equal(await page.getByRole('heading', { level: 1 }).innerText(), score);
+    assert.deepEqual(grades, [`/api/block/${blockId}/end`], 'returning to the receipt must not grade again');
+    await page.click('#reviewBlock');
+    await page.waitForURL(`${BASE}${review}?show=wrong#question`);
     await page.getByRole('navigation', { name: 'Questions shown' }).getByRole('link', { name: 'All (10)' }).click();
     await page.waitForURL(`${BASE}/dashboard/blocks/${blockId}`);
     const first = await page.locator('main article').innerText();

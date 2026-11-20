@@ -253,6 +253,17 @@ test('anything that is not the address of a block review is no address, and no l
   }
 });
 
+test('only the receipt for the graded block may replace its exam screen', () => {
+  const id = REVIEW.split('/').at(-1);
+  const summary = `${REVIEW}?view=summary`;
+  assert.equal(modals.summaryAddress({ review: REVIEW, summary }, id), summary);
+  for (const invalid of [null, {}, { summary }, { review: REVIEW }, { review: REVIEW, summary: REVIEW },
+    { review: REVIEW, summary: `//example.com${summary}` }, { review: REVIEW, summary: summary + '#question' }]) {
+    assert.equal(modals.summaryAddress(invalid, id), null);
+  }
+  assert.equal(modals.summaryAddress({ review: REVIEW, summary }, 'another-block'), null);
+});
+
 test('with a review to go to, each question number of the answer key is a link to that question', () => {
   const html = modals.answerKeyMarkup([
     { itemId: 'q1', chosen: 'B', answer: 'B', correct: true },

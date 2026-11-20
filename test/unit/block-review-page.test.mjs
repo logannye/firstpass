@@ -16,6 +16,7 @@ import * as jsx from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
 import * as core from '../../lib/exam/block-review-core.ts';
+import { EXAM_LINKS } from '../../lib/exam/launch-link.ts';
 import * as reportCore from '../../lib/exam/report-core.ts';
 import { LABELS } from '../../lib/exam/report-labels.ts';
 import { ACTIVITY_START } from '../../lib/exam/activity-core.ts';
@@ -80,6 +81,7 @@ function blockPage(world) {
       return world.review;
     } },
     '@/lib/exam/block-review-core': core,
+    '@/lib/exam/launch-link': { EXAM_LINKS },
     '@/lib/exam/report-labels': { LABELS },
     // The arrow keys: what they are given is kept, to be read back.
     './ReviewKeys': { ReviewKeys: (props) => { world.keys = props; return null; } },
@@ -127,6 +129,91 @@ test('a block that is not this student\'s to review is not found', async () => {
   const w = world({ review: null });
   await assert.rejects(blockPage(w)(), /not found/);
   assert.deepEqual(w.asked, [{ userId: 'owner', blockId: BLOCK_ID }]);
+});
+
+test('the saved summary requires the same signed-in owner as a question', async () => {
+  const signedOut = world({ user: null });
+  const absent = world({ review: null });
+  const summary = { view: 'summary' };
+  await assert.rejects(blockPage(signedOut)(summary), /\/login/);
+  assert.equal((await blockPage(signedOut).metadata(summary)).title, 'Study block');
+  assert.equal(signedOut.reads, 0);
+  await assert.rejects(blockPage(absent)(summary), /not found/);
+  assert.deepEqual(absent.asked, [{ userId: 'owner', blockId: BLOCK_ID }]);
+  assert.equal((await blockPage(absent).metadata(summary)).title, 'Study block');
+  assert.deepEqual(await blockPage(world()).metadata(summary), {
+    title: 'Block summary · Study block', robots: { index: false, follow: false },
+  });
+});
+
+test('the saved summary counts blanks among misses and links to each explanation', async () => {
+  const w = world();
+  const html = await blockPage(w)({ view: 'summary' });
+  assert.match(html, /<h1[^>]*>1 of 3 correct<\/h1>/);
+  assert.match(html, />2 of 3 questions answered</);
+  const actions = navOf(html, 'Review this block');
+  assert.match(actions, /<a [^>]*id="reviewBlock"[^>]*autoFocus=""/i);
+  assert.deepEqual(linksOf(actions).map((a) => [a.text, a.href]), [
+    ['Review 2 missed questions', at(BLOCK_ID, '?show=wrong#question')],
+    ['Review 1 marked question', at(BLOCK_ID, '?show=marked#question')],
+    ['Review all 3 questions', at(BLOCK_ID)],
+  ]);
+  const key = html.match(/<details([^>]*)>(.*?)<\/details>/s);
+  assert.ok(key);
+  assert.doesNotMatch(key[1], /\bopen\b/);
+  assert.match(key[2], /<summary[^>]*>Answer key<\/summary>/);
+  const rows = [...key[2].matchAll(/<li[^>]*>(.*?)<\/li>/gs)].map((m) => m[1]);
+  assert.equal(rows.length, 3);
+  for (const [i, row] of rows.entries()) {
+    const [a] = linksOf(row);
+    assert.equal(a.label, 'Review question ' + (i + 1));
+    assert.equal(a.href, at(BLOCK_ID, '?q=' + (i + 1) + '#question'));
+  }
+  assert.match(rows[0], />Correct</);
+  assert.match(rows[0], /Why A/);
+  assert.doesNotMatch(rows[0], /<script>/);
+  assert.match(rows[1], /Incorrect · Marked/);
+  assert.match(rows[1], /Your answer<\/span> · D\. Option D/);
+  assert.match(rows[1], /Correct answer<\/span> · B\. Option B/);
+  assert.match(rows[2], />Not answered</);
+  assert.match(rows[2], /Why C/);
+  assert.equal(w.keys, undefined);
+  assert.equal(linksOf(html).find((a) => a.text === 'Start another block')?.href, EXAM_LINKS.study);
+});
+
+test('a perfect summary prioritizes marked questions, then all questions when none were marked', async () => {
+  const responses = ITEMS.map((item) => ({ item_id: item.id, chosen: item.answer, marked: false }));
+  for (const marked of [true, false]) {
+    const review = core.buildBlockReview({
+      block: BLOCK, items: ITEMS, activity: [],
+      responses: [{ ...responses[0], marked }, ...responses.slice(1)],
+    });
+    const html = await blockPage(world({ review }))({ view: 'summary' });
+    assert.match(html, /<h1[^>]*>3 of 3 correct<\/h1>/);
+    assert.deepEqual(linksOf(navOf(html, 'Review this block')).map((a) => a.href),
+      marked ? [at(BLOCK_ID, '?show=marked#question'), at(BLOCK_ID)] : [at(BLOCK_ID)]);
+  }
+});
+
+test('a block with no reviewable questions gives a route back to study', async () => {
+  const review = core.buildBlockReview({
+    block: { ...BLOCK, size: 0, item_ids: [] }, items: [], activity: [], responses: [],
+  });
+  const html = await blockPage(world({ review }))({ view: 'summary' });
+  assert.match(html, /<h1[^>]*>No questions in this block<\/h1>/);
+  assert.doesNotMatch(html, /Review this block|Answer key|0 of 0/);
+  assert.equal(linksOf(html).find((a) => a.text === 'Back to dashboard')?.href, '/dashboard');
+  assert.equal(linksOf(html).find((a) => a.text === 'Start another block')?.href, EXAM_LINKS.study);
+});
+
+test('both the full review and the last miss link back to the saved summary', async () => {
+  const page = blockPage(world());
+  for (const query of [{}, { show: 'wrong', q: '3' }]) {
+    const html = await page(query);
+    assert.equal(linksOf(html).find((a) => a.text === 'Block summary')?.href, at(BLOCK_ID, '?view=summary'));
+  }
+  const finish = linksOf(navOf(await page({ show: 'wrong', q: '3' }), 'Previous and next question'));
+  assert.equal(finish.find((a) => a.text === 'Finish review')?.href, '/dashboard');
 });
 
 // The page changes its question without changing its address's path, so the

@@ -197,6 +197,14 @@
     return typeof at === "string" && REVIEW_ADDRESS.test(at) ? at : null;
   }
 
+  // Navigate only to the server's receipt for the block just submitted.
+  // Older responses without a receipt keep their local end screen.
+  function summaryAddress(result, blockId) {
+    var review = reviewAddress(result);
+    return review && review === "/dashboard/blocks/" + blockId && result.summary === review + "?view=summary"
+      ? result.summary : null;
+  }
+
   // Wrong includes blanks, as it does on the persistent review page. A
   // completed snapshot takes precedence over the marks in this tab on a retry.
   function studyResultMarkup(score, result, review, state) {
@@ -514,6 +522,7 @@
       : '<p>Your answers were saved, but the results could not be loaded. ' +
         'Nothing has been lost.</p>';
     var review = score && !root.S1.sample ? reviewAddress(result) : null;
+    var summary = review ? summaryAddress(result, currentState.blockId) : null;
     panel.className = review ? "studyBlockResult" : "";
     panel.innerHTML = review ? studyResultMarkup(score, result, review, currentState) :
       '<h1>This block has ended.</h1>' +
@@ -529,7 +538,7 @@
     // Announced rather than called, so this module keeps knowing nothing
     // about screens. js/app.js owns which screen is up and listens for this.
     document.dispatchEvent(new CustomEvent("s1:blockended",
-      { detail: { answered: answered, total: total } }));
+      { detail: { answered: answered, total: total, summary: summary } }));
   }
 
   // The client holds a block the server does not recognise, or the network is
@@ -559,7 +568,7 @@
     submitCurrentBlock: submitCurrentBlock,
     serverUnreachable: serverUnreachable, helpMarkup: helpMarkup,
     answerKeyMarkup: answerKeyMarkup,
-    reviewAddress: reviewAddress, studyResultMarkup: studyResultMarkup,
+    reviewAddress: reviewAddress, summaryAddress: summaryAddress, studyResultMarkup: studyResultMarkup,
     isOpen: isOpen, isSubmitting: function () { return submitting; },
     activeKind: function () { return activeKind; }
   };

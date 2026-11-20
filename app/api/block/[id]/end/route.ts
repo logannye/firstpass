@@ -260,15 +260,13 @@ export async function POST(
     };
   });
 
+  const review = Date.parse(block.started_at) >= Date.parse(REPORTS_START)
+    ? `/dashboard/blocks/${block.id}` : null;
   return NextResponse.json({
     results,
     score: { right: results.filter((r: Result) => r.correct).length, total: results.length },
-    // Where this block is read again, one question at a time
-    // (app/dashboard/blocks/[id]). The finished-block panel links to it and
-    // builds no address of its own (js/modals.js). That page shows no block
-    // begun before reports began (lib/exam/block-review.ts), and one left
-    // open since then can still be finished today: it is given no address,
-    // because the link would lead to "no such page".
-    ...(Date.parse(block.started_at) >= Date.parse(REPORTS_START) ? { review: `/dashboard/blocks/${block.id}` } : {}),
+    // The durable receipt and question review apply to the same completed
+    // blocks as the dashboard. Earlier blocks still show their local score.
+    ...(review ? { review, summary: `${review}?view=summary` } : {}),
   }, { headers: { 'Cache-Control': 'private, no-store' } });
 }

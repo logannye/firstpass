@@ -10,6 +10,7 @@ import {
   type BlockQuestion, type BlockReview, type ReviewFilter,
 } from '@/lib/exam/block-review-core';
 import { serviceClient } from '@/lib/exam/db';
+import { EXAM_LINKS } from '@/lib/exam/launch-link';
 import { percentOf } from '@/lib/exam/report-core';
 import { LABELS } from '@/lib/exam/report-labels';
 import { createClient } from '@/lib/supabase/server';
@@ -51,8 +52,9 @@ const load = cache(async (id: string): Promise<{ user: boolean; review: BlockRev
 // followed) that it did.
 export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
   const { id } = await params;
-  const { show, q } = await searchParams;
+  const { show, q, view } = await searchParams;
   const { review } = await load(id);
+  if (review && view === 'summary') return { title: 'Block summary · Study block', robots: { index: false, follow: false } };
   const current = review ? viewOf(review, show, q).current : null;
   return {
     title: current ? `Question ${current.number} of ${review!.questions.length} · Study block` : 'Study block',
@@ -77,6 +79,79 @@ const link = 'font-semibold text-chrome underline underline-offset-4';
 const primary = 'inline-flex min-h-11 items-center justify-center rounded-md bg-chrome px-4 py-2 text-center font-semibold text-white hover:opacity-90';
 
 const resultOf = (q: BlockQuestion) => q.chosen === null ? 'Not answered' : q.correct ? 'Correct' : 'Incorrect';
+
+function BlockHeader() {
+  return (
+    <header className="border-b border-rule px-5 py-3 sm:px-8">
+      <div className="mx-auto flex max-w-5xl items-center justify-between gap-3">
+        <Wordmark href="/dashboard" className="text-chrome" />
+        <Link href="/dashboard" className="inline-flex min-h-11 items-center text-sm font-semibold text-chrome hover:underline">Back to dashboard</Link>
+      </div>
+    </header>
+  );
+}
+
+function BlockSummary({ id, review }: { id: string; review: BlockReview }) {
+  const count = review.given;
+  const answered = review.questions.filter((q) => q.chosen !== null).length;
+  const missed = filterQuestions(review.questions, 'wrong').length;
+  const marked = filterQuestions(review.questions, 'marked').length;
+  const actions: { filter: ReviewFilter; label: string }[] = [];
+  if (missed) actions.push({ filter: 'wrong', label: `Review ${missed} missed question${missed === 1 ? '' : 's'}` });
+  if (marked) actions.push({ filter: 'marked', label: `Review ${marked} marked question${marked === 1 ? '' : 's'}` });
+  if (count) actions.push({ filter: 'all', label: count === 1 ? 'Review the question' : `Review all ${count} questions` });
+
+  return (
+    <div className="min-h-dvh">
+      <BlockHeader />
+      <main className="mx-auto max-w-[38rem] px-5 py-8 sm:px-8 sm:py-14" aria-labelledby="studyScore">
+        <p className="text-sm font-semibold text-chrome">Study block complete</p>
+        <h1 id="studyScore" className="mt-2 font-display text-4xl leading-tight text-ink sm:text-5xl">
+          {count ? `${review.correct} of ${count} correct` : 'No questions in this block'}
+        </h1>
+        {count > 0 && (
+          <>
+            <p className="mt-3 text-muted">{`${answered} of ${count} questions answered`}</p>
+            <nav aria-label="Review this block" className="mt-7 grid gap-2.5">
+              {actions.map(({ filter, label }, index) => (
+                <Link key={filter}
+                  id={index === 0 ? 'reviewBlock' : undefined}
+                  autoFocus={index === 0}
+                  href={`${reviewHref(id, filter, null)}${filter === 'all' ? '' : '#question'}`}
+                  className={index === 0 ? primary : 'inline-flex min-h-11 items-center justify-center rounded-md border border-rule px-4 py-2 text-center font-semibold text-chrome hover:bg-mist'}
+                >{label}</Link>
+              ))}
+            </nav>
+            <details className="mt-7 border-y border-rule">
+              <summary className="cursor-pointer py-3 font-semibold text-ink">Answer key</summary>
+              <ol className="divide-y divide-rule">
+                {review.questions.map((question) => {
+                  const explanation = question.teaching?.point ?? question.explanation;
+                  return (
+                    <li key={question.number} className="space-y-2 py-4 leading-relaxed text-ink">
+                      <div className="flex flex-wrap items-center justify-between gap-x-3">
+                        <Link href={toQuestion(id, 'all', question.number)} prefetch={false} aria-label={`Review question ${question.number}`} className={`inline-flex min-h-11 items-center ${link}`}>
+                          {`Question ${question.number}`}
+                        </Link>
+                        <span className="text-sm font-semibold">{resultOf(question)}{question.marked ? ' · Marked' : ''}</span>
+                      </div>
+                      {!question.correct && question.chosen && (
+                        <p><span className="font-semibold">Your answer</span>{` · ${question.chosen}. ${question.chosenText ?? question.chosen}`}</p>
+                      )}
+                      <p><span className="font-semibold">Correct answer</span>{` · ${question.answer}. ${question.answerText}`}</p>
+                      {explanation && <p className="whitespace-pre-line text-muted">{explanation}</p>}
+                    </li>
+                  );
+                })}
+              </ol>
+            </details>
+          </>
+        )}
+        <a href={EXAM_LINKS.study} className={`mt-3 inline-flex min-h-11 items-center ${link}`}>Start another block</a>
+      </main>
+    </div>
+  );
+}
 
 // The rail: every question of the block, with its result as a sign beside
 // its number. The sign is for the eye; the link is named in words.
@@ -264,10 +339,11 @@ function Question({ q, of, progress }: { q: BlockQuestion; of: number; progress:
 
 export default async function StudyBlockPage({ params, searchParams }: Props) {
   const { id } = await params;
-  const { show, q } = await searchParams;
+  const { show, q, view: screen } = await searchParams;
   const { user, review } = await load(id);
   if (!user) redirect('/login');
   if (!review) notFound();
+  if (screen === 'summary') return <BlockSummary id={id} review={review} />;
 
   const view = viewOf(review, show, q);
   const percent = percentOf(review.correct, review.given);
@@ -280,11 +356,9 @@ export default async function StudyBlockPage({ params, searchParams }: Props) {
 
   return (
     <div className="min-h-dvh">
-      <header className="border-b border-rule px-5 py-4 sm:px-8">
-        <div className="mx-auto max-w-5xl"><Wordmark href="/dashboard" className="text-chrome" /></div>
-      </header>
+      <BlockHeader />
       <main className="mx-auto max-w-5xl px-5 py-5 sm:px-8 sm:py-10">
-        <Link href="/dashboard" className={link}>Back to your dashboard</Link>
+        <Link href={`${reviewHref(id, 'all', null)}?view=summary`} className={link}>Block summary</Link>
         <h1 className="mt-4 font-display text-3xl text-ink sm:mt-8">Study block</h1>
         <p className="mt-2 flex flex-wrap gap-x-6 leading-relaxed text-muted sm:mt-4">
           <LocalTime iso={review.endedAt} kind="date" />
