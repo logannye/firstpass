@@ -55358,5 +55358,325 @@
   "diagnosis": "Ovarian evidence of recent ovulation despite amenorrhea during testosterone therapy",
   "concept": "Ovulation can occur in some amenorrheic people using testosterone who retain ovaries. A recently ruptured follicle undergoing luteinization is direct evidence of recent ovarian activity; the absence of bleeding alone does not establish complete suppression of ovulation.",
   "asks": "Infer recent ovulatory activity from an ovarian structure when menstrual history gives a different impression."
+ },
+ {
+  "id": "q6944",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing visible submucosal collateral vessels from the pressure abnormality responsible for their recurrence",
+  "concept": "Interpret the actual endoscopic lesion and distinguish the direct effect of obliterating it from relief of intrahepatic portal resistance.",
+  "asks": "Identify the vessels seen and whether eliminating them removes the underlying hepatic resistance."
+ },
+ {
+  "id": "q6945",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relating the side of chronic pleural contraction to elastic work during lung expansion",
+  "concept": "Read the hemithoracic asymmetry and predict the elastic work change after a restrictive pleural layer is released at the same tidal volume.",
+  "asks": "Identify the involved side and the expected change in elastic inspiratory work there."
+ },
+ {
+  "id": "q6946",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diagnosing acute cardiorespiratory collapse during pressurization of a femoral canal",
+  "concept": "Use the precise temporal association and right ventricular physiology to distinguish an intraoperative syndrome from delayed fat embolism and other causes of shock.",
+  "asks": "Identify the most likely syndrome."
+ },
+ {
+  "id": "q6947",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying missed inspiratory triggers during pulse-dose oxygen delivery",
+  "concept": "Use the timing of the delivery valve relative to the patient's actual breaths to distinguish missed oxygen boluses from impaired gas exchange or dilution of a continuous flow.",
+  "asks": "Identify the device-patient interaction accounting for the nocturnal change."
+ },
+ {
+  "id": "q6948",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Recovering a randomized comparison in the presence of treatment-dependent crossover dropout",
+  "concept": "Identify which observed comparison retains initial randomized allocation after selective withdrawal removes poor responders from the second period.",
+  "asks": "Select the analysis that addresses the first treatment period with the least selection by later tolerance."
+ },
+ {
+  "id": "q6949",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maintaining energy and essential fatty acid supply while limiting intestinal lymph flow",
+  "concept": "Use dietary chain length and route of administration to meet two distinct nutritional requirements during prolonged treatment of a postoperative chylous leak.",
+  "asks": "Choose the modification that replenishes the missing fatty acids without increasing intestinal chylomicron traffic."
+ },
+ {
+  "id": "q6950",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing a focal occipital seizure when a visual spell is followed by headache",
+  "concept": "Use abrupt onset, stereotyped brevity, consistent hemifield and the associated motor sequence to distinguish visual seizures from migraine and retinal ischemia.",
+  "asks": "Identify the best explanation for the recurrent visual spells."
+ },
+ {
+  "id": "q6951",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to a bereaved parent's request about lactation without directing her grief",
+  "concept": "Address painful breast fullness and a stated wish to consider milk donation while preserving the choice to continue or stop expressing.",
+  "asks": "Choose the response that allows an informed decision without imposing a particular meaning on donation."
+ },
+ {
+  "id": "q6952",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting later subchondral lucency after a talar neck fracture",
+  "concept": "Use regional remodeling during unloading to explain why an initially alarming radiolucent band can favor viability of the talar dome.",
+  "asks": "Identify the local process responsible for the new radiographic finding."
+ },
+ {
+  "id": "q6953",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting a second tissue when testing an adult for a familial mitochondrial variant",
+  "concept": "Apply tissue-specific heteroplasmy and age-related depletion of a variant in blood to interpret a negative result in a clinically affected relative.",
+  "asks": "Choose the most informative feasible next specimen for targeted testing."
+ },
+ {
+  "id": "q6954",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Locating the inferential limitation introduced by an adherence run-in before randomization",
+  "concept": "Distinguish unbiased allocation within a selected group from estimating an invitation-level effect in all patients eligible before selection.",
+  "asks": "Identify the population directly represented by the randomized treatment contrast."
+ },
+ {
+  "id": "q6955",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Respecting a patient's choice of direct language-concordant care and privacy",
+  "concept": "Distinguish a clinically qualified bilingual professional from a relative volunteering to interpret and honor the patient's request for a private portion of the visit.",
+  "asks": "Select the response that establishes the patient's preferred communication arrangement."
+ },
+ {
+  "id": "q6956",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing the late silent period after stimulation of motor cortex",
+  "concept": "Compare interruptions of voluntary muscle activity after stimulation at two levels of the same motor pathway while using peripheral test responses to assess distal excitability.",
+  "asks": "Determine which level contributes most to the late interval of silence."
+ },
+ {
+  "id": "q6957",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing platelet-mediated erythromelalgia in established essential thrombocythemia",
+  "concept": "Use the episodic acral warmth, erythema, intact pulses and platelet-associated course to distinguish a microvascular syndrome from neuropathic and vasospastic alternatives.",
+  "asks": "Identify the cause of the patient's burning feet."
+ },
+ {
+  "id": "q6958",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relating a papulosquamous eruption to a distinctive pattern of joint damage",
+  "concept": "Combine the morphology of a lower-leg eruption with prolonged inflammatory distal joint stiffness to predict a characteristic periarticular bone response.",
+  "asks": "Identify the musculoskeletal radiographic finding most consistent with the combined presentation."
+ },
+ {
+  "id": "q6959",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diagnosing unwanted facial movements during cochlear implant activation",
+  "concept": "Use an electrode-specific stimulus-response pattern and intact baseline facial movement to identify activation of a neighboring nerve.",
+  "asks": "Identify the cause of the patient's spells."
+ },
+ {
+  "id": "q6960",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Locating the enzyme that becomes transiently measurable in plasma after heparin",
+  "concept": "Track the source of a rapid postheparin increase in triglyceride hydrolysis under conditions that specifically measure lipoprotein lipase.",
+  "asks": "Identify the compartment from which the additional activity is recruited."
+ },
+ {
+  "id": "q6961",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using interocular transfer of a visual motion aftereffect to locate adaptation",
+  "concept": "Interpret why a directional aftereffect can be measured in an eye that was occluded during adaptation, despite the absence of a retinal image in that eye during training.",
+  "asks": "Identify the earliest plausible class of neural site for the component transferred between eyes."
+ },
+ {
+  "id": "q6962",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing whether a longer pulse can restore myocardial capture at a fixed voltage",
+  "concept": "Use a strength-duration curve and its measured long-duration limit to distinguish failure from an insufficient pulse width from failure at a voltage below the minimum even with long stimulation.",
+  "asks": "Determine the shortest tested duration that restores capture in one comparison and whether increasing duration can restore it in the other."
+ },
+ {
+  "id": "q6963",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing a maternal-only explanation for a karyotype after early pregnancy loss",
+  "concept": "Distinguish chorionic material from surrounding decidua on a real specimen and determine what a result from the unmarked tissue can establish.",
+  "asks": "Identify the appropriate tissue and the limitation of interpreting the earlier result."
+ },
+ {
+  "id": "q6964",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing infected erythrocyte concentration from percent parasitemia",
+  "concept": "Percent parasitemia expresses infected cells relative to all circulating erythrocytes. Adding uninfected cells can lower the percentage without reducing the concentration of infected cells; exchange can remove infected erythrocytes.",
+  "asks": "Determine whether the number of infected cells per microliter falls when the denominator also changes."
+ },
+ {
+  "id": "q6965",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective loss of the short toe extensor in the distal fibular distribution",
+  "concept": "Distally, the deep fibular nerve divides into a lateral branch supplying extensor digitorum brevis and a medial branch supplying sensation in the first dorsal web space. The anterior compartment’s long extensors receive motor branches more proximally.",
+  "asks": "Use the spared long extensors and first-web sensation to localize a distal motor branch lesion."
+ },
+ {
+  "id": "q6966",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Flow used for aortic valve area when the mitral valve also leaks",
+  "concept": "Continuity requires using the volume that traverses the valve being evaluated. With mitral regurgitation, total left ventricular stroke volume includes both forward aortic flow and backward mitral flow.",
+  "asks": "Determine how use of total ventricular stroke volume changes an aortic orifice estimate in combined valve disease."
+ },
+ {
+  "id": "q6967",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Sodium balance during high-output external biliary drainage",
+  "concept": "External drainage can remove sodium-rich bile that would otherwise return to the intestine. Replacing the volume with plain water does not replace the electrolyte loss and can worsen hyponatremia during volume depletion.",
+  "asks": "Use measured bile output and sodium concentration to distinguish replacing water from replacing the electrolyte deficit."
+ },
+ {
+  "id": "q6968",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Change in rebreathed gas during nasal high-flow support",
+  "concept": "The upper respiratory tract retains some exhaled gas that enters the next breath. Flushing this space between breaths can decrease the fraction of a breath spent re-inhaling CO₂ and improve effective ventilation at the same tidal volume and rate.",
+  "asks": "Interpret an arterial CO₂ change at fixed total ventilation using the location and timing of a second gas measurement."
+ },
+ {
+  "id": "q6969",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "A dietary contribution can mask altered endogenous amino acid release",
+  "concept": "After feeding, the systemic appearance of an essential amino acid has at least two sources: absorption of meal amino acid and release from endogenous proteins. An unchanged total can conceal opposing changes in these contributions.",
+  "asks": "Separate appearance of intrinsically labeled meal amino acid from the total during a controlled feeding study."
+ },
+ {
+  "id": "q6970",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "An apparently long anterior drawer caused by an abnormal starting position",
+  "concept": "The posterior cruciate ligament limits posterior tibial translation. A tibia that starts in posterior sag may travel a long distance before reaching its normal anterior endpoint, giving a misleading impression of anterior laxity.",
+  "asks": "Distinguish apparent anterior travel from true anterior instability by referencing the tibial endpoint to the uninjured knee."
+ },
+ {
+  "id": "q6971",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opposite effects of ureterocele incision on forward clearance and reverse pressure transmission",
+  "concept": "Opening an obstructing ureterocele may relieve resistance to urine leaving its moiety while also reducing competence against retrograde flow. A separate ureter can have a different response.",
+  "asks": "Compare change in forward tracer clearance and backward access from the bladder separately for the two renal moieties."
+ },
+ {
+  "id": "q6972",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mapping a stromal clone to the biphasic structure of a breast nodule",
+  "concept": "Fibroadenomas contain stromal and epithelial components. Recurrent MED12 mutations have been demonstrated in the stromal rather than epithelial compartment of many such lesions. Stromal proliferation can elongate and compress neighboring ducts.",
+  "asks": "Use the tissue architecture to connect a compartment-specific molecular result with the appropriate region of a genuine breast section."
+ },
+ {
+  "id": "q6973",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "High fetal output associated with a placental vascular mass",
+  "concept": "A large vascular placental chorioangioma can provide a low-resistance path from fetal arterial to fetal venous blood. Substantial shunt flow increases venous return and the combined output that the fetal heart must deliver.",
+  "asks": "Interpret the immediate response to selective flow interruption to distinguish high shunt demand from anemia or fetal tachycardia."
+ },
+ {
+  "id": "q6974",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Negotiating which name and communication channel to use outside a confidential visit",
+  "concept": "Respond when a patient uses different names in different settings and an automated reminder could disclose private information.",
+  "asks": "Choose how to document contact instructions that respect the patient's stated preferences."
+ },
+ {
+  "id": "q6975",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Resolving discordance between two platelet-binding assays of von Willebrand factor",
+  "concept": "Use a preserved ristocetin-independent platelet-binding result, normal antigen and absence of abnormal bleeding to identify which property the abnormal assay specifically detects.",
+  "asks": "Identify the property altered by a variant that affects a reagent-dependent binding result."
+ },
+ {
+  "id": "q6976",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing a coronary perfusion deficit to the hemodynamic effect of a dialysis fistula",
+  "concept": "Use paired graft-flow measurements during temporary access occlusion and unchanged systemic pressure to distinguish diversion of flow from a fixed conduit lesion or systemic dialysis hypotension.",
+  "asks": "Identify the cause of episodic ischemia in the territory supplied by the graft."
+ },
+ {
+  "id": "q6977",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting a nutrient-sensitive endocrine signal during selective protein repletion",
+  "concept": "Use isocaloric macronutrient exchanges to distinguish a response associated with low protein from one associated only with carbohydrate excess or low total energy.",
+  "asks": "Predict which equal-energy ingredient exchange should reduce the hormonal response under the observed conditions."
+ },
+ {
+  "id": "q6978",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing ongoing electrical toxicity from opioid receptor effects after loperamide exposure",
+  "concept": "Use recovery of ventilation after naloxone and persistence of abnormalities of both depolarization and repolarization to infer a second drug action.",
+  "asks": "Choose the direct cardiac action responsible for the continuing electrocardiographic abnormalities."
+ },
+ {
+  "id": "q6979",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing amoxicillin precipitation as a cause of acute kidney injury",
+  "concept": "Combine drug exposure, urine conditions, the timing and appearance of crystalluria, and a lack of evidence for alternative renal injury.",
+  "asks": "Identify which process accounts for abrupt oliguria during intravenous treatment."
+ },
+ {
+  "id": "q6980",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting the sampled and unsampled portions of a sun-damaged skin lesion",
+  "concept": "Distinguish partial- from full-thickness keratinocyte atypia in a genuine biopsy, then determine what an edge biopsy can establish about a separate firm center.",
+  "asks": "Choose the level of atypia shown and the status of the unsampled focus."
+ },
+ {
+  "id": "q6981",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting recovery of transthyretin during nutritional support and resolving inflammation",
+  "concept": "Use unchanged nutritional delivery and falling inflammatory markers to determine whether a rise in transthyretin establishes restoration of lean body mass.",
+  "asks": "Explain what can and cannot be inferred from the blood measurement."
+ },
+ {
+  "id": "q6982",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partitioning apparent gastric tracer loss between pyloric passage and emesis",
+  "concept": "Distinguish disappearance from the gastric image from delivery to the small bowel when some of a radiolabeled solid meal leaves by a second route.",
+  "asks": "Calculate the fraction of the dose that actually passed through the pylorus by the final image."
+ },
+ {
+  "id": "q6983",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Determining which negative antiglobulin result has a functioning detection system",
+  "concept": "Use sensitized control erythrocytes added after two negative antiglobulin tests to distinguish a valid negative from failure of antibody detection.",
+  "asks": "Decide which negative reaction may be interpreted and which requires a repeat test."
  }
 ]
