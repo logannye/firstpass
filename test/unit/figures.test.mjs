@@ -224,6 +224,6 @@ test('alternative text describes the figure without giving the answer', () => {
 
 test('an item with a figure tells the examinee that one is shown', () => {
   for (const q of withMedia) {
-    assert.match(q.stem, /\b(is|are) shown\b|graph shown|\bthe (?:graph|figure|diagram) shows\b|\bin the (?:figure|graph|diagram)\b/i, `${q.id}: the stem never refers to its figure`);
+    assert.match(q.stem, /\b(is|are) shown\b|graph shown|\bthe (?:graph|figure|diagram) shows\b|\bin the (?:figure|graph|diagram)\b|\bspecimen shown\b|\bthe photograph shows\b/i, `${q.id}: the stem never refers to its figure`);
   }
 });

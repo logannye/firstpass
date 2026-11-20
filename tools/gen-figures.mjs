@@ -11728,6 +11728,45 @@ function positions6015() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 525 492"><rect width="525" height="492" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#151515">' + panel(42, 'Basilar mean velocity', 'cm/s', 0, 60, [44, 16, 43]) + panel(197, 'Middle cerebral mean velocity', 'cm/s', 0, 80, [56, 55, 56]) + panel(351, 'Mean arterial pressure', 'mm Hg', 60, 120, [92, 91, 92]) + labels + '</g></svg>\n';
 }
 
+function exerciseOxygen6048() {
+  const pts = [{
+    title: 'Oxygen uptake per heartbeat',
+    unit: 'mL O₂/beat',
+    v: [10, 10]
+  }, {
+    title: 'Arterial–mixed venous O₂ difference',
+    unit: 'mL O₂/dL blood',
+    v: [10, 15]
+  }];
+  const panels = pts.map((p, i) => {
+    const left = 68 + i * 312,
+      base = 204,
+      y = v => base - v * 8;
+    const ticks = [0, 5, 10, 15].map(n => '<path d="M' + (left - 4) + ' ' + y(n) + 'h4" stroke="#252525"/><text x="' + (left - 9) + '" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text>').join('');
+    const bars = p.v.map((v, j) => {
+      const xpos = left + 41 + j * 96;
+      return '<rect x="' + xpos + '" y="' + y(v) + '" width="48" height="' + (base - y(v)) + '" fill="#c7c7c7" stroke="#252525"/><text x="' + (xpos + 24) + '" y="225" text-anchor="middle">' + (j ? '80 W' : '40 W') + '</text>';
+    }).join('');
+    return '<text x="' + (left + 96) + '" y="26" text-anchor="middle" font-size="16">' + p.title + '</text><text x="' + (left + 96) + '" y="49" text-anchor="middle">' + p.unit + '</text><path d="M' + left + ' 64V204h204" fill="none" stroke="#252525"/>' + ticks + bars;
+  }).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 658 262"><rect width="658" height="262" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#242424">' + panels + '<text x="329" y="252" text-anchor="middle">Bicycle workload</text></g></svg>\n';
+}
+
+function recovery6057() {
+  const left = 100;
+  const top = 45;
+  const bottom = 255;
+  const step = 22;
+  const y = value => bottom - value * (bottom - top) / 100;
+  const x = minute => left + (minute + 4) * step;
+  const series = values => values.map(([t, v]) => [x(t), y(v)].join(',')).join(' ');
+  const vehicle = [[-4, 40], [-2, 37], [0, 34], [1, 50], [2, 64], [3, 45], [4, 27], [6, 16], [8, 12], [10, 10], [12, 10]];
+  const inhibitor = [[-4, 40], [-2, 37], [0, 34], [1, 51], [2, 66], [3, 75], [4, 83], [6, 89], [8, 91], [10, 90], [12, 90]];
+  const xticks = [-4, 0, 4, 8, 12].map(t => '<path d="M' + x(t) + ' ' + bottom + 'v5" stroke="black"/><text x="' + x(t) + '" y="280" text-anchor="middle">' + t + '</text>').join('');
+  const yticks = [0, 25, 50, 75, 100].map(v => '<path d="M95 ' + y(v) + 'h5" stroke="black"/><text x="86" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 333"><rect width="585" height="333" fill="white"/><g fill="#191919" font-family="Arial, sans-serif" font-size="15"><path d="M100 41V255H456" stroke="#191919" stroke-width="1.7" fill="none"/>' + xticks + yticks + '<path d="M188 40V255" stroke="#888" stroke-dasharray="3 4"/><text x="188" y="28" text-anchor="middle">Reoxygenation</text><polyline points="' + series(vehicle) + '" stroke="black" stroke-width="2.5" fill="none"/><polyline points="' + series(inhibitor) + '" stroke="black" stroke-width="2.5" stroke-dasharray="7 4" fill="none"/><text x="464" y="' + (y(90) + 5) + '">With inhibitor</text><text x="464" y="' + (y(10) + 5) + '">Vehicle</text><text x="276" y="312" text-anchor="middle">Time relative to reoxygenation (min)</text><text transform="translate(26 147) rotate(-90)" text-anchor="middle">Potential (% of baseline)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12208,6 +12247,8 @@ export const FIGURES = {
   'q5969-flow.svg': flow5969,
   'q5996-recordings.svg': respiration5996,
   'q6015-positions.svg': positions6015,
+  'q6048-exercise.svg': () => exerciseOxygen6048().replace(/\n$/, '') + '\n',
+  'q6057-recovery.svg': () => recovery6057().replace(/\n$/, '') + '\n',
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
