@@ -218,3 +218,17 @@ test('a read that fails is a failure, not a review with something missing', asyn
   f.tables.items = f.tables.items.filter((q) => q.id !== 'q2');
   await assert.rejects(f.load(), /key is incomplete/);
 });
+
+test('the finished review preserves the displayed revision and approved reasoning of a checked item', async () => {
+  const f = fixture();
+  f.tables.responses[0].study_check = {
+    feedback: { answer: 'B' }, text: 'Originally approved rationale', parts: null,
+    question: { id: 'q1', stem: 'Original vignette', options, media: null },
+  };
+  const first = (await f.load()).questions[0];
+  assert.equal(first.stem, 'Original vignette');
+  assert.equal(first.chosen, 'A');
+  assert.equal(first.answer, 'B');
+  assert.equal(first.correct, false);
+  assert.equal(first.explanation, 'Originally approved rationale');
+});

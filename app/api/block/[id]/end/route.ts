@@ -68,8 +68,7 @@ function phaseExpired(session: ExamSessionRow, now: number) {
   return now >= Math.min(Date.parse(session.phase_deadline_at), Date.parse(session.day_deadline_at));
 }
 
-// The ONLY endpoint where `answer` crosses to the browser. Both the security
-// property and the faithful one: the real Step 1 gives no in-block feedback.
+// Reveal the completed Study block, or advance an Exam block without releasing its key.
 export async function POST(
   request: Request,
   { params }: { params: Promise<{ id: string }> }
@@ -218,7 +217,7 @@ export async function POST(
   try {
     const [keyRead, responseRead] = await Promise.all([
       db.from('items').select('id, answer, options, stem, stem_blocks, option_headers, media, explanation').in('id', block.item_ids),
-      db.from('responses').select('item_id, chosen').eq('block_id', id),
+      db.from('responses').select('item_id, chosen, study_check').eq('block_id', id),
     ]);
     if (keyRead.error || responseRead.error || !Array.isArray(keyRead.data) || !Array.isArray(responseRead.data)) {
       return unavailable();
@@ -234,6 +233,13 @@ export async function POST(
   // explanation, when it is one written in parts: the rest is read on the
   // block's review page, which each question number links to.
   const explanationById = Object.fromEntries(items.map(row => [row.id, approvedPoint(row)]));
+  // Checked items retain exactly the key, option wording and rationale shown.
+  for (const row of responses) {
+    if (!row.study_check) continue;
+    keyById[row.item_id] = row.study_check.feedback.answer;
+    optionsById[row.item_id] = row.study_check.question.options;
+    explanationById[row.item_id] = row.study_check.feedback.point ?? row.study_check.text;
+  }
   if (block.item_ids.some((itemId: string) =>
     !/^[A-Z]$/.test(keyById[itemId] ?? '') || optionText(optionsById[itemId], keyById[itemId]) === null
   )) return unavailable();

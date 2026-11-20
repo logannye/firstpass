@@ -73,7 +73,14 @@
   }
 
   function activeBlock() { return request("/api/block", "GET"); }
-  function createBlock(size) { return request("/api/block", "POST", { size: size }); }
+  function createBlock(size, feedbackMode) {
+    var body = { size: size };
+    if (feedbackMode === "item") body.feedbackMode = "item";
+    return request("/api/block", "POST", body);
+  }
+  function checkAnswer(blockId, itemId, chosen) {
+    return request("/api/block/" + encodeURIComponent(blockId) + "/check", "POST", { itemId: itemId, chosen: chosen });
+  }
   function activeExamSession() { return request("/api/exam-session", "GET"); }
   function startExamSession() { return request("/api/exam-session", "POST"); }
   function transitionExamSession(id, action, expectedVersion) {
@@ -272,7 +279,7 @@
   }
 
   var api = {
-    activeBlock: activeBlock, createBlock: createBlock, syncResponse: syncResponse,
+    activeBlock: activeBlock, createBlock: createBlock, checkAnswer: checkAnswer, syncResponse: syncResponse,
     syncActivity: syncActivity, flushActivity: flushActivity,
     activeExamSession: activeExamSession, startExamSession: startExamSession,
     transitionExamSession: transitionExamSession, createExamBlock: createExamBlock,

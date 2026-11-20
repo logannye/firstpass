@@ -6,7 +6,7 @@
   var sessionTransitioning = false;
   var launchStarting = false;
 
-  function refresh() {
+  function refresh(preserveExhibit) {
     var st = S1.state.get(), q = S1.state.current();
     S1.rail.render(els.rail, S1.state.railItems(), st.currentIndex);
     var session = st.examSession || st.session || {};
@@ -23,8 +23,15 @@
       // item.render() replaces the complete item subtree. Pause/close a media
       // viewer before that happens so a detached <audio>/<video> cannot keep
       // playing with no remaining control capable of stopping it.
-      if (S1.media && S1.media.closeActive) S1.media.closeActive(false);
+      var preserveMedia = preserveExhibit === true && els.item.dataset.questionId === q.id &&
+        els.item.querySelector("[data-media-host]");
+      if (!preserveMedia && S1.media && S1.media.closeActive) S1.media.closeActive(false);
+      var itemFeedback = st.mode === "study" && st.feedbackMode === "item";
       S1.item.render(els.item, q, {
+        itemFeedback: itemFeedback,
+        checkedFeedback: itemFeedback && st.checkedAnswers[q.id],
+        checking: itemFeedback && S1.state.answerLocked(q.id),
+        preserveMedia: preserveMedia,
         answer: st.answers[q.id],
         marked: !!st.marked[q.id],
         struck: st.strikeouts[q.id] || [],
@@ -52,6 +59,59 @@
     S1.state.save();
   }
 
+  function focusFeedback() {
+    var heading = els.item.querySelector("#studyFeedbackHeading");
+    if (!heading) return;
+    document.getElementById("itemPane").scrollTop = 0;
+    heading.focus({ preventScroll: true });
+  }
+
+  function checkCurrent(id) {
+    var st = S1.state.get(), q = S1.state.current();
+    if (!q || q.id !== id || st.mode !== "study" || st.feedbackMode !== "item" ||
+        !st.answers[id] || S1.state.answerLocked(id)) return;
+    var blockId = st.blockId, chosen = st.answers[id];
+    var control = els.item.querySelector("#checkAnswer");
+    S1.state.setChecking(id, true);
+    control.disabled = true;
+    control.textContent = "Checking…";
+    els.item.querySelectorAll(".ITSMCOptionMarker, .strikeout-btn").forEach(function (option) { option.disabled = true; });
+    return S1.api.checkAnswer(blockId, id, chosen).then(function (result) {
+      if (S1.state.get() !== st || !st.blockStarted) return;
+      if (!result || result.itemId !== id || !S1.state.recordChecked(result)) throw new Error("Invalid answer feedback");
+      if (S1.state.current().id === id) {
+        refresh(true);
+        focusFeedback();
+      } else syncRail();
+    }).catch(function (error) {
+      if (S1.state.get() !== st) return;
+      S1.state.setChecking(id, false);
+      if (S1.state.current().id !== id || st.checkedAnswers[id]) return;
+      refresh(true);
+      var message = error.body && error.body.error;
+      els.item.querySelector("#studyCheckHint").textContent = typeof message === "string" ? message :
+        "Couldn’t confirm your answer. Check again to retrieve your result.";
+      els.item.querySelector("#checkAnswer").focus();
+    });
+  }
+
+  function updateCheckedAnswers() {
+    var st = S1.state.get();
+    if (!st || st.mode !== "study" || st.feedbackMode !== "item" || !st.blockStarted) return;
+    S1.api.activeBlock().then(function (block) {
+      if (S1.state.get() !== st || !block || block.blockId !== st.blockId || !block.checkedAnswers) return;
+      var q = S1.state.current(), wasChecked = !!st.checkedAnswers[q.id];
+      var changed = Object.values(block.checkedAnswers).filter(function (result) {
+        return !st.checkedAnswers[result.itemId] && S1.state.recordChecked(result);
+      });
+      if (!changed.length) return;
+      if (!wasChecked && st.checkedAnswers[q.id]) {
+        refresh(true);
+        focusFeedback();
+      } else syncRail();
+    }).catch(function () { /* A check or the next resume retrieves the committed result. */ });
+  }
+
   function go(index) {
     // Notes (js/notes.js) is position:fixed with no backdrop, so nothing
     // stops the rail/Previous/Next from navigating while it's still open.
@@ -61,6 +121,15 @@
     S1.notes.flush();
     S1.state.goto(index);
     refresh();
+    if (S1.state.get().feedbackMode === "item") {
+      document.getElementById("itemPane").scrollTop = 0;
+      if (S1.state.feedbackPaused()) focusFeedback();
+      else {
+        var stem = els.item.querySelector(".ITSStemText");
+        stem.tabIndex = -1;
+        stem.focus({ preventScroll: true });
+      }
+    }
     // How the block is taken (js/activity.js): last, and it cannot throw.
     // The sample does not load it.
     if (S1.activity) S1.activity.moved();
@@ -533,6 +602,7 @@
       S1.modals.show("timeout");
       if (S1.modals.submitCurrentBlock) S1.modals.submitCurrentBlock(true);
     });
+    if (st.feedbackMode === "item" && S1.state.feedbackPaused()) { focusFeedback(); return; }
     var choice = els.item.querySelector &&
       (els.item.querySelector(".ITSMCOptionMarker:checked") || els.item.querySelector(".ITSMCOptionMarker"));
     if (choice && choice.focus) choice.focus();
@@ -542,9 +612,11 @@
   // published content specification (js/blockplan.js), and the clock is that
   // module's 90 seconds an item — the rate the real exam uses under both of
   // its published formats.
-  function begin(size) {
-    return S1.api.createBlock(size).then(function (block) {
+  function begin(size, feedbackMode) {
+    return S1.api.createBlock(size, feedbackMode).then(function (block) {
+      if (block.mode === "exam" && block.session) return installExamBlock(block, Date.now());
       S1.state.beginBlock(block.items, block.seconds);
+      if (block.feedbackMode === "item" || S1.state.get().feedbackMode === "item") S1.state.installStudyFeedback(block);
       S1.state.setBlockId(block.blockId);
     // beginBlock() carries theme/zoom/strikeout across, but the menu's own
     // rendered state (which row is ticked) is rebuilt from state, so it has
@@ -587,8 +659,9 @@
           return { kind: "exam" };
         }
         S1.state.create(block.items);
-        var restored = S1.state.load();
+        var restored = S1.state.load(block.blockId);
         if (!restored) S1.state.beginBlock(block.items, block.seconds);
+        if (block.feedbackMode === "item" || S1.state.get().feedbackMode === "item") S1.state.installStudyFeedback(block);
         S1.state.setBlockId(block.blockId);
         return { kind: "study" };
       });
@@ -769,7 +842,13 @@
       if (btn) btn.setAttribute("aria-pressed", on ? "true" : "false");
     }
 
+    document.addEventListener("s1:checkanswer", function (e) { return checkCurrent(e.detail.id); });
     document.addEventListener("s1:answer", function (e) {
+      if (S1.state.get().feedbackMode === "item") {
+        if (S1.state.answerLocked(e.detail.id)) return;
+        var check = els.item.querySelector("#checkAnswer");
+        if (check) check.disabled = false;
+      }
       S1.state.setAnswer(e.detail.id, e.detail.letter);
       // Choosing a struck-out option removes its strikeout (js/state.js).
       paintStrike(e.detail.id, e.detail.letter);
@@ -824,7 +903,7 @@
       if (!/^[A-Z]$/.test(key)) return;
       var radio = Array.prototype.find.call(els.item.querySelectorAll(".ITSMCOptionMarker"),
         function (candidate) { return String(candidate.value).toUpperCase() === key; });
-      if (!radio) return;
+      if (!radio || radio.disabled) return;
       if (!radio.checked) {
         radio.checked = true;
         els.item.dispatchEvent(new CustomEvent("s1:answer", {
@@ -905,7 +984,7 @@
       if (launchStarting) return Promise.resolve(false);
       setLaunchBusy(true);
       // Returned so tests can await it. addEventListener ignores the value.
-      return begin(e.detail.size).then(function (out) {
+      return begin(e.detail.size, e.detail.feedbackMode).then(function (out) {
         setLaunchBusy(false);
         return out;
       }).catch(function (error) {
@@ -942,6 +1021,7 @@
 
     // Flush before the tab goes away, so a block left mid-answer is not lost.
     document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "visible") { updateCheckedAnswers(); return; }
       if (document.visibilityState !== "hidden") return;
       S1.api.flush();
       // After the answers, and on a path of its own: flush() neither sends

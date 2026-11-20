@@ -66,7 +66,6 @@ export async function PATCH(
   }
   if (!saved) return NextResponse.json({ error: 'block time has ended' }, { status: 409 });
 
-  // Deliberately returns nothing about correctness. The real Step 1 gives no
-  // in-block feedback, and the key must not leave the server until /end.
+  // Saving a draft never reveals correctness. Study feedback uses an explicit commit.
   return NextResponse.json({ ok: true });
 }

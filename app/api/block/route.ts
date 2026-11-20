@@ -16,8 +16,7 @@ import { startDecision } from '@/lib/billing/start-decision';
 
 const SIZES = [10, 20, 30, 40];
 
-// The ONLY shape that reaches the browser. `answer` is absent by construction
-// rather than deleted afterwards — there is no code path that could forget.
+// Active questions contain only what the student can see before checking.
 function publicItem(row: any) {
   const out: any = { id: row.id, stem: row.stem, options: row.options };
   if (Array.isArray(row.stem_blocks)) out.stemBlocks = row.stem_blocks;
@@ -35,7 +34,7 @@ async function currentUser() {
 async function activeBlock(db: any, userId: string) {
   const { data, error } = await db
     .from('blocks')
-    .select('id, size, seconds, item_ids, mode, exam_session_id, block_index, started_at, deadline_at')
+    .select('id, size, seconds, item_ids, mode, feedback_mode, exam_session_id, block_index, started_at, deadline_at')
     .eq('user_id', userId)
     .eq('status', 'active')
     .maybeSingle();
@@ -49,6 +48,25 @@ async function itemsFor(db: any, ids: string[]) {
   // Preserve the stored ORDER: the arrangement (no two consecutive items
   // sharing a system) is part of the plan, and `in` does not preserve it.
   return ids.map((id) => byId[id]).filter(Boolean).map(publicItem);
+}
+
+async function resumeStudy(db: any, block: any) {
+  const items = await itemsFor(db, block.item_ids);
+  const base = { blockId: block.id, seconds: block.seconds, items };
+  if (block.feedback_mode !== 'item') return NextResponse.json(base);
+
+  const { data, error } = await db.from('responses').select('item_id, study_check')
+    .eq('block_id', block.id).not('study_check', 'is', null);
+  const headers = { 'Cache-Control': 'private, no-store' };
+  if (error || !Array.isArray(data)) {
+    return NextResponse.json({ error: 'Could not restore checked answers. Try again.' }, { status: 503, headers });
+  }
+  const checks = new Map<string, any>(data.map((row: any) => [row.item_id, row.study_check] as const));
+  return NextResponse.json({
+    ...base, feedbackMode: 'item',
+    items: items.map((item) => checks.get(item.id)?.question ?? item),
+    checkedAnswers: Object.fromEntries(data.map((row: any) => [row.item_id, row.study_check.feedback])),
+  }, { headers });
 }
 
 // The database caps rows per response. Keep the whole live row for Study's
@@ -121,11 +139,7 @@ export async function GET() {
     return NextResponse.json(payload ?? { blockId: null });
   }
 
-  return NextResponse.json({
-    blockId: block.id,
-    seconds: block.seconds,
-    items: await itemsFor(db, block.item_ids),
-  });
+  return resumeStudy(db, block);
 }
 
 export async function POST(request: Request) {
@@ -136,6 +150,11 @@ export async function POST(request: Request) {
 
   const body = await request.json().catch(() => ({}));
   const requestedMode = body.mode === 'exam' ? 'exam' : 'study';
+  const itemFeedback = body.feedbackMode === 'item';
+  if (body.feedbackMode !== undefined &&
+      (requestedMode !== 'study' || (body.feedbackMode !== 'block' && !itemFeedback))) {
+    return NextResponse.json({ error: 'Unknown feedback mode for this block.' }, { status: 400 });
+  }
 
   // Resume rather than create a second block. Matches the behaviour
   // test/launcher-flow.test.mjs already gates: a reload resumes.
@@ -151,11 +170,7 @@ export async function POST(request: Request) {
         { status: 409 }
       );
     }
-    return NextResponse.json({
-      blockId: existing.id,
-      seconds: existing.seconds,
-      items: await itemsFor(db, existing.item_ids),
-    });
+    return resumeStudy(db, existing);
   }
 
   if (requestedMode === 'exam') {
@@ -323,7 +338,7 @@ export async function POST(request: Request) {
   if (requireWeeklyAllowance) {
     // Recheck and insert together: another request may have consumed the
     // allowance while this request planned its items, even if then abandoned.
-    const result = await db.rpc('create_study_block_atomic', {
+    const result = await db.rpc(itemFeedback ? 'create_item_feedback_block_atomic' : 'create_study_block_atomic', {
       p_user_id: user.id, p_size: size, p_seconds: seconds,
       p_item_ids: chosen.map((q: any) => q.id),
     });
@@ -341,7 +356,8 @@ export async function POST(request: Request) {
   } else {
     // Billing-off and full-access accounts do not depend on the new RPC.
     const result = await db.from('blocks')
-      .insert({ user_id: user.id, size, seconds, item_ids: chosen.map((q: any) => q.id) })
+      .insert({ user_id: user.id, size, seconds, item_ids: chosen.map((q: any) => q.id),
+        ...(itemFeedback ? { feedback_mode: 'item' } : {}) })
       .select('id').single();
     inserted = result.data;
     insErr = result.error;
@@ -356,6 +372,7 @@ export async function POST(request: Request) {
 
   return NextResponse.json({
     blockId: inserted.id,
+    ...(itemFeedback ? { feedbackMode: 'item', checkedAnswers: {} } : {}),
     seconds,
     items: chosen.map(publicItem),
   });
