@@ -36,10 +36,20 @@
     else meta.setAttribute("content", "width=device-width, initial-scale=1");
   }
 
+  function closeCompactPanels() {
+    // In the compact layout Labs occupies the question pane. A navigation
+    // action must uncover the destination question and its reading focus.
+    if (!compact()) return;
+    if (!node("labsPane").hidden) root.S1.labs.close();
+    if (!node("calculator").hidden) root.S1.calculator.close();
+    if (!node("notes").hidden) root.S1.notes.flush();
+  }
+
   function toggleDisclosure(group) {
     if (!compact()) return;
     if (openDisclosure === group) { closeDisclosure(true); return; }
     closeAll();
+    closeCompactPanels();
     openDisclosure = group;
     document.documentElement.classList.add(group.className);
     group.trigger.setAttribute("aria-expanded", "true");
@@ -71,6 +81,7 @@
 
   function focusQuestion() {
     if (!compact()) return false;
+    closeCompactPanels();
     var stem = node("itemBody").querySelector(".ITSStemText");
     if (!stem) return false;
     stem.tabIndex = -1;

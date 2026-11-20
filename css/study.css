@@ -81,6 +81,7 @@
     & #studyTools { margin-left: 3px; }
     & #studyPrevious { border-color: transparent; padding-inline: 2px 9px; }
     & #studyPrevious:disabled { color: var(--study-secondary); opacity: .65; cursor: default; }
+    & #studyMark { display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
     & #studyMark[aria-pressed="true"], & .study-bar button[aria-expanded="true"] {
       border-color: var(--study-navy); background: var(--study-selected);
     }
@@ -134,7 +135,20 @@
     }
     & .s1-media-tabs { overflow-x: auto; margin-left: 0; }
     & .s1-media-drag-handle { pointer-events: none; }
+    & .s1-media-viewer__body {
+      grid-template-columns: minmax(0,1fr); grid-template-rows: auto minmax(0,1fr);
+    }
+    & .s1-media-toolbar {
+      flex-direction: row; justify-content: flex-start; align-items: center;
+      padding: 3px 4px; border-bottom: 1px solid var(--study-line); gap: 4px;
+    }
+    & .s1-media-tool { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 4px 6px; }
+    & .s1-media-tool__icon { width: 18px; height: auto; margin: 0; font-size: 19px; line-height: 1; }
+    & .s1-media-tool__label { white-space: nowrap; font-size: 13px; }
+    & .s1-media-contrast-popover { top: 100%; bottom: auto; left: 8px; }
     & .s1-media-stage { min-height: 150px; }
+    & .s1-media-viewer--fullscreen { inset: 8px; }
+    & .s1-media-viewer--fullscreen .s1-media-stage { min-height: 0; }
 
     & .optionOutline { display: grid; gap: 8px; width: 100%; max-width: none; margin: 22px 0 0; border: 0; padding: 0; }
     & .ITSMCOptionTable {
