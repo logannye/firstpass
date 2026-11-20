@@ -308,10 +308,12 @@
   //    block sometimes has no swap that would help. With no steering the
   //    running totals strayed by up to 13 questions.
   //
-  //    If history predicts a conflict between freshness and a task range in
-  //    the next block of this size, exchange pairs of equally fresh choices
-  //    across two systems to preserve today's task counts. If that cannot help,
-  //    prefer a different count within today's range over a forced repeat.
+  //    Before using scarce unseen task choices, test whether the entire
+  //    remaining first pass can still meet the attainable task ranges at
+  //    this block size. Keep a feasible draw. Otherwise allocate the current
+  //    flexible system/task seats from a feasible whole-pass circulation.
+  //    If the whole-pass problem is infeasible or the bank has a different
+  //    task topology, the general near-term reserve still steers the draw.
   //
   // 4. ARRANGE, as before.
   //
@@ -400,7 +402,7 @@
   }
 
   // Steps 3a-3d above, as one search. `chosen` is changed in place.
-  function improveBlock(chosen, pools, ctx, rng) {
+  function improveBlock(chosen, pools, ctx, rng, keepAllocation) {
     var drawn = {}, tasks = {}, touched = {}, stale = 0;
     chosen.forEach(function (q) {
       drawn[q.id] = true;
@@ -459,6 +461,7 @@
         for (var j = 0; j < pool.length; j++) {
           var cand = pool[j];
           if (drawn[cand.id]) continue;
+          if (keepAllocation && (out.competency !== cand.competency || Boolean(ctx.cost(out)) !== Boolean(ctx.cost(cand)))) continue;
           var s = taskAndFreshnessAfter(out, cand);
           var priority = compareTaskAndFreshness(s, score);
           if (priority > 0) continue;
@@ -496,6 +499,225 @@
       score = bestScore;
     }
     return chosen;
+  }
+
+  // Lower bounds represent task ranges and unseen inventory that must all be
+  // consumed. A feasible integral circulation gives whole question counts.
+  function studyCirculation() {
+    var edges = [], balance = [], valid = true;
+    function node() {
+      edges.push([]); balance.push(0);
+      return edges.length - 1;
+    }
+    function edge(from, to, low, high) {
+      if (low > high) valid = false;
+      var forward = { to: to, left: high - low }, reverse = { to: from, left: 0 };
+      forward.back = reverse; reverse.back = forward;
+      edges[from].push(forward); edges[to].push(reverse);
+      balance[from] -= low; balance[to] += low;
+      return function () { return low + reverse.left; };
+    }
+    function feasible() {
+      if (!valid) return false;
+      var source = node(), sink = node(), required = 0;
+      for (var i = 0; i < source; i++) {
+        var demand = balance[i];
+        if (demand > 0) { required += demand; edge(source, i, 0, demand); }
+        if (demand < 0) edge(i, sink, 0, -demand);
+      }
+      while (required > 0) {
+        var level = new Array(edges.length).fill(-1), queue = [source];
+        level[source] = 0;
+        for (var j = 0; j < queue.length; j++) {
+          var vertex = queue[j];
+          edges[vertex].forEach(function (arc) {
+            if (arc.left > 0 && level[arc.to] < 0) {
+              level[arc.to] = level[vertex] + 1; queue.push(arc.to);
+            }
+          });
+        }
+        if (level[sink] < 0) return false;
+        var next = new Array(edges.length).fill(0);
+        function send(v, room) {
+          if (v === sink) return room;
+          for (; next[v] < edges[v].length; next[v]++) {
+            var arc = edges[v][next[v]];
+            if (arc.left <= 0 || level[arc.to] !== level[v] + 1) continue;
+            var amount = send(arc.to, Math.min(room, arc.left));
+            if (amount) { arc.left -= amount; arc.back.left += amount; return amount; }
+          }
+          return 0;
+        }
+        var sent;
+        while (required && (sent = send(source, required)) > 0) required -= sent;
+      }
+      return true;
+    }
+    return { node: node, edge: edge, feasible: feasible };
+  }
+
+  // In the Step 1 blueprint, fixed-task systems supply their task at every
+  // seat. All other systems split between the same two physician tasks. Thus
+  // allocating one member of the pair also allocates the other. The network
+  // uses the actual system-seat sequence through each system's last unseen
+  // item. No unseen question is counted twice or shared between two blocks.
+  function reserveStudyPass(chosen, pools, servedBefore, firstSeats, seatsAfter, ctx, rng) {
+    var systems = Object.keys(firstSeats), pair, inventory = [], available = 0;
+    for (var i = 0; i < systems.length; i++) {
+      var system = systems[i], pool = pools[system] || [];
+      var counts = countBy(pool, "competency"), names = Object.keys(counts).sort();
+      if (names.length > 2) return false;
+      if (names.length === 2) {
+        if (pair && (pair[0] !== names[0] || pair[1] !== names[1])) return false;
+        pair = names;
+      }
+      var fresh = pool.filter(function (q) { return !ctx.cost(q); });
+      available += fresh.length;
+      inventory.push({ system: system, names: names, counts: counts, size: pool.length,
+        unseen: fresh.length, freshCounts: countBy(fresh, "competency") });
+    }
+    if (!pair || !available) return true;
+
+    var n = chosen.length, full = inventory.reduce(function (sum, cell) { return sum + cell.size; }, 0);
+    var remaining = inventory.map(function (cell) { return cell.unseen; });
+    var profiles = [], grouped = new Map(), served = Object.assign({}, servedBefore), seats = firstSeats;
+    // A zero-weight or effectively unserved system in an arbitrary custom spec
+    // may never finish. Bound the forecast and retain the general planner for
+    // such histories.
+    var horizon = 2 * Math.ceil(full / n) + systems.length;
+    for (var b = 0; available > 0 && b < horizon; b++) {
+      var fixed = {}, mixedSeats = 0, bankLow = 0, bankHigh = 0, freshSeats = [], repeatSeats = [];
+      for (var s = 0; s < inventory.length; s++) {
+        var cell = inventory[s], quota = seats[cell.system], unseenSeats = Math.min(remaining[s], quota);
+        remaining[s] -= unseenSeats; available -= unseenSeats;
+        served[cell.system] = (served[cell.system] || 0) + quota;
+        freshSeats[s] = unseenSeats; repeatSeats[s] = quota - unseenSeats;
+        if (cell.names.length === 2) {
+          mixedSeats += quota;
+          bankLow += Math.max(0, quota - cell.counts[pair[1]]);
+          bankHigh += Math.min(quota, cell.counts[pair[0]]);
+        }
+        else if (quota) {
+          if (!cell.names.length) return false;
+          var name = cell.names[0]; fixed[name] = (fixed[name] || 0) + quota;
+        }
+      }
+      var low = bankLow, high = bankHigh;
+      for (var t = 0; t < ctx.taskKeys.length; t++) {
+        var task = ctx.taskKeys[t], range = ctx.taskBounds[task], fixedCount = fixed[task] || 0;
+        if (!range) continue;
+        if (task === pair[0]) {
+          low = Math.max(low, range.lo - fixedCount);
+          high = Math.min(high, range.hi - fixedCount);
+        } else if (task === pair[1]) {
+          low = Math.max(low, mixedSeats + fixedCount - range.hi);
+          high = Math.min(high, mixedSeats + fixedCount - range.lo);
+        }
+      }
+      // A fixed-task system can itself make its task's window unattainable.
+      // Question selection cannot change that count. For the flexible pair,
+      // keep every integer count attaining the best possible task coverage.
+      if (low > high) {
+        var bestMiss = Infinity;
+        for (var a = bankLow; a <= bankHigh; a++) {
+          var miss = ctx.taskOut(pair[0], (fixed[pair[0]] || 0) + a) +
+                     ctx.taskOut(pair[1], (fixed[pair[1]] || 0) + mixedSeats - a);
+          if (miss < bestMiss) { bestMiss = miss; low = a; }
+          if (miss === bestMiss) high = a;
+        }
+      }
+      // Future blocks with identical seat capacities and task bounds are
+      // interchangeable. Integral bipartite flows with these bounds split
+      // into identical one-block networks by integer decomposition.
+      var signature = [low, high, freshSeats, repeatSeats].join("|");
+      var profile = b ? grouped.get(signature) : null;
+      if (profile) profile.copies++;
+      else {
+        profile = { low: low, high: high, fresh: freshSeats, repeat: repeatSeats, copies: 1 };
+        profiles.push(profile);
+        if (b) grouped.set(signature, profile);
+      }
+      if (available) seats = seatsAfter(served);
+    }
+    if (available) return false;
+
+    var current = inventory.map(function (cell) {
+      var selected = chosen.filter(function (q) { return q.system === cell.system; });
+      var a = selected.filter(function (q) { return q.competency === pair[0]; });
+      return { totalFresh: selected.filter(function (q) { return !ctx.cost(q); }).length,
+        fresh: a.filter(function (q) { return !ctx.cost(q); }).length,
+        repeat: a.filter(function (q) { return ctx.cost(q); }).length };
+    });
+    function allocation(slack) {
+      var flow = studyCirculation(), source = flow.node(), sink = flow.node(), today = [];
+      flow.edge(sink, source, 0, n * horizon);
+      var supply = inventory.map(function (cell) {
+        if (cell.names.length !== 2) return -1;
+        var node = flow.node(), quantity = cell.freshCounts[pair[0]] || 0;
+        flow.edge(source, node, quantity, quantity);
+        return node;
+      });
+      profiles.forEach(function (profile, b) {
+        var block = flow.node(), copies = profile.copies;
+        flow.edge(block, sink, copies * profile.low, copies * profile.high);
+        inventory.forEach(function (cell, s) {
+          if (supply[s] < 0) return;
+          var fresh = profile.fresh[s], repeat = profile.repeat[s], seats = fresh + repeat;
+          var lower = Math.max(0, seats - cell.counts[pair[1]]), upper = Math.min(seats, cell.counts[pair[0]]);
+          var fLo = 0, fHi = fresh, rLo = 0, rHi = repeat;
+          if (b === 0) {
+            fLo = Math.max(fLo, current[s].fresh - slack); fHi = Math.min(fHi, current[s].fresh + slack);
+            rLo = Math.max(rLo, current[s].repeat - slack); rHi = Math.min(rHi, current[s].repeat + slack);
+          }
+          var dest = block;
+          if (fresh && repeat) {
+            dest = flow.node();
+            flow.edge(dest, block, copies * lower, copies * upper);
+          } else if (fresh) { fLo = Math.max(fLo, lower); fHi = Math.min(fHi, upper); }
+          else { rLo = Math.max(rLo, lower); rHi = Math.min(rHi, upper); }
+          var usedFresh = flow.edge(supply[s], dest, copies * fLo, copies * fHi);
+          var usedRepeat = flow.edge(source, dest, copies * rLo, copies * rHi);
+          if (!b) today[s] = { fresh: usedFresh, repeat: usedRepeat };
+        });
+      });
+      return flow.feasible() ? today : null;
+    }
+    var solution = allocation(0);
+    if (solution && current.every(function (row, s) { return row.totalFresh === profiles[0].fresh[s]; })) return true;
+    // Only a draw that breaks future feasibility is changed. First seek the
+    // smallest uniform relaxation of its system/task counts.
+    if (!solution) {
+      solution = allocation(1);
+      if (!solution) {
+        solution = allocation(n);
+        if (!solution) return false;
+        var lowerSlack = 1, upperSlack = n;
+        while (upperSlack - lowerSlack > 1) {
+          var middle = Math.floor((lowerSlack + upperSlack) / 2);
+          var trial = allocation(middle);
+          if (trial) { solution = trial; upperSlack = middle; }
+          else lowerSlack = middle;
+        }
+      }
+    }
+    var selected = new Set(chosen), replacement = [];
+    inventory.forEach(function (cell, s) {
+      if (!solution[s]) {
+        chosen.forEach(function (q) { if (q.system === cell.system) replacement.push(q); });
+        return;
+      }
+      var needed = [[solution[s].fresh(), profiles[0].fresh[s] - solution[s].fresh()],
+                    [solution[s].repeat(), profiles[0].repeat[s] - solution[s].repeat()]];
+      var candidates = shuffle(pools[cell.system].slice(), rng);
+      candidates.sort(function (a, b) { return ctx.cost(a) - ctx.cost(b) || Number(selected.has(b)) - Number(selected.has(a)); });
+      candidates.forEach(function (q) {
+        var row = needed[ctx.cost(q) ? 1 : 0], col = q.competency === pair[0] ? 0 : 1;
+        if (row[col] > 0) { replacement.push(q); row[col]--; }
+      });
+    });
+    chosen.splice.apply(chosen, [0, chosen.length].concat(replacement));
+    improveBlock(chosen, pools, ctx, rng, true);
+    return true;
   }
 
   // Protect the next block of the same size when its task ranges would
@@ -822,12 +1044,14 @@
       }
     };
     improveBlock(chosen, pools, ctx, rng);
-    if (servedTotal && bank.length - Object.keys(lastGiven).length > n) {
-      var servedAfter = {};
-      Object.keys(seats).forEach(function (k) { servedAfter[k] = (servedSystems[k] || 0) + seats[k]; });
-      reserveNextBlock(chosen, pools, servedAfter, function (served) {
-        return dealStudySeats(spec.systems, n, served, capacity);
-      }, ctx, rng);
+    var unseenCount = bank.length - Object.keys(lastGiven).length;
+    if (unseenCount > 0) {
+      function seatsAfter(served) { return dealStudySeats(spec.systems, n, served, capacity); }
+      if (!reserveStudyPass(chosen, pools, servedSystems, seats, seatsAfter, ctx, rng) && servedTotal && unseenCount > n) {
+        var servedAfter = {};
+        Object.keys(seats).forEach(function (k) { servedAfter[k] = (servedSystems[k] || 0) + seats[k]; });
+        reserveNextBlock(chosen, pools, servedAfter, seatsAfter, ctx, rng);
+      }
     }
 
     return arrange(chosen, rng);
