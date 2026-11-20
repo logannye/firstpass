@@ -11767,6 +11767,28 @@ function recovery6057() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 333"><rect width="585" height="333" fill="white"/><g fill="#191919" font-family="Arial, sans-serif" font-size="15"><path d="M100 41V255H456" stroke="#191919" stroke-width="1.7" fill="none"/>' + xticks + yticks + '<path d="M188 40V255" stroke="#888" stroke-dasharray="3 4"/><text x="188" y="28" text-anchor="middle">Reoxygenation</text><polyline points="' + series(vehicle) + '" stroke="black" stroke-width="2.5" fill="none"/><polyline points="' + series(inhibitor) + '" stroke="black" stroke-width="2.5" stroke-dasharray="7 4" fill="none"/><text x="464" y="' + (y(90) + 5) + '">With inhibitor</text><text x="464" y="' + (y(10) + 5) + '">Vehicle</text><text x="276" y="312" text-anchor="middle">Time relative to reoxygenation (min)</text><text transform="translate(26 147) rotate(-90)" text-anchor="middle">Potential (% of baseline)</text></g></svg>';
 }
 
+function portalPlate6126() {
+  const labels = [['A', 75], ['B', 161], ['C', 204], ['D', 247], ['E', 297]].map(([x, y]) => '<path d="M55 ' + y + 'H106" stroke="#555" stroke-dasharray="3 4"/><text x="34" y="' + (y + 5) + '" text-anchor="middle">' + x + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 355"><rect width="560" height="355" fill="white"/><g font-family="Arial,sans-serif" font-size="17" fill="#222"><path d="M95 44Q160 0 283 28Q356 32 421 84L379 139Q333 166 295 163L252 162Q162 157 104 122Z" fill="#f0f0f0" stroke="#555" stroke-width="2"/><path d="M252 163Q257 216 232 270L261 280Q289 214 283 163Z" fill="#ccc" stroke="#555" stroke-width="2"/><path d="M102 292Q179 263 247 273Q308 282 374 260L384 289Q304 316 247 304Q166 291 116 323Z" fill="#f2f2f2" stroke="#555" stroke-width="2"/><g fill="none" stroke="#222" stroke-width="3"><path d="M145 56l27 19 20 9 21 22 26 24 16 22 1 8M187 44l-15 31M216 48l-24 36M241 61l-28 45M294 45l-13 27-14 31-7 28 0 28M338 57l-30 17-28-2M349 95l-33 8-22 14-17 20-9 23M375 107l-23 18-30 4-25 11-22 21"/></g>' + labels + '<g stroke="#555" stroke-dasharray="3 4" fill="none"><path d="M106 75h223M106 161h191M106 204h182M106 247h160M106 297h185"/></g><text x="436" y="85">Liver</text><text x="321" y="211">Fibrous remnant</text><text x="399" y="282">Duodenum</text><text x="278" y="342" text-anchor="middle">Schematic longitudinal section</text></g></svg>\n';
+}
+
+function valsalva6140() {
+  const baseline = [80, 80, 80, 92, 83, 77, 73, 74, 76, 79, 80, 72, 83, 86, 84, 82, 80];
+  const amps = [36, 36, 36, 37, 29, 23, 19, 17, 16, 17, 17, 25, 44, 47, 42, 39, 36];
+  const reserve = [80, 80, 80, 92, 91, 90, 89, 90, 90, 91, 91, 76, 80, 81, 80, 80, 80];
+  const keep = [36, 36, 36, 38, 37, 36, 36, 37, 36, 35, 35, 32, 35, 36, 36, 36, 36];
+  const wave = [[0, 0], [.08, .82], [.16, 1], [.25, .84], [.38, .53], [.43, .58], [.54, .4], [.70, .20], [.88, .06]];
+  function panel(name, y0, diastolic, amplitude) {
+    const y = p => y0 - (p - 60) * .94,
+      x = t => 85 + t * 22.5;
+    const points = diastolic.flatMap((d, j) => wave.map(([pd, f]) => x(j + pd).toFixed(1) + ',' + y(d + amplitude[j] * f).toFixed(1))).join(' ');
+    const ticks = [60, 90, 120].map(n => '<text x="67" y="' + (y(n) + 5) + '" text-anchor="end">' + n + '</text>').join('');
+    const gates = [3, 11].map(t => '<path d="M' + x(t) + ' ' + (y0 - 77) + 'v78" stroke="#666" stroke-dasharray="4 3"/>').join('');
+    return '<text x="20" y="' + (y0 - 36) + '">' + name + '</text><path d="M78 ' + (y0 - 77) + 'V' + y0 + 'H473" fill="none" stroke="#444"/>' + ticks + gates + '<polyline points="' + points + '" stroke="#191919" stroke-width="1.8" fill="none"/>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 310"><rect width="550" height="310" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#222"><text x="280" y="25" text-anchor="middle">Arterial pressure (mm Hg)</text>' + panel('A', 136, baseline, amps) + panel('B', 242, reserve, keep) + '<text x="153" y="267" text-anchor="middle">Strain begins</text><text x="332" y="267" text-anchor="middle">Strain ends</text><text x="281" y="292" text-anchor="middle">Time</text></g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12249,6 +12271,8 @@ export const FIGURES = {
   'q6015-positions.svg': positions6015,
   'q6048-exercise.svg': () => exerciseOxygen6048().replace(/\n$/, '') + '\n',
   'q6057-recovery.svg': () => recovery6057().replace(/\n$/, '') + '\n',
+  'q6126-drainage.svg': () => portalPlate6126().replace(/\n$/, '') + '\n',
+  'q6140-strain.svg': () => valsalva6140().replace(/\n$/, '') + '\n',
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

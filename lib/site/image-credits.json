@@ -1,7 +1,7 @@
 {
-  "total": 319,
+  "total": 323,
   "cdc": {
-    "count": 105,
+    "count": 107,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -18,6 +18,7 @@
       "Dr. George R. Healy",
       "Dr. H.G. Scott",
       "Dr. Hardin",
+      "Dr. Hudson",
       "Dr. Irving G. Kagan",
       "Dr. James H. Nakano",
       "Dr. James Parker",
@@ -106,7 +107,7 @@
     ]
   },
   "cc0": {
-    "count": 150,
+    "count": 152,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -116,6 +117,7 @@
       "Daniel J. Drew",
       "Elipongo",
       "Fulvio314",
+      "I enjoy sandwiches",
       "Jmarchn",
       "Ktkvtsh",
       "Lord of Konrad",
