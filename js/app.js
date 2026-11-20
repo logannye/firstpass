@@ -30,6 +30,7 @@
       var itemFeedback = st.mode === "study" && st.feedbackMode === "item";
       S1.item.render(els.item, q, {
         itemFeedback: itemFeedback,
+        accountReasoning: !!(st.reasoningRevisions && st.reasoningRevisions[q.id]),
         checkedFeedback: itemFeedback && st.checkedAnswers[q.id],
         checking: itemFeedback && S1.state.answerLocked(q.id),
         preserveMedia: preserveMedia,
@@ -59,6 +60,20 @@
     S1.rail.render(els.rail, S1.state.railItems(), st.currentIndex);
     if (S1.overviews && S1.overviews.refresh) S1.overviews.refresh();
     S1.state.save();
+  }
+
+  function saveReasoning(id, field) {
+    var st = S1.state.get();
+    if (!st.reasoningRevisions || !st.reasoningRevisions[id]) return;
+    S1.state.editReasoning(id, field);
+    S1.api.syncReasoning(st.blockId, id);
+  }
+
+  function retryReasoning() {
+    var st = S1.state.get();
+    if (st && st.mode === "study" && st.blockId && st.reasoningEdits) {
+      Object.keys(st.reasoningEdits).forEach(function (id) { S1.api.syncReasoning(st.blockId, id); });
+    }
   }
 
   function focusFeedback() {
@@ -683,6 +698,7 @@
       if (!block || !block.blockId || !Array.isArray(block.items)) throw new Error("study block was not returned");
       presetFocus = null;
       S1.state.beginBlock(block.items, block.seconds, block.blockId);
+      if (S1.state.installReasoning) { S1.state.installReasoning(block); retryReasoning(); }
       if (block.feedbackMode === "item" || S1.state.get().feedbackMode === "item") S1.state.installStudyFeedback(block);
       // beginBlock() carries theme/zoom/strikeout across, but the menu's own
       // rendered state (which row is ticked) is rebuilt from state, so it has
@@ -712,6 +728,7 @@
       }
       if (!block || !block.blockId) return false;
       S1.state.beginBlock(block.items, block.seconds, block.blockId);
+      if (S1.state.installReasoning) { S1.state.installReasoning(block); retryReasoning(); }
       if (block.feedbackMode === "item" || S1.state.get().feedbackMode === "item") S1.state.installStudyFeedback(block);
       return { kind: "study" };
     }
@@ -971,6 +988,7 @@
     document.addEventListener("s1:annotations", function (e) {
       if (!e.detail) return;
       S1.state.setAnnotations(e.detail.id, e.detail.highlights);
+      saveReasoning(e.detail.id, "highlights");
       S1.state.save();
     });
     document.addEventListener("s1:strike", function (e) {
@@ -1105,10 +1123,12 @@
     });
 
     // Flush before the tab goes away, so a block left mid-answer is not lost.
+    root.addEventListener("online", retryReasoning);
     document.addEventListener("visibilitychange", function () {
       if (document.visibilityState === "visible") { updateCheckedAnswers(); return; }
       if (document.visibilityState !== "hidden") return;
       S1.api.flush();
+      retryReasoning();
       // After the answers, and on a path of its own: flush() neither sends
       // this nor waits for it.
       if (S1.activity) S1.activity.hidden();
@@ -1183,7 +1203,7 @@
   }
 
   var api = {
-    start: start, refresh: refresh, syncRail: syncRail, go: go,
+    start: start, refresh: refresh, syncRail: syncRail, saveReasoning: saveReasoning, go: go,
     begin: begin, beginExamSession: beginExamSession,
     enterLauncher: enterLauncher, enterExam: enterExam,
     routeExamSession: routeExamSession, transitionSession: transitionSession,

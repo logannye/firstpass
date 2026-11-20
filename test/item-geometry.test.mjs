@@ -590,3 +590,45 @@ for (const strikeoutVisible of [true, false]) {
     }
   });
 }
+
+test('Study highlights retain exact quotes and their original cells, survive rerender, and disappear on removal', async () => {
+  const evidence = await page.evaluate(() => {
+    const body = document.getElementById('itemBody');
+    const item = { id: 'reasoning', stem: 'fallback', stemBlocks: [
+      { type: 'paragraph', content: ['same ', { text: 'word', bold: true }] },
+      { type: 'paragraph', text: 'same word' },
+      { type: 'table', headers: ['Condition', 'Value'], rows: [['Baseline', 'same word']] },
+    ], optionHeaders: ['Change', 'Result'], options: [{ label: 'A', cells: ['No change', 'same word'] }] };
+    const render = highlights => S1.item.render(body, item, { accountReasoning: true, highlights });
+    const leaf = root => body.querySelector('[data-reasoning-root="' + root + '"]');
+    const select = (from, start, to, end) => {
+      const range = document.createRange(), selection = window.getSelection();
+      range.setStart(from, start); range.setEnd(to, end);
+      selection.removeAllRanges(); selection.addRange(range);
+      to.parentElement.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }));
+    };
+    render([]);
+    const first = leaf('stem:0'), second = leaf('stem:1');
+    select(first.firstChild, 2, second.firstChild, 4);
+    const cell = leaf('stem:2:cell:0:1'), answer = leaf('option:A:cell:1');
+    select(cell.firstChild, 5, cell.firstChild, 9);
+    select(answer.firstChild, 5, answer.firstChild, 9);
+    const records = S1.annotate.serialize(body);
+    render(records);
+    const after = S1.annotate.serialize(body);
+    leaf('stem:0').querySelector('.itdhilite').dispatchEvent(new MouseEvent('mouseup', { bubbles:true }));
+    const remaining = S1.annotate.serialize(body);
+    item.stemBlocks[2].rows[0][1] = 'same unit';
+    render(records);
+    return { records, after, remaining, staleCellMarked: !!leaf('stem:2:cell:0:1').querySelector('.itdhilite') };
+  });
+  assert.deepEqual(evidence.records, [
+    { root: 'stem:0', start: 2, end: 9, quote: 'me word' },
+    { root: 'stem:1', start: 0, end: 4, quote: 'same' },
+    { root: 'stem:2:cell:0:1', start: 5, end: 9, quote: 'word' },
+    { root: 'option:A:cell:1', start: 5, end: 9, quote: 'word' },
+  ]);
+  assert.deepEqual(evidence.after, evidence.records);
+  assert.deepEqual(evidence.remaining, evidence.records.slice(1));
+  assert.equal(evidence.staleCellMarked, false);
+});

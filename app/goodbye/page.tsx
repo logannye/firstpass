@@ -17,8 +17,9 @@ export default function Goodbye() {
           Your account has been deleted.
         </h1>
         <p className="mt-5 text-lg leading-relaxed text-muted">
-          Your sign-in and your practice record are gone from our database. Notes, highlights and
-          settings are kept by your browser, not by us; clearing this site&rsquo;s data removes them.
+          Your sign-in and your practice record, including saved Study Mode notes and highlights,
+          have been deleted from our database. Clear this site&rsquo;s data to remove any local
+          copies and settings from your browser.
         </p>
         <p className="mt-8">
           <Link href="/" className={buttonPrimary}>Back to firstpass</Link>

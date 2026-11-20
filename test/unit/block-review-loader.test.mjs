@@ -12,7 +12,8 @@ import { loadBank } from '../../tools/right-answers.mjs';
 import assert from 'node:assert/strict';
 import { loadTypeScript } from '../load-typescript.mjs';
 import { readAll, inPieces, REPORTS_START } from '../../lib/exam/report-core.ts';
-import { questionHash, approvedExplanation, approvedParts, textOf } from '../../lib/exam/explanations.ts';
+import { questionHash, publicQuestionHash, approvedExplanation, approvedParts, textOf } from '../../lib/exam/explanations.ts';
+import * as studyReasoning from '../../lib/exam/study-reasoning.ts';
 import * as core from '../../lib/exam/block-review-core.ts';
 import { ACTIVITY_START } from '../../lib/exam/activity-core.ts';
 
@@ -81,7 +82,8 @@ function fixture() {
   const { loadBlockReview } = loadTypeScript(new URL('../../lib/exam/block-review.ts', import.meta.url), {
     './report': { pageOf: async (query) => { const r = await query; if (r.error) throw r.error; return { rows: r.data ?? [], total: r.count }; } },
     './report-core': { readAll, inPieces, REPORTS_START },
-    './explanations': { approvedExplanation, approvedParts },
+    './study-reasoning': studyReasoning,
+    './explanations': { approvedExplanation, approvedParts, publicQuestionHash },
     './block-review-core': core,
     './review-findings': { reviewDistinction },
   });
@@ -253,4 +255,26 @@ test('a finding for a checked answer stays with the version that student saw', a
   f.tables.responses[0].study_check.question = { ...original, stem: 'An earlier, unannotated revision.' };
   f.tables.items[0] = original;
   assert.equal((await f.load()).questions[0].distinction, undefined);
+});
+
+test('the completed owner sees original notes and highlights bound to the displayed item', async () => {
+  const f = fixture(), item = f.tables.items[0];
+  const mark = { root: 'stem:0', start: 0, end: 4, quote: 'Stem' };
+  const stored = { note: 'Check this mechanism.', highlights: [mark], revision: publicQuestionHash(item) };
+  f.tables.responses[0].study_reasoning = stored;
+  f.tables.responses.find(row => row.block_id === OTHERS).study_reasoning = { note: 'Private to another student' };
+
+  let review = await f.load();
+  assert.deepEqual(review.questions[0].reasoning, { note: stored.note, highlights: [mark] });
+  assert.equal(review.questions[0].plainStem, true);
+  assert.equal(review.questions[1].reasoning, undefined);
+  assert.doesNotMatch(JSON.stringify(review), /Private to another student/);
+
+  item.stem = 'Stem of a changed question';
+  review = await f.load();
+  assert.deepEqual(review.questions[0].reasoning, { note: stored.note, highlights: [] });
+  // An explicitly checked question reuses the originally displayed snapshot.
+  f.tables.responses[0].study_check = { question: { id: item.id, options: item.options, stem: 'Stem of q1' },
+    feedback: { answer: item.answer }, text: 'Stored explanation', parts: null };
+  assert.deepEqual((await f.load()).questions[0].reasoning, { note: stored.note, highlights: [mark] });
 });

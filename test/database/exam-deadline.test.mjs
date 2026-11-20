@@ -296,3 +296,45 @@ test('planning verdicts track editorial revisions, tags, validator versions and 
   assert.deepEqual(JSON.parse(result[6]).groups[0].ids, ['q2']);
   assert.equal(result[7], 'f');
 });
+
+test('Study notes and highlights belong to their block and survive grading and retries', { skip }, () => {
+  const study = '00000000-0000-4000-8000-000000000004';
+  const revision = 'a'.repeat(64);
+  const highlights = [{ root: 'stem:0', start: 0, end: 4, quote: 'Stem' }];
+  const patch = (itemId, fields) => ({ itemId, revision, ...fields });
+  const save = (target, who, patches, final = null) =>
+    `select save_study_reasoning_atomic('${target}', '${who}', '${JSON.stringify(patches)}'::jsonb,
+      ${final ? `'${JSON.stringify(final)}'::jsonb` : 'null'});`;
+  const grade = [{ item_id: 'q1', chosen: 'B', marked: true }, { item_id: 'q2', chosen: 'B', marked: false }];
+  const read = `select study_reasoning from responses where block_id='${study}' and item_id='q1';`;
+  const lines = sql(`begin; ${fixture}
+    ${save(block, owner, [patch('q1', { note: 'exam is local' })])}
+    update blocks set status='ended' where id='${block}';
+    update exam_sessions set status='completed' where id='${session}';
+    insert into blocks(id,user_id,size,seconds,item_ids,mode)
+      values ('${study}','${owner}',10,900,'{q1,q2}','study');
+    ${save(study, session, [patch('q1', { note: 'other owner' })])}
+    ${save(study, owner, [patch('q1', { note: 'partial' }), patch('unserved', { note: 'bad item' })])}
+    select count(*) from responses where block_id='${study}';
+    ${save(study, owner, [patch('q1', { note: 'first draft' })])}
+    ${save(study, owner, [patch('q1', { highlights })])}
+    ${read}
+    ${save(study, owner, [patch('q1', { note: 'final thought' }), patch('q2', { highlights: [] })], grade)}
+    ${save(study, owner, [patch('q1', { note: '' })], grade)}
+    ${read}
+    select chosen || ':' || marked::text from responses where block_id='${study}' and item_id='q1';
+    select has_function_privilege('authenticated','save_study_reasoning_atomic(uuid,uuid,jsonb,jsonb,timestamptz)','EXECUTE'),
+           has_function_privilege('anon','save_study_reasoning_atomic(uuid,uuid,jsonb,jsonb,timestamptz)','EXECUTE');
+    grant select on blocks, responses to authenticated;
+    set local role authenticated;
+    select count(*) from responses where block_id='${study}';
+    reset role;
+    delete from auth.users where id='${owner}';
+    select count(*) from responses where block_id='${study}';
+    rollback;`).split('\n');
+  assert.deepEqual(lines.slice(0, 6), ['missing', 'missing', 'invalid_item', '0', 'saved', 'saved']);
+  assert.deepEqual(JSON.parse(lines[6]), { note: 'first draft', revision, highlights });
+  assert.deepEqual(lines.slice(7, 9), ['saved', 'ended']);
+  assert.deepEqual(JSON.parse(lines[9]), { note: 'final thought', revision, highlights });
+  assert.deepEqual(lines.slice(10), ['B:true', 'f|f', '0', '0']);
+});

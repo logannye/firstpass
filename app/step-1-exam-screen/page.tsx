@@ -135,7 +135,8 @@ const sections: GuideSection[] = [
       <>
         <Where>In the question</Where>
         <p>
-          Drag across any text in the question to highlight it in yellow. Click a highlight to remove it.
+          Drag across text in the question to highlight it in yellow. Click a highlight to remove it.
+          In Study Mode, your highlighted passages also appear when you review the completed block.
         </p>
       </>
     ),
@@ -149,7 +150,7 @@ const sections: GuideSection[] = [
         <p>
           Notes opens a small pad for the question you are on. Type your note and choose Save and Close. A
           pencil then appears beside that question in the list. Open Notes again to change the note or to
-          delete it.
+          delete it. In Study Mode, your saved note appears beside your answer rationale in block review.
         </p>
       </>
     ),

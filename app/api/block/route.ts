@@ -16,6 +16,7 @@ import {
 import { allowanceFor, limitRefusal } from '@/lib/exam/limits';
 import { accessFor, weeklyFor } from '@/lib/billing/membership';
 import { billingLive, billingOffersLive } from '@/lib/billing/runtime';
+import { reasoningRevisions, savedReasoning, type StudyReasoning } from '@/lib/exam/study-reasoning';
 import { startDecision } from '@/lib/billing/start-decision';
 
 const SIZES = [10, 20, 30, 40];
@@ -59,21 +60,28 @@ async function itemsFor(db: any, ids: string[]) {
 }
 
 async function resumeStudy(db: any, block: any) {
-  const items = await itemsFor(db, block.item_ids);
-  const base = { blockId: block.id, seconds: block.seconds, items };
-  if (block.feedback_mode !== 'item') return NextResponse.json(base);
-
-  const { data, error } = await db.from('responses').select('item_id, study_check')
-    .eq('block_id', block.id).not('study_check', 'is', null);
+  const [current, { data, error }] = await Promise.all([
+    itemsFor(db, block.item_ids),
+    db.from('responses').select('item_id, study_check, study_reasoning').eq('block_id', block.id),
+  ]);
   const headers = { 'Cache-Control': 'private, no-store' };
   if (error || !Array.isArray(data)) {
-    return NextResponse.json({ error: 'Could not restore checked answers. Try again.' }, { status: 503, headers });
+    return NextResponse.json({ error: 'Could not restore your study block. Try again.' }, { status: 503, headers });
   }
-  const checks = new Map<string, any>(data.map((row: any) => [row.item_id, row.study_check] as const));
+  const rows = new Map<string, any>(data.map((row: any) => [row.item_id, row]));
+  const items = current.map(item => rows.get(item.id)?.study_check?.question ?? item);
+  const revisions = reasoningRevisions(items);
+  const reasoningByItem: Record<string, StudyReasoning> = {};
+  for (const item of items) {
+    const reasoning = savedReasoning(rows.get(item.id)?.study_reasoning, revisions[item.id]);
+    if (reasoning) reasoningByItem[item.id] = reasoning;
+  }
+  const base = { blockId: block.id, seconds: block.seconds, items, reasoningRevisions: revisions, reasoningByItem };
+  if (block.feedback_mode !== 'item') return NextResponse.json(base, { headers });
   return NextResponse.json({
     ...base, feedbackMode: 'item',
-    items: items.map((item) => checks.get(item.id)?.question ?? item),
-    checkedAnswers: Object.fromEntries(data.map((row: any) => [row.item_id, row.study_check.feedback])),
+    checkedAnswers: Object.fromEntries(data.filter((row: any) => row.study_check)
+      .map((row: any) => [row.item_id, row.study_check.feedback])),
   }, { headers });
 }
 
@@ -391,10 +399,11 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: 'could not start block' }, { status: 500 });
   }
 
+  const items = chosen.map(publicItem);
   return NextResponse.json({
     blockId: inserted.id,
     ...(itemFeedback ? { feedbackMode: 'item', checkedAnswers: {} } : {}),
     seconds,
-    items: chosen.map(publicItem),
+    items, reasoningRevisions: reasoningRevisions(items), reasoningByItem: {},
   });
 }

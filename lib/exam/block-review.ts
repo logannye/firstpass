@@ -18,7 +18,8 @@
 // Design: docs/superpowers/specs/2026-11-15-student-analytics-design.md.
 import { pageOf } from './report';
 import { REPORTS_START, inPieces, readAll } from './report-core';
-import { approvedExplanation, approvedParts } from './explanations';
+import { approvedExplanation, approvedParts, publicQuestionHash } from './explanations';
+import { savedReasoning } from './study-reasoning';
 import { reviewDistinction } from './review-findings';
 import { buildBlockReview, type BlockReview, type ReviewItem } from './block-review-core';
 
@@ -51,7 +52,7 @@ export async function loadBlockReview(db: Db, userId: string, blockId: string): 
       .range(from, to)))),
     readAll<any>((from, to) => pageOf(db
       .from('responses')
-      .select('item_id, chosen, marked, study_check', { count: 'exact' })
+      .select('item_id, chosen, marked, study_check, study_reasoning', { count: 'exact' })
       .eq('block_id', block.id)
       .order('item_id')
       .range(from, to))),
@@ -78,6 +79,7 @@ export async function loadBlockReview(db: Db, userId: string, blockId: string): 
     };
   });
 
+  const displayed = new Map(items.map(item => [item.id, item]));
   return buildBlockReview({
     // A block the server closed without a stamp ended, as far as anyone can
     // say, when it began: the dashboard's list says the same (rule 5).
@@ -86,7 +88,11 @@ export async function loadBlockReview(db: Db, userId: string, blockId: string): 
       started_at: block.started_at, ended_at: block.ended_at ?? block.started_at,
     },
     items,
-    responses: responses.map((row) => ({ item_id: row.item_id, chosen: row.chosen ?? null, marked: !!row.marked })),
+    responses: responses.map(row => {
+      const item = displayed.get(row.item_id);
+      const reasoning = row.study_reasoning && item ? savedReasoning(row.study_reasoning, publicQuestionHash(item)) : undefined;
+      return { item_id: row.item_id, chosen: row.chosen ?? null, marked: !!row.marked, reasoning };
+    }),
     activity: activity.map((row) => ({
       item_id: row.item_id,
       seconds_open: Number(row.seconds_open),

@@ -92,13 +92,11 @@ test('"you can delete your account yourself from your dashboard" matches the cod
   assert.doesNotMatch(action, /formData\.get\('(id|user|user_id|email)'\)/, 'the form must not say which account to delete');
 });
 
-test('"what a note says, which words and which answers are not sent to us" matches the sync code', () => {
-  says(PRIVACY, /What a note says, which words you highlighted and which answers you struck out are not sent to us\. We record only the counts listed above\./,
-    'what stays in the browser');
-  // Clearing the browser removes the browser's copy and nothing else. "Removes
-  // them", straight after "we record only...", read as if it removed the record.
-  says(PRIVACY, /Clearing your browser&rsquo;s site data removes what is kept in your browser\. It does not change what is stored on our servers\./,
-    'what clearing the browser does and does not remove');
+test('Study notes and highlights are saved for review while Exam notes and struck choices stay local', () => {
+  says(PRIVACY, /in Study Mode, the notes you write and the passages you highlight for your own question review/, 'saved Study annotations');
+  says(PRIVACY, /The specific answers you strike out stay on your device/, 'strikeout contents are local');
+  says(PRIVACY, /In Exam Mode and the public sample, the contents of notes and highlights also stay on your device/, 'local-only modes');
+  says(PRIVACY, /Your account still holds your saved Study Mode notes and highlights with the corresponding block/, 'clearing a local copy leaves the saved record');
   // Two of the counts are of what is there (js/activity.js takes the size of
   // each list), not of how many times a tool was used. The page says which.
   assert.doesNotMatch(PRIVACY.replace(/\s+/g, ' '), /how many times you used each tool|only how often you used each tool/);
@@ -107,26 +105,15 @@ test('"what a note says, which words and which answers are not sent to us" match
     /<li> ?how you used the tools on each question: how many answers you had struck out, how many highlights you had made, whether you had written a note, and how often you opened the lab values and the calculator; ?<\/li>/,
     /<li>how each block ended, by its clock or by you, and how much of its clock was used\.<\/li>/,
   ]) says(PRIVACY, line, 'what is recorded about how a block is taken');
-  // js/api.js is the only place the exam calls fetch (its own header says so,
-  // and test/unit/api-seam.test.mjs holds that).
+  // The active response and final snapshot may carry a Study reasoning patch.
+  // Struck answer identities stay local in both modes.
   const api = read('js/api.js');
-  assert.doesNotMatch(api, /notes|annotations|strikeouts|highlight/i, 'js/api.js now mentions notes, highlights or strikeouts');
-  // Dynamic request fields include the student's selected feedback timing and study subject.
-  // Checking an answer sends only its question ID and the chosen letter.
-  const sent = [...api.matchAll(/body\.(\w+)\s*=/g)].map((m) => m[1]).sort();
-  assert.deepEqual(sent, ['chosen', 'expectedVersion', 'feedbackMode', 'focus', 'marked'], 'the fields the exam sends changed');
-  assert.match(read('js/modals.js'), /return \{ itemId: item\.id, chosen: chosen, marked: !!st\.marked\[item\.id\] \};/,
-    'what is sent when a block ends changed');
-  // And the server has nowhere to keep anything else about a question.
-  const table = (SQL.match(/create table if not exists responses \(([\s\S]*?)\n\);/) || [])[1] ?? '';
-  const columns = table.split('\n').map((l) => (l.match(/^\s+([a-z_]+)\s+(uuid|text|char|boolean|timestamptz)/) || [])[1]).filter(Boolean);
-  assert.deepEqual(columns, ['block_id', 'item_id', 'chosen', 'marked', 'updated_at'], 'the responses table changed');
+  assert.doesNotMatch(api, /body\.strikeouts|st\.strikeouts|state\.strikeouts/, 'struck choices must stay local');
+  assert.match(SQL, /alter table public\.responses add column study_reasoning jsonb/i);
+  assert.match(SQL, /where id = p_block_id and user_id = p_user_id and mode = 'study'/i);
 
-  // The recorder (js/activity.js) is the one file that looks at what a
-  // student wrote or marked up, and it takes three things from it: how many
-  // answers are struck out, how many highlights there are, and whether there
-  // is a note. Every mention of the three stores in that file, its comments
-  // included, is one of those three expressions.
+  // Aggregate activity continues to use counts and a presence flag, separate
+  // from the private annotations shown in the student's own completed block.
   const recorder = read('js/activity.js');
   const mentions = recorder.match(/\b(notes|annotations|strikeouts)\b/g) ?? [];
   const counted = recorder.match(/size\(st\.strikeouts\[id\]\)|size\(st\.annotations\[id\]\)|!!st\.notes\[id\]/g) ?? [];
@@ -282,7 +269,8 @@ test('the two pages take their shared facts from one place', () => {
     assert.match(src, /<ContactEmail \/>/, `${name} gives no contact address`);
     assert.doesNotMatch(src, /mailto:|@[a-z0-9-]+\.[a-z]{2,}/i, `${name} hard-codes an address`);
   }
-  assert.match(read('components/site/Legal.tsx'), /Effective \{LEGAL\.effective\}/);
+  assert.match(read('components/site/Legal.tsx'), /effective = LEGAL\.effective/);
+  assert.match(PRIVACY, /effective=\{LEGAL\.privacyEffective\}/);
 });
 
 test('the terms keep the statements the product depends on', () => {

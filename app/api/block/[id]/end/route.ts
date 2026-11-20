@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { serviceClient } from '@/lib/exam/db';
+import { reasoningPatch, type StudyReasoningPatch } from '@/lib/exam/study-reasoning';
 import { approvedPoint } from '@/lib/exam/explanations';
 import { REPORTS_START } from '@/lib/exam/report-core';
 import {
@@ -185,14 +186,24 @@ export async function POST(
   // Block was confirmed. Repeated /end remains idempotent but cannot rewrite
   // an already-ended block.
   if (block.status === 'active') {
-    const { error: finalizeError } = await db.rpc('finalize_block_snapshot_atomic', {
-      p_block_id: block.id,
-      p_user_id: auth.user.id,
-      p_responses: responseRows(final),
-      p_expected_session_version: null,
-      p_ended_at: new Date().toISOString(),
-    });
-    if (finalizeError) {
+    const patches: ({ itemId: string } & StudyReasoningPatch)[] = [];
+    const seen = new Set<string>();
+    for (const row of Array.isArray(body?.responses) ? body.responses : []) {
+      if (!row || !Object.hasOwn(row, 'reasoning')) continue;
+      const patch = reasoningPatch(row.reasoning);
+      if (!patch || !block.item_ids.includes(row.itemId) || seen.has(row.itemId)) {
+        return NextResponse.json({ error: 'invalid study reasoning' }, { status: 400 });
+      }
+      seen.add(row.itemId);
+      patches.push({ itemId: row.itemId, ...patch });
+    }
+    const identity = { p_block_id: block.id, p_user_id: auth.user.id, p_ended_at: new Date().toISOString() };
+    // Legacy clients and blocks without edits keep the existing finalizer.
+    // For an edited item both its annotations and the grade commit together.
+    const finalization = patches.length
+      ? await db.rpc('save_study_reasoning_atomic', { ...identity, p_patches: patches, p_final_responses: responseRows(final) })
+      : await db.rpc('finalize_block_snapshot_atomic', { ...identity, p_responses: responseRows(final), p_expected_session_version: null });
+    if (finalization.error || (patches.length && !['saved', 'ended', 'abandoned'].includes(finalization.data))) {
       return NextResponse.json({ error: 'could not save final responses' }, { status: 500 });
     }
   }

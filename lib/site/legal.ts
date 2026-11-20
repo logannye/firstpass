@@ -16,6 +16,7 @@ const contactEmail: string = 'support@firstpassmd.com';
 
 export const LEGAL = {
   effective: 'November 17, 2026',
+  privacyEffective: 'November 20, 2026',
   // Who runs firstpass, and so who "we" is on both pages: a person, not a
   // company. A city and a state are published and a street address is not
   // (Logan's choice, 2026-11-13). components/site/Legal.tsx writes the three

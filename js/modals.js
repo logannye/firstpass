@@ -507,7 +507,11 @@
     var responses = root.S1.state.railItems().map(function (item) {
       var chosen = Object.prototype.hasOwnProperty.call(st.answers || {}, item.id)
         ? st.answers[item.id] : null;
-      return { itemId: item.id, chosen: chosen, marked: !!st.marked[item.id] };
+      var row = { itemId: item.id, chosen: chosen, marked: !!st.marked[item.id] };
+      if (st.mode === "study" && st.reasoningRevisions && st.reasoningRevisions[item.id] && st.reasoningEdits[item.id]) {
+        row.reasoning = st.reasoningEdits[item.id];
+      }
+      return row;
     });
     return root.S1.api.flush()
       .then(function () { return root.S1.api.endBlock(st.blockId, responses); })

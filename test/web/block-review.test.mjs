@@ -105,6 +105,11 @@ function holdsNoneOf(html, questions, what) {
 }
 
 const fixture = {};
+const reviewNotes = [
+  'I chose the first finding. Next time I will compare the timing and the second result before committing. '.repeat(8).slice(0, 700),
+  'One\ntwo\nthree\nfour\nfive\nsix',
+  'Compare the timing.',
+];
 
 before(async () => {
   if (!haveEnv) return;
@@ -154,8 +159,9 @@ before(async () => {
   // Question 1: answered B, then D, and open for 84 seconds. Question 2:
   // answered with its key. The other eight were left blank.
   await insert('responses', [
-    { block_id: finished.id, item_id: done[0].id, chosen: 'D' },
-    { block_id: finished.id, item_id: done[1].id, chosen: done[1].answer },
+    { block_id: finished.id, item_id: done[0].id, chosen: 'D', study_reasoning: { note: reviewNotes[0] } },
+    { block_id: finished.id, item_id: done[1].id, chosen: done[1].answer, study_reasoning: { note: reviewNotes[1] } },
+    { block_id: finished.id, item_id: done[2].id, chosen: null, study_reasoning: { note: reviewNotes[2] } },
   ]);
   await insert('block_item_activity', [{
     block_id: finished.id, item_id: done[0].id, rev: 3, seconds_open: 84,
@@ -247,6 +253,7 @@ test('another account asking for the same page is told there is no such page', {
   const html = await res.text();
   assert.equal(res.status, 404);
   holdsNoneOf(html, fixture.done, 'another account');
+  assert.ok(!html.includes(reviewNotes[0].slice(0, 40)), 'another account received the student note');
   assert.ok(!html.includes('Changed answer: B, then D'));
 });
 
@@ -389,6 +396,44 @@ test('on a phone, Next and the rail land on their question, and the tab names it
   } finally {
     await context.close();
   }
+});
+
+test('long notes preview four rendered lines and disclose the exact note by keyboard', { skip, timeout: 60_000 }, async () => {
+  const context = await browser.newContext({ viewport: { width: 1280, height: 720 } });
+  try {
+    await context.addCookies(fixture.ownerCookie.split('; ').map(pair => {
+      const at = pair.indexOf('=');
+      return { name: pair.slice(0, at), value: pair.slice(at + 1), url: BASE };
+    }));
+    const page = await context.newPage();
+    const cdp = await context.newCDPSession(page);
+    await cdp.send('Page.setFontSizes', { fontSizes: { standard: 20 } });
+    for (const [index, text] of reviewNotes.entries()) {
+      await page.goto(`${BASE}/dashboard/blocks/${fixture.finished.id}?q=${index + 1}#question`);
+      const section = page.getByRole('region', { name: 'Your note' });
+      const para = section.locator('p');
+      assert.equal(await para.textContent(), text);
+      if (index === 2) {
+        assert.equal(await section.getByRole('button').count(), 0, 'short note should be fully visible');
+        assert.equal(await para.evaluate(p => p.scrollHeight <= p.clientHeight + 1), true);
+      } else {
+        const toggle = section.getByRole('button');
+        await toggle.waitFor();
+        assert.equal(await toggle.innerText(), 'Show full note');
+        assert.equal(await toggle.getAttribute('aria-controls'), await para.getAttribute('id'));
+        assert.equal(await toggle.getAttribute('aria-expanded'), 'false');
+        assert.equal(await para.evaluate(p => Math.round(p.clientHeight / parseFloat(getComputedStyle(p).lineHeight))), 4);
+        await toggle.focus();
+        await page.keyboard.press('Enter');
+        await section.getByRole('button', { name: 'Show less' }).waitFor();
+        assert.equal(await toggle.getAttribute('aria-expanded'), 'true');
+        assert.equal(await para.evaluate(p => p.scrollHeight <= p.clientHeight + 1), true);
+        await page.keyboard.press('Space');
+        await section.getByRole('button', { name: 'Show full note' }).waitFor();
+        assert.equal(await toggle.getAttribute('aria-expanded'), 'false');
+      }
+    }
+  } finally { await context.close(); }
 });
 
 // The authenticated page already has this completed block. Its links stay

@@ -317,3 +317,30 @@ test('beginExamBlock refuses a payload without a server session snapshot', () =>
     /requires an Exam Mode block payload/
   );
 });
+
+test('Study reasoning retains private legacy work locally and resends only edited fields for the exact revision', () => {
+  const items = [{ id: 'q1' }], revision = 'a'.repeat(64);
+  state.beginBlock(items, 900, 'block');
+  state.setNote('q1', 'legacy local note');
+  const legacy = { root: 'stem', start: 0, end: 4 };
+  state.setAnnotations('q1', [legacy]);
+  state.installReasoning({ reasoningRevisions: { q1: revision }, reasoningByItem: {} });
+  assert.deepEqual(state.get().reasoningEdits, {});
+  assert.equal(state.get().notes.q1, 'legacy local note');
+  const fresh = { root: 'stem:0', start: 9, end: 13, quote: 'iron' };
+  state.setAnnotations('q1', [legacy, fresh]);
+  state.editReasoning('q1', 'highlights');
+  let patch = state.get().reasoningEdits.q1;
+  assert.deepEqual(patch, { revision, highlights: [fresh] });
+  state.setNote('q1', 'New note'); state.editReasoning('q1', 'note');
+  state.acknowledgeReasoning('block', 'q1', patch);
+  assert.deepEqual(state.get().reasoningEdits.q1, { revision, note: 'New note' });
+  state.installReasoning({ reasoningRevisions: { q1: revision }, reasoningByItem: { q1: { note: 'Earlier', highlights: [fresh] } } });
+  assert.equal(state.get().notes.q1, 'New note');
+  state.setNote('q1', ''); state.editReasoning('q1', 'note');
+  assert.equal(state.get().reasoningEdits.q1.note, '');
+  state.installReasoning({ reasoningRevisions: { q1: 'b'.repeat(64) }, reasoningByItem: {} });
+  assert.deepEqual(state.get().reasoningEdits, {});
+  assert.deepEqual(state.get().annotations, {});
+  assert.deepEqual(state.get().notes, {});
+});

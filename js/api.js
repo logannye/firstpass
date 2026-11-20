@@ -117,6 +117,24 @@
     });
   }
 
+  // One write at a time per item, using its most recent durable local draft.
+  // The terminal snapshot also includes unsaved fields, so an offline edit can
+  // be committed atomically with grading even when an earlier PATCH failed.
+  var reasoningWrites = {};
+  function syncReasoning(blockId, itemId) {
+    var key = blockId + "|" + itemId, state = root.S1.state;
+    if (reasoningWrites[key]) return reasoningWrites[key].then(function () { return syncReasoning(blockId, itemId); });
+    var active = state.get();
+    var draft = active.blockId === blockId && active.reasoningEdits && active.reasoningEdits[itemId];
+    if (!draft) return Promise.resolve();
+    var body = Object.assign({ itemId: itemId }, draft);
+    var send = request("/api/block/" + encodeURIComponent(blockId) + "/reasoning", "PATCH", body, true)
+      .then(function () { state.acknowledgeReasoning(blockId, itemId, draft); }, function () { /* retry on resume, online, or submission */ })
+      .then(function () { delete reasoningWrites[key]; });
+    reasoningWrites[key] = send;
+    return send;
+  }
+
   // Study Mode coalesces edits. Exam Mode sends them now: its server cutoff
   // cannot accept a final snapshot after expiry to rescue a two-second delay.
   function syncResponse(blockId, itemId, patch, immediate) {
@@ -286,7 +304,7 @@
   }
 
   var api = {
-    resumeWork: resumeWork, activeBlock: activeBlock, studyAvailability: studyAvailability, createBlock: createBlock, checkAnswer: checkAnswer, syncResponse: syncResponse,
+    resumeWork: resumeWork, activeBlock: activeBlock, studyAvailability: studyAvailability, createBlock: createBlock, checkAnswer: checkAnswer, syncResponse: syncResponse, syncReasoning: syncReasoning,
     syncActivity: syncActivity, flushActivity: flushActivity,
     activeExamSession: activeExamSession, startExamSession: startExamSession,
     transitionExamSession: transitionExamSession, createExamBlock: createExamBlock,

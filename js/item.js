@@ -346,10 +346,52 @@
       optionBox + proceed;
   }
 
+  // Record offsets in the actual paragraph, header or cell the learner sees.
+  // Neither the answer rail nor labels such as “Mark Question” are question text.
+  function identifyReasoningText(container, question) {
+    function identify(node, key) { if (node) node.dataset.reasoningRoot = key; }
+    var stem = container.querySelector(".ITSStemText");
+    Array.prototype.forEach.call(stem.children, function (part, index) {
+      var key = "stem:" + index;
+      var table = part.matches("table") ? part : part.querySelector("table");
+      if (table) {
+        identify(table.caption, key + ":caption");
+        if (table.tHead) Array.from(table.tHead.rows[0].cells).forEach(function (cell, c) {
+          identify(cell, key + ":header:" + c);
+        });
+        Array.from(table.tBodies[0].rows).forEach(function (row, r) {
+          Array.from(row.cells).forEach(function (cell, c) { identify(cell, key + ":cell:" + r + ":" + c); });
+        });
+      } else if (part.matches("ul,ol")) {
+        Array.from(part.children).forEach(function (entry, i) { identify(entry, key + ":list:" + i); });
+      } else if (part.matches("figure")) {
+        var blocks = question.stemBlocks || (Array.isArray(question.stem) ? question.stem : question.stem.blocks);
+        var block = blocks[index];
+        var labels = Array.from(part.querySelectorAll("svg > text"));
+        identify(part.querySelector("figcaption"), key + ":caption");
+        identify(part.querySelector("svg > title"), key + ":title");
+        (block.yTicks || []).slice(0, 12).filter(function (tick) { return Number.isFinite(tick) && tick >= 0; })
+          .forEach(function (_, i) { identify(labels.shift(), key + ":tick:" + i); });
+        if (block.yAxisLabel) identify(labels.shift(), key + ":y-axis");
+        if (block.xAxisLabel) identify(labels.shift(), key + ":x-axis");
+        labels.forEach(function (label, i) { identify(label, key + ":label:" + i); });
+      } else identify(part, key);
+    });
+    container.querySelectorAll(".s1-option-heading").forEach(function (cell, i) { identify(cell, "matrix:header:" + i); });
+    container.querySelectorAll(".its-item-tr[data-letter]").forEach(function (row) {
+      var option = row.querySelector(".ITSMCOptionText");
+      var cells = option.querySelectorAll(".s1-option-cell"), key = "option:" + row.dataset.letter;
+      if (!cells.length) identify(option, key);
+      cells.forEach(function (cell, i) { identify(cell, key + ":cell:" + i); });
+    });
+  }
+
   function render(container, q, opts) {
     opts = opts || {};
     container.innerHTML = markup(q, opts);
     container.dataset.questionId = q.id;
+    if (opts.accountReasoning) identifyReasoningText(container, q);
+    container.dataset.accountReasoning = opts.accountReasoning ? "true" : "false";
 
     // The driver's viewer gate is a class on the ROOT element, not on the
     // item (reference/itd-item-frame.txt:2648 — `html.hasViewer ...`), so it
