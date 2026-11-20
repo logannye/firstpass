@@ -49918,5 +49918,325 @@
   "diagnosis": "Timing of hepatic venous backflow in competing right-heart disorders",
   "concept": "Systolic hepatic venous flow reversal supports severe tricuspid regurgitation. Prominent expiratory diastolic reversal with ventricular interdependence supports constrictive pericarditis.",
   "asks": "Match systolic venous reversal to valve incompetence and expiratory diastolic reversal to constrained filling."
+ },
+ {
+  "id": "q6264",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Downstream aqueous outflow after trabecular bypass",
+  "concept": "Trace the conventional outflow pathway distal to the trabecular meshwork when an open iridotomy has equalized pressure across the iris.",
+  "asks": "identify where aqueous humor enters immediately after crossing the meshwork"
+ },
+ {
+  "id": "q6265",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redistribution of fetal ventricular filling during restriction of the foramen ovale",
+  "concept": "Distinguish the effects of restricting the fetal interatrial passage from those of constricting the fetal ductus arteriosus.",
+  "asks": "predict a paired ventricular filling change before birth"
+ },
+ {
+  "id": "q6266",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Limits of subtyping persistent two-to-one atrioventricular conduction",
+  "concept": "Interpret fixed two-to-one atrioventricular conduction without inferring Mobitz subtype from one conducted PR interval per cycle.",
+  "asks": "determine what can be diagnosed from the rhythm record"
+ },
+ {
+  "id": "q6267",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bandage pressure at sites of different limb curvature",
+  "concept": "Use matched bandage tension and local surface geometry to compare tissue pressure where a compression injury develops.",
+  "asks": "predict the relative interface pressure under the wrap"
+ },
+ {
+  "id": "q6268",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Left atrial decompression through an interatrial communication in mitral stenosis",
+  "concept": "Identify the competing effects of a left-to-right atrial shunt on left atrial pressure and pulmonary blood flow in mitral stenosis.",
+  "asks": "predict pressure and pulmonary flow after temporary shunt closure"
+ },
+ {
+  "id": "q6269",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Anterior cutaneous nerve entrapment presenting as focal abdominal pain",
+  "concept": "Localize a pain generator to the abdominal wall using contraction, surface sensation, and the absence of a fascial defect.",
+  "asks": "diagnose the source of localized abdominal pain"
+ },
+ {
+  "id": "q6270",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Accessible independent review of serious diagnostic information",
+  "concept": "Address the specific barrier when a patient's screen reader cannot access a report even though the patient can ordinarily use the portal independently.",
+  "asks": "choose a response to a request for accessible results"
+ },
+ {
+  "id": "q6271",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Immediate hypersensitivity to a dialysis circuit sterilant",
+  "concept": "Discriminate a rapid systemic reaction dependent on the extracorporeal equipment from volume removal, uremic shifts or air entry.",
+  "asks": "diagnose a recurrent cause of shock at the start of dialysis"
+ },
+ {
+  "id": "q6272",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquired impairment of alternative complement amplification during nephrotic relapse",
+  "concept": "Combine a urinary loss pattern with serum reconstitution to identify which host-defense function is limited in a child with nephrotic protein loss.",
+  "asks": "predict the immunologic consequence of urinary protein loss"
+ },
+ {
+  "id": "q6273",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Frequency selectivity at a matched audible tone in cochlear hearing loss",
+  "concept": "Use change in masking as a noise band moves away from a tone to identify a broadened auditory filter despite adequate audibility.",
+  "asks": "interpret the frequency selectivity of the impaired cochlea"
+ },
+ {
+  "id": "q6274",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Symptomatic hypocalcemia in a man with widespread bone-forming prostate metastases",
+  "concept": "Use ionized calcium, PTH, phosphate and bone formation evidence to identify the cause of a mineral disturbance in untreated cancer.",
+  "asks": "Determine the cause of the patient's hypocalcemia."
+ },
+ {
+  "id": "q6275",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regularization of ventricular escape during ongoing atrial fibrillation",
+  "concept": "Infer loss of AV conduction from independent fibrillatory atrial activity and a slow metronomic ventricular rhythm.",
+  "asks": "Identify the new conduction change."
+ },
+ {
+  "id": "q6276",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Source-population exposure association in a case-only interaction study",
+  "concept": "Identify the external comparison needed to interpret an association between an occupational exposure and a variant among incident cases.",
+  "asks": "Determine which observation undermines a proposed gene–environment interaction."
+ },
+ {
+  "id": "q6277",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Confidential discussion using an accessible communication aid",
+  "concept": "Identify a privacy-preserving way to conduct an adolescent interview when a shared speech aid stores the patient's messages.",
+  "asks": "Choose the response that preserves the adolescent's communication access and control of the disclosure."
+ },
+ {
+  "id": "q6278",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Headphone-dependent conductive component in an older adult",
+  "concept": "Distinguish an externally induced air–bone gap from baseline bilateral high-frequency sensorineural loss using within-session transducer changes.",
+  "asks": "Identify the source of the extra threshold elevation with one set of headphones."
+ },
+ {
+  "id": "q6279",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Venous inflow to a bleeding ileostomy collateral",
+  "concept": "Trace blood from an external abdominal wall outflow back to the bowel segment providing portal inflow at a stoma.",
+  "asks": "Identify the parent vessel supplying portal-side blood to the bleeding channels."
+ },
+ {
+  "id": "q6280",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Posterior obturator division neuropathy after a pelvic collection",
+  "concept": "Use the distribution of denervation within the adductor compartment to localize a lesion distal to the common obturator trunk.",
+  "asks": "Identify the injured division supplying the affected muscles."
+ },
+ {
+  "id": "q6281",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting polysaccharide vaccine responses after previous conjugate priming",
+  "concept": "Choose a serotype-specific comparison that isolates a response to unconjugated capsular polysaccharide in a patient with recurrent infections.",
+  "asks": "Determine which antibody measurements best address the suspected immune defect."
+ },
+ {
+  "id": "q6282",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Filtered-load correction for magnesium excretion after cisplatin",
+  "concept": "Estimate the fraction of ultrafilterable magnesium excreted and use depletion-appropriate conservation to localize magnesium loss.",
+  "asks": "Calculate fractional magnesium excretion and interpret whether the kidney is conserving magnesium."
+ },
+ {
+  "id": "q6283",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recurrence of knee valgus after removal of a temporary growth plate tether",
+  "concept": "Use changing limb alignment and serial measurements of growth on each side of a physis to identify the mechanism of rebound after guided growth.",
+  "asks": "Determine the relative growth pattern that would explain recurrent valgus."
+ },
+ {
+  "id": "q6284",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Sampling limits of stainable marrow iron during inflammatory anemia",
+  "concept": "A negative marrow iron stain requires adequate sampling before generalized storage depletion can be established. A valid stain control addresses technical performance but cannot correct an inadequate aspirate.",
+  "asks": "Determine what an iron-stained field establishes when the number of evaluable marrow particles is low."
+ },
+ {
+  "id": "q6285",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sequence-dependent interaction of ibuprofen and platelet aspirin acetylation",
+  "concept": "Reversible occupancy of platelet cyclooxygenase by ibuprofen can block aspirin’s access to its acetylation site during simultaneous exposure.",
+  "asks": "Infer why a reversible inhibitor changes a later irreversible response when the order is reversed."
+ },
+ {
+  "id": "q6286",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dopamine agonist withdrawal syndrome",
+  "concept": "Withdrawal of a dopamine agonist in Parkinson disease can cause anxiety, dysphoria, sweating, pain and drug craving despite adequate treatment of motor symptoms with levodopa.",
+  "asks": "Distinguish a dose-linked, levodopa-refractory nonmotor syndrome during taper from motor wearing off or a hyperthermic syndrome."
+ },
+ {
+  "id": "q6287",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Absorption of vitamin D forms after biliopancreatic diversion",
+  "concept": "Malabsorptive surgery can reduce entry of dietary vitamin D into the circulation. Normal conversion of an intravenous dose helps distinguish malabsorption from deficient hepatic hydroxylation.",
+  "asks": "Use oral parent and metabolite tracer behavior together with intravenous parent conversion to localize the postoperative defect."
+ },
+ {
+  "id": "q6288",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Predictive value of the newly added screening-score interval",
+  "concept": "The positive predictive value for people newly classified by a lower threshold uses the additional true positives and the additional false positives.",
+  "asks": "Derive risk in the incremental stratum when two published groups are nested."
+ },
+ {
+  "id": "q6289",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Defective junctional adhesion in skin fragility with pyloric atresia",
+  "concept": "Hemidesmosomes connect basal keratinocytes to the underlying basement membrane through molecules including α6β4 integrin. An inherited defect can cause junctional epidermolysis bullosa with pyloric atresia.",
+  "asks": "Use structural and functional basement-membrane data to identify the missing basal cell attachment assembly."
+ },
+ {
+  "id": "q6290",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Kidney-limited mineralocorticoid resistance",
+  "concept": "Autosomal dominant renal pseudohypoaldosteronism type 1 can cause renal salt loss despite high aldosterone, with preserved salt handling in other epithelial tissues.",
+  "asks": "Identify the distribution of aldosterone resistance from abnormal renal handling but preserved extrarenal salt conservation."
+ },
+ {
+  "id": "q6291",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating allele frequency at conception from survivors of recessive lethality",
+  "concept": "If one genotype is removed before sampling, carrier frequency among survivors must be normalized for that loss.",
+  "asks": "Adjust a carrier frequency for genotype-dependent survival before applying Hardy-Weinberg assumptions."
+ },
+ {
+  "id": "q6292",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Skeletal tempo during suppression of central precocious puberty",
+  "concept": "Suppressing premature gonadal steroid exposure can slow both the immediate growth spurt and progression toward epiphyseal fusion.",
+  "asks": "Reconcile slower current linear growth with slower loss of remaining growth time."
+ },
+ {
+  "id": "q6293",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Irreversibility of fetal Müllerian regression after later gonadectomy",
+  "concept": "Regression of the Müllerian ducts in fetal life leaves no uterus capable of responding to later progesterone withdrawal. Subsequent removal of the testes cannot reverse that developmental event.",
+  "asks": "Distinguish fetal duct fate from current anti-Müllerian hormone levels when counseling on withdrawal bleeding."
+ },
+ {
+  "id": "q6294",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Disclosing an invalid newborn hearing screen previously reported as a pass",
+  "concept": "An invalid screen cannot establish either normal hearing or hearing loss. Explain the reporting error directly and arrange a valid test.",
+  "asks": "Correct the recorded result and address what an invalid test means for an individual infant."
+ },
+ {
+  "id": "q6295",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Regional perfusion limits the shunt attributable to a collapsed lobe",
+  "concept": "An unventilated lobe cannot contribute a larger true shunt fraction than the fraction of total blood flow it receives.",
+  "asks": "Recognize additional venous admixture when a fully unventilated region receives too little flow to account for the measured total."
+ },
+ {
+  "id": "q6296",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Muscle phosphoglycerate mutase deficiency in exertional rhabdomyolysis",
+  "concept": "Phosphoglycerate mutase moves the phosphate within 3-phosphoglycerate to make 2-phosphoglycerate. Deficiency of the muscle isoform can cause exertional cramps and myoglobinuria.",
+  "asks": "Localize a glycolytic enzyme defect between successive three-carbon intermediates after confirming a muscle source of urinary pigment."
+ },
+ {
+  "id": "q6297",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Stored bladder urine mixing with newly concentrated renal output",
+  "concept": "Urine already stored in the bladder reflects earlier renal handling. A mixed first drainage may not represent urine formed during the interval of interest.",
+  "asks": "Interpret the timing of a temporary apparent mismatch between hormone response and urine osmolality."
+ },
+ {
+  "id": "q6298",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Direct aortic origin of a vertebral artery during subclavian obstruction",
+  "concept": "A vertebral artery can originate directly from the aortic arch. A separate downstream subclavian stenosis can then lower arm pressure without reducing pressure at that vertebral origin.",
+  "asks": "Compare directly measured branch pressures upstream and downstream from an obstructing lesion in the drawn anatomy."
+ },
+ {
+  "id": "q6299",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible neonatal B-cell depletion after maternal anti-CD20 exposure",
+  "concept": "Maternal anti-CD20 IgG can cross the placenta and transiently deplete fetal B cells. Transferred maternal IgG can maintain an initially normal total IgG despite this depletion.",
+  "asks": "Separate early maternal IgG protection from the later recovery of infant B-cell production after antenatal therapy."
+ },
+ {
+  "id": "q6300",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucose-dependent suppression of glucagon during GLP-1 exposure",
+  "concept": "The glucagon-lowering response to GLP-1 depends on the prevailing glucose concentration. Suppression at higher glucose can coexist with a preserved counterregulatory response when glucose falls.",
+  "asks": "Distinguish retained counterregulatory capacity from permanent alpha-cell inhibition with paired glucose clamps."
+ },
+ {
+  "id": "q6301",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Biochemical luteinization without follicular rupture",
+  "concept": "Granulosa cells can luteinize and produce progesterone even if the follicle fails to rupture. A progesterone rise establishes luteal activity but does not by itself prove oocyte release.",
+  "asks": "Distinguish progesterone secretion from actual release of an oocyte when endocrine and serial imaging findings diverge."
+ },
+ {
+  "id": "q6302",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Spatial acalculia from impaired alignment of written place values",
+  "concept": "Acquired spatial acalculia can disrupt the layout of multidigit calculations despite preserved number knowledge and arithmetic operations.",
+  "asks": "Separate disruption of column arrangement from lost arithmetic facts, language, or number recognition."
+ },
+ {
+  "id": "q6303",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hypogranular acute promyelocytic leukemia presenting with folded nuclei and coagulopathy",
+  "concept": "The hypogranular variant of acute promyelocytic leukemia can show folded or bilobed nuclei with few conspicuous granules. This morphology combined with a consumptive coagulopathy warrants urgent testing for PML::RARA.",
+  "asks": "Use the blood film in a patient with acute leukemia and falling fibrinogen to prioritize a defining molecular test."
  }
 ]

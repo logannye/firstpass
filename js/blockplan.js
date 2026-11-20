@@ -501,24 +501,13 @@
       bankCount[k] = countBy(pool, "competency");
     });
 
-    // Project the final full blocks of the first pass as well. A choice two
-    // blocks earlier can leave both later blocks needing six items of a task
-    // with a ceiling of five. The last two blocks can include an unavoidable
-    // repeat in one system while another system still has fresh choices.
-    var n = chosen.length, available = 0, freshTasks = countBy(chosen, "competency");
-    systems.forEach(function (k) {
-      available += remaining[k].length;
-      Object.keys(freshCount[k]).forEach(function (task) {
-        freshTasks[task] = (freshTasks[task] || 0) + freshCount[k][task];
-      });
-    });
-    var blocks = Math.floor(available / n), tail = available % n, finalSeats;
-    var finalPair = blocks === 2;
-    if (blocks > 1 && chosen.every(function (q) { return !ctx.cost(q); }) &&
-        (finalPair || ctx.taskKeys.every(function (task) {
-          var window = ctx.taskBounds[task], count = freshTasks[task] || 0;
-          return !window || (count >= window.lo * (blocks + 1) && count - tail <= window.hi * (blocks + 1));
-        }))) {
+    // While the current block is fresh, project the full blocks left in the
+    // first pass. A system that runs out before the others must repeat, but
+    // choices in the current block can still prevent repeats in other systems.
+    var n = chosen.length, available = 0;
+    systems.forEach(function (k) { available += remaining[k].length; });
+    var blocks = Math.floor(available / n), finalSeats;
+    if (blocks > 1 && chosen.every(function (q) { return !ctx.cost(q); })) {
       var served = Object.assign({}, servedAfter), seats = nextSeats;
       finalSeats = {};
       for (var block = 0; block < blocks; block++) {
@@ -528,9 +517,6 @@
         });
         if (block + 1 < blocks) seats = seatsAfter(served);
       }
-      // rangeMiss accounts for seen and unseen supply separately. Use both
-      // for the final pair. Longer projections assume a single fresh pass.
-      if (!finalPair && systems.some(function (k) { return finalSeats[k] > remaining[k].length; })) finalSeats = null;
     }
 
     function rangeMiss(seats, length) {

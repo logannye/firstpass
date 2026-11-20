@@ -1,7 +1,7 @@
 {
-  "total": 330,
+  "total": 332,
   "cdc": {
-    "count": 112,
+    "count": 113,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -17,6 +17,7 @@
       "Dr. Gavin Hart",
       "Dr. George Healy",
       "Dr. George R. Healy",
+      "Dr. Gordon D. McLaren",
       "Dr. H.G. Scott",
       "Dr. Hardin",
       "Dr. Hudson",
@@ -110,7 +111,7 @@
     ]
   },
   "cc0": {
-    "count": 154,
+    "count": 155,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
