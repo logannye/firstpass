@@ -13073,6 +13073,31 @@ function fixationRecovery7687() {
   return elements.join('');
 }
 
+function aimingProbe7738() {
+  const parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="590" height="322" viewBox="0 0 590 322">', '<title>Hand direction during instructed training and the probe</title>', '<rect width="590" height="322" fill="white"/>', '<g font-family="Arial,sans-serif" font-size="16" fill="#24292c">'];
+  const baseline = 236;
+  const y = degrees => baseline - 6.5 * degrees;
+  function label(x, height, value, anchor = 'middle') {
+    parts.push('<text x="' + x + '" y="' + height + '" text-anchor="' + anchor + '">' + value + '</text>');
+  }
+  for (const value of [0, 5, 10, 15, 20, 25, 30]) {
+    parts.push('<line x1="95" x2="536" y1="' + y(value) + '" y2="' + y(value) + '" stroke="#d0d5d7"/>');
+    label(84, y(value) + 5, value, 'end');
+  }
+  parts.push('<text transform="translate(30 137) rotate(-90)" text-anchor="middle">Change in hand direction (degrees)</text>');
+  for (const [x, first, second, title] of [[214, 24, 25, 'Instructed training'], [422, 2, 16, 'No-feedback probe']]) {
+    parts.push('<rect x="' + (x - 45) + '" y="' + y(first) + '" width="42" height="' + (baseline - y(first)) + '" fill="#344953"/>');
+    parts.push('<rect x="' + (x + 3) + '" y="' + y(second) + '" width="42" height="' + (baseline - y(second)) + '" fill="white" stroke="#344953" stroke-width="2"/>');
+    label(x, 260, title);
+  }
+  parts.push('<rect x="120" y="286" width="16" height="16" fill="#344953"/>');
+  label(145, 300, 'Participant X', 'start');
+  parts.push('<rect x="324" y="286" width="16" height="16" fill="white" stroke="#344953" stroke-width="2"/>');
+  label(349, 300, 'Participant Y', 'start');
+  parts.push('</g></svg>');
+  return parts.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13611,6 +13636,7 @@ export const FIGURES = {
   'q7652-history.svg': familialLdlHistory7652,
   'q7667-pressure.svg': () => cystometryPressure7667().replace(/\n$/, '') + '\n',
   'q7687-fixation.svg': fixationRecovery7687,
+  'q7738-aim.svg': aimingProbe7738,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

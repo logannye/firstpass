@@ -1,7 +1,7 @@
 {
-  "total": 508,
+  "total": 513,
   "cdc": {
-    "count": 171,
+    "count": 174,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -28,6 +28,7 @@
       "Dr. James Parker",
       "Dr. John Noble, Jr.",
       "Dr. Kaiser",
+      "Dr. L.L.A. Moore, Jr.",
       "Dr. Leanor Haley",
       "Dr. Libero Ajello",
       "Dr. Lourdes Fraw; Jim Pledger",
@@ -89,10 +90,11 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 59,
+    "count": 60,
     "authors": [
       "Ann McGrath",
       "anonyme973",
+      "Bezbozhnik",
       "Bizorsilva",
       "Crohnie",
       "Curtishand",
@@ -141,7 +143,7 @@
     ]
   },
   "cc0": {
-    "count": 246,
+    "count": 247,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
