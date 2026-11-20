@@ -15,7 +15,7 @@ import { createClient } from '@/lib/supabase/server';
 // service is not asked on each page; if the project ever went back to a
 // shared secret, getClaims() would ask it every time. Either way an account
 // deleted within the hour can still be drawn as signed in. Its dashboard
-// turns it away (app/dashboard/page.tsx).
+// turns it away before rendering the dashboard.
 export type Viewer = { id: string; email: string | null };
 
 type ClaimsClient = { auth: { getClaims(): Promise<{ data?: { claims?: Record<string, unknown> } | null } | null | undefined> } };

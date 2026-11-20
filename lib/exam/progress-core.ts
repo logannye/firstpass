@@ -28,7 +28,7 @@ export type ProgressBlock = {
 };
 
 // A question that can be dealt today, with the subjects it belongs to.
-export type LiveItem = { id: string; system: string; disciplines: string[] | null };
+export type LiveItem = { system: string; disciplines: string[] | null };
 
 // 'scored' has a percent, 'few' has counts and no percent, 'none' was never given.
 export type SubjectRow = Tally & { key: string; state: 'scored' | 'few' | 'none' };

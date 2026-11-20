@@ -16,10 +16,11 @@ import { ORDER } from './report-labels';
 import { REPORTS_START, inPieces, isOver, readAll, type DayRow } from './report-core';
 import {
   buildProgress, studyBlockLines,
-  type LiveItem, type Progress, type ProgressBlock, type RecentBlock,
+  type Progress, type ProgressBlock, type RecentBlock,
 } from './progress-core';
 import { RUNNING, answersOf, pageOf, questionsOf, upToDate } from './report';
 import type { ExamSessionRow } from './session';
+import { liveSubjects } from './live-subjects';
 
 type Db = any;
 
@@ -65,16 +66,6 @@ async function daysOver(db: Db, userId: string, dayIds: string[]): Promise<Set<s
   return new Set(rows.filter((day) => isOver(day)).map((day) => day.id));
 }
 
-// Every question that can be dealt today, with its subjects and nothing else.
-function liveQuestions(db: Db): Promise<LiveItem[]> {
-  return readAll<LiveItem>((from, to) => pageOf(db
-    .from('items')
-    .select('id, system, disciplines', { count: 'exact' })
-    .eq('status', 'live')
-    .order('id')
-    .range(from, to)));
-}
-
 // The one study block a student can have open. It is read apart from the
 // rest because it is shown however old it is.
 async function openBlockOf(db: Db, userId: string): Promise<OpenBlock | null> {
@@ -114,7 +105,7 @@ export async function loadProgress(
 
   const [stored, live, open] = await Promise.all([
     blocksOf(db, userId),
-    liveQuestions(db),
+    liveSubjects(),
     openBlockOf(db, userId),
   ]);
 

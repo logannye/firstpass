@@ -2,6 +2,7 @@ import { billingLive, billingOffersLive } from '@/lib/billing/runtime';
 import { shownOffer, signupLead } from '@/lib/site/pricing-copy';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { DashboardLink } from '@/components/site/DashboardLink';
 import { ExamPreview } from '@/components/site/ExamPreview';
 import { JsonLd } from '@/components/site/JsonLd';
 import { BlueprintChart, DayRuler } from '@/components/site/Charts';
@@ -74,7 +75,7 @@ export default function Home() {
                     <h2 className="text-xl font-semibold text-ink">{SIGNED_IN.welcome}</h2>
                     <SignedInAs className="mt-1 break-words text-muted" />
                     <div className="mt-6">
-                      <Link href="/dashboard" className={`${buttonPrimary} w-full`}>{SIGNED_IN.go}</Link>
+                      <DashboardLink className={`${buttonPrimary} w-full`}>{SIGNED_IN.go}</DashboardLink>
                     </div>
                   </div>
                   {/* A form may not sit inside a paragraph, so this line is a div. */}
@@ -238,7 +239,7 @@ export default function Home() {
             </div>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
               <ForViewer
-                signedIn={<Link href="/dashboard" className={onChromeButton}>{SIGNED_IN.go}</Link>}
+                signedIn={<DashboardLink className={onChromeButton}>{SIGNED_IN.go}</DashboardLink>}
                 signedOut={<>
                   <Link href="/signup" className={onChromeButton}>
                     Create account

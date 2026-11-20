@@ -6,12 +6,11 @@ import { LocalTime } from '@/components/site/LocalTime';
 import { Disclaimer } from '@/components/site/SiteChrome';
 import { Wordmark } from '@/components/site/Wordmark';
 import { serviceClient } from '@/lib/exam/db';
-import { loadProgress, type OpenBlock } from '@/lib/exam/progress';
-import type { Progress } from '@/lib/exam/progress-core';
-import { LIST_LIMIT, listExamDays, type DayList, type DayListRow } from '@/lib/exam/report';
-import { createClient } from '@/lib/supabase/server';
-import { BySubject, HowYouAreDoing, RecentBlocks, Today } from './Progress';
-import { FullAccessPrompt, Plan } from './Plan';
+import { loadProgress } from '@/lib/exam/progress';
+import { LIST_LIMIT, listExamDays, type DayListRow } from '@/lib/exam/report';
+import { dashboardUser } from '@/lib/supabase/dashboard-user';
+import { BySubject, HowYouAreDoing, RecentBlocks, Today } from '../Progress';
+import { FullAccessPrompt, Plan } from '../Plan';
 import { billingLive, billingOffersLive, serviceConfigured } from '@/lib/billing/runtime';
 import { planFor } from '@/lib/billing/membership';
 
@@ -70,50 +69,39 @@ export default async function Dashboard({
   searchParams: Promise<{ notice?: string }>;
 }) {
   const { notice } = await searchParams;
-  const supabase = await createClient();
-  const { data } = await supabase.auth.getUser();
+  const user = await dashboardUser();
   // proxy.ts lets a request through on a token whose signature is good, and a
   // token outlives a deleted account by up to an hour. This asks the sign-in
   // service, so it is where such a session is turned away.
-  if (!data.user) redirect('/login');
+  if (!user) redirect('/login');
 
-  // The list is an addition to this page, so a failure to read it leaves the
-  // rest of the page standing: the way into the exam matters more.
-  let examDays: DayList | null = null;
-  try {
-    examDays = await listExamDays(serviceClient(), data.user.id);
-  } catch (problem) {
-    console.error('dashboard: the list of exam days could not be read', problem);
-  }
-
-  // The figures are an addition too, and fail apart from the list: a question
-  // missing from the bank stops them (there is no total that leaves one out)
-  // and must not take the list of exam days, or the way into the exam, with it.
-  // They are read after the list, which brings a day whose time ran out up to
-  // date; a second reading of such a day would find it already over.
-  let progress: Progress | null = null;
-  let open: OpenBlock | null = null;
-  try {
-    ({ progress, open } = await loadProgress(serviceClient(), data.user.id));
-  } catch (problem) {
-    console.error('dashboard: the figures could not be worked out', problem);
-  }
-  const running = examDays?.days.find((day) => day.kind === 'running') ?? null;
+  const db = serviceClient();
   const offersLive = billingOffersLive();
   const accessLive = billingLive();
   const canService = serviceConfigured();
-  let showPlan = accessLive;
-  let plan: Awaited<ReturnType<typeof planFor>> | null = null;
-  if (accessLive || canService) {
-    try {
-      plan = await planFor(serviceClient(), data.user.id, Date.now(), accessLive);
-      showPlan = accessLive || plan.canManage;
-    } catch {
-      // A failed read must not remove the only route to stop existing payments.
-      showPlan = true;
+  const now = Date.now();
+
+  // These independent owner-scoped reads can overlap. The report and progress
+  // loaders each reconcile timed-out days through the version-checked session
+  // transaction before reading their blocks.
+  const [examDays, figures, plan] = await Promise.all([
+    listExamDays(db, user.id, now).catch(problem => {
+      console.error('dashboard: the list of exam days could not be read', problem);
+      return null;
+    }),
+    loadProgress(db, user.id, now).catch(problem => {
+      console.error('dashboard: the figures could not be worked out', problem);
+      return { progress: null, open: null };
+    }),
+    accessLive || canService ? planFor(db, user.id, now, accessLive).catch(() => {
       console.error('dashboard: plan unavailable');
-    }
-  }
+      return null;
+    }) : null,
+  ]);
+  const { progress, open } = figures;
+  const running = examDays?.days.find(day => day.kind === 'running') ?? null;
+  // Keep payment management accessible even when a configured plan read fails.
+  const showPlan = accessLive || !!plan?.canManage || (canService && !plan);
 
   // A payment that is waiting on something goes above everything else. Any
   // other plan keeps its place lower down, and a free account is shown the
@@ -129,7 +117,7 @@ export default async function Dashboard({
         <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-5 py-4 sm:px-8">
           <Wordmark href="/dashboard" className="text-chrome" />
           <div className="flex items-center gap-4 text-[0.9375rem]">
-            <span className="hidden text-muted sm:inline">{data.user?.email}</span>
+            <span className="hidden text-muted sm:inline">{user?.email}</span>
             <form action="/auth/signout" method="post">
               <button type="submit" className="font-semibold text-chrome underline-offset-4 hover:underline">
                 Sign out
