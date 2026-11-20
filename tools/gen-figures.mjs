@@ -11892,6 +11892,52 @@ function follicleGrowth6698() {
   return ['<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380" role="img" aria-labelledby="t d">', `<title id="t">Dominant follicle diameter by cycle day</title><desc id="d">In the recent cycle diameters of ${describe(diameters)} mm occur at days ${describe(recentDays)}. In the earlier cycle these values occur at days ${describe(earlierDays)}.</desc>`, '<rect width="640" height="380" fill="white"/>', `<g stroke="#d6dade" stroke-width="1"><path d="${grid}"/></g>`, '<path d="M83 42V305H577" fill="none" stroke="#25292c" stroke-width="2"/>', `<g fill="#202428" font-family="Arial,sans-serif" font-size="16" text-anchor="end">${yLabels}</g>`, `<g stroke="#25292c" stroke-width="1.5"><path d="${dayMarks}"/></g>`, `<g fill="#202428" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">${xLabels}<text x="329" y="362" font-size="18">Cycle day</text><text transform="translate(25 177) rotate(-90)" font-size="18">Follicle diameter (mm)</text></g>`, `<path d="${path(recentDays)}" fill="none" stroke="#151719" stroke-width="3"/>`, `<g fill="#151719">${circles}</g>`, `<path d="${path(earlierDays)}" fill="none" stroke="#3f4951" stroke-width="3" stroke-dasharray="8 5"/>`, `<g fill="white" stroke="#313a41" stroke-width="2.5">${squares}</g>`, '<g fill="#202428" font-family="Arial,sans-serif" font-size="17" text-anchor="middle"><text x="310" y="60">Recent cycle</text><text x="502" y="60">Earlier cycle</text></g>', '</svg>', ''].join('\n');
 }
 
+function forwardFlow6764() {
+  const traceA = [[0, 0], [150, 2], [300, 0]];
+  const traceB = [[0, 0], [100, 3], [200, 0]];
+  const x = time => 82 + time * 1.55;
+  const y = rate => 272 - 62 * rate;
+  const flowTicks = [0, 1, 2, 3];
+  const timeTicks = [0, 100, 200, 300];
+  const curve = samples => samples.map(([t, f], i) => `${['M', 'L', ' '][i]}${x(t)} ${y(f)}`).join('');
+  const grid = flowTicks.slice(1).map(f => `M82 ${y(f)}H573`).join(' ');
+  const ticks = timeTicks.map(t => `M${x(t)} 272v7`).join(' ');
+  const timeText = timeTicks.map(t => `<text x="${x(t)}" y="300">${t}</text>`).join('');
+  const flowText = flowTicks.map(f => `<text x="64" y="${y(f) + 5}">${f}</text>`).join('');
+  return ['<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="t d">', `<title id="t">Forward transvalvular flow</title><desc id="d">Triangular flows during settings A and B start at zero. A peaks at ${traceA[1][1]} units after ${traceA[1][0]} ms and ends at ${traceA[2][0]} ms. B peaks at ${traceB[1][1]} after ${traceB[1][0]} ms and ends at ${traceB[2][0]} ms.</desc>`, '<rect width="640" height="360" fill="white"/>', `<g stroke="#d6d9dc"><path d="${grid}"/></g>`, '<path d="M82 45V272H583" stroke="#20272b" stroke-width="2" fill="none"/>', `<g stroke="#20272b" fill="none"><path d="${ticks}"/></g>`, `<g fill="#1e262a" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">${timeText}<text x="330" y="335" font-size="18">Time since ejection began (ms)</text>${flowText}<text transform="translate(25 170) rotate(-90)" font-size="18">Flow (arbitrary units)</text></g>`, `<path d="${curve(traceA)}" stroke="#20272b" stroke-width="3.5" fill="none"/>`, `<path d="${curve(traceB)}" stroke="#3c454b" stroke-width="3.5" stroke-dasharray="9 5" fill="none"/>`, '<g fill="#20272b" font-family="Arial,sans-serif" font-size="18"><text x="237" y="67" text-anchor="middle">B</text><text x="327" y="143">A</text></g>', '</svg>', ''].join('\n');
+}
+
+function rotatingListener6779() {
+  const center = {
+    x: 219,
+    y: 214
+  };
+  const radius = 145;
+  const rotation = -30;
+  const speakers = [['K', 0], ['J', -90], ['M', 90], ['L', 180]];
+  function position(angle, distance, rounded = true) {
+    const rad = angle * Math.PI / 180;
+    const x = center.x + distance * Math.sin(rad),
+      y = center.y - distance * Math.cos(rad);
+    return rounded ? [Math.round(x), Math.round(y)] : [Number(x.toFixed(1)), Number(y.toFixed(1))];
+  }
+  const symbols = speakers.map(([label, angle]) => {
+    const [x, y] = position(angle, radius);
+    return {
+      circle: `<circle cx="${x}" cy="${y}" r="19"/>`,
+      label: `<text x="${x}" y="${y + 7}">${label}</text>`
+    };
+  });
+  const [tipX, tipY] = position(rotation, 114);
+  const [lineX, lineY] = position(rotation, 102);
+  const [arcX, arcY] = position(rotation, 51, false);
+  const {
+    x,
+    y
+  } = center;
+  return ['<svg xmlns="http://www.w3.org/2000/svg" width="660" height="434" viewBox="0 0 660 434">', '<rect width="660" height="434" fill="white"/>', '', `<g fill="none" stroke="#a1a7aa" stroke-width="1.5"><circle cx="${x}" cy="${y}" r="${radius}" stroke-dasharray="3 8"/></g>`, `<g fill="white" stroke="#26343a" stroke-width="2.5">${symbols.map(s => s.circle).join('')}</g>`, `<g font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#182226" text-anchor="middle">${symbols.map(s => s.label).join('')}</g>`, `<g stroke="#1c2730" stroke-width="3"><path d="M${x} ${y}V${y - 102}" /></g>`, `<path d="M${x} ${y}L${lineX} ${lineY}" fill="none" stroke="#555" stroke-width="3" stroke-dasharray="7 4"/>`, `<path d="M${x} ${y - 112}l-8 16h16z" fill="#1c2730"/><path d="M${tipX - 1} ${tipY}l2 18 12-7z" fill="#555"/><path d="M${x} ${y - 51}A51 51 0 0 0 ${arcX} ${arcY}" fill="none" stroke="#333" stroke-width="1.5"/>`, `<g font-family="Arial,sans-serif" fill="#182226"><text x="190" y="148" font-size="15">${Math.abs(rotation)}°</text><circle cx="${x}" cy="${y}" r="5"/><text x="${x}" y="247" text-anchor="middle" font-size="17">Listener</text>`, '<text x="416" y="150" font-weight="bold" font-size="18">Facing direction</text><text x="459" y="190" font-size="16">Initial</text><text x="459" y="226" font-size="16">After rotation</text></g>', '<path d="M413 184h32" stroke="#1c2730" stroke-width="3"/><path d="M413 220h32" stroke="#555" stroke-width="3" stroke-dasharray="7 4"/>', '</svg>', ''].join('\n');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12384,6 +12430,8 @@ export const FIGURES = {
   'q6378-thresholds.svg': () => audiogram6378().replace(/\n$/, '') + '\n',
   'q6408-inflow.svg': () => inflow6408().replace(/\n$/, '') + '\n',
   'q6698-growth.svg': () => follicleGrowth6698().replace(/\n$/, '') + '\n',
+  'q6764-flow.svg': () => forwardFlow6764().replace(/\n$/, '') + '\n',
+  'q6779-speakers.svg': () => rotatingListener6779().replace(/\n$/, '') + '\n',
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

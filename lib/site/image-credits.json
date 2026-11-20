@@ -1,5 +1,5 @@
 {
-  "total": 386,
+  "total": 390,
   "cdc": {
     "count": 131,
     "library": "https://phil.cdc.gov/",
@@ -122,7 +122,7 @@
     ]
   },
   "cc0": {
-    "count": 180,
+    "count": 184,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -149,6 +149,7 @@
       "Mikael Häggström, M.D.",
       "Mikael Häggström, MD",
       "Narraburra",
+      "Olegitch",
       "Prof. Osaro Erhabor",
       "Psixtras",
       "SB Lucas",

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+<title id="t">Forward transvalvular flow</title><desc id="d">Triangular flows during settings A and B start at zero. A peaks at 2 units after 150 ms and ends at 300 ms. B peaks at 3 after 100 ms and ends at 200 ms.</desc>
+<rect width="640" height="360" fill="white"/>
+<g stroke="#d6d9dc"><path d="M82 210H573 M82 148H573 M82 86H573"/></g>
+<path d="M82 45V272H583" stroke="#20272b" stroke-width="2" fill="none"/>
+<g stroke="#20272b" fill="none"><path d="M82 272v7 M237 272v7 M392 272v7 M547 272v7"/></g>
+<g fill="#1e262a" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"><text x="82" y="300">0</text><text x="237" y="300">100</text><text x="392" y="300">200</text><text x="547" y="300">300</text><text x="330" y="335" font-size="18">Time since ejection began (ms)</text><text x="64" y="277">0</text><text x="64" y="215">1</text><text x="64" y="153">2</text><text x="64" y="91">3</text><text transform="translate(25 170) rotate(-90)" font-size="18">Flow (arbitrary units)</text></g>
+<path d="M82 272L314.5 148 547 272" stroke="#20272b" stroke-width="3.5" fill="none"/>
+<path d="M82 272L237 86 392 272" stroke="#3c454b" stroke-width="3.5" stroke-dasharray="9 5" fill="none"/>
+<g fill="#20272b" font-family="Arial,sans-serif" font-size="18"><text x="237" y="67" text-anchor="middle">B</text><text x="327" y="143">A</text></g>
+</svg>
