@@ -8997,6 +8997,63 @@
       "width": 735,
       "height": 980,
       "bytes": 124214
+    },
+    {
+      "file": "img/q7629-slide.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Trichomonas vaginalis on Pap test.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Trichomonas_vaginalis_on_Pap_test.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG with file metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own clinical acquisition of the credited photographer, expressly dedicated under CC0 on the individual file record.",
+      "originalSha256": "b0096ef566309be790cd0190038548ec768ce8dfa83be517e62518f0e8d8a6a2",
+      "sha256": "9684ba5760546976146cf99cd77703fb374d594817e56d2ba037e0880936eb38",
+      "width": 980,
+      "height": 735,
+      "bytes": 119826
+    },
+    {
+      "file": "img/q7634-scale.jpg",
+      "sha256": "8f475e639cba51ca62c1bc46c872dd3b3072cb602e2fe6f4c48f2034efc9aa6d",
+      "originalSha256": "8698edc7209d33eb94719d749fae6bae3b3ee32db955274149dfee735ff6e9e2",
+      "bytes": 38892,
+      "width": 700,
+      "height": 469,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/K. Mae Lennon, Tulane Medical School; Clement Benjamin",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 12177",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=12177",
+      "contentProvider": "CDC/ K. Mae Lennon, Tulane Medical School; Clement Benjamin",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q7663-frontal.jpg",
+      "group": "pd-author",
+      "author": "Patho",
+      "commonsTitle": "File:ECG 002 a.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:ECG_002_a.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG with file metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition of the named photographer, released into the public domain on the individual file record.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:ECG_002_a.jpg",
+        "basis": "The uploader explicitly identifies their own acquisition and supplied the worldwide public-domain dedication with an unconditional fallback grant."
+      },
+      "originalSha256": "56ebbad56470d6832938f2203f4e8b513885d40626618aad7dc78c0e8d5150bd",
+      "sha256": "6ce4f6f41cbf4122b5f1f9791316cfe90d9b0b582e532e65b939ab0207384079",
+      "width": 980,
+      "height": 692,
+      "bytes": 289999
     }
   ]
 }

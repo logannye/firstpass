@@ -60798,5 +60798,325 @@
   "diagnosis": "Linking the gross morphology of a plant-associated eruption to edema within the epidermis",
   "concept": "Allergic contact dermatitis may range from erythematous plaques to vesicles and bullae. In an acute vesicular eruption, marked intercellular edema separates epidermal keratinocytes and small spaces can coalesce.",
   "asks": "Which pairing best describes the prominent lesions in the photograph and the change that produced them?"
+ },
+ {
+  "id": "q7624",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting residual monomeric prolactin when macroprolactin is also present",
+  "concept": "A low recovery percentage can show that macroprolactin contributes to total prolactin while the absolute residual monomeric fraction is still excessive.",
+  "asks": "Assess the absolute post-precipitation concentration against its own reference interval."
+ },
+ {
+  "id": "q7625",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing extramedullary blast phase of chronic myeloid leukemia despite low marrow blasts",
+  "concept": "A tissue proliferation of myeloid blasts belonging to an established CML clone can establish blast phase despite a lower marrow blast percentage.",
+  "asks": "Determine disease phase from a tissue blast proliferation belonging to the established myeloid clone."
+ },
+ {
+  "id": "q7626",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Procedure-specific endocarditis prophylaxis in a patient with a prosthetic valve",
+  "concept": "For a high-risk cardiac condition, the procedure and the presence of active infection also matter. Dental manipulation of gingiva qualifies; routine cystoscopy in the absence of active infection does not.",
+  "asks": "Separate the cardiac risk indication from the type of procedure that permits prophylaxis."
+ },
+ {
+  "id": "q7627",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Separating a treatment contrast from practice effects in two crossover sequences",
+  "concept": "When the same period effect acts in opposite directions on treatment-oriented contrasts, averaging the two sequence-specific contrasts removes that common period shift.",
+  "asks": "Use the opposite signs of a common period effect in treatment-oriented contrasts."
+ },
+ {
+  "id": "q7628",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing a syncopal spell that triggers an epileptic seizure",
+  "concept": "A reflex faint can occasionally provoke a true epileptic seizure. A distinct sustained clonic and electrographic phase following the initial hypoperfusion distinguishes this from brief anoxic jerks alone.",
+  "asks": "Separate brief anoxic motor movements from sustained electrographic seizure activity that follows restored cardiac perfusion."
+ },
+ {
+  "id": "q7629",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Choosing confirmatory testing after suspected trichomonads on an incidental Pap preparation",
+  "concept": "An incidental suggestion of trichomonads on cervical cytology warrants a sensitive diagnostic test. Pap screening is not itself a diagnostic test for trichomoniasis.",
+  "asks": "Interpret the photographed cytologic forms and choose a validated diagnostic test before treatment."
+ },
+ {
+  "id": "q7630",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Management of a low-output milk fistula after breast drainage while lactation continues",
+  "concept": "A small milk fistula after breast intervention can close during continued breastfeeding. The remaining communication with the skin, clinical course and presence of a residual collection guide further management.",
+  "asks": "Choose an approach to a persistent communication with the skin after confirming the original collection has resolved."
+ },
+ {
+  "id": "q7631",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Residual sleep hypoventilation despite resolution of awake hypercapnia after weight loss",
+  "concept": "Normal awake arterial carbon dioxide can coexist with sustained sleep hypoventilation. A low frequency of obstructive events on airway pressure does not exclude this ventilatory pattern.",
+  "asks": "Integrate awake arterial carbon dioxide with sustained sleep-time transcutaneous values while accounting for control of obstructive events."
+ },
+ {
+  "id": "q7632",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing the effects of two supplemental minerals on absorption of iron in water and a mixed meal",
+  "concept": "A mineral interaction measured in a water solution may change in a mixed meal. Within-preparation controls distinguish the effect of adding each mineral from the different baseline absorption of the meals.",
+  "asks": "Identify which mineral-dependent effects persist when a nonheme iron dose is given in a mixed meal using preparation-specific controls."
+ },
+ {
+  "id": "q7633",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Adjudicating a persistent low clot-based inhibitor titer during recovery from acquired hemophilia",
+  "concept": "A low-positive clot-based factor VIII inhibitor result may be distorted by lupus anticoagulant. A chromogenic residual-activity endpoint in a functional inhibitor assay helps determine whether factor VIII neutralization persists.",
+  "asks": "Select a factor-specific neutralization test that reduces interference from coexisting lupus anticoagulant."
+ },
+ {
+  "id": "q7634",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing an imbricate rather than a conventional annular dermatophyte plaque",
+  "concept": "An imbricate dermatophyte plaque has many closely spaced rings of scale within the same involved skin. Visual classification differs from identifying the species responsible.",
+  "asks": "Identify the organization of scaling within a photographed dermatophyte plaque and classify the clinical pattern it supports."
+ },
+ {
+  "id": "q7635",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting endogenous cortisol during a supraphysiologic prednisone taper",
+  "concept": "A selective cortisol measurement during supraphysiologic prednisone treatment reflects endogenous hormone. It does not measure the glucocorticoid activity provided by the medication.",
+  "asks": "Distinguish low endogenous secretion during treatment from a deficit of total basal glucocorticoid action."
+ },
+ {
+  "id": "q7636",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing renewed illness from slow continuous improvement in children with nasal symptoms",
+  "concept": "Worsening after initial improvement suggests bacterial sinusitis in a child, even before ten days. A long but steadily improving illness differs from persistence without improvement, and discharge color alone does not establish bacterial disease.",
+  "asks": "Identify the trajectory meeting a clinical bacterial sinusitis pattern when discharge color and duration diverge."
+ },
+ {
+  "id": "q7637",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using a urinary gluten peptide to narrow the dietary exposure window",
+  "concept": "Urinary gluten immunogenic peptides can provide evidence of recent ingestion despite negative celiac serology. A detection window spanning several meals cannot assign the exposure to one ingredient or kitchen.",
+  "asks": "Relate a positive urine sample to two plausible meals and distinguish recent exposure from mucosal damage."
+ },
+ {
+  "id": "q7638",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing independent maximal volumes from acceptable post-bronchodilator efforts",
+  "concept": "For a set of acceptable efforts, report the largest FEV₁ and the largest FVC. Their ratio may combine measurements from different maneuvers.",
+  "asks": "Use paired results from repeatable maneuvers to identify the source of each volume in the reported FEV₁/FVC."
+ },
+ {
+  "id": "q7639",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing independent calorie intake with adapted utensils in Parkinson disease",
+  "concept": "An adaptive utensil can improve an observed motor measure without delivering the highest meal intake. Subtract all food remaining and lost before comparing energy consumed.",
+  "asks": "Separate reduction of hand oscillation and spill from improvement in actual intake over a fixed meal interval."
+ },
+ {
+  "id": "q7640",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Making a fibroid treatment recommendation from the patient’s priority and an uncertain comparison",
+  "concept": "A patient asking for a professional recommendation can weigh a specific treatment goal more strongly than speed of recovery. An observed trial difference can guide that recommendation while leaving its size and the individual outcome uncertain.",
+  "asks": "Translate repeat-procedure evidence into an individualized recommendation without turning a trial frequency into a personal guarantee."
+ },
+ {
+  "id": "q7641",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Determining which post-booster serum needs further dilution to classify a response",
+  "concept": "A titer reported at the upper limit of measurement is a lower bound. Whether that bound establishes a fourfold increase depends on the person’s own starting titer.",
+  "asks": "Determine whose censored postvaccination titer can already establish the required rise and whose remains unresolved."
+ },
+ {
+  "id": "q7642",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing autonomic instability in established tetanus",
+  "concept": "Severe tetanus can cause marked autonomic instability, with alternating cardiovascular activation and slowing. Paroxysmal changes can outlast treatment of the original wound.",
+  "asks": "Interpret alternating hypertensive tachycardia and hypotensive bradycardia after movement and ventilator explanations have been reviewed."
+ },
+ {
+  "id": "q7643",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating the net hemoglobin mass deficit after intraoperative cell salvage",
+  "concept": "The measured concentration of diluted suction fluid gives its hemoglobin mass when multiplied by the entire mixed volume. Subtract the mass in salvaged cells that actually returned to the patient.",
+  "asks": "Use hemoglobin content of diluted suction fluid, separate sponges and washed cells returned to calculate net red-cell pigment loss."
+ },
+ {
+  "id": "q7644",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing reversible ex vivo heparin binding from heparin loss in a delayed specimen",
+  "concept": "Platelet-derived heparin-binding protein can reduce freely measurable heparin during sample handling, with activity recovered after protein displacement.",
+  "asks": "Interpret recovery after displacement in paired promptly separated and platelet-exposed heparin samples."
+ },
+ {
+  "id": "q7645",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing a possible diagnostic miss while original images remain under review",
+  "concept": "Acknowledge the family’s experience, share what the prior report actually documented and commit to reviewing the original evidence before attributing the delay.",
+  "asks": "Respond to a family’s question when current disease is established and the earlier study has not been independently reviewed."
+ },
+ {
+  "id": "q7646",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Locating a carpal bony spur responsible for rheumatoid attrition of the long thumb flexor",
+  "concept": "Rheumatoid change can create a volar scaphoid spur in the radial floor of the carpal tunnel that abrades flexor pollicis longus.",
+  "asks": "Identify the characteristic osseous abrasion site that a tendon reconstruction must address."
+ },
+ {
+  "id": "q7647",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting negative cervical testing in tubal inflammation while defining recent partner exposure",
+  "concept": "Cervical NAAT negativity does not exclude upper-tract infection in clinical PID. Recent sexual partners qualify for presumptive gonorrhea and chlamydia treatment irrespective of an organism identified in the patient.",
+  "asks": "Determine who meets presumptive coverage criteria from the specimen site and the timing of two partner exposures."
+ },
+ {
+  "id": "q7648",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing a pediatric osteoporosis diagnosis during follow-up for restrictive eating",
+  "concept": "In a child without a vertebral compression fracture, a qualifying long-bone fracture history and a low size-adjusted DXA Z-score are both required for the densitometric diagnosis of osteoporosis.",
+  "asks": "Identify the first clinic visit at which the age-dependent fracture criterion and contemporaneous low bone density are both documented."
+ },
+ {
+  "id": "q7649",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting the two-axis redistribution of mobile skin in a burn scar Z-plasty",
+  "concept": "Transposition of triangular flaps releases length along a contracted axis by recruiting adjacent tissue across it.",
+  "asks": "Predict the directional trade-off for two skin markings after local flap transposition."
+ },
+ {
+  "id": "q7650",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing an inadequate furosemide challenge during assessment of collecting-system drainage",
+  "concept": "A poorly functioning kidney may fail to secrete sufficient furosemide into tubular fluid, producing an inadequate diuretic challenge. Measured urine flow helps determine whether retained tracer is informative.",
+  "asks": "Identify which persistent pelvic tracer curve cannot assess drainage under a demonstrated diuresis."
+ },
+ {
+  "id": "q7651",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Adjudicating whether an arterial cerebral embolus can represent paradoxical spread of right-sided endocarditis",
+  "concept": "Evidence of infected embolic material and right-to-left interatrial passage address two independent requirements for a paradoxical septic embolus.",
+  "asks": "Choose joint embolus-pathology and shunt-direction evidence supporting systemic spread of right-sided endocarditis."
+ },
+ {
+  "id": "q7652",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating the difference in cumulative LDL exposure when trajectories cross before equal midlife values",
+  "concept": "The area under the LDL trajectory accounts for the magnitude and duration of prior exposure, even across a crossover and equal current levels.",
+  "asks": "Integrate two crossing LDL trajectories before ranking expected group-level coronary risk."
+ },
+ {
+  "id": "q7653",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing a conserved dietary purine atom to identify beverage-derived urate",
+  "concept": "Direct degradation of guanosine removes ribose and the exocyclic guanine amino nitrogen. A carbon within the guanine ring remains in the urate skeleton.",
+  "asks": "Select a guanosine labeling position that distinguishes direct dietary purine breakdown from endogenous urate production."
+ },
+ {
+  "id": "q7654",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing a sensory cue for food after distinct olfactory and gustatory losses",
+  "concept": "Smell, taste and oral chemical irritation travel by different sensory routes. A dietary modification can preserve nutrient content while engaging an intact sensory pathway.",
+  "asks": "Which addition would she still be most likely to distinguish from plain puree in this test?"
+ },
+ {
+  "id": "q7655",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing rod and cone sensitivity gains during vitamin A repletion from changes in detection thresholds",
+  "concept": "Distinguish a change in the intensity required for detection from a change in sensitivity. Compare like retinal tests over time before comparing recovery of the two photoreceptor systems.",
+  "asks": "What is the ratio of the rod-selective to the cone-selective fold increase in sensitivity, using the posttreatment value divided by the pretreatment value for each test?"
+ },
+ {
+  "id": "q7656",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating two adverse effects of a sedating antidepressant by paired hemodynamic observations",
+  "concept": "Different targets of the same drug can account for separate symptoms. The fall in pressure with an appropriate increase in pulse localizes the deficient response to peripheral vasoconstriction.",
+  "asks": "Which receptor is most directly responsible for the loss of compensation on standing?"
+ },
+ {
+  "id": "q7657",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing a fourfold titer fall from complete clearance in untreated syphilis-exposed infants",
+  "concept": "In low-risk infants followed without treatment, the age at which nontreponemal reactivity disappears matters. A fourfold fall alone does not settle a still-reactive RPR at 6 months.",
+  "asks": "Which child needs evaluation for congenital infection on the basis of the 6-month results?"
+ },
+ {
+  "id": "q7658",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining an indeterminate lateral margin without overstating the depth or completeness of cancer removal",
+  "concept": "An assessable deep margin and an unassessable lateral margin answer different questions. Explain the specific uncertainty and its consequence for follow-up without turning a specimen boundary into a statement about disease left in the patient.",
+  "asks": "Which explanation best answers her question?"
+ },
+ {
+  "id": "q7659",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a fall in contralateral diaphragmatic excursion as the effusion side recovers",
+  "concept": "Read diaphragmatic excursion in the context of direction, ventilation and stimulated contractile capacity. One hemidiaphragm can contribute more to a given tidal breath while the opposite side is mechanically disadvantaged.",
+  "asks": "Which interpretation best accounts for the change on the side opposite the effusion?"
+ },
+ {
+  "id": "q7660",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting the same isolated tTG-IgG finding in two different immunoglobulin backgrounds",
+  "concept": "The diagnostic value of a celiac IgG assay depends on the patient’s ability to make IgA. The same isolated positive IgG finding has different implications with and without selective IgA deficiency.",
+  "asks": "For which patient does the isolated positive IgG assay provide a guideline-supported serologic clue to celiac disease?"
+ },
+ {
+  "id": "q7661",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Distinguishing a survivor-only comparison from the functional effect among patients surviving either treatment",
+  "concept": "Treatment can change which patients survive long enough to have a functional outcome. Randomization balances groups at assignment, but selecting survivors can change who contributes to the comparison.",
+  "asks": "Which interpretation of the quality-of-life difference is most accurate?"
+ },
+ {
+  "id": "q7662",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing a convalescent comparison for normal-range von Willebrand factor during severe menstrual bleeding",
+  "concept": "Von Willebrand factor can rise during acute bleeding and physiologic stress. A normal acute value may warrant reassessment at baseline when the personal and family histories suggest an inherited mucocutaneous bleeding disorder.",
+  "asks": "Which repeat measurement would best address the remaining diagnostic uncertainty?"
+ },
+ {
+  "id": "q7663",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reconstructing the extent of intermittent ventricular conduction disease from serial ECGs",
+  "concept": "Compare the frontal-plane activation pattern on the current ECG with the conduction defects documented previously. Different fascicles can fail at different times even when atrial impulses are still conducted on each recording.",
+  "asks": "Which sequence of conduction disturbances best accounts for the two recordings?"
  }
 ]

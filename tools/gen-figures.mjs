@@ -13017,6 +13017,37 @@ function compartmentPorts7597() {
   return elements.join('') + legend;
 }
 
+function spirometryEfforts7638() {
+  const header = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"650\" height=\"344\" viewBox=\"0 0 650 344\"><title>Paired volumes in three accepted post-treatment efforts</title><rect width=\"650\" height=\"344\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#203442\">";
+  const axes = "<path d=\"M93 26V255H587\" fill=\"none\" stroke=\"#203442\" stroke-width=\"2\"/><text x=\"323\" y=\"320\" text-anchor=\"middle\">Forced vital capacity (L)</text><text x=\"25\" y=\"139\" transform=\"rotate(-90 25 139)\" text-anchor=\"middle\">One-second volume (L)</text>";
+  const close = "</g></svg>\n";
+  const elements = [header];
+  const yForVolume = value => 255 - (value - 2.20) * 750;
+  const xForCapacity = value => 138 + (value - 3.60) * 2250;
+  for (let k = 0; k <= 6; k++) {
+    const volume = 2.20 + k * 0.05,
+      y = yForVolume(volume);
+    elements.push(`<path d="M93 ${y.toFixed(1)}H575" stroke="#e4e8ec"/><text x="80" y="${(y + 5).toFixed(1)}" text-anchor="end">${volume.toFixed(2)}</text>`);
+  }
+  for (let k = 0; k <= 4; k++) {
+    const capacity = 3.60 + k * 0.05,
+      x = xForCapacity(capacity).toFixed(1);
+    elements.push(`<path d="M${x} 255v5" stroke="#203442"/><text x="${x}" y="280" text-anchor="middle">${capacity.toFixed(2)}</text>`);
+  }
+  elements.push(axes);
+  for (const [name, capacity, volume] of [["A", 3.63, 2.36], ["B", 3.75, 2.27], ["C", 3.62, 2.24]]) {
+    const x = xForCapacity(capacity),
+      y = yForVolume(volume);
+    elements.push(`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6" fill="#225979"/><text x="${(x + 12).toFixed(1)}" y="${(y - 10).toFixed(1)}" font-weight="bold">${name} (${capacity.toFixed(2)}, ${volume.toFixed(2)})</text>`);
+  }
+  return elements.join('') + close;
+}
+
+function familialLdlHistory7652() {
+  const elements = ["<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 710 380\" width=\"710\" height=\"380\">", "<title>LDL cholesterol by age</title>", "<rect width=\"710\" height=\"380\" fill=\"white\"/>", "<g font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#182530\">", "<g stroke=\"#d1dce0\">", "<path d=\"M100 50H602 M100 95H602 M100 140H602 M100 185H602 M100 230H602 M100 275H602\"/>", "</g>", "<g text-anchor=\"end\">", "<text x=\"83\" y=\"56\">200</text>", "<text x=\"83\" y=\"101\">180</text>", "<text x=\"83\" y=\"146\">160</text>", "<text x=\"83\" y=\"191\">140</text>", "<text x=\"83\" y=\"236\">120</text>", "<text x=\"83\" y=\"281\">100</text>", "</g>", "<path d=\"M100 36V280H614\" stroke=\"#304651\" fill=\"none\" stroke-width=\"2\"/>", "<text x=\"22\" y=\"165\" transform=\"rotate(-90 22 165)\" text-anchor=\"middle\">Mean LDL (mg/dL)</text>", "<g text-anchor=\"middle\">", "<text x=\"135\" y=\"309\">20</text>", "<text x=\"350\" y=\"309\">30</text>", "<text x=\"565\" y=\"309\">40</text>", "<text x=\"350\" y=\"342\">Age (years)</text>", "</g>", "<path d=\"M135 50L350 185L565 275\" fill=\"none\" stroke=\"#164f72\" stroke-width=\"4\"/>", "<path d=\"M135 207.5L350 140L565 275\" fill=\"none\" stroke=\"#aa512c\" stroke-width=\"4\" stroke-dasharray=\"9 6\"/>", "<g fill=\"#164f72\">", "<circle cx=\"135\" cy=\"50\" r=\"5\"/>", "<circle cx=\"350\" cy=\"185\" r=\"5\"/>", "<circle cx=\"565\" cy=\"275\" r=\"5\"/>", "<text x=\"151\" y=\"43\">A · 200</text>", "<text x=\"342\" y=\"210\">140</text>", "</g>", "<g fill=\"#964426\">", "<path d=\"M135 200.5l7 7-7 7-7-7z M350 133l7 7-7 7-7-7z\" />", "<text x=\"148\" y=\"229\">B · 130</text>", "<text x=\"339\" y=\"127\">160</text>", "</g>", "<text x=\"582\" y=\"264\">A, B · 100</text>", "</g>", "</svg>"];
+  return elements.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13551,6 +13582,8 @@ export const FIGURES = {
   'q7561-lipids.svg': () => supervisedMenuLipids7561().replace(/\n$/, '') + '\n',
   'q7575-volumes.svg': breathCompartments7575,
   'q7597-ports.svg': () => compartmentPorts7597().replace(/\n$/, '') + '\n',
+  'q7638-volumes.svg': () => spirometryEfforts7638().replace(/\n$/, '') + '\n',
+  'q7652-history.svg': familialLdlHistory7652,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

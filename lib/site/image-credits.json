@@ -1,7 +1,7 @@
 {
-  "total": 499,
+  "total": 502,
   "cdc": {
-    "count": 167,
+    "count": 168,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -52,6 +52,7 @@
       "James Gathany",
       "Joe Millar",
       "Joe Miller",
+      "K. Mae Lennon, Tulane Medical School; Clement Benjamin",
       "K.L. Herrmann",
       "Lois Norman",
       "Lucille H. Young",
@@ -88,7 +89,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 58,
+    "count": 59,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -140,7 +141,7 @@
     ]
   },
   "cc0": {
-    "count": 242,
+    "count": 243,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
