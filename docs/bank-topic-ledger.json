@@ -61118,5 +61118,325 @@
   "diagnosis": "Reconstructing the extent of intermittent ventricular conduction disease from serial ECGs",
   "concept": "Compare the frontal-plane activation pattern on the current ECG with the conduction defects documented previously. Different fascicles can fail at different times even when atrial impulses are still conducted on each recording.",
   "asks": "Which sequence of conduction disturbances best accounts for the two recordings?"
+ },
+ {
+  "id": "q7664",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing vascular differentiation from evidence of malignant growth in a bleeding skin nodule",
+  "concept": "Blood-filled, cell-lined spaces support vascular differentiation. Ordinary mitoses can be brisk in a benign lobular capillary hemangioma, so the overall architecture and relationship to surrounding tissue are essential when assessing malignancy.",
+  "asks": "Use the image to determine differentiation and select the low-power finding needed to support malignant behavior."
+ },
+ {
+  "id": "q7665",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting which nostril loses odor detection when sniff-time compensation is removed",
+  "concept": "Longer sniffs can compensate for lower instantaneous airflow during unilateral near-threshold odor detection. The affected side changes as nasal airflow dominance changes.",
+  "asks": "Predict sensitivity after an imposed short sniff using the current side of the nasal cycle and spontaneous sniff behavior."
+ },
+ {
+  "id": "q7666",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Correcting excess false-positive exposure reports in a case-control validation sample",
+  "concept": "Specificity of an exposure report is the fraction of truly unexposed people who report no use. Changing that parameter changes false positives among the reference-unexposed group.",
+  "asks": "Apply control specificity to truly unexposed cases while keeping sensitivity among previously exposed cases fixed."
+ },
+ {
+  "id": "q7667",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying delayed cough-associated detrusor overactivity as the mechanism of urine loss",
+  "concept": "During filling cystometry detrusor pressure is intravesical pressure minus abdominal pressure. Cough can trigger a subsequent involuntary detrusor contraction, so leakage after a cough is not necessarily direct stress leakage.",
+  "asks": "Align the leak with the abdominal and intravesical pressure traces to distinguish pressure transmission from a subsequent detrusor contraction."
+ },
+ {
+  "id": "q7668",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying a urate-lowering prevention target in recurrent calcium oxalate nephrolithiasis",
+  "concept": "Hyperuricosuria with normocalciuria can identify a calcium oxalate stone phenotype that benefits from urate-lowering prevention even when the recovered stone contains no uric acid.",
+  "asks": "Match a preventive strategy to hyperuricosuria with normal urinary calcium despite calcium oxalate stone composition."
+ },
+ {
+  "id": "q7669",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Using distinguishable erythrocytic parasite forms to assess malaria and babesiosis",
+  "concept": "Small intraerythrocytic rings can occur with either malaria or babesiosis. A mature schizont with organized merozoites and malarial pigment favors Plasmodium, while a Maltese-cross tetrad favors Babesia.",
+  "asks": "Read the pictured erythrocyte and distinguish a genus-specific additional finding from morphologies shared by the infections."
+ },
+ {
+  "id": "q7670",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reassessing an unverified penicillin allergy after failed H. pylori eradication",
+  "concept": "In refractory H. pylori infection an unverified penicillin allergy can unnecessarily restrict salvage therapy. In the absence of a history of anaphylaxis or severe delayed reaction, formal allergy evaluation can determine whether amoxicillin is usable.",
+  "asks": "Identify a reversible barrier to using an effective amoxicillin-containing rescue regimen."
+ },
+ {
+  "id": "q7671",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recurrent iron deficiency after repletion and negative bidirectional endoscopy",
+  "concept": "Response to iron can correct the deficit without identifying its cause. Recurrent iron deficiency after adequate bidirectional endoscopy warrants evaluation of the small bowel, with capsule endoscopy preferred for mucosal lesions when suitable.",
+  "asks": "Distinguish a recurrent source of negative iron balance from an initial response to oral replacement when choosing the next gastrointestinal examination."
+ },
+ {
+  "id": "q7672",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying the ultrasound anatomy of persistent peripheral angle closure after a patent iridotomy",
+  "concept": "An elevated peripheral iris supported by anterior ciliary processes produces the double-hump indentation profile of plateau iris. The peripheral crowding can persist despite relief of pupillary block by a patent iridotomy.",
+  "asks": "Predict which structure lies under the peripheral iris from persistent angle crowding and the contour on indentation."
+ },
+ {
+  "id": "q7673",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing delayed expression of posttraumatic stress disorder despite immediate subthreshold symptoms",
+  "concept": "Delayed expression of PTSD refers to the full syndrome first meeting criteria at least six months after trauma. Individual symptoms may begin earlier.",
+  "asks": "Date the first occurrence of the full diagnostic syndrome separately from the first trauma-related symptom or first clinical visit."
+ },
+ {
+  "id": "q7674",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating transfer of red cells from a previously transfused fetal circulation",
+  "concept": "An acid-elution film identifies red cells rich in fetal hemoglobin. After intrauterine transfusion, this subset can represent only a fraction of all red cells that pass from the fetal circulation to the mother.",
+  "asks": "Count cells retaining fetal hemoglobin in an acid-elution field and infer the total transferred population when the fetus carries adult donor cells."
+ },
+ {
+  "id": "q7675",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Selecting confirmatory testing after a shared ureagenic response",
+  "concept": "An increase in urea production with carglumic acid is compatible with either primary N-acetylglutamate synthase deficiency or secondary impairment of ureagenesis. Persistent organic acid and acylcarnitine abnormalities can localize the latter to propionate metabolism.",
+  "asks": "Interpret organic acids that persist despite a shared response to carglumic acid and choose the corresponding enzyme to investigate."
+ },
+ {
+  "id": "q7676",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Amending a consultant handoff when the receiving bed changes",
+  "concept": "A change of care location can invalidate one accepted handoff task while leaving another in place. Reassign the bedside task to an available clinician and confirm the agreed time.",
+  "asks": "Transfer an acknowledged time-critical bedside task to the service already caring for the patient while preserving the separate accepted imaging callback."
+ },
+ {
+  "id": "q7677",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing whether two ostomy replacement drinks can meet simultaneous sodium and potassium requirements",
+  "concept": "A potassium limit in kidney impairment can make an otherwise sodium-rich oral replacement drink unsuitable. For a fixed total volume, the sodium concentration of a blend depends on how much of the potassium-containing solution can be used.",
+  "asks": "Use a patient-specific potassium limit to determine the greatest sodium concentration attainable by mixing two pharmacy preparations."
+ },
+ {
+  "id": "q7678",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Providing a family payer with a private, accurate prescription reimbursement statement",
+  "concept": "A payment record can reveal a drug through its National Drug Code even if the name is removed. A reimbursement statement should reflect the patient’s own prescription payment and use a reference consistent with the authorized disclosure.",
+  "asks": "Distinguish the patient’s net prescription payment from the card total and select a verification reference that does not identify the drug."
+ },
+ {
+  "id": "q7679",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Comparing absolute matched-pair wins with the win ratio at a fixed horizon",
+  "concept": "A prioritized endpoint assigns each pair one result. Death can decide a pair even when the survivor had an earlier hospitalization. Ties count in the denominator for wins among all pairs, but neither arm gains a win from them.",
+  "asks": "Apply a prespecified hierarchy to deaths and admissions, then use the appropriate denominators for two treatment summaries."
+ },
+ {
+  "id": "q7680",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing a distended bowel segment on a postoperative pediatric radiograph",
+  "concept": "One very large pelvic colonic loop folded back on itself, with apposed medial walls outlining a long central interface, raises concern for sigmoid volvulus. Radiographs can distinguish this localized pattern from generalized postoperative gas distention.",
+  "asks": "Use the origin and configuration of the dominant radiographic loop to distinguish focal torsion from postoperative hypomotility or another obstruction."
+ },
+ {
+  "id": "q7681",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining how a patient can trace two different outgoing disclosures",
+  "concept": "A patient can request a copy of a treatment referral in the designated record set. The ordinary disclosure for treatment is excluded from the HIPAA accounting, while an identifiable report to public health generally appears in it.",
+  "asks": "Distinguish access to a patient’s own treatment records from accounting for an identifiable public-health disclosure after a shared-space privacy concern."
+ },
+ {
+  "id": "q7682",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Evaluating a negative adsorption result after transfusion in warm autoimmune hemolysis",
+  "concept": "After recent transfusion, a red-cell sample obtained from the patient contains donor cells. An alloantibody to an antigen on those donor cells may be adsorbed and missed along with a warm autoantibody.",
+  "asks": "Identify the alloantibody that a recently transfused patient’s mixed red-cell sample can inadvertently remove."
+ },
+ {
+  "id": "q7683",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting two glucose thresholds in a supervised overnight starch comparison",
+  "concept": "A delay in reaching a study’s lower stopping threshold cannot establish extra time above a patient’s higher home glucose target. Compare the threshold relevant to the patient’s own plan.",
+  "asks": "Determine whether a delayed lower threshold actually extends the patient’s individually defined interval above target."
+ },
+ {
+  "id": "q7684",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tracing the clearance of a zinc-trapped intestinal copper pool despite complete biliary diversion",
+  "concept": "Copper retained in short-lived intestinal epithelium can leave the body in shed mucosal cells without first entering portal blood or being secreted in bile.",
+  "asks": "Determine the collection compartment for copper already demonstrated within the original absorptive epithelium."
+ },
+ {
+  "id": "q7685",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconciling positive gastrointestinal and negative urinary electrolyte-free water loss in hypernatremia",
+  "concept": "A hypotonic stool output can cause net electrolyte-free water loss even as the urine removes more sodium and potassium per liter than plasma sodium.",
+  "asks": "Compute and combine the oppositely signed component water losses in urine and stool."
+ },
+ {
+  "id": "q7686",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Assessing whether a Malassezia-positive skin scraping demonstrates the usual hyphal pattern of active versicolor",
+  "concept": "Malassezia can be recovered from normal skin. Clustered yeast cells without convincing hyphal fragments in a single field provide less specific evidence of active pityriasis versicolor than the characteristic mixed morphology.",
+  "asks": "Interpret the lesion scraping directly and determine whether this field supplies the morphologic evidence of filamentous transformation that would strengthen attribution beyond the culture."
+ },
+ {
+  "id": "q7687",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Normalizing a translational vestibulo-ocular response to target-distance-specific fixation demand",
+  "concept": "During lateral head translation, a nearer earth-fixed target requires more compensatory eye rotation. A larger raw response can still represent a smaller fraction of the needed movement.",
+  "asks": "Compare fixation gains across two target distances using the measured and geometrically required rotations."
+ },
+ {
+  "id": "q7688",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Assessing recovery of whole-ejaculate progressive sperm output after androgen withdrawal",
+  "concept": "Normalization of serum testosterone or concentration per milliliter does not by itself establish recovery of the original total progressively motile sperm output.",
+  "asks": "Combine complete collection volume, concentration and motility to determine when measured output reached the patient’s pre-androgen value."
+ },
+ {
+  "id": "q7689",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Measuring an invasive melanoma when deeper atypical melanocytes follow follicular epithelium",
+  "concept": "Breslow thickness terminates at the deepest invasive melanoma cell. Intraepithelial follicular extension can extend deeper than stromal invasion without setting that measurement.",
+  "asks": "Select the actual invasive depth after separating epidermal, intra-adnexal and stromal compartments in serial sections."
+ },
+ {
+  "id": "q7690",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Correcting matched whole-body gas ratios for unequal contributions from protein oxidation",
+  "concept": "Where whole-body respiratory quotients match, different protein contributions can conceal different carbohydrate-to-fat oxidation mixtures in the nonprotein remainder.",
+  "asks": "Subtract measured protein-associated oxygen use and calculated protein carbon dioxide output before comparing nonprotein ratios."
+ },
+ {
+  "id": "q7691",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Matching peripheral pulse arrival to electrical beats during variable AV conduction",
+  "concept": "A pulse deficit can occur after a short ventricular filling interval. The arterial transit delay must be applied when assigning peripheral upstrokes to ventricular depolarizations.",
+  "asks": "Align arterial and ventricular times and identify the preceding RR interval of the mechanically weak electrical beat."
+ },
+ {
+  "id": "q7692",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating recurrent uropathogen clonality from two correlated typing results",
+  "concept": "A joint likelihood ratio can be obtained from empirical overlap and applied to prior odds without assuming that two bacterial typing results are independent.",
+  "asks": "Reconstruct the overlap of susceptibility and typing matches in each validation stratum and update a patient-specific prior."
+ },
+ {
+  "id": "q7693",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Assigning a potential delayed hemolytic trigger from historical antibody and retained donor segment phenotypes",
+  "concept": "A detectable alloantibody can directly target a recently transfused unit only if that unit expresses the cognate antigen. Historical antibodies can be undetectable before reexposure.",
+  "asks": "Resolve the antibody in the eluate before matching its target to the two archived donor segments."
+ },
+ {
+  "id": "q7694",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diagnosing dizziness caused by ventricular-only pacing despite reliable capture",
+  "concept": "Ventricular-only pacing with loss of favorable atrioventricular timing can cause pacemaker syndrome even when the ventricular rate and myocardial capture are adequate.",
+  "asks": "Distinguish loss of favorable atrioventricular timing from a bradycardic pause or a pacemaker-mediated tachyarrhythmia."
+ },
+ {
+  "id": "q7695",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing a bone resorption marker less confounded by declining filtration",
+  "concept": "In advanced kidney disease, renal retention can complicate interpretation of circulating collagen fragments. Osteoclast-derived tartrate-resistant acid phosphatase 5b is less dependent on renal clearance.",
+  "asks": "Distinguish an osteoclast-derived marker with little dependence on renal clearance from retained degradation products and markers of formation."
+ },
+ {
+  "id": "q7696",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting how a previously reliable signal interferes with learning about a second reward cue",
+  "concept": "A cue that already reliably predicts a reward can block learning about a newly added cue. Equal pairings with the reward need not give the new signal equal predictive strength.",
+  "asks": "Distinguish associative blocking from extinction and from mere repeated cue–reward pairing."
+ },
+ {
+  "id": "q7697",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying the increased regional ammonia source after an intestinal blood-protein challenge in cirrhosis",
+  "concept": "An increased circulating concentration does not by itself identify the organ producing additional ammonia. At unchanged regional flow, the change in venous-minus-arterial concentration identifies the change in net release.",
+  "asks": "Compare changes in venous-minus-arterial gradients rather than assigning the entire systemic rise to the organs that encountered the load."
+ },
+ {
+  "id": "q7698",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a low initial procalcitonin in clinically and radiographically confirmed pneumonia",
+  "concept": "A low initial procalcitonin cannot reliably exclude bacterial disease in an adult with clinically suspected and radiographically confirmed community-acquired pneumonia. Such a patient should receive empiric antibacterial therapy without waiting for procalcitonin or culture confirmation.",
+  "asks": "Distinguish limited etiologic sensitivity from a basis to delay initial empiric treatment in an admitted adult."
+ },
+ {
+  "id": "q7699",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing visible external exudate from direct evidence of corneal epithelial injury in neonatal ophthalmia",
+  "concept": "Profuse ocular exudate and swollen lids identify severe external inflammation. A separate examination of the exposed corneal surface is needed to determine whether epithelium has been lost.",
+  "asks": "Use the actual ocular image and choose the independent bedside finding that establishes extension to the corneal surface."
+ },
+ {
+  "id": "q7700",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using a local follicular-cell product when cytology of a cystic cervical node is scant",
+  "concept": "Thyroglobulin in a suspicious lymph-node aspirate can support metastatic differentiated thyroid carcinoma when cytology is limited, particularly in a cystic node.",
+  "asks": "Identify a node-specific analyte that can support differentiated thyroid cancer recurrence despite a low serum concentration."
+ },
+ {
+  "id": "q7701",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reassessing two distinct medication indications after atrioventricular nodal ablation",
+  "concept": "AV nodal ablation with ventricular pacing removes the need to slow antegrade conduction by that pathway. It leaves the underlying atrial rhythm and thromboembolic risk to be managed separately.",
+  "asks": "Use the mechanism of ventricular rate control and persistent atrial fibrillation to determine which prior medication purpose survives ablation."
+ },
+ {
+  "id": "q7702",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Designing a whole-fruit comparison that keeps the amount of fiber and energy constant",
+  "concept": "To evaluate the effect of fruit form at matched composition, compare equivalent amounts of the complete fruit before and after disrupting its structure. Extracting clear juice changes the composition as well as the form.",
+  "asks": "Separate the effect of disrupting intact fruit structure from the effect of removing part of the fruit."
+ },
+ {
+  "id": "q7703",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting negative localization studies in biochemically established primary hyperparathyroidism",
+  "concept": "Parathyroid imaging is used for preoperative localization. Concordant negative studies do not negate a biochemical diagnosis of primary hyperparathyroidism or eliminate an otherwise appropriate surgical referral.",
+  "asks": "Distinguish evidence establishing PTH-dependent hypercalcemia from the ability of imaging to guide a focused operation."
  }
 ]
