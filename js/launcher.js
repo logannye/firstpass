@@ -91,12 +91,9 @@
     }
 
     var exam = open("Exam", !studyLeads) +
-          '<p>Practice the full Step 1 testing day, including an optional five-minute tutorial ' +
-            'and 55 minutes of shared break time.</p>' +
-          '<dl class="launchExamFacts"><div><dt>Exam length</dt><dd>8 hours</dd></div>' +
-            '<div><dt>Questions</dt><dd>280</dd></div>' +
-            '<div><dt>Timed blocks</dt><dd>14 × 20 questions</dd></div>' +
-            '<div><dt>Time per block</dt><dd>30 minutes</dd></div></dl>' +
+          '<p class="launchExamFormat">Runs the post-May 14, 2026 Step 1 format: 14 timed blocks of 20 items, ' +
+            'a five-minute optional tutorial, and a shared 55-minute break bank within an eight-hour testing day.</p>' +
+          '<p class="launchExamPace">280 questions · 30 minutes per block</p>' +
           '<div class="launchGo"><button id="beginExam" type="button">Begin Exam</button></div>' +
         '</section>';
 

@@ -117,12 +117,10 @@ test('the launch button and every radio are addressable by id', () => {
 
 test('Exam Mode advertises the exact post-May-2026 day shape', () => {
   const html = launcher.markup(SPEC, 40);
-  assert.match(html, /Timed blocks<\/dt><dd>14 × 20 questions/);
-  assert.match(html, /Questions<\/dt><dd>280/);
-  assert.match(html, /Time per block<\/dt><dd>30 minutes/);
-  assert.match(html, /optional five-minute tutorial/);
-  assert.match(html, /55 minutes of shared break time/);
-  assert.match(html, /Exam length<\/dt><dd>8 hours/);
+  const format = 'Runs the post-May 14, 2026 Step 1 format: 14 timed blocks of 20 items, ' +
+    'a five-minute optional tutorial, and a shared 55-minute break bank within an eight-hour testing day.';
+  assert.ok(html.includes('<p class="launchExamFormat">' + format + '</p>'));
+  assert.match(html, /280 questions · 30 minutes per block/);
   assert.equal(launcher.EXAM_BLOCKS, 14);
   assert.equal(launcher.EXAM_BLOCK_SIZE, 20);
 });
