@@ -1,16 +1,16 @@
 {
-  "total": 7240,
+  "total": 7280,
   "systems": [
-    { "key": "human-development", "label": "Human development", "count": 143, "min": 1, "max": 3 },
-    { "key": "blood-immune", "label": "Blood, lymphoreticular and immune", "count": 785, "min": 9, "max": 13 },
-    { "key": "behavioral-nervous", "label": "Behavioral health and nervous system", "count": 856, "min": 10, "max": 14 },
-    { "key": "msk-skin", "label": "Musculoskeletal and skin", "count": 714, "min": 8, "max": 12 },
-    { "key": "cardiovascular", "label": "Cardiovascular", "count": 642, "min": 7, "max": 11 },
-    { "key": "respiratory-renal", "label": "Respiratory and renal", "count": 927, "min": 11, "max": 15 },
-    { "key": "gastrointestinal", "label": "Gastrointestinal", "count": 572, "min": 6, "max": 10 },
-    { "key": "reproductive-endocrine", "label": "Reproductive and endocrine", "count": 998, "min": 12, "max": 16 },
-    { "key": "multisystem", "label": "Multisystem processes", "count": 711, "min": 8, "max": 12 },
-    { "key": "biostat-epi", "label": "Biostatistics and epidemiology", "count": 357, "min": 4, "max": 6 },
-    { "key": "social-sciences", "label": "Communication and ethics", "count": 535, "min": 6, "max": 9 }
+    { "key": "human-development", "label": "Human development", "count": 145, "min": 1, "max": 3 },
+    { "key": "blood-immune", "label": "Blood, lymphoreticular and immune", "count": 790, "min": 9, "max": 13 },
+    { "key": "behavioral-nervous", "label": "Behavioral health and nervous system", "count": 860, "min": 10, "max": 14 },
+    { "key": "msk-skin", "label": "Musculoskeletal and skin", "count": 718, "min": 8, "max": 12 },
+    { "key": "cardiovascular", "label": "Cardiovascular", "count": 646, "min": 7, "max": 11 },
+    { "key": "respiratory-renal", "label": "Respiratory and renal", "count": 932, "min": 11, "max": 15 },
+    { "key": "gastrointestinal", "label": "Gastrointestinal", "count": 575, "min": 6, "max": 10 },
+    { "key": "reproductive-endocrine", "label": "Reproductive and endocrine", "count": 1003, "min": 12, "max": 16 },
+    { "key": "multisystem", "label": "Multisystem processes", "count": 715, "min": 8, "max": 12 },
+    { "key": "biostat-epi", "label": "Biostatistics and epidemiology", "count": 359, "min": 4, "max": 6 },
+    { "key": "social-sciences", "label": "Communication and ethics", "count": 537, "min": 6, "max": 9 }
   ]
 }

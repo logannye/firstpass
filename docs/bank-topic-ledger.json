@@ -57918,5 +57918,325 @@
   "diagnosis": "Inferring clonal origin of an early booster response by paired antibody sequences",
   "concept": "Shared rearranged immunoglobulin junctions and somatic mutations can identify clonally related memory B cells and subsequent antibody-secreting cells after a booster. A low baseline serum titer does not exclude this cellular memory.",
   "asks": "What do the matching sequences most directly support?"
+ },
+ {
+  "id": "q7264",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing labeled sodium with the sodium in added salt",
+  "concept": "Compare the elemental sodium in a measured portion of salt with that in all servings of a labeled food.",
+  "asks": "Identify the higher sodium source and the absolute difference in one meal."
+ },
+ {
+  "id": "q7265",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Position-triggered attacks from intraventricular neurocysticercosis",
+  "concept": "Infer transient obstruction of a ventricular outlet by a mobile intraventricular cyst from position-triggered attacks and its changing location.",
+  "asks": "Explain the episodic link between head movement and acute obstructive symptoms."
+ },
+ {
+  "id": "q7266",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating preexisting bladder contents from urine formed after a volume assessment",
+  "concept": "Correct cumulative catheter output to the time of the post-drainage weight before calculating residual fluid excess after relief of obstruction.",
+  "asks": "Estimate current surplus or deficit relative to usual volume using time-matched input and output."
+ },
+ {
+  "id": "q7267",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconciling an unobserved motor milestone with a direct demonstration",
+  "concept": "Interpret an informant’s negative report in light of actual opportunity and successful independent performance of the same task.",
+  "asks": "Explain the discrepancy for this particular reported skill."
+ },
+ {
+  "id": "q7268",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Within-beat reversal of the pressure difference across a ventricular septal defect",
+  "concept": "Use a sign change in the interventricular pressure gradient during one beat to determine the favored shunt direction at each instant.",
+  "asks": "Determine the early and late systolic direction favored by the measured gradients."
+ },
+ {
+  "id": "q7269",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preserving a dialysis protein prescription while reducing absorbable phosphorus",
+  "concept": "Select the lowest absorbable-phosphorus meal among options that attain a patient-specific daily protein minimum.",
+  "asks": "Identify the dinner that meets the remaining protein requirement with the smallest additional absorbable phosphorus load."
+ },
+ {
+  "id": "q7270",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Locating two fixation screws on a postoperative hip radiograph",
+  "concept": "Locate the screw tips relative to the acetabular roof and compare their projected heights on the same frontal image.",
+  "asks": "Identify the bone and orientation of the higher screw tip on this film."
+ },
+ {
+  "id": "q7271",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing congestion from destructive or exudative serosal changes in an appendix",
+  "concept": "Recognize visible engorgement of branching serosal vessels on a gross specimen without inferring the microscopic stage or extending the interpretation to the rest of the appendix.",
+  "asks": "Identify the gross abnormality responsible for the branching pattern in a specified region."
+ },
+ {
+  "id": "q7272",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Classifying an acutely ischemic limb with evolving motor deficit",
+  "concept": "Distinguish immediately threatened from marginally threatened or irreversibly ischemic acute limb ischemia using the extent of sensory loss, weakness and preserved venous Doppler signal.",
+  "asks": "Classify current limb viability rather than inferring severity from the absent arterial signal alone."
+ },
+ {
+  "id": "q7273",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Specificity of pregnancy testing during residual exogenous hCG exposure",
+  "concept": "Estimate specificity within the exposure window relevant to a patient, conditioning on verified nonpregnancy instead of pooling different intervals after hCG administration.",
+  "asks": "Calculate the observed true-negative fraction for the pertinent drug-exposure interval."
+ },
+ {
+  "id": "q7274",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Preventing wrong-product selection before a bedside barcode warning",
+  "concept": "Separate, individually controlled pockets restrict selection to the ordered product when each pocket is filled with verified packages.",
+  "asks": "Which recommendation best addresses the failure observed during dispensing?"
+ },
+ {
+  "id": "q7275",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tracking dietary tocopherol into erythrocyte membranes formed before repletion",
+  "concept": "Two independent labels distinguish the cells present before treatment from the nutrient supplied afterward. Finding both in a washed mature red-cell preparation establishes postmaturation uptake.",
+  "asks": "Where would detection of the vitamin isotope most directly answer this question?"
+ },
+ {
+  "id": "q7276",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different sparse estimates from one pulsatile growth hormone record",
+  "concept": "Sparse sampling at different positions within pituitary hormone pulses can yield different means from one underlying profile.",
+  "asks": "What change in the two-sample mean would result if the laboratory used the specimens selected by B instead of those selected by A?"
+ },
+ {
+  "id": "q7277",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Independent evidence of both urinary and uterine bleeding",
+  "concept": "Independent observation of blood at the cervical os and repeated hematuria in catheterized urine supports two sources.",
+  "asks": "Which localization best fits the combined evidence?"
+ },
+ {
+  "id": "q7278",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Determining which prior vaccination is affected by an intervening antibody-containing product",
+  "concept": "Passive antibody given soon after certain live injected vaccines may interfere with development of an active response; timing recommendations differ for nonlive vaccines.",
+  "asks": "Which of the earlier doses should the clinic repeat because of the immunoglobulin?"
+ },
+ {
+  "id": "q7279",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relative recruitment probability during mixed neutrophil chimerism in LAD-I",
+  "concept": "Comparing donor-to-recipient ratios in an incoming population and its newly recruited tissue cells estimates the relative recruitment probability per passing cell when survival and recovery are equal.",
+  "asks": "Per neutrophil passing through the inflamed region, approximately how many times as likely is a donor cell as a recipient cell to enter the exudate?"
+ },
+ {
+  "id": "q7280",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting concentration and differential after dilution of a prosthetic joint aspirate",
+  "concept": "Adding acellular saline decreases the synovial leukocyte count per unit volume while preserving the differential if the cell mixture is recovered proportionally.",
+  "asks": "Compared with the undiluted sample, which pattern should be expected in the second sample?"
+ },
+ {
+  "id": "q7281",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Small-intestinal carbohydrate delivery rate in postprandial hypotension",
+  "concept": "The rate at which carbohydrate enters the small intestine can differ even when total meal energy, water and sodium are the same.",
+  "asks": "Which exposure was greater during the first 30 minutes of the faster session?"
+ },
+ {
+  "id": "q7282",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Counting cells with asexual parasites while excluding the pictured blood stage",
+  "concept": "Percent asexual parasitemia counts affected erythrocytes, counting each once even if it contains multiple rings and excluding gametocytes.",
+  "asks": "What percentage of examined erythrocytes should the laboratory report as containing asexual parasites?"
+ },
+ {
+  "id": "q7283",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Determining foveal involvement in an established retinal detachment despite optical limitations",
+  "concept": "Central involvement of retinal detachment depends on whether the neurosensory retina at the fovea remains apposed to the retinal pigment epithelium.",
+  "asks": "Which anatomic relationship must be assessed to answer this question?"
+ },
+ {
+  "id": "q7284",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preserved testicular sperm despite loss of antegrade semen after radical prostatectomy",
+  "concept": "Spermatogenesis, seminal transport and production of most seminal fluid occur in distinct structures. Radical prostatectomy with removal of the seminal vesicles can abolish the usual ejaculate while leaving sperm in intact testes.",
+  "asks": "Which consequence of his operation explains why sperm can be retrieved despite his dry orgasm?"
+ },
+ {
+  "id": "q7285",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting a transient alkaline phosphatase rise during nutritional osteomalacia recovery",
+  "concept": "Bone biochemical recovery from vitamin D deficiency can take longer than correction of serum calcium or vitamin D. An early alkaline phosphatase rise followed by decline can accompany skeletal repair.",
+  "asks": "8\n\nWhich interpretation best accounts for the alkaline phosphatase course?"
+ },
+ {
+  "id": "q7286",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Molecular persistence after histologic remission of gastric MALT lymphoma",
+  "concept": "Cells carrying the original clonal marker may remain detectable after histologic remission of a gastric MALT lymphoma. Their detection alone does not establish progressive disease.",
+  "asks": "What can be concluded from the molecular result alone?"
+ },
+ {
+  "id": "q7287",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating a postural stroke volume change from maternal arterial pulse pressure",
+  "concept": "At constant arterial compliance, the ratio of pulse pressures estimates the ratio of stroke volumes under the stated model. Read both systolic and diastolic pressure from each recording.",
+  "asks": "Relative to the supine position, by approximately what percentage does estimated stroke volume increase after she turns?"
+ },
+ {
+  "id": "q7288",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Comparability of serial bladder pressure measurements after abdominal resuscitation",
+  "concept": "Body position affects bladder pressure measurements used to estimate intra-abdominal pressure. Serial comparisons should use consistent technique and posture.",
+  "asks": "Which step would best determine whether intra-abdominal pressure truly increased over the interval?"
+ },
+ {
+  "id": "q7289",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing follow-up for the delayed desquamation of staphylococcal toxic shock",
+  "concept": "The surveillance definition for nonstreptococcal toxic shock includes desquamation typically occurring one to two weeks after rash onset. Treatment decisions occur before that late sign appears.",
+  "asks": "Which interval after the onset of the original rash is most appropriate?"
+ },
+ {
+  "id": "q7290",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Precollection bladder contents falsely elevate a timed creatinine clearance",
+  "concept": "Timed creatinine clearance requires urinary creatinine mass excreted during the stated interval. Adding preexisting bladder contents assigns extra excreted mass to the same collection time.",
+  "asks": "What is the effect of this error on the calculated clearance?"
+ },
+ {
+  "id": "q7291",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Indispensable amino acid missing when collagen peptides replace a complete protein",
+  "concept": "Equal grams of different proteins need not supply the same indispensable amino acids. An unfortified collagen peptide preparation can lack tryptophan, even though it contains abundant glycine and proline.",
+  "asks": "If this drink became her only source of protein, which amino acid would be missing altogether?"
+ },
+ {
+  "id": "q7292",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gross evidence of full-thickness perforation in invasive intestinal amebiasis",
+  "concept": "A visible opening through the bowel wall distinguishes perforation from ulceration limited to the mucosa. The gross specimen identifies depth of injury while the clinical diagnosis supplies its cause.",
+  "asks": "Which finding is visible?"
+ },
+ {
+  "id": "q7293",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing a recalled psychotic experience from a current auditory percept",
+  "concept": "A detailed memory of a prior hallucination can recur without a current perception-like event. Clarifying the present sensory quality distinguishes recollection from ongoing hallucination.",
+  "asks": "How should the experience she describes today be documented?"
+ },
+ {
+  "id": "q7294",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bulbar urethral residue as the source of delayed postmicturition dribble",
+  "concept": "Postmicturition dribble can arise from a small urethral residue even when the bladder has emptied normally.",
+  "asks": "Where was the fluid displaced by this maneuver most likely held?"
+ },
+ {
+  "id": "q7295",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Minimum fractional absorption needed after switching iron sources",
+  "concept": "To match absorbed iron after a change of sources, add the absorbed amounts on the old menu and divide by the total source amount on the new one.",
+  "asks": "What minimum percentage of the iron in the new menu must she absorb to meet their goal?"
+ },
+ {
+  "id": "q7296",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preventing pacing inhibition when an atrial pacing stimulus is sensed by the ventricular channel",
+  "concept": "When the ventricular channel senses an atrial pacing artifact, a pacemaker may mistake it for intrinsic ventricular activation and inhibit needed pacing.",
+  "asks": "What potentially harmful event is this feature designed to prevent?"
+ },
+ {
+  "id": "q7297",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early retinal worsening after substantial improvement in glycemia",
+  "concept": "Diabetic retinopathy can worsen early after a substantial fall in glycated hemoglobin, even though sustained improved glycemic control reduces long-term progression.",
+  "asks": "Compared with conventional therapy, which pattern of retinopathy risk has been observed in similar patients receiving intensive insulin therapy?"
+ },
+ {
+  "id": "q7298",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bedside corroboration of the nail contour on a clinical photograph",
+  "concept": "Central depression of a spoon-shaped nail can retain a small spherical bead when the finger is level.",
+  "asks": "Which additional bedside observation would corroborate the nail abnormality shown?"
+ },
+ {
+  "id": "q7299",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Maintaining buprenorphine access after a distressing pharmacy encounter",
+  "concept": "Address stigma at the dispensing site while working with the patient to preserve timely access to effective treatment.",
+  "asks": "Which response best addresses his concern?"
+ },
+ {
+  "id": "q7300",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Velocity-dependent resistance in a child with limited use of one arm",
+  "concept": "A reproducible catch with rapid passive stretch and preserved slow passive range indicates a velocity-dependent increase in stretch reflex activity.",
+  "asks": "Which mechanism best explains the limitation on the left?"
+ },
+ {
+  "id": "q7301",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting meningococcal prophylaxis by the nature of contact",
+  "concept": "Close household contacts and healthcare personnel with unprotected mucosal exposure to oral secretions are candidates for meningococcal prophylaxis, including previously vaccinated personnel.",
+  "asks": "Which pair should receive prompt antimicrobial postexposure prophylaxis?"
+ },
+ {
+  "id": "q7302",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Comparing cumulative risks at a common time under constant hazard",
+  "concept": "With a constant hazard, survival over two equal consecutive intervals is the square of survival over one interval.",
+  "asks": "Compared with usual care, what is the one-year recurrence risk with the intervention?"
+ },
+ {
+  "id": "q7303",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Active skin site and microscopic injury in a postherpetic eruption",
+  "concept": "Persistent acral papules appearing after herpes labialis can reflect erythema multiforme; representative involved skin commonly shows interface injury with apoptotic keratinocytes.",
+  "asks": "Which photographed site would be representative, and which change would be expected there?"
  }
 ]
