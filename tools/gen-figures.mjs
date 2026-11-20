@@ -12778,6 +12778,35 @@ function exerciseVolumes7384() {
   return svg.join('');
 }
 
+function oxygenUptake7427() {
+  const s = ['<svg xmlns="http://www.w3.org/2000/svg" width="650" height="325" viewBox="0 0 650 325"><title>Arterial and draining venous oxygen content in a limb</title><rect width="650" height="325" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#222">'];
+  const y = v => 244 - (v - 8) * 13;
+  function label(x, yy, t, a = 'middle') {
+    s.push('<text x="' + x + '" y="' + yy + '" text-anchor="' + a + '">' + t + '</text>');
+  }
+  function line(x1, y1, x2, y2, c, w = 1, extra = '') {
+    s.push('<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + c + '" stroke-width="' + w + '" ' + extra + '/>');
+  }
+  label(22, 24, 'Oxygen content (mL/dL)', 'start');
+  for (const v of [8, 10, 12, 14, 16, 18, 20]) {
+    line(90, y(v), 545, y(v), '#d2d7db');
+    label(78, y(v) + 5, v, 'end');
+  }
+  line(90, y(20), 90, y(8), '#444');
+  line(180, y(19), 455, y(19), '#284766', 3);
+  line(180, y(11), 455, y(15), '#7b4631', 3, 'stroke-dasharray="7 4"');
+  for (const x of [180, 455]) s.push('<circle cx="' + x + '" cy="' + y(19) + '" r="5" fill="#284766"/>');
+  for (const [x, v] of [[180, 11], [455, 15]]) s.push('<rect x="' + (x - 5) + '" y="' + (y(v) - 5) + '" width="10" height="10" fill="#7b4631"/>');
+  label(180, 270, 'Initial study');
+  label(455, 270, 'After flow restoration');
+  line(139, 300, 171, 300, '#284766', 3);
+  label(181, 305, 'Arterial', 'start');
+  line(312, 300, 346, 300, '#7b4631', 3, 'stroke-dasharray="7 4"');
+  label(355, 305, 'Draining vein', 'start');
+  s.push('</g></svg>');
+  return s.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13303,6 +13332,7 @@ export const FIGURES = {
   'q7348-sampling.svg': urineSodium7348,
   'q7375-field-projections.svg': monocularFields7375,
   'q7384-volume.svg': exerciseVolumes7384,
+  'q7427-uptake.svg': oxygenUptake7427,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
