@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "base": "22dc1769a5767dea3c59e00e0f3cc51e4bdbc43b",
+  "mode": "production",
+  "scope": "Same-ID clinical and printed-reference amendments",
+  "sealSHA256": "b6c481aa47b6654899f5498b658327607f5ec4534979463329e92553cb9f98c9",
+  "reviewedAt": "2026-11-20T22:36:55Z",
+  "reviewedBy": "FirstPass independent clinical teaching reviewers identified in the signed manifest",
+  "independentReviewSHA256": "de18eae3501584920abf075f0d76257a017683da0e20b3d2b0cd96c3923a7421",
+  "cases": [
+    {
+      "id": "q3228",
+      "candidateSHA256": "af3346a9f9fbc3c25b5504e106309dce5a13acfd0d113333a0c85cd720a836b2",
+      "original": "5a6273dd5309660811e7d4f3979f288d82c5dfa23a8b0bb326b8a178f39f3828",
+      "beforeHash": "29e4256ef9fe5885527af9e7927fa313f5fe600af7b1325023a62d220b1d2868",
+      "afterHash": "29e4256ef9fe5885527af9e7927fa313f5fe600af7b1325023a62d220b1d2868",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-19T01:50:15Z",
+        "source": "Owner-authorized unattended batch q3205–q3244. Review 3ab60e33acb48884f203978a57bfc004399a140f. docs/evidence/bank-review/q3205-q3244.json. Sheet SHA-256 0966b67cd9099225df275e22caf9efa1ce31746b79c95c6d21ee9fe0c49fb919."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Lower sensitivity with a preserved maximum response"
+      },
+      "sourceReview": {
+        "file": "../approved/q3228/attestation.json",
+        "sha256": "5f6b54bfded5d0893a3a5ea70a45312b48cc0917dbe8bcee9695393ec85c1c63"
+      }
+    },
+    {
+      "id": "q7876",
+      "candidateSHA256": "fb01da01b53c857d37ddaf153458da82bebbc772ebcd9e9e46ca4480cc7cfe07",
+      "original": "2a40a4c9185487b9ead3b692e64809044b4ed1c46d212ead2957e43159288cf0",
+      "beforeHash": "a79c2a55ff840d0c9f3fb313a5bc7a44b6168d5c454b85ce05916e0f01e32702",
+      "afterHash": "a79c2a55ff840d0c9f3fb313a5bc7a44b6168d5c454b85ce05916e0f01e32702",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T20:57:29Z",
+        "source": "Owner-authorized unattended batch q7864–q7903. Review 3858100b46044fa3fee968372b6d302444132802. docs/evidence/bank-review/q7864-q7903.json. Sheet SHA-256 c4cb3ddacd9602784f987b029fcaae22819ed3bc512f27e8cec1805e669887cf."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Cicatricial conjunctival adhesion"
+      },
+      "sourceReview": {
+        "file": "../approved/q7876/attestation.json",
+        "sha256": "74d7dc5bb418a87ac8e8796162c17b9137d4a2660332d0bb96131d3a69033e0c"
+      }
+    }
+  ]
+}
