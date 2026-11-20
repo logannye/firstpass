@@ -1718,10 +1718,11 @@ test('Escape from a populated laptop Study Labs search returns to the same scrol
   assert.match(await page.locator('#labBody mark').first().innerText(), /sodium/i);
   const whileReadingLabs = await item.evaluate((el) => el.scrollTop);
   const labScroll = await page.locator('#labBody').evaluate((body) => {
-    body.scrollTop = body.scrollHeight;
-    return body.scrollTop;
+    const start = body.scrollTop;
+    body.scrollTop = start > 0 ? 0 : body.scrollHeight;
+    return [start, body.scrollTop];
   });
-  assert.ok(labScroll > 0);
+  assert.notEqual(...labScroll);
   assert.equal(await item.evaluate((el) => el.scrollTop), whileReadingLabs, 'scrolling lab values moved the question');
   await search.dispatchEvent('keydown', { key: 'Escape', isComposing: true });
   assert.equal(await page.isVisible('#labsPane'), true, 'a composition Escape belongs to the editor');
@@ -1749,6 +1750,55 @@ test('Escape from a populated laptop Study Labs search returns to the same scrol
   await page.keyboard.press('Escape');
   assert.equal(await item.evaluate((el) => el.scrollTop), 20);
   assert.equal(await stem.evaluate((el) => el === document.activeElement), true);
+});
+
+test('desktop Study reveals a current-category lab match without moving the student out of the question', async () => {
+  await openPressureGradientQuestion();
+  await page.evaluate(() => S1.tools.setZoom('zoom125'));
+  await page.click('#LabValues');
+  const item = page.locator('#itemPane');
+  const questionOffset = await item.evaluate((el) => { el.scrollTop = 100; return el.scrollTop; });
+  assert.ok(questionOffset > 0);
+  const search = page.locator('#labSearch');
+  const body = page.locator('#labBody');
+  const scroll = () => body.evaluate((el) => el.scrollTop);
+  const serum = page.getByRole('tab', { name: 'Serum', exact: true });
+  const blood = page.getByRole('tab', { name: 'Blood', exact: true });
+  const sodiumInView = () => body.locator('tr').filter({ hasText: 'Sodium' }).first().evaluate((row) => {
+    const rect = row.getBoundingClientRect(), pane = row.closest('#labBody');
+    const top = pane.getBoundingClientRect().top + pane.clientTop;
+    return rect.top >= top - 1 && rect.bottom <= top + pane.clientHeight + 1;
+  });
+  assert.equal(await sodiumInView(), false, 'the Serum sodium row starts below the laptop viewport');
+  await search.fill('sodium');
+  assert.equal(await sodiumInView(), true);
+  assert.ok(await scroll() > 0);
+  assert.equal(await search.evaluate((el) => el === document.activeElement), true);
+  assert.equal(await item.evaluate((el) => el.scrollTop), questionOffset);
+  assert.equal(await page.locator('.s1-media-viewer .s1-media-image').isVisible(), true);
+  assert.equal(await page.evaluate(() => S1.state.current().id), 'q2779');
+
+  await blood.click();
+  await search.fill('sodiu');
+  assert.equal(await blood.getAttribute('aria-selected'), 'true', 'a search never changes the chosen category');
+  assert.match(await serum.getAttribute('class'), /\bsearched\b/);
+  assert.equal(await body.locator('mark').count(), 0);
+  const prior = await scroll();
+  await search.fill('fmol/cell'); // This unit is in the hidden SI column in Blood.
+  assert.ok(await body.locator('mark').count() > 0);
+  assert.equal(await body.locator('mark:visible').count(), 0);
+  assert.match(await blood.getAttribute('class'), /\bsearched\b/);
+  assert.equal(await scroll(), prior);
+  await search.fill('no-such-lab');
+  assert.equal(await scroll(), prior);
+  await search.fill('');
+  assert.equal(await scroll(), prior);
+  await search.fill('sodium');
+  await body.evaluate((el) => { el.scrollTop = 0; });
+  await serum.click();
+  assert.equal(await sodiumInView(), true, 'opening the matching tab reveals the first visible match');
+  assert.equal(await serum.evaluate((el) => el === document.activeElement), true);
+  assert.equal(await item.evaluate((el) => el.scrollTop), questionOffset);
 });
 
 test('navigating away from a media item pauses the viewer before its host is detached', async () => {

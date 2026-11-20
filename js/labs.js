@@ -180,7 +180,33 @@
       }).join("") + '</tbody></table>';
   }
 
-  function paint() {
+  function desktopStudy() {
+    var trigger = document.getElementById("LabValues");
+    return document.documentElement.classList.contains("study-session") &&
+      root.S1.studyLayout.toolTrigger(trigger) === trigger;
+  }
+
+  // Only the lab table moves. Keep a match already in view while the query
+  // is refined; an explicit category change starts at that table's first hit.
+  function revealMatch(body, firstOnly) {
+    var height = body.clientHeight;
+    if (!height) return;
+    var top = body.getBoundingClientRect().top + body.clientTop;
+    var marks = body.querySelectorAll("mark");
+    var first;
+    for (var i = 0; i < marks.length; i++) {
+      var mark = marks[i].getBoundingClientRect();
+      if (!mark.height) continue; // SI cells can match while hidden.
+      var row = marks[i].closest("tr").getBoundingClientRect();
+      var target = row.height > height ? mark : row;
+      if (target.top >= top && target.bottom <= top + height) return;
+      if (!first) first = target;
+      if (firstOnly) break;
+    }
+    if (first) body.scrollTop += first.top - top - Math.max(0, (height - first.height) / 2);
+  }
+
+  function paint(firstOnly) {
     var data = root.STEP1_LABS || {};
     var names = Object.keys(data);
     if (names.length && !Object.prototype.hasOwnProperty.call(data, activeTab)) activeTab = names[0];
@@ -189,10 +215,11 @@
     var body = el.querySelector("#labBody");
     body.innerHTML = tableMarkup(tab.rows, query, si, tab.table);
     body.setAttribute("aria-labelledby", "labTab-" + Math.max(0, names.indexOf(activeTab)));
+    if (!el.hidden && query.trim() && desktopStudy()) revealMatch(body, firstOnly);
   }
 
   function select(name, focus) {
-    activeTab = name; paint();
+    activeTab = name; paint(true);
     if (!focus) return;
     var tab = Array.prototype.find.call(el.querySelectorAll(".labTab"), function (t) {
       return t.dataset.tab === activeTab;
@@ -278,8 +305,7 @@
 
   function open() {
     var trigger = document.getElementById("LabValues");
-    if (el.hidden && document.documentElement.classList.contains("study-session") &&
-        root.S1.studyLayout.toolTrigger(trigger) === trigger) {
+    if (el.hidden && desktopStudy()) {
       var pane = document.getElementById("itemPane");
       readingPosition = { pane: pane, stem: pane.querySelector(".ITSStemText"), before: pane.scrollTop };
     }
