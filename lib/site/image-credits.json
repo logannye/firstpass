@@ -1,7 +1,7 @@
 {
-  "total": 448,
+  "total": 452,
   "cdc": {
-    "count": 145,
+    "count": 148,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -25,6 +25,7 @@
       "Dr. Irving G. Kagan",
       "Dr. James H. Nakano",
       "Dr. James Parker",
+      "Dr. John Noble, Jr.",
       "Dr. Kaiser",
       "Dr. Leanor Haley",
       "Dr. Libero Ajello",
@@ -130,7 +131,7 @@
     ]
   },
   "cc0": {
-    "count": 217,
+    "count": 218,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

@@ -12555,6 +12555,58 @@ function venousFlow7209() {
   return svg.join('') + '</g></svg>';
 }
 
+function ovarianResponse7224() {
+  const x = week => 86 + 22 * (week - 8);
+  const y = concentration => 256 - 380 * concentration;
+  const groups = [{
+    label: 'Group P',
+    dash: '',
+    values: [0.46, 0.31, 0.19, 0.10, 0.06]
+  }, {
+    label: 'Group Q',
+    dash: '7 5',
+    values: [0.58, 0.45, 0.33, 0.20, 0.10]
+  }];
+  const svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="615" height="350" viewBox="0 0 615 350" role="img"><title>Serum medroxyprogesterone concentration after the last injection</title><rect width="615" height="350" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#222"><text x="84" y="21">Serum medroxyprogesterone (ng/mL)</text>'];
+  for (let i = 0; i <= 6; i++) {
+    const yy = y(i / 10);
+    svg.push('<path d="M80 ' + yy + ' H443" stroke="#d7d7d7"/><text x="72" y="' + (yy + 5) + '" text-anchor="end">' + (i / 10).toFixed(1) + '</text>');
+  }
+  svg.push('<path d="M86 28 V256 H442" stroke="#222" fill="none"/>');
+  for (const week of [8, 12, 16, 20, 24]) {
+    svg.push('<text x="' + x(week) + '" y="279" text-anchor="middle">' + week + '</text>');
+  }
+  groups.forEach((g, k) => {
+    const points = g.values.map((v, i) => x(8 + 4 * i) + ',' + y(v)).join(' ');
+    svg.push('<polyline points="' + points + '" stroke="#222" stroke-width="2.5" stroke-dasharray="' + g.dash + '" fill="none"/>');
+    g.values.forEach((v, i) => {
+      const xx = x(8 + 4 * i),
+        yy = y(v);
+      if (k === 0) svg.push('<circle cx="' + xx + '" cy="' + yy + '" r="4" fill="#222"/>');else svg.push('<rect x="' + (xx - 4) + '" y="' + (yy - 4) + '" width="8" height="8" fill="white" stroke="#222" stroke-width="2"/>');
+    });
+    const yy = 72 + 30 * k;
+    svg.push('<path d="M466 ' + yy + ' h31" stroke="#222" stroke-width="2.5" stroke-dasharray="' + g.dash + '"/><text x="504" y="' + (yy + 5) + '">' + g.label + '</text>');
+  });
+  svg.push('<text x="262" y="314" text-anchor="middle">Weeks since last injection</text></g></svg>');
+  return svg.join('');
+}
+
+function treatmentRisks7256() {
+  const output = ['<svg xmlns="http://www.w3.org/2000/svg" width="680" height="340" viewBox="0 0 680 340"><title>Events by one year in randomized treatment and control groups</title><rect width="680" height="340" fill="white"/><g font-family="Arial,sans-serif" fill="#172c38"><text x="34" y="32" font-size="18">Patients with an event by one year (%)</text>'];
+  for (let v = 0; v <= 40; v += 10) {
+    const y = 243 - 4.6 * v;
+    output.push('<line x1="64" x2="640" y1="' + y + '" y2="' + y + '" stroke="#c4cbd0"/><text x="52" y="' + (y + 5) + '" text-anchor="end" font-size="15">' + v + '</text>');
+  }
+  for (const [x, risk] of [[185, 8], [425, 32]]) {
+    for (const [shift, value, color] of [[0, risk, '#34556c'], [60, 0.75 * risk, '#a0b3bf']]) {
+      const y = 243 - 4.6 * value;
+      output.push('<rect x="' + (x + shift) + '" y="' + y + '" width="42" height="' + (243 - y) + '" fill="' + color + '"/><text x="' + (x + shift + 21) + '" y="' + (y - 7) + '" text-anchor="middle" font-size="16">' + value + '%</text>');
+    }
+  }
+  output.push('<text x="237" y="267" text-anchor="middle" font-size="18">Lower risk</text><text x="477" y="267" text-anchor="middle" font-size="18">Higher risk</text><rect x="193" y="298" width="17" height="17" fill="#34556c"/><text x="218" y="313" font-size="16">Usual care</text><rect x="354" y="298" width="17" height="17" fill="#a0b3bf"/><text x="379" y="313" font-size="16">Treatment</text></g></svg>');
+  return output.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13072,6 +13124,8 @@ export const FIGURES = {
   'q7167-flow.svg': expiration7167,
   'q7179-ventilation.svg': pairedDeadSpaceVolumes7179,
   'q7209-flow.svg': venousFlow7209,
+  'q7224-progestin.svg': ovarianResponse7224,
+  'q7256-trial.svg': treatmentRisks7256,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
