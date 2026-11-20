@@ -1,7 +1,7 @@
 {
-  "total": 521,
+  "total": 525,
   "cdc": {
-    "count": 178,
+    "count": 179,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -68,6 +68,7 @@
       "Robert E. Sumpter",
       "Robert S. Craig",
       "Robert Sumpter",
+      "Rosalie B. Haraszti, MD",
       "Sherry A. Brinkman",
       "Sherry Brinkman",
       "Steven Glenn",
@@ -92,8 +93,9 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 60,
+    "count": 62,
     "authors": [
+      "Abdulrazakca",
       "Ann McGrath",
       "anonyme973",
       "Bezbozhnik",
@@ -101,6 +103,7 @@
       "Crohnie",
       "Curtishand",
       "Danielpercy",
+      "Diariodaj",
       "Displaced",
       "DRPEDS",
       "Ellisbjohns",
@@ -145,7 +148,7 @@
     ]
   },
   "cc0": {
-    "count": 251,
+    "count": 252,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

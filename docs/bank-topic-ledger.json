@@ -62398,5 +62398,325 @@
   "diagnosis": "Identifying a contraindicated diuretic interaction that persists after electrolyte correction during dofetilide treatment",
   "concept": "Hydrochlorothiazide, alone or combined with triamterene, is contraindicated with dofetilide because it raises dofetilide exposure and augments QT prolongation. Electrolyte correction does not remove that drug interaction.",
   "asks": "Choose the diuretic whose documented interaction increases dofetilide exposure as well as promoting potassium loss."
+ },
+ {
+  "id": "q7824",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Determining whether a chronic myelomonocytic leukemia has crossed the acute transformation threshold",
+  "concept": "In chronic myelomonocytic leukemia, promonocytes are blast equivalents. A count of at least 20% blasts and equivalents in blood or marrow supports transformation to acute myeloid leukemia.",
+  "asks": "Include promonocytes among blast equivalents and compare each compartment with the threshold independently."
+ },
+ {
+  "id": "q7825",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to a revised choice about one component of elective surgery",
+  "concept": "Consent authorizes specific interventions. A capable patient can withdraw or change authorization before surgery, including for an optional component of a larger plan.",
+  "asks": "Support a capable patient who still wants one operation but is reconsidering a separately optional procedure."
+ },
+ {
+  "id": "q7826",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting a feeding adaptation for an infant with an unrepaired cleft palate",
+  "concept": "An open palate impairs generation of negative oral pressure. A one-way valve prevents milk from moving back into the bottle so that the infant can empty the nipple into the mouth by compression.",
+  "asks": "Determine which feeding device lets the infant transfer milk with preserved nipple compression when an oral seal cannot be maintained."
+ },
+ {
+  "id": "q7827",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Explaining unexpectedly low initial urine volume in decompensated central diabetes insipidus",
+  "concept": "Severe circulatory volume depletion can limit renal perfusion and distal fluid delivery enough to conceal polyuria in decompensated central diabetes insipidus.",
+  "asks": "Identify the hemodynamic change that had concealed ongoing renal water loss."
+ },
+ {
+  "id": "q7828",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting residual enhancement on follow-up cardiac MRI after myocarditis",
+  "concept": "Late gadolinium enhancement can persist at sites of myocarditis after edema resolves. Enhancement without a corresponding T2 abnormality on convalescent imaging supports residual fibrosis.",
+  "asks": "Distinguish persistent injury-related scar from evidence of ongoing myocardial edema on serial imaging."
+ },
+ {
+  "id": "q7829",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying an atrial arrhythmia risk when adding prescription EPA to statin therapy",
+  "concept": "Prescription icosapent ethyl reduced ischemic events in selected statin-treated patients with elevated triglycerides in REDUCE-IT, while increasing hospitalizations for atrial fibrillation or flutter.",
+  "asks": "Recognize which lipid medication has a trial-supported association with hospitalization for atrial fibrillation or flutter."
+ },
+ {
+  "id": "q7830",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconsidering apparent renal agenesis after opening an obstructed hemivagina",
+  "concept": "A small dysplastic ipsilateral kidney may escape detection in patients with an obstructed hemivagina. Its ectopic ureter can discharge urine into the vaginal compartment once the septum has been opened.",
+  "asks": "Determine which ipsilateral upper tract finding could account for vaginal urine without bladder leakage."
+ },
+ {
+  "id": "q7831",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using prior hepatic architecture to determine cancer surveillance after hepatitis B surface antigen loss",
+  "concept": "AASLD suggests continuing hepatocellular carcinoma surveillance after HBsAg loss in patients with cirrhosis. A representative fibrous septum accompanied by repeated separation of hepatocyte nodules throughout the core supports established cirrhotic architecture.",
+  "asks": "Combine a representative field from the prior biopsy with the age and timing of seroclearance to decide on surveillance."
+ },
+ {
+  "id": "q7832",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tracing recirculated pulmonary venous blood after an atrial switch for complete transposition",
+  "concept": "An atrial switch redirects systemic venous blood to the morphologic left ventricle and pulmonary venous blood to the morphologic right ventricle. Pulmonary venous blood leaking back into the systemic venous channel recirculates through the subpulmonary left ventricle.",
+  "asks": "Determine which ventricle receives the additional volume from a pulmonary-to-systemic venous atrial baffle leak."
+ },
+ {
+  "id": "q7833",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying a meal component that can reduce acute absorption of both forms of dietary iron",
+  "concept": "Calcium added to a meal can reduce acute absorption of both heme and nonheme iron. The magnitude depends on the meal and study conditions.",
+  "asks": "Distinguish a mixed-meal effect on both separately labeled iron pools from modifiers specific to nonheme iron."
+ },
+ {
+  "id": "q7834",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing a cholinergic post-removal syndrome during a return from travel",
+  "concept": "Withdrawal symptoms can begin a day or more after removal of a transdermal scopolamine system used for several days. Disequilibrium can accompany gastrointestinal and autonomic findings.",
+  "asks": "Interpret the onset of autonomic and vestibular symptoms after prolonged transdermal antimuscarinic use."
+ },
+ {
+  "id": "q7835",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating the rate of acquiring a fear association from the eventual magnitude after neutral cue familiarization",
+  "concept": "Repeated neutral exposure to a conditioned cue before pairing can delay acquisition of an aversive response. Distinct early trajectories do not necessarily imply different responses after extended training.",
+  "asks": "Use observations across early and late conditioning blocks to distinguish delayed acquisition from a persistent difference in response."
+ },
+ {
+  "id": "q7836",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing renal venous congestion when serum creatinine and weight changes are similar",
+  "concept": "With worsening systemic venous congestion, intrarenal venous flow can become discontinuous. A monophasic pattern is associated with higher right atrial pressure than continuous flow in heart failure.",
+  "asks": "Distinguish interrupted intrarenal venous drainage from the arterial resistance index when assessing systemic venous back-pressure."
+ },
+ {
+  "id": "q7837",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Choosing a dysphagia intervention according to pharyngeal propulsion and sphincter resistance",
+  "concept": "Reducing cricopharyngeal resistance can improve passage when the pharynx drives a bolus against a poorly opening outlet. The same release cannot supply missing pharyngeal propulsive force.",
+  "asks": "Identify when reducing upper esophageal sphincter resistance addresses the limiting step in a myopathic swallow."
+ },
+ {
+  "id": "q7838",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing reproducible meal-triggered unilateral facial flushing in infancy",
+  "concept": "In infants, aberrant gustatory autonomic activation in the auriculotemporal distribution can cause unilateral facial flushing, sometimes without sweating. Reactions to many unrelated foods can be mistaken for allergy.",
+  "asks": "Distinguish a regional gustatory autonomic reflex from ingredient-specific allergy and other facial syndromes."
+ },
+ {
+  "id": "q7839",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting iron-directed heart-failure therapy when hemoglobin is normal",
+  "concept": "Iron deficiency can contribute to impaired function in systolic heart failure even when hemoglobin is in its reference range. Symptom and functional benefits of intravenous iron have been studied separately from mortality.",
+  "asks": "Distinguish exercise and symptom benefit studied in iron-deficient systolic heart failure from correction of anemia or guaranteed survival benefit."
+ },
+ {
+  "id": "q7840",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing crystalline maculopathy after prolonged ingestion of a tanning pigment",
+  "concept": "Chronic exposure to canthaxanthin in oral tanning products can produce a bilateral crystalline retinopathy. Visual acuity can remain relatively good despite visible perifoveal deposits.",
+  "asks": "Identify the ingested colorant associated with bilateral golden perifoveal deposits despite relatively preserved acuity."
+ },
+ {
+  "id": "q7841",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing a fermented rice supplement with a patient who wants to avoid statin re-exposure",
+  "concept": "Some red yeast rice supplements contain monacolin K, chemically identical to lovastatin. Total rice-extract weight and another person’s tolerance do not establish how much active statin a capsule contains.",
+  "asks": "Explain the uncertainty of active statin content when a supplement label gives only the total rice-extract weight, and match the plan to the patient’s stated goal."
+ },
+ {
+  "id": "q7842",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting late molecular testing in an immunocompromised patient with a suspected tick-borne viral illness",
+  "concept": "Early serum can be used for molecular and antibody testing in suspected Heartland or Bourbon virus disease. Later serum is chiefly used for antibody testing in immunocompetent patients, while molecular testing may remain appropriate in an immunocompromised host.",
+  "asks": "Apply time since onset and host immune status to the choice of molecular testing alongside serology after an ehrlichiosis-like illness."
+ },
+ {
+  "id": "q7843",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mapping an intramural esophageal abscess onto a reference histologic section",
+  "concept": "Esophageal submucosal glands orient this layer beneath the surface epithelium. Acute phlegmonous esophagitis can form an intramural collection in this compartment.",
+  "asks": "Use esophageal mucosal and glandular architecture to localize a clinically defined submucosal collection in a reference specimen."
+ },
+ {
+  "id": "q7844",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Locating neutrophil recruitment in a sterile drug-associated pustular eruption",
+  "concept": "Crossing the source of a soluble signal with the source of the responding cells can distinguish excess chemotactic activity from abnormal intrinsic neutrophil responsiveness.",
+  "asks": "Use crossed patient and control migration results and selective mediator blockade to identify the dominant transferable abnormality."
+ },
+ {
+  "id": "q7845",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating relative effective pulmonary blood flow from an insoluble volume marker and a soluble tracer disappearance curve",
+  "concept": "Soluble gas disappears into perfusing blood, while the dilution of a fixed amount of an insoluble gas measures the communicating volume. Both are needed to interpret disappearance slopes across individuals.",
+  "asks": "Combine an inverse dilution-volume comparison with two soluble-gas log-disappearance slopes to estimate the relative perfusing flows."
+ },
+ {
+  "id": "q7846",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting divergent tumor markers during structural progression of medullary thyroid carcinoma",
+  "concept": "A progressing medullary thyroid carcinoma can lose its differentiated calcitonin-producing phenotype while retaining prominent CEA expression. One falling serum marker does not outweigh independently documented structural growth.",
+  "asks": "Explain why falling calcitonin can coexist with rising CEA and enlarging clonally related medullary thyroid metastases."
+ },
+ {
+  "id": "q7847",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing cavitary parenchymal necrosis after drainage of a pneumococcal empyema",
+  "concept": "Loss of enhancement and architecture with multiple thin-walled cavities in an acutely consolidated lobe supports cavitary necrosis complicating pneumonia.",
+  "asks": "Locate the continuing complication in poorly perfused consolidated parenchyma using its serial morphology after the pleural collection resolves."
+ },
+ {
+  "id": "q7848",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Evaluating separate acne trial responses after adjudicating a disputed lesion on the actual photograph",
+  "concept": "Inflammatory and noninflammatory acne lesions can be assessed as distinct outcomes. A pustule and a closed comedone change different response denominators when follow-up counts lie at a cutoff.",
+  "asks": "Classify the central lesion using its morphology and incorporate it in the appropriate count before interpreting the two responses."
+ },
+ {
+  "id": "q7849",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bounding residual factor XIII activity from calibrated diluted clot-stability observations",
+  "concept": "Qualitative clot solubility is a threshold observation. With verified dilution behavior it can bound, but cannot precisely quantify, residual factor XIII activity.",
+  "asks": "Use intact and dissolved clots at two calibrated dilutions to bound native activity rather than declaring it normal from an intact undiluted clot."
+ },
+ {
+  "id": "q7850",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing side-specific reconstruction when only one epididymal outflow tract is secondarily obstructed",
+  "concept": "At vasectomy reversal, a patent abdominal vas can receive flow from either the testicular-end vas or an epididymal tubule proximal to a secondary block.",
+  "asks": "Determine which side needs epididymal bypass from asymmetric findings in vasal and epididymal fluid."
+ },
+ {
+  "id": "q7851",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing opposing fetal thyroid effects when maternal Graves antibodies and treatment coexist",
+  "concept": "In a fetus with goiter, thyroid vascular distribution, heart rate and skeletal maturation provide evidence about thyroid function beyond maternal biochemical measurements alone.",
+  "asks": "Use fetal Doppler, serial rhythm and osseous maturation to determine the direction of fetal thyroid dysfunction despite concurrent exposure to stimulating antibody and antithyroid therapy."
+ },
+ {
+  "id": "q7852",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining what rhythm monitoring establishes about two distinct symptom patterns",
+  "concept": "Symptom–rhythm correlation supports a conclusion about the event that was recorded. The appropriate monitoring duration depends partly on how often the clinically important symptom recurs.",
+  "asks": "Communicate the limited reassurance supplied by normal rhythm during recorded brief flutters and the remaining uncertainty about distinct less frequent presyncopal episodes."
+ },
+ {
+  "id": "q7853",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Assessing the additional effect of protein displacement during alcohol exposure on measured muscle protein balance",
+  "concept": "Net muscle protein balance is synthesis minus breakdown. A reduction in synthesis need not imply net loss if breakdown also falls, and equal food energy need not preserve protein balance.",
+  "asks": "At fixed alcohol exposure and total energy, compare both fluxes to isolate the change in net balance associated with replacing dietary protein."
+ },
+ {
+  "id": "q7854",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Recognizing which reported accuracy measure cannot change under one-sided resolution of discrepant test results",
+  "concept": "Adjudicating only specimens that tested positive on the candidate assay can change the assigned disease status of candidate-positive patients. It cannot change the composition of the candidate-negative group.",
+  "asks": "Determine which performance measure has an unchanged numerator and denominator when a definitive examination reclassifies some candidate-positive/reference-negative patients."
+ },
+ {
+  "id": "q7855",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Recognizing reversal of a relative event rate when different intervals contain unequal person-time",
+  "concept": "Interval-specific events must be compared with the corresponding person-time at risk. A reversal of the observed rate ratio cautions against treating a single relative effect as constant over time.",
+  "asks": "Determine whether the direction of an observed thrombosis-rate contrast changes after the first year using the appropriate interval-specific denominators."
+ },
+ {
+  "id": "q7856",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a documented protective vaccine response after an occupational hepatitis B exposure",
+  "concept": "In an immunocompetent clinician with a documented response after a complete hepatitis B vaccine series, subsequent antibody decline does not change the recommended response to occupational HBV exposure.",
+  "asks": "Use the appropriately timed historical anti-HBs result rather than the late titer alone to decide postexposure prophylaxis after contact with an HBsAg-positive source."
+ },
+ {
+  "id": "q7857",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying a filum terminale tumor from its intradural origin and myxoid papillary architecture",
+  "concept": "Myxopapillary ependymoma commonly arises at the filum terminale and can compress the cauda equina. Its vascular papillary cores contain myxoid material and are invested by glial tumor cells.",
+  "asks": "Combine the operative attachment and the perivascular myxoid morphology to identify a mass causing progressive sacral root dysfunction."
+ },
+ {
+  "id": "q7858",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing an incompletely occlusive pulmonary wedge measurement by its blood oxygen saturation",
+  "concept": "When pulmonary arterial flow is incompletely occluded, a reported wedge pressure can retain pulmonary arterial contribution. A distal saturation near mixed venous blood rather than pulmonary venous blood challenges the validity of that measurement.",
+  "asks": "Use distal catheter blood saturation and a reproducible alternative measurement to identify a spurious elevation that would misassign postcapillary disease."
+ },
+ {
+  "id": "q7859",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying extrinsic distal common duct compression by a food-filled periampullary diverticulum",
+  "concept": "A periampullary duodenal diverticulum can intermittently compress the distal bile duct without an intraductal stone or pancreatic tumor. Relief of the external pressure can restore bile flow.",
+  "asks": "Localize recurrent obstructive jaundice and impaired intestinal bile delivery using the relationship between a food-containing duodenal sac, the papilla and the distal duct."
+ },
+ {
+  "id": "q7860",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing the dominant anticoagulation-associated abdominal wall collection on multiplanar CT",
+  "concept": "The rectus muscles lie anterior to the abdominal contents on either side of the midline. A rectus sheath hematoma can enlarge the muscle compartment longitudinally and cause acute abdominal wall pain.",
+  "asks": "Use the three actual CT planes and imaging orientation to identify the side and muscle compartment of the larger collection."
+ },
+ {
+  "id": "q7861",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Confirming sarcopenia when strength is low despite preserved body weight and walking speed",
+  "concept": "Low muscle strength identifies probable sarcopenia under EWGSOP2. Confirmation requires evidence of low muscle quantity or quality; low physical performance identifies greater severity.",
+  "asks": "Select a measure of muscle quantity independent of demonstrated weakness, body mass index and the dietary risk factor."
+ },
+ {
+  "id": "q7862",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing delivery route when recurrent herpes is active only at a coverable nongenital site",
+  "concept": "The route of delivery in recurrent HSV depends on genital lesions or genital prodrome at labor. An isolated nongenital recurrence that can be covered does not by itself indicate cesarean delivery.",
+  "asks": "Integrate the current location of a confirmed active HSV lesion with a negative genital examination and absent genital prodrome to select the delivery plan."
+ },
+ {
+  "id": "q7863",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing hepatic CPT1A deficiency from a high free-to-long-chain acylcarnitine ratio",
+  "concept": "Hepatic CPT1A converts long-chain acyl-CoA to acylcarnitine before transport into mitochondria. Impaired formation leaves abundant free carnitine and very low long-chain acylcarnitines.",
+  "asks": "Distinguish a carnitine ester formation defect from impaired transport of free carnitine or fatty-acid oxidation defects downstream using the fasting critical sample and profile."
  }
 ]

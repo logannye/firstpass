@@ -13208,6 +13208,30 @@ function fattyAcidConversion7804() {
   return elements.join('');
 }
 
+function contextResponses7835() {
+  const svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="680" height="292" viewBox="0 0 680 292"><title>Acquisition of differential responding</title><rect width="680" height="292" fill="white"/><g fill="#203543" font-family="Arial,sans-serif" font-size="15">'];
+  svg.push('<text x="340" y="25" text-anchor="middle" font-size="19">Anticipatory response to the paired minus unpaired cue</text>');
+  svg.push('<path d="M154 45h26" stroke="#236187" stroke-width="3"/><text x="188" y="50">Previously exposed</text><path d="M390 45h26" stroke="#9b5840" stroke-width="3" stroke-dasharray="7 4"/><text x="424" y="50">Comparison</text>');
+  const x = block => 109 + 103 * (block - 1);
+  const y = value => 228 - 390 * value;
+  for (const value of [0, 0.1, 0.2, 0.3, 0.4]) {
+    svg.push('<path d="M109 ' + y(value) + 'H624" stroke="#d7dfe2"/><text x="95" y="' + (y(value) + 5) + '" text-anchor="end">' + value.toFixed(1) + '</text>');
+  }
+  for (let block = 1; block <= 6; block++) svg.push('<text x="' + x(block) + '" y="250" text-anchor="middle">' + block + '</text>');
+  svg.push('<text transform="translate(34 154) rotate(-90)" text-anchor="middle">Difference (µS)</text><text x="365" y="280" text-anchor="middle">Conditioning block</text>');
+  for (const [values, color, dash] of [[[0.02, 0.07, 0.16, 0.28, 0.32, 0.32], '#236187', ''], [[0.10, 0.23, 0.30, 0.32, 0.32, 0.32], '#9b5840', ' stroke-dasharray="7 4"']]) {
+    const points = values.map((value, i) => x(i + 1) + ',' + y(value)).join(' ');
+    svg.push('<polyline points="' + points + '" fill="none" stroke="' + color + '" stroke-width="3"' + dash + '/>');
+  }
+  svg.push('</g></svg>\n');
+  return svg.join('');
+}
+
+function inertGasDisappearance7845() {
+  const elements = ["<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"730\" height=\"355\" viewBox=\"0 0 730 355\">", "<title>Soluble tracer disappearance after mixing</title>", "<rect width=\"730\" height=\"355\" fill=\"white\"/>", "<g font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#203442\">", "<text x=\"365\" y=\"28\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"21\">Soluble tracer disappearance after mixing</text>", "<line x1=\"227\" y1=\"51\" x2=\"257\" y2=\"51\" stroke=\"#326889\" stroke-width=\"3\"/>", "<text x=\"269\" y=\"57\">J</text>", "<line x1=\"409\" y1=\"51\" x2=\"439\" y2=\"51\" stroke=\"#a95532\" stroke-dasharray=\"7 4\" stroke-width=\"3\"/>", "<text x=\"451\" y=\"57\">K</text>", "<line x1=\"122\" y1=\"268\" x2=\"630\" y2=\"268\" stroke=\"#d6dfe2\"/>", "<text x=\"105\" y=\"273\" text-anchor=\"end\">0.00</text>", "<line x1=\"122\" y1=\"232.0\" x2=\"630\" y2=\"232.0\" stroke=\"#d6dfe2\"/>", "<text x=\"105\" y=\"237.0\" text-anchor=\"end\">0.12</text>", "<line x1=\"122\" y1=\"196.0\" x2=\"630\" y2=\"196.0\" stroke=\"#d6dfe2\"/>", "<text x=\"105\" y=\"201.0\" text-anchor=\"end\">0.24</text>", "<line x1=\"122\" y1=\"160.0\" x2=\"630\" y2=\"160.0\" stroke=\"#d6dfe2\"/>", "<text x=\"105\" y=\"165.0\" text-anchor=\"end\">0.36</text>", "<line x1=\"122\" y1=\"124.0\" x2=\"630\" y2=\"124.0\" stroke=\"#d6dfe2\"/>", "<text x=\"105\" y=\"129.0\" text-anchor=\"end\">0.48</text>", "<line x1=\"122\" y1=\"88.0\" x2=\"630\" y2=\"88.0\" stroke=\"#d6dfe2\"/>", "<text x=\"105\" y=\"93.0\" text-anchor=\"end\">0.60</text>", "<text x=\"140\" y=\"293\" text-anchor=\"middle\">0</text>", "<text x=\"295\" y=\"293\" text-anchor=\"middle\">2</text>", "<text x=\"450\" y=\"293\" text-anchor=\"middle\">4</text>", "<text x=\"605\" y=\"293\" text-anchor=\"middle\">6</text>", "<polyline points=\"140,268.0 295,232.0 450,196.0 605,160.0\" fill=\"none\" stroke=\"#326889\" stroke-dasharray=\"none\" stroke-width=\"3.5\"/>", "<circle cx=\"140\" cy=\"268.0\" r=\"4\" fill=\"#326889\"/>", "<circle cx=\"295\" cy=\"232.0\" r=\"4\" fill=\"#326889\"/>", "<circle cx=\"450\" cy=\"196.0\" r=\"4\" fill=\"#326889\"/>", "<circle cx=\"605\" cy=\"160.0\" r=\"4\" fill=\"#326889\"/>", "<text x=\"624\" y=\"165.0\" fill=\"#326889\">0.36</text>", "<polyline points=\"140,268.0 295,214.0 450,160.0 605,106.0\" fill=\"none\" stroke=\"#a95532\" stroke-dasharray=\"7 4\" stroke-width=\"3.5\"/>", "<circle cx=\"140\" cy=\"268.0\" r=\"4\" fill=\"#a95532\"/>", "<circle cx=\"295\" cy=\"214.0\" r=\"4\" fill=\"#a95532\"/>", "<circle cx=\"450\" cy=\"160.0\" r=\"4\" fill=\"#a95532\"/>", "<circle cx=\"605\" cy=\"106.0\" r=\"4\" fill=\"#a95532\"/>", "<text x=\"624\" y=\"111.0\" fill=\"#a95532\">0.54</text>", "<text x=\"380\" y=\"329\" text-anchor=\"middle\">Time after complete mixing (s)</text>", "<text transform=\"translate(29 178) rotate(-90)\" text-anchor=\"middle\">Fall in log concentration</text>", "</g>", "</svg>"];
+  return elements.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13752,6 +13776,8 @@ export const FIGURES = {
   'q7770-balance.svg': () => withinDayEnergyBalance7770().replace(/\n$/, '') + '\n',
   'q7801-timing.svg': () => pacingIntervals7801().replace(/\n$/, '') + '\n',
   'q7804-conversion.svg': () => fattyAcidConversion7804().replace(/\n$/, '') + '\n',
+  'q7835-context.svg': () => contextResponses7835().replace(/\n$/, '') + '\n',
+  'q7845-rebreathing.svg': () => inertGasDisappearance7845().replace(/\n$/, '') + '\n',
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
