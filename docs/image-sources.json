@@ -5469,6 +5469,107 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Added neutral reference letters and arrows to the original acquisition; proportionately resized as needed and re-encoded without patient metadata."
+    },
+    {
+      "file": "img/q5948-duct.jpg",
+      "group": "pd-author",
+      "author": "Jpogi",
+      "commonsTitle": "File:Vas deferens.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Vas_deferens.jpg",
+      "originUrl": "https://commons.wikimedia.org/wiki/File:Vas_deferens.jpg",
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Jpogi, original light microscopy of human vas deferens. The individual Commons record identifies this as the author’s own photograph and documents the worldwide release by the original English Wikipedia uploader.",
+      "sha256": "72d3de8fdc87d6ffb81589b3ba171a8f2f6def75e4e8efa6e3aab6cf4addcb41",
+      "originalSha256": "b37976b25b0b236343ca8d570fb0dd41dd31fda764d5e7daa8d0fc589805d255",
+      "width": 980,
+      "height": 735,
+      "bytes": 245035,
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Vas_deferens.jpg",
+        "basis": "The individual file identifies Jpogi as the original author, records that the photograph was taken by the author through a microscope, and documents the worldwide public-domain release and unconditional fallback grant."
+      }
+    },
+    {
+      "file": "img/q5962-skin.jpg",
+      "group": "pd-author",
+      "author": "Lee Wrigley",
+      "commonsTitle": "File:Angioma.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Angioma.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded for the exhibit viewer with metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition, explicitly released by the copyright holder.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Angioma.jpg",
+        "basis": "The individual file credits the image to the uploader and documents the copyright holder’s worldwide public-domain dedication and unconditional fallback grant."
+      },
+      "sha256": "7335e964310ae08c5d852e4af3adc1efe4e343392f9edb0608d70de92878c88e",
+      "originalSha256": "c0d66e0b2b924d113343038953dc697ab1064cef8b9a85d84abfd2f921e9677f",
+      "width": 980,
+      "height": 735,
+      "bytes": 188829
+    },
+    {
+      "file": "img/q5972-sites.jpg",
+      "group": "pd-author",
+      "author": "Mikir",
+      "commonsTitle": "File:SCFE FROG B&W.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:SCFE_FROG_B%26W.jpg",
+      "originUrl": "https://commons.wikimedia.org/wiki/File:SCFE_FROG_B%26W.jpg",
+      "changes": "Added neutral reference letters and arrows to the original acquisition; proportionately resized as needed and re-encoded without patient metadata.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Mikir identified the image as their own radiograph photograph on the original English Wikipedia upload on August 4, 2006 and documented a worldwide public-domain release, reproduced in the Commons file record.",
+      "sha256": "cdd19ae9cbafd1b1ba06b6033b82c30aef31a966443428ae4abe28e2d0f0868d",
+      "originalSha256": "81d09bb62e0b5f25bd24edab39921f384883a02151e9ea5ce87925e2b8ee7dc2",
+      "width": 980,
+      "height": 735,
+      "bytes": 95587,
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:SCFE_FROG_B%26W.jpg",
+        "basis": "The individual file records Mikir as the author, quotes their original upload statement that they made the photograph, and reproduces their PD-user-en worldwide public-domain release."
+      }
+    },
+    {
+      "file": "img/q5974-fundus.jpg",
+      "sha256": "e1ed4a372ea4e748fda3fb149187148ab0a1b016f71fa09458760ed2d5c4d606",
+      "originalSha256": "0fec6177bf8ca93dac974c25a4a69b1b547352f14486f90acd8e3e0bc05dbaf7",
+      "bytes": 39206,
+      "width": 700,
+      "height": 571,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Lucille H. Young",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 20473",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=20473",
+      "contentProvider": "CDC/Lucille H. Young",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q5982-skin.jpg",
+      "sha256": "5825e5a9057de2c58f3f05196d5147f4ffa418cf47b1507353e9a466715add48",
+      "originalSha256": "b08788bdd492c064cb433d8c5a63e068e20d85b288cd890eb75c443c76969df7",
+      "bytes": 46993,
+      "width": 700,
+      "height": 460,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Susan Lindsley",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 16770",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=16770",
+      "contentProvider": "CDC/Susan Lindsley",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }

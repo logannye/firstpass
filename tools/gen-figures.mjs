@@ -11659,6 +11659,40 @@ function reactiveFlow5922() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 270"><rect width="470" height="270" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#222">' + axes + bars + '<path d="M58 50V215H448" stroke="#222" fill="none"/><rect x="130" y="13" width="17" height="12" fill="#555"/>' + label(152, 24, 'Condition A', 'start') + '<rect x="248" y="13" width="17" height="12" fill="#ddd" stroke="#333"/>' + label(271, 24, 'Condition B', 'start') + label(248, 257, 'Seconds after release') + '<text transform="translate(15 137) rotate(-90)" text-anchor="middle">Mean flow (mL/min)</text></g></svg>\n';
 }
 
+function diastolicGradient5958() {
+  const xForTime = time => 80 + 320 * time / 400;
+  const yForPressure = pressure => 222 - pressure * 1.72;
+  const elements = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 282"><rect width="460" height="282" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#222">', '<path d="M80 41V222H401" fill="none" stroke="#222" stroke-width="1.5"/>'];
+  for (const time of [0, 100, 200, 300, 400]) {
+    const x = xForTime(time).toFixed(1);
+    elements.push('<path d="M' + x + ' 222v5" stroke="#222"/><text x="' + x + '" y="244" text-anchor="middle">' + time + '</text>');
+  }
+  for (const pressure of [0, 25, 50, 75, 100]) {
+    const y = yForPressure(pressure);
+    elements.push('<path d="M75 ' + y.toFixed(1) + 'h5" stroke="#222"/><text x="69" y="' + (y + 4).toFixed(1) + '" text-anchor="end">' + pressure + '</text>');
+  }
+  for (const halfTime of [300, 150]) {
+    const points = [];
+    for (let time = 0; time <= 400; time += 5) {
+      const pressure = 100 * Math.exp(-Math.log(2) * time / halfTime);
+      points.push(xForTime(time).toFixed(1) + ',' + yForPressure(pressure).toFixed(1));
+    }
+    const dash = halfTime === 150 ? ' stroke-dasharray="6 4"' : '';
+    elements.push('<polyline points="' + points.join(' ') + '" fill="none" stroke="#222" stroke-width="2.5"' + dash + '/>');
+  }
+  elements.push('<path d="M120 24h27 M240 24h27" stroke="#222" stroke-width="2.3" fill="none"/><path d="M240 24h27" stroke="white" stroke-width="3"/><path d="M240 24h27" stroke="#222" stroke-width="2.3" stroke-dasharray="6 4"/><text x="153" y="28">Trial 1</text><text x="273" y="28">Trial 2</text><text x="240" y="269" text-anchor="middle">Time in diastole (ms)</text><text transform="translate(18 132) rotate(-90)" text-anchor="middle">Aorta − LV pressure (mm Hg)</text></g></svg>');
+  return elements.join('');
+}
+
+function flow5969() {
+  const x = flow => 69 + flow * 44;
+  const y = pressure => 207 - 6 * (pressure - 15);
+  const label = (xx, yy, s, anchor = 'middle') => '<text x="' + xx + '" y="' + yy + '" text-anchor="' + anchor + '">' + s + '</text>';
+  const values = [[38, 38, 37, 37], [37, 32, 26, 21]];
+  const series = values.map((v, i) => '<polyline points="' + v.map((p, k) => x(1 + 2 * k) + ',' + y(p)).join(' ') + '" stroke="#222" stroke-width="2.5" fill="none" ' + (i ? 'stroke-dasharray="6 3"' : '') + '/>' + v.map((p, k) => '<circle cx="' + x(1 + 2 * k) + '" cy="' + y(p) + '" r="3.2" stroke="#222" fill="' + (i ? 'white' : '#222') + '"/>').join('') + label(393, y(v[3]) + 4, i ? 'B' : 'A')).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 263"><rect width="440" height="263" fill="white"/><g font-family="Arial,sans-serif" fill="#222" font-size="14">' + [15, 20, 25, 30, 35, 40].map(p => '<path d="M65 ' + y(p) + ' H388" stroke="#ddd"/>' + label(58, y(p) + 4, p, 'end')).join('') + '<path d="M69 37 V207 H390" fill="none" stroke="#222"/>' + [1, 3, 5, 7].map(f => label(x(f), 229, f)).join('') + label(225, 252, 'Supplemental oxygen flow (L/min)') + '<text transform="translate(21 124) rotate(-90)" text-anchor="middle">End-tidal CO₂ (mm Hg)</text>' + series + '</g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12135,6 +12169,8 @@ export const FIGURES = {
   'q5819-retinal.svg': retinal5819,
   'q5856-assay.svg': assay5856,
   'q5922-flow.svg': reactiveFlow5922,
+  'q5958-gradient.svg': diastolicGradient5958,
+  'q5969-flow.svg': flow5969,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

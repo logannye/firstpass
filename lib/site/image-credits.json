@@ -1,7 +1,7 @@
 {
-  "total": 306,
+  "total": 311,
   "cdc": {
-    "count": 101,
+    "count": 103,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -70,7 +70,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 29,
+    "count": 32,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -90,6 +90,8 @@
       "Jpogi",
       "Kilbad",
       "Larsonja",
+      "Lee Wrigley",
+      "Mikir",
       "Mynameisderek",
       "Papa1234",
       "Patho",

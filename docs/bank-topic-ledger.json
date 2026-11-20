@@ -47358,5 +47358,325 @@
   "diagnosis": "Ventricular remodeling during frequent right ventricular apical pacing",
   "concept": "Distinguish the effect of a chronically altered activation sequence from excessive rate or loss of atrioventricular tracking.",
   "asks": "identify the mechanism of the fall in systolic performance"
+ },
+ {
+  "id": "q5944",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "An inverted appendiceal remnant mimicking a cecal polyp after prior surgery",
+  "concept": "Use the normal mucosal covering, the location of the lesion and the relation of bowel wall layers to explain a smooth projection into the cecum.",
+  "asks": "identify the structure producing a polyp-like contour after childhood surgery"
+ },
+ {
+  "id": "q5945",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying an uncertain medication name during interpreted care",
+  "concept": "Preserve uncertainty rather than recording an interpreter's phonetic guess as an established medication during reconciliation.",
+  "asks": "respond to an interpreter who cannot distinguish a medication name from a similar word"
+ },
+ {
+  "id": "q5946",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Falling alveolar oxygen tension during the final ascent of a breath-hold dive",
+  "concept": "Use the change in ambient pressure to explain a fall in oxygen partial pressure despite little change in oxygen fraction over a short ascent.",
+  "asks": "predict the direction of the alveolar-to-blood oxygen gradient when ambient pressure falls"
+ },
+ {
+  "id": "q5947",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sweat duct epithelial reservoirs during healing of a partial-thickness palmar injury",
+  "concept": "Use the location and timing of new epithelial islands in glabrous skin to identify a viable reservoir beneath a lost epidermal surface.",
+  "asks": "identify the source of new epithelium in the center of a healing wound"
+ },
+ {
+  "id": "q5948",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Consequences of bilateral obstruction of a small muscular tube in the spermatic cord",
+  "concept": "Use reference microscopic anatomy to predict which testicular, ductal and accessory-gland contributions remain after bilateral division.",
+  "asks": "predict reproductive measurements after interruption of the pictured structure"
+ },
+ {
+  "id": "q5949",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Developmental changes in Sertoli-cell androgen responsiveness",
+  "concept": "Distinguish receptor maturation from deficient testosterone production using the age-dependent change in anti-Müllerian hormone expression.",
+  "asks": "identify the mechanism permitting high anti-Müllerian hormone production despite testosterone exposure in early life"
+ },
+ {
+  "id": "q5950",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Osteochondrosis of the entire capitellar ossification center in a young child",
+  "concept": "Use age, the extent of ossification-center involvement and reconstitution on follow-up to distinguish Panner disease from an unstable focal osteochondral defect.",
+  "asks": "diagnose the cause of gradual lateral elbow pain in a child"
+ },
+ {
+  "id": "q5951",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Renal leukocyte chemotactic factor 2 amyloidosis with an unrelated monoclonal protein",
+  "concept": "Identify the deposited protein directly and separate it from a coincidental circulating monoclonal immunoglobulin.",
+  "asks": "diagnose a renal deposition disorder in the presence of an apparent competing cause"
+ },
+ {
+  "id": "q5952",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Comparing probability forecasts by mean squared prediction error",
+  "concept": "Calculate a proper binary probability score from individual outcomes to distinguish accuracy of predicted probabilities from ranking patients.",
+  "asks": "identify the model with the lower mean squared probability error"
+ },
+ {
+  "id": "q5953",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Stimulus-bound utilization behavior following frontal injury",
+  "concept": "Distinguish a failure to inhibit actions suggested by available objects from perseveration, apraxia or loss of object meaning.",
+  "asks": "predict behavior when the visual environment changes after a frontal lesion"
+ },
+ {
+  "id": "q5954",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Directional HLA matching and donor lymphocyte survival after cellular transfusion",
+  "concept": "Compare donor and recipient haplotypes in both directions to identify a donor graft that can evade host rejection but recognize host-only antigens.",
+  "asks": "select the haplotype pairing at highest risk for a one-way HLA match"
+ },
+ {
+  "id": "q5955",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Distinguishing a request for accessible medication information from refusal",
+  "concept": "Clarify the patient's decision after making requested information available, and document the current decision accurately during a care transition.",
+  "asks": "respond when lack of accessible medication information is mistaken for refusal"
+ },
+ {
+  "id": "q5956",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Context-dependent use of a learned competing response for trichotillomania",
+  "concept": "Compare performance with and without a reminder in two settings to decide whether treatment failed at motor execution or spontaneous cueing in daily life.",
+  "asks": "identify the barrier to using a practiced behavioral therapy skill"
+ },
+ {
+  "id": "q5957",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "A gastrocolic approach to a collection in the lesser sac",
+  "concept": "Identify the peritoneal reflection that permits anterior access to the space immediately behind the stomach while preserving its neighboring vascular pedicles.",
+  "asks": "select the tissue plane between the greater gastric curvature and transverse colon"
+ },
+ {
+  "id": "q5958",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of left ventricular compliance on pressure half-time in aortic regurgitation",
+  "concept": "Interpret faster early diastolic pressure equalization across the same regurgitant orifice after changing the receiving chamber's pressure response to filling.",
+  "asks": "infer a change in ventricular compliance from two diastolic gradient curves"
+ },
+ {
+  "id": "q5959",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Renal retention of C-terminal PTH-related peptide fragments",
+  "concept": "Reconcile discordant terminal peptide assays in advanced renal failure with normalization of calcium after withdrawal of calcium supplements.",
+  "asks": "identify the cause of a persistently abnormal peptide assay after hypercalcemia resolves"
+ },
+ {
+  "id": "q5960",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Systemic embolization from a transvenous ventricular lead malpositioned in the left heart",
+  "concept": "Use the lead trajectory, the chamber containing its thrombus and shunt testing to identify the mechanism of an arterial embolus.",
+  "asks": "identify how an endocardial pacing lead can cause a cerebral arterial event"
+ },
+ {
+  "id": "q5961",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gastric mucosal acid loss into an augmented urinary bladder",
+  "concept": "Use paired ureteric and reservoir measurements to distinguish acid secretion by the reconstructed reservoir from acidification by the kidneys.",
+  "asks": "identify the reservoir process responsible for systemic hypochloremic alkalosis"
+ },
+ {
+  "id": "q5962",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acquired cherry angioma in an older adult",
+  "concept": "Distinguish an acquired benign capillary papule from a telangiectatic star, a hemorrhagic macule and other common cutaneous vascular lesions using actual morphology and evolution.",
+  "asks": "identify the benign acquired lesion pictured on an adult's limb"
+ },
+ {
+  "id": "q5963",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Progressive transformation of germinal centers in a reactive lymph node",
+  "concept": "Use mantle-zone B cells within large reactive follicles, retained overall architecture and the absence of lymphocyte-predominant tumor cells to classify a recurrent node.",
+  "asks": "interpret the architecture of a persistently enlarged lymph node"
+ },
+ {
+  "id": "q5964",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of complement convertase regulation in inherited CD55 deficiency",
+  "concept": "Use the effects of patients' sera and cells to localize uncontrolled surface complement activation to deficient decay of convertase rather than a terminal pore or plasma factor.",
+  "asks": "determine which membrane regulator function is deficient"
+ },
+ {
+  "id": "q5965",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vitreoretinal traction following ocular toxocariasis",
+  "concept": "Use the late configuration of a retinal fold adjacent to a healed larval granuloma to distinguish mechanical traction from a retinal break, exudation or renewed systemic infection.",
+  "asks": "explain a delayed visual deficit after the ocular infection subsides"
+ },
+ {
+  "id": "q5966",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Increased exposure to a compensatory cyclosporine dose when intestinal lipase inhibition stops",
+  "concept": "Use two changes in intestinal fat handling to predict how a previously compensatory oral drug dose can produce calcineurin-inhibitor toxicity after the interacting drug is withdrawn.",
+  "asks": "interpret new graft dysfunction after the gastrointestinal interaction resolves"
+ },
+ {
+  "id": "q5967",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reflex vascular response to low-level lower-body venous pooling",
+  "concept": "Use simultaneous central venous, arterial and sympathetic measurements to identify the reflex response tracking reduced central filling before systemic hypotension develops.",
+  "asks": "identify the reflex accounting for early autonomic changes during venous pooling"
+ },
+ {
+  "id": "q5968",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "SMARCB1-deficient renal medullary carcinoma in sickle cell trait",
+  "concept": "Distinguish a malignant infiltrative medullary mass from papillary necrosis, urothelial cancer and infected collecting-system disease using anatomy and histology.",
+  "asks": "identify the cause of persistent painful hematuria"
+ },
+ {
+  "id": "q5969",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oxygen admixture during nonintubated end-tidal carbon dioxide sampling",
+  "concept": "Use a comparison of sampling interfaces with stable independently measured arterial carbon dioxide to identify a falsely widened arterial to end-tidal difference.",
+  "asks": "predict the apparent arterial to end-tidal gradient from two sampling interfaces"
+ },
+ {
+  "id": "q5970",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Species-dependent apparent factor VII activity in a qualitative factor VII variant",
+  "concept": "Use discordant clotting results from the same plasma with different tissue factor reagents to distinguish a variant protein interaction from global vitamin K deficiency or reduced factor synthesis.",
+  "asks": "interpret different factor VII activities in the same plasma"
+ },
+ {
+  "id": "q5971",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Dependence between surveillance lists caused by automated referrals",
+  "concept": "Infer the direction of distortion in a two-list population estimate when inclusion on one list increases capture on the other without identifying previously missed individuals.",
+  "asks": "determine the effect of duplicated ascertainment on the estimated total"
+ },
+ {
+  "id": "q5972",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing the slipping interface on a genuine pediatric hip radiograph",
+  "concept": "Identify the capital physis relative to the joint space and trochanteric apophysis and distinguish displacement of the femoral neck from loss of acetabular containment.",
+  "asks": "identify the anatomical interface and displacement during a proximal femoral slip"
+ },
+ {
+  "id": "q5973",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Monitoring persistent inflammatory amyloid risk between attacks of familial Mediterranean fever",
+  "concept": "Use sustained precursor levels and new albuminuria to distinguish chronic inflammatory organ injury from the transient symptoms of serositis or treatment intolerance.",
+  "asks": "identify the process linking intercritical inflammation and persistent albuminuria"
+ },
+ {
+  "id": "q5974",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chronic retinal arteriolar wall sclerosis on fundus examination",
+  "concept": "Use vessel-wall reflectivity on an actual fundus photograph to distinguish a chronic structural change from a focal embolus or an acute change in vessel caliber.",
+  "asks": "identify the structural basis of the pale segments along the vessels"
+ },
+ {
+  "id": "q5975",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Arterial retention of triglyceride-rich lipoprotein remnants",
+  "concept": "Distinguish the amount of circulating triglyceride from the ability of its carrier particles to enter the arterial intima.",
+  "asks": "identify the conclusion supported about retention during washout"
+ },
+ {
+  "id": "q5976",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent rocking after passive motion with transient relief during travel",
+  "concept": "Differentiate persistent motion-triggered oscillatory vertigo from illnesses worsened by motion or provoked briefly by a positional change.",
+  "asks": "identify the most likely vestibular syndrome"
+ },
+ {
+  "id": "q5977",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Direct fetal beta-cell stimulation after maternal glyburide exposure",
+  "concept": "Separate placental transfer of a small oral drug from fetal hyperinsulinism caused solely by exposure to maternal hyperglycemia.",
+  "asks": "identify the event linking the measured cord exposure to the newborn glucose result"
+ },
+ {
+  "id": "q5978",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Revisiting an unexamined genetic risk after a patient changes her preference",
+  "concept": "Clarify what a previous sequencing report actually evaluated and honor a new request without inferring a result from an omitted analysis.",
+  "asks": "select the physician response that best addresses the patient's changed preference"
+ },
+ {
+  "id": "q5979",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Anti-brush-border antibody nephropathy directed against megalin",
+  "concept": "Use the distribution of deposits and the target pattern on normal renal tissue to distinguish proximal tubular autoimmunity from glomerular basement membrane disease.",
+  "asks": "identify the renal disorder best supported by the biopsy and serum findings"
+ },
+ {
+  "id": "q5980",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Menstrual blood entering the bladder through a postcesarean vesicouterine fistula",
+  "concept": "Use cyclic urinary bleeding with continence and a normal upper urinary tract to infer the course of a postoperative tract.",
+  "asks": "identify which spaces communicate"
+ },
+ {
+  "id": "q5981",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Granulocyte production during lithium treatment for bipolar disorder",
+  "concept": "Use a longitudinal drug response and a marrow production measurement to distinguish drug-associated neutrophilia from a redistribution of existing circulating cells.",
+  "asks": "identify the process that accounts for the sustained neutrophil increase"
+ },
+ {
+  "id": "q5982",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early negative testing after exposure to an infectious syphilitic skin lesion",
+  "concept": "Use morphology to identify an infectious stage and explain why very recent contact may require presumptive treatment before a measurable antibody response develops.",
+  "asks": "identify the lesion and the implication of the partner's initial negative tests"
+ },
+ {
+  "id": "q5983",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Extralaryngeal extension of an air-filled laryngeal saccule",
+  "concept": "Use communication with the laryngeal lumen and pressure-dependent neck swelling to identify the route through the laryngeal framework.",
+  "asks": "identify the opening through which the air-containing sac reaches the neck"
  }
 ]
