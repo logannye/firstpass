@@ -32,7 +32,11 @@ function fixture(user, reply, error = null) {
   const send = (body = place, blockId = id) => route.PUT(new Request('http://local.test/api/block', {
     method: 'PUT', body: JSON.stringify(body),
   }), { params: Promise.resolve({ id: blockId }) });
-  return { send, calls };
+  const submit = (form = { question: '2', version: '1' }, origin = 'http://local.test', blockId = id) =>
+    route.POST(new Request('http://local.test/api/block', {
+      method: 'POST', headers: origin ? { origin } : {}, body: new URLSearchParams(form),
+    }), { params: Promise.resolve({ id: blockId }) });
+  return { send, submit, calls };
 }
 
 test('a missed-review save authenticates and strips the private writer token from both success and conflict', async () => {
@@ -59,4 +63,35 @@ test('a missed-review save authenticates and strips the private writer token fro
     assert.equal((await fixture(owner, { status }).send()).status, http);
   }
   assert.equal((await fixture(owner, null, new Error('offline')).send()).status, 500);
+});
+
+test('the unhydrated Finish form uses authenticated conditional saves and leads back to the question on failure', async () => {
+  const owner = { id: 'owner' };
+  const form = { question: '2', version: '1' };
+  const saved = fixture(owner, { status: 'saved', state: { ...stored, finished: true } });
+  for (const origin of ['', 'https://another-site.test']) assert.equal((await saved.submit(form, origin)).status, 403);
+  for (const bad of [{ question: '2' }, { ...form, version: '' }, { ...form, finished: 'false' },
+    [['question','2'],['question','3'],['version','1']], { ...form, question: '2.1' }]) {
+    assert.equal((await saved.submit(bad)).status, 400);
+  }
+  assert.equal((await saved.submit(form, 'http://local.test', 'broken')).status, 404);
+  assert.equal(saved.calls.length, 0);
+  const success = await saved.submit();
+  assert.equal(success.status, 303);
+  assert.equal(success.headers.get('location'), 'http://local.test/dashboard');
+  assert.deepEqual(saved.calls[0].args, {
+    p_block_id: id, p_user_id: 'owner', p_question: 2, p_finished: true, p_version: 1,
+    p_writer: null, p_sequence: null, p_reports_start: '2026-11-13',
+  });
+  assert.equal((await fixture(null, null).submit()).status, 401);
+  assert.equal((await fixture(owner, { status: 'missing' }).submit()).status, 404);
+  assert.equal((await fixture(owner, { status: 'invalid' }).submit()).status, 400);
+  for (const [testCase, reason] of [
+    [fixture(owner, { status: 'conflict', state: stored }), 'conflict'],
+    [fixture(owner, null, new Error('offline')), 'failed'],
+  ]) {
+    const res = await testCase.submit();
+    assert.equal(res.status, 303);
+    assert.equal(res.headers.get('location'), `http://local.test/dashboard/blocks/${id}?show=wrong&q=2&save=${reason}#question`);
+  }
 });

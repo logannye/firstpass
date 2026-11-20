@@ -71,3 +71,15 @@ test('a failed write is retried with identical sequence and version until acknow
   await writer.flush();
   assert.equal(writes.length, 2);
 });
+
+test('hydration adopts a cold document acknowledgement and its next miss uses the same writer sequence', async t => {
+  const writes = pendingWrites(t);
+  const visit = { question: 3, writer: crypto.randomUUID() };
+  const writer = new MissedReviewWriter('some-block', state(3, 5), visit);
+  await writer.move(3);
+  assert.equal(writes.length, 0, 'the server already saved this actual document');
+  const next = writer.move(8);
+  assert.deepEqual(writes[0].body, { question: 8, finished: false, version: 5, sequence: 2, writer: visit.writer });
+  writes[0].resolve(respond(200, state(8, 6)));
+  await next;
+});

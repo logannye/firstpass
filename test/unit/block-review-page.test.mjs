@@ -11,6 +11,8 @@
 // docs/superpowers/specs/2026-11-16-block-review-study-page-design.md.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { randomUUID } from 'node:crypto';
+import * as missedReview from '../../lib/exam/missed-review.ts';
 import React from 'react';
 import * as jsx from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
@@ -62,7 +64,13 @@ const edges = (world) => ({
   'next/link': link,
   'next/navigation': { redirect: (path) => { throw Error(path); }, notFound: () => { throw Error('not found'); } },
   '@/lib/supabase/server': { createClient: async () => ({ auth: { getUser: async () => ({ data: { user: world.user } }) } }) },
-  '@/lib/exam/db': { serviceClient: () => { world.reads += 1; return {}; } },
+  '@/lib/exam/db': { serviceClient: () => { world.reads += 1; return { rpc: async (name, params) => {
+    world.writes.push({ name, params });
+    return world.writeReply ?? { data: null, error: 'unavailable' };
+  } }; } },
+  'next/headers': { headers: async () => new Headers(world.headers) },
+  'node:crypto': { randomUUID },
+  '@/lib/exam/missed-review': missedReview,
   '@/lib/exam/report-core': reportCore,
   '@/components/site/Wordmark': { Wordmark: () => React.createElement('span', null, 'firstpass') },
   '@/components/site/LocalTime': { LocalTime: ({ iso, kind }) => React.createElement('time', { dateTime: iso }, `${kind} ${iso}`) },
@@ -96,7 +104,7 @@ function blockPage(world) {
     '@/lib/exam/block-review-core': core,
     '@/lib/exam/launch-link': { EXAM_LINKS },
     '@/lib/exam/report-labels': { LABELS },
-    './BlockReviewReader': reader,
+    './BlockReviewReader': { BlockReviewReader: (props) => { world.readerProps = props; return React.createElement(reader.BlockReviewReader, props); } },
   });
   const props = (searchParams) => ({ params: Promise.resolve({ id: BLOCK_ID }), searchParams: Promise.resolve(searchParams) });
   const render = async (searchParams = {}) => renderToStaticMarkup(await Page(props(searchParams)));
@@ -105,7 +113,7 @@ function blockPage(world) {
   render.metadata = async (searchParams = {}) => generateMetadata(props(searchParams));
   return render;
 }
-const world = (over = {}) => ({ user: { id: 'owner' }, review: TIMED, reads: 0, asked: [], ...over });
+const world = (over = {}) => ({ user: { id: 'owner' }, review: TIMED, reads: 0, asked: [], writes: [], ...over });
 
 // The parts of the page, by the names they are given to a screen reader.
 const navOf = (html, label) => {
@@ -224,8 +232,9 @@ test('both the full review and the last miss link back to the saved summary', as
     const html = await page(query);
     assert.equal(linksOf(html).find((a) => a.text === 'Block summary')?.href, at(BLOCK_ID, '?view=summary'));
   }
-  const finish = linksOf(navOf(await page({ show: 'wrong', q: '3' }), 'Previous and next question'));
-  assert.equal(finish.find((a) => a.text === 'Finish review')?.href, '/dashboard');
+  const finish = navOf(await page({ show: 'wrong', q: '3' }), 'Previous and next question');
+  assert.match(finish, /<form[^>]+method="post"[^>]*>/);
+  assert.match(finish, />Finish review<\/button>/);
 });
 
 // The page changes its question without changing its address's path, so the
@@ -371,7 +380,6 @@ test('under a filter, Previous and Next walk the filter, and a question outside 
   assert.deepEqual(linksOf(navOf(last, 'Previous and next question')),
     [
       { href: at(BLOCK_ID, '?show=wrong&q=2#question'), label: undefined, current: null, text: 'Previous missed question' },
-      { href: '/dashboard', label: undefined, current: null, text: 'Finish review' },
     ]);
   assert.deepEqual(w.keys, { previous: at(BLOCK_ID, '?show=wrong&q=2#question'), next: null });
 
@@ -743,12 +751,63 @@ test('browser traversal through a native finding link restores its question with
 test('only an explicit Finish on the last missed question ends a missed-review pass', async () => {
   const page = blockPage(world({ review: IN_PARTS }));
   const first = await page({ show: 'wrong' });
-  assert.doesNotMatch(first, /data-finish-missed/);
+  assert.doesNotMatch(first, /method="post"/);
   const last = await page({ show: 'wrong', q: '3' });
-  assert.equal((last.match(/data-finish-missed="true"/g) ?? []).length, 2, 'top and bottom Finish actions');
+  assert.equal((last.match(/method="post"/g) ?? []).length, 2, 'top and bottom Finish actions');
+  assert.ok(last.includes(`action="/api/block/${BLOCK_ID}/missed-review"`));
+  assert.match(last, /type="hidden"[^>]*name="question"[^>]*value="3"/);
+  assert.match(last, /type="hidden"[^>]*name="version"[^>]*value="0"/);
   for (const query of [{ q: '3' }, { show: 'marked' }, { view: 'summary' }]) {
-    assert.doesNotMatch(await page(query), /data-finish-missed/);
+    assert.doesNotMatch(await page(query), /method="post"/);
   }
+});
+
+const realDocument = { 'sec-fetch-mode': 'navigate', 'sec-fetch-dest': 'document' };
+const cursor = { question: 3, finished: false, version: 2, updatedAt: '2026-11-20T11:40:00Z' };
+
+test('an actual missed-question document commits the displayed miss before HTML and shares its acknowledged writer with hydration', async () => {
+  const w = world({ headers: realDocument, writeReply: { data: { status: 'saved', state: cursor } } });
+  const page = blockPage(w);
+  await page.metadata({ show: 'wrong', q: '3' });
+  assert.equal(w.writes.length, 0, 'the title never moves a bookmark');
+  const html = await page({ show: 'wrong', q: '3' });
+  assert.equal(w.writes.length, 1);
+  const [{ name, params }] = w.writes;
+  assert.equal(name, 'save_missed_review_position');
+  assert.deepEqual({ ...params, p_writer: null }, { p_block_id: BLOCK_ID, p_user_id: 'owner', p_question: 3, p_finished: false, p_version: 0,
+    p_reports_start: reportCore.REPORTS_START, p_writer: null, p_sequence: 1 });
+  assert.deepEqual(w.readerProps.initialVisit, { question: 3, writer: params.p_writer });
+  assert.deepEqual(w.readerProps.review.missedReview, cursor);
+  assert.match(html, /name="version"[^>]*value="2"/);
+});
+
+test('prefetch, prerender, metadata, RSC, summaries and out-of-filter links never write a server bookmark', async () => {
+  for (const headers of [
+    {}, { ...realDocument, purpose: 'prefetch' }, { ...realDocument, 'sec-purpose': 'prefetch;prerender' },
+    { ...realDocument, 'x-moz': 'prefetch' }, { ...realDocument, rsc: '1' }, { ...realDocument, 'next-router-prefetch': '1' },
+    { ...realDocument, 'next-router-segment-prefetch': '/_tree' }, { 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty' },
+  ]) {
+    const w = world({ headers });
+    await blockPage(w)({ show: 'wrong', q: '3' });
+    assert.equal(w.writes.length, 0, JSON.stringify(headers));
+  }
+  const w = world({ headers: realDocument });
+  for (const query of [{ show: 'wrong', q: '1' }, {}, { show: 'marked' }, { show: 'wrong', view: 'summary' }, { show: 'wrong', q: '3', save: 'conflict' }]) {
+    await blockPage(w)(query);
+  }
+  assert.equal(w.writes.length, 0);
+});
+
+test('a stale cold navigation leaves the newer account bookmark intact, and a server outage allows hydration to retry', async () => {
+  const newer = { ...cursor, question: 2, version: 10 };
+  const conflict = world({ headers: realDocument, writeReply: { data: { status: 'conflict', state: newer } } });
+  await blockPage(conflict)({ show: 'wrong', q: '3' });
+  assert.equal(conflict.writes.length, 1, 'no forced reversion');
+  assert.deepEqual(conflict.readerProps.review.missedReview, newer);
+  assert.deepEqual(conflict.readerProps.initialVisit, { question: 3, writer: null });
+  const unavailable = world({ headers: realDocument });
+  await blockPage(unavailable)({ show: 'wrong', q: '3' });
+  assert.equal(unavailable.readerProps.initialVisit, undefined);
 });
 
 test('one miss can finish immediately, and a perfect block can return to all questions', async () => {
@@ -762,8 +821,7 @@ test('one miss can finish immediately, and a perfect block can return to all que
   assert.doesNotMatch(perfect, /<article|>Finish review</);
   const oneMiss = await pageFor([...responses.slice(0, 2), { ...responses[2], chosen: null }])({ show: 'wrong' });
   assert.match(oneMiss, />Missed question 1 of 1</);
-  assert.deepEqual(linksOf(navOf(oneMiss, 'Previous and next question')).map((a) => [a.text, a.href]),
-    [['Finish review', '/dashboard']]);
+  assert.match(navOf(oneMiss, 'Previous and next question'), />Finish review<\/button>/);
 });
 
 test('a multi-item marked set names its navigation in both directions', async () => {

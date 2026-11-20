@@ -398,6 +398,76 @@ test('on a phone, Next and the rail land on their question, and the tab names it
   }
 });
 
+test('the dashboard resumes the exact second miss in a fresh browser and repeats an explicitly finished pass', { skip, timeout: 90_000 }, async () => {
+  const questions = fixture.done;
+  const misses = new Set([2, 5, 7, 10]);
+  const [block] = await insert('blocks', [studyBlock(fixture.owner, questions,
+    Math.max(Date.now() - 15 * MIN, Date.parse(fixture.finished.ended_at)))]);
+  const contexts = [];
+  async function openDashboard() {
+    const context = await browser.newContext({ viewport: { width: 1280, height: 720 } });
+    contexts.push(context);
+    await context.addCookies(fixture.ownerCookie.split('; ').map(pair => {
+      const at = pair.indexOf('=');
+      return { name: pair.slice(0, at), value: pair.slice(at + 1), url: BASE };
+    }));
+    const page = await context.newPage();
+    await (await context.newCDPSession(page)).send('Page.setFontSizes', { fontSizes: { standard: 20 } });
+    await page.goto(`${BASE}/dashboard`);
+    await page.getByRole('region', { name: 'Last study block' }).waitFor();
+    assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).fontSize), '20px');
+    return page;
+  }
+  async function atMiss(page, original, position) {
+    const article = page.locator('#question');
+    await article.getByRole('heading', { name: `Question ${original} of 10`, exact: true }).waitFor();
+    await article.getByText(`Missed question ${position} of 4`, { exact: true }).waitFor();
+    assert.equal(new URL(page.url()).searchParams.get('show'), 'wrong');
+    assert.equal(new URL(page.url()).pathname, `/dashboard/blocks/${block.id}`);
+  }
+  try {
+    await insert('responses', questions.map((q, index) => ({
+      block_id: block.id, item_id: q.id,
+      chosen: misses.has(index + 1) ? q.options.find(o => o.label !== q.answer).label : q.answer,
+    })));
+    const first = await openDashboard();
+    await first.getByRole('region', { name: 'Last study block' }).getByRole('link', { name: 'Review 4 missed questions', exact: true }).click();
+    await atMiss(first, 2, 1);
+    await first.getByRole('link', { name: 'Next missed question', exact: true }).click();
+    await atMiss(first, 5, 2);
+    await first.getByRole('link', { name: 'Back to dashboard', exact: true }).click();
+    await first.waitForURL(`${BASE}/dashboard`);
+    await contexts.pop().close();
+
+    // Only the owner's authentication cookie is reintroduced. No review URL,
+    // sessionStorage, localStorage or browser history is carried across.
+    const next = await openDashboard();
+    const card = next.getByRole('region', { name: 'Last study block' });
+    const resume = card.getByRole('link', { name: 'Resume missed review', exact: true });
+    await card.getByText('6 of 10 correct', { exact: true }).waitFor();
+    await card.getByText('Missed question 2 of 4', { exact: true }).waitFor();
+    const bounds = await resume.boundingBox();
+    assert.ok(bounds && bounds.y >= 0 && bounds.y + bounds.height <= 720, 'resume is visible without scrolling');
+    await resume.click();
+    await atMiss(next, 5, 2);
+    assert.equal(new URL(next.url()).searchParams.get('q'), '5');
+    for (const [original, position] of [[7, 3], [10, 4]]) {
+      await next.getByRole('link', { name: 'Next missed question', exact: true }).click();
+      await atMiss(next, original, position);
+    }
+    await next.getByRole('button', { name: 'Finish review', exact: true }).click();
+    await next.waitForURL(`${BASE}/dashboard`);
+    await card.getByText('6 of 10 correct', { exact: true }).waitFor();
+    await card.getByText('Review finished · 4 missed questions', { exact: true }).waitFor();
+    await card.getByRole('link', { name: 'Review misses again', exact: true }).click();
+    await atMiss(next, 2, 1);
+  } finally {
+    await Promise.all(contexts.map(context => context.close()));
+    const gone = await rest(`blocks?id=eq.${block.id}&user_id=eq.${fixture.owner}`, { method: 'DELETE' });
+    assert.ok(gone.ok, `could not remove this test's block: ${gone.status}`);
+  }
+});
+
 test('long notes preview four rendered lines and disclose the exact note by keyboard', { skip, timeout: 60_000 }, async () => {
   const context = await browser.newContext({ viewport: { width: 1280, height: 720 } });
   try {

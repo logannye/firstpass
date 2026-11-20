@@ -2,6 +2,8 @@
 // earlier request cannot move the saved place backwards, even across pagehide.
 import type { MissedReviewState } from '@/lib/exam/missed-review';
 
+export type InitialMissedVisit = { question: number; writer: string | null };
+
 type Place = { question: number; finished: boolean };
 type Intent = Place & { sequence: number; version: number };
 type Outcome = 'saved' | 'conflict';
@@ -14,8 +16,13 @@ export class MissedReviewWriter {
   private pending: Promise<Outcome> | null = null;
   wrote = false;
 
-  constructor(private blockId: string, initial: MissedReviewState | null) {
+  constructor(private blockId: string, initial: MissedReviewState | null, visit?: InitialMissedVisit) {
     this.state = initial;
+    if (visit?.writer) {
+      this.writer = visit.writer;
+      this.sequence = 1;
+      this.wrote = true;
+    }
   }
 
   move(question: number, finished = false): Promise<Outcome> {
