@@ -63038,5 +63038,325 @@
   "diagnosis": "Using a per-serving lactose tolerance threshold to preserve daily milk intake",
   "concept": "A positive high-load breath test demonstrates lactose malabsorption under the test conditions. The amount that produces symptoms at one sitting may be smaller than the amount a person can tolerate across the day.",
   "asks": "Which dietary plan best uses these results while preserving her usual daily milk intake?"
+ },
+ {
+  "id": "q7904",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing a transient mechanical weakness after plate removal from a united long-bone fracture",
+  "concept": "A residual screw hole interrupts the continuity of the cortical cross section. During loading, stress can concentrate at its margin and a new fracture can initiate there.",
+  "asks": "Explain a new fracture away from the original union shortly after removal of fixation hardware."
+ },
+ {
+  "id": "q7905",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing a sterol disorder from hemolysis accompanying familial macrothrombocytopenia",
+  "concept": "Sitosterolemia can present with stomatocytic hemolysis and macrothrombocytopenia. Xanthomas despite modest LDL cholesterol provide a clue that an abnormal sterol other than cholesterol may be accumulating.",
+  "asks": "Identify a single inherited disease that affects erythrocytes, platelets and tendon lipid deposition."
+ },
+ {
+  "id": "q7906",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing release of pigment-bound phytol from disposition of absorbed phytanic acid",
+  "concept": "Phytol that remains attached to chlorophyll-derived pigment is poorly available for absorption. The attached form and the same amount of free phytol can give very different systemic exposures.",
+  "asks": "Locate the dietary step that limits exposure to phytol supplied as intact plant pigment."
+ },
+ {
+  "id": "q7907",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing an antibiotic endpoint after resolution of uncomplicated postpartum endometritis",
+  "concept": "After successful intravenous treatment of uncomplicated postpartum endometritis, a routine additional oral course has not demonstrated benefit.",
+  "asks": "Determine whether a routine oral course is indicated after successful intravenous treatment."
+ },
+ {
+  "id": "q7908",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Explaining sudden sputum production and new gas within a pulmonary abscess",
+  "concept": "When a pulmonary abscess opens into a bronchus, pus can be expectorated and airway gas can enter the partially emptied parenchymal cavity.",
+  "asks": "Trace the fate of pus and the entry of gas during a change in a solitary intraparenchymal collection."
+ },
+ {
+  "id": "q7909",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting pathogen-specific testing for recurrent cervicitis after routine STI testing",
+  "concept": "CDC recommends testing women with recurrent cervicitis for Mycoplasma genitalium. Negative tests for chlamydia and gonorrhea do not determine its presence.",
+  "asks": "Identify an additional pathogen that warrants testing in a symptomatic patient with documented persistent cervical inflammation."
+ },
+ {
+  "id": "q7910",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a transient central callosal lesion following a cluster of seizures",
+  "concept": "A small midline splenial lesion with restricted diffusion can appear around a cluster of seizures and resolve. Reduced diffusion at the acute scan does not by itself establish ischemic infarction.",
+  "asks": "Use the lesion distribution and its evolution to distinguish a transient peri-ictal MRI finding from structural injury."
+ },
+ {
+  "id": "q7911",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying the complication that warrants examination after oral macrolide treatment in early infancy",
+  "concept": "Infants treated with systemic erythromycin or azithromycin during the first weeks of life warrant follow-up for signs of infantile hypertrophic pyloric stenosis.",
+  "asks": "Connect progressive postprandial vomiting with early macrolide exposure and the appropriate anatomical assessment."
+ },
+ {
+  "id": "q7912",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing a tapeworm from grouped ova in a stool-derived specimen",
+  "concept": "Dipylidium caninum proglottids contain characteristic packets of multiple eggs, a diagnostic stool or perianal finding.",
+  "asks": "Identify an intestinal parasite using the architecture visible in the acquired micrograph."
+ },
+ {
+  "id": "q7913",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining a request to waive a medication step after a documented adverse effect",
+  "concept": "A prescriber can support a formulary exception to a step-therapy requirement by explaining why the required alternative has already caused an adverse effect or is likely to do so. The plan determines coverage.",
+  "asks": "Help a patient preserve access to an effective treatment under a new prescription plan."
+ },
+ {
+  "id": "q7914",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Explaining improved systemic delivery during counterpulsation after septal rupture",
+  "concept": "In a postinfarction left-to-right ventricular shunt, lowering the impedance to systemic ejection can redirect part of left ventricular output toward the aorta. Forward systemic delivery can improve before any anatomical change in the defect.",
+  "asks": "Relate reduced systemic ejection impedance to redistribution of left ventricular flow through an acquired septal defect."
+ },
+ {
+  "id": "q7915",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Controlling the destination of accessible information during a results visit",
+  "concept": "An interactive accessible exchange and a message sent home need not have the same audience. A patient can retain help with logistical tasks while choosing a private way to discuss medical details and specifying what to send later.",
+  "asks": "Match an interactive written results discussion to the patient’s preferences for what a portal proxy may receive."
+ },
+ {
+  "id": "q7916",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting a compensatory head turn for an asymmetric pharyngeal swallow",
+  "concept": "Head rotation tends to direct a swallowed bolus away from the direction of the turn. In selected patients with unilateral pharyngeal weakness, turning toward the weak side can route more of the bolus down the stronger side.",
+  "asks": "Use the measured side of pharyngeal retention to choose a posture that redirects a bolus toward the better-clearing channel."
+ },
+ {
+  "id": "q7917",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying the regurgitant flow feature responsible for hemolysis after mitral repair",
+  "concept": "Hemolysis after mitral repair can depend on the trajectory and collision of a narrow regurgitant jet, particularly against an annuloplasty ring. The total volume of regurgitation can be modest despite substantial local shear.",
+  "asks": "Relate red-cell fragmentation to local high-shear jet geometry even when regurgitant volume is modest."
+ },
+ {
+  "id": "q7918",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying a vaccine-timing limitation of a pneumococcal pneumonia biomarker",
+  "concept": "Pneumococcal polysaccharide vaccination during hospitalization can be followed by transient detection of vaccine serotype antigens in urine. Such a result cannot alone establish the etiology of the pneumonia that prompted admission.",
+  "asks": "Interpret a new serotype-specific urine result in relation to an intervening pneumococcal polysaccharide vaccination."
+ },
+ {
+  "id": "q7919",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Constructing a presentation-level antibiogram when resistant patients undergo more repeated testing",
+  "concept": "For an antibiogram meant to guide empirical treatment of an initial infection, restricting analysis to the first isolate of the species per patient in the analysis period prevents frequent sampling of a few patients from disproportionately determining the result.",
+  "asks": "Weight patients by their first isolate rather than by follow-up sampling intensity."
+ },
+ {
+  "id": "q7920",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing childhood visual deprivation after severe nutritional ocular disease",
+  "concept": "An opacity in the optical axis can deprive a developing eye of clear patterned input. Unilateral or markedly asymmetric media opacity can produce amblyopia in the eye with the poorer retinal image even after the media subsequently clear.",
+  "asks": "Use the two visible optical axes to identify the eye at greater risk of deprivation amblyopia if opacity persists during visual development."
+ },
+ {
+  "id": "q7921",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting a donor mismatch that remains visible on HLA-loss leukemia relapse",
+  "concept": "Relapsed leukemia after a haploidentical transplant can lose the recipient HLA haplotype that was foreign to the first donor. An alternative donor mismatched for the retained leukemic haplotype offers a different potential allogeneic target.",
+  "asks": "Predict which alternative haploidentical donor differs from the HLA haplotype retained by the recipient’s recurrent leukemia."
+ },
+ {
+  "id": "q7922",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Reducing attenuation of a slope due to imprecise baseline measurements",
+  "concept": "Classical random error in the predictor of a simple linear regression tends to attenuate the estimated slope toward zero. Averaging independent predictor replicates reduces that error. Independent outcome reading error chiefly increases residual variation.",
+  "asks": "Determine which repeat measurement improves estimation of a regression slope under classical predictor error."
+ },
+ {
+  "id": "q7923",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Responding to a sustained unilateral foot hot spot before neuropathic skin breakdown",
+  "concept": "For patients at moderate or high ulcer risk using home thermometry, a sustained temperature difference at corresponding sites can warn of focal inflammation before visible breakdown. IWGDF conditionally recommends reducing ambulatory activity and contacting the foot-care team when a difference greater than 2.2°C persists for two consecutive days.",
+  "asks": "Interpret serial plantar temperature differences in a patient with diabetes already enrolled in ulcer-recurrence prevention."
+ },
+ {
+  "id": "q7924",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovering the neutrophil count when fragile CLL lymphocytes disrupt during slide preparation",
+  "concept": "Discarding all smudged lymphocytes from a manual differential selectively removes part of its denominator and overstates the fraction of other leukocytes.",
+  "asks": "Recover the absolute neutrophil count from an intact total count and a differential in which the lineage of disrupted cells has been independently established."
+ },
+ {
+  "id": "q7925",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing the timed clinical specimen for the urinary schistosome indicated by egg morphology",
+  "concept": "An elongated egg with a conspicuous terminal spine is characteristic of Schistosoma haematobium. Egg output in urine peaks around midday.",
+  "asks": "Use the egg in the actual photomicrograph to select the most informative specimen and collection time for a second patient with the same exposure."
+ },
+ {
+  "id": "q7926",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing histologically confirmed late fracture-related infection despite negative deep cultures",
+  "concept": "In an established fracture nonunion more than eight weeks after injury, more than five neutrophils per high-power field is a confirmatory histological criterion for fracture-related infection. Negative cultures do not identify a pathogen or negate the criterion.",
+  "asks": "Classify a late nonunion with quantitative neutrophilic inflammation in appropriately sampled deep tissue despite normal systemic markers and negative cultures."
+ },
+ {
+  "id": "q7927",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Detecting flexion-dependent cervical cord compression in focal juvenile distal upper-limb atrophy",
+  "concept": "Hirayama disease can affect lower cervical anterior horn cells during neck flexion. Neutral imaging can miss the anterior shift of posterior dura and transient cord compression.",
+  "asks": "Select the dynamic study for segmental lower-cervical motor loss spanning multiple peripheral nerves in a young man with unrevealing neutral imaging."
+ },
+ {
+  "id": "q7928",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating a symptom-directed caffeine trial for ventricular ectopy from atrial fibrillation prevention",
+  "concept": "A symptom marker can correlate with ventricular ectopy independently of a patient’s known atrial arrhythmia. A dietary trial can target reproducibly associated symptoms while its effects on another arrhythmia remain undetermined.",
+  "asks": "Choose the clinically supported purpose of a caffeine-reduction trial using the rhythm recorded during symptoms and separately monitored atrial fibrillation."
+ },
+ {
+  "id": "q7929",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using absent fidgety movements to identify early risk in a high-risk infant",
+  "concept": "Absent fidgety movements during an appropriately observed corrected-age window are an early marker of increased cerebral palsy risk in high-risk infants. Assessment is predictive and should be integrated with neurological examination and imaging.",
+  "asks": "Interpret repeated absence of age-expected spontaneous movement quality in a medically high-risk infant who still moves all limbs and shows social responses."
+ },
+ {
+  "id": "q7930",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accounting for displacement of ordinary food by a nutritional drink after gastrectomy",
+  "concept": "An oral supplement contributes to the daily total together with the ordinary meals the patient actually finishes. Early satiety can change how much food is displaced according to supplement timing.",
+  "asks": "Determine which tolerated supplement schedule closes both documented nutritional deficits after considering displacement of other food."
+ },
+ {
+  "id": "q7931",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Helping a patient report a suspected device problem without presenting causation as established",
+  "concept": "A US patient can voluntarily report a significant suspected device problem or adverse event directly to FDA MedWatch. Reporting the observed device behavior and clinical outcome does not establish that a defect caused the event.",
+  "asks": "Respond to a patient who wants her observations included in national device surveillance while the manufacturer’s causal investigation remains incomplete."
+ },
+ {
+  "id": "q7932",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying inducible coronary microvascular spasm despite normal baseline flow reserve",
+  "concept": "Acetylcholine-induced usual angina with ischemic ECG changes and no severe epicardial constriction supports coronary microvascular spasm. Tests of baseline or adenosine-mediated reserve evaluate a different coronary function.",
+  "asks": "Localize provoked ischemia when symptoms and ECG change during acetylcholine but epicardial angiography shows no spasm of diagnostic severity."
+ },
+ {
+  "id": "q7933",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing intrinsic oat prolamin reactivity in an individual with celiac disease",
+  "concept": "Although many people with celiac disease tolerate uncontaminated oats, a subset develops mucosal reactivity to oat avenin. This possibility differs from another gluten-containing grain contaminating a commercial product.",
+  "asks": "Explain relapsing enteropathy linked to two independently evaluated pure oat exposures, withdrawal and mucosal injury in established celiac disease."
+ },
+ {
+  "id": "q7934",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Determining when renal aquaretic therapy can safely resume after a short gastrointestinal illness",
+  "concept": "Vasopressin V2 receptor blockade causes aquaresis. A person taking tolvaptan for ADPKD must be able to replace ongoing urinary water losses. Inability to do this during volume-depleting illness warrants interruption.",
+  "asks": "Identify the recovery feature that makes adequate compensation for urinary water losses possible."
+ },
+ {
+  "id": "q7935",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diagnosing an inherited defect of vitamin E handling despite normal intestinal and lipoprotein function",
+  "concept": "Ataxia with vitamin E deficiency due to biallelic TTPA variants causes a Friedreich-like phenotype with very low alpha-tocopherol despite a normal lipid and lipoprotein profile.",
+  "asks": "Distinguish a treatable inherited ataxia from disorders with malabsorption, low apoB or another mitochondrial diagnosis."
+ },
+ {
+  "id": "q7936",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying residual clotting protein as a nonimmunoglobulin band on electrophoresis",
+  "concept": "Fibrinogen present in plasma can form a discrete band near the beta–gamma junction. Properly clotted serum and immunofixation help distinguish this from a monoclonal immunoglobulin.",
+  "asks": "Explain a narrow band that resolves after coagulation of a separately collected specimen."
+ },
+ {
+  "id": "q7937",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reconciling a gland-containing targeted biopsy with the architecture of a symptomatic intracavitary uterine mass",
+  "concept": "A protruding smooth-muscle mass can be capped by benign endometrium. Sampling that surface can retrieve ordinary endometrial glands despite correct placement of the forceps on the target.",
+  "asks": "Determine where the glands in a correctly targeted shallow biopsy came from by inspecting its relation to the body of the mass."
+ },
+ {
+  "id": "q7938",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Applying an earlier maternal HCV RNA result to the infant’s postnatal testing plan",
+  "concept": "Detectable maternal HCV RNA at any time during pregnancy establishes potential perinatal exposure even if a later maternal RNA result is undetectable. CDC recommends HCV RNA testing at age 2–6 months.",
+  "asks": "Determine the appropriate test at the two-month visit after detectable maternal viremia followed by undetectable RNA at delivery."
+ },
+ {
+  "id": "q7939",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing an intrinsic esophageal stenosis first exposed by complementary feeding",
+  "concept": "Congenital esophageal stenosis can first obstruct the passage of semisolid food after a period of tolerated milk feeding. The contrast study often shows short, fixed intrinsic narrowing.",
+  "asks": "Use the onset at introduction of semisolid food and the morphology of a fixed narrowing to identify the likely cause of dysphagia."
+ },
+ {
+  "id": "q7940",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating an exposure-associated change in penetrance from a male predominance among mitochondrial variant carriers",
+  "concept": "In this carrier cohort, smoking is associated with greater observed penetrance in both sexes. A difference in the sex composition of smokers and nonsmokers cannot by itself account for a difference within each sex.",
+  "asks": "Interpret sex-stratified risks of optic neuropathy among carriers of the same mitochondrial variant."
+ },
+ {
+  "id": "q7941",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing gluteal claudication despite a normal ankle-brachial index",
+  "concept": "The internal iliac artery supplies the gluteal muscles through its branches. Isolated internal iliac stenosis can produce buttock claudication while the external iliac route maintains femoral and ankle perfusion.",
+  "asks": "Identify the pelvic inflow branch that can be impaired while ankle perfusion remains normal."
+ },
+ {
+  "id": "q7942",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Selecting the airway to examine for recurrent opacity and volume loss in one lobar distribution",
+  "concept": "Repeated infection and persistent volume loss in one lobar territory warrant evaluation of the airway serving that lobe. The radiograph localizes the relevant abnormality without identifying the obstructing material or establishing that obstruction is present.",
+  "asks": "Use the radiographic site of recurrent disease to target bronchoscopic evaluation."
+ },
+ {
+  "id": "q7943",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing symptomatic methionine accumulation during treatment of cystathionine beta-synthase deficiency",
+  "concept": "Betaine remethylates homocysteine to methionine. In cystathionine beta-synthase deficiency, markedly elevated plasma methionine during betaine treatment has been associated with cerebral edema.",
+  "asks": "Identify the metabolite whose marked rise is associated with cerebral edema despite improving homocysteine during betaine therapy."
  }
 ]
