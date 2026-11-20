@@ -13098,6 +13098,72 @@ function aimingProbe7738() {
   return parts.join('');
 }
 
+function stimulationWashout7750() {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400"><title>Motor examination after stimulation cessation</title><rect width="800" height="400" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#173441">
+<text x="400" y="32" text-anchor="middle" font-size="21">Motor findings after subthalamic stimulation is switched off</text>
+<path d="M100 282.0h641" stroke="#d4dfe4"/><text x="89" y="287.0" text-anchor="end">0</text>
+<path d="M100 232.5h641" stroke="#d4dfe4"/><text x="89" y="237.5" text-anchor="end">25</text>
+<path d="M100 183.0h641" stroke="#d4dfe4"/><text x="89" y="188.0" text-anchor="end">50</text>
+<path d="M100 133.5h641" stroke="#d4dfe4"/><text x="89" y="138.5" text-anchor="end">75</text>
+<path d="M100 84.0h641" stroke="#d4dfe4"/><text x="89" y="89.0" text-anchor="end">100</text>
+<path d="M100 75v207h641" fill="none" stroke="#173441" stroke-width="2"/><text x="25" y="175" text-anchor="middle" transform="rotate(-90 25 175)">% of stable off-state value</text>
+<text x="100.00" y="305" text-anchor="middle">0</text>
+<text x="140.05" y="305" text-anchor="middle">15</text>
+<text x="260.20" y="305" text-anchor="middle">60</text>
+<text x="420.40" y="305" text-anchor="middle">120</text>
+<text x="580.60" y="305" text-anchor="middle">180</text>
+<text x="740.80" y="305" text-anchor="middle">240</text>
+<text x="420" y="332" text-anchor="middle">Minutes since switching off stimulation</text>
+<polyline points="100.0,234.5 113.3,131.5 140.1,99.8 180.1,88.0 260.2,84.0 420.4,84.0 580.6,84.0 740.8,84.0" fill="none" stroke="#244d75" stroke-width="3.5" />
+<circle cx="100.0" cy="234.5" r="3" fill="#244d75"/>
+<circle cx="113.3" cy="131.5" r="3" fill="#244d75"/>
+<circle cx="140.1" cy="99.8" r="3" fill="#244d75"/>
+<circle cx="180.1" cy="88.0" r="3" fill="#244d75"/>
+<circle cx="260.2" cy="84.0" r="3" fill="#244d75"/>
+<circle cx="420.4" cy="84.0" r="3" fill="#244d75"/>
+<circle cx="580.6" cy="84.0" r="3" fill="#244d75"/>
+<circle cx="740.8" cy="84.0" r="3" fill="#244d75"/>
+<polyline points="100.0,238.4 113.3,230.5 140.1,218.6 180.1,196.9 260.2,167.2 420.4,117.7 580.6,84.0 740.8,84.0" fill="none" stroke="#a6481c" stroke-width="3.5" stroke-dasharray="8 5"/>
+<circle cx="100.0" cy="238.4" r="3" fill="#a6481c"/>
+<circle cx="113.3" cy="230.5" r="3" fill="#a6481c"/>
+<circle cx="140.1" cy="218.6" r="3" fill="#a6481c"/>
+<circle cx="180.1" cy="196.9" r="3" fill="#a6481c"/>
+<circle cx="260.2" cy="167.2" r="3" fill="#a6481c"/>
+<circle cx="420.4" cy="117.7" r="3" fill="#a6481c"/>
+<circle cx="580.6" cy="84.0" r="3" fill="#a6481c"/>
+<circle cx="740.8" cy="84.0" r="3" fill="#a6481c"/>
+<path d="M150 366h44" stroke="#244d75" stroke-width="3.5"/><text x="205" y="371">Resting hand oscillation</text><path d="M469 366h44" stroke="#a6481c" stroke-width="3.5" stroke-dasharray="8 5"/><text x="524" y="371">Steps per half-turn</text></g></svg>`;
+}
+
+function toneThresholds7762() {
+  const header = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"625\" height=\"360\" viewBox=\"0 0 625 360\"><title>Pure tone detection thresholds</title><rect width=\"625\" height=\"360\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#263743\"><text x=\"312\" y=\"29\" font-size=\"21\" text-anchor=\"middle\">Pure-tone detection thresholds</text>";
+  const labels = "<text x=\"315\" y=\"337\" text-anchor=\"middle\">Frequency (kHz)</text><text x=\"25\" y=\"185\" transform=\"rotate(-90 25 185)\" text-anchor=\"middle\">Hearing level (dB)</text><circle cx=\"115\" cy=\"58\" r=\"5\" fill=\"#176a85\"/><text x=\"128\" y=\"63\">Quiet</text><rect x=\"205\" y=\"53\" width=\"10\" height=\"10\" fill=\"#ac4a28\"/><text x=\"224\" y=\"63\">With noise</text><path d=\"M350 58H377\" stroke=\"#1c2327\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><text x=\"384\" y=\"63\">Noise reference</text></g></svg>\n";
+  const elements = [header];
+  const xPositions = [135, 255, 375, 495];
+  const yForLevel = level => 282 - (level - 50) * 5;
+  for (let level = 50; level <= 90; level += 5) {
+    const y = yForLevel(level);
+    elements.push(`<path d="M90 ${y}H540" stroke="#e1e6e9"/><text x="78" y="${y + 5}" text-anchor="end">${level}</text>`);
+  }
+  elements.push(`<path d="M90 ${yForLevel(70)}H540" stroke="#1c2327" stroke-width="2" stroke-dasharray="6 6"/>`);
+  for (const [levels, color, square] of [[[55, 70, 75, 65], "#176a85", false], [[75, 80, 80, 85], "#ac4a28", true]]) {
+    const points = levels.map((level, i) => xPositions[i] + ',' + yForLevel(level)).join(' ');
+    elements.push(`<polyline fill="none" stroke="${color}" stroke-width="2" points="${points}"/>`);
+    levels.forEach((level, i) => {
+      const y = yForLevel(level),
+        x = xPositions[i];
+      elements.push(square ? `<rect x="${x - 5}" y="${y - 5}" width="10" height="10" fill="${color}"/>` : `<circle cx="${x}" cy="${y}" r="6" fill="${color}"/>`);
+    });
+  }
+  ["0.5", "1", "2", "4"].forEach((frequency, i) => elements.push(`<text x="${xPositions[i]}" y="306" text-anchor="middle">${frequency}</text>`));
+  return elements.join('') + labels;
+}
+
+function withinDayEnergyBalance7770() {
+  const elements = ["<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"700\" height=\"390\" viewBox=\"0 0 700 390\">", "<rect width=\"700\" height=\"390\" fill=\"white\"/>", "<g fill=\"#172536\" font-family=\"Arial,sans-serif\" font-size=\"16\">", "<text x=\"350\" y=\"28\" text-anchor=\"middle\" font-size=\"21\" font-weight=\"bold\">Within-day energy balance</text>", "<text x=\"103\" y=\"58\">A</text>", "<line x1=\"125\" y1=\"53\" x2=\"162\" y2=\"53\" stroke=\"#174a78\" stroke-width=\"3\"/>", "<text x=\"184\" y=\"58\">B</text>", "<line x1=\"206\" y1=\"53\" x2=\"243\" y2=\"53\" stroke=\"#ae531f\" stroke-width=\"3\" stroke-dasharray=\"8 4\"/>", "<text x=\"280\" y=\"58\">−300 kcal boundary</text>", "<line x1=\"438\" y1=\"53\" x2=\"481\" y2=\"53\" stroke=\"#53666d\" stroke-width=\"2\" stroke-dasharray=\"2 4\"/>", "<line x1=\"95\" y1=\"85.0\" x2=\"607\" y2=\"85.0\" stroke=\"#d5dce0\"/>", "<text x=\"83\" y=\"90.0\" text-anchor=\"end\">0</text>", "<line x1=\"95\" y1=\"135.0\" x2=\"607\" y2=\"135.0\" stroke=\"#d5dce0\"/>", "<text x=\"83\" y=\"140.0\" text-anchor=\"end\">-100</text>", "<line x1=\"95\" y1=\"185.0\" x2=\"607\" y2=\"185.0\" stroke=\"#d5dce0\"/>", "<text x=\"83\" y=\"190.0\" text-anchor=\"end\">-200</text>", "<line x1=\"95\" y1=\"235.0\" x2=\"607\" y2=\"235.0\" stroke=\"#d5dce0\"/>", "<text x=\"83\" y=\"240.0\" text-anchor=\"end\">-300</text>", "<line x1=\"95\" y1=\"285.0\" x2=\"607\" y2=\"285.0\" stroke=\"#d5dce0\"/>", "<text x=\"83\" y=\"290.0\" text-anchor=\"end\">-400</text>", "<line x1=\"95\" y1=\"335.0\" x2=\"607\" y2=\"335.0\" stroke=\"#d5dce0\"/>", "<text x=\"83\" y=\"340.0\" text-anchor=\"end\">-500</text>", "<line x1=\"95\" y1=\"85\" x2=\"95\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"95\" y=\"358\" text-anchor=\"middle\">0</text>", "<line x1=\"159\" y1=\"85\" x2=\"159\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"159\" y=\"358\" text-anchor=\"middle\">2</text>", "<line x1=\"223\" y1=\"85\" x2=\"223\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"223\" y=\"358\" text-anchor=\"middle\">4</text>", "<line x1=\"287\" y1=\"85\" x2=\"287\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"287\" y=\"358\" text-anchor=\"middle\">6</text>", "<line x1=\"351\" y1=\"85\" x2=\"351\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"351\" y=\"358\" text-anchor=\"middle\">8</text>", "<line x1=\"415\" y1=\"85\" x2=\"415\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"415\" y=\"358\" text-anchor=\"middle\">10</text>", "<line x1=\"479\" y1=\"85\" x2=\"479\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"479\" y=\"358\" text-anchor=\"middle\">12</text>", "<line x1=\"543\" y1=\"85\" x2=\"543\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"543\" y=\"358\" text-anchor=\"middle\">14</text>", "<line x1=\"607\" y1=\"85\" x2=\"607\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"607\" y=\"358\" text-anchor=\"middle\">16</text>", "<line x1=\"95\" y1=\"235\" x2=\"607\" y2=\"235\" stroke=\"#53666d\" stroke-width=\"2\" stroke-dasharray=\"2 4\"/>", "<text x=\"350\" y=\"382\" text-anchor=\"middle\">Hours since start of day</text>", "<text transform=\"translate(27 210) rotate(-90)\" text-anchor=\"middle\">Energy balance (kcal)</text>", "<polyline points=\"95,85 159,145 223,235 287,310 351,290 415,250 479,235 543,135 607,85\" fill=\"none\" stroke=\"#174a78\" stroke-width=\"3\" stroke-dasharray=\"\"/>", "<polyline points=\"95,85 159,125 223,175 287,235 351,295 415,235 479,175 543,120 607,85\" fill=\"none\" stroke=\"#ae531f\" stroke-width=\"3\" stroke-dasharray=\"8 4\"/>", "<circle cx=\"95\" cy=\"85.0\" r=\"4.1\" fill=\"#174a78\"/>", "<circle cx=\"159\" cy=\"145.0\" r=\"4.1\" fill=\"#174a78\"/>", "<circle cx=\"223\" cy=\"235.0\" r=\"4.1\" fill=\"#174a78\"/>", "<circle cx=\"287\" cy=\"310.0\" r=\"4.1\" fill=\"#174a78\"/>", "<circle cx=\"351\" cy=\"290.0\" r=\"4.1\" fill=\"#174a78\"/>", "<circle cx=\"415\" cy=\"250.0\" r=\"4.1\" fill=\"#174a78\"/>", "<circle cx=\"479\" cy=\"235.0\" r=\"4.1\" fill=\"#174a78\"/>", "<circle cx=\"543\" cy=\"135.0\" r=\"4.1\" fill=\"#174a78\"/>", "<circle cx=\"607\" cy=\"85.0\" r=\"4.1\" fill=\"#174a78\"/>", "<rect x=\"91.7\" y=\"81.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "<rect x=\"155.7\" y=\"121.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "<rect x=\"219.7\" y=\"171.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "<rect x=\"283.7\" y=\"231.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "<rect x=\"347.7\" y=\"291.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "<rect x=\"411.7\" y=\"231.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "<rect x=\"475.7\" y=\"171.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "<rect x=\"539.7\" y=\"116.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "<rect x=\"603.7\" y=\"81.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "</g>", "</svg>"];
+  return elements.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13637,6 +13703,9 @@ export const FIGURES = {
   'q7667-pressure.svg': () => cystometryPressure7667().replace(/\n$/, '') + '\n',
   'q7687-fixation.svg': fixationRecovery7687,
   'q7738-aim.svg': aimingProbe7738,
+  'q7750-series.svg': () => stimulationWashout7750().replace(/\n$/, '') + '\n',
+  'q7762-thresholds.svg': () => toneThresholds7762().replace(/\n$/, '') + '\n',
+  'q7770-balance.svg': () => withinDayEnergyBalance7770().replace(/\n$/, '') + '\n',
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

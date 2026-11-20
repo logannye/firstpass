@@ -1,4 +1,4 @@
-// A 7720-item BANK whose content mix matches the published USMLE Step 1 test
+// A 7760-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        155   2.01%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   838  10.85%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       913  11.83%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              762   9.87%  8-12
-//   Cardiovascular System                                    684   8.86%  7-11
-//   Respiratory & Renal/Urinary Systems                      989  12.81%  11-15
-//   Gastrointestinal System                                  611   7.91%  6-10
-//   Reproductive & Endocrine Systems                         1063  13.77%  12-16
-//   Multisystem Processes & Disorders                        755   9.78%  8-12
-//   Biostatistics & Epidemiology/Population Health           380   4.92%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  570   7.38%  6-9
+//   Human Development                                        157   2.02%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   843  10.86%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       917  11.82%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              766   9.87%  8-12
+//   Cardiovascular System                                    688   8.87%  7-11
+//   Respiratory & Renal/Urinary Systems                      994  12.81%  11-15
+//   Gastrointestinal System                                  613   7.90%  6-10
+//   Reproductive & Endocrine Systems                         1068  13.76%  12-16
+//   Multisystem Processes & Disorders                        759   9.78%  8-12
+//   Biostatistics & Epidemiology/Population Health           382   4.92%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  573   7.38%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 5014  64.95%  60-70
-//   Patient Care: Diagnosis                                   1756  22.75%  20-25
-//   Communication and Interpersonal Skills                     570   7.38%  6-9
-//   Practice-based Learning & Improvement                      380   4.92%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 5041  64.96%  60-70
+//   Patient Care: Diagnosis                                   1764  22.73%  20-25
+//   Communication and Interpersonal Skills                     573   7.38%  6-9
+//   Practice-based Learning & Improvement                      382   4.92%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -118191,5 +118191,614 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Renal wasting followed by conservation" }
     ],
     answer: "E"
+  },
+  {
+    id: "q7744",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A lactating woman has a breast abscess drained. Its Staphylococcus aureus isolate carries mecA and is reported resistant to oxacillin and cefazolin. A separate test on the same isolate reports susceptibility to ceftaroline. The microbiologist confirms both results. Which property of ceftaroline makes these findings compatible?",
+    options: [
+      { label: "A", text: "Binding D-alanyl-D-alanine" },
+      { label: "B", text: "Binding the altered transpeptidase" },
+      { label: "C", text: "Blocking beta-lactamase secretion" },
+      { label: "D", text: "Blocking folate synthesis" },
+      { label: "E", text: "Inhibiting ribosomal translocation" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7745",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 73-year-old woman develops sudden lower thoracic pain while leaning into an empty washing machine. MRI confirms a recent T11 compression fracture with a thin band of edema and preserved marrow fat elsewhere. There is no focal mass, disc infection or destructive lesion. Her femoral neck T-score is −1.8. Calcium, phosphate, alkaline phosphatase and 25-hydroxyvitamin D are normal. She recalls no fall or previous major spinal trauma. Which skeletal diagnosis best incorporates both the fracture and the density measurement?",
+    options: [
+      { label: "A", text: "Isolated osteopenia" },
+      { label: "B", text: "Metastatic bone disease" },
+      { label: "C", text: "Osteomalacia" },
+      { label: "D", text: "Osteoporosis" },
+      { label: "E", text: "Vertebral osteomyelitis" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7746",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "pharmacology"],
+    stem: "A 67-year-old man with chronic kidney disease and heart failure replaced table salt with a sodium-free potassium chloride seasoning. After two elevated nonhemolyzed plasma potassium results, he stopped the replacement salt. His nephrologist also prescribed sodium zirconium cyclosilicate for recurrent hyperkalemia while continuing a stable dose of his usual renin–angiotensin blocker. His potassium fell, but over the next month his shoes became tight and his weight increased. The dietitian finds no rise in his food sodium intake. Serum albumin, kidney function and urine protein are stable, and his diuretic has not changed. Which feature of the new medication gives the team a specific reason to include it in the evaluation of fluid retention?",
+    options: [
+      { label: "A", text: "Activation of mineralocorticoid receptors" },
+      { label: "B", text: "Blockade of renal prostaglandin synthesis" },
+      { label: "C", text: "Delivery of potassium to the circulation" },
+      { label: "D", text: "Exchange of intestinal potassium for sodium" },
+      { label: "E", text: "Increased urinary albumin loss" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7747",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A cyclist drinks a glucose solution during a long ride. Labeled carbon from the drink appears in expired carbon dioxide and plasma glucose remains normal. Vastus lateralis glycogen is lower at the end than at the start. She asks whether the drink nevertheless spared some glycogen in the working muscle. Which additional result would most directly support that claim?",
+    options: [
+      { label: "A", text: "A higher glucose concentration immediately after taking the drink" },
+      { label: "B", text: "A larger muscle glycogen fall on a matched water ride" },
+      { label: "C", text: "A longer ride before voluntary exhaustion with the drink" },
+      { label: "D", text: "More labeled carbon in breath during the final hour" },
+      { label: "E", text: "Similar liver glycogen after the two rides" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7748",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A patient with stable exertional angina undergoes elective stenting of the left anterior descending artery. Before intervention he has no rest symptoms, and troponin is within the reference interval. The team adjudicates a possible infarction using serial measurements and the procedural record. The troponin I 99th-percentile upper reference limit is 20 ng/L.\n\nCourse surrounding the intervention\nFinding | Before stenting | After stenting\nTroponin I | 9 ng/L | 48 ng/L at 2 h; 184 ng/L at 8 h\nMain stented artery | Severe narrowing | Patent without thrombus\nLarge diagonal side branch | Brisk antegrade flow | New complete loss of flow\nLeft ventricular wall motion | Normal | New anterolateral hypokinesis\n\nHe is comfortable after sedation wears off. Routine ECGs show no new pathological Q waves. Which classification best accounts for the findings within the first postoperative day?",
+    stemBlocks: [{"type": "paragraph", "text": "A patient with stable exertional angina undergoes elective stenting of the left anterior descending artery. Before intervention he has no rest symptoms, and troponin is within the reference interval. The team adjudicates a possible infarction using serial measurements and the procedural record. The troponin I 99th-percentile upper reference limit is 20 ng/L."}, {"type": "table", "caption": "Course surrounding the intervention", "headers": ["Finding", "Before stenting", "After stenting"], "rows": [["Troponin I", "9 ng/L", "48 ng/L at 2 h; 184 ng/L at 8 h"], ["Main stented artery", "Severe narrowing", "Patent without thrombus"], ["Large diagonal side branch", "Brisk antegrade flow", "New complete loss of flow"], ["Left ventricular wall motion", "Normal", "New anterolateral hypokinesis"]], "rowHeaders": true}, {"type": "paragraph", "text": "He is comfortable after sedation wears off. Routine ECGs show no new pathological Q waves. Which classification best accounts for the findings within the first postoperative day?"}],
+    options: [
+      { label: "A", text: "Acute stent thrombosis" },
+      { label: "B", text: "Chronic myocardial injury" },
+      { label: "C", text: "Isolated procedural myocardial injury" },
+      { label: "D", text: "Procedure-related myocardial infarction" },
+      { label: "E", text: "Spontaneous plaque-rupture infarction" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7749",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A man receiving chemotherapy had a painful unilateral eruption on his thigh. Varicella-zoster virus DNA was detected in a vesicle there. Days later numerous new spots appeared on the chest and opposite arm while he was also receiving a newly prescribed antibiotic. The thigh still has several intact vesicles. The photograph shows a representative area of the chest at the current examination. The team is treating suspected disseminated zoster and wants to distinguish viral involvement of the new sites from a second eruption. Which specimen is both visible to the team and most directly informative for that question?",
+    options: [
+      { label: "A", text: "An adherent scab from the chest field" },
+      { label: "B", text: "An intact fluid-filled blister from the chest field" },
+      { label: "C", text: "An intact fluid-filled blister from the thigh" },
+      { label: "D", text: "Blood for VZV IgG" },
+      { label: "E", text: "Uninvolved skin between the thigh lesions" }
+    ],
+    answer: "A",
+    media: { src: "img/q7749-skin.jpg", alt: "Close view of hair-bearing skin with many irregular pink-red patches. Several spots carry rough raised dark brown or gray-white surface material, most conspicuous just right of center. The surrounding patches have dry peeling edges." }
+  },
+  {
+    id: "q7750",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A man with Parkinson disease undergoes a supervised assessment of his subthalamic stimulator. His medication schedule is held constant across sessions. An assessor measures resting hand oscillation and the number of steps needed to turn in a half-circle. Higher values indicate greater impairment. The graph shows each measure expressed as a percentage of its own stable value after an extended period with stimulation off. The examiner proposes using the observations at 15 minutes as the untreated baseline for estimating the immediate treatment benefit in both domains. Compared with the later stable baseline, which estimate would be most affected and in which direction?",
+    optionHeaders: ["Motor domain", "Bias in benefit estimate"],
+    options: [
+      { label: "A", text: "Axial movement, overestimated", cells: ["Axial movement", "overestimated"] },
+      { label: "B", text: "Axial movement, underestimated", cells: ["Axial movement", "underestimated"] },
+      { label: "C", text: "Rest tremor, overestimated", cells: ["Rest tremor", "overestimated"] },
+      { label: "D", text: "Rest tremor, underestimated", cells: ["Rest tremor", "underestimated"] }
+    ],
+    answer: "B",
+    media: { src: "img/q7750-series.svg", alt: "The solid hand-oscillation curve rises from 24% at zero to 92% at 15 minutes and 100% by 60 minutes. The dashed steps-per-turn curve rises from 22% at zero to 32% at 15 minutes, 58% at 60 minutes, and 100% at 180 minutes. Both remain at 100% at 240 minutes." }
+  },
+  {
+    id: "q7751",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences", "pharmacology"],
+    stem: "A woman taking lithium once each evening works an overnight shift caring for an adult with dementia. Her mood has remained stable and her kidney function is unchanged. Her recent lithium concentration is below the range used for routine 12-hour samples. The electronic order scheduled the draw for the morning, but the specimen receipt is dated late afternoon. An unsigned note proposes increasing the dose. She tells her clinician, “Nobody ever asked what happened that day. I really did take it.” Which reply best addresses the discrepancy and her concern?",
+    options: [
+      { label: "A", text: "“Could we review the refill history together? If there were no gaps we can use this level to decide on the dose.”" },
+      { label: "B", text: "“I believe you took it. Would you be willing to try a small increase and repeat the concentration on a day you do not work?”" },
+      { label: "C", text: "“When did you take the tablet, and when was the blood actually drawn? With those times we can plan a comparable check that fits your shift.”" },
+      { label: "D", text: "“Would a standing afternoon appointment be easier? Keeping every draw at that hour should make the existing range applicable.”" },
+      { label: "E", text: "“You’ve been feeling well. Would you like us to leave the dose alone and use this result as your new baseline?”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7752",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A woman’s first fecal immunochemical screening test was positive. Worried about managing the bowel preparation while caring for her husband, she obtained another kit ten days later. The second test was negative. She has no anemia, visible bleeding or previous colonoscopy. The endoscopy appointment is still on the calendar. She asks, “Did the first test give me a false alarm? I can find another caregiver if the scope still matters.” Which reply best helps her make that decision?",
+    options: [
+      { label: "A", text: "“A normal blood count makes important bleeding unlikely. Let’s arrange the scope only if the count starts to fall.”" },
+      { label: "B", text: "“Both tests are useful. A third home sample could decide which result to follow and may spare you the preparation.”" },
+      { label: "C", text: "“I recommend keeping the scope because the positive test means there is a bleeding polyp. The examination will show whether the polyp is cancerous.”" },
+      { label: "D", text: "“The second sample may simply have contained no blood that day. I still recommend the scope to look for the source. Can we help plan the preparation around your husband’s care?”" },
+      { label: "E", text: "“We can keep the scope for peace of mind, although the negative test brings your screening status back to normal.”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7753",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A man lost wrist extension after a radial nerve injury. Before reconstruction, needle recordings showed no voluntary motor units in extensor carpi radialis brevis. The surgeon repaired a motor pathway to that muscle and also attached the functioning pronator teres tendon to its distal tendon so wrist extension could return before axons reached the muscle. Several months later the patient can lift his wrist against resistance. The examiner wants evidence that neural recovery now contributes in addition to force transmitted through the tendon transfer. Which finding would provide the most direct evidence?",
+    options: [
+      { label: "A", text: "Greater passive wrist extension" },
+      { label: "B", text: "Higher grip strength with the wrist supported" },
+      { label: "C", text: "New voluntary units in the recipient extensor" },
+      { label: "D", text: "Tendon excursion during wrist extension" },
+      { label: "E", text: "Voluntary electrical activity in pronator teres" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7754",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A woman with severe magnesium depletion and hypocalcemia has an elevated parathyroid hormone concentration. During an infusion of PTH, urinary cyclic AMP and fractional phosphate excretion rise within the range seen in controls. Investigators also compare release of calcium from her exchangeable bone pool with that of a matched control given the same infusion. A stable isotope constitutes 8% of the mobilizable pool in the patient and 4% in the control. The additional labeled calcium released is 0.08 mmol in each person. The isotope and ordinary calcium are released in proportion to their abundance in each pool. What is her total skeletal calcium response relative to the control, and how does the renal phosphate response compare?",
+    options: [
+      { label: "A", text: "Double, preserved" },
+      { label: "B", text: "Equal, preserved" },
+      { label: "C", text: "Half, impaired" },
+      { label: "D", text: "Half, preserved" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7755",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "pathology"],
+    stem: "Two older adults with macrocytosis and chronic kidney disease have similarly borderline plasma cobalamin concentrations. Plasma methylmalonate is mildly elevated in both. One has been eating less meat, while the other has had difficulty chewing since a denture broke. The first specimen was collected shortly after waking. The second patient drank water on the way to the laboratory and gave a visibly lighter specimen. Their folate concentrations are adequate, renal function has been stable, and neither has received vitamin supplements. The laboratory flags more than 1.45 micromoles of urinary methylmalonate per millimole of creatinine. In its comparison group of 100 cobalamin-replete adults with similar kidney function, 12 exceeded that cutoff. In patient L, the spot urine contains 15 micromoles/L methylmalonate and 12 millimoles/L creatinine. In patient M, it contains 9 micromoles/L methylmalonate and 5 millimoles/L creatinine. Whose urine index exceeds the laboratory cutoff, and what diagnostic weight does that result carry?",
+    options: [
+      { label: "A", text: "Both, supportive" },
+      { label: "B", text: "L, supportive" },
+      { label: "C", text: "M, diagnostic" },
+      { label: "D", text: "M, supportive" },
+      { label: "E", text: "Neither, inconclusive" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7756",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences", "physiology"],
+    stem: "A 9-year-old has never been consistently dry at night. She has no daytime wetting, dysuria, urgency, constipation or excessive thirst. Urinalysis is normal. Her expected bladder capacity is 300 mL. Over seven days her largest void after the first morning void is 160 mL. On three typical wet nights the absorbent garment gains 100 g, and she voids 270 mL immediately on waking. No urine is collected at other times overnight. The clinic defines a small daytime maximum as below 65% of expected capacity and nocturnal polyuria as above 130% of expected capacity. Which diary phenotype is supported?",
+    options: [
+      { label: "A", text: "Both abnormalities" },
+      { label: "B", text: "Neither abnormality" },
+      { label: "C", text: "Nocturnal polyuria alone" },
+      { label: "D", text: "Polyuria, capacity indeterminate" },
+      { label: "E", text: "Small capacity alone" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7757",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "immunology"],
+    stem: "A woman with immune thrombocytopenia is preparing for an indicated splenectomy. The radiologist identifies a small separate rounded nodule that enhances like the spleen. Functional imaging confirms additional splenic tissue corresponding to this nodule. It matters where the extra tissue lies because leaving it behind may allow some splenic platelet clearance to persist. The coronal CT is shown. The surgeon asks for its relation to nearby organs in this specific plane. Which pair most accurately brackets the nodule from above and below, respectively?",
+    options: [
+      { label: "A", text: "Left adrenal and colon" },
+      { label: "B", text: "Pancreas and colon" },
+      { label: "C", text: "Pancreas and kidney" },
+      { label: "D", text: "Stomach and colon" },
+      { label: "E", text: "Stomach and kidney" }
+    ],
+    answer: "B",
+    media: { src: "img/q7757-region.jpg", alt: "Coronal upper abdominal CT. A small round gray focus sits immediately below tapering lobulated gray tissue and above gas-speckled bowel. A large homogeneous solid organ lies laterally and the elongated kidney lies medially." }
+  },
+  {
+    id: "q7758",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "A stable patient at 5 weeks requests termination of an undesired pregnancy. Transvaginal ultrasound shows neither an intrauterine gestational sac nor an adnexal pregnancy. Uterine aspiration yields no identifiable sac or chorionic villi. Serum hCG is 1,600 IU/L immediately beforehand, 920 IU/L 24 hours later, and 408 IU/L at 48 hours. She has no pelvic pain, dizziness or continued heavy bleeding. The service uses a decline of more than 50% at 24 hours or more than 70% by 48 hours as biochemical evidence of resolution. When is this first demonstrated, and what does the result establish about the original implantation site?",
+    options: [
+      { label: "A", text: "48 hours, extrauterine" },
+      { label: "B", text: "24 hours, intrauterine" },
+      { label: "C", text: "24 hours, unlocalized" },
+      { label: "D", text: "48 hours, unlocalized" },
+      { label: "E", text: "Neither interval, unlocalized" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7759",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A woman with migraine reviewed a US clinic note that described an encounter as “medication seeking.” She agrees she asked for pain relief but objects to the suggestion about her motives. The clinic has issued a written denial of her request to amend the entry. Her neurologist wants a copy of that visit, and she consents to the referral. She does not want to write a separate personal statement or delay the appointment. An unrelated sports medicine referral will include only an ankle radiograph. The records clerk has paused the headache disclosure because she is unsure whether the dispute must be resolved or another form completed first. The patient has already arranged transportation to the neurology appointment. “Can the neurologist see what I asked you to change when you send the visit?” she asks. Which reply best addresses her request?",
+    options: [
+      { label: "A", text: "“I can give you the request and denial to take yourself. The clinic will send only the original headache visit.”" },
+      { label: "B", text: "“I can record your request to send both the amendment request and our denial, or an accurate summary, with the headache visit.”" },
+      { label: "C", text: "“I can send both documents to every clinician who receives anything from us, including the ankle image.”" },
+      { label: "D", text: "“I can send the headache visit with an addendum after you write a separate statement for the neurologist.”" },
+      { label: "E", text: "“I can send your amendment request with the headache visit and keep the denial in our clinic chart.”" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7760",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "A patient with several days of watery diarrhea develops hyperchloremic metabolic acidosis during postoperative care. The neurosurgical service recently gave mannitol. Creatinine is stable. The nephrologist asks whether renal ammonium excretion rose above the local laboratory threshold of 80 mmol/day during the acidosis. No pretreatment urine sample is available. A direct urinary ammonium assay has been sent to a reference laboratory but its result will take two days. Meanwhile a complete collection contains 2.4 L of urine. After accounting for sodium, potassium, urea and glucose, the urine osmolal gap is 150 mOsm/L. An independent measurement attributes 100 mOsm/L of that gap to mannitol. For this estimate, assume the remainder consists of ammonium with a monovalent counterion, both freely dissolved, and that other unmeasured particles are negligible. Which estimated daily ammonium output should the clinician compare with the laboratory threshold?",
+    options: [
+      { label: "A", text: "25 mmol/day" },
+      { label: "B", text: "50 mmol/day" },
+      { label: "C", text: "60 mmol/day" },
+      { label: "D", text: "120 mmol/day" },
+      { label: "E", text: "180 mmol/day" },
+      { label: "F", text: "360 mmol/day" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7761",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A vaccine safety service confirms eight cases of intussusception in the week after 30,000 first rotavirus vaccine doses. The unexposed weekly incidence differs by age. Use the age-specific reference rates shown.\n\nFirst-dose surveillance\nAge at dose | Doses observed | Reference cases per 10,000 infant-weeks\n7–9 weeks | 10,000 | 1\n10–14 weeks | 20,000 | 2\n\nWhat is the observed excess per 100,000 first doses relative to this age-matched expectation?",
+    stemBlocks: [{"type": "paragraph", "text": "A vaccine safety service confirms eight cases of intussusception in the week after 30,000 first rotavirus vaccine doses. The unexposed weekly incidence differs by age. Use the age-specific reference rates shown."}, {"type": "table", "caption": "First-dose surveillance", "headers": ["Age at dose", "Doses observed", "Reference cases per 10,000 infant-weeks"], "rows": [["7–9 weeks", "10,000", "1"], ["10–14 weeks", "20,000", "2"]], "rowHeaders": true}, {"type": "paragraph", "text": "What is the observed excess per 100,000 first doses relative to this age-matched expectation?"}],
+    options: [
+      { label: "A", text: "3 per 100,000" },
+      { label: "B", text: "10 per 100,000" },
+      { label: "C", text: "13.3 per 100,000" },
+      { label: "D", text: "16.7 per 100,000" },
+      { label: "E", text: "26.7 per 100,000" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7762",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "The graph shows a patient’s pure-tone thresholds measured in quiet and in threshold-equalizing noise. A frequency screens positive when its masked threshold is at least 10 dB above both the noise reference and its own quiet threshold. Which pair of frequencies (in kHz) suggests detection by neighboring cochlear regions?",
+    options: [
+      { label: "A", text: "0.5 and 1" },
+      { label: "B", text: "0.5 and 2" },
+      { label: "C", text: "0.5 and 4" },
+      { label: "D", text: "1 and 2" },
+      { label: "E", text: "1 and 4" },
+      { label: "F", text: "2 and 4" }
+    ],
+    answer: "E",
+    media: { src: "img/q7762-thresholds.svg", alt: "At 0.5, 1, 2 and 4 kHz, quiet thresholds are respectively 55, 70, 75 and 65 dB; thresholds with noise are 75, 80, 80 and 85 dB. The horizontal noise reference is 70 dB." }
+  },
+  {
+    id: "q7763",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A patient remains intubated after an episode of upper-airway obstruction. On passive volume-controlled breaths the ventilator delivers 500 mL, with a reproducible tube-return volume of 490 mL when the cuff stays sealed. For a conventional leak test the cuff is open during the whole breath and 380 mL returns through the tube. In a separate test the cuff stays sealed until the end of the inspiratory pause, then is released before expiration; 440 mL returns. The patient does not cough and the circuit, settings and baseline volume discrepancy are unchanged. To compare patients receiving different breath sizes, the team expresses isolated expiratory leakage as a percentage of the nominal delivered tidal volume. What additional volume bypassed the tube in expiration, and what percentage should be recorded?",
+    options: [
+      { label: "A", text: "10 mL, 2%" },
+      { label: "B", text: "50 mL, 10%" },
+      { label: "C", text: "60 mL, 12%" },
+      { label: "D", text: "110 mL, 22%" },
+      { label: "E", text: "120 mL, 24%" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7764",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "immunology"],
+    stem: "An adult with disabling tophaceous gout starts intravenous pegloticase after inadequate control with oral urate-lowering therapy. Before the first infusion his serum urate was 10.1 mg/dL. Before the next two infusions it was below 1 mg/dL, although he had a painful flare. At the two most recent preinfusion visits it was 7.2 and 8.1 mg/dL. He now reports fewer painful attacks. There have been no missed infusions, and estimated glomerular filtration rate is stable. Which process best explains the change that increases his risk of an infusion reaction?",
+    options: [
+      { label: "A", text: "Accelerated drug clearance" },
+      { label: "B", text: "Decreased crystal mobilization" },
+      { label: "C", text: "Increased glomerular filtration" },
+      { label: "D", text: "Increased renal uricosuria" },
+      { label: "E", text: "Reduced antibody formation" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7765",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A woman with low 25-hydroxyvitamin D after gastric bypass can tolerate only 100 mL of a fortified liquid supplement each day. To estimate the amount she actually swallows, the laboratory checks the vitamin D content of a thoroughly mixed container. Two equal 50-mL aliquots undergo identical extraction. Nothing is added to the first. The laboratory adds 4.0 μg of cholecalciferol to the second before extraction, with negligible change in volume. The recovered cholecalciferol masses are 2.4 μg and 4.8 μg, respectively. The instrument is linear, the blank contains no cholecalciferol, and extraction recovers the same fraction of the added and native material. Before accounting for intestinal malabsorption, how much cholecalciferol is present in the daily volume she drinks?",
+    options: [
+      { label: "A", text: "192 IU" },
+      { label: "B", text: "240 IU" },
+      { label: "C", text: "320 IU" },
+      { label: "D", text: "384 IU" },
+      { label: "E", text: "480 IU" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7766",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "microbiology"],
+    stem: "Two adults with surgically implanted aortic valve prostheses are evaluated for an unexplained febrile illness. Each has a temperature of 38.6°C and two separate blood culture sets positive for Enterococcus faecalis. Neither has vascular or immunologic findings. Transesophageal echocardiography gives adequate views and shows no vegetation, abscess or new regurgitation. Cardiac CT shows an intact sewing ring without dehiscence. Both scans are reviewed for myocardial and blood-pool activity to assess whether background signal limits interpretation. Both patients undergo technically adequate FDG PET/CT after myocardial suppression. Each scan shows intense focal uptake next to the prosthetic valve. The first patient had valve surgery seven weeks before imaging. The second had surgery seven months before imaging. The team applies the 2023 Duke-ISCVID clinical criteria using the culture results, fever, prosthesis and PET findings. Which classifications follow, in the order presented?",
+    options: [
+      { label: "A", text: "Definite / definite" },
+      { label: "B", text: "Definite / possible" },
+      { label: "C", text: "Possible / definite" },
+      { label: "D", text: "Possible / possible" },
+      { label: "E", text: "Rejected / possible" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7767",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "An infant with recurrent stridor has a pulsatile indentation in the anterior wall of the intrathoracic trachea on bronchoscopy. CT shows a single left aortic arch and a branch that arises farther to the left than usual, passes across the anterior trachea, and continues toward the right thoracic inlet. The esophagus has no posterior vascular impression. Which vessel accounts for the obstruction?",
+    options: [
+      { label: "A", text: "Brachiocephalic artery" },
+      { label: "B", text: "Left pulmonary artery" },
+      { label: "C", text: "Left subclavian artery" },
+      { label: "D", text: "Right pulmonary artery" },
+      { label: "E", text: "Right vertebral artery" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7768",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "Two preparations of erythrocytes from the same patient with hereditary spherocytosis are studied in a model of the narrow interendothelial slits of the splenic red pulp. Cell membrane area, membrane material properties and internal viscosity are matched between preparations. Both have lost the same amount of membrane relative to healthy cells. Before perfusion, water is removed from preparation Y until its cells occupy a smaller volume than those in preparation X. Cell volume then remains stable in each preparation. No cell acquires new membrane, and the applied pressure is identical. Which preparation should pass the slits more readily, and which geometric property explains the difference?",
+    options: [
+      { label: "A", text: "Neither, identical membrane area" },
+      { label: "B", text: "X, greater enclosed volume" },
+      { label: "C", text: "X, greater spare membrane area" },
+      { label: "D", text: "Y, greater membrane synthesis" },
+      { label: "E", text: "Y, greater spare membrane area" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7769",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "microbiology"],
+    stem: "A patient with bronchiectasis has the same organism in several sputum cultures while well. During a later febrile illness, clinicians compare a soluble inflammatory protein in bronchoalveolar lavage fluid with an earlier stable baseline. Both samples come from the same lung segment. A laboratory report lists a fourfold increase in protein concentration in the recovered lavage. The investigators estimate the degree of dilution using urea, which is assumed to have the same concentration in undiluted airway lining fluid and plasma for this comparison. Both samples had a short matched dwell time, and the instilled saline contained neither urea nor the protein. The team wants to determine whether the raw result establishes a rise in local protein concentration before considering whether an infection caused it.\n\nPaired lavage and venous samples\nVisit | Lavage protein (ng/mL) | Lavage urea (mmol/L) | Plasma urea (mmol/L)\nBaseline | 6 | 0.15 | 5.0\nIllness | 24 | 0.96 | 4.0\n\nCompared with baseline, what is the estimated soluble protein concentration in the undiluted lining fluid during illness?",
+    stemBlocks: [{"type": "paragraph", "text": "A patient with bronchiectasis has the same organism in several sputum cultures while well. During a later febrile illness, clinicians compare a soluble inflammatory protein in bronchoalveolar lavage fluid with an earlier stable baseline. Both samples come from the same lung segment. A laboratory report lists a fourfold increase in protein concentration in the recovered lavage. The investigators estimate the degree of dilution using urea, which is assumed to have the same concentration in undiluted airway lining fluid and plasma for this comparison. Both samples had a short matched dwell time, and the instilled saline contained neither urea nor the protein. The team wants to determine whether the raw result establishes a rise in local protein concentration before considering whether an infection caused it."}, {"type": "table", "caption": "Paired lavage and venous samples", "headers": ["Visit", "Lavage protein (ng/mL)", "Lavage urea (mmol/L)", "Plasma urea (mmol/L)"], "rows": [["Baseline", "6", "0.15", "5.0"], ["Illness", "24", "0.96", "4.0"]], "rowHeaders": true}, {"type": "paragraph", "text": "Compared with baseline, what is the estimated soluble protein concentration in the undiluted lining fluid during illness?"}],
+    options: [
+      { label: "A", text: "Four times baseline" },
+      { label: "B", text: "One-half of baseline" },
+      { label: "C", text: "One-quarter of baseline" },
+      { label: "D", text: "Twice baseline" },
+      { label: "E", text: "Unchanged from baseline" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7770",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A distance runner with irregular periods records food intake and total energy expenditure across two training schedules. Both schedules supply the same daily energy and include the same exercise workload. Their original within-day balances are shown in the graph. The balance at each time is cumulative energy consumed minus cumulative energy expended since the start of that day. Her training log and measured resting expenditure are unchanged between the original and revised schedule. The team measures total time below −300 kcal as a research measure. For schedule A, the runner now moves a 150-kcal snack from hour 14 to hour 6. She leaves all other meals and activity unchanged. Schedule B is unchanged. Between the plotted points, assume that each original curve is linear. Which schedule now spends longer below the boundary, and by how much?",
+    options: [
+      { label: "A", text: "A, 2 hours" },
+      { label: "B", text: "A, 4 hours" },
+      { label: "C", text: "B, 2 hours" },
+      { label: "D", text: "B, 4 hours" },
+      { label: "E", text: "Equal durations" }
+    ],
+    answer: "C",
+    media: { src: "img/q7770-balance.svg", alt: "Cumulative energy balance in kcal against hours since the day began. At hours 0, 2, 4, 6, 8, 10, 12, 14 and 16, schedule A measures 0, −120, −300, −450, −410, −330, −300, −100 and 0 kcal. In the same order schedule B measures 0, −80, −180, −300, −420, −300, −180, −70 and 0 kcal. A horizontal reference is at −300 kcal." }
+  },
+  {
+    id: "q7771",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["histology-cell-biology", "pathology"],
+    stem: "A 43-year-old with irregular uterine bleeding has a polypoid lesion removed at hysteroscopy. A biopsy of the background endometrium is submitted separately. She recently took a course of progestin, and the clinicians are considering whether glandular vacuolation or a separate focal tissue change accounts for the appearance of the lesion. In the photomicrograph shown, which pair identifies the structures at the black and white arrows, respectively?",
+    options: [
+      { label: "A", text: "Apical cilia and a thick-walled vessel" },
+      { label: "B", text: "Apical cilia and an endometrial gland" },
+      { label: "C", text: "Basal vacuoles and a thick-walled vessel" },
+      { label: "D", text: "Basal vacuoles and an endometrial gland" },
+      { label: "E", text: "Intraluminal secretion and a dilated gland" }
+    ],
+    answer: "A",
+    media: { src: "img/q7771-endometrium.jpg", alt: "Pink and purple tissue surrounding a large clear space on the left. The black arrow points to fine short hairlike projections from the luminal tips of tall lining cells. The white arrow points to a small central opening surrounded by broad concentric pink layers within the tissue at upper right." }
+  },
+  {
+    id: "q7772",
+    system: "human-development",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "Two 4-year-old boys with 46,XY karyotypes are referred for bilateral nonpalpable testes. Neither has received sex steroids, and neither has a history of gonadal surgery. Ultrasonography does not identify a gonad in either child. Their basal testosterone concentrations are below 0.2 nmol/L, a value compatible with their age. Both have a repeat endocrine evaluation with the same validated assays. In boy 1, anti-Müllerian hormone and inhibin B are well within the prepubertal male reference ranges, but testosterone remains below 0.2 nmol/L after hCG. In boy 2, anti-Müllerian hormone and inhibin B are below detection, but testosterone rises to 5.8 nmol/L after hCG. His adrenal evaluation is normal. In which child does the evaluation supply affirmative evidence of functional testicular tissue despite the negative ultrasound?",
+    options: [
+      { label: "A", text: "Both boys" },
+      { label: "B", text: "Boy 1 only" },
+      { label: "C", text: "Boy 2 only" },
+      { label: "D", text: "Neither boy" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7773",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A patient reports intermittent burning despite normal esophageal acid exposure on ambulatory pH-impedance monitoring off therapy. A symptom index is being calculated using a two-minute window after each documented reflux onset. There are 25 reflux episodes and eight separately recorded symptoms. Three symptoms begin within two minutes after reflux onset. Two other symptoms begin one minute before the next reflux onset, with no reflux in the preceding two minutes. The other three symptoms are remote from any recorded reflux. Which symptom index should appear in the report?",
+    options: [
+      { label: "A", text: "12%" },
+      { label: "B", text: "20%" },
+      { label: "C", text: "32%" },
+      { label: "D", text: "37.5%" },
+      { label: "E", text: "62.5%" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7774",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pharmacology", "pathology"],
+    stem: "A 61-year-old woman is treated with intravenous acyclovir for fever, aphasia and a left temporal seizure. Her initial CSF is positive for HSV-1 DNA. By the third hospital day she is afebrile, speaks clearly and recognizes her family. After two days of poor intake her creatinine rises from 0.8 to 2.9 mg/dL. The initial acyclovir dose and interval continue until the next afternoon. She then sees insects on the walls, develops slurred speech and has brief multifocal myoclonic jerks. Continuous EEG during several jerks shows slowing without electrographic seizures. Repeat MRI shows no extension of the temporal lesion, and CSF leukocytes have fallen from 92 to 12/µL. HSV DNA remains detectable. A reference laboratory also finds a markedly increased CSF concentration of 9-carboxymethoxymethylguanine, a metabolite of acyclovir. Which process best explains the new hallucinations and jerks?",
+    options: [
+      { label: "A", text: "Acyclovir-associated neurotoxicity" },
+      { label: "B", text: "Autoimmune encephalitis after HSV" },
+      { label: "C", text: "Focal nonconvulsive seizures" },
+      { label: "D", text: "Progressive viral encephalitis" },
+      { label: "E", text: "Uremic encephalopathy" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7775",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "biochemistry"],
+    stem: "A woman and her father have erythrocytosis with normal resting arterial oxygen tensions. Each has an unusually low whole-blood P50. The hematologist considers an inherited high-affinity hemoglobin and a deficiency of erythrocyte 2,3-bisphosphoglycerate. The laboratory has fresh patient and control specimens. Which comparison would best isolate a difference in oxygen affinity intrinsic to their hemoglobins?",
+    options: [
+      { label: "A", text: "Arterial saturation in patient and control during equal inspired oxygen" },
+      { label: "B", text: "Oxygen curves of intact red cells at the same hematocrit and external pH" },
+      { label: "C", text: "Oxygen curves of native lysates at their original phosphate concentrations" },
+      { label: "D", text: "Oxygen curves of purified hemoglobins at the same pH, temperature and 2,3-BPG concentration" },
+      { label: "E", text: "Venous saturation in patient and control after the same walking distance" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7776",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology", "pharmacology"],
+    stem: "A man with HIV and stable low-grade albuminuria takes tenofovir disoproxil fumarate. His urine protein-to-creatinine ratio rises from 250 to 1,450 mg/g and the albumin-to-creatinine ratio rises from 200 to 260 mg/g in the same specimens. His estimated GFR is stable. He now has urinary glucose despite a normal plasma glucose, low serum phosphate and inappropriate urinary phosphate loss. Which fraction of the increase in urine protein is nonalbumin, and which renal compartment best fits the accompanying abnormalities?",
+    options: [
+      { label: "A", text: "5%, glomerulus" },
+      { label: "B", text: "18%, proximal tubule" },
+      { label: "C", text: "82%, proximal tubule" },
+      { label: "D", text: "95%, glomerulus" },
+      { label: "E", text: "95%, proximal tubule" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7777",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "pathology", "genetics"],
+    stem: "A 67-year-old man develops rash, diarrhea and pancytopenia 13 days after receiving red cells from two donors. Skin biopsy shows epithelial apoptosis with a lymphocytic infiltrate. To investigate transfusion-associated graft-versus-host disease, the transfusion service compares a short tandem repeat locus across donors and recipient specimens. His pretransfusion alleles were 12 and 13. Donor M carries 14 and 16, and donor N carries 14 and 18. Blood collected during the illness contains all five alleles. Affected skin contains 12, 13, 14 and 18, whereas unaffected skin contains only 12 and 13. The assays were independently replicated. Which donor-specific finding most strongly links a donor to the affected tissue?",
+    options: [
+      { label: "A", text: "M, allele 14 in affected skin" },
+      { label: "B", text: "M, allele 16 in blood" },
+      { label: "C", text: "N, allele 14 in affected skin" },
+      { label: "D", text: "N, allele 18 in affected skin" },
+      { label: "E", text: "N, allele 18 in blood" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7778",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "pharmacology", "pathology"],
+    stem: "A woman with gastrointestinal blood loss and iron-deficiency anemia receives two doses of intravenous ferumoxytol. Her brother has hereditary hemochromatosis. A liver MRI obtained shortly before treatment showed a T2* of 24 ms. Three days after her second infusion a comparable study shows a T2* of 8 ms. Relaxation rate R2* is the reciprocal of T2*. How has the hepatic R2* changed, and which exposure best accounts for this interval finding?",
+    options: [
+      { label: "A", text: "One third, ferumoxytol" },
+      { label: "B", text: "One third, hereditary loading" },
+      { label: "C", text: "Threefold, ferumoxytol" },
+      { label: "D", text: "Threefold, hereditary loading" },
+      { label: "E", text: "Unchanged, marrow recovery" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7779",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A patient with babesiosis has a thin blood film reviewed before the laboratory releases percent parasitemia. Its report defines parasitemia as the percentage of erythrocytes infected. Software has outlined every red cell correctly but has added one to the infected-cell numerator for each distinct intracellular parasite profile it detects. The photograph shows two of the cells selected for quality review, one near the center and one near the upper right. The displayed profiles are all counted by the software. For which selected cell must the microscopist reduce the numerator contribution before reporting percent parasitemia?",
+    options: [
+      { label: "A", text: "Both cells" },
+      { label: "B", text: "Central cell only" },
+      { label: "C", text: "Neither cell" },
+      { label: "D", text: "Upper-right cell only" }
+    ],
+    answer: "D",
+    media: { src: "img/q7779-field.jpg", alt: "Pale pink erythrocytes in a stained blood film. A red cell near the center has one distinct purple profile. A red cell in the upper right contains several separate purple curved profiles within the same pink cell boundary." }
+  },
+  {
+    id: "q7780",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A clinic can refer at most ten of every hundred patients without disease for invasive confirmation. It compares two assays by averaging sensitivity over false-positive rates from 0% to 10%, weighting each interval by its width. The overall ROC area is 0.87 for assay A and 0.90 for assay B. Within the clinically usable range, sensitivity changes linearly between the measured points.\n\nAssay performance\nFalse-positive rate | Sensitivity of A | Sensitivity of B\n0% | 5% | 25%\n2% | 65% | 45%\n10% | 70% | 80%\n\nWhich assay has higher average sensitivity over the clinic’s usable range and by how many percentage points?",
+    stemBlocks: [{"type": "paragraph", "text": "A clinic can refer at most ten of every hundred patients without disease for invasive confirmation. It compares two assays by averaging sensitivity over false-positive rates from 0% to 10%, weighting each interval by its width. The overall ROC area is 0.87 for assay A and 0.90 for assay B. Within the clinically usable range, sensitivity changes linearly between the measured points."}, {"type": "table", "caption": "Assay performance", "headers": ["False-positive rate", "Sensitivity of A", "Sensitivity of B"], "rows": [["0%", "5%", "25%"], ["2%", "65%", "45%"], ["10%", "70%", "80%"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which assay has higher average sensitivity over the clinic’s usable range and by how many percentage points?"}],
+    options: [
+      { label: "A", text: "A, 2.5 points" },
+      { label: "B", text: "A, 4 points" },
+      { label: "C", text: "A, 20 points" },
+      { label: "D", text: "B, 3 points" },
+      { label: "E", text: "B, 10 points" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7781",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "biochemistry"],
+    stem: "A volunteer completes a randomized crossover study of oral arginine and oral citrulline. Citrulline can contribute to systemic arginine availability. The investigators measure arginine and asymmetric dimethylarginine, a competitive inhibitor of nitric oxide synthase, then measure brachial artery diameter before and after a standard flow stimulus. On arginine the plasma values are 100 and 0.50 μmol/L, respectively, and the artery dilates from 4.0 to 4.28 mm. On citrulline the values are 135 and 0.60 μmol/L, and it dilates from 5.0 to 5.30 mm. Which visit produces the larger substrate-to-inhibitor ratio, and which produces the larger percentage flow-mediated dilation?",
+    options: [
+      { label: "A", text: "Arginine, arginine" },
+      { label: "B", text: "Arginine, citrulline" },
+      { label: "C", text: "Citrulline, arginine" },
+      { label: "D", text: "Citrulline, citrulline" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7782",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A rehabilitation service assesses the same 100 patients at admission and discharge. Walking is classified as requiring physical assistance, requiring supervision alone, or independent, in ascending order. Admission counts are 65, 25 and 10, respectively. Discharge counts are 35, 15 and 50. No patient is lost, but the available totals do not identify which discharge record belongs to each admission record. Patients could improve, remain unchanged or worsen. What are the smallest and largest possible numbers whose own walking category improved?",
+    options: [
+      { label: "A", text: "30 to 65" },
+      { label: "B", text: "30 to 90" },
+      { label: "C", text: "40 to 50" },
+      { label: "D", text: "40 to 65" },
+      { label: "E", text: "70 to 90" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7783",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "Two patients with exertional dyspnea and normal resting left ventricular ejection fractions undergo upright exercise catheterization. Both start at a pulmonary capillary wedge pressure of 12 mm Hg and cardiac output of 5 L/min, and both finish at 24 mm Hg. Patient J reaches an output of 8 L/min and patient K reaches 12 L/min. Intermediate measurements in each patient follow a straight line from rest to peak. The laboratory considers a wedge-pressure rise greater than 2 mm Hg per L/min of additional output abnormal. Who meets this criterion, and which pressure reserve does it assess?",
+    options: [
+      { label: "A", text: "Both, postcapillary" },
+      { label: "B", text: "J, postcapillary" },
+      { label: "C", text: "J, precapillary" },
+      { label: "D", text: "K, postcapillary" },
+      { label: "E", text: "Neither, postcapillary" }
+    ],
+    answer: "B"
   }
 ];
