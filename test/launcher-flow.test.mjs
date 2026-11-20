@@ -534,11 +534,24 @@ test('both modes and their controls fit the laptop at the preferred text size', 
         const sections = [...launcher.querySelectorAll('.launchModes > section')];
         const boxes = sections.map(el => el.getBoundingClientRect());
         const controls = [...launcher.querySelectorAll('a, button, input, select')].filter(el => !el.hidden);
+        const format = launcher.querySelector('.launchExamFormat');
+        const formatBox = format.getBoundingClientRect();
+        const range = document.createRange();
+        range.selectNodeContents(format);
+        const lines = [...range.getClientRects()];
         return {
           first: sections[0].querySelector('h2').textContent,
-          beside: boxes[0].right < boxes[1].left && boxes[0].top === boxes[1].top,
+          stacked: boxes[0].bottom < boxes[1].top && boxes[0].left === boxes[1].left,
           backgrounds: sections.map(el => getComputedStyle(el).backgroundColor),
           sizes: ['#studyFocus', '#studyFeedback', '#beginBlock', '#beginExam'].map(selector => getComputedStyle(launcher.querySelector(selector)).fontSize),
+          format: { size: getComputedStyle(format).fontSize, lines: lines.length,
+            visible: lines.every(r => r.top >= formatBox.top && r.bottom <= formatBox.bottom &&
+              r.left >= formatBox.left && r.right <= formatBox.right && r.top >= 0 && r.bottom <= innerHeight) },
+          lengthPairsAligned: [...launcher.querySelectorAll('.launchSizes label')].every(label => {
+            const count = label.querySelector('.sizeCount').getBoundingClientRect();
+            const clock = label.querySelector('.sizeClock').getBoundingClientRect();
+            return count.top < clock.bottom && clock.top < count.bottom;
+          }),
           overflow: [launcher.scrollTop, launcher.scrollHeight - launcher.clientHeight, launcher.scrollWidth - launcher.clientWidth],
           unreachable: controls.filter(el => {
             const r = el.getBoundingClientRect();
@@ -548,9 +561,11 @@ test('both modes and their controls fit the laptop at the preferred text size', 
         };
       });
       assert.equal(seen.first, query ? 'Study Mode' : 'Exam Mode');
-      assert.equal(seen.beside, true);
+      assert.equal(seen.stacked, true);
       assert.notEqual(...seen.backgrounds);
       assert.deepEqual(seen.sizes, ['20px', '20px', '20px', '20px']);
+      assert.deepEqual(seen.format, { size: '20px', lines: 2, visible: true });
+      assert.equal(seen.lengthPairsAligned, true);
       assert.deepEqual(seen.overflow, [0, 0, 0]);
       assert.deepEqual(seen.unreachable, []);
     }
@@ -587,16 +602,22 @@ test('a stacked chooser opens at the top with focus fully visible, including aft
           const title = launcher.querySelector('.launchTitle');
           const button = document.getElementById(id);
           const focus = document.activeElement;
+          const format = launcher.querySelector('.launchExamFormat');
+          const range = document.createRange();
+          range.selectNodeContents(format);
+          const lines = [...range.getClientRects()];
+          const width = format.getBoundingClientRect();
           const visible = el => {
             const r = el.getBoundingClientRect();
             return r.top >= 0 && r.bottom <= innerHeight && r.left >= 0 && r.right <= innerWidth &&
               el.contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2));
           };
           return { scroll: launcher.scrollTop, sideways: launcher.scrollWidth - launcher.clientWidth,
+            formatWraps: lines.length > 2 && lines.every(line => line.left >= width.left && line.right <= width.right),
             size: getComputedStyle(launcher).fontSize, titleVisible: visible(title), focusVisible: visible(focus),
             focusMatches: focus === (visible(button) ? button : title) };
         }, preferredButton);
-        assert.deepEqual(seen, { scroll: 0, sideways: 0, size: size + 'px', titleVisible: true,
+        assert.deepEqual(seen, { scroll: 0, sideways: 0, formatWraps: true, size: size + 'px', titleVisible: true,
           focusVisible: true, focusMatches: true }, JSON.stringify({ size, query, reopening, seen }));
       }
     }

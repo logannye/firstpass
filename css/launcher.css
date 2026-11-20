@@ -9,7 +9,7 @@
      body text       rgb(0, 0, 0)
 
    The sample uses the original 1024px sheet. The signed-in chooser widens
-   it for two adjacent modes on a laptop.
+   it to give the mode descriptions and form controls room on a laptop.
 
    Deliberately absent: the USMLE wordmark, the "United States Medical
    Licensing Examination®" heading and the FSMB/NBME copyright line that sit
@@ -131,7 +131,6 @@ html.white-on-black .launchHeading { color: var(--dark-accent); }
 html.white-on-black .launchFocus select { background: #000; border-color: #fff; }
 html.white-on-black .launchAvailability, html.white-on-black #retryStudyCount { color: #fff; }
 .launchLength { margin: .65em 0 .4em; }
-#studyBlockSettings.hasStudyFocus .launchNote { display: none; }
 #studyBlockSettings input:disabled + label { color: #66727a; cursor: not-allowed; }
 html.white-on-black #studyBlockSettings input:disabled + label { color: #aaa; }
 
@@ -150,10 +149,6 @@ html.white-on-black #studyBlockSettings input:disabled + label { color: #aaa; }
   flex-wrap: wrap; justify-content: space-between; gap: 0 .5em; cursor: pointer;
 }
 .sizeClock { color: #475a67; font-size: .88em; }
-
-.launchNote {
-  margin: 0; color: #475a67; font-size: .82em;
-}
 
 .launchGo { text-align: center; margin: 26px 0 0; }
 /* Same chrome as #ProceedBtn (css/item.css) — the driver's own button
@@ -200,33 +195,41 @@ html.white-on-black .launchCard { background: #000; border-color: #fff; }
 .launchModes + hr { margin: 14px 0 8px; border-color: #ced9e0; }
 .launchModes .launchHeading { margin: 0 0 .3em; text-align: left; font-size: 1.12em; }
 .launchModes .launchStudyLead { margin: 0 0 .65em; text-align: left; }
-.launchModes .launchExam p { margin: 0 0 .8em; }
+.launchModes :is(.launchExamFormat, .launchExamPace) { max-width: none; margin: 0; }
+.launchModes .launchExamPace { color: #475a67; font-size: .85em; margin-top: .4em; }
 .launchModes .studyFeedbackSetting { justify-content: flex-start; margin: .6em 0; }
 .launchModes .studyFeedbackSetting select { max-width: 100%; }
 .launchModes .launchGo { margin: .8em 0 0; text-align: left; }
-.launchExamFacts { margin: 0; }
-.launchExamFacts > div {
-  display: flex; align-items: baseline; justify-content: space-between; gap: .75em;
-  padding: .3em 0; border-bottom: 1px solid #ced9e0;
-}
-.launchExamFacts dt { color: #475a67; }
-.launchExamFacts dd { margin: 0; text-align: right; font-weight: 600; }
 html.white-on-black .launchModes > section { background: #000; border-color: #fff; }
-html.white-on-black .launchExamFacts dt, html.white-on-black .launchNote,
-html.white-on-black .sizeClock { color: #fff; }
+html.white-on-black .launchExamPace, html.white-on-black .sizeClock { color: #fff; }
 html.white-on-black .launchSizes li:has(:checked) { border-color: #fff; background: #222; }
 html.white-on-black .launchSizes input { accent-color: var(--dark-accent); }
 html.white-on-black #launcher .launchModes :is(button, select, input):focus-visible {
   outline: 2px solid var(--dark-accent); outline-offset: 2px;
 }
 
-/* Keep the wider track with Study on either route. Below this text-relative
-   breakpoint the two sections stack in their original reading order. */
+/* The mode sections stay in reading order. On laptops group Study controls
+   by purpose and put Exam's action alongside its full-length description. */
 @media (min-width: 56em) {
-  .launchModes { grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr); gap: 24px; }
-  .launchModes:has(> .launchExam:first-child) {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.85fr);
+  #studyBlockSettings {
+    display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    grid-template-areas: "topic length" "feedback start";
+    gap: .7em 1.25em; align-items: start;
   }
+  .launchFocus { grid-area: topic; }
+  .launchLength { grid-area: length; margin: 0; }
+  .launchModes .studyFeedbackSetting { grid-area: feedback; align-self: center; margin: 0; }
+  #studyBlockSettings .launchGo { grid-area: start; justify-self: end; margin: 0; }
+
+  .launchModes > .launchExam {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "heading start" "format start" "pace start";
+    column-gap: 1.7em;
+  }
+  .launchExam .launchHeading { grid-area: heading; }
+  .launchExamFormat { grid-area: format; text-wrap: balance; }
+  .launchExamPace { grid-area: pace; }
+  .launchModes > .launchExam .launchGo { grid-area: start; align-self: center; margin: 0; }
 }
 @media (max-width: 32em) {
   .launchSizes { grid-template-columns: minmax(0, 1fr); }
