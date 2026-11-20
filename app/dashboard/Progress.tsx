@@ -129,7 +129,7 @@ function Correct({ tally }: { tally: Tally }) {
   return (
     <>
       {`${tally.correct} of ${tally.given} correct`}
-      {tally.percent !== null && <span className="ml-3 text-chrome">{`${tally.percent}%`}</span>}
+      {tally.percent !== null && <span className="ml-2 text-chrome">{` ${tally.percent}%`}</span>}
     </>
   );
 }
@@ -247,7 +247,7 @@ function SubjectTable({ title, column, rows, names, dimension, canPractice }: {
               {row.state === 'scored' && <span className="mt-1.5 block max-w-[16rem]"><Bar percent={row.percent} /></span>}
             </th>
             <td className={`py-2.5 text-right align-top tabular-nums ${row.state === 'none' ? 'text-muted' : 'text-ink'}`}>
-              <span>{row.state === 'none' ? 'Not started' : <Correct tally={row} />}</span>
+              <span className="lg:whitespace-nowrap">{row.state === 'none' ? 'Not started' : <Correct tally={row} />}</span>
               {canPractice && <ReportPracticeAction dimension={dimension} topic={row.key} name={names[row.key] ?? row.key} />}
             </td>
           </tr>

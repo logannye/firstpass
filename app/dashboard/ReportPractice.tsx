@@ -94,7 +94,7 @@ export function ReportPracticeAction({ dimension, topic, name }: { dimension: Di
         ? <span className="text-muted">{count} unseen remaining</span>
         : <a href={href} onClick={start} onKeyDown={event => { if (event.key === 'Escape') setOpening(false); }}
             aria-live="polite" aria-label={opening ? `Opening practice in ${name}` : `Practice 10 new questions in ${name}`}
-            className="inline-flex min-h-7 items-center font-semibold text-chrome underline decoration-chrome/40 underline-offset-4 hover:decoration-chrome focus-visible:outline-2 focus-visible:outline-offset-2">
+            className="inline-flex min-h-7 items-center lg:whitespace-nowrap font-semibold text-chrome underline decoration-chrome/40 underline-offset-4 hover:decoration-chrome focus-visible:outline-2 focus-visible:outline-offset-2">
             {opening ? 'Opening practice…' : 'Practice 10 new questions'}
           </a>)}
     </div>
