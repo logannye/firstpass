@@ -1,12 +1,8 @@
 (function (root) {
   "use strict";
 
-  // The pre-test screen. Its layout is taken from the driver's own launcher,
-  // reference/step1-orientation-01.png: a #fcfcfc page, a left-aligned bold
-  // instruction block, a 1px #3852a4 rule, a centred blue section heading over
-  // a radio list, a second rule, and a small footer line. Colours and the
-  // 1024px column were sampled from that capture rather than estimated; see
-  // css/launcher.css for the per-value citations.
+  // The pre-test screen keeps the driver's colours and offers two modes. The
+  // link determines which mode appears first in visual and keyboard order.
   //
   // What is NOT reproduced: the USMLE wordmark and logo, the "United States
   // Medical Licensing Examination® (USMLE®)" heading, and the FSMB/NBME
@@ -58,6 +54,14 @@
   // What the study button says: the block it begins, by size.
   function beginLabel(n) { return "Begin " + n + "-question block"; }
 
+  function mixedBlockNote(spec) {
+    var matching = SIZES.filter(function (n) { return fullySpecified(spec, n); });
+    if (!matching.length) return "Mixed blocks use the closest possible mix of the published content ranges.";
+    if (matching.length === SIZES.length) return "All four mixed-block lengths can match every published content range.";
+    return "Mixed blocks of " + matching.join(" or ") + " questions can match every published content range. " +
+      "Other lengths use the closest possible mix.";
+  }
+
   var MIXED_HINT = "Choose a topic to practice unseen questions.";
 
   function topicGroup(label, kind, table) {
@@ -84,14 +88,10 @@
         '<label for="size' + n + '">' +
           '<span class="sizeCount">' + n + ' questions</span>' +
           '<span class="sizeClock">' + esc(clockLabel(secs)) + '</span>' +
-          (fullySpecified(spec, n)
-            ? '<span class="sizeNote">matches every published content range</span>'
-            : '<span class="sizeNote sizeNote--partial">closest achievable mix at this length</span>') +
         '</label></li>';
     }).join("");
 
-    // The half that leads carries the card. The page's one <h1> is the line
-    // at the top of the sheet, so each half is headed by an <h2>.
+    // Both modes are sections; launchCard marks the one the reader came for.
     function open(name, leads) {
       return '<section class="launch' + name + (leads ? " launchCard" : "") +
         '" aria-labelledby="' + name.toLowerCase() + 'ModeHeading">' +
@@ -99,11 +99,12 @@
     }
 
     var exam = open("Exam", !studyLeads) +
-          '<p>Runs the post-May 14, 2026 Step 1 format: 14 timed blocks of 20 items, ' +
-            'a five-minute optional tutorial, and a shared 55-minute break bank ' +
-            'within an eight-hour testing day.</p>' +
-          '<div class="launchFacts"><span>14 blocks</span><span>280 items</span>' +
-            '<span>30 minutes per block</span><span>8 hours total</span></div>' +
+          '<p>Practice the full Step 1 testing day, including an optional five-minute tutorial ' +
+            'and 55 minutes of shared break time.</p>' +
+          '<dl class="launchExamFacts"><div><dt>Exam length</dt><dd>8 hours</dd></div>' +
+            '<div><dt>Questions</dt><dd>280</dd></div>' +
+            '<div><dt>Timed blocks</dt><dd>14 × 20 questions</dd></div>' +
+            '<div><dt>Time per block</dt><dd>30 minutes</dd></div></dl>' +
           '<div class="launchGo"><button id="beginExam" type="button">Begin Exam</button></div>' +
         '</section>';
 
@@ -122,9 +123,7 @@
           '<select id="studyFeedback"><option value="block">After the block</option>' +
           '<option value="item">After each question</option></select></label>' +
         '<fieldset class="launchLength"><legend>Block length</legend><ol class="launchSizes">' + rows + '</ol></fieldset>' +
-        '<p class="launchNote">Only a 40-question block can satisfy every published content ' +
-          'range. Shorter blocks use the closest whole-number mix: some ranges span less ' +
-          'than one question at those lengths, so no count can represent them.</p>' +
+        '<p class="launchNote">' + mixedBlockNote(spec) + '</p>' +
         '<div class="launchGo"><button id="beginBlock" type="button">' + beginLabel(selected) + '</button></div></fieldset>' +
         '</section>';
 
@@ -140,9 +139,7 @@
         '<h1 class="launchTitle">' + (studyLeads
           ? 'Choose a study block or a full exam-day simulation.'
           : 'Choose a full exam-day simulation or a shorter study block.') + '</h1>' +
-        (studyLeads ? study : exam) +
-        '<hr>' +
-        (studyLeads ? exam : study) +
+        '<div class="launchModes">' + (studyLeads ? study + exam : exam + study) + '</div>' +
         '<hr>' +
         '<p class="launchFoot">Practice interface. Not affiliated with, endorsed by, or ' +
           'produced by the FSMB or the NBME.</p>' +
