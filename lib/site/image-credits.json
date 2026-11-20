@@ -1,5 +1,5 @@
 {
-  "total": 401,
+  "total": 407,
   "cdc": {
     "count": 134,
     "library": "https://phil.cdc.gov/",
@@ -79,7 +79,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 47,
+    "count": 48,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -124,7 +124,7 @@
     ]
   },
   "cc0": {
-    "count": 189,
+    "count": 194,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -159,6 +159,7 @@
       "Stillwaterising",
       "Taokinesis",
       "Themium",
+      "آرمین",
       "డా. గన్నవరపు నరసింహమూర్తి"
     ]
   },

@@ -12049,6 +12049,74 @@ function descendingAorticFlow6846() {
   return parts.join('\n');
 }
 
+// Ileal reservoir pressures in cm H₂O at fixed volume; smooth segments illustrate timing between measurements.
+function reservoirPressure6869() {
+  const frame = ["<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"408\" viewBox=\"0 0 680 408\">\n<rect width=\"680\" height=\"408\" fill=\"white\"/>", "<g stroke=\"#ddd\">", "<path d=\"M85 290H630M85 235H630M85 180H630M85 125H630M85 70H630\"/></g>", "<path d=\"M85 50V290H630\" fill=\"none\" stroke=\"#181818\" stroke-width=\"2\"/>\n<g font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#17191b\">", "<g text-anchor=\"end\">", "<text x=\"74\" y=\"295\">0</text>", "<text x=\"74\" y=\"240\">10</text>", "<text x=\"74\" y=\"185\">20</text>", "<text x=\"74\" y=\"130\">30</text>", "<text x=\"74\" y=\"75\">40</text></g>", "<g text-anchor=\"middle\">", "<text transform=\"translate(22 175) rotate(-90)\">Reservoir pressure (cm H₂O)</text>", "<text x=\"85\" y=\"316\">0</text>", "<text x=\"266\" y=\"316\">20</text>", "<text x=\"448\" y=\"316\">40</text>", "<text x=\"630\" y=\"316\">60</text>", "<text x=\"358\" y=\"343\">Time (s)</text></g>", "<text x=\"217\" y=\"380\">Trace X</text>", "<text x=\"415\" y=\"380\">Trace Y</text></g>\n"].join('');
+  const end = ["</svg>\n"].join('');
+  // Pressure values drive the height of the original three smooth baseline-returning excursions.
+  const resting = 10;
+  const peaks = [{
+    onset: 124,
+    rise1: 140,
+    rise2: 142,
+    top: 166,
+    fall: 189,
+    returnAt: 214,
+    cm: 32.4
+  }, {
+    onset: 286,
+    rise1: 303,
+    rise2: 311,
+    top: 337,
+    fall: 360,
+    returnAt: 389,
+    cm: 36
+  }, {
+    onset: 461,
+    rise1: 481,
+    rise2: 488,
+    top: 510,
+    fall: 537,
+    returnAt: 563,
+    cm: 33.3
+  }];
+  const y = cm => Math.round(290 - 5.5 * cm);
+  const base = y(resting);
+  const X = 'M86 ' + base + peaks.map(p => 'H' + p.onset + 'C' + p.rise1 + ' ' + base + ' ' + p.rise2 + ' ' + y(p.cm) + ' ' + p.top + ' ' + y(p.cm) + 'S' + p.fall + ' ' + base + ' ' + p.returnAt + ' ' + base).join('') + 'H630';
+  // Abscissas are the control positions from the original drawing at constant chart velocity.
+  const small = [[167, 193, 10], [235, 256, 13.1], [278, 314, 10.2], [358, 378, 12.55], [399, 434, 10.2], [487, 509, 13.1], [552, 580, 10.2], [610, 630, 11.6]];
+  const Y = 'M86 ' + y(10.2) + 'C111 ' + y(10.2) + ' 116 ' + y(12) + ' 137 ' + y(12) + small.map(([control, finish, cm]) => 'S' + control + ' ' + y(cm) + ' ' + finish + ' ' + y(cm)).join('');
+  return frame + '<path d="' + X + 'M157 374h49" fill="none" stroke="#222" stroke-width="3"/>\n' + '<path d="' + Y + 'M356 374h49" fill="none" stroke="#43525b" stroke-width="3" stroke-dasharray="7 5"/>' + end;
+}
+
+// Ventricular filling after mitral opening and the synchronized time of the recorded sound.
+function diastolicFilling6875() {
+  const frame = ["<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"655\" height=\"385\" viewBox=\"0 0 655 385\">", "<rect width=\"655\" height=\"385\" fill=\"white\"/>", "<g stroke=\"#ddd\">", "<path d=\"M95 285H598M95 237H598M95 189H598M95 141H598M95 93H598\"/></g>", "<path d=\"M95 50V285H599\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/>", "<g font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#191a1b\">", "<g text-anchor=\"end\">", "<text x=\"85\" y=\"290\">60</text>", "<text x=\"85\" y=\"242\">70</text>", "<text x=\"85\" y=\"194\">80</text>", "<text x=\"85\" y=\"146\">90</text>", "<text x=\"85\" y=\"98\">100</text></g>", "<g text-anchor=\"middle\">", "<text x=\"95\" y=\"309\">0</text>", "<text x=\"261.7\" y=\"309\">60</text>", "<text x=\"428.3\" y=\"309\">120</text>", "<text x=\"595\" y=\"309\">180</text>", "<text x=\"350\" y=\"351\">Time after mitral opening (ms)</text>", "<text transform=\"translate(28 170) rotate(-90)\">Ventricular volume (mL)</text>", "<text x=\"345\" y=\"37\">Recorded sound</text></g></g>"].join('');
+  const end = ["</svg>\n"].join('');
+  const x = ms => Math.round(95 + 500 * ms / 180);
+  const y = ml => Math.round(285 - 4.8 * (ml - 60));
+  const coord = pair => x(pair[0]) + ' ' + y(pair[1]);
+  const onset = [0, 60],
+    bend = [90, 100],
+    finish = [180, 103];
+  // Time (ms), volume (mL) pairs for the control points of the original illustrative rising trace.
+  const contour = 'M' + coord(onset) + 'C' + [[19, 69.6], [37.8, 81.25], [55.8, 89.4]].map(coord).join(' ') + 'S' + [[79.9, 98.1], bend].map(coord).join(' ') + 'C' + [[109.8, 101], [142.2, 102.1], finish].map(coord).join(' ');
+  const marker = '<path stroke="#595959" fill="none" stroke-width="1.7" stroke-dasharray="5 5" d="M' + x(bend[0]) + ' 47V284"/>';
+  return frame + marker + '<path d="' + contour + '" fill="none" stroke="#17191b" stroke-width="3.5"/>' + '<circle cx="' + x(bend[0]) + '" cy="' + y(bend[1]) + '" r="4.2" fill="#19191b"/>' + end;
+}
+
+function tibialGrowthLines6895() {
+  const parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="760" height="395" viewBox="0 0 760 395" role="img"><rect width="760" height="395" fill="white"/><g font-family="Arial,sans-serif" fill="#16191e">', '<text x="380" y="34" text-anchor="middle" font-size="22">Tracings of the distal tibia</text>'];
+  const positions = [65, 125, 200, 246];
+  const followUps = [[45, 3, [140, 142, 143, 142]], [430, 10, [140, 127, 111, 96]]];
+  for (const [left, month, heights] of followUps) {
+    const points = positions.map((x, i) => `${x},${heights[i]}`).join(' ');
+    parts.push(`<g transform="translate(${left} 45)"><text x="165" y="22" text-anchor="middle" font-size="19">${month} months</text>`, '<path d="M65 62 Q72 146 47 195 Q38 220 53 241 Q139 261 254 243 Q275 225 267 196 Q244 144 254 62" fill="#f4f5f6" stroke="#424952" stroke-width="3"/>', '<path d="M47 197 Q143 198 268 197" fill="none" stroke="black" stroke-width="5"/>', `<polyline points="${points}" transform="translate(0,45)" fill="none" stroke="#49515b" stroke-width="3.5" stroke-dasharray="9 5"/>`, '<text x="64" y="282" text-anchor="middle" font-size="15">Medial</text><text x="248" y="282" text-anchor="middle" font-size="15">Lateral</text></g>');
+  }
+  parts.push('<path d="M150 366 H205" stroke="black" stroke-width="5"/><text x="215" y="372" font-size="17">Physis</text><path d="M353 366 H408" stroke="#49515b" stroke-width="3.5" stroke-dasharray="9 5"/><text x="418" y="372" font-size="17">Metaphyseal line</text></g></svg>');
+  return parts.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12548,6 +12616,9 @@ export const FIGURES = {
   'q6829-temperatures.svg': () => temperatureThresholds6829().replace(/\n$/, '') + '\n',
   'q6835-gas.svg': expiredGas6835,
   'q6846-aorta.svg': descendingAorticFlow6846,
+  'q6869-reservoir.svg': () => reservoirPressure6869().replace(/\n$/, '') + '\n',
+  'q6875-volume.svg': () => diastolicFilling6875().replace(/\n$/, '') + '\n',
+  'q6895-lines.svg': tibialGrowthLines6895,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

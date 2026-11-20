@@ -1,4 +1,4 @@
-// A 6840-item BANK whose content mix matches the published USMLE Step 1 test
+// A 6880-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        135   1.97%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   741  10.83%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       808  11.81%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              674   9.85%  8-12
-//   Cardiovascular System                                    607   8.87%  7-11
-//   Respiratory & Renal/Urinary Systems                      876  12.81%  11-15
-//   Gastrointestinal System                                  540   7.89%  6-10
-//   Reproductive & Endocrine Systems                         943  13.79%  12-16
-//   Multisystem Processes & Disorders                        674   9.85%  8-12
-//   Biostatistics & Epidemiology/Population Health           337   4.93%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  505   7.38%  6-9
+//   Human Development                                        135   1.96%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   746  10.84%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       813  11.82%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              678   9.85%  8-12
+//   Cardiovascular System                                    610   8.87%  7-11
+//   Respiratory & Renal/Urinary Systems                      881  12.81%  11-15
+//   Gastrointestinal System                                  543   7.89%  6-10
+//   Reproductive & Endocrine Systems                         948  13.78%  12-16
+//   Multisystem Processes & Disorders                        679   9.87%  8-12
+//   Biostatistics & Epidemiology/Population Health           339   4.93%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  508   7.38%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 4450  65.06%  60-70
-//   Patient Care: Diagnosis                                   1548  22.63%  20-25
-//   Communication and Interpersonal Skills                     505   7.38%  6-9
-//   Practice-based Learning & Improvement                      337   4.93%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 4476  65.06%  60-70
+//   Patient Care: Diagnosis                                   1557  22.63%  20-25
+//   Communication and Interpersonal Skills                     508   7.38%  6-9
+//   Practice-based Learning & Improvement                      339   4.93%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -104694,5 +104694,622 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "50% to 72%" }
     ],
     answer: "C"
+  },
+  {
+    id: "q6864",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 63-year-old man with heart disease undergoes resection of a focal small-bowel lesion. An adjacent swollen segment is examined. The photomicrograph is shown. Which substance fills the conspicuous, rounded spaces between groups of glands, and which pressure in the corresponding blood capillary bed would rise if venous drainage were impaired?",
+    optionHeaders: ["Contents of spaces", "Pressure increased"],
+    options: [
+      { label: "A", text: "Erythrocytes, hydrostatic pressure", cells: ["Erythrocytes", "hydrostatic pressure"] },
+      { label: "B", text: "Erythrocytes, plasma oncotic pressure", cells: ["Erythrocytes", "plasma oncotic pressure"] },
+      { label: "C", text: "Lymph, hydrostatic pressure", cells: ["Lymph", "hydrostatic pressure"] },
+      { label: "D", text: "Lymph, plasma oncotic pressure", cells: ["Lymph", "plasma oncotic pressure"] }
+    ],
+    answer: "A",
+    media: { src: "img/q6864-bowel.jpg", alt: "Low-power intestinal section with groups of dark-staining glands. Between them are numerous rounded, thin-walled spaces filled with closely packed red material. Some of the largest spaces are near the upper left of the field." }
+  },
+  {
+    id: "q6865",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 36-year-old man is undergoing repair of a tendon injury. The structure exposed in the operative photograph is shown. Its torn ends lie proximal to the portion seen in the photograph. With the knee held in the same position, which passive movement of the ankle would be expected to bring the two ends closer together?",
+    options: [
+      { label: "A", text: "Dorsiflexion" },
+      { label: "B", text: "Eversion" },
+      { label: "C", text: "Inversion" },
+      { label: "D", text: "Plantar flexion" }
+    ],
+    answer: "D",
+    media: { src: "img/q6865-heel.jpg", alt: "An operative photograph shows the lower leg viewed from behind, with the rounded heel at the top and the sole extending away from the viewer. A broad white band runs along the midline at the back of the ankle, exposed through a longitudinal incision leading toward the heel." }
+  },
+  {
+    id: "q6866",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["histology-cell-biology", "physiology"],
+    stem: "Investigators take melanocytes and keratinocytes from two skin samples, P and Q. They transfer pre-labeled mature melanosomes from each source into each type of keratinocyte and remove any extracellular organelles. Immediately after transfer all four combinations have 100 intact labeled organelles per 100 recipient cells. Two days later they count the remaining intact labeled organelles. The cells did not divide, and labeled material did not leave the cultures. Which change would best explain the results?",
+    stemBlocks: [{"type": "paragraph", "text": "Investigators take melanocytes and keratinocytes from two skin samples, P and Q. They transfer pre-labeled mature melanosomes from each source into each type of keratinocyte and remove any extracellular organelles. Immediately after transfer all four combinations have 100 intact labeled organelles per 100 recipient cells. Two days later they count the remaining intact labeled organelles. The cells did not divide, and labeled material did not leave the cultures."}, {"type": "table", "caption": "Intact labeled organelles per 100 recipient cells after two days", "headers": ["Melanocyte source", "Keratinocytes from P", "Keratinocytes from Q"], "rows": [["P", "80", "41"], ["Q", "79", "40"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which change would best explain the results?"}],
+    options: [
+      { label: "A", text: "Faster lysosomal processing in keratinocytes from P" },
+      { label: "B", text: "Faster lysosomal processing in keratinocytes from Q" },
+      { label: "C", text: "Greater melanin synthesis in melanocytes from P" },
+      { label: "D", text: "Greater melanosome uptake by keratinocytes from P" },
+      { label: "E", text: "Lower melanosome release by melanocytes from Q" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6867",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 54-year-old woman returns to the pulmonary clinic for follow-up of interstitial lung disease. For the past week she has been breathing more rapidly than usual while awake and asleep. Serum sodium is 139 mEq/L, chloride is 112 mEq/L, and total carbon dioxide is 18 mEq/L. Her kidney function is normal. At an urgent care visit the previous evening, the low total carbon dioxide and normal anion gap raised concern for bicarbonate loss. Her prior bicarbonate was 24 mEq/L before the sustained increase in ventilation. She has had formed stools, eats a usual mixed diet, and takes no diuretic or alkali. Her arterial blood pH is 7.46 and PCO₂ is 26 mm Hg. A complete urine collection shows low ammonium excretion. Which primary disturbance best fits both the blood gas and the renal response?",
+    options: [
+      { label: "A", text: "Chronic respiratory acidosis" },
+      { label: "B", text: "Chronic respiratory alkalosis" },
+      { label: "C", text: "Distal renal tubular acidosis" },
+      { label: "D", text: "Gastrointestinal bicarbonate loss" },
+      { label: "E", text: "Primary metabolic alkalosis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6868",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "pharmacology"],
+    stem: "A 66-year-old man comes to the office because his family thinks his face looks blue. The change has developed over the past two years and is most pronounced on sun-exposed skin. He also has a faint gray line along his gums. He walks several miles daily without breathlessness, and his fingertips are warm. A coworker offered him oxygen when the color became particularly noticeable outdoors, but there was no change in his appearance. A family photograph taken before he began the supplement shows neither the gray facial color nor the gingival line. Arterial oxygen tension and measured oxyhemoglobin, methemoglobin, and carboxyhemoglobin fractions are normal. He has been taking a home-purchased metallic hydrosol marketed for “immune support” every morning. Histology of affected skin shows fine dark granules around sweat glands and along basement membranes. Which element most likely accounts for the pigmentation?",
+    options: [
+      { label: "A", text: "Arsenic" },
+      { label: "B", text: "Copper" },
+      { label: "C", text: "Iron" },
+      { label: "D", text: "Lead" },
+      { label: "E", text: "Silver" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6869",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A surgical team studies two types of urinary reservoir made from ileum. In one operation a length of ileum retains its tubular arrangement. In the other, a similar length is opened longitudinally and folded into a pouch. Both constructs contain viable intestinal smooth muscle. The pressure tracings recorded after filling stops are shown. No fluid enters or leaves either reservoir during the minute shown, abdominal pressure is stable, and neither outlet opens. The average pressure between peaks is similar. A tissue strip from each reservoir develops comparable tension when stimulated directly. The investigators want to know whether the arrangement of the intestinal wall affects how local muscle activity is transmitted to the fluid in the reservoir. Which trace is most consistent with the intact tube, and why?",
+    optionHeaders: ["Trace", "Origin of pressure peaks"],
+    options: [
+      { label: "A", text: "X, coordinated wall contraction", cells: ["X", "coordinated wall contraction"] },
+      { label: "B", text: "X, ongoing passive filling", cells: ["X", "ongoing passive filling"] },
+      { label: "C", text: "Y, coordinated wall contraction", cells: ["Y", "coordinated wall contraction"] },
+      { label: "D", text: "Y, ongoing passive filling", cells: ["Y", "ongoing passive filling"] }
+    ],
+    answer: "A",
+    media: { src: "img/q6869-reservoir.svg", alt: "Pressure versus time in two ileal reservoirs. Each starts near 10 cm of water. X develops three brief peaks reaching approximately 32 to 36 before returning to 10. Y has small fluctuations between 10 and 13. Added volume is zero during the recording." }
+  },
+  {
+    id: "q6870",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 35-year-old woman comes to the endocrinology clinic for recurrent galactorrhea. Three years ago she began cabergoline for a prolactin-secreting microadenoma. Her periods resumed and her prolactin concentration remained in the reference interval on the same dose for two years. Two months ago a clinician prescribed medication before meals for persistent nausea and delayed gastric emptying. Galactorrhea returned several weeks later. She reports taking every cabergoline dose, and refill records show no gaps. Before the new prescription she had never taken an antiemetic regularly. Pregnancy testing is negative, creatinine and TSH are normal, and imaging shows no change in the very small residual pituitary lesion. Her gastroenterologist stops the new medication, and her prolactin concentration falls into the reference interval without any change in cabergoline. Which medication most likely produced the recurrence?",
+    options: [
+      { label: "A", text: "Aprepitant" },
+      { label: "B", text: "Erythromycin" },
+      { label: "C", text: "Meclizine" },
+      { label: "D", text: "Metoclopramide" },
+      { label: "E", text: "Ondansetron" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6871",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A premature infant in the neonatal intensive care unit undergoes closure of a large patent ductus arteriosus. Before closure, blood passes from the aorta into the pulmonary artery throughout the cardiac cycle. Subsequent echocardiography confirms complete closure. Pulmonary venous return to the left atrium falls. There is no new valve lesion, arrhythmia, or pericardial fluid. To isolate the change in arterial load, an investigator compares two otherwise similar beats, one before and one immediately after closure. The left ventricular end-diastolic volume and intrinsic contractility are matched. Compared with the earlier beat, how should effective left ventricular afterload and end-systolic volume change after closure?",
+    optionHeaders: ["Effective afterload", "End-systolic volume"],
+    options: [
+      { label: "A", text: "Decreased, decreased", cells: ["Decreased", "decreased"] },
+      { label: "B", text: "Decreased, increased", cells: ["Decreased", "increased"] },
+      { label: "C", text: "Increased, decreased", cells: ["Increased", "decreased"] },
+      { label: "D", text: "Increased, increased", cells: ["Increased", "increased"] }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6872",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "nutrition", "pharmacology"],
+    stem: "Investigators study an oral cardiac drug that can be converted to a less active reduced metabolite. Two groups of mice consume diets differing in protein content. In animals carrying a particular human intestinal microbial community, more unchanged drug reaches the blood on the higher-protein diet. At the same time, less of the reduced metabolite appears in intestinal contents. In mice raised without intestinal microorganisms, neither the metabolite nor a meaningful diet-related difference in oral exposure is seen. The groups receive identical oral doses, and all show the same plasma clearance after an intravenous dose. Which mechanism most directly explains the higher systemic exposure observed with the higher-protein diet?",
+    options: [
+      { label: "A", text: "Decreased bacterial metabolism" },
+      { label: "B", text: "Decreased glomerular filtration" },
+      { label: "C", text: "Enhanced hepatic extraction" },
+      { label: "D", text: "Increased microbial conversion" },
+      { label: "E", text: "Increased urinary reabsorption" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q6873",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 30-year-old woman at 37 weeks of gestation is admitted to labor and delivery with abdominal pain and vaginal bleeding. Emergency delivery reveals separation of part of the placenta. At admission her fibrinogen concentration was 510 mg/dL. Two hours later, before plasma products are given, it is 220 mg/dL. The laboratory reports an adult nonpregnant reference interval of 200–400 mg/dL. She has received only a small crystalloid infusion, and her hematocrit has changed by two percentage points. During the same period her platelet count falls from 198,000 to 118,000/mm³, and fibrin breakdown products increase. The prothrombin time remains close to its original value. Her obstetrician asks why the second fibrinogen result is concerning even though the laboratory has not flagged it as low. Which interpretation is most accurate?",
+    options: [
+      { label: "A", text: "Expected gestational hemodilution" },
+      { label: "B", text: "Falling clot substrate reserve" },
+      { label: "C", text: "Isolated platelet sequestration" },
+      { label: "D", text: "Preserved coagulation substrate reserve" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6874",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["genetics", "pathology", "immunology"],
+    stem: "A 15-year-old girl comes to the hematology clinic for prolonged bleeding after a tooth extraction. She has had nystagmus and photophobia since infancy. Her skin and hair are substantially lighter than those of her unaffected siblings. She had several nosebleeds as a child but no recurrent serious bacterial infections. Her platelet count, prothrombin time, partial thromboplastin time, and von Willebrand factor activity are normal. A hematologist reviews blood smears from her and an unaffected sibling. Their platelets are similar in size, and neither smear shows giant granules in the neutrophils. The family has previously been told that the visual problem might be an isolated condition unrelated to the bleeding. Electron microscopy of her platelets shows an absence of the electron-dense storage bodies seen in the sibling's platelets. Which diagnosis best explains the ocular findings and the bleeding?",
+    options: [
+      { label: "A", text: "Bernard-Soulier syndrome" },
+      { label: "B", text: "Chédiak-Higashi syndrome" },
+      { label: "C", text: "Glanzmann thrombasthenia" },
+      { label: "D", text: "Hermansky-Pudlak syndrome" },
+      { label: "E", text: "Oculocutaneous albinism from tyrosinase deficiency" },
+      { label: "F", text: "Wiskott-Aldrich syndrome" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6875",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 56-year-old man with a history of mediastinal radiation comes to the cardiology clinic because of swelling of his legs. His left ventricular ejection fraction is preserved. The bedside examination raises several possibilities for the additional sound, including a valve sound or a sound arising during filling. A phonocardiogram records an additional sound during diastole. The simultaneous ventricular volume trace is shown. Its marker indicates when the sound occurs. Which event best accounts for the sound at that instant?",
+    options: [
+      { label: "A", text: "Abrupt cessation of rapid filling" },
+      { label: "B", text: "Aortic valve closure" },
+      { label: "C", text: "Atrial contraction" },
+      { label: "D", text: "Initial mitral leaflet opening" },
+      { label: "E", text: "Onset of ventricular ejection" }
+    ],
+    answer: "A",
+    media: { src: "img/q6875-volume.svg", alt: "Ventricular volume versus time after the mitral valve opens. Volume rises steeply from 60 mL at zero to about 100 mL at 90 milliseconds, then reaches about 103 mL at 180 milliseconds. A vertical sound marker lies at the bend at 90 milliseconds." }
+  },
+  {
+    id: "q6876",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 24-year-old woman is referred after a second episode of pancreatitis. She does not drink alcohol. Triglycerides are normal, and ultrasonography shows no gallstones. Between episodes the pancreas appears normal. Endoscopic ultrasonography identifies a fluid-filled structure projecting into the second part of the duodenum beside the major papilla. Contrast injected into the common bile duct fills this structure as a continuous expansion of its terminal segment before passing into the duodenal lumen. The more proximal bile duct is normal in caliber. Which lesion is most likely?",
+    options: [
+      { label: "A", text: "Ampullary adenoma" },
+      { label: "B", text: "Choledochocele" },
+      { label: "C", text: "Duodenal duplication cyst" },
+      { label: "D", text: "Pancreas divisum" },
+      { label: "E", text: "Pancreatic pseudocyst" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6877",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 62-year-old man had vesicoureteral reflux with recurrent febrile urinary infections during childhood. In adulthood he had hypertension that was poorly controlled for many years. His kidney function declined gradually. Both histories could account for chronic renal scarring. A gross photograph of a kidney is shown with an enlarged view of the boxed region. Which pairing best matches the pattern in this region with the microscopic change expected to predominate in the affected tissue?",
+    optionHeaders: ["Surface pattern", "Microscopic lesion"],
+    options: [
+      { label: "A", text: "Broad polar depressions, hyaline arteriolar narrowing", cells: ["Broad polar depressions", "hyaline arteriolar narrowing"] },
+      { label: "B", text: "Broad polar depressions, tubulointerstitial scarring with tubular thyroidization", cells: ["Broad polar depressions", "tubulointerstitial scarring with tubular thyroidization"] },
+      { label: "C", text: "Fine diffuse granularity, hyaline arteriolar narrowing", cells: ["Fine diffuse granularity", "hyaline arteriolar narrowing"] },
+      { label: "D", text: "Fine diffuse granularity, tubulointerstitial scarring with tubular thyroidization", cells: ["Fine diffuse granularity", "tubulointerstitial scarring with tubular thyroidization"] }
+    ],
+    answer: "C",
+    media: { src: "img/q6877-kidney.jpg", alt: "A gross kidney is shown at left. The enlarged surface at right has numerous closely spaced, shallow irregularities with a fine, fairly uniform texture. There is no dominant cavity or deep wedge-shaped defect in the boxed region." }
+  },
+  {
+    id: "q6878",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 64-year-old woman returns to the neurology clinic one year after a stroke confined to her left occipital cortex. She immediately lost the right half of her visual field in each eye. Imaging showed no injury to either optic nerve or tract. At discharge the retinal ganglion cell layers were symmetric. Her field defect has remained stable, and there have been no retinal vascular occlusions, but repeat optical coherence tomography now shows thinning confined to the hemiretinal regions corresponding to the lost visual field. The outer retinal layers are preserved. Visual acuity and direct pupil responses remain normal in both eyes. A review of the initial scans confirms that the retinas were structurally intact at the time of the original visual loss. Which mechanism best explains the delay and distribution of the thinning?",
+    options: [
+      { label: "A", text: "Anterograde optic nerve degeneration" },
+      { label: "B", text: "Bilateral retinal arterial occlusion" },
+      { label: "C", text: "Optic chiasm compression" },
+      { label: "D", text: "Photoreceptor degeneration" },
+      { label: "E", text: "Retrograde transsynaptic degeneration" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6879",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 72-year-old man comes to the office after an episode of presyncope. The six precordial leads from his electrocardiogram are shown. The limb leads, recorded at the same time, have a frontal QRS axis of −65 degrees, qR complexes in I and aVL, and rS complexes in II, III, and aVF. Each P wave conducts to a QRS complex. There are no inferior Q waves or evidence of ventricular preexcitation. Under the usual three-fascicle model, interruption of which remaining pathway would complete the block below the His bundle?",
+    options: [
+      { label: "A", text: "Atrioventricular node" },
+      { label: "B", text: "Left anterior fascicle" },
+      { label: "C", text: "Left posterior fascicle" },
+      { label: "D", text: "Right bundle branch" },
+      { label: "E", text: "Sinoatrial node" }
+    ],
+    answer: "C",
+    media: { src: "img/q6879-tracing.jpg", alt: "Six strips labeled V1 through V6 at 50 mm/s. The early chest leads have a late upward deflection after the initial deflection, especially in V2 and V3. In V5 and V6 a small initial upward deflection is followed by a much larger broad downward deflection. Limb leads are outside the shown panel." }
+  },
+  {
+    id: "q6880",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences", "pathology"],
+    stem: "A 52-year-old woman comes to the surgical clinic after lumpectomy and sentinel lymph node biopsy. She was told that her original needle biopsy showed breast cancer. Her portal released several pathology results together yesterday. The lumpectomy report also describes invasive carcinoma. The separate node report says that no tumor was identified in either of the two sentinel nodes examined. After the negative result appeared, her sister told her that the original test must have been a false alarm. The patient canceled her ride to the oncology visit because arranging time away from work is difficult. She has both reports on her telephone and asks the clinician to read them with her. She says, “The word negative sounds like good news. Does it mean I never had cancer?” Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“Both reports will need to be repeated before we can tell whether the original biopsy was correct.”" },
+      { label: "B", text: "“Cancer was found in the breast. The nodes we checked showed no cancer, which is encouraging.”" },
+      { label: "C", text: "“The negative result means the breast cancer was completely removed, so you can cancel the visit.”" },
+      { label: "D", text: "“The word negative means the node test cannot help us until the oncologist orders another scan.”" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6881",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "biochemistry", "pathology"],
+    stem: "A 9-month-old boy is seen in the hematology clinic for chronic microcytic anemia. Newborn testing showed a fast-moving hemoglobin fraction composed of four identical chains. Genetic testing later identified deletion of three of his four alpha-globin genes. He has never received a transfusion. The laboratory now finds that the original abnormal fraction has largely disappeared and that a different homotetramer is present. How has the predominant unpaired chain in these abnormal tetramers changed since birth?",
+    options: [
+      { label: "A", text: "Alpha to beta" },
+      { label: "B", text: "Beta to gamma" },
+      { label: "C", text: "Delta to beta" },
+      { label: "D", text: "Gamma to alpha" },
+      { label: "E", text: "Gamma to beta" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6882",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 71-year-old man comes to the emergency department after several episodes of dim vision. He first noticed the problem when he left a parking garage on a sunny afternoon. The entire field of his left eye looked gray for several minutes. Covering that eye restored clear vision. Similar episodes have occurred when he steps onto a brightly lit loading dock from a dark warehouse. He has diabetes and peripheral artery disease. He has no pain with eye movement or positive visual phenomena. Between episodes, visual acuity is 20/30 on the left and 20/25 on the right. After brief exposure to a bright instrument light, recovery of baseline acuity takes much longer on the left. Fluorescein reaches the choroid later in the left eye than in the right. Which process most likely explains these episodes?",
+    options: [
+      { label: "A", text: "Cortical spreading depression" },
+      { label: "B", text: "Impaired carotid inflow" },
+      { label: "C", text: "Inflammatory optic neuropathy" },
+      { label: "D", text: "Intermittent angle closure" },
+      { label: "E", text: "Posterior vitreous traction" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6883",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "nutrition"],
+    stem: "Adults spend a week in a research unit with meals at 8 am, 1 pm, and 6 pm. They then repeat the schedule with each meal served 5 hours later. Light exposure, sleep, activity, energy intake, and meal composition remain the same. Each week ends with an identical 24-hour assessment in dim light. During the assessment participants stay awake and receive equal small snacks every hour, so they eat no scheduled large meals. After the later meal schedule, the daily minimum of plasma glucose occurs 4 hours later and a rhythm in adipose tissue gene expression also peaks later. The evening rise in melatonin occurs at the same time under both conditions. Which interpretation best fits these results?",
+    options: [
+      { label: "A", text: "Acute absorption of the last large meal explains the daily rhythms" },
+      { label: "B", text: "All measured rhythms underwent a parallel phase delay" },
+      { label: "C", text: "Central circadian phase advanced relative to clock time" },
+      { label: "D", text: "Peripheral metabolic rhythms shifted relative to central phase" },
+      { label: "E", text: "Sleep timing drove a shift of the central pacemaker" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6884",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 42-year-old woman visits the surgical clinic five weeks after an operation. Several previously closed incisions have developed subcutaneous nodules that intermittently drain. A coagulase-negative staphylococcus and an environmental mycobacterium are both reported. Neither organism has been found in blood. The clinicians compare the specimens before deciding whether either result explains the deep lesions.\n\nResults by sample\nSpecimen | Staphylococcus | Mycobacterium\nSuperficial wound drainage | Present | Present\nTissue from nodule 1 | Absent | Present\nTissue from separate nodule 2 | Absent | Present\n\nBoth tissue samples show suppurative granulomas with occasional acid-fast organisms in the inflammatory foci. Which interpretation of the two isolates is best supported?",
+    stemBlocks: [{"type": "paragraph", "text": "A 42-year-old woman visits the surgical clinic five weeks after an operation. Several previously closed incisions have developed subcutaneous nodules that intermittently drain. A coagulase-negative staphylococcus and an environmental mycobacterium are both reported. Neither organism has been found in blood. The clinicians compare the specimens before deciding whether either result explains the deep lesions."}, {"type": "table", "caption": "Results by sample", "headers": ["Specimen", "Staphylococcus", "Mycobacterium"], "rows": [["Superficial wound drainage", "Present", "Present"], ["Tissue from nodule 1", "Absent", "Present"], ["Tissue from separate nodule 2", "Absent", "Present"]], "rowHeaders": true}, {"type": "paragraph", "text": "Both tissue samples show suppurative granulomas with occasional acid-fast organisms in the inflammatory foci. Which interpretation of the two isolates is best supported?"}],
+    options: [
+      { label: "A", text: "Both organisms confined to the wound surface" },
+      { label: "B", text: "Both organisms implicated in the deep nodules" },
+      { label: "C", text: "Mycobacterium implicated, staphylococcus of uncertain significance" },
+      { label: "D", text: "Mycobacterium incidental, staphylococcus implicated" },
+      { label: "E", text: "Neither assignable without positive blood cultures" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6885",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology"],
+    stem: "A term newborn with an intestinal obstruction needs a red cell transfusion before surgery. His mother has circulating IgG anti-K from a previous transfusion. Both mother and infant type K-negative. The infant has a normal hemoglobin for age on admission, no jaundice, and a negative direct antiglobulin test. Before transfusion his plasma reacts with K-positive reagent cells but not K-negative cells. Which feature of an otherwise ABO-compatible donor unit most directly prevents hemolysis caused by the antibody detected here?",
+    options: [
+      { label: "A", text: "CMV-seronegative donor" },
+      { label: "B", text: "Irradiated red cells" },
+      { label: "C", text: "K-negative red cells" },
+      { label: "D", text: "Leukocyte-reduced unit" },
+      { label: "E", text: "Washed red cells" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6886",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "Two local anesthetics used in obstetrics are weak bases. Acidification of the fetal circulation can favor retention of either agent if enough unchanged drug reaches the fetus. An investigator finds much less intact chloroprocaine than lidocaine in cord blood after comparable maternal regional blocks. In a separate experiment, each drug is added to freshly collected maternal plasma at the same initial concentration. After one minute most chloroprocaine has disappeared and its aromatic acid metabolite has appeared. Lidocaine concentration has changed little. Which process best explains why fetal pH alone poorly predicts exposure to intact chloroprocaine?",
+    options: [
+      { label: "A", text: "Fetal hepatic conjugation" },
+      { label: "B", text: "Increased fetal protein binding" },
+      { label: "C", text: "Maternal plasma ester hydrolysis" },
+      { label: "D", text: "Placental efflux transport" },
+      { label: "E", text: "Reduced fetal protonation" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6887",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 19-year-old woman is evaluated at the hematology clinic for chronic anemia. A peripheral blood film is shown. Investigators isolate a sample of the distinctly misshapen cells visible in the lower half of the field. After soluble hemoglobin and membrane lipids are removed, many of the remaining protein frameworks retain the original outline of the cells. Which pairing identifies their contour in the film and the component capable of maintaining that contour in the preparation?",
+    options: [
+      { label: "A", text: "Cells with blunt oval ends, hemoglobin polymers" },
+      { label: "B", text: "Cells with blunt oval ends, membrane skeleton" },
+      { label: "C", text: "Round cells with slit-like pallor, membrane skeleton" },
+      { label: "D", text: "Tapered crescent cells, hemoglobin polymers" },
+      { label: "E", text: "Tapered crescent cells, membrane skeleton" }
+    ],
+    answer: "E",
+    media: { src: "img/q6887-film.jpg", alt: "A blood film contains many round cells. Several cells in the lower half have narrow, elongated bodies, tapering to a point at either end. Some of their long axes curve slightly." }
+  },
+  {
+    id: "q6888",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 31-year-old woman returns to the obstetrics clinic six weeks after a stillbirth. At the time she declined a memory box and asked to leave the hospital without any reminders. Today she says, “I keep wondering what her feet looked like. I wish I had just the footprints, but I’m scared somebody will hand me photographs too.” Her hospital note records that a memory box was offered but does not list its contents or say whether it was retained. Which response best addresses her request?",
+    options: [
+      { label: "A", text: "“I can request the whole box now. Someone you trust could open it first and set the photographs aside.”" },
+      { label: "B", text: "“I can tell from the offer in your chart that the prints are still here. Would you like them mailed?”" },
+      { label: "C", text: "“May I check whether footprints were kept and call you before we send or show you anything?”" },
+      { label: "D", text: "“The team followed what you wanted then. Would you prefer to make a different memento at home now?”" },
+      { label: "E", text: "“Would it help to look at the photographs together first, just in case there were no footprints?”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6889",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "biochemistry"],
+    stem: "A 49-year-old man on peritoneal dialysis is referred to the renal dietitian during recovery from peritonitis. His food log shows higher daily protein intake than before the illness. The team wonders if his nitrogen balance has improved. It compares two complete 24-hour balance collections; changes in body urea storage and unmeasured nitrogen losses are negligible and comparable. Dialysis fluid is collected in full. The reported protein is intact protein, and the reported urea losses are already expressed as grams of nitrogen. For this comparison, 6.25 g of protein contains 1 g of nitrogen.\n\nDaily measurements\nMeasurement | Before illness | During recovery\nDietary protein | 62.5 g | 75.0 g\nProtein lost in dialysis fluid | 6.25 g | 25.0 g\nUrea nitrogen lost through all routes | 8.0 g | 7.5 g\n\nCompared with the earlier collection, how has calculated daily nitrogen balance changed?",
+    stemBlocks: [{"type": "paragraph", "text": "A 49-year-old man on peritoneal dialysis is referred to the renal dietitian during recovery from peritonitis. His food log shows higher daily protein intake than before the illness. The team wonders if his nitrogen balance has improved. It compares two complete 24-hour balance collections; changes in body urea storage and unmeasured nitrogen losses are negligible and comparable. Dialysis fluid is collected in full. The reported protein is intact protein, and the reported urea losses are already expressed as grams of nitrogen. For this comparison, 6.25 g of protein contains 1 g of nitrogen."}, {"type": "table", "caption": "Daily measurements", "headers": ["Measurement", "Before illness", "During recovery"], "rows": [["Dietary protein", "62.5 g", "75.0 g"], ["Protein lost in dialysis fluid", "6.25 g", "25.0 g"], ["Urea nitrogen lost through all routes", "8.0 g", "7.5 g"]], "rowHeaders": true}, {"type": "paragraph", "text": "Compared with the earlier collection, how has calculated daily nitrogen balance changed?"}],
+    options: [
+      { label: "A", text: "2.0 g higher" },
+      { label: "B", text: "1.0 g lower" },
+      { label: "C", text: "0.5 g lower" },
+      { label: "D", text: "0.5 g higher" },
+      { label: "E", text: "2.5 g higher" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6890",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "pathology", "histology-cell-biology"],
+    stem: "A 62-year-old man with metastatic colorectal cancer undergoes urgent surgery shortly after a dose of bevacizumab. The photomicrograph shown is from an untreated surgical wound during repair. As an investigator compares treated and untreated specimens, which combination identifies the region containing the most prominent example of the directly targeted structure and the cell activity expected to decline there?",
+    options: [
+      { label: "A", text: "Left, collagen cross-linking" },
+      { label: "B", text: "Left, endothelial proliferation" },
+      { label: "C", text: "Left, fibroblast collagen synthesis" },
+      { label: "D", text: "Right, collagen cross-linking" },
+      { label: "E", text: "Right, endothelial proliferation" },
+      { label: "F", text: "Right, fibroblast collagen synthesis" }
+    ],
+    answer: "B",
+    media: { src: "img/q6890-tissue.jpg", alt: "On the left of the field an oval cluster of red discs occupies a sharply bounded space surrounded by flattened nuclei. On the right, slender pink strands traverse pale material with occasional scattered dark nuclei." }
+  },
+  {
+    id: "q6891",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pharmacology"],
+    stem: "An 82-year-old woman receives spinal anesthesia before elective hip surgery. Before the incision she becomes light-headed. ECG shows sinus rhythm at 72/min. There has been no blood loss. Right atrial pressure, mean arterial pressure and cardiac output are measured before and after a fluid bolus. Repeat echocardiography shows normal biventricular systolic function and no pericardial fluid.\n\nHemodynamic measurements\nTime | Mean arterial pressure | Right atrial pressure | Cardiac output\nBefore anesthesia | 95 mm Hg | 5 mm Hg | 5.0 L/min\nAfter block | 53 mm Hg | 2 mm Hg | 3.4 L/min\nFollowing fluid | 65 mm Hg | 5 mm Hg | 5.0 L/min\n\nWhich change best explains why blood pressure remains below baseline after fluid administration?",
+    stemBlocks: [{"type": "paragraph", "text": "An 82-year-old woman receives spinal anesthesia before elective hip surgery. Before the incision she becomes light-headed. ECG shows sinus rhythm at 72/min. There has been no blood loss. Right atrial pressure, mean arterial pressure and cardiac output are measured before and after a fluid bolus. Repeat echocardiography shows normal biventricular systolic function and no pericardial fluid."}, {"type": "table", "caption": "Hemodynamic measurements", "headers": ["Time", "Mean arterial pressure", "Right atrial pressure", "Cardiac output"], "rows": [["Before anesthesia", "95 mm Hg", "5 mm Hg", "5.0 L/min"], ["After block", "53 mm Hg", "2 mm Hg", "3.4 L/min"], ["Following fluid", "65 mm Hg", "5 mm Hg", "5.0 L/min"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which change best explains why blood pressure remains below baseline after fluid administration?"}],
+    options: [
+      { label: "A", text: "Depressed ventricular contractility" },
+      { label: "B", text: "Diminished arteriolar tone" },
+      { label: "C", text: "Increased right atrial pressure" },
+      { label: "D", text: "Persistent fall in cardiac output" },
+      { label: "E", text: "Reduced circulating red cell mass" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6892",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "Two hospitals treat patients with comparable illnesses. Hospital P routinely completes rehabilitation on the original inpatient unit, whereas hospital Q discharges patients earlier for outpatient rehabilitation. The hospitals report all unplanned readmissions occurring within 30 days of discharge alive. An analyst instead starts the 30-day clock at the date of admission for the original illness. The following four patients each have a single subsequent unplanned hospital admission. Day 0 is the original admission for each patient.\n\nDates for four patients\nPatient | Discharged on day | Readmitted on day\n1 | 3 | 18\n2 | 4 | 39\n3 | 16 | 38\n4 | 18 | 54\n\nWhich patient’s readmission is counted by the hospitals but missed by the analyst?",
+    stemBlocks: [{"type": "paragraph", "text": "Two hospitals treat patients with comparable illnesses. Hospital P routinely completes rehabilitation on the original inpatient unit, whereas hospital Q discharges patients earlier for outpatient rehabilitation. The hospitals report all unplanned readmissions occurring within 30 days of discharge alive. An analyst instead starts the 30-day clock at the date of admission for the original illness. The following four patients each have a single subsequent unplanned hospital admission. Day 0 is the original admission for each patient."}, {"type": "table", "caption": "Dates for four patients", "headers": ["Patient", "Discharged on day", "Readmitted on day"], "rows": [["1", "3", "18"], ["2", "4", "39"], ["3", "16", "38"], ["4", "18", "54"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which patient’s readmission is counted by the hospitals but missed by the analyst?"}],
+    options: [
+      { label: "A", text: "Patient 1" },
+      { label: "B", text: "Patient 2" },
+      { label: "C", text: "Patient 3" },
+      { label: "D", text: "Patient 4" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6893",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 48-year-old woman with primary hypothyroidism attends the endocrine clinic for routine follow-up. She has taken the same morning dose of levothyroxine for a year. Three previous TSH values were between 1.5 and 2.1 mIU/L. She reports no symptoms and takes no supplements. Two hours after her usual morning tablet, her free T4 is 1.9 ng/dL (reference 0.8–1.7) and TSH is 1.8 mIU/L. At a return visit, free T4 is 1.5 immediately before an observed dose and 1.9 two hours later using the same assay. Which process best accounts for this pattern?",
+    options: [
+      { label: "A", text: "Autonomous thyroid secretion" },
+      { label: "B", text: "Binding globulin excess" },
+      { label: "C", text: "Constant immunoassay interference" },
+      { label: "D", text: "Postdose absorption peak" },
+      { label: "E", text: "Thyrotroph resistance to thyroid hormone" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6894",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A randomized study compares two rehabilitation programs. The prespecified outcome is at least one unplanned hospital admission within six months of randomization. Each program enrolls 100 participants. Eighty in each program attend the six-month visit. Investigators initially analyze only these attendees. They then obtain complete hospital records for every participant who missed the visit. Each number below counts people, irrespective of how many times a person was admitted.\n\nParticipants with an admission\nFollow-up group | Program P | Program Q\n80 attendees in each arm | 8 | 16\n20 nonattendees in each arm | 10 | 0\n\nWhat is the six-month risk difference, P minus Q, after the records are incorporated?",
+    stemBlocks: [{"type": "paragraph", "text": "A randomized study compares two rehabilitation programs. The prespecified outcome is at least one unplanned hospital admission within six months of randomization. Each program enrolls 100 participants. Eighty in each program attend the six-month visit. Investigators initially analyze only these attendees. They then obtain complete hospital records for every participant who missed the visit. Each number below counts people, irrespective of how many times a person was admitted."}, {"type": "table", "caption": "Participants with an admission", "headers": ["Follow-up group", "Program P", "Program Q"], "rows": [["80 attendees in each arm", "8", "16"], ["20 nonattendees in each arm", "10", "0"]], "rowHeaders": true}, {"type": "paragraph", "text": "What is the six-month risk difference, P minus Q, after the records are incorporated?"}],
+    options: [
+      { label: "A", text: "10 points lower" },
+      { label: "B", text: "8 points lower" },
+      { label: "C", text: "2 points lower" },
+      { label: "D", text: "2 points higher" },
+      { label: "E", text: "10 points higher" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6895",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 10-year-old boy returns to the fracture clinic ten months after a right distal tibial injury involving the growth plate. Initial alignment after reduction was satisfactory. At three months he was pain-free and a transverse dense line was visible in the metaphysis. He has since grown several centimeters and has had no further injury or systemic illness. Ankle motion remains full. The figure shows tracings of the same line and physis on comparable anteroposterior images. The distance between an incorporated metaphyseal line and the physis increases where the physis continues to add bone. The opposite ankle has developed normally. Which growth pattern best accounts for the change shown?",
+    options: [
+      { label: "A", text: "Accelerated medial growth" },
+      { label: "B", text: "Complete physeal arrest" },
+      { label: "C", text: "Lateral growth suppression" },
+      { label: "D", text: "Medial growth suppression" },
+      { label: "E", text: "Symmetric growth resumption" }
+    ],
+    answer: "D",
+    media: { src: "img/q6895-lines.svg", alt: "At three months the dashed metaphyseal line lies a small, nearly uniform distance above the solid physis. At ten months the gap remains small at the medial edge and is much larger at the lateral edge." }
+  },
+  {
+    id: "q6896",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 67-year-old man recovering from a stroke comes to a rehabilitation clinic with his sister. He looks toward people who speak, has difficulty producing words, and can point with his left hand. The clinician asks whether he would like his sister to stay and he nods. When asked whether he would like her to wait outside, he nods again. His sister says he used to prefer being interviewed alone. Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“His first answer was yes. Let’s keep that decision and begin the visit together.”" },
+      { label: "B", text: "“His old preference is the best guide today. Would you wait outside for the interview?”" },
+      { label: "C", text: "“Let’s try pointing with questions we can check, then ask how he wants to meet.”" },
+      { label: "D", text: "“Please explain both options for him, and tell me which you think he is choosing.”" },
+      { label: "E", text: "“Would you both come back after speech therapy has assessed his ability to make decisions?”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6897",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "pathology"],
+    stem: "Usual regimen\nA 12-year-old girl with partial ornithine transcarbamylase deficiency attends a metabolic clinic. On her prescribed amino acid mixture, measured protein allowance and usual total energy intake, she has grown steadily. Her blood ammonia and plasma glutamine were near baseline two weeks ago.\n\nIntercurrent illness\nFor three days she has had a painful throat. Her parents have given all prescribed medicines and the usual measured amount of protein in small portions, but she has consumed little of the carbohydrate and fat that normally provide the rest of her energy. She has lost weight and her ammonia and glutamine have risen. There is no gastrointestinal bleeding, change in medication or hepatic injury.\n\nHospital course\nShe receives urgent treatment for hyperammonemia. The team reviews why her nitrogen load could have risen before admission even though her measured dietary protein had not increased.\n\nWhich source most likely added nitrogen during the illness?",
+    stemBlocks: [{"type": "heading", "text": "Usual regimen"}, {"type": "paragraph", "text": "A 12-year-old girl with partial ornithine transcarbamylase deficiency attends a metabolic clinic. On her prescribed amino acid mixture, measured protein allowance and usual total energy intake, she has grown steadily. Her blood ammonia and plasma glutamine were near baseline two weeks ago."}, {"type": "heading", "text": "Intercurrent illness"}, {"type": "paragraph", "text": "For three days she has had a painful throat. Her parents have given all prescribed medicines and the usual measured amount of protein in small portions, but she has consumed little of the carbohydrate and fat that normally provide the rest of her energy. She has lost weight and her ammonia and glutamine have risen. There is no gastrointestinal bleeding, change in medication or hepatic injury."}, {"type": "heading", "text": "Hospital course"}, {"type": "paragraph", "text": "She receives urgent treatment for hyperammonemia. The team reviews why her nitrogen load could have risen before admission even though her measured dietary protein had not increased."}, {"type": "paragraph", "text": "Which source most likely added nitrogen during the illness?"}],
+    options: [
+      { label: "A", text: "Adipose triglyceride" },
+      { label: "B", text: "Hepatic glycogen" },
+      { label: "C", text: "Intracellular protein" },
+      { label: "D", text: "Plasma ketone bodies" },
+      { label: "E", text: "Red cell heme after hemolysis" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6898",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 56-year-old woman has marked breathlessness with deep inspiration on the first day after an upper abdominal operation. Before surgery she had normal spirometry and jogged without symptoms. Today her oxygen saturation is 97% on room air. She has incisional pain during deep inspiration, clear breath sounds and no wheezing or sputum. An observer attributes the lower inspiratory capacity to an increase in the volume of trapped air at end expiration. Pulmonary testing is repeated seated, with acceptable reproducibility. Each inspiratory capacity is measured starting at the end of a quiet expiration.\n\nLung volume measurements\nMeasurement | Preoperative | Postoperative\nTotal lung capacity | 6.0 L | 5.0 L\nInspiratory capacity | 3.4 L | 2.4 L\nFEV1/FVC | 0.82 | 0.83\n\nWhich change best accounts for the lower measured inspiratory capacity?",
+    stemBlocks: [{"type": "paragraph", "text": "A 56-year-old woman has marked breathlessness with deep inspiration on the first day after an upper abdominal operation. Before surgery she had normal spirometry and jogged without symptoms. Today her oxygen saturation is 97% on room air. She has incisional pain during deep inspiration, clear breath sounds and no wheezing or sputum. An observer attributes the lower inspiratory capacity to an increase in the volume of trapped air at end expiration. Pulmonary testing is repeated seated, with acceptable reproducibility. Each inspiratory capacity is measured starting at the end of a quiet expiration."}, {"type": "table", "caption": "Lung volume measurements", "headers": ["Measurement", "Preoperative", "Postoperative"], "rows": [["Total lung capacity", "6.0 L", "5.0 L"], ["Inspiratory capacity", "3.4 L", "2.4 L"], ["FEV1/FVC", "0.82", "0.83"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which change best accounts for the lower measured inspiratory capacity?"}],
+    options: [
+      { label: "A", text: "Higher resting volume with preserved maximal volume" },
+      { label: "B", text: "Lower maximal volume with stable resting volume" },
+      { label: "C", text: "Lower resting volume with preserved maximal volume" },
+      { label: "D", text: "Parallel decreases in both volumes" },
+      { label: "E", text: "Parallel increases in both volumes" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6899",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 31-year-old woman at 15 weeks of gestation comes to the emergency department because she has been unable to void since waking. She had urinary frequency and pelvic pressure for several days but no fever, dysuria, leg weakness or saddle numbness. Catheterization drains 850 mL of clear urine. Ultrasound shows normal kidneys and a viable intrauterine pregnancy. The cervix cannot be seen on speculum examination. On bimanual examination it is palpable anteriorly, high behind the pubic symphysis; a smooth firm mass continuous with the uterus fills the posterior cul-de-sac. Imaging confirms that the gravid fundus remains deep in the pelvis below the sacral promontory. Which anatomic process most likely caused retention?",
+    options: [
+      { label: "A", text: "Cervical prolapse" },
+      { label: "B", text: "Isolated ureteral compression" },
+      { label: "C", text: "Pelvic floor denervation" },
+      { label: "D", text: "Posterior uterine incarceration" },
+      { label: "E", text: "Uterine inversion" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6900",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "biochemistry"],
+    stem: "A term infant with persistent hyperinsulinemic hypoglycemia is being followed in a neonatal unit. During the first observation interval she receives only intravenous dextrose and her glucose concentration is stable. In the next interval a continuous gastric nutrient solution is added, permitting the intravenous infusion to be reduced. Her weight and measured plasma glucose remain unchanged. The enteral solution contains glucose as the only carbohydrate and is fully delivered without emesis. The clinical team asks whether a smaller intravenous requirement by itself demonstrates improvement in her ability to maintain plasma glucose without external carbohydrate.\n\nAverage prescribed delivery during each interval\nCarbohydrate source | First interval | Second interval\nIntravenous dextrose | 10 mg/kg/min | 6 mg/kg/min\nEnteral glucose | None | 0.24 g/kg/hour\n\nWhich statement best describes these prescriptions?",
+    stemBlocks: [{"type": "paragraph", "text": "A term infant with persistent hyperinsulinemic hypoglycemia is being followed in a neonatal unit. During the first observation interval she receives only intravenous dextrose and her glucose concentration is stable. In the next interval a continuous gastric nutrient solution is added, permitting the intravenous infusion to be reduced. Her weight and measured plasma glucose remain unchanged. The enteral solution contains glucose as the only carbohydrate and is fully delivered without emesis. The clinical team asks whether a smaller intravenous requirement by itself demonstrates improvement in her ability to maintain plasma glucose without external carbohydrate."}, {"type": "table", "caption": "Average prescribed delivery during each interval", "headers": ["Carbohydrate source", "First interval", "Second interval"], "rows": [["Intravenous dextrose", "10 mg/kg/min", "6 mg/kg/min"], ["Enteral glucose", "None", "0.24 g/kg/hour"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which statement best describes these prescriptions?"}],
+    options: [
+      { label: "A", text: "Delivered glucose decreased by 40%" },
+      { label: "B", text: "Delivered glucose decreased by 60%" },
+      { label: "C", text: "Delivered glucose increased by 4 mg/kg/min" },
+      { label: "D", text: "Total prescribed glucose remained unchanged" },
+      { label: "E", text: "Total prescribed glucose rose to 14 mg/kg/min" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6901",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A 64-year-old retired bookkeeper attends a rehabilitation clinic after a left hemispheric stroke. She can copy 407 accurately, choose the larger of 407 and 470, and point to the set of counters that matches a printed two-digit numeral. She reads ordinary sentences aloud and writes the names of objects to dictation. When given the printed words “four hundred seven,” however, she repeatedly writes 4007. She makes similar errors for other multiword numbers even though she can read each number word aloud. Which operation is most selectively impaired?",
+    options: [
+      { label: "A", text: "Comparing numerical magnitudes" },
+      { label: "B", text: "Copying individual digit shapes" },
+      { label: "C", text: "Decoding printed number words" },
+      { label: "D", text: "Encoding verbal numbers as digits" },
+      { label: "E", text: "Writing object names" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6902",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "biochemistry"],
+    stem: "A 53-year-old woman attends a nutrition clinic after an ileostomy. Her zinc level was stable until her stoma output increased. She now has a painful periorificial rash. Her prescribed dietary zinc, urinary losses and inflammatory markers have not changed. To determine whether the intestine is losing only unabsorbed dietary zinc or also more zinc from the body, investigators compare two balance studies. A tracer given intravenously labels circulating zinc. The tracer exposure in plasma is matched over the collection period at both visits. The laboratory measures how much intravenous tracer appears in the complete stoma collection. A different isotope is given by mouth to estimate absorption of a standard dose.\n\nResults of zinc studies\nMeasurement | Stable visit | Current visit\nFraction of standard oral dose absorbed | 31% | 32%\nIntravenous tracer recovered in effluent | 1.2% of dose | 4.5% of dose\n\nWhich change is best supported?",
+    stemBlocks: [{"type": "paragraph", "text": "A 53-year-old woman attends a nutrition clinic after an ileostomy. Her zinc level was stable until her stoma output increased. She now has a painful periorificial rash. Her prescribed dietary zinc, urinary losses and inflammatory markers have not changed. To determine whether the intestine is losing only unabsorbed dietary zinc or also more zinc from the body, investigators compare two balance studies. A tracer given intravenously labels circulating zinc. The tracer exposure in plasma is matched over the collection period at both visits. The laboratory measures how much intravenous tracer appears in the complete stoma collection. A different isotope is given by mouth to estimate absorption of a standard dose."}, {"type": "table", "caption": "Results of zinc studies", "headers": ["Measurement", "Stable visit", "Current visit"], "rows": [["Fraction of standard oral dose absorbed", "31%", "32%"], ["Intravenous tracer recovered in effluent", "1.2% of dose", "4.5% of dose"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which change is best supported?"}],
+    options: [
+      { label: "A", text: "Decreased fractional dietary uptake" },
+      { label: "B", text: "Increased dietary zinc intake" },
+      { label: "C", text: "Increased endogenous intestinal loss" },
+      { label: "D", text: "Increased renal zinc wasting" },
+      { label: "E", text: "Reduced delivery of zinc to the intestinal lumen" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6903",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 21-year-old man is referred to a neuromuscular clinic for episodic leg weakness after resting following strenuous exercise. He has no diplopia or sensory symptoms. Baseline motor and sensory responses are normal, as is the response to brief low-frequency repetitive nerve stimulation. After a five-minute exercise test his muscle response is initially unchanged but declines over the next 35 minutes. During that decline, direct stimulation of the muscle produces the same loss of response as stimulation of its motor nerve. Sensory responses remain stable. Which site of dysfunction best fits the delayed finding?",
+    options: [
+      { label: "A", text: "Axonal myelin" },
+      { label: "B", text: "Motor end plate receptor" },
+      { label: "C", text: "Presynaptic calcium channel" },
+      { label: "D", text: "Sensory nerve ending" },
+      { label: "E", text: "Skeletal muscle membrane" }
+    ],
+    answer: "E"
   }
 ];

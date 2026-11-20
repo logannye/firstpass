@@ -54718,5 +54718,325 @@
   "diagnosis": "Bounding cumulative seroconversion when subjects are sampled on different days",
   "concept": "Determine what fraction of a cohort could already have crossed a persistent antibody threshold on a specified day when some sampled intervals straddle that day.",
   "asks": "calculate lower and upper bounds from serial cohort observations"
+ },
+ {
+  "id": "q6864",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing congestion from lymphatic dilatation in an intestinal section",
+  "concept": "Identify the contents of dilated spaces in the intestinal wall and infer the pressure that promotes filtration when drainage through their vascular bed is impaired.",
+  "asks": "Select the contents of the large pictured spaces and the pressure change favoring edema."
+ },
+ {
+  "id": "q6865",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Positioning the ankle to reduce tension across an exposed tendon",
+  "concept": "Infer which passive movement approximates separated ends of a tendon by identifying the tendon in an operative view.",
+  "asks": "Select the ankle position that reduces the tendon gap."
+ },
+ {
+  "id": "q6866",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing a difference in epidermal pigment persistence with reciprocal cell combinations",
+  "concept": "Use equal initial loading and reciprocal donor and recipient combinations to locate the source of differential pigment retention.",
+  "asks": "Identify which process could account for the observed group difference."
+ },
+ {
+  "id": "q6867",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing chronic respiratory alkalosis from a primary bicarbonate loss",
+  "concept": "Interpret sustained hypocapnia, blood pH and urinary ammonium when serum bicarbonate is low.",
+  "asks": "Identify the primary acid-base disorder responsible for the adapted renal response."
+ },
+ {
+  "id": "q6868",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing generalized silver deposition as a cause of apparent cyanosis",
+  "concept": "Distinguish cutaneous metal deposition from dyshemoglobinemia using the exposure timeline and blood oxygen measurements.",
+  "asks": "Identify the cause of persistent blue-gray discoloration."
+ },
+ {
+  "id": "q6869",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of bowel-wall rearrangement on pressure waves in a urinary reservoir",
+  "concept": "Distinguish coordinated phasic pressure changes in intact intestinal tubing from pressure generated after opening and refolding the bowel wall.",
+  "asks": "Assign the intact tubular reservoir to one tracing and explain its pressure pattern."
+ },
+ {
+  "id": "q6870",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing a new medication effect from recurrent secretion by a treated prolactinoma",
+  "concept": "Use treatment timing, stable imaging and a supervised medication withdrawal to locate the cause of new hyperprolactinemia.",
+  "asks": "Identify the likely cause of recurrent symptoms."
+ },
+ {
+  "id": "q6871",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting end-systolic volume after elimination of ductal runoff",
+  "concept": "Infer the direction of the immediate change in left ventricular ejection load and the corresponding change in residual volume on beats matched for preload.",
+  "asks": "Predict changes in effective afterload and end-systolic volume."
+ },
+ {
+  "id": "q6872",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Diet-dependent intestinal inactivation of an orally administered cardiac drug in a model",
+  "concept": "Localize altered drug exposure using a dietary comparison, a microbial control and an intestinal drug metabolite.",
+  "asks": "Identify the source of a diet-dependent difference in oral drug exposure."
+ },
+ {
+  "id": "q6873",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing a clinically important fall in fibrinogen during late pregnancy",
+  "concept": "Interpret the trajectory of a coagulation substrate with respect to the patient's high late-pregnancy baseline despite a value in the nonpregnant reference interval.",
+  "asks": "Identify which trend most strongly indicates depletion of clot substrate before conventional tests become markedly abnormal."
+ },
+ {
+  "id": "q6874",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing an inherited defect affecting melanosomes and platelet dense granules",
+  "concept": "Integrate congenital ocular hypopigmentation with a primary hemostatic defect and the ultrastructure of platelets.",
+  "asks": "Identify the syndrome that links the two affected tissues."
+ },
+ {
+  "id": "q6875",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relating an extra diastolic sound to the change in ventricular filling rate",
+  "concept": "Use a ventricular volume trace synchronized with a recorded sound to identify the mechanical event in pericardial constriction.",
+  "asks": "Identify the event at the marked time."
+ },
+ {
+  "id": "q6876",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing an intraduodenal dilatation of the terminal bile duct",
+  "concept": "Use direct communication between a periampullary cyst and the distal bile duct to identify a cause of recurrent pancreatitis.",
+  "asks": "Select the lesion represented by the contrast study."
+ },
+ {
+  "id": "q6877",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Connecting the distribution of kidney surface scars to the microscopic lesion",
+  "concept": "Distinguish chronic reflux-related cortical scarring from nephrosclerosis by combining the competing histories with the actual gross surface pattern.",
+  "asks": "Identify the best matching gross and microscopic abnormalities."
+ },
+ {
+  "id": "q6878",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Explaining delayed retinal changes after an occipital stroke",
+  "concept": "Distinguish retrograde degeneration across the geniculate relay from direct damage to an optic nerve or primary retinal ischemia.",
+  "asks": "Identify the mechanism causing delayed inner retinal thinning."
+ },
+ {
+  "id": "q6879",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying the surviving ventricular conduction pathway in a two-fascicle block",
+  "concept": "Combine precordial activation morphology with a separately supplied frontal axis to determine which fascicle still conducts to the ventricular myocardium.",
+  "asks": "Identify the remaining downstream pathway for conducted sinus beats."
+ },
+ {
+  "id": "q6880",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining apparently discordant primary tumor and sentinel node results",
+  "concept": "Clarify the scope of a negative regional staging sample when a different specimen established a cancer diagnosis.",
+  "asks": "Select the clearest response to a patient's interpretation of two pathology reports."
+ },
+ {
+  "id": "q6881",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting a change in abnormal hemoglobin tetramers after birth",
+  "concept": "Apply the normal developmental switch in nonalpha globin production to a child who continues to make too little alpha globin.",
+  "asks": "Identify the nonalpha tetramer expected to replace the newborn abnormal fraction."
+ },
+ {
+  "id": "q6882",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing supply-limited monocular vision after exposure to bright light",
+  "concept": "Use eye-specific light responses, perfusion timing and the vascular examination to identify the cause of recurrent visual dimming.",
+  "asks": "Decide which process limits visual recovery after bright-light exposure."
+ },
+ {
+  "id": "q6883",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing central and peripheral circadian phase after delayed meals",
+  "concept": "Use persistent changes during identical testing conditions to distinguish peripheral entrainment by mealtime from an acute response to food or a shift of the entire light-entrained circadian system.",
+  "asks": "Predict what the measurements imply about phase relationships among circadian rhythms."
+ },
+ {
+  "id": "q6884",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discordant superficial and tissue findings in a delayed postoperative wound complication",
+  "concept": "Surface drainage can contain colonizers as well as the pathogen. Concordant recovery from independently collected deep lesions, especially with compatible organisms visible in those lesions, strengthens an inference of causation.",
+  "asks": "Assign causal weight to two organisms recovered together from the surface but discordantly from inflamed tissue."
+ },
+ {
+  "id": "q6885",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transfusion compatibility in an antigen-negative neonate carrying maternal antibody",
+  "concept": "Maternal IgG can remain in neonatal plasma even when the infant lacks its target antigen. An infant’s own red cells can therefore have a negative direct antiglobulin test while donor cells carrying the antigen remain susceptible.",
+  "asks": "Identify an otherwise compatible donor cell population at risk from passively acquired maternal anti-K."
+ },
+ {
+  "id": "q6886",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Availability of intact obstetric local anesthetic for maternal-fetal transfer",
+  "concept": "Ion trapping requires an available supply of unchanged drug. Chloroprocaine is an ester local anesthetic rapidly hydrolyzed by plasma cholinesterase, limiting the amount of intact anesthetic available to cross the placenta.",
+  "asks": "Interpret paired maternal plasma measurements to distinguish a limited maternal supply of unchanged drug from an altered fetal pH gradient."
+ },
+ {
+  "id": "q6887",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent erythrocyte deformation in a membrane preparation",
+  "concept": "A red cell’s spectrin-actin membrane skeleton helps determine its shape. In some irreversibly sickled cells, an extracted skeleton retains the altered contour even after the cell contents and most membrane lipids have been removed.",
+  "asks": "Classify the dominant unusual red cell contour and use a hemoglobin-free structural preparation to locate persistent shape memory."
+ },
+ {
+  "id": "q6888",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Revisiting a previous choice about a keepsake after stillbirth",
+  "concept": "Preferences about mementos after a baby’s death can change over time and can differ for different objects. A clinician can acknowledge the current preference, check what was actually made or retained, and agree on how the parent wishes to receive it.",
+  "asks": "Respond to a changed bereavement preference while establishing whether a requested item actually exists and how the parent wishes to receive it."
+ },
+ {
+  "id": "q6889",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary nitrogen balance when peritoneal protein losses and urea losses change differently",
+  "concept": "Whole-body nitrogen balance includes protein lost intact into dialysis fluid as well as nitrogen excreted as urea. Comparing grams of protein directly with grams of urea nitrogen gives an incorrect balance.",
+  "asks": "Combine changes in dietary protein, dialysate protein and urea nitrogen on a common nitrogen basis."
+ },
+ {
+  "id": "q6890",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vascular component of developing granulation tissue during VEGF inhibition",
+  "concept": "Granulation tissue contains small developing blood vessels within loose extracellular matrix. Bevacizumab neutralizes vascular endothelial growth factor A, reducing endothelial migration and proliferation during angiogenesis.",
+  "asks": "Locate an erythrocyte-containing vascular profile on wound microscopy and connect its growth to the target of a medication."
+ },
+ {
+  "id": "q6891",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent hypotension after volume restores output during spinal anesthesia",
+  "concept": "Systemic vascular resistance equals the arterial-to-right-atrial pressure difference divided by cardiac output. A spinal sympathetic block can reduce venous return and arteriolar tone. Restoring venous return need not reverse a loss of arteriolar tone.",
+  "asks": "Recalculate systemic resistance after a preload perturbation to identify the remaining hemodynamic abnormality."
+ },
+ {
+  "id": "q6892",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Time origin for an outcome measured after discharge",
+  "concept": "An outcome specified within 30 days of discharge uses discharge as time zero. Starting observation at admission shortens the postdischarge window for longer stays and can lead to differential event ascertainment.",
+  "asks": "Apply two specified follow-up windows to four patient histories with different initial lengths of stay."
+ },
+ {
+  "id": "q6893",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient free thyroxine elevation related to replacement-dose timing",
+  "concept": "Free T4 can transiently rise following oral levothyroxine absorption. In stable primary hypothyroidism, the time between the dose and blood collection can influence free T4 even when TSH reflects appropriate longer-term exposure.",
+  "asks": "Use paired pre- and post-dose measurements to interpret isolated high free T4 during stable therapy."
+ },
+ {
+  "id": "q6894",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Equal follow-up proportions conceal different event rates among nonattendees",
+  "concept": "Equal follow-up proportions do not ensure an unbiased comparison. The event rates among those missing from each program can differ enough to reverse a complete-case risk difference.",
+  "asks": "Reconstruct cumulative incidence after record linkage and identify reversal of the complete-case difference."
+ },
+ {
+  "id": "q6895",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Asymmetric distal tibial growth revealed by serial metaphyseal lines",
+  "concept": "The separation of an established metaphyseal line from the physis records subsequent growth at that site. Unequal separation across a physis after injury can reveal a focal disturbance before a large angular deformity is clinically evident.",
+  "asks": "Locate a focal slowing of physeal growth by comparing the orientation of the same metaphyseal line over time."
+ },
+ {
+  "id": "q6896",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Establishing a reliable way to confirm a preference in aphasia",
+  "concept": "When answers to opposite questions are identical, the communication signal has not been established as reliable. A patient may still understand and express a preference using another accessible response method.",
+  "asks": "Test whether a supported yes/no response distinguishes opposing meanings before treating it as a preference."
+ },
+ {
+  "id": "q6897",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endogenous nitrogen burden during energy deprivation in a child with a urea-cycle disorder",
+  "concept": "When illness and inadequate energy intake increase protein catabolism, endogenous amino acids add nitrogen that the urea cycle must dispose of. A child with limited urea-cycle capacity can develop hyperammonemia without an increase in dietary protein.",
+  "asks": "Locate added nitrogen when protein intake is maintained but nonprotein energy intake falls during illness."
+ },
+ {
+  "id": "q6898",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a lower inspiratory capacity when total lung capacity also changes",
+  "concept": "Inspiratory capacity equals total lung capacity minus end-expiratory lung volume. A smaller inspiratory capacity can result from reduced maximal inflation without an increase in resting lung volume.",
+  "asks": "Use two measured lung volumes to distinguish a smaller maximum inflation from an elevated resting expiratory volume."
+ },
+ {
+  "id": "q6899",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal bladder outlet obstruction from an incarcerated gravid uterus",
+  "concept": "A persistently retroverted gravid uterus can become trapped in the pelvis as it enlarges. The fundus remains posterior, displacing the cervix anteriorly and distorting the bladder outlet.",
+  "asks": "Reconstruct the displacement of the fundus and cervix from examination and imaging during early pregnancy."
+ },
+ {
+  "id": "q6900",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Counting nutritional glucose supplied by two routes during neonatal hypoglycemia",
+  "concept": "As feeds advance, a lower intravenous glucose rate can reflect introduction of enteral carbohydrate. Comparing total supplied glucose requires common units; the prescription alone does not measure endogenous production or insulin secretion.",
+  "asks": "Translate hourly enteral carbohydrate into the same units as intravenous glucose before inferring decreased dependence on exogenous intake."
+ },
+ {
+  "id": "q6901",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective difficulty translating number words into Arabic digits after stroke",
+  "concept": "Numeral processing includes recognizing digits, understanding quantity, producing written digits and converting between verbal and digit-based forms. Focal injury can disrupt transcription across formats while leaving relative magnitude and copying intact.",
+  "asks": "Use dissociated reading, copying and quantity tasks to localize a numerical processing deficit."
+ },
+ {
+  "id": "q6902",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing dietary nonabsorption from increased endogenous intestinal zinc loss",
+  "concept": "Zinc in intestinal effluent includes unabsorbed ingested zinc and endogenous zinc from gastrointestinal secretions and cells. An appropriately analyzed intravenously administered tracer can identify zinc derived from the body pool.",
+  "asks": "Use separate intravenous and oral tracer measurements to locate the source of worsening zinc balance."
+ },
+ {
+  "id": "q6903",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed loss of muscle excitability after exercise",
+  "concept": "In a skeletal muscle channelopathy, delayed postexercise reduction in muscle excitability can reduce the compound muscle action potential. Direct stimulation bypasses the motor nerve and neuromuscular junction and can localize an abnormal response to muscle.",
+  "asks": "Localize a delayed postexercise response using paired nerve-evoked and directly evoked responses."
  }
 ]
