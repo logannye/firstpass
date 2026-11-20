@@ -11647,6 +11647,18 @@ function assay5856() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 331"><rect width="430" height="331" fill="white"/><g fill="#151515" font-family="Arial,sans-serif" font-size="16"><text x="17" y="24">Mean analyzer reading (units/L)</text><path d="M69 42v222h318" stroke="#222" fill="none"/><path d="M69 264L374.3 66.2" stroke="#777" stroke-width="2" stroke-dasharray="7 4"/>' + marks + pts + '<text x="220" y="315" text-anchor="middle">Reference concentration (units/L)</text></g></svg>\n';
 }
 
+function reactiveFlow5922() {
+  const label = (x, y, s, a = 'middle') => '<text x="' + x + '" y="' + y + '" text-anchor="' + a + '">' + s + '</text>';
+  const y = v => 215 - v * 3.4;
+  const axes = [0, 15, 30, 45].map(v => '<path d="M58 ' + y(v) + ' H444" stroke="#ddd"/>' + label(51, y(v) + 4, v, 'end')).join('');
+  const values = [[45, 35], [35, 35], [25, 30], [15, 30]];
+  const bars = values.map(([a, b], i) => {
+    const x = 82 + 95 * i;
+    return '<rect x="' + x + '" y="' + y(a) + '" width="24" height="' + (215 - y(a)) + '" fill="#555"/><rect x="' + (x + 25) + '" y="' + y(b) + '" width="24" height="' + (215 - y(b)) + '" fill="#ddd" stroke="#333"/>' + label(x + 12, y(a) - 4, a) + label(x + 37, y(b) - 4, b) + label(x + 25, 235, 15 * i + '–' + 15 * (i + 1));
+  }).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 270"><rect width="470" height="270" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#222">' + axes + bars + '<path d="M58 50V215H448" stroke="#222" fill="none"/><rect x="130" y="13" width="17" height="12" fill="#555"/>' + label(152, 24, 'Condition A', 'start') + '<rect x="248" y="13" width="17" height="12" fill="#ddd" stroke="#333"/>' + label(271, 24, 'Condition B', 'start') + label(248, 257, 'Seconds after release') + '<text transform="translate(15 137) rotate(-90)" text-anchor="middle">Mean flow (mL/min)</text></g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12122,6 +12134,7 @@ export const FIGURES = {
   'q5788-pressure.svg': coronaryPullback5788,
   'q5819-retinal.svg': retinal5819,
   'q5856-assay.svg': assay5856,
+  'q5922-flow.svg': reactiveFlow5922,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
