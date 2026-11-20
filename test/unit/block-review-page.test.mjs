@@ -442,14 +442,75 @@ test('a later block with nothing recorded says so, and does not say when recordi
   }
 });
 
-test('a question whose options are rows of a table names their columns, and a chart in a stem is shown as its numbers', async () => {
-  const headers = ['Serum Calcium', 'Serum Phosphorus'];
+test('matrix review keeps the original columns and identifies exactly where the chosen row differs', async () => {
+  const headers = ['Serum Calcium', 'Serum Phosphorus', 'PTH'];
   const row = (label, cells) => ({ label, text: cells.join(', '), cells });
+  const rows = [
+    row('A', ['Normal', '↑', 'Normal']),
+    row('B', ['Normal', '↓', 'Normal']),
+    row('C', ['Low', '↓', 'High']),
+  ];
+  const matrixPage = (chosen, options = rows) => blockPage(world({ review: core.buildBlockReview({
+    block: BLOCK, items: [{ ...ITEMS[0], answer: 'B', optionHeaders: headers, options }, ...ITEMS.slice(1)],
+    responses: chosen ? [{ item_id: 'q1', chosen, marked: false }] : [], activity: [],
+  }) }));
+  const tableOf = (html) => {
+    const table = html.match(/<table\b[^>]*aria-label="Answer options"[^>]*>(.*?)<\/table>/s);
+    assert.ok(table, 'answer options must be a named table');
+    return table[1];
+  };
+  const table = tableOf(await matrixPage('A')({ q: '1', show: 'wrong' }));
+  const headings = [...table.matchAll(/<th\b[^>]*scope="col"[^>]*>(.*?)<\/th>/gs)].map(([, inside]) => inside);
+  assert.equal(headings.length, headers.length + 1, 'one option heading and the original columns');
+  for (const [index, heading] of headers.entries()) {
+    assert.ok(headings[index + 1].includes(heading), heading);
+    assert.equal(headings[index + 1].includes('Answers differ'), index === 1, heading);
+  }
+
+  const body = table.match(/<tbody\b[^>]*>(.*?)<\/tbody>/s)[1];
+  const answerRows = [...body.matchAll(/<tr\b[^>]*>(.*?)<\/tr>/gs)].map(([, inside]) => inside);
+  assert.equal(answerRows.length, rows.length);
+  for (const [index, source] of rows.entries()) {
+    const result = answerRows[index];
+    const rowHeader = result.match(/<th\b[^>]*scope="row"[^>]*>(.*?)<\/th>/s);
+    assert.ok(rowHeader && rowHeader[1].includes(source.label), `row ${source.label}`);
+    assert.equal(result.includes('Your answer'), source.label === 'A');
+    assert.equal(result.includes('Correct answer'), source.label === 'B');
+    const cells = [...result.matchAll(/<td\b[^>]*>(.*?)<\/td>/gs)].map(([, inside]) => inside);
+    assert.equal(cells.length, headers.length);
+    for (const [column, value] of source.cells.entries()) assert.ok(cells[column].includes(value), value);
+  }
+  assert.match(answerRows[0], /increased/i, 'the up arrow has an accessible name');
+  assert.match(answerRows[1], /decreased/i, 'the down arrow has an accessible name');
+
+  const multiple = tableOf(await matrixPage('C')({ q: '1', show: 'wrong' }));
+  const differences = [...multiple.matchAll(/<th\b[^>]*scope="col"[^>]*>(.*?)<\/th>/gs)]
+    .map(([, heading]) => heading).filter((heading) => heading.includes('Answers differ'));
+  assert.equal(differences.length, 2);
+  assert.match(differences[0], /Serum Calcium/);
+  assert.match(differences[1], /PTH/);
+
+  const unanswered = tableOf(await matrixPage(null)({ q: '1', show: 'wrong' }));
+  assert.doesNotMatch(unanswered, /Answers differ|Your answer/);
+  assert.match(unanswered, /Correct answer/);
+  const correct = tableOf(await matrixPage('B')({ q: '1' }));
+  assert.doesNotMatch(correct, /Answers differ/);
+  assert.match(correct, /Your answer/);
+  assert.match(correct, /Correct answer/);
+
+  const malformed = await matrixPage('A', [rows[0], rows[1], row('C', ['Low'])])({ q: '1', show: 'wrong' });
+  assert.deepEqual(optionsOf(malformed), [
+    { text: 'A. Serum Calcium: Normal; Serum Phosphorus: increased; PTH: Normal', marks: ['Your answer'] },
+    { text: 'B. Serum Calcium: Normal; Serum Phosphorus: decreased; PTH: Normal', marks: ['Correct answer'] },
+    { text: 'C. Low', marks: [] },
+  ]);
+});
+
+test('a chart in a stem is shown in place as its numbers', async () => {
   const review = core.buildBlockReview({
     block: BLOCK,
     items: [
-      { ...ITEMS[0], answer: 'B', optionHeaders: headers,
-        options: [row('A', ['Increased', 'Decreased']), row('B', ['Decreased', 'Increased'])] },
+      ITEMS[0],
       { ...ITEMS[1], stemBlocks: [
         { type: 'paragraph', text: 'The results are shown.' },
         { type: 'chart', title: 'Stroke volume at each volume', labels: ['80', '100'], values: [38, 54], caption: 'Volume in mL',
@@ -461,11 +522,6 @@ test('a question whose options are rows of a table names their columns, and a ch
     responses: RESPONSES, activity: ACTIVITY,
   });
   const page = blockPage(world({ review }));
-  assert.deepEqual(optionsOf(await page({ q: '1' })), [
-    { text: 'A. Serum Calcium: Increased; Serum Phosphorus: Decreased', marks: ['Your answer'] },
-    { text: 'B. Serum Calcium: Decreased; Serum Phosphorus: Increased', marks: ['Correct answer'] },
-  ]);
-
   const html = await page({ q: '2' });
   assert.match(html, /<caption[^>]*>Stroke volume at each volume<\/caption>/);
   assert.match(html, /<thead><tr><th scope="col"[^>]*>End-diastolic volume \(mL\)<\/th><th scope="col"[^>]*>Stroke volume \(mL\)<\/th><\/tr><\/thead>/);

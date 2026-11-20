@@ -191,6 +191,7 @@ test('an option that is a row of a table is written with the names of its column
   }).questions[0];
 
   const named = first({ optionHeaders: headers });
+  assert.equal(named.matrix, null, 'a short or missing row cannot stand in for the full matrix');
   const A = 'Serum Calcium: Increased; Serum Phosphorus: Increased; Serum Parathyroid Hormone: Decreased';
   const B = 'Serum Calcium: increased; Serum Phosphorus: decreased; Serum Parathyroid Hormone: Normal';
   assert.deepEqual(named.options, [
@@ -205,8 +206,27 @@ test('an option that is a row of a table is written with the names of its column
   // Without names that are names, every option is as it was written.
   const written = rows.map(({ label, text }) => ({ label, text }));
   for (const optionHeaders of [undefined, null, [], 'Serum Calcium', ['Serum Calcium', 7, 'x'], ['', '', '']]) {
-    assert.deepEqual(first({ optionHeaders }).options, written, JSON.stringify(optionHeaders));
+    const question = first({ optionHeaders });
+    assert.equal(question.matrix, null);
+    assert.deepEqual(question.options, written, JSON.stringify(optionHeaders));
   }
+
+  // Preserve the values as seen during the block, independently of how the
+  // stand-alone answer summaries read them aloud.
+  const complete = first({ optionHeaders: headers, options: rows.slice(0, 2) });
+  assert.deepEqual(complete.matrix, {
+    headers,
+    rows: [
+      { label: 'A', cells: ['Increased', 'Increased', 'Decreased'] },
+      { label: 'B', cells: ['↑', '↓', 'Normal'] },
+    ],
+  });
+  assert.equal(complete.chosenText, A);
+  assert.equal(complete.answerText, B);
+
+  const numeric = (value) => first({ optionHeaders: ['Pressure'], options: [row('A', [value]), row('B', [15])] });
+  assert.deepEqual(numeric(0).matrix.rows, [{ label: 'A', cells: ['0'] }, { label: 'B', cells: ['15'] }]);
+  for (const value of [Infinity, null, { text: 'Normal' }]) assert.equal(numeric(value).matrix, null);
 });
 
 // A stem can be written in parts, one of them a chart. The plain stem beside

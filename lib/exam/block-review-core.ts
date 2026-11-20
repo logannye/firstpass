@@ -35,6 +35,7 @@ export type BlockQuestion = {
   // Each option as it is shown: a row of a table is written with the names
   // of its columns (see optionsOf).
   options: { label: string; text: string }[];
+  matrix: OptionMatrix | null;
   figures: { src: string; alt: string }[];
   explanation: string | null;
   // The explanation in the order it is read, when it is one written in
@@ -43,6 +44,11 @@ export type BlockQuestion = {
   // The bank's own keys for the question's system and disciplines. null and
   // [] when the row carries none.
   system: string | null; disciplines: string[];
+};
+
+export type OptionMatrix = {
+  headers: string[];
+  rows: { label: string; cells: string[] }[];
 };
 
 // An explanation in parts, as it is read after the question was answered.
@@ -162,22 +168,28 @@ export function stemPartsOf(stem: string, blocks: unknown): StemPart[] {
 }
 
 // An arrow in a table is read aloud as a word on the exam screen (js/item.js).
-const cellWord = (cell: unknown) => cell === '\u2191' ? 'increased' : cell === '\u2193' ? 'decreased' : String(cell);
+export const cellWord = (cell: string) => cell === '\u2191' ? 'increased' : cell === '\u2193' ? 'decreased' : cell;
 
 // Each option as it is shown. An option that is a row of a table (the
 // bank's `optionHeaders`, and one cell for each) is written with the names of
 // its columns, as the exam screen reads it aloud: "Increased, Decreased"
 // alone says nothing once the table's heading is gone. Any other option is
 // as it was written.
-function optionsOf(item: ReviewItem): { label: string; text: string }[] {
+function optionsOf(item: ReviewItem): Pick<BlockQuestion, 'options' | 'matrix'> {
   const headers = Array.isArray(item.optionHeaders) ? item.optionHeaders : [];
-  const named = headers.length > 0 && headers.every((name) => typeof name === 'string' && name);
-  return (Array.isArray(item.options) ? item.options : []).map((option) => ({
-    label: option.label,
-    text: named && Array.isArray(option.cells) && option.cells.length === headers.length
-      ? option.cells.map((cell, index) => `${headers[index]}: ${cellWord(cell)}`).join('; ')
-      : option.text,
-  }));
+  const named = headers.length > 0 && headers.every((name) => typeof name === 'string' && name.trim());
+  const rows: OptionMatrix['rows'] = [];
+  const options = (Array.isArray(item.options) ? item.options : []).map(({ label, text, cells }) => {
+    if (!named || !Array.isArray(cells) || cells.length !== headers.length ||
+      !cells.every((cell) => typeof cell === 'string' || Number.isFinite(cell))) return { label, text };
+    const values = cells.map(String);
+    rows.push({ label, cells: values });
+    return { label, text: values.map((cell, index) => `${headers[index]}: ${cellWord(cell)}`).join('; ') };
+  });
+  // Earlier blocks may have incomplete table metadata. Keep their readable
+  // options without assigning a value to the wrong column.
+  const matrix = rows.length > 0 && rows.length === options.length ? { headers, rows } : null;
+  return { options, matrix };
 }
 
 // The order an explanation in parts is read in: the point of the question;
@@ -237,12 +249,13 @@ export function buildBlockReview(input: {
 
   const questions = input.block.item_ids.map((id, index): BlockQuestion => {
     const item = items.get(id);
-    const options = item ? optionsOf(item) : [];
+    if (!item) throw new Error('block review: key is incomplete');
+    const { options, matrix } = optionsOf(item);
     const text = (label: string | null) =>
       options.find((option) => option.label === label)?.text ?? null;
-    const answerText = item ? text(item.answer) : null;
+    const answerText = text(item.answer);
     // A review without its key would mark every answer wrong. Better none.
-    if (!item || typeof answerText !== 'string') throw new Error('block review: key is incomplete');
+    if (typeof answerText !== 'string') throw new Error('block review: key is incomplete');
 
     const response = responses.get(id);
     const chosen = response?.chosen ?? null;
@@ -259,7 +272,7 @@ export function buildBlockReview(input: {
       changed: letters.length > 1,
       slow: seconds !== null && seconds > SLOW_SECONDS,
       stem: item.stem, parts: stemPartsOf(item.stem, item.stemBlocks),
-      options,
+      options, matrix,
       figures: figuresOf(item.media),
       explanation: item.explanation,
       teaching: teachingOf(item, chosen),

@@ -6,8 +6,8 @@ import { LocalTime } from '@/components/site/LocalTime';
 import { Wordmark } from '@/components/site/Wordmark';
 import { loadBlockReview } from '@/lib/exam/block-review';
 import {
-  clock, filterQuestions, offeredFilters, reviewHref, viewOf,
-  type BlockQuestion, type BlockReview, type ReviewFilter,
+  cellWord, clock, filterQuestions, offeredFilters, reviewHref, viewOf,
+  type BlockQuestion, type BlockReview, type OptionMatrix, type ReviewFilter,
 } from '@/lib/exam/block-review-core';
 import { serviceClient } from '@/lib/exam/db';
 import { EXAM_LINKS } from '@/lib/exam/launch-link';
@@ -200,6 +200,52 @@ function Rail({ id, review, filter, shown, current }: {
   );
 }
 
+function AnswerMatrix({ matrix, chosen, answer }: { matrix: OptionMatrix; chosen: string | null; answer: string }) {
+  const selected = matrix.rows.find((row) => row.label === chosen);
+  const correct = matrix.rows.find((row) => row.label === answer);
+  const differs = matrix.headers.map((_, index) => selected && correct &&
+    selected.cells[index].trim() !== correct.cells[index].trim());
+  const heading = 'border-b border-rule bg-mist px-3 py-2.5 align-top text-left font-semibold sm:sticky sm:top-0';
+
+  return (
+    <div id="answer-matrix" tabIndex={-1} className="mt-6 max-w-full scroll-mt-4 overflow-x-auto sm:overflow-visible">
+      <table aria-label="Answer options" className="w-full min-w-[30rem] table-fixed border-separate border-spacing-0 border border-rule text-base leading-snug text-ink sm:min-w-0">
+        <thead>
+          <tr>
+            <th scope="col" className={`${heading} w-[6.5rem]`}>Answer</th>
+            {matrix.headers.map((header, index) => (
+              <th key={index} scope="col" className={`${heading} border-l border-rule`}>
+                {header}
+                {differs[index] && <span className="block text-sm font-medium text-chrome">Answers differ</span>}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {matrix.rows.map((row) => {
+            const given = row.label === chosen;
+            const key = row.label === answer;
+            return (
+              <tr key={row.label}>
+                <th scope="row" className="border-b border-rule px-3 py-2.5 text-left align-top font-semibold">
+                  {row.label}
+                  {given && <span className={`block text-sm ${key ? 'text-chrome' : 'text-alert'}`}>Your answer</span>}
+                  {key && <span className="block text-sm text-chrome">Correct answer</span>}
+                </th>
+                {row.cells.map((cell, index) => (
+                  <td key={index} className={`border-b border-l border-rule px-3 py-2.5 align-top ${(given || key) && differs[index] ? 'bg-mist font-semibold' : ''}`}>
+                    {cellWord(cell) === cell ? cell : <><span aria-hidden="true">{cell}</span><span className="sr-only">{cellWord(cell)}</span></>}
+                  </td>
+                ))}
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 function Question({ q, of, progress }: { q: BlockQuestion; of: number; progress: string | null }) {
   // The bank's own names for what the question is about. A key the names do
   // not know is not printed.
@@ -217,11 +263,11 @@ function Question({ q, of, progress }: { q: BlockQuestion; of: number; progress:
       {firstRationale && (
         <section aria-label="Answer reasoning" className="mt-4 max-w-[70ch] rounded-md border border-rule bg-mist px-4 py-3 leading-relaxed text-ink">
           <h3 className="font-semibold">
-            {firstRationale.label === q.answer
-              ? `Correct answer · ${q.answer}. ${q.answerText}`
-              : `Your answer · ${q.chosen}. ${q.chosenText ?? q.chosen}`}
+            {firstRationale.label === q.answer ? 'Correct answer' : 'Your answer'} · {firstRationale.label}
+            {!q.matrix && `. ${firstRationale.label === q.answer ? q.answerText : q.chosenText ?? q.chosen}`}
           </h3>
           <p className="mt-1">{firstRationale.why}</p>
+          {q.matrix && <a href="#answer-matrix" className={`mt-2 inline-block ${link}`}>See answer matrix</a>}
         </section>
       )}
       {about && <p className="mt-2 text-sm text-muted">{about}</p>}
@@ -274,24 +320,26 @@ function Question({ q, of, progress }: { q: BlockQuestion; of: number; progress:
 
       {/* The answer given and the correct answer, marked where they are: in
           words, with colour only beside them. */}
-      <ul aria-label="Answer options" className="mt-6 max-w-[70ch] space-y-2 leading-relaxed text-ink">
-        {q.options.map((option) => {
-          const key = option.label === q.answer;
-          const given = option.label === q.chosen;
-          return (
-            <li
-              key={option.label}
-              className={`flex flex-wrap items-baseline gap-x-4 gap-y-1 rounded border px-3 py-2 ${
-                key ? 'border-chrome bg-mist' : given ? 'border-alert' : 'border-rule'}`}
-            >
-              {/* The words take the room, so the marks sit together at the end. */}
-              <span className="mr-auto min-w-0">{`${option.label}. ${option.text}`}</span>
-              {given && <span className={`text-sm font-semibold ${key ? 'text-chrome' : 'text-alert'}`}>Your answer</span>}
-              {key && <span className="text-sm font-semibold text-chrome">Correct answer</span>}
-            </li>
-          );
-        })}
-      </ul>
+      {q.matrix ? <AnswerMatrix matrix={q.matrix} chosen={q.chosen} answer={q.answer} /> : (
+        <ul aria-label="Answer options" className="mt-6 max-w-[70ch] space-y-2 leading-relaxed text-ink">
+          {q.options.map((option) => {
+            const key = option.label === q.answer;
+            const given = option.label === q.chosen;
+            return (
+              <li
+                key={option.label}
+                className={`flex flex-wrap items-baseline gap-x-4 gap-y-1 rounded border px-3 py-2 ${
+                  key ? 'border-chrome bg-mist' : given ? 'border-alert' : 'border-rule'}`}
+              >
+                {/* The words take the room, so the marks sit together at the end. */}
+                <span className="mr-auto min-w-0">{`${option.label}. ${option.text}`}</span>
+                {given && <span className={`text-sm font-semibold ${key ? 'text-chrome' : 'text-alert'}`}>Your answer</span>}
+                {key && <span className="text-sm font-semibold text-chrome">Correct answer</span>}
+              </li>
+            );
+          })}
+        </ul>
+      )}
 
       {q.teaching
         // In parts, in the order they are read (teachingOf): the point, why
