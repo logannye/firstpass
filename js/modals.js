@@ -131,13 +131,21 @@
     }
   };
 
+  function currentStudyBlock() {
+    var state = root.S1.state && root.S1.state.get();
+    return state && state.mode === "study" && state.blockId && state.blockStarted && !root.S1.sample ? state : null;
+  }
+
   function helpMarkup() {
+    var study = currentStudyBlock();
     return '<div class="helpcontent" tabindex="0">' +
       '<section><h3>Exam Navigation</h3><table><tbody>' +
       '<tr><th scope="row">Question Status Panel</th><td>Select any numbered row to visit that item. The status symbols identify unanswered, marked, and noted items.</td></tr>' +
       '<tr class="blueCell"><th scope="row">Previous/Next</th><td>Moves one item backward or forward within the current block.</td></tr>' +
       '<tr><th scope="row">Lock</th><td>Locks the exam during an unauthorized break. The block timer continues to run.</td></tr>' +
-      '<tr class="blueCell"><th scope="row">End Block</th><td>Finalizes the current block. You cannot return to it after it has ended.</td></tr>' +
+      '<tr class="blueCell"><th scope="row">End Block</th><td>' + (study
+        ? 'Submitting locks your answers. You can review your questions and explanations afterward.'
+        : 'Finalizes the current block. You cannot return to it after it has ended.') + '</td></tr>' +
       '</tbody></table></section>' +
       '<section><h3>Managing Time</h3><table><thead><tr><th>Time</th><th>Explanation</th></tr></thead><tbody>' +
       '<tr><th scope="row">Block Time Remaining</th><td>Time available for the current block.</td></tr>' +
@@ -162,7 +170,9 @@
       '<tr><th scope="row">Escape</th><td>Close the active overlay, dropdown, viewer, or dialog.</td></tr>' +
       '<tr class="blueCell"><th scope="row">Individual Letter Keys</th><td>Select the response carrying that letter.</td></tr>' +
       '</tbody></table></section>' +
-      '<section><h3>Exiting a Block</h3><p>When time runs out, the current response is recorded and the software advances. Ending a block early is final; questions from an ended block cannot be revisited.</p></section>' +
+      '<section><h3>Exiting a Block</h3><p>' + (study
+        ? 'When time runs out, your study block submits automatically. Before submitting early, you can return to your unanswered or marked questions.'
+        : 'When time runs out, the current response is recorded and the software advances. Ending a block early is final; questions from an ended block cannot be revisited.') + '</p></section>' +
       '<section><h3>Settings</h3><p>Resize Text, Color Theme, Show/Hide Strikeout, and Help are available from the Settings menu.</p></section>' +
       '</div>';
   }
@@ -276,6 +286,48 @@
     return Object.keys(st.answers).length >= n ? "complete" : "incomplete";
   }
 
+  // The Study confirmation reflects the live responses in block order.
+  // The full exam and public sample retain the exam driver's prompts.
+  function studyConfirmMarkup(kind) {
+    if (kind !== "complete" && kind !== "incomplete") return null;
+    var state = currentStudyBlock();
+    if (!state) return null;
+    var rows = root.S1.state.railItems();
+    if (!rows.length) return null;
+    var unanswered = [], marked = [];
+    rows.forEach(function (row, index) {
+      if (state.answers[row.id] == null) unanswered.push(index);
+      if (row.marked) marked.push(index);
+    });
+    var title = unanswered.length
+      ? unanswered.length + " unanswered question" + (unanswered.length === 1 ? "" : "s")
+      : "Submit your study block?";
+    var description = unanswered.length
+      ? "Unanswered questions count as incorrect."
+      : (rows.length === 1 ? "You answered the question." : "You answered all " + rows.length + " questions.");
+    description += " " + marked.length + " marked for review.";
+    var buttons = [];
+    if (unanswered.length) {
+      buttons.push({ cls: "studyConfirmPrimary", action: "question", index: unanswered[0],
+        label: "Go to question " + (unanswered[0] + 1) });
+      buttons.push({ cls: "studyConfirmSecondary", action: "end", label: "Submit anyway" });
+    } else {
+      buttons.push({ cls: "studyConfirmPrimary", action: "end", label: "Submit block" });
+      if (marked.length) buttons.push({ cls: "studyConfirmSecondary", action: "question",
+        index: marked[0], label: marked.length === 1 ? "Review marked question" : "Review marked questions" });
+    }
+    buttons.push({ cls: "studyConfirmCancel", action: "close", label: "Keep studying" });
+    return '<div class="modal-dialog"><h2 id="studyConfirmTitle">' + title + '</h2>' +
+      '<p id="studyConfirmDescription">' + description + '</p>' + buttonsMarkup(buttons) + '</div>';
+  }
+
+  function buttonsMarkup(buttons) {
+    return '<div class="modalButtons">' + buttons.map(function (button) {
+      return '<button type="button" class="' + (button.cls || "") + '" data-action="' + button.action + '"' +
+        (button.index == null ? "" : ' data-index="' + button.index + '"') + '>' + button.label + '</button>';
+    }).join("") + '</div>';
+  }
+
   // No #scrim: none of the driver's own tool dialogs (calculator/notes/
   // help — see css/panels.css's own note above this file) render a
   // backdrop, and an earlier round's invented one was removed for the same
@@ -292,11 +344,12 @@
 
     el.addEventListener("click", function (e) {
       var b = e.target.closest("button[data-action]");
-      if (!b) return;
+      if (!b || b.disabled || submitting) return;
       if (b.dataset.action === "close") hide();
-      else if (b.dataset.action === "end") {
-        submitCurrentBlock(false);
-      }
+      else if (b.dataset.action === "question") {
+        hide(false);
+        root.S1.app.go(Number(b.dataset.index), true);
+      } else if (b.dataset.action === "end") submitCurrentBlock(false);
     });
     if (el.addEventListener) el.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && submitting) { e.preventDefault(); return; }
@@ -347,7 +400,8 @@
     // measured End/Timeout/Lock/fullscreen geometry of the next prompt.
     if (el.removeAttribute) el.removeAttribute("style");
     else if (el.style) el.style.cssText = "";
-    el.className = "dialog" +
+    var study = studyConfirmMarkup(kind);
+    el.className = study ? "dialog studyEndConfirm" : "dialog" +
       (c.headClass ? " " + c.headClass : "") +
       (c.center ? " center" : "") +
       (c.alert ? " alert" : "") +
@@ -356,10 +410,18 @@
       (c.fullscreen ? " fullscreen" : "");
     if (el.setAttribute) {
       el.setAttribute("role", "dialog");
-      el.setAttribute("aria-label", c.title);
       el.setAttribute("aria-modal", c.blocking ? "true" : "false");
+      if (study) {
+        el.removeAttribute("aria-label");
+        el.setAttribute("aria-labelledby", "studyConfirmTitle");
+        el.setAttribute("aria-describedby", "studyConfirmDescription");
+      } else {
+        el.removeAttribute("aria-labelledby");
+        el.removeAttribute("aria-describedby");
+        el.setAttribute("aria-label", c.title);
+      }
     }
-    el.innerHTML =
+    el.innerHTML = study ||
       (c.fullscreen ? "" :
         '<div class="handle"><h2>' + c.title + '</h2>' +
         (c.closable ?
@@ -372,12 +434,7 @@
           '<h1 class="breakTitle">' + c.title + '</h1>' +
           '<p class="breakWarn">' + c.warn + '</p>' : "") +
         (c.help ? helpMarkup() : '<p>' + c.body + '</p>') +
-        '<div class="modalButtons">' +
-          c.buttons.map(function (b) {
-            return '<button type="button" class="' + (b.cls || "") +
-              '" data-action="' + b.action + '">' + b.label + '</button>';
-          }).join("") +
-        '</div>' +
+        buttonsMarkup(c.buttons) +
       '</div>';
     setBlocked(!!c.blocking);
     el.hidden = false;
@@ -388,12 +445,12 @@
     if (first) first.focus();
   }
 
-  function hide() {
+  function hide(restoreFocus) {
     if (!el) return;
     el.hidden = true;
     setBlocked(false);
     activeKind = null;
-    if (returnFocus && returnFocus.focus) returnFocus.focus();
+    if (restoreFocus !== false && returnFocus && returnFocus.focus) returnFocus.focus();
     returnFocus = null;
   }
 

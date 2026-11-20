@@ -445,6 +445,8 @@ test('in Exam Mode the last question\'s button ends the block the same way', asy
   assert.equal(await page.textContent('#ProceedBtn'), 'End Block');
   await page.click('#ProceedBtn');
   await page.waitForSelector('#modal button[data-action="end"]');
+  assert.equal(await page.locator('#modal.studyEndConfirm').count(), 0);
+  assert.equal(await page.getByRole('button', { name: 'Yes, End Block' }).isVisible(), true);
   await page.click('#modal button[data-action="end"]');
   await page.waitForSelector('.sessionBreak');
 });

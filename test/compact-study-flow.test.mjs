@@ -110,3 +110,124 @@ test('a full exam day keeps the exam controls at phone width', async () => {
   assert.equal(await page.isVisible('#Clock'), true);
   assert.equal(await page.isVisible('#railNav'), true);
 });
+
+async function openStudyConfirmation() {
+  if (await page.isVisible('#studyTools')) {
+    await page.click('#studyTools');
+    await page.click('#studyEnd');
+  } else {
+    await page.click('#EndBlock');
+  }
+  await page.locator('#modal.studyEndConfirm').waitFor();
+}
+
+test('the submission check fits narrow portrait, short landscape and desktop in both themes', async () => {
+  await page.check('#size40');
+  await page.click('#beginBlock');
+  await page.locator('.ITSStemText').waitFor();
+  for (const [width, height] of [[320, 568], [390, 844], [844, 390], [1280, 900]]) {
+    await page.setViewportSize({ width, height });
+    await openStudyConfirmation();
+    const dialog = page.getByRole('dialog', { name: '40 unanswered questions', exact: true });
+    assert.equal(await dialog.isVisible(), true);
+    for (const dark of [false, true]) {
+      await page.evaluate((enabled) => document.documentElement.classList.toggle('white-on-black', enabled), dark);
+      await assertSeparateControls(['.studyConfirmPrimary', '.studyConfirmSecondary', '.studyConfirmCancel']);
+      const result = await dialog.evaluate((el) => {
+        const primary = el.querySelector('.studyConfirmPrimary');
+        const rect = el.getBoundingClientRect();
+        const style = getComputedStyle(primary);
+        return {
+          inside: rect.left >= 0 && rect.top >= 0 && rect.right <= innerWidth && rect.bottom <= innerHeight,
+          overflowX: el.scrollWidth - el.clientWidth, overflowY: el.scrollHeight - el.clientHeight,
+          targets: [...el.querySelectorAll('button')].map((b) => b.getBoundingClientRect().height),
+          primaryColor: style.color, primaryFill: style.backgroundColor,
+        };
+      });
+      assert.ok(result.inside && result.overflowX <= 1 && result.overflowY <= 1, JSON.stringify({ width, height, dark, result }));
+      assert.ok(result.targets.every((h) => h >= 44));
+      assert.deepEqual([result.primaryColor, result.primaryFill], dark
+        ? ['rgb(0, 0, 0)', 'rgb(148, 234, 255)']
+        : ['rgb(255, 255, 255)', 'rgb(25, 62, 96)']);
+    }
+    await page.keyboard.press('Shift+Tab');
+    assert.equal(await dialog.getByRole('button', { name: 'Keep studying' }).evaluate((b) => b === document.activeElement), true);
+    await page.keyboard.press('Tab');
+    assert.equal(await dialog.getByRole('button', { name: 'Go to question 1' }).evaluate((b) =>
+      b === document.activeElement && b.matches(':focus-visible') && getComputedStyle(b).outlineStyle !== 'none'), true);
+    await page.keyboard.press('Escape');
+    await dialog.waitFor({ state: 'hidden' });
+  }
+});
+
+test('Enter returns to the first blank without sending a grade, and submit anyway grades once', async () => {
+  await page.click('#beginBlock');
+  await page.locator('.ITSStemText').waitFor();
+  await page.click('[data-letter="B"] label');
+  await page.click('#studyMark');
+  await page.click('#studyQuestions');
+  await page.getByRole('button', { name: 'Question 10, unanswered', exact: true }).click();
+  await page.evaluate(() => {
+    window.confirmSubmitRequests = 0;
+    const endBlock = S1.api.endBlock;
+    S1.api.endBlock = (...args) => { window.confirmSubmitRequests++; return endBlock(...args); };
+  });
+  await page.click('#studyNext');
+  const dialog = page.getByRole('dialog', { name: '9 unanswered questions' });
+  assert.equal(await dialog.isVisible(), true);
+  assert.match(await dialog.innerText(), /Unanswered questions count as incorrect\. 1 marked for review\./);
+  const firstBlank = dialog.getByRole('button', { name: 'Go to question 2' });
+  assert.equal(await firstBlank.evaluate((b) => b === document.activeElement), true);
+  await page.keyboard.press('Enter');
+  await dialog.waitFor({ state: 'hidden' });
+  assert.match(await page.innerText('#studyQuestions'), /Question 2 of 10/);
+  assert.equal(await page.locator('.ITSStemText').evaluate((stem) => stem === document.activeElement), true);
+  assert.equal(await page.evaluate(() => window.confirmSubmitRequests), 0);
+  await openStudyConfirmation();
+  await page.getByRole('button', { name: 'Submit anyway' }).click();
+  await page.locator('#blockEnded').waitFor();
+  assert.equal(await page.evaluate(() => window.confirmSubmitRequests), 1);
+});
+
+test('a fully answered block shows the mark count, reopens its first mark, and can be submitted', async () => {
+  await page.click('#beginBlock');
+  await page.locator('.ITSStemText').waitFor();
+  for (let n = 1; n <= 10; n++) {
+    await page.click('[data-letter="B"] label');
+    if (n === 3 || n === 9) await page.click('#studyMark');
+    await page.click('#studyNext');
+  }
+  const dialog = page.getByRole('dialog', { name: 'Submit your study block?' });
+  assert.equal(await dialog.isVisible(), true);
+  assert.match(await dialog.innerText(), /You answered all 10 questions\. 2 marked for review\./);
+  assert.equal(await dialog.getByRole('button', { name: 'Submit block' }).evaluate((b) => b === document.activeElement), true);
+  await dialog.getByRole('button', { name: 'Review marked questions' }).click();
+  await dialog.waitFor({ state: 'hidden' });
+  assert.match(await page.innerText('#studyQuestions'), /Question 3 of 10/);
+  assert.equal(await page.getAttribute('#studyMark', 'aria-pressed'), 'true');
+  assert.equal(await page.isChecked('.ITSMCOptionMarker[value="B"]'), true);
+  await openStudyConfirmation();
+  await dialog.getByRole('button', { name: 'Submit block' }).click();
+  await page.locator('#blockEnded').waitFor();
+});
+
+test('time expiry supersedes the unfinished-question prompt and prevents a return to answering', async () => {
+  await page.click('#beginBlock');
+  await page.locator('.ITSStemText').waitFor();
+  await openStudyConfirmation();
+  await page.evaluate(() => {
+    const endBlock = S1.api.endBlock;
+    S1.api.endBlock = (...args) => new Promise((resolve) => {
+      window.finishTimeoutRequest = () => resolve(endBlock(...args));
+    });
+    S1.state.get().blockSecondsRemaining = 1;
+  });
+  await page.locator('#modal.timeout').waitFor();
+  assert.equal(await page.locator('#modal .studyConfirmPrimary').count(), 0);
+  await page.keyboard.press('Escape');
+  assert.equal(await page.isVisible('#modal.timeout'), true);
+  assert.equal(await page.locator('#mainUI').evaluate((main) => main.inert), true);
+  await page.waitForFunction(() => typeof window.finishTimeoutRequest === 'function');
+  await page.evaluate(() => window.finishTimeoutRequest());
+  await page.locator('#blockEnded').waitFor();
+});

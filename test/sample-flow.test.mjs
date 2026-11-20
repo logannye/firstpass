@@ -113,6 +113,8 @@ test('the sample\'s last question ends the block from its own button', async () 
   assert.equal(await page.textContent('#ProceedBtn'), 'End Block');
   await page.click('#ProceedBtn');
   await page.waitForSelector('#modal button[data-action="end"]');
+  assert.equal(await page.locator('#modal.studyEndConfirm').count(), 0);
+  assert.equal(await page.getByRole('button', { name: 'Yes, End Block' }).isVisible(), true);
 });
 
 test('the question that is a table of changes renders as one', async () => {

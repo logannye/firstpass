@@ -79,14 +79,16 @@
     node("studyTime").classList.toggle("bwarning", finalMinute);
   }
 
-  function focusQuestion() {
-    if (!compact()) return false;
+  function focusQuestion(focusOnDesktop) {
+    var onPhone = compact();
+    if (!onPhone && !focusOnDesktop) return false;
     closeCompactPanels();
     var stem = node("itemBody").querySelector(".ITSStemText");
     if (!stem) return false;
     stem.tabIndex = -1;
     stem.setAttribute("role", "region");
-    stem.setAttribute("aria-labelledby", "studyQuestionLabel");
+    if (onPhone) stem.setAttribute("aria-labelledby", "studyQuestionLabel");
+    else stem.setAttribute("aria-label", "Question " + (root.S1.state.get().currentIndex + 1) + " of " + root.S1.state.count());
     node("itemPane").scrollTop = 0;
     stem.focus({ preventScroll: true });
     return true;

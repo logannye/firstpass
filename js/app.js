@@ -54,7 +54,7 @@
     S1.state.save();
   }
 
-  function go(index) {
+  function go(index, focusStem) {
     // Notes (js/notes.js) is position:fixed with no backdrop, so nothing
     // stops the rail/Previous/Next from navigating while it's still open.
     // Flush any pending text to the item it was opened for and close it
@@ -65,7 +65,7 @@
     refresh();
     if (S1.studyLayout) {
       S1.studyLayout.closeDisclosure(false);
-      S1.studyLayout.focusQuestion();
+      S1.studyLayout.focusQuestion(focusStem);
     }
     // How the block is taken (js/activity.js): last, and it cannot throw.
     // The sample does not load it.

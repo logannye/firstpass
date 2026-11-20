@@ -28,9 +28,15 @@ function makeModalEnv() {
     hidden: true,
     className: '',
     innerHTML: '',
-    addEventListener() {},
+    attrs: {}, listeners: {},
+    setAttribute(key, value) { el.attrs[key] = value; },
+    removeAttribute(key) { delete el.attrs[key]; },
+    addEventListener(kind, callback) { el.listeners[kind] = callback; },
     querySelector(sel) {
-      return sel === 'button' && /<button/.test(el.innerHTML) ? { focus() {} } : null;
+      if (sel === 'button' && /<button/.test(el.innerHTML)) {
+        return { focus() { el.focused = /<button[^>]*data-action="([^"]+)"/.exec(el.innerHTML)[1]; } };
+      }
+      return null;
     },
   };
   global.document = {
@@ -152,6 +158,89 @@ test('show("incomplete") renders a visually and textually distinct End Block con
     modals.show('complete');
     return other.className;
   })());
+});
+
+const liveStudy = () => state.beginBlock([{ id: 'q1' }, { id: 'q2' }, { id: 'q3' }], 270, 'live-study');
+
+test('incomplete Study confirmation counts blanks and marks and initially focuses the first unanswered question', (t) => {
+  liveStudy();
+  state.setAnswer('q1', 'B');
+  state.toggleMark('q1');
+  state.toggleMark('q3');
+  state.goto(2);
+  const env = makeModalEnv();
+  modals.mount();
+  modals.show(modals.endBlockKind());
+  assert.equal(env.className, 'dialog studyEndConfirm');
+  assert.equal(env.attrs['aria-labelledby'], 'studyConfirmTitle');
+  assert.equal(env.attrs['aria-describedby'], 'studyConfirmDescription');
+  assert.equal(env.attrs['aria-modal'], 'true');
+  assert.match(env.innerHTML, /id="studyConfirmTitle">2 unanswered questions/);
+  assert.match(env.innerHTML, /Unanswered questions count as incorrect\. 2 marked for review\./);
+  assert.match(env.innerHTML, /data-action="question" data-index="1">Go to question 2/);
+  assert.match(env.innerHTML, /data-action="end">Submit anyway/);
+  assert.match(env.innerHTML, /data-action="close">Keep studying/);
+  assert.equal(env.focused, 'question');
+  const previousApp = globalThis.S1.app;
+  let jump;
+  globalThis.S1.app = { go(index, focusStem) { state.goto(index); jump = { index, focusStem }; } };
+  t.after(() => { globalThis.S1.app = previousApp; });
+  env.listeners.click({ target: { closest: () => ({ dataset: { action: 'question', index: '1' } }) } });
+  assert.equal(env.hidden, true);
+  assert.deepEqual(jump, { index: 1, focusStem: true });
+  assert.deepEqual(state.get().answers, { q1: 'B' });
+  assert.deepEqual(state.get().marked, { q1: true, q3: true });
+});
+
+test('a single blank has singular copy and a complete Study block can submit or revisit its first mark', () => {
+  liveStudy();
+  state.setAnswer('q1', 'A');
+  state.setAnswer('q3', 'B');
+  const env = makeModalEnv();
+  modals.mount();
+  modals.show(modals.endBlockKind());
+  assert.match(env.innerHTML, /id="studyConfirmTitle">1 unanswered question</);
+  assert.match(env.innerHTML, /0 marked for review\./);
+  state.setAnswer('q2', 'A');
+  modals.show(modals.endBlockKind());
+  assert.equal(env.focused, 'end');
+  assert.match(env.innerHTML, /You answered all 3 questions\. 0 marked for review\./);
+  assert.match(env.innerHTML, /data-action="end">Submit block/);
+  assert.doesNotMatch(env.innerHTML, /data-action="question"/);
+  state.toggleMark('q3');
+  modals.show(modals.endBlockKind());
+  assert.match(env.innerHTML, /1 marked for review\./);
+  assert.match(env.innerHTML, /data-action="question" data-index="2">Review marked question</);
+  state.toggleMark('q1');
+  modals.show(modals.endBlockKind());
+  assert.match(env.innerHTML, /data-action="question" data-index="0">Review marked questions</);
+  modals.show('timeout');
+  assert.equal(env.focused, 'end');
+  assert.equal(env.attrs['aria-label'], 'Time Expired');
+  assert.equal(env.attrs['aria-describedby'], undefined);
+  assert.equal(env.attrs['aria-labelledby'], undefined);
+});
+
+test('only authenticated Study changes the submission prompt and explains how questions can be reviewed afterward', (t) => {
+  liveStudy();
+  const help = modals.helpMarkup();
+  assert.match(help, /Submitting locks your answers\. You can review your questions and explanations afterward\./);
+  assert.match(help, /When time runs out, your study block submits automatically/);
+  assert.doesNotMatch(help, /cannot return|cannot be revisited/);
+  const previousSample = globalThis.S1.sample;
+  t.after(() => { globalThis.S1.sample = previousSample; });
+  const env = makeModalEnv();
+  modals.mount();
+  for (const [mode, sample] of [['study', true], ['exam', false]]) {
+    state.get().mode = mode;
+    globalThis.S1.sample = sample;
+    modals.show('incomplete');
+    assert.match(env.className, /head-incomplete/);
+    assert.equal(env.focused, 'end');
+    assert.match(env.innerHTML, /Yes, End Block/);
+    assert.match(modals.helpMarkup(), /You cannot return to it/);
+    assert.match(modals.helpMarkup(), /cannot be revisited/);
+  }
 });
 
 test('show("unauthorizedbreak") renders the full-screen red alarm screen, distinct from the calm dialogs', () => {
