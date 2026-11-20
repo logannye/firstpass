@@ -56958,5 +56958,325 @@
   "diagnosis": "Prompt physiologic antagonism before magnesium elimination in kidney failure",
   "concept": "Calcium can promptly antagonize neuromuscular and cardiac effects of excess magnesium. Clinical improvement can precede any substantial reduction in magnesium concentration or burden.",
   "asks": "What best explains this early improvement?"
+ },
+ {
+  "id": "q7144",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Immediate cutaneous reaction confined to one NSAID",
+  "concept": "Tolerance of a chemically unrelated strong COX-1 inhibitor after an immediate urticarial reaction favors selective NSAID hypersensitivity.",
+  "asks": "Identify a selective drug reaction from the morphology of a photographed eruption and subsequent tolerance of aspirin."
+ },
+ {
+  "id": "q7145",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal CMV in milk with negative contemporaneous plasma tests",
+  "concept": "Latent CMV can reactivate locally during lactation, producing detectable virus in milk without detectable virus in maternal plasma.",
+  "asks": "Which process best explains the findings in the mother?"
+ },
+ {
+  "id": "q7146",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reconciling a repeated critical-result alert after emergency evaluation",
+  "concept": "When emergency action has already occurred, verify its outcome and take responsibility for any remaining follow-up.",
+  "asks": "Which response by the covering physician best addresses the alert?"
+ },
+ {
+  "id": "q7147",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redistribution of enteral carbohydrate after a timed feeding interruption",
+  "concept": "With a fixed carbohydrate total, a pause and a fixed finish time change the subsequent hourly delivery rate.",
+  "asks": "How many grams of carbohydrate enter the small intestine between 9 and 10 AM on Tuesday?"
+ },
+ {
+  "id": "q7148",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Protein displacement during an isocaloric enteral formula exchange",
+  "concept": "An equal-energy exchange of two formulas can change protein delivery because each has its own protein-to-energy ratio.",
+  "asks": "Compared with the previous day, how do his total protein and energy intakes change?"
+ },
+ {
+  "id": "q7149",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "An occult focal cause of recurrent childhood pneumonia",
+  "concept": "A focal wheeze and recurrent pneumonia restricted to one bronchial territory after choking suggest retained radiolucent airway material.",
+  "asks": "Which cause best explains this pattern?"
+ },
+ {
+  "id": "q7150",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconciling a pulmonary tissue spherule with early negative serology",
+  "concept": "Characteristic spherules containing endospores can establish coccidioidomycosis while early serum antibody testing remains negative.",
+  "asks": "Interpret a negative early antibody test in light of the specific fungal morphology in tissue."
+ },
+ {
+  "id": "q7151",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Restoring participation after a colleague disparages a language-access request",
+  "concept": "When a colleague disparages a patient’s request for interpretation, restore the patient’s ability to participate immediately and address the conduct.",
+  "asks": "Which response by the resident best addresses what is happening?"
+ },
+ {
+  "id": "q7152",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Late loss of infused factor VIII despite preserved initial recovery",
+  "concept": "A similar postinfusion peak with a much lower late level identifies a shorter duration of factor activity despite preserved initial recovery.",
+  "asks": "Factor VIII activity\nTime relative to infusion | Last year | Current visit\nImmediately before | <1% | <1%\n30 minutes after | 98% | 96%\n12 hours after | 48% | 12%\n\nWhich change in the behavior of the infused factor best accounts for the results?"
+ },
+ {
+  "id": "q7153",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of the chylous component of ascites during regression of retroperitoneal lymphoma",
+  "concept": "Chylous and portal hypertensive ascites can coexist. Relief of lymphatic obstruction can remove chylomicrons from the fluid while portal hypertensive ascites persists.",
+  "asks": "Which change best explains why the fluid became clear?"
+ },
+ {
+  "id": "q7154",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Phosphate wasting during calcium-limited mineral accretion in prematurity",
+  "concept": "Distinguish calcium-limited mineral accretion with secondary phosphaturia from isolated dietary phosphate deficiency in premature infancy.",
+  "asks": "Identify the feedback mechanism that lowers phosphate while preserving ionized calcium."
+ },
+ {
+  "id": "q7155",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Independent consent when a treating investigator’s relationship threatens voluntariness",
+  "concept": "Identify who should obtain research consent when explicit reassurances have not relieved a potential participant’s sense of obligation to their treating investigator.",
+  "asks": "Select a person positioned to seek voluntary consent."
+ },
+ {
+  "id": "q7156",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endocarditis prophylaxis with a residual shunt beside a septal patch",
+  "concept": "Apply the anatomical restriction on endocarditis prophylaxis to residual shunts after a remote congenital defect repair.",
+  "asks": "Select the echocardiographic finding that changes dental prophylaxis eligibility."
+ },
+ {
+  "id": "q7157",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hydrocephalus following parenchymal hemorrhage with intraventricular extension",
+  "concept": "Combine lateralized ventricular clot on head CT with subsequent horn enlargement to identify the treatable CSF-flow complication of intraventricular hemorrhage.",
+  "asks": "Identify the visible distribution and physiologic target of ventricular drainage."
+ },
+ {
+  "id": "q7158",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discordant susceptibility of superficial and bone isolates of the same species",
+  "concept": "Determine which susceptibility result applies to established diabetic foot osteomyelitis when the same species has distinct surface and bone resistance phenotypes.",
+  "asks": "Choose the evidence that should inform susceptibility assumptions for bone-directed treatment."
+ },
+ {
+  "id": "q7159",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distribution of sigmoid diverticula around a longitudinal muscle band",
+  "concept": "Localize two rows of protruding sacs relative to a grossly visible tenia coli and identify the herniated layers after confirmation of communication with the lumen.",
+  "asks": "Pair the photo-specific distribution with the tissue that forms the outpouching."
+ },
+ {
+  "id": "q7160",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Forecasting reflex assay workload after case-enriched validation",
+  "concept": "Reweight stratum-specific gray-zone frequencies to estimate confirmatory assay workload when prevalence differs between validation and clinical use.",
+  "asks": "Estimate the number of patients requiring reflex assays in a population with a different case mix."
+ },
+ {
+  "id": "q7161",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Rare sperm detectable only in concentrated ejaculates during evaluation after androgen withdrawal",
+  "concept": "Classify an initially sperm-negative ejaculate when rare sperm are demonstrated in replicate centrifuged pellets.",
+  "asks": "Distinguish rare demonstrable sperm from complete absence of sperm."
+ },
+ {
+  "id": "q7162",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Progressive sensory, cerebellar and visual deficits associated with dietary methylmercury",
+  "concept": "Chronic dietary methylmercury exposure can produce perioral and distal paresthesias, ataxia, dysarthria and concentric visual field loss.",
+  "asks": "Identify the cause of progressive neurologic dysfunction from the dietary exposure, latency and distribution of deficits."
+ },
+ {
+  "id": "q7163",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transfer of learned safety to a danger cue in a startle experiment",
+  "concept": "Compare two compounds sharing the danger cue to distinguish an active conditioned inhibitor from a stimulus that elicits little fear alone.",
+  "asks": "Identify evidence that a candidate safety signal can suppress responding to a previously trained danger signal."
+ },
+ {
+  "id": "q7164",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discordant organisms in paired bladder and voided urine specimens",
+  "concept": "The most abundant organism in a voided specimen need not be the organism in the bladder. Recovery from the paired bladder specimen adds anatomic evidence to the symptoms and pyuria.",
+  "asks": "Trace an organism to the bladder using paired observations when the dominant organism in voided urine differs."
+ },
+ {
+  "id": "q7165",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Diagnostic yield when positive-screen referrals exceed immediate capacity",
+  "concept": "With finite confirmation capacity, detection by the screen and timely confirmation are different outcomes. For a random allocation of slots, multiply the number of screen-detected cases by the fraction of positive patients who can attend.",
+  "asks": "Compare confirmed cases under two thresholds when staffing limits the proportion of screen-positive patients who can undergo timely verification."
+ },
+ {
+  "id": "q7166",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Brief systolic flow through a small muscular septal defect",
+  "concept": "A small opening in muscular ventricular septum can narrow or close as the surrounding myocardium contracts. Transseptal flow can therefore cease while a left-to-right pressure difference persists.",
+  "asks": "Distinguish loss of the opening from loss of the driving pressure within a single cardiac cycle."
+ },
+ {
+  "id": "q7167",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparison of expiratory flow at a matched lung volume",
+  "concept": "Flow can change with operating lung volume. If forced vital capacity changes after a bronchodilator, equal percentages of the two vital capacities generally correspond to different absolute lung volumes.",
+  "asks": "Use the distinct vital capacities and axis units to locate the postdrug point matching an earlier lung volume."
+ },
+ {
+  "id": "q7168",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intermittent overlap of two zinc products in a copper-deficiency evaluation",
+  "concept": "Elemental mineral doses from food and supplements add together on each day they are taken. A serving can contain more than one lozenge. Repeated high zinc exposure can impair copper absorption.",
+  "asks": "Reconstruct the specific days above an intake threshold from a dosing schedule and a two-unit serving."
+ },
+ {
+  "id": "q7169",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postinfectious eruption with an initially normal kidney assessment",
+  "concept": "IgA vasculitis can present with dependent purpura and ankle arthralgia before urinary abnormalities develop. Blood pressure and urinalysis should be followed even if both are initially normal.",
+  "asks": "Use the photographed pattern to select the corresponding diagnosis and organ surveillance."
+ },
+ {
+  "id": "q7170",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Selecting a separate suspicious thyroid nodule for aspiration in toxic nodular disease",
+  "concept": "Hyperfunction of one thyroid nodule does not establish the nature of another. Each distinct nodule should be matched across imaging studies and evaluated by its function, size and ultrasound pattern.",
+  "asks": "Match ultrasound lesions to tracer activity and identify which separate nodule warrants cytologic evaluation."
+ },
+ {
+  "id": "q7171",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oral overlap at initiation of a long-acting risperidone microsphere formulation",
+  "concept": "Injection deposits the full dose locally. The microsphere formulation releases little risperidone initially, with a lag before its main release phase. Oral dosing supplies drug during that interval.",
+  "asks": "Distinguish delay in systemic input from a depot from receptor adaptation and elimination of drug already in circulation."
+ },
+ {
+  "id": "q7172",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thermal stability of newly synthesized collagen in ascorbate deficiency",
+  "concept": "Hydroxyproline stabilizes the collagen triple helix. Reduced hydroxylation can lower the temperature at which isolated molecules unfold, before extracellular cross-linking has occurred.",
+  "asks": "Predict an intrinsic property of individual collagen triple helices separately from the properties of cross-linked fibrils."
+ },
+ {
+  "id": "q7173",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating the pregnancy glucose screen from diagnostic time points",
+  "concept": "A nonfasting 50-g screen selects patients for a separate diagnostic test. In a protocol requiring two abnormal values on the fasting 100-g test, a positive screening result cannot count as one of the two.",
+  "asks": "Decide which measurements count toward a specified two-step diagnostic rule when a result equals the threshold."
+ },
+ {
+  "id": "q7174",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Obstructing column of ureteral fragments after shock wave lithotripsy",
+  "concept": "After fragmentation of a renal stone, multiple pieces can lodge in succession downstream and obstruct the ureter. This complication, called steinstrasse, may cause little pain despite upper tract dilation.",
+  "asks": "Which complication best accounts for the new upper urinary tract dilation?"
+ },
+ {
+  "id": "q7175",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transfusional myocardial iron overload despite falling systemic markers",
+  "concept": "Long-term red-cell transfusion can lead to organ iron overload. Cardiac iron burden can differ from estimates based on serum ferritin or liver iron and can impair ventricular function.",
+  "asks": "Which complication best explains the cardiac findings despite the improving liver measurements?"
+ },
+ {
+  "id": "q7176",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different recovery of marrow and neural injury after correction of copper deficiency",
+  "concept": "Copper deficiency after gastric bypass can injure both the marrow and the nervous system. Blood counts can recover rapidly with replacement, while neurologic improvement may be incomplete.",
+  "asks": "Which interpretation best reconciles these two treatment responses?"
+ },
+ {
+  "id": "q7177",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distribution of settling vitreous cholesterol crystals in synchysis scintillans",
+  "concept": "Synchysis scintillans consists of reflective cholesterol crystals that move through liquefied vitreous and settle under gravity. A still photograph shows the particles; mobility requires observation during eye movement.",
+  "asks": "Which entry accurately describes the more densely affected half of the displayed field and the substance most consistent with the examination?"
+ },
+ {
+  "id": "q7178",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dynamic capsular deposit mimicking a gout double-contour sign",
+  "concept": "A superficial bright band can simulate urate coating of articular cartilage. A band that moves oppositely to the underlying cartilage favors a deposit in adjacent capsule or ligament, an appearance that can occur in calcium pyrophosphate deposition disease.",
+  "asks": "Which diagnosis best fits the position and movement of the deposit?"
+ },
+ {
+  "id": "q7179",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opposite changes in airway and alveolar wasted ventilation",
+  "concept": "Physiologic dead space per breath consists of conducting-airway and alveolar components. A fall in total dead space can coexist with a rise in alveolar dead space if the conducting-airway component falls further.",
+  "asks": "How did the alveolar component of dead space change from trial 1 to trial 2?"
+ },
+ {
+  "id": "q7180",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Resuming previously tolerated fiber-rich foods after uncomplicated diverticulitis",
+  "concept": "After recovery from uncomplicated diverticulitis, a varied, high-quality diet can include whole grains, fruit and nuts. Routine avoidance of small seeds or nut pieces has no established preventive benefit.",
+  "asks": "Which change best suits his current clinical situation?"
+ },
+ {
+  "id": "q7181",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endogenous cortisol assessment after an oral hydrocortisone dose",
+  "concept": "Hydrocortisone is cortisol. A chemically specific cortisol assay therefore measures administered hydrocortisone along with endogenous secretion after a dose.",
+  "asks": "Why does the second measurement still leave adrenal recovery uncertain?"
+ },
+ {
+  "id": "q7182",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing an immunoglobulin measurement during replacement in agammaglobulinemia",
+  "concept": "A preinfusion serum IgG measures the trough on regular intravenous replacement. A satisfactory early postinfusion concentration does not establish the concentration near the end of the dosing interval.",
+  "asks": "Which measurement most directly addresses that question?"
+ },
+ {
+  "id": "q7183",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent follicular hair infection despite improvement of surface scale",
+  "concept": "A dermatophyte can involve hair within the follicle in tinea capitis. A topical agent that clears a superficial body lesion is insufficient to eradicate scalp hair infection reliably.",
+  "asks": "Which infected structure most directly accounts for the difference?"
  }
 ]

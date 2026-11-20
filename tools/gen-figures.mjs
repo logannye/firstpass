@@ -12467,6 +12467,59 @@ function regionalEmptying7117() {
   return svg.join('\n');
 }
 
+function expiration7167() {
+  const x = pct => 84 + 5.7 * pct;
+  const svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="740" height="495" viewBox="0 0 740 495"><title>Expiratory airflow before and after bronchodilator</title><rect width="740" height="495" fill="white"/><g font-family="Arial,sans-serif" fill="#191919" font-size="16">'];
+  function line(x1, y1, x2, y2, color) {
+    svg.push('<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + color + '" stroke-width="1.3"/>');
+  }
+  function text(x, y, s, anchor = 'middle') {
+    svg.push('<text x="' + x + '" y="' + y + '" text-anchor="' + anchor + '">' + s + '</text>');
+  }
+  function panel(title, base, points, marks) {
+    const y = f => base - 22 * f;
+    text(83, base - 143, title, 'start');
+    for (const flow of [0, 2, 4, 6]) {
+      line(x(0), y(flow), x(100), y(flow), '#d7d7d7');
+      text(72, y(flow) + 5, flow, 'end');
+    }
+    line(x(0), y(6), x(0), y(0), '#222');
+    line(x(0), base, x(100), base, '#222');
+    for (const p of [0, 25, 50, 75, 100]) {
+      line(x(p), base, x(p), base + 5, '#222');
+      text(x(p), base + 24, p);
+    }
+    svg.push('<polyline points="' + points.map(([p, f]) => x(p) + ',' + y(f)).join(' ') + '" stroke="#202020" stroke-width="3.5" fill="none" stroke-linejoin="round"/>');
+    for (const [p, f, s] of marks) {
+      svg.push('<circle cx="' + x(p) + '" cy="' + y(f) + '" r="4.7" fill="#202020"/>');
+      text(x(p), y(f) - 11, s);
+    }
+  }
+  text(30, 22, 'Expiratory flow (L/s)', 'start');
+  panel('Before inhaler   ·   FVC 3.0 L', 182, [[0, 0], [4, 4.8], [8, 5.1], [16, 4.1], [25, 3.05], [37.5, 2.12], [50, 1.46], [62.5, .98], [75, .62], [87.5, .32], [100, 0]], [[50, 1.46, 'X']]);
+  panel('After inhaler   ·   FVC 4.0 L', 397, [[0, 0], [4, 5.4], [8, 5.9], [16, 5.1], [25, 4.12], [37.5, 3.10], [50, 2.29], [62.5, 1.60], [75, 1.04], [87.5, .48], [100, 0]], [[25, 4.12, 'P'], [37.5, 3.10, 'Q'], [50, 2.29, 'R'], [62.5, 1.60, 'S'], [75, 1.04, 'T']]);
+  text(370, 469, 'Expired volume (% of FVC for that maneuver)');
+  return svg.join('') + '</g></svg>';
+}
+
+function pairedDeadSpaceVolumes7179() {
+  const parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="700" height="405" viewBox="0 0 700 405"><title>Measurements during two breathing trials</title><rect width="700" height="405" fill="white"/><g font-family="Arial,sans-serif" fill="#202833">'];
+  parts.push('<text x="40" y="35" font-size="20">Volume per breath (mL)</text>');
+  const baseline = 310;
+  for (let value = 0; value <= 240; value += 60) {
+    const y = baseline - value;
+    parts.push('<line x1="78" x2="643" y1="' + y + '" y2="' + y + '" stroke="#c8cdd2"/><text x="64" y="' + (y + 6) + '" text-anchor="end" font-size="16">' + value + '</text>');
+  }
+  const groups = [[190, 240, 150], [460, 210, 90]];
+  for (const [x, total, airway] of groups) {
+    for (const [offset, value, fill] of [[0, total, '#334e68'], [70, airway, '#a2b7c6']]) {
+      parts.push('<rect x="' + (x + offset) + '" y="' + (baseline - value) + '" width="48" height="' + value + '" fill="' + fill + '"/><text x="' + (x + offset + 24) + '" y="' + (baseline - value - 7) + '" text-anchor="middle" font-size="17">' + value + '</text>');
+    }
+  }
+  parts.push('<text x="249" y="341" font-size="19" text-anchor="middle">Trial 1</text><text x="519" y="341" font-size="19" text-anchor="middle">Trial 2</text><rect x="125" y="365" width="19" height="19" fill="#334e68"/><text x="153" y="381" font-size="17">Total dead space</text><rect x="375" y="365" width="19" height="19" fill="#a2b7c6"/><text x="403" y="381" font-size="17">Airway dead space</text></g></svg>');
+  return parts.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12981,6 +13034,8 @@ export const FIGURES = {
   'q7090-expiration.svg': passiveExpiration7090,
   'q7106-family.svg': familyWithChild7110,
   'q7117-volumes.svg': regionalEmptying7117,
+  'q7167-flow.svg': expiration7167,
+  'q7179-ventilation.svg': pairedDeadSpaceVolumes7179,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
