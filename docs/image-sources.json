@@ -9401,6 +9401,88 @@
       "contentProvider": "CDC/ Dr. F. Gilbert",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q7831-tissue.jpg",
+      "sha256": "67efcf23c8e27258ed42f1f9930a430af2beb1e94c0585738aa3a44cde324fa8",
+      "originalSha256": "24d6895fde94751cb0f144bf4d7f06b498b3d9ea96b37f257f3322c527fa7a65",
+      "bytes": 87406,
+      "width": 700,
+      "height": 460,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Rosalie B. Haraszti, MD",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 23482",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=23482",
+      "contentProvider": "CDC/ Rosalie B. Haraszti, MD",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q7843-reference.jpg",
+      "group": "pd-author",
+      "author": "Abdulrazakca",
+      "commonsTitle": "File:Oesophagus09.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Oesophagus09.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG with file metadata removed.",
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "origin": "Own clinical acquisition of the named photographer, released into the public domain on the individual file record.",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Oesophagus09.jpg",
+        "basis": "The uploader explicitly identifies their own acquisition and supplied the worldwide public-domain dedication with an unconditional fallback grant."
+      },
+      "originalSha256": "095f415f1859680241fbf59b07c881e4ec6a78bd9bf02d343f4b6a1804c61977",
+      "sha256": "bcee38d16e0502a86fe0a280f2775aa338e92103ee3030d30ccb205a05342071",
+      "width": 980,
+      "height": 735,
+      "bytes": 209920
+    },
+    {
+      "file": "img/q7848-cheek.jpg",
+      "author": "Diariodaj",
+      "group": "pd-author",
+      "commonsTitle": "File:Teenager-with-acne.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Teenager-with-acne.jpg",
+      "originUrl": null,
+      "origin": "The individual file identifies a personal acquisition by Diariodaj and includes the worldwide PD-self release by the copyright holder.",
+      "changes": "Proportionally resized if needed, converted to RGB JPEG and stripped of embedded file metadata; full anatomic field preserved.",
+      "originalSha256": "ce922ff8ad0b2d48aa87aace8becc05636c061b78f1cf1228ccc8b8ca754c791",
+      "sha256": "1bf9ab2d6dc2e4682315e284212b02a0b2586a72924caa94759ec067da647068",
+      "width": 959,
+      "height": 824,
+      "bytes": 116550,
+      "licence": "Public domain (released by the copyright holder)",
+      "licenceUrl": null,
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Teenager-with-acne.jpg",
+        "basis": "The individual file identifies a personal acquisition by Diariodaj and includes the worldwide PD-self release by the copyright holder."
+      }
+    },
+    {
+      "file": "img/q7860-wall.jpg",
+      "author": "Mikael Häggström, M.D.",
+      "group": "cc0",
+      "commonsTitle": "File:CT of rectus sheath hematomas.png",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:CT_of_rectus_sheath_hematomas.png",
+      "originUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/CT_of_rectus_sheath_hematomas.png",
+      "origin": "Original radiologist acquisition deposited directly by its creator with individual-file CC0 1.0 dedication and documented consent for online release.",
+      "changes": "Entire three-plane acquisition retained. Converted from PNG to RGB JPEG and stripped of embedded file metadata.",
+      "originalSha256": "1bf4fda2ad7fb15f31b8cd7fe88749dddc7d86e3f6d256a112e3b418525acb81",
+      "sha256": "16cdf78e4735a841773cd721e043ac8a108c3d711079c1c294f3c041420b4283",
+      "width": 650,
+      "height": 757,
+      "bytes": 129825,
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "publicDomainRelease": {
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:CT_of_rectus_sheath_hematomas.png",
+        "basis": "Individual file page bears the CC0 1.0 public-domain dedication by its author."
+      }
     }
   ]
 }
