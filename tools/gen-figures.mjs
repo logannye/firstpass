@@ -11810,6 +11810,12 @@ function arch6298() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 340"><rect width="650" height="340" fill="white"/><g fill="none" stroke="#555" stroke-linecap="round"><path d="M111 276V234C111 128 194 112 318 152S478 202 480 279" stroke-width="37"/><path d="M182 144L129 67M243 141L221 55M287 148L309 57M348 165L419 123" stroke-width="20"/><path d="M419 123L441 109" stroke-width="7"/><path d="M441 109L515 68" stroke-width="20"/></g><g font-family="Arial,sans-serif" font-size="17" fill="#181818"><text x="13" y="48">Brachiocephalic</text><text x="33" y="68">trunk</text><text x="164" y="22">Left common</text><text x="182" y="41">carotid</text><text x="278" y="35">Left vertebral</text><text x="469" y="40">Left subclavian</text><text x="528" y="85">To arm</text><text x="437" y="153">X</text><path d="M443 136L433 120" stroke="#222" stroke-width="2"/><text x="25" y="313">Ascending aorta</text><text x="408" y="313">Descending aorta</text></g></svg>\n';
 }
 
+function placentalFlow6310() {
+  const rows = [[110, 'A', 90, 120], [215, 'B', 160, 130]];
+  const vessels = rows.map(([y, name, incoming, outgoing]) => '<path d="M86 ' + y + 'H465" stroke="#393939" stroke-width="5" fill="none"/>' + [173, 409].map(x => '<path d="M' + (x - 9) + ' ' + (y - 7) + 'l11 7 -11 7" stroke="#333" stroke-width="3" fill="none"/>').join('') + '<text x="66" y="' + (y + 6) + '" text-anchor="middle">' + name + '</text>' + '<text x="157" y="' + (y - 16) + '" text-anchor="middle">' + incoming + '</text>' + '<text x="407" y="' + (y - 16) + '" text-anchor="middle">' + outgoing + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 545 273"><rect width="545" height="273" fill="white"/><g font-family="Arial,sans-serif" font-size="18" fill="#222"><text x="272" y="28" text-anchor="middle">Mean arterial flow (mL/min)</text><text x="112" y="58" text-anchor="middle" font-size="16">From fetus</text><text x="425" y="58" text-anchor="middle" font-size="16">Toward placenta</text><path d="M277 110V215" stroke="#393939" stroke-width="5"/>' + vessels + '<text x="292" y="168">X</text></g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12296,6 +12302,7 @@ export const FIGURES = {
   'q6140-strain.svg': () => valsalva6140().replace(/\n$/, '') + '\n',
   'q6273-masking.svg': () => auditoryMasking6273().replace(/\n$/, '') + '\n',
   'q6298-arch.svg': () => arch6298().replace(/\n$/, '') + '\n',
+  'q6310-placental-flow.svg': () => placentalFlow6310().replace(/\n$/, '') + '\n',
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

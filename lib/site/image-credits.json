@@ -1,7 +1,7 @@
 {
-  "total": 332,
+  "total": 336,
   "cdc": {
-    "count": 113,
+    "count": 114,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -75,7 +75,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 33,
+    "count": 34,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -96,6 +96,7 @@
       "Kilbad",
       "Larsonja",
       "Lee Wrigley",
+      "Lucasvclaro",
       "Mikir",
       "Mynameisderek",
       "Noles1984",
@@ -111,7 +112,7 @@
     ]
   },
   "cc0": {
-    "count": 155,
+    "count": 157,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -120,6 +121,7 @@
       "Catherine A. Bautista, Hee Jun Park, Courtney M. Mazur, Roy K. Aaron, Bahar Bilgen",
       "Daniel J. Drew",
       "Elipongo",
+      "Flibust1er",
       "Fulvio314",
       "I enjoy sandwiches",
       "Jmarchn",

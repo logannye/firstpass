@@ -50238,5 +50238,325 @@
   "diagnosis": "Hypogranular acute promyelocytic leukemia presenting with folded nuclei and coagulopathy",
   "concept": "The hypogranular variant of acute promyelocytic leukemia can show folded or bilobed nuclei with few conspicuous granules. This morphology combined with a consumptive coagulopathy warrants urgent testing for PML::RARA.",
   "asks": "Use the blood film in a patient with acute leukemia and falling fibrinogen to prioritize a defining molecular test."
+ },
+ {
+  "id": "q6304",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inferring infant grating acuity from preferential looking",
+  "concept": "Distinguish behavioral resolution of a high-contrast pattern from tracking, depth perception, or recognition in a preverbal infant.",
+  "asks": "identify the visual ability measured by the preferential-looking task"
+ },
+ {
+  "id": "q6305",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Residual digestion of dietary triglyceride before gastric emptying in pancreatic insufficiency",
+  "concept": "Infer the source of triglyceride hydrolysis from the location of its products, residual activity after pancreatic loss, and substrate specificity.",
+  "asks": "identify the enzyme responsible for intragastric fat hydrolysis"
+ },
+ {
+  "id": "q6306",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Apparent functional improvement from changing the questionnaire items included in a patient's score",
+  "concept": "Identify an apparent within-person change caused by outcome-dependent omission of harder tasks rather than better performance.",
+  "asks": "interpret a mobility score after the response set changes"
+ },
+ {
+  "id": "q6307",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing bilateral upper-extremity pressure loss that mimics systemic hypotension",
+  "concept": "Use paired arterial sites and markers of perfusion to distinguish bilateral proximal arm arterial disease from systemic circulatory shock.",
+  "asks": "identify the location responsible for the disparate pressures"
+ },
+ {
+  "id": "q6308",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Absent prolactin secretory reserve after postpartum pituitary ischemia",
+  "concept": "Distinguish failure of lactotroph secretion from failure of milk ejection or excessive reversible dopaminergic inhibition after maternal hemorrhage.",
+  "asks": "identify the abnormal cell population"
+ },
+ {
+  "id": "q6309",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Phosphate balance across compartments during early refeeding",
+  "concept": "Infer how tissue phosphate changes when serum phosphate falls despite positive external balance after carbohydrate feeding.",
+  "asks": "quantify net phosphate entry into tissue stores"
+ },
+ {
+  "id": "q6310",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redistribution between two umbilical arteries of one fetus near placental insertion",
+  "concept": "Apply conservation of flow across an arterial connection in a single placenta while distinguishing fetal reassignment of blood from maternal-fetal exchange.",
+  "asks": "determine the direction and magnitude of flow through a connecting artery"
+ },
+ {
+  "id": "q6311",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "An extrarenal pelvis simulating obstructive collecting-system dilation",
+  "concept": "Use the location and shape of an apparent hilar fluid collection, calyceal morphology and contrast transit to distinguish a pelvic variant from an obstructed kidney.",
+  "asks": "identify the anatomic explanation for apparent pelvic fullness"
+ },
+ {
+  "id": "q6312",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Exercise-associated transpulmonary passage of contrast detected at the pulmonary veins",
+  "concept": "Use simultaneous localization and timing to distinguish an exercise-associated pulmonary vascular passage from atrial mixing or gas diffusion.",
+  "asks": "identify the route of the contrast observed during exercise"
+ },
+ {
+  "id": "q6313",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acquired weakening of erythrocyte A antigen in myeloid leukemia",
+  "concept": "Interpret discordant red-cell and plasma ABO reactions over the course of myeloid disease.",
+  "asks": "explain the transient change in forward grouping"
+ },
+ {
+  "id": "q6314",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible thyrotropin excess during untreated primary adrenal insufficiency",
+  "concept": "Use paired thyroid profiles before and after physiologic steroid replacement to identify reversible regulation of TSH secretion.",
+  "asks": "Explain a modest TSH elevation with unchanged normal free thyroxine."
+ },
+ {
+  "id": "q6315",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preferential ventricular streaming in a double-outlet right ventricle",
+  "concept": "Trace oxygenated left ventricular blood through a defect opening directly beneath the pulmonary valve when both great arteries arise from the right ventricle.",
+  "asks": "Predict the oxygen saturation relationship between the proximal great vessels from demonstrated intracardiac streaming."
+ },
+ {
+  "id": "q6316",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Elbow displacement with preserved distal perfusion despite a proximal arterial injury",
+  "concept": "Read a lateral trauma film and account for flow beyond a documented arterial interruption using periarticular collateral anatomy.",
+  "asks": "Identify the direction of the forearm displacement and the vascular pathway maintaining wrist perfusion."
+ },
+ {
+  "id": "q6317",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Acknowledging grief for an amputated limb during physical recovery",
+  "concept": "Respond to grief in a person who accepts necessary treatment and has met rehabilitation goals but feels unable to speak about losing part of his body.",
+  "asks": "Choose a first response that gives the patient's loss room in the conversation."
+ },
+ {
+  "id": "q6318",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Splenic blood-cell production versus passive retention in advanced marrow fibrosis",
+  "concept": "Use the distribution and stage of cells in splenic tissue with a paired peripheral blood examination to recognize active local hematopoiesis.",
+  "asks": "Identify the finding that most strongly establishes local blood-cell production."
+ },
+ {
+  "id": "q6319",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing a photographed retinal deposit from a vascular tuft on cross-sectional flow imaging",
+  "concept": "Relate the location of the largest extradisc yellow focus on a real fundus photograph to the predicted absence of intrinsic flow in extravasated lipid-rich material.",
+  "asks": "Select the matching scan position and expected flow within the visible focus."
+ },
+ {
+  "id": "q6320",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Typing renal amyloid when a monoclonal protein and a familial risk coexist",
+  "concept": "Choose direct identification of the protein deposited in glomerular amyloid when a plasma cell clone and kidney disease in relatives give competing etiologic explanations.",
+  "asks": "Identify which study can establish the amyloid precursor in this patient's kidney."
+ },
+ {
+  "id": "q6321",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Restoring transparency during a clarification in an interpreted consultation",
+  "concept": "Keep the patient included when a professional interpreter needs to resolve uncertainty about a word during a discussion.",
+  "asks": "Choose the physician's response to an uninterpreted clarification."
+ },
+ {
+  "id": "q6322",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing a corrective channel action in slow-channel congenital myasthenia",
+  "concept": "Integrate fatigability with prolonged single-channel openings and a normal acetylcholine clearance rate to predict a selectively corrective drug action.",
+  "asks": "Identify a channel effect that would counter the measured defect."
+ },
+ {
+  "id": "q6323",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Obtaining an inherited red-cell antigen profile after packed cell transfusion",
+  "concept": "Choose a patient-derived source for molecular red-cell antigen prediction when circulating erythrocytes include cells from several recent donors.",
+  "asks": "Select the method that can recover the patient's inherited antigen profile now."
+ },
+ {
+  "id": "q6324",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Early loss of the cortisol nadir during recurrent Cushing disease",
+  "concept": "During recurrence of Cushing disease, loss of the normal late-night cortisol nadir can precede an abnormal 24-hour urinary free cortisol.",
+  "asks": "Interpret abnormal nocturnal concentrations preceding increased integrated daily excretion after prior remission."
+ },
+ {
+  "id": "q6325",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Residual proximal glucose uptake after SGLT2 inhibition",
+  "concept": "When filtered load is constant and secretion is negligible, the change in glucose excretion after adding a second selective inhibitor equals the contribution lost with that inhibition.",
+  "asks": "Estimate the contribution of downstream transport by paired selective perturbations at a fixed filtered load."
+ },
+ {
+  "id": "q6326",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dependence of a free skin graft on the wound bed over tendon",
+  "concept": "A free skin graft requires nourishment and then vascular connection with its recipient bed. A long area of bare tendon without a vascularized covering is a poor bed.",
+  "asks": "Distinguish vascular support of a graft from epithelial migration at its edges."
+ },
+ {
+  "id": "q6327",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Round ligament varices in a pregnant patient with groin swelling",
+  "concept": "Veins accompanying the uterine round ligament traverse the inguinal canal and can form a reducible groin swelling in pregnancy.",
+  "asks": "Localize venous structures passing through the inguinal canal to the labium."
+ },
+ {
+  "id": "q6328",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient optical interference after intravenous dye",
+  "concept": "An intravascular dye can alter optical absorption at a pulse oximeter’s measurement wavelengths and thereby change the displayed saturation without a corresponding fall in arterial blood oxygen content.",
+  "asks": "Reconcile discordant pulse oximetry, arterial gas tension, and independent oxygen content after an optical tracer."
+ },
+ {
+  "id": "q6329",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Frequency-dependent vestibular test discordance in Ménière disease",
+  "concept": "Caloric irrigation and rapid head impulses test the horizontal vestibulo-ocular reflex at different frequencies. High-frequency performance can be preserved in Ménière disease despite caloric weakness.",
+  "asks": "Integrate recurrent audiovestibular symptoms with a caloric deficit despite preserved high-frequency head impulse responses."
+ },
+ {
+  "id": "q6330",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Arterial inflow to a greater-curvature gastric conduit",
+  "concept": "After the other gastric vessels are divided, a greater-curvature gastric conduit depends principally on the right gastro-omental artery, a branch of the gastroduodenal artery.",
+  "asks": "Trace the remaining arterial pedicle when assessing tip ischemia after esophageal reconstruction."
+ },
+ {
+  "id": "q6331",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Secondary tract degeneration downstream of a capsular infarct",
+  "concept": "After interruption of corticospinal axons, the segments distal to the injury can degenerate along their connected course. Above the pyramidal crossing this change is ipsilateral to a capsular infarct.",
+  "asks": "Follow a previously injured descending motor tract through the brainstem to explain delayed unilateral tissue loss."
+ },
+ {
+  "id": "q6332",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Returning to care while declining one proposed procedure",
+  "concept": "Consent to an examination does not by itself authorize a separate procedure. A patient can continue receiving care while considering or declining one proposed intervention.",
+  "asks": "Respond when a patient believes that accepting the next examination automatically authorizes debridement."
+ },
+ {
+  "id": "q6333",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Measuring early diastolic pulmonary venous inflow from paired chamber volumes",
+  "concept": "When the aortic valve is closed and there is no shunt or regurgitation, the change in combined left atrial and ventricular volume equals net pulmonary venous inflow.",
+  "asks": "Separate ventricular filling attributable to net atrial emptying from blood entering the combined left heart during the same interval."
+ },
+ {
+  "id": "q6334",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Magnesium limitation during thiamine treatment",
+  "concept": "Magnesium participates in thiamine-dependent enzyme function. Severe magnesium depletion can limit biochemical and neurologic recovery despite the provision of thiamine.",
+  "asks": "Distinguish lack of a mineral cofactor from persistent vitamin underdelivery in alcohol-associated encephalopathy."
+ },
+ {
+  "id": "q6335",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Quantifying extracellular volume redistribution in anuric hyperglycemia",
+  "concept": "At fixed extracellular sodium content, the product of sodium concentration and extracellular volume is conserved. Extracellular hyperglycemia can expand that volume by drawing water from cells.",
+  "asks": "Use the changing extracellular sodium concentration to estimate the size of an internal water shift at fixed sodium mass."
+ },
+ {
+  "id": "q6336",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Conversion of recruited muscle monocytes into reparative macrophages",
+  "concept": "During skeletal muscle repair, recruited inflammatory monocytes can differentiate locally into macrophages that support later myogenic differentiation.",
+  "asks": "Use a permanent lineage mark and functional results to distinguish local state change from recruitment of a second leukocyte population."
+ },
+ {
+  "id": "q6337",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reduced leaflet tethering during selective loss of papillary shortening",
+  "concept": "In a ventricle with a displaced papillary muscle, contraction of the attached muscle can increase leaflet tethering. Selectively reducing shortening can improve coaptation in that setting.",
+  "asks": "Explain a counterintuitive reduction in ischemic mitral regurgitation from geometric observations with the subvalvular apparatus still intact."
+ },
+ {
+  "id": "q6338",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Greater calcium delivery despite lower fractional absorption during rickets treatment",
+  "concept": "Daily absorbed calcium depends on both the amount consumed and the fraction absorbed. Even a large fractional compensation at low intake may leave little calcium available for mineralization.",
+  "asks": "Compare absolute absorbed calcium for two complete measured diets instead of equating lower fractional absorption with diminished mineral delivery."
+ },
+ {
+  "id": "q6339",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Formulation-specific nutritional effect on antifungal exposure",
+  "concept": "The same dietary change can have different pharmacokinetic effects on two oral formulations. The proportional loss is the change divided by the original exposure for that formulation.",
+  "asks": "Compare the within-formulation changes in exposure as a meal is omitted, using the fed baseline for each preparation."
+ },
+ {
+  "id": "q6340",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nutritional capillary fragility mimicking cutaneous small-vessel vasculitis",
+  "concept": "Vitamin C depletion can produce hemorrhage around hair follicles that clinically resembles palpable purpura. Histologic preservation of the vessel wall helps distinguish this from leukocytoclastic vasculitis.",
+  "asks": "Predict a biopsy pattern that distinguishes noninflammatory perifollicular hemorrhage from inflammatory vessel wall injury."
+ },
+ {
+  "id": "q6341",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nonspecific skin reactivity during immediate allergen testing",
+  "concept": "Mechanical stimulation can produce wheals in susceptible skin. A reactive negative control makes equal-sized immediate allergen wheals unreliable evidence of specific sensitization.",
+  "asks": "Recognize mechanical whealing as an explanation for similar allergen and diluent responses despite a working histamine control."
+ },
+ {
+  "id": "q6342",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Net absolute benefit versus the fraction of individual patients helped",
+  "concept": "With a binary outcome, the difference in recovery rates equals the proportion helped minus the proportion harmed. It equals the proportion helped only if nobody loses a recovery they would otherwise have had.",
+  "asks": "Identify the assumption allowing a randomized risk difference to equal the fraction who would recover only with treatment."
+ },
+ {
+  "id": "q6343",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Shared downstream obstruction after pancreaticoduodenectomy",
+  "concept": "After pancreaticoduodenectomy, a common jejunal segment receives secretions from separately reconstructed biliary and pancreatic outlets. Selective decompression of that segment can also decompress the open pancreatic anastomosis.",
+  "asks": "Trace two separately patent duct anastomoses into their reconstructed common drainage segment."
  }
 ]
