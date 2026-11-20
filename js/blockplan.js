@@ -501,12 +501,12 @@
       bankCount[k] = countBy(pool, "competency");
     });
 
-    // While the current block is fresh, project the full blocks left in the
-    // first pass. A system that runs out before the others must repeat, but
-    // choices in the current block can still prevent repeats in other systems.
+    // Project through the block that uses the last unseen questions, even if
+    // only part of that block will be fresh. Each system fills as many seats
+    // as possible with fresh items; its other seats may use seen items.
     var n = chosen.length, available = 0;
     systems.forEach(function (k) { available += remaining[k].length; });
-    var blocks = Math.floor(available / n), finalSeats;
+    var blocks = Math.ceil(available / n), finalSeats;
     if (blocks > 1 && chosen.every(function (q) { return !ctx.cost(q); })) {
       var served = Object.assign({}, servedAfter), seats = nextSeats;
       finalSeats = {};
