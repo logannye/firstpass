@@ -418,8 +418,8 @@
       score[3] += ctx.runMiss(d, touched[d] || 0);
     });
 
-    // What the score becomes if `out` leaves the block and `cand` joins it.
-    function after(out, cand) {
+    // First compare the three score components that outrank discipline coverage.
+    function taskAndFreshnessAfter(out, cand) {
       var s = score.slice();
       s[1] += ctx.cost(cand) - ctx.cost(out);
       if (cand.competency !== out.competency) {
@@ -428,6 +428,10 @@
         s[0] += ctx.taskOut(a, ca - 1) - ctx.taskOut(a, ca) + ctx.taskOut(b, cb + 1) - ctx.taskOut(b, cb);
         s[2] += ctx.taskOff(a, ca - 1) - ctx.taskOff(a, ca) + ctx.taskOff(b, cb + 1) - ctx.taskOff(b, cb);
       }
+      return s;
+    }
+
+    function scoreDisciplines(s, out, cand) {
       if (ctx.disciplineKeys.length) {
         // Applied to the counts one at a time and then undone, so a
         // discipline the two items share cancels by itself.
@@ -444,7 +448,6 @@
         joining.forEach(function (d) { touched[d] -= 1; });
         leaving.forEach(function (d) { touched[d] += 1; });
       }
-      return s;
     }
 
     // Terminating: every accepted swap strictly lowers a vector of whole
@@ -456,14 +459,19 @@
         for (var j = 0; j < pool.length; j++) {
           var cand = pool[j];
           if (drawn[cand.id]) continue;
-          var s = after(out, cand);
+          var s = taskAndFreshnessAfter(out, cand);
           var priority = compareTaskAndFreshness(s, score);
-          if (priority > 0 || (priority === 0 && s[3] >= score[3])) continue;
+          if (priority > 0) continue;
+          // No discipline penalty can improve on zero when all running
+          // bounds and scores are integer counts.
+          if (priority === 0 && score[3] === 0 && ctx.integerDisciplineBounds) continue;
+          var order = best ? compareTaskAndFreshness(s, bestScore) : -1;
+          if (order > 0) continue;
+          scoreDisciplines(s, out, cand);
+          if (priority === 0 && s[3] >= score[3]) continue;
           // Once task coverage and freshness tie, sample improving swaps
           // uniformly. Ranking by the size of a discipline correction here
           // repeatedly singles out questions that carry several scarce tags.
-          var order = best ? compareTaskAndFreshness(s, bestScore) : -1;
-          if (order > 0) continue;
           if (order < 0) ties = 0;
           ties += 1;
           if (ties === 1 || rng() * ties < 1) {
@@ -773,6 +781,9 @@
       disciplinesOf: disciplinesOf,
       taskKeys: tasks.keys,
       disciplineKeys: disciplineKeys,
+      integerDisciplineBounds: disciplineKeys.every(function (d) {
+        return Number.isInteger(disciplines[d].min) && Number.isInteger(disciplines[d].max);
+      }),
       taskOut: function (k, c) {
         var b = taskBounds[k];
         return b ? Math.max(0, b.lo - c) + Math.max(0, c - b.hi) : 0;

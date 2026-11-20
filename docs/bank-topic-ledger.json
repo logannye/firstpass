@@ -51518,5 +51518,325 @@
   "diagnosis": "Pulsatile glucocorticoid signaling at a target gene",
   "concept": "Ligand-dependent binding of the glucocorticoid receptor at responsive DNA can drive pulses of transcription. Newly synthesized primary RNA can reflect those pulses before processing and protein turnover smooth the signal.",
   "asks": "Explain why matching integrated hormone concentration does not guarantee the same time course of primary transcription."
+ },
+ {
+  "id": "q6464",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Last dividing stage in neutrophil maturation",
+  "concept": "Use a short pulse of DNA synthesis labeling to separate myelocytic proliferation from postmitotic maturation.",
+  "asks": "identify the latest stage that could incorporate the label directly"
+ },
+ {
+  "id": "q6465",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing combined laryngeal motor and sensory loss after neck surgery",
+  "concept": "Use impaired supraglottic sensation together with vocal-fold paralysis to distinguish a proximal vagal lesion from isolated recurrent nerve damage.",
+  "asks": "localize the nerve lesion causing both deficits"
+ },
+ {
+  "id": "q6466",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ventricular activation and delayed closure of one semilunar valve",
+  "concept": "Relate a visible intraventricular activation delay to the order of semilunar valve closure during respiration.",
+  "asks": "identify the delayed mechanical event"
+ },
+ {
+  "id": "q6467",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Internal carotid contribution to bleeding at the nasal roof",
+  "concept": "Trace an ethmoidal arterial territory to its parent vessel in a patient with persistent bleeding after control of the external carotid contribution.",
+  "asks": "identify the arterial branch supplying the remaining bleeding site"
+ },
+ {
+  "id": "q6468",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local muscle glycogen availability and cytokine release during exercise",
+  "concept": "Use a paired-limb study to distinguish net cytokine release by exercising muscle beds from a generalized rise in arterial concentration.",
+  "asks": "identify which limb is the larger net cytokine source"
+ },
+ {
+  "id": "q6469",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A newly positive direct antiglobulin test confined to donor red cells",
+  "concept": "Distinguish previously coated donor erythrocytes from a new antibody response in the recipient using an untouched donor segment.",
+  "asks": "identify the origin of the positive test"
+ },
+ {
+  "id": "q6470",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Conception in a uterine horn without a channel to the cervix",
+  "concept": "Use continuity of the uterine tube with the peritoneal cavity to explain a pregnancy in a noncommunicating horn.",
+  "asks": "identify the route required by the reconstructed reproductive anatomy"
+ },
+ {
+  "id": "q6471",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Serotype-specific breakthrough invasive disease in an immunized child with asplenia",
+  "concept": "Interpret serotype and antibody data without attributing a breakthrough infection to loss of response to every vaccine component.",
+  "asks": "identify the most supported explanation for infection despite a documented vaccine response"
+ },
+ {
+  "id": "q6472",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Voiding-associated upper tract pain after placement of an internal ureteral stent",
+  "concept": "Trace pressure transmission from the bladder into a stented upper tract during micturition.",
+  "asks": "identify the flow responsible for a transient rise in renal pelvic pressure"
+ },
+ {
+  "id": "q6473",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sequential gas sampling and apparent alveolar volume in airflow obstruction",
+  "concept": "Relate a changing inert tracer concentration within a single exhalation to unequal regional emptying.",
+  "asks": "interpret different estimates of participating volume within one maneuver"
+ },
+ {
+  "id": "q6474",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying topical testosterone contamination of a blood collection site",
+  "concept": "Use simultaneous results from different arms and the administration site to distinguish a local specimen problem from systemic androgen excess.",
+  "asks": "Determine the cause of the discordant androgen measurements."
+ },
+ {
+  "id": "q6475",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing intrahepatic portal venous gas from biliary gas by its distribution",
+  "concept": "Use the opposing directions of normal ductal and portal flow to identify the compartment reached by gas after a new abdominal event.",
+  "asks": "Identify the hepatic channels containing the new peripheral gas."
+ },
+ {
+  "id": "q6476",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting spared deep digital flexion when hemorrhage is confined to the imaged calf compartment",
+  "concept": "Use a real longitudinal calf ultrasound to localize a collection before predicting which of two actions should lose strength if injury spreads through that compartment.",
+  "asks": "Select the expected pattern for a heel rise and great-toe interphalangeal flexion."
+ },
+ {
+  "id": "q6477",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting cerebral hemodynamics during abrupt withdrawal of dietary caffeine",
+  "concept": "Use the action of a habitual dietary adenosine antagonist and a controlled withdrawal interval to predict a vascular response separate from the symptoms.",
+  "asks": "Predict the direction of cerebral arteriolar resistance and middle cerebral artery flow velocity."
+ },
+ {
+  "id": "q6478",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing a source of new pigment in recovering vitiligo",
+  "concept": "Use the appearance of pigment islands within depigmented hair-bearing skin to identify the surviving cell reservoir without confusing recovery of pigment with resurfacing of an ulcer.",
+  "asks": "Identify the most likely source of the early repigmenting cells."
+ },
+ {
+  "id": "q6479",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating the postprandial increase in gastroesophageal collateral return",
+  "concept": "Use matched splanchnic inflow, transhepatic portal flow and other collateral flow to calculate meal-related redistribution despite a modest portal pressure rise.",
+  "asks": "Calculate the additional portal venous return diverted through gastroesophageal collaterals after the meal."
+ },
+ {
+  "id": "q6480",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Planning an invited family discussion when a relative has requested not to receive predictive genetic information",
+  "concept": "Distinguish an adult's permission to share her own result from another adult's preference about receiving unsolicited information with implications for his own future.",
+  "asks": "Choose how to begin arranging a joint discussion."
+ },
+ {
+  "id": "q6481",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting selective lower-body desaturation across a pressure-gated pulmonary-to-aortic shunt",
+  "concept": "Use the direction allowed by a unidirectional shunt, its position relative to the arch branches, and paired systolic pressures to predict which oximeter changes.",
+  "asks": "Identify the two sampling sites' relative response when the pressure gradient reverses."
+ },
+ {
+  "id": "q6482",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing denial and confabulation about acquired cerebral blindness",
+  "concept": "Distinguish lack of awareness of demonstrable bilateral cortical visual loss from visual hallucination with preserved insight or an inability to name objects.",
+  "asks": "Identify the deficit that accounts for the patient's behavior."
+ },
+ {
+  "id": "q6483",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying a luteal secretory contribution absent from an otherwise viable programmed embryo-transfer pregnancy",
+  "concept": "Compare two viable early pregnancies with matched hCG and progesterone but different ovulatory histories to infer the missing endocrine source.",
+  "asks": "Identify the circulating hormone most likely to differ specifically because one pregnancy has no corpus luteum."
+ },
+ {
+  "id": "q6484",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Flow redistribution changes the mixed venous oxygen content",
+  "concept": "Mixed venous oxygen content is the flow-weighted average of regional venous contents. A redistribution of flow can change the mixture even when each component concentration stays constant.",
+  "asks": "Determine how changing regional contributions alters a mixed concentration even at unchanged regional venous contents."
+ },
+ {
+  "id": "q6485",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Shared planning for cataract surgery when recovery affects an essential daily task",
+  "concept": "Shared decisions about procedure timing should address the specific activity on which a patient’s independence and safety depend. A short-term support plan may change which timing is acceptable to her.",
+  "asks": "Identify the specific activity that must be feasible during the recovery interval before treating a delay as refusal."
+ },
+ {
+  "id": "q6486",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separate sources of perfusion for inner retinal vessels and photoreceptors",
+  "concept": "The retinal vessels visible emerging from the disc supply the inner retina. The outer retina, including photoreceptor outer segments, receives most of its oxygen by diffusion from the choriocapillaris.",
+  "asks": "Identify the visible retinal vascular network and the distinct circulation supporting the photoreceptor outer segments."
+ },
+ {
+  "id": "q6487",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovery of breathing before complete recovery of peripheral neuromuscular transmission",
+  "concept": "Different muscle groups recover at different rates after a nondepolarizing neuromuscular blocker. Spontaneous breathing and recovery of a relatively resistant facial muscle can precede recovery at the adductor pollicis.",
+  "asks": "Use paired muscle responses to explain why spontaneous tidal breathing can coexist with residual nondepolarizing blockade."
+ },
+ {
+  "id": "q6488",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Protein composition and the compartment affected in an inflamed kidney",
+  "concept": "Tubulointerstitial injury can impair proximal reclamation of small normally filtered proteins. Albumin then comprises a smaller share of total urine protein than in a major glomerular albumin leak.",
+  "asks": "Combine the photographed distribution of inflammation with disproportionate loss of small filtered plasma proteins."
+ },
+ {
+  "id": "q6489",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Multiplicative comparison of treatment effects across two trial strata",
+  "concept": "A multiplicative interaction contrast can be expressed as the ratio of two stratum-specific risk ratios. The null value for this contrast is 1.",
+  "asks": "Calculate the ratio of two defined within-stratum risk ratios without comparing treated groups across different baseline risks."
+ },
+ {
+  "id": "q6490",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Limits of flanking-marker prediction in a family with recurrent X-linked disease",
+  "concept": "Germline mosaicism can place a pathogenic variant on only a subset of a parent’s copies of a particular linked chromosome segment across different gametes. In such a family, testing the actual variant is more informative than the flanking markers alone.",
+  "asks": "Interpret transmission of a shared linked chromosome segment to sons with and without the actual familial variant."
+ },
+ {
+  "id": "q6491",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Abnormal left-sided filling pressures during exercise despite preserved resting radial shortening",
+  "concept": "Preserved resting ventricular shortening does not exclude an exaggerated rise in left-sided filling pressure during exercise. Wedge pressure helps distinguish elevated downstream pressure from a primary increase in pulmonary vascular resistance.",
+  "asks": "Integrate resting M-mode chamber excursion with pressure and flow during symptom-limited exertion."
+ },
+ {
+  "id": "q6492",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dilution of urinary potassium during a high-flow phase",
+  "concept": "Excretion rate is urine concentration multiplied by urine flow rate. A lower urine potassium concentration can coexist with greater daily potassium loss if urine output rises sufficiently.",
+  "asks": "Calculate renal potassium loss from urine concentration and volume before inferring conservation."
+ },
+ {
+  "id": "q6493",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different age references for preterm development and routine immunization",
+  "concept": "In early childhood, developmental milestones in a former preterm infant are interpreted using corrected age. A clinically stable preterm infant generally receives routine DTaP according to chronological age.",
+  "asks": "Choose the appropriate age reference for a stable former preterm infant in two different clinical assessments."
+ },
+ {
+  "id": "q6494",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preservation of upright aldosterone secretion after postpartum pituitary injury",
+  "concept": "Reduced renal perfusion during upright posture can activate renin and generate angiotensin II. The zona glomerulosa can respond to this signal even when pituitary ACTH secretion is deficient.",
+  "asks": "Use a selective postural response to identify the endocrine input that can still reach the adrenal cortex."
+ },
+ {
+  "id": "q6495",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Internal control for BCL2 staining in a reactive mucosal follicle",
+  "concept": "In a reactive secondary follicle, most germinal-center B cells show little BCL2 protein. Resting mantle-zone B cells express BCL2 and provide an internal positive control.",
+  "asks": "Recognize the reactive follicle in a true intestinal section and identify which of its B-cell compartments normally has less BCL2 expression."
+ },
+ {
+  "id": "q6496",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing tactile detection from hearing during low-frequency bone testing",
+  "concept": "At high output and low frequency, a bone vibrator can produce a tactile sensation even in severe hearing loss. Reporting detection is then insufficient to establish an auditory bone-conduction threshold.",
+  "asks": "Interpret a reproducible response to a bone vibrator when a similar stimulus at a distant skin site produces the same report."
+ },
+ {
+  "id": "q6497",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Decay correction in measuring enterohepatic bile acid retention",
+  "concept": "Retention of a tracer must be corrected for decay of the isotope itself. Sustained loss of ileal bile salt recycling can impair micellar solubilization of long-chain lipids and fat-soluble vitamins.",
+  "asks": "Combine a corrected retention estimate with the nutritional consequence of sustained depletion of the bile salt pool."
+ },
+ {
+  "id": "q6498",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatic ketone-body redox balance during the transition from fasting to feeding",
+  "concept": "Mitochondrial reduction of acetoacetate to β-hydroxybutyrate consumes NADH and produces NAD⁺. At a given pH near equilibrium, the β-hydroxybutyrate-to-acetoacetate ratio reflects the free NADH-to-NAD⁺ ratio.",
+  "asks": "Infer the direction of the mitochondrial NADH-to-NAD⁺ ratio from the paired ketone bodies without equating their ratio to total ketone output."
+ },
+ {
+  "id": "q6499",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redistribution of ventilation in the lateral position after induction of anesthesia",
+  "concept": "In the lateral position, the dependent lung often receives more perfusion. Anesthesia, loss of diaphragmatic tone, and positive-pressure ventilation can shift ventilation toward the nondependent lung without an equivalent redistribution of blood.",
+  "asks": "Use paired regional ventilation and perfusion fractions to determine which lung develops a lower ventilation-to-perfusion ratio."
+ },
+ {
+  "id": "q6500",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Residual placental DNA after early demise of a cotwin",
+  "concept": "Placenta-derived DNA from an early demised cotwin can persist in maternal blood and contribute genetic information that does not describe the surviving fetus.",
+  "asks": "Assign an additional paternal haplotype in maternal plasma to a documented demised conceptus rather than the surviving fetus."
+ },
+ {
+  "id": "q6501",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Preparing an activity-specific safety plan while respecting an adolescent’s privacy",
+  "concept": "An individualized school diabetes plan can tell designated staff how to recognize and respond to a low glucose level without sharing the remainder of a clinic record. The adolescent should participate in deciding what the plan contains and who receives it.",
+  "asks": "Agree on actionable information to share with authorized school staff rather than transmitting a full diabetes visit note."
+ },
+ {
+  "id": "q6502",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating mean red-cell volume after transfusion of a second cell population",
+  "concept": "Mean corpuscular volume is a mean over cells. When two cell populations coexist, their individual means must be weighted by the fraction of the counted cells belonging to each population.",
+  "asks": "Weight donor and recipient cell volumes by the number of cells contributing to a posttransfusion blood count."
+ },
+ {
+  "id": "q6503",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Symmetric incomplete cortical defects during nutritional osteomalacia",
+  "concept": "Osteomalacia leaves accumulated osteoid inadequately mineralized. Repeated loading of weakened bone can produce incomplete transverse insufficiency lesions called Looser zones or pseudofractures.",
+  "asks": "Distinguish a mineralization-related pseudofracture pattern from failed union of a single traumatic fracture."
  }
 ]

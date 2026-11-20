@@ -1,7 +1,7 @@
 {
-  "total": 341,
+  "total": 347,
   "cdc": {
-    "count": 115,
+    "count": 117,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -13,6 +13,7 @@
       "Dr. D.S. Martin",
       "Dr. Daniel P. Perl",
       "Dr. Edwin P. Ewing, Jr.",
+      "Dr. Flynt",
       "Dr. Gangarosa",
       "Dr. Gavin Hart",
       "Dr. George Healy",
@@ -75,7 +76,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 35,
+    "count": 38,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -94,8 +95,10 @@
       "John S. To, MD",
       "Jpogi",
       "Kilbad",
+      "Kjetil Lenes",
       "Larsonja",
       "Lee Wrigley",
+      "Leridant",
       "Lucasvclaro",
       "Mikir",
       "Mynameisderek",
@@ -112,7 +115,7 @@
     ]
   },
   "cc0": {
-    "count": 160,
+    "count": 161,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
