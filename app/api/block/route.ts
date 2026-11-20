@@ -2,8 +2,8 @@ import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { serviceClient } from '@/lib/exam/db';
 import {
-  planEligibleStudyBlock, planExamBlock, blockSeconds, EXAM_BLOCK_SIZE, isStudyFocus,
-  matchingQuestions, studyAvailability, planFocusedBlock, type StudyFocus,
+  planEligibleStudyBlock, planExamBlock, blockSeconds, EXAM_BLOCK_SIZE, parseStudyFocus,
+  matchingQuestions, studyAvailability, planFocusedBlock,
 } from '@/lib/exam/plan';
 import { allSeenItems, blocksGiven } from '@/lib/exam/history';
 import { planningRoster, chosenRows } from '@/lib/exam/planning-roster';
@@ -141,12 +141,9 @@ export async function GET(request?: Request) {
   const db = serviceClient();
   const query = request && new URL(request.url).searchParams;
   if (query?.get('availability') === 'study') {
-    let focus: StudyFocus | undefined;
-    if (query.has('kind') || query.has('key')) {
-      const selected = { kind: query.get('kind'), key: query.get('key') };
-      if (!isStudyFocus(selected)) return NextResponse.json({ error: 'unknown study focus' }, { status: 400 });
-      focus = selected;
-    }
+    const selected = Object.fromEntries([...query].filter(([key]) => ['system', 'discipline', 'kind', 'key'].includes(key)));
+    const focus = parseStudyFocus(selected);
+    if (Object.keys(selected).length && !focus) return NextResponse.json({ error: 'unknown study focus' }, { status: 400 });
     try {
       const [bank, seen] = await Promise.all([planningRoster(db, true), allSeenItems(db, user.id)]);
       const unseen = bank.filter(q => !seen.has(q.id));
@@ -184,8 +181,8 @@ export async function POST(request: Request) {
 
   const body = await request.json().catch(() => ({})) ?? {};
   const requestedMode = body.mode === 'exam' ? 'exam' : 'study';
-  const focus = body.focus;
-  if (focus !== undefined && (requestedMode !== 'study' || !isStudyFocus(focus))) {
+  const focus = body.focus === undefined ? null : parseStudyFocus(body.focus);
+  if (body.focus !== undefined && (requestedMode !== 'study' || !focus)) {
     return NextResponse.json({ error: 'unknown study focus' }, { status: 400 });
   }
   const itemFeedback = body.feedbackMode === 'item';

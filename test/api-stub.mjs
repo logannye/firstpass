@@ -181,8 +181,9 @@ export async function installApiStub(page, options = {}) {
       },
       studyAvailability: async (focus) => {
         window.__availabilityReads = (window.__availabilityReads || 0) + 1;
-        const counts = { cardiovascular: 28, physiology: 17, pharmacology: 6 };
-        return { unseen: counts[focus.key] ?? 0 };
+        const counts = { cardiovascular: 28, physiology: 17, pharmacology: 6, 'cardiovascular/physiology': 12 };
+        const key = [focus.system, focus.discipline].filter(Boolean).join('/');
+        return { unseen: counts[key] ?? 0 };
       },
       createBlock: async (size, focus, feedbackMode) => {
         if (!kept) await ready();

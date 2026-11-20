@@ -75,8 +75,9 @@
   function resumeWork() { return request("/api/block?resume=1", "GET"); }
   function activeBlock() { return request("/api/block", "GET"); }
   function studyAvailability(focus) {
-    return request("/api/block?availability=study&kind=" + encodeURIComponent(focus.kind) +
-      "&key=" + encodeURIComponent(focus.key), "GET");
+    var query = new URLSearchParams({ availability: "study" });
+    Object.keys(focus).forEach(function (key) { query.set(key, focus[key]); });
+    return request("/api/block?" + query.toString(), "GET");
   }
   function createBlock(size, focus, feedbackMode) {
     var body = { size: size };
