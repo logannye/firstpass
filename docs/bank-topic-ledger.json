@@ -53118,5 +53118,325 @@
   "diagnosis": "Propagation of an outflow diameter measurement error into aortic valve area",
   "concept": "The continuity estimate multiplies outflow tract area by outflow velocity-time integral and divides by valve velocity-time integral. Area is proportional to diameter squared. A pressure gradient measured from the valve velocity recording does not use outflow diameter.",
   "asks": "Use conservation of flow to distinguish an area estimate based on diameter from a gradient based on measured velocity."
+ },
+ {
+  "id": "q6664",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pituitary dopamine blockade despite little central motor effect",
+  "concept": "Use the different accessibility of lactotrophs and striatal neurons to explain divergent effects of a dopamine antagonist.",
+  "asks": "Identify the site where a poorly brain-penetrant drug can still block dopamine signaling."
+ },
+ {
+  "id": "q6665",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternally inherited susceptibility to aminoglycoside-induced deafness",
+  "concept": "Use a drug-specific family pattern and normal exposure measurements to recognize a susceptible host ribosomal target.",
+  "asks": "Localize the inherited change accounting for unexpectedly severe auditory injury at usual aminoglycoside concentrations."
+ },
+ {
+  "id": "q6666",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selection of treatment for severe pulmonary coccidioidomycosis in the first trimester",
+  "concept": "Identify an organism from an actual pulmonary tissue specimen and incorporate early pregnancy into systemic drug choice.",
+  "asks": "Choose treatment from the histologic finding, the clinical severity, and gestational age."
+ },
+ {
+  "id": "q6667",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A normal swinging-flashlight comparison in bilateral toxic optic neuropathy",
+  "concept": "Relate a bilateral matched afferent deficit to the absence of an asymmetry on alternate illumination.",
+  "asks": "Explain why a comparative pupil test can appear symmetric despite clear new visual loss."
+ },
+ {
+  "id": "q6668",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Premature loss of a primary tooth before resorption of its root",
+  "concept": "Distinguish deficient mineralized periodontal attachment from injury to enamel or the ordinary process of tooth shedding.",
+  "asks": "Identify the root covering whose underdevelopment can allow an intact primary tooth to loosen."
+ },
+ {
+  "id": "q6669",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Addressing a concrete safety concern while discussing an uncertain recovery from anosmia",
+  "concept": "Recognize what loss of smell means to a patient who lives alone and negotiate a practical safeguard without promising a recovery date.",
+  "asks": "Choose a response that acknowledges the patient's worry and addresses the immediate risk he has identified."
+ },
+ {
+  "id": "q6670",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Abacavir changes the self peptides displayed by a particular class I HLA molecule",
+  "concept": "Use genotype-specific changes in bound self peptides to separate altered antigen presentation from hapten formation or generalized immune activation.",
+  "asks": "Identify the immune consequence of a drug changing the contents of a peptide-binding groove."
+ },
+ {
+  "id": "q6671",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Sulfadiazine precipitation during treatment of cerebral toxoplasmosis",
+  "concept": "Use urinary chemical analysis and weak-acid solubility to predict how changes in pH and flow affect drug crystallization.",
+  "asks": "Determine the direction of urinary changes that would reduce intratubular precipitation."
+ },
+ {
+  "id": "q6672",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inhibition of ranolazine clearance during treatment of chronic angina",
+  "concept": "Infer the mechanism of a new exposure-dependent conduction risk from an antianginal drug level, an interacting antimicrobial, and stable dosing.",
+  "asks": "Identify which drug-disposition process was changed by a newly prescribed macrolide."
+ },
+ {
+  "id": "q6673",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent enteroviral CNS infection after sustained B-cell depletion",
+  "concept": "Relate failure of a functional antiviral serum response to persistent infection despite recovery of other leukocyte compartments.",
+  "asks": "Identify the missing host function most closely associated with failure to clear enterovirus."
+ },
+ {
+  "id": "q6674",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing a colonized burn surface from invasion of living tissue",
+  "concept": "Interpret a positive surface culture in the context of the location of organisms relative to living tissue.",
+  "asks": "Choose the finding that best establishes an invasive wound infection."
+ },
+ {
+  "id": "q6675",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Counting first progression or death without double counting sequential events",
+  "concept": "Distinguish one-year progression-free survival from overall survival using mutually exclusive patient histories.",
+  "asks": "Calculate the percentage alive without progression at a fixed time."
+ },
+ {
+  "id": "q6676",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating usual lactation-related skeletal calcium mobilization from a supplement-responsive deficiency",
+  "concept": "Use a controlled dietary comparison and postweaning recovery to infer the mechanism behind a transient change in maternal bone mass.",
+  "asks": "Identify the explanation supported by serial maternal measurements and calcium intake data."
+ },
+ {
+  "id": "q6677",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "An influx transporter can protect distant muscle by facilitating hepatic statin extraction",
+  "concept": "Infer opposing changes in hepatic extraction and systemic muscle exposure from a change in drug uptake at a hepatocyte membrane.",
+  "asks": "Predict the direction of two physiological drug disposition effects."
+ },
+ {
+  "id": "q6678",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oxidant toxicity of a urinary analgesic in reduced renal function",
+  "concept": "Link a saturation discrepancy and abnormal co-oximetry to accumulation of a medication used for urinary symptoms.",
+  "asks": "Identify the recent drug most likely to have caused the oxygen-carrying defect."
+ },
+ {
+  "id": "q6679",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing intestinal protein loss to an inflamed mucosal surface",
+  "concept": "Distinguish protein loss through ulcerated mucosa from lymphatic, renal, hepatic and nutritional causes of hypoalbuminemia.",
+  "asks": "Identify the route of albumin loss that fits an actual colonic tissue specimen."
+ },
+ {
+  "id": "q6680",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "A group-level dietary association does not identify the individuals with the outcome",
+  "concept": "Recognize which joint exposure and outcome data are missing from a population-level comparison.",
+  "asks": "Identify the design change that allows the investigators to test their proposed child-level relationship."
+ },
+ {
+  "id": "q6681",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of mineralocorticoid coverage on switching from high-dose hydrocortisone to dexamethasone",
+  "concept": "Compare the activities of two glucocorticoids when normal adrenal secretion is unavailable and salt-retaining replacement is interrupted.",
+  "asks": "Explain new sodium loss and hyperkalemia despite continued glucocorticoid treatment."
+ },
+ {
+  "id": "q6682",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postprandial carriage of dietary phylloquinone",
+  "concept": "Use the relation between meal timing and circulating lipid particles to interpret a plasma vitamin K measurement.",
+  "asks": "Identify the plasma fraction containing most of the absorbed dietary tracer."
+ },
+ {
+  "id": "q6683",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Splenic infarction at altitude in a carrier of hemoglobin S",
+  "concept": "Link a low-oxygen regional environment to tissue-specific infarction in a patient with a hemoglobin trait.",
+  "asks": "Determine the change that most directly accounts for a new splenic lesion during ascent."
+ },
+ {
+  "id": "q6684",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Following the pressure drops across a septal defect and a narrowed pulmonary valve",
+  "concept": "A ventricular septal jet reflects the difference between the ventricular pressures. With obstruction across the pulmonary valve, right ventricular pressure also exceeds the pressure in the main pulmonary artery.",
+  "asks": "Distinguish right ventricular pressure from the pressure beyond an obstructed outflow valve."
+ },
+ {
+  "id": "q6685",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relating a superimposed focal airspace opacity to regional ventilation-perfusion matching",
+  "concept": "Airspace filling reduces ventilation to the affected region. If local perfusion continues, the regional ventilation-perfusion ratio falls. This can occur against a background of hyperinflation and very uneven ventilation elsewhere.",
+  "asks": "Use a lateral chest image to localize focal airspace filling and predict its regional effect."
+ },
+ {
+  "id": "q6686",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "An ambiguous date on a follow-up appointment card",
+  "concept": "Numeric dates can have different meanings under familiar day-first and month-first conventions. Writing out the month gives both people a shared, unambiguous record. Having the patient state the plan checks that the repair worked.",
+  "asks": "Correct a foreseeable scheduling misunderstanding by making the intended date independent of numeric date order."
+ },
+ {
+  "id": "q6687",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed traction neuropathy after childhood lateral condyle injury",
+  "concept": "A childhood lateral condyle nonunion or malunion can produce progressive cubitus valgus. The ulnar nerve passes behind the medial epicondyle and can be stretched or compressed there years after the injury.",
+  "asks": "Relate a remote elbow injury and valgus deformity to the later site of nerve traction."
+ },
+ {
+  "id": "q6688",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting proportional pyruvate and lactate elevations during thiamine depletion",
+  "concept": "Thiamine depletion can limit pyruvate dehydrogenase activity. Both pyruvate and lactate can rise, with a relatively preserved lactate-to-pyruvate ratio. Disproportionate lactate accumulation would more strongly suggest a cytosolic redox shift toward NADH.",
+  "asks": "Distinguish impaired oxidative use of pyruvate from a major redox shift driving preferential lactate accumulation."
+ },
+ {
+  "id": "q6689",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing maternal replacement hormone from substrate for fetal thyroid synthesis",
+  "concept": "Dietary iodine reaching the fetus supplies its thyroid gland. Adequate maternal circulating T4 and adequate iodide delivery for hormone synthesis in fetal follicles are distinct physiological requirements.",
+  "asks": "Identify the fetal reaction affected by inadequate maternal delivery of dietary iodine despite adequate maternal circulating hormone."
+ },
+ {
+  "id": "q6690",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Penetrance estimated from attack-referred and population-identified carriers of a porphyria variant",
+  "concept": "Clinical penetrance is the probability of a phenotype among people with a genotype. Sampling carriers through families already known to contain an affected person enriches the sample for the phenotype and possibly for shared modifiers of that phenotype.",
+  "asks": "Recognize why a sample assembled through clinical attacks can overstate the chance of disease given a familial variant."
+ },
+ {
+  "id": "q6691",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Forward pulmonary arterial flow during atrial systole after tetralogy repair",
+  "concept": "A stiff right ventricle can transmit the pressure generated by atrial contraction to the pulmonary artery in late diastole. This produces forward flow before ventricular systole and is a recognized finding after tetralogy repair.",
+  "asks": "Interpret the phase and direction of an additional Doppler flow signal in a repaired right ventricle."
+ },
+ {
+  "id": "q6692",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing brachial diplegia after systemic hypotension using delayed denervation",
+  "concept": "Bilateral proximal arm weakness after hypotension may arise in cerebral border zones or in cervical spinal motor gray matter. Segmental lower motor neuron signs and denervation across multiple peripheral nerves favor spinal motor neuron injury.",
+  "asks": "Distinguish cervical motor neuron ischemia from cortical border-zone injury in a patient with proximal arm weakness."
+ },
+ {
+  "id": "q6693",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "How blocking tear drainage changes systemic beta blockade after an eye drop",
+  "concept": "An ophthalmic drug can enter the nose through the tear drainage system and then reach the circulation through vascular nasal mucosa. Reducing nasolacrimal drainage can decrease systemic exposure to topical timolol.",
+  "asks": "Identify the absorptive route responsible for a change in cardiovascular effects at an unchanged ophthalmic dose."
+ },
+ {
+  "id": "q6694",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "A local inhibitory signal at the biliary outlet",
+  "concept": "Enteric neurons can release nitric oxide, a diffusible signal that activates soluble guanylyl cyclase in adjacent smooth muscle. Rising cyclic GMP favors relaxation, including at the sphincter of Oddi.",
+  "asks": "Identify an enteric transmitter that relaxes the sphincter of Oddi by increasing smooth muscle cyclic GMP."
+ },
+ {
+  "id": "q6695",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing gross skeletal mineral release from dietary calcium balance",
+  "concept": "Daily intake minus total losses gives net calcium balance. When nonskeletal compartments are steady, this balance equals bone deposition minus bone resorption. Bone can be forming even while more mineral is being removed.",
+  "asks": "Combine measured nutritional balance with simultaneous bone deposition to estimate gross skeletal calcium release."
+ },
+ {
+  "id": "q6696",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chain length changes the metabolic consequences of nutritional carnitine depletion",
+  "concept": "Medium-chain fatty acids such as octanoate can enter hepatic mitochondria and undergo oxidation with much less dependence on the carnitine shuttle than long-chain fatty acids such as palmitate.",
+  "asks": "Use relative ketone responses to two fatty acid substrates to locate the affected transport step."
+ },
+ {
+  "id": "q6697",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Resolving discrepant insulin immunoreactivity during spontaneous fasting hypoglycemia",
+  "concept": "Some islet cell tumors secrete more proinsulin than mature insulin. Proinsulin can suppress ketone formation and lower glucose. Older insulin assays may detect it, while assays highly specific for mature insulin can substantially underestimate this insulin-like activity.",
+  "asks": "Choose a measurement that distinguishes precursor secretion from mature hormone or non-islet insulin-like activity."
+ },
+ {
+  "id": "q6698",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Locating the change in an ovulatory cycle as menstrual intervals shorten",
+  "concept": "The dominant follicle may begin its final growth earlier in the cycle during reproductive aging. An earlier position of a similarly sloped growth curve distinguishes a timing shift from a higher rate of expansion. Luteal duration is assessed separately.",
+  "asks": "Use follicle growth trajectories and timing of the next period to distinguish earlier selection from altered growth speed or luteal duration."
+ },
+ {
+  "id": "q6699",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Portal bypass and two postprandial solutes",
+  "concept": "Portal blood normally delivers intestinal ammonia and recirculating bile acids to the liver before they reach the systemic circulation. Correcting a portosystemic bypass can reduce peripheral concentrations of both despite preserved hepatic synthetic function.",
+  "asks": "Predict the effect of restoring portal delivery on systemic intestinal ammonia and reabsorbed bile acids."
+ },
+ {
+  "id": "q6700",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Planning for the cost of therapy beyond a starter supply",
+  "concept": "A free starter supply changes the immediate cost of treatment. A patient choosing long-term therapy needs to know the recurring out-of-pocket costs of clinically suitable options and have a chance to decide what is sustainable.",
+  "asks": "Address long-term affordability when a free initial supply changes the apparent choice between acceptable therapies."
+ },
+ {
+  "id": "q6701",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "A new skull-base fluid leak as a pituitary tumor responds to therapy",
+  "concept": "An invasive pituitary tumor can erode the sellar floor and temporarily plug the resulting defect. As dopamine agonist therapy shrinks the tumor, a communication with the sphenoid sinus may allow cerebrospinal fluid to reach the nasal cavity.",
+  "asks": "Trace the route of clear nasal fluid after an inferiorly invasive pituitary tumor recedes."
+ },
+ {
+  "id": "q6702",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Linking the neonatal chest pattern to the pressure needed for a tidal breath",
+  "concept": "Diffuse fine granular pulmonary opacity can accompany neonatal respiratory distress syndrome. Static compliance is the change in volume divided by the change in pressure. A more compliant respiratory system requires a smaller pressure increment to deliver a given volume.",
+  "asks": "Identify the morphology shown on the neonatal chest radiograph and predict how documented improvement in static compliance changes the required driving pressure."
+ },
+ {
+  "id": "q6703",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Separating neurologic progression from loss of immune engraftment",
+  "concept": "Transplantation can restore hematologic and immune function in Chédiak-Higashi syndrome. Recipient neural tissue retains the inherited defect in lysosomal trafficking, and neurologic disease can progress many years after successful immune reconstitution.",
+  "asks": "Distinguish tissue-specific progression of Chédiak-Higashi syndrome from recurrent hematologic disease after successful transplantation."
  }
 ]

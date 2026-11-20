@@ -11872,6 +11872,26 @@ function inflow6408() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 485 330"><rect width="485" height="330" fill="white"/><g fill="none" stroke="#414141" stroke-linecap="round" stroke-linejoin="round"><path d="M238 31V64L154 109C148 138 149 164 157 197" stroke-width="10"/><path d="M157 197L147 224M157 197L165 216M157 197L180 208" stroke-width="3"/><path d="M238 64L296 100Q314 124 305 153V267Q305 286 307 304" stroke-width="11"/><path d="M307 304L292 320M307 304L320 319" stroke-width="5"/><path d="M302 161Q316 156 320 174Q323 191 305 199Q294 194 291 182Q287 167 302 161Z" fill="#414141" stroke-width="2"/></g><g font-family="Arial,sans-serif" font-size="15" fill="#161616">' + text + '</g><g fill="none" stroke="#777" stroke-width="1.1"><path d="M110 111h34M328 105h-21M336 182h-14M140 210h-11M320 303h-9"/></g></svg>\n';
 }
 
+function follicleGrowth6698() {
+  const diameters = [10, 14, 20];
+  const recentDays = [5, 7, 10];
+  const earlierDays = [9, 11, 14];
+  const diameterTicks = [5, 10, 15, 20];
+  const dayTicks = [4, 6, 8, 10, 12, 14, 16];
+  const x = day => 83 + (day - 4) * 41;
+  const y = diameter => 343 - diameter * 13;
+  const points = days => days.map((day, index) => [x(day), y(diameters[index])]);
+  const path = days => points(days).map(([cx, cy], index) => `${['M', 'L', ' '][index]}${cx} ${cy}`).join('');
+  const grid = diameterTicks.map(diameter => `M83 ${y(diameter)}H577`).join(' ');
+  const yLabels = diameterTicks.map(value => `<text x="69" y="${y(value) + 6}">${value}</text>`).join('');
+  const dayMarks = dayTicks.map(day => `M${x(day)} 305v6`).join(' ');
+  const xLabels = dayTicks.map(day => `<text x="${x(day)}" y="331">${day}</text>`).join('');
+  const circles = points(recentDays).map(([cx, cy]) => `<circle cx="${cx}" cy="${cy}" r="5"/>`).join('');
+  const squares = points(earlierDays).map(([cx, cy]) => `<rect x="${cx - 4}" y="${cy - 4}" width="8" height="8"/>`).join('');
+  const describe = values => `${values[0]}, ${values[1]} and ${values[2]}`;
+  return ['<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380" role="img" aria-labelledby="t d">', `<title id="t">Dominant follicle diameter by cycle day</title><desc id="d">In the recent cycle diameters of ${describe(diameters)} mm occur at days ${describe(recentDays)}. In the earlier cycle these values occur at days ${describe(earlierDays)}.</desc>`, '<rect width="640" height="380" fill="white"/>', `<g stroke="#d6dade" stroke-width="1"><path d="${grid}"/></g>`, '<path d="M83 42V305H577" fill="none" stroke="#25292c" stroke-width="2"/>', `<g fill="#202428" font-family="Arial,sans-serif" font-size="16" text-anchor="end">${yLabels}</g>`, `<g stroke="#25292c" stroke-width="1.5"><path d="${dayMarks}"/></g>`, `<g fill="#202428" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">${xLabels}<text x="329" y="362" font-size="18">Cycle day</text><text transform="translate(25 177) rotate(-90)" font-size="18">Follicle diameter (mm)</text></g>`, `<path d="${path(recentDays)}" fill="none" stroke="#151719" stroke-width="3"/>`, `<g fill="#151719">${circles}</g>`, `<path d="${path(earlierDays)}" fill="none" stroke="#3f4951" stroke-width="3" stroke-dasharray="8 5"/>`, `<g fill="white" stroke="#313a41" stroke-width="2.5">${squares}</g>`, '<g fill="#202428" font-family="Arial,sans-serif" font-size="17" text-anchor="middle"><text x="310" y="60">Recent cycle</text><text x="502" y="60">Earlier cycle</text></g>', '</svg>', ''].join('\n');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12363,6 +12383,7 @@ export const FIGURES = {
   'q6364-grid.svg': () => field6364().replace(/\n$/, '') + '\n',
   'q6378-thresholds.svg': () => audiogram6378().replace(/\n$/, '') + '\n',
   'q6408-inflow.svg': () => inflow6408().replace(/\n$/, '') + '\n',
+  'q6698-growth.svg': () => follicleGrowth6698().replace(/\n$/, '') + '\n',
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
