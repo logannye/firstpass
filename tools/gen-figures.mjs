@@ -11938,6 +11938,33 @@ function rotatingListener6779() {
   return ['<svg xmlns="http://www.w3.org/2000/svg" width="660" height="434" viewBox="0 0 660 434">', '<rect width="660" height="434" fill="white"/>', '', `<g fill="none" stroke="#a1a7aa" stroke-width="1.5"><circle cx="${x}" cy="${y}" r="${radius}" stroke-dasharray="3 8"/></g>`, `<g fill="white" stroke="#26343a" stroke-width="2.5">${symbols.map(s => s.circle).join('')}</g>`, `<g font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#182226" text-anchor="middle">${symbols.map(s => s.label).join('')}</g>`, `<g stroke="#1c2730" stroke-width="3"><path d="M${x} ${y}V${y - 102}" /></g>`, `<path d="M${x} ${y}L${lineX} ${lineY}" fill="none" stroke="#555" stroke-width="3" stroke-dasharray="7 4"/>`, `<path d="M${x} ${y - 112}l-8 16h16z" fill="#1c2730"/><path d="M${tipX - 1} ${tipY}l2 18 12-7z" fill="#555"/><path d="M${x} ${y - 51}A51 51 0 0 0 ${arcX} ${arcY}" fill="none" stroke="#333" stroke-width="1.5"/>`, `<g font-family="Arial,sans-serif" fill="#182226"><text x="190" y="148" font-size="15">${Math.abs(rotation)}°</text><circle cx="${x}" cy="${y}" r="5"/><text x="${x}" y="247" text-anchor="middle" font-size="17">Listener</text>`, '<text x="416" y="150" font-weight="bold" font-size="18">Facing direction</text><text x="459" y="190" font-size="16">Initial</text><text x="459" y="226" font-size="16">After rotation</text></g>', '<path d="M413 184h32" stroke="#1c2730" stroke-width="3"/><path d="M413 220h32" stroke="#555" stroke-width="3" stroke-dasharray="7 4"/>', '</svg>', ''].join('\n');
 }
 
+function chestWallMotion6809() {
+  const parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360"><title>Rib-cage and abdominal motion over time</title><rect width="720" height="360" fill="white"/><g font-family="Arial,sans-serif" fill="#161b1d">'];
+  const sampleRate = 24,
+    period = 3,
+    amplitude = 45;
+  for (const [left, label, lag] of [[81, 'X', 0.1], [412, 'Y', 0.8]]) {
+    parts.push(`<text x="${left + 111}" y="39" text-anchor="middle" font-size="20" font-weight="bold">${label}</text>`, `<path d="M${left} 60v170h230" stroke="#30363a" stroke-width="1.7" fill="none"/>`);
+    for (let second = 0; second <= 6; second++) {
+      const x = left + second * 36;
+      parts.push(`<path d="M${x} 230v5" fill="none" stroke="#30363a"/><text x="${x}" y="254" text-anchor="middle" font-size="14">${second}</text>`);
+    }
+    for (const [delay, color, dash] of [[0, '#222', ''], [lag, '#535d65', ' stroke-dasharray="7 4"']]) {
+      const curve = Array.from({
+        length: 6 * sampleRate + 1
+      }, (_, frame) => {
+        const time = frame / sampleRate;
+        const y = 150 - amplitude * Math.sin(2 * Math.PI * (time - 1 - delay) / period + Math.PI / 2);
+        return `${frame ? 'L' : 'M'}${(left + 36 * time).toFixed(1)},${y.toFixed(1)}`;
+      }).join(' ');
+      parts.push(`<path d="${curve}" stroke="${color}" stroke-width="2.8" fill="none"${dash}/>`);
+    }
+    parts.push(`<text x="${left + 110}" y="279" font-size="16" text-anchor="middle">Time (s)</text>`);
+  }
+  parts.push('<text transform="translate(26 160) rotate(-90)" text-anchor="middle" font-size="15">Outward excursion</text><path d="M183 319h44" stroke="#222" stroke-width="3"/><text x="237" y="324" font-size="16">Abdomen</text><path d="M370 319h44" stroke="#535d65" stroke-width="3" stroke-dasharray="7 4"/><text x="424" y="324" font-size="16">Rib cage</text></g></svg>');
+  return parts.join('\n');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12432,6 +12459,7 @@ export const FIGURES = {
   'q6698-growth.svg': () => follicleGrowth6698().replace(/\n$/, '') + '\n',
   'q6764-flow.svg': () => forwardFlow6764().replace(/\n$/, '') + '\n',
   'q6779-speakers.svg': () => rotatingListener6779().replace(/\n$/, '') + '\n',
+  'q6809-motion.svg': chestWallMotion6809,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

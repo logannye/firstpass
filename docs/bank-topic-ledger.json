@@ -54078,5 +54078,325 @@
   "diagnosis": "A brief carbon dioxide surge after reperfusion of an isolated limb",
   "concept": "When flow returns to an isolated limb, accumulated carbon dioxide and acid equivalents can rapidly enter the venous circulation. Transiently increased delivery of carbon dioxide to the lungs can raise arterial and end-tidal carbon dioxide despite unchanged ventilation.",
   "asks": "Distinguish a transient increase in metabolic gas delivery to the lung from worsening ventilation or increasing dead space."
+ },
+ {
+  "id": "q6784",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adipose signal and reversible suppression of reproductive pulsatility",
+  "concept": "Distinguish an energy-store hormone that permits reproductive signaling from hormones that directly stimulate the ovary.",
+  "asks": "identify the missing endocrine signal"
+ },
+ {
+  "id": "q6785",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Flow through an internal thoracic artery graft when native coronary flow is temporarily interrupted",
+  "concept": "Distinguish a patent low-flow graft sharing a coronary bed with native inflow from a fixed obstruction in the graft itself.",
+  "asks": "interpret an intraoperative graft-flow recording"
+ },
+ {
+  "id": "q6786",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Active lengthening of knee extensors during downhill braking",
+  "concept": "Relate the direction of joint motion to the mechanical load that can cause delayed loss of muscle force during downhill exercise.",
+  "asks": "identify the active muscular action during descent"
+ },
+ {
+  "id": "q6787",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Orientation of the reflected membranes attached to a delivered placenta",
+  "concept": "Use the gross relationship to the cord and disk to identify the fetal-facing lining of the structure elevated on a delivered specimen.",
+  "asks": "identify the epithelial layer on the fetal side of the elevated structure"
+ },
+ {
+  "id": "q6788",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Simultaneous recognition of fragmented and spherical erythrocyte forms",
+  "concept": "Report two red-cell morphologies from an actual film without inferring a particular cause of hemolysis from their coexistence.",
+  "asks": "identify the two red-cell forms in the field"
+ },
+ {
+  "id": "q6789",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "A fibrous ductal remnant completing a right arch vascular ring",
+  "concept": "Use contrast anatomy to identify the nonpatent connection that can still cause mechanical compression after ductal closure.",
+  "asks": "identify the band completing a vascular ring"
+ },
+ {
+  "id": "q6790",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of free-wall inversion in pericardial tamponade",
+  "concept": "Relate a brief phase of right ventricular collapse to the pressure difference across its wall during the cardiac cycle.",
+  "asks": "identify the phase most vulnerable to ventricular free-wall inversion"
+ },
+ {
+  "id": "q6791",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local acid exposure at a gastrojejunal margin before mixing with pancreatic juice",
+  "concept": "Relate the position of a marginal ulcer to the flow paths of gastric acid and buffering pancreatic secretions after Roux-en-Y reconstruction.",
+  "asks": "identify the protective secretion that reaches the food stream downstream"
+ },
+ {
+  "id": "q6792",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hormone concentration in needle washings to localize incidental parathyroid tissue",
+  "concept": "Compare a local aspirate concentration with simultaneous blood and a control aspirate to infer the sampled tissue of origin.",
+  "asks": "identify which cells produced the markedly enriched local hormone"
+ },
+ {
+  "id": "q6793",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Heel-rise repetition count versus height-adjusted recovery after Achilles tendon rupture",
+  "concept": "Use vertical excursion per repetition to distinguish completion of a task from restoration of plantar flexor performance.",
+  "asks": "compare two side-to-side measures of heel-rise recovery"
+ },
+ {
+  "id": "q6794",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meal-triggered propulsion of contents already in the colon",
+  "concept": "Use simultaneous gastric tracking and distal pressure recordings to distinguish a postprandial colonic response from rapid passage of the meal.",
+  "asks": "Identify the motor event that explains an immediate urge to defecate."
+ },
+ {
+  "id": "q6795",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inferring pressure-volume behavior from the architecture of a diseased lung",
+  "concept": "Use histology to distinguish pathological enlargement of airspaces within remodeled lung from destruction in emphysema.",
+  "asks": "Choose the static measurement consistent with the morphology of the lung specimen."
+ },
+ {
+  "id": "q6796",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying an external source of oxidants in parenteral nutrition",
+  "concept": "Use samples taken before infusion and controlled changes in light exposure to distinguish oxidation in the delivery system from an infant's metabolic response.",
+  "asks": "Identify the change that accounts for a rise in peroxide concentration before nutrients enter the infant."
+ },
+ {
+  "id": "q6797",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Estimating assay use when screening in pools followed by selective individual testing",
+  "concept": "Account for the chance that an entire group is negative before estimating how many individual assays are required.",
+  "asks": "Calculate the expected number of screening and follow-up assays."
+ },
+ {
+  "id": "q6798",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing delayed contact allergy to a glove additive from immediate latex allergy",
+  "concept": "Use delayed patch-test reactions and formulation changes to identify the immune target in occupational hand dermatitis.",
+  "asks": "Identify the immune mechanism that explains recurrent eczema with two glove materials."
+ },
+ {
+  "id": "q6799",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Estimating risk of recurrent bleeding from actual gastric endoscopic stigmata",
+  "concept": "Distinguish two low-risk ulcer bases from exposed arteries, active bleeding, or a raised adherent clot.",
+  "asks": "Interpret the antral findings in a stable patient after melena."
+ },
+ {
+  "id": "q6800",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing a pale-centered intraretinal hemorrhage from a purely white retinal lesion",
+  "concept": "Use the relationship between the pale center and surrounding red material to infer the tissue underlying the center.",
+  "asks": "Identify the material most likely to form the center of the lesion in the fundus."
+ },
+ {
+  "id": "q6801",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing diminished releasable VWF stores from accelerated plasma clearance",
+  "concept": "Use matched early and late measurements across repeated desmopressin doses to identify why the second peak is smaller.",
+  "asks": "Choose the mechanism underlying a smaller immediate response to a repeated dose."
+ },
+ {
+  "id": "q6802",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "A drug-nutrient complex that mimics intestinal bleeding",
+  "concept": "Distinguish red stool caused by an interaction of oral cefdinir with iron from gastrointestinal blood loss.",
+  "asks": "Identify the process producing a new change in stool color without evidence of hemorrhage."
+ },
+ {
+  "id": "q6803",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying the hemisphere supporting new memory during temporary unilateral inactivation",
+  "concept": "Infer relative memory support from recognition after matched transient hemispheric inactivation.",
+  "asks": "Interpret side-specific performance rather than naming a temporal lobe syndrome."
+ },
+ {
+  "id": "q6804",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Brief behavioral rebound as short-acting methylphenidate wears off",
+  "concept": "Short-acting stimulants can produce a brief worsening of behavior as the dose wears off. A symptom that moves in clock time with the dose provides stronger evidence of a drug-related effect than a symptom that merely occurs after school.",
+  "asks": "Distinguish end-of-dose rebound from a peak effect or a new mood disorder using a shifted dose and a medication-free observation."
+ },
+ {
+  "id": "q6805",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Verifying the audience of an approved family update",
+  "concept": "An agreement to discuss clinical information with a defined group applies to that audience. If the audience changes, the clinician can verify who is present and ask the patient whether to expand the conversation.",
+  "asks": "Distinguish consent for three known relatives from consent for a person newly added to their conversation."
+ },
+ {
+  "id": "q6806",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recurrent meningitis from a delayed skull-base cerebrospinal fluid communication",
+  "concept": "A persistent skull-base defect can connect the upper airway with the subarachnoid space. It allows organisms from the nasopharynx access to the meninges and can cause recurrent meningitis long after a head injury.",
+  "asks": "Use infection distribution, organism diversity and history to distinguish anatomic barrier loss from systemic immune deficiency."
+ },
+ {
+  "id": "q6807",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Documenting functional impairment while the underlying cause remains uncertain",
+  "concept": "A clinician can document an observed impairment and its practical consequences while diagnostic evaluation proceeds. The accuracy of a specific disease label and the reality of a patient’s limitation are separate questions.",
+  "asks": "Support a time-sensitive accommodation without presenting an unestablished cause as a confirmed diagnosis."
+ },
+ {
+  "id": "q6808",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Apparent rubella-specific IgM signal bridged by antigen-specific IgG",
+  "concept": "An IgM rheumatoid factor may recognize the Fc portion of IgG already bound to a microbial antigen. An indirect assay can then detect IgM even if that IgM has no specificity for the microbial antigen.",
+  "asks": "Use removal and reconstitution of IgG to identify which domain serves as the target of the detected IgM."
+ },
+ {
+  "id": "q6809",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thoracoabdominal coordination during unsupported arm activity in COPD",
+  "concept": "Several shoulder-girdle muscles can assist inspiration when the upper limbs are supported. Unsupported arm work can divert some of this activity to postural stabilization and disturb the timing of rib-cage motion relative to abdominal motion in a patient with limited ventilatory reserve.",
+  "asks": "Compare two motion tracings to identify loss of coordination when shoulder muscles must also stabilize the arms."
+ },
+ {
+  "id": "q6810",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent deficiency dermatitis after zinc repletion during treatment of maple syrup urine disease",
+  "concept": "The eruption of branched-chain amino acid deficiency can resemble zinc-deficiency dermatitis. In a child with restricted intake, correcting one abnormality may leave another essential substrate too low for protein synthesis.",
+  "asks": "Use the evolving rash and paired measurements after selective correction to identify a residual, independently treatable substrate deficiency."
+ },
+ {
+  "id": "q6811",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective gonadotropin suppression by an ovarian tumor after menopause",
+  "concept": "Inhibin from ovarian granulosa cells provides preferential negative feedback on pituitary FSH secretion. A granulosa cell tumor can sustain that feedback even after normal ovarian follicular activity has ceased.",
+  "asks": "Identify the ovarian feedback signal responsible for low FSH despite preserved LH and low estradiol."
+ },
+ {
+  "id": "q6812",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Reporting completeness among laboratory-confirmed cases after automated notification",
+  "concept": "The completeness of registry notification among laboratory-confirmed patients can be estimated by linking the registry to an independent log of positive results. The resulting proportion describes reporting among that group, not all infections in the community.",
+  "asks": "Use a laboratory denominator independent of the registry to separate changed notification from incidence."
+ },
+ {
+  "id": "q6813",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mechanical consequence of opening fused commissures in aortic valve disease",
+  "concept": "Fusion at the commissures restricts separation of adjacent semilunar cusps during systole. Separating the joined commissural margins can enlarge the effective opening, although thickened or rigid cusp tissue can continue to impede flow.",
+  "asks": "Use the visibly altered leaflet margins to select the anatomical modification that addresses the lesion in a preserved aortic valve."
+ },
+ {
+  "id": "q6814",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Inguinal involvement of the uterine round ligament by endometriosis",
+  "concept": "Ectopic endometrial glands and stroma can involve the uterine round ligament along its passage through the inguinal canal. Cyclic bleeding and inflammation can produce a painful inguinal mass that changes with menses.",
+  "asks": "Use the time course and anatomic track of a groin mass to separate ectopic hormonally responsive tissue from a hernia or vascular lesion."
+ },
+ {
+  "id": "q6815",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Abnormal central pallor accompanying erythrocyte overhydration",
+  "concept": "Stomatocytes have a narrow, mouth-shaped area of central pallor. A net gain of intracellular cations draws water into a red cell. At fixed hemoglobin mass, water gain lowers the hemoglobin concentration.",
+  "asks": "Recognize the recurring erythrocyte morphology and independently determine hydration state from cellular solute measurements."
+ },
+ {
+  "id": "q6816",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A near-normal carbon dioxide level during deterioration in acute severe asthma",
+  "concept": "Distress during an acute asthma attack often drives hyperventilation and lowers arterial carbon dioxide. A rising or apparently normal value is concerning when obstruction remains severe, air movement falls and the patient becomes drowsy.",
+  "asks": "Interpret a measurement within its reference interval in the context of persistent obstruction and a change in effort."
+ },
+ {
+  "id": "q6817",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Slow clearance of ketones despite normal nutritional suppression of their production",
+  "concept": "Ketone concentrations reflect both hepatic production and peripheral utilization. A carbohydrate meal suppresses new ketone production. Impaired extrahepatic utilization can still allow excessive accumulation when carbohydrate is unavailable and ketogenesis resumes.",
+  "asks": "Differentiate excess ketone synthesis from impaired utilization using independent flux measures during carbohydrate feeding."
+ },
+ {
+  "id": "q6818",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining a no-shock instruction to a bereaved bystander",
+  "concept": "An automated defibrillator recommends a shock for particular shockable rhythms. A no-shock instruction can occur during cardiac arrest with pulseless electrical activity. Continuing compressions is appropriate.",
+  "asks": "Address responsibility after a witnessed death using the recorded rhythm and the bystander’s actions."
+ },
+ {
+  "id": "q6819",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contrast movement from a pressurized collecting system into renal venous drainage",
+  "concept": "Increased renal pelvic pressure can produce backflow from the collecting system into renal venous channels. Immediate passage through the hilum directly into the vena cava distinguishes this from lymphatic, tubular or extraluminal spread.",
+  "asks": "Infer the route linking a collecting system with a vein that reaches the vena cava directly."
+ },
+ {
+  "id": "q6820",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Selective failure to recognize environmental sounds after stroke",
+  "concept": "Recognition of environmental sounds can be selectively impaired after cortical injury even when peripheral hearing and comprehension of spoken words are preserved. This is a form of nonverbal auditory agnosia.",
+  "asks": "Separate impaired interpretation of nonverbal sounds from impaired language, detection or naming."
+ },
+ {
+  "id": "q6821",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Locating the larger source of urinary albumin immediately after renal transplantation",
+  "concept": "Early urinary protein after transplantation can come from residual native urine as well as the allograft. When output is collected separately, the mass from each source equals urine volume multiplied by concentration.",
+  "asks": "Use separate native and allograft urine volumes and concentrations to determine the source of albumin excretion."
+ },
+ {
+  "id": "q6822",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating dietary protein effects on filtered urea from flow-dependent tubular reclamation",
+  "concept": "A higher protein intake can raise plasma urea and its filtered load. Changes in tubular flow can also change the fraction of filtered urea reclaimed. A rise in urea excretion therefore need not have the same origin in two successive collections.",
+  "asks": "Calculate urea delivery and balance across a dietary change followed by a water load."
+ },
+ {
+  "id": "q6823",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing a healing skin harvest site from a meshed graft bed",
+  "concept": "A partial-thickness harvest leaves some epithelial appendages in the donor dermis. Their surviving keratinocytes can form islands of new epidermis within the wound. At a meshed recipient site, the transferred epidermal strips instead supply keratinocytes that advance into openings in the mesh.",
+  "asks": "Use the photographed wound geometry and two operative site descriptions to identify the relevant source of epithelial coverage."
  }
 ]
