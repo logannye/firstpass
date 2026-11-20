@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="354" viewBox="0 0 760 354"><title>Descending aortic velocity during one cardiac cycle</title><rect width="760" height="354" fill="white"/><g font-family="Arial,sans-serif" fill="#171d20">
+<text x="206" y="32" font-size="20" font-weight="bold" text-anchor="middle">K</text>
+<path d="M85 255.2h250" fill="none" stroke="#dadee0" stroke-width="1.1"/><text x="76" y="259.2" text-anchor="end" font-size="13">-40</text>
+<path d="M85 225.6h250" fill="none" stroke="#dadee0" stroke-width="1.1"/><text x="76" y="229.6" text-anchor="end" font-size="13">-20</text>
+<path d="M85 196.0h250" fill="none" stroke="#363b3e" stroke-width="1.1"/><text x="76" y="200.0" text-anchor="end" font-size="13">0</text>
+<path d="M85 166.4h250" fill="none" stroke="#dadee0" stroke-width="1.1"/><text x="76" y="170.4" text-anchor="end" font-size="13">20</text>
+<path d="M85 136.8h250" fill="none" stroke="#dadee0" stroke-width="1.1"/><text x="76" y="140.8" text-anchor="end" font-size="13">40</text>
+<path d="M85 107.2h250" fill="none" stroke="#dadee0" stroke-width="1.1"/><text x="76" y="111.2" text-anchor="end" font-size="13">60</text>
+<path d="M85 77.6h250" fill="none" stroke="#dadee0" stroke-width="1.1"/><text x="76" y="81.6" text-anchor="end" font-size="13">80</text>
+<path d="M85.0,196.0 L102.5,151.6 L120.0,85.0 L137.5,105.7 L155.0,157.5 L172.5,196.0 L190.0,247.8 L207.5,213.8 L225.0,194.5 L242.5,188.6 L260.0,187.1 L277.5,188.6 L295.0,188.6 L312.5,188.6 L330.0,188.6" stroke="#252b30" stroke-width="3" fill="none"/><path d="M85 64v198" stroke="#333"/><path d="M172.5 52v211" stroke="#676e71" stroke-dasharray="4 4"/><text x="127" y="288" text-anchor="middle" font-size="15">Systole</text><text x="253" y="288" text-anchor="middle" font-size="15">Diastole</text>
+<text x="548" y="32" font-size="20" font-weight="bold" text-anchor="middle">L</text>
+<path d="M427 255.2h250" fill="none" stroke="#dadee0" stroke-width="1.1"/><text x="418" y="259.2" text-anchor="end" font-size="13">-40</text>
+<path d="M427 225.6h250" fill="none" stroke="#dadee0" stroke-width="1.1"/><text x="418" y="229.6" text-anchor="end" font-size="13">-20</text>
+<path d="M427 196.0h250" fill="none" stroke="#363b3e" stroke-width="1.1"/><text x="418" y="200.0" text-anchor="end" font-size="13">0</text>
+<path d="M427 166.4h250" fill="none" stroke="#dadee0" stroke-width="1.1"/><text x="418" y="170.4" text-anchor="end" font-size="13">20</text>
+<path d="M427 136.8h250" fill="none" stroke="#dadee0" stroke-width="1.1"/><text x="418" y="140.8" text-anchor="end" font-size="13">40</text>
+<path d="M427 107.2h250" fill="none" stroke="#dadee0" stroke-width="1.1"/><text x="418" y="111.2" text-anchor="end" font-size="13">60</text>
+<path d="M427 77.6h250" fill="none" stroke="#dadee0" stroke-width="1.1"/><text x="418" y="81.6" text-anchor="end" font-size="13">80</text>
+<path d="M427.0,196.0 L444.5,153.1 L462.0,86.5 L479.5,107.2 L497.0,159.0 L514.5,196.0 L532.0,237.4 L549.5,237.4 L567.0,234.5 L584.5,233.0 L602.0,231.5 L619.5,231.5 L637.0,230.0 L654.5,228.6 L672.0,228.6" stroke="#252b30" stroke-width="3" fill="none"/><path d="M427 64v198" stroke="#333"/><path d="M514.5 52v211" stroke="#676e71" stroke-dasharray="4 4"/><text x="469" y="288" text-anchor="middle" font-size="15">Systole</text><text x="595" y="288" text-anchor="middle" font-size="15">Diastole</text>
+<text transform="translate(19 170) rotate(-90)" text-anchor="middle" font-size="16">Flow velocity (cm/s)</text><text x="380" y="326" font-size="15" text-anchor="middle">Time through one cardiac cycle</text></g></svg>

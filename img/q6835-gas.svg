@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="405" viewBox="0 0 690 405">
+<rect width="690" height="405" fill="white"/>
+<g stroke="#dadada" stroke-width="1"><path d="M94 291H596M94 244H596M94 197H596M94 150H596M94 103H596M94 56H596"/></g>
+<g stroke="#222" fill="none" stroke-width="2"><path d="M94 44V291H598M94 291v6M344 291v6M594 291v6"/></g>
+<g font-family="Arial,sans-serif" fill="#15171a" font-size="17">
+<g text-anchor="end"><text x="83" y="296">0</text><text x="83" y="249">100</text><text x="83" y="202">200</text><text x="83" y="155">300</text><text x="83" y="108">400</text><text x="83" y="61">500</text></g>
+<g text-anchor="middle"><text x="94" y="318">0</text><text x="344" y="318">1</text><text x="594" y="318">2</text><text x="344" y="346">Time (min)</text><text transform="translate(24 174) rotate(-90)">Volume difference (mL)</text></g>
+<text x="220" y="383">After CO₂ removal</text><text x="486" y="383">Full expired gas</text></g>
+<path d="M94 291L344 173.5L594 56M165 377h45" stroke="#13181d" stroke-width="3" fill="none"/>
+<path d="M94 291L344 267.5L594 244M432 377h44" stroke="#47515b" stroke-width="3" stroke-dasharray="7 5" fill="none"/>
+<g fill="#13181d"><circle cx="94" cy="291" r="5"/><circle cx="344" cy="173.5" r="5"/><circle cx="594" cy="56" r="5"/></g>
+<g fill="white" stroke="#47515b" stroke-width="2.2"><rect x="340" y="263.5" width="8" height="8"/><rect x="590" y="240" width="8" height="8"/></g></svg>
