@@ -1,4 +1,4 @@
-// A 7840-item BANK whose content mix matches the published USMLE Step 1 test
+// A 7880-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        158   2.02%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   851  10.85%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       927  11.82%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              774   9.87%  8-12
-//   Cardiovascular System                                    696   8.88%  7-11
-//   Respiratory & Renal/Urinary Systems                      1005  12.82%  11-15
-//   Gastrointestinal System                                  620   7.91%  6-10
-//   Reproductive & Endocrine Systems                         1079  13.76%  12-16
-//   Multisystem Processes & Disorders                        766   9.77%  8-12
-//   Biostatistics & Epidemiology/Population Health           386   4.92%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  578   7.37%  6-9
+//   Human Development                                        159   2.02%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   856  10.86%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       932  11.83%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              779   9.89%  8-12
+//   Cardiovascular System                                    698   8.86%  7-11
+//   Respiratory & Renal/Urinary Systems                      1010  12.82%  11-15
+//   Gastrointestinal System                                  623   7.91%  6-10
+//   Reproductive & Endocrine Systems                         1085  13.77%  12-16
+//   Multisystem Processes & Disorders                        769   9.76%  8-12
+//   Biostatistics & Epidemiology/Population Health           388   4.92%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  581   7.37%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 5093  64.96%  60-70
-//   Patient Care: Diagnosis                                   1783  22.74%  20-25
-//   Communication and Interpersonal Skills                     578   7.37%  6-9
-//   Practice-based Learning & Improvement                      386   4.92%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 5118  64.95%  60-70
+//   Patient Care: Diagnosis                                   1793  22.75%  20-25
+//   Communication and Interpersonal Skills                     581   7.37%  6-9
+//   Practice-based Learning & Improvement                      388   4.92%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -120021,5 +120021,613 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "VLCAD deficiency" }
     ],
     answer: "B"
+  },
+  {
+    id: "q7864",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 70-year-old man takes abiraterone and prednisone for metastatic prostate cancer. He understands that abiraterone is the cancer treatment but thought he could skip prednisone once his appetite improved. He continues abiraterone and stops prednisone for two weeks. At his next visit his blood pressure has risen from 126/76 to 168/94 mm Hg. He has ankle edema, potassium of 2.8 mmol/L and bicarbonate of 33 mmol/L. The kidneys are still losing potassium despite hypokalemia. He has no vomiting or diarrhea and takes no diuretic. Plasma renin and aldosterone are both suppressed, while ACTH is elevated. Renal function is unchanged. Urinary metabolites of deoxycorticosterone are elevated. After correcting the potassium deficit, the oncologist restores the prescribed prednisone while continuing abiraterone. Which action of prednisone should reduce the source of the sodium-retaining steroid?",
+    options: [
+      { label: "A", text: "Aldosterone synthase inhibition" },
+      { label: "B", text: "Androgen receptor antagonism" },
+      { label: "C", text: "Direct mineralocorticoid blockade" },
+      { label: "D", text: "Increased renal perfusion" },
+      { label: "E", text: "Pituitary ACTH suppression" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7865",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "physiology"],
+    stem: "A man with a history of gout replaces most dietary carbohydrate with fat during a monitored two-week nutrition program. Protein, dietary purines, sodium and total calories are maintained. He receives sufficient fluid to keep his weight and plasma volume stable. After four days his serum urate has risen and urate clearance has fallen, although creatinine clearance is unchanged. Lactate is normal, he uses no alcohol, and no diuretic or urate-lowering drug has been started or stopped. When carbohydrate is restored, the urine and serum findings move back toward baseline. Which pair of metabolites generated during the dietary change can contribute directly to the observed renal urate retention?",
+    options: [
+      { label: "A", text: "Alanine and glutamine" },
+      { label: "B", text: "Beta-hydroxybutyrate and acetoacetate" },
+      { label: "C", text: "Guanine and hypoxanthine" },
+      { label: "D", text: "Lactate and pyruvate" },
+      { label: "E", text: "Oxalate and citrate" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7866",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A qualified interpreter discovers that the approved English handout for low-dose methotrexate says “once a week,” while the version in the patient’s language says “once a day.” The prescriber and a bilingual pharmacist confirm the error. A woman holding that sheet has taken the correct weekly dose because her dispensing label was correct. The clinic immediately withdraws the faulty handout. It can identify every person who received that exact version over the preceding two months. Some received methotrexate outside this clinic, and adherence or symptoms are not recorded in the handout distribution log. The director asks who should be contacted promptly to explain the error, establish what doses patients actually took and arrange urgent clinical assessment when indicated. Which group should the clinic contact?",
+    options: [
+      { label: "A", text: "All methotrexate patients" },
+      { label: "B", text: "All patients using that language" },
+      { label: "C", text: "Local pharmacy patients" },
+      { label: "D", text: "Patients reporting daily dosing" },
+      { label: "E", text: "Recipients of the faulty version" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7867",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 27-year-old man has been in rehabilitation for six weeks after a complete thoracic spinal cord injury. His legs were initially flaccid and are now spastic, with brisk reflexes. Until last week staff could flex both hips adequately for seating and transfers. His left thigh has become warm and full, and his therapist now encounters a firm endpoint well before the previous range of left hip flexion. The endpoint is present even with very slow movement and does not relax with repeated stretching. The right hip remains mobile despite similarly brisk knee and ankle reflexes. Doppler examination shows patent deep veins. Serial radiographs show new mineral density within soft tissue medial to the left hip; the femoral cortex and hip joint space remain intact. Which complication best explains the new limitation?",
+    options: [
+      { label: "A", text: "Deep venous thrombosis" },
+      { label: "B", text: "Femoral neck fracture" },
+      { label: "C", text: "Heterotopic ossification" },
+      { label: "D", text: "Hip adductor spasticity" },
+      { label: "E", text: "Septic arthritis" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7868",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A clinic compares a new rapid screen with a definitive independent examination. Some selected records still lack the definitive result, but the index result and sample identity are known for everyone. Among patients with a completed reference examination, every confirmed case screened positive. The laboratory can recover a limited number of outstanding reference results today. It wants to determine whether the rapid screen missed any person with disease in the entire original cohort. It does not need to estimate specificity or disease prevalence for this immediate decision.\n\nStudy records\nIndex screen | Confirmed disease | Confirmed disease absent | Reference result outstanding\nPositive | 40 | 80 | 20\nNegative | 0 | 1,840 | 5\n\nWhat is the smallest set of outstanding reference results that could settle whether sensitivity was 100% in this cohort, whatever the unobserved results turn out to be?",
+    stemBlocks: [{"type": "paragraph", "text": "A clinic compares a new rapid screen with a definitive independent examination. Some selected records still lack the definitive result, but the index result and sample identity are known for everyone. Among patients with a completed reference examination, every confirmed case screened positive. The laboratory can recover a limited number of outstanding reference results today. It wants to determine whether the rapid screen missed any person with disease in the entire original cohort. It does not need to estimate specificity or disease prevalence for this immediate decision."}, {"type": "table", "caption": "Study records", "headers": ["Index screen", "Confirmed disease", "Confirmed disease absent", "Reference result outstanding"], "rows": [["Positive", "40", "80", "20"], ["Negative", "0", "1,840", "5"]], "rowHeaders": true}, {"type": "paragraph", "text": "What is the smallest set of outstanding reference results that could settle whether sensitivity was 100% in this cohort, whatever the unobserved results turn out to be?"}],
+    options: [
+      { label: "A", text: "All 25 outstanding" },
+      { label: "B", text: "Any five outstanding" },
+      { label: "C", text: "Five screen-negative records" },
+      { label: "D", text: "Twenty screen-positive records" },
+      { label: "E", text: "Two from each group" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7869",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 58-year-old woman receiving maintenance lithium for bipolar disorder reports two episodes of near-syncope. She has taken the same dose for years and has had no recent vomiting, tremor, confusion or difficulty walking. A rhythm monitor captures her typical lightheadedness during a pause of four seconds. P waves disappear during the pause; a narrow junctional escape beat follows before sinus activity resumes. On ordinary sinus beats the PR interval is normal and each P wave is followed by a QRS complex. Lithium troughs are within the usual maintenance range. Thyrotropin, free thyroxine, serum calcium and potassium are normal. She takes no beta blocker, calcium-channel blocker or digoxin. Monitored withdrawal of lithium and psychiatric substitution are followed by disappearance of the pauses and symptoms. The cardiologist has already diagnosed sinus node dysfunction from the recording. Which cause best explains its reversibility in this patient?",
+    options: [
+      { label: "A", text: "Cardiac sarcoidosis" },
+      { label: "B", text: "Direct lithium effect" },
+      { label: "C", text: "Hypercalcemia" },
+      { label: "D", text: "Hypothyroidism" },
+      { label: "E", text: "Progressive nodal fibrosis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7870",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pathology"],
+    stem: "A patient required cardiac transplantation years after a large myocardial infarction. The photograph shows a field from the old injured region. Before transplantation, gadolinium-enhanced MRI had shown a large area of late contrast retention in the corresponding wall. That result documented the healed injury but did not establish whether another tissue component was present among the scar fibers. The radiologist reviews additional pretransplant sequences to see which would corroborate the conspicuous pale clusters in this field. Which finding would most specifically support their composition?",
+    options: [
+      { label: "A", text: "First-pass perfusion delay" },
+      { label: "B", text: "Increased T2 signal" },
+      { label: "C", text: "Persistent late enhancement" },
+      { label: "D", text: "Selective fat suppression" },
+      { label: "E", text: "Shortened T2-star" }
+    ],
+    answer: "D",
+    media: { src: "img/q7870-field.jpg", alt: "Pink wavy tissue with scattered elongated dark nuclei fills most of the field. Near the center and upper edge are clusters of large, pale, rounded-to-polygonal spaces bounded by thin pink rims. Small vessels and darker fibers lie among the clusters." }
+  },
+  {
+    id: "q7871",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 43-year-old man with a preillness weight of 80 kg and a normal body mass index receives venovenous ECMO for severe acute respiratory distress syndrome. He now weighs 81 kg after resuscitation. Before cannulation, during a febrile period with considerable spontaneous respiratory effort, ventilator calorimetry measured 2,300 kcal/day. On ECMO day 2 he tolerated 1,250 kcal/day by feeding tube. By day 6 he is afebrile, deeply sedated and hemodynamically stable, with improving feed tolerance and resolving edema. The airway metabolic cart now estimates 900 kcal/day. The membrane oxygenator continues to contribute substantially to gas exchange. The unit lacks a validated method to combine the two gas-exchange measurements. Its usual ventilated-ICU predictive equation gives 1,680 kcal/day. Using the ELSO adult nutrition consensus, which full daily energy target should guide progressive advancement as tolerated?",
+    options: [
+      { label: "A", text: "900 kcal/day" },
+      { label: "B", text: "1,250 kcal/day" },
+      { label: "C", text: "1,680 kcal/day" },
+      { label: "D", text: "2,000 kcal/day" },
+      { label: "E", text: "2,300 kcal/day" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7872",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "immunology"],
+    stem: "A 52-year-old man undergoes maintenance hemodialysis three times weekly. When he completed a hepatitis B vaccine series two years ago, his anti-HBs concentration was 64 mIU/mL. His baseline total anti-HBc was negative, and hepatitis B surface antigen has never been detected. Last year annual testing showed anti-HBs of 18 mIU/mL. This year the concentration is 6 mIU/mL; repeat testing confirms the result and HBsAg remains negative. He has had no recognized blood exposure, symptoms or liver enzyme elevation. The dialysis unit is reviewing routine immunization, and he asks whether the first adequate response still suffices in his situation. Which intervention is indicated now?",
+    options: [
+      { label: "A", text: "Antiviral treatment" },
+      { label: "B", text: "Booster vaccination" },
+      { label: "C", text: "Hepatitis B immunoglobulin" },
+      { label: "D", text: "No intervention" },
+      { label: "E", text: "Repeat primary series" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7873",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology", "pathology"],
+    stem: "A 65-year-old woman with rheumatoid arthritis takes tocilizumab. She has known sigmoid diverticulosis but no prior bowel operation. She calls about dull left lower abdominal discomfort. At evaluation she is alert, blood pressure is 124/72 mm Hg and temperature is 37.3°C. The abdomen is mildly tender on the left without diffuse rigidity. Her CRP is 2 mg/L. Symptoms persist into the evening and she becomes mildly tachycardic. CT shows a short thickened sigmoid segment containing several diverticula, focal pericolic stranding and small gas bubbles just outside the bowel wall. The remaining bowel enhances normally, and she has had no endoscopic instrumentation. Which complication most directly explains the CT and the deceptively mild early presentation?",
+    options: [
+      { label: "A", text: "Acute mesenteric ischemia" },
+      { label: "B", text: "Colonic pseudo-obstruction" },
+      { label: "C", text: "Contained diverticular perforation" },
+      { label: "D", text: "Isolated uncomplicated diverticulitis" },
+      { label: "E", text: "Neutropenic enterocolitis" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7874",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "pathology"],
+    stem: "A 16-year-old has avoided school sports since childhood because a few minutes of direct sunlight can cause severe burning of her face and hands. The pain persists into the evening despite little visible change. Her MCV is 76 fL. An occupational laboratory reports a normal “erythrocyte protoporphyrin” screen using the same portable hematofluorometer it employs for lead surveillance. Her blood lead concentration is normal. Which measurement would best address the unresolved diagnosis?",
+    options: [
+      { label: "A", text: "Fractionated erythrocyte protoporphyrin" },
+      { label: "B", text: "Plasma haptoglobin" },
+      { label: "C", text: "Serum transferrin saturation" },
+      { label: "D", text: "Urinary porphobilinogen" },
+      { label: "E", text: "Whole-blood lead" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7875",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "pathology"],
+    stem: "A child with confirmed vitamin C deficiency was admitted because leg pain made standing impossible. MRI had shown blood lifting the femoral periosteum, with no fracture or marrow abscess. He began vitamin C replacement and resumed walking. Three weeks later he is afebrile, gingival bleeding has stopped, and inflammatory markers have fallen. A follow-up radiograph now shows a smooth mineralized shell parallel to the cortex where the MRI previously showed fluid. Which process best accounts for the newly visible line?",
+    options: [
+      { label: "A", text: "Cortical sequestration" },
+      { label: "B", text: "Growth-plate calcification" },
+      { label: "C", text: "Healing fracture callus" },
+      { label: "D", text: "Organizing subperiosteal hematoma" },
+      { label: "E", text: "Recurrent acute bleeding" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7876",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "immunology"],
+    stem: "A 64-year-old woman has had painful gingival peeling for seven months. A dentist found a subepithelial split and linear IgG and C3 along the epithelial basement membrane. Local treatment has reduced her mouth pain. She now reports gritty red eyes and tearing that do not settle with lubricating drops. Visual acuity is preserved. When the lower lid is drawn down, its conjunctival recess is shallower than on her previous examination. Which ocular complication best accounts for that change?",
+    options: [
+      { label: "A", text: "Anterior uveitis" },
+      { label: "B", text: "Cicatricial conjunctival adhesion" },
+      { label: "C", text: "Corneal endothelial failure" },
+      { label: "D", text: "Lacrimal gland inflammation" },
+      { label: "E", text: "Optic nerve inflammation" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7877",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A woman was treated for pulmonary edema and marked global left ventricular systolic dysfunction two weeks after giving birth. No ischemic, valvular or infectious cause was found. Eighteen months later she can carry her child upstairs without stopping. Echocardiography shows a normal chamber size and an ejection fraction of 61%. She asks whether the muscle can respond as well as before when its workload rises. A physiology laboratory compares her with volunteers of similar age, body size and resting ventricular performance. The team uses a standardized dobutamine challenge and collects simultaneous pressure and echocardiographic measurements. She reaches the expected heart rate and has no inducible regional wall-motion abnormality. Which comparison with the volunteers would most directly support a residual limitation of her ventricular contractile reserve?",
+    options: [
+      { label: "A", text: "Greater shortening increase at lower wall stress" },
+      { label: "B", text: "Greater shortening increase at matched wall stress" },
+      { label: "C", text: "Similar shortening increase at higher wall stress" },
+      { label: "D", text: "Similar shortening increase at matched wall stress" },
+      { label: "E", text: "Smaller shortening increase at higher wall stress" },
+      { label: "F", text: "Smaller shortening increase at matched wall stress" }
+    ],
+    answer: "F"
+  },
+  {
+    id: "q7878",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pharmacology"],
+    stem: "A woman is referred for months of fatigue, orthostatic symptoms and intermittent nausea. She takes an estrogen-containing oral contraceptive and has used no glucocorticoids. A standard cosyntropin test gives a peak total plasma cortisol just above the usual laboratory cutoff. Her symptoms persist. The endocrine laboratory confirms that her cortisol-binding globulin concentration is elevated and has validated method-specific stimulated reference limits for additional samples. She wishes to continue contraception. Which additional measurement during stimulation would best reduce the resulting uncertainty about adrenal reserve?",
+    options: [
+      { label: "A", text: "Plasma aldosterone" },
+      { label: "B", text: "Plasma total cortisol" },
+      { label: "C", text: "Serum cortisol-binding globulin" },
+      { label: "D", text: "Stimulated salivary cortisone" },
+      { label: "E", text: "Urinary free cortisol over 24 hours" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7879",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "An adult is examined for new pruritus. He knows of no affected household member, partner, or other close contact. No laboratory testing or dermoscopy is available. The photograph shows his only involved site. Examination elsewhere shows no genital lesions. The clinician considers other causes less likely. Under the International Alliance for the Control of Scabies criteria, what is the strongest diagnostic category supported by these findings?",
+    options: [
+      { label: "A", text: "Clinical scabies" },
+      { label: "B", text: "Confirmed scabies" },
+      { label: "C", text: "Insufficient for classification" },
+      { label: "D", text: "Suspected scabies" }
+    ],
+    answer: "D",
+    media: { src: "img/q7879-web.jpg", alt: "Close-up of a finger web and adjacent lateral finger. Several small, discrete pink or tan papules are grouped near the web and proximal finger surface. No clearly delineated serpiginous track is visible." }
+  },
+  {
+    id: "q7880",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "pathology"],
+    stem: "An adult is brought to the emergency department with vomiting and somnolence. Breathing and circulation are stable. Serum ketone testing is strongly positive, but bedside glucose is normal. Initial laboratory results are shown. The creatinine concentration had been normal the previous week and urine output is preserved.\n\nInitial blood tests\nMeasurement | Result\nVenous pH | 7.39\nBicarbonate | 24 mmol/L\nSodium / chloride | 139 / 103 mmol/L\nMeasured minus calculated osmolality | 35 mOsm/kg\nCreatinine, alkaline picrate method | 2.3 mg/dL\nCreatinine, enzymatic method on same sample | 0.9 mg/dL\n\nWhich circulating compound best explains the positive ketone result and the unexpectedly high picrate-method creatinine?",
+    stemBlocks: [{"type": "paragraph", "text": "An adult is brought to the emergency department with vomiting and somnolence. Breathing and circulation are stable. Serum ketone testing is strongly positive, but bedside glucose is normal. Initial laboratory results are shown. The creatinine concentration had been normal the previous week and urine output is preserved."}, {"type": "table", "caption": "Initial blood tests", "headers": ["Measurement", "Result"], "rows": [["Venous pH", "7.39"], ["Bicarbonate", "24 mmol/L"], ["Sodium / chloride", "139 / 103 mmol/L"], ["Measured minus calculated osmolality", "35 mOsm/kg"], ["Creatinine, alkaline picrate method", "2.3 mg/dL"], ["Creatinine, enzymatic method on same sample", "0.9 mg/dL"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which circulating compound best explains the positive ketone result and the unexpectedly high picrate-method creatinine?"}],
+    options: [
+      { label: "A", text: "Acetoacetate" },
+      { label: "B", text: "Acetone" },
+      { label: "C", text: "Beta-hydroxybutyrate" },
+      { label: "D", text: "Formate" },
+      { label: "E", text: "Glycolate" },
+      { label: "F", text: "Lactate" },
+      { label: "G", text: "Oxalate" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7881",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology"],
+    stem: "A retired gardener in New Zealand has fever, dry cough, loose stools and confusion. He lives alone and spent the previous weekend repotting a large collection of plants with fresh commercial potting mix. A lower respiratory specimen tests positive for the genus Legionella, but the assay does not assign a species. He has stable chronic obstructive pulmonary disease and no recent hospital stay or travel. Which species is particularly associated with the exposure in this history?",
+    options: [
+      { label: "A", text: "Legionella bozemanae" },
+      { label: "B", text: "Legionella dumoffii" },
+      { label: "C", text: "Legionella longbeachae" },
+      { label: "D", text: "Legionella micdadei" },
+      { label: "E", text: "Legionella pneumophila" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7882",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "A man on dialysis underwent total parathyroidectomy and implantation of parathyroid fragments in his forearm. Years later he has recurrent bone pain and persistently elevated intact PTH, including in blood drawn well away from the graft. Ultrasound finds enlarged tissue at the forearm implantation site and an indeterminate nodule low in the neck. Neither image establishes how much hormone that tissue produces. During a supervised localization study all blood is sampled from the opposite arm. Circulation through the graft-bearing arm is briefly excluded and then restored. The serial samples are run together, and the access in the opposite arm remains patent. Neither the dialysis prescription nor medications affecting calcium are changed during observation. Systemic calcium remains stable. The graph shows the intact PTH course. Which tissue accounts for most of the circulating hormone excess during this assessment?",
+    options: [
+      { label: "A", text: "Cervical remnant" },
+      { label: "B", text: "Forearm autograft" },
+      { label: "C", text: "Mediastinal parathyroid" },
+      { label: "D", text: "Mixed sources equally" }
+    ],
+    answer: "B",
+    media: { src: "img/q7882-graft.svg", alt: "Systemic intact PTH is 1,080 pg/mL five minutes before arm exclusion and at its onset. During exclusion it measures 690 at four minutes, 410 at eight, 270 at twelve and 190 at twenty. Five minutes after restoration it is 820." }
+  },
+  {
+    id: "q7883",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences", "pathology"],
+    stem: "A man receiving treatment for alcohol use disorder is admitted with a bleeding duodenal ulcer. A clinic specimen taken before the hemorrhage contained 32 ng/mL of whole-blood phosphatidylethanol. The laboratory uses 20 ng/mL as one clinical interpretation threshold. He loses substantial blood and receives three units of packed red cells. The next morning, the same laboratory reports a whole-blood concentration of 16 ng/mL. Repeat testing of an aliquot agrees. All three donor-unit segments have concentrations below the analytical reporting limit. He has been continuously hospitalized since admission. The treatment team knows that his monitored inpatient care began recently and wants to interpret what the second result says about the weeks before he arrived. Which feature most directly limits that inference?",
+    options: [
+      { label: "A", text: "Acute suppression of ethanol absorption" },
+      { label: "B", text: "Renal elimination of ethanol" },
+      { label: "C", text: "Replacement by biomarker-poor erythrocytes" },
+      { label: "D", text: "Serum protein dilution" },
+      { label: "E", text: "Transient enzyme induction" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7884",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 48-year-old man has four months of postprandial epigastric discomfort, early satiety and vomiting. He has lost 6 kg and has a long history of regular heavy alcohol intake. Ultrasound shows no gallstones. Endoscopy reveals a fixed narrowing of the second duodenal portion with intact overlying mucosa. Contrast-enhanced MRI shows a crescent of sheetlike tissue between the pancreatic head and the medial duodenal wall. The involved duodenal wall is thickened and enhances abnormally. Several small cystic foci lie within that wall near the accessory duct. The solid tissue enhances on delayed images. No dominant dilated pancreatic duct, abrupt common-duct cutoff or vascular encasement is seen. His weight loss warrants continued evaluation for malignancy. Which process is most strongly favored by the combined imaging findings?",
+    options: [
+      { label: "A", text: "Ampullary adenocarcinoma" },
+      { label: "B", text: "Autoimmune pancreatitis" },
+      { label: "C", text: "Duodenal neuroendocrine tumor" },
+      { label: "D", text: "Pancreatic ductal adenocarcinoma" },
+      { label: "E", text: "Paraduodenal pancreatitis" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7885",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "An 18-month-old boy has followed his usual growth curve since changing from iron-fortified infant cereal to mostly cow milk, fruit and crackers 4 months ago. At his well-child visit he also has a febrile respiratory infection. Hemoglobin and mean corpuscular volume are within the age-specific reference ranges. Ferritin is 30 ng/mL and C-reactive protein is elevated. Ten days later he is well. Ferritin is now 6 ng/mL, C-reactive protein is normal, and hemoglobin, mean corpuscular volume and reticulocyte count are unchanged. He has had no bleeding, and the family has not changed his diet. Which explanation best accounts for the two ferritin measurements?",
+    options: [
+      { label: "A", text: "Adequate stores persisted while inflammation trapped iron in macrophages" },
+      { label: "B", text: "Adequate stores were consumed by a burst of erythropoiesis" },
+      { label: "C", text: "Depleted stores began to recover before ferritin could rise" },
+      { label: "D", text: "Depleted stores were initially masked by an acute-phase response" },
+      { label: "E", text: "Increased stores during hemolysis fell when red-cell destruction ceased" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7886",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology"],
+    stem: "An infectious diseases service is evaluating adults with recent sexual exposure and possible mucosal gonococcal infection. Each is symptomatic at the site being sampled. Definitive cultures and nucleic acid tests have been sent. The photograph shows the microscopic pattern under discussion. A microbiologist asks when a direct Gram stain with this pattern can itself be considered diagnostic of gonorrhea under CDC guidance. The printed micrograph is monochrome; the organisms were gram negative on the companion color preparation. Which specimen meets that standard if it shows this morphology?",
+    options: [
+      { label: "A", text: "Endocervical exudate" },
+      { label: "B", text: "None of these specimens" },
+      { label: "C", text: "Pharyngeal exudate" },
+      { label: "D", text: "Rectal exudate" },
+      { label: "E", text: "Urethral exudate from a man" }
+    ],
+    answer: "E",
+    media: { src: "img/q7886-specimen.jpg", alt: "Monochrome microscopic field. Small dark rounded bacterial profiles appear in adjacent pairs in the pale interior of inflammatory cells; darker irregular nuclear lobes and lighter cytoplasm are also visible." }
+  },
+  {
+    id: "q7887",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "biochemistry"],
+    stem: "A 12-year-old boy with recurrent urinary stones is found to have hereditary xanthinuria. Serum and urine urate are both very low, and the recovered stones contain xanthine. A biochemical reference laboratory documents essentially absent xanthine oxidoreductase activity. His clinical team wishes to distinguish an isolated defect of that enzyme from a combined defect involving a second oxidizing enzyme. During a specialist-supervised diagnostic challenge, allopurinol is administered and both the parent drug and its oxidized metabolite oxypurinol are subsequently detected in timed urine. The specimens were negative for either compound before the challenge. Which retained activity accounts for the informative metabolite in this patient?",
+    options: [
+      { label: "A", text: "Adenine phosphoribosyltransferase" },
+      { label: "B", text: "Aldehyde oxidase" },
+      { label: "C", text: "Hypoxanthine-guanine phosphoribosyltransferase" },
+      { label: "D", text: "Purine nucleoside phosphorylase" },
+      { label: "E", text: "Urate oxidase" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7888",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology"],
+    stem: "A 5-month-old girl with laboratory-confirmed congenital rubella is admitted for elective repair of a cardiac defect. The infection prevention team is assessing whether contact isolation can be discontinued before her first birthday. Respiratory and urine specimens collected at age 3 months were negative by RT-PCR. At age 4 months, rubella RNA was found in a properly collected respiratory specimen. A respiratory specimen obtained today is negative. She is afebrile and has no rash. The recent results have been confirmed with the public health laboratory. Which additional result, obtained at the indicated time, would support ending isolation under CDC surveillance guidance?",
+    options: [
+      { label: "A", text: "Negative respiratory RT-PCR at 6 months" },
+      { label: "B", text: "Negative respiratory RT-PCR tomorrow" },
+      { label: "C", text: "Negative serum IgM tomorrow" },
+      { label: "D", text: "Positive serum IgG at 6 months" },
+      { label: "E", text: "Undetectable plasma RNA tomorrow" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7889",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "pathology", "pharmacology"],
+    stem: "A 69-year-old woman with a history of heavy menstrual bleeding in her younger years recently donated blood several times. Her ferritin was 7 ng/mL, so she stopped donating and began taking ferrous sulfate tablets. Her hemoglobin initially increased. Six weeks later she develops epigastric pain and intermittent melena. Endoscopy shows a localized eroded area with dark adherent material in the gastric body. Biopsy reveals coarse brown-black crystalline material mixed with surface exudate immediately over disrupted epithelium. Perls stain is strongly positive in the surface deposits. Nearby intact glands lack diffuse intracellular iron accumulation. She has received no transfusions and her transferrin saturation remains low. Which process most directly accounts for the new lesion?",
+    options: [
+      { label: "A", text: "Autoimmune atrophic gastritis" },
+      { label: "B", text: "Gastric antral vascular ectasia" },
+      { label: "C", text: "Hereditary iron overload" },
+      { label: "D", text: "Iron-tablet mucosal injury" },
+      { label: "E", text: "Portal hypertensive gastropathy" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7890",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 58-year-old woman develops recurrent hypercalcemia six years after removal of a left inferior parathyroid adenoma. Her calcium and PTH had remained normal for four years after surgery. The original pathology showed an adenoma without vascular or soft-tissue invasion. The surgeon recorded that its capsule tore during dissection and the specimen had to be removed in pieces. She has no chronic kidney disease or history of secondary hyperparathyroidism. Current calcium is 12.1 mg/dL and intact PTH is 356 pg/mL. Imaging shows several small discrete nodules extending through the old operative bed into the adjacent strap muscle and subcutaneous scar. There is no dominant mass, distant lesion or enlarged contralateral gland. Excised nodules contain circumscribed nests of bland parathyroid chief cells without destructive invasion. Which process best accounts for the source of her recurrent PTH excess?",
+    options: [
+      { label: "A", text: "Contralateral parathyroid adenoma" },
+      { label: "B", text: "Four-gland hyperplasia" },
+      { label: "C", text: "Parathyroid carcinoma" },
+      { label: "D", text: "Parathyromatosis" },
+      { label: "E", text: "Tertiary hyperparathyroidism" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7891",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A woman arrives at a US emergency department after a fall with heavy bleeding. She is conscious and speaks a language none of the resuscitation staff understands. A qualified telephone interpreter has been requested, but the service initially cannot connect. While another clinician controls the bleeding, her 15-year-old daughter briefly interprets a question about anticoagulants. The daughter says her mother takes a blood thinner and took it that morning. A few minutes later the bleeding is controlled, the patient can converse comfortably, and a qualified interpreter joins the call. The daughter offers to stay and says she is sure she translated accurately. The team has already documented the preliminary medication history. What should the clinician do with that history now?",
+    options: [
+      { label: "A", text: "Ask the daughter to repeat her original translation for the interpreter." },
+      { label: "B", text: "Ask the interpreter to confirm the emergency history directly with the patient." },
+      { label: "C", text: "Have the interpreter clarify only details the daughter identifies as uncertain." },
+      { label: "D", text: "Retain the daughter’s account as verified and use the interpreter for new questions." },
+      { label: "E", text: "Seek confirmation from the pharmacy before asking the patient about the history." }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7892",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "microbiology", "pharmacology"],
+    stem: "A 7-year-old girl has patches of scalp scale and hair breakage. Direct testing confirms a dermatophyte, and fungal culture has been submitted for species identification. Her dermatologist must choose initial oral therapy today. Nearly all cases in this clinic are due to either Trichophyton tonsurans or Microsporum canis. Several classmates have recently been treated for scalp infection, and a veterinarian has diagnosed ringworm in the family’s new kitten. She can take oral medication and has no contraindication to either usual first-line agent. The photograph shows a plucked affected hair. Which initial systemic agent has the strongest comparative trial support for the more likely of the two local organisms?",
+    options: [
+      { label: "A", text: "Fluconazole" },
+      { label: "B", text: "Griseofulvin" },
+      { label: "C", text: "Itraconazole" },
+      { label: "D", text: "Terbinafine" }
+    ],
+    answer: "D",
+    media: { src: "img/q7892-hair.jpg", alt: "A diagonal hair has two continuous dark outer margins. Numerous small round profiles pack the interior immediately beneath those margins and extend toward the center. The surrounding space is largely clear, with no comparable coating of round profiles outside the hair." }
+  },
+  {
+    id: "q7893",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 61-year-old man with type 2 diabetes starts empagliflozin. At his next visit, hemoglobin is higher than before treatment. He wonders whether he simply lost fluid. The team has repeated tracer measurements of plasma volume as part of a study. He has had no bleeding, transfusions, erythropoiesis-stimulating drugs or change in smoking. Serum oxygen saturation and indices of hemolysis are stable. The reticulocyte count shown is an absolute concentration. The study measurements are summarized below.\n\nSerial study measurements\nMeasurement | Before treatment | Day 3 | Week 4 | Week 12\nHemoglobin (g/dL) | 13.2 | 13.8 | 14.1 | 15.0\nPlasma volume (L) | 3.10 | 2.89 | 3.05 | 3.09\nAbsolute reticulocytes (thousands/µL) | 51 | 49 | 118 | 58\n\nWhich process best accounts for the sustained increase at week 12?",
+    stemBlocks: [{"type": "paragraph", "text": "A 61-year-old man with type 2 diabetes starts empagliflozin. At his next visit, hemoglobin is higher than before treatment. He wonders whether he simply lost fluid. The team has repeated tracer measurements of plasma volume as part of a study. He has had no bleeding, transfusions, erythropoiesis-stimulating drugs or change in smoking. Serum oxygen saturation and indices of hemolysis are stable. The reticulocyte count shown is an absolute concentration. The study measurements are summarized below."}, {"type": "table", "caption": "Serial study measurements", "headers": ["Measurement", "Before treatment", "Day 3", "Week 4", "Week 12"], "rows": [["Hemoglobin (g/dL)", "13.2", "13.8", "14.1", "15.0"], ["Plasma volume (L)", "3.10", "2.89", "3.05", "3.09"], ["Absolute reticulocytes (thousands/µL)", "51", "49", "118", "58"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which process best accounts for the sustained increase at week 12?"}],
+    options: [
+      { label: "A", text: "Accelerated marrow production" },
+      { label: "B", text: "Delayed splenic release" },
+      { label: "C", text: "Persistent plasma contraction" },
+      { label: "D", text: "Reduced red-cell destruction" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7894",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A 76-year-old man who lives independently is brought to the emergency department after a day of fever, headache and increasing confusion. His neck resists passive flexion. Cerebrospinal fluid contains numerous neutrophils and has a low glucose concentration relative to plasma. No organisms are visible on the initial Gram stain. He has no shunt, recent neurosurgery or penetrating injury. Blood and spinal fluid cultures are pending. He receives ceftriaxone and vancomycin, the local regimen for usual adult community pathogens including resistant pneumococci. The admitting physician adds ampicillin because of his age. Which organism is the principal reason for the additional prescription in this patient?",
+    options: [
+      { label: "A", text: "Escherichia coli" },
+      { label: "B", text: "Haemophilus influenzae" },
+      { label: "C", text: "Listeria monocytogenes" },
+      { label: "D", text: "Neisseria meningitidis" },
+      { label: "E", text: "Streptococcus agalactiae" },
+      { label: "F", text: "Streptococcus pneumoniae" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7895",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A woman with a previous midline laparotomy develops vomiting and an irreducible bulge at the scar. At a rural emergency department, contrast CT shows dilated small bowel proximal to the hernia neck. The loop inside the sac enhances as brightly as normal distal bowel. During transfer to a surgical center, her intermittent cramps give way to constant focal pain. Repeat images obtained for operative planning show markedly diminished enhancement of that same loop. Contrast reaches the adjacent mesenteric vessels and other bowel walls normally. There is no free gas. Which new complication best explains the change between the two assessments?",
+    options: [
+      { label: "A", text: "Adynamic ileus" },
+      { label: "B", text: "Enterocutaneous fistula" },
+      { label: "C", text: "Luminal obstruction" },
+      { label: "D", text: "Perforation" },
+      { label: "E", text: "Strangulation" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7896",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "pharmacology"],
+    stem: "A 68-year-old man receives unfractionated heparin during coronary bypass surgery and prophylactic heparin afterward. He has had no heparin in the preceding six months. His platelet count is 242,000/mm³ before surgery, 109,000/mm³ on postoperative day 2, 204,000/mm³ on day 4 and 378,000/mm³ on day 6. He is walking on the ward and has had no further operations, transfusions or new antimicrobial therapy. On day 9 the team repeats his count because he has calf tenderness. It is 167,000/mm³ in both a routine tube and a citrate tube. The laboratory reference interval begins at 150,000/mm³. A trainee reasons that the count is still normal and that the largest change from the preoperative value happened immediately after bypass. Which interval is most informative when assessing whether an immune reaction to heparin now warrants investigation?",
+    options: [
+      { label: "A", text: "Day 2 to day 6" },
+      { label: "B", text: "Day 2 to day 9" },
+      { label: "C", text: "Day 6 to day 9" },
+      { label: "D", text: "Preoperative to day 2" },
+      { label: "E", text: "Preoperative to day 9" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7897",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A nursery reviews its new electronic report of newborn hearing screening. The device stores a dated result for each ear. The report lists four infants as having passed by the end of their final scheduled screening visit. An audiologist inspects the original records. Each entry in the table is valid and belongs to the correct child. There are no additional recordings. The nursery follows the Joint Committee on Infant Hearing requirement for a bilateral pass before routine follow-up.\n\nOriginal device records\nInfant | First visit, right/left | Final visit, right/left\nJ | Pass / Refer | Refer / Pass\nK | Refer / Pass | Pass / Pass\nL | Refer / Refer | Pass / Pass\nM | Refer / Pass | Pass / Not tested\n\nWhich infants were incorrectly recorded as having passed the completed screening pathway?",
+    stemBlocks: [{"type": "paragraph", "text": "A nursery reviews its new electronic report of newborn hearing screening. The device stores a dated result for each ear. The report lists four infants as having passed by the end of their final scheduled screening visit. An audiologist inspects the original records. Each entry in the table is valid and belongs to the correct child. There are no additional recordings. The nursery follows the Joint Committee on Infant Hearing requirement for a bilateral pass before routine follow-up."}, {"type": "table", "caption": "Original device records", "headers": ["Infant", "First visit, right/left", "Final visit, right/left"], "rows": [["J", "Pass / Refer", "Refer / Pass"], ["K", "Refer / Pass", "Pass / Pass"], ["L", "Refer / Refer", "Pass / Pass"], ["M", "Refer / Pass", "Pass / Not tested"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which infants were incorrectly recorded as having passed the completed screening pathway?"}],
+    options: [
+      { label: "A", text: "J alone" },
+      { label: "B", text: "J and M" },
+      { label: "C", text: "K and L" },
+      { label: "D", text: "L alone" },
+      { label: "E", text: "M alone" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7898",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A 23-year-old man with glucose-6-phosphate dehydrogenase deficiency developed painful cracks at the corners of his mouth after several months on a restricted diet. At his first visit, adding flavin adenine dinucleotide to his erythrocytes caused little increase in glutathione reductase activity. He began taking a daily riboflavin supplement that evening. Six weeks later the fissures have healed. He has had no hemolysis or transfusions. The laboratory has appropriately preserved, light-protected erythrocytes from both visits. Which measurement would best assess his riboflavin status at the time he first sought care?",
+    options: [
+      { label: "A", text: "Erythrocyte flavin concentrations at follow-up" },
+      { label: "B", text: "Erythrocyte flavin concentrations at the first visit" },
+      { label: "C", text: "Glutathione reductase activation coefficient at follow-up" },
+      { label: "D", text: "Glutathione reductase activation coefficient at the first visit" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7899",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A woman with severe pulmonary arterial hypertension remains cyanotic despite supplemental oxygen. Echocardiography shows a dilated right ventricle and flow from right to left through a small atrial communication. All pulmonary veins carry well-oxygenated blood. During right heart catheterization the team briefly occludes the atrial opening with a balloon. Arterial oxygen saturation rises from 85% to 96%, but right atrial pressure rises and systemic arterial pressure falls. Echocardiography shows a smaller left ventricular end-diastolic volume. There is no obstruction to pulmonary venous return by the catheter, no pericardial effusion and no new arrhythmia. After balloon deflation, left ventricular filling and arterial pressure recover while saturation falls toward its prior value. Which function was the atrial communication serving before the balloon was inflated?",
+    options: [
+      { label: "A", text: "Augmenting alveolar ventilation" },
+      { label: "B", text: "Increasing pulmonary venous oxygenation" },
+      { label: "C", text: "Increasing systemic vascular resistance" },
+      { label: "D", text: "Lowering left atrial pressure by drainage" },
+      { label: "E", text: "Maintaining left ventricular preload" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7900",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A bus driver who cares for her son takes two daily antihypertensive medicines. Her pharmacy closes before her shift ends on most days. She has arranged one afternoon off every four weeks. One prescription comes due near the beginning of the month, the other about two weeks later. She has enough of the second medicine for another 12 days. The first is due today. Both are affordable, and she takes them consistently when she has them. Mail delivery is unreliable in her building. Her coverage limits a usual fill to 30 days. She likes the pharmacy because the staff there know her and her son. “I have time to go there this afternoon,” she says. “It’s what happens after today that I can’t figure out.” Which response best helps her keep both medicines available?",
+    options: [
+      { label: "A", text: "“Could the pharmacist text you when each refill is ready? You could plan each of your next trips as soon as you get the message.”" },
+      { label: "B", text: "“Could we have both prescriptions filled automatically on their current dates? You could pick them up together after the second one is ready.”" },
+      { label: "C", text: "“Shall we move both prescriptions to a mail service? If you enroll today, the next deliveries could replace the trips.”" },
+      { label: "D", text: "“Which afternoon can you count on each month? Let’s ask the pharmacist what it would take to have both ready then, with enough tablets to get there.”" },
+      { label: "E", text: "“Would it help to fill both for 90 days? We could send new prescriptions this afternoon and leave the pickup dates as they are.”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7901",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 72-year-old man with paroxysmal atrial fibrillation has two abrupt focal neurologic deficits within a week. MRI shows small acute infarcts in both cerebral hemispheres. He has intermittently received antibiotics for a recent febrile illness. Echocardiography shows a new mobile mass on his native mitral valve and severe regurgitation. The left atrial appendage is free of visible thrombus. One of six peripheral blood culture bottles grows Staphylococcus epidermidis; the others remain sterile. The valve requires repair, and a field from the excised mass is shown. Tissue cultures taken after antibiotic exposure show no growth, and no species-specific tissue result is available. The neurologist and pathologist review the material together to decide how much of the embolic process it explains. Which conclusion about the source of the strokes is best supported?",
+    options: [
+      { label: "A", text: "Atrial emboli with proven bloodstream infection" },
+      { label: "B", text: "Atrial emboli with sterile valve disease" },
+      { label: "C", text: "Infected valve emboli due to S epidermidis" },
+      { label: "D", text: "Infected valve emboli, organism unresolved" },
+      { label: "E", text: "Sterile valve emboli with culture contamination" }
+    ],
+    answer: "D",
+    media: { src: "img/q7901-leaflet.jpg", alt: "A section from the valve mass shows bands of pink, finely textured material containing clusters of cells with dark segmented nuclei. Other parts of the field contain few cells." }
+  },
+  {
+    id: "q7902",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 41-year-old woman with a previously normal blood count develops fatigue and scleral icterus over three weeks. Hemoglobin falls from 12.6 to 6.8 g/dL. MCV is 91 µm³. Indirect bilirubin and lactate dehydrogenase are elevated, haptoglobin is undetectable, and spherocytes are present. The direct antiglobulin test is positive for IgG. Her absolute reticulocyte count is 18,000/mm³ (reference 25,000–100,000), similar to a result obtained one week earlier. Creatinine, ferritin, folate and cobalamin are normal. She has received no transfusions and reports no bleeding. Which description best accounts for her present anemia?",
+    options: [
+      { label: "A", text: "Blood loss with adequate replacement" },
+      { label: "B", text: "Hemolysis with adequate replacement" },
+      { label: "C", text: "Hemolysis with inadequate replacement" },
+      { label: "D", text: "Isolated marrow underproduction" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7903",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A woman with osteopenia would like to keep drinking ordinary milk. She has no history of hives, wheezing or gastrointestinal bleeding. A laboratory challenge with 50 g of lactose on an empty stomach increased her breath hydrogen and caused bloating. She interprets the report as meaning she must avoid any amount of milk. To see what she can actually tolerate, she repeats several meals in varying order. With an otherwise identical meal, 120 mL of ordinary milk causes no discomfort on four occasions, whereas 240 mL causes cramping each time. A 240-mL serving of lactose-hydrolyzed milk is well tolerated. Her goal is to consume 240 mL of ordinary milk per day if she can do so comfortably. Which dietary plan best uses these results while preserving her usual daily milk intake?",
+    options: [
+      { label: "A", text: "Avoid ordinary milk until a breath test normalizes" },
+      { label: "B", text: "Drink the full amount with a single meal" },
+      { label: "C", text: "Drink the full amount without food" },
+      { label: "D", text: "Split it between two meals" },
+      { label: "E", text: "Use a smaller total every other day" }
+    ],
+    answer: "D"
   }
 ];

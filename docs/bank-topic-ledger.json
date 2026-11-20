@@ -62718,5 +62718,325 @@
   "diagnosis": "Recognizing hepatic CPT1A deficiency from a high free-to-long-chain acylcarnitine ratio",
   "concept": "Hepatic CPT1A converts long-chain acyl-CoA to acylcarnitine before transport into mitochondria. Impaired formation leaves abundant free carnitine and very low long-chain acylcarnitines.",
   "asks": "Distinguish a carnitine ester formation defect from impaired transport of free carnitine or fatty-acid oxidation defects downstream using the fasting critical sample and profile."
+ },
+ {
+  "id": "q7864",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Explaining a low-aldosterone mineralocorticoid syndrome when glucocorticoid is omitted during abiraterone treatment",
+  "concept": "Abiraterone inhibits CYP17A1. Reduced cortisol feedback promotes ACTH secretion and excess production of upstream steroids with mineralocorticoid activity, including 11-deoxycorticosterone.",
+  "asks": "Distinguish restoration of pituitary feedback from direct blockade of a sodium-retaining steroid."
+ },
+ {
+  "id": "q7865",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing transient renal urate retention after a shift to a very low carbohydrate diet",
+  "concept": "Physiological ketosis can transiently reduce renal urate clearance. In humans, beta-hydroxybutyrate and acetoacetate have been shown to cause renal urate retention.",
+  "asks": "Relate the onset of nutritional ketosis to a change in urinary urate clearance independent of purine intake."
+ },
+ {
+  "id": "q7866",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Determining whom to contact after identifying a potentially harmful error in shared discharge instructions",
+  "concept": "When an erroneous clinic instruction may already have changed medication use, the affected version’s distribution identifies the patients who require prompt individual notification and assessment.",
+  "asks": "Use the distribution history of the erroneous translation to protect patients already given the affected handout."
+ },
+ {
+  "id": "q7867",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying new periarticular bone formation during spinal cord rehabilitation",
+  "concept": "Neurogenic heterotopic ossification can form around the hips after spinal cord injury, producing swelling, warmth and progressive mechanically restricted joint motion.",
+  "asks": "Distinguish a mechanical limit to hip motion below a cord injury from the underlying change in reflex tone."
+ },
+ {
+  "id": "q7868",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Selecting unresolved reference results that can determine whether a study ever missed a true case",
+  "concept": "A missed case is a person with disease and a negative index test. When all previously verified cases were detected, only still-unverified index-negative patients can turn the cohort sensitivity below one.",
+  "asks": "Distinguish unverified screen-negative patients from unverified screen-positive patients when auditing perfect cohort sensitivity."
+ },
+ {
+  "id": "q7869",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing lithium-associated sinus node dysfunction despite a therapeutic serum concentration",
+  "concept": "Lithium can impair sinus node function, occasionally at therapeutic concentrations and without hypothyroidism. Sinus pauses may be followed by a junctional escape rhythm.",
+  "asks": "Use the recorded rhythm and reversible clinical course to localize the drug-associated conduction disturbance."
+ },
+ {
+  "id": "q7870",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting an MRI finding to confirm a second tissue component within a healed myocardial infarct",
+  "concept": "Healed myocardial infarcts can contain mature adipocytes within scar. Selective suppression of signal on fat-saturated precontrast T1-weighted imaging supports lipomatous metaplasia in the injured wall.",
+  "asks": "Read the chronic injured myocardium and identify the imaging behavior that would specifically corroborate the material interspersed among the scar fibers."
+ },
+ {
+  "id": "q7871",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing the full energy reference after the early hypocaloric phase of venovenous ECMO",
+  "concept": "When a validated ECMO-specific calorimetry protocol is unavailable, the ELSO adult consensus uses about 25 kcal/kg/day to estimate the full energy target. Early delivery is deliberately lower and is then increased progressively.",
+  "asks": "Distinguish the full weight-based target from a tolerated early prescription, an older measurement and a current ventilator-only result."
+ },
+ {
+  "id": "q7872",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing the hepatitis B vaccine booster indication during maintenance hemodialysis",
+  "concept": "For ongoing hemodialysis patients who initially responded to hepatitis B vaccination, CDC recommends annual anti-HBs testing and a booster dose when the concentration falls below 10 mIU/mL.",
+  "asks": "Apply the dialysis-specific monitoring rule after a previously documented vaccine response."
+ },
+ {
+  "id": "q7873",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing a serious lower gastrointestinal complication despite muted inflammatory signs during IL-6 receptor blockade",
+  "concept": "Tocilizumab is associated with increased risk of lower intestinal perforation, often related to diverticular disease. IL-6 receptor blockade can blunt CRP and serious perforation may present with relatively mild symptoms.",
+  "asks": "Integrate focal pericolic findings with the clinical presentation associated with tocilizumab."
+ },
+ {
+  "id": "q7874",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Investigating painful photosensitivity after a reassuring erythrocyte screen",
+  "concept": "Hematofluorometry used for lead screening principally measures zinc protoporphyrin. A normal result from this method can miss erythropoietic protoporphyria, in which most excess erythrocyte protoporphyrin is metal-free.",
+  "asks": "Recognize the metal-free erythrocyte protoporphyrin fraction missed by hematofluorometry."
+ },
+ {
+  "id": "q7875",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a more conspicuous periosteal line during nutritional recovery",
+  "concept": "During recovery from scurvy, subperiosteal hemorrhage can organize and mineralize. The resulting radiographic line can become more apparent even while pain and bleeding resolve.",
+  "asks": "Recognize the radiographic organization of a previously subperiosteal hematoma during recovery from scurvy."
+ },
+ {
+  "id": "q7876",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying an ocular consequence of an oral blistering disorder",
+  "concept": "Mucous membrane pemphigoid can scar the conjunctiva. Shortening of the fornix can precede marked visual impairment as adhesions develop between the eyelid and the globe.",
+  "asks": "Recognize early conjunctival cicatrization in mucous membrane pemphigoid despite preserved visual acuity."
+ },
+ {
+  "id": "q7877",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing recovered resting function after peripartum cardiomyopathy",
+  "concept": "A ventricle can recover normal resting function after peripartum cardiomyopathy yet augment myocardial shortening less than expected during adrenergic stimulation. Matching end-systolic stress and accounting for heart rate help separate contractile reserve from altered loading.",
+  "asks": "Select a stress measurement that isolates remaining left ventricular contractile reserve."
+ },
+ {
+  "id": "q7878",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting a stimulated adrenal measurement during estrogen-containing contraception",
+  "concept": "Oral estrogen increases cortisol-binding globulin and can raise stimulated total cortisol. Salivary cortisone can be interpreted with locally validated limits and is much less influenced by this change in binding.",
+  "asks": "Select an adrenal stimulation endpoint less affected by an estrogen-related increase in cortisol binding."
+ },
+ {
+  "id": "q7879",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Classifying a pruritic interdigital eruption using bedside scabies criteria",
+  "concept": "Typical papules in a typical distribution plus either itch or a positive contact history support suspected common scabies. A definite burrow, certain genital lesions or both history features with typical lesions can support the higher clinical category.",
+  "asks": "Combine the distribution and morphology visible in the acquired photograph with the number of positive historical features."
+ },
+ {
+  "id": "q7880",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying the interfering ketone in apparent acute kidney injury",
+  "concept": "Isopropanol is metabolized to acetone, a ketone that can accumulate without producing the high-anion-gap acidosis typical of several other toxic alcohols. In susceptible alkaline picrate methods, acetone can cause a spurious creatinine elevation.",
+  "asks": "Link ketosis without substantial acidosis to acetone interference in a susceptible colorimetric creatinine assay."
+ },
+ {
+  "id": "q7881",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying the exposure-linked Legionella species in community pneumonia",
+  "concept": "Legionella longbeachae is associated with gardening environments containing potting mix and compost. This history can guide species suspicion in Legionella pneumonia while definitive identification is pending.",
+  "asks": "Integrate a species-unresolved respiratory result with a gardening exposure to prioritize a Legionella species."
+ },
+ {
+  "id": "q7882",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing recurrent parathyroid hormone excess after forearm autotransplantation",
+  "concept": "When systemic PTH falls markedly during isolated exclusion of a graft-bearing arm and rebounds on release, the forearm tissue is the dominant source of the excess. A smaller contribution from other parathyroid tissue can coexist.",
+  "asks": "Infer the dominant source of excess circulating PTH from its reversible response to graft-arm exclusion."
+ },
+ {
+  "id": "q7883",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting an abrupt decline in an alcohol biomarker after red-cell replacement",
+  "concept": "Replacement of a portion of the recipient’s erythrocyte population with cells containing little PEth can lower the whole-blood concentration across a reporting threshold. This can occur without a corresponding change in the preceding exposure history.",
+  "asks": "Identify how a transfusion can reduce the capacity of a low whole-blood PEth result to exclude alcohol use before admission."
+ },
+ {
+  "id": "q7884",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Favoring paraduodenal pancreatitis in a masslike process with cystic mural change and duodenal obstruction",
+  "concept": "Fibroinflammatory tissue between the pancreatic head and duodenum, accompanied by enhancing medial duodenal thickening and intramural cystic foci, favors paraduodenal pancreatitis.",
+  "asks": "Identify which diagnosis best accounts for a chronic masslike obstructive process using the tissue distribution and cystic features on MRI."
+ },
+ {
+  "id": "q7885",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Depleted iron stores masked by transient inflammation during a toddler feeding transition",
+  "concept": "Normal growth and hemoglobin do not exclude depleted iron reserves. Infection can make ferritin appear normal until the acute-phase response subsides.",
+  "asks": "Use the dietary transition, inflammatory context and discordant serial ferritin and erythrocyte indices to identify preanemic iron depletion."
+ },
+ {
+  "id": "q7886",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Applying positive direct microscopy for gonorrhea to the appropriate symptomatic specimen",
+  "concept": "Polymorphonuclear leukocytes containing gram-negative diplococci have high diagnostic specificity in urethral discharge from symptomatic men. Direct Gram stain performs differently at other mucosal sites.",
+  "asks": "Determine when the intracellular paired-coccus pattern in the actual micrograph establishes localized gonococcal infection without awaiting molecular results."
+ },
+ {
+  "id": "q7887",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using allopurinol biotransformation to distinguish biochemical forms of hereditary xanthinuria",
+  "concept": "When xanthine oxidoreductase is absent, preserved aldehyde oxidase can still convert administered allopurinol into oxypurinol. This distinguishes isolated xanthine oxidoreductase deficiency from combined loss of both activities.",
+  "asks": "Recognize the remaining enzyme accounting for a positive drug-metabolite challenge in a patient whose stone disease and absent xanthine oxidoreductase activity are already established."
+ },
+ {
+  "id": "q7888",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Establishing the end of presumed infectious shedding in an infant with congenital rubella",
+  "concept": "Infants with congenital rubella can shed virus for prolonged periods. Before age one, two negative clinical specimens separated by about a month support ending the infectious period.",
+  "asks": "Choose the next specimen result that would complete a qualifying negative series after a documented intervening positive respiratory specimen."
+ },
+ {
+  "id": "q7889",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing local crystalline gastric injury during replacement of true iron deficiency",
+  "concept": "A solid iron tablet can deposit concentrated crystalline iron against an eroded gastric surface despite systemic iron depletion. Local iron-associated injury differs from diffuse glandular siderosis.",
+  "asks": "Identify why a patient being treated for demonstrated iron deficiency develops an iron-rich focal gastric erosion and further blood loss."
+ },
+ {
+  "id": "q7890",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying seeded hyperfunctioning parathyroid nodules after capsular disruption during prior surgery",
+  "concept": "Multiple benign parathyroid implants distributed in a prior surgical field can cause recurrent hyperparathyroidism. Capsular disruption during the first operation supports secondary parathyromatosis.",
+  "asks": "Distinguish a field of implanted functional parathyroid tissue from recurrence in an intact gland or invasive carcinoma."
+ },
+ {
+  "id": "q7891",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Rechecking clinical information obtained through temporary interpretation by a minor during an emergency",
+  "concept": "A minor may temporarily facilitate communication during an imminent emergency when a qualified interpreter is not immediately available. The qualified interpreter who arrives should confirm or supplement the initial communication.",
+  "asks": "Choose how to verify a consequential preliminary medication history when a qualified interpreter becomes available after a time-limited emergency bridge."
+ },
+ {
+  "id": "q7892",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Using the pattern of hair-shaft invasion to choose initial treatment of a confirmed scalp dermatophyte",
+  "concept": "Intrashaft arthroconidia favor an endothrix Trichophyton among the two local pathogens. Pediatric comparative trials favor terbinafine for T. tonsurans and griseofulvin for M. canis.",
+  "asks": "Select initial systemic therapy using the acquisition’s intrashaft pattern while species identification is pending and both community exposures are plausible."
+ },
+ {
+  "id": "q7893",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Separating a later erythropoietic contribution to higher hemoglobin during SGLT2 inhibition from the immediate fluid shift",
+  "concept": "An early volume contraction can increase hemoglobin concentration, but a later sustained rise with restored plasma volume and an intervening reticulocyte increase supports newly produced erythrocytes.",
+  "asks": "Interpret the delayed hemoglobin concentration in light of independently measured volume recovery and the timing of the marrow response during diabetes therapy."
+ },
+ {
+  "id": "q7894",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Extending empiric community-acquired meningitis therapy in an older adult",
+  "concept": "The likely causes of community-acquired bacterial meningitis change with age. Empiric treatment in older adults must cover Listeria in addition to the usual pneumococcal and meningococcal causes.",
+  "asks": "Which organism is the principal reason for the additional prescription in this patient?"
+ },
+ {
+  "id": "q7895",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing loss of bowel perfusion in an already incarcerated incisional hernia",
+  "concept": "Incarceration describes an irreducible hernia. When constriction of its contents impairs the blood supply, the bowel has become strangulated. Obstruction may precede the perfusion change.",
+  "asks": "Which new complication best explains the change between the two assessments?"
+ },
+ {
+  "id": "q7896",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying the relevant platelet peak for suspected postoperative HIT despite a count within the reference interval",
+  "concept": "After bypass, an early platelet decline often recovers. A second fall beginning in the usual immune window should be assessed against the intervening peak, even when the latest value remains within the laboratory interval.",
+  "asks": "Which interval is most informative when assessing whether an immune reaction to heparin now warrants investigation?"
+ },
+ {
+  "id": "q7897",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Auditing false newborn hearing-screen passes created by merging ear results across encounters",
+  "concept": "An overall newborn hearing-screen pass requires both ears to pass during the same screening session. Combining the best result for each ear from separate sessions can conceal an unresolved referral.",
+  "asks": "Which infants were incorrectly recorded as having passed the completed screening pathway?"
+ },
+ {
+  "id": "q7898",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting a pretreatment measure of riboflavin status when an erythrocyte enzyme assay can mislead",
+  "concept": "In G6PD deficiency, the response of erythrocyte glutathione reductase to added FAD can underestimate riboflavin deficiency. Direct measurement of erythrocyte flavin nucleotides avoids reliance on this enzyme response.",
+  "asks": "Which measurement would best assess his riboflavin status at the time he first sought care?"
+ },
+ {
+  "id": "q7899",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting improved oxygenation with reduced systemic output during temporary shunt occlusion",
+  "concept": "A right-to-left atrial communication can allow systemic venous blood to reach the left heart despite severe resistance to pulmonary flow. Closing it can raise saturation while compromising systemic flow.",
+  "asks": "Which function was the atrial communication serving before the balloon was inflated?"
+ },
+ {
+  "id": "q7900",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Coordinating refill dates around a working parent’s single feasible pickup",
+  "concept": "Two prescriptions that are individually affordable can still be inaccessible when their dispensing dates require separate trips. A workable refill plan covers the transition as well as future collections.",
+  "asks": "Which response best helps her keep both medicines available?"
+ },
+ {
+  "id": "q7901",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing tissue evidence of an infected embolic source from identification of its organism",
+  "concept": "Histologic evidence of active endocarditis can support an infected source for emboli even when microbiologic testing does not securely identify the species.",
+  "asks": "Which conclusion about the source of the strokes is best supported?"
+ },
+ {
+  "id": "q7902",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing an inadequate reticulocyte response during demonstrably active immune hemolysis",
+  "concept": "Reticulocyte output and evidence of red-cell destruction answer different questions. A weak reticulocyte response can accompany active autoimmune hemolysis when the marrow fails to compensate adequately.",
+  "asks": "Which description best accounts for her present anemia?"
+ },
+ {
+  "id": "q7903",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using a per-serving lactose tolerance threshold to preserve daily milk intake",
+  "concept": "A positive high-load breath test demonstrates lactose malabsorption under the test conditions. The amount that produces symptoms at one sitting may be smaller than the amount a person can tolerate across the day.",
+  "asks": "Which dietary plan best uses these results while preserving her usual daily milk intake?"
  }
 ]
