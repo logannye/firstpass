@@ -12701,6 +12701,47 @@ function gastricRetention7316() {
   return plot.join('') + '</g></svg>';
 }
 
+function urineSodium7348() {
+  const samples = [[0, 0.4], [1, 0.4], [2, 2.7], [3, 2.1], [4, 1.2], [5, 0.7], [6, 0.45]];
+  const x = hour => 84 + hour * 82;
+  const y = value => 228 - value * 56;
+  const svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300"><title>Urinary fractional sodium excretion over time</title><rect width="640" height="300" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#222">'];
+  const label = (cx, cy, value, anchor = 'middle') => svg.push('<text x="' + cx + '" y="' + cy + '" text-anchor="' + anchor + '">' + value + '</text>');
+  const line = (x1, y1, x2, y2, stroke) => svg.push('<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + stroke + '"/>');
+  label(20, 25, 'Fractional excretion of sodium (%)', 'start');
+  for (let i = 0; i <= 3; i++) {
+    line(x(0), y(i), x(6), y(i), '#ccd2d5');
+    label(x(0) - 12, y(i) + 5, i, 'end');
+  }
+  for (let i = 0; i <= 6; i++) {
+    line(x(i), y(0), x(i), y(0) + 5, '#444');
+    label(x(i), y(0) + 24, i);
+  }
+  line(x(0), y(3), x(0), y(0), '#444');
+  svg.push('<line x1="' + x(1) + '" y1="54" x2="' + x(1) + '" y2="' + y(0) + '" stroke="#75614b" stroke-dasharray="5 4"/>');
+  label(x(1), 45, 'Furosemide');
+  const pts = samples.map(([t, v]) => x(t) + ',' + y(v)).join(' ');
+  svg.push('<polyline points="' + pts + '" fill="none" stroke="#284865" stroke-width="3"/>');
+  for (const [t, v] of samples) svg.push('<circle cx="' + x(t) + '" cy="' + y(v) + '" r="4" fill="#284865"/>');
+  label((x(0) + x(6)) / 2, 280, 'Hours from first collection');
+  svg.push('</g></svg>');
+  return svg.join('');
+}
+
+function monocularFields7375() {
+  const diagrams = [[136, 'Left eye'], [394, 'Right eye']];
+  const svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="530" height="278" viewBox="0 0 530 278"><title>Monocular visual field maps</title><rect width="530" height="278" fill="white"/><g font-family="Arial,sans-serif" fill="#202020" text-anchor="middle">'];
+  for (const [cx, eye] of diagrams) {
+    svg.push('<text x="' + cx + '" y="24" font-size="18">' + eye + '</text>');
+    svg.push('<ellipse cx="' + cx + '" cy="132" rx="103" ry="87" fill="#fff" stroke="#292929" stroke-width="1.7"/>');
+    svg.push('<path d="M' + cx + ' 132 h103 a103 87 0 0 1 -103 87 z" fill="#747474"/>');
+    svg.push('<path d="M' + (cx - 103) + ' 132 h206 M' + cx + ' 45 v174" stroke="#363636" stroke-width="1.2"/>');
+    svg.push('<circle cx="' + cx + '" cy="132" r="3.4" fill="#111"/>');
+  }
+  svg.push('<rect x="108" y="247" width="17" height="12" fill="#747474"/><text x="186" y="258" font-size="14">Field loss</text><circle cx="279" cy="253" r="3.4"/><text x="347" y="258" font-size="14">Fixation point</text></g></svg>');
+  return svg.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13223,6 +13264,8 @@ export const FIGURES = {
   'q7276-sampling.svg': hormoneSampling7276,
   'q7287-pressure.svg': maternalPressure7287,
   'q7316-retention.svg': gastricRetention7316,
+  'q7348-sampling.svg': urineSodium7348,
+  'q7375-field-projections.svg': monocularFields7375,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

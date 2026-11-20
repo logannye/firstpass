@@ -58558,5 +58558,325 @@
   "diagnosis": "Contraceptive exposure with an enzyme-inducing antiseizure drug depends on the method",
   "concept": "Hepatic enzyme induction can reduce systemic etonogestrel exposure from an implant. The levonorgestrel intrauterine device retains contraceptive effectiveness with these anticonvulsants.",
   "asks": "Compared with use without carbamazepine, how is contraceptive effectiveness expected to change?"
+ },
+ {
+  "id": "q7344",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting an apparently normal tropic hormone after sellar surgery",
+  "concept": "In pituitary disease, a tropic hormone must be interpreted against the stimulus exerted by low target-gland hormone. TSH can be within its reference interval despite central hypothyroidism.",
+  "asks": "Interpret pituitary hormone concentrations in relation to the hormones produced by their target glands."
+ },
+ {
+  "id": "q7345",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing the digestible carbohydrate in two proposed breakfast portions",
+  "concept": "Available carbohydrate includes sugars and digestible starch. The amount eaten depends on both composition and the number of servings in the meal.",
+  "asks": "Compare meal-size portions by separating starch and sugar from cellulose."
+ },
+ {
+  "id": "q7346",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Attributing a bacteremic urinary episode despite longstanding catheter colonization",
+  "concept": "Longstanding catheter bacteriuria can coexist with a new urinary pathogen. Pair current symptoms and independently collected specimens before attributing the systemic illness.",
+  "asks": "Use contemporaneous blood and urinary specimens to separate the likely pathogen from a prior colonizer."
+ },
+ {
+  "id": "q7347",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing a change in protein-bound calcium from a stimulus to PTH",
+  "concept": "Parathyroid secretion responds principally to ionized extracellular calcium. The total concentration also includes calcium bound to albumin and other solutes.",
+  "asks": "Predict parathyroid signaling in two patients with the same low total calcium."
+ },
+ {
+  "id": "q7348",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconciling fractional sodium excretion with a changing filtered sodium load",
+  "concept": "Fractional sodium excretion is the fraction of the filtered load that appears in urine. A smaller fraction of a larger filtered load can correspond to greater absolute urinary sodium loss.",
+  "asks": "Recover the direction of absolute sodium excretion when the filtered load and fractional excretion change in opposite directions."
+ },
+ {
+  "id": "q7349",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Separating estate authority from a surviving caregiver’s access to relevant information",
+  "concept": "An estate representative’s record-access rights and a surviving caregiver’s ability to receive information relevant to prior involvement have different scopes.",
+  "asks": "Address a deceased patient’s two relatives under their distinct routes for receiving information."
+ },
+ {
+  "id": "q7350",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to a confidential reminder already queued for the wrong address",
+  "concept": "A corrected address protects future reminders, but an already prepared mailing must be handled separately.",
+  "asks": "Address a pending mailing separately from the family’s corrected contact preferences."
+ },
+ {
+  "id": "q7351",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing regression of a pregnancy-associated multisystem process with persistent baseline hypertension",
+  "concept": "Late new proteinuria, thrombocytopenia and liver injury in chronic hypertension support superimposed preeclampsia. Different features can resolve on different timelines after delivery.",
+  "asks": "Distinguish the trajectory of the multisystem abnormalities from the preexisting pressure disorder."
+ },
+ {
+  "id": "q7352",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Describing a cutaneous lesion accompanying gonococcal septic arthritis",
+  "concept": "Disseminated gonococcal infection can accompany subtle or absent mucosal symptoms. Describe the actual skin lesion and assess the mucosal evidence separately.",
+  "asks": "Combine the actual lesion morphology with the limits of a symptom history for locating a prior mucosal infection."
+ },
+ {
+  "id": "q7353",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting fat absorption and whole-diet energy balance after bowel resection",
+  "concept": "Improved absorption of one macronutrient need not increase the net energy obtained from the complete diet. A balance study can separate those two outcomes.",
+  "asks": "Reconcile a fat-specific improvement with unchanged net intestinal energy absorption."
+ },
+ {
+  "id": "q7354",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Detached osteoclasts and reduced bone resorption during prolonged alendronate therapy",
+  "concept": "Osteoclast counts can rise during long-term alendronate therapy even as total resorptive activity falls.",
+  "asks": "Which additional observation would best reconcile the higher cell count with lower resorption?"
+ },
+ {
+  "id": "q7355",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Classifying a captured prolonged collapse after a separately documented faint",
+  "concept": "An apparent loss of consciousness with preserved blood pressure, cardiac rhythm and waking EEG during a typical event supports psychogenic pseudosyncope.",
+  "asks": "Which diagnosis best explains the recorded event?"
+ },
+ {
+  "id": "q7356",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing an extracorporeal carbon dioxide load from systemic hypoventilation",
+  "concept": "Blood exiting a bicarbonate dialyzer can acquire dissolved carbon dioxide from the dialysate before the blood returns to the lungs.",
+  "asks": "Which process best accounts for the elevated PCO₂ in blood returning to the patient?"
+ },
+ {
+  "id": "q7357",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A suspected intraductal calculus on biliary ultrasound",
+  "concept": "A focal echogenic inclusion within the imaged extrahepatic duct can suggest a calculus when seen apart from adjacent flow signals.",
+  "asks": "Which finding should the radiologist suspect in that channel?"
+ },
+ {
+  "id": "q7358",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preserving prescribed pancreatic enzyme activity while reducing supplemental purine exposure",
+  "concept": "Pancreatic extracts supply enzyme activity and a variable amount of purine. A replacement can provide fewer purines at the same total lipase activity even when its purine content per capsule is higher.",
+  "asks": "Which substitution would preserve the current lipase activity at this meal while reducing the contribution of the extract to the urate load?"
+ },
+ {
+  "id": "q7359",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "An obstructing adhesion after removal of a bronchial foreign body",
+  "concept": "Opposed injured bronchial surfaces may heal together after a long-standing airway foreign body is removed.",
+  "asks": "Which diagnosis best describes this finding?"
+ },
+ {
+  "id": "q7360",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using cGMP decay after synthesis stops to distinguish effects on signal removal and formation",
+  "concept": "Once cGMP synthesis is stopped, its disappearance provides a way to observe reduced hydrolysis independently of ongoing production.",
+  "asks": "Which observation in that preparation would most directly demonstrate the relevant drug action?"
+ },
+ {
+  "id": "q7361",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying a vaccine-associated cellular response during B-cell depletion",
+  "concept": "Antigen-specific cellular responses can be detected after vaccination during B-cell depletion, even if circulating vaccine-specific antibody is undetectable.",
+  "asks": "Which immune function does the postvaccination finding demonstrate?"
+ },
+ {
+  "id": "q7362",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing current milk vitamin D delivery from infant vitamin D stores",
+  "concept": "The quantity of vitamin D ingested today and the circulating 25-hydroxyvitamin D pool reflect different time scales.",
+  "asks": "Which interpretation best reconciles the milk measurements with the infant’s blood test?"
+ },
+ {
+  "id": "q7363",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating leukocyte disruption on a smear from evidence of primary EBV infection",
+  "concept": "Mechanical disruption of a fragile leukocyte can leave a smudge cell. EBV capsid and nuclear antigen IgG already present before illness document prior infection.",
+  "asks": "Which pairing correctly describes the large purple profile near the center and the EBV infection documented by this antibody history?"
+ },
+ {
+  "id": "q7364",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible bronchoconstriction alongside a diffuse parenchymal radiographic pattern",
+  "concept": "Integrate a real bilateral interstitial film abnormality with improved airflow but persistent hypoxemia after inhaled bronchodilation.",
+  "asks": "Identify the radiographic distribution and immediate physiologic action of albuterol in the same patient."
+ },
+ {
+  "id": "q7365",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Defining the scope of newly permitted help with a confidential prescription",
+  "concept": "Clarify a change in a teenager’s disclosure preference and the information a parent may encounter at medication pickup before communicating or transferring the prescription.",
+  "asks": "Choose a response that permits practical help while keeping the rest of a confidential visit under the patient’s control."
+ },
+ {
+  "id": "q7366",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Purpose of interposition after excision of an established physeal bridge",
+  "concept": "Explain why an interposition graft occupies the excision cavity after removal of a focal physeal bar when growth remains.",
+  "asks": "Determine the intended mechanical function of the graft."
+ },
+ {
+  "id": "q7367",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Net weekly energy change when daily nuts displace a snack on only some days",
+  "concept": "Use actual weekly snack substitutions and additions to estimate the average daily change in energy intake.",
+  "asks": "Calculate the energy difference from the number of portions actually removed and added."
+ },
+ {
+  "id": "q7368",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Timing the recumbent specimen in suspected orthostatic proteinuria",
+  "concept": "Use bladder emptying before bed and collection immediately on rising to isolate overnight recumbent urine after an incorrectly timed “morning” collection.",
+  "asks": "Choose a matched recumbent and upright urine collection strategy."
+ },
+ {
+  "id": "q7369",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Intermittent anterior leg mass coupled to ankle dorsiflexion",
+  "concept": "Recognize focal muscle herniation from a reducible anterior leg bulge that follows active contraction independently of dependent position despite negative resting imaging.",
+  "asks": "Identify the lesion that becomes apparent only when the anterior leg compartment is recruited."
+ },
+ {
+  "id": "q7370",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Falsely reassuring cobalamin measurement in pernicious anemia",
+  "concept": "Use matching control measurements and two assays on a single pretreatment sample to distinguish patient-specific antibody interference from global calibration bias or a biological change.",
+  "asks": "Explain a method-dependent discordance in a patient with neurologic and hematologic evidence of deficiency."
+ },
+ {
+  "id": "q7371",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mycobacterial susceptibility with a normal neutrophil burst and deficient macrophage respiratory burst",
+  "concept": "After normal oxidative and cytokine screening in blood cells, select the additional cellular abnormality that could establish a functional link between a shared CYBB variant and familial mycobacterial disease.",
+  "asks": "Identify the expected confirmatory cellular finding outside the populations already tested."
+ },
+ {
+  "id": "q7372",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating sterile-site evidence of invasive listeriosis from an outbreak strain link",
+  "concept": "Use specimen type to identify confirmed maternal invasion and independent public-health typing to identify support for a link to the sampled food strain.",
+  "asks": "Assign the microbiologic evidence for systemic disease and the strain link across two exposed patients."
+ },
+ {
+  "id": "q7373",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inferring an affected reflex from the film-defined cervical foraminal level",
+  "concept": "Count the cervical vertebrae, identify the motion segment with focal anterior osteophytes and use the exiting root at that foramen to predict a depressed reflex.",
+  "asks": "Identify the reflex most closely associated with the root at the abnormal level."
+ },
+ {
+  "id": "q7374",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing infection-related protein C consumption from an underlying deficiency",
+  "concept": "Sepsis can consume protein C, and infused plasma temporarily supplies it. Persistent deficiency on appropriately timed, age-adjusted testing supports an underlying disorder.",
+  "asks": "Which testing strategy would best distinguish persistent deficiency from a transient reduction in this infant?"
+ },
+ {
+  "id": "q7375",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retinal origins of the missing information in a binocular field defect",
+  "concept": "To map a field defect onto the retinas, reverse both the vertical and horizontal axes of visual space and identify the nasal and temporal sides separately for each eye.",
+  "asks": "Which parts of the two retinas normally receive light from the missing area?"
+ },
+ {
+  "id": "q7376",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal source of the rise in circulating active vitamin D during pregnancy",
+  "concept": "The maternal kidney supplies most of the rise in circulating calcitriol during normal pregnancy. Local production by placental tissue does not fully replace this endocrine source.",
+  "asks": "Which tissue normally makes the greatest contribution to the gestational rise that is missing here?"
+ },
+ {
+  "id": "q7377",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Clinical importance of a precise average treatment effect",
+  "concept": "A confidence interval may exclude a zero mean effect while also excluding the prespecified minimum important average benefit.",
+  "asks": "Which statement is best supported by these data?"
+ },
+ {
+  "id": "q7378",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redistribution of intravascular blood after a nitrate",
+  "concept": "When blood pools in dependent veins, blood-cell tracer activity rises there and falls centrally, even though the total number of circulating cells has not changed.",
+  "asks": "In the upright position, which change from the predrug distribution of tracer would most directly explain the reduced filling?"
+ },
+ {
+  "id": "q7379",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Precision of an event-time comparison when later enrollment shortens follow-up",
+  "concept": "With comparable risk sets and balanced assignment, precision of a treatment hazard ratio depends strongly on the number of observed endpoint events.",
+  "asks": "What information would be most helpful in judging whether the second trial will yield a more precise estimate of the treatment effect?"
+ },
+ {
+  "id": "q7380",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing whether a peritoneal dialysis fill limits oral intake",
+  "concept": "The mechanical effect of a dialysis fill on meal tolerance is best evaluated by changing intraperitoneal volume while accounting for absorbed glucose and the meal itself.",
+  "asks": "Which two visits most directly support an effect of abdominal fill volume on how much dinner this patient eats?"
+ },
+ {
+  "id": "q7381",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing the changing apparent half-time of ethanol during observation",
+  "concept": "Over a concentration range where ethanol disappears at a near-constant absolute rate, the time needed to remove half of the amount present decreases as the starting concentration falls.",
+  "asks": "If this pattern continues from 120 down to 60 mg/dL, how will the time for that decrease compare with the interval from 240 down to 120 mg/dL?"
+ },
+ {
+  "id": "q7382",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "A rising streptolysin antibody titer after a group C isolate",
+  "concept": "Antistreptolysin O is directed at a secreted antigen shared by more than one streptococcal group. A rising titer does not establish the Lancefield group of the organism.",
+  "asks": "Which feature of the antibody response best explains why the results can occur together?"
+ },
+ {
+  "id": "q7383",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Timing regional perfusion and contraction in an exercise gated perfusion study",
+  "concept": "A stress-injected perfusion tracer and a gated recording acquired later can describe different moments of the same study. The latter cannot reconstruct wall thickening during peak exercise.",
+  "asks": "Relative to rest, what can be concluded about this segment at peak exercise?"
  }
 ]
