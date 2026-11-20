@@ -60478,5 +60478,325 @@
   "diagnosis": "Recognizing an unassessed secretory risk before sampling an indeterminate adrenal lesion",
   "concept": "A patient with an indeterminate adrenal mass can have catecholamine-producing tissue despite normal resting blood pressure and an unrevealing symptom history. Tumor manipulation can then produce a sudden cardiovascular response.",
   "asks": "Which plasma measurement is most relevant to the risk of abrupt hemodynamic instability during sampling of this lesion?"
+ },
+ {
+  "id": "q7584",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Outflow pressure changes what a freely draining thoracic duct measures in venous congestion",
+  "concept": "Elevated central venous pressure can impede the return of lymph. A freely draining cannula changes the pressure gradient at the duct outlet.",
+  "asks": "Distinguish lymph arriving at a cannula with little backpressure from lymph returning to a congested central vein."
+ },
+ {
+  "id": "q7585",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating tablet dissolution from feeding-related variation in thyroid replacement",
+  "concept": "Acid suppression can reduce availability of levothyroxine from tablets. Giving the drug already in solution can preserve exposure when release from the tablet is impaired.",
+  "asks": "A change in formulation can bypass a pH-sensitive step before intestinal absorption."
+ },
+ {
+  "id": "q7586",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing an infected pleural collection from an intraparenchymal lung abscess",
+  "concept": "A pleural collection separates the two pleural surfaces and compresses the lung. A parenchymal cavity forms within injured lung.",
+  "asks": "Determine the compartment of a persistent thoracic collection from its effect on the bordering membranes and lung."
+ },
+ {
+  "id": "q7587",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing single-patient expanded access after trial exclusion",
+  "concept": "Expanded access outside a clinical trial requires more than patient consent. It involves the treating physician, the manufacturer and applicable regulatory and ethics review.",
+  "asks": "Acknowledge uncertainty and offer to investigate whether an investigational agent can be supplied outside the trial."
+ },
+ {
+  "id": "q7588",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Attributing bronchial lavage antigen to the sampled airway after checking the instilled fluid",
+  "concept": "A positive lavage antigen result can originate in the fluid used for bronchoscopy. The paired unused-fluid result distinguishes an uninterpretable positive from one attributable to the sampled airway.",
+  "asks": "Use matched unused lavage-fluid controls to determine where the assay detects a patient-associated signal."
+ },
+ {
+  "id": "q7589",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reconciling two anatomically separate bone lesions in a neuropathic diabetic foot",
+  "concept": "Neuropathic joint destruction can produce multifocal periarticular marrow changes. A tract from a skin ulcer to focal destructive bone change provides independent evidence for contiguous osteomyelitis.",
+  "asks": "Distinguish a localized route of contiguous infection from a separate pattern of neuropathic joint destruction."
+ },
+ {
+  "id": "q7590",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing Candida infection sites when an echinocandin has little active urinary excretion",
+  "concept": "The relevant drug compartment depends on where Candida is causing disease. Low urinary concentrations matter in symptomatic infection of the bladder lumen.",
+  "asks": "Determine when urinary drug exposure changes interpretation of a susceptible Candida isolate."
+ },
+ {
+  "id": "q7591",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a blood-dominated thyroid aspirate with a residual mural nodule",
+  "concept": "A blood-dominated fluid aspirate cannot characterize epithelial cells in a persistent solid component. The next targeted pass should sample the suspicious tissue.",
+  "asks": "Read the sampled material and identify the specific portion of a mixed thyroid nodule that remains unassessed."
+ },
+ {
+  "id": "q7592",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "A reversible glucose-tolerance disorder during prolonged parenteral nutrition",
+  "concept": "Marked glucose intolerance responsive to chromium replacement has been reported during prolonged parenteral nutrition. A stable dextrose prescription helps distinguish this pattern from a higher carbohydrate load.",
+  "asks": "Identify a trace-element deficit associated in reported parenteral-nutrition patients with glucose intolerance that improves after replacement."
+ },
+ {
+  "id": "q7593",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Local thrombosis at the aortic root despite preserved assist-device flow",
+  "concept": "Continuous-flow ventricular assistance can supply the ascending aorta while native blood flow through the aortic valve is minimal. Reduced washout in the sinuses then favors aortic-root thrombosis.",
+  "asks": "Explain how native aortic-root washout can fall independently of flow delivered by an assist device into the ascending aorta."
+ },
+ {
+  "id": "q7594",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating sodium introduced into cooking water during household softening",
+  "concept": "An ion-exchange water softener can add sodium to retained cooking water. Replacement is on a charge-equivalent basis, so removing one mole of a divalent cation introduces two moles of sodium.",
+  "asks": "Apply the charge balance of a household ion exchanger to the sodium in a retained cooking liquid."
+ },
+ {
+  "id": "q7595",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting an orally ingested nonabsorbable marker recovered from urine",
+  "concept": "Recovery in urine of an orally ingested intact seed can establish a communication between bowel and urinary tract. A marker that traverses the whole bowel does not by itself locate the tract or identify its cause.",
+  "asks": "Separate proof of a bowel-to-bladder communication from identifying its bowel segment or etiology."
+ },
+ {
+  "id": "q7596",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Distinguishing equivalence of mean energy absorption from agreement within patients",
+  "concept": "Equivalence of a population mean does not establish agreement within individuals or extend to an unmeasured clinical outcome.",
+  "asks": "Count individual changes outside a two-sided band and identify the endpoint actually tested for equivalence."
+ },
+ {
+  "id": "q7597",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing spatial undersampling of compartment pressure after a tibial shaft fracture",
+  "concept": "Compartment pressure near a fracture can differ from the pressure recorded farther along the same compartment. A remote low tissue pressure can overestimate the local pressure available for microvascular perfusion.",
+  "asks": "Use pressure measurements from two levels in three compartments to identify the remote port that most overestimates local perfusion reserve."
+ },
+ {
+  "id": "q7598",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Counting cells rather than nuclear lobes in a limited esophageal biopsy",
+  "concept": "Count an eosinophil once even if both nuclear lobes are seen. A subthreshold peak in a single distal sample cannot exclude patchy eosinophilic esophagitis.",
+  "asks": "Determine a peak field count and the significance of subthreshold findings in a spatially limited biopsy."
+ },
+ {
+  "id": "q7599",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating an effect of dietary B6 glucoside on co-ingested free vitamin from its own utilization",
+  "concept": "The timing of an isotope-labeled vitamin metabolite tracks the particular dietary form carrying the label. An unlabeled companion nutrient can alter that timing even though its own metabolic recovery remains unmeasured.",
+  "asks": "Use isotope placement and two collection intervals to distinguish a timing effect on free B6 from utilization of an unlabeled plant form."
+ },
+ {
+  "id": "q7600",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Distinguishing clinical and confidential lay sources when responding to a request for the record",
+  "concept": "The HIPAA access exception for an identifiable confidential informant turns on who provided the information and the circumstances of the promise. An outside clinician’s confidentiality label does not independently limit the patient’s access to a clinical record used in care.",
+  "asks": "Explain which of two signed third-party statements a patient may see when the clinic protects a confidential nonprovider source."
+ },
+ {
+  "id": "q7601",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting separate immediate and delayed responses to two glove substitutions",
+  "concept": "The glove polymer and its processing additives can provoke different hypersensitivity mechanisms. Substitution can remove one clinically relevant exposure while retaining the other.",
+  "asks": "Use confirmed latex-protein and accelerator sensitivities to identify the residual response under each verified material substitution."
+ },
+ {
+  "id": "q7602",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing a local explanation for delayed nail changes after a vesicular illness",
+  "concept": "A defect beginning at the proximal nail plate can appear during recovery from hand-foot-and-mouth disease. Comparing affected and unaffected periungual sites within the same child helps test whether visible local blisters were necessary.",
+  "asks": "Interpret a photographed nail change and choose a within-patient observation that tests whether preceding local vesicles are necessary."
+ },
+ {
+  "id": "q7603",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating total blood pigment from its acid-altered fraction in a gastric aspirate",
+  "concept": "Dark gastric material can contain a larger acid-altered fraction without containing more total blood pigment. Each form of pigment must be included on a common measurement scale.",
+  "asks": "Compare recovered heme equivalents across aspirates of different colors and determine how much of that pigment is acid-altered."
+ },
+ {
+  "id": "q7604",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sampling the viable-to-necrotic interface in a heterogeneous uterine smooth muscle mass",
+  "concept": "Select a gross region containing contrasting tissue and identify the microscopic boundary characteristic of tumor cell necrosis.",
+  "asks": "Select a block and the finding that would help classify the type of necrosis."
+ },
+ {
+  "id": "q7605",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of the nitrogen reference in indirect calorimetry during pure oxygen breathing",
+  "concept": "Identify the missing independently measured quantity needed for oxygen mass balance when nitrogen can no longer establish the ratio of inspired to expired volume.",
+  "asks": "Distinguish the gas flux that remains observable when inspired volume cannot be inferred."
+ },
+ {
+  "id": "q7606",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed room reflections and consonant masking in an older hearing-aid user",
+  "concept": "Use reflection timing relative to syllable timing to separate overlap of successive speech sounds from noise level or the listener’s fixed auditory threshold.",
+  "asks": "Determine how the matched rooms differ in their effect on consonant perception."
+ },
+ {
+  "id": "q7607",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "A changing weight denominator during serial measurement of extravascular lung water",
+  "concept": "Recover absolute lung water from an actual-weight index and then compare both days using the same fixed size reference during brisk diuresis.",
+  "asks": "Compare changes in total measured lung water and the index based on a fixed predicted weight."
+ },
+ {
+  "id": "q7608",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Individualizing thyroxine replacement after a shared rise in thyroid hormone binding",
+  "concept": "Use post-estrogen free T4 and TSH rather than the similarly elevated total hormone or binding capacity to identify which of two initially well-replaced patients needs a higher dose.",
+  "asks": "Compare replacement adjustments after similar increases in thyroxine binding."
+ },
+ {
+  "id": "q7609",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Rapidly progressive focal encephalitis several months after measles during chemotherapy",
+  "concept": "Distinguish subacute measles inclusion body encephalitis in an immunocompromised host from acute exanthem-associated disease, delayed immune demyelination and the years-later progressive syndrome.",
+  "asks": "Classify delayed focal encephalitis following a fully recovered exanthem."
+ },
+ {
+  "id": "q7610",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating drug washout when an inhibitory interaction ends partway through elimination",
+  "concept": "Change the rate of first-order disappearance at the actual time interaction ends, while carrying forward the measured amount remaining.",
+  "asks": "Calculate the total elapsed time across two different elimination rates."
+ },
+ {
+  "id": "q7611",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Apparent central reading difficulty from partial foveal tissue loss with an intact outer floor",
+  "concept": "Distinguish a lamellar hole with tissue loss from a full-thickness hole and a pseudohole that changes foveal contour without tissue loss.",
+  "asks": "Classify the macular lesion from optical coherence tomography findings."
+ },
+ {
+  "id": "q7612",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using distal contrast transit after loop ileostomy to identify the limb upstream of outlet obstruction",
+  "concept": "Trace a contrast column from one stoma opening to the cecum to infer which separate opening communicates with obstructed, dilated proximal small bowel.",
+  "asks": "Identify the stoma limb upstream of the obstruction."
+ },
+ {
+  "id": "q7613",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using a patient-blood spike to interpret discordant heme and globin stool tests after upper gastrointestinal bleeding",
+  "concept": "Distinguish loss of immunoreactive globin during intestinal transit from dietary interference, matrix inhibition and constitutive failure to detect the patient’s globin.",
+  "asks": "Use a controlled diet and a patient-specific spike to interpret two assays on one specimen."
+ },
+ {
+  "id": "q7614",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing yeast budding from filament production without overcalling the species in a vaginal smear",
+  "concept": "Microscopic evidence of yeast supports symptomatic vulvovaginal candidiasis. Record the form actually visible rather than assigning a specific Candida species from one budding cell or from a filament.",
+  "asks": "Which pairing correctly identifies the structure at the arrowhead and the specificity of that finding?"
+ },
+ {
+  "id": "q7615",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing two affordable DASH foods under simultaneous potassium, calcium and sodium constraints",
+  "concept": "Use the available portions to calculate all three mineral totals. A food can be low in sodium yet fail to supply enough of another nutrient to complete the meal plan.",
+  "asks": "Which two portions meet all three remaining targets?"
+ },
+ {
+  "id": "q7616",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preserving daily protein intake while reducing a predictable daytime levodopa food interaction",
+  "concept": "For a patient with reproducible meal-related motor fluctuations, protein can be redistributed away from a troublesome levodopa dose without restricting its daily amount. The strategy should fit the person’s activity and nutrition needs.",
+  "asks": "Which redistribution of his current food would best support both priorities?"
+ },
+ {
+  "id": "q7617",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconciling a negative deletion-based newborn screen with progressive motor neuron weakness in infancy",
+  "concept": "A targeted screen can detect absence of a DNA segment without showing whether a gene containing that segment is functional. Autosomal recessive motor neuron disease requires loss of function on both inherited copies.",
+  "asks": "Which pair of SMN1 alleles could account for both the screening result and the child’s illness?"
+ },
+ {
+  "id": "q7618",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing prolonged secondary antibody deficiency despite recovery of total B-cell numbers",
+  "concept": "Recovery of the total circulating B-cell count after depletion can precede the recovery of class-switched memory B cells and useful antibody responses. Interpret the count alongside pretreatment function and subsequent immunoglobulin levels.",
+  "asks": "Which diagnosis best accounts for the current immune profile?"
+ },
+ {
+  "id": "q7619",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Arranging continuity when a surgeon cannot offer an elective operation under the patient’s transfusion limits",
+  "concept": "Respecting a capable refusal and personally undertaking an elective operation are separate decisions. A surgeon who cannot offer the requested plan should explain the clinical limits and help maintain access to care.",
+  "asks": "Which response best respects the patient’s decision while addressing the surgeon’s concern?"
+ },
+ {
+  "id": "q7620",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing an IgE-dependent late-phase skin response from delayed contact hypersensitivity",
+  "concept": "The late phase of an immediate allergic response can develop hours after IgE initiates local mediator release. The delay and cellular infiltrate alone do not make it a separate T-cell contact reaction.",
+  "asks": "Which observation most strongly supports a common initiating mechanism for the two responses?"
+ },
+ {
+  "id": "q7621",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Explaining a misleadingly small anterior drawer when the hamstrings are active",
+  "concept": "An active muscle can oppose a displacement that a damaged passive restraint would otherwise permit. Identical external force does not imply identical net joint shear when muscle activation changes.",
+  "asks": "What mechanical effect of his muscle contraction accounted for the earlier examination?"
+ },
+ {
+  "id": "q7622",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Separating successfully treated positional vertigo from a second vertigo syndrome with auditory fluctuation",
+  "concept": "Separate vertigo episodes by duration, trigger and associated hearing findings. A successful treatment for brief positional vertigo does not explain spontaneous prolonged attacks with unilateral sensorineural hearing fluctuation.",
+  "asks": "Which diagnosis best accounts for the attacks that continued after the maneuver?"
+ },
+ {
+  "id": "q7623",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Linking the gross morphology of a plant-associated eruption to edema within the epidermis",
+  "concept": "Allergic contact dermatitis may range from erythematous plaques to vesicles and bullae. In an acute vesicular eruption, marked intercellular edema separates epidermal keratinocytes and small spaces can coalesce.",
+  "asks": "Which pairing best describes the prominent lesions in the photograph and the change that produced them?"
  }
 ]
