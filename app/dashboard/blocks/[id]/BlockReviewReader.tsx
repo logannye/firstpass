@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, type MouseEvent, type ReactNode } from 'react';
+import { useEffect, useId, useLayoutEffect, useRef, useState, type MouseEvent, type ReactNode } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { LocalTime } from '@/components/site/LocalTime';
@@ -179,10 +179,40 @@ function StemParagraph({ text, finding, partIndex, highlights, plain, breaks }: 
 }
 
 function StudentNote({ text }: { text: string }) {
+  const paragraph = useRef<HTMLParagraphElement>(null);
+  const id = useId();
+  const [long, setLong] = useState(false);
+  const [expanded, setExpanded] = useState(false);
+
+  useLayoutEffect(() => {
+    const element = paragraph.current;
+    if (!element) return;
+    let mounted = true;
+    function measure() {
+      if (!mounted || !element?.clientWidth) return;
+      // scrollHeight retains the entire text when CSS clamps the preview.
+      const lineHeight = parseFloat(getComputedStyle(element).lineHeight);
+      const overFourLines = element.scrollHeight > 4 * lineHeight + 1;
+      setLong(overFourLines);
+      if (!overFourLines) setExpanded(false);
+    }
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(element);
+    document.fonts.ready.then(measure);
+    return () => { mounted = false; observer.disconnect(); };
+  }, [text]);
+
   return (
     <section aria-label="Your note" className="mt-3 border-l-2 border-amber-500 pl-3 text-ink">
-      <h4 className="text-sm font-semibold leading-snug">Your note</h4>
-      <p className="mt-1 whitespace-pre-wrap leading-snug">{text}</p>
+      <div className="flex flex-wrap items-baseline gap-x-3">
+        <h4 className="text-sm font-semibold leading-snug">Your note</h4>
+        {long && <button type="button" aria-controls={id} aria-expanded={expanded}
+          className={`cursor-pointer text-sm ${link}`} onClick={() => setExpanded(!expanded)}>
+          {expanded ? 'Show less' : 'Show full note'}
+        </button>}
+      </div>
+      <p id={id} ref={paragraph} className={`mt-1 whitespace-pre-wrap leading-snug${long && !expanded ? ' line-clamp-4' : ''}`}>{text}</p>
     </section>
   );
 }
@@ -271,7 +301,7 @@ function Question({ q, of, progress, next, nextLabel }: {
               {!q.matrix && `. ${rationale.label === q.answer ? q.answerText : q.chosenText ?? q.chosen}`}
             </h3>
             <p className="mt-1.5 leading-snug">{rationale.why}</p>
-            {note && <StudentNote text={note} />}
+            {note && <StudentNote key={q.number} text={note} />}
             {q.distinction?.counterfactual && (
               <details className="mt-3 border-t border-rule pt-2">
                 <summary className="cursor-pointer text-sm font-semibold text-chrome">When would my answer be right?</summary>
@@ -292,7 +322,7 @@ function Question({ q, of, progress, next, nextLabel }: {
           </div>
         </section>
       )}
-      {note && !(teaching && rationale) && <StudentNote text={note} />}
+      {note && !(teaching && rationale) && <StudentNote key={q.number} text={note} />}
       {about && <p className="mt-2 text-sm text-muted">{about}</p>}
       {(q.seconds !== null || q.changed) && (
         <p className="mt-2 flex flex-wrap gap-x-6 gap-y-1 text-sm tabular-nums text-muted">
