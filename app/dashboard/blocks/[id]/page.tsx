@@ -212,7 +212,7 @@ function AnswerMatrix({ matrix, chosen, answer }: { matrix: OptionMatrix; chosen
       <table aria-label="Answer options" className="w-full min-w-[30rem] table-fixed border-separate border-spacing-0 border border-rule text-base leading-snug text-ink sm:min-w-0">
         <thead>
           <tr>
-            <th scope="col" className={`${heading} w-[6.5rem]`}>Answer</th>
+            <th scope="col" className={`${heading} w-[6.5rem] sm:w-[8.5rem]`}>Answer</th>
             {matrix.headers.map((header, index) => (
               <th key={index} scope="col" className={`${heading} border-l border-rule`}>
                 {header}
