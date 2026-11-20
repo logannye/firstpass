@@ -478,9 +478,8 @@
       });
   }
 
-  // A link can ask for a block size: /exam?size=10, from the dashboard's
-  // first button. It chooses the size on the start screen and starts nothing.
-  // It is followed once: after that the start screen shows the last size used.
+  // A size-only link presets the chooser once. Later visits to the chooser
+  // in this document use the most recent size.
   var addressQuery = (root.location && root.location.search) || "";
   var sizeAskedFor = (function () {
     var m = /[?&]size=(10|20|30|40)(?:&|$)/.exec(addressQuery);
@@ -583,19 +582,9 @@
     });
   }
 
-  // A session is resumable only if every id it stored still resolves against
-  // the current bank AND the block was actually started. The id check is what
-  // makes changing the block size self-invalidating: a stored 20-item session
-  // simply does not match a 30-item one, so the launcher reappears rather
-  // than half-restoring something.
-  // Resume now asks the SERVER what block is in progress; the client no longer
-  // holds a bank to resolve stored ids against. localStorage still supplies
-  // answers, marks and notes for that block — the server supplies its identity
-  // and its items.
-  //
-  // Returns true, false, or the string "unreachable". The third case must not
-  // collapse into false: silently showing the launcher when the network is
-  // down reads as "your block was discarded".
+  // The server identifies the active exam session or study block. Its ID and
+  // questions identify any matching work in this browser. An unreachable
+  // server must never be mistaken for an account with no active work.
   function resume() {
     var sessionRequest = S1.api.activeExamSession ?
       S1.api.activeExamSession() : Promise.resolve({ session: null });
@@ -1059,7 +1048,7 @@
       // Nothing to resume: install a blank state over an empty block so every
       // module below (tools.apply, footer, modals) has a state to read while
       // the launcher is up.
-      // A tutorial/break resume has no item block to call create() through,
+      // A tutorial/break resume has no item block to initialize state,
       // but header/tools still need a state object before boot routes to that
       // phase screen.
       if (!S1.state.get()) S1.state.create([]);

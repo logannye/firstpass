@@ -195,6 +195,16 @@ test('study resume keeps answers, marks, time and position only for the matching
   assert.equal(state.get().blockSecondsRemaining, 900);
 });
 
+test('a matching saved block from before Study records named their mode can still resume', () => {
+  state.beginBlock(QS, 900, 'older-study');
+  state.setAnswer('q1', 'A');
+  delete state.get().mode;
+  state.save();
+  state.beginBlock(QS, 900, 'older-study');
+  assert.equal(state.get().mode, 'study');
+  assert.equal(state.get().answers.q1, 'A');
+});
+
 test('Study Mode remains the default and beginBlock keeps its existing clock semantics', () => {
   state.beginBlock(QS, 900);
   assert.equal(state.get().mode, 'study');
