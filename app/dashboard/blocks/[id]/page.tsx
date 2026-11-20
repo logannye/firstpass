@@ -67,13 +67,14 @@ const toQuestion = (id: string, filter: ReviewFilter, number: number) => `${revi
 
 const NAMES: Record<ReviewFilter, string> = {
   all: 'All',
-  wrong: 'Incorrect',
+  wrong: 'Missed',
   marked: 'Marked',
   slow: 'Over 90 seconds',
   changed: 'Changed answer',
 };
 
 const link = 'font-semibold text-chrome underline underline-offset-4';
+const primary = 'inline-flex min-h-11 items-center justify-center rounded-md bg-chrome px-4 py-2 text-center font-semibold text-white hover:opacity-90';
 
 const resultOf = (q: BlockQuestion) => q.chosen === null ? 'Not answered' : q.correct ? 'Correct' : 'Incorrect';
 
@@ -83,8 +84,10 @@ function Rail({ id, review, filter, shown, current }: {
   id: string; review: BlockReview; filter: ReviewFilter; shown: BlockQuestion[]; current: BlockQuestion | null;
 }) {
   return (
-    <nav aria-label="Questions of this block">
-      <ol className="grid grid-cols-5 gap-1 sm:grid-cols-10 lg:grid-cols-2">
+    <nav aria-label="Questions of this block" className="min-w-0">
+      <ol className={filter === 'all'
+        ? 'grid grid-cols-5 gap-1 sm:grid-cols-10 lg:grid-cols-2'
+        : 'flex gap-1 overflow-x-auto py-1 lg:grid lg:grid-cols-2 lg:overflow-visible'}>
         {review.questions.map((q) => {
           const here = q === current;
           const within = shown.includes(q);
@@ -100,9 +103,10 @@ function Rail({ id, review, filter, shown, current }: {
                 // would be forty requests, each with a sign-in check, for
                 // every question read. Next and Previous are fetched ahead.
                 prefetch={false}
-                aria-label={`Question ${q.number}: ${resultOf(q).toLowerCase()}${q.marked ? ', marked' : ''}`}
+                aria-label={`Question ${q.number}: ${resultOf(q).toLowerCase()}${q.marked ? ', marked' : ''}${within ? '' : ', open in all questions'}`}
+                title={within ? undefined : `Open question ${q.number} in all questions`}
                 aria-current={here ? 'true' : undefined}
-                className={`flex items-center gap-2 rounded px-2 py-1 tabular-nums hover:bg-mist ${
+                className={`flex min-h-11 min-w-11 items-center justify-center gap-1 rounded px-2 py-1 tabular-nums hover:bg-mist ${
                   here ? 'bg-mist font-semibold text-ink' : within ? 'text-ink' : 'text-muted'}`}
               >
                 <span aria-hidden="true" className={q.chosen === null ? 'text-muted' : q.correct ? 'text-chrome' : 'text-alert'}>{sign}</span>
@@ -121,18 +125,30 @@ function Rail({ id, review, filter, shown, current }: {
   );
 }
 
-function Question({ q, of }: { q: BlockQuestion; of: number }) {
+function Question({ q, of, progress }: { q: BlockQuestion; of: number; progress: string | null }) {
   // The bank's own names for what the question is about. A key the names do
   // not know is not printed.
   const disciplines = q.disciplines.map((key) => LABELS.disciplines[key]).filter(Boolean).join(', ');
   const about = [q.system ? LABELS.systems[q.system] : null, disciplines].filter(Boolean).join(' · ');
+  const firstRationale = progress && q.teaching ? q.teaching.given ?? q.teaching.right : null;
   return (
     <article id={QUESTION} aria-labelledby="question-title" className="min-w-0 scroll-mt-6 break-words">
+      {progress && <p className="mb-1 text-sm font-semibold text-chrome">{progress}</p>}
       <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
         <h2 id="question-title" className="font-display text-2xl text-ink">{`Question ${q.number} of ${of}`}</h2>
         <span className={`text-sm font-semibold ${q.chosen !== null && !q.correct ? 'text-alert' : 'text-ink'}`}>{resultOf(q)}</span>
         {q.marked && <span className="text-sm text-muted">Marked</span>}
       </div>
+      {firstRationale && (
+        <section aria-label="Answer reasoning" className="mt-4 max-w-[70ch] rounded-md border border-rule bg-mist px-4 py-3 leading-relaxed text-ink">
+          <h3 className="font-semibold">
+            {firstRationale.label === q.answer
+              ? `Correct answer · ${q.answer}. ${q.answerText}`
+              : `Your answer · ${q.chosen}. ${q.chosenText ?? q.chosen}`}
+          </h3>
+          <p className="mt-1">{firstRationale.why}</p>
+        </section>
+      )}
       {about && <p className="mt-2 text-sm text-muted">{about}</p>}
       {(q.seconds !== null || q.changed) && (
         <p className="mt-2 flex flex-wrap gap-x-6 gap-y-1 text-sm tabular-nums text-muted">
@@ -209,14 +225,18 @@ function Question({ q, of }: { q: BlockQuestion; of: number }) {
           <section aria-label="Explanation" className="mt-8 max-w-[70ch] space-y-3 leading-relaxed text-ink">
             <h3 className="font-semibold">Explanation</h3>
             <p>{q.teaching.point}</p>
-            {q.teaching.given && (
+            {q.teaching.given && firstRationale !== q.teaching.given && (
               <>
                 <h4 className="pt-2 font-semibold">{`Why ${q.teaching.given.label} is not correct`}</h4>
                 <p>{q.teaching.given.why}</p>
               </>
             )}
-            <h4 className="pt-2 font-semibold">{`Why ${q.teaching.right.label} is correct`}</h4>
-            <p>{q.teaching.right.why}</p>
+            {firstRationale !== q.teaching.right && (
+              <>
+                <h4 className="pt-2 font-semibold">{`Why ${q.teaching.right.label} is correct`}</h4>
+                <p>{q.teaching.right.why}</p>
+              </>
+            )}
             {q.teaching.others.length > 0 && (
               <>
                 <h4 className="pt-2 font-semibold">The other options</h4>
@@ -253,18 +273,22 @@ export default async function StudyBlockPage({ params, searchParams }: Props) {
   const percent = percentOf(review.correct, review.given);
   const previous = view.previous ? toQuestion(id, view.filter, view.previous.number) : null;
   const next = view.next ? toQuestion(id, view.filter, view.next.number) : null;
+  const setName = view.filter === 'wrong' || view.filter === 'marked' ? NAMES[view.filter] : null;
+  const progress = setName && view.position !== null
+    ? `${setName} question ${view.position} of ${view.shown.length}`
+    : null;
 
   return (
     <div className="min-h-dvh">
       <header className="border-b border-rule px-5 py-4 sm:px-8">
         <div className="mx-auto max-w-5xl"><Wordmark href="/dashboard" className="text-chrome" /></div>
       </header>
-      <main className="mx-auto max-w-5xl px-5 py-10 sm:px-8">
+      <main className="mx-auto max-w-5xl px-5 py-5 sm:px-8 sm:py-10">
         <Link href="/dashboard" className={link}>Back to your dashboard</Link>
-        <h1 className="mt-8 font-display text-3xl text-ink">Study block</h1>
-        <p className="mt-4 leading-relaxed text-muted">
+        <h1 className="mt-4 font-display text-3xl text-ink sm:mt-8">Study block</h1>
+        <p className="mt-2 flex flex-wrap gap-x-6 leading-relaxed text-muted sm:mt-4">
           <LocalTime iso={review.endedAt} kind="date" />
-          <span className="ml-6 tabular-nums text-ink">
+          <span className="tabular-nums text-ink">
             {`${review.correct} of ${review.given} correct${percent === null ? '' : ` (${percent}%)`}`}
           </span>
         </p>
@@ -276,14 +300,15 @@ export default async function StudyBlockPage({ params, searchParams }: Props) {
         {!review.timed && !review.begunBefore && (
           <p className="mt-4 leading-relaxed text-muted">No time was recorded for this block.</p>
         )}
-        <nav aria-label="Questions shown" className="mt-8">
-          <ul className="flex flex-wrap gap-x-6 gap-y-2">
+        <nav aria-label="Questions shown" className="mt-4">
+          <ul className="flex gap-2 overflow-x-auto py-1 sm:flex-wrap">
             {offeredFilters(review).map((filter) => (
               <li key={filter}>
                 <Link
                   href={reviewHref(id, filter, null)}
                   aria-current={filter === view.filter ? 'page' : undefined}
-                  className={filter === view.filter ? 'font-semibold text-ink' : link}
+                  className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-md border px-3 text-sm font-semibold ${
+                    filter === view.filter ? 'border-chrome bg-mist text-ink' : 'border-rule text-chrome hover:bg-mist'}`}
                 >
                   {`${NAMES[filter]} (${filterQuestions(review.questions, filter).length})`}
                 </Link>
@@ -292,22 +317,28 @@ export default async function StudyBlockPage({ params, searchParams }: Props) {
           </ul>
         </nav>
 
-        <div className="mt-8 grid gap-8 border-t border-rule pt-8 lg:grid-cols-[9rem_minmax(0,1fr)] lg:gap-12">
+        <div className="mt-4 grid min-w-0 gap-4 border-t border-rule pt-4 lg:mt-8 lg:grid-cols-[9rem_minmax(0,1fr)] lg:gap-12 lg:pt-8">
           <Rail id={id} review={review} filter={view.filter} shown={view.shown} current={view.current} />
           {view.current === null
-            ? <p className="leading-relaxed text-muted">No questions here.</p>
+            ? (
+              <div className="space-y-4">
+                <p className="leading-relaxed text-muted">
+                  {view.filter === 'wrong' ? 'You answered every question correctly.' :
+                    view.filter === 'marked' ? 'You didn’t mark any questions in this block.' : 'No questions in this set.'}
+                </p>
+                <Link href={reviewHref(id, 'all', null)} className={link}>Review all questions</Link>
+              </div>
+            )
             : (
               <div className="min-w-0">
-                <Question q={view.current} of={review.questions.length} />
-                {(previous || next) && (
-                  <>
-                    <nav aria-label="Previous and next question" className="mt-10 flex flex-wrap justify-between gap-4 border-t border-rule pt-5">
-                      {previous ? <Link href={previous} className={link}>{`Previous: question ${view.previous!.number}`}</Link> : <span />}
-                      {next ? <Link href={next} className={link}>{`Next: question ${view.next!.number}`}</Link> : <span />}
-                    </nav>
-                    <p className="mt-4 hidden text-sm text-muted sm:block">The left and right arrow keys move between questions.</p>
-                  </>
-                )}
+                <Question q={view.current} of={review.questions.length} progress={progress} />
+                <nav aria-label="Previous and next question" className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-rule pt-4">
+                  {previous && <Link href={previous} className={`inline-flex min-h-11 items-center ${link}`}>{setName ? `Previous ${setName.toLowerCase()} question` : `Previous: question ${view.previous!.number}`}</Link>}
+                  {next
+                    ? <Link href={next} className={`ml-auto ${primary}`}>{setName ? `Next ${setName.toLowerCase()} question` : `Next: question ${view.next!.number}`}</Link>
+                    : <Link href="/dashboard" className={`ml-auto ${primary}`}>Finish review</Link>}
+                </nav>
+                {(previous || next) && <p className="mt-4 hidden text-sm text-muted sm:block">The left and right arrow keys move between questions.</p>}
               </div>
             )}
         </div>

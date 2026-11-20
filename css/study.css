@@ -240,3 +240,112 @@
     & #modal.alert.timeout { inset: 0; }
   }
 }
+
+/* The server supplies a review address only for a saved, graded Study block.
+   Leave the legacy completion panel and the guest sample in their own shell. */
+#mainUI:has(#blockEnded.studyBlockResult) {
+  height: 100dvh;
+  border: 0;
+  background: var(--ground);
+  color: var(--ink);
+}
+#mainUI:has(#blockEnded.studyBlockResult) :is(#railNav, #InfoPanelFrameID, #ControlPanelFrameID) {
+  display: none;
+}
+#blockEnded.studyBlockResult {
+  --result-ink: #1b2e3c;
+  --result-muted: #526676;
+  --result-navy: #193e60;
+  --result-line: #c8d4dc;
+  --result-surface: #eef4f8;
+  flex: 1; min-width: 0; padding: 0;
+  font: 16px/1.5 var(--font-item);
+  text-align: left;
+  color: var(--result-ink);
+}
+html.white-on-black #blockEnded.studyBlockResult {
+  --result-ink: white;
+  --result-muted: #d6e0e5;
+  --result-navy: #94eaff;
+  --result-line: #879ba8;
+  --result-surface: #16394b;
+}
+.studyResultNav {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px max(20px, calc((100% - 64rem) / 2));
+  border-bottom: 1px solid var(--result-line);
+}
+.studyResultNav a, #blockEnded.studyBlockResult #backToStart {
+  color: var(--result-navy); font: 600 14px/1.4 var(--font-item); text-decoration: none;
+}
+.studyResultNav a, #blockEnded.studyBlockResult #backToStart {
+  display: inline-flex; align-items: center; min-height: 44px;
+}
+.studyResultNav a:hover, #blockEnded.studyBlockResult #backToStart:hover { text-decoration: underline; }
+.studyResultNav a.studyResultWordmark {
+  gap: 7px; font: 500 22px Georgia, serif;
+}
+.studyResultWordmark svg { width: 17px; height: 17px; }
+.studyResultBody {
+  box-sizing: border-box; width: min(100%, 42rem); margin: 0 auto;
+  padding: clamp(32px, 7vh, 80px) clamp(20px, 4vw, 40px) 36px;
+}
+.studyResultStatus { margin: 0 0 8px; color: var(--result-muted); font-weight: 600; }
+.studyResultBody h1 {
+  margin: 0; color: var(--result-ink);
+  font: 500 clamp(32px, 6vw, 52px)/1.12 Georgia, "Times New Roman", serif;
+  letter-spacing: -.035em;
+}
+.studyResultAnswered { margin: 10px 0 0; color: var(--result-muted); }
+.studyResultActions {
+  display: grid; gap: 8px; margin-block: clamp(24px, 4vh, 34px);
+}
+.studyResultActions a, html.white-on-black .studyResultActions a {
+  display: flex; align-items: center; justify-content: center; box-sizing: border-box;
+  min-height: 46px; border: 1px solid var(--result-line); border-radius: 8px;
+  padding: 8px 14px; text-decoration: none; text-align: center;
+  color: var(--result-navy); background: var(--ground); font: 600 16px/1.4 var(--font-item);
+}
+.studyResultActions a#reviewBlock {
+  color: var(--ground); background: var(--result-navy); border-color: var(--result-navy);
+}
+.studyResultActions a:hover { box-shadow: inset 0 0 0 1px currentColor; }
+.studyBlockResult :is(a, button, summary):focus-visible {
+  outline: 2px solid var(--result-navy); outline-offset: 3px;
+}
+.studyResultKey { border-block: 1px solid var(--result-line); }
+.studyResultKey summary {
+  padding-block: 14px; min-height: 44px; font-weight: 600; cursor: pointer;
+}
+.studyResultKey .answerKey { margin: 8px 0 20px; width: 100%; font-size: 15px; }
+.studyResultKey .answerKey caption {
+  position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%);
+}
+.studyResultKey .answerKey td, .studyResultKey .answerKey th {
+  padding: 9px 8px; min-width: 0; border-color: var(--result-line); text-align: left;
+  overflow-wrap: anywhere;
+}
+.studyResultKey .answerKey tbody th a {
+  color: var(--result-navy); display: inline-flex; min-width: 24px; min-height: 24px; align-items: center;
+}
+#blockEnded.studyBlockResult #backToStart {
+  margin-top: 12px; padding: 0; border: 0; background: transparent; cursor: pointer;
+}
+@media (max-width: 639px) {
+  .studyResultNav { padding-inline: 20px; }
+  .studyResultKey .answerKey, .studyResultKey .answerKey tbody { display: block; }
+  .studyResultKey .answerKey thead {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+  }
+  .studyResultKey .answerKey tr { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .studyResultKey .answerKey tr:is(.keyRight, .keyWrong) {
+    border-top: 1px solid var(--result-line); padding-block: 10px;
+  }
+  .studyResultKey .answerKey tbody :is(td, th) { display: block; border: 0; padding: 3px 0; }
+  .studyResultKey .answerKey tbody th a::before { content: "Question "; white-space: pre; }
+  .studyResultKey .answerKey .keyRight td:nth-child(2)::before,
+  .studyResultKey .answerKey .keyWrong td:nth-child(2)::before { content: "Your answer: "; font-weight: 600; }
+  .studyResultKey .answerKey .keyRight td:nth-child(3)::before,
+  .studyResultKey .answerKey .keyWrong td:nth-child(3)::before { content: "Correct answer: "; font-weight: 600; }
+  .studyResultKey .answerKey td.keyExplanation { padding-bottom: 12px; white-space: normal; }
+}

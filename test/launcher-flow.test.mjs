@@ -1826,7 +1826,7 @@ test('End Block finishes the block, and its Return to Start Screen goes back', a
 // The way from a finished Study Mode block to its review page
 // (app/dashboard/blocks/[id]). The address is the server's, in its answer to
 // /end. The stub's answer carries none, so this test gives one.
-test('a graded block offers its review under the score, and its key links each question', async () => {
+test('a graded Study block focuses its missed-question review and keeps all question links', async () => {
   await page.check('#size10');
   await page.click('#beginBlock');
   await page.waitForSelector('.ITSStemText');
@@ -1834,87 +1834,67 @@ test('a graded block offers its review under the score, and its key links each q
   await page.evaluate((address) => {
     const items = S1.state.railItems();
     S1.api.endBlock = async () => ({
-      results: items.map((item) => ({ itemId: item.id, chosen: null, answer: 'A', answerText: 'First', correct: false })),
-      score: { right: 0, total: items.length },
+      results: items.map((item, i) => ({
+        itemId: item.id, chosen: i < 8 ? 'A' : i === 8 ? 'B' : null,
+        answer: 'A', answerText: 'First', correct: i < 8, marked: i === 0,
+      })),
+      score: { right: 8, total: items.length },
       review: address,
     });
   }, review);
   await page.click('#EndBlock');
   await page.click('.dialog button[data-action="end"]');
-  await page.waitForSelector('#blockEnded');
+  await page.locator('#blockEnded.studyBlockResult').waitFor();
 
-  const seen = await page.evaluate(() => {
-    const top = (el) => Math.round(el.getBoundingClientRect().top);
-    const link = document.getElementById('reviewBlock');
-    const score = [...document.querySelectorAll('#blockEnded > p')].find((p) => /You answered/.test(p.textContent));
-    const footer = document.getElementById('ControlPanelFrameID').getBoundingClientRect();
-    return {
-      href: link.getAttribute('href'), text: link.textContent,
-      underScore: top(link) > top(score), aboveKey: top(link) < top(document.querySelector('.answerKey')),
-      focused: document.activeElement.id,
-      numbers: [...document.querySelectorAll('.answerKey tbody th a')].map((a) => [a.getAttribute('href'), a.textContent, a.getAttribute('aria-label')]),
-      footerOnScreen: Math.round(footer.bottom) <= window.innerHeight,
-    };
-  });
-  assert.deepEqual({ ...seen, numbers: seen.numbers.length }, {
-    href: review, text: 'Review this block', underScore: true, aboveKey: true,
-    // The keyboard stays where it was: Enter does not leave the exam.
-    focused: 'backToStart', numbers: 10, footerOnScreen: true,
-  });
-  assert.deepEqual(seen.numbers[0], [`${review}?q=1`, '1', 'Review question 1']);
-  assert.deepEqual(seen.numbers[9], [`${review}?q=10`, '10', 'Review question 10']);
+  assert.equal(await page.locator('#studyScore').innerText(), '8 of 10 correct');
+  assert.equal(await page.locator('.studyResultAnswered').innerText(), '9 of 10 questions answered');
+  assert.equal(await page.locator('#reviewBlock').getAttribute('href'), review + '?show=wrong#question');
+  assert.equal(await page.locator('#reviewBlock').innerText(), 'Review 2 missed questions');
+  assert.equal(await page.getByRole('link', { name: 'Review 1 marked question' }).getAttribute('href'), review + '?show=marked#question');
+  assert.equal(await page.getByRole('link', { name: 'Review all 10 questions' }).getAttribute('href'), review);
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'reviewBlock');
+  for (const selector of ['#InfoPanelFrameID', '#ControlPanelFrameID', '#railNav']) {
+    assert.equal(await page.isVisible(selector), false, selector);
+  }
+  assert.equal(await page.isVisible('.answerKey'), false);
+  await page.click('.studyResultKey summary');
+  for (const i of [1, 10]) {
+    assert.equal(await page.getByRole('link', { name: 'Review question ' + i, exact: true }).getAttribute('href'), review + '?q=' + i);
+  }
 });
 
-// A key of forty rows is taller than the screen. The keyboard goes to "Return
-// to Start Screen", and the browser scrolls to whatever takes the keyboard:
-// while that button sat under the key, a block of twenty or more arrived
-// showing the foot of its key, with the score and the way to the review
-// scrolled out of sight above it. Ten questions fit, so the test above could
-// not see it.
-test('a long block arrives showing its score and both ways on, above the key', async () => {
-  await page.setViewportSize({ width: 1366, height: 768 });
+test('a forty-item Study result stays readable at phone width with its answer key expanded', async () => {
+  await page.check('#size40');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  await page.evaluate(() => {
+    const items = S1.state.railItems();
+    S1.api.endBlock = async () => ({
+      results: items.map((item) => ({ itemId: item.id, chosen: null, answer: 'A', answerText: 'First', correct: false })),
+      score: { right: 0, total: items.length },
+      review: '/dashboard/blocks/00000000-0000-4000-8000-0000000000b2',
+    });
+  });
+  await page.click('#EndBlock');
+  await page.click('.dialog button[data-action="end"]');
+  await page.locator('#blockEnded.studyBlockResult').waitFor();
   try {
-    await page.check('#size40');
-    await page.click('#beginBlock');
-    await page.waitForSelector('.ITSStemText');
-    await page.evaluate(() => {
-      const items = S1.state.railItems();
-      S1.api.endBlock = async () => ({
-        results: items.map((item) => ({ itemId: item.id, chosen: null, answer: 'A', answerText: 'First', correct: false })),
-        score: { right: 0, total: items.length },
-        review: '/dashboard/blocks/00000000-0000-4000-8000-0000000000b2',
+    for (const width of [320, 390, 1366]) {
+      await page.setViewportSize({ width, height: 768 });
+      const visible = await page.evaluate(() => {
+        const score = document.getElementById('studyScore').getBoundingClientRect();
+        const cta = document.getElementById('reviewBlock').getBoundingClientRect();
+        return score.top >= 0 && score.bottom < cta.top && cta.bottom <= window.innerHeight;
       });
-    });
-    await page.click('#EndBlock');
-    await page.click('.dialog button[data-action="end"]');
-    await page.waitForSelector('#blockEnded');
-
-    const seen = await page.evaluate(() => {
-      const main = document.getElementById('MainContainerID').getBoundingClientRect();
-      const onScreen = (el) => {
-        const box = el.getBoundingClientRect();
-        return box.top >= main.top && box.bottom <= Math.min(main.bottom, window.innerHeight);
-      };
-      const top = (el) => Math.round(el.getBoundingClientRect().top);
-      const bottom = (el) => Math.round(el.getBoundingClientRect().bottom);
-      const score = [...document.querySelectorAll('#blockEnded > p')].find((p) => /You answered/.test(p.textContent));
-      const link = document.getElementById('reviewBlock'), back = document.getElementById('backToStart');
-      const key = document.querySelector('.answerKey');
-      return {
-        rows: document.querySelectorAll('.answerKey tbody tr').length,
-        score: onScreen(score), link: onScreen(link), back: onScreen(back),
-        focused: document.activeElement.id,
-        // One line: the link and the button are not the same height, so
-        // "one line" is that each is beside the other, not that their tops agree.
-        order: top(score) < top(link) && top(link) < bottom(back) && top(back) < bottom(link) && bottom(back) <= top(key),
-        linkFirst: link.getBoundingClientRect().left < back.getBoundingClientRect().left,
-        keyTallerThanScreen: key.getBoundingClientRect().height > window.innerHeight,
-      };
-    });
-    assert.deepEqual(seen, {
-      rows: 40, score: true, link: true, back: true, focused: 'backToStart',
-      order: true, linkFirst: true, keyTallerThanScreen: true,
-    });
+      assert.equal(visible, true, 'score and primary action at ' + width);
+      await page.click('.studyResultKey summary');
+      assert.equal(await page.locator('.answerKey tbody tr').count(), 40);
+      assert.equal(await page.evaluate(() => {
+        const main = document.getElementById('MainContainerID');
+        return main.scrollWidth <= main.clientWidth + 1;
+      }), true, 'result fits ' + width);
+      await page.click('.studyResultKey summary');
+    }
   } finally {
     await page.setViewportSize({ width: 1280, height: 1024 });
   }

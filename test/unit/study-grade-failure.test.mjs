@@ -87,6 +87,16 @@ test('a successful empty responses query legitimately grades every question blan
   assert.ok(body.results.every((r) => r.chosen === null && r.answer === 'B'));
 });
 
+test('review counts can use the sealed marks when a finished Study block is reopened or retried', async () => {
+  const { state, end } = setup();
+  state.responses.data[0].marked = true;
+  const response = await end(), retry = await end();
+  for (const body of [await response.json(), await retry.json()]) {
+    assert.deepEqual(body.results.map(({ itemId, marked }) => [itemId, marked]), [['q1', true], ['q2', false]]);
+  }
+  assert.equal(state.finalizations, 1);
+});
+
 test('Study returns only revision-verified explanation text after the saved block is sealed', async () => {
   const { state, end } = setup();
   const q = state.items.data[0];

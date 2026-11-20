@@ -203,7 +203,7 @@ test('the owner\'s finished block: one question at a time, what was answered, ho
     LABELS.systems[first.system],
     'Over 90 seconds (0)',
     'Changed answer (1)',
-    'Incorrect (',
+    'Missed (',
     'Next: question 2',
   ]) {
     assert.ok(text.includes(expected), `the block's page does not say "${expected}". It says: ${text.slice(0, 1600)}`);
@@ -492,11 +492,13 @@ test('in a browser, from the exam screen to the page', { skip, timeout: 120_000 
     // For a person to look at the finished-block panel: BLOCK_END_SHOT names
     // a file to save a picture of it to. Nothing is saved unless it is set.
     if (process.env.BLOCK_END_SHOT) await page.screenshot({ path: process.env.BLOCK_END_SHOT });
-    // The finished-block panel leads to the block's review: the link under
-    // the score, by the address the server gave.
-    assert.equal(await page.getAttribute('#reviewBlock', 'href'), `/dashboard/blocks/${blockId}`);
-    assert.equal(await page.getAttribute('.answerKey tbody tr:nth-child(2) th a', 'href'), `/dashboard/blocks/${blockId}?q=2`);
+    // Nine blanks guarantee a missed-question set regardless of the random
+    // first question's key. The full set still opens the original first item.
+    assert.equal(await page.getAttribute('#reviewBlock', 'href'), `/dashboard/blocks/${blockId}?show=wrong#question`);
+    assert.equal(await page.getAttribute('.answerKey a[aria-label="Review question 2"]', 'href'), `/dashboard/blocks/${blockId}?q=2`);
     await page.click('#reviewBlock');
+    await page.waitForURL(`${BASE}/dashboard/blocks/${blockId}?show=wrong#question`);
+    await page.getByRole('navigation', { name: 'Questions shown' }).getByRole('link', { name: 'All (10)' }).click();
     await page.waitForURL(`${BASE}/dashboard/blocks/${blockId}`);
     const first = await page.locator('main article').innerText();
     assert.ok(first.includes('Question 1 of 10'), first.slice(0, 300));

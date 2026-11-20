@@ -330,6 +330,8 @@ export type ReviewView = {
   shown: BlockQuestion[];
   // The question on the page. null when the filter holds none.
   current: BlockQuestion | null;
+  // One-based position in this filter, independent of the original item number.
+  position: number | null;
   // Its neighbours within the filter: what Previous and Next go to.
   previous: BlockQuestion | null; next: BlockQuestion | null;
 };
@@ -353,6 +355,7 @@ export function viewOf(review: BlockReview, show: unknown, q: unknown): ReviewVi
   return {
     filter, shown,
     current: shown[at] ?? null,
+    position: shown[at] ? at + 1 : null,
     previous: at > 0 ? shown[at - 1] : null,
     next: shown[at + 1] ?? null,
   };

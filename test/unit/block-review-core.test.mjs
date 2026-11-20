@@ -436,6 +436,17 @@ test('a named question that its filter does not hold is shown, and the filter is
     { filter: 'all', shown: [1, 2, 3], current: 3, previous: 2, next: null });
 });
 
+test('review progress uses the ordinal within the selected set', () => {
+  const review = build(PLAIN);
+  assert.equal(viewOf(review, 'wrong', undefined).position, 1); // question 2
+  assert.equal(viewOf(review, 'wrong', '3').position, 2);       // question 3, left blank
+  assert.equal(viewOf(review, 'marked', '2').position, 1);      // the only marked item
+  assert.equal(viewOf(review, 'marked', '3').position, 3);      // explicitly opened in All
+  const perfect = build({ responses: ITEMS.map((q) => answer(q.id, q.answer)) });
+  assert.equal(viewOf(perfect, 'wrong', undefined).position, null);
+  assert.equal(viewOf(perfect, 'marked', undefined).position, null);
+});
+
 test('a filter with no question shows none, and what an address does not know is ignored', () => {
   const none = build({ responses: [answer('q1', 'A')] });
   assert.deepEqual(shownOf(viewOf(none, 'marked', undefined)),

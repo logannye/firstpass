@@ -218,7 +218,7 @@ export async function POST(
   try {
     const [keyRead, responseRead] = await Promise.all([
       db.from('items').select('id, answer, options, stem, stem_blocks, option_headers, media, explanation').in('id', block.item_ids),
-      db.from('responses').select('item_id, chosen').eq('block_id', id),
+      db.from('responses').select('item_id, chosen, marked').eq('block_id', id),
     ]);
     if (keyRead.error || responseRead.error || !Array.isArray(keyRead.data) || !Array.isArray(responseRead.data)) {
       return unavailable();
@@ -237,7 +237,7 @@ export async function POST(
   if (block.item_ids.some((itemId: string) =>
     !/^[A-Z]$/.test(keyById[itemId] ?? '') || optionText(optionsById[itemId], keyById[itemId]) === null
   )) return unavailable();
-  const chosenById = Object.fromEntries((responses ?? []).map((r) => [r.item_id, r.chosen]));
+  const responseById = new Map(responses.map((row) => [row.item_id, row]));
 
   // chosenText and answerText are the wording of the two options, for the
   // answer key the finished-block panel prints (js/modals.js). That panel
@@ -245,14 +245,15 @@ export async function POST(
   // student little. Nothing new is disclosed: the options went to the browser with
   // the block, and the key letter is already in this response.
   type Result = {
-    itemId: string; chosen: string | null; answer: string | null; correct: boolean;
+    itemId: string; chosen: string | null; answer: string | null; correct: boolean; marked: boolean;
     chosenText: string | null; answerText: string | null; explanation: string | null;
   };
   const results: Result[] = block.item_ids.map((itemId: string) => {
     const answer = keyById[itemId] ?? null;
-    const chosen = chosenById[itemId] ?? null;
+    const response = responseById.get(itemId);
+    const chosen = response?.chosen ?? null;
     return {
-      itemId, chosen, answer, correct: chosen != null && chosen === answer,
+      itemId, chosen, answer, correct: chosen != null && chosen === answer, marked: !!response?.marked,
       chosenText: optionText(optionsById[itemId], chosen),
       answerText: optionText(optionsById[itemId], answer),
       explanation: explanationById[itemId] ?? null,

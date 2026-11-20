@@ -258,17 +258,22 @@ test('under a filter, Previous and Next walk the filter, and a question outside 
   const w = world();
   const page = blockPage(w);
   const wrong = await page({ show: 'wrong' });
+  assert.match(wrong, />Missed question 1 of 2</);
   assert.match(wrong, /<h2[^>]*>Question 2 of 3<\/h2>/, 'the first incorrect question');
   // The rail keeps every question. The one outside the filter leaves it.
   assert.deepEqual(linksOf(navOf(wrong, 'Questions of this block')).map((a) => a.href),
     [at(BLOCK_ID, '?q=1#question'), at(BLOCK_ID, '?show=wrong&q=2#question'), at(BLOCK_ID, '?show=wrong&q=3#question')]);
   assert.deepEqual(linksOf(navOf(wrong, 'Previous and next question')),
-    [{ href: at(BLOCK_ID, '?show=wrong&q=3#question'), label: undefined, current: null, text: 'Next: question 3' }]);
+    [{ href: at(BLOCK_ID, '?show=wrong&q=3#question'), label: undefined, current: null, text: 'Next missed question' }]);
   assert.deepEqual(w.keys, { previous: null, next: at(BLOCK_ID, '?show=wrong&q=3#question') });
 
   const last = await page({ show: 'wrong', q: '3' });
+  assert.match(last, />Missed question 2 of 2</);
   assert.deepEqual(linksOf(navOf(last, 'Previous and next question')),
-    [{ href: at(BLOCK_ID, '?show=wrong&q=2#question'), label: undefined, current: null, text: 'Previous: question 2' }]);
+    [
+      { href: at(BLOCK_ID, '?show=wrong&q=2#question'), label: undefined, current: null, text: 'Previous missed question' },
+      { href: '/dashboard', label: undefined, current: null, text: 'Finish review' },
+    ]);
   assert.deepEqual(w.keys, { previous: at(BLOCK_ID, '?show=wrong&q=2#question'), next: null });
 
   // Every question: 2 lies between 1 and 3.
@@ -296,7 +301,7 @@ test('the filters are links with their counts, and the current one is named as c
   const page = blockPage(world());
   const all = linksOf(navOf(await page(), 'Questions shown'));
   assert.deepEqual(all.map((a) => a.text),
-    ['All (3)', 'Incorrect (2)', 'Marked (1)', 'Over 90 seconds (1)', 'Changed answer (1)']);
+    ['All (3)', 'Missed (2)', 'Marked (1)', 'Over 90 seconds (1)', 'Changed answer (1)']);
   assert.deepEqual(all.map((a) => a.current), ['page', null, null, null, null]);
   assert.deepEqual(all.map((a) => a.href), [
     at(BLOCK_ID), at(BLOCK_ID, '?show=wrong'), at(BLOCK_ID, '?show=marked'),
@@ -312,7 +317,8 @@ test('a filter with no question says so, and the rail still lists the block', as
   });
   const w = world({ review: none });
   const html = await blockPage(w)({ show: 'marked' });
-  assert.ok(html.includes('No questions here.'));
+  assert.ok(html.includes('You didn’t mark any questions in this block.'));
+  assert.equal(linksOf(html).find((link) => link.text === 'Review all questions')?.href, at(BLOCK_ID));
   assert.doesNotMatch(html, /<article|<h2/);
   assert.deepEqual(linksOf(navOf(html, 'Questions of this block')).map((a) => [a.href, a.current]),
     [[at(BLOCK_ID, '?q=1#question'), null], [at(BLOCK_ID, '?q=2#question'), null], [at(BLOCK_ID, '?q=3#question'), null]]);
@@ -333,8 +339,8 @@ test('a block begun before recording did says when recording begins, and shows n
   // An address that names a filter this block does not have shows every question.
   const asked = await page({ show: 'slow' });
   assert.deepEqual(linksOf(navOf(asked, 'Questions shown')).map((a) => [a.text, a.current]),
-    [['All (3)', 'page'], ['Incorrect (2)', null], ['Marked (1)', null]]);
-  assert.ok(!asked.includes('No questions here.'));
+    [['All (3)', 'page'], ['Missed (2)', null], ['Marked (1)', null]]);
+  assert.match(asked, /<article/);
 });
 
 test('a later block with nothing recorded says so, and does not say when recording begins', async () => {
@@ -424,6 +430,47 @@ const IN_PARTS = core.buildBlockReview({
   block: BLOCK, responses: RESPONSES, activity: ACTIVITY,
   items: [ITEMS[0], { ...ITEMS[1], explanation: 'The plain text of it', parts: PARTS },
     { ...ITEMS[2], parts: { ...PARTS, right: 'Why C.', wrong: { A: 'Not A.', B: 'Not B.', D: 'Not D.', E: 'Not E.' } } }],
+});
+
+test('focused review presents the applicable rationale once, ahead of the vignette', async () => {
+  const page = blockPage(world({ review: IN_PARTS }));
+  const missed = await page({ show: 'wrong' });
+  assert.match(missed, />Your answer · D\. Option D</);
+  assert.equal(missed.split('>Not D.</p>').length - 1, 1);
+  assert.ok(missed.indexOf('>Not D.</p>') < missed.indexOf('Stem of q2'));
+  const blank = await page({ show: 'wrong', q: '3' });
+  assert.match(blank, />Correct answer · C\. Option C</);
+  assert.equal(blank.split('>Why C.</p>').length - 1, 1);
+  const onlyMark = await page({ show: 'marked' });
+  assert.match(onlyMark, />Marked question 1 of 1</);
+  assert.deepEqual(linksOf(navOf(onlyMark, 'Previous and next question')).map((a) => [a.text, a.href]),
+    [['Finish review', '/dashboard']]);
+});
+
+test('one miss can finish immediately, and a perfect block can return to all questions', async () => {
+  const responses = ITEMS.map((item) => ({ item_id: item.id, chosen: item.answer, marked: false }));
+  const pageFor = (responses) => blockPage(world({
+    review: core.buildBlockReview({ block: BLOCK, items: ITEMS, responses, activity: [] }),
+  }));
+  const perfect = await pageFor(responses)({ show: 'wrong' });
+  assert.match(perfect, />You answered every question correctly\.</);
+  assert.equal(linksOf(perfect).find((link) => link.text === 'Review all questions')?.href, at(BLOCK_ID));
+  assert.doesNotMatch(perfect, /<article|>Finish review</);
+  const oneMiss = await pageFor([...responses.slice(0, 2), { ...responses[2], chosen: null }])({ show: 'wrong' });
+  assert.match(oneMiss, />Missed question 1 of 1</);
+  assert.deepEqual(linksOf(navOf(oneMiss, 'Previous and next question')).map((a) => [a.text, a.href]),
+    [['Finish review', '/dashboard']]);
+});
+
+test('a multi-item marked set names its navigation in both directions', async () => {
+  const review = core.buildBlockReview({
+    block: BLOCK, items: ITEMS, responses: RESPONSES.map((response) => ({ ...response, marked: true })), activity: ACTIVITY,
+  });
+  const page = blockPage(world({ review }));
+  assert.deepEqual(linksOf(navOf(await page({ show: 'marked' }), 'Previous and next question')).map((a) => a.text),
+    ['Next marked question']);
+  assert.deepEqual(linksOf(navOf(await page({ show: 'marked', q: '2' }), 'Previous and next question')).map((a) => a.text),
+    ['Previous marked question', 'Finish review']);
 });
 // The explanation on the page: its headings in order, and its words.
 const explanationOf = (html) => {

@@ -217,10 +217,29 @@ test('no results, no answer key', () => {
 // /end; this module links to it and builds none of its own.
 const REVIEW = '/dashboard/blocks/00000000-0000-4000-8000-0000000000b1';
 
-test('a graded block links to its review, by the address the server gave', () => {
-  assert.equal(modals.reviewAddress({ review: REVIEW }), REVIEW);
-  assert.equal(modals.reviewLinkMarkup(REVIEW),
-    `<a id="reviewBlock" class="reviewBlock" href="${REVIEW}">Review this block</a>`);
+test('a sealed Study block opens its misses first, including blanks; marked and all remain available', () => {
+  const result = { review: REVIEW, results: [
+    { itemId: 'q1', chosen: 'A', correct: true, marked: true },
+    { itemId: 'q2', chosen: 'B', correct: false, marked: false },
+    { itemId: 'q3', chosen: null, correct: false, marked: false },
+  ] };
+  assert.equal(modals.reviewAddress(result), REVIEW);
+  const html = modals.studyResultMarkup({ right: 1, total: 3 }, result, REVIEW, { marked: { q2: true, q3: true } });
+  assert.ok(html.includes(`id="reviewBlock" class="reviewBlock" href="${REVIEW}?show=wrong#question">Review 2 missed questions</a>`));
+  assert.ok(html.includes(`href="${REVIEW}?show=marked#question">Review 1 marked question</a>`));
+  assert.ok(html.includes(`href="${REVIEW}">Review all 3 questions</a>`));
+  assert.ok(html.includes('2 of 3 questions answered'));
+});
+
+test('a perfect Study block opens marked questions first, falling back to all questions', () => {
+  const score = { right: 1, total: 1 };
+  const result = { results: [{ itemId: 'q1', chosen: 'A', correct: true }] };
+  const marked = modals.studyResultMarkup(score, result, REVIEW, { marked: { q1: true } });
+  assert.ok(marked.includes(`id="reviewBlock" class="reviewBlock" href="${REVIEW}?show=marked#question">Review 1 marked question</a>`));
+  assert.ok(!marked.includes('show=wrong'));
+  const all = modals.studyResultMarkup(score, result, REVIEW, { marked: {} });
+  assert.ok(all.includes(`id="reviewBlock" class="reviewBlock" href="${REVIEW}">Review the question</a>`));
+  assert.ok(!all.includes('show='));
 });
 
 test('anything that is not the address of a block review is no address, and no link', () => {
@@ -232,7 +251,6 @@ test('anything that is not the address of a block review is no address, and no l
   ]) {
     assert.equal(modals.reviewAddress(result), null, JSON.stringify(result));
   }
-  assert.equal(modals.reviewLinkMarkup(null), '');
 });
 
 test('with a review to go to, each question number of the answer key is a link to that question', () => {

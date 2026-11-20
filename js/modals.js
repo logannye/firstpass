@@ -197,11 +197,41 @@
     return typeof at === "string" && REVIEW_ADDRESS.test(at) ? at : null;
   }
 
-  // A DIVERGENCE, like the panel it sits in: the exam has nothing after a
-  // block but the next block. See docs/FINDINGS.md.
-  function reviewLinkMarkup(address) {
-    if (!address) return "";
-    return '<a id="reviewBlock" class="reviewBlock" href="' + esc(address) + '">Review this block</a>';
+  // Wrong includes blanks, as it does on the persistent review page. A
+  // completed snapshot takes precedence over the marks in this tab on a retry.
+  function studyResultMarkup(score, result, review, state) {
+    var rows = Array.isArray(result.results) ? result.results : [];
+    var missed = score.total - score.right;
+    var marked = rows.filter(function (row) {
+      return typeof row.marked === "boolean" ? row.marked : !!(state.marked && state.marked[row.itemId]);
+    }).length;
+    var answered = rows.length === score.total
+      ? rows.filter(function (row) { return row.chosen != null; }).length
+      : Object.keys(state.answers || {}).length;
+    var actions = [];
+    function addReview(filter, label) {
+      var href = esc(review + (filter ? "?show=" + filter + "#question" : ""));
+      var attrs = actions.length ? 'class="studySecondaryReview"' : 'id="reviewBlock" class="reviewBlock"';
+      actions.push('<a ' + attrs + ' href="' + href + '">' + esc(label) + '</a>');
+    }
+    function questionCount(n, kind) {
+      return n + " " + kind + (n === 1 ? " question" : " questions");
+    }
+    if (missed) addReview("wrong", "Review " + questionCount(missed, "missed"));
+    if (marked) addReview("marked", "Review " + questionCount(marked, "marked"));
+    addReview("", score.total === 1 ? "Review the question" : "Review all " + score.total + " questions");
+    var key = answerKeyMarkup(rows, review);
+    return '<header class="studyResultNav"><a href="/dashboard" aria-label="firstpass home" class="studyResultWordmark">' +
+      '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/>' +
+      '<circle cx="10" cy="10" r="3.5" fill="currentColor"/></svg>firstpass</a>' +
+      '<a href="/dashboard">Back to dashboard</a></header>' +
+      '<main class="studyResultBody" aria-labelledby="studyScore">' +
+      '<p class="studyResultStatus">Study block complete</p>' +
+      '<h1 id="studyScore">' + esc(score.right) + ' of ' + esc(score.total) + ' correct</h1>' +
+      '<p class="studyResultAnswered">' + esc(answered) + ' of ' + esc(score.total) + ' questions answered</p>' +
+      '<nav class="studyResultActions" aria-label="Review this block">' + actions.join("") + '</nav>' +
+      (key ? '<details class="studyResultKey"><summary>Answer key</summary>' + key + '</details>' : '') +
+      '<button id="backToStart" type="button">Start another block</button></main>';
   }
 
   // `review` is reviewAddress()'s: with one, each question number links to
@@ -483,19 +513,14 @@
       ? '<p>You answered <strong>' + score.right + ' of ' + score.total + '</strong> correctly.</p>'
       : '<p>Your answers were saved, but the results could not be loaded. ' +
         'Nothing has been lost.</p>';
-    // Only a block the server graded has a review to go to. The two ways on
-    // sit together under the score and ABOVE the key: the key can be forty
-    // rows long, js/app.js gives the keyboard to "Return to Start Screen",
-    // and the browser scrolls to whatever takes the keyboard. Under the key,
-    // that button dragged the score and the link out of sight on arrival.
-    var review = score ? reviewAddress(result) : null;
-    panel.innerHTML =
+    var review = score && !root.S1.sample ? reviewAddress(result) : null;
+    panel.className = review ? "studyBlockResult" : "";
+    panel.innerHTML = review ? studyResultMarkup(score, result, review, currentState) :
       '<h1>This block has ended.</h1>' +
       '<p>Answered ' + answered + ' of ' + total + ' items.</p>' +
       scoreLine +
-      '<p class="blockEndedActions">' + reviewLinkMarkup(review) +
-      '<button id="backToStart" type="button">Return to Start Screen</button></p>' +
-      answerKeyMarkup(result && result.results, review);
+      '<p class="blockEndedActions"><button id="backToStart" type="button">Return to Start Screen</button></p>' +
+      answerKeyMarkup(result && result.results);
     // A block that has ended must not be resumable: without clearing the
     // saved session, the next load would restore this finished block instead
     // of offering the launcher, and "you will not be able to revisit the
@@ -534,7 +559,7 @@
     submitCurrentBlock: submitCurrentBlock,
     serverUnreachable: serverUnreachable, helpMarkup: helpMarkup,
     answerKeyMarkup: answerKeyMarkup,
-    reviewAddress: reviewAddress, reviewLinkMarkup: reviewLinkMarkup,
+    reviewAddress: reviewAddress, studyResultMarkup: studyResultMarkup,
     isOpen: isOpen, isSubmitting: function () { return submitting; },
     activeKind: function () { return activeKind; }
   };

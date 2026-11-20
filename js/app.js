@@ -979,7 +979,8 @@
       // no longer exists in state.
       S1.rail.render(els.rail, [], -1);
       setTerminalChrome(true);
-      if (back && back.focus) back.focus();
+      var nextAction = document.getElementById("reviewBlock") || back;
+      if (nextAction && nextAction.focus) nextAction.focus({ preventScroll: true });
     });
 
     document.addEventListener("s1:examblockended", function (event) {
