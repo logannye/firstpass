@@ -1,6 +1,7 @@
 (function (root) {
   "use strict";
   var el = null, activeTab = "Serum", si = false, query = "";
+  var readingPosition = null;
 
   // Same escaping js/item.js's own `esc()` does, at every point below that
   // interpolates user-editable data/labvalues.js content into markup --
@@ -229,6 +230,13 @@
       '</div>';
     document.getElementById("MainContainerID").appendChild(el);
 
+    el.addEventListener("keydown", function (event) {
+      if (event.key !== "Escape" || event.defaultPrevented || event.isComposing || event.keyCode === 229 ||
+          !document.documentElement.classList.contains("study-session")) return;
+      event.preventDefault();
+      event.stopPropagation();
+      close(true);
+    });
     el.querySelector("#labsClose").addEventListener("click", close);
     el.querySelector("#labSearch").addEventListener("input", function (e) {
       query = e.target.value;
@@ -269,21 +277,43 @@
   }
 
   function open() {
+    var trigger = document.getElementById("LabValues");
+    if (el.hidden && document.documentElement.classList.contains("study-session") &&
+        root.S1.studyLayout.toolTrigger(trigger) === trigger) {
+      var pane = document.getElementById("itemPane");
+      readingPosition = { pane: pane, stem: pane.querySelector(".ITSStemText"), before: pane.scrollTop };
+    }
     el.hidden = false;
     document.getElementById("MainContainerID").classList.add("labsOpen");
     document.documentElement.classList.add("labActive");
-    document.getElementById("LabValues").classList.add("open");
-    document.getElementById("LabValues").setAttribute("aria-expanded", "true");
+    trigger.classList.add("open");
+    trigger.setAttribute("aria-expanded", "true");
     el.querySelector("#labsClose").focus();
+    if (readingPosition) readingPosition.open = readingPosition.pane.scrollTop;
   }
-  function close() {
+  function close(resumeReading) {
+    // Labs reflows media questions. Restore the original scroll offset only
+    // when the student stayed on the same question and left its pane alone.
+    var saved = readingPosition;
+    readingPosition = null;
+    var returnTop = null;
+    if (resumeReading === true && saved) {
+      var current = saved.pane.scrollTop;
+      returnTop = saved.stem && saved.stem.isConnected && Math.abs(current - saved.open) < 1 ? saved.before : current;
+    }
     el.hidden = true;
     document.getElementById("MainContainerID").classList.remove("labsOpen");
     document.documentElement.classList.remove("labActive");
-    document.getElementById("LabValues").classList.remove("open");
-    document.getElementById("LabValues").setAttribute("aria-expanded", "false");
     var trigger = document.getElementById("LabValues");
-    (root.S1.studyLayout ? root.S1.studyLayout.toolTrigger(trigger) : trigger).focus();
+    trigger.classList.remove("open");
+    trigger.setAttribute("aria-expanded", "false");
+    var layout = root.S1.studyLayout;
+    var destination = layout ? layout.toolTrigger(trigger) : trigger;
+    if (resumeReading === true && layout && destination === trigger) {
+      if (returnTop !== null) saved.pane.scrollTop = returnTop;
+      if (layout.focusQuestion(true, { preserveScroll: true })) return;
+    }
+    destination.focus();
   }
   function toggle() { el.hidden ? open() : close(); }
 

@@ -56,6 +56,11 @@ for (const [width, height] of [[320, 568], [390, 844], [844, 390]]) {
     await page.click('#labsClose');
     assert.equal(await page.isVisible('#labsPane'), false);
     assert.equal(await page.evaluate(() => document.activeElement.id), 'studyTools');
+    await page.click('#studyTools');
+    await page.click('#LabValues');
+    await page.locator('#labSearch').press('Escape');
+    assert.equal(await page.isVisible('#labsPane'), false);
+    assert.equal(await page.evaluate(() => document.activeElement.id), 'studyTools');
   });
 }
 

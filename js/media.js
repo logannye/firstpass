@@ -262,7 +262,11 @@
       // A full item render can detach the old host before the key arrives.
       // close() still owns the media node through activeHost and can pause it;
       // connectivity must not turn Escape into a no-op for orphaned playback.
-      if (event.key !== "Escape" || !activeHost) return;
+      if (event.key !== "Escape" || !activeHost || event.defaultPrevented || event.isComposing || event.keyCode === 229) return;
+      // A focused Study Labs panel handles its own Escape. An explicitly
+      // enlarged exhibit still owns Escape while it is above the panel.
+      var inLabs = event.target && event.target.closest && event.target.closest("html.study-session #labsPane");
+      if (inLabs && !activeHost.querySelector(".s1-media-viewer--fullscreen")) return;
       if (close(activeHost)) {
         event.preventDefault();
         event.stopPropagation();

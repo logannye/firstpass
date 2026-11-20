@@ -79,7 +79,7 @@
     node("studyTime").classList.toggle("bwarning", finalMinute);
   }
 
-  function focusQuestion(focusOnDesktop) {
+  function focusQuestion(focusOnDesktop, options) {
     if (!viewport || !document.documentElement.classList.contains("study-session")) return false;
     var onPhone = viewport.matches;
     if (!onPhone && focusOnDesktop === false) return false;
@@ -90,7 +90,7 @@
     stem.setAttribute("role", "region");
     if (onPhone) stem.setAttribute("aria-labelledby", "studyQuestionLabel");
     else stem.setAttribute("aria-label", "Question " + (root.S1.state.get().currentIndex + 1) + " of " + root.S1.state.count());
-    node("itemPane").scrollTop = 0;
+    if (!options || !options.preserveScroll) node("itemPane").scrollTop = 0;
     stem.focus({ preventScroll: true });
     return true;
   }
@@ -152,12 +152,8 @@
     document.addEventListener("pointerdown", dismissOutside);
     document.addEventListener("focusin", dismissOutside);
     document.addEventListener("keydown", function (event) {
-      if (event.key !== "Escape" || event.defaultPrevented || !compact()) return;
+      if (event.key !== "Escape" || event.defaultPrevented || event.isComposing || event.keyCode === 229 || !compact()) return;
       if (openDisclosure) { event.preventDefault(); closeDisclosure(true); }
-      else if (!node("labsPane").hidden && node("labsPane").contains(event.target)) {
-        event.preventDefault();
-        root.S1.labs.close();
-      }
     });
     viewport.addEventListener("change", function () {
       var focused = document.activeElement;

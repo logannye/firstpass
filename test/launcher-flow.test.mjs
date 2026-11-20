@@ -445,6 +445,9 @@ test('in Exam Mode the last question\'s button ends the block the same way', asy
   assert.equal(await page.locator('.ITSMCOptionMarker').first().evaluate((radio) => radio === document.activeElement), true);
   await page.click('#Next');
   assert.equal(await page.evaluate(() => document.activeElement.id), 'Next');
+  await page.click('#LabValues');
+  await page.click('#labsClose');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'LabValues');
   await page.click('#leftnav li[data-index="19"]');
   assert.equal(await page.textContent('#ProceedBtn'), 'End Block');
   await page.click('#ProceedBtn');
@@ -1620,7 +1623,7 @@ test('desktop Study preserves rail keyboard traversal while a pointer jump focus
   assert.equal(await page.evaluate(() => Object.keys(S1.state.get().answers).length), 0);
 });
 
-test('the laptop Study pressure-gradient exhibit leaves every vignette line readable', async () => {
+async function openPressureGradientQuestion() {
   const question = loadBank().find((item) => item.id === 'q2779');
   assert.equal(question.media.src, 'img/q2779-pressure-traces.svg');
   await page.setViewportSize({ width: 1280, height: 720 });
@@ -1635,10 +1638,13 @@ test('the laptop Study pressure-gradient exhibit leaves every vignette line read
   await page.check('#size10');
   await page.click('#beginBlock');
   await page.getByRole('button', { name: 'Question 3, unanswered', exact: true }).click();
-  const viewer = page.locator('.s1-media-viewer');
-  const image = viewer.locator('.s1-media-image');
-  await image.evaluate((img) => img.decode());
+  await page.locator('.s1-media-image').evaluate((img) => img.decode());
   assert.equal(await page.locator('.ITSStemText').innerText(), question.stem);
+}
+
+test('the laptop Study pressure-gradient exhibit leaves every vignette line readable', async () => {
+  await openPressureGradientQuestion();
+  const viewer = page.locator('.s1-media-viewer');
   const checkLayout = async (name) => {
     const result = await viewer.evaluate((card) => {
       // The historical defect lived in the viewer's negative margin. Its
@@ -1689,6 +1695,60 @@ test('the laptop Study pressure-gradient exhibit leaves every vignette line read
   await page.click('#ProceedBtn');
   assert.equal(await page.evaluate(() => S1.state.get().answers.q2779), 'B');
   assert.equal(await page.getByRole('region', { name: 'Question 4 of 10' }).isVisible(), true);
+});
+
+test('Escape from a populated laptop Study Labs search returns to the same scrolled question and exhibit', async () => {
+  await openPressureGradientQuestion();
+  await page.evaluate(() => S1.tools.setZoom('zoom125'));
+  await page.locator('.ITSMCOptionMarker[value="B"]').check();
+  await page.check('#markBtn');
+  const item = page.locator('#itemPane');
+  const originalScroll = await item.evaluate((el) => {
+    el.scrollTop = el.scrollHeight;
+    return el.scrollTop;
+  });
+  assert.ok(originalScroll > 0, 'the exhibit and question must actually extend below this laptop viewport');
+  const stem = page.locator('.ITSStemText');
+  const image = page.locator('.s1-media-viewer .s1-media-image');
+  const originalImage = await image.getAttribute('src');
+  await page.click('#LabValues');
+  const search = page.locator('#labSearch');
+  await search.fill('sodium');
+  assert.equal(await search.evaluate((input) => input === document.activeElement), true);
+  assert.match(await page.locator('#labBody mark').first().innerText(), /sodium/i);
+  const whileReadingLabs = await item.evaluate((el) => el.scrollTop);
+  const labScroll = await page.locator('#labBody').evaluate((body) => {
+    body.scrollTop = body.scrollHeight;
+    return body.scrollTop;
+  });
+  assert.ok(labScroll > 0);
+  assert.equal(await item.evaluate((el) => el.scrollTop), whileReadingLabs, 'scrolling lab values moved the question');
+  await search.dispatchEvent('keydown', { key: 'Escape', isComposing: true });
+  assert.equal(await page.isVisible('#labsPane'), true, 'a composition Escape belongs to the editor');
+  assert.equal(await image.isVisible(), true);
+  await page.keyboard.press('Escape');
+  assert.equal(await page.isVisible('#labsPane'), false);
+  assert.equal(await page.getAttribute('#LabValues', 'aria-expanded'), 'false');
+  assert.equal(await image.isVisible(), true);
+  assert.equal(await image.getAttribute('src'), originalImage);
+  assert.equal(await item.evaluate((el) => el.scrollTop), originalScroll);
+  assert.equal(await page.isChecked('#markBtn'), true);
+  assert.equal(await page.isChecked('.ITSMCOptionMarker[value="B"]'), true);
+  assert.equal(await page.evaluate(() => S1.state.current().id), 'q2779');
+  assert.equal(await stem.evaluate((el) => el === document.activeElement), true);
+  await page.keyboard.press('c');
+  assert.deepEqual(await page.evaluate(() => S1.state.get().answers), { q2779: 'C' });
+  assert.equal(await page.isChecked('.ITSMCOptionMarker[value="C"]'), true);
+
+  // A reader can also move the *question* pane while Labs is beside it.
+  // Its new reading position then takes precedence over the point of entry.
+  await page.click('#LabValues');
+  await search.focus();
+  await item.evaluate((el) => { el.scrollTop = 20; });
+  await page.waitForFunction(() => document.getElementById('itemPane').scrollTop === 20);
+  await page.keyboard.press('Escape');
+  assert.equal(await item.evaluate((el) => el.scrollTop), 20);
+  assert.equal(await stem.evaluate((el) => el === document.activeElement), true);
 });
 
 test('navigating away from a media item pauses the viewer before its host is detached', async () => {
