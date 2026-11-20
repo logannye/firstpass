@@ -58,17 +58,18 @@ test('only 40 is offered as matching every published range', () => {
     'fullySpecified() disagrees with the specification — at 10/20/30 some cell ' +
     'has no whole number of items inside its published range');
   const html = launcher.markup(SPEC, 40);
-  assert.equal((html.match(/matches every published content range/g) || []).length, 1);
-  assert.equal((html.match(/closest achievable mix at this length/g) || []).length, 3);
+  assert.match(html, /Mixed blocks of 40 questions can match every published content range\. Other lengths use the closest possible mix\./);
 });
 
 test('fullySpecified is computed from the spec, not hard-coded to 40', () => {
   // A table every count can satisfy: all four sizes qualify.
   const wide = { systems: { a: { min: 0, max: 100 } }, competencies: { b: { min: 0, max: 100 } } };
   for (const n of launcher.SIZES) assert.equal(launcher.fullySpecified(wide, n), true);
+  assert.match(launcher.markup({ ...SPEC, ...wide }, 10), /All four mixed-block lengths can match every published content range/);
   // A range narrower than one item at every offered size: none qualify.
   const narrow = { systems: { a: { min: 1, max: 2 } }, competencies: { b: { min: 0, max: 100 } } };
   for (const n of launcher.SIZES) assert.equal(launcher.fullySpecified(narrow, n), false);
+  assert.match(launcher.markup({ ...SPEC, ...narrow }, 10), /Mixed blocks use the closest possible mix of the published content ranges/);
 });
 
 test('the chosen size is preselected, and only that one', () => {
@@ -120,17 +121,18 @@ test('the launch button and every radio are addressable by id', () => {
 
 test('Exam Mode advertises the exact post-May-2026 day shape', () => {
   const html = launcher.markup(SPEC, 40);
-  assert.match(html, /14 timed blocks of 20 items/);
-  assert.match(html, /five-minute optional tutorial/);
-  assert.match(html, /55-minute break bank/);
-  assert.match(html, /eight-hour testing day/);
+  assert.match(html, /Timed blocks<\/dt><dd>14 × 20 questions/);
+  assert.match(html, /Questions<\/dt><dd>280/);
+  assert.match(html, /Time per block<\/dt><dd>30 minutes/);
+  assert.match(html, /optional five-minute tutorial/);
+  assert.match(html, /55 minutes of shared break time/);
+  assert.match(html, /Exam length<\/dt><dd>8 hours/);
   assert.equal(launcher.EXAM_BLOCKS, 14);
   assert.equal(launcher.EXAM_BLOCK_SIZE, 20);
 });
 
-// A link can say which half of this screen the reader came for (js/app.js
-// reads it from the address). The half they came for is drawn first, as the
-// card, and the other half follows it plainly.
+// A link can say which mode the reader came for (js/app.js reads it from
+// the address). That card leads both the document and the keyboard order.
 const order = (html) => ['id="studyModeHeading"', 'id="examModeHeading"']
   .sort((a, b) => html.indexOf(a) - html.indexOf(b));
 const sectionOf = (html, name) => html.match(new RegExp(`<section class="([^"]*)" aria-labelledby="${name}ModeHeading">`))?.[1];

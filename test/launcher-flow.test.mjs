@@ -246,10 +246,9 @@ for (const asked of ['15', '0', '400', 'ten', '10.5', '']) {
 // screen, chosen, named on its button, and under the keyboard: Enter begins
 // it. Before, the keyboard sat on Begin Exam, the eight-hour day.
 const startScreen = () => page.evaluate(() => {
-  const top = (id) => Math.round(document.getElementById(id).getBoundingClientRect().top);
   return {
     focus: document.activeElement.id,
-    first: top('beginBlock') < top('beginExam') ? 'study' : 'exam',
+    first: document.querySelector('.launchModes > section').classList.contains('launchStudy') ? 'study' : 'exam',
     card: document.querySelector('.launchCard').getAttribute('aria-labelledby'),
     cards: document.querySelectorAll('.launchCard').length,
     lead: document.querySelector('h1.launchTitle').textContent,
@@ -515,9 +514,56 @@ test('back on the start screen after a block, a reader who came for a study bloc
   assert.equal(seen.button, 'Begin 20-question block');
 });
 
-// The card puts 50px of padding and border around the size list, so the
-// sheet has to be wider before a row fits on one line than it did without it.
-// The exam's page sets no viewport, so this is a narrow window, not a phone.
+test('both modes and their controls fit the laptop at the preferred text size', async () => {
+  await page.setViewportSize({ width: 1280, height: 720 });
+  const cdp = await context.newCDPSession(page);
+  await cdp.send('Page.setFontSizes', { fontSizes: { standard: 20 } });
+  for (const query of ['?start=study', '']) {
+    await open(query);
+    const firstButton = query ? 'beginBlock' : 'beginExam';
+    assert.equal(await page.evaluate(() => document.activeElement.id), firstButton);
+    await page.keyboard.press('Tab');
+    assert.equal(await page.evaluate(() => document.activeElement.id), query ? 'beginExam' : 'studyFocus');
+    for (const topic of ['', 'system:cardiovascular']) {
+      if (topic) {
+        await page.selectOption('#studyFocus', topic);
+        await page.waitForFunction(() => /unseen questions? available/.test(document.getElementById('studyAvailability').textContent));
+      }
+      const seen = await page.evaluate(() => {
+        const launcher = document.getElementById('launcher');
+        const sections = [...launcher.querySelectorAll('.launchModes > section')];
+        const boxes = sections.map(el => el.getBoundingClientRect());
+        const controls = [...launcher.querySelectorAll('a, button, input, select')].filter(el => !el.hidden);
+        return {
+          first: sections[0].querySelector('h2').textContent,
+          beside: boxes[0].right < boxes[1].left && boxes[0].top === boxes[1].top,
+          backgrounds: sections.map(el => getComputedStyle(el).backgroundColor),
+          sizes: ['#studyFocus', '#studyFeedback', '#beginBlock', '#beginExam'].map(selector => getComputedStyle(launcher.querySelector(selector)).fontSize),
+          overflow: [launcher.scrollTop, launcher.scrollHeight - launcher.clientHeight, launcher.scrollWidth - launcher.clientWidth],
+          unreachable: controls.filter(el => {
+            const r = el.getBoundingClientRect();
+            return r.top < 0 || r.bottom > innerHeight || r.left < 0 || r.right > innerWidth ||
+              !el.contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2));
+          }).map(el => el.id),
+        };
+      });
+      assert.equal(seen.first, query ? 'Study Mode' : 'Exam Mode');
+      assert.equal(seen.beside, true);
+      assert.notEqual(...seen.backgrounds);
+      assert.deepEqual(seen.sizes, ['20px', '20px', '20px', '20px']);
+      assert.deepEqual(seen.overflow, [0, 0, 0]);
+      assert.deepEqual(seen.unreachable, []);
+    }
+  }
+  await page.evaluate(() => S1.tools.setTheme('white-on-black'));
+  const dark = await page.locator('.launchModes > section').evaluateAll(sections => sections.map(el => {
+    const style = getComputedStyle(el);
+    return [style.backgroundColor, style.color, style.borderTopColor];
+  }));
+  assert.deepEqual(dark, Array(2).fill(['rgb(0, 0, 0)', 'rgb(255, 255, 255)', 'rgb(255, 255, 255)']));
+});
+
+// Narrow windows keep the two cards in reading order, with room for the controls.
 for (const width of [375, 600, 641, 650, 660, 700, 768]) {
   test(`with Study Mode first, nothing runs past the sheet in a window ${width}px wide`, async () => {
     await page.setViewportSize({ width, height: 900 });
@@ -525,8 +571,11 @@ for (const width of [375, 600, 641, 650, 660, 700, 768]) {
     assert.deepEqual(await page.evaluate(() => {
       const l = document.getElementById('launcher');
       const right = (sel) => Math.round(document.querySelector(sel).getBoundingClientRect().right);
-      return { sideways: l.scrollWidth - l.clientWidth, listInsideCard: right('.launchSizes') <= right('.launchCard') };
-    }), { sideways: 0, listInsideCard: true });
+      const study = l.querySelector('.launchStudy').getBoundingClientRect();
+      const exam = l.querySelector('.launchExam').getBoundingClientRect();
+      return { sideways: l.scrollWidth - l.clientWidth, listInsideCard: right('.launchSizes') <= study.right,
+        stacked: study.bottom < exam.top && study.left === exam.left };
+    }), { sideways: 0, listInsideCard: true, stacked: true });
   });
 }
 
