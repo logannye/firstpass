@@ -59198,5 +59198,325 @@
   "diagnosis": "Reconciling a higher total testosterone with gynecomastia in thyrotoxicosis",
   "concept": "Protein binding changes how total hormone concentrations relate to free concentrations. An increased concentration of unbound estradiol relative to unbound testosterone favors breast gland proliferation.",
   "asks": "Which change from his earlier values is most consistent with his new breast findings?"
+ },
+ {
+  "id": "q7424",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Locating the crossover that would transmit a maternal disease variant between discordant flanking markers",
+  "concept": "Flanking markers from opposite parental haplotypes show a crossover within their interval. Which gene allele travels with that chromosome depends on which side of the gene the crossover occurred.",
+  "asks": "Use the ordered maternal haplotypes to distinguish the possible gene content of a recombinant chromosome."
+ },
+ {
+  "id": "q7425",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Replacing a lost meal within the texture and portion an older adult can finish",
+  "concept": "Changing food texture only helps nutrition if the amount a person can finish delivers the nutrients lost. Fortification can raise the energy and protein density of a tolerable portion.",
+  "asks": "Choose a soft lunch that restores both protein and energy within an observed comfortable portion."
+ },
+ {
+  "id": "q7426",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing separate measures for pressure-related symptoms and microbiologic relapse",
+  "concept": "Intracranial pressure and microbiologic viability answer different questions. Serial pressure and symptoms guide management of intracranial hypertension, while growth in a new CSF fungal culture documents viable organisms.",
+  "asks": "Track intracranial pressure and viable infection separately when symptoms recur during cryptococcal treatment."
+ },
+ {
+  "id": "q7427",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing a proposed loss of tissue oxygen use against simultaneous regional blood flow",
+  "concept": "Regional oxygen uptake equals regional blood flow times the arterial–venous oxygen content difference. A rise in venous content alone does not show that tissue use has declined.",
+  "asks": "Combine a measured arteriovenous oxygen difference with flow through the same tissue bed."
+ },
+ {
+  "id": "q7428",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Changing management of confirmed asymptomatic bacteriuria according to the planned procedure",
+  "concept": "Asymptomatic bacteriuria is handled differently before a urinary procedure that causes mucosal trauma and before elective nonurologic surgery. Ordinary procedure-specific prophylaxis is considered separately.",
+  "asks": "Decide which operation creates a reason to treat a confirmed urinary isolate in an asymptomatic patient."
+ },
+ {
+  "id": "q7429",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting divergent skin estimates during treatment of neonatal jaundice",
+  "concept": "Skin exposed to phototherapy can give a falsely reassuring optical estimate of circulating bilirubin. In an infant receiving treatment, the serum total bilirubin follows the response to therapy.",
+  "asks": "Choose the measurement that can establish the circulating bilirubin response when neighboring skin sites have received different phototherapy exposures."
+ },
+ {
+  "id": "q7430",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating recurrent acute symptomatic seizures from unprovoked epilepsy",
+  "concept": "Repeated seizures during separate severe systemic derangements can be acute symptomatic events. Counting them without their immediate circumstances can lead to an unwarranted inference of recurrent unprovoked seizures.",
+  "asks": "Classify two witnessed seizures by the metabolic circumstances of each event."
+ },
+ {
+  "id": "q7431",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing a stance-pelvis deficit beyond one peripheral nerve",
+  "concept": "Two lesions can share a weak stance-side hip abductor. A second affected muscle with the same root contribution but a different named peripheral nerve can separate root disease from an isolated superior gluteal nerve lesion.",
+  "asks": "Select an additional muscle finding that distinguishes L5 root involvement from isolated superior gluteal neuropathy."
+ },
+ {
+  "id": "q7432",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Evaluating a focal protrusion within a broader abdominal wall contour change",
+  "concept": "A broad separation of rectus muscles with intact fascia and a local defect that permits protrusion through the fascia have different implications. They can coexist, so a smaller focal prominence should be examined directly.",
+  "asks": "Choose the visible site and ultrasound feature that would demonstrate a coexisting true fascial hernia."
+ },
+ {
+  "id": "q7433",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Classifying a dynamic troponin elevation during sepsis without clinical ischemia",
+  "concept": "A rise or fall in troponin with a value above the 99th percentile establishes acute myocardial injury. An acute myocardial infarction also requires evidence of ischemia, including for a type 2 infarction.",
+  "asks": "Distinguish acute myocardial injury from infarction when a supply–demand stressor is present."
+ },
+ {
+  "id": "q7434",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Replacing damaged insulin in a device the patient can use independently",
+  "concept": "When damaged insulin must be replaced urgently, verify that the patient can actually use the replacement device at the prescribed time.",
+  "asks": "Arrange a time-sensitive replacement that preserves a demonstrated method of administration."
+ },
+ {
+  "id": "q7435",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "A refixation movement hidden within a rapid head impulse",
+  "concept": "A corrective eye movement made during a head impulse can mask persistent reduction in the slow vestibulo-ocular reflex when fixation is checked at the end.",
+  "asks": "Distinguish a compensatory saccade during head movement from restoration of the slow vestibulo-ocular response."
+ },
+ {
+  "id": "q7436",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating urinary inhibition of calcium oxalate aggregation from reduction in intestinal oxalate uptake",
+  "concept": "Urinary citrate can limit the aggregation of existing calcium oxalate crystals in addition to influencing calcium complexation. Aggregation changes the grouping of crystals without requiring greater total solid mass.",
+  "asks": "Use spreading of a fixed crystal mass among many particles to distinguish less aggregation from less crystal formation."
+ },
+ {
+  "id": "q7437",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting a transient focal opacity during infant bronchiolitis",
+  "concept": "Mucus and small-airway obstruction during bronchiolitis can cause transient atelectasis. Volume loss and rapid re-expansion help interpret an opacity that might otherwise be read as pneumonia.",
+  "asks": "Use loss and return of lobar volume to interpret a superimposed focal radiographic finding."
+ },
+ {
+  "id": "q7438",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing the bulk of a raised postoperative scar on a skin section",
+  "concept": "A raised scar confined to the injury can arise from an excess of collagen-rich dermal repair tissue. Identifying its compartment separates hypertrophic scarring from surface epidermal thickening.",
+  "asks": "Combine the histologic compartment responsible for the elevation with serially registered wound borders."
+ },
+ {
+  "id": "q7439",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing a second cause of meningitis during immune recovery after cryptococcosis",
+  "concept": "A second episode of meningitis during immune recovery has multiple possible causes. Demonstration of a second organism in CSF is distinct from persistence of cryptococcal antigen after treatment.",
+  "asks": "Differentiate persistent antigen from viable evidence of a second meningeal pathogen."
+ },
+ {
+  "id": "q7440",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accounting for oxygen recirculating through a dialysis fistula after anemia correction",
+  "concept": "Total cardiac output includes arteriovenous access flow. A higher arterial oxygen content also increases the oxygen carried around a fixed-flow bypass.",
+  "asks": "Calculate peripheral delivery from the flow that actually perfuses the other vascular beds."
+ },
+ {
+  "id": "q7441",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Deciding when feeding can resume in mild acute pancreatitis",
+  "concept": "In mild acute pancreatitis, oral nutrition can resume as tolerated. Enzyme normalization and a mandatory sequence beginning with clear liquids are unnecessary prerequisites.",
+  "asks": "Use oral tolerance and clinical recovery while interpreting an enzyme value that remains above the diagnostic cutoff."
+ },
+ {
+  "id": "q7442",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing a lost sound contrast in a preschooler’s speech production",
+  "concept": "Consistent substitution of a front-of-mouth stop for a back-of-mouth stop can eliminate a meaningful sound contrast in production while comprehension of the words remains intact.",
+  "asks": "Predict which words become indistinguishable under a child’s consistent substitution rule."
+ },
+ {
+  "id": "q7443",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting calcitriol production when metabolic clearance also falls in kidney disease",
+  "concept": "At steady state, endogenous calcitriol production equals its concentration multiplied by whole-body metabolic clearance. Slower clearance can partially mask a larger decrease in production.",
+  "asks": "Separate concentration from whole-body formation using the measured steady-state clearance."
+ },
+ {
+  "id": "q7444",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cellular reservoir of residual pigment after an interface dermatitis",
+  "concept": "Use documented basal injury and dermal pigment to distinguish macrophage retention of escaped epidermal melanin from ongoing production by melanocytes or persistent hyperemia.",
+  "asks": "Identify the cell retaining melanin beneath the previously damaged epidermis."
+ },
+ {
+  "id": "q7445",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Increased ambulatory ischemia during the nitrate-free interval despite similar overall episode totals",
+  "concept": "Disaggregate ischemic episodes by patch-on and matched patch-off periods to identify excess after nitrate removal relative to placebo, even when total event counts are unchanged.",
+  "asks": "Explain the post-removal increase relative to the same interval under placebo."
+ },
+ {
+  "id": "q7446",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Adapting an activity plan to a patient’s existing safe setting",
+  "concept": "A patient who understands the benefit identifies a particular safety barrier and an existing routine. Invite her to adapt the plan to the functional goal she chose.",
+  "asks": "Choose a response that uses an existing safe opportunity and lets the patient decide whether it fits."
+ },
+ {
+  "id": "q7447",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting gingival improvement after nutritional repletion",
+  "concept": "Distinguish the readily reversible bleeding response to vitamin C from established structural periodontal injury when plaque exposure does not change.",
+  "asks": "Identify the periodontal measure responsive to ascorbate repletion at stable plaque burden."
+ },
+ {
+  "id": "q7448",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing delayed levodopa delivery from loss of central motor responsiveness",
+  "concept": "Use variable onset after swallowing but consistent onset with postpyloric dosing and similar plasma thresholds to localize the delay upstream of small-bowel uptake.",
+  "asks": "Identify the process delaying oral dose onset while preserving response at the same concentration."
+ },
+ {
+  "id": "q7449",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible suppression of measured ovarian reserve markers during combined hormonal contraception",
+  "concept": "Differentiate the reversible change in count of visible antral follicles after stopping a combined pill from an increase in the primordial oocyte endowment.",
+  "asks": "Interpret the direction of contraceptive influence and the limits of the later count."
+ },
+ {
+  "id": "q7450",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Applying a condition-specific advance directive to a reversible illness",
+  "concept": "A named agent presents a ventilation refusal triggered by permanent neurologic loss. Explain the difference in prognosis and elicit values applicable to a reversible episode.",
+  "asks": "Respond when a surrogate asks whether the directive already resolves the immediate choice."
+ },
+ {
+  "id": "q7451",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Position-dependent alignment of a clenched-fist wound and its deep inoculation tract",
+  "concept": "Use the posture at the time of oral inoculation to explain why a surface wound offset in extension can still communicate with the joint.",
+  "asks": "Identify the joint position that restores the wound tract and the compartment immediately deep to the extensor apparatus at that knuckle."
+ },
+ {
+  "id": "q7452",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early rise in measured bone mineral after repletion when depleted architecture persists",
+  "concept": "Separate filling preexisting osteoid with mineral from newly rebuilding the deficient trabecular scaffold in a postmenopausal patient with coexisting mineralization failure.",
+  "asks": "Explain rapid DXA improvement after treatment of the nutritional component."
+ },
+ {
+  "id": "q7453",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discriminating species-targeted respiratory immunofluorescence from a circulating fungal cell-wall marker",
+  "concept": "Read the acquired fluorescent field using the supplied assay signal and distinguish demonstrated respiratory organisms from nonspecific serum glucan.",
+  "asks": "Determine which of the two measured results supplies organism-specific evidence."
+ },
+ {
+  "id": "q7454",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting breath carbon monoxide during persistent neonatal jaundice",
+  "concept": "Heme oxygenase releases carbon monoxide as heme is converted to biliverdin. Corrected breath carbon monoxide reflects contemporaneous heme breakdown, whereas circulating bilirubin reflects both its production and its clearance.",
+  "asks": "What do the breath measurements support about heme breakdown on the second day?"
+ },
+ {
+  "id": "q7455",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting a flat tympanogram after placement of a ventilation tube",
+  "concept": "A flat tympanogram can occur with a patent tympanostomy tube. The measured air volume increases when the probe communicates with air on the other side of the drum.",
+  "asks": "Which finding is best supported by these measurements?"
+ },
+ {
+  "id": "q7456",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing acute PTH release from a delayed direct response to calcitriol",
+  "concept": "Calcitriol can directly lower parathyroid PTH messenger RNA at constant extracellular calcium. Acute release of stored hormone and later availability of messenger RNA for hormone production are different measurements.",
+  "asks": "Which conclusion about the fall in PTH is supported by these results?"
+ },
+ {
+  "id": "q7457",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating reticulocyte RNA from residual nuclear material in a nucleic-acid dye count",
+  "concept": "A nucleic-acid dye can count erythrocytes containing Howell-Jolly bodies as reticulocytes on some instruments. The inclusion is residual DNA, whereas the normal reticulocyte signal comes from RNA.",
+  "asks": "Which pretreatment would most selectively remove the excess signal while retaining the signal of true reticulocytes?"
+ },
+ {
+  "id": "q7458",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing equal external work and the symptom threshold on two exercise tests",
+  "concept": "Beta blockade can lower myocardial demand at the same external workload even when the myocardial demand at the onset of pain is similar across exercise tests.",
+  "asks": "How did his estimated myocardial oxygen demand change on the second test at 60 watts and at the onset of pain, respectively?"
+ },
+ {
+  "id": "q7459",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Keeping resident cases and referrals separate when a laboratory network expands",
+  "concept": "An incidence numerator should count unique new cases in the population that contributes the denominator. Cross-boundary referrals and repeated records must be resolved before comparing reported rates.",
+  "asks": "What is the change in the reported incidence among county residents?"
+ },
+ {
+  "id": "q7460",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing an enteric protozoan infection from a definitive antibody-deficiency diagnosis in a toddler",
+  "concept": "A child can have Giardia infection and low serum IgA before the age when persistent selective IgA deficiency can be diagnosed reliably. A documented mucosal infection and a single immunoglobulin measurement answer different clinical questions.",
+  "asks": "Which pairing best identifies the organism and interprets the immune findings?"
+ },
+ {
+  "id": "q7461",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tracing recurrent iodine loading in a preterm infant across a change in feeding source",
+  "concept": "Iodine can reach a preterm infant through several routes. Recurrent urinary iodine excess after an earlier load clears can identify a new exposure, and excess iodine can suppress neonatal thyroid hormone synthesis.",
+  "asks": "Which exposure best accounts for the second rise in urinary iodine and the new thyroid findings?"
+ },
+ {
+  "id": "q7462",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a vitamin K metabolite after a cephalosporin during low dietary intake",
+  "concept": "Some cephalosporins impede hepatic vitamin K recycling. Low dietary reserves can increase vulnerability, while postdose epoxide accumulation provides evidence about recycling beyond reduced microbial supply.",
+  "asks": "Which process is most directly implicated by the response to injected vitamin K?"
+ },
+ {
+  "id": "q7463",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Using an arm-swap comparison to estimate a fixed difference between two pressure monitors",
+  "concept": "Swapping instruments between arms reverses the biological interarm difference while preserving a fixed between-instrument offset. Average the two signed A-minus-B differences to isolate that offset.",
+  "asks": "By how much does monitor A read above monitor B when the effect of the arm is removed?"
  }
 ]

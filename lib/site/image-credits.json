@@ -1,7 +1,7 @@
 {
-  "total": 472,
+  "total": 476,
   "cdc": {
-    "count": 157,
+    "count": 159,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -51,6 +51,7 @@
       "James Gathany",
       "Joe Millar",
       "Joe Miller",
+      "Lois Norman",
       "Lucille H. Young",
       "M. Rein",
       "Mr. Gust",
@@ -135,7 +136,7 @@
     ]
   },
   "cc0": {
-    "count": 227,
+    "count": 229,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -149,6 +150,7 @@
       "Flibust1er",
       "Fulvio314",
       "Gerardolagunes",
+      "Gmralf",
       "I enjoy sandwiches",
       "Jmarchn",
       "Ktkvtsh",
