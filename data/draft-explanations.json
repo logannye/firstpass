@@ -2,5 +2,2030 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q6064",
+      "questionHash": "8cf73566107a460a90bba4da067f9dd612eda4bdab253bfe2a8ce1f534142273",
+      "parts": {
+        "point": "A sulfonylurea can produce the same high insulin, high C-peptide, low-ketone pattern as an insulin-secreting tumor. The drug may fall below the assay detection limit after the hypoglycemic episode has ended.",
+        "right": "Testing for the drug in the serum obtained while glucose was low aligns the suspected exposure with its biological effect. A negative drug screen the following day cannot by itself exclude a short-acting agent.",
+        "wrong": {
+          "A": "Both an insulin-secreting tumor and a sulfonylurea stimulate endogenous insulin and C-peptide release. The case already documents that pattern.",
+          "B": "A glucagon measurement after glucose has normalized would not identify the agent responsible for the earlier insulin secretion.",
+          "C": "Dextrose itself stimulates endogenous secretion. Insulin measured after that stimulus would be harder to interpret.",
+          "D": "Ketones were already suppressed during the event, an effect shared by the two mechanisms."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A sulfonylurea can produce the same high insulin, high C-peptide, low-ketone pattern as an insulin-secreting tumor. The drug may fall below the assay detection limit after the hypoglycemic episode has ended.",
+          "page": 338,
+          "note": "First Aid 2026 pp. 338 and 359, insulin secretion and insulin secretagogues. Clinical example demonstrating a misleading negative screen obtained after the episode: https://pubmed.ncbi.nlm.nih.gov/35602882/."
+        },
+        {
+          "part": "right",
+          "statement": "Testing for the drug in the serum obtained while glucose was low aligns the suspected exposure with its biological effect. A negative drug screen the following day cannot by itself exclude a short-acting agent.",
+          "page": 338,
+          "note": "First Aid 2026 pp. 338 and 359, insulin secretion and insulin secretagogues. Clinical example demonstrating a misleading negative screen obtained after the episode: https://pubmed.ncbi.nlm.nih.gov/35602882/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Both an insulin-secreting tumor and a sulfonylurea stimulate endogenous insulin and C-peptide release. The case already documents that pattern.",
+          "page": 338,
+          "note": "First Aid 2026 pp. 338 and 359, insulin secretion and insulin secretagogues. Clinical example demonstrating a misleading negative screen obtained after the episode: https://pubmed.ncbi.nlm.nih.gov/35602882/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A glucagon measurement after glucose has normalized would not identify the agent responsible for the earlier insulin secretion.",
+          "page": 338,
+          "note": "First Aid 2026 pp. 338 and 359, insulin secretion and insulin secretagogues. Clinical example demonstrating a misleading negative screen obtained after the episode: https://pubmed.ncbi.nlm.nih.gov/35602882/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Dextrose itself stimulates endogenous secretion. Insulin measured after that stimulus would be harder to interpret.",
+          "page": 338,
+          "note": "First Aid 2026 pp. 338 and 359, insulin secretion and insulin secretagogues. Clinical example demonstrating a misleading negative screen obtained after the episode: https://pubmed.ncbi.nlm.nih.gov/35602882/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Ketones were already suppressed during the event, an effect shared by the two mechanisms.",
+          "page": 338,
+          "note": "First Aid 2026 pp. 338 and 359, insulin secretion and insulin secretagogues. Clinical example demonstrating a misleading negative screen obtained after the episode: https://pubmed.ncbi.nlm.nih.gov/35602882/."
+        }
+      ]
+    },
+    {
+      "id": "q6065",
+      "questionHash": "4f3132fb73b652b3c79ca5379f76fc023d6c686079443e13c204ea29f31cb0f8",
+      "parts": {
+        "point": "A venous thrombus passing through the right heart can be long, serpiginous, and freely mobile. It may briefly obstruct the tricuspid orifice before entering the pulmonary circulation.",
+        "right": "The acute leg thrombosis supplies an extracardiac source. A mobile mass without a demonstrable stalk or attachment favors a clot in transit over an intracardiac tumor or vegetation.",
+        "wrong": {
+          "A": "A mobile myxoma usually has a stalk attached to the atrial septum or another intracardiac surface. The acute venous source and absence of attachment favor thrombus.",
+          "B": "This congenital reticular structure has attachments near the caval opening and appears as fine strands. It does not explain an acutely appearing freely mobile structure accompanying deep venous thrombosis.",
+          "C": "A fibroelastoma is typically a small, attached, often valvular tumor. It is not a long free structure transiting the right atrium.",
+          "E": "Infective vegetations are attached to a valve or endocardial surface. The imaging and acute venous thrombosis favor an embolic clot."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A venous thrombus passing through the right heart can be long, serpiginous, and freely mobile. It may briefly obstruct the tricuspid orifice before entering the pulmonary circulation.",
+          "page": 305,
+          "note": "First Aid 2026 pp. 305 and 691, acute vascular disease and pulmonary embolic obstruction. European Working Group echocardiographic cohort distinguishing long worm-like thrombi from attached right heart thrombi: https://pubmed.ncbi.nlm.nih.gov/2606115/."
+        },
+        {
+          "part": "right",
+          "statement": "The acute leg thrombosis supplies an extracardiac source. A mobile mass without a demonstrable stalk or attachment favors a clot in transit over an intracardiac tumor or vegetation.",
+          "page": 305,
+          "note": "First Aid 2026 pp. 305 and 691, acute vascular disease and pulmonary embolic obstruction. European Working Group echocardiographic cohort distinguishing long worm-like thrombi from attached right heart thrombi: https://pubmed.ncbi.nlm.nih.gov/2606115/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A mobile myxoma usually has a stalk attached to the atrial septum or another intracardiac surface. The acute venous source and absence of attachment favor thrombus.",
+          "page": 305,
+          "note": "First Aid 2026 pp. 305 and 691, acute vascular disease and pulmonary embolic obstruction. European Working Group echocardiographic cohort distinguishing long worm-like thrombi from attached right heart thrombi: https://pubmed.ncbi.nlm.nih.gov/2606115/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This congenital reticular structure has attachments near the caval opening and appears as fine strands. It does not explain an acutely appearing freely mobile structure accompanying deep venous thrombosis.",
+          "page": 305,
+          "note": "First Aid 2026 pp. 305 and 691, acute vascular disease and pulmonary embolic obstruction. European Working Group echocardiographic cohort distinguishing long worm-like thrombi from attached right heart thrombi: https://pubmed.ncbi.nlm.nih.gov/2606115/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A fibroelastoma is typically a small, attached, often valvular tumor. It is not a long free structure transiting the right atrium.",
+          "page": 305,
+          "note": "First Aid 2026 pp. 305 and 691, acute vascular disease and pulmonary embolic obstruction. European Working Group echocardiographic cohort distinguishing long worm-like thrombi from attached right heart thrombi: https://pubmed.ncbi.nlm.nih.gov/2606115/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Infective vegetations are attached to a valve or endocardial surface. The imaging and acute venous thrombosis favor an embolic clot.",
+          "page": 305,
+          "note": "First Aid 2026 pp. 305 and 691, acute vascular disease and pulmonary embolic obstruction. European Working Group echocardiographic cohort distinguishing long worm-like thrombi from attached right heart thrombi: https://pubmed.ncbi.nlm.nih.gov/2606115/."
+        }
+      ]
+    },
+    {
+      "id": "q6066",
+      "questionHash": "7d019f83b2077004d50dc1c493f9418a21ae475140e207e04c3028d0c48d5769",
+      "parts": {
+        "point": "For an oral drug with low aqueous solubility, the fraction that dissolves in gastrointestinal fluid can limit absorption. At the same drug mass, smaller crystals have a larger surface area available for dissolution.",
+        "right": "Changing the particle size alters the physical form delivered to the intestine. The improvement is therefore consistent with faster or more complete dissolution before uptake, rather than a change in systemic clearance.",
+        "wrong": {
+          "A": "Increased biliary secretion after absorption would tend to remove circulating drug. It does not follow directly from smaller ingested crystals.",
+          "C": "Renal filtration occurs after drug enters the circulation. Elimination is unchanged in this comparison.",
+          "D": "Enzyme induction would usually increase metabolism and requires an adaptive response. Reducing crystal size does not directly induce hepatic enzymes.",
+          "E": "Binding in plasma could change the distribution of absorbed drug, but it does not explain the larger surface area exposed to intestinal fluid."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "For an oral drug with low aqueous solubility, the fraction that dissolves in gastrointestinal fluid can limit absorption. At the same drug mass, smaller crystals have a larger surface area available for dissolution.",
+          "page": 229,
+          "note": "First Aid 2026 p. 229, oral bioavailability and pharmacokinetics. Human comparison of griseofulvin dissolution and systemic availability: https://pubmed.ncbi.nlm.nih.gov/7143217/ and https://pubmed.ncbi.nlm.nih.gov/7117684/."
+        },
+        {
+          "part": "right",
+          "statement": "Changing the particle size alters the physical form delivered to the intestine. The improvement is therefore consistent with faster or more complete dissolution before uptake, rather than a change in systemic clearance.",
+          "page": 229,
+          "note": "First Aid 2026 p. 229, oral bioavailability and pharmacokinetics. Human comparison of griseofulvin dissolution and systemic availability: https://pubmed.ncbi.nlm.nih.gov/7143217/ and https://pubmed.ncbi.nlm.nih.gov/7117684/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Increased biliary secretion after absorption would tend to remove circulating drug. It does not follow directly from smaller ingested crystals.",
+          "page": 229,
+          "note": "First Aid 2026 p. 229, oral bioavailability and pharmacokinetics. Human comparison of griseofulvin dissolution and systemic availability: https://pubmed.ncbi.nlm.nih.gov/7143217/ and https://pubmed.ncbi.nlm.nih.gov/7117684/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Renal filtration occurs after drug enters the circulation. Elimination is unchanged in this comparison.",
+          "page": 229,
+          "note": "First Aid 2026 p. 229, oral bioavailability and pharmacokinetics. Human comparison of griseofulvin dissolution and systemic availability: https://pubmed.ncbi.nlm.nih.gov/7143217/ and https://pubmed.ncbi.nlm.nih.gov/7117684/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Enzyme induction would usually increase metabolism and requires an adaptive response. Reducing crystal size does not directly induce hepatic enzymes.",
+          "page": 229,
+          "note": "First Aid 2026 p. 229, oral bioavailability and pharmacokinetics. Human comparison of griseofulvin dissolution and systemic availability: https://pubmed.ncbi.nlm.nih.gov/7143217/ and https://pubmed.ncbi.nlm.nih.gov/7117684/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Binding in plasma could change the distribution of absorbed drug, but it does not explain the larger surface area exposed to intestinal fluid.",
+          "page": 229,
+          "note": "First Aid 2026 p. 229, oral bioavailability and pharmacokinetics. Human comparison of griseofulvin dissolution and systemic availability: https://pubmed.ncbi.nlm.nih.gov/7143217/ and https://pubmed.ncbi.nlm.nih.gov/7117684/."
+        }
+      ]
+    },
+    {
+      "id": "q6067",
+      "questionHash": "0f16fbb4b9b1cca24eda1d03b14982e677ddbbdfb012495b74553808da9e25b1",
+      "parts": {
+        "point": "Paraumbilical veins in the falciform ligament communicate with the left portal vein. Portal hypertension can enlarge them and direct blood outward toward the superficial abdominal wall veins.",
+        "right": "The course in the falciform ligament identifies the paraumbilical route. The peripheral veins drain to the systemic circulation, while the connection toward the liver is with the left portal branch.",
+        "wrong": {
+          "A": "This vessel drains the hindgut and provides a route to rectal collaterals. It is not the portal vessel within the falciform route.",
+          "B": "This vessel connects the portal circulation with esophageal collaterals, which can bleed in portal hypertension.",
+          "D": "This hepatic outflow vessel carries blood toward the inferior vena cava. It does not supply the portal side of a paraumbilical channel.",
+          "E": "The splenic vein drains the spleen and receives gastric and pancreatic tributaries. It joins the superior mesenteric vein to form the portal vein."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Paraumbilical veins in the falciform ligament communicate with the left portal vein. Portal hypertension can enlarge them and direct blood outward toward the superficial abdominal wall veins.",
+          "page": 372,
+          "note": "First Aid 2026 p. 372, portosystemic anastomoses. Pathologic and imaging study of paraumbilical venous enlargement in portal hypertension: https://pubmed.ncbi.nlm.nih.gov/3881894/."
+        },
+        {
+          "part": "right",
+          "statement": "The course in the falciform ligament identifies the paraumbilical route. The peripheral veins drain to the systemic circulation, while the connection toward the liver is with the left portal branch.",
+          "page": 372,
+          "note": "First Aid 2026 p. 372, portosystemic anastomoses. Pathologic and imaging study of paraumbilical venous enlargement in portal hypertension: https://pubmed.ncbi.nlm.nih.gov/3881894/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This vessel drains the hindgut and provides a route to rectal collaterals. It is not the portal vessel within the falciform route.",
+          "page": 372,
+          "note": "First Aid 2026 p. 372, portosystemic anastomoses. Pathologic and imaging study of paraumbilical venous enlargement in portal hypertension: https://pubmed.ncbi.nlm.nih.gov/3881894/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This vessel connects the portal circulation with esophageal collaterals, which can bleed in portal hypertension.",
+          "page": 372,
+          "note": "First Aid 2026 p. 372, portosystemic anastomoses. Pathologic and imaging study of paraumbilical venous enlargement in portal hypertension: https://pubmed.ncbi.nlm.nih.gov/3881894/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This hepatic outflow vessel carries blood toward the inferior vena cava. It does not supply the portal side of a paraumbilical channel.",
+          "page": 372,
+          "note": "First Aid 2026 p. 372, portosystemic anastomoses. Pathologic and imaging study of paraumbilical venous enlargement in portal hypertension: https://pubmed.ncbi.nlm.nih.gov/3881894/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The splenic vein drains the spleen and receives gastric and pancreatic tributaries. It joins the superior mesenteric vein to form the portal vein.",
+          "page": 372,
+          "note": "First Aid 2026 p. 372, portosystemic anastomoses. Pathologic and imaging study of paraumbilical venous enlargement in portal hypertension: https://pubmed.ncbi.nlm.nih.gov/3881894/."
+        }
+      ]
+    },
+    {
+      "id": "q6068",
+      "questionHash": "618e073386c8c801c071640f9f1a9ef4ebe829993b13fb758b0f880e2b5ec841",
+      "parts": {
+        "point": "After biliopancreatic diversion, pancreatic enzymes and bile meet food only in the remaining common intestinal channel. A short shared channel can cause substantial steatorrhea even when the pancreas supplies enzymes and the intestinal mucosa is healthy.",
+        "right": "Food and secretions travel through different limbs until the last 50 cm of ileum. The short interval for lipolysis, micelle formation, and absorption explains the fecal fat. The stool elastase and villous architecture support preserved enzyme production and absorptive epithelium.",
+        "wrong": {
+          "A": "Pancreatic exocrine failure can cause steatorrhea, but the normal fecal elastase and the documented surgical routing favor inadequate contact with enzymes already produced.",
+          "B": "Extensive mucosal injury could impair fat absorption, but villi in the sampled alimentary segment are intact and the operation accounts for the onset.",
+          "C": "Lymphatic obstruction interferes with chylomicron transport after absorption. One would expect dilated mucosal lymphatics or other evidence of enteric lymph loss.",
+          "E": "Early dumping can cause cramps, light-headedness, and loose stools shortly after meals. It does not explain the high measured loss of dietary fat."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "After biliopancreatic diversion, pancreatic enzymes and bile meet food only in the remaining common intestinal channel. A short shared channel can cause substantial steatorrhea even when the pancreas supplies enzymes and the intestinal mucosa is healthy.",
+          "page": 388,
+          "note": "First Aid 2026 p. 388, steatorrhea and malabsorption syndromes. Clinical cohort describing the surgical separation of dietary fat and digestive secretions: https://pmc.ncbi.nlm.nih.gov/articles/PMC1360120/. Nutritional comparison with a 50-cm common channel: https://pubmed.ncbi.nlm.nih.gov/15213618/."
+        },
+        {
+          "part": "right",
+          "statement": "Food and secretions travel through different limbs until the last 50 cm of ileum. The short interval for lipolysis, micelle formation, and absorption explains the fecal fat. The stool elastase and villous architecture support preserved enzyme production and absorptive epithelium.",
+          "page": 388,
+          "note": "First Aid 2026 p. 388, steatorrhea and malabsorption syndromes. Clinical cohort describing the surgical separation of dietary fat and digestive secretions: https://pmc.ncbi.nlm.nih.gov/articles/PMC1360120/. Nutritional comparison with a 50-cm common channel: https://pubmed.ncbi.nlm.nih.gov/15213618/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Pancreatic exocrine failure can cause steatorrhea, but the normal fecal elastase and the documented surgical routing favor inadequate contact with enzymes already produced.",
+          "page": 388,
+          "note": "First Aid 2026 p. 388, steatorrhea and malabsorption syndromes. Clinical cohort describing the surgical separation of dietary fat and digestive secretions: https://pmc.ncbi.nlm.nih.gov/articles/PMC1360120/. Nutritional comparison with a 50-cm common channel: https://pubmed.ncbi.nlm.nih.gov/15213618/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Extensive mucosal injury could impair fat absorption, but villi in the sampled alimentary segment are intact and the operation accounts for the onset.",
+          "page": 388,
+          "note": "First Aid 2026 p. 388, steatorrhea and malabsorption syndromes. Clinical cohort describing the surgical separation of dietary fat and digestive secretions: https://pmc.ncbi.nlm.nih.gov/articles/PMC1360120/. Nutritional comparison with a 50-cm common channel: https://pubmed.ncbi.nlm.nih.gov/15213618/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Lymphatic obstruction interferes with chylomicron transport after absorption. One would expect dilated mucosal lymphatics or other evidence of enteric lymph loss.",
+          "page": 388,
+          "note": "First Aid 2026 p. 388, steatorrhea and malabsorption syndromes. Clinical cohort describing the surgical separation of dietary fat and digestive secretions: https://pmc.ncbi.nlm.nih.gov/articles/PMC1360120/. Nutritional comparison with a 50-cm common channel: https://pubmed.ncbi.nlm.nih.gov/15213618/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Early dumping can cause cramps, light-headedness, and loose stools shortly after meals. It does not explain the high measured loss of dietary fat.",
+          "page": 388,
+          "note": "First Aid 2026 p. 388, steatorrhea and malabsorption syndromes. Clinical cohort describing the surgical separation of dietary fat and digestive secretions: https://pmc.ncbi.nlm.nih.gov/articles/PMC1360120/. Nutritional comparison with a 50-cm common channel: https://pubmed.ncbi.nlm.nih.gov/15213618/."
+        }
+      ]
+    },
+    {
+      "id": "q6069",
+      "questionHash": "8e61202e9a3bed36fbbcf0a48373ec192943e4c70368990c0230f0db8bc8eb5a",
+      "parts": {
+        "point": "Some inherited epithelial sodium channel variants remove a recognition site for an ubiquitin ligase. Channels consequently remain at the apical surface longer, promoting sodium reabsorption independently of aldosterone.",
+        "right": "Persistence after new synthesis stops implicates impaired retrieval of existing channels. The normal single-channel conductance and amiloride response support an excess of functional surface channels rather than increased conductance of each channel.",
+        "wrong": {
+          "A": "Low aldosterone reflects volume expansion. A defect in its synthesis would oppose mineralocorticoid-driven sodium retention and is not the mechanism prolonging channel residence.",
+          "C": "Sodium-potassium ATPase activity supports tubular transport but does not selectively leave apical sodium channels at the surface after synthesis stops.",
+          "D": "Greater transcription could initially make more channels, but it cannot account for their slow removal after new synthesis is blocked.",
+          "E": "Changed sodium binding would affect channel permeation rather than prolong the physical presence of channels at the membrane."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Some inherited epithelial sodium channel variants remove a recognition site for an ubiquitin ligase. Channels consequently remain at the apical surface longer, promoting sodium reabsorption independently of aldosterone.",
+          "page": 604,
+          "note": "First Aid 2026 pp. 603–605, nephron sodium handling and inherited tubular disorders. Experiments measuring the role of the ENaC PY motif in channel internalization: https://pubmed.ncbi.nlm.nih.gov/17605762/."
+        },
+        {
+          "part": "right",
+          "statement": "Persistence after new synthesis stops implicates impaired retrieval of existing channels. The normal single-channel conductance and amiloride response support an excess of functional surface channels rather than increased conductance of each channel.",
+          "page": 604,
+          "note": "First Aid 2026 pp. 603–605, nephron sodium handling and inherited tubular disorders. Experiments measuring the role of the ENaC PY motif in channel internalization: https://pubmed.ncbi.nlm.nih.gov/17605762/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Low aldosterone reflects volume expansion. A defect in its synthesis would oppose mineralocorticoid-driven sodium retention and is not the mechanism prolonging channel residence.",
+          "page": 604,
+          "note": "First Aid 2026 pp. 603–605, nephron sodium handling and inherited tubular disorders. Experiments measuring the role of the ENaC PY motif in channel internalization: https://pubmed.ncbi.nlm.nih.gov/17605762/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Sodium-potassium ATPase activity supports tubular transport but does not selectively leave apical sodium channels at the surface after synthesis stops.",
+          "page": 604,
+          "note": "First Aid 2026 pp. 603–605, nephron sodium handling and inherited tubular disorders. Experiments measuring the role of the ENaC PY motif in channel internalization: https://pubmed.ncbi.nlm.nih.gov/17605762/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Greater transcription could initially make more channels, but it cannot account for their slow removal after new synthesis is blocked.",
+          "page": 604,
+          "note": "First Aid 2026 pp. 603–605, nephron sodium handling and inherited tubular disorders. Experiments measuring the role of the ENaC PY motif in channel internalization: https://pubmed.ncbi.nlm.nih.gov/17605762/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Changed sodium binding would affect channel permeation rather than prolong the physical presence of channels at the membrane.",
+          "page": 604,
+          "note": "First Aid 2026 pp. 603–605, nephron sodium handling and inherited tubular disorders. Experiments measuring the role of the ENaC PY motif in channel internalization: https://pubmed.ncbi.nlm.nih.gov/17605762/."
+        }
+      ]
+    },
+    {
+      "id": "q6070",
+      "questionHash": "6a12df66bea057473222eb5482c4381a50d52888012212f26d128fe159c260c4",
+      "parts": {
+        "point": "At altitude the oxygen fraction of dry air remains about 21%, but the total pressure falls. Thus inspired oxygen pressure and alveolar oxygen pressure fall even with a normal alveolar–arterial gradient.",
+        "right": "Her gradient is only 5 mm Hg. The high-altitude setting and low carbon dioxide from increased ventilation point to lower inspired oxygen pressure rather than a major new gas exchange defect.",
+        "wrong": {
+          "A": "Hypoventilation would tend to raise arterial carbon dioxide pressure. Her carbon dioxide pressure is low.",
+          "B": "Substantial diffusion limitation would increase the difference between alveolar and arterial oxygen pressures.",
+          "C": "Blood bypassing ventilated alveoli lowers arterial oxygen disproportionately to alveolar oxygen, widening the gradient.",
+          "E": "Marked mismatch causes a widened alveolar–arterial gradient. The measured gradient is small."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "At altitude the oxygen fraction of dry air remains about 21%, but the total pressure falls. Thus inspired oxygen pressure and alveolar oxygen pressure fall even with a normal alveolar–arterial gradient.",
+          "page": 685,
+          "note": "First Aid 2026 pp. 683–685, alveolar gas and ventilation-perfusion physiology. CDC Yellow Book on altitude-related hypoxia: https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html."
+        },
+        {
+          "part": "right",
+          "statement": "Her gradient is only 5 mm Hg. The high-altitude setting and low carbon dioxide from increased ventilation point to lower inspired oxygen pressure rather than a major new gas exchange defect.",
+          "page": 685,
+          "note": "First Aid 2026 pp. 683–685, alveolar gas and ventilation-perfusion physiology. CDC Yellow Book on altitude-related hypoxia: https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Hypoventilation would tend to raise arterial carbon dioxide pressure. Her carbon dioxide pressure is low.",
+          "page": 685,
+          "note": "First Aid 2026 pp. 683–685, alveolar gas and ventilation-perfusion physiology. CDC Yellow Book on altitude-related hypoxia: https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Substantial diffusion limitation would increase the difference between alveolar and arterial oxygen pressures.",
+          "page": 685,
+          "note": "First Aid 2026 pp. 683–685, alveolar gas and ventilation-perfusion physiology. CDC Yellow Book on altitude-related hypoxia: https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Blood bypassing ventilated alveoli lowers arterial oxygen disproportionately to alveolar oxygen, widening the gradient.",
+          "page": 685,
+          "note": "First Aid 2026 pp. 683–685, alveolar gas and ventilation-perfusion physiology. CDC Yellow Book on altitude-related hypoxia: https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Marked mismatch causes a widened alveolar–arterial gradient. The measured gradient is small.",
+          "page": 685,
+          "note": "First Aid 2026 pp. 683–685, alveolar gas and ventilation-perfusion physiology. CDC Yellow Book on altitude-related hypoxia: https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html."
+        }
+      ]
+    },
+    {
+      "id": "q6071",
+      "questionHash": "e1cf8b1f45aa43f5669c0e70cd8288772a2c1cc40d78678213bdc2f0329c1af6",
+      "parts": {
+        "point": "Leukocyte adhesion deficiency type II interferes with fucosylation of selectin ligands, including sialyl-Lewis X. Neutrophils cannot roll normally on endothelium and remain abundant in blood during tissue infection.",
+        "right": "A normal oxidative burst excludes a characteristic killing defect, while preserved CD18 distinguishes the rolling defect from the usual integrin expression defect of type I. Growth impairment and recurrent infections support type II disease.",
+        "wrong": {
+          "A": "Abnormal lysosomal trafficking causes giant granules, recurrent infections and often partial albinism. It does not selectively remove fucosylated selectin ligands.",
+          "B": "Defective phagocyte NADPH oxidase would produce an abnormal oxidative burst.",
+          "C": "Type I usually reduces surface expression of beta-2 integrin CD18, compromising firm adhesion. CD18 is present here.",
+          "E": "Myeloperoxidase deficiency affects intraphagosomal killing. It does not prevent selectin-mediated rolling through deficient fucosylation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Leukocyte adhesion deficiency type II interferes with fucosylation of selectin ligands, including sialyl-Lewis X. Neutrophils cannot roll normally on endothelium and remain abundant in blood during tissue infection.",
+          "page": 115,
+          "note": "First Aid 2026 pp. 114–116, leukocyte disorders and associated infections. For the specific fucosylation and rolling defect in LAD II, https://pubmed.ncbi.nlm.nih.gov/10356134/."
+        },
+        {
+          "part": "right",
+          "statement": "A normal oxidative burst excludes a characteristic killing defect, while preserved CD18 distinguishes the rolling defect from the usual integrin expression defect of type I. Growth impairment and recurrent infections support type II disease.",
+          "page": 115,
+          "note": "First Aid 2026 pp. 114–116, leukocyte disorders and associated infections. For the specific fucosylation and rolling defect in LAD II, https://pubmed.ncbi.nlm.nih.gov/10356134/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Abnormal lysosomal trafficking causes giant granules, recurrent infections and often partial albinism. It does not selectively remove fucosylated selectin ligands.",
+          "page": 115,
+          "note": "First Aid 2026 pp. 114–116, leukocyte disorders and associated infections. For the specific fucosylation and rolling defect in LAD II, https://pubmed.ncbi.nlm.nih.gov/10356134/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Defective phagocyte NADPH oxidase would produce an abnormal oxidative burst.",
+          "page": 115,
+          "note": "First Aid 2026 pp. 114–116, leukocyte disorders and associated infections. For the specific fucosylation and rolling defect in LAD II, https://pubmed.ncbi.nlm.nih.gov/10356134/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Type I usually reduces surface expression of beta-2 integrin CD18, compromising firm adhesion. CD18 is present here.",
+          "page": 115,
+          "note": "First Aid 2026 pp. 114–116, leukocyte disorders and associated infections. For the specific fucosylation and rolling defect in LAD II, https://pubmed.ncbi.nlm.nih.gov/10356134/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Myeloperoxidase deficiency affects intraphagosomal killing. It does not prevent selectin-mediated rolling through deficient fucosylation.",
+          "page": 115,
+          "note": "First Aid 2026 pp. 114–116, leukocyte disorders and associated infections. For the specific fucosylation and rolling defect in LAD II, https://pubmed.ncbi.nlm.nih.gov/10356134/."
+        }
+      ]
+    },
+    {
+      "id": "q6072",
+      "questionHash": "37f1724816795adbc0e13a1b4f91a2f19e2d385206df4de0401cf768bf6b69cd",
+      "parts": {
+        "point": "Routine private time gives adolescents a chance to discuss their health without making that opportunity depend on a sensitive disclosure. Framing it as standard practice avoids singling out the family.",
+        "right": "A neutral explanation tells the father why he is being asked to step out while signaling to the adolescent that private conversation is expected. The physician can explain confidentiality and its limits directly to her in private.",
+        "wrong": {
+          "A": "This still requires the adolescent to raise sensitive issues in her father's presence.",
+          "B": "This implies suspicion and asks the parent to interpret her behavior before she can speak.",
+          "D": "Waiting makes her identify a sensitive concern in front of her father to obtain privacy.",
+          "E": "This reinforces the father's role as the primary respondent and does not create a private opportunity."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Routine private time gives adolescents a chance to discuss their health without making that opportunity depend on a sensitive disclosure. Framing it as standard practice avoids singling out the family.",
+          "page": 274,
+          "note": "First Aid 2026 pp. 268–269 and 274, confidentiality and patient communication. AAP policy recommends consistent opportunities for private adolescent discussions: https://doi.org/10.1542/peds.2024-066326."
+        },
+        {
+          "part": "right",
+          "statement": "A neutral explanation tells the father why he is being asked to step out while signaling to the adolescent that private conversation is expected. The physician can explain confidentiality and its limits directly to her in private.",
+          "page": 274,
+          "note": "First Aid 2026 pp. 268–269 and 274, confidentiality and patient communication. AAP policy recommends consistent opportunities for private adolescent discussions: https://doi.org/10.1542/peds.2024-066326."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This still requires the adolescent to raise sensitive issues in her father's presence.",
+          "page": 274,
+          "note": "First Aid 2026 pp. 268–269 and 274, confidentiality and patient communication. AAP policy recommends consistent opportunities for private adolescent discussions: https://doi.org/10.1542/peds.2024-066326."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This implies suspicion and asks the parent to interpret her behavior before she can speak.",
+          "page": 274,
+          "note": "First Aid 2026 pp. 268–269 and 274, confidentiality and patient communication. AAP policy recommends consistent opportunities for private adolescent discussions: https://doi.org/10.1542/peds.2024-066326."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Waiting makes her identify a sensitive concern in front of her father to obtain privacy.",
+          "page": 274,
+          "note": "First Aid 2026 pp. 268–269 and 274, confidentiality and patient communication. AAP policy recommends consistent opportunities for private adolescent discussions: https://doi.org/10.1542/peds.2024-066326."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This reinforces the father's role as the primary respondent and does not create a private opportunity.",
+          "page": 274,
+          "note": "First Aid 2026 pp. 268–269 and 274, confidentiality and patient communication. AAP policy recommends consistent opportunities for private adolescent discussions: https://doi.org/10.1542/peds.2024-066326."
+        }
+      ]
+    },
+    {
+      "id": "q6073",
+      "questionHash": "e02e236e3e8f069eb56f3ce38e110c354430aeb87a0feae9cba84025a464b8a3",
+      "parts": {
+        "point": "Lactoferrin binds iron tightly and is found in colostrum and human milk. Iron sequestration contributes to innate protection at the infant's mucosal surface.",
+        "right": "The mechanism in the question is competition for iron, rather than antigen-specific binding or enzymatic attack on a bacterial cell wall. That distinction identifies lactoferrin.",
+        "wrong": {
+          "A": "This protein participates in lactose synthesis with galactosyltransferase. It is not the high-affinity ferric iron sequestration mechanism described.",
+          "B": "Casein is a nutritional milk protein. It is not the iron-binding innate defense protein at issue.",
+          "D": "Lysozyme hydrolyzes bonds in peptidoglycan. It does not restrict microbial growth by sequestering ferric iron.",
+          "E": "Secretory IgA recognizes antigens and can limit microbial attachment at mucosal surfaces. Its specificity distinguishes it from iron sequestration."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Lactoferrin binds iron tightly and is found in colostrum and human milk. Iron sequestration contributes to innate protection at the infant's mucosal surface.",
+          "page": 653,
+          "note": "First Aid 2026 pp. 103 and 653, mucosal antibodies and lactation. Human milk iron-binding proteins and infant antimicrobial defense: https://pubmed.ncbi.nlm.nih.gov/4550126/."
+        },
+        {
+          "part": "right",
+          "statement": "The mechanism in the question is competition for iron, rather than antigen-specific binding or enzymatic attack on a bacterial cell wall. That distinction identifies lactoferrin.",
+          "page": 653,
+          "note": "First Aid 2026 pp. 103 and 653, mucosal antibodies and lactation. Human milk iron-binding proteins and infant antimicrobial defense: https://pubmed.ncbi.nlm.nih.gov/4550126/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This protein participates in lactose synthesis with galactosyltransferase. It is not the high-affinity ferric iron sequestration mechanism described.",
+          "page": 653,
+          "note": "First Aid 2026 pp. 103 and 653, mucosal antibodies and lactation. Human milk iron-binding proteins and infant antimicrobial defense: https://pubmed.ncbi.nlm.nih.gov/4550126/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Casein is a nutritional milk protein. It is not the iron-binding innate defense protein at issue.",
+          "page": 653,
+          "note": "First Aid 2026 pp. 103 and 653, mucosal antibodies and lactation. Human milk iron-binding proteins and infant antimicrobial defense: https://pubmed.ncbi.nlm.nih.gov/4550126/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Lysozyme hydrolyzes bonds in peptidoglycan. It does not restrict microbial growth by sequestering ferric iron.",
+          "page": 653,
+          "note": "First Aid 2026 pp. 103 and 653, mucosal antibodies and lactation. Human milk iron-binding proteins and infant antimicrobial defense: https://pubmed.ncbi.nlm.nih.gov/4550126/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Secretory IgA recognizes antigens and can limit microbial attachment at mucosal surfaces. Its specificity distinguishes it from iron sequestration.",
+          "page": 653,
+          "note": "First Aid 2026 pp. 103 and 653, mucosal antibodies and lactation. Human milk iron-binding proteins and infant antimicrobial defense: https://pubmed.ncbi.nlm.nih.gov/4550126/."
+        }
+      ]
+    },
+    {
+      "id": "q6074",
+      "questionHash": "4f45e9c07796d06b6e1b6912cae45f655ca958da61ec1d8acc93c060731d13d8",
+      "parts": {
+        "point": "Dropping known persistent deficiencies from the intervention denominator and numerator reduces the observed proportion with deficiency in that group, provided at least some of its remaining participants recovered. This can make the intervention appear more effective.",
+        "right": "The missing outcomes in the meal-delivery group are systematically unfavorable. Complete-case comparison counts all control outcomes but preferentially omits intervention failures, exaggerating the apparent reduction in persistent deficiency.",
+        "wrong": {
+          "B": "Omitting intervention failures lowers the observed risk in that group. It does not make the intervention look less helpful.",
+          "C": "Initial randomization does not correct systematic post-randomization exclusion. It is the composition of the observed groups that changes.",
+          "D": "Loss of observations can reduce precision, but selectively omitting a particular outcome from one arm also changes the estimated direction and magnitude of benefit."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Dropping known persistent deficiencies from the intervention denominator and numerator reduces the observed proportion with deficiency in that group, provided at least some of its remaining participants recovered. This can make the intervention appear more effective.",
+          "page": 263,
+          "note": "First Aid 2026 pp. 256 and 263, cohort follow-up and selection bias. The direction follows directly from the stated outcome pattern."
+        },
+        {
+          "part": "right",
+          "statement": "The missing outcomes in the meal-delivery group are systematically unfavorable. Complete-case comparison counts all control outcomes but preferentially omits intervention failures, exaggerating the apparent reduction in persistent deficiency.",
+          "page": 263,
+          "note": "First Aid 2026 pp. 256 and 263, cohort follow-up and selection bias. The direction follows directly from the stated outcome pattern."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Omitting intervention failures lowers the observed risk in that group. It does not make the intervention look less helpful.",
+          "page": 263,
+          "note": "First Aid 2026 pp. 256 and 263, cohort follow-up and selection bias. The direction follows directly from the stated outcome pattern."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Initial randomization does not correct systematic post-randomization exclusion. It is the composition of the observed groups that changes.",
+          "page": 263,
+          "note": "First Aid 2026 pp. 256 and 263, cohort follow-up and selection bias. The direction follows directly from the stated outcome pattern."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Loss of observations can reduce precision, but selectively omitting a particular outcome from one arm also changes the estimated direction and magnitude of benefit.",
+          "page": 263,
+          "note": "First Aid 2026 pp. 256 and 263, cohort follow-up and selection bias. The direction follows directly from the stated outcome pattern."
+        }
+      ]
+    },
+    {
+      "id": "q6075",
+      "questionHash": "0d0e768a6dd8d877d52600335cb72709bff56e30b0303ff59e1eaf479596c9b5",
+      "parts": {
+        "point": "Microvillus inclusion disease disrupts the placement of the apical membrane and its transport proteins in enterocytes. Profound loss of absorptive surface transport can cause sodium-rich diarrhea that persists even when the infant is fasting.",
+        "right": "An absorptive-cell surface protein is present but occupies internal membranes, and the basolateral marker remains appropriately positioned. This pattern localizes the defect to apical membrane trafficking. An isolated deficiency in luminal digestion would leave membrane polarity intact and stool loss would decrease when its substrate was withdrawn.",
+        "wrong": {
+          "B": "The basolateral marker still occupies its normal location. The displaced surface proteins originate from the brush border.",
+          "C": "A defect of chylomicron formation primarily impairs long-chain fat export and produces fat-laden enterocytes. It does not cause brush-border-lined inclusions or marked fasting stool loss.",
+          "D": "Missing brush-border hydrolases cause osmotic diarrhea after ingestion of the corresponding sugar. The sodium-rich diarrhea continues without feeds, and the membrane distribution is abnormal.",
+          "E": "Inadequate luminal protease activity impairs protein digestion. It cannot account for displacement of enterocyte apical proteins to intracellular vacuoles."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Microvillus inclusion disease disrupts the placement of the apical membrane and its transport proteins in enterocytes. Profound loss of absorptive surface transport can cause sodium-rich diarrhea that persists even when the infant is fasting.",
+          "page": 381,
+          "note": "First Aid 2026 p. 381, polarized nutrient transport by the enterocyte. Human mucosal study of defective apical transport: https://pubmed.ncbi.nlm.nih.gov/9822319/. Histologic localization and evidence for disrupted apical trafficking: https://pubmed.ncbi.nlm.nih.gov/29218485/."
+        },
+        {
+          "part": "right",
+          "statement": "An absorptive-cell surface protein is present but occupies internal membranes, and the basolateral marker remains appropriately positioned. This pattern localizes the defect to apical membrane trafficking. An isolated deficiency in luminal digestion would leave membrane polarity intact and stool loss would decrease when its substrate was withdrawn.",
+          "page": 381,
+          "note": "First Aid 2026 p. 381, polarized nutrient transport by the enterocyte. Human mucosal study of defective apical transport: https://pubmed.ncbi.nlm.nih.gov/9822319/. Histologic localization and evidence for disrupted apical trafficking: https://pubmed.ncbi.nlm.nih.gov/29218485/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The basolateral marker still occupies its normal location. The displaced surface proteins originate from the brush border.",
+          "page": 381,
+          "note": "First Aid 2026 p. 381, polarized nutrient transport by the enterocyte. Human mucosal study of defective apical transport: https://pubmed.ncbi.nlm.nih.gov/9822319/. Histologic localization and evidence for disrupted apical trafficking: https://pubmed.ncbi.nlm.nih.gov/29218485/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A defect of chylomicron formation primarily impairs long-chain fat export and produces fat-laden enterocytes. It does not cause brush-border-lined inclusions or marked fasting stool loss.",
+          "page": 381,
+          "note": "First Aid 2026 p. 381, polarized nutrient transport by the enterocyte. Human mucosal study of defective apical transport: https://pubmed.ncbi.nlm.nih.gov/9822319/. Histologic localization and evidence for disrupted apical trafficking: https://pubmed.ncbi.nlm.nih.gov/29218485/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Missing brush-border hydrolases cause osmotic diarrhea after ingestion of the corresponding sugar. The sodium-rich diarrhea continues without feeds, and the membrane distribution is abnormal.",
+          "page": 381,
+          "note": "First Aid 2026 p. 381, polarized nutrient transport by the enterocyte. Human mucosal study of defective apical transport: https://pubmed.ncbi.nlm.nih.gov/9822319/. Histologic localization and evidence for disrupted apical trafficking: https://pubmed.ncbi.nlm.nih.gov/29218485/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Inadequate luminal protease activity impairs protein digestion. It cannot account for displacement of enterocyte apical proteins to intracellular vacuoles.",
+          "page": 381,
+          "note": "First Aid 2026 p. 381, polarized nutrient transport by the enterocyte. Human mucosal study of defective apical transport: https://pubmed.ncbi.nlm.nih.gov/9822319/. Histologic localization and evidence for disrupted apical trafficking: https://pubmed.ncbi.nlm.nih.gov/29218485/."
+        }
+      ]
+    },
+    {
+      "id": "q6076",
+      "questionHash": "c612324c586628b133857a969aa500fd9e98c2275f7a8db1d1c34f0f0edef0a8",
+      "parts": {
+        "point": "Bullous impetigo produces superficial intraepidermal separation through damage to desmoglein 1, a component of desmosomal adhesion between keratinocytes. Bacteria are present at the site of localized infection.",
+        "right": "The photograph shows a thin-roofed intact blister with neighboring superficial erosions. Localized lesions with a positive staphylococcal culture fit loss of intercellular attachment high in the epidermis.",
+        "wrong": {
+          "A": "Anchoring fibrils help attach the basement membrane to dermis. Their loss produces a deeper plane of separation than the superficial lesion shown.",
+          "C": "Gap junctions permit communication between adjacent cells. They are not the principal mechanical attachments lost in bullous impetigo.",
+          "D": "Hemidesmosomes anchor basal keratinocytes to the basement membrane. Injury there would separate epidermis from underlying tissue rather than split the superficial epidermis.",
+          "E": "Type I collagen provides tensile strength in the dermis. Its disruption would affect deeper tissue rather than separate neighboring superficial keratinocytes."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Bullous impetigo produces superficial intraepidermal separation through damage to desmoglein 1, a component of desmosomal adhesion between keratinocytes. Bacteria are present at the site of localized infection.",
+          "page": 489,
+          "note": "First Aid 2026 pp. 481, 489, and 135, epidermal organization and staphylococcal disease. IDSA guidance on bullous impetigo and the thin fragile blister roof: https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/. Acquired clinical image: https://wwwn.cdc.gov/phil/Details.aspx?pid=5153."
+        },
+        {
+          "part": "right",
+          "statement": "The photograph shows a thin-roofed intact blister with neighboring superficial erosions. Localized lesions with a positive staphylococcal culture fit loss of intercellular attachment high in the epidermis.",
+          "page": 489,
+          "note": "First Aid 2026 pp. 481, 489, and 135, epidermal organization and staphylococcal disease. IDSA guidance on bullous impetigo and the thin fragile blister roof: https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/. Acquired clinical image: https://wwwn.cdc.gov/phil/Details.aspx?pid=5153."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Anchoring fibrils help attach the basement membrane to dermis. Their loss produces a deeper plane of separation than the superficial lesion shown.",
+          "page": 489,
+          "note": "First Aid 2026 pp. 481, 489, and 135, epidermal organization and staphylococcal disease. IDSA guidance on bullous impetigo and the thin fragile blister roof: https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/. Acquired clinical image: https://wwwn.cdc.gov/phil/Details.aspx?pid=5153."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Gap junctions permit communication between adjacent cells. They are not the principal mechanical attachments lost in bullous impetigo.",
+          "page": 489,
+          "note": "First Aid 2026 pp. 481, 489, and 135, epidermal organization and staphylococcal disease. IDSA guidance on bullous impetigo and the thin fragile blister roof: https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/. Acquired clinical image: https://wwwn.cdc.gov/phil/Details.aspx?pid=5153."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Hemidesmosomes anchor basal keratinocytes to the basement membrane. Injury there would separate epidermis from underlying tissue rather than split the superficial epidermis.",
+          "page": 489,
+          "note": "First Aid 2026 pp. 481, 489, and 135, epidermal organization and staphylococcal disease. IDSA guidance on bullous impetigo and the thin fragile blister roof: https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/. Acquired clinical image: https://wwwn.cdc.gov/phil/Details.aspx?pid=5153."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Type I collagen provides tensile strength in the dermis. Its disruption would affect deeper tissue rather than separate neighboring superficial keratinocytes.",
+          "page": 489,
+          "note": "First Aid 2026 pp. 481, 489, and 135, epidermal organization and staphylococcal disease. IDSA guidance on bullous impetigo and the thin fragile blister roof: https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/. Acquired clinical image: https://wwwn.cdc.gov/phil/Details.aspx?pid=5153."
+        }
+      ]
+    },
+    {
+      "id": "q6077",
+      "questionHash": "16b362b8cfd70e0eb821ab2ca69a0cdde1ff5831ea4e9c56e9316fe62157dfec",
+      "parts": {
+        "point": "When an error is established, the clinician should acknowledge it plainly, respond to its impact, and explain what is being done to correct it. The patient deserves a truthful account even when no physical injury occurred.",
+        "right": "The clinic knows the result belonged to someone else. A direct explanation and apology address the question and the patient's distress while preserving the other patient's privacy.",
+        "wrong": {
+          "B": "This shifts responsibility for explaining a known mistake and leaves the patient's direct question unanswered.",
+          "C": "The normal repeat is reassuring, but discussing it alone avoids explaining the erroneous report.",
+          "D": "This suggests ordinary measurement variation even though the cause of the discrepancy is known.",
+          "E": "Praising the follow-up does not disclose the mistake or acknowledge the inaccurate information given to the patient."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When an error is established, the clinician should acknowledge it plainly, respond to its impact, and explain what is being done to correct it. The patient deserves a truthful account even when no physical injury occurred.",
+          "page": 275,
+          "note": "First Aid 2026 pp. 275 and 278, disclosure of errors and patient safety. AHRQ CANDOR disclosure guidance: https://www.ahrq.gov/patient-safety/settings/hospital/candor/modules/guide5/notes.html."
+        },
+        {
+          "part": "right",
+          "statement": "The clinic knows the result belonged to someone else. A direct explanation and apology address the question and the patient's distress while preserving the other patient's privacy.",
+          "page": 275,
+          "note": "First Aid 2026 pp. 275 and 278, disclosure of errors and patient safety. AHRQ CANDOR disclosure guidance: https://www.ahrq.gov/patient-safety/settings/hospital/candor/modules/guide5/notes.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This shifts responsibility for explaining a known mistake and leaves the patient's direct question unanswered.",
+          "page": 275,
+          "note": "First Aid 2026 pp. 275 and 278, disclosure of errors and patient safety. AHRQ CANDOR disclosure guidance: https://www.ahrq.gov/patient-safety/settings/hospital/candor/modules/guide5/notes.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The normal repeat is reassuring, but discussing it alone avoids explaining the erroneous report.",
+          "page": 275,
+          "note": "First Aid 2026 pp. 275 and 278, disclosure of errors and patient safety. AHRQ CANDOR disclosure guidance: https://www.ahrq.gov/patient-safety/settings/hospital/candor/modules/guide5/notes.html."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This suggests ordinary measurement variation even though the cause of the discrepancy is known.",
+          "page": 275,
+          "note": "First Aid 2026 pp. 275 and 278, disclosure of errors and patient safety. AHRQ CANDOR disclosure guidance: https://www.ahrq.gov/patient-safety/settings/hospital/candor/modules/guide5/notes.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Praising the follow-up does not disclose the mistake or acknowledge the inaccurate information given to the patient.",
+          "page": 275,
+          "note": "First Aid 2026 pp. 275 and 278, disclosure of errors and patient safety. AHRQ CANDOR disclosure guidance: https://www.ahrq.gov/patient-safety/settings/hospital/candor/modules/guide5/notes.html."
+        }
+      ]
+    },
+    {
+      "id": "q6078",
+      "questionHash": "25c1d98bd70c088e4bbd4a07e5ffe5e166b532a968c08ae34bc4da0900196edb",
+      "parts": {
+        "point": "A capable patient can choose how much prognostic information to receive and whom to include in the discussion. A relative's request for numbers does not establish the patient's own preference.",
+        "right": "The patient wants help planning and also expresses concern about numerical estimates. Clarifying what form of information would help her now addresses both parts of what she said.",
+        "wrong": {
+          "A": "She has not authorized a separate prognostic disclosure or said she wants to leave the discussion.",
+          "B": "This pressures her toward a level of detail that may not suit her preferences.",
+          "C": "She has asked for enough information to plan. Deferring everything does not explore that request.",
+          "E": "Her partner can contribute, but the patient has just expressed her own uncertainty about receiving numbers. That preference should be explored first."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A capable patient can choose how much prognostic information to receive and whom to include in the discussion. A relative's request for numbers does not establish the patient's own preference.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 269 and 271, patient autonomy and eliciting preferences. ASCO guidance on cancer-related communication and patient information preferences: https://ascopubs.org/doi/full/10.1200/JCO.2017.75.2311."
+        },
+        {
+          "part": "right",
+          "statement": "The patient wants help planning and also expresses concern about numerical estimates. Clarifying what form of information would help her now addresses both parts of what she said.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 269 and 271, patient autonomy and eliciting preferences. ASCO guidance on cancer-related communication and patient information preferences: https://ascopubs.org/doi/full/10.1200/JCO.2017.75.2311."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "She has not authorized a separate prognostic disclosure or said she wants to leave the discussion.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 269 and 271, patient autonomy and eliciting preferences. ASCO guidance on cancer-related communication and patient information preferences: https://ascopubs.org/doi/full/10.1200/JCO.2017.75.2311."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This pressures her toward a level of detail that may not suit her preferences.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 269 and 271, patient autonomy and eliciting preferences. ASCO guidance on cancer-related communication and patient information preferences: https://ascopubs.org/doi/full/10.1200/JCO.2017.75.2311."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "She has asked for enough information to plan. Deferring everything does not explore that request.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 269 and 271, patient autonomy and eliciting preferences. ASCO guidance on cancer-related communication and patient information preferences: https://ascopubs.org/doi/full/10.1200/JCO.2017.75.2311."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Her partner can contribute, but the patient has just expressed her own uncertainty about receiving numbers. That preference should be explored first.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 269 and 271, patient autonomy and eliciting preferences. ASCO guidance on cancer-related communication and patient information preferences: https://ascopubs.org/doi/full/10.1200/JCO.2017.75.2311."
+        }
+      ]
+    },
+    {
+      "id": "q6079",
+      "questionHash": "4e5b9cb67940baf5eadc44998fb93f55a20b56863e8ea820dc3502c6ddb5d6c5",
+      "parts": {
+        "point": "Primary infective vegetations commonly arise at the line of closure on the upstream flow surface of a valve. This is the atrial face of an atrioventricular leaflet and the ventricular face of a semilunar cusp.",
+        "right": "When the mitral valve is closed, ventricular pressure exceeds left atrial pressure. When the aortic valve is closed, aortic pressure exceeds ventricular pressure. The typical vegetations occupy the lower-pressure face in each of those settings.",
+        "wrong": {
+          "A": "The first location is typical for the mitral valve. Aortic-valve vegetations more commonly attach to the ventricular face rather than the aortic face.",
+          "C": "This places the lesions on the opposite face from the usual line-of-closure vegetations of both valves.",
+          "D": "The second location is typical for the aortic valve. The usual location on the mitral leaflet is its atrial face."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Primary infective vegetations commonly arise at the line of closure on the upstream flow surface of a valve. This is the atrial face of an atrioventricular leaflet and the ventricular face of a semilunar cusp.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, native-valve infective endocarditis. Gross observations of valve attachment surfaces in the cardiovascular pathology atlas: https://www.e-heart.org/Pages/Pages/06_Valvular_Disease/06_Valvular_Disease_Infective%20Endocarditis_Native_Valve_Endocarditis_Acute_Gross_Description_001.htm. Clinicopathologic cohort: https://pmc.ncbi.nlm.nih.gov/articles/PMC4189349/."
+        },
+        {
+          "part": "right",
+          "statement": "When the mitral valve is closed, ventricular pressure exceeds left atrial pressure. When the aortic valve is closed, aortic pressure exceeds ventricular pressure. The typical vegetations occupy the lower-pressure face in each of those settings.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, native-valve infective endocarditis. Gross observations of valve attachment surfaces in the cardiovascular pathology atlas: https://www.e-heart.org/Pages/Pages/06_Valvular_Disease/06_Valvular_Disease_Infective%20Endocarditis_Native_Valve_Endocarditis_Acute_Gross_Description_001.htm. Clinicopathologic cohort: https://pmc.ncbi.nlm.nih.gov/articles/PMC4189349/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The first location is typical for the mitral valve. Aortic-valve vegetations more commonly attach to the ventricular face rather than the aortic face.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, native-valve infective endocarditis. Gross observations of valve attachment surfaces in the cardiovascular pathology atlas: https://www.e-heart.org/Pages/Pages/06_Valvular_Disease/06_Valvular_Disease_Infective%20Endocarditis_Native_Valve_Endocarditis_Acute_Gross_Description_001.htm. Clinicopathologic cohort: https://pmc.ncbi.nlm.nih.gov/articles/PMC4189349/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This places the lesions on the opposite face from the usual line-of-closure vegetations of both valves.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, native-valve infective endocarditis. Gross observations of valve attachment surfaces in the cardiovascular pathology atlas: https://www.e-heart.org/Pages/Pages/06_Valvular_Disease/06_Valvular_Disease_Infective%20Endocarditis_Native_Valve_Endocarditis_Acute_Gross_Description_001.htm. Clinicopathologic cohort: https://pmc.ncbi.nlm.nih.gov/articles/PMC4189349/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The second location is typical for the aortic valve. The usual location on the mitral leaflet is its atrial face.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, native-valve infective endocarditis. Gross observations of valve attachment surfaces in the cardiovascular pathology atlas: https://www.e-heart.org/Pages/Pages/06_Valvular_Disease/06_Valvular_Disease_Infective%20Endocarditis_Native_Valve_Endocarditis_Acute_Gross_Description_001.htm. Clinicopathologic cohort: https://pmc.ncbi.nlm.nih.gov/articles/PMC4189349/."
+        }
+      ]
+    },
+    {
+      "id": "q6080",
+      "questionHash": "f31f46d4d3c0c4e13b6e58fc70abe578400e612f388f12fa1ee7ba4bdd6e7070",
+      "parts": {
+        "point": "High-anion-gap metabolic acidosis consumes bicarbonate as unmeasured anions accumulate. A concurrent metabolic alkalosis can offset the bicarbonate fall and leave pH near normal.",
+        "right": "His anion gap rises from 12 to 26 mEq/L while bicarbonate remains 24. Substantial gastric acid and chloride loss can raise bicarbonate and counter the organic acid load. Normal pH alone would miss both processes.",
+        "wrong": {
+          "A": "Chronic carbon dioxide retention could raise bicarbonate, but the arterial carbon dioxide is normal and there is no history of persistent hypercapnia. Gastric acid loss supplies the additional metabolic process.",
+          "B": "Renal compensation for chronic respiratory alkalosis lowers bicarbonate. It would not offset bicarbonate consumption.",
+          "D": "A second bicarbonate-losing process would lower bicarbonate further. It cannot explain its preserved concentration."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "High-anion-gap metabolic acidosis consumes bicarbonate as unmeasured anions accumulate. A concurrent metabolic alkalosis can offset the bicarbonate fall and leave pH near normal.",
+          "page": 610,
+          "note": "First Aid 2026 p. 610, acid–base analysis. Clinical interpretation of change in anion gap relative to the bicarbonate change in mixed disorders: https://pubmed.ncbi.nlm.nih.gov/19769708/."
+        },
+        {
+          "part": "right",
+          "statement": "His anion gap rises from 12 to 26 mEq/L while bicarbonate remains 24. Substantial gastric acid and chloride loss can raise bicarbonate and counter the organic acid load. Normal pH alone would miss both processes.",
+          "page": 610,
+          "note": "First Aid 2026 p. 610, acid–base analysis. Clinical interpretation of change in anion gap relative to the bicarbonate change in mixed disorders: https://pubmed.ncbi.nlm.nih.gov/19769708/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Chronic carbon dioxide retention could raise bicarbonate, but the arterial carbon dioxide is normal and there is no history of persistent hypercapnia. Gastric acid loss supplies the additional metabolic process.",
+          "page": 610,
+          "note": "First Aid 2026 p. 610, acid–base analysis. Clinical interpretation of change in anion gap relative to the bicarbonate change in mixed disorders: https://pubmed.ncbi.nlm.nih.gov/19769708/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Renal compensation for chronic respiratory alkalosis lowers bicarbonate. It would not offset bicarbonate consumption.",
+          "page": 610,
+          "note": "First Aid 2026 p. 610, acid–base analysis. Clinical interpretation of change in anion gap relative to the bicarbonate change in mixed disorders: https://pubmed.ncbi.nlm.nih.gov/19769708/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A second bicarbonate-losing process would lower bicarbonate further. It cannot explain its preserved concentration.",
+          "page": 610,
+          "note": "First Aid 2026 p. 610, acid–base analysis. Clinical interpretation of change in anion gap relative to the bicarbonate change in mixed disorders: https://pubmed.ncbi.nlm.nih.gov/19769708/."
+        }
+      ]
+    },
+    {
+      "id": "q6081",
+      "questionHash": "05e5d48009d24479ff5ef21a12cc6bc8b6a24733607ffd3f10ac0529cb5d4c2e",
+      "parts": {
+        "point": "PER2 participates in the transcriptional feedback loop of the circadian clock. Certain inherited variants advance the phase of sleep and other circadian rhythms while permitting a consolidated sleep period on the preferred schedule.",
+        "right": "An early melatonin rise and early spontaneous sleep and wake times point to a change in internal timing. Normal restorative sleep at that time argues against frequent arousals or a primary inability to sustain wakefulness.",
+        "wrong": {
+          "B": "Failure of orexin signaling predisposes to narcolepsy, often with irresistible sleep episodes or cataplexy, rather than a consistent early phase of consolidated sleep.",
+          "C": "Repetitive upper-airway collapse fragments sleep and often causes loud snoring. It does not explain the early melatonin rhythm.",
+          "D": "Failure to suppress movement during REM sleep causes dream enactment. It does not shift the timing of the circadian cycle.",
+          "E": "A sensory or movement disturbance may disrupt sleep onset or continuity, but it would not account for familial advance of the melatonin rhythm."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "PER2 participates in the transcriptional feedback loop of the circadian clock. Certain inherited variants advance the phase of sleep and other circadian rhythms while permitting a consolidated sleep period on the preferred schedule.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, sleep physiology. Human familial advanced sleep phase syndrome linked to a PER2 phosphorylation-site variant: https://pubmed.ncbi.nlm.nih.gov/11232563/."
+        },
+        {
+          "part": "right",
+          "statement": "An early melatonin rise and early spontaneous sleep and wake times point to a change in internal timing. Normal restorative sleep at that time argues against frequent arousals or a primary inability to sustain wakefulness.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, sleep physiology. Human familial advanced sleep phase syndrome linked to a PER2 phosphorylation-site variant: https://pubmed.ncbi.nlm.nih.gov/11232563/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Failure of orexin signaling predisposes to narcolepsy, often with irresistible sleep episodes or cataplexy, rather than a consistent early phase of consolidated sleep.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, sleep physiology. Human familial advanced sleep phase syndrome linked to a PER2 phosphorylation-site variant: https://pubmed.ncbi.nlm.nih.gov/11232563/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Repetitive upper-airway collapse fragments sleep and often causes loud snoring. It does not explain the early melatonin rhythm.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, sleep physiology. Human familial advanced sleep phase syndrome linked to a PER2 phosphorylation-site variant: https://pubmed.ncbi.nlm.nih.gov/11232563/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Failure to suppress movement during REM sleep causes dream enactment. It does not shift the timing of the circadian cycle.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, sleep physiology. Human familial advanced sleep phase syndrome linked to a PER2 phosphorylation-site variant: https://pubmed.ncbi.nlm.nih.gov/11232563/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A sensory or movement disturbance may disrupt sleep onset or continuity, but it would not account for familial advance of the melatonin rhythm.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507, sleep physiology. Human familial advanced sleep phase syndrome linked to a PER2 phosphorylation-site variant: https://pubmed.ncbi.nlm.nih.gov/11232563/."
+        }
+      ]
+    },
+    {
+      "id": "q6082",
+      "questionHash": "7b91f1bd47d71910940ff94356682b1928c22293000598e24ccd6ccd1ecef895",
+      "parts": {
+        "point": "Prolactin rises physiologically during pregnancy and does not reliably track prolactinoma size. A new reproducible chiasmal field deficit in a patient with a known nearby tumor is evidence of clinically significant mass effect.",
+        "right": "Expansion upward from the sella can affect the crossing nasal retinal fibers and impair the temporal fields of both eyes. An unchanged recent prolactin result does not exclude this complication. The location and evolution of the field deficit carry more diagnostic weight than gestational breast or hormone changes.",
+        "wrong": {
+          "B": "A transient positional symptom can follow a brief reduction in cerebral perfusion. It does not localize dysfunction to the optic chiasm.",
+          "D": "These changes can occur during an uncomplicated pregnancy. They do not show that a sellar lesion has reached nearby structures.",
+          "E": "A positive expanding visual phenomenon with headache favors migraine aura. A compressive field deficit is usually a reproducible loss of vision in a particular region.",
+          "C": "Physiologic prolactin changes overlap those arising from a pituitary lesion. The concentration alone does not establish mass effect."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Prolactin rises physiologically during pregnancy and does not reliably track prolactinoma size. A new reproducible chiasmal field deficit in a patient with a known nearby tumor is evidence of clinically significant mass effect.",
+          "page": 334,
+          "note": "First Aid 2026 p. 334, physiologic prolactin regulation in pregnancy. European Society of Endocrinology clinical practice guideline on pregnancy and pituitary adenomas: https://pubmed.ncbi.nlm.nih.gov/34425558/."
+        },
+        {
+          "part": "right",
+          "statement": "Expansion upward from the sella can affect the crossing nasal retinal fibers and impair the temporal fields of both eyes. An unchanged recent prolactin result does not exclude this complication. The location and evolution of the field deficit carry more diagnostic weight than gestational breast or hormone changes.",
+          "page": 334,
+          "note": "First Aid 2026 p. 334, physiologic prolactin regulation in pregnancy. European Society of Endocrinology clinical practice guideline on pregnancy and pituitary adenomas: https://pubmed.ncbi.nlm.nih.gov/34425558/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A transient positional symptom can follow a brief reduction in cerebral perfusion. It does not localize dysfunction to the optic chiasm.",
+          "page": 334,
+          "note": "First Aid 2026 p. 334, physiologic prolactin regulation in pregnancy. European Society of Endocrinology clinical practice guideline on pregnancy and pituitary adenomas: https://pubmed.ncbi.nlm.nih.gov/34425558/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "These changes can occur during an uncomplicated pregnancy. They do not show that a sellar lesion has reached nearby structures.",
+          "page": 334,
+          "note": "First Aid 2026 p. 334, physiologic prolactin regulation in pregnancy. European Society of Endocrinology clinical practice guideline on pregnancy and pituitary adenomas: https://pubmed.ncbi.nlm.nih.gov/34425558/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A positive expanding visual phenomenon with headache favors migraine aura. A compressive field deficit is usually a reproducible loss of vision in a particular region.",
+          "page": 334,
+          "note": "First Aid 2026 p. 334, physiologic prolactin regulation in pregnancy. European Society of Endocrinology clinical practice guideline on pregnancy and pituitary adenomas: https://pubmed.ncbi.nlm.nih.gov/34425558/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Physiologic prolactin changes overlap those arising from a pituitary lesion. The concentration alone does not establish mass effect.",
+          "page": 334,
+          "note": "First Aid 2026 p. 334, physiologic prolactin regulation in pregnancy. European Society of Endocrinology clinical practice guideline on pregnancy and pituitary adenomas: https://pubmed.ncbi.nlm.nih.gov/34425558/."
+        }
+      ]
+    },
+    {
+      "id": "q6083",
+      "questionHash": "cbcc607a4793e180b62f096ebe4d617e9bde8723a68fff5452749c8f9616b3f9",
+      "parts": {
+        "point": "Chronic Chagas cardiomyopathy can damage the conduction system, including the right bundle branch and left anterior fascicle. Each lesion leaves a different clue in the QRS configuration.",
+        "right": "The terminal rightward forces in V1 and broad terminal S in lead I identify right bundle branch block. The left superior axis with qR in aVL and rS inferiorly identifies an accompanying left anterior fascicular block.",
+        "wrong": {
+          "A": "Nodal delay would mainly prolong the PR interval. It does not account for the terminal right bundle pattern.",
+          "B": "The right bundle lesion explains the terminal morphology, but nodal delay does not produce a new left superior QRS axis.",
+          "C": "Left bundle branch block has a different QRS morphology. Sinus node dysfunction affects impulse formation rather than the frontal activation axis.",
+          "E": "Left posterior fascicular block shifts the axis toward the right. This patient has a pronounced left superior axis."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Chronic Chagas cardiomyopathy can damage the conduction system, including the right bundle branch and left anterior fascicle. Each lesion leaves a different clue in the QRS configuration.",
+          "page": 155,
+          "note": "First Aid 2026 pp. 155 and 297, T. cruzi and the ventricular conduction system. CDC clinical education on Chagas-associated conduction abnormalities: https://www.cdc.gov/parasites/cme/chagas/lesson_3/14.html."
+        },
+        {
+          "part": "right",
+          "statement": "The terminal rightward forces in V1 and broad terminal S in lead I identify right bundle branch block. The left superior axis with qR in aVL and rS inferiorly identifies an accompanying left anterior fascicular block.",
+          "page": 155,
+          "note": "First Aid 2026 pp. 155 and 297, T. cruzi and the ventricular conduction system. CDC clinical education on Chagas-associated conduction abnormalities: https://www.cdc.gov/parasites/cme/chagas/lesson_3/14.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Nodal delay would mainly prolong the PR interval. It does not account for the terminal right bundle pattern.",
+          "page": 155,
+          "note": "First Aid 2026 pp. 155 and 297, T. cruzi and the ventricular conduction system. CDC clinical education on Chagas-associated conduction abnormalities: https://www.cdc.gov/parasites/cme/chagas/lesson_3/14.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The right bundle lesion explains the terminal morphology, but nodal delay does not produce a new left superior QRS axis.",
+          "page": 155,
+          "note": "First Aid 2026 pp. 155 and 297, T. cruzi and the ventricular conduction system. CDC clinical education on Chagas-associated conduction abnormalities: https://www.cdc.gov/parasites/cme/chagas/lesson_3/14.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Left bundle branch block has a different QRS morphology. Sinus node dysfunction affects impulse formation rather than the frontal activation axis.",
+          "page": 155,
+          "note": "First Aid 2026 pp. 155 and 297, T. cruzi and the ventricular conduction system. CDC clinical education on Chagas-associated conduction abnormalities: https://www.cdc.gov/parasites/cme/chagas/lesson_3/14.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Left posterior fascicular block shifts the axis toward the right. This patient has a pronounced left superior axis.",
+          "page": 155,
+          "note": "First Aid 2026 pp. 155 and 297, T. cruzi and the ventricular conduction system. CDC clinical education on Chagas-associated conduction abnormalities: https://www.cdc.gov/parasites/cme/chagas/lesson_3/14.html."
+        }
+      ]
+    },
+    {
+      "id": "q6084",
+      "questionHash": "2f32245e66d9518434490c84b69da191debd0ca11bad4be188619fefb36ed11b",
+      "parts": {
+        "point": "When death precludes a later outcome, the probability of developing that outcome by a specified time includes the possibility of dying first.",
+        "right": "All 160 patients have known first outcomes through day 30. Sixteen experienced infection, so the cumulative incidence is 16/160 = 10%. The analyst’s 16/120 describes infection among the patients who survived to the time of infection.",
+        "wrong": {
+          "A": "This results from adding the 40 deaths to the starting denominator again. Those patients were already among the 160 admissions.",
+          "C": "This uses the 120 survivors as the denominator, conditioning on survival past day 5.",
+          "D": "Forty divided by 160 is the proportion who died before infection.",
+          "E": "Fifty-six divided by 160 counts either infection or death as an event. The question asks for infection before death."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When death precludes a later outcome, the probability of developing that outcome by a specified time includes the possibility of dying first.",
+          "page": 259,
+          "note": "First Aid 2026 p. 259, time to event and interpretation of survival curves. Comparison of Kaplan–Meier and competing-risk estimates: https://pubmed.ncbi.nlm.nih.gov/29045808/. The absolute counts are educational data."
+        },
+        {
+          "part": "right",
+          "statement": "All 160 patients have known first outcomes through day 30. Sixteen experienced infection, so the cumulative incidence is 16/160 = 10%. The analyst’s 16/120 describes infection among the patients who survived to the time of infection.",
+          "page": 259,
+          "note": "First Aid 2026 p. 259, time to event and interpretation of survival curves. Comparison of Kaplan–Meier and competing-risk estimates: https://pubmed.ncbi.nlm.nih.gov/29045808/. The absolute counts are educational data."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This results from adding the 40 deaths to the starting denominator again. Those patients were already among the 160 admissions.",
+          "page": 259,
+          "note": "First Aid 2026 p. 259, time to event and interpretation of survival curves. Comparison of Kaplan–Meier and competing-risk estimates: https://pubmed.ncbi.nlm.nih.gov/29045808/. The absolute counts are educational data."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This uses the 120 survivors as the denominator, conditioning on survival past day 5.",
+          "page": 259,
+          "note": "First Aid 2026 p. 259, time to event and interpretation of survival curves. Comparison of Kaplan–Meier and competing-risk estimates: https://pubmed.ncbi.nlm.nih.gov/29045808/. The absolute counts are educational data."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Forty divided by 160 is the proportion who died before infection.",
+          "page": 259,
+          "note": "First Aid 2026 p. 259, time to event and interpretation of survival curves. Comparison of Kaplan–Meier and competing-risk estimates: https://pubmed.ncbi.nlm.nih.gov/29045808/. The absolute counts are educational data."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Fifty-six divided by 160 counts either infection or death as an event. The question asks for infection before death.",
+          "page": 259,
+          "note": "First Aid 2026 p. 259, time to event and interpretation of survival curves. Comparison of Kaplan–Meier and competing-risk estimates: https://pubmed.ncbi.nlm.nih.gov/29045808/. The absolute counts are educational data."
+        }
+      ]
+    },
+    {
+      "id": "q6085",
+      "questionHash": "994ec5f3423873e1e4d8ff944806ada6a12ccbc4279137544b5482620691c670",
+      "parts": {
+        "point": "A crossed kidney may fuse with the other kidney. Its ureter typically crosses back to enter the bladder on the side from which the kidney originated.",
+        "right": "The lower portion lies on the left but drains to the right ureteral orifice. It is therefore the right kidney that crossed and fused with the left. The upper portion drains on the same side as its current position.",
+        "wrong": {
+          "A": "The upper portion lies on its original side and drains to the ipsilateral bladder orifice.",
+          "C": "A duplicated collecting system in a single kidney ordinarily drains to the bladder on the same side. The two distinct portions and contralateral insertion indicate a crossed kidney.",
+          "D": "This portion remains on the side of its ureteral insertion. The displaced portion is identified by the ureter returning across the midline."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A crossed kidney may fuse with the other kidney. Its ureter typically crosses back to enter the bladder on the side from which the kidney originated.",
+          "page": 597,
+          "note": "First Aid 2026 p. 597, renal ascent and fusion anomalies; clinical anatomy of crossed fused ectopia https://pubmed.ncbi.nlm.nih.gov/23599575/."
+        },
+        {
+          "part": "right",
+          "statement": "The lower portion lies on the left but drains to the right ureteral orifice. It is therefore the right kidney that crossed and fused with the left. The upper portion drains on the same side as its current position.",
+          "page": 597,
+          "note": "First Aid 2026 p. 597, renal ascent and fusion anomalies; clinical anatomy of crossed fused ectopia https://pubmed.ncbi.nlm.nih.gov/23599575/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The upper portion lies on its original side and drains to the ipsilateral bladder orifice.",
+          "page": 597,
+          "note": "First Aid 2026 p. 597, renal ascent and fusion anomalies; clinical anatomy of crossed fused ectopia https://pubmed.ncbi.nlm.nih.gov/23599575/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A duplicated collecting system in a single kidney ordinarily drains to the bladder on the same side. The two distinct portions and contralateral insertion indicate a crossed kidney.",
+          "page": 597,
+          "note": "First Aid 2026 p. 597, renal ascent and fusion anomalies; clinical anatomy of crossed fused ectopia https://pubmed.ncbi.nlm.nih.gov/23599575/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This portion remains on the side of its ureteral insertion. The displaced portion is identified by the ureter returning across the midline.",
+          "page": 597,
+          "note": "First Aid 2026 p. 597, renal ascent and fusion anomalies; clinical anatomy of crossed fused ectopia https://pubmed.ncbi.nlm.nih.gov/23599575/."
+        }
+      ]
+    },
+    {
+      "id": "q6086",
+      "questionHash": "ebc795759af4bc46a2398de79e362a0fa10b33881602db146ec5c6869a6dac72",
+      "parts": {
+        "point": "Reading unfamiliar letter strings requires conversion of written symbols into a sequence of speech sounds. Familiar word pronunciations can also be retrieved from stored representations.",
+        "right": "Accurate copying and letter identification establish access to the visual symbols. Accurate repetition establishes that she can articulate the new sounds. The selective failure when she must generate those sounds from unfamiliar print localizes the problem to letter-to-sound decoding.",
+        "wrong": {
+          "A": "Accurate repetition of the examiner’s invented sounds demonstrates that she can produce them.",
+          "C": "She recognizes single letters and copies the strings correctly.",
+          "D": "Her ability to pronounce words with irregular spellings shows successful retrieval of familiar word forms.",
+          "E": "The selective deficit occurs when novel strings are printed. A deficit in understanding spoken language would not explain this contrast."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Reading unfamiliar letter strings requires conversion of written symbols into a sequence of speech sounds. Familiar word pronunciations can also be retrieved from stored representations.",
+          "page": 526,
+          "note": "First Aid 2026 p. 526, dominant-hemisphere language and stroke anatomy; clinical dissociations in reading after stroke https://pmc.ncbi.nlm.nih.gov/articles/PMC8432944/."
+        },
+        {
+          "part": "right",
+          "statement": "Accurate copying and letter identification establish access to the visual symbols. Accurate repetition establishes that she can articulate the new sounds. The selective failure when she must generate those sounds from unfamiliar print localizes the problem to letter-to-sound decoding.",
+          "page": 526,
+          "note": "First Aid 2026 p. 526, dominant-hemisphere language and stroke anatomy; clinical dissociations in reading after stroke https://pmc.ncbi.nlm.nih.gov/articles/PMC8432944/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Accurate repetition of the examiner’s invented sounds demonstrates that she can produce them.",
+          "page": 526,
+          "note": "First Aid 2026 p. 526, dominant-hemisphere language and stroke anatomy; clinical dissociations in reading after stroke https://pmc.ncbi.nlm.nih.gov/articles/PMC8432944/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "She recognizes single letters and copies the strings correctly.",
+          "page": 526,
+          "note": "First Aid 2026 p. 526, dominant-hemisphere language and stroke anatomy; clinical dissociations in reading after stroke https://pmc.ncbi.nlm.nih.gov/articles/PMC8432944/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Her ability to pronounce words with irregular spellings shows successful retrieval of familiar word forms.",
+          "page": 526,
+          "note": "First Aid 2026 p. 526, dominant-hemisphere language and stroke anatomy; clinical dissociations in reading after stroke https://pmc.ncbi.nlm.nih.gov/articles/PMC8432944/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The selective deficit occurs when novel strings are printed. A deficit in understanding spoken language would not explain this contrast.",
+          "page": 526,
+          "note": "First Aid 2026 p. 526, dominant-hemisphere language and stroke anatomy; clinical dissociations in reading after stroke https://pmc.ncbi.nlm.nih.gov/articles/PMC8432944/."
+        }
+      ]
+    },
+    {
+      "id": "q6087",
+      "questionHash": "8f28683a763d8f505cec17966e1bc86e49c85dc8cf4147e7531284098677ccca",
+      "parts": {
+        "point": "High intramuscular pressure during a strong sustained contraction can impede perfusion even when local metabolites promote vasodilation. Releasing the tension rapidly removes this mechanical opposition to flow.",
+        "right": "The rapid reversals follow muscle tension under conditions of stable arterial pressure and little change in metabolites. Relaxation reopens compressed intramuscular vessels. Renewed contraction compresses them again.",
+        "wrong": {
+          "A": "Cessation of local mechanical tension is sufficient to change flow even when the systemic arterial pressure is stable. The changes recur with each local contraction.",
+          "B": "New capillaries cannot appear and disappear within seconds as force alternates.",
+          "C": "Muscle oxygen use normally declines when the contraction stops. Higher oxygen use during the pause does not explain the observed pattern.",
+          "E": "Removing vasodilators would reduce flow during the pause. Their measured concentration changes little across each transition."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "High intramuscular pressure during a strong sustained contraction can impede perfusion even when local metabolites promote vasodilation. Releasing the tension rapidly removes this mechanical opposition to flow.",
+          "page": 459,
+          "note": "First Aid 2026 p. 459, skeletal muscle contraction; direct pressure and flow recordings https://pubmed.ncbi.nlm.nih.gov/6685038/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4628366/."
+        },
+        {
+          "part": "right",
+          "statement": "The rapid reversals follow muscle tension under conditions of stable arterial pressure and little change in metabolites. Relaxation reopens compressed intramuscular vessels. Renewed contraction compresses them again.",
+          "page": 459,
+          "note": "First Aid 2026 p. 459, skeletal muscle contraction; direct pressure and flow recordings https://pubmed.ncbi.nlm.nih.gov/6685038/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4628366/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cessation of local mechanical tension is sufficient to change flow even when the systemic arterial pressure is stable. The changes recur with each local contraction.",
+          "page": 459,
+          "note": "First Aid 2026 p. 459, skeletal muscle contraction; direct pressure and flow recordings https://pubmed.ncbi.nlm.nih.gov/6685038/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4628366/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "New capillaries cannot appear and disappear within seconds as force alternates.",
+          "page": 459,
+          "note": "First Aid 2026 p. 459, skeletal muscle contraction; direct pressure and flow recordings https://pubmed.ncbi.nlm.nih.gov/6685038/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4628366/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Muscle oxygen use normally declines when the contraction stops. Higher oxygen use during the pause does not explain the observed pattern.",
+          "page": 459,
+          "note": "First Aid 2026 p. 459, skeletal muscle contraction; direct pressure and flow recordings https://pubmed.ncbi.nlm.nih.gov/6685038/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4628366/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Removing vasodilators would reduce flow during the pause. Their measured concentration changes little across each transition.",
+          "page": 459,
+          "note": "First Aid 2026 p. 459, skeletal muscle contraction; direct pressure and flow recordings https://pubmed.ncbi.nlm.nih.gov/6685038/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4628366/."
+        }
+      ]
+    },
+    {
+      "id": "q6088",
+      "questionHash": "fc43ad8948b4f8315d692082bf691d7a0357f2aa86d5d4721e8c9060c8f8fe14",
+      "parts": {
+        "point": "Binocular depth judgments depend on the relative position of an object’s images in the two eyes. Unequal afferent transmission times can produce a false position difference for a moving object.",
+        "right": "The delayed right-eye signal captures an earlier position of the swinging pendulum. When compared with the newer left-eye signal, that positional mismatch resembles binocular disparity from a change in depth. Delaying the left-eye signal reduces the mismatch.",
+        "wrong": {
+          "A": "A fixed size mismatch would also affect stationary images. Equalizing signal timing changes the illusion without altering image size.",
+          "B": "The evidence identifies a timing mismatch corrected by delaying the healthy eye. A difference in diameter is not required.",
+          "C": "A motor deficit would produce a gaze-dependent alignment error. Her ocular movements are full.",
+          "D": "Misalignment at rest would not selectively transform the path of moving targets or resolve when one afferent signal is delayed."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Binocular depth judgments depend on the relative position of an object’s images in the two eyes. Unequal afferent transmission times can produce a false position difference for a moving object.",
+          "page": 557,
+          "note": "First Aid 2026 p. 557, visual pathways and optic nerve lesions; direct study of interocular delay and filtering after optic neuritis https://pubmed.ncbi.nlm.nih.gov/29571874/."
+        },
+        {
+          "part": "right",
+          "statement": "The delayed right-eye signal captures an earlier position of the swinging pendulum. When compared with the newer left-eye signal, that positional mismatch resembles binocular disparity from a change in depth. Delaying the left-eye signal reduces the mismatch.",
+          "page": 557,
+          "note": "First Aid 2026 p. 557, visual pathways and optic nerve lesions; direct study of interocular delay and filtering after optic neuritis https://pubmed.ncbi.nlm.nih.gov/29571874/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A fixed size mismatch would also affect stationary images. Equalizing signal timing changes the illusion without altering image size.",
+          "page": 557,
+          "note": "First Aid 2026 p. 557, visual pathways and optic nerve lesions; direct study of interocular delay and filtering after optic neuritis https://pubmed.ncbi.nlm.nih.gov/29571874/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The evidence identifies a timing mismatch corrected by delaying the healthy eye. A difference in diameter is not required.",
+          "page": 557,
+          "note": "First Aid 2026 p. 557, visual pathways and optic nerve lesions; direct study of interocular delay and filtering after optic neuritis https://pubmed.ncbi.nlm.nih.gov/29571874/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A motor deficit would produce a gaze-dependent alignment error. Her ocular movements are full.",
+          "page": 557,
+          "note": "First Aid 2026 p. 557, visual pathways and optic nerve lesions; direct study of interocular delay and filtering after optic neuritis https://pubmed.ncbi.nlm.nih.gov/29571874/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Misalignment at rest would not selectively transform the path of moving targets or resolve when one afferent signal is delayed.",
+          "page": 557,
+          "note": "First Aid 2026 p. 557, visual pathways and optic nerve lesions; direct study of interocular delay and filtering after optic neuritis https://pubmed.ncbi.nlm.nih.gov/29571874/."
+        }
+      ]
+    },
+    {
+      "id": "q6089",
+      "questionHash": "39d6e1725c0fdcf4c2fa88452eabcb3ca8177682c4a29a2379e7a8ed3a9d269c",
+      "parts": {
+        "point": "Langerhans cells are epidermal dendritic cells that capture antigen and can migrate to draining lymphoid tissue to present processed antigen to T cells.",
+        "right": "Grooved lesional cells coexpressing CD1a and langerin support Langerhans-cell differentiation. The question concerns the normal epidermal counterpart and does not imply that the bone lesion physically migrated from the patient’s skin.",
+        "wrong": {
+          "A": "Plasma cells secrete immunoglobulin and have a different phenotype and morphology.",
+          "C": "Mast cells release histamine from granules after activation, often through IgE. That is a different lineage.",
+          "D": "Melanocytes produce pigment and transfer melanosomes to keratinocytes. Langerhans cells participate in immune surveillance.",
+          "E": "Dermal fibroblasts are a major source of fibrillar collagen. They are distinct from epidermal antigen-presenting cells."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Langerhans cells are epidermal dendritic cells that capture antigen and can migrate to draining lymphoid tissue to present processed antigen to T cells.",
+          "page": 694,
+          "note": "First Aid 2026 p. 694, Langerhans cell histiocytosis. Immunophenotyping of lesions and circulating myeloid populations: https://pubmed.ncbi.nlm.nih.gov/34132762/."
+        },
+        {
+          "part": "right",
+          "statement": "Grooved lesional cells coexpressing CD1a and langerin support Langerhans-cell differentiation. The question concerns the normal epidermal counterpart and does not imply that the bone lesion physically migrated from the patient’s skin.",
+          "page": 694,
+          "note": "First Aid 2026 p. 694, Langerhans cell histiocytosis. Immunophenotyping of lesions and circulating myeloid populations: https://pubmed.ncbi.nlm.nih.gov/34132762/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Plasma cells secrete immunoglobulin and have a different phenotype and morphology.",
+          "page": 694,
+          "note": "First Aid 2026 p. 694, Langerhans cell histiocytosis. Immunophenotyping of lesions and circulating myeloid populations: https://pubmed.ncbi.nlm.nih.gov/34132762/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Mast cells release histamine from granules after activation, often through IgE. That is a different lineage.",
+          "page": 694,
+          "note": "First Aid 2026 p. 694, Langerhans cell histiocytosis. Immunophenotyping of lesions and circulating myeloid populations: https://pubmed.ncbi.nlm.nih.gov/34132762/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Melanocytes produce pigment and transfer melanosomes to keratinocytes. Langerhans cells participate in immune surveillance.",
+          "page": 694,
+          "note": "First Aid 2026 p. 694, Langerhans cell histiocytosis. Immunophenotyping of lesions and circulating myeloid populations: https://pubmed.ncbi.nlm.nih.gov/34132762/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Dermal fibroblasts are a major source of fibrillar collagen. They are distinct from epidermal antigen-presenting cells.",
+          "page": 694,
+          "note": "First Aid 2026 p. 694, Langerhans cell histiocytosis. Immunophenotyping of lesions and circulating myeloid populations: https://pubmed.ncbi.nlm.nih.gov/34132762/."
+        }
+      ]
+    },
+    {
+      "id": "q6090",
+      "questionHash": "6cb78bb380d31df330e01ec367043bde08006bdc678904322e31432b0430ec3c",
+      "parts": {
+        "point": "Impaired acetylcholine synthesis may leave a usable store at rest but fail to refill synaptic vesicles adequately when transmitter demand is sustained.",
+        "right": "The normal number of released vesicles and preserved responsiveness to acetylcholine place the problem upstream of the receptor and within transmitter supply. Falling transmitter per vesicle with slow recovery supports deficient choline acetyltransferase activity.",
+        "wrong": {
+          "A": "Receptor blockade would impair the response to acetylcholine applied directly and would not lower the amount carried by each released vesicle.",
+          "B": "Slow breakdown prolongs transmitter action at the end plate. It does not reduce the acetylcholine present in each vesicle after repetitive firing.",
+          "D": "A fusion defect lowers the number of released packets. Here vesicle release is preserved but each packet contains less transmitter.",
+          "E": "Impaired muscle excitability would not lower presynaptic acetylcholine content as stimulation continues."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Impaired acetylcholine synthesis may leave a usable store at rest but fail to refill synaptic vesicles adequately when transmitter demand is sustained.",
+          "page": 459,
+          "note": "First Aid 2026 p. 459, neuromuscular transmission; primary electrophysiologic characterization of choline acetyltransferase deficiency https://pubmed.ncbi.nlm.nih.gov/11172068/."
+        },
+        {
+          "part": "right",
+          "statement": "The normal number of released vesicles and preserved responsiveness to acetylcholine place the problem upstream of the receptor and within transmitter supply. Falling transmitter per vesicle with slow recovery supports deficient choline acetyltransferase activity.",
+          "page": 459,
+          "note": "First Aid 2026 p. 459, neuromuscular transmission; primary electrophysiologic characterization of choline acetyltransferase deficiency https://pubmed.ncbi.nlm.nih.gov/11172068/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Receptor blockade would impair the response to acetylcholine applied directly and would not lower the amount carried by each released vesicle.",
+          "page": 459,
+          "note": "First Aid 2026 p. 459, neuromuscular transmission; primary electrophysiologic characterization of choline acetyltransferase deficiency https://pubmed.ncbi.nlm.nih.gov/11172068/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Slow breakdown prolongs transmitter action at the end plate. It does not reduce the acetylcholine present in each vesicle after repetitive firing.",
+          "page": 459,
+          "note": "First Aid 2026 p. 459, neuromuscular transmission; primary electrophysiologic characterization of choline acetyltransferase deficiency https://pubmed.ncbi.nlm.nih.gov/11172068/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A fusion defect lowers the number of released packets. Here vesicle release is preserved but each packet contains less transmitter.",
+          "page": 459,
+          "note": "First Aid 2026 p. 459, neuromuscular transmission; primary electrophysiologic characterization of choline acetyltransferase deficiency https://pubmed.ncbi.nlm.nih.gov/11172068/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Impaired muscle excitability would not lower presynaptic acetylcholine content as stimulation continues.",
+          "page": 459,
+          "note": "First Aid 2026 p. 459, neuromuscular transmission; primary electrophysiologic characterization of choline acetyltransferase deficiency https://pubmed.ncbi.nlm.nih.gov/11172068/."
+        }
+      ]
+    },
+    {
+      "id": "q6091",
+      "questionHash": "76c954626efe244ed111ad2f82995ced9726e7190c0c26c940f4e1123b543db1",
+      "parts": {
+        "point": "In twin-to-twin transfusion, renal hypoperfusion stimulates local renin expression in the donor. Volume loading can suppress local renal production in the recipient.",
+        "right": "Twin A’s reduced urine output identifies it as the donor and twin B as the recipient. The question specifies expression in renal tissue because circulating factors can move across placental connections and need not reflect local synthesis.",
+        "wrong": {
+          "A": "The shared placenta does not give both fetuses the same intravascular volume or the same local stimulus for renin synthesis.",
+          "B": "Twin A’s chronically underperfused kidney has a stimulus for renin production.",
+          "D": "The recipient is volume loaded; its increased urine output and excess amniotic fluid do not indicate the renal hypoperfusion that drives donor renin expression."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In twin-to-twin transfusion, renal hypoperfusion stimulates local renin expression in the donor. Volume loading can suppress local renal production in the recipient.",
+          "page": 635,
+          "note": "First Aid 2026 p. 635, twin-to-twin transfusion and paired fluid changes. Direct renal expression studies in donor and recipient kidneys: https://pubmed.ncbi.nlm.nih.gov/10666392/."
+        },
+        {
+          "part": "right",
+          "statement": "Twin A’s reduced urine output identifies it as the donor and twin B as the recipient. The question specifies expression in renal tissue because circulating factors can move across placental connections and need not reflect local synthesis.",
+          "page": 635,
+          "note": "First Aid 2026 p. 635, twin-to-twin transfusion and paired fluid changes. Direct renal expression studies in donor and recipient kidneys: https://pubmed.ncbi.nlm.nih.gov/10666392/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The shared placenta does not give both fetuses the same intravascular volume or the same local stimulus for renin synthesis.",
+          "page": 635,
+          "note": "First Aid 2026 p. 635, twin-to-twin transfusion and paired fluid changes. Direct renal expression studies in donor and recipient kidneys: https://pubmed.ncbi.nlm.nih.gov/10666392/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Twin A’s chronically underperfused kidney has a stimulus for renin production.",
+          "page": 635,
+          "note": "First Aid 2026 p. 635, twin-to-twin transfusion and paired fluid changes. Direct renal expression studies in donor and recipient kidneys: https://pubmed.ncbi.nlm.nih.gov/10666392/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The recipient is volume loaded; its increased urine output and excess amniotic fluid do not indicate the renal hypoperfusion that drives donor renin expression.",
+          "page": 635,
+          "note": "First Aid 2026 p. 635, twin-to-twin transfusion and paired fluid changes. Direct renal expression studies in donor and recipient kidneys: https://pubmed.ncbi.nlm.nih.gov/10666392/."
+        }
+      ]
+    },
+    {
+      "id": "q6092",
+      "questionHash": "f1a446896a8c796da87e40dffdcb164489e26ed41e660b68848edd212e633ff9",
+      "parts": {
+        "point": "The triangular fibrocartilage disc normally separates the radiocarpal and distal radioulnar joint spaces. A complete perforation can permit contrast to pass between them.",
+        "right": "The two communicating spaces locate the injured partition on the ulnar side of the wrist. Ulnar-sided pain with forearm rotation also fits injury of the triangular fibrocartilage complex.",
+        "wrong": {
+          "A": "A subsheath tear can cause painful tendon snapping during rotation but does not connect these two joint spaces.",
+          "B": "A perforation here permits communication from the radiocarpal to the midcarpal joint.",
+          "C": "A full-thickness defect between the scaphoid and lunate can let contrast reach the midcarpal compartment, which stays unopacified."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The triangular fibrocartilage disc normally separates the radiocarpal and distal radioulnar joint spaces. A complete perforation can permit contrast to pass between them.",
+          "page": 453,
+          "note": "First Aid 2026 p. 453, wrist and carpal anatomy; arthrographic localization https://pubmed.ncbi.nlm.nih.gov/17179363/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC2654947/."
+        },
+        {
+          "part": "right",
+          "statement": "The two communicating spaces locate the injured partition on the ulnar side of the wrist. Ulnar-sided pain with forearm rotation also fits injury of the triangular fibrocartilage complex.",
+          "page": 453,
+          "note": "First Aid 2026 p. 453, wrist and carpal anatomy; arthrographic localization https://pubmed.ncbi.nlm.nih.gov/17179363/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC2654947/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A subsheath tear can cause painful tendon snapping during rotation but does not connect these two joint spaces.",
+          "page": 453,
+          "note": "First Aid 2026 p. 453, wrist and carpal anatomy; arthrographic localization https://pubmed.ncbi.nlm.nih.gov/17179363/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC2654947/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A perforation here permits communication from the radiocarpal to the midcarpal joint.",
+          "page": 453,
+          "note": "First Aid 2026 p. 453, wrist and carpal anatomy; arthrographic localization https://pubmed.ncbi.nlm.nih.gov/17179363/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC2654947/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A full-thickness defect between the scaphoid and lunate can let contrast reach the midcarpal compartment, which stays unopacified.",
+          "page": 453,
+          "note": "First Aid 2026 p. 453, wrist and carpal anatomy; arthrographic localization https://pubmed.ncbi.nlm.nih.gov/17179363/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC2654947/."
+        }
+      ]
+    },
+    {
+      "id": "q6093",
+      "questionHash": "46c93d51243fd20950e8ae8195bffcd40527f619b4ad12944c9cf10b567cccea",
+      "parts": {
+        "point": "Middle-ear fluid can attenuate an air-conducted stimulus used to evoke a vestibular reflex. Bone conduction bypasses the middle ear and can demonstrate an intact response.",
+        "right": "The reflex is present during skull stimulation, and the earphone response returns as the fluid clears. The changing step is mechanical transmission of the acoustic stimulus across the middle ear. A bilateral nerve or muscle defect would interfere with both modes of stimulation.",
+        "wrong": {
+          "A": "Large bilateral conduction failures would also impair the responses evoked by skull vibration.",
+          "B": "The neck muscles maintain comparable tension and respond to skull stimulation.",
+          "C": "Both ways of activating the reflex rely on its central connections. The bone-conducted response remains present.",
+          "E": "Vestibular hair cells contribute to both responses. Bilateral hair-cell failure would not selectively abolish responses delivered through earphones."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Middle-ear fluid can attenuate an air-conducted stimulus used to evoke a vestibular reflex. Bone conduction bypasses the middle ear and can demonstrate an intact response.",
+          "page": 548,
+          "note": "First Aid 2026 p. 548, conductive hearing loss and middle-ear transmission; direct study of vestibular-evoked neck responses in middle-ear effusion https://pubmed.ncbi.nlm.nih.gov/37834992/."
+        },
+        {
+          "part": "right",
+          "statement": "The reflex is present during skull stimulation, and the earphone response returns as the fluid clears. The changing step is mechanical transmission of the acoustic stimulus across the middle ear. A bilateral nerve or muscle defect would interfere with both modes of stimulation.",
+          "page": 548,
+          "note": "First Aid 2026 p. 548, conductive hearing loss and middle-ear transmission; direct study of vestibular-evoked neck responses in middle-ear effusion https://pubmed.ncbi.nlm.nih.gov/37834992/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Large bilateral conduction failures would also impair the responses evoked by skull vibration.",
+          "page": 548,
+          "note": "First Aid 2026 p. 548, conductive hearing loss and middle-ear transmission; direct study of vestibular-evoked neck responses in middle-ear effusion https://pubmed.ncbi.nlm.nih.gov/37834992/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The neck muscles maintain comparable tension and respond to skull stimulation.",
+          "page": 548,
+          "note": "First Aid 2026 p. 548, conductive hearing loss and middle-ear transmission; direct study of vestibular-evoked neck responses in middle-ear effusion https://pubmed.ncbi.nlm.nih.gov/37834992/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Both ways of activating the reflex rely on its central connections. The bone-conducted response remains present.",
+          "page": 548,
+          "note": "First Aid 2026 p. 548, conductive hearing loss and middle-ear transmission; direct study of vestibular-evoked neck responses in middle-ear effusion https://pubmed.ncbi.nlm.nih.gov/37834992/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Vestibular hair cells contribute to both responses. Bilateral hair-cell failure would not selectively abolish responses delivered through earphones.",
+          "page": 548,
+          "note": "First Aid 2026 p. 548, conductive hearing loss and middle-ear transmission; direct study of vestibular-evoked neck responses in middle-ear effusion https://pubmed.ncbi.nlm.nih.gov/37834992/."
+        }
+      ]
+    },
+    {
+      "id": "q6094",
+      "questionHash": "18558efc11201d70910a84f6373d0d33a2f96490057062a7675b02755a7675d2",
+      "parts": {
+        "point": "In facioscapulohumeral muscular dystrophy, a contracted D4Z4 array can permit DUX4 expression on a permissive chromosome whose sequence supports stable processing of the transcript.",
+        "right": "Transcription has already begun in both individuals. A usable signal at the 3′ end supports cleavage, polyadenylation and accumulation of mature RNA. Persistent DUX4 expression in muscle therefore depends on more than repeat count alone.",
+        "wrong": {
+          "A": "Replication origins regulate copying of chromosomes. The adults already have the same repeat count and show different persistence of RNA.",
+          "B": "New transcripts appear in both samples. The observations place the distinguishing step after transcription begins.",
+          "C": "Translation begins only after a usable RNA is available. A start-codon difference would not account for the different amounts of stable RNA.",
+          "E": "The variant acts at the processed end of an RNA; termination of chromosomal replication cannot explain selective RNA accumulation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In facioscapulohumeral muscular dystrophy, a contracted D4Z4 array can permit DUX4 expression on a permissive chromosome whose sequence supports stable processing of the transcript.",
+          "page": 39,
+          "note": "First Aid 2026 p. 39, mRNA processing and the poly(A) tail; primary genetic demonstration of a permissive distal haplotype https://pubmed.ncbi.nlm.nih.gov/20724583/."
+        },
+        {
+          "part": "right",
+          "statement": "Transcription has already begun in both individuals. A usable signal at the 3′ end supports cleavage, polyadenylation and accumulation of mature RNA. Persistent DUX4 expression in muscle therefore depends on more than repeat count alone.",
+          "page": 39,
+          "note": "First Aid 2026 p. 39, mRNA processing and the poly(A) tail; primary genetic demonstration of a permissive distal haplotype https://pubmed.ncbi.nlm.nih.gov/20724583/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Replication origins regulate copying of chromosomes. The adults already have the same repeat count and show different persistence of RNA.",
+          "page": 39,
+          "note": "First Aid 2026 p. 39, mRNA processing and the poly(A) tail; primary genetic demonstration of a permissive distal haplotype https://pubmed.ncbi.nlm.nih.gov/20724583/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "New transcripts appear in both samples. The observations place the distinguishing step after transcription begins.",
+          "page": 39,
+          "note": "First Aid 2026 p. 39, mRNA processing and the poly(A) tail; primary genetic demonstration of a permissive distal haplotype https://pubmed.ncbi.nlm.nih.gov/20724583/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Translation begins only after a usable RNA is available. A start-codon difference would not account for the different amounts of stable RNA.",
+          "page": 39,
+          "note": "First Aid 2026 p. 39, mRNA processing and the poly(A) tail; primary genetic demonstration of a permissive distal haplotype https://pubmed.ncbi.nlm.nih.gov/20724583/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The variant acts at the processed end of an RNA; termination of chromosomal replication cannot explain selective RNA accumulation.",
+          "page": 39,
+          "note": "First Aid 2026 p. 39, mRNA processing and the poly(A) tail; primary genetic demonstration of a permissive distal haplotype https://pubmed.ncbi.nlm.nih.gov/20724583/."
+        }
+      ]
+    },
+    {
+      "id": "q6095",
+      "questionHash": "9472ac0e7374ffe274c71d604e9883c0474831d2479e735df58476bc0f153ba7",
+      "parts": {
+        "point": "Cytomegalovirus esophagitis often involves endothelial and stromal cells in the base of an ulcer. Herpes simplex virus more often produces characteristic changes in squamous cells at the edge.",
+        "right": "Painful swallowing and distal elongated ulcers in an immunosuppressed patient favor mucosal infection. Sampling the ulcer bed targets infected endothelial and stromal cells that an edge-only squamous sample can miss.",
+        "wrong": {
+          "A": "This site is separated from the visible ulcers and would not selectively sample the involved tissue.",
+          "B": "Myenteric pathology can impair motility. It does not account for the infectious ulcer pattern or target CMV-infected stromal cells.",
+          "C": "Superficial exudate can contain nonspecific inflammatory material. Tissue from the bed is needed to assess characteristic infected cells."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Cytomegalovirus esophagitis often involves endothelial and stromal cells in the base of an ulcer. Herpes simplex virus more often produces characteristic changes in squamous cells at the edge.",
+          "page": 384,
+          "note": "First Aid 2026 p. 384, infectious esophagitis and typical ulcer morphology. Esophageal biopsy series identifying infected cells in granulation tissue: https://pubmed.ncbi.nlm.nih.gov/1652884/."
+        },
+        {
+          "part": "right",
+          "statement": "Painful swallowing and distal elongated ulcers in an immunosuppressed patient favor mucosal infection. Sampling the ulcer bed targets infected endothelial and stromal cells that an edge-only squamous sample can miss.",
+          "page": 384,
+          "note": "First Aid 2026 p. 384, infectious esophagitis and typical ulcer morphology. Esophageal biopsy series identifying infected cells in granulation tissue: https://pubmed.ncbi.nlm.nih.gov/1652884/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This site is separated from the visible ulcers and would not selectively sample the involved tissue.",
+          "page": 384,
+          "note": "First Aid 2026 p. 384, infectious esophagitis and typical ulcer morphology. Esophageal biopsy series identifying infected cells in granulation tissue: https://pubmed.ncbi.nlm.nih.gov/1652884/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Myenteric pathology can impair motility. It does not account for the infectious ulcer pattern or target CMV-infected stromal cells.",
+          "page": 384,
+          "note": "First Aid 2026 p. 384, infectious esophagitis and typical ulcer morphology. Esophageal biopsy series identifying infected cells in granulation tissue: https://pubmed.ncbi.nlm.nih.gov/1652884/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Superficial exudate can contain nonspecific inflammatory material. Tissue from the bed is needed to assess characteristic infected cells.",
+          "page": 384,
+          "note": "First Aid 2026 p. 384, infectious esophagitis and typical ulcer morphology. Esophageal biopsy series identifying infected cells in granulation tissue: https://pubmed.ncbi.nlm.nih.gov/1652884/."
+        }
+      ]
+    },
+    {
+      "id": "q6096",
+      "questionHash": "cc06a3a1357f682f769ea708afc9b214c6f234105add4b88d7dea4d8cc65b55b",
+      "parts": {
+        "point": "Oxygenation can deteriorate as respiratory support increases despite an apparently stable oxygen saturation. Transfusion-related acute lung injury type II requires stable respiratory status during the preceding 12 hours.",
+        "right": "The PaO₂/FiO₂ ratio fell from 280 to 160 to about 117 before plasma began, despite increased positive pressure. This was established deterioration from an acute respiratory distress syndrome risk factor. The consensus classification favors acute respiratory distress syndrome in this setting, even though a conspicuous further decline occurred during transfusion.",
+        "wrong": {
+          "A": "Acute hemolysis can cause fever, hypotension and hemoglobinuria. Hemolysis is absent and oxygenation had already been progressively impaired.",
+          "C": "Hydrostatic pulmonary edema is supported by excessive volume or raised filling pressures. Neither is evident.",
+          "D": "Type I occurs without an acute respiratory distress syndrome risk factor. The patient has septic shock and peritonitis.",
+          "E": "Type II can occur with an underlying risk factor, but requires stable respiratory status before transfusion. The blood gases and escalating support demonstrate the opposite course."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Oxygenation can deteriorate as respiratory support increases despite an apparently stable oxygen saturation. Transfusion-related acute lung injury type II requires stable respiratory status during the preceding 12 hours.",
+          "page": 434,
+          "note": "First Aid 2026 p. 434, adverse reactions to transfusion; definition and 12-hour trajectory https://doi.org/10.1111/trf.15311."
+        },
+        {
+          "part": "right",
+          "statement": "The PaO₂/FiO₂ ratio fell from 280 to 160 to about 117 before plasma began, despite increased positive pressure. This was established deterioration from an acute respiratory distress syndrome risk factor. The consensus classification favors acute respiratory distress syndrome in this setting, even though a conspicuous further decline occurred during transfusion.",
+          "page": 434,
+          "note": "First Aid 2026 p. 434, adverse reactions to transfusion; definition and 12-hour trajectory https://doi.org/10.1111/trf.15311."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Acute hemolysis can cause fever, hypotension and hemoglobinuria. Hemolysis is absent and oxygenation had already been progressively impaired.",
+          "page": 434,
+          "note": "First Aid 2026 p. 434, adverse reactions to transfusion; definition and 12-hour trajectory https://doi.org/10.1111/trf.15311."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hydrostatic pulmonary edema is supported by excessive volume or raised filling pressures. Neither is evident.",
+          "page": 434,
+          "note": "First Aid 2026 p. 434, adverse reactions to transfusion; definition and 12-hour trajectory https://doi.org/10.1111/trf.15311."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Type I occurs without an acute respiratory distress syndrome risk factor. The patient has septic shock and peritonitis.",
+          "page": 434,
+          "note": "First Aid 2026 p. 434, adverse reactions to transfusion; definition and 12-hour trajectory https://doi.org/10.1111/trf.15311."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Type II can occur with an underlying risk factor, but requires stable respiratory status before transfusion. The blood gases and escalating support demonstrate the opposite course.",
+          "page": 434,
+          "note": "First Aid 2026 p. 434, adverse reactions to transfusion; definition and 12-hour trajectory https://doi.org/10.1111/trf.15311."
+        }
+      ]
+    },
+    {
+      "id": "q6097",
+      "questionHash": "d6907dd8251a2b105758d6a62a16661300a2bc56fc7ddd47991567cd41f4ac88",
+      "parts": {
+        "point": "In small-airway disease, forceful expiration can close airways before all the mobilizable gas leaves. A smaller forced vital capacity raises the FEV₁/FVC ratio relative to a ratio using slow vital capacity.",
+        "right": "The same starting inspiration yields 0.7 L more gas during slow expiration. FEV₁ divided by slow vital capacity is about 0.63. Force-dependent airway closure reduces the denominator of the forced ratio and can make it appear preserved.",
+        "wrong": {
+          "A": "She begins both maneuvers at the same full inspiration, and plethysmography confirms a normal total capacity.",
+          "B": "An inspiratory limitation would affect the starting volume and inspiratory maneuvers. The discrepancy emerges during expiration.",
+          "C": "Restriction generally lowers total lung capacity and would limit the volume obtained by both techniques.",
+          "E": "Diffusing capacity affects gas exchange. It does not explain why one expiratory maneuver retrieves less volume than another from the same initial inspiration."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In small-airway disease, forceful expiration can close airways before all the mobilizable gas leaves. A smaller forced vital capacity raises the FEV₁/FVC ratio relative to a ratio using slow vital capacity.",
+          "page": 692,
+          "note": "First Aid 2026 p. 692, obstructive flow-volume behavior and air trapping; study of patients with preserved forced ratio and reduced FEV₁/slow vital capacity https://pubmed.ncbi.nlm.nih.gov/30768928/."
+        },
+        {
+          "part": "right",
+          "statement": "The same starting inspiration yields 0.7 L more gas during slow expiration. FEV₁ divided by slow vital capacity is about 0.63. Force-dependent airway closure reduces the denominator of the forced ratio and can make it appear preserved.",
+          "page": 692,
+          "note": "First Aid 2026 p. 692, obstructive flow-volume behavior and air trapping; study of patients with preserved forced ratio and reduced FEV₁/slow vital capacity https://pubmed.ncbi.nlm.nih.gov/30768928/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "She begins both maneuvers at the same full inspiration, and plethysmography confirms a normal total capacity.",
+          "page": 692,
+          "note": "First Aid 2026 p. 692, obstructive flow-volume behavior and air trapping; study of patients with preserved forced ratio and reduced FEV₁/slow vital capacity https://pubmed.ncbi.nlm.nih.gov/30768928/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "An inspiratory limitation would affect the starting volume and inspiratory maneuvers. The discrepancy emerges during expiration.",
+          "page": 692,
+          "note": "First Aid 2026 p. 692, obstructive flow-volume behavior and air trapping; study of patients with preserved forced ratio and reduced FEV₁/slow vital capacity https://pubmed.ncbi.nlm.nih.gov/30768928/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Restriction generally lowers total lung capacity and would limit the volume obtained by both techniques.",
+          "page": 692,
+          "note": "First Aid 2026 p. 692, obstructive flow-volume behavior and air trapping; study of patients with preserved forced ratio and reduced FEV₁/slow vital capacity https://pubmed.ncbi.nlm.nih.gov/30768928/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Diffusing capacity affects gas exchange. It does not explain why one expiratory maneuver retrieves less volume than another from the same initial inspiration.",
+          "page": 692,
+          "note": "First Aid 2026 p. 692, obstructive flow-volume behavior and air trapping; study of patients with preserved forced ratio and reduced FEV₁/slow vital capacity https://pubmed.ncbi.nlm.nih.gov/30768928/."
+        }
+      ]
+    },
+    {
+      "id": "q6098",
+      "questionHash": "0c4ab0c1f12fa5b1e40940626a8d5cd120d4e085815c1b12068a5b142323fe79",
+      "parts": {
+        "point": "Marginal-zone B cells can capture complement-tagged circulating complexes and carry them into splenic follicles, where follicular dendritic cells retain intact antigen.",
+        "right": "The label reaches the spleen and binds the marginal-zone cells normally. Loss of follicular deposition only when those cells cannot enter the follicle identifies movement of cell-bound antigen as the interrupted step.",
+        "wrong": {
+          "A": "The complexes have already formed and bound cells in the marginal zone. The experiment varies the migration of those cells.",
+          "B": "Normal initial capture through complement-fragment receptors demonstrates that complement tagging is available.",
+          "C": "Red-pulp erythrocyte clearance does not carry these preformed complexes from the marginal zone to a follicle.",
+          "D": "Follicular dendritic cells retain intact antigen. Peptide loading for T-cell recognition would not account for this transport pattern."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Marginal-zone B cells can capture complement-tagged circulating complexes and carry them into splenic follicles, where follicular dendritic cells retain intact antigen.",
+          "page": 96,
+          "note": "First Aid 2026 p. 96, splenic marginal zone and white-pulp follicles; direct antigen-transport study https://pmc.ncbi.nlm.nih.gov/articles/PMC2488964/."
+        },
+        {
+          "part": "right",
+          "statement": "The label reaches the spleen and binds the marginal-zone cells normally. Loss of follicular deposition only when those cells cannot enter the follicle identifies movement of cell-bound antigen as the interrupted step.",
+          "page": 96,
+          "note": "First Aid 2026 p. 96, splenic marginal zone and white-pulp follicles; direct antigen-transport study https://pmc.ncbi.nlm.nih.gov/articles/PMC2488964/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The complexes have already formed and bound cells in the marginal zone. The experiment varies the migration of those cells.",
+          "page": 96,
+          "note": "First Aid 2026 p. 96, splenic marginal zone and white-pulp follicles; direct antigen-transport study https://pmc.ncbi.nlm.nih.gov/articles/PMC2488964/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Normal initial capture through complement-fragment receptors demonstrates that complement tagging is available.",
+          "page": 96,
+          "note": "First Aid 2026 p. 96, splenic marginal zone and white-pulp follicles; direct antigen-transport study https://pmc.ncbi.nlm.nih.gov/articles/PMC2488964/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Red-pulp erythrocyte clearance does not carry these preformed complexes from the marginal zone to a follicle.",
+          "page": 96,
+          "note": "First Aid 2026 p. 96, splenic marginal zone and white-pulp follicles; direct antigen-transport study https://pmc.ncbi.nlm.nih.gov/articles/PMC2488964/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Follicular dendritic cells retain intact antigen. Peptide loading for T-cell recognition would not account for this transport pattern.",
+          "page": 96,
+          "note": "First Aid 2026 p. 96, splenic marginal zone and white-pulp follicles; direct antigen-transport study https://pmc.ncbi.nlm.nih.gov/articles/PMC2488964/."
+        }
+      ]
+    },
+    {
+      "id": "q6099",
+      "questionHash": "936bc823b95c3bc9cd0a2f27534a0cd22e6c280a1b70661c3b4cfa39deb3b43f",
+      "parts": {
+        "point": "A cervical root lesion can weaken muscles supplied by different peripheral nerves when those muscles share an important spinal root. The C7 contribution is prominent in triceps and flexor carpi radialis.",
+        "right": "The reduced triceps reflex and middle-finger symptoms reinforce a right C7 lesion. Flexor carpi radialis is median-innervated, whereas triceps is radial-innervated. Their combined involvement is more informative than elbow weakness alone.",
+        "wrong": {
+          "A": "This lesion could affect wrist flexion but would spare the radial-innervated triceps and its reflex.",
+          "B": "This site usually spares most triceps innervation. It would not explain flexor carpi radialis weakness.",
+          "C": "C5 involvement favors shoulder abduction and elbow flexion weakness, with possible loss of the biceps reflex.",
+          "E": "T1 involvement would favor intrinsic hand weakness. The finger abductors are preserved."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A cervical root lesion can weaken muscles supplied by different peripheral nerves when those muscles share an important spinal root. The C7 contribution is prominent in triceps and flexor carpi radialis.",
+          "page": 523,
+          "note": "First Aid 2026 p. 523, segmental deep tendon reflexes. MRI-confirmed C7 radiculopathy and paired muscle involvement: https://pubmed.ncbi.nlm.nih.gov/33748550/."
+        },
+        {
+          "part": "right",
+          "statement": "The reduced triceps reflex and middle-finger symptoms reinforce a right C7 lesion. Flexor carpi radialis is median-innervated, whereas triceps is radial-innervated. Their combined involvement is more informative than elbow weakness alone.",
+          "page": 523,
+          "note": "First Aid 2026 p. 523, segmental deep tendon reflexes. MRI-confirmed C7 radiculopathy and paired muscle involvement: https://pubmed.ncbi.nlm.nih.gov/33748550/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This lesion could affect wrist flexion but would spare the radial-innervated triceps and its reflex.",
+          "page": 523,
+          "note": "First Aid 2026 p. 523, segmental deep tendon reflexes. MRI-confirmed C7 radiculopathy and paired muscle involvement: https://pubmed.ncbi.nlm.nih.gov/33748550/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This site usually spares most triceps innervation. It would not explain flexor carpi radialis weakness.",
+          "page": 523,
+          "note": "First Aid 2026 p. 523, segmental deep tendon reflexes. MRI-confirmed C7 radiculopathy and paired muscle involvement: https://pubmed.ncbi.nlm.nih.gov/33748550/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "C5 involvement favors shoulder abduction and elbow flexion weakness, with possible loss of the biceps reflex.",
+          "page": 523,
+          "note": "First Aid 2026 p. 523, segmental deep tendon reflexes. MRI-confirmed C7 radiculopathy and paired muscle involvement: https://pubmed.ncbi.nlm.nih.gov/33748550/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "T1 involvement would favor intrinsic hand weakness. The finger abductors are preserved.",
+          "page": 523,
+          "note": "First Aid 2026 p. 523, segmental deep tendon reflexes. MRI-confirmed C7 radiculopathy and paired muscle involvement: https://pubmed.ncbi.nlm.nih.gov/33748550/."
+        }
+      ]
+    },
+    {
+      "id": "q6100",
+      "questionHash": "b6feb6fb4ac390c5bfb7300fa53edba650e086c74474b6892cadd74b3dffd08d",
+      "parts": {
+        "point": "Detecting a brief interruption in an audible sound tests temporal resolution. Differences in temporal processing can contribute to difficulty following rapid speech even at matched pure-tone thresholds.",
+        "right": "The sounds are audible, and he can discriminate pitch. The isolated manipulation is the duration of silence separating two equal sounds. His longer required interval shows reduced ability to resolve closely spaced acoustic events in time.",
+        "wrong": {
+          "A": "This is the minimum intensity at which a tone can be heard. The subjects have matched thresholds and both detect the tones used.",
+          "B": "Localization depends on spatial differences between ears. The test varies the timing of two successive sounds at the same location.",
+          "C": "Both subjects distinguish small pitch changes. The paired sounds in the decisive trial have identical frequencies."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Detecting a brief interruption in an audible sound tests temporal resolution. Differences in temporal processing can contribute to difficulty following rapid speech even at matched pure-tone thresholds.",
+          "page": 548,
+          "note": "First Aid 2026 p. 548, aging and hearing; original comparison of gap-detection thresholds in younger and older listeners https://pubmed.ncbi.nlm.nih.gov/10420628/."
+        },
+        {
+          "part": "right",
+          "statement": "The sounds are audible, and he can discriminate pitch. The isolated manipulation is the duration of silence separating two equal sounds. His longer required interval shows reduced ability to resolve closely spaced acoustic events in time.",
+          "page": 548,
+          "note": "First Aid 2026 p. 548, aging and hearing; original comparison of gap-detection thresholds in younger and older listeners https://pubmed.ncbi.nlm.nih.gov/10420628/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This is the minimum intensity at which a tone can be heard. The subjects have matched thresholds and both detect the tones used.",
+          "page": 548,
+          "note": "First Aid 2026 p. 548, aging and hearing; original comparison of gap-detection thresholds in younger and older listeners https://pubmed.ncbi.nlm.nih.gov/10420628/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Localization depends on spatial differences between ears. The test varies the timing of two successive sounds at the same location.",
+          "page": 548,
+          "note": "First Aid 2026 p. 548, aging and hearing; original comparison of gap-detection thresholds in younger and older listeners https://pubmed.ncbi.nlm.nih.gov/10420628/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Both subjects distinguish small pitch changes. The paired sounds in the decisive trial have identical frequencies.",
+          "page": 548,
+          "note": "First Aid 2026 p. 548, aging and hearing; original comparison of gap-detection thresholds in younger and older listeners https://pubmed.ncbi.nlm.nih.gov/10420628/."
+        }
+      ]
+    },
+    {
+      "id": "q6101",
+      "questionHash": "e04f63dfc0ade18a92181312a89c7d91168ff8b405dc3dc8e86285e47ae40717",
+      "parts": {
+        "point": "PTH reduces proximal tubular phosphate reclamation by decreasing apical sodium-phosphate cotransport. A fall in PTH removes part of this phosphaturic stimulus.",
+        "right": "Activating the calcium-sensing receptor decreases parathyroid secretion. With the filtered phosphate load initially unchanged, increased proximal reclamation lowers the fraction of filtered phosphate excreted in urine.",
+        "wrong": {
+          "A": "That response would be favored by increased PTH stimulation, whereas PTH has fallen.",
+          "B": "Filtered load depends on GFR and ultrafilterable concentration, both initially unchanged in this comparison.",
+          "D": "A larger excreted fraction would suggest reduced reclamation. The decrease in PTH favors the opposite change.",
+          "E": "The dominant regulated step here is reabsorption of filtered phosphate, not conversion to net tubular secretion."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "PTH reduces proximal tubular phosphate reclamation by decreasing apical sodium-phosphate cotransport. A fall in PTH removes part of this phosphaturic stimulus.",
+          "page": 604,
+          "note": "First Aid 2026 p. 604, proximal tubular sodium-phosphate transport. First Aid 2026 p. 337, calcium regulation of PTH secretion."
+        },
+        {
+          "part": "right",
+          "statement": "Activating the calcium-sensing receptor decreases parathyroid secretion. With the filtered phosphate load initially unchanged, increased proximal reclamation lowers the fraction of filtered phosphate excreted in urine.",
+          "page": 604,
+          "note": "First Aid 2026 p. 604, proximal tubular sodium-phosphate transport. First Aid 2026 p. 337, calcium regulation of PTH secretion."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "That response would be favored by increased PTH stimulation, whereas PTH has fallen.",
+          "page": 604,
+          "note": "First Aid 2026 p. 604, proximal tubular sodium-phosphate transport. First Aid 2026 p. 337, calcium regulation of PTH secretion."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Filtered load depends on GFR and ultrafilterable concentration, both initially unchanged in this comparison.",
+          "page": 604,
+          "note": "First Aid 2026 p. 604, proximal tubular sodium-phosphate transport. First Aid 2026 p. 337, calcium regulation of PTH secretion."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A larger excreted fraction would suggest reduced reclamation. The decrease in PTH favors the opposite change.",
+          "page": 604,
+          "note": "First Aid 2026 p. 604, proximal tubular sodium-phosphate transport. First Aid 2026 p. 337, calcium regulation of PTH secretion."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The dominant regulated step here is reabsorption of filtered phosphate, not conversion to net tubular secretion.",
+          "page": 604,
+          "note": "First Aid 2026 p. 604, proximal tubular sodium-phosphate transport. First Aid 2026 p. 337, calcium regulation of PTH secretion."
+        }
+      ]
+    },
+    {
+      "id": "q6102",
+      "questionHash": "8dad50ca74d8a66b43762d2a81d7fb353b30305294db1c4e6ebd50495455ae2c",
+      "parts": {
+        "point": "An advanced pressure ulcer can expose the underlying ischium. Exposed bone, superficial cultures and marrow edema each have limited specificity for osteomyelitis; inflammation within a bone specimen supports the diagnosis.",
+        "right": "The firm pale projection in this deep ischial wound represents exposed bone. Neutrophils infiltrating its marrow and trabecular tissue support acute contiguous osteomyelitis. Surface organisms or reactive fibrosis alone cannot establish that infection has entered the bone.",
+        "wrong": {
+          "A": "The structure is bone, but fibrosis can reflect sterile remodeling from pressure. It does not establish acute infection.",
+          "C": "The hard projection at the base of this ischial wound corresponds to exposed bone. Edema alone can result from pressure injury.",
+          "D": "A superficial neutrophilic response can accompany an open ulcer. It does not establish either fascial infection or osteomyelitis.",
+          "E": "This describes a reparative tendon response, not the exposed bony structure or acute infection within it."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An advanced pressure ulcer can expose the underlying ischium. Exposed bone, superficial cultures and marrow edema each have limited specificity for osteomyelitis; inflammation within a bone specimen supports the diagnosis.",
+          "page": 176,
+          "note": "First Aid 2026 p. 176, osteomyelitis; primary histologic series https://pubmed.ncbi.nlm.nih.gov/8147679/ and prospective comparison https://pubmed.ncbi.nlm.nih.gov/26620686/. Photographer identifies the protruding ischium at https://commons.wikimedia.org/wiki/File:Decubitus_ulcer_stage_4.jpg."
+        },
+        {
+          "part": "right",
+          "statement": "The firm pale projection in this deep ischial wound represents exposed bone. Neutrophils infiltrating its marrow and trabecular tissue support acute contiguous osteomyelitis. Surface organisms or reactive fibrosis alone cannot establish that infection has entered the bone.",
+          "page": 176,
+          "note": "First Aid 2026 p. 176, osteomyelitis; primary histologic series https://pubmed.ncbi.nlm.nih.gov/8147679/ and prospective comparison https://pubmed.ncbi.nlm.nih.gov/26620686/. Photographer identifies the protruding ischium at https://commons.wikimedia.org/wiki/File:Decubitus_ulcer_stage_4.jpg."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The structure is bone, but fibrosis can reflect sterile remodeling from pressure. It does not establish acute infection.",
+          "page": 176,
+          "note": "First Aid 2026 p. 176, osteomyelitis; primary histologic series https://pubmed.ncbi.nlm.nih.gov/8147679/ and prospective comparison https://pubmed.ncbi.nlm.nih.gov/26620686/. Photographer identifies the protruding ischium at https://commons.wikimedia.org/wiki/File:Decubitus_ulcer_stage_4.jpg."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The hard projection at the base of this ischial wound corresponds to exposed bone. Edema alone can result from pressure injury.",
+          "page": 176,
+          "note": "First Aid 2026 p. 176, osteomyelitis; primary histologic series https://pubmed.ncbi.nlm.nih.gov/8147679/ and prospective comparison https://pubmed.ncbi.nlm.nih.gov/26620686/. Photographer identifies the protruding ischium at https://commons.wikimedia.org/wiki/File:Decubitus_ulcer_stage_4.jpg."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A superficial neutrophilic response can accompany an open ulcer. It does not establish either fascial infection or osteomyelitis.",
+          "page": 176,
+          "note": "First Aid 2026 p. 176, osteomyelitis; primary histologic series https://pubmed.ncbi.nlm.nih.gov/8147679/ and prospective comparison https://pubmed.ncbi.nlm.nih.gov/26620686/. Photographer identifies the protruding ischium at https://commons.wikimedia.org/wiki/File:Decubitus_ulcer_stage_4.jpg."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This describes a reparative tendon response, not the exposed bony structure or acute infection within it.",
+          "page": 176,
+          "note": "First Aid 2026 p. 176, osteomyelitis; primary histologic series https://pubmed.ncbi.nlm.nih.gov/8147679/ and prospective comparison https://pubmed.ncbi.nlm.nih.gov/26620686/. Photographer identifies the protruding ischium at https://commons.wikimedia.org/wiki/File:Decubitus_ulcer_stage_4.jpg."
+        }
+      ]
+    },
+    {
+      "id": "q6103",
+      "questionHash": "3293b13af7783b1cfb5e9020479dabeb15f1afe3fe4390abbb057af0dda5271a",
+      "parts": {
+        "point": "Parvovirus B19 can temporarily suppress production by erythroid precursors. In patients with shortened red-cell survival, hemoglobin can fall sharply while reticulocyte output is suppressed.",
+        "right": "The absolute reticulocyte count begins to rise as erythroid production resumes. This early recovery need not immediately reverse the fall in total red-cell mass. Continued clearance of older spherocytes can temporarily exceed newly restored production.",
+        "wrong": {
+          "A": "Hemoconcentration would tend to raise hemoglobin as well. It does not explain the selective early recovery in absolute reticulocytes after precursor suppression.",
+          "B": "Increased destruction of immature red cells would lower their circulating count, rather than produce the rise observed.",
+          "C": "Recovery from infection does not correct the inherited membrane defect in newly produced red cells.",
+          "D": "No transfusion was administered. The observed change reflects the child’s own production."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Parvovirus B19 can temporarily suppress production by erythroid precursors. In patients with shortened red-cell survival, hemoglobin can fall sharply while reticulocyte output is suppressed.",
+          "page": 428,
+          "note": "First Aid 2026 p. 428, parvovirus-related aplastic crisis in hereditary spherocytosis and shortened erythrocyte survival."
+        },
+        {
+          "part": "right",
+          "statement": "The absolute reticulocyte count begins to rise as erythroid production resumes. This early recovery need not immediately reverse the fall in total red-cell mass. Continued clearance of older spherocytes can temporarily exceed newly restored production.",
+          "page": 428,
+          "note": "First Aid 2026 p. 428, parvovirus-related aplastic crisis in hereditary spherocytosis and shortened erythrocyte survival."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Hemoconcentration would tend to raise hemoglobin as well. It does not explain the selective early recovery in absolute reticulocytes after precursor suppression.",
+          "page": 428,
+          "note": "First Aid 2026 p. 428, parvovirus-related aplastic crisis in hereditary spherocytosis and shortened erythrocyte survival."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Increased destruction of immature red cells would lower their circulating count, rather than produce the rise observed.",
+          "page": 428,
+          "note": "First Aid 2026 p. 428, parvovirus-related aplastic crisis in hereditary spherocytosis and shortened erythrocyte survival."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Recovery from infection does not correct the inherited membrane defect in newly produced red cells.",
+          "page": 428,
+          "note": "First Aid 2026 p. 428, parvovirus-related aplastic crisis in hereditary spherocytosis and shortened erythrocyte survival."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "No transfusion was administered. The observed change reflects the child’s own production.",
+          "page": 428,
+          "note": "First Aid 2026 p. 428, parvovirus-related aplastic crisis in hereditary spherocytosis and shortened erythrocyte survival."
+        }
+      ]
+    }
+  ]
 }

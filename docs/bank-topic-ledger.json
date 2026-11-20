@@ -48318,5 +48318,325 @@
   "diagnosis": "Changing flow distribution from a common arterial trunk after birth",
   "concept": "Explain how falling pulmonary resistance can improve measured arterial saturation while worsening pulmonary congestion in an infant with a common outlet.",
   "asks": "predict the redistribution of ventricular output"
+ },
+ {
+  "id": "q6064",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of a sulfonylurea assay in fasting hyperinsulinemia",
+  "concept": "Use the sampling interval and drug clearance to distinguish a truly negative critical sample from an uninformative late sample.",
+  "asks": "Choose the serum specimen most likely to distinguish two causes of endogenous hyperinsulinemia."
+ },
+ {
+  "id": "q6065",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A mobile venous thrombus intermittently obstructing tricuspid inflow",
+  "concept": "Distinguish a freely mobile clot in transit from an attached intracardiac tumor or valve vegetation.",
+  "asks": "Diagnose the mobile right atrial structure causing intermittent inflow obstruction."
+ },
+ {
+  "id": "q6066",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Food and particle-size effects on oral griseofulvin availability",
+  "concept": "Use a change in crystal size at fixed dose to identify the barrier that limits absorption of a poorly soluble oral drug.",
+  "asks": "Identify the process affected by reducing drug particle size."
+ },
+ {
+  "id": "q6067",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Portal decompression through a paraumbilical collateral",
+  "concept": "Trace an abdominal-wall venous collateral to its intrahepatic portal source.",
+  "asks": "Identify the portal vessel supplying a paraumbilical channel."
+ },
+ {
+  "id": "q6068",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Steatorrhea after surgical diversion of the biliopancreatic stream",
+  "concept": "Diagnose inadequate intraluminal mixing from postbariatric anatomy despite preserved enzyme output and intact intestinal epithelium.",
+  "asks": "Identify the cause of excess fecal fat after altered passage of meals and secretions."
+ },
+ {
+  "id": "q6069",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Abnormal removal of epithelial sodium channels",
+  "concept": "Use the duration of channel activity after protein synthesis ceases to infer altered membrane retrieval.",
+  "asks": "Identify the abnormal handling of the mutant channel."
+ },
+ {
+  "id": "q6070",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Altitude-associated hypoxemia with preserved gas transfer",
+  "concept": "Use measured alveolar and arterial oxygen to distinguish low inspired oxygen pressure from a gas transfer defect.",
+  "asks": "Identify the principal cause of a low arterial oxygen pressure."
+ },
+ {
+  "id": "q6071",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Leukocyte adhesion deficiency type II",
+  "concept": "Distinguish impaired neutrophil rolling from impaired firm adhesion using surface markers and infection history.",
+  "asks": "Diagnose the immune disorder."
+ },
+ {
+  "id": "q6072",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Routine private time in adolescent care",
+  "concept": "Invite an accompanying relative to step out without signaling suspicion or disclosing sensitive information.",
+  "asks": "Choose the clinician's next statement."
+ },
+ {
+  "id": "q6073",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iron-binding protein in colostrum",
+  "concept": "Distinguish innate nutrient sequestration from antigen-specific antibody activity in maternal milk.",
+  "asks": "Identify the milk protein responsible for iron sequestration."
+ },
+ {
+  "id": "q6074",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Selective outcome ascertainment in a nutrition cohort",
+  "concept": "Determine the direction of error when participants with a known adverse outcome disproportionately leave one study arm.",
+  "asks": "Predict how complete-case analysis changes the apparent effect."
+ },
+ {
+  "id": "q6075",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intracellular sequestration of intestinal brush-border membrane",
+  "concept": "Localize a congenital epithelial transport disorder from continued fasting stool loss and the distribution of membrane proteins across polarized enterocytes.",
+  "asks": "Determine which cellular process accounts for the neonatal absorptive defect."
+ },
+ {
+  "id": "q6076",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localized blistering impetigo",
+  "concept": "Infer the level of epithelial injury from a photograph of a localized superficial blistering infection with organism evidence.",
+  "asks": "Identify the cellular structure whose disruption produces the lesion."
+ },
+ {
+  "id": "q6077",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Disclosure of an erroneous laboratory result",
+  "concept": "Acknowledge a confirmed specimen identification error and describe the corrective response.",
+  "asks": "Choose the clinician's initial explanation."
+ },
+ {
+  "id": "q6078",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Preferences for prognostic information",
+  "concept": "Ask a capacitated patient how much prognostic detail she wants when relatives request different levels of disclosure.",
+  "asks": "Choose the physician's next response."
+ },
+ {
+  "id": "q6079",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Typical native-valve surfaces involved in infective endocarditis",
+  "concept": "Map the usual location of primary vegetations to the lower-pressure side of each closed left-sided valve.",
+  "asks": "Identify the respective leaflet surfaces bearing typical vegetations."
+ },
+ {
+  "id": "q6080",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A high anion gap with more bicarbonate than expected after gastric losses",
+  "concept": "Use a baseline and current electrolyte panel to uncover metabolic alkalosis concealed by a simultaneous organic acid load.",
+  "asks": "Identify the additional primary acid–base disorder."
+ },
+ {
+  "id": "q6081",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Familial advance of the circadian phase",
+  "concept": "Distinguish a familial phase advance from loss of sleep time or impaired maintenance of wakefulness.",
+  "asks": "Identify the physiologic process altered by the inherited variant."
+ },
+ {
+  "id": "q6082",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying functional evidence of sellar mass expansion in pregnancy",
+  "concept": "Interpret serial vision and hormone findings in a pregnant patient whose preexisting pituitary lesion lies near the chiasm.",
+  "asks": "Choose which new finding most strongly supports clinically significant mass effect during pregnancy."
+ },
+ {
+  "id": "q6083",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bifascicular conduction disease in chronic Chagas infection",
+  "concept": "Combine a characteristic infection history with the separate effects of two conduction lesions on the ECG.",
+  "asks": "Identify the two diseased components of the ventricular conduction system."
+ },
+ {
+  "id": "q6084",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Infection incidence with death as a competing event",
+  "concept": "When death precludes a later outcome, the probability of developing that outcome by a specified time includes the possibility of dying first.",
+  "asks": "distinguish the risk for all admitted patients from the risk among survivors"
+ },
+ {
+  "id": "q6085",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tracing ureteral insertion in crossed fused renal ectopia",
+  "concept": "A crossed kidney may fuse with the other kidney. Its ureter typically crosses back to enter the bladder on the side from which the kidney originated.",
+  "asks": "Infer which embryonic kidney crossed the midline from the bladder insertion of its ureter."
+ },
+ {
+  "id": "q6086",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of the ability to sound out unfamiliar printed words after stroke",
+  "concept": "Reading unfamiliar letter strings requires conversion of written symbols into a sequence of speech sounds. Familiar word pronunciations can also be retrieved from stored representations.",
+  "asks": "Identify the disrupted step in reading from a dissociation between familiar words and pronounceable letter sequences."
+ },
+ {
+  "id": "q6087",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient compression of the intramuscular circulation during sustained effort",
+  "concept": "High intramuscular pressure during a strong sustained contraction can impede perfusion even when local metabolites promote vasodilation. Releasing the tension rapidly removes this mechanical opposition to flow.",
+  "asks": "Distinguish mechanical interference with flow from reduced arteriolar dilation during a brief change in muscle tension."
+ },
+ {
+  "id": "q6088",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Erroneous binocular depth from unequal visual transmission times",
+  "concept": "Binocular depth judgments depend on the relative position of an object’s images in the two eyes. Unequal afferent transmission times can produce a false position difference for a moving object.",
+  "asks": "Use eye occlusion and an interocular timing intervention to identify the origin of an apparent depth error."
+ },
+ {
+  "id": "q6089",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognition of cells with Langerhans differentiation and their normal epidermal role",
+  "concept": "Langerhans cells are epidermal dendritic cells that capture antigen and can migrate to draining lymphoid tissue to present processed antigen to T cells.",
+  "asks": "connect a lesional immunophenotype to the function of the normal epidermal counterpart"
+ },
+ {
+  "id": "q6090",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Activity-dependent exhaustion of acetylcholine in congenital myasthenia with episodic apnea",
+  "concept": "Impaired acetylcholine synthesis may leave a usable store at rest but fail to refill synaptic vesicles adequately when transmitter demand is sustained.",
+  "asks": "Separate impaired replenishment of transmitter during sustained firing from postsynaptic receptor or clearance defects."
+ },
+ {
+  "id": "q6091",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local renin production in donor and recipient fetal kidneys",
+  "concept": "In twin-to-twin transfusion, renal hypoperfusion stimulates local renin expression in the donor. Volume loading can suppress local renal production in the recipient.",
+  "asks": "distinguish local renal adaptation from circulating transfer across the shared placenta"
+ },
+ {
+  "id": "q6092",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Communication between the radiocarpal and distal radioulnar joints after wrist trauma",
+  "concept": "The triangular fibrocartilage disc normally separates the radiocarpal and distal radioulnar joint spaces. A complete perforation can permit contrast to pass between them.",
+  "asks": "Localize a torn soft-tissue partition by the path of contrast and the motion that provokes symptoms."
+ },
+ {
+  "id": "q6093",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Middle-ear conduction during testing of a sound-evoked vestibular reflex",
+  "concept": "Middle-ear fluid can attenuate an air-conducted stimulus used to evoke a vestibular reflex. Bone conduction bypasses the middle ear and can demonstrate an intact response.",
+  "asks": "Distinguish ineffective delivery of an acoustic stimulus from loss of the vestibulocollic reflex."
+ },
+ {
+  "id": "q6094",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dependence of muscle disease on the sequence adjacent to a contracted repeat array",
+  "concept": "In facioscapulohumeral muscular dystrophy, a contracted D4Z4 array can permit DUX4 expression on a permissive chromosome whose sequence supports stable processing of the transcript.",
+  "asks": "Infer the function of a permissive cis-acting RNA processing signal from matched repeat counts and different transcript persistence."
+ },
+ {
+  "id": "q6095",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tissue-level distinction between viral esophagitis and a primary motility disorder",
+  "concept": "Cytomegalovirus esophagitis often involves endothelial and stromal cells in the base of an ulcer. Herpes simplex virus more often produces characteristic changes in squamous cells at the edge.",
+  "asks": "select the part of an ulcer most likely to contain infected cells"
+ },
+ {
+  "id": "q6096",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Deteriorating respiratory function preceding a transfusion in a patient with sepsis",
+  "concept": "Oxygenation can deteriorate as respiratory support increases despite an apparently stable oxygen saturation. Transfusion-related acute lung injury type II requires stable respiratory status during the preceding 12 hours.",
+  "asks": "Use the trajectory of assisted oxygenation before transfusion when classifying new bilateral pulmonary edema."
+ },
+ {
+  "id": "q6097",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Discordant vital capacities during quiet and forced expiration",
+  "concept": "In small-airway disease, forceful expiration can close airways before all the mobilizable gas leaves. A smaller forced vital capacity raises the FEV₁/FVC ratio relative to a ratio using slow vital capacity.",
+  "asks": "Identify the consequence of force-dependent closure when a forced expiratory ratio appears preserved."
+ },
+ {
+  "id": "q6098",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transport of intact blood-borne immune complexes into splenic follicles",
+  "concept": "Marginal-zone B cells can capture complement-tagged circulating complexes and carry them into splenic follicles, where follicular dendritic cells retain intact antigen.",
+  "asks": "Localize an interruption in delivery of captured antigen from the marginal zone to follicular dendritic cells."
+ },
+ {
+  "id": "q6099",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A root lesion explains weakness in two peripheral nerve territories",
+  "concept": "A cervical root lesion can weaken muscles supplied by different peripheral nerves when those muscles share an important spinal root. The C7 contribution is prominent in triceps and flexor carpi radialis.",
+  "asks": "localize compression using concordant reflex, sensory and motor findings"
+ },
+ {
+  "id": "q6100",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Loss of auditory temporal resolution despite matched pure-tone detection",
+  "concept": "Detecting a brief interruption in an audible sound tests temporal resolution. Differences in temporal processing can contribute to difficulty following rapid speech even at matched pure-tone thresholds.",
+  "asks": "Distinguish loss of timing information from an inability to hear the stimulus at its frequency."
+ },
+ {
+  "id": "q6101",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lowered PTH changes proximal phosphate transport after calcium-sensing receptor activation",
+  "concept": "PTH reduces proximal tubular phosphate reclamation by decreasing apical sodium-phosphate cotransport. A fall in PTH removes part of this phosphaturic stimulus.",
+  "asks": "predict a nephron transport response to changed parathyroid signaling"
+ },
+ {
+  "id": "q6102",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing exposed pelvic bone from histologic evidence of contiguous infection",
+  "concept": "An advanced pressure ulcer can expose the underlying ischium. Exposed bone, superficial cultures and marrow edema each have limited specificity for osteomyelitis; inflammation within a bone specimen supports the diagnosis.",
+  "asks": "Interpret the tissue marked in a deep pressure wound and distinguish surface colonization or sterile remodeling from infection within it."
+ },
+ {
+  "id": "q6103",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early marrow recovery after transient interruption of erythropoiesis",
+  "concept": "Parvovirus B19 can temporarily suppress production by erythroid precursors. In patients with shortened red-cell survival, hemoglobin can fall sharply while reticulocyte output is suppressed.",
+  "asks": "identify production recovery that precedes restoration of total circulating red-cell mass"
  }
 ]
