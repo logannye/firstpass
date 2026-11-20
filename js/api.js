@@ -75,9 +75,7 @@
   function activeBlock() { return request("/api/block", "GET"); }
   function studyAvailability() { return request("/api/block?availability=study", "GET"); }
   function createBlock(size, focus) {
-    var body = { size: size };
-    if (focus) body.focus = focus;
-    return request("/api/block", "POST", body);
+    return request("/api/block", "POST", focus ? { size: size, focus: focus } : { size: size });
   }
   function activeExamSession() { return request("/api/exam-session", "GET"); }
   function startExamSession() { return request("/api/exam-session", "POST"); }

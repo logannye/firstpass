@@ -167,12 +167,18 @@
       if (sheet) sheet.insertBefore(message, sheet.firstChild);
     }
     message.textContent = text;
-    if (purchaseLink || resumeLink) {
+    if (purchaseLink) {
       var link = document.createElement("a");
-      link.href = resumeLink ? "/exam?start=study" : "/full-access";
-      link.textContent = resumeLink ? "Resume session" : "Get full access";
+      link.href = "/full-access";
+      link.textContent = "Get full access";
       message.appendChild(document.createTextNode(" "));
       message.appendChild(link);
+    } else if (resumeLink) {
+      var resume = document.createElement("a");
+      resume.href = "/exam?start=study";
+      resume.textContent = "Resume session";
+      message.appendChild(document.createTextNode(" "));
+      message.appendChild(resume);
     }
     // The message is at the top of the sheet and the button that was pressed
     // can be a screen below it: Begin Exam is the last control when Study Mode
