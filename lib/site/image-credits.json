@@ -1,7 +1,7 @@
 {
-  "total": 347,
+  "total": 353,
   "cdc": {
-    "count": 117,
+    "count": 120,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -41,6 +41,7 @@
       "Edwin P. Ewing",
       "George Hermann",
       "Hilliard F. Hardin",
+      "J. Pledger",
       "James Gathany",
       "Joe Millar",
       "Joe Miller",
@@ -76,7 +77,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 38,
+    "count": 40,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -102,6 +103,7 @@
       "Lucasvclaro",
       "Mikir",
       "Mynameisderek",
+      "Nalimilan",
       "Noles1984",
       "Papa1234",
       "Patho",
@@ -115,7 +117,7 @@
     ]
   },
   "cc0": {
-    "count": 161,
+    "count": 162,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

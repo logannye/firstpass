@@ -51838,5 +51838,325 @@
   "diagnosis": "Symmetric incomplete cortical defects during nutritional osteomalacia",
   "concept": "Osteomalacia leaves accumulated osteoid inadequately mineralized. Repeated loading of weakened bone can produce incomplete transverse insufficiency lesions called Looser zones or pseudofractures.",
   "asks": "Distinguish a mineralization-related pseudofracture pattern from failed union of a single traumatic fracture."
+ },
+ {
+  "id": "q6504",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting a specimen to confirm a pruritic eruption from its photographed distribution",
+  "concept": "Link interdigital papules with direct examination of superficial material for an ectoparasite.",
+  "asks": "choose the sampling method and finding appropriate to the pictured eruption"
+ },
+ {
+  "id": "q6505",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing the calcium dependence of the PTH response to a phosphate-rich meal",
+  "concept": "Select a controlled meal comparison that distinguishes a calcium-mediated response from additional factors.",
+  "asks": "select the variable that must be held constant across the two meals"
+ },
+ {
+  "id": "q6506",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Growth-associated tension on the distal spinal cord",
+  "concept": "Relate progressive sacral deficits to abnormal attachment of a low-lying conus during a growth spurt.",
+  "asks": "identify the structure preventing normal relative movement of the spinal cord"
+ },
+ {
+  "id": "q6507",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent isolated hypoaldosteronism after removal of an aldosterone-producing adenoma",
+  "concept": "Use potassium, renin, and preserved cortisol responsiveness to localize postoperative adrenal dysfunction.",
+  "asks": "identify the cause of delayed postoperative hyperkalemia"
+ },
+ {
+  "id": "q6508",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Imaging information needed to distinguish a septate from a bicornuate uterus",
+  "concept": "Identify the additional anatomic feature needed when two uterine channels are seen on a cavity-only examination.",
+  "asks": "select the feature that distinguishes an internal septum from incomplete fusion"
+ },
+ {
+  "id": "q6509",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tracing enterogastric bile exposure in a surgically reconstructed stomach",
+  "concept": "Infer the direction of movement of an intravenously administered biliary tracer from its sequential location.",
+  "asks": "identify the route by which tracer reaches a gastric remnant"
+ },
+ {
+  "id": "q6510",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute calf myositis during recovery from influenza",
+  "concept": "Distinguish pain-limited walking during a self-limited muscle illness from progressive neuropathy.",
+  "asks": "identify the cause of an acute gait change"
+ },
+ {
+  "id": "q6511",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Estimating adverse consequences when two screening thresholds select patients with different procedural risks",
+  "concept": "Weight false-positive procedures by the risk in the subgroup actually referred.",
+  "asks": "compare expected major bleeds following unnecessary confirmatory biopsies"
+ },
+ {
+  "id": "q6512",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Symptomatic cerebral hyperperfusion after correction of carotid stenosis",
+  "concept": "Recognize loss of pressure autoregulation after restoration of flow to a chronically underperfused territory.",
+  "asks": "identify a postoperative cerebral syndrome"
+ },
+ {
+  "id": "q6513",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a falling fibrinogen concentration during worsening septic coagulopathy",
+  "concept": "Recognize consumption despite a fibrinogen concentration remaining within the laboratory reference interval.",
+  "asks": "explain apparently preserved fibrinogen during an evolving coagulopathy"
+ },
+ {
+  "id": "q6514",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lactation-associated ketoacidosis during carbohydrate and energy restriction",
+  "concept": "Connect continued mammary consumption of glucose during restricted food intake with accelerated fasting ketosis in a lactating adult.",
+  "asks": "Identify the postpartum use of glucose that increases susceptibility to the observed metabolic disturbance."
+ },
+ {
+  "id": "q6515",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing an alkaline urine measurement caused by postcollection urea hydrolysis",
+  "concept": "Use matched fresh and delayed urine results to identify an acquired specimen change during evaluation for renal tubular acidosis.",
+  "asks": "Identify the cause of the high pH in the delayed aliquot."
+ },
+ {
+  "id": "q6516",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retinal organization underlying a macular star",
+  "concept": "Distinguish a radial distribution of exudates around the fovea from lesions in the superficial inner retina and identify its histologic basis.",
+  "asks": "Identify the retinal layer that accounts for the arrangement of the deposits."
+ },
+ {
+  "id": "q6517",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing small-intestinal uptake from colonic fermentation of dietary sweeteners",
+  "concept": "Use urinary recovery of unchanged oral substrate and breath hydrogen to explain why sweeteners provoke different intestinal symptoms.",
+  "asks": "Determine why one sweetener contributes less substrate for gas formation."
+ },
+ {
+  "id": "q6518",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isolating failure of a dorsiflexor tendon from loss of its nerve supply",
+  "concept": "Use preserved toe extension and a contracting anterior muscle belly with lost distal tendon tension to identify the torn tendon.",
+  "asks": "Identify the tendon that no longer transmits force across the ankle."
+ },
+ {
+  "id": "q6519",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating systemic oxygen extraction when a ventricular shunt alters pulmonary arterial saturation",
+  "concept": "Choose the appropriate venous compartment for systemic oxygen extraction after a postinfarction left-to-right shunt.",
+  "asks": "Calculate the proportion of delivered oxygen extracted by systemic tissues."
+ },
+ {
+  "id": "q6520",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing a nonreportable prenatal cell-free DNA screen",
+  "concept": "Explain an uninterpretable prenatal result, the associated risk, and options for diagnostic information while preserving the patient's choice.",
+  "asks": "Select a response to a patient who interprets a failed screening assay as reassuring."
+ },
+ {
+  "id": "q6521",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Enteric loss of circulating IgG despite an early booster response",
+  "concept": "Distinguish antibody loss from impaired differentiation by comparing vaccine-specific production with disappearance of an independently administered IgG.",
+  "asks": "Identify the principal explanation for the subsequent loss of serum antibody."
+ },
+ {
+  "id": "q6522",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing enhanced atrial automaticity from onset and offset of a narrow-complex tachycardia",
+  "concept": "Use gradual acceleration, a change in atrial activation sequence, and persistence through transient atrioventricular block to infer the source of tachycardia.",
+  "asks": "Determine the most likely mechanism of the child's atrial rhythm."
+ },
+ {
+  "id": "q6523",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dose-normalized exposure to rivaroxaban with and without food",
+  "concept": "Use paired oral AUC measurements and unchanged intravenous clearance to quantify the dose-dependent fasting effect on drug availability.",
+  "asks": "Calculate the fed-to-fasting relative bioavailability at each oral dose."
+ },
+ {
+  "id": "q6524",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Change in peritoneal reflection with urinary bladder filling",
+  "concept": "As the bladder expands upward out of the lesser pelvis, it raises the peritoneal reflection off the lower anterior abdominal wall. A greater area of its anterior wall then contacts the abdominal wall without intervening peritoneum.",
+  "asks": "Identify the structure displaced superiorly as a distended bladder comes into contact with the lower anterior abdominal wall."
+ },
+ {
+  "id": "q6525",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Selection of test-negative controls when a preventive exposure reduces their illness",
+  "concept": "Test-negative controls need to represent exposure among people who could have become cases. An exposure that lowers the chance of developing the control illness can remove exposed people from the control group.",
+  "asks": "Determine the direction of a spurious exposure association when the intervention prevents the alternative illness used to select controls."
+ },
+ {
+  "id": "q6526",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying inflammatory cells in a duodenal epithelial field",
+  "concept": "Neutrophils have segmented nuclei and inconspicuous cytoplasmic granules on routine hematoxylin and eosin staining. Their presence among intestinal epithelial cells supports active mucosal inflammation.",
+  "asks": "Identify the leukocyte from the nuclear and cytoplasmic morphology of specific cells at the luminal surface."
+ },
+ {
+  "id": "q6527",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Efficient transfer of hypothalamic releasing hormone to the anterior pituitary",
+  "concept": "Hypophyseal portal vessels connect two capillary beds in series. A hypothalamic peptide can reach the anterior pituitary at a high local concentration before mixing throughout the systemic circulation.",
+  "asks": "Choose which vascular feature explains a large route effect at equal peptide delivery rate."
+ },
+ {
+  "id": "q6528",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent limitation of CD4 recovery after correction of hematopoietic antigen presentation",
+  "concept": "Hematopoietic transplantation can replace peripheral antigen-presenting cells without replacing the recipient’s thymic epithelial cells. Peripheral presentation and selection of new CD4 cells can therefore recover to different extents.",
+  "asks": "Separate donor hematopoietic antigen-presenting cells from recipient thymic epithelial cells after marrow transplantation."
+ },
+ {
+  "id": "q6529",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Standardizing absolute benefit before computing a population NNT",
+  "concept": "A population number needed to treat is the reciprocal of the absolute risk reduction in that population. When subgroup benefits differ, first standardize the risk differences to the relevant population mix.",
+  "asks": "Weight the two within-stratum risk differences by the clinic population before inverting the combined difference."
+ },
+ {
+  "id": "q6530",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Per-beat and per-minute regurgitation during atrial pacing",
+  "concept": "Regurgitant volume per beat must be multiplied by heart rate to determine regurgitant flow per minute. A smaller leak per beat need not imply a smaller total leak over time.",
+  "asks": "Separate change in regurgitation per cardiac cycle from the total backward flow over a minute."
+ },
+ {
+  "id": "q6531",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Digital hypoperfusion during exercise oximetry",
+  "concept": "Pulse oximetry relies on detecting pulsatile arterial blood at the measurement site. Markedly reduced digital pulsatile flow can make a finger reading unreliable despite normal systemic arterial saturation.",
+  "asks": "Identify a regional measurement failure using simultaneous arterial and peripheral measurements during exertion."
+ },
+ {
+  "id": "q6532",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing marrow storage iron from erythrocyte heme iron",
+  "concept": "The Prussian blue reaction detects deposits of nonheme ferric storage iron, particularly hemosiderin. Most iron in intact mature erythrocytes is bound within hemoglobin heme and is not highlighted by the routine storage-iron stain.",
+  "asks": "Read the real stain pattern and identify the chemical pool present in the unstained erythrocytes."
+ },
+ {
+  "id": "q6533",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Exploring the meaning of a perceived change in memories after bereavement",
+  "concept": "An empathic response can reflect the specific loss the patient describes and invite him to say what it means. Grieving people vary in how they experience and recall memories.",
+  "asks": "Respond to a grieving parent’s concern about the loss of a particular memory without imposing a timeline or assigning a diagnosis."
+ },
+ {
+  "id": "q6534",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Restoring understanding after the initial disclosure of cancer",
+  "concept": "Distress during disclosure can limit how much information a patient retains. Finding out what she remembers helps the clinician rebuild the explanation in manageable pieces and provide a useful written summary.",
+  "asks": "Address the gap in recall identified by the patient and provide an individualized record she can use after the visit."
+ },
+ {
+  "id": "q6535",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing overnight nicotine effects from morning withdrawal",
+  "concept": "Nicotine from a patch helps suppress withdrawal. Removing the patch before sleep decreases overnight drug exposure and can permit the urge to smoke to return before the next application.",
+  "asks": "Use a change in transdermal exposure to distinguish an adverse effect during wear from an early withdrawal symptom."
+ },
+ {
+  "id": "q6536",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reappearance of previous stroke deficits during a febrile illness",
+  "concept": "Systemic illness can temporarily bring back deficits from a prior stroke. The deficits typically recapitulate the earlier syndrome and improve as the precipitating stress resolves.",
+  "asks": "Use the exact recurrence of the old deficit pattern and subsequent recovery to identify a systemic trigger of transient neurologic dysfunction."
+ },
+ {
+  "id": "q6537",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing sodium from salt on a replacement-food label",
+  "concept": "Nutrition labels can report sodium as the mass of the element, whereas a recipe may report salt as the mass of sodium chloride. Each mole of sodium chloride contains one mole of sodium, but most of the salt’s mass is chloride.",
+  "asks": "Use the nutrient label and the molecular composition of table salt to supply the remaining measured sodium loss."
+ },
+ {
+  "id": "q6538",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating the mean frontal QRS axis from limb leads",
+  "concept": "In a lead nearly perpendicular to the mean ventricular depolarization vector, the positive and negative parts of the QRS nearly cancel. The polarity in other leads distinguishes the two possible perpendicular directions.",
+  "asks": "Use a near-equiphasic lead and the sign of the QRS complexes elsewhere to estimate depolarization direction."
+ },
+ {
+  "id": "q6539",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "False-negative urinary blood reagent pad during high-dose vitamin supplementation",
+  "concept": "Excess supplemental ascorbic acid can be excreted in urine and interfere with oxidation-dependent reagent pads. This can cause a false-negative result for blood even when microscopy directly identifies erythrocytes.",
+  "asks": "Use an oxidation-dependent assay and a preserved microscopic red cell count to identify the dietary supplement causing analytical interference."
+ },
+ {
+  "id": "q6540",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Expected source of recurrent donor-derived vivax parasitemia",
+  "concept": "Transfused infected erythrocytes introduce the parasite directly into the blood. Dormant hepatic forms of P vivax arise after sporozoites enter hepatocytes during mosquito-acquired infection.",
+  "asks": "Distinguish recurrent erythrocytic infection from liver-stage relapse after infection acquired entirely in donor red cells."
+ },
+ {
+  "id": "q6541",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Location of coronary obstruction in late syphilitic aortitis",
+  "concept": "Scarring and thickening of the aortic root in cardiovascular syphilis can encroach on the openings of the coronary arteries. This produces ischemia even when the coronary segments downstream are relatively spared.",
+  "asks": "Localize an arterial obstruction that can result from aortic root scarring when distal coronary arteries have little plaque."
+ },
+ {
+  "id": "q6542",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Maternal thyroxine depletion with T3-only replacement early in pregnancy",
+  "concept": "Before fetal thyroid hormone production is sufficient, the developing brain depends on maternal thyroxine. Local deiodination supplies active T3 within the fetal nervous system.",
+  "asks": "Distinguish maternal biochemical reassurance from the substrate required by the early fetal brain."
+ },
+ {
+  "id": "q6543",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Documenting the surface lesion of a wrist scald",
+  "concept": "A bulla is a fluid-filled elevation larger than 1 cm. Its contents and the integrity of its roof are visible features that can be described independently of the depth of a thermal injury.",
+  "asks": "Identify the morphology and contents of the photographed lesion before its roof changes or separates."
  }
 ]
