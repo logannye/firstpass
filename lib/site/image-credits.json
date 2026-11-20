@@ -1,5 +1,5 @@
 {
-  "total": 336,
+  "total": 337,
   "cdc": {
     "count": 114,
     "library": "https://phil.cdc.gov/",
@@ -112,7 +112,7 @@
     ]
   },
   "cc0": {
-    "count": 157,
+    "count": 158,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -120,6 +120,7 @@
       "Berkshire Community College Bioscience Image Library",
       "Catherine A. Bautista, Hee Jun Park, Courtney M. Mazur, Roy K. Aaron, Bahar Bilgen",
       "Daniel J. Drew",
+      "Doctormacias",
       "Elipongo",
       "Flibust1er",
       "Fulvio314",
