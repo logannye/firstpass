@@ -862,3 +862,41 @@ test('seeded swap choices retain their order and random draw count', () => {
     }
   }
 });
+
+test('overlapping discipline swaps preserve seeded draws from empty and retired histories', () => {
+  // Every tag set occurs twice. When a replacement shares a tag with the
+  // outgoing question, its gain must use the count after removal.
+  const tagSets = [
+    ['x', 'y', 'x', 'unknown'], ['x', 'z'], ['y', 'z', 'constructor'], ['x'],
+    ['y', 'y'], ['z'], ['x', 'y', 'z'], [],
+  ];
+  const bank = Array.from({ length: 16 }, (_, i) => ({
+    id: 'p' + i, system: 'a', competency: 'k', disciplines: tagSets[i % tagSets.length],
+  }));
+  const spec = {
+    systems: { a: { min: 100, max: 100 } },
+    competencies: { k: { min: 100, max: 100 } },
+    disciplines: {
+      x: { min: 61.5, max: 72 }, y: { min: 52.25, max: 63 }, z: { min: 46.75, max: 57 },
+    },
+  };
+  // Independently recorded from the predecessor, including the block that
+  // crosses exhaustion of the sixteen-question bank.
+  const expected = [
+    [['p5', 'p11', 'p14', 'p4', 'p1'], 44],
+    [['p12', 'p6', 'p0', 'p13', 'p8'], 70],
+    [['p3', 'p9', 'p7', 'p15', 'p10'], 89],
+    [['p11', 'p14', 'p2', 'p1', 'p4'], 112],
+  ];
+  for (const history of [[], [['retired-a', 'retired-b', 'retired-c', 'retired-d'], []]]) {
+    const seeded = blockplan.seededRng(1);
+    let calls = 0;
+    const rng = () => { calls++; return seeded(); };
+    for (const [expectedIds, expectedCalls] of expected) {
+      const ids = blockplan.planStudyBlock(bank, history, 5, spec, rng).map(q => q.id);
+      assert.deepEqual(ids, expectedIds);
+      assert.equal(calls, expectedCalls);
+      history.push(ids);
+    }
+  }
+});

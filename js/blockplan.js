@@ -431,23 +431,23 @@
       return s;
     }
 
-    function scoreDisciplines(s, out, cand) {
-      if (ctx.disciplineKeys.length) {
-        // Applied to the counts one at a time and then undone, so a
-        // discipline the two items share cancels by itself.
-        var leaving = ctx.disciplinesOf(out), joining = ctx.disciplinesOf(cand);
-        leaving.forEach(function (d) {
-          s[3] += ctx.runMiss(d, touched[d] - 1) - ctx.runMiss(d, touched[d]);
-          touched[d] -= 1;
-        });
-        joining.forEach(function (d) {
-          var c = touched[d] || 0;
-          s[3] += ctx.runMiss(d, c + 1) - ctx.runMiss(d, c);
-          touched[d] = c + 1;
-        });
-        joining.forEach(function (d) { touched[d] -= 1; });
-        leaving.forEach(function (d) { touched[d] += 1; });
-      }
+    // While comparing replacements for one outgoing item, only the incoming
+    // discipline list changes. Apply a removal once, then reuse the marginal
+    // penalty for adding each distinct discipline to those remaining counts.
+    function disciplineGainsAfterRemoval(out) {
+      var base = score[3], gains = Object.create(null), leaving = ctx.disciplinesOf(out);
+      leaving.forEach(function (d) {
+        base += ctx.runMiss(d, touched[d] - 1) - ctx.runMiss(d, touched[d]);
+      });
+      ctx.disciplineKeys.forEach(function (d) {
+        var c = (touched[d] || 0) - (leaving.indexOf(d) >= 0 ? 1 : 0);
+        gains[d] = ctx.runMiss(d, c + 1) - ctx.runMiss(d, c);
+      });
+      return function (cand) {
+        var result = base, joining = ctx.disciplinesOf(cand);
+        for (var k = 0; k < joining.length; k++) result += gains[joining[k]];
+        return result;
+      };
     }
 
     // Terminating: every accepted swap strictly lowers a vector of whole
@@ -455,7 +455,7 @@
     for (var guard = chosen.length * 50; guard > 0; guard--) {
       var best = null, bestScore = score, ties = 0;
       for (var i = 0; i < chosen.length; i++) {
-        var out = chosen[i], pool = pools[out.system] || [];
+        var out = chosen[i], pool = pools[out.system] || [], replacementDisciplineScore = null;
         for (var j = 0; j < pool.length; j++) {
           var cand = pool[j];
           if (drawn[cand.id]) continue;
@@ -467,7 +467,10 @@
           if (priority === 0 && score[3] === 0 && ctx.integerDisciplineBounds) continue;
           var order = best ? compareTaskAndFreshness(s, bestScore) : -1;
           if (order > 0) continue;
-          scoreDisciplines(s, out, cand);
+          if (ctx.disciplineKeys.length) {
+            if (!replacementDisciplineScore) replacementDisciplineScore = disciplineGainsAfterRemoval(out);
+            s[3] = replacementDisciplineScore(cand);
+          }
           if (priority === 0 && s[3] >= score[3]) continue;
           // Once task coverage and freshness tie, sample improving swaps
           // uniformly. Ranking by the size of a discipline correction here
@@ -703,7 +706,7 @@
     var byId = Object.create(null), lastGiven = Object.create(null);
     var servedSystems = {}, servedTasks = {}, servedDisciplines = {}, servedTotal = 0;
     var givenBefore = [], given = 0;
-    bank.forEach(function (q) { byId[q.id] = q; });
+    if (history.length) bank.forEach(function (q) { byId[q.id] = q; });
     history.forEach(function (ids, b) {
       givenBefore[b] = given;
       if (!Array.isArray(ids)) return;
@@ -755,8 +758,8 @@
     keysOf(spec.systems).forEach(function (k) {
       // Shuffled first, so the draw among unmet items, and every tie between
       // items met equally long ago, is random; the sort is stable.
-      var pool = shuffle((pools[k] || []).slice(), rng)
-        .sort(function (a, b) { return cost(a) - cost(b); });
+      var pool = shuffle((pools[k] || []).slice(), rng);
+      if (servedTotal) pool.sort(function (a, b) { return cost(a) - cost(b); });
       for (var i = 0; i < seats[k]; i++) chosen.push(pool[i]);
     });
 
