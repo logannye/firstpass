@@ -56638,5 +56638,325 @@
   "diagnosis": "Disproportionate impairment of verbal serial-order retention after stroke",
   "concept": "Separate loss of the order of briefly presented words from loss of their identity and from a motor sequencing limitation using matched pointing responses.",
   "asks": "Identify the function whose demand distinguishes the affected condition."
+ },
+ {
+  "id": "q7104",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bilateral corneal softening after prolonged dietary restriction",
+  "concept": "Severe vitamin A deficiency can progress from loss of dark adaptation to destruction of the cornea. Once the corneal surface ulcerates and softens, vision in daylight is also threatened.",
+  "asks": "Distinguish destructive nutritional corneal disease from inflammatory, infectious and mechanical causes of cloudy corneas."
+ },
+ {
+  "id": "q7105",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Low transport capacity masks low serum iron on percentage saturation",
+  "concept": "Transferrin saturation is the fraction of the total iron-binding capacity occupied by iron. A low concentration of the carrier can leave its percentage occupancy in the reference range even when little iron is circulating.",
+  "asks": "Use the numerator and denominator of saturation to interpret iron studies in a child with protein undernutrition."
+ },
+ {
+  "id": "q7106",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting an unaffected relative in two dominant inheritance models",
+  "concept": "An affected father transmits his X chromosome to every daughter. Reduced penetrance can conceal that transmission on a clinical pedigree. For an autosomal heterozygote, transmission to each daughter is optional.",
+  "asks": "Use pedigree relationships and penetrance to identify an individual whose inheritance of the paternal allele is obligatory under one proposed model only."
+ },
+ {
+  "id": "q7107",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mismatched nuclear and cytoplasmic maturation during erythropoiesis",
+  "concept": "In megaloblastic erythropoiesis, deficient DNA synthesis delays nuclear maturation while cytoplasmic growth and hemoglobin accumulation continue. The two portions of a single cell can therefore look as though they are at different stages.",
+  "asks": "Predict what the nucleus of a hemoglobinized erythroblast will look like when DNA synthesis falls behind cytoplasmic maturation."
+ },
+ {
+  "id": "q7108",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Apparent hemoglobin variant after red-cell transfusion",
+  "concept": "Hemoglobin fractionation measures hemoglobin in all red cells in the specimen. A transfused population can supply a small, identifiable fraction that the recipient does not produce.",
+  "asks": "Distinguish a transient donor-derived hemoglobin fraction from a variant produced by the recipient."
+ },
+ {
+  "id": "q7109",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inferior septal ischemia despite a patent right coronary artery",
+  "concept": "The artery in the posterior interventricular groove gives branches to the inferior septum. In a left-dominant circulation it originates from the circumflex, so an upstream circumflex occlusion can cause an inferior septal infarct.",
+  "asks": "Trace residual perfusion beyond an occluded circumflex using the recorded course of the posterior septal blood supply."
+ },
+ {
+  "id": "q7110",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversal of antidiuresis during restoration of extracellular volume",
+  "concept": "Volume depletion can sustain vasopressin release despite hypotonic plasma. Restoration of effective circulating volume removes that signal and can trigger a brisk water diuresis.",
+  "asks": "Predict the urine change when correction of a volume stimulus restores excretion of electrolyte-poor water while the plasma remains hypotonic."
+ },
+ {
+  "id": "q7111",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent groin pain with unilateral subchondral femoral head changes",
+  "concept": "Osteonecrosis can cause activity-related groin pain before severe joint-space loss. Patchy subchondral sclerosis and a change in femoral head contour localize the abnormality to bone.",
+  "asks": "Distinguish osteonecrosis from cartilage-centered or extra-articular hip disease using the side-to-side radiographic pattern."
+ },
+ {
+  "id": "q7112",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Choosing a common start for a comparison of treatment initiation",
+  "concept": "When studying a decision at a particular visit, treatment groups should enter follow-up at a comparable point when both strategies were available. Future outcomes or treatment changes should not define membership at entry.",
+  "asks": "Construct a comparison group at the actual treatment decision without using survival or treatment information from the future."
+ },
+ {
+  "id": "q7113",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Repeatedly reactive donor screening with discordant Chagas serology",
+  "concept": "Diagnostic confirmation of chronic Chagas infection requires concordant evidence from distinct serologic methods or antigen preparations. Reproducibility within one method does not establish specificity across methods.",
+  "asks": "Recognize that repeating the same antigen-specific test on separate specimens does not resolve disagreement between methods when diagnosing chronic infection."
+ },
+ {
+  "id": "q7114",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ingested calcium from a settling fortified drink",
+  "concept": "Use the mineral content of the portions actually consumed to separate ingested calcium from the nominal fraction of carton volume.",
+  "asks": "Calculate the consumed fraction of the measured carton calcium."
+ },
+ {
+  "id": "q7115",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localized diverticular abscesses in a resected segment of colon",
+  "concept": "Determine whether diverticular inflammation has formed contained collections by reading the two marked cavities in the actual gross specimen.",
+  "asks": "Classify the complication visible at the arrows."
+ },
+ {
+  "id": "q7116",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Milk protein exposure despite complete lactose hydrolysis",
+  "concept": "Distinguish a product modification for lactose malabsorption from removal of a known allergenic milk protein in a different child.",
+  "asks": "Identify the persisting antigen in lactose-hydrolyzed milk."
+ },
+ {
+  "id": "q7117",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional compensation after a limited myocardial infarction",
+  "concept": "Use actual changes in regional end-systolic volumes at matched regional filling to quantify offsetting contributions to unchanged global ejection fraction.",
+  "asks": "Compare the regional stroke-volume contribution and the global ejection fraction."
+ },
+ {
+  "id": "q7118",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opposing gestational trends in congenital toxoplasmosis",
+  "concept": "Relate gestational age at established maternal seroconversion to two distinct risks: congenital infection in the exposed pregnancy and clinical manifestations conditional on infection.",
+  "asks": "Compare fetal infection risk with the risk of clinical signs among the infected children."
+ },
+ {
+  "id": "q7119",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Limits of anonymity when notifying a relative about hereditary risk",
+  "concept": "Distinguish omitting identifiers from preventing a relative from inferring the proband’s identity and discuss that foreseeable consequence before obtaining permission.",
+  "asks": "Recognize a material privacy issue before helping the patient notify a relative."
+ },
+ {
+  "id": "q7120",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Occult stress urinary incontinence revealed by reducing prolapse",
+  "concept": "Use paired cough tests at the same bladder volume to recognize that supporting a prolapse has unmasked an underlying stress leak.",
+  "asks": "Classify urine leakage that appears only under stress with the prolapse reduced."
+ },
+ {
+  "id": "q7121",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Systemic treatment for neonatal chlamydial conjunctivitis",
+  "concept": "Use independently documented ocular and nasopharyngeal infection to explain why topical treatment alone is inadequate for neonatal chlamydia.",
+  "asks": "Identify the clinical reason for systemic rather than ocular-only treatment."
+ },
+ {
+  "id": "q7122",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Keeping a promised disclosure update during an unfinished safety review",
+  "concept": "Distinguish initial disclosure of a known medication error from an already promised follow-up where the contributing cause has not yet been established.",
+  "asks": "Choose how to honor the patient’s request and the agreed communication schedule."
+ },
+ {
+  "id": "q7123",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Patient-directed sharing without personal use of a clinical staff account",
+  "concept": "Separate a capable patient’s specific permission to share one document from authorization to use a hospital workforce login outside its assigned role.",
+  "asks": "Choose a reply that provides the desired information using a legitimate channel."
+ },
+ {
+  "id": "q7124",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Phosphate depletion before the first enteral feed",
+  "concept": "Carbohydrate delivered in intravenous fluids can initiate the insulin response of refeeding before formal enteral nutrition begins. A normal initial serum phosphate does not establish adequate total-body reserves.",
+  "asks": "Recognize intravenous carbohydrate as the onset of caloric reintroduction when reconstructing a refeeding event."
+ },
+ {
+  "id": "q7125",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing a source-informative steroid measurement when two lesions are visible",
+  "concept": "Most circulating dehydroepiandrosterone sulfate in women originates in adrenal cortical androgen-producing cells. A large elevation points to an adrenal contribution even if testosterone is also high.",
+  "asks": "Select a biochemical measurement that distinguishes an adrenal contribution from ovarian androgen production when both organs contain a lesion."
+ },
+ {
+  "id": "q7126",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localization of material in a cerebral abscess specimen",
+  "concept": "A cerebral abscess can breach the ventricular wall. On a gross section, fragments inside a paired internal CSF space establish ventricular involvement.",
+  "asks": "Identify the compartment containing loose fragments from its observed relation to the lesion, the midline and the opposite hemisphere."
+ },
+ {
+  "id": "q7127",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fear responses to novel cues resembling an earlier panic cue",
+  "concept": "A learned fear response can spread to cues resembling the original conditioned stimulus. A gradient in response across novel cues is evidence of stimulus generalization.",
+  "asks": "Identify transfer of a conditioned response across new stimuli along a graded sensory dimension."
+ },
+ {
+  "id": "q7128",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed radiologic resolution after treated amebic liver abscess",
+  "concept": "After successful treatment of an amebic liver abscess, the structural abnormality can remain visible after fever, pain and inflammatory markers have resolved.",
+  "asks": "Distinguish a shrinking post-treatment cavity from microbiologic relapse using the serial clinical and imaging course."
+ },
+ {
+  "id": "q7129",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Citrate-associated hypocalcemia during massive transfusion despite a corrected prothrombin time",
+  "concept": "Calcium supports reactions of the coagulation cascade. A clotting assay that supplies calcium may give a normal time despite calcium deficiency in the patient's circulation.",
+  "asks": "Identify how the assay reagent removes the in vivo ion limitation after factor and fibrinogen replacement."
+ },
+ {
+  "id": "q7130",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Matching controls to cases on a common consequence of blood donation and bowel disease",
+  "concept": "Restricting or matching on a variable caused by both exposure and disease can create an association between them. Which variable is chosen, and when it was measured, determine whether this problem arises.",
+  "asks": "Identify the post-exposure measurement that selection would turn into a common-effect source of bias."
+ },
+ {
+  "id": "q7131",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "An apparently normal folate in a damaged sample from a patient with macrocytosis",
+  "concept": "Erythrocytes contain much more folate than serum. Hemolysis during sampling can release cellular folate into the serum fraction and produce a spurious elevation.",
+  "asks": "Explain loss of diagnostic information when ex vivo cell rupture contaminates a serum nutrient measurement."
+ },
+ {
+  "id": "q7132",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent moderately increased albumin excretion below a qualitative strip threshold",
+  "concept": "Persistent albuminuria can mark chronic kidney damage while estimated filtration remains preserved. A conventional urine strip can miss albumin concentrations detected by a quantitative albumin-specific assay.",
+  "asks": "Classify persistent albumin leakage separately from filtration and the detection range of the qualitative strip."
+ },
+ {
+  "id": "q7133",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing whether ventricular unloading explains a smaller mitral leak under anesthesia",
+  "concept": "Functional mitral regurgitation varies with loading conditions. An examination under general anesthesia can grade the same valve differently from an awake examination when arterial pressure and ventricular filling are lower.",
+  "asks": "Choose a comparison that holds valve anatomy fixed while restoring the loading conditions associated with clinically important functional regurgitation."
+ },
+ {
+  "id": "q7134",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neonatal central hypothyroidism after exposure to uncontrolled maternal thyrotoxicosis",
+  "concept": "Prolonged fetal exposure to excessive thyroid hormone can suppress the fetal hypothalamic-pituitary-thyroid axis. After birth, falling free hormone may initially fail to elicit an adequate TSH response.",
+  "asks": "Which diagnosis best fits the infant’s change in thyroid function?"
+ },
+ {
+  "id": "q7135",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postdialysis lithium rebound after chronic toxicity",
+  "concept": "Hemodialysis lowers plasma lithium more rapidly than lithium equilibrates with deeper tissue compartments. Redistribution can cause a modest rebound after dialysis has stopped.",
+  "asks": "Which process best explains the rise after dialysis?"
+ },
+ {
+  "id": "q7136",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Presynaptic degeneration in parkinsonism first noticed during dopamine blockade",
+  "concept": "A presynaptic transporter deficit accompanying progressive asymmetric parkinsonism supports underlying nigrostriatal degeneration in a patient whose symptoms first appeared during dopamine receptor blockade.",
+  "asks": "Which explanation best integrates the evolving clinical and imaging findings?"
+ },
+ {
+  "id": "q7137",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Conflicting sorting cues reveal perseveration in preschool rule switching",
+  "concept": "A child may correctly state a new sorting rule while continuing to act according to the previous one. Items for which the rules require different responses distinguish perseveration from successful switching.",
+  "asks": "What pattern on subsequent trials would give the strongest evidence that she continues to apply the earlier rule?"
+ },
+ {
+  "id": "q7138",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anatomic origin of short distal subungual streaks",
+  "concept": "Blood from small vessels in the nail bed can track along longitudinal grooves beneath the plate. A splinter hemorrhage can therefore appear as a short dark streak rather than a broad collection.",
+  "asks": "Which local process best explains the visible marks?"
+ },
+ {
+  "id": "q7139",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting divergent treatment responses in two brain lesions in advanced HIV",
+  "concept": "Direct evidence from one lesion establishes its local cause. A second lesion that enlarges on appropriate therapy warrants separate evaluation because different diseases can produce similar imaging appearances.",
+  "asks": "What is the principal question that sampling the enlarging lesion could resolve?"
+ },
+ {
+  "id": "q7140",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Clinical threshold for bacterial vaginosis despite a negative amine test",
+  "concept": "The four Amsel findings are a characteristic homogeneous discharge, vaginal pH above 4.5, clue cells and an amine odor. Three findings suffice, so the odor test can be negative.",
+  "asks": "Using the usual requirement of three of four Amsel criteria for bacterial vaginosis, which interpretation is best supported?"
+ },
+ {
+  "id": "q7141",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choice of cooking method to lower exposure to dietary oxalate",
+  "concept": "A portion of vegetable oxalate is water-soluble. Boiling and discarding the cooking water can remove some of that fraction from the serving.",
+  "asks": "Which preparation is most likely to reduce the amount of oxalate she swallows?"
+ },
+ {
+  "id": "q7142",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Limb tremor simulating atrial flutter during sinus rhythm",
+  "concept": "A limb tremor can introduce rapid regular oscillations into surface electrocardiographic signals. Undisturbed sinus P waves in another lead and disappearance of the oscillations when the limbs are supported distinguish artifact from atrial activation.",
+  "asks": "What is the most likely diagnosis?"
+ },
+ {
+  "id": "q7143",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prompt physiologic antagonism before magnesium elimination in kidney failure",
+  "concept": "Calcium can promptly antagonize neuromuscular and cardiac effects of excess magnesium. Clinical improvement can precede any substantial reduction in magnesium concentration or burden.",
+  "asks": "What best explains this early improvement?"
  }
 ]
