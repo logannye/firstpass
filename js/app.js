@@ -595,10 +595,23 @@
       { lead: studyAskedFor ? "study" : "exam", presetSize: sizeAskedFor });
     sizeAskedFor = null;
     setShellBusy(false);
-    // The keyboard starts on the button of the half that leads.
+    // Keep the requested mode one Enter away when its action is visible.
+    // A stacked chooser should open at its heading rather than jump past the settings.
     var order = studyAskedFor ? ["#beginBlock", "#beginExam"] : ["#beginExam", "#beginBlock"];
     var first = el.querySelector && (el.querySelector(order[0]) || el.querySelector(order[1]));
-    if (first && first.focus) first.focus();
+    if (!first || !first.focus) return;
+    var title = el.querySelector(".launchTitle");
+    if (!title) { first.focus(); return; } // The public sample has its own launcher.
+    el.scrollTop = 0;
+    var viewport = el.getBoundingClientRect();
+    var action = first.getBoundingClientRect();
+    if (action.top >= viewport.top && action.bottom <= viewport.bottom &&
+        action.left >= viewport.left && action.right <= viewport.right) {
+      first.focus({ preventScroll: true });
+    } else {
+      title.tabIndex = -1;
+      title.focus({ preventScroll: true });
+    }
   }
 
   function enterExam() {

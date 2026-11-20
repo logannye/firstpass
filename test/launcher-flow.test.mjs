@@ -568,6 +568,41 @@ test('both modes and their controls fit the laptop at the preferred text size', 
 });
 
 // Narrow windows keep the two cards in reading order, with room for the controls.
+test('a stacked chooser opens at the top with focus fully visible, including after reopening it', async () => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  const cdp = await context.newCDPSession(page);
+  for (const size of [16, 20]) {
+    await cdp.send('Page.setFontSizes', { fontSizes: { standard: size } });
+    for (const query of ['?start=study', '']) {
+      await open(query);
+      const preferredButton = query ? 'beginBlock' : 'beginExam';
+      for (const reopening of [false, true]) {
+        if (reopening) await page.evaluate(() => {
+          const launcher = document.getElementById('launcher');
+          launcher.scrollTop = launcher.scrollHeight;
+          S1.app.enterLauncher();
+        });
+        const seen = await page.evaluate(id => {
+          const launcher = document.getElementById('launcher');
+          const title = launcher.querySelector('.launchTitle');
+          const button = document.getElementById(id);
+          const focus = document.activeElement;
+          const visible = el => {
+            const r = el.getBoundingClientRect();
+            return r.top >= 0 && r.bottom <= innerHeight && r.left >= 0 && r.right <= innerWidth &&
+              el.contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2));
+          };
+          return { scroll: launcher.scrollTop, sideways: launcher.scrollWidth - launcher.clientWidth,
+            size: getComputedStyle(launcher).fontSize, titleVisible: visible(title), focusVisible: visible(focus),
+            focusMatches: focus === (visible(button) ? button : title) };
+        }, preferredButton);
+        assert.deepEqual(seen, { scroll: 0, sideways: 0, size: size + 'px', titleVisible: true,
+          focusVisible: true, focusMatches: true }, JSON.stringify({ size, query, reopening, seen }));
+      }
+    }
+  }
+});
+
 for (const width of [375, 600, 641, 650, 660, 700, 768]) {
   test(`with Study Mode first, nothing runs past the sheet in a window ${width}px wide`, async () => {
     await page.setViewportSize({ width, height: 900 });

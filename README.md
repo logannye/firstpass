@@ -189,7 +189,8 @@ Mode** offers four single-block lengths. Exam Mode is drawn first unless the
 link that opened the page asked for a study block (see **The daily dashboard**
 below), in which case Study Mode is. On laptops, both modes and their start
 buttons appear side by side. Narrow screens stack the cards in the same reading
-order. The initial keyboard focus is on the start button for the requested mode.
+order. The initial keyboard focus is on the requested mode’s start button when
+it is visible. Otherwise the chooser opens at its heading.
 The launcher uses colours from `reference/step1-orientation-01.png`, with a
 light tint on the Exam Mode card. A link above the title returns students to
 their dashboard. The public sample has its own start screen. The USMLE wordmark,
