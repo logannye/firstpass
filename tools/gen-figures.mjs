@@ -11789,6 +11789,27 @@ function valsalva6140() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 310"><rect width="550" height="310" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#222"><text x="280" y="25" text-anchor="middle">Arterial pressure (mm Hg)</text>' + panel('A', 136, baseline, amps) + panel('B', 242, reserve, keep) + '<text x="153" y="267" text-anchor="middle">Strain begins</text><text x="332" y="267" text-anchor="middle">Strain ends</text><text x="281" y="292" text-anchor="middle">Time</text></g></svg>\n';
 }
 
+function auditoryMasking6273() {
+  const left = 84,
+    bottom = 254;
+  const x = gap => left + gap * 0.98;
+  const y = threshold => bottom - threshold * 6.25;
+  const gaps = [0, 100, 200, 400];
+  const path = values => values.map((v, i) => (i ? 'L' : 'M') + x(gaps[i]) + ' ' + y(v)).join(' ');
+  const series = (values, dashed) => {
+    const stroke = dashed ? ' stroke-dasharray="7 5"' : '';
+    const markers = values.map((v, i) => dashed ? '<rect x="' + (x(gaps[i]) - 3) + '" y="' + (y(v) - 3) + '" width="6" height="6" fill="white" stroke="#222"/>' : '<circle cx="' + x(gaps[i]) + '" cy="' + y(v) + '" r="3.5" fill="#222"/>').join('');
+    return '<path d="' + path(values) + '" fill="none" stroke="#222" stroke-width="2.2"' + stroke + '/>' + markers;
+  };
+  const xticks = [0, 100, 200, 300, 400].map(g => '<path d="M' + x(g) + ' 254v5" stroke="#222"/><text x="' + x(g) + '" y="281" text-anchor="middle">' + g + '</text>').join('');
+  const yticks = [0, 5, 10, 15, 20, 25, 30].map(v => '<path d="M79 ' + y(v) + 'h5" stroke="#222"/><text x="72" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 326"><rect width="630" height="326" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#222"><text x="300" y="25" text-anchor="middle" font-size="18">Detection of a 1000-Hz tone in noise</text><path d="M84 62V254h402" stroke="#222" fill="none"/>' + xticks + yticks + series([26, 13, 5, 1], false) + series([26, 22, 16, 8], true) + '<text x="482" y="210">Affected ear</text><text x="482" y="251">Healthy ear</text><text x="285" y="312" text-anchor="middle">Width of silent frequency band (Hz)</text><text transform="translate(22 160) rotate(-90)" text-anchor="middle">Threshold elevation (dB)</text></g></svg>\n';
+}
+
+function arch6298() {
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 340"><rect width="650" height="340" fill="white"/><g fill="none" stroke="#555" stroke-linecap="round"><path d="M111 276V234C111 128 194 112 318 152S478 202 480 279" stroke-width="37"/><path d="M182 144L129 67M243 141L221 55M287 148L309 57M348 165L419 123" stroke-width="20"/><path d="M419 123L441 109" stroke-width="7"/><path d="M441 109L515 68" stroke-width="20"/></g><g font-family="Arial,sans-serif" font-size="17" fill="#181818"><text x="13" y="48">Brachiocephalic</text><text x="33" y="68">trunk</text><text x="164" y="22">Left common</text><text x="182" y="41">carotid</text><text x="278" y="35">Left vertebral</text><text x="469" y="40">Left subclavian</text><text x="528" y="85">To arm</text><text x="437" y="153">X</text><path d="M443 136L433 120" stroke="#222" stroke-width="2"/><text x="25" y="313">Ascending aorta</text><text x="408" y="313">Descending aorta</text></g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12273,6 +12294,8 @@ export const FIGURES = {
   'q6057-recovery.svg': () => recovery6057().replace(/\n$/, '') + '\n',
   'q6126-drainage.svg': () => portalPlate6126().replace(/\n$/, '') + '\n',
   'q6140-strain.svg': () => valsalva6140().replace(/\n$/, '') + '\n',
+  'q6273-masking.svg': () => auditoryMasking6273().replace(/\n$/, '') + '\n',
+  'q6298-arch.svg': () => arch6298().replace(/\n$/, '') + '\n',
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
