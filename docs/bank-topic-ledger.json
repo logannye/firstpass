@@ -46718,5 +46718,325 @@
   "diagnosis": "Neuropsychiatric toxicity of cycloserine during impaired renal clearance",
   "concept": "Integrate the exposure chronology, kidney function and clinical syndrome to separate treatment toxicity from a primary psychiatric illness or infection of the nervous system.",
   "asks": "identify the most likely cause of the behavioral change"
+ },
+ {
+  "id": "q5864",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Limits of estimating the interval since soft-tissue bleeding from bruise color",
+  "concept": "Use simultaneous injuries of known timing as an internal control when interpreting color variation in another bruise.",
+  "asks": "identify the inference supported about the time of a bruise"
+ },
+ {
+  "id": "q5865",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local IGF availability after cleavage of an extracellular binding protein",
+  "concept": "Separate a change in free ligand from altered total ligand or receptor sensitivity using matched receptor assays.",
+  "asks": "identify the extracellular mechanism behind an increase in receptor signaling"
+ },
+ {
+  "id": "q5866",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Posture-specific learning of safe descent when infants begin walking",
+  "concept": "Compare the same child's choices in two locomotor postures to distinguish perception of a physical slope from prediction of what the body can safely do.",
+  "asks": "interpret different decisions by an experienced crawler who is just learning to walk"
+ },
+ {
+  "id": "q5867",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peritoneal implantation of benign smooth-muscle tissue after specimen fragmentation",
+  "concept": "Combine histology with the distribution and surgical history to identify how new pelvic lesions formed.",
+  "asks": "identify the process most likely responsible for the new lesions"
+ },
+ {
+  "id": "q5868",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing local sympathetic vasoconstriction from fixed loss of digital inflow",
+  "concept": "Use unilateral interruption of a sympathetic pathway and a contralateral pressure control to determine whether reduced finger perfusion is reversible.",
+  "asks": "interpret a selective intervention in an adult with cold-sensitive digits"
+ },
+ {
+  "id": "q5869",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating right ventricular volume loading after repaired outflow obstruction from recurrent pressure overload",
+  "concept": "Use timed flow and ventricular pressure to infer the chamber consequence of residual pulmonary valve incompetence.",
+  "asks": "predict the chamber response to abnormal flow after repair of tetralogy of Fallot"
+ },
+ {
+  "id": "q5870",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Isolated left posterior fascicular block as a cause of new rightward QRS axis",
+  "concept": "Interpret discordant limb-lead morphologies alongside ventricular structure and prior tracings to distinguish a fascicular conduction disturbance from other causes of right axis deviation.",
+  "asks": "diagnose a conduction disturbance causing a new rightward QRS axis"
+ },
+ {
+  "id": "q5871",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing a limitation in insulin-stimulated muscle glycogen synthesis",
+  "concept": "Use the intracellular free glucose and glucose-6-phosphate patterns alongside independent enzyme activities to distinguish restricted glucose entry from a downstream metabolic bottleneck.",
+  "asks": "identify the step limiting synthesis of muscle glycogen under matched insulin exposure"
+ },
+ {
+  "id": "q5872",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing excessive FGF23 cleavage from target resistance in inherited phosphate retention",
+  "concept": "Predict a renal cell response using intact hormone and peptide-fragment measurements when total immunoreactivity and biological activity disagree.",
+  "asks": "predict the response expected if cleavage of the phosphate-regulating hormone is increased"
+ },
+ {
+  "id": "q5873",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing the symptomatic lower esophageal mucosal ring",
+  "concept": "Relate the location, thickness and circumferential appearance of a focal narrowing to mechanical obstruction during swallowing.",
+  "asks": "identify the lesion responsible for intermittent solid-food arrest"
+ },
+ {
+  "id": "q5874",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing persistent pulmonary obstruction in an infant with a congenital ocular finding",
+  "concept": "Integrate the eye examination with a localized pressure gradient to distinguish two causes of congenital pulmonary outflow disease.",
+  "asks": "identify the developmental condition and the remaining obstruction"
+ },
+ {
+  "id": "q5875",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maintaining alcohol abstinence in a patient continuing opioid agonist treatment",
+  "concept": "Compare relapse-prevention medications using a patient's abstinence goal, opioid treatment and organ function.",
+  "asks": "select the most suitable pharmacologic strategy"
+ },
+ {
+  "id": "q5876",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Denominator-dependent change in the donor-derived fraction of circulating DNA",
+  "concept": "Compare absolute and fractional measurements to distinguish a change in recipient DNA from increased release of DNA by a kidney graft.",
+  "asks": "identify the conclusion supported by the two measurements"
+ },
+ {
+  "id": "q5877",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A congenital paraurethral duct cyst displacing the newborn urethral meatus",
+  "concept": "Use the external location and the urine stream to distinguish a paraurethral lesion from a prolapsed urinary or vaginal structure.",
+  "asks": "identify the origin of the mass"
+ },
+ {
+  "id": "q5878",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Alcohol-related hallucinations with preserved orientation during early withdrawal",
+  "concept": "Distinguish a withdrawal-associated perceptual disturbance from delirium and primary psychotic disease using serial attention and the drinking timeline.",
+  "asks": "identify the most likely syndrome"
+ },
+ {
+  "id": "q5879",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adenoviral injury of tubular epithelium in a renal allograft",
+  "concept": "Use the injured renal compartment and syndrome of hemorrhagic cystitis to select confirmatory tissue evidence for a viral process rather than cellular rejection.",
+  "asks": "identify the biopsy finding that would most specifically confirm the suspected cause"
+ },
+ {
+  "id": "q5880",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meal-associated urinary alkalinization and local conversion of methenamine",
+  "concept": "Use measured changes in urinary pH and matched parent-drug delivery to predict a change in formation of the active urinary product.",
+  "asks": "predict the change under the higher-pH condition"
+ },
+ {
+  "id": "q5881",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Palmar restraint of hyperextension at the proximal interphalangeal joint",
+  "concept": "Identify the attachment injured by forced hyperextension and distinguish it from structures that extend or flex the interphalangeal joints.",
+  "asks": "identify the injured structure"
+ },
+ {
+  "id": "q5882",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Separating pregnancy frequency from mortality conditional on pregnancy",
+  "concept": "Decompose a change in maternal deaths per woman-year when the probability of death during an individual pregnancy remains stable.",
+  "asks": "identify the component of the population death rate that changed"
+ },
+ {
+  "id": "q5883",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Iron-restricted erythropoiesis despite a population-normal hemoglobin in chronic cyanosis",
+  "concept": "Combine a real blood film with an individual's cyanotic baseline to recognize a limitation to compensatory erythrocytosis.",
+  "asks": "identify the most likely hematologic explanation"
+ },
+ {
+  "id": "q5884",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to a request to clarify a misleading provisional diagnosis in a shared record",
+  "concept": "Separate a documented concern at the time of evaluation from the established final result and clarify what future clinicians and the patient will see.",
+  "asks": "address a patient's request regarding the wording of a prior evaluation"
+ },
+ {
+  "id": "q5885",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Restrictive lung allograft dysfunction",
+  "concept": "Distinguish restrictive allograft syndrome from obstructive bronchiolitis obliterans using total lung capacity, spirometry and persistent parenchymal opacities.",
+  "asks": "identify the phenotype of chronic graft dysfunction"
+ },
+ {
+  "id": "q5886",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Organ-selective immune effects of blocking the gut-homing integrin",
+  "concept": "Use responses to oral and parenteral immunization to localize an intervention in lymphocyte trafficking rather than a generalized loss of humoral function.",
+  "asks": "predict which vaccine response is most affected"
+ },
+ {
+  "id": "q5887",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tear-film instability with depletion of conjunctival goblet cells",
+  "concept": "Distinguish defective spreading of an adequate aqueous tear volume from inadequate tear production in a cicatrizing conjunctival disorder.",
+  "asks": "predict the effect of the ocular surface lesion"
+ },
+ {
+  "id": "q5888",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting a tumor-specific plasma marker with coverage across sampled tumor regions",
+  "concept": "Choose a somatic monitoring target by integrating regional tumor representation and normal-cell background rather than relying on plasma abundance alone.",
+  "asks": "select the most informative target for longitudinal monitoring"
+ },
+ {
+  "id": "q5889",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "An oxidative trigger reaching a susceptible infant during breastfeeding",
+  "concept": "Integrate maternal diet, feeding route and the morphology of acute hemolysis to distinguish oxidative injury from maternal red-cell alloantibodies.",
+  "asks": "identify the mechanism most consistent with the neonatal hemolysis"
+ },
+ {
+  "id": "q5890",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Radiographic evidence of recovery from defective growth-plate mineralization",
+  "concept": "Read an authentic serial knee examination to distinguish newly mineralizing metaphyseal tissue from cortical erosion, joint-space narrowing or epiphyseal fusion.",
+  "asks": "identify the change shown across the serial images"
+ },
+ {
+  "id": "q5891",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Virilization from indirect exposure to a caregiver's topical testosterone",
+  "concept": "Distinguish exogenous androgen exposure from central puberty and intrinsic adrenal or testicular androgen production using gonadotropins, testis size and timing.",
+  "asks": "identify the likely source of early virilization"
+ },
+ {
+  "id": "q5892",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed allergic dermatitis from a topical postoperative antibiotic",
+  "concept": "Use the spatial pattern, time course and response at a separate contact site to distinguish wound infection from a new drug-related eruption.",
+  "asks": "identify the mechanism of a new eruption around a healing wound"
+ },
+ {
+  "id": "q5893",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interaction-associated rifabutin uveitis during antimycobacterial treatment",
+  "concept": "Use concordant drug concentrations and anterior chamber inflammation to distinguish a concentration-dependent drug reaction from recurrent infection.",
+  "asks": "identify the mechanism of an ocular complication after a regimen change"
+ },
+ {
+  "id": "q5894",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Measuring failure to start a newly prescribed medication",
+  "concept": "Identify the sampling frame that includes people who never obtained the first dose as well as those who later stopped refilling it.",
+  "asks": "select the records needed to estimate the proportion who never filled a first prescription"
+ },
+ {
+  "id": "q5895",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining pacemaker signals to a family after circulatory death",
+  "concept": "Address a specific uncertainty about a loved one's death by acknowledging the observation and explaining the difference between an electrical signal and circulation.",
+  "asks": "select the physician response that addresses the daughter's concern"
+ },
+ {
+  "id": "q5896",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Longitudinal hemispheric bundles in congenital absence of the corpus callosum",
+  "concept": "Infer which developmental step has failed when cortical fibers are formed but run longitudinally beside each lateral ventricle.",
+  "asks": "identify the altered developmental process"
+ },
+ {
+  "id": "q5897",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of colonic continuity on urinary oxalate after ileal loss",
+  "concept": "Compare the absorption of dietary oxalate with and without a functioning colon when fat malabsorption and renal function are similar.",
+  "asks": "predict which difference the change in intestinal continuity will cause"
+ },
+ {
+  "id": "q5898",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Oculocutaneous tyrosinemia in a child with painful keratoderma",
+  "concept": "Integrate corneal disease, diet-related amino acid metabolism and preserved hepatic function to distinguish an early block in tyrosine catabolism from the hepatic form of tyrosinemia.",
+  "asks": "identify the most likely inherited disorder"
+ },
+ {
+  "id": "q5899",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Antibody-associated mixed-stage parasomnia with progressive bulbar dysfunction",
+  "concept": "Recognize a chronic neurologic syndrome that joins abnormal behavior across sleep stages to breathing and swallowing dysfunction.",
+  "asks": "identify the disorder that unifies the sleep and waking findings"
+ },
+ {
+  "id": "q5900",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cellular and humoral responses during disseminated Hansen disease",
+  "concept": "Use the distribution of organisms on a real tissue section and the extent of disease to predict antigen-specific immune responses.",
+  "asks": "select the expected pair of immune findings"
+ },
+ {
+  "id": "q5901",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressure-related injury between airway and esophagus during prolonged ventilation",
+  "concept": "Use the direction of gas and enteric contents to localize a new structural communication and identify the adjacent surfaces affected.",
+  "asks": "identify the tissues that have been breached"
+ },
+ {
+  "id": "q5902",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquired jejunal diverticula at points of mesenteric vessel entry",
+  "concept": "Use side of origin, multiplicity and wall composition to distinguish an acquired small-bowel pseudodiverticulum from a congenital true diverticulum.",
+  "asks": "identify the structural process that formed the sacs"
+ },
+ {
+  "id": "q5903",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Solid pseudopapillary neoplasm of the pancreatic tail",
+  "concept": "Integrate histologic architecture and nuclear beta-catenin with pancreatic location to classify a solid tumor with hemorrhagic degeneration.",
+  "asks": "identify the most likely tumor"
  }
 ]
