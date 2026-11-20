@@ -1,7 +1,7 @@
 {
-  "total": 517,
+  "total": 521,
   "cdc": {
-    "count": 176,
+    "count": 178,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -15,6 +15,7 @@
       "Dr. Daniel P. Perl",
       "Dr. Dennis Juranek",
       "Dr. Edwin P. Ewing, Jr.",
+      "Dr. F. Gilbert",
       "Dr. Flynt",
       "Dr. Gangarosa",
       "Dr. Gavin Hart",
@@ -144,7 +145,7 @@
     ]
   },
   "cc0": {
-    "count": 249,
+    "count": 251,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -191,6 +192,7 @@
       "Tewing",
       "Themium",
       "آرمین",
+      "সাজিদ শরীফ",
       "డా. గన్నవరపు నరసింహమూర్తి"
     ]
   },

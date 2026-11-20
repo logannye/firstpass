@@ -13164,6 +13164,50 @@ function withinDayEnergyBalance7770() {
   return elements.join('');
 }
 
+function pacingIntervals7801() {
+  const width = 700;
+  const frame = ['<svg xmlns="http://www.w3.org/2000/svg" width="700" height="286" viewBox="0 0 700 286"><title>Timing of pacing and sensed atrial activation</title>', '<rect width="700" height="286" fill="white"/><g fill="#203543" font-family="Arial,sans-serif" font-size="15">', '<text x="350" y="28" text-anchor="middle" font-size="20">One paced cycle</text>'];
+  const x = time => 138 + time * 0.88;
+  const rows = [{
+    label: 'Ventricular output',
+    y: 79,
+    times: [0, 550],
+    color: '#236187'
+  }, {
+    label: 'Atrial activation',
+    y: 124,
+    times: [250],
+    color: '#86441f'
+  }, {
+    label: 'Atrial output',
+    y: 166,
+    times: [350],
+    color: '#236187'
+  }];
+  for (const row of rows) {
+    frame.push('<text x="128" y="' + (row.y + 4) + '" text-anchor="end">' + row.label + '</text>');
+    frame.push('<path d="M138 ' + row.y + 'H648" stroke="#9daeb6"/>');
+    for (const time of row.times) {
+      frame.push('<path d="M' + x(time) + ' ' + (row.y - 12) + 'v24" stroke="' + row.color + '" stroke-width="4"/>');
+    }
+  }
+  const spans = [[0, 250, 'J'], [250, 350, 'K'], [350, 550, 'L']];
+  for (const [start, end, letter] of spans) {
+    frame.push('<path d="M' + x(start) + ' 196v7H' + x(end) + 'v-7" fill="none" stroke="#526675"/>');
+    frame.push('<text x="' + x((start + end) / 2) + '" y="223" text-anchor="middle">' + letter + '</text>');
+  }
+  for (const time of [0, 250, 350, 550]) {
+    frame.push('<text x="' + x(time) + '" y="251" text-anchor="middle">' + time + '</text>');
+  }
+  frame.push('<text x="' + (width / 2 + 24) + '" y="278" text-anchor="middle">Elapsed time (ms)</text></g></svg>\n');
+  return frame.join('');
+}
+
+function fattyAcidConversion7804() {
+  const elements = ["<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"360\" viewBox=\"0 0 760 360\">", "<title>Recovery of fatty-acid tracer in the indicated product</title>", "<rect width=\"760\" height=\"360\" fill=\"white\"/>", "<g font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#203442\">", "<text x=\"380\" y=\"26\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"20\">Recovery of fatty-acid tracer in the indicated product</text>", "<rect x=\"223\" y=\"43\" width=\"16\" height=\"14\" fill=\"#326889\"/>", "<text x=\"247\" y=\"56\">Control</text>", "<rect x=\"401\" y=\"43\" width=\"16\" height=\"14\" fill=\"#ad5e36\"/>", "<text x=\"425\" y=\"56\">Patient</text>", "<line x1=\"99\" y1=\"270.0\" x2=\"704\" y2=\"270.0\" stroke=\"#d7e1e5\"/>", "<text x=\"84\" y=\"275.0\" text-anchor=\"end\">0</text>", "<line x1=\"99\" y1=\"234.0\" x2=\"704\" y2=\"234.0\" stroke=\"#d7e1e5\"/>", "<text x=\"84\" y=\"239.0\" text-anchor=\"end\">20</text>", "<line x1=\"99\" y1=\"198.0\" x2=\"704\" y2=\"198.0\" stroke=\"#d7e1e5\"/>", "<text x=\"84\" y=\"203.0\" text-anchor=\"end\">40</text>", "<line x1=\"99\" y1=\"162.0\" x2=\"704\" y2=\"162.0\" stroke=\"#d7e1e5\"/>", "<text x=\"84\" y=\"167.0\" text-anchor=\"end\">60</text>", "<line x1=\"99\" y1=\"126.0\" x2=\"704\" y2=\"126.0\" stroke=\"#d7e1e5\"/>", "<text x=\"84\" y=\"131.0\" text-anchor=\"end\">80</text>", "<line x1=\"99\" y1=\"90.0\" x2=\"704\" y2=\"90.0\" stroke=\"#d7e1e5\"/>", "<text x=\"84\" y=\"95.0\" text-anchor=\"end\">100</text>", "<rect x=\"154\" y=\"126.0\" width=\"36\" height=\"144.0\" fill=\"#326889\"/>", "<text x=\"172\" y=\"121.0\" text-anchor=\"middle\">80</text>", "<rect x=\"196\" y=\"122.4\" width=\"36\" height=\"147.6\" fill=\"#ad5e36\"/>", "<text x=\"214\" y=\"117.4\" text-anchor=\"middle\">82</text>", "<text x=\"193\" y=\"296\" text-anchor=\"middle\">22:5 to 24:5</text>", "<rect x=\"359\" y=\"153.0\" width=\"36\" height=\"117.0\" fill=\"#326889\"/>", "<text x=\"377\" y=\"148.0\" text-anchor=\"middle\">65</text>", "<rect x=\"401\" y=\"154.8\" width=\"36\" height=\"115.2\" fill=\"#ad5e36\"/>", "<text x=\"419\" y=\"149.8\" text-anchor=\"middle\">64</text>", "<text x=\"398\" y=\"296\" text-anchor=\"middle\">24:5 to 24:6</text>", "<rect x=\"564\" y=\"167.39999999999998\" width=\"36\" height=\"102.60000000000001\" fill=\"#326889\"/>", "<text x=\"582\" y=\"162.39999999999998\" text-anchor=\"middle\">57</text>", "<rect x=\"606\" y=\"259.2\" width=\"36\" height=\"10.8\" fill=\"#ad5e36\"/>", "<text x=\"624\" y=\"254.2\" text-anchor=\"middle\">6</text>", "<text x=\"603\" y=\"296\" text-anchor=\"middle\">24:6 to 22:6</text>", "<text x=\"396\" y=\"333\" text-anchor=\"middle\">Labeled substrate to measured product (n-3 fatty acids)</text>", "<text transform=\"translate(23 175) rotate(-90)\" text-anchor=\"middle\">Label recovered (%)</text>", "</g>", "</svg>"];
+  return elements.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13706,6 +13750,8 @@ export const FIGURES = {
   'q7750-series.svg': () => stimulationWashout7750().replace(/\n$/, '') + '\n',
   'q7762-thresholds.svg': () => toneThresholds7762().replace(/\n$/, '') + '\n',
   'q7770-balance.svg': () => withinDayEnergyBalance7770().replace(/\n$/, '') + '\n',
+  'q7801-timing.svg': () => pacingIntervals7801().replace(/\n$/, '') + '\n',
+  'q7804-conversion.svg': () => fattyAcidConversion7804().replace(/\n$/, '') + '\n',
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

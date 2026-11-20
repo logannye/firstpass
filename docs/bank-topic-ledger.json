@@ -62078,5 +62078,325 @@
   "diagnosis": "Identifying an abnormal left-sided pressure response relative to exercise flow",
   "concept": "Exercise wedge pressure reflects the flow that the left heart accommodates. A given increase in pulmonary venous pressure has different implications at a small versus a large increment in cardiac output.",
   "asks": "Compare wedge-pressure increments per increment in cardiac output in two patients whose peak wedge pressures are identical."
+ },
+ {
+  "id": "q7784",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing a recurrent photosensitive eruption during two proton pump inhibitor courses",
+  "concept": "Proton pump inhibitors can trigger subacute cutaneous lupus with annular or papulosquamous photosensitive plaques, interface dermatitis and anti-Ro antibodies. Antihistone antibodies may be absent.",
+  "asks": "Integrate annular morphology, an interface reaction, autoantibody profile and improvement between related drug exposures."
+ },
+ {
+  "id": "q7785",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating the effect of dietary purine composition from total purine and protein exposure",
+  "concept": "Equal molar doses of different dietary purine bases can produce different acute serum urate responses. To isolate composition, the comparison must preserve the total purine load and protein portion.",
+  "asks": "Identify the matched substitute that alters the composition of a fixed purine load in the specified direction."
+ },
+ {
+  "id": "q7786",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Combining gross bowel tumor architecture with classification of a discontinuous mesocolic tumor deposit",
+  "concept": "A discontinuous tumor deposit in regional mesocolic fat with no identifiable lymph node, vascular or neural structure supports pN1c when the regional lymph nodes are negative.",
+  "asks": "Read the dominant architecture in the opened colectomy specimen and assign the regional category from separate microscopic findings."
+ },
+ {
+  "id": "q7787",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Investigating loss of heel-rise height after an Achilles tendon has regained continuity",
+  "concept": "A healed Achilles tendon can be continuous yet elongated. A side-to-side ultrasound comparison of tendon length tests elongation directly.",
+  "asks": "Choose the measurement that directly tests a change in healed tendon length."
+ },
+ {
+  "id": "q7788",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying excessive catharsis as a precipitant of recurrent hepatic encephalopathy",
+  "concept": "Excessive lactulose-induced catharsis can cause volume and water depletion, which can precipitate confusion and hepatic encephalopathy despite adherence.",
+  "asks": "Reconcile supervised lactulose administration and worsening confusion using the stool pattern and volume findings."
+ },
+ {
+  "id": "q7789",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Correcting the dilution of serum creatinine after substantial net fluid accumulation",
+  "concept": "Fluid accumulation expands the distribution volume of creatinine and can obscure the severity of an acute rise. At a fixed creatinine amount, concentration varies inversely with distribution volume.",
+  "asks": "Estimate the concentration at the initial distribution volume from the current concentration and retained water."
+ },
+ {
+  "id": "q7790",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accounting for both sexually transmitted and enteric causes of acute epididymitis",
+  "concept": "Insertive anal exposure can introduce enteric organisms as well as sexually transmitted pathogens in acute epididymitis. US CDC guidance covers both while microbiological results are pending.",
+  "asks": "Select initial coverage when insertive anal exposure raises two distinct infectious possibilities."
+ },
+ {
+  "id": "q7791",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adapting vancomycin delivery to colonic ileus during fulminant C. difficile infection",
+  "concept": "In fulminant C. difficile colitis with ileus, rectal vancomycin can supplement enteral vancomycin and intravenous metronidazole. Delivery beyond the left colon by the rectal route is uncertain.",
+  "asks": "Choose the change that supplies local distal therapy while preserving the routes serving the rest of the affected colon."
+ },
+ {
+  "id": "q7792",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Matching demonstrated arm capacity to treatment for learned nonuse after stroke",
+  "concept": "Constraint-induced movement therapy pairs graded, repeated practice with the paretic hand and temporary restriction of the less affected hand in selected stroke survivors with sufficient active wrist and finger extension.",
+  "asks": "Choose a rehabilitation approach that discourages compensation by the stronger hand while training existing active movement."
+ },
+ {
+  "id": "q7793",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating intestinal glucose uptake from gastric delivery during treatment of celiac disease in type 1 diabetes",
+  "concept": "A fixed intraduodenal dose bypasses gastric delivery. Greater systemic appearance of a transported, minimally metabolized glucose analogue at matched clearance supports increased intestinal uptake.",
+  "asks": "Choose the paired study measurement that isolates small-intestinal uptake from a change in gastric emptying."
+ },
+ {
+  "id": "q7794",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting antigen-specific antibody changes during immunoglobulin replacement",
+  "concept": "IgG given as replacement can produce measurable vaccine-specific serum antibody. Paired concentrations interpreted with the actual infused products can identify an increase too large to be due to the infusion.",
+  "asks": "Identify the vaccine response for which passive replacement cannot account for the paired trough increase."
+ },
+ {
+  "id": "q7795",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Explaining early fluid loss after removal of a growth-hormone-secreting adenoma",
+  "concept": "Growth hormone excess in acromegaly promotes renal sodium retention and expansion of extracellular fluid. Removal of a secreting tumor can be followed by brisk fluid mobilization over the first two postoperative days.",
+  "asks": "Use the change in hormone excess, urine concentrating capacity and observed fluid balance to distinguish mobilization of preoperative fluid from postoperative vasopressin deficiency."
+ },
+ {
+  "id": "q7796",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing intrathecal B-cell abundance with antibody persistence after treated neuroborreliosis",
+  "concept": "A rising fraction of CSF leukocytes does not necessarily mean a rising absolute concentration of that lineage. A specific intrathecal antibody response can outlast clinically active neuroborreliosis.",
+  "asks": "Distinguish a larger B-cell fraction from the absolute B-cell concentration and from evidence of viable recurrent infection."
+ },
+ {
+  "id": "q7797",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Targeting visible particulate material for chemical identification in a cutaneous foreign-body reaction",
+  "concept": "Compositional analysis of suspected foreign material requires spatially targeting the material itself. A neighboring multinucleated inflammatory cell is evidence of a local reaction but contributes substantial host protein to a spectrum taken through its cytoplasm.",
+  "asks": "Use an actual tissue field to separate particulate material from the cells reacting to it before focal compositional analysis."
+ },
+ {
+  "id": "q7798",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Classifying early refeeding electrolyte changes when absolute nadirs occur later",
+  "concept": "Refeeding syndrome criteria compare postfeeding electrolyte concentrations with their own baseline values over a defined interval. A later nadir or a still-normal absolute concentration can mislead if used in place of the percentage change.",
+  "asks": "Determine the maximum within-window percentage decrease from baseline and the first documented day the attained severity was reached."
+ },
+ {
+  "id": "q7799",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing dietary neurotoxicity in established anuric kidney failure",
+  "concept": "In impaired kidney function, ingestion of star fruit can be followed by a neurotoxic syndrome featuring persistent hiccups, confusion or seizures. This phenotype is distinct from incident oxalate nephropathy after heavy ingestion.",
+  "asks": "Distinguish a toxin-mediated neurologic syndrome after a specific fruit exposure from newly induced oxalate nephropathy and dialysis disequilibrium."
+ },
+ {
+  "id": "q7800",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adjusting antithrombin-lowering hemophilia prophylaxis after a transient below-target result",
+  "concept": "Fitusiran reduces antithrombin activity, rebalancing hemostasis without restoring the deficient coagulation factor. Excess suppression can leave inadequate inhibition of thrombin and factor Xa.",
+  "asks": "Apply the dose-adjustment interval to the correct date and identify the physiologic risk of excessive antithrombin suppression."
+ },
+ {
+  "id": "q7801",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Measuring atrial recovery time in repetitive nonreentrant ventriculoatrial synchrony",
+  "concept": "During repetitive nonreentrant ventriculoatrial synchrony, an atrial pace can arrive during physiological refractoriness after retrograde atrial activation. The recovery interval begins at the actual atrial depolarization, distinct from the device’s ventricular pace.",
+  "asks": "Locate the interval between retrograde atrial activation and the attempted atrial pace, and determine how much extra time is needed for atrial recovery."
+ },
+ {
+  "id": "q7802",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Inferring follicular release from separately timed specimens during oocyte retrieval",
+  "concept": "An oocyte in separately sampled pelvic fluid before any ovarian puncture establishes release from at least one follicle before instrumentation. Later sampling loses that timing distinction because oocytes may be displaced during retrieval.",
+  "asks": "Distinguish preprocedure follicular release from oocyte displacement during retrieval and limit the conclusion to the number directly observed."
+ },
+ {
+  "id": "q7803",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Evaluating arterial gas evidence relative to documented chronic hypercapnia",
+  "concept": "The chemical respiratory stimulus in an adult with known chronic hypercapnia is assessed relative to the documented premorbid PCO₂ as well as the final absolute PCO₂ and pH. This one component cannot determine death by neurologic criteria on its own.",
+  "asks": "Apply both the absolute and premorbid relative carbon dioxide changes and the acidemia criterion to retrospective arterial gas records."
+ },
+ {
+  "id": "q7804",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing defective cellular production of preformed marine omega-3 fatty acid from its 24-carbon precursor",
+  "concept": "Human cells can produce DHA through a pathway involving a 24-carbon polyunsaturated intermediate and a terminal shortening step in peroxisomes.",
+  "asks": "Use the labeled precursor-product comparisons to locate the defective step between dietary omega-3 precursors and cellular DHA."
+ },
+ {
+  "id": "q7805",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing a memory deficit that emerges after a normal standard retention interval",
+  "concept": "Accelerated long-term forgetting describes loss across longer intervals despite adequate acquisition and relatively preserved short-delay performance.",
+  "asks": "Identify the time course of a clinically meaningful retention deficit after attention and mood improve, without assigning its cause from the test alone."
+ },
+ {
+  "id": "q7806",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing a visible facial erosion from proof of an interval pemphigus relapse",
+  "concept": "A current erosion contributes to lesion activity, while a formal relapse after prior control depends on the appearance or extension of lesions over time.",
+  "asks": "Compare two photographed sites for a current epithelial defect and determine whether cross-sectional morphology alone establishes disease relapse."
+ },
+ {
+  "id": "q7807",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing a myeloproliferative erythrocytosis masked by iron loss when thrombocytosis dominates the initial count",
+  "concept": "Iron-restricted small erythrocytes can conceal the hematocrit rise in polycythemia vera. Repletion, multilineage marrow growth and suppressed erythropoietin clarify the underlying process.",
+  "asks": "Resolve persistent JAK2-positive thrombocytosis after iron repletion by integrating erythrocyte size, emerging sustained erythrocytosis and marrow lineage involvement."
+ },
+ {
+  "id": "q7808",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing a culture-confirmed infected effusion when pleural and pericardial fluid coexist",
+  "concept": "In the parasternal long-axis view, posterior pericardial fluid lies anterior to the descending thoracic aorta. Left pleural fluid extends posterior to this landmark.",
+  "asks": "Determine which neighboring collection was actually sampled before attributing a pathogen to the pericardial space after pneumonia."
+ },
+ {
+  "id": "q7809",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucose and lipid counterregulation during interrupted adrenal replacement",
+  "concept": "Loss of the usual cortisol response to sustained hypoglycemia attenuates both endogenous glucose production and adipose lipolysis; low insulin can still permit measurable ketogenesis.",
+  "asks": "Predict the independent direction of two metabolic fluxes from interruption of glucocorticoid replacement during illness."
+ },
+ {
+  "id": "q7810",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Estimating outside-network complication risk after allowing for both false patient matches and missed events",
+  "concept": "The true events among returned matches are estimated using match predictive value, then divided by sensitivity to recover total outside events.",
+  "asks": "Reconcile a validated in-network count with imperfect external record matching to estimate a cohort’s total event risk."
+ },
+ {
+  "id": "q7811",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing failure to detect one iodine fortificant from absence of iodine in household salt",
+  "concept": "A field reagent that responds to iodate and misses an equal iodine addition as iodide cannot establish that an unknown salt contains neither form.",
+  "asks": "Choose the analyte and specimen that address an untested fortificant before attributing low iodine intake to a lack of salt fortification."
+ },
+ {
+  "id": "q7812",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Scoring wake-maintenance trials when two recordings end awake",
+  "concept": "In the standard adult Maintenance of Wakefulness Test, each trial that ends without sleep contributes 40 minutes to its four-trial mean.",
+  "asks": "Distinguish a wake-maintenance measure from nap-test scoring and incorporate two time-limited awake observations into the appropriate mean."
+ },
+ {
+  "id": "q7813",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing bacteriuria without local or systemic infection during assessment of a delirious older adult",
+  "concept": "In older patients with bacteriuria and delirium alone, reliable collateral observations and serial examination guide assessment for alternate causes rather than automatic antibiotic treatment.",
+  "asks": "Determine whether persistent bacteriuria and pyuria require treatment when alternative delirium precipitants improve before antimicrobials and no urinary or systemic signs appear."
+ },
+ {
+  "id": "q7814",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discussing concurrent partner treatment after recurrent symptomatic bacterial vaginosis",
+  "concept": "For adult patients with recurrent symptomatic bacterial vaginosis and an ongoing male partner, ACOG advises considering concurrent partner treatment with both an oral and a topical antimicrobial.",
+  "asks": "Identify the partner-directed intervention supported by the recent couples trial and American College of Obstetricians and Gynecologists update."
+ },
+ {
+  "id": "q7815",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Following a red-cell phenotype in recipient cells during mixed circulation after transfusion",
+  "concept": "After transfusion, an antigen known to differ between donor and recipient can identify the relevant red-cell population. A reduced frequency of unusually broad central pallor within the recipient population demonstrates a change in that morphological feature.",
+  "asks": "Combine the marked baseline morphology with an independently typed donor-recipient antigen difference."
+ },
+ {
+  "id": "q7816",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting a dietary fat that can provide caloric salvage in a restored colon after extensive small-bowel resection",
+  "concept": "Medium-chain triglycerides can provide a greater benefit for net energy absorption in selected patients after extensive bowel resection when the colon remains in continuity. Human colorectal tissue can absorb medium-chain fatty acids.",
+  "asks": "Distinguish medium-chain fatty-acid salvage in a retained colon from uptake of other lipid products."
+ },
+ {
+  "id": "q7817",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Verifying an exact cutaneous operative site when all records agree on side but two healed scars remain",
+  "concept": "Agreement on side or general region does not establish a specific site when two adjacent biopsies had different diagnoses. Verification should include the patient and an independent link between the lesion and pathology label.",
+  "asks": "Choose a communication approach that reconciles the day-of-surgery exam with independent, landmarked biopsy documentation."
+ },
+ {
+  "id": "q7818",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Offering meaningful participation to a child when an essential treatment cannot be deferred",
+  "concept": "Children should receive developmentally appropriate information and meaningful choices. A clinician should avoid soliciting assent as if refusal of essential treatment were available when the actual decision cannot be deferred.",
+  "asks": "Distinguish requests for assent to an optional intervention from honest choices about how necessary care will be delivered."
+ },
+ {
+  "id": "q7819",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting an affirmative self-harm item within a low total postpartum depression screen",
+  "concept": "Any affirmative perinatal self-harm response calls for an immediate assessment of current suicide risk, regardless of the total depression screen score. The answer alone does not establish intent or a particular psychiatric diagnosis.",
+  "asks": "Identify the clinical assessment that cannot wait for a positive total depression screen."
+ },
+ {
+  "id": "q7820",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Separating treatment timing from diagnostic confirmation in a hospitalized patient with suspected influenza",
+  "concept": "Rapid influenza antigen testing has limited sensitivity. Hospitalized patients with compatible illness should receive prompt antiviral treatment while molecular testing is obtained, even when illness began more than 48 hours earlier.",
+  "asks": "Select the next clinical test and treatment timing after a negative rapid antigen result."
+ },
+ {
+  "id": "q7821",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Addressing the source of aspiration pneumonia risk that persists during gastrostomy feeding after stroke",
+  "concept": "Tube feeding can provide nutrition and water without oral swallowing, but does not prevent aspiration of colonized oral secretions. An effective oral-care regimen addresses this source of pathogen exposure.",
+  "asks": "Use the timing of endoscopic aspiration relative to any bolus to identify a preventable infectious exposure in an enterally fed patient."
+ },
+ {
+  "id": "q7822",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Recognizing when differential selection preserves an exposure–recovery odds ratio",
+  "concept": "Multiplying each cell of a two-by-two table by its selection probability changes the odds ratio by the cross-product ratio of those four probabilities. When that ratio is one, the odds ratio is preserved even though selection is unequal.",
+  "asks": "Evaluate the cross-product of joint inclusion probabilities before deciding which association survives selection."
+ },
+ {
+  "id": "q7823",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying a contraindicated diuretic interaction that persists after electrolyte correction during dofetilide treatment",
+  "concept": "Hydrochlorothiazide, alone or combined with triamterene, is contraindicated with dofetilide because it raises dofetilide exposure and augments QT prolongation. Electrolyte correction does not remove that drug interaction.",
+  "asks": "Choose the diuretic whose documented interaction increases dofetilide exposure as well as promoting potassium loss."
  }
 ]
