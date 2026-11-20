@@ -1,7 +1,7 @@
 {
-  "total": 353,
+  "total": 362,
   "cdc": {
-    "count": 120,
+    "count": 125,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -25,6 +25,7 @@
       "Dr. Irving G. Kagan",
       "Dr. James H. Nakano",
       "Dr. James Parker",
+      "Dr. Kaiser",
       "Dr. Leanor Haley",
       "Dr. Libero Ajello",
       "Dr. Lourdes Fraw; Jim Pledger",
@@ -77,12 +78,13 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 40,
+    "count": 42,
     "authors": [
       "Ann McGrath",
       "anonyme973",
       "Bizorsilva",
       "Crohnie",
+      "Curtishand",
       "Danielpercy",
       "Displaced",
       "DRPEDS",
@@ -101,6 +103,7 @@
       "Lee Wrigley",
       "Leridant",
       "Lucasvclaro",
+      "MBq",
       "Mikir",
       "Mynameisderek",
       "Nalimilan",
@@ -117,7 +120,7 @@
     ]
   },
   "cc0": {
-    "count": 162,
+    "count": 164,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
