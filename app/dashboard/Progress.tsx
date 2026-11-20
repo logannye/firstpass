@@ -2,12 +2,14 @@ import Link from 'next/link';
 import { LocalTime } from '@/components/site/LocalTime';
 import { buttonPrimary, buttonQuiet } from '@/components/site/SiteChrome';
 import { EXAM_LINKS } from '@/lib/exam/launch-link';
+import { reviewHref } from '@/lib/exam/block-review-core';
 import type { OpenBlock } from '@/lib/exam/progress';
-import type { Progress, SubjectRow, WeekRow } from '@/lib/exam/progress-core';
+import type { Progress, RecentBlock, SubjectRow, WeekRow } from '@/lib/exam/progress-core';
 import type { DayList, DayListRow } from '@/lib/exam/report';
 import { percentOf, type Tally } from '@/lib/exam/report-core';
 import { LABELS } from '@/lib/exam/report-labels';
 import { tallyWords } from '@/lib/exam/report-words';
+import { StartTenQuestions } from './StartTenQuestions';
 
 // The parts of the dashboard that say how a student is doing. Every word of
 // them is in this file. The numbers and what they mean are in
@@ -21,23 +23,44 @@ const rowLink = 'whitespace-nowrap font-semibold text-chrome underline-offset-4 
 
 type Running = Extract<DayListRow, { kind: 'running' }>;
 
+function LastStudyBlock({ block, marked }: { block: RecentBlock; marked: number }) {
+  const missed = block.given - block.correct;
+  const filter = missed > 0 ? 'wrong' : marked > 0 ? 'marked' : 'all';
+  const count = missed || marked;
+  const label = count > 0
+    ? `Review ${count} ${missed ? 'missed' : 'marked'} question${count === 1 ? '' : 's'}`
+    : 'Review block';
+  const href = reviewHref(block.id, filter, null) + (block.given ? '#question' : '?view=summary');
+
+  return (
+    <section aria-labelledby="last-study-block" className="mt-6 grid max-w-[40rem] gap-x-6 gap-y-2 rounded-md border border-rule bg-mist px-4 py-3 sm:grid-cols-[1fr_auto] sm:items-center">
+      <div>
+        <h2 id="last-study-block" className="text-sm font-medium text-muted">Last study block</h2>
+        <p className="mt-0.5 text-lg font-semibold tabular-nums text-ink">
+          {block.given ? `${block.correct} of ${block.given} correct` : 'No questions scored'}
+        </p>
+      </div>
+      <a href={href} className="inline-flex min-h-11 items-center justify-center justify-self-start rounded-md border border-rule bg-white px-4 text-sm font-semibold text-chrome hover:border-chrome">
+        {label}
+      </a>
+    </section>
+  );
+}
+
 // What to do today. The first of these that applies is the one shown: a
 // running exam day, a study block left open, a student who has not finished a
 // block yet, and everyone else. `started` is null when the figures could not
 // be read; the way into the exam is still here then.
 //
-// Each button opens the exam's start screen on the half it names: a study
-// block arrives with Study Mode first and its button under the keyboard, an
-// exam day with Exam Mode first (lib/exam/launch-link.ts). The start screen
-// is where the block is begun, so no button here starts a clock.
-//
-// The buttons are plain links: /exam is the exam shell, served by a route
+// The buttons use native links: /exam is the exam shell, served by a route
 // handler, and not a page the router can move to. As a router link it was
 // fetched ahead of time on every visit here, and that request never finished.
-export function Today({ running, open, started }: {
+export function Today({ running, open, started, latest, latestMarked }: {
   running: Running | null;
   open: OpenBlock | null;
   started: boolean | null;
+  latest: RecentBlock | null;
+  latestMarked: number;
 }) {
   const heading = 'font-display text-[2.5rem] font-medium leading-[1.08] tracking-[-0.015em] text-ink sm:text-5xl';
   const lead = 'mt-4 max-w-[56ch] text-lg leading-relaxed text-muted';
@@ -58,6 +81,7 @@ export function Today({ running, open, started }: {
       </>
     );
   }
+  const review = latest && <LastStudyBlock block={latest} marked={latestMarked} />;
   if (open) {
     return (
       <>
@@ -67,35 +91,22 @@ export function Today({ running, open, started }: {
           with {open.answered} of {open.size} answered. It picks up where you stopped.
         </p>
         <a href={EXAM_LINKS.study} className={`${buttonPrimary} mt-8`}>Resume your block</a>
-      </>
-    );
-  }
-  if (started === false) {
-    return (
-      <>
-        <h1 className={heading}>Start with 10 questions.</h1>
-        <p className={lead}>
-          A study block of ten takes about fifteen minutes. End it to see your score and the answer key,
-          and your numbers start here.
-        </p>
-        <div className="mt-8 flex flex-wrap items-center gap-x-2 gap-y-3">
-          <a href={EXAM_LINKS.firstBlock} className={buttonPrimary}>Start a question block</a>
-          <a href={EXAM_LINKS.day} className={buttonQuiet}>Sit a full exam day</a>
-        </div>
+        {review}
       </>
     );
   }
   return (
     <>
-      <h1 className={heading}>Ready when you are.</h1>
-      <p className={lead}>
-        The exam opens on its start screen, where you choose a study block of 10, 20, 30 or 40 questions,
-        or a full exam day.
+      <h1 className={heading}>{started === false ? 'Start with 10 questions.' : 'Ready when you are.'}</h1>
+      <p id="study-block-timing" className={lead}>
+        The 15-minute timer starts when you begin. Review your answers and explanations after you submit.
       </p>
-      <div className="mt-8 flex flex-wrap items-center gap-x-2 gap-y-3">
-        <a href={EXAM_LINKS.study} className={buttonPrimary}>Start a study block</a>
-        <a href={EXAM_LINKS.day} className={buttonQuiet}>Sit a full exam day</a>
+      <div className="mt-6 flex flex-col items-stretch gap-1 sm:flex-row sm:flex-wrap sm:items-center sm:gap-2">
+        <StartTenQuestions />
+        <a href={EXAM_LINKS.study} className={buttonQuiet}>Customize block</a>
+        <a href={EXAM_LINKS.day} className="inline-flex min-h-11 items-center justify-center px-3 text-sm font-semibold text-muted underline-offset-4 hover:text-chrome hover:underline">Sit a full exam day</a>
       </div>
+      {review}
     </>
   );
 }

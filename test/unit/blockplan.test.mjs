@@ -71,6 +71,8 @@ test('data/step1-spec.js has not drifted from reference/step1-specifications.jso
     assert.deepEqual(SPEC[dim], want,
       `${dim} in data/step1-spec.js differs from the reference — re-run node tools/gen-spec.mjs`);
   }
+  const disciplineLabels = Object.fromEntries(keysOf(REFERENCE.disciplines).map((key) => [key, REFERENCE.disciplines[key].label]));
+  assert.deepEqual(SPEC.disciplineLabels, disciplineLabels, 'the Study subject selector must use the published labels');
 });
 
 test('the served copy carries no Discipline table', () => {

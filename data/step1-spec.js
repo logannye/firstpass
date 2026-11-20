@@ -4,9 +4,8 @@
 // The published USMLE Step 1 percentage ranges, in the form js/blockplan.js
 // needs them at run time. reference/ is never served (NOTICE), so this is the
 // served copy; test/unit/blockplan.test.mjs asserts the two have not drifted.
-// The specifications' Discipline table is deliberately absent: items are
-// classified to more than one discipline, so it is not a partition and
-// nothing apportions against it.
+// The Study selector uses discipline names only. Their percentage ranges
+// are absent because an item can belong to more than one discipline.
 window.STEP1_SPEC = {
   "systems": {
     "human-development": {
@@ -86,5 +85,18 @@ window.STEP1_SPEC = {
       "min": 4,
       "max": 6
     }
+  },
+  "disciplineLabels": {
+    "pathology": "Pathology",
+    "physiology": "Physiology",
+    "nutrition": "Nutrition",
+    "gross-anatomy-embryology": "Gross Anatomy & Embryology",
+    "microbiology": "Microbiology",
+    "pharmacology": "Pharmacology",
+    "behavioral-sciences": "Behavioral Sciences",
+    "biochemistry": "Biochemistry",
+    "histology-cell-biology": "Histology & Cell Biology",
+    "immunology": "Immunology",
+    "genetics": "Genetics"
   }
 };

@@ -10,8 +10,8 @@
 //
 // Same shape as tools/gen-icons.mjs: read the captured JSON, serialize with
 // JSON.stringify so every character is copied programmatically. The gated
-// tables only — `disciplines` is deliberately left behind, because it is not
-// a partition (see the JSON's own _note) and nothing apportions against it.
+// ranges for the two partitions, plus discipline names for the Study
+// selector. Disciplines overlap, so their ranges don't belong in this spec.
 //
 // test/unit/blockplan.test.mjs re-reads BOTH files and fails if they have
 // drifted, so this generator does not have to be re-run to stay honest — it
@@ -38,6 +38,7 @@ const pick = (table) => Object.fromEntries(
 const payload = {
   systems: pick(spec.systems),
   competencies: pick(spec.competencies),
+  disciplineLabels: Object.fromEntries(Object.entries(pick(spec.disciplines)).map(([key, row]) => [key, row.label])),
 };
 
 const banner =
@@ -47,9 +48,8 @@ const banner =
 // The published USMLE Step 1 percentage ranges, in the form js/blockplan.js
 // needs them at run time. reference/ is never served (NOTICE), so this is the
 // served copy; test/unit/blockplan.test.mjs asserts the two have not drifted.
-// The specifications' Discipline table is deliberately absent: items are
-// classified to more than one discipline, so it is not a partition and
-// nothing apportions against it.
+// The Study selector uses discipline names only. Their percentage ranges
+// are absent because an item can belong to more than one discipline.
 `;
 
 writeFileSync(out,

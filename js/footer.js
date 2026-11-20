@@ -63,6 +63,7 @@
     var b = document.getElementById("timerText"), d = document.getElementById("dayTimerText");
     b.textContent = fmt(blockSeconds);
     d.textContent = fmt(daySeconds);
+    if (root.S1.studyLayout) root.S1.studyLayout.setTime(b.textContent, isFinalMinute(blockSeconds));
     // The reference driver (reference/itd-inline.css:145-146) puts the state
     // on #Clock itself as bwarning/dwarning, not on the inner spans:
     // `#Clock.bwarning .timeA{color:red;animation:flash ...}`.

@@ -90,6 +90,7 @@ test('rule 1: nothing has started for a student with no finished block', () => {
   assert.equal(p.started, false);
   assert.deepEqual(p.allTime, tally(0, 0, null));
   assert.deepEqual(p.recent, []);
+  assert.equal(p.latestMarked, 0);
   assert.deepEqual(p.weeks, []);
 });
 
@@ -149,6 +150,22 @@ test('rule 4: only the last eight study blocks are listed', () => {
   const made = Array.from({ length: 10 }, (_, k) => block(`b${k}`, 1 + 10 * k, 'cccccccccc', k * HOUR));
   const p = progressOf(made);
   assert.deepEqual(p.recent.map((r) => r.id), ['b9', 'b8', 'b7', 'b6', 'b5', 'b4', 'b3', 'b2']);
+});
+
+test('the latest review counts omitted questions as misses and only its own marked questions', () => {
+  const earlier = block('earlier', 1, 'ccccc', 0);
+  const latest = block('latest', 1, 'cwnbc', HOUR);
+  const open = block('open', 1, 'ccccc', 2 * HOUR, { status: 'active', ended_at: null });
+  const exam = block('exam', 1, 'ccccc', 3 * HOUR, { mode: 'exam', deadline_at: at(3 * HOUR + 30 * MIN) });
+  for (const answer of [...earlier.answers, ...open.answers, ...exam.answers]) answer.marked = true;
+  latest.answers.find((answer) => answer.item_id === id(1)).marked = true;
+  latest.answers.find((answer) => answer.item_id === id(3)).marked = true;
+  // A saved response for an item outside this block's actual item list never reaches block review.
+  latest.answers.push({ block_id: 'latest', item_id: id(9), chosen: 'A', marked: true });
+  const progress = progressOf([earlier, open, latest, exam]);
+  assert.equal(progress.recent[0].id, 'latest');
+  assert.equal(progress.recent[0].given - progress.recent[0].correct, 3, 'wrong, blank record and missing record');
+  assert.equal(progress.latestMarked, 2);
 });
 
 test('rule 4: every finished study block has a line, and the dashboard shows the first eight of them', () => {

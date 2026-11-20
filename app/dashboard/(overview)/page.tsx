@@ -139,6 +139,8 @@ export default async function Dashboard({
           running={running && running.kind === 'running' ? running : null}
           open={open}
           started={progress === null ? null : progress.started}
+          latest={progress?.recent[0] ?? null}
+          latestMarked={progress?.latestMarked ?? 0}
         />
         {offersLive && plan?.canCheckout && <FullAccessPrompt offer={plan.offer} />}
 

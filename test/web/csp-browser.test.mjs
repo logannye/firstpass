@@ -150,8 +150,9 @@ test('a signed-in study block runs from the launcher to the answer key with noth
     for (const tool of ['#LabValues', '#Calculator', '#Note']) await w.page.click(tool);
     await w.page.click('#EndBlock');
     await w.page.click('.dialog button[data-action="end"]');
-    await w.page.waitForSelector('#blockEnded .answerKey');
-    assert.equal(await w.page.$$eval('.answerKey tbody tr', (rows) => rows.length), 10);
+    await w.page.waitForURL(/\/dashboard\/blocks\/[\da-f-]+\?view=summary$/);
+    await w.page.getByText('Answer key', { exact: true }).first().click();
+    assert.equal(await w.page.getByRole('link', { name: /^Review question \d+$/ }).count(), 10);
     await assertClean(w, 'signed-in block');
   } finally { await w.context.close(); }
 });

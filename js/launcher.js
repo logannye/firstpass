@@ -58,6 +58,16 @@
   // What the study button says: the block it begins, by size.
   function beginLabel(n) { return "Begin " + n + "-question block"; }
 
+  var MIXED_HINT = "Choose a topic to practice unseen questions.";
+
+  function topicGroup(label, kind, table) {
+    var options = Object.keys(table).map(function (key) {
+      var name = kind === "system" ? table[key].label : table[key];
+      return '<option value="' + kind + ':' + esc(key) + '">' + esc(name) + '</option>';
+    });
+    return '<optgroup label="' + label + '">' + options.join("") + '</optgroup>';
+  }
+
   // A reader arrives for one half of this screen or the other. The dashboard's
   // "Start a question block" has already made the choice, so that half is
   // drawn first, as the card, and this screen is the confirmation of it: the
@@ -98,15 +108,24 @@
         '</section>';
 
     var study = open("Study", studyLeads) +
-        '<p class="launchStudyLead">Choose your block length and when to review your answers.</p>' +
+        '<p class="launchStudyLead">Choose what to practice and when to review your answers.</p>' +
+        '<fieldset id="studyBlockSettings" aria-label="Study block settings">' +
+        '<div class="launchFocus">' +
+          '<label for="studyFocus">Organ system or subject</label>' +
+          '<select id="studyFocus" aria-describedby="studyAvailability"><option value="">Mixed topics</option>' +
+            topicGroup("Organ systems", "system", spec.systems) +
+            topicGroup("Subjects", "discipline", spec.disciplineLabels) + '</select>' +
+          '<div class="launchAvailability"><span id="studyAvailability" role="status">' + MIXED_HINT + '</span> ' +
+            '<button id="retryStudyCount" type="button" hidden>Retry count</button></div>' +
+        '</div>' +
         '<label class="studyFeedbackSetting" for="studyFeedback">Answer feedback ' +
           '<select id="studyFeedback"><option value="block">After the block</option>' +
           '<option value="item">After each question</option></select></label>' +
-        '<ol class="launchSizes">' + rows + '</ol>' +
+        '<fieldset class="launchLength"><legend>Block length</legend><ol class="launchSizes">' + rows + '</ol></fieldset>' +
         '<p class="launchNote">Only a 40-question block can satisfy every published content ' +
           'range. Shorter blocks use the closest whole-number mix: some ranges span less ' +
           'than one question at those lengths, so no count can represent them.</p>' +
-        '<div class="launchGo"><button id="beginBlock" type="button">' + beginLabel(selected) + '</button></div>' +
+        '<div class="launchGo"><button id="beginBlock" type="button">' + beginLabel(selected) + '</button></div></fieldset>' +
         '</section>';
 
     // The way off this screen for a reader who decides against a block: an
@@ -141,18 +160,80 @@
     if (exam) exam.addEventListener("click", function () {
       container.dispatchEvent(new CustomEvent("s1:beginexam", { bubbles: true }));
     });
-    var go = container.querySelector("#beginBlock");
-    if (go) go.addEventListener("click", function () {
-      var detail = { size: selectedSize(container) };
-      var feedback = container.querySelector("#studyFeedback");
+    var settings = container.querySelector("#studyBlockSettings");
+    var select = settings.querySelector("#studyFocus");
+    var status = settings.querySelector("#studyAvailability");
+    var retry = settings.querySelector("#retryStudyCount");
+    var go = settings.querySelector("#beginBlock");
+    var radios = settings.querySelectorAll('input[name="blockSize"]');
+    var initialSize = selectedSize(settings);
+    var sizeChosen = !!(opts && opts.presetSize);
+    var unseen = null;
+    var countRequest = 0;
+
+    function selectedFocus() {
+      var parts = select.value.split(":");
+      return { kind: parts[0], key: parts[1] };
+    }
+
+    function update() {
+      var focused = !!select.value;
+      var size = selectedSize(settings);
+      settings.classList.toggle("hasStudyFocus", focused);
+      go.disabled = focused && (unseen === null || unseen < size);
+      go.textContent = focused ? "Begin " + size + " new questions" : beginLabel(size);
+      radios.forEach(function (radio) {
+        radio.disabled = focused && unseen !== null && Number(radio.value) > unseen;
+      });
+      if (unseen === null) return;
+      var text = unseen + " unseen question" + (unseen === 1 ? "" : "s") + " available.";
+      if (focused && unseen < size) {
+        text += unseen < SIZES[0] ? " A focused block needs at least 10." : " Choose a smaller block.";
+      }
+      status.textContent = text;
+    }
+
+    function loadCounts(event) {
+      var changed = event && event.type === "s1:refreshcounts";
+      var request = ++countRequest;
+      unseen = null;
+      retry.hidden = true;
+      update();
+      if (!select.value) { status.textContent = MIXED_HINT; return; }
+      status.textContent = changed ? "Availability changed. Checking the new count…" : "Checking unseen questions…";
+      function isCurrent() {
+        return request === countRequest && container.querySelector("#studyBlockSettings") === settings;
+      }
+      root.S1.api.studyAvailability(selectedFocus()).then(function (data) {
+        if (!isCurrent()) return;
+        if (!Number.isInteger(data.unseen) || data.unseen < 0) throw new Error("Invalid unseen count");
+        unseen = data.unseen;
+        update();
+        if (changed) status.textContent = "Availability changed. " + status.textContent;
+      }).catch(function () {
+        if (!isCurrent()) return;
+        status.textContent = "The unseen count could not be loaded.";
+        retry.hidden = false;
+        update();
+      });
+    }
+
+    select.addEventListener("change", function () {
+      if (!sizeChosen) settings.querySelector("#size" + (select.value ? 10 : initialSize)).checked = true;
+      loadCounts();
+    });
+    retry.addEventListener("click", loadCounts);
+    settings.addEventListener("s1:refreshcounts", loadCounts);
+    go.addEventListener("click", function () {
+      var detail = { size: selectedSize(settings) };
+      if (select.value) detail.focus = selectedFocus();
+      var feedback = settings.querySelector("#studyFeedback");
       if (feedback && feedback.value === "item") detail.feedbackMode = "item";
       container.dispatchEvent(new CustomEvent("s1:begin", { detail: detail, bubbles: true }));
     });
-    container.querySelectorAll('input[name="blockSize"]').forEach(function (r) {
-      // The button names the block it begins, so it follows the choice.
-      r.addEventListener("change", function () {
-        if (go) go.textContent = beginLabel(selectedSize(container));
-      });
+    radios.forEach(function (r) {
+      r.addEventListener("click", function () { sizeChosen = true; });
+      r.addEventListener("change", function () { sizeChosen = true; update(); });
       // Enter on a focused radio is how a keyboard user starts, and a radio in
       // a form-less container fires nothing on Enter by default.
       r.addEventListener("keydown", function (e) {

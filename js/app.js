@@ -14,6 +14,7 @@
     var blockNumber = st.blockNumber || activeBlock.index || session.currentBlock || 1;
     var totalBlocks = st.totalBlocks || activeBlock.total || session.totalBlocks || 1;
     S1.header.setCounter(st.currentIndex, S1.state.count(), blockNumber, totalBlocks);
+    if (S1.studyLayout) S1.studyLayout.sync();
     // A malformed or unexpectedly empty server payload must not turn into a
     // blank page. S1.state.current() returns undefined in that case, so stop
     // before q.id below and give the reader a useful recovery message.
@@ -53,6 +54,7 @@
   // to the stem, and it is unnecessary: the browser has already updated the
   // radio or checkbox that fired the event.
   function syncRail() {
+    if (S1.studyLayout) S1.studyLayout.sync();
     var st = S1.state.get();
     S1.rail.render(els.rail, S1.state.railItems(), st.currentIndex);
     if (S1.overviews && S1.overviews.refresh) S1.overviews.refresh();
@@ -112,7 +114,7 @@
     }).catch(function () { /* A check or the next resume retrieves the committed result. */ });
   }
 
-  function go(index) {
+  function go(index, focusStem) {
     // Notes (js/notes.js) is position:fixed with no backdrop, so nothing
     // stops the rail/Previous/Next from navigating while it's still open.
     // Flush any pending text to the item it was opened for and close it
@@ -121,14 +123,11 @@
     S1.notes.flush();
     S1.state.goto(index);
     refresh();
-    if (S1.state.get().feedbackMode === "item") {
-      document.getElementById("itemPane").scrollTop = 0;
-      if (S1.state.feedbackPaused()) focusFeedback();
-      else {
-        var stem = els.item.querySelector(".ITSStemText");
-        stem.tabIndex = -1;
-        stem.focus({ preventScroll: true });
-      }
+    if (S1.studyLayout) S1.studyLayout.closeDisclosure(false);
+    if (S1.state.get().feedbackMode === "item" && S1.state.feedbackPaused()) {
+      focusFeedback();
+    } else if (S1.studyLayout) {
+      S1.studyLayout.focusQuestion(focusStem);
     }
     // How the block is taken (js/activity.js): last, and it cannot throw.
     // The sample does not load it.
@@ -163,6 +162,7 @@
   }
 
   function closeTransientTools() {
+    if (S1.studyLayout) S1.studyLayout.closeAll();
     // Notes captures the item id at open time, and audio/video keep playing
     // when an ancestor is merely hidden. Every phase change therefore closes
     // tools explicitly before clearing the old block state.
@@ -217,7 +217,7 @@
   // sale, so the message ends with the way to it. /full-access is the
   // purchase itself, one screen and then Stripe; the link is always that
   // fixed path, never an address taken from the server's reply.
-  function launchMessage(text, purchaseLink) {
+  function launchMessage(text, purchaseLink, resumeLink) {
     var launcher = document.getElementById("launcher");
     if (!launcher || !launcher.querySelector) return;
     var message = launcher.querySelector(".launchError");
@@ -235,6 +235,12 @@
       link.textContent = "Get full access";
       message.appendChild(document.createTextNode(" "));
       message.appendChild(link);
+    } else if (resumeLink) {
+      var resume = document.createElement("a");
+      resume.href = "/exam?start=study";
+      resume.textContent = "Resume session";
+      message.appendChild(document.createTextNode(" "));
+      message.appendChild(resume);
     }
     // The message is at the top of the sheet and the button that was pressed
     // can be a screen below it: Begin Exam is the last control when Study Mode
@@ -265,7 +271,11 @@
 
   function setLaunchBusy(busy) {
     launchStarting = !!busy;
-    ["beginBlock", "beginExam"].forEach(function (id) {
+    // Disabling the fieldset locks the topic, size and Begin button together.
+    // The Begin button keeps its own disabled state for a short unseen pool.
+    var studyControls = document.getElementById("studyBlockSettings");
+    if (studyControls) studyControls.disabled = !!busy;
+    (studyControls ? ["beginExam"] : ["beginBlock", "beginExam"]).forEach(function (id) {
       var button = document.getElementById(id);
       if (button) button.disabled = !!busy;
     });
@@ -420,6 +430,7 @@
   }
 
   function showSession(snapshot, receivedAt) {
+    if (S1.studyLayout) S1.studyLayout.setSession("exam");
     receivedAt = receivedAt || Date.now();
     stopSessionClock();
     clearServerError();
@@ -539,10 +550,9 @@
       });
   }
 
-  // A link can ask for a block size: /exam?size=10, from the dashboard's
-  // first button. It chooses the size on the start screen and starts nothing.
-  // It is followed once: after that the start screen shows the last size used.
-  var addressQuery = (typeof window !== "undefined" && window.location && window.location.search) || "";
+  // A size-only link presets the chooser once. Later visits to the chooser
+  // in this document use the most recent size.
+  var addressQuery = (root.location && root.location.search) || "";
   var sizeAskedFor = (function () {
     var m = /[?&]size=(10|20|30|40)(?:&|$)/.exec(addressQuery);
     return m ? Number(m[1]) : null;
@@ -555,7 +565,22 @@
   // screen after a block, the reader is still someone who came to study.
   var studyAskedFor = sizeAskedFor !== null || /[?&]start=study(?:&|$)/.test(addressQuery);
 
+  // A plain URL only chooses a size. The dashboard writes a tab-local intent
+  // on an actual activation, and the exam consumes it before any network wait.
+  function takeQuickStudyIntent() {
+    if (S1.sample) return false;
+    try {
+      var key = "firstpass.quick-study";
+      var requested = root.sessionStorage.getItem(key);
+      root.sessionStorage.removeItem(key);
+      return requested === "10" && sizeAskedFor === 10 && /[?&]start=study(?:&|$)/.test(addressQuery);
+    } catch (error) {
+      return false;
+    }
+  }
+
   function enterLauncher() {
+    if (S1.studyLayout) S1.studyLayout.setSession(null);
     stopSessionClock();
     clearServerError();
     S1.timer.stop();
@@ -567,7 +592,7 @@
     el.hidden = false;
     var st = S1.state.get();
     S1.launcher.render(el, spec(), sizeAskedFor || (st && st.blockSize) || S1.launcher.DEFAULT_SIZE,
-      { lead: studyAskedFor ? "study" : "exam" });
+      { lead: studyAskedFor ? "study" : "exam", presetSize: sizeAskedFor });
     sizeAskedFor = null;
     setShellBusy(false);
     // The keyboard starts on the button of the half that leads.
@@ -593,6 +618,7 @@
     if (ended) ended.remove();
     var frame = document.getElementById("ElementDisplayFrameID");
     if (frame) frame.hidden = false;
+    if (S1.studyLayout) S1.studyLayout.setSession(S1.state.get().mode);
     refresh();
     if (S1.activity) S1.activity.begin();
     var st = S1.state.get();
@@ -603,6 +629,7 @@
       if (S1.modals.submitCurrentBlock) S1.modals.submitCurrentBlock(true);
     });
     if (st.feedbackMode === "item" && S1.state.feedbackPaused()) { focusFeedback(); return; }
+    if (S1.studyLayout && S1.studyLayout.focusQuestion()) return;
     var choice = els.item.querySelector &&
       (els.item.querySelector(".ITSMCOptionMarker:checked") || els.item.querySelector(".ITSMCOptionMarker"));
     if (choice && choice.focus) choice.focus();
@@ -612,34 +639,26 @@
   // published content specification (js/blockplan.js), and the clock is that
   // module's 90 seconds an item — the rate the real exam uses under both of
   // its published formats.
-  function begin(size, feedbackMode) {
-    return S1.api.createBlock(size, feedbackMode).then(function (block) {
-      if (block.mode === "exam" && block.session) return installExamBlock(block, Date.now());
-      S1.state.beginBlock(block.items, block.seconds);
+  function begin(size, focus, feedbackMode) {
+    return S1.api.createBlock(size, focus, feedbackMode).then(function (block) {
+      // A different tab can start an exam day between the resume check and
+      // this POST. Its existing session wins, as it does on a fresh load.
+      if (block && block.mode === "exam" && block.session) return installExamBlock(block, Date.now());
+      if (!block || !block.blockId || !Array.isArray(block.items)) throw new Error("study block was not returned");
+      S1.state.beginBlock(block.items, block.seconds, block.blockId);
       if (block.feedbackMode === "item" || S1.state.get().feedbackMode === "item") S1.state.installStudyFeedback(block);
-      S1.state.setBlockId(block.blockId);
-    // beginBlock() carries theme/zoom/strikeout across, but the menu's own
-    // rendered state (which row is ticked) is rebuilt from state, so it has
-    // to be re-applied against the state that now exists.
+      // beginBlock() carries theme/zoom/strikeout across, but the menu's own
+      // rendered state (which row is ticked) is rebuilt from state, so it has
+      // to be re-applied against the state that now exists.
       S1.tools.apply(S1.state.get());
       S1.tools.render(document.getElementById("toolsAnchor"));
       enterExam();
     });
   }
 
-  // A session is resumable only if every id it stored still resolves against
-  // the current bank AND the block was actually started. The id check is what
-  // makes changing the block size self-invalidating: a stored 20-item session
-  // simply does not match a 30-item one, so the launcher reappears rather
-  // than half-restoring something.
-  // Resume now asks the SERVER what block is in progress; the client no longer
-  // holds a bank to resolve stored ids against. localStorage still supplies
-  // answers, marks and notes for that block — the server supplies its identity
-  // and its items.
-  //
-  // Returns true, false, or the string "unreachable". The third case must not
-  // collapse into false: silently showing the launcher when the network is
-  // down reads as "your block was discarded".
+  // The server identifies the active exam session or study block. Its ID and
+  // questions identify any matching work in this browser. An unreachable
+  // server must never be mistaken for an account with no active work.
   function resume() {
     function install(block) {
       if (block && block.session) {
@@ -655,11 +674,8 @@
         return { kind: "exam" };
       }
       if (!block || !block.blockId) return false;
-      S1.state.create(block.items);
-      var restored = S1.state.load(block.blockId);
-      if (!restored) S1.state.beginBlock(block.items, block.seconds);
+      S1.state.beginBlock(block.items, block.seconds, block.blockId);
       if (block.feedbackMode === "item" || S1.state.get().feedbackMode === "item") S1.state.installStudyFeedback(block);
-      S1.state.setBlockId(block.blockId);
       return { kind: "study" };
     }
     if (S1.api.resumeWork) return S1.api.resumeWork().then(install).catch(function () { return "unreachable"; });
@@ -670,9 +686,42 @@
     }).catch(function () { return "unreachable"; });
   }
 
+  function openResumed(resumable) {
+    if (resumable.kind === "session") return routeExamSession(resumable.session, Date.now());
+    enterExam();
+    return true;
+  }
+
+  function startStudy(size, quick, focus, feedbackMode) {
+    if (launchStarting) return Promise.resolve(false);
+    setLaunchBusy(true);
+    return begin(size, focus, feedbackMode).catch(function (error) {
+      var detail = error && error.body || {};
+      var limit = limitMessage(error);
+      var purchase = detail.code === "weekly_allowance" && detail.pricing === "/pricing";
+      if (!quick) {
+        if (limit) launchMessage(limit, purchase);
+        else if (focus && detail.code === "insufficient_unseen") {
+          document.getElementById("studyBlockSettings").dispatchEvent(new CustomEvent("s1:refreshcounts"));
+        } else if (focus && detail.code === "active_block") {
+          launchMessage("You already have a session in progress.", false, true);
+        } else S1.modals.serverUnreachable();
+        return false;
+      }
+      // A lost POST response can hide a committed block. Read the active
+      // session once before offering a retry without issuing another POST.
+      return resume().then(function (saved) {
+        if (saved && saved.kind) return openResumed(saved);
+        enterLauncher();
+        launchMessage(limit || "Couldn’t open your study block. Check your connection and try again.", purchase);
+        return false;
+      });
+    }).finally(function () { setLaunchBusy(false); });
+  }
+
   // The old synchronous start() body. Split out, rather than reindented, so
   // start() can await the server's answer about what block is in progress.
-  function boot(resumable) {
+  function boot(resumable, quick) {
     S1.header.render(document.getElementById("InfoPanelFrameID"));
     S1.footer.render(document.getElementById("ControlPanelFrameID"));
 
@@ -701,6 +750,12 @@
       }
       toolsBtn.setAttribute("aria-expanded", "false");
       toolsBtn.classList.toggle("open", false);
+    }
+
+    if (S1.studyLayout) S1.studyLayout.mount(closeToolsMenu);
+    function focusSettings() {
+      var trigger = S1.studyLayout ? S1.studyLayout.toolTrigger(toolsBtn) : toolsBtn;
+      if (trigger.focus) trigger.focus();
     }
 
     toolsBtn.addEventListener("click", function (e) {
@@ -746,7 +801,7 @@
         closeToolsMenu();
         // show() records the currently focused node for restoration. Point it
         // at the durable Settings trigger, not the menu item we just hid.
-        if (toolsBtn.focus) toolsBtn.focus();
+        focusSettings();
         S1.modals.show("help");
         return;
       }
@@ -774,7 +829,7 @@
         }).catch(function () {
           setShellBusy(false);
           setLaunchBusy(false);
-          if (toolsBtn.focus) toolsBtn.focus();
+          focusSettings();
           S1.modals.serverUnreachable();
         });
         return;
@@ -784,7 +839,7 @@
       if (li.dataset.action === "strikeout") S1.tools.toggleStrikeout();
       S1.tools.render(toolsAnchor);
       closeToolsMenu();
-      if (toolsBtn.focus) toolsBtn.focus();
+      focusSettings();
       refresh();
     });
 
@@ -815,7 +870,7 @@
       } else if (e.key === "Enter" || e.key === " ") {
         e.preventDefault(); current.click();
       } else if (e.key === "Escape") {
-        e.preventDefault(); closeToolsMenu(); toolsBtn.focus();
+        e.preventDefault(); closeToolsMenu(); focusSettings();
       }
     });
 
@@ -828,7 +883,9 @@
 
     els.rail.addEventListener("click", function (e) {
       var li = e.target.closest("li[data-index]");
-      if (li) go(Number(li.dataset.index));
+      // Enter/Space activates the rail through a zero-detail click. rail.js
+      // returns focus to its replacement row for continued keyboard navigation.
+      if (li) go(Number(li.dataset.index), e.detail > 0);
     });
 
     // One option row's strikeout, repainted from state IN PLACE. Never
@@ -900,7 +957,7 @@
       if (!frame || frame.hidden || !currentQuestion) return;
       var target = event.target;
       if (target && target.closest && target.closest(
-        "input, textarea, select, button, [contenteditable=true], [role=menu], .dialog, #labsPane, .overviewContainer")) return;
+        "input, textarea, select, button, [contenteditable=true], [role=menu], .dialog, #labsPane, .study-questions-open #railNav, .overviewContainer")) return;
       var key = String(event.key || "").toUpperCase();
       if (!/^[A-Z]$/.test(key)) return;
       var radio = Array.prototype.find.call(els.item.querySelectorAll(".ITSMCOptionMarker"),
@@ -981,24 +1038,7 @@
     if (S1.timewarning) S1.timewarning.mount();
 
     document.addEventListener("s1:begin", function (e) {
-      // One shared lock covers both launcher modes. Without it a rapid Exam +
-      // Study cross-click could start one row in each server table.
-      if (launchStarting) return Promise.resolve(false);
-      setLaunchBusy(true);
-      // Returned so tests can await it. addEventListener ignores the value.
-      return begin(e.detail.size, e.detail.feedbackMode).then(function (out) {
-        setLaunchBusy(false);
-        return out;
-      }).catch(function (error) {
-        setLaunchBusy(false);
-        var limit = limitMessage(error);
-        // A spent weekly allowance is the moment a free account wants more.
-        // The server says whether full access is on sale; the daily limit
-        // applies to every plan and is never an offer.
-        var detail = (error && error.body) || {};
-        if (limit) launchMessage(limit, detail.code === "weekly_allowance" && detail.pricing === "/pricing");
-        else S1.modals.serverUnreachable();
-      });
+      return startStudy(e.detail.size, false, e.detail.focus, e.detail.feedbackMode);
     });
 
     document.addEventListener("s1:beginexam", function () {
@@ -1031,10 +1071,11 @@
       if (S1.activity) S1.activity.hidden();
     });
 
-    // js/modals.js announces the end of a block rather than navigating, so
-    // this is the only place that decides a screen. The finished-block panel
-    // it leaves behind stays up until the reader dismisses it.
-    document.addEventListener("s1:blockended", function () {
+    // Replace the finished exam screen with the owner's saved results. Back
+    // from a question and Reload both return to the receipt without grading
+    // again. A sample or an older grade response uses its local result panel.
+    document.addEventListener("s1:blockended", function (event) {
+      if (S1.studyLayout) S1.studyLayout.setSession(null);
       closeTransientTools();
       var back = document.getElementById("backToStart");
       if (back) back.addEventListener("click", enterLauncher);
@@ -1043,7 +1084,12 @@
       // no longer exists in state.
       S1.rail.render(els.rail, [], -1);
       setTerminalChrome(true);
-      if (back && back.focus) back.focus();
+      if (event.detail && event.detail.summary) {
+        root.location.replace(event.detail.summary);
+        return;
+      }
+      var nextAction = document.getElementById("reviewBlock") || back;
+      if (nextAction && nextAction.focus) nextAction.focus({ preventScroll: true });
     });
 
     document.addEventListener("s1:examblockended", function (event) {
@@ -1064,29 +1110,39 @@
     // Values and Calculator buttons run after the ones that open them.
     if (S1.activity) S1.activity.start();
 
-    if (resumable && resumable.kind === "session") {
-      routeExamSession(resumable.session, Date.now());
-    } else if (resumable && (resumable.kind === "study" || resumable.kind === "exam")) {
-      enterExam();
-    } else {
-      enterLauncher();
+    if (resumable && resumable.kind) return openResumed(resumable);
+    if (quick && resumable === false) return startStudy(10, true);
+    enterLauncher();
+    if (resumable === "unreachable") {
+      if (quick) launchMessage("Couldn’t open your study block. Check your connection and try again.");
+      else S1.modals.serverUnreachable();
     }
   }
 
   function start() {
+    // An agent speculatively rendering the link has not activated it yet.
+    if (document.prerendering) {
+      document.addEventListener("prerenderingchange", start, { once: true });
+      return;
+    }
     els.rail = document.getElementById("leftnav");
     els.item = document.getElementById("itemBody");
 
+    var quick = takeQuickStudyIntent();
+    if (quick) {
+      var launcher = document.getElementById("launcher");
+      launcher.innerHTML = '<p class="quickStudyLoading" role="status">Opening your study block…</p>';
+      launcher.hidden = false;
+    }
     return resume().then(function (resumable) {
       // Nothing to resume: install a blank state over an empty block so every
       // module below (tools.apply, footer, modals) has a state to read while
       // the launcher is up.
-      // A tutorial/break resume has no item block to call create() through,
+      // A tutorial/break resume has no item block to initialize state,
       // but header/tools still need a state object before boot routes to that
       // phase screen.
       if (!S1.state.get()) S1.state.create([]);
-      boot(resumable === "unreachable" ? false : resumable);
-      if (resumable === "unreachable") S1.modals.serverUnreachable();
+      return boot(resumable, quick);
     });
   }
 

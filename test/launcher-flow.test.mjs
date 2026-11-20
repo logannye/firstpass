@@ -14,6 +14,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { chromium } from 'playwright';
 import { installApiStub } from './api-stub.mjs';
+import { loadBank } from '../tools/audit-bank.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SIZES = [10, 20, 30, 40];
@@ -148,6 +149,63 @@ test('a link that asks for a size opens the launcher with that size chosen', asy
   await page.waitForSelector('#beginBlock');
   assert.deepEqual(await checkedSize(), ['10']);
   assert.deepEqual(await screens(), { launcher: true, exam: false }, 'the link chooses a size and starts nothing');
+});
+
+async function openDashboardQuickStart() {
+  await page.evaluate(() => sessionStorage.setItem('firstpass.quick-study', '10'));
+  await page.goto('file://' + join(root, 'index.html') + '?size=10&start=study');
+}
+
+test('dashboard quick start opens ten questions once and a revisited URL only restores active work', async () => {
+  await openDashboardQuickStart();
+  await page.waitForSelector('.ITSStemText');
+  const id = await page.evaluate(() => S1.state.get().blockId);
+  assert.equal((await examState()).items, 10);
+  assert.equal(await page.evaluate(() => window.__availabilityReads || 0), 0, 'one-click mixed does not wait for topic selection');
+  assert.deepEqual(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock')),
+    [{ call: 'createBlock', size: 10 }]);
+  assert.equal(await page.evaluate(() => sessionStorage.getItem('firstpass.quick-study')), null);
+  await page.click('.ITSMCOptionMarker[value="B"]');
+  await page.click('#Next');
+  await page.reload();
+  await page.waitForSelector('.ITSStemText');
+  assert.deepEqual(await page.evaluate(() => ({
+    id: S1.state.get().blockId, index: S1.state.get().currentIndex, answers: Object.values(S1.state.get().answers),
+    starts: window.__stubCalls.filter((x) => x.call === 'createBlock').length,
+  })), { id, index: 1, answers: ['B'], starts: 0 });
+
+  await page.click('#Tools');
+  await page.click('.tools-menu__item[data-action="restart"]');
+  await page.waitForSelector('#beginBlock');
+  await page.goBack();
+  await page.goForward();
+  await page.waitForSelector('#beginBlock');
+  assert.deepEqual(await screens(), { launcher: true, exam: false });
+  assert.deepEqual(await checkedSize(), ['10']);
+  assert.equal(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock').length), 0);
+});
+
+test('quick start resumes a different-sized study block and preserves its answers', async () => {
+  await page.check('#size20');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  const id = await page.evaluate(() => S1.state.get().blockId);
+  await page.click('.ITSMCOptionMarker[value="B"]');
+  await openDashboardQuickStart();
+  await page.waitForSelector('.ITSStemText');
+  assert.deepEqual(await page.evaluate(() => ({
+    id: S1.state.get().blockId, size: S1.state.count(), answers: Object.values(S1.state.get().answers),
+    starts: window.__stubCalls.filter((x) => x.call === 'createBlock').length,
+  })), { id, size: 20, answers: ['B'], starts: 0 });
+});
+
+test('quick start resumes an exam tutorial without starting a separate study block', async () => {
+  await page.click('#beginExam');
+  await page.waitForSelector('[data-session-action="finish-tutorial"]');
+  await openDashboardQuickStart();
+  await page.waitForSelector('[data-session-action="finish-tutorial"]');
+  assert.equal(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock').length), 0);
+  assert.equal(await page.isVisible('#launcher'), false);
 });
 
 for (const asked of ['15', '0', '400', 'ten', '10.5', '']) {
@@ -322,6 +380,81 @@ test('a link to a study block with no size opens on Study Mode at the usual size
   assert.deepEqual(await checkedSize(), ['40']);
 });
 
+test('Customize shows the personal count and starts the selected ten new cardiovascular questions', async () => {
+  await page.setViewportSize({ width: 1280, height: 720 });
+  const cdp = await context.newCDPSession(page);
+  await cdp.send('Page.setFontSizes', { fontSizes: { standard: 20 } });
+  await open('?start=study');
+  const focus = page.getByLabel('Organ system or subject', { exact: true });
+  assert.equal(await page.evaluate(() => window.__availabilityReads || 0), 0);
+  await focus.selectOption('system:cardiovascular');
+  await page.waitForFunction(() => document.querySelector('#studyAvailability')?.textContent.includes('28 unseen'));
+  assert.match(await page.textContent('#studyAvailability'), /\b28\b.*unseen/i);
+  assert.deepEqual(await checkedSize(), ['10']);
+  assert.equal(await page.textContent('#beginBlock'), 'Begin 10 new questions');
+  assert.equal(await focus.evaluate((el) => getComputedStyle(el).fontSize), '20px');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  assert.deepEqual(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock')),
+    [{ call: 'createBlock', size: 10, focus: { kind: 'system', key: 'cardiovascular' } }]);
+  assert.equal((await examState()).items, 10);
+});
+
+test('a changed unseen count keeps the selected topic and does not silently start mixed practice', async () => {
+  await open('?start=study');
+  await page.selectOption('#studyFocus', 'system:cardiovascular');
+  await page.evaluate(() => {
+    S1.api.studyAvailability = async () => ({ unseen: 8 });
+    S1.api.createBlock = async () => {
+      throw Object.assign(new Error('insufficient unseen'), { status: 409, body: { code: 'insufficient_unseen', available: 8 } });
+    };
+  });
+  await page.click('#beginBlock');
+  await page.waitForFunction(() => document.querySelector('#studyAvailability')?.textContent.includes('8 unseen'));
+  assert.equal(await page.inputValue('#studyFocus'), 'system:cardiovascular');
+  assert.equal(await page.isDisabled('#beginBlock'), true);
+  assert.deepEqual(await screens(), { launcher: true, exam: false });
+});
+
+test('changing topics while counts load keeps the picker usable and displays only the current count', async () => {
+  await open('?start=study');
+  await page.evaluate(() => {
+    S1.api.studyAvailability = (focus) => new Promise((resolve) => {
+      window.__topicReads ??= {};
+      window.__topicReads[focus.key] = resolve;
+    });
+  });
+  const focus = page.locator('#studyFocus');
+  await focus.selectOption('system:cardiovascular');
+  assert.equal(await focus.isEnabled(), true);
+  assert.equal(await page.isDisabled('#beginBlock'), true);
+  await focus.selectOption('discipline:physiology');
+  await page.evaluate(() => window.__topicReads.physiology({ unseen: 12 }));
+  await page.waitForFunction(() => document.querySelector('#studyAvailability')?.textContent.includes('12 unseen'));
+  await page.evaluate(() => window.__topicReads.cardiovascular({ unseen: 3 }));
+  assert.match(await page.textContent('#studyAvailability'), /12 unseen/);
+  assert.equal(await page.isEnabled('#beginBlock'), true);
+});
+
+test('a subject with too few unseen questions requires an explicit smaller size or a new topic', async () => {
+  await open('?size=20&start=study');
+  const focus = page.locator('#studyFocus');
+  await focus.selectOption('discipline:physiology');
+  assert.match(await page.textContent('#studyAvailability'), /\b17\b.*unseen/i);
+  assert.deepEqual(await checkedSize(), ['20'], 'an explicitly requested size is preserved');
+  assert.equal(await page.isDisabled('#beginBlock'), true);
+  await page.check('#size10');
+  assert.equal(await page.isEnabled('#beginBlock'), true);
+  await focus.selectOption('discipline:pharmacology');
+  assert.match(await page.textContent('#studyAvailability'), /\b6\b.*unseen/i);
+  assert.equal(await page.isDisabled('#beginBlock'), true);
+  await focus.selectOption('');
+  assert.equal(await page.isEnabled('#beginBlock'), true);
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  assert.deepEqual(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock')), [{ call: 'createBlock', size: 10 }]);
+});
+
 for (const query of ['?start=exam', '?start=', '?start=studyhall', '?restart=study', '?size=15']) {
   test(`the address "${query}" asks for nothing: Exam Mode leads`, async () => {
     await open(query);
@@ -428,10 +561,18 @@ test('in Exam Mode the last question\'s button ends the block the same way', asy
   await page.waitForSelector('.sessionTutorial');
   await page.click('[data-session-action="finish-tutorial"]');
   await page.waitForSelector('.ITSStemText');
+  assert.equal(await page.locator('.ITSMCOptionMarker').first().evaluate((radio) => radio === document.activeElement), true);
+  await page.click('#Next');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'Next');
+  await page.click('#LabValues');
+  await page.click('#labsClose');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'LabValues');
   await page.click('#leftnav li[data-index="19"]');
   assert.equal(await page.textContent('#ProceedBtn'), 'End Block');
   await page.click('#ProceedBtn');
   await page.waitForSelector('#modal button[data-action="end"]');
+  assert.equal(await page.locator('#modal.studyEndConfirm').count(), 0);
+  assert.equal(await page.getByRole('button', { name: 'Yes, End Block' }).isVisible(), true);
   await page.click('#modal button[data-action="end"]');
   await page.waitForSelector('.sessionBreak');
 });
@@ -1387,7 +1528,7 @@ test('one shared launcher lock prevents Exam and Study starts from racing', asyn
 
   assert.deepEqual(await page.evaluate(() => ({
     examDisabled: document.getElementById('beginExam').disabled,
-    studyDisabled: document.getElementById('beginBlock').disabled,
+    studyDisabled: document.getElementById('beginBlock').matches(':disabled'),
     heldExamCalls: window.__stubCalls.filter((c) => c.call === 'heldStartExamSession').length,
     studyCalls: window.__stubCalls.filter((c) => c.call === 'createBlock').length,
   })), {
@@ -1543,6 +1684,392 @@ test('letter shortcuts answer from non-item focus through the exam-level handler
   assert.deepEqual(answered, { answer: 'B', checked: true, focused: 'B' });
 });
 
+test('laptop Study starts and resumes at the vignette, and answer keys follow the question on screen', async () => {
+  await page.setViewportSize({ width: 1366, height: 768 });
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  const firstThreeAnswers = () => page.evaluate(() => S1.state.railItems().slice(0, 3)
+    .map((item) => S1.state.get().answers[item.id] ?? null));
+  const checkVignette = async (number) => {
+    const stem = page.getByRole('region', { name: 'Question ' + number + ' of 10', exact: true });
+    await stem.waitFor();
+    assert.deepEqual(await stem.evaluate((el) => ({
+      active: document.activeElement === el,
+      stem: el.classList.contains('ITSStemText'), tabIndex: el.tabIndex,
+      position: S1.state.get().currentIndex + 1, scroll: document.getElementById('itemPane').scrollTop,
+    })), { active: true, stem: true, tabIndex: -1, position: number, scroll: 0 });
+  };
+  await checkVignette(1);
+  assert.equal(await page.locator('#itemBody input:checked').count(), 0);
+  await page.keyboard.press('a');
+  await page.click('#Next');
+  await checkVignette(2);
+  assert.deepEqual(await firstThreeAnswers(), ['A', null, null]);
+  await page.keyboard.press('b');
+  await page.locator('#ProceedBtn').press('Enter');
+  await checkVignette(3);
+  await page.keyboard.press('c');
+  await page.locator('#Previous').press('Enter');
+  await checkVignette(2);
+  assert.equal(await page.isChecked('.ITSMCOptionMarker[value="B"]'), true);
+  await page.keyboard.press('d');
+  assert.deepEqual(await firstThreeAnswers(), ['A', 'D', 'C']);
+  const id = await page.evaluate(() => S1.state.get().blockId);
+  await page.reload();
+  await checkVignette(2);
+  assert.equal(await page.evaluate(() => S1.state.get().blockId), id);
+  assert.deepEqual(await firstThreeAnswers(), ['A', 'D', 'C']);
+  assert.equal(await page.isChecked('.ITSMCOptionMarker[value="D"]'), true);
+  await page.keyboard.press('b');
+  assert.deepEqual(await firstThreeAnswers(), ['A', 'B', 'C']);
+});
+
+test('desktop Study preserves rail keyboard traversal while a pointer jump focuses the vignette', async () => {
+  await page.setViewportSize({ width: 1366, height: 768 });
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.locator('.ITSStemText').waitFor();
+  const row = (n) => page.locator('#leftnav [data-index="' + (n - 1) + '"]');
+  await row(4).press('Enter');
+  assert.equal(await row(4).evaluate((el) => el === document.activeElement && el.getAttribute('aria-current') === 'true'), true);
+  await page.keyboard.press('Tab');
+  assert.equal(await row(5).evaluate((el) => el === document.activeElement), true);
+  await page.keyboard.press('Space');
+  assert.equal(await row(5).evaluate((el) => el === document.activeElement && el.getAttribute('aria-current') === 'true'), true);
+  await row(6).click();
+  const stem = page.getByRole('region', { name: 'Question 6 of 10', exact: true });
+  assert.equal(await stem.evaluate((el) => el === document.activeElement), true);
+  assert.equal(await page.evaluate(() => Object.keys(S1.state.get().answers).length), 0);
+});
+
+async function openLaptopBankQuestion(id) {
+  const question = loadBank().find((item) => item.id === id);
+  await page.setViewportSize({ width: 1280, height: 720 });
+  await page.evaluate((item) => {
+    const original = S1.api.createBlock;
+    S1.api.createBlock = async (size) => {
+      const block = await original(size);
+      block.items[2] = item;
+      return block;
+    };
+  }, { id: question.id, stem: question.stem, options: question.options,
+    optionHeaders: question.optionHeaders, media: question.media });
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.getByRole('button', { name: 'Question 3, unanswered', exact: true }).click();
+  await page.locator('.s1-media-image').evaluate((img) => img.decode());
+  assert.equal(await page.locator('.ITSStemText').innerText(), question.stem);
+  return question;
+}
+
+async function openPressureGradientQuestion() {
+  const question = await openLaptopBankQuestion('q2779');
+  assert.equal(question.media.src, 'img/q2779-pressure-traces.svg');
+}
+
+async function openLaptopMatrix() {
+  const question = await openLaptopBankQuestion('q5352');
+  await page.click('#Tools');
+  await page.click('#tools-zoom');
+  await page.getByRole('menuitem', { name: '125%', exact: true }).click();
+  assert.equal(await page.locator('#itemBody').evaluate((el) => Number(getComputedStyle(el).zoom)), 1.25);
+  return question;
+}
+
+test('the 125% laptop Study matrix aligns the first line of each answer and accepts a far-column click', async () => {
+  const question = await openLaptopMatrix();
+  const matrix = page.locator('.s1-option-grid');
+  assert.deepEqual(await matrix.locator('.s1-option-heading').allTextContents(), question.optionHeaders);
+  const rows = await matrix.locator('[data-letter].its-item-tr').evaluateAll((elements) =>
+    elements.map((row) => ({
+      letter: row.dataset.letter,
+      cells: [...row.querySelectorAll('.s1-option-cell')].map((cell) => {
+        const range = document.createRange();
+        range.selectNodeContents(cell);
+        const lines = range.getClientRects();
+        return { firstLineTop: lines[0].top, lines: lines.length };
+      }),
+    }))
+  );
+  assert.equal(rows.length, question.options.length);
+  assert.ok(rows.some(({ cells: [left, right] }) => left.lines !== right.lines),
+    'the fixture must have a row with unequal numbers of visible text lines');
+  for (const { letter, cells: [left, right] } of rows) {
+    assert.ok(Math.abs(left.firstLineTop - right.firstLineTop) <= 1,
+      'option ' + letter + ' starts its columns on different lines: ' +
+      JSON.stringify([left.firstLineTop, right.firstLineTop]));
+  }
+
+  const interpretation = matrix.locator('.its-item-tr[data-letter="D"] .s1-option-cell').nth(1);
+  assert.equal(await interpretation.innerText(), question.options.find((option) => option.label === 'D').cells[1]);
+  await interpretation.click();
+  assert.equal(await page.isChecked('#opt-q5352-D'), true);
+  assert.deepEqual(await page.evaluate(() => S1.state.get().answers), { q5352: 'D' });
+});
+
+test('the laptop Study matrix keeps its column headings over the lower answers across a Labs lookup', async () => {
+  await openLaptopMatrix();
+  const item = page.locator('#itemPane');
+  const matrix = item.locator('.s1-option-grid');
+  const header = matrix.locator('.s1-option-head');
+  const offset = () => item.evaluate((pane) => pane.scrollTop);
+  const top = (element) => element.evaluate((el) => el.getBoundingClientRect().top);
+  const matrixTop = await top(matrix);
+  assert.ok(matrixTop > await top(item), 'the vignette and figure must come before the matrix');
+  assert.ok(await top(header) >= matrixTop - 1, 'the headings must start with the matrix');
+
+  await item.evaluate((pane) => { pane.scrollTop = pane.scrollHeight - pane.clientHeight - 25; });
+  const savedScroll = await offset();
+  assert.ok(savedScroll > 0);
+  assert.ok(await top(matrix) < await top(item), 'the original header position must be scrolled away');
+  const lowerRow = matrix.locator('.its-item-tr[data-letter="D"]');
+  const compare = async () => {
+    const pane = await item.boundingBox();
+    const band = await header.boundingBox();
+    assert.ok(band.y >= pane.y - 1 && band.y + band.height <= pane.y + pane.height + 1,
+      'column headings must be fully visible while comparing the lower rows');
+    const columns = (row) => row.locator('.s1-option-cell').evaluateAll((cells) =>
+      cells.map((cell) => { const rect = cell.getBoundingClientRect(); return rect.left + rect.width / 2; })
+    );
+    const [headings, values] = await Promise.all([columns(header), columns(lowerRow)]);
+    assert.equal(headings.length, 2);
+    assert.ok(headings.every((center, i) => Math.abs(center - values[i]) <= 3),
+      'each visible heading must stay over its own answer column');
+    assert.ok(await top(lowerRow) >= band.y + band.height, 'the sticky band must leave row D clickable');
+  };
+  await compare();
+  await lowerRow.locator('.s1-option-cell').nth(1).click();
+  assert.equal(await page.isChecked('#opt-q5352-D'), true);
+  assert.equal(await offset(), savedScroll, 'clicking the visible row must not move the viewport');
+  const assertReturn = async () => {
+    assert.equal(await page.isVisible('#labsPane'), false);
+    assert.equal(await page.isChecked('#opt-q5352-D'), true);
+    assert.equal(await page.evaluate(() => S1.state.current().id), 'q5352');
+    assert.equal(await offset(), savedScroll);
+    await compare();
+  };
+  await page.click('#LabValues');
+  await page.fill('#labSearch', 'sodium');
+  await page.locator('#labBody mark').first().waitFor();
+  await page.keyboard.press('Escape');
+  await assertReturn();
+
+  await page.click('#LabValues');
+  await page.click('#labsClose');
+  await assertReturn();
+
+  // Chromium can move radio focus upward into the sticky band without
+  // scrolling: the target is technically in the viewport yet obscured.
+  await lowerRow.locator('.s1-option-cell').nth(1).click();
+  await page.keyboard.press('ArrowUp');
+  await page.keyboard.press('ArrowUp');
+  const assertExposedFocus = async (control) => {
+    const hit = await control.evaluate((el) => {
+      const rect = el.getBoundingClientRect();
+      const band = el.closest('.s1-option-grid').querySelector('.s1-option-head').getBoundingClientRect();
+      const center = document.elementFromPoint(rect.left + rect.width / 2, rect.top + rect.height / 2);
+      return el === document.activeElement && rect.top >= band.bottom - 1 && el.contains(center);
+    });
+    assert.ok(hit, 'the focused matrix control must remain visible and reachable underneath its heading');
+  };
+  await assertExposedFocus(page.locator('#opt-q5352-B'));
+  await page.keyboard.press('Tab');
+  await assertExposedFocus(matrix.locator('.strikeout-btn[data-letter="B"]'));
+
+  await item.evaluate((pane) => { pane.scrollTop = 0; });
+  assert.ok(Math.abs(await top(matrix) - matrixTop) <= 1);
+  assert.ok(await top(header) >= matrixTop - 1, 'the headings must release the reading area above the matrix');
+});
+
+test('closing laptop Study Labs by mouse restores the exact bottom of a matrix and respects a new reading position', async () => {
+  await openLaptopMatrix();
+  const item = page.locator('#itemPane');
+  const labs = page.locator('#LabValues');
+  const answer = page.locator('#opt-q5352-D');
+  const offset = () => item.evaluate((pane) => pane.scrollTop);
+  await item.evaluate((pane) => { pane.scrollTop = pane.scrollHeight; });
+  await page.locator('.its-item-tr[data-letter="D"] .s1-option-cell').last().click();
+  const bottom = await offset();
+  assert.ok(bottom > 0);
+  assert.equal(bottom, await item.evaluate((pane) => pane.scrollHeight - pane.clientHeight));
+  for (const close of [page.locator('#labsClose'), labs]) {
+    await labs.click();
+    await page.fill('#labSearch', 'sodium');
+    await close.click();
+    assert.equal(await page.isVisible('#labsPane'), false);
+    assert.equal(await offset(), bottom);
+    assert.equal(await answer.isChecked(), true);
+    assert.equal(await labs.evaluate((button) => document.activeElement === button), true);
+  }
+
+  await labs.click();
+  const newPosition = await item.evaluate((pane) => { pane.scrollTop -= 125; return pane.scrollTop; });
+  assert.ok(newPosition > 0 && newPosition < bottom);
+  await page.click('#labsClose');
+  assert.equal(await offset(), newPosition, 'scrolling the question while Labs is open chooses a new place to resume');
+  assert.equal(await answer.isChecked(), true);
+  assert.equal(await page.evaluate(() => S1.state.current().id), 'q5352');
+});
+
+test('the laptop Study pressure-gradient exhibit leaves every vignette line readable', async () => {
+  await openPressureGradientQuestion();
+  const viewer = page.locator('.s1-media-viewer');
+  const checkLayout = async (name) => {
+    const result = await viewer.evaluate((card) => {
+      // The historical defect lived in the viewer's negative margin. Its
+      // column could pass a geometric check while the card covered eight
+      // actual lines. Range rectangles capture what the student reads.
+      const pane = document.getElementById('itemPane');
+      const bounds = pane.getBoundingClientRect();
+      const rect = card.getBoundingClientRect();
+      const fig = card.querySelector('img').getBoundingClientRect();
+      const walker = document.createTreeWalker(document.querySelector('.ITSStemText'), NodeFilter.SHOW_TEXT);
+      const range = document.createRange();
+      const lines = [];
+      while (walker.nextNode()) {
+        if (!walker.currentNode.textContent.trim()) continue;
+        range.selectNodeContents(walker.currentNode);
+        lines.push(...range.getClientRects());
+      }
+      const overlap = lines.filter((line) => line.left < rect.right && rect.left < line.right &&
+        line.top < rect.bottom && rect.top < line.bottom);
+      return {
+        lines: lines.length, covered: overlap.length,
+        paneContainsCard: rect.left >= bounds.left - 1 && rect.right <= bounds.right + 1,
+        cardContainsImage: fig.left >= rect.left - 1 && fig.right <= rect.right + 1,
+        imageWidth: fig.width,
+        overflow: pane.scrollWidth - pane.clientWidth,
+      };
+    });
+    assert.ok(result.lines > 1, name);
+    assert.equal(result.covered, 0, name + ': ' + JSON.stringify(result));
+    assert.ok(result.paneContainsCard && result.cardContainsImage && result.imageWidth > 0 && result.overflow <= 1,
+      name + ': ' + JSON.stringify(result));
+  };
+  await checkLayout('initial Question 3');
+  await page.click('#LabValues');
+  await page.fill('#labSearch', 'sodium');
+  await page.locator('#labBody mark').first().waitFor();
+  await checkLayout('with Labs open');
+  await page.click('#labsClose');
+  await checkLayout('after closing Labs');
+  await page.click('[data-media-action="zoom"]');
+  await page.locator('.s1-media-viewer--fullscreen').waitFor();
+  await page.keyboard.press('Escape');
+  await page.locator('.s1-media-open').click();
+  await checkLayout('reopened figure');
+  await page.evaluate(() => S1.tools.setZoom('zoom125'));
+  await checkLayout('125% study text');
+  await page.locator('.ITSMCOptionMarker[value="B"]').check();
+  await page.click('#ProceedBtn');
+  assert.equal(await page.evaluate(() => S1.state.get().answers.q2779), 'B');
+  assert.equal(await page.getByRole('region', { name: 'Question 4 of 10' }).isVisible(), true);
+});
+
+test('Escape from a populated laptop Study Labs search returns to the same scrolled question and exhibit', async () => {
+  await openPressureGradientQuestion();
+  await page.evaluate(() => S1.tools.setZoom('zoom125'));
+  await page.locator('.ITSMCOptionMarker[value="B"]').check();
+  await page.check('#markBtn');
+  const item = page.locator('#itemPane');
+  const originalScroll = await item.evaluate((el) => {
+    el.scrollTop = el.scrollHeight;
+    return el.scrollTop;
+  });
+  assert.ok(originalScroll > 0, 'the exhibit and question must actually extend below this laptop viewport');
+  const stem = page.locator('.ITSStemText');
+  const image = page.locator('.s1-media-viewer .s1-media-image');
+  const originalImage = await image.getAttribute('src');
+  await page.click('#LabValues');
+  const search = page.locator('#labSearch');
+  await search.fill('sodium');
+  assert.equal(await search.evaluate((input) => input === document.activeElement), true);
+  assert.match(await page.locator('#labBody mark').first().innerText(), /sodium/i);
+  const whileReadingLabs = await item.evaluate((el) => el.scrollTop);
+  const labScroll = await page.locator('#labBody').evaluate((body) => {
+    const start = body.scrollTop;
+    body.scrollTop = start > 0 ? 0 : body.scrollHeight;
+    return [start, body.scrollTop];
+  });
+  assert.notEqual(...labScroll);
+  assert.equal(await item.evaluate((el) => el.scrollTop), whileReadingLabs, 'scrolling lab values moved the question');
+  await search.dispatchEvent('keydown', { key: 'Escape', isComposing: true });
+  assert.equal(await page.isVisible('#labsPane'), true, 'a composition Escape belongs to the editor');
+  assert.equal(await image.isVisible(), true);
+  await page.keyboard.press('Escape');
+  assert.equal(await page.isVisible('#labsPane'), false);
+  assert.equal(await page.getAttribute('#LabValues', 'aria-expanded'), 'false');
+  assert.equal(await image.isVisible(), true);
+  assert.equal(await image.getAttribute('src'), originalImage);
+  assert.equal(await item.evaluate((el) => el.scrollTop), originalScroll);
+  assert.equal(await page.isChecked('#markBtn'), true);
+  assert.equal(await page.isChecked('.ITSMCOptionMarker[value="B"]'), true);
+  assert.equal(await page.evaluate(() => S1.state.current().id), 'q2779');
+  assert.equal(await stem.evaluate((el) => el === document.activeElement), true);
+  await page.keyboard.press('c');
+  assert.deepEqual(await page.evaluate(() => S1.state.get().answers), { q2779: 'C' });
+  assert.equal(await page.isChecked('.ITSMCOptionMarker[value="C"]'), true);
+
+  // A reader can also move the *question* pane while Labs is beside it.
+  // Its new reading position then takes precedence over the point of entry.
+  await page.click('#LabValues');
+  await search.focus();
+  await item.evaluate((el) => { el.scrollTop = 20; });
+  await page.waitForFunction(() => document.getElementById('itemPane').scrollTop === 20);
+  await page.keyboard.press('Escape');
+  assert.equal(await item.evaluate((el) => el.scrollTop), 20);
+  assert.equal(await stem.evaluate((el) => el === document.activeElement), true);
+});
+
+test('desktop Study reveals a current-category lab match without moving the student out of the question', async () => {
+  await openPressureGradientQuestion();
+  await page.evaluate(() => S1.tools.setZoom('zoom125'));
+  await page.click('#LabValues');
+  const item = page.locator('#itemPane');
+  const questionOffset = await item.evaluate((el) => { el.scrollTop = 100; return el.scrollTop; });
+  assert.ok(questionOffset > 0);
+  const search = page.locator('#labSearch');
+  const body = page.locator('#labBody');
+  const scroll = () => body.evaluate((el) => el.scrollTop);
+  const serum = page.getByRole('tab', { name: 'Serum', exact: true });
+  const blood = page.getByRole('tab', { name: 'Blood', exact: true });
+  const sodiumInView = () => body.locator('tr').filter({ hasText: 'Sodium' }).first().evaluate((row) => {
+    const rect = row.getBoundingClientRect(), pane = row.closest('#labBody');
+    const top = pane.getBoundingClientRect().top + pane.clientTop;
+    return rect.top >= top - 1 && rect.bottom <= top + pane.clientHeight + 1;
+  });
+  assert.equal(await sodiumInView(), false, 'the Serum sodium row starts below the laptop viewport');
+  await search.fill('sodium');
+  assert.equal(await sodiumInView(), true);
+  assert.ok(await scroll() > 0);
+  assert.equal(await search.evaluate((el) => el === document.activeElement), true);
+  assert.equal(await item.evaluate((el) => el.scrollTop), questionOffset);
+  assert.equal(await page.locator('.s1-media-viewer .s1-media-image').isVisible(), true);
+  assert.equal(await page.evaluate(() => S1.state.current().id), 'q2779');
+
+  await blood.click();
+  await search.fill('sodiu');
+  assert.equal(await blood.getAttribute('aria-selected'), 'true', 'a search never changes the chosen category');
+  assert.match(await serum.getAttribute('class'), /\bsearched\b/);
+  assert.equal(await body.locator('mark').count(), 0);
+  const prior = await scroll();
+  await search.fill('fmol/cell'); // This unit is in the hidden SI column in Blood.
+  assert.ok(await body.locator('mark').count() > 0);
+  assert.equal(await body.locator('mark:visible').count(), 0);
+  assert.match(await blood.getAttribute('class'), /\bsearched\b/);
+  assert.equal(await scroll(), prior);
+  await search.fill('no-such-lab');
+  assert.equal(await scroll(), prior);
+  await search.fill('');
+  assert.equal(await scroll(), prior);
+  await search.fill('sodium');
+  await body.evaluate((el) => { el.scrollTop = 0; });
+  await serum.click();
+  assert.equal(await sodiumInView(), true, 'opening the matching tab reveals the first visible match');
+  assert.equal(await serum.evaluate((el) => el === document.activeElement), true);
+  assert.equal(await item.evaluate((el) => el.scrollTop), questionOffset);
+});
+
 test('navigating away from a media item pauses the viewer before its host is detached', async () => {
   await page.check('#size10');
   await page.click('#beginBlock');
@@ -1561,10 +2088,10 @@ test('navigating away from a media item pauses the viewer before its host is det
     audio.pause = () => { pauses++; };
     document.getElementById('Next').focus();
     S1.app.go(1);
-    return { pauses, oldConnected: oldHost.isConnected, focused: document.activeElement.id };
+    return { pauses, oldConnected: oldHost.isConnected, stemFocused: document.activeElement === document.querySelector('.ITSStemText') };
   });
 
-  assert.deepEqual(result, { pauses: 1, oldConnected: false, focused: 'Next' });
+  assert.deepEqual(result, { pauses: 1, oldConnected: false, stemFocused: true });
 });
 
 test('End Block stays blocking while pending, remains retryable on failure, and unlocks on success', async () => {
@@ -1869,7 +2396,7 @@ test('End Block finishes the block, and its Return to Start Screen goes back', a
 // The way from a finished Study Mode block to its review page
 // (app/dashboard/blocks/[id]). The address is the server's, in its answer to
 // /end. The stub's answer carries none, so this test gives one.
-test('a graded block offers its review under the score, and its key links each question', async () => {
+test('a graded Study block focuses its missed-question review and keeps all question links', async () => {
   await page.check('#size10');
   await page.click('#beginBlock');
   await page.waitForSelector('.ITSStemText');
@@ -1877,87 +2404,67 @@ test('a graded block offers its review under the score, and its key links each q
   await page.evaluate((address) => {
     const items = S1.state.railItems();
     S1.api.endBlock = async () => ({
-      results: items.map((item) => ({ itemId: item.id, chosen: null, answer: 'A', answerText: 'First', correct: false })),
-      score: { right: 0, total: items.length },
+      results: items.map((item, i) => ({
+        itemId: item.id, chosen: i < 8 ? 'A' : i === 8 ? 'B' : null,
+        answer: 'A', answerText: 'First', correct: i < 8, marked: i === 0,
+      })),
+      score: { right: 8, total: items.length },
       review: address,
     });
   }, review);
   await page.click('#EndBlock');
   await page.click('.dialog button[data-action="end"]');
-  await page.waitForSelector('#blockEnded');
+  await page.locator('#blockEnded.studyBlockResult').waitFor();
 
-  const seen = await page.evaluate(() => {
-    const top = (el) => Math.round(el.getBoundingClientRect().top);
-    const link = document.getElementById('reviewBlock');
-    const score = [...document.querySelectorAll('#blockEnded > p')].find((p) => /You answered/.test(p.textContent));
-    const footer = document.getElementById('ControlPanelFrameID').getBoundingClientRect();
-    return {
-      href: link.getAttribute('href'), text: link.textContent,
-      underScore: top(link) > top(score), aboveKey: top(link) < top(document.querySelector('.answerKey')),
-      focused: document.activeElement.id,
-      numbers: [...document.querySelectorAll('.answerKey tbody th a')].map((a) => [a.getAttribute('href'), a.textContent, a.getAttribute('aria-label')]),
-      footerOnScreen: Math.round(footer.bottom) <= window.innerHeight,
-    };
-  });
-  assert.deepEqual({ ...seen, numbers: seen.numbers.length }, {
-    href: review, text: 'Review this block', underScore: true, aboveKey: true,
-    // The keyboard stays where it was: Enter does not leave the exam.
-    focused: 'backToStart', numbers: 10, footerOnScreen: true,
-  });
-  assert.deepEqual(seen.numbers[0], [`${review}?q=1`, '1', 'Review question 1']);
-  assert.deepEqual(seen.numbers[9], [`${review}?q=10`, '10', 'Review question 10']);
+  assert.equal(await page.locator('#studyScore').innerText(), '8 of 10 correct');
+  assert.equal(await page.locator('.studyResultAnswered').innerText(), '9 of 10 questions answered');
+  assert.equal(await page.locator('#reviewBlock').getAttribute('href'), review + '?show=wrong#question');
+  assert.equal(await page.locator('#reviewBlock').innerText(), 'Review 2 missed questions');
+  assert.equal(await page.getByRole('link', { name: 'Review 1 marked question' }).getAttribute('href'), review + '?show=marked#question');
+  assert.equal(await page.getByRole('link', { name: 'Review all 10 questions' }).getAttribute('href'), review);
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'reviewBlock');
+  for (const selector of ['#InfoPanelFrameID', '#ControlPanelFrameID', '#railNav']) {
+    assert.equal(await page.isVisible(selector), false, selector);
+  }
+  assert.equal(await page.isVisible('.answerKey'), false);
+  await page.click('.studyResultKey summary');
+  for (const i of [1, 10]) {
+    assert.equal(await page.getByRole('link', { name: 'Review question ' + i, exact: true }).getAttribute('href'), review + '?q=' + i);
+  }
 });
 
-// A key of forty rows is taller than the screen. The keyboard goes to "Return
-// to Start Screen", and the browser scrolls to whatever takes the keyboard:
-// while that button sat under the key, a block of twenty or more arrived
-// showing the foot of its key, with the score and the way to the review
-// scrolled out of sight above it. Ten questions fit, so the test above could
-// not see it.
-test('a long block arrives showing its score and both ways on, above the key', async () => {
-  await page.setViewportSize({ width: 1366, height: 768 });
+test('a forty-item Study result stays readable at phone width with its answer key expanded', async () => {
+  await page.check('#size40');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  await page.evaluate(() => {
+    const items = S1.state.railItems();
+    S1.api.endBlock = async () => ({
+      results: items.map((item) => ({ itemId: item.id, chosen: null, answer: 'A', answerText: 'First', correct: false })),
+      score: { right: 0, total: items.length },
+      review: '/dashboard/blocks/00000000-0000-4000-8000-0000000000b2',
+    });
+  });
+  await page.click('#EndBlock');
+  await page.click('.dialog button[data-action="end"]');
+  await page.locator('#blockEnded.studyBlockResult').waitFor();
   try {
-    await page.check('#size40');
-    await page.click('#beginBlock');
-    await page.waitForSelector('.ITSStemText');
-    await page.evaluate(() => {
-      const items = S1.state.railItems();
-      S1.api.endBlock = async () => ({
-        results: items.map((item) => ({ itemId: item.id, chosen: null, answer: 'A', answerText: 'First', correct: false })),
-        score: { right: 0, total: items.length },
-        review: '/dashboard/blocks/00000000-0000-4000-8000-0000000000b2',
+    for (const width of [320, 390, 1366]) {
+      await page.setViewportSize({ width, height: 768 });
+      const visible = await page.evaluate(() => {
+        const score = document.getElementById('studyScore').getBoundingClientRect();
+        const cta = document.getElementById('reviewBlock').getBoundingClientRect();
+        return score.top >= 0 && score.bottom < cta.top && cta.bottom <= window.innerHeight;
       });
-    });
-    await page.click('#EndBlock');
-    await page.click('.dialog button[data-action="end"]');
-    await page.waitForSelector('#blockEnded');
-
-    const seen = await page.evaluate(() => {
-      const main = document.getElementById('MainContainerID').getBoundingClientRect();
-      const onScreen = (el) => {
-        const box = el.getBoundingClientRect();
-        return box.top >= main.top && box.bottom <= Math.min(main.bottom, window.innerHeight);
-      };
-      const top = (el) => Math.round(el.getBoundingClientRect().top);
-      const bottom = (el) => Math.round(el.getBoundingClientRect().bottom);
-      const score = [...document.querySelectorAll('#blockEnded > p')].find((p) => /You answered/.test(p.textContent));
-      const link = document.getElementById('reviewBlock'), back = document.getElementById('backToStart');
-      const key = document.querySelector('.answerKey');
-      return {
-        rows: document.querySelectorAll('.answerKey tbody tr').length,
-        score: onScreen(score), link: onScreen(link), back: onScreen(back),
-        focused: document.activeElement.id,
-        // One line: the link and the button are not the same height, so
-        // "one line" is that each is beside the other, not that their tops agree.
-        order: top(score) < top(link) && top(link) < bottom(back) && top(back) < bottom(link) && bottom(back) <= top(key),
-        linkFirst: link.getBoundingClientRect().left < back.getBoundingClientRect().left,
-        keyTallerThanScreen: key.getBoundingClientRect().height > window.innerHeight,
-      };
-    });
-    assert.deepEqual(seen, {
-      rows: 40, score: true, link: true, back: true, focused: 'backToStart',
-      order: true, linkFirst: true, keyTallerThanScreen: true,
-    });
+      assert.equal(visible, true, 'score and primary action at ' + width);
+      await page.click('.studyResultKey summary');
+      assert.equal(await page.locator('.answerKey tbody tr').count(), 40);
+      assert.equal(await page.evaluate(() => {
+        const main = document.getElementById('MainContainerID');
+        return main.scrollWidth <= main.clientWidth + 1;
+      }), true, 'result fits ' + width);
+      await page.click('.studyResultKey summary');
+    }
   } finally {
     await page.setViewportSize({ width: 1280, height: 1024 });
   }

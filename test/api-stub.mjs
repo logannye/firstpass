@@ -173,9 +173,14 @@ export async function installApiStub(page, options = {}) {
         active = load();
         return active ?? { blockId: null };
       },
-      createBlock: async (size, feedbackMode) => {
+      studyAvailability: async (focus) => {
+        window.__availabilityReads = (window.__availabilityReads || 0) + 1;
+        const counts = { cardiovascular: 28, physiology: 17, pharmacology: 6 };
+        return { unseen: counts[focus.key] ?? 0 };
+      },
+      createBlock: async (size, focus, feedbackMode) => {
         if (!kept) await ready();
-        window.__stubCalls.push({ call: 'createBlock', size });
+        window.__stubCalls.push(focus ? { call: 'createBlock', size, focus } : { call: 'createBlock', size });
         active = { blockId: 'stub-block-' + window.__stubCalls.length, seconds: size * 90, items: mkItems(size) };
         if (feedbackMode === 'item') {
           active.feedbackMode = 'item';

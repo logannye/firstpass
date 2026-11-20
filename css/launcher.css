@@ -27,6 +27,31 @@
 }
 #launcher[hidden] { display: none; }
 
+/* A dashboard start waits here for its block without flashing the size picker. */
+.quickStudyLoading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  min-height: 45vh;
+  margin: 0;
+  padding-inline: 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+.quickStudyLoading::before {
+  content: "";
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  border: 2px solid #c2d2dc;
+  border-top-color: currentColor;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .quickStudyLoading::before { animation: quickStudySpin .85s linear infinite; }
+  @keyframes quickStudySpin { to { transform: rotate(1turn); } }
+}
+
 .launchSheet { max-width: 1024px; margin: 0 auto; padding: 56px 0 0; }
 
 /* The link back to the dashboard (js/launcher.js). It is not in the driver's
@@ -92,15 +117,41 @@ html.white-on-black .launchHeading { color: var(--dark-accent); }
 .launchFacts span:last-child { border-right: 0; }
 .launchStudyLead { max-width: 65ch; margin: 0 auto 12px; text-align: center; }
 
+/* The exam shell uses a fixed base. The Study chooser follows the reader's
+   browser text preference, including the value displayed by the native select. */
+#launcher:has(.launchStudy.launchCard), .launchStudy { font-size: medium; }
+#studyBlockSettings, .launchLength {
+  box-sizing: border-box; border: 0; padding: 0; min-width: 0;
+}
+#studyBlockSettings { max-width: 36em; margin: 0 auto; }
+.launchFocus label, .launchLength legend { display: block; padding: 0; font-weight: bold; }
+.launchFocus select {
+  box-sizing: border-box; width: 100%; min-height: 2.3em; margin-top: .25em;
+  padding: .25em .6em; color: inherit; font: inherit;
+  border: 1px solid #8397a5; border-radius: 4px; background: #fff;
+}
+.launchFocus select:focus-visible, #retryStudyCount:focus-visible {
+  outline: 2px solid var(--chrome); outline-offset: 2px;
+}
+.launchAvailability { margin-top: .25em; color: #41515e; }
+#retryStudyCount { background: none; border: none; padding: .15em .25em; color: #004976; text-decoration: underline; font: inherit; cursor: pointer; }
+html.white-on-black .launchFocus select { background: #000; border-color: #fff; }
+html.white-on-black .launchAvailability, html.white-on-black #retryStudyCount { color: #fff; }
+.launchLength { margin: .8em 0 0; }
+#studyBlockSettings .launchSizes { width: 100%; margin-top: .25em; }
+#studyBlockSettings.hasStudyFocus .sizeNote, #studyBlockSettings.hasStudyFocus .launchNote { display: none; }
+#studyBlockSettings input:disabled + label { color: #66727a; cursor: not-allowed; }
+html.white-on-black #studyBlockSettings input:disabled + label { color: #aaa; }
+
 /* The radio list is a centred block with left-aligned rows, matching the
    capture: the labels line up with each other, not with the page. */
 .launchSizes {
   list-style: none; margin: 0 auto; padding: 0;
-  width: max-content; min-width: 340px;
+  width: max-content; min-width: min(340px, 100%); max-width: 100%;
 }
 .launchSizes li { display: flex; align-items: baseline; gap: 8px; padding: 3px 0; }
 .launchSizes input { margin: 0; cursor: pointer; }
-.launchSizes label { display: flex; align-items: baseline; gap: 10px; cursor: pointer; }
+.launchSizes label { display: flex; min-width: 0; align-items: baseline; gap: 10px; cursor: pointer; }
 .sizeCount { min-width: 8.5em; }
 .sizeClock { min-width: 8.5em; }
 .sizeNote { font-size: .8em; opacity: .72; }
@@ -119,8 +170,10 @@ html.white-on-black .launchHeading { color: var(--dark-accent); }
   padding: 6px 18px; border: 1px solid var(--chrome); border-radius: 3px;
   background: linear-gradient(var(--chrome-accent), var(--chrome));
 }
+#studyBlockSettings #beginBlock { min-height: 2.4em; font-size: 1em; }
 #beginBlock:hover, #beginExam:hover { background: linear-gradient(var(--chrome), var(--chrome-accent)); }
 #beginBlock:disabled, #beginExam:disabled { cursor: wait; opacity: .62; }
+#studyBlockSettings:not(:disabled) #beginBlock:disabled { cursor: not-allowed; }
 #beginBlock:focus-visible, #beginExam:focus-visible { outline: 2px solid var(--chrome); outline-offset: 2px; }
 html.white-on-black #beginBlock, html.white-on-black #beginExam {
   background: #000; color: #fff; border-color: #fff;

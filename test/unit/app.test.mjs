@@ -129,7 +129,8 @@ function makeFakeState() {
     // No stored session, so app.js's resume() reports false and start() opens
     // the launcher. Tests that need the exam call S1.app.enterExam().
     savedIds() { return null; },
-    beginBlock(qs, seconds) {
+    beginBlock(qs, seconds, blockId) {
+      st.blockId = blockId;
       st.blockStarted = true; st.blockSize = qs.length;
       st.blockSecondsRemaining = seconds; st.daySecondsRemaining = seconds;
       return st;
@@ -256,6 +257,99 @@ beforeEach(() => {
       endBlock() {},
     },
   };
+});
+
+const quickUrl = '?size=10&start=study';
+function quickStudyEnv(t, { search = quickUrl, marker = '10' } = {}) {
+  const dom = stubDom([]);
+  const stored = new Map([['firstpass.quick-study', marker]]);
+  const properties = {
+    location: { search },
+    sessionStorage: { getItem: (key) => stored.get(key), removeItem: (key) => stored.delete(key) },
+  };
+  for (const [key, value] of Object.entries(properties)) {
+    const original = Object.getOwnPropertyDescriptor(globalThis, key);
+    Object.defineProperty(globalThis, key, { configurable: true, value });
+    t.after(() => {
+      if (original) Object.defineProperty(globalThis, key, original);
+      else delete globalThis[key];
+    });
+  }
+  return { ...dom, stored, app: require('../../js/app.js') };
+}
+
+test('a quick activation checks active sessions first and starts ten exactly once without rendering the chooser', async (t) => {
+  const { els, stored, app } = quickStudyEnv(t);
+  const calls = [];
+  const create = S1.api.createBlock;
+  S1.api.activeBlock = async () => {
+    calls.push('check');
+    assert.equal(stored.has('firstpass.quick-study'), false);
+    assert.match(els.launcher.innerHTML, /role="status">Opening your study block…/);
+    return { blockId: null };
+  };
+  S1.api.createBlock = async (size) => { calls.push(size); return create(size); };
+  await app.start();
+  assert.deepEqual(calls, ['check', 10]);
+  assert.deepEqual(launcherRenderCalls, []);
+  assert.equal(els.mainUI.hidden, false);
+});
+
+for (const [search, marker] of [[quickUrl, null], ['?size=20&start=study', '10'], ['?size=10', '10'], ['?start=study', '10']]) {
+  test(`the URL ${search} with marker ${marker} leaves the launcher in charge`, async (t) => {
+    const { els, app } = quickStudyEnv(t, { search, marker });
+    const start = t.mock.method(S1.api, 'createBlock');
+    await app.start();
+    assert.equal(start.mock.callCount(), 0);
+    assert.equal(els.launcher.hidden, false);
+    assert.equal(launcherRenderCalls.length, 1);
+  });
+}
+
+test('a failed resume check consumes the intent and offers the ten-question chooser without creating a block', async (t) => {
+  const { els, stored, app } = quickStudyEnv(t);
+  S1.api.activeBlock = async () => { throw Error('offline'); };
+  const start = t.mock.method(S1.api, 'createBlock');
+  await app.start();
+  assert.equal(start.mock.callCount(), 0);
+  assert.equal(stored.size, 0);
+  assert.equal(launcherRenderCalls[0][2], 10);
+  assert.equal(els.launcher.hidden, false);
+});
+
+test('an existing study session or a lost committed start response recovers without a second POST', async (t) => {
+  const { els, app } = quickStudyEnv(t);
+  let created = null;
+  const create = S1.api.createBlock;
+  const posts = t.mock.method(S1.api, 'createBlock', async (size) => {
+    created = await create(size);
+    throw Error('final response interrupted');
+  });
+  S1.api.activeBlock = async () => created || { blockId: null };
+  await app.start();
+  assert.equal(posts.mock.callCount(), 1);
+  assert.equal(S1.state.get().blockId, created.blockId);
+  assert.equal(els.mainUI.hidden, false);
+  assert.deepEqual(launcherRenderCalls, []);
+});
+
+test('a quick-start refusal returns to the configured chooser for an explicit retry', async (t) => {
+  const { docListeners, els, stored, app } = quickStudyEnv(t);
+  const create = S1.api.createBlock;
+  let attempts = 0;
+  S1.api.createBlock = async (size) => {
+    attempts++;
+    if (attempts === 1) throw Object.assign(Error('allowance'), { status: 429, body: { code: 'weekly_allowance' } });
+    return create(size);
+  };
+  await app.start();
+  assert.equal(attempts, 1);
+  assert.equal(stored.size, 0);
+  assert.equal(els.mainUI.hidden, true);
+  assert.equal(launcherRenderCalls[0][2], 10);
+  await docListeners['s1:begin']({ detail: { size: 10 } });
+  assert.equal(attempts, 2);
+  assert.equal(els.mainUI.hidden, false);
 });
 
 test('answering re-renders the rail but never the item', async () => {

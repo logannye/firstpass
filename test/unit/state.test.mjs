@@ -176,6 +176,35 @@ test('load rejects a same-length payload whose ids are reordered', () => {
     'a reordered question set must not inherit the saved session');
 });
 
+test('study resume keeps answers, marks, time and position only for the matching active server block', () => {
+  state.beginBlock(QS, 900, 'active-study');
+  state.setAnswer('q1', 'B');
+  state.toggleMark('q2');
+  state.goto(1);
+  state.get().blockSecondsRemaining = 750;
+  state.save();
+  state.beginBlock(QS, 900, 'active-study');
+  assert.deepEqual(state.get().answers, { q1: 'B' });
+  assert.deepEqual(state.get().marked, { q2: true });
+  assert.equal(state.get().currentIndex, 1);
+  assert.equal(state.get().blockSecondsRemaining, 750);
+  state.beginBlock(QS, 900, 'next-study');
+  assert.deepEqual(state.get().answers, {});
+  assert.deepEqual(state.get().marked, {});
+  assert.equal(state.get().currentIndex, 0);
+  assert.equal(state.get().blockSecondsRemaining, 900);
+});
+
+test('a matching saved block from before Study records named their mode can still resume', () => {
+  state.beginBlock(QS, 900, 'older-study');
+  state.setAnswer('q1', 'A');
+  delete state.get().mode;
+  state.save();
+  state.beginBlock(QS, 900, 'older-study');
+  assert.equal(state.get().mode, 'study');
+  assert.equal(state.get().answers.q1, 'A');
+});
+
 test('Study Mode remains the default and beginBlock keeps its existing clock semantics', () => {
   state.beginBlock(QS, 900);
   assert.equal(state.get().mode, 'study');

@@ -149,6 +149,9 @@
   }
 
   function cellWord(cell) {
+    if (Array.isArray(cell)) return cell.map(cellWord).join("");
+    if (cell && typeof cell === "object") return cell.type === "break" ? " " : cellWord(cell.text);
+    if (cell == null) return "";
     return cell === "\u2191" ? "increased" : cell === "\u2193" ? "decreased" : String(cell);
   }
 
@@ -156,6 +159,10 @@
     var struck = (opts.struck || []).indexOf(opt.label) !== -1;
     var checked = opts.answer === opt.label;
     var rid = "opt-" + q.id + "-" + opt.label;
+    var matrixLabel = Array.isArray(opt.cells) && Array.isArray(q.optionHeaders) &&
+      opt.cells.map(function (cell, index) {
+        return cellWord(q.optionHeaders[index]) + ": " + cellWord(cell);
+      }).join("; ");
     var strikeCell = opts.strikeoutVisible
       ? '<span class="its-item-td ITSMCOptionStrikeout">' +
           '<button class="strikeout-btn" type="button" data-letter="' + esc(opt.label) + '" ' +
@@ -173,6 +180,7 @@
         '<span class="its-item-td ITSMCOptionMarkerCell">' +
           '<input type="radio" class="ITSMCOptionMarker" name="opt-' + esc(q.id) + '" ' +
                  'id="' + esc(rid) + '" value="' + esc(opt.label) + '"' +
+                 (matrixLabel ? ' aria-label="' + esc(opt.label + ". " + matrixLabel) + '"' : "") +
                  (checked ? " checked" : "") + (opts.checkedFeedback || opts.checking ? " disabled" : "") + '>' +
         '</span>' +
         '<div class="label-box">' +
@@ -188,13 +196,9 @@
               '<span class="ITSMCOptionLabelSeparator">.</span></span>\n' +
             '<span class="its-item-td ITSMCOptionTextCell">' +
               '<span class="ITSMCOptionText" data-annotation-root="option-' + esc(opt.label) + '"' +
-                (Array.isArray(opt.cells) && Array.isArray(q.optionHeaders)
-                  ? ' aria-label="' + esc(opt.cells.map(function (cell, i) {
-                      return (q.optionHeaders[i] || "") + ": " + cellWord(cell);
-                    }).join("; ")) + '"'
-                  : '') + '>' +
+                (matrixLabel ? ' aria-label="' + esc(matrixLabel) + '"' : '') + '>' +
                 (Array.isArray(opt.blocks) ? opt.blocks.map(blockHtml).join("") :
-                  Array.isArray(opt.cells) ? optionCellsHtml(opt.cells) : inlineHtml(opt.text)) +
+                  Array.isArray(opt.cells) ? optionCellsHtml(opt.cells, "", q.optionHeaders) : inlineHtml(opt.text)) +
               '</span></span>' +
           '</label>' +
           // Inside .label-box, after the label, as in the driver
@@ -257,9 +261,11 @@
   // the columns once in `optionHeaders`, and each option carries one cell per
   // column. The heading row reuses the option row's own structure with its
   // marker and letter hidden, so the columns line up without a second layout.
-  function optionCellsHtml(cells, tag) {
-    return '<span class="s1-option-cells">' + cells.slice(0, 8).map(function (cell) {
-      return '<span class="s1-option-cell' + (tag ? ' ' + tag : '') + '">' + inlineHtml(cell) + '</span>';
+  function optionCellsHtml(cells, tag, headers) {
+    return '<span class="s1-option-cells">' + cells.slice(0, 8).map(function (cell, index) {
+      var label = Array.isArray(headers) && headers[index] != null
+        ? ' data-study-label="' + esc(cellWord(headers[index])) + '"' : "";
+      return '<span class="s1-option-cell' + (tag ? ' ' + tag : '') + '"' + label + '>' + inlineHtml(cell) + '</span>';
     }).join("") + '</span>';
   }
 

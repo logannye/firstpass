@@ -74,8 +74,13 @@
 
   function resumeWork() { return request("/api/block?resume=1", "GET"); }
   function activeBlock() { return request("/api/block", "GET"); }
-  function createBlock(size, feedbackMode) {
+  function studyAvailability(focus) {
+    return request("/api/block?availability=study&kind=" + encodeURIComponent(focus.kind) +
+      "&key=" + encodeURIComponent(focus.key), "GET");
+  }
+  function createBlock(size, focus, feedbackMode) {
     var body = { size: size };
+    if (focus) body.focus = focus;
     if (feedbackMode === "item") body.feedbackMode = "item";
     return request("/api/block", "POST", body);
   }
@@ -280,7 +285,7 @@
   }
 
   var api = {
-    resumeWork: resumeWork, activeBlock: activeBlock, createBlock: createBlock, checkAnswer: checkAnswer, syncResponse: syncResponse,
+    resumeWork: resumeWork, activeBlock: activeBlock, studyAvailability: studyAvailability, createBlock: createBlock, checkAnswer: checkAnswer, syncResponse: syncResponse,
     syncActivity: syncActivity, flushActivity: flushActivity,
     activeExamSession: activeExamSession, startExamSession: startExamSession,
     transitionExamSession: transitionExamSession, createExamBlock: createExamBlock,

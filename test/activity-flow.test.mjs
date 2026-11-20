@@ -134,8 +134,7 @@ function serverInThePage(recording) {
     window.fetch = (url, opts = {}) => {
       const method = opts.method || 'GET';
       const body = opts.body ? JSON.parse(opts.body) : null;
-      if (url === '/api/exam-session' && method === 'GET') return json({ session: null });
-      if (url === '/api/block' && method === 'GET') return json({ blockId: null });
+      if (url === '/api/block?resume=1' && method === 'GET') return json({ blockId: null });
       if (url === '/api/block' && method === 'POST') return json({ blockId: 'block-1', seconds: 900, items });
       if (url === '/api/block/block-1/response' && method === 'PATCH') { seen.responses.push(body); return json({ ok: true }); }
       if (url === '/api/block/block-1/end' && method === 'POST') {

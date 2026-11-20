@@ -17,6 +17,32 @@ type Db = any;
 
 export const HISTORY_BLOCKS = 1000;
 
+// A focused block promises that each question is new. Read every block for
+// this account, including abandoned blocks and older exam days. A failed or
+// partial read must not turn previously dealt questions into unseen ones.
+export async function allSeenItems(db: Db, userId: string): Promise<Set<string>> {
+  const seen = new Set<string>();
+  let from = 0;
+  let expected: number | undefined;
+  do {
+    const { data, count, error } = await db.from('blocks')
+      .select('item_ids', { count: 'exact' })
+      .eq('user_id', userId)
+      .order('id')
+      .range(from, from + HISTORY_BLOCKS - 1);
+    if (error) throw error;
+    if (!Array.isArray(data) || typeof count !== 'number' || (expected !== undefined && count !== expected) ||
+      from + data.length > count || (!data.length && from < count)) throw new Error('incomplete study history');
+    for (const row of data) {
+      if (!Array.isArray(row.item_ids)) throw new Error('incomplete study history');
+      for (const id of row.item_ids) seen.add(id);
+    }
+    from += data.length;
+    expected = count;
+  } while (from < expected);
+  return seen;
+}
+
 // Never throws. A study block that cannot start because old blocks could not
 // be read is worse than one planned as for a new student, so a failed read is
 // logged and the history is empty.

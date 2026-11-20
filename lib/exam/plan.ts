@@ -2,6 +2,7 @@ import { createRequire } from 'node:module';
 import { join } from 'node:path';
 import { loadSpec } from './spec';
 import { hasShownExplanation } from './explanations';
+import { LABELS } from './report-labels';
 import reference from '../../reference/step1-specifications.json' with { type: 'json' };
 
 // js/blockplan.js runs here UNMODIFIED — the same file the browser used to
@@ -42,6 +43,44 @@ function disciplineRanges(): Record<string, { min: number; max: number }> {
 // Design: docs/superpowers/specs/2026-11-17-study-blocks-explained-only-design.md.
 export function studyBank(bank: any[]): any[] {
   return bank.filter(hasShownExplanation);
+}
+
+export type StudyFocus = { kind: 'system' | 'discipline'; key: string };
+
+export function isStudyFocus(value: unknown): value is StudyFocus {
+  if (!value || typeof value !== 'object' || !('kind' in value) || !('key' in value) ||
+    typeof value.key !== 'string') return false;
+  if (value.kind === 'system') return Object.hasOwn(LABELS.systems, value.key);
+  return value.kind === 'discipline' && Object.hasOwn(LABELS.disciplines, value.key);
+}
+
+export function unseenStudyBank(bank: any[], seen: Set<string>): any[] {
+  return studyBank(bank.filter((q) => !seen.has(q.id)));
+}
+
+export function matchingQuestions(unseen: any[], focus: StudyFocus): any[] {
+  return unseen.filter((q) => focus.kind === 'system' ? q.system === focus.key :
+    Array.isArray(q.disciplines) && q.disciplines.includes(focus.key));
+}
+
+export function studyAvailability(unseen: any[]) {
+  const options = (kind: StudyFocus['kind'], labels: Record<string, string>) =>
+    Object.entries(labels).map(([key, label]) => ({
+      key, label, unseen: matchingQuestions(unseen, { kind, key }).length,
+    }));
+  return {
+    unseen: unseen.length,
+    systems: options('system', LABELS.systems),
+    disciplines: options('discipline', LABELS.disciplines),
+  };
+}
+
+export function planFocusedBlock(unseen: any[], focus: StudyFocus, size: number): { items: any[]; available: number } {
+  const pool = matchingQuestions(unseen, focus);
+  return {
+    items: pool.length >= size ? blockplan.shuffle(pool, Math.random).slice(0, size) : [],
+    available: pool.length,
+  };
 }
 
 // A Study Mode block. `bank` is every live question as stored, explanation
