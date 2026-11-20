@@ -1,4 +1,4 @@
-// A 7960-item BANK whose content mix matches the published USMLE Step 1 test
+// An 8000-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        161   2.02%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   865  10.87%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       942  11.83%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              786   9.87%  8-12
-//   Cardiovascular System                                    705   8.86%  7-11
-//   Respiratory & Renal/Urinary Systems                      1021  12.83%  11-15
-//   Gastrointestinal System                                  630   7.91%  6-10
-//   Reproductive & Endocrine Systems                         1095  13.76%  12-16
-//   Multisystem Processes & Disorders                        776   9.75%  8-12
-//   Biostatistics & Epidemiology/Population Health           392   4.92%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  587   7.37%  6-9
+//   Human Development                                        162   2.02%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   869  10.86%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       946  11.82%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              790   9.88%  8-12
+//   Cardiovascular System                                    709   8.86%  7-11
+//   Respiratory & Renal/Urinary Systems                      1026  12.82%  11-15
+//   Gastrointestinal System                                  633   7.91%  6-10
+//   Reproductive & Endocrine Systems                         1101  13.76%  12-16
+//   Multisystem Processes & Disorders                        780   9.75%  8-12
+//   Biostatistics & Epidemiology/Population Health           394   4.92%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  590   7.38%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 5169  64.94%  60-70
-//   Patient Care: Diagnosis                                   1812  22.76%  20-25
-//   Communication and Interpersonal Skills                     587   7.37%  6-9
-//   Practice-based Learning & Improvement                      392   4.92%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 5195  64.94%  60-70
+//   Patient Care: Diagnosis                                   1821  22.76%  20-25
+//   Communication and Interpersonal Skills                     590   7.38%  6-9
+//   Practice-based Learning & Improvement                      394   4.92%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -121848,5 +121848,609 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Reduced gas production in the colon" }
     ],
     answer: "B"
+  },
+  {
+    id: "q7984",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A patient with chronic lung disease wants to keep walking independently. A new treatment lowers a circulating injury marker. In an earlier observational cohort, people with higher marker levels were more likely to lose walking ability; a laboratory study also linked the marker to epithelial damage. The clinic has access to several randomized trials of treatments from the same class that recorded both the marker and subsequent walking disability. The research team wants to evaluate whether a marker improvement caused by treatment predicts an improvement in disability in this setting. Which comparison across the trials best addresses that question?",
+    options: [
+      { label: "A", text: "Baseline marker versus later disability in controls" },
+      { label: "B", text: "Marker change versus disability within treated patients" },
+      { label: "C", text: "Randomized marker effects versus randomized disability effects" },
+      { label: "D", text: "Treated-arm means for marker versus disability" },
+      { label: "E", text: "Treatment effects on marker versus untreated disability rates" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7985",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology"],
+    stem: "A woman receiving anticoagulation develops dyspnea, anemia and patchy bilateral air-space opacities. She does not recall coughing up any blood. Bronchoscopy shows a small superficial abrasion near the carina that could account for some blood in an early sample. The clinician obtains three successive equal-volume lavage returns from each of two wedged positions. Each series uses clean tubing after visible central blood is cleared. The wedge remains stable within each series. Red-cell concentrations in the recovered fluid are shown.\n\nSequential lavage returns\nLung segment | First return | Second return | Third return\nRight middle lobe | 12,000/µL | 28,000/µL | 50,000/µL\nLeft upper lobe | 24,000/µL | 5,000/µL | 800/µL\n\nAt which sampled site does the sequence support a distal air-space origin for the recovered blood?",
+    stemBlocks: [{"type": "paragraph", "text": "A woman receiving anticoagulation develops dyspnea, anemia and patchy bilateral air-space opacities. She does not recall coughing up any blood. Bronchoscopy shows a small superficial abrasion near the carina that could account for some blood in an early sample. The clinician obtains three successive equal-volume lavage returns from each of two wedged positions. Each series uses clean tubing after visible central blood is cleared. The wedge remains stable within each series. Red-cell concentrations in the recovered fluid are shown."}, {"type": "table", "caption": "Sequential lavage returns", "headers": ["Lung segment", "First return", "Second return", "Third return"], "rows": [["Right middle lobe", "12,000/µL", "28,000/µL", "50,000/µL"], ["Left upper lobe", "24,000/µL", "5,000/µL", "800/µL"]], "rowHeaders": true}, {"type": "paragraph", "text": "At which sampled site does the sequence support a distal air-space origin for the recovered blood?"}],
+    options: [
+      { label: "A", text: "Both sites" },
+      { label: "B", text: "Left lung only" },
+      { label: "C", text: "Neither site" },
+      { label: "D", text: "Right lung only" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7986",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology", "microbiology"],
+    stem: "A woman receiving induction treatment for acute leukemia develops fever and pulmonary nodules during profound neutropenia. Aspergillus is identified in respiratory material and serum galactomannan is repeatedly positive. She begins active antifungal treatment. For ten days her fever and oxygen requirement improve and the serum antigen falls substantially. Drug levels are in the target range. Over the next two days her absolute neutrophil count rises from 90 to 3,400/µL. She again becomes febrile and dyspneic. CT shows enlargement and early cavitation of the previously identified nodules. Serum galactomannan falls further, and repeat blood and respiratory studies reveal no new pathogen. Without a change of antifungal agent, her symptoms start to resolve as the cell count stabilizes. Which process best explains this transient deterioration?",
+    options: [
+      { label: "A", text: "Antifungal resistance" },
+      { label: "B", text: "Aspiration pneumonitis" },
+      { label: "C", text: "Drug-induced pneumonitis" },
+      { label: "D", text: "Neutrophil-recovery inflammation" },
+      { label: "E", text: "New bacterial pneumonia" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7987",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "immunology"],
+    stem: "A 68-year-old man with fatigue and intermittent nosebleeds has monoclonal IgM-kappa on immunofixation. Hemoglobin is 8.6 g/dL. During evaluation of persistent shoulder and back pain, low-dose whole-body CT shows multiple discrete destructive lucencies in the humerus and vertebrae. Marrow contains 35% clonal CD138-positive plasma cells expressing cytoplasmic IgM-kappa. An associated clonal small B-cell population is not found. Fluorescence testing on the enriched plasma cells detects t(11;14). Which disorder best accounts for the monoclonal protein and the skeletal findings?",
+    options: [
+      { label: "A", text: "IgM MGUS" },
+      { label: "B", text: "IgM multiple myeloma" },
+      { label: "C", text: "Mantle cell lymphoma" },
+      { label: "D", text: "Smoldering myeloma" },
+      { label: "E", text: "Waldenström macroglobulinemia" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7988",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "gross-anatomy-embryology"],
+    stem: "A 44-year-old patient attends first-trimester aneuploidy screening after transfer of an embryo made with a donated oocyte. The donor was 28 when the mature oocytes were collected and vitrified. They remained frozen for nine years before fertilization with sperm from the patient’s 41-year-old partner. One embryo was transferred and a viable singleton is seen. There was no preimplantation chromosome testing. The screening service calculates the age-related prior chance of trisomies before incorporating the ultrasound and serum markers. Which age should be entered for the oocyte-related component?",
+    options: [
+      { label: "A", text: "28 years" },
+      { label: "B", text: "37 years" },
+      { label: "C", text: "41 years" },
+      { label: "D", text: "44 years" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7989",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology"],
+    stem: "A 60-year-old woman has chronic nonbloody watery diarrhea and urgency that occasionally wakes her at night. The mucosa looks essentially normal at colonoscopy. Biopsies are taken from both sides of the colon. The photograph shows a representative surface field. Which finding in the photomicrograph best explains why the biopsy is abnormal despite the gross appearance?",
+    options: [
+      { label: "A", text: "Broad subepithelial collagen" },
+      { label: "B", text: "Crypt abscess" },
+      { label: "C", text: "Epithelioid granuloma" },
+      { label: "D", text: "Intraepithelial lymphocytosis" },
+      { label: "E", text: "Viral cytopathic inclusions" }
+    ],
+    answer: "D",
+    media: { src: "img/q7989-biopsy.jpg", alt: "High-power pink and purple section. Along the curved lower surface, numerous small round dark nuclei sit between taller cells with larger, paler oval nuclei. The pink boundary beneath the surface is narrow." }
+  },
+  {
+    id: "q7990",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 65-year-old woman undergoes staging for a newly diagnosed breast cancer. PET/CT shows focal intense uptake along irregular thickening of the left posterior pleura. Several portions of the thickening are denser than skeletal muscle on unenhanced CT. There is no accompanying effusion. Her old records describe recurrent left pneumothoraces treated with thoracoscopic insufflation of a mineral powder 11 years earlier. An abdominal CT that included the lung bases six years ago, well before the breast cancer, shows pleural deposits of the same size, shape and attenuation. No corresponding abnormality is present in the right chest. Which process is most likely responsible for the PET finding?",
+    options: [
+      { label: "A", text: "Asbestos-related plaques" },
+      { label: "B", text: "Malignant mesothelioma" },
+      { label: "C", text: "Pleural metastasis" },
+      { label: "D", text: "Pleural tuberculosis" },
+      { label: "E", text: "Talc granulomatous reaction" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7991",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A patient elects an unsedated colonoscopy. Removal of a small sigmoid polyp causes brisk bleeding, which is visible on the monitor. While the endoscope is still at the site, he says, “I cannot keep doing this. I want the examination to end.” He knows where he is, can explain what prompted the examination, and understands that the remaining colon has not been examined. When the physician mentions the bleeding, he says, “I need a minute. Would ending the exam mean leaving that untreated?” An assistant notes that the equipment is in position and the remaining inspection usually takes only a few minutes. What should the physician say first?",
+    options: [
+      { label: "A", text: "“I can clip it now and finish the examination without removing any more polyps.”" },
+      { label: "B", text: "“I’ve stopped advancing. May I treat this bleeding before I withdraw?”" },
+      { label: "C", text: "“Let’s withdraw now and see whether bleeding continues before arranging a second examination.”" },
+      { label: "D", text: "“Since the bleed is from the first polyp, the permission you gave earlier covers clipping it now.”" },
+      { label: "E", text: "“Would a short pause let you finish the examination before I address the bleeding?”" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7992",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A parent says her 17-month-old daughter eats smaller meals than she did near the end of infancy. The child drinks water between meals, accepts a variety of family foods and feeds herself with her fingers and a spoon. There is no food pocketing, cough during meals, persistent emesis, diarrhea or greasy stool. She walks and climbs more than she did six months ago. On three properly obtained measurements her weight and length continue along their established percentile channels. The increase in length per month is smaller than it was during infancy but appropriate for her current age. What developmental change best explains why her appetite can decline even as her activity increases?",
+    options: [
+      { label: "A", text: "Greater intestinal nutrient loss" },
+      { label: "B", text: "Greater thermoregulatory expenditure" },
+      { label: "C", text: "Lower feeding efficiency" },
+      { label: "D", text: "Lower growth expenditure" },
+      { label: "E", text: "Reduced activity expenditure" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7993",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "pathology"],
+    stem: "A distance cyclist reports new tooth sensitivity to cold drinks. Since increasing his training volume, he has repeatedly sipped a sugar-free citrus electrolyte drink during long rides, often holding it in his mouth before swallowing. Its ingredients include citric acid. He brushes firmly twice daily, and his partner occasionally hears him grind his teeth at night. Examination shows shallow, smooth cups on the chewing surfaces of several molars and rounded loss of surface contour on the outward-facing surfaces of the upper incisors. Some old restorations now stand slightly above the surrounding enamel. The pits and interproximal surfaces show little plaque and no soft cavitation. He recalls no frequent regurgitation or vomiting. Which process best explains this pattern of mineral loss?",
+    options: [
+      { label: "A", text: "Brushing abrasion" },
+      { label: "B", text: "Developmental enamel hypoplasia" },
+      { label: "C", text: "Dietary acid erosion" },
+      { label: "D", text: "Plaque-mediated caries" },
+      { label: "E", text: "Tooth-to-tooth attrition" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7994",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A previously healthy adult develops progressive bone pain and insufficiency fractures. Fasting phosphate is low, renal phosphate wasting is confirmed, calcitriol is inappropriately low and intact FGF23 is elevated. Kidney function is normal. Whole-body imaging identifies two small lesions with somatostatin-receptor uptake, one in the right thigh and another in the left calf. Either is technically resectable, but surgery at the wrong site would expose the patient to morbidity without correcting the osteomalacia. Before biopsy, the team obtains simultaneous specimens from each regional vein immediately before and after the tributary draining the lesion enters it. Sampling positions and assay recovery are verified; repeat measurements reproduce the relationships shown.\n\nSelective venous intact FGF23, pg/mL\nLesion | Before draining tributary | After draining tributary\nRight thigh | 168 | 174\nLeft calf | 166 | 498\n\nWhich site is most strongly supported as the source of the excess circulating hormone?",
+    stemBlocks: [{"type": "paragraph", "text": "A previously healthy adult develops progressive bone pain and insufficiency fractures. Fasting phosphate is low, renal phosphate wasting is confirmed, calcitriol is inappropriately low and intact FGF23 is elevated. Kidney function is normal. Whole-body imaging identifies two small lesions with somatostatin-receptor uptake, one in the right thigh and another in the left calf. Either is technically resectable, but surgery at the wrong site would expose the patient to morbidity without correcting the osteomalacia. Before biopsy, the team obtains simultaneous specimens from each regional vein immediately before and after the tributary draining the lesion enters it. Sampling positions and assay recovery are verified; repeat measurements reproduce the relationships shown."}, {"type": "table", "caption": "Selective venous intact FGF23, pg/mL", "headers": ["Lesion", "Before draining tributary", "After draining tributary"], "rows": [["Right thigh", "168", "174"], ["Left calf", "166", "498"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which site is most strongly supported as the source of the excess circulating hormone?"}],
+    options: [
+      { label: "A", text: "Both lesions equally" },
+      { label: "B", text: "Left calf lesion" },
+      { label: "C", text: "Neither lesion" },
+      { label: "D", text: "Right thigh lesion" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7995",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "A woman with diabetes reports new monocular blur when reading. Her right retina is shown in the upright photograph, with the dark foveal center near the middle of the image. The first wide-field optical coherence tomography scan contained motion artifact throughout the macula. The retinal specialist wants a short repeat scan to show in one section whether retinal thickening beneath the main cluster of deposits extends into the foveal center. The patient can hold fixation briefly with coaching. Which acquisition would best answer this specific question?",
+    options: [
+      { label: "A", text: "From foveal center inferiorly" },
+      { label: "B", text: "From foveal center superiorly" },
+      { label: "C", text: "From foveal center toward the disc" },
+      { label: "D", text: "Tangentially along the inferior parafovea" },
+      { label: "E", text: "Tangentially along the superior parafovea" }
+    ],
+    answer: "B",
+    media: { src: "img/q7995-retina.jpg", alt: "Upright right fundus with a darker macular center. Most conspicuous is a broad irregular arc of yellow deposits above the center, reaching the upper edge of the field. A few smaller yellow foci lie to its right; much of the lower retina is relatively clear." }
+  },
+  {
+    id: "q7996",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 24-year-old man takes phenytoin for focal seizures. To study how the drug limits repetitive neuronal firing, investigators apply brief and prolonged depolarizing pulses to hippocampal neurons. Both pulses produce the same initial sodium current, which falls to nearly zero within milliseconds. The longer pulse holds the membrane depolarized after that current has subsided. Relative to a drug-free control with the same pulse, phenytoin suppresses the next sodium current much more after the longer pulse. Allowing more recovery time at the resting potential largely restores the response. Which drug interaction best explains the additional suppression during the prolonged pulse?",
+    options: [
+      { label: "A", text: "Accelerated recovery to the resting state" },
+      { label: "B", text: "Binding limited to the open pore" },
+      { label: "C", text: "Preferential binding to inactivated channels" },
+      { label: "D", text: "Preferential binding to resting channels" },
+      { label: "E", text: "Removal of channels from the membrane" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7997",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A patient with recurrent hemoptysis from a solitary apical fungal cavity suddenly coughs up a large volume of blood. Oxygen saturation falls and blood continues to well into the mouth. Prior angiographic evaluation linked the bleeding vessels to the cavity seen on the displayed radiograph; the opposite lung had no bleeding source. The radiograph is shown as if the examiner faces the patient, with the cardiac apex pointing to the patient’s left. Suction, supplemental oxygen and personnel for immediate airway protection are present. While definitive airway control and embolization are being arranged, which position most directly limits entry of blood into the lung responsible for most remaining gas exchange?",
+    options: [
+      { label: "A", text: "Left lateral decubitus" },
+      { label: "B", text: "Prone" },
+      { label: "C", text: "Right lateral decubitus" },
+      { label: "D", text: "Supine" },
+      { label: "E", text: "Upright midline" }
+    ],
+    answer: "C",
+    media: { src: "img/q7997-apices.jpg", alt: "Frontal chest radiograph with the heart apex on the viewer’s right. At the viewer’s left apex a large area of increased density includes a focal rounded central lucency. Pleural changes are less conspicuous at the opposite apex and most lower lung fields remain aerated." }
+  },
+  {
+    id: "q7998",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "Two roommates develop culture-confirmed meningococcal meningitis during a local outbreak. Each receives a full effective course and recovers. One received ceftriaxone throughout. The other began and completed treatment with high-dose intravenous penicillin G at a referring hospital after rapid confirmation of susceptibility; that patient received neither ceftriaxone nor cefotaxime. Their exposed household contacts have already received appropriate prophylaxis. Both patients are now afebrile and ready for discharge, with no ongoing neurologic findings. For which patient is a separate intervention to eradicate nasopharyngeal carriage recommended before discharge?",
+    options: [
+      { label: "A", text: "Both patients" },
+      { label: "B", text: "Neither patient" },
+      { label: "C", text: "Only the ceftriaxone-treated patient" },
+      { label: "D", text: "Only the penicillin-treated patient" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7999",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A 9-year-old with lysinuric protein intolerance develops nausea and hyperammonemia after large protein meals. The family has learned to use the prescribed protein allowance across the day. Plasma lysine, arginine and ornithine remain low, and urinary losses of these amino acids are high. Increasing dietary arginine has produced little improvement in circulating arginine. The metabolic dietitian now wants to supplement a urea-cycle precursor that crosses the intestine by a different transport route and can subsequently supply arginine and ornithine. Which amino acid best meets these requirements?",
+    options: [
+      { label: "A", text: "Arginine hydrochloride" },
+      { label: "B", text: "Aspartate" },
+      { label: "C", text: "Citrulline" },
+      { label: "D", text: "Lysine" },
+      { label: "E", text: "Ornithine" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q8000",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A woman who takes a combined oral contraceptive starts weekly tirzepatide for type 2 diabetes. She used condoms with the pill for the first four weeks and then relied on the pill alone for two weeks without a missed tablet. She has had no vomiting or diarrhea. Today she increases to the next prescribed tirzepatide dose and asks whether the precautions she took at the beginning still cover her. She plans to continue the pill. Which additional interval of barrier contraceptive use is recommended now?",
+    options: [
+      { label: "A", text: "Fourteen days" },
+      { label: "B", text: "No additional days" },
+      { label: "C", text: "Seven days" },
+      { label: "D", text: "Twenty-eight days" },
+      { label: "E", text: "Until the next withdrawal bleed" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q8001",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A rehabilitation clinic measures usual walking speed in every patient seen on each of two census days. Forty patients appear on both days and have linked records. Some patients finished treatment between the surveys and others began. A committee examining the two clinic-wide means concludes that patients who stayed in treatment lost walking speed. The study office can provide aggregate results from each census and from those who appeared only that day, but confidentiality rules prevent release of individual records to the committee.\n\nWalking speed by census day\nSurvey | All patients | Mean for all | Seen only this day | Mean for one-visit patients\nBeginning | 80 | 1.00 m/s | 40 | 1.20 m/s\nEnd | 80 | 0.80 m/s | 40 | 0.70 m/s\n\nWhich conclusion about the patients who attended both days follows from these summaries?",
+    stemBlocks: [{"type": "paragraph", "text": "A rehabilitation clinic measures usual walking speed in every patient seen on each of two census days. Forty patients appear on both days and have linked records. Some patients finished treatment between the surveys and others began. A committee examining the two clinic-wide means concludes that patients who stayed in treatment lost walking speed. The study office can provide aggregate results from each census and from those who appeared only that day, but confidentiality rules prevent release of individual records to the committee."}, {"type": "table", "caption": "Walking speed by census day", "headers": ["Survey", "All patients", "Mean for all", "Seen only this day", "Mean for one-visit patients"], "rows": [["Beginning", "80", "1.00 m/s", "40", "1.20 m/s"], ["End", "80", "0.80 m/s", "40", "0.70 m/s"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which conclusion about the patients who attended both days follows from these summaries?"}],
+    options: [
+      { label: "A", text: "Their mean fell; at least half slowed." },
+      { label: "B", text: "Their mean fell; the fraction who slowed is unknown." },
+      { label: "C", text: "Their mean rose; at least half improved." },
+      { label: "D", text: "Their mean rose; the fraction who improved is unknown." },
+      { label: "E", text: "Their mean was unchanged; equal numbers entered and left." }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q8002",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences", "pharmacology"],
+    stem: "A woman with HIV has maintained an undetectable viral load on every-two-month maintenance cabotegravir and rilpivirine injections. She prefers injections because she shares a house where daily treatment is hard to keep private. A flood has closed the bus route to her clinic, and she will miss the next scheduled injection by three weeks. No authorized closer injection service is available. She can pick up medicines discreetly from a local pharmacy, has tolerated the oral agents before, and can take them with food. She says, “I really want to stay on shots. If I agree to some pills to get through this, will I have to switch back forever?” Which response best addresses her concern and the immediate risk?",
+    options: [
+      { label: "A", text: "“A short oral course is possible. Let’s ask the local lab to check your viral load when the injection is due and start the tablets if it rises.”" },
+      { label: "B", text: "“We can keep the regular injection schedule and arrange tablets locally. Stop them when transport resumes, even if the clinic visit falls later that week.”" },
+      { label: "C", text: "“We can plan pills for the gap and still aim to resume your shots. Let’s arrange a private pickup and agree on when each dose is due.”" },
+      { label: "D", text: "“We can preserve the option of returning to shots. Let’s start the tablets when you get back and use them until the following injection appointment.”" },
+      { label: "E", text: "“We can use both tablets temporarily. Let’s supply enough for the days leading up to your original appointment and stop them on that date.”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q8003",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A frequent blood donor has fatigue, microcytosis, a low ferritin concentration and a platelet count of 575,000/mm³. After pausing donations and replacing iron, the hemoglobin rises and the platelet count returns to the reference range. To investigate the link, researchers isolate individual marrow progenitors capable of producing either red cells or platelets from iron-deficient and iron-replete mice. Both groups are grown in the same medium. In the iron-deficient group, a larger fraction of colonies contains only large polyploid cells, and fewer contain only hemoglobin-producing cells. Which change in blood cell production is most directly supported by this finding?",
+    options: [
+      { label: "A", text: "Altered progenitor lineage commitment" },
+      { label: "B", text: "Faster division of committed erythroblasts" },
+      { label: "C", text: "Increased platelet shedding per megakaryocyte" },
+      { label: "D", text: "Increased ploidy within each megakaryocyte" },
+      { label: "E", text: "Prolonged circulating platelet survival" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q8004",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "biochemistry"],
+    stem: "A confused man is brought to the emergency department with deep, rapid breathing. Blood pressure is 124/72 mm Hg and oxygen saturation is 98% on room air. Arterial pH is 7.13, serum bicarbonate is 8 mmol/L and the anion gap is 29 mmol/L. Glucose is 104 mg/dL, ketones are modest and creatinine has risen from 0.9 to 1.8 mg/dL. A bedside lactate result of 18 mmol/L initially appears to explain most of the gap. The laboratory divides a fresh blood sample, processes both portions immediately and obtains 16.9 mmol/L on a Radiometer 700 but 2.1 mmol/L on its Vitros laboratory method. Both instruments correctly measure independently assigned lactate controls. No exposure history is yet available. Which toxic alcohol best explains both the acidosis and this reproducible discrepancy?",
+    options: [
+      { label: "A", text: "Ethanol" },
+      { label: "B", text: "Ethylene glycol" },
+      { label: "C", text: "Isopropanol" },
+      { label: "D", text: "Methanol" },
+      { label: "E", text: "Propylene glycol" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q8005",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A woman with persistent pain behind her lateral malleolus describes a snap when she raises the outer edge of her foot. At rest both peroneal tendons appear continuous, and their insertions are normal. The examiner reproduces her symptoms while recording transverse ultrasound during active dorsiflexion and eversion. The diagram shows the tendon positions immediately before the maneuver and at the painful click. Which mechanism best accounts for the snap?",
+    options: [
+      { label: "A", text: "Brevis split" },
+      { label: "B", text: "Extragroove dislocation" },
+      { label: "C", text: "Intrasheath switching" },
+      { label: "D", text: "Longus rupture" },
+      { label: "E", text: "Retinacular avulsion" }
+    ],
+    answer: "C",
+    media: { src: "img/q8005-ankle-excursion.svg", alt: "Two transverse diagrams behind the lateral malleolus. At rest the oval longus tendon is closer to the arching retinaculum and the oval brevis is closer to the fibular floor. At the click the brevis is nearer the band and the longus nearer the bone. Both remain single ovals between the same continuous band and fibular floor." }
+  },
+  {
+    id: "q8006",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A patient in a civil lawsuit asks about a subpoena for her medical records. The subpoena is validly served but was issued by an attorney, without an accompanying court order. Counsel sent her written notice identifying the case, records and procedure for filing an objection, and gave the clinic documentation of that notice. She filed an objection on time. The deadline for objections passed yesterday, but the court has not ruled on hers. There is no authorization, no qualified protective order and no other basis for disclosure. She asks, “The lawyer says my time to object has expired. Does that let the clinic turn over the records today? What actually has to happen?” Which response best explains the HIPAA notice-and-objection process?",
+    options: [
+      { label: "A", text: "“A subpoena issued by an attorney can never be used without your signed authorization, even after a court resolves your objection.”" },
+      { label: "B", text: "“Since the filing deadline passed, the clinic may release the records today unless the court separately issues a stay.”" },
+      { label: "C", text: "“The clinic may release the records today because you received a detailed written notice before the deadline.”" },
+      { label: "D", text: "“The clinic must wait for the lawsuit to end, even if the court resolves the objection before trial.”" },
+      { label: "E", text: "“Your timely objection is still pending. On this route, the clinic needs assurance that it has been resolved and that release agrees with the resolution.”" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q8007",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 58-year-old man has had three episodes of pressure behind the sternum while walking uphill during the past two days. The last episode occurred while dressing and lasted 20 minutes. By the time he reaches the emergency department the pain has resolved. He has a history of hypertension and smokes. His first two high-sensitivity troponin values remain below the assay’s upper reference limit. Compared with an ECG obtained six months ago, the present tracing shows new biphasic T waves, initially positive and then negative, across V2 and V3. The R waves are preserved, there are no anterior Q waves, and the ST segments are approximately isoelectric. There is no diffuse PR depression. The emergency physician is concerned that the pain-free tracing signals a lesion carrying a high risk of extensive infarction. Which site is classically implicated?",
+    options: [
+      { label: "A", text: "Distal LAD" },
+      { label: "B", text: "Distal right coronary" },
+      { label: "C", text: "First diagonal" },
+      { label: "D", text: "First obtuse marginal" },
+      { label: "E", text: "Proximal LAD" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q8008",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology"],
+    stem: "A woman who has been living in a humid tropical region notices rough patches on individual hairs when she combs them. Her scalp is comfortable and looks normal. A clinician clips a representative hair for examination. The photograph shows the low-power preparation. The specimen was examined with transmitted light without adding a dark stain. Which organism most likely accounts for the structures attached to the hair?",
+    options: [
+      { label: "A", text: "Corynebacterium species" },
+      { label: "B", text: "Microsporum canis" },
+      { label: "C", text: "Pediculus humanus capitis" },
+      { label: "D", text: "Piedraia hortae" },
+      { label: "E", text: "Trichosporon species" }
+    ],
+    answer: "D",
+    media: { src: "img/q8008-hair-shaft.jpg", alt: "A translucent hair shaft crosses from lower left to upper right. There are three separated, irregular rusty brown to nearly black granular masses along it. The masses bulge from the shaft, with clear shaft between them." }
+  },
+  {
+    id: "q8009",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 61-year-old woman comes to the clinic because she can no longer straighten her fingers enough to put on a pair of gloves. Four months earlier she developed pain in both shoulders, wrists and finger joints. Within weeks, both palms became thick and tender. Several fingers now have flexion contractures, and attempts at passive extension cause pain across the whole palm. The metacarpophalangeal and proximal interphalangeal joints are swollen. There are no discrete palmar cords, and the skin over the backs of the hands remains mobile. Plain films show soft-tissue swelling without erosions. When asked about symptoms elsewhere she mentions new early satiety and abdominal fullness. Examination identifies ascites, and pelvic ultrasound shows a complex adnexal mass. Which diagnosis best unifies the hand and joint findings with this new pelvic abnormality?",
+    options: [
+      { label: "A", text: "Dupuytren contracture" },
+      { label: "B", text: "Eosinophilic fasciitis" },
+      { label: "C", text: "Limited systemic sclerosis" },
+      { label: "D", text: "Palmar fasciitis and polyarthritis syndrome" },
+      { label: "E", text: "Rheumatoid arthritis" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q8010",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A patient asks whether a large commercial energy drink changes the corrected QT interval more than the same dose of caffeine in a different drink. The cardiologist reviews a blinded crossover study in which the same volunteers consumed both beverages on separate days. Each serving was 946 mL and contained 320 mg of caffeine. Two hours after consumption, the mean baseline-adjusted QTc change was +0.4 ms with the commercial drink and −10.4 ms with the caffeine control. The investigators reported that the difference between the changes was statistically significant. No arrhythmia outcome was tested by this comparison. Which interpretation most accurately addresses the patient’s question?",
+    options: [
+      { label: "A", text: "An approximately 11-ms absolute QTc increase followed the commercial drink" },
+      { label: "B", text: "An approximately 11-ms higher QTc change followed the commercial drink" },
+      { label: "C", text: "Both beverages raised QTc by approximately the same amount" },
+      { label: "D", text: "Caffeine alone accounts for the QTc difference between beverages" },
+      { label: "E", text: "The result identifies taurine as the ingredient responsible" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q8011",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A man with complete AV block and a dual-chamber pacemaker develops sudden exercise intolerance as his sinus rate reaches 150/min. Below that point the device tracks every atrial beat. Above it the paced ventricular rate abruptly falls to about 75/min. The programmed maximum tracking rate is 180/min. Intracardiac recordings show stable atrial signals and reliable ventricular capture. Each tracked atrial beat starts a fixed 160-ms delay until the ventricular stimulus. For 250 ms after that stimulus, the device senses but will not track a new atrial beat. There is no retrograde conduction. The electrophysiologist will keep the AV delay and the upper rate ceiling fixed. What is the smallest listed reduction in the postventricular atrial refractory period that would allow one-to-one tracking at 155/min?",
+    options: [
+      { label: "A", text: "10 ms" },
+      { label: "B", text: "20 ms" },
+      { label: "C", text: "25 ms" },
+      { label: "D", text: "35 ms" },
+      { label: "E", text: "45 ms" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q8012",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology"],
+    stem: "A woman recovering after colectomy has chills and hypotension while receiving nutrition through a central venous catheter. The catheter is removed. Two peripheral blood culture sets from separate venipunctures were drawn before antibiotics. No blood was drawn through the catheter. The laboratory cultures a 5-cm catheter-tip segment by the semiquantitative roll-plate method. The species recovered from each sample are shown below. No other focus has yet been identified. The team wants to distinguish an organism established as causing catheter-related bloodstream infection from a second organism recovered only on the device.\n\nCulture results\nSample | Enterococcus faecalis | Staphylococcus epidermidis\nPeripheral set 1 | Growth | No growth\nPeripheral set 2 | Growth | No growth\nCatheter tip | 28 colonies | 74 colonies\n\nFor which species is the catheter established as the bloodstream source?",
+    stemBlocks: [{"type": "paragraph", "text": "A woman recovering after colectomy has chills and hypotension while receiving nutrition through a central venous catheter. The catheter is removed. Two peripheral blood culture sets from separate venipunctures were drawn before antibiotics. No blood was drawn through the catheter. The laboratory cultures a 5-cm catheter-tip segment by the semiquantitative roll-plate method. The species recovered from each sample are shown below. No other focus has yet been identified. The team wants to distinguish an organism established as causing catheter-related bloodstream infection from a second organism recovered only on the device."}, {"type": "table", "caption": "Culture results", "headers": ["Sample", "Enterococcus faecalis", "Staphylococcus epidermidis"], "rows": [["Peripheral set 1", "Growth", "No growth"], ["Peripheral set 2", "Growth", "No growth"], ["Catheter tip", "28 colonies", "74 colonies"]], "rowHeaders": true}, {"type": "paragraph", "text": "For which species is the catheter established as the bloodstream source?"}],
+    options: [
+      { label: "A", text: "Both species" },
+      { label: "B", text: "Enterococcus faecalis only" },
+      { label: "C", text: "Neither species" },
+      { label: "D", text: "Staphylococcus epidermidis only" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q8013",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 12-year-old boy with pancreatic-insufficient cystic fibrosis has bloating after meals. He eats the same serving of carbon-13–labeled cooked starch on two study days. With his pancreatic enzymes, most of the labeled carbon dioxide in his breath appears early. Without the enzymes, the early peak is smaller and a second peak appears after the meal reaches the cecum, coinciding with a rise in breath hydrogen. Orocecal transit is similar on the two days, and the total labeled carbon dioxide recovered by six hours is nearly identical. On which day would attributing all the recovered breath label to glucose absorbed in the small intestine be most misleading, and which process explains the discrepancy?",
+    options: [
+      { label: "A", text: "Neither day, because total isotope recovery is equal" },
+      { label: "B", text: "With enzymes, because of colonic fermentation" },
+      { label: "C", text: "With enzymes, because of delayed oxidation of absorbed glucose" },
+      { label: "D", text: "Without enzymes, because of colonic fermentation" },
+      { label: "E", text: "Without enzymes, because of delayed oxidation of absorbed glucose" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q8014",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pharmacology"],
+    stem: "A 32-year-old woman undergoing monitored ovarian stimulation gets a positive result on a home urinary LH test the morning after an injection of recombinant hCG. Daily tests before the injection were negative. Serial serum measurements with an LH-specific assay have remained low. A second aliquot of the morning urine, adjusted to the same specific gravity as the earlier samples, still gives a positive result. What most likely produced the positive result on the home test?",
+    options: [
+      { label: "A", text: "Concentration of urinary LH" },
+      { label: "B", text: "Cross-reaction with hCG" },
+      { label: "C", text: "Delayed excretion of an LH surge" },
+      { label: "D", text: "Detection of luteal progesterone" },
+      { label: "E", text: "Stimulation of pituitary LH secretion" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q8015",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "microbiology"],
+    stem: "A 32-year-old woman is being evaluated because she has not conceived in two years. She had a spontaneous vaginal delivery eight years ago. She has regular monthly periods with occasional pelvic discomfort, sometimes during menstruation. Her partner’s semen analysis is normal. She has never had an abdominal operation. During laparoscopy, inspection of the right upper abdomen yields the photograph shown. Which pelvic finding would most strongly support a single disease process explaining both her infertility and the photograph?",
+    options: [
+      { label: "A", text: "Bilateral hydrosalpinges" },
+      { label: "B", text: "Bilateral ovarian endometriomas" },
+      { label: "C", text: "Endometrial polyp" },
+      { label: "D", text: "Polycystic ovarian morphology" },
+      { label: "E", text: "Serous ovarian tumor implants" }
+    ],
+    answer: "A",
+    media: { src: "img/q8015-laparoscopic-field.jpg", alt: "Laparoscopic view above the liver. Multiple thin, pale, continuous strands extend under tension from the smooth liver surface to the opposing abdominal wall." }
+  },
+  {
+    id: "q8016",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "microbiology"],
+    stem: "A 7-year-old boy receiving induction chemotherapy for leukemia has no evidence of immunity to varicella. His healthy older sister receives her first dose of varicella vaccine. The family asks what to watch for while the children are at home. Which development in the sister would warrant temporarily avoiding direct contact with the boy?",
+    options: [
+      { label: "A", text: "A rise in varicella IgG" },
+      { label: "B", text: "A sore injection site" },
+      { label: "C", text: "Fatigue for one evening" },
+      { label: "D", text: "New vesicular lesions" },
+      { label: "E", text: "Tenderness in one axillary node" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q8017",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "genetics"],
+    stem: "A 48-year-old man received a second kidney transplant four years after his first graft failed. The first kidney remains in place. During evaluation of a rise in creatinine, the laboratory compares stored and current plasma. One assay counts DNA fragments carrying a marker present in both donors and absent from the recipient. Its absolute count per milliliter has tripled. A second marker, present only in the functioning second graft, has an unchanged absolute count per milliliter. Each donor has one copy of the shared marker, and the second donor has one copy of the unique marker. The two assays have been calibrated for equivalent recovery. There have been no transfusions. Which source best accounts for the increase in the combined donor signal?",
+    options: [
+      { label: "A", text: "Both grafts in equal proportions" },
+      { label: "B", text: "Earlier graft" },
+      { label: "C", text: "Functioning graft" },
+      { label: "D", text: "Recipient tissues" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q8018",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 52-year-old man with hypertension joins a study of responses to a single antihypertensive agent. He has normal kidney function. Blood is sampled before treatment and again after two weeks on the same sodium intake, in the same posture and at the same time of day. He is taking no other drugs that act on the renin-angiotensin system. Both assays were performed on fresh plasma.\n\nPlasma measurements\nMeasurement | Before | After\nRenin concentration (mIU/L) | 14 | 64\nRenin activity (ng angiotensin I/mL/h) | 1.3 | 0.2\n\nWhich drug was most likely started?",
+    stemBlocks: [{"type": "paragraph", "text": "A 52-year-old man with hypertension joins a study of responses to a single antihypertensive agent. He has normal kidney function. Blood is sampled before treatment and again after two weeks on the same sodium intake, in the same posture and at the same time of day. He is taking no other drugs that act on the renin-angiotensin system. Both assays were performed on fresh plasma."}, {"type": "table", "caption": "Plasma measurements", "headers": ["Measurement", "Before", "After"], "rows": [["Renin concentration (mIU/L)", "14", "64"], ["Renin activity (ng angiotensin I/mL/h)", "1.3", "0.2"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which drug was most likely started?"}],
+    options: [
+      { label: "A", text: "Aliskiren" },
+      { label: "B", text: "Enalapril" },
+      { label: "C", text: "Hydrochlorothiazide" },
+      { label: "D", text: "Losartan" },
+      { label: "E", text: "Metoprolol" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q8019",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 68-year-old man develops gross hematuria immediately after a difficult urethral catheter placement. Before the procedure, the urine albumin-to-creatinine ratio was normal. The initial catheter specimen is dilute and red. Its total protein concentration is high, yet its albumin concentration is only mildly elevated. Microscopy shows many red cells and pale red-cell ghosts. There are no cellular casts. Once the bleeding stops, total protein and albumin both return to baseline. Which protein accounts for most of the excess measured in the first urine specimen?",
+    options: [
+      { label: "A", text: "Albumin" },
+      { label: "B", text: "Free light chains" },
+      { label: "C", text: "Hemoglobin" },
+      { label: "D", text: "Myoglobin" },
+      { label: "E", text: "Uromodulin" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q8020",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 76-year-old woman comes to the emergency department 90 minutes after abrupt onset of severe continuous abdominal pain and vomiting. She ordinarily walks without pain and has no prior postprandial symptoms. She has atrial fibrillation and stopped her anticoagulant last week. She is restless, with diffuse abdominal tenderness but no guarding. Pulses are present in both feet. Her serum lactate is 1.4 mmol/L and her lipase is normal. Creatinine is 1.9 mg/dL, up from 1.2 mg/dL one month ago. Intravenous access is established and the surgical team is called. Which study is most likely to establish the cause in time to preserve viable bowel?",
+    options: [
+      { label: "A", text: "Abdominal radiography" },
+      { label: "B", text: "CT angiography" },
+      { label: "C", text: "Mesenteric duplex ultrasonography" },
+      { label: "D", text: "Noncontrast abdominal CT" },
+      { label: "E", text: "Transthoracic echocardiography" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q8021",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "nutrition"],
+    stem: "A 38-year-old woman reports that it takes a long time to see well after entering a dark theater. She previously underwent bariatric surgery and has a low serum retinol concentration. Before treatment and again six weeks after she begins vitamin A replacement, an examiner briefly exposes her retina to light. The examiner records the time in darkness until she can detect a standard dim test spot with her peripheral retina. Two calibrated light settings are available. The graph shows her results and the laboratory’s reference interval at each setting. At which visit was her recovery of rod sensitivity abnormally slow for the exposure used?",
+    options: [
+      { label: "A", text: "Before treatment only" },
+      { label: "B", text: "Both visits" },
+      { label: "C", text: "Follow-up only" },
+      { label: "D", text: "Neither visit" }
+    ],
+    answer: "A",
+    media: { src: "img/q8021-dark-recovery.svg", alt: "Graph of recovery time after a weaker and a stronger light exposure. For the weaker exposure, the reference interval is 7 to 10 minutes and the pretreatment patient point is 18 minutes. For the stronger exposure, the reference interval is 15 to 21 minutes and the follow-up patient point is 18 minutes." }
+  },
+  {
+    id: "q8022",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 70-year-old man reports that his urinary stream repeatedly starts and stops. His prostate is smooth and only mildly enlarged on examination. His postvoid residual volume is 210 mL. During a pressure-flow study the detrusor generates high pressure while urine flow remains low. The external sphincter relaxes appropriately. Cystoscopy shows a normal urethra below the prostate. As he attempts to void, a smooth mound of prostatic tissue moves against the internal opening of the urethra. Which anatomic finding best explains how a gland of this size can produce marked obstruction?",
+    options: [
+      { label: "A", text: "Bladder diverticulum" },
+      { label: "B", text: "Distal urethral stricture" },
+      { label: "C", text: "External sphincter hypertrophy" },
+      { label: "D", text: "Intravesical median lobe" },
+      { label: "E", text: "Peripheral prostate nodule" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q8023",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 21-year-old distance runner is recovering from her second tibial stress injury in nine months. Her menstrual cycles became infrequent after she added a second daily training session. A dietitian finds little change in her food intake over that period. She has maintained approximately the same body weight for five months and has no edema. Her iron studies and TSH concentration are normal. After a rest day, the sports clinic measures her fasting resting energy expenditure under thermoneutral conditions and compares it with the value expected for her fat-free mass. Serum triiodothyronine is also measured. Which pair of resting findings would best support an adaptation that helps explain her stable weight despite low energy availability?",
+    options: [
+      { label: "A", text: "Expenditure above predicted, T3 high" },
+      { label: "B", text: "Expenditure above predicted, T3 low" },
+      { label: "C", text: "Expenditure below predicted, T3 high" },
+      { label: "D", text: "Expenditure below predicted, T3 low" }
+    ],
+    answer: "D"
   }
 ];

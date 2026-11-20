@@ -1,7 +1,7 @@
 {
-  "total": 539,
+  "total": 544,
   "cdc": {
-    "count": 187,
+    "count": 190,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -16,6 +16,7 @@
       "Dr. Daniel P. Perl",
       "Dr. Dennis Juranek",
       "Dr. Edwin P. Ewing, Jr.",
+      "Dr. Eli Friedman, Dr. Libero Ajello",
       "Dr. F. Gilbert",
       "Dr. Flynt",
       "Dr. Gangarosa",
@@ -74,7 +75,8 @@
       "Sherry Brinkman",
       "Steven Glenn",
       "Susan Lindsley",
-      "Susan Linsley"
+      "Susan Linsley",
+      "William Kaplan, DVM"
     ]
   },
   "usGovernment": {
@@ -94,7 +96,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 62,
+    "count": 63,
     "authors": [
       "Abdulrazakca",
       "Ann McGrath",
@@ -112,6 +114,7 @@
       "Glitzy queen00",
       "Haymanj",
       "Hg6996",
+      "Hic et nunc",
       "James Heilman, MD",
       "Jari Keinänen",
       "JeffyP",
@@ -149,7 +152,7 @@
     ]
   },
   "cc0": {
-    "count": 258,
+    "count": 259,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

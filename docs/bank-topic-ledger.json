@@ -63678,5 +63678,325 @@
   "diagnosis": "Passage of coarse food particles through a symptomatic ileal Crohn stricture",
   "concept": "At equal meal composition, reducing the size of indigestible plant fragments can improve passage through a narrowed ileal lumen without changing bowel-wall structure.",
   "asks": "Use the anatomic distribution of dilatation and the matched meal composition to distinguish particle transit at the stricture from gastric, osmotic, mural and colonic mechanisms."
+ },
+ {
+  "id": "q7984",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Evaluating trial-level evidence for a treatment-response surrogate",
+  "concept": "An individual’s marker can predict prognosis while changes caused by therapy fail to predict treatment benefit. Trial-level surrogacy relates randomized treatment effects on the proposed marker to randomized treatment effects on the clinical outcome.",
+  "asks": "Select the comparison that tests whether a treatment effect on a candidate marker predicts the effect on a clinical outcome."
+ },
+ {
+  "id": "q7985",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing distal pulmonary bleeding using serial bronchoalveolar lavage returns",
+  "concept": "Persistently or increasingly bloody sequential lavage returns from a wedged bronchial segment support bleeding in distal air spaces. Superficial airway blood introduced into the first return tends to clear in later samples.",
+  "asks": "Distinguish increasingly hemorrhagic samples from blood contamination that clears across aliquots."
+ },
+ {
+  "id": "q7986",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting transient deterioration of pulmonary aspergillosis during neutrophil recovery",
+  "concept": "Recovery of neutrophil function can intensify inflammation around treated invasive pulmonary aspergillosis. Symptoms and radiographic lesions can transiently worsen even as circulating galactomannan falls.",
+  "asks": "Integrate the timing of count recovery, lesion evolution and serial fungal antigen during antifungal treatment."
+ },
+ {
+  "id": "q7987",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing IgM-producing myeloma from lymphoplasmacytic lymphoma",
+  "concept": "An IgM paraprotein can be produced by a plasma-cell myeloma or by lymphoplasmacytic lymphoma. Destructive lytic lesions, a marrow plasma-cell clone and t(11;14) within those cells favor IgM myeloma.",
+  "asks": "Integrate the lineage of the marrow clone and destructive bone lesions when both illnesses can produce an IgM spike."
+ },
+ {
+  "id": "q7988",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting the age input for aneuploidy screening in a pregnancy from a previously frozen donated oocyte",
+  "concept": "In a donor-oocyte pregnancy, the age relevant to oocyte-associated meiotic aneuploidy is the donor’s age at egg collection. A period of frozen storage does not add to the age of the developing oocyte.",
+  "asks": "Separate the donor age when eggs were obtained from the ages at storage, transfer and delivery."
+ },
+ {
+  "id": "q7989",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying the epithelial inflammatory pattern in a colonic biopsy from a patient with watery diarrhea",
+  "concept": "An increased population of intraepithelial lymphocytes is the defining surface abnormality in lymphocytic colitis. Chronic watery diarrhea can occur with a nearly normal colonoscopic appearance.",
+  "asks": "Use the actual surface mucosa to distinguish expansion of the intraepithelial lymphocyte population from competing mucosal lesions."
+ },
+ {
+  "id": "q7990",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing persistent FDG uptake at a pleural deposit years after talc pleurodesis",
+  "concept": "Talc pleurodesis can leave high-attenuation pleural deposits with increased FDG uptake from a persistent foreign-body inflammatory reaction. Their stability and distribution help interpret later cancer staging studies.",
+  "asks": "Distinguish a longstanding fibroinflammatory pleural reaction from new pleural malignancy on staging imaging."
+ },
+ {
+  "id": "q7991",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to a request to end colonoscopy during management of an immediate procedural complication",
+  "concept": "Consent remains specific and ongoing during an endoscopic procedure. A capable patient can authorize management of a current complication while withdrawing consent for the remaining elective examination.",
+  "asks": "Distinguish stopping further elective examination from completing a separately authorized safety intervention."
+ },
+ {
+  "id": "q7992",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting lower appetite after the first birthday in the context of longitudinal growth",
+  "concept": "After the first birthday, normal linear growth and weight gain proceed more slowly than during infancy. Less energy is required for deposition of new tissue relative to body size, so an otherwise thriving toddler may show a decline in appetite.",
+  "asks": "Determine which component of energy requirement normally decreases when an infant enters the toddler period."
+ },
+ {
+  "id": "q7993",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing dietary acid erosion from plaque-mediated caries in an endurance athlete",
+  "concept": "Repeated contact with an acidic drink can chemically erode erupted enamel without bacterial metabolism of fermentable sugar. Smooth cupping and loss of surface contour distinguish erosion from focal carious cavitation, brushing abrasion and matching grinding facets.",
+  "asks": "Use the beverage exposure and surface pattern to differentiate chemical erosion from bacterial, abrasive and contact-related wear."
+ },
+ {
+  "id": "q7994",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing a phosphaturic lesion when two tumors show receptor uptake",
+  "concept": "In suspected tumor-induced osteomalacia, more than one mass can be positive on functional imaging. A reproducible local increment in intact FGF23 in venous drainage supports a secreting lesion.",
+  "asks": "Compare local venous gradients rather than assigning secretion to all lesions with uptake."
+ },
+ {
+  "id": "q7995",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Directing a repeat macular scan after a motion-limited retinal examination",
+  "concept": "A fundus photograph can map an asymmetric cluster of hard exudates around the macula without showing whether edema extends into the center. A targeted OCT section can sample both the responsible region and the foveal center.",
+  "asks": "Use the abnormal distribution on a right fundus photograph to plan a targeted tomographic assessment of the possible extension of edema into the foveal center."
+ },
+ {
+  "id": "q7996",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "State-dependent neuronal sodium channel block during treatment of focal seizures",
+  "concept": "Phenytoin preferentially stabilizes inactivated neuronal sodium channels. Sustained depolarization allows more drug-bound channels to accumulate even after the initial sodium current has subsided.",
+  "asks": "Use the time spent depolarized after sodium current decays to distinguish binding to an inactivated channel from blockade limited to channel opening."
+ },
+ {
+  "id": "q7997",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Positioning a patient to protect the opposite lung during active focal hemorrhage",
+  "concept": "When the bleeding side is known during life-threatening hemoptysis, placing that side down can limit contamination of the other lung while definitive airway and hemorrhage control proceed.",
+  "asks": "Use the side of an acquired cavitary abnormality to determine which lung should be dependent while definitive airway control is arranged."
+ },
+ {
+  "id": "q7998",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Determining whether a treated meningococcal index patient still needs carriage eradication",
+  "concept": "Successful treatment of invasive meningococcal disease does not establish eradication of carriage with every effective antibiotic. CDC recommends separate carriage eradication before discharge if treatment did not include ceftriaxone or cefotaxime.",
+  "asks": "Distinguish eradication of nasopharyngeal carriage during meningitis therapy from resolution of invasive disease."
+ },
+ {
+  "id": "q7999",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing an oral urea-cycle precursor in lysinuric protein intolerance",
+  "concept": "Lysinuric protein intolerance impairs transport of cationic amino acids in intestine and kidney. Oral citrulline uses a different intestinal route and can supply arginine and subsequently ornithine for urea-cycle function.",
+  "asks": "Use differential intestinal amino-acid transport to select a supplement that can replenish cycle intermediates after meals."
+ },
+ {
+  "id": "q8000",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accounting for a new escalation in tirzepatide during oral hormonal contraception",
+  "concept": "Tirzepatide delays gastric emptying and can reduce exposure to oral hormonal contraceptives. A four-week period of backup or switch to a nonoral method is advised after initiation and after each dose escalation.",
+  "asks": "Determine whether earlier successful barrier use covers the subsequent escalation and compare the oral and nonoral routes."
+ },
+ {
+  "id": "q8001",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Recovering a paired subgroup trend from changing rehabilitation census membership",
+  "concept": "Clinic-wide means can change as patients enter and leave. Counts and means for the one-visit groups can recover the mean for a linked continuing subgroup, although they do not show the distribution of changes within that subgroup.",
+  "asks": "Remove contributions of arrivals and departures to interpret the mean trend in continuing patients and its individual-level limit."
+ },
+ {
+  "id": "q8002",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Planning uninterrupted antiretroviral coverage when transport prevents an injection visit",
+  "concept": "A planned missed long-acting cabotegravir/rilpivirine visit can be covered temporarily with prescribed oral therapy. The timing of the bridge and of resuming injections depends on the regimen and the interval since the last dose.",
+  "asks": "Explore a prescribed bridge against the actual access barrier while preserving the patient’s longer-term treatment preference."
+ },
+ {
+  "id": "q8003",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iron-sensitive lineage choice during erythropoiesis and platelet production",
+  "concept": "Iron restriction can favor megakaryocytic commitment of a progenitor that can also make erythroid cells. The types of colonies arising from individual progenitors provide evidence for a change in lineage choice.",
+  "asks": "Interpret the cellular composition of single-progenitor colonies to identify an early response that can contribute to thrombocytosis during iron deficiency."
+ },
+ {
+  "id": "q8004",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying a toxic alcohol from a method-dependent apparent lactate elevation in acidotic acute kidney injury",
+  "concept": "Glycolate and glyoxylate can produce a large apparent lactate signal on particular analyzers after ethylene glycol exposure, while a separately tested method gives a much lower value.",
+  "asks": "Infer the toxic alcohol that generates both high-anion-gap metabolic acidosis and discrepant lactate measurements on the specified methods."
+ },
+ {
+  "id": "q8005",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing painful intrasheath switching of intact peroneal tendons",
+  "concept": "The peroneal tendons can exchange relative positions within an intact retinacular tunnel during dorsiflexion and eversion. This differs from passage through a split tendon or dislocation out of the groove.",
+  "asks": "Identify the motion producing retrofibular snapping by comparing tendon positions at rest and during the symptomatic maneuver."
+ },
+ {
+  "id": "q8006",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining the unresolved-objection requirement for a civil subpoena without a judicial disclosure order",
+  "concept": "Written notice and passage of the deadline do not complete the HIPAA notice route if a timely objection is unresolved. A permitted release must also conform to the resolution of every filed objection.",
+  "asks": "Explain what remains necessary after a patient timely objects to an attorney-issued subpoena for medical records."
+ },
+ {
+  "id": "q8007",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing high-risk anterior repolarization changes during the pain-free interval after crescendo angina",
+  "concept": "Biphasic or deeply inverted anterior precordial T waves without loss of R waves during a pain-free interval can signal critical proximal LAD disease, even with low early biomarkers.",
+  "asks": "Identify the classic coronary lesion associated with the pain-free anterior T-wave pattern."
+ },
+ {
+  "id": "q8008",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inferring the cause of dark adherent nodules along a hair shaft",
+  "concept": "Black piedra produces compact pigmented fungal nodules on the shaft. Their appearance distinguishes the agent from pale yeast concretions, bacterial sheaths and pedicular eggs.",
+  "asks": "Identify the most likely organism from the attached shaft lesions on a native clinical micrograph."
+ },
+ {
+  "id": "q8009",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing a paraneoplastic hand-and-joint syndrome associated with an adnexal tumor",
+  "concept": "Rapid bilateral diffuse palmar fascial thickening and contractures accompanied by polyarthritis can accompany an ovarian malignancy. The syndrome differs from slowly evolving discrete palmar cords or isolated joint synovitis.",
+  "asks": "Diagnose the syndrome linking rapidly progressive palmar fibrosis and polyarthritis with a suspected ovarian malignancy."
+ },
+ {
+  "id": "q8010",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a relative QTc contrast after matched caffeine exposure in two beverages",
+  "concept": "A between-beverage difference in change can arise when one arm changes little and the other declines. Equal caffeine dose does not isolate the effect of another individual ingredient.",
+  "asks": "Distinguish the measured formulation contrast from an absolute QTc increase or a single-ingredient attribution."
+ },
+ {
+  "id": "q8011",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Correcting premature two-to-one pacemaker tracking below the maximum programmed rate",
+  "concept": "The sensed AV delay plus the postventricular atrial refractory period set a separate two-to-one tracking threshold. Reducing that total can restore tracking below the programmed upper rate.",
+  "asks": "Find the smallest listed shortening of atrial refractoriness that permits tracking at the specified exercise rate."
+ },
+ {
+  "id": "q8012",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing catheter-tip colonization from species-concordant catheter-related bloodstream infection",
+  "concept": "A positive semiquantitative tip culture indicates colonization. Matching a qualifying tip isolate to peripheral blood supports a catheter-related bloodstream infection caused by that particular organism.",
+  "asks": "Attribute a catheter-related bloodstream infection to a specific species in the presence of a mixed positive tip culture."
+ },
+ {
+  "id": "q8013",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Two routes for recovery of starch carbon during pancreatic maldigestion",
+  "concept": "After a starch meal, expired tracer carbon can come from oxidation of glucose absorbed in the small intestine or from subsequent microbial metabolism in the colon. A late hydrogen-associated carbon dioxide peak supports a colonic contribution.",
+  "asks": "Identify which day has stronger evidence for a colonic contribution to recovered breath carbon and which metabolic route makes exclusive attribution to small-intestinal glucose uptake misleading."
+ },
+ {
+  "id": "q8014",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "A urinary ovulation test just after a fertility injection",
+  "concept": "Some urinary LH tests also detect hCG. A positive result after an hCG trigger can reflect the medication even when there has been no endogenous LH surge.",
+  "asks": "What most likely produced the positive result on the home test?"
+ },
+ {
+  "id": "q8015",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Linking an upper abdominal operative finding to a cause of secondary infertility",
+  "concept": "Previous pelvic inflammatory disease can both scar the distal fallopian tubes and leave fibrous adhesions between the hepatic capsule and adjacent peritoneum.",
+  "asks": "Which pelvic finding would most strongly support a single disease process explaining both her infertility and the photograph?"
+ },
+ {
+  "id": "q8016",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Exposure precautions after varicella immunization of a susceptible household contact",
+  "concept": "Healthy susceptible household contacts of an immunocompromised patient can receive varicella vaccine. A vaccine-associated rash in the recipient warrants temporary avoidance of direct contact with a susceptible immunocompromised person until it resolves.",
+  "asks": "Which development in the sister would warrant temporarily avoiding direct contact with the boy?"
+ },
+ {
+  "id": "q8017",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Assigning a rise in donor DNA when a failed and a functioning kidney graft are both present",
+  "concept": "After sequential transplants, a retained nonfunctioning graft can still release donor DNA. A marker shared by both donors cannot by itself assign a rise to the currently functioning organ.",
+  "asks": "Which source best accounts for the increase in the combined donor signal?"
+ },
+ {
+  "id": "q8018",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating renin concentration from its catalytic activity during antihypertensive treatment",
+  "concept": "A direct renin inhibitor reduces the generation of angiotensin I even as the loss of angiotensin II feedback stimulates renin secretion.",
+  "asks": "Which drug was most likely started?"
+ },
+ {
+  "id": "q8019",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting excess urine total protein during gross postrenal bleeding",
+  "concept": "Lysis of erythrocytes during gross hematuria releases hemoglobin into the urine. This can substantially raise measured total urinary protein even without sustained glomerular protein loss.",
+  "asks": "Which protein accounts for most of the excess measured in the first urine specimen?"
+ },
+ {
+  "id": "q8020",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Selecting urgent imaging for suspected acute intestinal ischemia with a normal early lactate",
+  "concept": "Sudden severe abdominal pain with few early abdominal findings in a patient at risk for arterial embolism warrants urgent CT angiography of the mesenteric circulation. Early lactate can be normal.",
+  "asks": "Which study is most likely to establish the cause in time to preserve viable bowel?"
+ },
+ {
+  "id": "q8021",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Assessing dark adaptation against exposure-specific reference times during vitamin A repletion",
+  "concept": "The time required for rods to regain sensitivity depends on the preceding light exposure. Compare the patient with the reference for the tested exposure when judging improvement during vitamin A replacement.",
+  "asks": "At which visit was her recovery of rod sensitivity abnormally slow for the exposure used?"
+ },
+ {
+  "id": "q8022",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Obstruction despite modest total prostate volume",
+  "concept": "The configuration of benign prostatic tissue can influence obstruction independently of total gland volume. Intravesical protrusion can interfere with opening of the bladder outlet during voiding.",
+  "asks": "Which anatomic finding best explains how a gland of this size can produce marked obstruction?"
+ },
+ {
+  "id": "q8023",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing energy conservation in a weight-stable athlete with recurrent stress injury",
+  "concept": "During chronic low energy availability, energy conservation can reduce resting expenditure and circulating triiodothyronine. Stable body weight can coexist with menstrual dysfunction and impaired skeletal health.",
+  "asks": "Which pair of resting findings would best support an adaptation that helps explain her stable weight despite low energy availability?"
  }
 ]
