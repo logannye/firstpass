@@ -1,7 +1,7 @@
 {
-  "total": 412,
+  "total": 418,
   "cdc": {
-    "count": 136,
+    "count": 137,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -124,7 +124,7 @@
     ]
   },
   "cc0": {
-    "count": 197,
+    "count": 202,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -158,6 +158,7 @@
       "SB Lucas",
       "Stillwaterising",
       "Taokinesis",
+      "TealComet",
       "Themium",
       "آرمین",
       "డా. గన్నవరపు నరసింహమూర్తి"

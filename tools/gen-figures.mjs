@@ -12212,6 +12212,23 @@ function standingPressureComparison6939() {
   return elements.join('') + '</g></svg>';
 }
 
+// Ventricular capture thresholds in volts at five measured pulse durations in milliseconds.
+function ventricularCapture6962() {
+  const frame = ["<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 420\" width=\"680\" height=\"420\">", "<rect width=\"680\" height=\"420\" fill=\"white\"/>", "<g font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#161616\">", "<text x=\"48\" y=\"26\" font-size=\"18\">Ventricular capture threshold (V)</text>", "<path d=\"M75 335H616\" stroke=\"#d2d2d2\"/>", "<text x=\"62\" y=\"340\" text-anchor=\"end\">0</text>", "<path d=\"M75 259H616\" stroke=\"#d2d2d2\"/>", "<text x=\"62\" y=\"264\" text-anchor=\"end\">1</text>", "<path d=\"M75 183H616\" stroke=\"#d2d2d2\"/>", "<text x=\"62\" y=\"188\" text-anchor=\"end\">2</text>", "<path d=\"M75 107H616\" stroke=\"#d2d2d2\"/>", "<text x=\"62\" y=\"112\" text-anchor=\"end\">3</text>", "<path d=\"M75 31H616\" stroke=\"#d2d2d2\"/>", "<text x=\"62\" y=\"36\" text-anchor=\"end\">4</text>", "<path d=\"M78 31V335H616\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/>"].join('');
+  const end = ["<text x=\"340\" y=\"399\" text-anchor=\"middle\" font-size=\"18\">Pulse duration (ms)</text></g></svg>"].join('');
+  const measured = [[0.10, 3.2], [0.20, 2.1], [0.40, 1.3], [0.75, 1.1], [1.50, 0.95]];
+  const x = time => 78 + 340 * time;
+  const y = volts => 335 - 76 * volts;
+  const coordinates = measured.map(([t, v]) => x(t).toFixed(1) + ',' + y(v)).join(' ');
+  const line = '<polyline points="' + coordinates + '" fill="none" stroke="#1c1c1c" stroke-width="2"/>';
+  const points = measured.map(([t, v]) => {
+    const px = x(t).toFixed(1),
+      py = y(v);
+    return '<circle cx="' + px + '" cy="' + py + '" r="4.5" fill="#202020"/>' + '<text x="' + (x(t) + 8).toFixed(1) + '" y="' + (py - 10) + '">' + v + '</text>' + '<path d="M' + px + ' 335v7" stroke="#222"/><text x="' + px + '" y="363" text-anchor="middle" font-size="14">' + t.toFixed(2) + '</text>';
+  }).join('');
+  return frame + line + points + end;
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12717,6 +12734,7 @@ export const FIGURES = {
   'q6909-leg-values.svg': exercisePotassium6909,
   'q6937-branches.svg': interruptedArchBranches6937,
   'q6939-standing.svg': standingPressureComparison6939,
+  'q6962-thresholds.svg': ventricularCapture6962,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
