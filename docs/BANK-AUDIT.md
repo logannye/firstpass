@@ -38,7 +38,7 @@ Each section says whether it is measured against something the USMLE **publishes
 |  | Items | Share | Published range |  |
 |---|---|---|---|---|
 | Pathology | 3697 | 46.7% | 45–55% | in range |
-| Physiology | 3150 | 39.8% | 30–40% | in range |
+| Physiology | 3148 | 39.7% | 30–40% | in range |
 | Nutrition | 1232 | 15.6% | 15–20% | in range |
 | Gross Anatomy & Embryology | 1321 | 16.7% | 10–20% | in range |
 | Microbiology | 870 | 11.0% | 10–20% | in range |
