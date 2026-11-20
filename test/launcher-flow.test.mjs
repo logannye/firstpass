@@ -514,18 +514,39 @@ test('back on the start screen after a block, a reader who came for a study bloc
   assert.equal(seen.button, 'Begin 20-question block');
 });
 
-test('the original single-column chooser keeps the exam description on two laptop lines', async () => {
+test('both single-column modes and their start buttons fit the laptop without scrolling', async () => {
   await page.setViewportSize({ width: 1280, height: 720 });
   const cdp = await context.newCDPSession(page);
   const sentence = 'Runs the post-May 14, 2026 Step 1 format: 14 timed blocks of 20 items, ' +
     'a five-minute optional tutorial, and a shared 55-minute break bank within an eight-hour testing day.';
 
+  async function verifyInitialFit(size, query, topic) {
+    const geometry = await page.locator('#launcher').evaluate(launcher => {
+      const sections = [...launcher.querySelectorAll('.launchSheet > section')];
+      const controls = [...launcher.querySelectorAll('#studyFocus, #studyFeedback, input[name="blockSize"], #beginBlock, #beginExam')];
+      const inside = rect => rect.width > 0 && rect.height > 0 && rect.top >= 0 &&
+        rect.bottom <= innerHeight && rect.left >= 0 && rect.right <= innerWidth;
+      return {
+        scroll: [window.scrollY, launcher.scrollTop],
+        sectionsOutsideViewport: sections.filter(el => !inside(el.getBoundingClientRect())).map(el => el.className),
+        controls: controls.length,
+        unreachable: controls.filter(el => {
+          const r = el.getBoundingClientRect();
+          return !inside(r) || !el.contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2));
+        }).map(el => el.id),
+        disabledActions: controls.filter(el => el.tagName === 'BUTTON' && el.disabled).map(el => el.id),
+      };
+    });
+    assert.deepEqual(geometry, { scroll: [0, 0], sectionsOutsideViewport: [], controls: 8,
+      unreachable: [], disabledActions: [] }, JSON.stringify({ size, query, topic, geometry }));
+  }
+
   for (const size of [16, 20]) {
     await cdp.send('Page.setFontSizes', { fontSizes: { standard: size } });
     for (const query of ['?start=study', '']) {
       await open(query);
+      await verifyInitialFit(size, query, 'mixed');
       const format = page.locator('.launchExam > p').first();
-      await format.scrollIntoViewIfNeeded();
       const seen = await format.evaluate(paragraph => {
         const launcher = document.getElementById('launcher');
         const [first, second] = launcher.querySelectorAll('.launchSheet > section');
@@ -559,7 +580,7 @@ test('the original single-column chooser keeps the exam description on two lapto
 
       await page.selectOption('#studyFocus', 'system:cardiovascular');
       await page.waitForFunction(() => /unseen questions? available/.test(document.getElementById('studyAvailability').textContent));
-      assert.ok(await page.locator('#beginBlock').isEnabled());
+      await verifyInitialFit(size, query, 'cardiovascular');
       assert.equal(await page.locator('.sizeNote:visible').count(), 0);
     }
   }
