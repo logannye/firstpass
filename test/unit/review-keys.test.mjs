@@ -26,8 +26,8 @@ function mounted(props) {
   };
   const { ReviewKeys } = loadTypeScript(new URL('../../app/dashboard/blocks/[id]/ReviewKeys.tsx', import.meta.url), {
     react: { useEffect: (effect) => { cleanup = effect(); } },
-    'next/navigation': { useRouter: () => ({ push: (href) => went.push(href) }) },
   });
+  window.history = { pushState: (_state, _title, href) => went.push(href) };
   const drawn = ReviewKeys(props);
   return {
     drawn,

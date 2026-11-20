@@ -70,6 +70,14 @@ const edges = (world) => ({
 // The block's page, in a world where `user` is signed in and the loader
 // gives `review`.
 function blockPage(world) {
+  const reader = loadTypeScript(new URL('../../app/dashboard/blocks/[id]/BlockReviewReader.tsx', import.meta.url), {
+    ...edges(world),
+    react: React,
+    'next/navigation': { useSearchParams: () => null },
+    '@/lib/exam/block-review-core': core,
+    '@/lib/exam/report-labels': { LABELS },
+    './ReviewKeys': { ReviewKeys: (props) => { world.keys = props; return null; } },
+  });
   const { default: Page, generateMetadata } = loadTypeScript(new URL('../../app/dashboard/blocks/[id]/page.tsx', import.meta.url), {
     ...edges(world),
     // React's cache() makes one read serve the title and the page of one
@@ -81,8 +89,7 @@ function blockPage(world) {
     } },
     '@/lib/exam/block-review-core': core,
     '@/lib/exam/report-labels': { LABELS },
-    // The arrow keys: what they are given is kept, to be read back.
-    './ReviewKeys': { ReviewKeys: (props) => { world.keys = props; return null; } },
+    './BlockReviewReader': reader,
   });
   const props = (searchParams) => ({ params: Promise.resolve({ id: BLOCK_ID }), searchParams: Promise.resolve(searchParams) });
   const render = async (searchParams = {}) => renderToStaticMarkup(await Page(props(searchParams)));
