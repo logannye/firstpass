@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" width="760" height="450" role="img" aria-labelledby="title desc">
+<title id="title">Maximal flow-volume loops</title><desc id="desc">The expiratory contours are nearly identical. The inspiratory limb of the patient is flat near minus two liters per second. The reference inspiratory limb reaches minus five liters per second.</desc>
+<rect width="760" height="450" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#152637">
+<text x="91" y="31" font-size="20" font-weight="bold">Maximal flow–volume loops</text>
+<g font-size="15"><path d="M420 27h36" stroke="#174c70" stroke-width="3.7"/><text x="463" y="33">Patient</text><path d="M555 27h36" stroke="#747e85" stroke-width="2.9" stroke-dasharray="7 5"/><text x="599" y="33">Reference</text></g>
+<g stroke="#dce2e6" stroke-width="1"><path d="M106 74H669M106 120H669M106 166H669M106 212H669M106 304H669M106 350H669M106 396H669M243 62V396M380 62V396M517 62V396M654 62V396"/></g>
+<path d="M106 58V396M106 258H669" fill="none" stroke="#273741" stroke-width="1.6"/>
+<g font-size="14" text-anchor="end"><text x="94" y="79">8</text><text x="94" y="125">6</text><text x="94" y="171">4</text><text x="94" y="217">2</text><text x="94" y="263">0</text><text x="94" y="309">−2</text><text x="94" y="355">−4</text><text x="94" y="401">−6</text></g>
+<g font-size="14" text-anchor="middle"><text x="106" y="418">0</text><text x="243" y="418">1</text><text x="380" y="418">2</text><text x="517" y="418">3</text><text x="654" y="418">4</text></g>
+<text x="380" y="442" font-size="16" text-anchor="middle">Volume expired (L)</text>
+<text transform="translate(38 230) rotate(-90)" font-size="16" text-anchor="middle">Airflow (L/s)</text>
+<g font-size="13"><text x="677" y="162">Expiration</text><text x="677" y="330">Inspiration</text></g>
+<path d="M106 258 Q127 158 170 89 C271 106 445 190 654 258 C590 337 497 373 380 373 C261 373 161 334 106 258Z" fill="none" stroke="#747e85" stroke-width="3" stroke-dasharray="8 5"/>
+<path d="M106 258 Q126 166 173 96 C270 112 433 190 654 258 C646 280 626 303 599 304 L165 304 C137 303 116 285 106 258Z" fill="none" stroke="#174c70" stroke-width="3.7" stroke-linejoin="round"/>
+</g></svg>

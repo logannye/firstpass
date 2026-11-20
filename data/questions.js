@@ -1,4 +1,4 @@
-// A 7000-item BANK whose content mix matches the published USMLE Step 1 test
+// A 7040-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        138   1.97%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   759  10.84%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       827  11.81%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              690   9.86%  8-12
-//   Cardiovascular System                                    621   8.87%  7-11
-//   Respiratory & Renal/Urinary Systems                      896  12.80%  11-15
-//   Gastrointestinal System                                  552   7.89%  6-10
-//   Reproductive & Endocrine Systems                         965  13.79%  12-16
-//   Multisystem Processes & Disorders                        690   9.86%  8-12
-//   Biostatistics & Epidemiology/Population Health           345   4.93%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  517   7.39%  6-9
+//   Human Development                                        139   1.97%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   763  10.84%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       831  11.80%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              694   9.86%  8-12
+//   Cardiovascular System                                    625   8.88%  7-11
+//   Respiratory & Renal/Urinary Systems                      901  12.80%  11-15
+//   Gastrointestinal System                                  555   7.88%  6-10
+//   Reproductive & Endocrine Systems                         971  13.79%  12-16
+//   Multisystem Processes & Disorders                        694   9.86%  8-12
+//   Biostatistics & Epidemiology/Population Health           347   4.93%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  520   7.39%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 4553  65.04%  60-70
-//   Patient Care: Diagnosis                                   1585  22.64%  20-25
-//   Communication and Interpersonal Skills                     517   7.39%  6-9
-//   Practice-based Learning & Improvement                      345   4.93%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 4579  65.04%  60-70
+//   Patient Care: Diagnosis                                   1594  22.64%  20-25
+//   Communication and Interpersonal Skills                     520   7.39%  6-9
+//   Practice-based Learning & Improvement                      347   4.93%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -107151,6 +107151,622 @@ window.STEP1_QUESTIONS = [
       { label: "C", text: "Entrapped gas" },
       { label: "D", text: "Neutral fat" },
       { label: "E", text: "Unabsorbed starch" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7024",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 56-year-old woman with chronic constipation eats little fruit or whole grain. She drinks about two small glasses of fluid daily because she dislikes stopping to use the bathroom at work. During her first week adding wheat bran to breakfast, she tolerated a teaspoon daily. After increasing directly to a heaping quarter cup, she developed uncomfortable bloating. She has continued that portion for a week and her stools are still hard. Her weight is stable, her abdominal examination is normal, and she has no restriction on fluid intake. Which adjustment would best address both her stool consistency and her difficulty tolerating the bran?",
+    options: [
+      { label: "A", text: "Divide the current bran between meals and keep her fluid intake unchanged" },
+      { label: "B", text: "Increase fluids and add a second daily bran portion to increase stool bulk" },
+      { label: "C", text: "Increase fluids and restart at a tolerated fiber portion, then advance gradually" },
+      { label: "D", text: "Keep fluids unchanged and change from bran to an equal fiber dose from oats" },
+      { label: "E", text: "Maintain the current bran portion and increase fluids only if the bloating settles" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7025",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "pharmacology"],
+    stem: "A 6-year-old boy with dystonia and recurrent uric acid stones has almost no hypoxanthine-guanine phosphoribosyltransferase activity. After a year of allopurinol, his serum urate is normal and he has passed no more stones. His involuntary twisting movements still interfere with dressing. His parents ask why the two problems have responded differently. Which explanation best fits his course?",
+    options: [
+      { label: "A", text: "Conversion of urate to allantoin" },
+      { label: "B", text: "Increased clearance of unchanged urate" },
+      { label: "C", text: "Reduced urate synthesis despite defective salvage" },
+      { label: "D", text: "Renal restoration of purine salvage" },
+      { label: "E", text: "Slow clearance of neural urate deposits" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7026",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "physiology"],
+    stem: "A 3-week-old infant is brought to the hospital because he has taken very little milk since yesterday. Until then he had fed normally. His temperature and blood glucose are normal. The team is considering both infant botulism and neonatal tetanus. The photograph shows his motor examination. Which neural function is most directly impaired in the illness supported by this finding?",
+    options: [
+      { label: "A", text: "Acetylcholine release at motor endplates" },
+      { label: "B", text: "Conduction along sensory axons" },
+      { label: "C", text: "Inhibition of spinal motor neurons" },
+      { label: "D", text: "Nicotinic receptor activation in muscle" },
+      { label: "E", text: "Propagation along motor axons" }
+    ],
+    answer: "C",
+    media: { src: "img/q7026-newborn-posture.jpg", alt: "Viewed from the side with the head and feet supported, the infant holds the chin tipped upward, the trunk bowed backward, and the elbows and knees flexed." }
+  },
+  {
+    id: "q7027",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 14-year-old boy is seen after an episode of abdominal pain that has resolved. A chemistry panel shows a serum alkaline phosphatase activity of 420 U/L. His bilirubin and aminotransferases are normal. His father notices that the laboratory portal flags the result against the adult male range and asks how unusual it is for a healthy boy his age. The laboratory provides the following percentiles from its own healthy male reference groups, all measured with the same assay. The clinician wants to describe the frequency of the finding without assuming that the healthy values follow a normal distribution.\n\nBoys ages 13–14: 95th percentile 395 U/L, 97.5th percentile 455 U/L, 99th percentile 510 U/L\nMen ages 25–40: 95th percentile 120 U/L, 97.5th percentile 130 U/L, 99th percentile 145 U/L\n\nApproximately what percentage of the age-matched reference group had a value higher than his?",
+    stemBlocks: [{"type": "paragraph", "text": "A 14-year-old boy is seen after an episode of abdominal pain that has resolved. A chemistry panel shows a serum alkaline phosphatase activity of 420 U/L. His bilirubin and aminotransferases are normal. His father notices that the laboratory portal flags the result against the adult male range and asks how unusual it is for a healthy boy his age. The laboratory provides the following percentiles from its own healthy male reference groups, all measured with the same assay. The clinician wants to describe the frequency of the finding without assuming that the healthy values follow a normal distribution."}, {"type": "table", "caption": "Serum alkaline phosphatase in the reference samples", "headers": ["Reference group", "95th percentile", "97.5th percentile", "99th percentile"], "rows": [["Boys ages 13–14", "395 U/L", "455 U/L", "510 U/L"], ["Men ages 25–40", "120 U/L", "130 U/L", "145 U/L"]], "rowHeaders": true}, {"type": "paragraph", "text": "Approximately what percentage of the age-matched reference group had a value higher than his?"}],
+    options: [
+      { label: "A", text: "0%–1%" },
+      { label: "B", text: "1%–2.5%" },
+      { label: "C", text: "2.5%–5%" },
+      { label: "D", text: "5%–10%" },
+      { label: "E", text: "90%–95%" },
+      { label: "F", text: "95%–97.5%" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7028",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 72-year-old man is hospitalized with an anterior myocardial infarction. Four days later he develops pulmonary edema and a new holosystolic murmur. Echocardiography shows blood entering the right ventricle through a tear in the interventricular septum. The surgical team closes the tear with a patch. Blood samples are obtained from the same locations before and after repair while systemic blood flow, arterial oxygen saturation, and hemoglobin concentration are similar. The right atrial sample is representative of mixed systemic venous return on each occasion. After repair the murmur is softer, but the patient remains short of breath. The ventricular oxygen reading is marginally higher than before closure. His daughter asks whether this means that more blood is still crossing the tear.\n\nRight atrium: Before repair 51%, After repair 66%\nRight ventricle: Before repair 68%, After repair 70%\nAorta: Before repair 97%, After repair 97%\n\nWhich measurement, compared before and after repair, most directly supports a reduction in flow across the tear?",
+    stemBlocks: [{"type": "paragraph", "text": "A 72-year-old man is hospitalized with an anterior myocardial infarction. Four days later he develops pulmonary edema and a new holosystolic murmur. Echocardiography shows blood entering the right ventricle through a tear in the interventricular septum. The surgical team closes the tear with a patch. Blood samples are obtained from the same locations before and after repair while systemic blood flow, arterial oxygen saturation, and hemoglobin concentration are similar. The right atrial sample is representative of mixed systemic venous return on each occasion. After repair the murmur is softer, but the patient remains short of breath. The ventricular oxygen reading is marginally higher than before closure. His daughter asks whether this means that more blood is still crossing the tear."}, {"type": "table", "caption": "Catheter blood oxygen saturations", "headers": ["Sampling site", "Before repair", "After repair"], "rows": [["Right atrium", "51%", "66%"], ["Right ventricle", "68%", "70%"], ["Aorta", "97%", "97%"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which measurement, compared before and after repair, most directly supports a reduction in flow across the tear?"}],
+    options: [
+      { label: "A", text: "Aortic saturation" },
+      { label: "B", text: "Aortic–atrial saturation difference" },
+      { label: "C", text: "Atrial saturation" },
+      { label: "D", text: "Ventricular saturation" },
+      { label: "E", text: "Ventricular–atrial saturation difference" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7029",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 58-year-old man has repeated episodes of chest pressure at rest in the early morning. During an episode, coronary angiography shows a severe focal narrowing that resolves after intracoronary nitroglycerin. Between episodes his pulse is 48/min and his PR interval is 250 ms. During a previous trial of diltiazem he felt faint and developed second-degree atrioventricular block, which resolved after the drug was stopped. Which daily medication would best prevent his chest pain while minimizing further slowing of atrioventricular conduction?",
+    options: [
+      { label: "A", text: "Amlodipine" },
+      { label: "B", text: "Diltiazem" },
+      { label: "C", text: "Ivabradine" },
+      { label: "D", text: "Propranolol" },
+      { label: "E", text: "Verapamil" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7030",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "History of present illness: A 28-year-old woman began taking risperidone 6 months ago. Since then she has noticed milky fluid from both nipples when she squeezes them in the shower. This week she twice noticed a rust-colored stain inside the right cup of her bra upon waking. She has never seen blood on the left. She has no breast pain, recent injury, pregnancy, or history of breastfeeding.\n\nExamination: A drop of blood appears at one opening of the right nipple without compression. Gentle pressure produces milk from several other openings on both sides. Neither breast has a palpable mass, skin erosion, or axillary adenopathy.\n\nPrior evaluation: Pregnancy testing is negative, serum thyrotropin is normal, and serum prolactin is mildly elevated. She has no family history of early breast cancer.\n\nWhich test is most appropriate to evaluate the new discharge first?",
+    stemBlocks: [{"type": "heading", "text": "History of present illness"}, {"type": "paragraph", "text": "A 28-year-old woman began taking risperidone 6 months ago. Since then she has noticed milky fluid from both nipples when she squeezes them in the shower. This week she twice noticed a rust-colored stain inside the right cup of her bra upon waking. She has never seen blood on the left. She has no breast pain, recent injury, pregnancy, or history of breastfeeding."}, {"type": "heading", "text": "Examination"}, {"type": "paragraph", "text": "A drop of blood appears at one opening of the right nipple without compression. Gentle pressure produces milk from several other openings on both sides. Neither breast has a palpable mass, skin erosion, or axillary adenopathy."}, {"type": "heading", "text": "Prior evaluation"}, {"type": "paragraph", "text": "Pregnancy testing is negative, serum thyrotropin is normal, and serum prolactin is mildly elevated. She has no family history of early breast cancer."}, {"type": "paragraph", "text": "Which test is most appropriate to evaluate the new discharge first?"}],
+    options: [
+      { label: "A", text: "Breast MRI" },
+      { label: "B", text: "Diagnostic mammography" },
+      { label: "C", text: "Ductography" },
+      { label: "D", text: "Image-guided core biopsy" },
+      { label: "E", text: "Pituitary MRI" },
+      { label: "F", text: "Repeat serum prolactin" },
+      { label: "G", text: "Targeted breast ultrasonography" }
+    ],
+    answer: "G"
+  },
+  {
+    id: "q7031",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition"],
+    stem: "A 15-year-old girl stopped drinking cow’s milk because it caused abdominal cramping. She gets about 850 mg of calcium daily from foods other than her breakfast drink. She drinks 1½ cups at breakfast. She considers two equally caloric nondairy beverages. One lists 240 mg of calcium per cup. The other lists 250 mg per half cup. Vitamin D intake is adequate. Which beverage would bring her daily calcium intake to at least 1,300 mg?",
+    options: [
+      { label: "A", text: "Both beverages" },
+      { label: "B", text: "Neither beverage" },
+      { label: "C", text: "Only the first" },
+      { label: "D", text: "Only the second" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7032",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology"],
+    stem: "A 26-year-old woman who is breastfeeding her 3-week-old infant develops several painful blisters beside her right nipple. A swab of the lesions tests positive for herpes simplex virus. The left breast and nipple are free of lesions. She can completely cover the right-sided lesions while feeding from the left. The infant is well. She plans to express milk regularly to maintain her supply and asks which milk she can give the infant until the blisters heal. Which feeding plan is most appropriate?",
+    options: [
+      { label: "A", text: "Breastfeed from the left and discard milk expressed from the right" },
+      { label: "B", text: "Breastfeed from the left and feed milk pumped from the right" },
+      { label: "C", text: "Express milk from both breasts and discard both supplies" },
+      { label: "D", text: "Express milk from both breasts and feed both supplies by bottle" },
+      { label: "E", text: "Feed directly from either breast after covering the active blisters" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7033",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 64-year-old woman with progressive chronic kidney disease asks why her serum phosphate has risen even though parathyroid hormone (PTH) promotes urinary phosphate excretion. Over the last year her measured glomerular filtration rate fell from 40 to 12 mL/min. During that interval her serum phosphate rose from 4 to 6 mg/dL, her calcitriol fell, and her intact PTH rose substantially. The fraction of the filtered phosphate that appeared in urine increased from 20% to 30%. She has not started dialysis. Which change best explains why the increased fractional excretion was insufficient to maintain her former rate of urinary phosphate excretion?",
+    options: [
+      { label: "A", text: "Greater calcitriol synthesis" },
+      { label: "B", text: "Greater calcium absorption" },
+      { label: "C", text: "Greater fractional reabsorption" },
+      { label: "D", text: "Less phosphate filtered" },
+      { label: "E", text: "Lower plasma phosphate" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7034",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A 28-year-old woman at 39 weeks of gestation is admitted in labor. Her rectovaginal culture grew Streptococcus agalactiae. Within minutes of receiving amoxicillin several years ago, she developed wheezing, generalized hives, and hypotension. The prenatal laboratory report lists her isolate as susceptible to penicillin and resistant to clindamycin. Which intravenous drug is most appropriate to reduce the newborn’s risk of early-onset infection?",
+    options: [
+      { label: "A", text: "Ampicillin" },
+      { label: "B", text: "Cefazolin" },
+      { label: "C", text: "Clindamycin" },
+      { label: "D", text: "Erythromycin" },
+      { label: "E", text: "Vancomycin" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7035",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology"],
+    stem: "A 29-year-old woman receives a routine tetanus booster and volunteers for a study. Two populations of B cells from her blood are tested with the same group of tetanus-specific helper T cells. At a high concentration of tetanus toxoid, both B-cell populations stimulate the T cells. At a low concentration, only population 1 does so. Both populations take up the same amount of a dissolved tracer by fluid-phase endocytosis. When equal amounts of intact toxoid are delivered directly into their antigen-processing vesicles, the two populations stimulate the T cells equally, even at the lowest dose tested. Which function gives population 1 its advantage when extracellular toxoid is scarce?",
+    options: [
+      { label: "A", text: "Capture by surface immunoglobulin" },
+      { label: "B", text: "Costimulation through B7 ligands" },
+      { label: "C", text: "Fluid-phase uptake of extracellular material" },
+      { label: "D", text: "Loading of peptides onto MHC II" },
+      { label: "E", text: "Proteolysis of antigen in endosomes" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7036",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "pathology"],
+    stem: "A 41-year-old woman develops shortness of breath and leg swelling 3 months after gastric bypass surgery. Since surgery she has vomited most solid meals and stopped taking her supplements. Her feet are warm, her neck veins are distended, and she has pitting edema. Hemoglobin and thyroid-stimulating hormone concentrations are normal. Echocardiography shows a hyperdynamic left ventricle. Cardiac output is elevated, systemic vascular resistance is low, and lactate is increased despite an arterial oxygen saturation of 98%. Which diagnosis best explains these findings?",
+    options: [
+      { label: "A", text: "Alcohol-related dilated cardiomyopathy" },
+      { label: "B", text: "Cardiac beriberi" },
+      { label: "C", text: "Constrictive pericarditis" },
+      { label: "D", text: "Iron deficiency anemia" },
+      { label: "E", text: "Thyrotoxicosis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7037",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "biochemistry"],
+    stem: "A 46-year-old man is evaluated for yellowing of his eyes. He first noticed a change in the appearance of his thigh 6 days ago, after a weekend of moving furniture. Over the same weekend he skipped several meals. The photograph shows the area today. He has no abdominal pain and has resumed his normal diet. His hemoglobin concentration was 12.8 g/dL at the initial visit and is 12.9 g/dL now. Total bilirubin has risen from 0.8 to 2.9 mg/dL, of which 0.3 mg/dL is direct. Serum aminotransferases and alkaline phosphatase are within their reference ranges. A peripheral smear shows no spherocytes or fragments. Plasma haptoglobin is normal, and urine dipstick is negative for heme and bilirubin. He has received no blood products. Which process links the finding shown to the increase in his bilirubin concentration?",
+    options: [
+      { label: "A", text: "Accelerated release of hemoglobin into plasma from circulating erythrocytes" },
+      { label: "B", text: "Breakdown of heme in erythrocytes that have entered soft tissue" },
+      { label: "C", text: "Decreased drainage of conjugated bilirubin through the common bile duct" },
+      { label: "D", text: "Preferential splenic removal of antibody-coated erythrocytes from the circulation" },
+      { label: "E", text: "Reduced hepatic conjugation of bilirubin following a period of fasting" }
+    ],
+    answer: "B",
+    media: { src: "img/q7037-thigh.jpg", alt: "A broad area of purple discoloration extends across the posterior thigh with paler yellow skin along part of its margin." }
+  },
+  {
+    id: "q7038",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "pathology"],
+    stem: "A 74-year-old man has had severe itching for several weeks. Raised red plaques on his lower abdomen have begun to develop blisters. The blisters remain intact when he puts on his clothes, and his mouth is unaffected. A biopsy shows eosinophils beneath the entire epidermis, which forms the roof of the blister. His serum is tested against normal skin that has been split through the basement membrane zone. IgG binds to the epidermal side of the artificial split. Which diagnosis best accounts for these findings?",
+    options: [
+      { label: "A", text: "Bullous pemphigoid" },
+      { label: "B", text: "Dermatitis herpetiformis" },
+      { label: "C", text: "Epidermolysis bullosa acquisita" },
+      { label: "D", text: "Linear IgA bullous dermatosis" },
+      { label: "E", text: "Pemphigus vulgaris" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7039",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology"],
+    stem: "A 7-year-old boy has a positive nasopharyngeal test for Bordetella pertussis. Azithromycin is started on the second day of coughing fits. After five full days of effective therapy, he still coughs in bursts and sometimes vomits afterward. He has no fever or hypoxemia. Which combination is expected at this point?",
+    optionHeaders: ["Communicability", "Coughing fits"],
+    options: [
+      { label: "A", text: "Has ended, Can persist for weeks", cells: ["Has ended", "Can persist for weeks"] },
+      { label: "B", text: "Has ended, Should have resolved", cells: ["Has ended", "Should have resolved"] },
+      { label: "C", text: "Persists, Can persist for weeks", cells: ["Persists", "Can persist for weeks"] },
+      { label: "D", text: "Persists, Should have resolved", cells: ["Persists", "Should have resolved"] }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7040",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A 31-year-old woman brings her supplement bottle and a seven-day food record to a preconception visit. She takes 5,000 IU of vitamin A as retinol each day. A fortified drink she consumes daily supplies another 300 micrograms of retinol activity equivalents (RAE) as retinyl palmitate. One serving of liver during the week provided 9,800 micrograms RAE of preformed vitamin A. She also ate carrots providing an average of 400 micrograms RAE per day as beta-carotene. For retinol, 1 IU equals 0.3 micrograms RAE. Which average daily intake from these sources should be counted against the adult upper intake level for preformed vitamin A?",
+    options: [
+      { label: "A", text: "1,700 µg RAE" },
+      { label: "B", text: "1,800 µg RAE" },
+      { label: "C", text: "2,900 µg RAE" },
+      { label: "D", text: "3,200 µg RAE" },
+      { label: "E", text: "3,600 µg RAE" },
+      { label: "F", text: "11,600 µg RAE" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7041",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 58-year-old woman with expressive aphasia after a stroke is deciding whether to have an elective procedure. At earlier visits she indicated her preferences by pointing to a laminated board. She can read short sentences, nod and shake her head reliably, and write single words. Today the physician reviews the expected benefit and the option of continued observation, and the patient correctly identifies the main risks of each. The two choices appear side by side on the board in small boxes of equal size. When asked for her decision, she sets her fingertip on the border between them. Her husband says that before the stroke she would have wanted the procedure. The patient looks at the physician and reaches for the board again. Which response by the physician is most appropriate?",
+    options: [
+      { label: "A", text: "“Before I record your choice, could you write one word for the option you want?”" },
+      { label: "B", text: "“Could you and your husband agree on a choice together before we continue with the visit?”" },
+      { label: "C", text: "“I see your finger near the procedure. I will record that choice unless you stop me.”" },
+      { label: "D", text: "“Let’s schedule a formal capacity evaluation before we discuss these two choices any further.”" },
+      { label: "E", text: "“Would you like me to enter the preference your husband thinks you would have expressed?”" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7042",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 46-year-old man has fever, splenomegaly, and pancytopenia. His serum ferritin concentration is 5,200 ng/mL. A splenic tissue section is shown. The stain colors fungal cell walls purple. His hematologist is also evaluating him for hemophagocytic lymphohistiocytosis. Where are most of the fungal forms in this field, and does the field demonstrate engulfment of recognizable host blood cells?",
+    optionHeaders: ["Location of fungal forms", "Engulfed host blood cells demonstrated?"],
+    options: [
+      { label: "A", text: "Extracellular, No", cells: ["Extracellular", "No"] },
+      { label: "B", text: "Extracellular, Yes", cells: ["Extracellular", "Yes"] },
+      { label: "C", text: "In erythrocytes, No", cells: ["In erythrocytes", "No"] },
+      { label: "D", text: "In macrophages, No", cells: ["In macrophages", "No"] },
+      { label: "E", text: "In macrophages, Yes", cells: ["In macrophages", "Yes"] }
+    ],
+    answer: "D",
+    media: { src: "img/q7042-section.jpg", alt: "Clusters of small purple-walled round bodies lie within the outlines of much larger yellow-brown cells. No inclusion with the size and shape of an intact blood cell is evident within those cells." }
+  },
+  {
+    id: "q7043",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A clinic uses a risk score to offer an intensive prevention visit to every patient whose predicted one-year risk is at least 15%. It can provide 43 such visits per month. In a large validation cohort with complete follow-up, the observed event frequencies differed from the original predicted probabilities. The clinic replaces each original prediction with the corresponding observed frequency, preserving the order of all four groups. It expects the patient numbers shown below next month. Each eligible patient will be offered one visit, and no visits are reserved for patients outside these groups. After the update, how many additional appointments beyond the clinic’s monthly capacity would be needed to offer every eligible patient a visit?",
+    stemBlocks: [{"type": "paragraph", "text": "A clinic uses a risk score to offer an intensive prevention visit to every patient whose predicted one-year risk is at least 15%. It can provide 43 such visits per month. In a large validation cohort with complete follow-up, the observed event frequencies differed from the original predicted probabilities. The clinic replaces each original prediction with the corresponding observed frequency, preserving the order of all four groups. It expects the patient numbers shown below next month. Each eligible patient will be offered one visit, and no visits are reserved for patients outside these groups."}, {"type": "table", "headers": ["Original predicted risk", "Observed one-year event frequency", "Patients expected next month"], "rows": [["5%", "7%", "50"], ["12%", "16%", "30"], ["18%", "24%", "20"], ["28%", "38%", "10"]]}, {"type": "paragraph", "text": "After the update, how many additional appointments beyond the clinic’s monthly capacity would be needed to offer every eligible patient a visit?"}],
+    options: [
+      { label: "A", text: "0 visits" },
+      { label: "B", text: "13 visits" },
+      { label: "C", text: "17 visits" },
+      { label: "D", text: "30 visits" },
+      { label: "E", text: "60 visits" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7044",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "immunology"],
+    stem: "An 8-year-old girl has had two episodes of pneumococcal bacteremia and an episode of invasive Haemophilus influenzae infection. Between illnesses she has normal growth and no chronic productive cough. Her spleen is present. Neutrophil count, total immunoglobulins and antibody responses to capsular vaccines are normal. Testing on two occasions shows a profoundly low C3 concentration with normal concentrations of C5 through C9. Her serum contains antibodies that bind the capsule of the pneumococcal strain from her last episode. Which defense against organisms bearing this capsule is still most directly impaired?",
+    options: [
+      { label: "A", text: "Assembly of membrane pores" },
+      { label: "B", text: "Axonemal microtubule sliding" },
+      { label: "C", text: "Intracellular respiratory burst" },
+      { label: "D", text: "Opsonin deposition" },
+      { label: "E", text: "Secretory IgA transport" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7045",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 26-year-old woman at 22 weeks of gestation is evaluated for 10 days of worsening vision in both eyes. She had no visual symptoms at her first prenatal visit. Examination reveals a few painless enlarged lymph nodes. The photograph shows a new eruption on her hands. She has no oral or genital ulcers, joint swelling, headache, or cranial nerve deficit. Slit-lamp and dilated examinations show inflammation in both the anterior chamber and vitreous. She recalls receiving treatment for a sexually transmitted infection several years ago but has no records. A serum treponemal antibody assay is reactive, and the rapid plasma reagin titer is 1:8. Cerebrospinal fluid obtained at the referring hospital has normal cell count and protein and a nonreactive VDRL. Which diagnosis best unifies her ocular and cutaneous findings?",
+    options: [
+      { label: "A", text: "Behçet disease" },
+      { label: "B", text: "Ocular syphilis" },
+      { label: "C", text: "Reactive arthritis" },
+      { label: "D", text: "Sarcoidosis" },
+      { label: "E", text: "Vogt–Koyanagi–Harada disease" }
+    ],
+    answer: "B",
+    media: { src: "img/q7045-palms.jpg", alt: "Both palms show scattered, discrete, dark round lesions. Some have a slightly raised or scaly center." }
+  },
+  {
+    id: "q7046",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "immunology"],
+    stem: "A 32-year-old baker develops chest tightness within minutes of opening a sack of flour. He leaves work and by lunchtime can breathe normally. That evening, while reading at home, he again begins to wheeze. During a later supervised evaluation a single exposure to wheat flour produces two distinct decreases in FEV₁ separated by several hours of normal airflow. Both episodes respond to an inhaled bronchodilator. Oxygen saturation and diffusing capacity remain normal. Which process best accounts for the evening episode?",
+    options: [
+      { label: "A", text: "Acute hypersensitivity pneumonitis" },
+      { label: "B", text: "Inducible laryngeal obstruction" },
+      { label: "C", text: "Late asthmatic response" },
+      { label: "D", text: "Persistent mucous plugging" },
+      { label: "E", text: "Repeat immediate hypersensitivity" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7047",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 15-month-old girl brings a toy to her father during a clinic visit. When he leaves to get her coat, she stops playing and walks to the door. On his return she reaches up, quiets briefly against his shoulder, and then climbs down to examine an unfamiliar toy. He has given no instruction and has not handled the toy. Which developmental behavior does this sequence illustrate?",
+    options: [
+      { label: "A", text: "Deferred imitation" },
+      { label: "B", text: "Habituation" },
+      { label: "C", text: "Secure-base behavior" },
+      { label: "D", text: "Social referencing" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7048",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A 51-year-old woman has a feeding tube placed during resection of a retroperitoneal mass. After feeding resumes, an abdominal drain begins returning cloudy fluid. The formula contains triglycerides emulsified in water and contains no human proteins. The surgeon considers leakage of the formula itself or an injury to lymphatic vessels near the intestinal mesentery. A sample of drain fluid contains triglyceride-rich particles. Which component of those particles would be the strongest evidence that the fat had already passed through enterocytes?",
+    options: [
+      { label: "A", text: "Albumin" },
+      { label: "B", text: "Apolipoprotein A-I" },
+      { label: "C", text: "Apolipoprotein B-48" },
+      { label: "D", text: "Apolipoprotein B-100" },
+      { label: "E", text: "Apolipoprotein C-II" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7049",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "During a monitored cold-water exercise, a healthy volunteer is helped out of the water, dried, and placed under a warming blanket. She remains conscious and continues to shiver. An esophageal probe and a probe deep in the thigh muscle were in place before immersion. Both sensors are checked and remain in position. The graph shows their readings after she leaves the water. For the first 15 minutes, independent measurements show that metabolic heat production plus heat supplied by the blanket exceeds total heat loss to the surroundings. Which process best accounts for the change at the core during that interval?",
+    options: [
+      { label: "A", text: "Decreased heat loss by evaporation" },
+      { label: "B", text: "Increased muscular heat production" },
+      { label: "C", text: "Internal redistribution of heat" },
+      { label: "D", text: "Net conductive loss to the room" },
+      { label: "E", text: "Raised hypothalamic set point" }
+    ],
+    answer: "C",
+    media: { src: "img/q7049-temperature.svg", alt: "At 0, 15 and 40 minutes, core temperature is about 34.8, 34.0 and 35.0°C and thigh muscle temperature is about 28.6, 29.6 and 31.0°C." }
+  },
+  {
+    id: "q7050",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology"],
+    stem: "A 46-year-old man receives intravenous fosphenytoin for persistent seizures. Fosphenytoin is a phosphate ester converted in the circulation to phenytoin. No further antiseizure drug is given during the next 3 hours. At each time shown, a single blood specimen is split between two methods for measuring total phenytoin. The laboratory chromatographically separates the ester from phenytoin before measuring the latter. Albumin is normal and stable. The results are shown.\n\nTotal phenytoin concentration\nTime after infusion | Antibody assay | Chromatography\n10 minutes | 29 μg/mL | 9 μg/mL\n3 hours | 15 μg/mL | 15 μg/mL\n\nWhich mechanism best explains the difference between the two results at 10 minutes?",
+    stemBlocks: [{"type": "paragraph", "text": "A 46-year-old man receives intravenous fosphenytoin for persistent seizures. Fosphenytoin is a phosphate ester converted in the circulation to phenytoin. No further antiseizure drug is given during the next 3 hours. At each time shown, a single blood specimen is split between two methods for measuring total phenytoin. The laboratory chromatographically separates the ester from phenytoin before measuring the latter. Albumin is normal and stable. The results are shown."}, {"type": "table", "caption": "Total phenytoin concentration", "headers": ["Time after infusion", "Antibody assay", "Chromatography"], "rows": [["10 minutes", "29 μg/mL", "9 μg/mL"], ["3 hours", "15 μg/mL", "15 μg/mL"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which mechanism best explains the difference between the two results at 10 minutes?"}],
+    options: [
+      { label: "A", text: "Antibody cross-reactivity" },
+      { label: "B", text: "Displacement from albumin" },
+      { label: "C", text: "Enhanced tubular secretion" },
+      { label: "D", text: "Inhibition of hydroxylation" },
+      { label: "E", text: "Saturation of hepatic metabolism" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7051",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A physician meets with a patient after a clinic employee opened her chart without a work-related reason. The privacy office confirmed that the employee viewed her problem list. The patient missed work to attend two meetings with the office. Her employer offers to restore her paid leave if she documents the reason for the absences. The patient says, “My manager can know the clinic made a mistake. I want the time back, but I don't want anyone there to know what condition I have.” The clinic's investigation letter includes her diagnosis. Which response best addresses her request?",
+    options: [
+      { label: "A", text: "“Give your manager the investigation letter in a sealed envelope and ask that only human resources read it.”" },
+      { label: "B", text: "“I can call your manager to describe what happened and decide during the call which details are necessary.”" },
+      { label: "C", text: "“I can give you a standard visit note that lists the appointment dates and the medical problem associated with each visit.”" },
+      { label: "D", text: "“We can explain your absence as a personal medical visit and omit the clinic incident from the documentation.”" },
+      { label: "E", text: "“We can write a letter documenting the incident and your meeting dates. Let's review what it says before you share it.”" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7052",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "pathology"],
+    stem: "A 9-year-old boy is brought to the clinic because of constipation, thirst, and nocturia. He has lost 2 kg. His 12-year-old sister has similar symptoms. Neither had hypercalcemia on routine testing last year. Two months ago, both began taking a liquid nutritional supplement compounded for the family. Their parents take none. In each child, serum calcium is greater than 13 mg/dL, parathyroid hormone is below the reference interval, and urinary calcium excretion is increased. The boy's 25-hydroxyvitamin D is 236 ng/mL (reference 20–50), whereas his 1,25-dihydroxyvitamin D is within the reference interval. Which cause best explains the children's findings?",
+    options: [
+      { label: "A", text: "Excess calcium carbonate" },
+      { label: "B", text: "Excess cholecalciferol" },
+      { label: "C", text: "Excess retinol" },
+      { label: "D", text: "Familial hypocalciuric hypercalcemia" },
+      { label: "E", text: "Granulomatous calcitriol production" },
+      { label: "F", text: "Primary hyperparathyroidism" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7053",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "nutrition"],
+    stem: "A 16-year-old girl with type 1 diabetes notices that a bedtime snack usually prevents nighttime hypoglycemia after basketball. To examine the timing of her glucose requirement, she spends two nights in a research unit. She rests on one afternoon and plays basketball on the other. Meals, insulin doses, and evening glucose levels are matched. At 2 AM on each night, staff maintain a stable glucose concentration of 100 mg/dL with an intravenous glucose infusion. By then the evening meal has been absorbed, and urine contains no glucose. On the rest night, endogenous glucose production is 1.5 mg/kg/min and the infusion supplies 1.2 mg/kg/min. On the exercise night the corresponding rates are 1.7 and 2.2 mg/kg/min. Which change best accounts for her higher overnight carbohydrate requirement after exercise?",
+    options: [
+      { label: "A", text: "Decreased disposal accompanied by decreased production" },
+      { label: "B", text: "Decreased production with unchanged disposal" },
+      { label: "C", text: "Equal increases in production and disposal" },
+      { label: "D", text: "Increased disposal exceeding the rise in production" },
+      { label: "E", text: "Increased production exceeding the rise in disposal" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7054",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A 7-year-old boy with drug-resistant epilepsy has had fewer seizures since starting a classic ketogenic diet. He now has hard, painful stools. He drinks very little between meals. His dietitian arranges for him to take water to school and asks his parents to replace a low-fiber afternoon snack. Each proposed portion has the same amount of fat. The new snack must supply at least 3 g of fiber and keep his prescribed ratio of 3 g of fat for every gram of protein plus available carbohydrate. Fiber has already been excluded from the available carbohydrate column.\n\nWeighed snack portions\nSnack | Fat (g) | Protein (g) | Available carbohydrate (g) | Fiber (g)\nAvocado dip with cucumber | 21 | 3 | 4 | 5\nCheese with olives | 21 | 6 | 1 | 1\nNut butter with pear | 21 | 5 | 5 | 4\nYogurt with chia | 21 | 7 | 2 | 3\n\nWhich snack best meets both goals?",
+    stemBlocks: [{"type": "paragraph", "text": "A 7-year-old boy with drug-resistant epilepsy has had fewer seizures since starting a classic ketogenic diet. He now has hard, painful stools. He drinks very little between meals. His dietitian arranges for him to take water to school and asks his parents to replace a low-fiber afternoon snack. Each proposed portion has the same amount of fat. The new snack must supply at least 3 g of fiber and keep his prescribed ratio of 3 g of fat for every gram of protein plus available carbohydrate. Fiber has already been excluded from the available carbohydrate column."}, {"type": "table", "caption": "Weighed snack portions", "headers": ["Snack", "Fat (g)", "Protein (g)", "Available carbohydrate (g)", "Fiber (g)"], "rows": [["Avocado dip with cucumber", "21", "3", "4", "5"], ["Cheese with olives", "21", "6", "1", "1"], ["Nut butter with pear", "21", "5", "5", "4"], ["Yogurt with chia", "21", "7", "2", "3"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which snack best meets both goals?"}],
+    options: [
+      { label: "A", text: "Avocado snack" },
+      { label: "B", text: "Cheese snack" },
+      { label: "C", text: "Nut butter snack" },
+      { label: "D", text: "Yogurt snack" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7055",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "An 8-year-old girl with fever refuses to bear weight on her right leg. Her mother recalls a fall onto that knee at soccer, but the skin never broke. MRI shows a focus of inflammation centered in the proximal tibial metaphysis. The knee joint and the tissues between the cortex and skin are normal. Two blood cultures grow Staphylococcus aureus. That evening the girl reports pain in her left upper arm, and imaging shows a second, similar focus near the shoulder. Which route best accounts for the distribution of infection?",
+    options: [
+      { label: "A", text: "Direct inoculation through skin" },
+      { label: "B", text: "Extension from an infected joint" },
+      { label: "C", text: "Inward spread from adjacent cellulitis" },
+      { label: "D", text: "Seeding from the bloodstream" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7056",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["histology-cell-biology", "pathology"],
+    stem: "A 34-year-old patient has a firm, nontender nodule on the upper arm that has slowly enlarged over eight months. The overlying skin is intact. A representative hematoxylin and eosin section from the biopsy is shown. Which special-stain finding would best demonstrate the material responsible for most of the lesion’s volume?",
+    options: [
+      { label: "A", text: "Black fibers with an elastic stain" },
+      { label: "B", text: "Black granules with Fontana–Masson stain" },
+      { label: "C", text: "Blue bundles with Masson trichrome" },
+      { label: "D", text: "Blue pools with Alcian blue" },
+      { label: "E", text: "Green birefringence after Congo red staining" }
+    ],
+    answer: "C",
+    media: { src: "img/q7056-arm-section.jpg", alt: "A dark surface layer lies along the left edge of the section. Beneath it, broad, smooth, intensely pink strands run in different directions through the deeper tissue. Only occasional nuclei lie within the thickest strands." }
+  },
+  {
+    id: "q7057",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 56-year-old man taking naproxen for knee pain has had intermittent burning epigastric discomfort for a month. At work today the pain changes abruptly and spreads across his abdomen. He lies very still with his knees bent. Even light percussion causes pain, and his abdominal wall remains rigid during expiration. An upright radiograph shows a thin crescent of gas beneath the right hemidiaphragm. Which diagnosis best explains this change?",
+    options: [
+      { label: "A", text: "Acute cholecystitis" },
+      { label: "B", text: "Acute pancreatitis" },
+      { label: "C", text: "Bleeding peptic ulcer" },
+      { label: "D", text: "Gastric outlet obstruction" },
+      { label: "E", text: "Perforated peptic ulcer" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7058",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 68-year-old librarian with a family history of shaky hands has had a bilateral tremor while pouring drinks since her thirties. The tremor has changed little. Over the last year she has started taking longer to fasten buttons with her left hand. She walks with less left arm swing. Power is full. When she rapidly taps her left thumb and index finger together, the taps gradually become smaller and slower. There is sustained resistance when the examiner passively flexes and extends her relaxed left wrist. Which syndrome best accounts for the new findings?",
+    options: [
+      { label: "A", text: "Cerebellar ataxia" },
+      { label: "B", text: "Dystonia" },
+      { label: "C", text: "Essential tremor" },
+      { label: "D", text: "Parkinsonism" },
+      { label: "E", text: "Pyramidal weakness" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7059",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 53-year-old music teacher has several months of noisy breathing when demonstrating long phrases to her choir. The sound is loudest over the neck. A trial of albuterol has made little difference. During pulmonary testing, she reproduces the sound on three acceptable maximal efforts. All three loops have the same contour. One is shown with a reference loop from a healthy person of similar size. Positive flow denotes expiration and negative flow denotes inspiration. Which mechanism best explains the difference between the loops?",
+    options: [
+      { label: "A", text: "Compression of a thoracic airway during expiration" },
+      { label: "B", text: "Fixed narrowing of the trachea throughout the breath" },
+      { label: "C", text: "Inward collapse of a cervical airway during inspiration" },
+      { label: "D", text: "Loss of elastic recoil from alveolar destruction" },
+      { label: "E", text: "Reduced expansion of fibrotic lung tissue" }
+    ],
+    answer: "C",
+    media: { src: "img/q7059-flow.svg", alt: "Flow is positive during expiration and negative during inspiration. The patient and reference loops have nearly identical positive limbs and reach 4 L of expired volume. The reference inspiratory limb is curved and reaches −5 L/s. The patient’s lower limb remains near −2 L/s between 0.5 and 3.5 L." }
+  },
+  {
+    id: "q7060",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "Before a breast biopsy, a woman told her physician, “When the report is ready, please tell my sister first. She is good at helping me sort things out.” The report is now available, but her sister has been on a flight and has not been reached. At her appointment the patient sits down and asks, “Did they find cancer?” She can make her own medical decisions. What should the physician say next?",
+    options: [
+      { label: "A", text: "“Can we wait until she lands and discuss it together on speakerphone?”" },
+      { label: "B", text: "“I have the result. Let me go through the report with you from the beginning.”" },
+      { label: "C", text: "“I promised to call your sister first. I’ll have her get in touch with you.”" },
+      { label: "D", text: "“What are you most worried the biopsy might show?”" },
+      { label: "E", text: "“You’d asked me to tell your sister first. Would you like me to tell you now?”" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7061",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition"],
+    stem: "A 49-year-old woman with an elevated LDL cholesterol level wants to start with one change to her usual cooking. She has been choosing her fats by whether they come from plants. Her dietitian records everything she eats from five recipes on a typical day. Each recipe is divided into equal portions, and all of the added oil stays in the finished dish. The patient eats one portion of each recipe. She is willing to replace the oil in one whole recipe with the same volume of canola oil, which has 1 g of saturated fat per tablespoon. All five oils and canola oil provide about the same energy per tablespoon.\n\nOil used in the whole recipe\nRecipe | Oil | Amount (tbsp) | Recipe yield (portions) | Saturated fat (g/tbsp)\nBreakfast oats | Coconut | 1 | 3 | 12\nBean stew | Palm | 4 | 4 | 7\nNoodle salad | Sesame | 3 | 3 | 2\nRice pilaf | Peanut | 2 | 4 | 2.5\nRoasted squash | Olive | 2 | 2 | 2\n\nWhich recipe change would reduce her own saturated fat intake the most?",
+    stemBlocks: [{"type": "paragraph", "text": "A 49-year-old woman with an elevated LDL cholesterol level wants to start with one change to her usual cooking. She has been choosing her fats by whether they come from plants. Her dietitian records everything she eats from five recipes on a typical day. Each recipe is divided into equal portions, and all of the added oil stays in the finished dish. The patient eats one portion of each recipe. She is willing to replace the oil in one whole recipe with the same volume of canola oil, which has 1 g of saturated fat per tablespoon. All five oils and canola oil provide about the same energy per tablespoon."}, {"type": "table", "caption": "Oil used in the whole recipe", "headers": ["Recipe", "Oil", "Amount (tbsp)", "Recipe yield (portions)", "Saturated fat (g/tbsp)"], "rows": [["Breakfast oats", "Coconut", "1", "3", "12"], ["Bean stew", "Palm", "4", "4", "7"], ["Noodle salad", "Sesame", "3", "3", "2"], ["Rice pilaf", "Peanut", "2", "4", "2.5"], ["Roasted squash", "Olive", "2", "2", "2"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which recipe change would reduce her own saturated fat intake the most?"}],
+    options: [
+      { label: "A", text: "Bean stew" },
+      { label: "B", text: "Breakfast oats" },
+      { label: "C", text: "Noodle salad" },
+      { label: "D", text: "Rice pilaf" },
+      { label: "E", text: "Roasted squash" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7062",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 26-year-old man has had burning at the tip of his penis with urination for 6 days. He recently had sex with a new partner. Two midstream urine specimens collected before any antibiotics grew no routine urinary pathogen. He is afebrile and has no flank, perineal or scrotal pain. A small amount of discharge is present at the urethral meatus. A Gram stain of the discharge shows many neutrophils and no intracellular gram-negative diplococci. A first-catch urine sample has been sent for nucleic acid testing. Which diagnosis is best supported now?",
+    options: [
+      { label: "A", text: "Acute bacterial cystitis" },
+      { label: "B", text: "Acute bacterial prostatitis" },
+      { label: "C", text: "Acute epididymitis" },
+      { label: "D", text: "Gonococcal urethritis" },
+      { label: "E", text: "Nongonococcal urethritis" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7063",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 74-year-old woman is admitted with nausea and a serum sodium concentration of 114 mmol/L after starting chlorthalidone. Her previous sodium concentration was 118 mmol/L three days ago. The diuretic is stopped. As the nausea resolves, her urine output rises from 45 to 450 mL/h and urine osmolality falls to 75 mOsm/kg. Her serum sodium has already risen to 126 mmol/L in 8 hours. The nephrology team gives desmopressin and intravenous 5% dextrose in water, with frequent measurement of serum sodium and urine output. Why add desmopressin to the fluid infusion?",
+    options: [
+      { label: "A", text: "Deliver water already lost in the urine" },
+      { label: "B", text: "Increase filtration of circulating sodium" },
+      { label: "C", text: "Limit continued renal loss of water" },
+      { label: "D", text: "Promote urinary excretion of concentrated sodium chloride" },
+      { label: "E", text: "Shift extracellular water directly into neurons" }
     ],
     answer: "C"
   }

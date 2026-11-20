@@ -12312,6 +12312,44 @@ function ventricularRelaxation7010() {
   return plot.finish();
 }
 
+function temperaturesAfterRescue7049() {
+  const ox = 92,
+    oy = 330;
+  const x = t => ox + 14 * t;
+  const y = c => oy - (c - 28) * 34;
+  const p = ['<svg xmlns="http://www.w3.org/2000/svg" width="750" height="425" viewBox="0 0 750 425"><title>Temperature measurements after leaving the water</title><rect width="750" height="425" fill="white"/><g fill="#151515" font-family="Arial,sans-serif" font-size="17">'];
+  const label = (a, b, text, anchor = 'middle') => p.push('<text x="' + a + '" y="' + b + '" text-anchor="' + anchor + '">' + text + '</text>');
+  const line = (a, b, c, d, color, width) => p.push('<line x1="' + a + '" y1="' + b + '" x2="' + c + '" y2="' + d + '" stroke="' + color + '" stroke-width="' + width + '"/>');
+  for (let c = 28; c <= 36; c += 2) {
+    line(ox, y(c), x(40), y(c), '#d4d4d4', 1);
+    label(77, y(c) + 6, c, 'end');
+  }
+  line(ox, y(36), ox, oy, '#151515', 2);
+  line(ox, oy, x(40), oy, '#151515', 2);
+  for (let t = 0; t <= 40; t += 10) {
+    line(x(t), oy, x(t), oy + 6, '#151515', 2);
+    label(x(t), oy + 26, t);
+  }
+  label(95, 33, 'Temperature (°C)', 'start');
+  label(376, 397, 'Minutes after removal from water');
+  const series = (values, dash, open) => {
+    const pts = values.map((v, i) => [x(i * 5), y(v)]);
+    p.push('<polyline points="' + pts.map(a => a.join(',')).join(' ') + '" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="' + dash + '"/>');
+    for (const [a, b] of pts) {
+      if (open) p.push('<rect x="' + (a - 4) + '" y="' + (b - 4) + '" width="8" height="8" fill="white" stroke="#222" stroke-width="2"/>');else p.push('<circle cx="' + a + '" cy="' + b + '" r="4" fill="#222"/>');
+    }
+  };
+  series([34.8, 34.5, 34.2, 34.0, 34.0, 34.2, 34.5, 34.8, 35.0], 'none', false);
+  series([28.6, 28.9, 29.2, 29.6, 29.9, 30.2, 30.5, 30.8, 31.0], '7 5', true);
+  label(x(40) + 12, y(35.0) + 6, 'Core', 'start');
+  label(x(40) + 12, y(31.0) + 6, 'Thigh', 'start');
+  return p.join('') + '</g></svg>';
+}
+
+function cervicalFlow7059() {
+  return "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 450\" width=\"760\" height=\"450\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">Maximal flow-volume loops</title><desc id=\"desc\">The expiratory contours are nearly identical. The inspiratory limb of the patient is flat near minus two liters per second. The reference inspiratory limb reaches minus five liters per second.</desc>\n<rect width=\"760\" height=\"450\" fill=\"white\"/>\n<g font-family=\"Arial, sans-serif\" fill=\"#152637\">\n<text x=\"91\" y=\"31\" font-size=\"20\" font-weight=\"bold\">Maximal flow–volume loops</text>\n<g font-size=\"15\"><path d=\"M420 27h36\" stroke=\"#174c70\" stroke-width=\"3.7\"/><text x=\"463\" y=\"33\">Patient</text><path d=\"M555 27h36\" stroke=\"#747e85\" stroke-width=\"2.9\" stroke-dasharray=\"7 5\"/><text x=\"599\" y=\"33\">Reference</text></g>\n<g stroke=\"#dce2e6\" stroke-width=\"1\"><path d=\"M106 74H669M106 120H669M106 166H669M106 212H669M106 304H669M106 350H669M106 396H669M243 62V396M380 62V396M517 62V396M654 62V396\"/></g>\n<path d=\"M106 58V396M106 258H669\" fill=\"none\" stroke=\"#273741\" stroke-width=\"1.6\"/>\n<g font-size=\"14\" text-anchor=\"end\"><text x=\"94\" y=\"79\">8</text><text x=\"94\" y=\"125\">6</text><text x=\"94\" y=\"171\">4</text><text x=\"94\" y=\"217\">2</text><text x=\"94\" y=\"263\">0</text><text x=\"94\" y=\"309\">−2</text><text x=\"94\" y=\"355\">−4</text><text x=\"94\" y=\"401\">−6</text></g>\n<g font-size=\"14\" text-anchor=\"middle\"><text x=\"106\" y=\"418\">0</text><text x=\"243\" y=\"418\">1</text><text x=\"380\" y=\"418\">2</text><text x=\"517\" y=\"418\">3</text><text x=\"654\" y=\"418\">4</text></g>\n<text x=\"380\" y=\"442\" font-size=\"16\" text-anchor=\"middle\">Volume expired (L)</text>\n<text transform=\"translate(38 230) rotate(-90)\" font-size=\"16\" text-anchor=\"middle\">Airflow (L/s)</text>\n<g font-size=\"13\"><text x=\"677\" y=\"162\">Expiration</text><text x=\"677\" y=\"330\">Inspiration</text></g>\n<path d=\"M106 258 Q127 158 170 89 C271 106 445 190 654 258 C590 337 497 373 380 373 C261 373 161 334 106 258Z\" fill=\"none\" stroke=\"#747e85\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/>\n<path d=\"M106 258 Q126 166 173 96 C270 112 433 190 654 258 C646 280 626 303 599 304 L165 304 C137 303 116 285 106 258Z\" fill=\"none\" stroke=\"#174c70\" stroke-width=\"3.7\" stroke-linejoin=\"round\"/>\n</g></svg>";
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12820,6 +12858,8 @@ export const FIGURES = {
   'q6962-thresholds.svg': ventricularCapture6962,
   'q7009-pupil.svg': pupilTrials7009,
   'q7010-pressure.svg': ventricularRelaxation7010,
+  'q7049-temperature.svg': () => temperaturesAfterRescue7049().replace(/\n$/, '') + '\n',
+  'q7059-flow.svg': () => cervicalFlow7059().replace(/\n$/, '') + '\n',
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
