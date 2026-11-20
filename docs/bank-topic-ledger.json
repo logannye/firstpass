@@ -52478,5 +52478,325 @@
   "diagnosis": "A language production deficit in a fluent signer after focal cerebral injury",
   "concept": "Signed languages use structured words and grammar independent of speech. Injury to language networks can impair signed word production or grammatical structure despite preserved ability to see and perform nonlinguistic gestures.",
   "asks": "Use the dissociation between signed language and nonlinguistic hand movements to identify aphasia."
+ },
+ {
+  "id": "q6584",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing parenchymal calcium deposition from a calculus in the collecting system",
+  "concept": "Localize two distinct gross renal abnormalities by examining the cut surface and the lumen draining toward the ureter.",
+  "asks": "Identify the processes represented by the pale foci and the larger brown material."
+ },
+ {
+  "id": "q6585",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing a small difference between serial ultrasound measurements",
+  "concept": "Acknowledge distress and use interobserver variation and a plan for consistent serial measurement to explain an uncertain trend.",
+  "asks": "Select a response to a patient who believes a small reported change proves tumor progression."
+ },
+ {
+  "id": "q6586",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing fatigable loss of sustained eyelid closure",
+  "concept": "Use the direction of lid movement during a sustained maneuver to distinguish weakness of closure from ptosis due to weak elevation.",
+  "asks": "Identify the muscle whose fatigue allows sclera to become visible."
+ },
+ {
+  "id": "q6587",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Respecting partial permission for an observer during a clinical encounter",
+  "concept": "Distinguish permission to observe one part of a visit from permission to hear newly introduced sensitive information.",
+  "asks": "Choose a response when a patient requests privacy for part of a teaching visit."
+ },
+ {
+  "id": "q6588",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying concordant ST elevation against the baseline precordial QRS pattern",
+  "concept": "Use the polarity of the patient's own QRS complexes to identify a concerning new ST change in left bundle branch block.",
+  "asks": "Identify the lead in which new ST elevation would be concordant with the baseline depolarization."
+ },
+ {
+  "id": "q6589",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Inflammatory scarring alopecia accompanying an eruption of lichen planus",
+  "concept": "Use the morphology of an associated mucocutaneous eruption and loss of follicular openings to distinguish competing diagnoses of scarring hair loss.",
+  "asks": "Identify the most likely cause of alopecia in a patient with the associated eruption."
+ },
+ {
+  "id": "q6590",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a rise in apparent filtration fraction when PAH extraction deteriorates",
+  "concept": "Distinguish a change in the fraction of a marker extracted from a change in the fraction of renal plasma filtered.",
+  "asks": "Predict the directions of uncorrected and extraction-corrected filtration fraction across two visits."
+ },
+ {
+  "id": "q6591",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing local pressure artifact in a continuous glucose monitor",
+  "concept": "Compare two independent monitoring sites and simultaneous capillary glucose with the timing of sleep position to distinguish local sensor attenuation from systemic hypoglycemia.",
+  "asks": "Identify the cause of the apparent overnight hypoglycemia."
+ },
+ {
+  "id": "q6592",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Folate insufficiency after replacing fortified staples in treated celiac disease",
+  "concept": "Assess dietary folate intake alongside evidence of mucosal healing and preserved absorption to distinguish deficient intake from active proximal enteropathy.",
+  "asks": "Identify the most likely cause of recurrent deficiency."
+ },
+ {
+  "id": "q6593",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Distinguishing patient-level from eye-level cumulative incidence",
+  "concept": "Use joint outcomes of paired organs to assign consistent numerators and denominators for two distinct one-year risks.",
+  "asks": "Calculate the patient-level and eye-level proportions developing retinopathy."
+ },
+ {
+  "id": "q6594",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dependence of a recorded vestibulocollic reflex on prestimulus neck muscle activity",
+  "concept": "Use repeated testing with matched neck muscle activation to distinguish an inadequate recording condition from a unilateral vestibular lesion.",
+  "asks": "Identify why the first left-sided evoked response was unusually small."
+ },
+ {
+  "id": "q6595",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peripheral androgen production in a child with discordant pubertal development",
+  "concept": "Compare systemic virilization with the unaffected testis and the gonadotropin response to distinguish autonomous steroid production from activation of the central pubertal axis.",
+  "asks": "Identify the mechanism accounting for marked androgen effects with a small contralateral gonad."
+ },
+ {
+  "id": "q6596",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Adapting inhaler selection to a patient's actual ability to deliver a dose",
+  "concept": "Separate accurate verbal understanding from physical ability and ask the patient to demonstrate a workable device before discharge.",
+  "asks": "Select the response that best addresses uncertainty about medication delivery."
+ },
+ {
+  "id": "q6597",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Calcium mobilization during recovery from rhabdomyolysis-associated kidney injury",
+  "concept": "Interpret a biphasic calcium disturbance alongside the time course of muscle injury, kidney recovery, and ectopic mineral deposits.",
+  "asks": "Identify the source of calcium during the later hypercalcemic phase."
+ },
+ {
+  "id": "q6598",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing early digoxin distribution from rapid drug elimination",
+  "concept": "Use the mass of drug still retained as plasma concentration falls to identify its movement into tissue after an intravenous dose.",
+  "asks": "Identify the pharmacokinetic process causing a high early level to decline before meaningful urinary loss."
+ },
+ {
+  "id": "q6599",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing the residual risk of tick-borne erythrocyte infection after splenectomy",
+  "concept": "Use a pathogen's erythrocyte tropism and exposure route to identify a prevention measure that still matters after standard postsplenectomy immunization.",
+  "asks": "Select the preventive measure directed at the severe infection described."
+ },
+ {
+  "id": "q6600",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed epithelial closure over exuberant granulation tissue",
+  "concept": "Separate a barrier to epidermal coverage from an absence of vascular or fibroblast growth in a healing wound.",
+  "asks": "Identify the repair process most directly limited by a raised wound bed."
+ },
+ {
+  "id": "q6601",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting avid sodium reabsorption during acute glomerular inflammation",
+  "concept": "Reconcile a low fractional excretion of sodium with evidence that the primary injury is within the kidney.",
+  "asks": "Select the nephron process that explains these apparently conflicting findings."
+ },
+ {
+  "id": "q6602",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversal of azygos outflow when caval obstruction lies below its entry",
+  "concept": "Trace collateral venous return from the upper body according to the location of an obstruction relative to the azygos arch.",
+  "asks": "Identify how the azygos system can return upper-body blood to the heart."
+ },
+ {
+  "id": "q6603",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing terminal erythroid differentiation in an actual peripheral blood film",
+  "concept": "Identify the small nucleated population from its morphology and predict the cell state immediately following its normal terminal differentiation.",
+  "asks": "Predict the next cellular event from a peripheral blood photograph."
+ },
+ {
+  "id": "q6604",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient persistence of cutaneous reactivity after passive transfer of allergen-specific IgE",
+  "concept": "Free IgE has a short serum lifetime. Once bound by its Fc portion to high-affinity receptors on tissue mast cells, allergen-specific IgE can confer local reactivity after the free antibody concentration falls below detection.",
+  "asks": "Explain how sensitization of skin persists after the circulating antibody concentration is no longer detectable."
+ },
+ {
+  "id": "q6605",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of coordinated convergence during near fixation",
+  "concept": "Convergence turns both eyes inward to maintain single vision on a near target. It can be deficient despite normal individual medial rectus function and normal accommodation.",
+  "asks": "Use near-distance differences, individual eye movements, and accommodation measurements to isolate the deficient eye movement."
+ },
+ {
+  "id": "q6606",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Spurious postprandial capillary hyperglycemia from glucose on the skin",
+  "concept": "Capillary glucose testing uses a small blood sample. A small amount of sugar on the skin can markedly raise the concentration measured in the sample even when circulating glucose is normal.",
+  "asks": "Use the site, timing and independent plasma measurement to identify a sampling error rather than abnormal systemic glucose regulation."
+ },
+ {
+  "id": "q6607",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different ovarian and cervical responses to clomiphene",
+  "concept": "Estrogen normally promotes abundant, watery, stretchable periovulatory cervical mucus. Clomiphene can oppose estrogen action at the cervix while its hypothalamic effects facilitate follicular development and ovulation.",
+  "asks": "Explain reduced cervical mucus quality during a cycle with a preserved estradiol rise and confirmed ovulation."
+ },
+ {
+  "id": "q6608",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meal-related modulation of free IGF through a binding protein",
+  "concept": "Feeding can change the availability of a circulating growth factor by altering its binding proteins. Insulin suppresses hepatic IGFBP-1 production, reducing one circulating pool of IGF-binding sites.",
+  "asks": "Distinguish a short-term change in free hormone after feeding from new pituitary growth hormone secretion."
+ },
+ {
+  "id": "q6609",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Age-specific red-cell recovery after splenectomy in pyruvate kinase deficiency",
+  "concept": "Cell counts reflect both production and survival. In pyruvate kinase deficiency the spleen can preferentially remove young red cells, so splenectomy can improve hemoglobin yet increase the number of circulating reticulocytes.",
+  "asks": "Use independent cell-entry and age-specific recovery measurements to distinguish increased survival of young erythrocytes from increased marrow delivery."
+ },
+ {
+  "id": "q6610",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying active inflammation at the edge of a bone fragment",
+  "concept": "An accumulation of cells with segmented nuclei next to a bone fragment supports acute suppurative inflammation. Bone remodeling instead features specialized bone-forming or bone-resorbing cells at the surface.",
+  "asks": "Use the cells around the photographed trabecular material to distinguish a suppurative pattern from reparative remodeling."
+ },
+ {
+  "id": "q6611",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Modification of bilirubin burden without a change in the inherited membrane lesion",
+  "concept": "The bilirubin burden in hemolytic disease depends on both heme turnover and hepatic conjugating capacity. A variant that reduces UGT1A1 expression can modify the phenotype even when hemolysis is comparable.",
+  "asks": "Separate red-cell production of bilirubin from hepatic clearance when two siblings have the same membrane disease."
+ },
+ {
+  "id": "q6612",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent atrial-level right-to-left shunting after relief of critical pulmonary stenosis",
+  "concept": "Relieving an outflow obstruction does not instantly reverse hypertrophy or normalize ventricular compliance. A poorly compliant right ventricle can require elevated right atrial pressure to fill.",
+  "asks": "Separate successful relief of systolic outflow obstruction from delayed recovery of right ventricular filling."
+ },
+ {
+  "id": "q6613",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Physiological reaction catalyzed by a myositis-associated autoantigen",
+  "concept": "Aminoacyl-tRNA synthetases use ATP to attach a specific amino acid to the ribose of the terminal adenosine at the 3′ end of the corresponding tRNA. The resulting ester linkage stores energy used in translation.",
+  "asks": "Identify the substrate atoms linked by the enzyme recognized in anti–Jo-1-associated disease."
+ },
+ {
+  "id": "q6614",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nonprotein energy delivered in a sedative lipid emulsion",
+  "concept": "The lipid vehicle used for propofol contributes energy during nutrition support. Calculating its contribution from the volume actually infused helps meet an energy target while preserving the prescribed protein intake.",
+  "asks": "Calculate the remaining nonprotein energy allowance after accounting for drug vehicle and separately prescribed amino acids."
+ },
+ {
+  "id": "q6615",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing the components of an energy deficit during respiratory illness in cystic fibrosis",
+  "concept": "Pulmonary illness in cystic fibrosis can increase resting energy expenditure at the same time that malabsorption and reduced intake worsen energy balance. Compare each measured change in the same energy units.",
+  "asks": "Compare a measured change in resting energy cost with concurrent changes in intake, fecal energy and activity."
+ },
+ {
+  "id": "q6616",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying the tissue in a peripancreatic nodule and its route of antigen entry",
+  "concept": "Splenic tissue can occur as a separate nodule near the pancreatic tail. Its white pulp is organized around arteries and is embedded in erythrocyte-rich red pulp. This architecture distinguishes it from a regional lymph node.",
+  "asks": "Distinguish the lymphoid organ shown from a lymph node and pair the identified tissue with its usual source of particulate antigen."
+ },
+ {
+  "id": "q6617",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Separating ileal mucosal morphology from identification of an intestinal protozoan",
+  "concept": "The gross appearance of the ileal mucosa and the identity of a luminal organism are separate observations. Multiple rounded mucosal elevations are a nodular pattern. Pear-shaped, binucleate trophozoites are characteristic of Giardia.",
+  "asks": "Combine an actual terminal ileal image with a separate microscopic observation from the same clinical evaluation."
+ },
+ {
+  "id": "q6618",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "A tendon that leaves its groove behind the lateral malleolus",
+  "concept": "The superior fibular (peroneal) retinaculum forms the roof of the groove occupied by the fibularis longus and brevis tendons behind the lateral malleolus. Loss of restraint allows the tendons to move anteriorly over the fibula during contraction.",
+  "asks": "Identify the structure that prevents anterior displacement of the ankle evertor tendons at the distal fibula."
+ },
+ {
+  "id": "q6619",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing dark material relative to the gallbladder mucosa",
+  "concept": "The gallbladder epithelium separates luminal contents from the mucosal connective tissue and deeper wall. A free luminal concretion can be localized without assigning its chemical composition from color alone.",
+  "asks": "Use the epithelial border to determine in which anatomic compartment a concreted fragment lies."
+ },
+ {
+  "id": "q6620",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iron incorporated into expanding hemoglobin mass during pubertal growth",
+  "concept": "Pubertal growth can increase the dietary iron requirement by expanding red blood cell mass. Hemoglobin concentration may remain unchanged even while the total amount of hemoglobin increases.",
+  "asks": "Derive a growing adolescent’s incremental iron incorporation despite an unchanged hemoglobin concentration."
+ },
+ {
+  "id": "q6621",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Selecting a symptomatic muscle when testing for a neuromuscular transmission disorder",
+  "concept": "The distribution of weakness affects the sensitivity of repetitive nerve stimulation. In muscle-specific kinase antibody–associated myasthenia, facial muscles can show a decrement when an unaffected distal limb muscle does not.",
+  "asks": "Interpret an unrevealing distal test in a patient whose clinical weakness is predominantly cranial."
+ },
+ {
+  "id": "q6622",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal and infant phenylalanine metabolism after delivery",
+  "concept": "High maternal phenylalanine can expose an unaffected fetus through the placenta. After birth, an infant with adequate phenylalanine hydroxylase activity can metabolize phenylalanine absorbed from human milk.",
+  "asks": "Distinguish placental exposure during gestation from the capacity of an unaffected infant to handle the usual phenylalanine in human milk."
+ },
+ {
+  "id": "q6623",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Survey completion when eligibility is unknown for initial nonrespondents",
+  "concept": "A survey completion rate divides completed questionnaires by the eligible sampled population. When eligibility is unknown among nonrespondents, an independent probability subsample can estimate the number who belong in the denominator.",
+  "asks": "Distinguish eligibility verification from questionnaire completion and estimate the original response denominator."
  }
 ]

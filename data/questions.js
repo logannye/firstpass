@@ -1,4 +1,4 @@
-// A 6560-item BANK whose content mix matches the published USMLE Step 1 test
+// A 6600-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        130   1.98%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   711  10.84%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       776  11.83%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              646   9.85%  8-12
-//   Cardiovascular System                                    582   8.87%  7-11
-//   Respiratory & Renal/Urinary Systems                      841  12.82%  11-15
-//   Gastrointestinal System                                  517   7.88%  6-10
-//   Reproductive & Endocrine Systems                         904  13.78%  12-16
-//   Multisystem Processes & Disorders                        646   9.85%  8-12
-//   Biostatistics & Epidemiology/Population Health           323   4.92%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  484   7.38%  6-9
+//   Human Development                                        131   1.98%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   715  10.83%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       780  11.82%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              651   9.86%  8-12
+//   Cardiovascular System                                    585   8.86%  7-11
+//   Respiratory & Renal/Urinary Systems                      845  12.80%  11-15
+//   Gastrointestinal System                                  520   7.88%  6-10
+//   Reproductive & Endocrine Systems                         910  13.79%  12-16
+//   Multisystem Processes & Disorders                        651   9.86%  8-12
+//   Biostatistics & Epidemiology/Population Health           325   4.92%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  487   7.38%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 4271  65.11%  60-70
-//   Patient Care: Diagnosis                                   1482  22.59%  20-25
-//   Communication and Interpersonal Skills                     484   7.38%  6-9
-//   Practice-based Learning & Improvement                      323   4.92%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 4296  65.09%  60-70
+//   Patient Care: Diagnosis                                   1492  22.61%  20-25
+//   Communication and Interpersonal Skills                     487   7.38%  6-9
+//   Practice-based Learning & Improvement                      325   4.92%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -100473,5 +100473,610 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Visuospatial neglect" }
     ],
     answer: "B"
+  },
+  {
+    id: "q6584",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A woman with chronic renal disease has intermittent flank pain and hematuria. The photograph shows the cut surface of a kidney from a patient with the same findings. The chalk-white foci in the renal tissue and the larger, curved brown object toward the hilum represent which pair of abnormalities, respectively?",
+    options: [
+      { label: "A", text: "Abscesses and papillary necrosis" },
+      { label: "B", text: "Cortical infarcts and venous thrombosis" },
+      { label: "C", text: "Nephrocalcinosis and nephrolithiasis" },
+      { label: "D", text: "Nephrolithiasis and nephrocalcinosis" },
+      { label: "E", text: "Papillary necrosis and urothelial carcinoma" }
+    ],
+    answer: "C",
+    media: { src: "img/q6584-kidney.jpg", alt: "Cut kidney with several pale, coarse, chalk-like foci embedded in the red tissue, including near the upper and lower edges. A separate curved brown object fills part of the open central cavity near the tube leaving the hilum." }
+  },
+  {
+    id: "q6585",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 56-year-old woman and her physician chose active surveillance for a low-risk papillary thyroid microcarcinoma. Six months later another sonographer records a maximum diameter of 8 mm; the first report listed 7 mm. The imaging planes used for the two measurements are slightly different. No suspicious lymph nodes or invasion are seen. She says, “It grew. Have we wasted six months by watching it?” Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“An increase on the report means surveillance has failed. Let's arrange an operation before it grows enough to involve other structures.”" },
+      { label: "B", text: "“Because the lymph nodes look normal, the one-millimeter change cannot represent growth. The surveillance plan has given us a clear answer.”" },
+      { label: "C", text: "“I can see why that number worries you. A small difference can come from how we measure. Let's compare the images and review the trend.”" },
+      { label: "D", text: "“The new examiner used a different plane, so the second result should be discarded. We can keep the first measurement as your only reliable baseline.”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6586",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A woman with intermittent diplopia can initially close both eyes fully. While she keeps them gently shut, the lid margins gradually separate, revealing a strip of sclera. After a brief rest she can again maintain complete closure for several seconds. Which muscle is fatiguing during this maneuver?",
+    options: [
+      { label: "A", text: "Frontalis" },
+      { label: "B", text: "Inferior oblique" },
+      { label: "C", text: "Levator palpebrae superioris" },
+      { label: "D", text: "Orbicularis oculi" },
+      { label: "E", text: "Superior tarsal" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6587",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A patient gives a visiting premedical student permission to observe a follow-up visit for asthma. The physician then asks about pregnancy plans before changing a medication. The patient pauses and says, “I do want to talk to you about that, just not in front of someone I don't know.” The observer has no role in her care. Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“I'll ask our visitor to step out now, and then we can talk privately. You can decide later whether you'd like the visitor back.”" },
+      { label: "B", text: "“I'll give you a form to complete privately after the visit. That way today's observation can proceed without changing our plans.”" },
+      { label: "C", text: "“Our visitor follows the same confidentiality rules I do. Would you mind giving me only the information I need while the visitor is here?”" },
+      { label: "D", text: "“We can leave pregnancy out of today's discussion. We can make the medication change now and arrange another visit to talk about your plans.”" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q6588",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 70-year-old man with a previously documented left bundle branch block presents with 45 minutes of chest pressure. The precordial portion of his old ECG is shown. His new tracing has the same QRS morphology. The physician looks for 2 mm of new ST elevation in the same direction as the principal QRS deflection. In which of the following leads on the old tracing would elevation meet that criterion?",
+    options: [
+      { label: "A", text: "V1" },
+      { label: "B", text: "V2" },
+      { label: "C", text: "V3" },
+      { label: "D", text: "V4" },
+      { label: "E", text: "V6" }
+    ],
+    answer: "E",
+    media: { src: "img/q6588-tracing.jpg", alt: "Six precordial leads are displayed from V1 at the top to V6 at the bottom. Most QRS complexes in V1 through V4 have a prominent downward deflection. V5 shows smaller mixed deflections. In V6 the main portion of most complexes points upward." }
+  },
+  {
+    id: "q6589",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 49-year-old woman has several enlarging areas of hair loss. The centers are smooth and shiny, with loss of normal follicular openings. There is scale around individual follicles at the margins without pustules. The photograph shows the appearance of a patch on the inner cheek. Which diagnosis best accounts for both findings?",
+    options: [
+      { label: "A", text: "Alopecia areata" },
+      { label: "B", text: "Discoid lupus erythematosus" },
+      { label: "C", text: "Folliculitis decalvans" },
+      { label: "D", text: "Lichen planopilaris" },
+      { label: "E", text: "Telogen effluvium" }
+    ],
+    answer: "D",
+    media: { src: "img/q6589-mucosa.jpg", alt: "Close-up of the red inner cheek shows multiple fine white lines that branch and intersect, creating a delicate network across the moist surface." }
+  },
+  {
+    id: "q6590",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A man has renal hemodynamic studies before and after an episode of drug-induced tubular injury. Inulin clearance is 120 mL/min at each visit. Effective renal plasma flow, measured by urinary para-aminohippurate (PAH) clearance, falls from 540 to 360 mL/min. Renal arterial and venous sampling shows that the fraction of PAH extracted in a single passage through the kidneys falls from 0.90 to 0.60. The PAH infusion is at steady state at each visit. The marker is neither produced nor metabolized by the kidneys. One investigator divides the inulin clearance by the uncorrected PAH clearance, while another first corrects renal plasma flow for the independently measured extraction fraction. Compared with the first visit, how does the filtration fraction change according to the uncorrected and the corrected calculations, respectively?",
+    optionHeaders: ["Uncorrected", "Corrected"],
+    options: [
+      { label: "A", text: "Decreases, Decreases", cells: ["Decreases", "Decreases"] },
+      { label: "B", text: "Decreases, Unchanged", cells: ["Decreases", "Unchanged"] },
+      { label: "C", text: "Increases, Decreases", cells: ["Increases", "Decreases"] },
+      { label: "D", text: "Increases, Increases", cells: ["Increases", "Increases"] },
+      { label: "E", text: "Increases, Unchanged", cells: ["Increases", "Unchanged"] },
+      { label: "F", text: "Unchanged, Unchanged", cells: ["Unchanged", "Unchanged"] }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6591",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 21-year-old man with type 1 diabetes reports frequent nighttime glucose alarms after changing the site of his continuous glucose monitor. His insulin and meal schedule have been stable. During a supervised overnight assessment he wears one sensor on each upper arm. While he sleeps on his left side, the left sensor falls from 105 to 49 mg/dL over ten minutes, while the right sensor reads 102 mg/dL and a finger-stick measurement is 101 mg/dL. He has no symptoms. He turns onto his back without taking carbohydrate, and the left sensor reading returns to its earlier range. The next night, lying on the right side produces a similar isolated fall in the right sensor. The clinical team wants to know whether the insulin dose is causing systemic nocturnal hypoglycemia. Which finding best explains these episodes?",
+    options: [
+      { label: "A", text: "Counterregulatory hormone failure" },
+      { label: "B", text: "Delayed gastric emptying" },
+      { label: "C", text: "Excess basal insulin" },
+      { label: "D", text: "Position-dependent sensor compression" },
+      { label: "E", text: "Postexercise glucose uptake" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6592",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "pathology"],
+    stem: "A 19-year-old woman with celiac disease has followed a gluten-free diet for three years. Diarrhea and iron deficiency resolved after diagnosis. She now has fatigue and macrocytosis with low folate, normal vitamin B12, and normal methylmalonic acid. Evaluation for refractory disease shows normal villous architecture on repeat small-bowel biopsy. Her serum folate rises normally after a supervised oral dose. She gets most of her calories from rice bread and corn pasta. The labels on both products list no added folic acid. She eats little fruit, leafy vegetables, or legumes. Which change most likely accounts for her deficiency?",
+    options: [
+      { label: "A", text: "Bile acid depletion" },
+      { label: "B", text: "Loss of dietary fortification" },
+      { label: "C", text: "Loss of intrinsic factor" },
+      { label: "D", text: "Persistent villous atrophy" },
+      { label: "E", text: "Reduced pancreatic lipase" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6593",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["behavioral-sciences"],
+    stem: "A clinic follows 250 adults with diabetes whose retinal examinations were normal in both eyes at baseline. Every participant completes the same standardized examination at one year. Thirty-five participants develop retinopathy in one eye, and an additional 15 develop it in both eyes. The clinic reports the one-year risk for a patient of developing retinopathy in at least one eye, and the one-year risk for an individual eye. What are the two estimates?",
+    optionHeaders: ["Per patient", "Per eye"],
+    options: [
+      { label: "A", text: "10%, 13%", cells: ["10%", "13%"] },
+      { label: "B", text: "13%, 13%", cells: ["13%", "13%"] },
+      { label: "C", text: "13%, 20%", cells: ["13%", "20%"] },
+      { label: "D", text: "20%, 10%", cells: ["20%", "10%"] },
+      { label: "E", text: "20%, 13%", cells: ["20%", "13%"] },
+      { label: "F", text: "26%, 13%", cells: ["26%", "13%"] }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6594",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A patient with dizziness undergoes a test in which a brief sound evokes a transient inhibition of activity in the ipsilateral sternocleidomastoid muscle. The first recording is much smaller on the left. Baseline electromyography shows that the left muscle was nearly silent during that trial, whereas the right was active. Hearing and middle-ear tests are normal. The patient repeats the test with equal, sustained muscle activity on both sides. The responses are now symmetric with normal latencies and unchanged acoustic stimuli. Which factor best explains the original asymmetry?",
+    options: [
+      { label: "A", text: "Cochlear receptor loss" },
+      { label: "B", text: "Conductive hearing loss" },
+      { label: "C", text: "Inferior vestibular neuropathy" },
+      { label: "D", text: "Low background contraction" },
+      { label: "E", text: "Saccular receptor loss" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6595",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 7-year-old boy has grown 9 cm over the past year. His voice is deepening, pubic hair has appeared, and his penis has enlarged. The right testis contains a firm nodule, but the left testis remains at its previous prepubertal volume. Ultrasound confirms the nodule is within the right testis. Serum testosterone is in the adult male range. LH and FSH are low and remain prepubertal after GnRH stimulation. Serum beta-hCG is undetectable. Which process best accounts for the difference between his external pubertal changes and his left testicular size?",
+    options: [
+      { label: "A", text: "Adrenal androgen overproduction" },
+      { label: "B", text: "Autonomous Leydig-cell secretion" },
+      { label: "C", text: "Constitutive pituitary LH secretion" },
+      { label: "D", text: "Ectopic hCG secretion" },
+      { label: "E", text: "Premature activation of hypothalamic GnRH pulses" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6596",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 67-year-old woman with hand arthritis describes every step of using her newly prescribed metered-dose inhaler correctly. Her daughter says, “She knows it now.” The patient adds, “I can remember what you said, but I don't think I actually got a puff this morning.” Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“Could your daughter remember the instructions for you? I'll ask her to give each dose while you concentrate on breathing.”" },
+      { label: "B", text: "“Let's have you show me with the practice inhaler. We can see which step is difficult and try an option you can use comfortably.”" },
+      { label: "C", text: "“Since you described the steps correctly, let's assume you got the dose. We can increase the medicine if your symptoms continue.”" },
+      { label: "D", text: "“Would written instructions help? I'll print a larger diagram so you can review the sequence again before your next scheduled dose.”" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6597",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 33-year-old man develops oliguric acute kidney injury after a heavy cabinet pins his thigh against a wall for several hours. Creatine kinase is 82,000 U/L, phosphate is elevated, and ionized calcium is low. Imaging during the following week shows new mineral deposits in the injured thigh muscle. He receives no calcium or vitamin D preparations. Three weeks later his urine output has increased, his creatinine is falling, and his creatine kinase is nearly normal. He now has thirst, nausea, and an elevated ionized calcium concentration. PTH is appropriately suppressed and calcitriol is low. Repeat imaging shows that the mineral deposits in his thigh have become less prominent. Which source best accounts for the new increase in serum calcium?",
+    options: [
+      { label: "A", text: "Calcitriol-driven intestinal uptake" },
+      { label: "B", text: "Increased parathyroid secretion" },
+      { label: "C", text: "Increased renal calcium retention" },
+      { label: "D", text: "Mobilized intramuscular deposits" },
+      { label: "E", text: "New skeletal muscle breakdown" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6598",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology"],
+    stem: "A man with atrial fibrillation receives a single intravenous dose of digoxin. Fifteen minutes later a serum concentration, drawn from the opposite arm, is above the range used for samples obtained later after a dose. Six hours afterward the serum value has fallen substantially. A complete timed urine collection contains only a small fraction of the administered drug. He has normal renal function, has not received antibody fragments, and has taken no interacting medication. Which process accounts for most of the early fall in serum concentration?",
+    options: [
+      { label: "A", text: "Enterohepatic recirculation" },
+      { label: "B", text: "First-pass extraction" },
+      { label: "C", text: "Renal elimination" },
+      { label: "D", text: "Tissue distribution" },
+      { label: "E", text: "Urinary alkalinization" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6599",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "immunology"],
+    stem: "A 38-year-old man without a spleen has received his indicated vaccines. He is preparing to clear brush at a family cabin in coastal Massachusetts. A neighbor who worked on the same property developed fever and hemolytic anemia; parasites were found inside erythrocytes. Which measure would reduce this man's risk of acquiring that infection?",
+    options: [
+      { label: "A", text: "Avoid untreated water" },
+      { label: "B", text: "Cook wild game thoroughly" },
+      { label: "C", text: "Receive meningococcal vaccine" },
+      { label: "D", text: "Use tick repellent" },
+      { label: "E", text: "Wear respiratory protection" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6600",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A superficial burn has remained open at one edge for three weeks. Its center contains soft, red tissue that rises above the level of the adjacent skin and bleeds easily with contact. Biopsy shows capillaries and fibroblasts without an abscess, atypical epithelial cells, or invasive organisms. The epidermal margin is thin and viable. Which process is most directly hindered by the abnormal contour of this wound bed?",
+    options: [
+      { label: "A", text: "Capillary sprouting" },
+      { label: "B", text: "Collagen cross-linking" },
+      { label: "C", text: "Epidermal cell migration" },
+      { label: "D", text: "Fibroblast recruitment" },
+      { label: "E", text: "Platelet adhesion" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6601",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 13-year-old boy develops edema, hypertension, and cola-colored urine two weeks after pharyngitis. Serum creatinine has risen from 0.6 to 1.4 mg/dL. Before any diuretic is given, the fractional excretion of sodium is 0.4%. Urine microscopy shows dysmorphic erythrocytes and red cell casts, and serum C3 is low. A student says the low fractional excretion rules out intrinsic kidney disease. Which interpretation best reconciles the sodium measurement with the rest of the findings?",
+    options: [
+      { label: "A", text: "Decreased filtration with preserved tubular sodium reabsorption" },
+      { label: "B", text: "Increased filtration with impaired proximal sodium uptake" },
+      { label: "C", text: "Normal filtration with impaired distal sodium uptake" },
+      { label: "D", text: "Normal filtration with isolated urinary tract bleeding" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q6602",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A man with facial swelling has a complete obstruction of the superior vena cava between the entry of the azygos vein and the right atrium. The azygos arch itself is patent. Contrast injected into an arm vein enters the upper superior vena cava and then the arch. The inferior vena cava is open. Which subsequent direction of flow through the azygos system would allow this blood to reach the right atrium?",
+    options: [
+      { label: "A", text: "Caudally toward lumbar veins" },
+      { label: "B", text: "Cranially toward brachiocephalic veins" },
+      { label: "C", text: "Cranially toward jugular veins" },
+      { label: "D", text: "Into the pulmonary arteries" },
+      { label: "E", text: "Through the arch into the upper superior vena cava" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q6603",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["histology-cell-biology", "pathology"],
+    stem: "A 2-day-old newborn is evaluated for jaundice. The peripheral blood specimen is shown. Several small cells in the field have a single dark round center. If additional cells of this appearance complete their usual maturation sequence, which change would occur next?",
+    options: [
+      { label: "A", text: "Cytoplasmic fragmentation into multiple small platelets" },
+      { label: "B", text: "Expansion of rough endoplasmic reticulum for antibody secretion" },
+      { label: "C", text: "Loss of the nucleus with temporary retention of ribosomal RNA" },
+      { label: "D", text: "Segmentation of the nucleus with retention of specific granules" }
+    ],
+    answer: "C",
+    media: { src: "img/q6603-blood.jpg", alt: "Most of the field contains pink or lavender discs. Several similarly sized cells have a dark, rounded, compact center with a narrow gray-pink rim. Their centers have no visible lobes or nucleoli." }
+  },
+  {
+    id: "q6604",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology"],
+    stem: "A 12-year-old girl is seen in an allergy clinic after developing hives when she ate fish previously tolerated. She had recently received a plasma-rich platelet transfusion. Testing of archived specimens establishes that fish-specific IgE was present in the donor plasma but absent from her pretransfusion serum. It was measurable in her serum soon after transfusion. Several weeks later it is below the serum assay’s detection limit, yet a properly controlled skin prick test still produces a wheal to fish extract. At a later visit the skin reaction also disappears. Where is the transferred antibody most likely retained while the skin response remains positive?",
+    options: [
+      { label: "A", text: "Bound to dermal fibroblasts" },
+      { label: "B", text: "Bound to tissue mast cells" },
+      { label: "C", text: "Free in cutaneous interstitial fluid" },
+      { label: "D", text: "Inside circulating platelets" },
+      { label: "E", text: "Inside recipient plasma cells" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6605",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 15-year-old boy comes to an optometry clinic because print separates into two images after a few minutes of reading. He sees one image across the room. Either eye can adduct fully when tested separately. Accommodation and visual acuity are normal in each eye. Alternate cover testing shows a substantially larger outward deviation at near than at distance, and one eye drifts outward as a target approaches his nose. Which function is deficient?",
+    options: [
+      { label: "A", text: "Accommodation" },
+      { label: "B", text: "Convergence" },
+      { label: "C", text: "Divergence" },
+      { label: "D", text: "Horizontal pursuit" },
+      { label: "E", text: "Pupillary constriction" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6606",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 58-year-old man attends a diabetes clinic after recording unusual glucose spikes. He tests himself while cutting fruit for breakfast, before eating. On one morning two readings from the hand holding peeled orange segments exceed 270 mg/dL. At the same time, a venous sample is 103 mg/dL. A different meter gives a similarly high value at a neighboring fingertip on the same hand. After he washes both hands with soap and water and dries them, a new finger sample reads 106 mg/dL. He has not taken insulin or exercised during the interval. Which mechanism explains the high readings?",
+    options: [
+      { label: "A", text: "Accelerated intestinal glucose absorption" },
+      { label: "B", text: "Delayed interstitial equilibration" },
+      { label: "C", text: "Excess hepatic glucose output" },
+      { label: "D", text: "Glucose on the sampling surface" },
+      { label: "E", text: "Reduced peripheral perfusion" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6607",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 31-year-old woman undergoes monitored ovulation induction at a fertility clinic. During a clomiphene cycle a dominant follicle develops, serum estradiol rises, and later ultrasound and progesterone measurements confirm ovulation. Nevertheless, cervical mucus examined just before ovulation is scant and stretches very little. Her mucus had been abundant and stretchable at a similar estradiol concentration during a previous spontaneous cycle. Which action of clomiphene best explains the difference?",
+    options: [
+      { label: "A", text: "Cervical androgen synthesis" },
+      { label: "B", text: "Cervical estrogen antagonism" },
+      { label: "C", text: "Inhibition of ovarian aromatase" },
+      { label: "D", text: "Loss of pituitary gonadotropins" },
+      { label: "E", text: "Premature luteal regression" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6608",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "In a metabolic ward, a 27-year-old woman is examined after an overnight fast and again after a carbohydrate-containing meal. Over the next several hours insulin rises, plasma insulin-like growth factor binding protein 1 (IGFBP-1) falls and the free fraction of IGF-I rises. Total IGF-I remains essentially unchanged. On a separate day, insulin with glucose held at its fasting concentration also lowers circulating IGFBP-1. Which process best explains the meal-related rise in the free fraction?",
+    options: [
+      { label: "A", text: "Accelerated degradation of unbound IGF-I" },
+      { label: "B", text: "Decreased availability of binding sites" },
+      { label: "C", text: "Increased affinity of IGFBP-1 for IGF-I" },
+      { label: "D", text: "Increased pituitary secretion of IGF-I" },
+      { label: "E", text: "Reduced renal elimination of the bound complex" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6609",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "biochemistry"],
+    stem: "A 16-year-old girl with pyruvate kinase deficiency returns to a hematology clinic three months after splenectomy. Her hemoglobin has improved and indirect bilirubin has fallen, but the absolute circulating reticulocyte count has increased. A kinetic study compares age-matched cells before and after surgery. The label remains with a cell as it matures, even after it has lost the RNA used to identify a reticulocyte.\n\nSelected kinetic measurements\nMeasurement | Before surgery | After surgery\nNew red cells entering blood per day | 2.4 × normal | 2.2 × normal\nLabeled young cells still in blood after 24 h | 44% | 79%\nLabeled mature cells still in blood after 24 h | 93% | 95%\n\nWhich change best accounts for the higher absolute reticulocyte count?",
+    stemBlocks: [{"type": "paragraph", "text": "A 16-year-old girl with pyruvate kinase deficiency returns to a hematology clinic three months after splenectomy. Her hemoglobin has improved and indirect bilirubin has fallen, but the absolute circulating reticulocyte count has increased. A kinetic study compares age-matched cells before and after surgery. The label remains with a cell as it matures, even after it has lost the RNA used to identify a reticulocyte."}, {"type": "table", "caption": "Selected kinetic measurements", "headers": ["Measurement", "Before surgery", "After surgery"], "rows": [["New red cells entering blood per day", "2.4 × normal", "2.2 × normal"], ["Labeled young cells still in blood after 24 h", "44%", "79%"], ["Labeled mature cells still in blood after 24 h", "93%", "95%"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which change best accounts for the higher absolute reticulocyte count?"}],
+    options: [
+      { label: "A", text: "Accelerated marrow delivery" },
+      { label: "B", text: "Delayed loss of reticulocyte RNA" },
+      { label: "C", text: "Preferential survival of older erythrocytes" },
+      { label: "D", text: "Reduced early peripheral clearance" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6610",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 54-year-old man undergoes biopsy of a persistent tibial lesion at an orthopedic clinic. A high-power field is shown. Which tissue response is visible immediately along the lower margin of the large central piece of bone?",
+    options: [
+      { label: "A", text: "Cartilaginous callus formation" },
+      { label: "B", text: "Epithelioid granuloma formation" },
+      { label: "C", text: "Osteoblastic rimming" },
+      { label: "D", text: "Osteoclast-mediated resorption" },
+      { label: "E", text: "Suppurative inflammation" }
+    ],
+    answer: "E",
+    media: { src: "img/q6610-bone.jpg", alt: "A dense irregular pink fragment lies across the center. At its lower margin is a group of separate small cells, several with two or more dark connected nuclear lobes." }
+  },
+  {
+    id: "q6611",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "pathology", "biochemistry"],
+    stem: "Two brothers, ages 17 and 19, attend a genetics clinic for hereditary spherocytosis. Both inherited the same pathogenic membrane-protein variant. Their hemoglobin concentrations, absolute reticulocyte counts, and measured erythrocyte survival are similar. One has much higher unconjugated bilirubin and developed pigment gallstones earlier. His aminotransferase and alkaline phosphatase activities are normal, and imaging shows no bile duct obstruction. He also inherited a common promoter variant that lowers expression of UGT1A1. Which process accounts for the difference between the brothers?",
+    options: [
+      { label: "A", text: "Decreased canalicular transport of conjugates" },
+      { label: "B", text: "Decreased hepatic bilirubin conjugation" },
+      { label: "C", text: "Increased destruction of circulating erythrocytes" },
+      { label: "D", text: "Increased intestinal bilirubin deconjugation" },
+      { label: "E", text: "Reduced bile salt synthesis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6612",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A term newborn is admitted to the cardiac intensive care unit with critical valvular pulmonary stenosis. Balloon dilation restores antegrade flow through the pulmonary valve and greatly reduces the systolic gradient. Cyanosis improves but does not resolve immediately. The right ventricular wall is markedly thickened, and end-diastolic pressure remains elevated. Doppler shows right-to-left shunting through a patent foramen ovale. The pulmonary veins drain normally, and there is no important residual valvular gradient or ductal right-to-left flow. Which property most directly sustains the atrial shunt?",
+    options: [
+      { label: "A", text: "Decreased left ventricular compliance" },
+      { label: "B", text: "Decreased right ventricular compliance" },
+      { label: "C", text: "Increased pulmonary valve resistance" },
+      { label: "D", text: "Increased systemic venous compliance" },
+      { label: "E", text: "Reversed pulmonary venous drainage" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6613",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "biochemistry", "pathology"],
+    stem: "A 44-year-old woman seen in a rheumatology clinic has proximal weakness, inflammatory hand arthritis and interstitial lung disease. Serum testing identifies antibodies to histidyl-tRNA synthetase (anti–Jo-1). Which bond does this enzyme normally form during protein synthesis?",
+    options: [
+      { label: "A", text: "Amide between histidine and a growing peptide" },
+      { label: "B", text: "Amide between histidine and the tRNA anticodon" },
+      { label: "C", text: "Ester between histidine and the 5′ ribose of mRNA" },
+      { label: "D", text: "Ester between histidine and the terminal ribose of tRNA" },
+      { label: "E", text: "Phosphodiester between two tRNA nucleotides" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6614",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "pharmacology"],
+    stem: "A 63-year-old man in the intensive care unit receives nutrition support during mechanical ventilation. Indirect calorimetry and clinical assessment give a total energy target of 1,800 kcal for the next 24 hours. His amino acid prescription provides 320 kcal, which the team plans to retain. Propofol in an intravenous lipid emulsion supplies 1.1 kcal/mL. His infusion record shows 20 mL/h for 10 hours, 10 mL/h for 8 hours, and no infusion for the remaining 6 hours. There are no other caloric infusions. How much additional nonprotein energy would bring his total to the target?",
+    options: [
+      { label: "A", text: "952 kcal" },
+      { label: "B", text: "1,172 kcal" },
+      { label: "C", text: "1,200 kcal" },
+      { label: "D", text: "1,480 kcal" },
+      { label: "E", text: "1,492 kcal" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6615",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 14-year-old girl with cystic fibrosis is seen at a pulmonary clinic for a decline in weight gain during a respiratory illness. Prior and current assessments are shown. Expenditure above rest was measured separately from resting metabolism. Collections for fecal fat were complete on both occasions. The respiratory exchange ratio was similar at both visits. Use 4.8 kcal per liter of oxygen and 9 kcal per gram of fat. For this comparison the measured resting rates can be applied over 24 hours.\n\nEnergy balance measurements\nMeasurement | Prior | Current\nEnergy consumed (kcal/day) | 2,600 | 2,550\nFecal fat loss (g/day) | 6 | 15\nResting oxygen use (mL/min) | 200 | 250\nExpenditure above rest (kcal/day) | 450 | 560\n\nWhich change contributes most to the decrease in energy available for growth?",
+    stemBlocks: [{"type": "paragraph", "text": "A 14-year-old girl with cystic fibrosis is seen at a pulmonary clinic for a decline in weight gain during a respiratory illness. Prior and current assessments are shown. Expenditure above rest was measured separately from resting metabolism. Collections for fecal fat were complete on both occasions. The respiratory exchange ratio was similar at both visits. Use 4.8 kcal per liter of oxygen and 9 kcal per gram of fat. For this comparison the measured resting rates can be applied over 24 hours."}, {"type": "table", "caption": "Energy balance measurements", "headers": ["Measurement", "Prior", "Current"], "rows": [["Energy consumed (kcal/day)", "2,600", "2,550"], ["Fecal fat loss (g/day)", "6", "15"], ["Resting oxygen use (mL/min)", "200", "250"], ["Expenditure above rest (kcal/day)", "450", "560"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which change contributes most to the decrease in energy available for growth?"}],
+    options: [
+      { label: "A", text: "Decreased dietary intake" },
+      { label: "B", text: "Increased expenditure above rest" },
+      { label: "C", text: "Increased fecal loss" },
+      { label: "D", text: "Increased resting expenditure" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6616",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "histology-cell-biology"],
+    stem: "A 48-year-old man undergoes surgery for a pancreatic tail cyst. A separate, small nodule next to the pancreas is sampled. A reference section with the same architecture is shown. Which pair best identifies the tissue in the nodule and the route by which it normally samples foreign particulate antigens?",
+    options: [
+      { label: "A", text: "Lymph node; afferent lymph" },
+      { label: "B", text: "Lymph node; arterial blood" },
+      { label: "C", text: "Splenic tissue; afferent lymph" },
+      { label: "D", text: "Splenic tissue; arterial blood" }
+    ],
+    answer: "D",
+    media: { src: "img/q6616-tissue.jpg", alt: "Small round thick-walled vascular profiles in the lower half are surrounded by dense cuffs of dark nuclei. The dense cellular areas are interspersed with more open red, erythrocyte-rich tissue." }
+  },
+  {
+    id: "q6617",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 29-year-old man attends a gastroenterology clinic for intermittent loose, greasy stools. Endoscopy of the terminal ileum is shown. Microscopy of a separate duodenal aspirate reveals motile, pear-shaped trophozoites, each with two nuclei. Which pair accurately describes the dominant gross ileal pattern and the identified organism?",
+    options: [
+      { label: "A", text: "Longitudinal ulceration; Entamoeba histolytica" },
+      { label: "B", text: "Longitudinal ulceration; Giardia duodenalis" },
+      { label: "C", text: "Mucosal nodularity; Entamoeba histolytica" },
+      { label: "D", text: "Mucosal nodularity; Giardia duodenalis" }
+    ],
+    answer: "D",
+    media: { src: "img/q6617-ileum.jpg", alt: "Endoscopic view down an open lumen. Numerous smooth pink rounded elevations project from the wall at multiple sites. The intervening surface is continuous." }
+  },
+  {
+    id: "q6618",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A 20-year-old skier is seen in a sports medicine clinic for painful snapping of his ankle. With the foot at rest, two tendons lie in the groove behind the lateral malleolus. During resisted dorsiflexion and eversion they leave the groove, cross the lateral surface of the fibula, and snap back when the ankle relaxes. Which structure normally restrains this movement?",
+    options: [
+      { label: "A", text: "Anterior talofibular ligament" },
+      { label: "B", text: "Calcaneofibular ligament" },
+      { label: "C", text: "Flexor retinaculum" },
+      { label: "D", text: "Inferior extensor retinaculum" },
+      { label: "E", text: "Superior fibular retinaculum" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6619",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 51-year-old woman undergoes cholecystectomy after recurrent episodes of upper abdominal pain. A gallbladder section is shown. Where is most of the dark fragmented material in relation to the epithelial lining?",
+    options: [
+      { label: "A", text: "Epithelial cytoplasm" },
+      { label: "B", text: "Gallbladder lumen" },
+      { label: "C", text: "Lamina propria" },
+      { label: "D", text: "Muscular wall" },
+      { label: "E", text: "Perimuscular connective tissue" }
+    ],
+    answer: "B",
+    media: { src: "img/q6619-section.jpg", alt: "A thin continuous purple epithelial surface lies in the lower portion of the section, above pale pink wall tissue. Several dark brown angular fragments with visible cracks occupy open white space on the free side of the lining." }
+  },
+  {
+    id: "q6620",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 14-year-old boy attends an adolescent clinic during a growth spurt. In a research study his blood volume increases from 3.5 to 4.0 L over one year. Hemoglobin concentration is 14 g/dL on both measurements. He has had no bleeding or transfusions. For this estimate, each gram of hemoglobin contains 3.4 mg of iron. Approximately how much additional iron is present in circulating hemoglobin at the second visit?",
+    options: [
+      { label: "A", text: "0 mg" },
+      { label: "B", text: "24 mg" },
+      { label: "C", text: "70 mg" },
+      { label: "D", text: "238 mg" },
+      { label: "E", text: "1,904 mg" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6621",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 35-year-old woman at a neurology clinic has fluctuating eyelid, facial and bulbar weakness. Her ability to wrinkle her nose fades with repetition. Finger abduction remains strong even with repetition. Antibodies to muscle-specific kinase are detected. Low-frequency repetitive stimulation with recording from a hand muscle shows no clear decrement. Recording from which muscle is most likely to increase the diagnostic yield in this patient?",
+    options: [
+      { label: "A", text: "Abductor digiti minimi" },
+      { label: "B", text: "Extensor digitorum brevis" },
+      { label: "C", text: "First dorsal interosseous" },
+      { label: "D", text: "Nasalis" },
+      { label: "E", text: "Tibialis anterior" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6622",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "genetics"],
+    stem: "A 28-year-old woman with phenylalanine hydroxylase deficiency is seen with her term infant in a metabolic clinic. She had high circulating phenylalanine concentrations early in pregnancy. After birth, the infant has normal serial phenylalanine concentrations and confirmatory testing shows one functional PAH allele. The mother asks why ordinary breastfeeding need not reproduce the prenatal metabolic exposure. Which hepatic reaction in the infant most directly limits accumulation of the amino acid supplied by the milk?",
+    options: [
+      { label: "A", text: "Dihydroxyphenylalanine to dopamine" },
+      { label: "B", text: "Homogentisate to maleylacetoacetate" },
+      { label: "C", text: "Phenylalanine to tyrosine" },
+      { label: "D", text: "Tyrosine to 4-hydroxyphenylpyruvate" },
+      { label: "E", text: "Tyrosine to dihydroxyphenylalanine" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6623",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A health department mails questionnaires to 1,000 people on an old address list. Only those residing in the county on the mailing date are eligible. All 600 people who complete the questionnaire meet this criterion. Among the 400 who do not return it, a simple random sample of 100 receives a short telephone check of county residence. Exactly 65 lived in the county on the mailing date. The telephone call contains no questionnaire items. Using the observed eligibility fraction for the original nonrespondents, what percentage of the estimated eligible population completed the mailed questionnaire?",
+    options: [
+      { label: "A", text: "60.0%" },
+      { label: "B", text: "66.5%" },
+      { label: "C", text: "69.8%" },
+      { label: "D", text: "77.3%" },
+      { label: "E", text: "90.2%" }
+    ],
+    answer: "C"
   }
 ];

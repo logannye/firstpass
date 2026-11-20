@@ -1,7 +1,7 @@
 {
-  "total": 362,
+  "total": 370,
   "cdc": {
-    "count": 125,
+    "count": 127,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -53,6 +53,7 @@
       "Philip S. Brachman, MD",
       "Renelle Woodall",
       "Richard S. Hibbits",
+      "Robert E. Sumpter",
       "Robert Sumpter",
       "Sherry A. Brinkman",
       "Sherry Brinkman",
@@ -78,7 +79,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 42,
+    "count": 43,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -120,7 +121,7 @@
     ]
   },
   "cc0": {
-    "count": 164,
+    "count": 169,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -147,6 +148,7 @@
       "Mikael Häggström, M.D.",
       "Mikael Häggström, MD",
       "Narraburra",
+      "Prof. Osaro Erhabor",
       "SB Lucas",
       "Stillwaterising",
       "Taokinesis",
