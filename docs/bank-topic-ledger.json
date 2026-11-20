@@ -53758,5 +53758,325 @@
   "diagnosis": "Widening arterial-to-end-tidal carbon dioxide gradient during transient pulmonary microvascular obstruction",
   "concept": "Localize a gas-exchange change from simultaneous arterial and end-tidal measurements during otherwise stable mechanical ventilation.",
   "asks": "predict the cause of an abrupt increase in the carbon dioxide gradient"
+ },
+ {
+  "id": "q6744",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Age-related change in the direct chronotropic response to a beta agonist",
+  "concept": "Separate an age-related reduction in cardiac beta-adrenergic responsiveness from baroreflex and drug-delivery effects.",
+  "asks": "identify the site of the smaller heart-rate response"
+ },
+ {
+  "id": "q6745",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fetal cells within the maternal wall of an early implantation site",
+  "concept": "Use genotype and position within a maternal vessel wall to distinguish fetal invasive trophoblast from maternal decidual and vascular cells.",
+  "asks": "identify the origin and lineage of the cells"
+ },
+ {
+  "id": "q6746",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Origin of cerebellar afferents severed in the lateral pons",
+  "concept": "Identify the cell bodies responsible for crossed pontocerebellar input after localizing an isolated middle peduncle lesion.",
+  "asks": "identify the neuronal origin of severed fibers"
+ },
+ {
+  "id": "q6747",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Upright diversion of systemic venous blood after pneumonectomy",
+  "concept": "Use the location and timing of contrast entry to explain orthostatic hypoxemia despite normal right-sided pressure.",
+  "asks": "identify the path of the posture-dependent shunt"
+ },
+ {
+  "id": "q6748",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Radiographic localization of an acute clavicular shaft fracture",
+  "concept": "Use the bone cortices and preserved joint relationships on a shoulder radiograph to localize the injury.",
+  "asks": "identify the lesion from the actual radiograph"
+ },
+ {
+  "id": "q6749",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying authorship of a message entered using word prediction",
+  "concept": "Allow a person using an augmentative communication device to finish or correct an unexpected message before treating a prediction as their statement.",
+  "asks": "choose a response to a partially composed patient message"
+ },
+ {
+  "id": "q6750",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Source of blood beneath the scale of a psoriatic plaque",
+  "concept": "Relate the location of small vessels relative to the epidermis to punctate bleeding after superficial trauma.",
+  "asks": "locate the blood vessels underlying punctate bleeding"
+ },
+ {
+  "id": "q6751",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Correction of chloride-depletion alkalosis during continued volume contraction",
+  "concept": "Use paired filtration and electrolyte observations to explain why potassium chloride can correct alkalosis despite continued extracellular volume depletion.",
+  "asks": "identify the change in renal bicarbonate handling"
+ },
+ {
+  "id": "q6752",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatic segments in contact with the inflamed gallbladder",
+  "concept": "Use an abdominal CT to identify the involved organ and predict the liver segments at risk from direct extension.",
+  "asks": "localize the hepatic bed adjacent to the affected structure"
+ },
+ {
+  "id": "q6753",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bilateral theca lutein cysts accompanying a molar pregnancy",
+  "concept": "Distinguish a transient cystic ovarian response to high hCG from pregnancy luteoma or a primary ovarian neoplasm.",
+  "asks": "identify the cause of bilateral ovarian enlargement"
+ },
+ {
+  "id": "q6754",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hemodynamic consequence of a postinfarction mechanical lesion",
+  "concept": "Use gross cardiac anatomy to identify the compartment affected during sudden postinfarction collapse.",
+  "asks": "Infer the route of blood from a defect in a section of the heart."
+ },
+ {
+  "id": "q6755",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Assigning two ureteral orifices to the renal moieties in complete duplication",
+  "concept": "Use the usual anatomy of complete ureteral duplication to map a catheterized orifice to a renal pole.",
+  "asks": "Predict which calyces will opacify during a selective retrograde study."
+ },
+ {
+  "id": "q6756",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postprandial abdominal pain from limited mesenteric flow reserve",
+  "concept": "Recognize how a patient's meal adaptations can hide chronic intestinal ischemia.",
+  "asks": "Identify the cause of progressive weight loss in a hungry patient with reproducible meal-related symptoms."
+ },
+ {
+  "id": "q6757",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Differences in vitamin A toxicity between carotenoids and preformed retinol",
+  "concept": "Explain why dietary carotene can discolor skin without causing comparable retinoid excess.",
+  "asks": "Identify the step limiting vitamin A production despite high provitamin intake."
+ },
+ {
+  "id": "q6758",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Assigning at-risk time when medication exposure changes before a first event",
+  "concept": "Separate first-event person-time into the exposure state actually occupied before the endpoint.",
+  "asks": "Calculate the medication-exposed denominator for the incidence rate."
+ },
+ {
+  "id": "q6759",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Concurrent podocyte and interstitial injury during anti-inflammatory drug exposure",
+  "concept": "Recognize that the magnitude of urinary albumin loss cannot be ascribed to interstitial inflammation alone.",
+  "asks": "Predict the ultrastructural lesion explaining the nephrotic component of an acute kidney injury."
+ },
+ {
+  "id": "q6760",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anatomic target of melatonin-receptor agonism for sleep initiation",
+  "concept": "Link selective melatonin-receptor agonism to the hypothalamic structure that regulates sleep timing.",
+  "asks": "Identify the principal circadian target for the medication."
+ },
+ {
+  "id": "q6761",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diagnosing diabetes when erythrocyte and albumin turnover make glycated markers unreliable",
+  "concept": "Choose a direct diagnostic measurement that avoids effects of both hemolysis and heavy urinary protein loss.",
+  "asks": "Identify the most reliable laboratory approach to suspected diabetes in this patient."
+ },
+ {
+  "id": "q6762",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing silent aspiration during development of oral feeding skills",
+  "concept": "Determine which feeding disorder explains poor respiratory outcomes despite apparently comfortable swallowing and adequate calorie intake.",
+  "asks": "Interpret the route of contrast and the child's clinical response during a feeding study."
+ },
+ {
+  "id": "q6763",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating impaired spatial organization of dressing from loss of learned motor sequences",
+  "concept": "Use performance on ordinary actions to identify the additional task that depends on the affected visuospatial function.",
+  "asks": "Predict an associated task impairment after focal cerebral injury."
+ },
+ {
+  "id": "q6764",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peak gradient across a fixed valve when ejection time changes",
+  "concept": "Jet velocity equals instantaneous flow divided by effective area. At constant area, peak velocity tracks peak flow, and the peak pressure difference scales with its square. Equal stroke volumes indicate equal areas under the flow curves.",
+  "asks": "Compare peak gradients from two flow waveforms that eject the same volume through the same fixed orifice."
+ },
+ {
+  "id": "q6765",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Functional antibody recovery while total IgG falls in myeloma",
+  "concept": "Total immunoglobulin includes the monoclonal protein produced in myeloma. Titers measured before and after a defined antigen challenge can reveal improved functional antibody production despite a decrease in total IgG.",
+  "asks": "Separate tumor-protein reduction from a newly elicited response to an unrelated antigen."
+ },
+ {
+  "id": "q6766",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying which pelvic compartment obstructs the ureters in a urogenital sinus anomaly",
+  "concept": "Fluid can accumulate in the vagina behind an obstructed genital outlet. A sufficiently distended vagina can compress the nearby bladder outlet or distal ureters. Separate drainage helps establish which compartment is producing the obstruction.",
+  "asks": "Use separate drainage of the bladder and genital tract to localize the pressure responsible for upper tract obstruction."
+ },
+ {
+  "id": "q6767",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Muscarinic control of the first minute of heart-rate recovery",
+  "concept": "Early sinus slowing after exercise includes rapid reactivation of vagal input to the sinoatrial node. Blocking cardiac muscarinic receptors attenuates this response. Later recovery can also involve withdrawal of sympathetic stimulation.",
+  "asks": "Use a matched exercise crossover to identify a contributor to the early fall in sinus rate."
+ },
+ {
+  "id": "q6768",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying a red-cell shape acquired from exposure to cholestatic plasma",
+  "concept": "Target cells have a central area of staining surrounded by a pale annulus and a colored peripheral rim. In cholestasis, exchange of lipids with plasma can alter red-cell membrane composition and produce a target form in previously normal erythrocytes.",
+  "asks": "Identify the marked cells and use a reversible plasma-exchange experiment to distinguish an acquired membrane alteration from an intrinsic globin defect."
+ },
+ {
+  "id": "q6769",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Explaining a triglyceride result that disappears when free glycerol is subtracted",
+  "concept": "Glycerol-based triglyceride assays can count glycerol that was already free before triglycerides were hydrolyzed. Glycerol kinase deficiency raises free glycerol and may cause pseudohypertriglyceridemia unless the assay subtracts a free-glycerol blank.",
+  "asks": "Identify the endogenous analyte that elevates a glycerol-based triglyceride result without increased triglyceride-rich particles."
+ },
+ {
+  "id": "q6770",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transmitting a constitutional skin disorder versus its localized second hit",
+  "concept": "A constitutional heterozygous dominant variant has a one-half transmission probability. A second mutation confined to a somatic skin clone can intensify a local phenotype without being available for transmission through the germline.",
+  "asks": "Separate the familial risk from the distribution of a second variant confined to one cutaneous clone."
+ },
+ {
+  "id": "q6771",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing contamination shared by separate platelet components",
+  "concept": "Matching organisms in separately retained related components and in two recipients support a common component-associated source. This evidence can point upstream of recipient care without establishing exactly how bacteria entered the collection.",
+  "asks": "Determine the latest stage consistent with identical contamination documented in retained samples before separation."
+ },
+ {
+  "id": "q6772",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Detecting a specific fatty acid deficit missed by the triene-to-tetraene index",
+  "concept": "The Mead-to-arachidonic ratio compares an n-9 with an n-6 fatty acid. It can rise markedly when n-6 supply is insufficient and remain unchanged during a selective deficit of n-3 fatty acids. Alpha-linolenic acid is the essential dietary parent of the n-3 family.",
+  "asks": "Compare two full profiles, determine which produces a normal screen, and identify the precursor of its depleted products."
+ },
+ {
+  "id": "q6773",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Choosing a feasible cardiac rehabilitation format while preserving the benefit the patient values",
+  "concept": "When a patient identifies both a practical barrier and a particular valued feature of care, explore how a feasible plan might preserve that feature. Eligibility for a remote option does not establish that a fully remote experience meets the person’s goals.",
+  "asks": "Plan around transportation while eliciting which parts of supervised rehabilitation matter to the patient."
+ },
+ {
+  "id": "q6774",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Salt depletion with a normal serum sodium concentration during ongoing ileostomy losses",
+  "concept": "A person with substantial ongoing sodium losses can maintain a normal serum sodium concentration while extracellular volume and total-body sodium fall. The kidneys respond to low effective volume by retaining sodium through renin and aldosterone.",
+  "asks": "Distinguish the concentration of sodium in water from total-body sodium stores using intake history and renal conservation."
+ },
+ {
+  "id": "q6775",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing exertional jaw ischemia from fatigable motor weakness",
+  "concept": "Jaw claudication reflects insufficient perfusion of working muscles of mastication, often from involvement of external carotid branches in giant cell arteritis. Patients may describe this exertional pain as fatigue.",
+  "asks": "Identify a vascular explanation for chewing limited primarily by exertional pain."
+ },
+ {
+  "id": "q6776",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting a rising immature platelet percentage at a falling platelet count",
+  "concept": "An immature platelet percentage is relative to all circulating platelets. Multiplying by the contemporaneous total count gives the absolute circulating immature platelet count, which can change in the opposite direction from the percentage.",
+  "asks": "Determine whether the circulating immature platelet count rose before inferring recovery."
+ },
+ {
+  "id": "q6777",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Material retained beneath the growth plate after prolonged childhood lead exposure",
+  "concept": "During endochondral ossification, mineralized cartilage is normally removed and replaced by bone in the metaphysis. Lead exposure can impair resorption of this calcified cartilage, producing a dense metaphyseal line.",
+  "asks": "Explain why a radiodense metaphyseal line can form in a rapidly growing bone during lead toxicity."
+ },
+ {
+  "id": "q6778",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Planning support around automatically released serious test results",
+  "concept": "Prompt access to results and access to a person who can interpret them are separate preferences. Acknowledge how the prior experience felt and plan a reliable contact without promising to control an uncertain reporting time.",
+  "asks": "Preserve a patient’s preference for prompt access while arranging a point of clinical contact for interpretation."
+ },
+ {
+  "id": "q6779",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Resolving front-back auditory ambiguity by rotating the head",
+  "concept": "For stationary forward and backward sources in the median plane, interaural timing can initially be the same. Head rotation displaces those sources to opposite sides relative to the ears and can resolve the ambiguity.",
+  "asks": "Use the direction of a change in interaural arrival time after a known head movement to identify a stationary source."
+ },
+ {
+  "id": "q6780",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fetal bleeding before newborn vitamin prophylaxis in severe maternal malabsorption",
+  "concept": "Severe maternal vitamin K deficiency from malabsorption can compromise maternal and fetal vitamin K-dependent coagulation. Routine neonatal prophylaxis begins after delivery and cannot prevent a hemorrhage that has already occurred in utero.",
+  "asks": "Use timing and clotting factor dependence to distinguish prenatal deficiency from ordinary bleeding later in infancy."
+ },
+ {
+  "id": "q6781",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Postrandomization blood pressure is not a baseline effect modifier",
+  "concept": "Conditioning on a postrandomization variable affected by treatment and prognosis can create an association between assigned treatment and baseline risk within the selected group. Randomization in the original trial need not protect that restricted comparison.",
+  "asks": "Identify the selection introduced by restricting a randomized outcome comparison to people who meet a treatment-response threshold."
+ },
+ {
+  "id": "q6782",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary triglyceride chain length modifies the benefit of pancreatic enzyme replacement",
+  "concept": "Medium-chain fat can be more readily absorbed than long-chain fat when pancreatic exocrine function is poor. This relative advantage does not imply complete independence from lipolysis or no potential benefit from enzyme replacement.",
+  "asks": "Compare both diet effects and both responses to replacement in an individual with pancreatic insufficiency."
+ },
+ {
+  "id": "q6783",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A brief carbon dioxide surge after reperfusion of an isolated limb",
+  "concept": "When flow returns to an isolated limb, accumulated carbon dioxide and acid equivalents can rapidly enter the venous circulation. Transiently increased delivery of carbon dioxide to the lungs can raise arterial and end-tidal carbon dioxide despite unchanged ventilation.",
+  "asks": "Distinguish a transient increase in metabolic gas delivery to the lung from worsening ventilation or increasing dead space."
  }
 ]
