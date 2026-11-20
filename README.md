@@ -187,17 +187,16 @@ The app opens on a launcher with two paths: **Exam Mode** runs the post-May 14,
 55-minute shared break bank, eight-hour authoritative deadline); **Study
 Mode** offers four single-block lengths. Exam Mode is drawn first unless the
 link that opened the page asked for a study block (see **The daily dashboard**
-below), in which case Study Mode is. Its layout is taken
-from the driver's own launcher, `reference/step1-orientation-01.png` — page
-ground, rule colour, section-heading colour and the 1024px column were all
-sampled from that capture (see `css/launcher.css` for the per-value
-citations). The USMLE wordmark, the formal examination name and the
-FSMB/NBME copyright line that surround it there are **not** reproduced:
-trademarks, and `NOTICE` commits that this application ships no NBME content.
-One thing on it is not in the capture: a link above the title, "Back to your
-dashboard", for a reader who decides against a block. It sits in the space
-the sheet left above its title, so nothing else on the screen moved. The
-sample's start screen has no such link.
+below), in which case Study Mode is. The requested mode leads in a centered
+white panel above a blue rule. The other mode follows beneath it on the same
+sheet. Block lengths appear as a vertical list with their durations. The
+initial keyboard focus is on the requested mode’s start button when it is
+visible. Otherwise the chooser opens at its heading.
+The launcher uses colours from `reference/step1-orientation-01.png`.
+A link above the title returns students to
+their dashboard. The public sample has its own start screen. The USMLE wordmark,
+formal examination heading and FSMB/NBME copyright line in the reference are
+omitted under the project's [NOTICE](NOTICE).
 
 | Choose | Clock | Content mix |
 |---|---|---|
@@ -1081,7 +1080,7 @@ The dashboard actions use the exam addresses defined in `lib/exam/launch-link.ts
 
 | Button | Address | Where it leads |
 |---|---|---|
-| Start 10 questions | `/exam?size=10&start=study` | Starts ten questions on an ordinary dashboard activation in the same tab |
+| Start 10 questions | `/exam/index.html?size=10&start=study` | Starts ten questions on an ordinary dashboard activation in the same tab |
 | Customize block, Resume your block | `/exam?start=study` | Study Mode setup or the open study block |
 | Sit a full exam day, Open the exam | `/exam` | Exam Mode first |
 

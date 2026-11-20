@@ -99,7 +99,7 @@
     }
 
     var exam = open("Exam", !studyLeads) +
-          '<p>Runs the post-May 14, 2026 Step 1 format: 14 timed blocks of 20 items, ' +
+          '<p class="launchExamFormat">Runs the post-May 14, 2026 Step 1 format: 14 timed blocks of 20 items, ' +
             'a five-minute optional tutorial, and a shared 55-minute break bank ' +
             'within an eight-hour testing day.</p>' +
           '<div class="launchFacts"><span>14 blocks</span><span>280 items</span>' +
@@ -122,9 +122,6 @@
           '<select id="studyFeedback"><option value="block">After the block</option>' +
           '<option value="item">After each question</option></select></label>' +
         '<fieldset class="launchLength"><legend>Block length</legend><ol class="launchSizes">' + rows + '</ol></fieldset>' +
-        '<p class="launchNote">Only a 40-question block can satisfy every published content ' +
-          'range. Shorter blocks use the closest whole-number mix: some ranges span less ' +
-          'than one question at those lengths, so no count can represent them.</p>' +
         '<div class="launchGo"><button id="beginBlock" type="button">' + beginLabel(selected) + '</button></div></fieldset>' +
         '</section>';
 

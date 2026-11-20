@@ -105,6 +105,10 @@ html.white-on-black .launchHeading { color: var(--dark-accent); }
   box-shadow: 0 2px 5px rgba(0, 0, 0, .12);
 }
 .launchExam p { max-width: 64ch; margin: 8px auto 12px; }
+/* At larger text sizes, the format sentence needs more room inside the
+   framed Exam section. The sample and the Study panel keep their original widths. */
+.launchExam:has(> .launchExamFormat) { max-width: max(740px, 41em); font-size: medium; }
+.launchExam .launchExamFormat { max-width: none; text-wrap: balance; }
 .launchFacts {
   display: flex;
   justify-content: center;
@@ -139,7 +143,7 @@ html.white-on-black .launchFocus select { background: #000; border-color: #fff; 
 html.white-on-black .launchAvailability, html.white-on-black #retryStudyCount { color: #fff; }
 .launchLength { margin: .8em 0 0; }
 #studyBlockSettings .launchSizes { width: 100%; margin-top: .25em; }
-#studyBlockSettings.hasStudyFocus .sizeNote, #studyBlockSettings.hasStudyFocus .launchNote { display: none; }
+#studyBlockSettings.hasStudyFocus .sizeNote { display: none; }
 #studyBlockSettings input:disabled + label { color: #66727a; cursor: not-allowed; }
 html.white-on-black #studyBlockSettings input:disabled + label { color: #aaa; }
 
@@ -156,10 +160,6 @@ html.white-on-black #studyBlockSettings input:disabled + label { color: #aaa; }
 .sizeClock { min-width: 8.5em; }
 .sizeNote { font-size: .8em; opacity: .72; }
 .sizeNote--partial { font-style: italic; }
-
-.launchNote {
-  max-width: 62ch; margin: 18px auto 0; font-size: .82em; opacity: .8;
-}
 
 .launchGo { text-align: center; margin: 26px 0 0; }
 /* Same chrome as #ProceedBtn (css/item.css) — the driver's own button
@@ -185,6 +185,10 @@ html.white-on-black #beginBlock:hover, html.white-on-black #beginExam:hover { ba
 html.white-on-black #launcher { background: #000; color: #fff; }
 html.white-on-black .launchSheet hr { border-top-color: #fff; }
 html.white-on-black .launchCard { background: #000; border-color: #fff; }
+html.white-on-black .launchHome + .launchSheet input { accent-color: var(--dark-accent); }
+html.white-on-black #launcher .launchHome + .launchSheet :is(button, select, input):focus-visible {
+  outline: 2px solid var(--dark-accent); outline-offset: 2px;
+}
 
 @media (max-width: 1080px) {
   .launchSheet { width: auto; margin: 0 34px; }

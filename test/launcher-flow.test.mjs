@@ -161,6 +161,7 @@ test('dashboard quick start opens ten questions once and a revisited URL only re
   await page.waitForSelector('.ITSStemText');
   const id = await page.evaluate(() => S1.state.get().blockId);
   assert.equal((await examState()).items, 10);
+  assert.equal(await page.evaluate(() => window.__resumeReads || 0), 0, 'start does not make a preliminary resume request');
   assert.equal(await page.evaluate(() => window.__availabilityReads || 0), 0, 'one-click mixed does not wait for topic selection');
   assert.deepEqual(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock')),
     [{ call: 'createBlock', size: 10 }]);
@@ -195,8 +196,8 @@ test('quick start resumes a different-sized study block and preserves its answer
   await page.waitForSelector('.ITSStemText');
   assert.deepEqual(await page.evaluate(() => ({
     id: S1.state.get().blockId, size: S1.state.count(), answers: Object.values(S1.state.get().answers),
-    starts: window.__stubCalls.filter((x) => x.call === 'createBlock').length,
-  })), { id, size: 20, answers: ['B'], starts: 0 });
+    startOrResumeRequests: window.__stubCalls.filter((x) => x.call === 'createBlock').length,
+  })), { id, size: 20, answers: ['B'], startOrResumeRequests: 1 });
 });
 
 test('quick start resumes an exam tutorial without starting a separate study block', async () => {
@@ -204,8 +205,32 @@ test('quick start resumes an exam tutorial without starting a separate study blo
   await page.waitForSelector('[data-session-action="finish-tutorial"]');
   await openDashboardQuickStart();
   await page.waitForSelector('[data-session-action="finish-tutorial"]');
-  assert.equal(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock').length), 0);
+  assert.equal(await page.evaluate(() => window.__resumeReads), 1, 'recover the tutorial after the Study POST is refused');
+  assert.equal(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock').length), 1);
+  assert.equal(await page.evaluate(async () => (await S1.api.activeBlock()).blockId), null);
   assert.equal(await page.isVisible('#launcher'), false);
+});
+
+test('a quick activation restores the active exam block and, after submission, its break', async () => {
+  await page.click('#beginExam');
+  await page.click('[data-session-action="finish-tutorial"]');
+  await page.click('.ITSMCOptionMarker[value="B"]');
+  const blockId = await page.evaluate(() => S1.state.get().blockId);
+  await openDashboardQuickStart();
+  await page.waitForSelector('.ITSStemText');
+  assert.deepEqual(await page.evaluate(() => ({
+    id: S1.state.get().blockId, mode: S1.state.get().mode, answers: Object.values(S1.state.get().answers),
+    requests: window.__stubCalls, reads: window.__resumeReads || 0,
+  })), { id: blockId, mode: 'exam', answers: ['B'], requests: [{ call: 'createBlock', size: 10 }], reads: 0 });
+
+  await page.click('#EndBlock');
+  await page.click('#modal button[data-action="end"]');
+  await page.waitForSelector('.sessionBreak');
+  await openDashboardQuickStart();
+  await page.waitForSelector('.sessionBreak');
+  assert.deepEqual(await page.evaluate(async () => ({
+    id: (await S1.api.activeBlock()).blockId, requests: window.__stubCalls, reads: window.__resumeReads,
+  })), { id: null, requests: [{ call: 'createBlock', size: 10 }], reads: 1 });
 });
 
 for (const asked of ['15', '0', '400', 'ten', '10.5', '']) {
@@ -221,10 +246,9 @@ for (const asked of ['15', '0', '400', 'ten', '10.5', '']) {
 // screen, chosen, named on its button, and under the keyboard: Enter begins
 // it. Before, the keyboard sat on Begin Exam, the eight-hour day.
 const startScreen = () => page.evaluate(() => {
-  const top = (id) => Math.round(document.getElementById(id).getBoundingClientRect().top);
   return {
     focus: document.activeElement.id,
-    first: top('beginBlock') < top('beginExam') ? 'study' : 'exam',
+    first: document.querySelector('.launchSheet > section').classList.contains('launchStudy') ? 'study' : 'exam',
     card: document.querySelector('.launchCard').getAttribute('aria-labelledby'),
     cards: document.querySelectorAll('.launchCard').length,
     lead: document.querySelector('h1.launchTitle').textContent,
@@ -490,9 +514,110 @@ test('back on the start screen after a block, a reader who came for a study bloc
   assert.equal(seen.button, 'Begin 20-question block');
 });
 
-// The card puts 50px of padding and border around the size list, so the
-// sheet has to be wider before a row fits on one line than it did without it.
-// The exam's page sets no viewport, so this is a narrow window, not a phone.
+test('the original single-column chooser keeps the exam description on two laptop lines', async () => {
+  await page.setViewportSize({ width: 1280, height: 720 });
+  const cdp = await context.newCDPSession(page);
+  const sentence = 'Runs the post-May 14, 2026 Step 1 format: 14 timed blocks of 20 items, ' +
+    'a five-minute optional tutorial, and a shared 55-minute break bank within an eight-hour testing day.';
+
+  for (const size of [16, 20]) {
+    await cdp.send('Page.setFontSizes', { fontSizes: { standard: size } });
+    for (const query of ['?start=study', '']) {
+      await open(query);
+      const format = page.locator('.launchExam > p').first();
+      await format.scrollIntoViewIfNeeded();
+      const seen = await format.evaluate(paragraph => {
+        const launcher = document.getElementById('launcher');
+        const [first, second] = launcher.querySelectorAll('.launchSheet > section');
+        const rules = getComputedStyle(first);
+        const radios = [...launcher.querySelectorAll('input[type="radio"][name="blockSize"]')].map(el => el.getBoundingClientRect());
+        const facts = [...launcher.querySelectorAll('.launchFacts span')];
+        const range = document.createRange();
+        range.selectNodeContents(paragraph);
+        const lines = [...range.getClientRects()];
+        const box = paragraph.getBoundingClientRect();
+        return {
+          lead: first.querySelector('h2').textContent, leadFramed: first.classList.contains('launchCard') &&
+            parseFloat(rules.borderTopWidth) > 0 && rules.backgroundColor === 'rgb(255, 255, 255)',
+          secondaryPlain: !second.classList.contains('launchCard') && getComputedStyle(second).borderTopWidth === '0px',
+          divided: first.nextElementSibling.tagName === 'HR' && first.nextElementSibling.nextElementSibling === second,
+          stacked: first.getBoundingClientRect().bottom < second.getBoundingClientRect().top,
+          centered: [first, second].every(el => getComputedStyle(el.querySelector('h2')).textAlign === 'center' &&
+            getComputedStyle(el.querySelector('.launchGo')).textAlign === 'center'),
+          radioColumn: radios.length === 4 && radios.every((rect, i) =>
+            rect.left === radios[0].left && (!i || radios[i - 1].bottom < rect.top)),
+          inlineFacts: facts.length === 4 && facts.every(el => el.getBoundingClientRect().top === facts[0].getBoundingClientRect().top),
+          text: paragraph.textContent, size: getComputedStyle(paragraph).fontSize, lineCount: lines.length,
+          unclipped: lines.every(r => r.top >= 0 && r.bottom <= innerHeight &&
+            r.left >= box.left && r.right <= box.right && r.left >= 0 && r.right <= innerWidth),
+          overflow: launcher.scrollWidth - launcher.clientWidth,
+        };
+      });
+      assert.deepEqual(seen, { lead: query ? 'Study Mode' : 'Exam Mode', leadFramed: true, secondaryPlain: true,
+        divided: true, stacked: true, centered: true, radioColumn: true, inlineFacts: true, text: sentence,
+        size: size + 'px', lineCount: 2, unclipped: true, overflow: 0 }, JSON.stringify({ size, query, seen }));
+
+      await page.selectOption('#studyFocus', 'system:cardiovascular');
+      await page.waitForFunction(() => /unseen questions? available/.test(document.getElementById('studyAvailability').textContent));
+      assert.ok(await page.locator('#beginBlock').isEnabled());
+      assert.equal(await page.locator('.sizeNote:visible').count(), 0);
+    }
+  }
+
+  await page.evaluate(() => S1.tools.setTheme('white-on-black'));
+  const dark = await page.locator('.launchCard').evaluate(el => {
+    const style = getComputedStyle(el);
+    return [style.backgroundColor, style.color, style.borderTopColor];
+  });
+  assert.deepEqual(dark, ['rgb(0, 0, 0)', 'rgb(255, 255, 255)', 'rgb(255, 255, 255)']);
+  await page.locator('#beginExam').focus();
+  await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(() => getComputedStyle(document.activeElement).outlineColor),
+    await page.locator('#examModeHeading').evaluate(el => getComputedStyle(el).color));
+});
+
+// Keep keyboard focus on screen when the restored vertical layout extends past the viewport.
+test('a stacked chooser opens at the top with focus fully visible, including after reopening it', async () => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  const cdp = await context.newCDPSession(page);
+  for (const size of [16, 20]) {
+    await cdp.send('Page.setFontSizes', { fontSizes: { standard: size } });
+    for (const query of ['?start=study', '']) {
+      await open(query);
+      const preferredButton = query ? 'beginBlock' : 'beginExam';
+      for (const reopening of [false, true]) {
+        if (reopening) await page.evaluate(() => {
+          const launcher = document.getElementById('launcher');
+          launcher.scrollTop = launcher.scrollHeight;
+          S1.app.enterLauncher();
+        });
+        const seen = await page.evaluate(id => {
+          const launcher = document.getElementById('launcher');
+          const title = launcher.querySelector('.launchTitle');
+          const button = document.getElementById(id);
+          const focus = document.activeElement;
+          const format = launcher.querySelector('.launchExam > p');
+          const range = document.createRange();
+          range.selectNodeContents(format);
+          const lines = [...range.getClientRects()];
+          const width = format.getBoundingClientRect();
+          const visible = el => {
+            const r = el.getBoundingClientRect();
+            return r.top >= 0 && r.bottom <= innerHeight && r.left >= 0 && r.right <= innerWidth &&
+              el.contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2));
+          };
+          return { scroll: launcher.scrollTop, sideways: launcher.scrollWidth - launcher.clientWidth,
+            formatWraps: lines.length > 2 && lines.every(line => line.left >= width.left && line.right <= width.right),
+            size: getComputedStyle(format).fontSize, titleVisible: visible(title), focusVisible: visible(focus),
+            focusMatches: focus === (visible(button) ? button : title) };
+        }, preferredButton);
+        assert.deepEqual(seen, { scroll: 0, sideways: 0, formatWraps: true, size: size + 'px', titleVisible: true,
+          focusVisible: true, focusMatches: true }, JSON.stringify({ size, query, reopening, seen }));
+      }
+    }
+  }
+});
+
 for (const width of [375, 600, 641, 650, 660, 700, 768]) {
   test(`with Study Mode first, nothing runs past the sheet in a window ${width}px wide`, async () => {
     await page.setViewportSize({ width, height: 900 });
@@ -500,8 +625,11 @@ for (const width of [375, 600, 641, 650, 660, 700, 768]) {
     assert.deepEqual(await page.evaluate(() => {
       const l = document.getElementById('launcher');
       const right = (sel) => Math.round(document.querySelector(sel).getBoundingClientRect().right);
-      return { sideways: l.scrollWidth - l.clientWidth, listInsideCard: right('.launchSizes') <= right('.launchCard') };
-    }), { sideways: 0, listInsideCard: true });
+      const study = l.querySelector('.launchStudy').getBoundingClientRect();
+      const exam = l.querySelector('.launchExam').getBoundingClientRect();
+      return { sideways: l.scrollWidth - l.clientWidth, listInsideCard: right('.launchSizes') <= study.right,
+        stacked: study.bottom < exam.top && study.left === exam.left };
+    }), { sideways: 0, listInsideCard: true, stacked: true });
   });
 }
 

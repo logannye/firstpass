@@ -138,6 +138,12 @@ export async function installApiStub(page, options = {}) {
     // a plain read-only property would THROW instead, because js/api.js is in
     // strict mode.
     const stub = {
+      resumeWork: async () => {
+        if (!kept) await ready();
+        window.__resumeReads = (window.__resumeReads || 0) + 1;
+        const session = loadExam();
+        return active || (session ? { blockId: null, mode: 'exam', session } : { blockId: null });
+      },
       activeExamSession: async () => {
         if (!kept) await ready();
         return { session: loadExam() };
@@ -181,6 +187,15 @@ export async function installApiStub(page, options = {}) {
       createBlock: async (size, focus, feedbackMode) => {
         if (!kept) await ready();
         window.__stubCalls.push(focus ? { call: 'createBlock', size, focus } : { call: 'createBlock', size });
+        // The production POST prefers existing work. A tutorial or break
+        // has no block to return, so the client must read the active session.
+        const exam = loadExam();
+        const examRunning = exam && ['tutorial', 'block', 'break'].includes(exam.phase);
+        if (focus && (active || examRunning)) {
+          throw Object.assign(Error('active work'), { status: 409, body: { code: 'active_block' } });
+        }
+        if (active) return active;
+        if (examRunning) throw Object.assign(Error('finish the active exam first'), { status: 409 });
         active = { blockId: 'stub-block-' + window.__stubCalls.length, seconds: size * 90, items: mkItems(size) };
         if (feedbackMode === 'item') {
           active.feedbackMode = 'item';
