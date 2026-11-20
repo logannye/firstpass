@@ -19,6 +19,10 @@
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
+/* The review reader places focus on the question as it opens. An animated
+   fragment scroll can continue after that placement and clip the progress line. */
+html:has(article#question) { scroll-behavior: auto; }
+
 body { font-family: var(--font-sans); }
 
 /* In the base layer so a component's own focus utilities can override it. */
