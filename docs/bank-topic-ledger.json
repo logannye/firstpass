@@ -61758,5 +61758,325 @@
   "diagnosis": "Distinguishing a reversible renal magnesium loss from the persistent contribution of inadequate intake",
   "concept": "When magnesium is depleted, assess whether the kidneys conserve it. A change in fractional excretion can show that a renal loss has resolved even though body stores and serum concentration have not yet recovered.",
   "asks": "Which interpretation of the magnesium findings best fits both visits?"
+ },
+ {
+  "id": "q7744",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconciling discordant cephalosporin susceptibility in a postpartum breast abscess",
+  "concept": "Ceftaroline binds the altered penicillin-binding protein PBP2a with enough affinity to inhibit cell-wall synthesis in susceptible MRSA isolates.",
+  "asks": "Distinguish a beta-lactam that inhibits the altered staphylococcal target from routine cephalosporins."
+ },
+ {
+  "id": "q7745",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diagnosing skeletal fragility after a clinical vertebral fracture with an osteopenic hip T-score",
+  "concept": "A low-trauma clinical vertebral fracture in an older adult with osteopenia can establish clinical osteoporosis despite a T-score above −2.5.",
+  "asks": "Integrate the mechanism of fracture and exclusion of focal disease with a bone-density score above the densitometric threshold."
+ },
+ {
+  "id": "q7746",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing a sodium-containing potassium binder as an overlooked exposure during dietary sodium restriction",
+  "concept": "Sodium zirconium cyclosilicate is a nonabsorbed potassium binder that exchanges intestinal potassium for hydrogen and sodium. Its sodium content is relevant when monitoring patients prone to edema.",
+  "asks": "Use the active drug’s exchange mechanism to investigate edema even after dietary potassium has been corrected."
+ },
+ {
+  "id": "q7747",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing whether a carbohydrate drink spares working muscle glycogen during cycling",
+  "concept": "A muscle glycogen store can decline during exercise and still be spared relative to the decline that would have occurred without carbohydrate intake.",
+  "asks": "Identify the matched comparison needed to measure a reduction in glycogen use despite ongoing net depletion."
+ },
+ {
+  "id": "q7748",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Classifying infarction caused by a coronary side-branch occlusion during elective stenting",
+  "concept": "A rising troponin after coronary intervention can signal procedural myocardial injury. An angiographic flow-limiting complication with corresponding new regional dysfunction supports a procedure-related myocardial infarction.",
+  "asks": "Combine baseline and serial troponin with procedural ischemic evidence and distinguish this event from stent thrombosis or isolated biomarker injury."
+ },
+ {
+  "id": "q7749",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting an available lesion specimen to assess a separate eruption after localized zoster",
+  "concept": "In a person with localized zoster and a second distant eruption, detecting VZV in a lesion from the new site supports cutaneous dissemination. Scabs are suitable diagnostic material even when an intact vesicle is unavailable.",
+  "asks": "Read the morphology of the distant eruption and select a specimen that can establish viral involvement at that site."
+ },
+ {
+  "id": "q7750",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting motor testing soon after subthalamic stimulation is switched off",
+  "concept": "Different parkinsonian signs can lose the benefit of subthalamic stimulation at different rates. A prematurely sampled off-stimulation baseline can retain benefit and underestimate the full difference from the on state.",
+  "asks": "Determine which motor response retains the greatest stimulation benefit at the proposed comparison time."
+ },
+ {
+  "id": "q7751",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Obtaining an interpretable lithium monitoring level without attributing a late sample to nonadherence",
+  "concept": "Routine lithium concentrations should be interpreted at a standardized interval from the last dose. A sample obtained substantially later can appear lower and should not automatically trigger dose escalation.",
+  "asks": "Reconstruct dose-to-draw timing and arrange a comparable sample before increasing a stable maintenance dose."
+ },
+ {
+  "id": "q7752",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing discordant stool screening tests before a diagnostic colonoscopy",
+  "concept": "A positive fecal immunochemical screening test warrants diagnostic colonoscopy. A subsequent negative sample does not establish that the initial result was false or identify the source of intermittent blood.",
+  "asks": "Explain why a later negative screening sample cannot settle the source of an earlier positive result while addressing a concrete preparation concern."
+ },
+ {
+  "id": "q7753",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Demonstrating native wrist-extensor reinnervation after combined tendon and nerve reconstruction",
+  "concept": "After combined tendon and nerve reconstruction, recovered joint motion can arise from the still-innervated donor. New voluntary motor units in the originally denervated recipient muscle directly demonstrate neural activation there.",
+  "asks": "Identify direct evidence for recovered neural activation in the previously denervated recipient muscle despite mechanically restored joint motion."
+ },
+ {
+  "id": "q7754",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating skeletal calcium mobilization from renal PTH responsiveness during magnesium depletion",
+  "concept": "Regional responses to PTH can differ during magnesium depletion. The amount of labeled calcium released must be divided by the labeled fraction of its source pool before comparing total skeletal output.",
+  "asks": "Correct for unequal labeling of the bone calcium pools before comparing mobilization during a PTH challenge."
+ },
+ {
+  "id": "q7755",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing two urinary methylmalonate specimens in borderline cobalamin deficiency",
+  "concept": "Correcting urinary methylmalonate concentration for urinary creatinine can reverse the ranking of two spot samples with different concentrations. A positive supportive index does not independently establish the cause of anemia.",
+  "asks": "Interpret paired urinary methylmalonate-to-creatinine ratios in the presence of reduced filtration and different urine concentrations."
+ },
+ {
+  "id": "q7756",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Detecting reduced daytime reservoir capacity in a wet-night diary",
+  "concept": "The first morning void counts toward overnight production. Daytime maximum voided volume is measured separately, excluding the first morning void.",
+  "asks": "Distinguish a small daytime reservoir from excess overnight urine production when the largest recorded void follows sleep."
+ },
+ {
+  "id": "q7757",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mapping an accessory splenic nodule for operative localization",
+  "concept": "Accessory splenic tissue can persist after removal of the main spleen. Functional confirmation and anatomic localization serve complementary clinical roles; communicating the neighboring organs helps identify the nodule during operative planning.",
+  "asks": "Identify the two structures bracketing confirmed accessory splenic tissue on the acquired coronal CT so its anatomic location can be communicated."
+ },
+ {
+  "id": "q7758",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Timing biochemical resolution after aspiration of a pregnancy of unknown location",
+  "concept": "After aspiration of a pregnancy of unknown location, the hCG fall required to establish biochemical resolution depends on elapsed time. Resolution can be established without determining where implantation occurred.",
+  "asks": "Apply the time-specific hCG decline criteria after uterine aspiration without over-interpreting implantation site."
+ },
+ {
+  "id": "q7759",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Carrying an amendment dispute with a later disclosure of the disputed history",
+  "concept": "Following denial of a US HIPAA amendment request, a patient who does not submit a statement of disagreement may ask that the amendment request and denial accompany future disclosures of the disputed information.",
+  "asks": "Explain how a patient who chooses not to submit a statement of disagreement can ask for the amendment request and denial to accompany a relevant disclosure."
+ },
+ {
+  "id": "q7760",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Separating urinary mannitol from ammonium in an osmolal-gap estimate",
+  "concept": "A urinary osmolal gap can include neutral compounds as well as ammonium salts. Correct the concentration for measured competing osmoles and convert the resulting ammonium concentration into a timed excretion rate.",
+  "asks": "Estimate ammonium excretion after accounting for an independently measured nonelectrolyte in a complete timed collection."
+ },
+ {
+  "id": "q7761",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating excess postvaccination intussusception using age-specific background risk",
+  "concept": "Background intussusception incidence changes with age in infancy. An excess count following vaccination requires an expected count appropriate for the ages of the recipients.",
+  "asks": "Calculate the excess observed events per dose after matching the background expectation to actual infant ages."
+ },
+ {
+  "id": "q7762",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying off-frequency detection with threshold-equalizing noise",
+  "concept": "A tone may be audible in quiet despite very poor local inner-hair-cell or neural function. An abnormally high detection threshold under threshold-equalizing noise suggests off-frequency listening when both criteria are met.",
+  "asks": "Apply the two masked-threshold comparisons needed to identify a suspected cochlear dead region."
+ },
+ {
+  "id": "q7763",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isolating expiratory leakage around a tracheal tube during upper-airway assessment",
+  "concept": "Opening a tracheal cuff during inspiration as well as expiration allows gas to bypass the tube in both phases. End-inspiratory release isolates the subsequent expiratory measurement, using return on a sealed breath as the baseline.",
+  "asks": "Choose the cuff timing and baseline subtraction that estimate expiratory peritubal leakage separately from gas lost during inspiration."
+ },
+ {
+  "id": "q7764",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using serial preinfusion urate to identify loss of exposure to pegloticase",
+  "concept": "High-titer antibodies against pegloticase can accelerate clearance and remove its urate-lowering effect while increasing infusion-reaction risk.",
+  "asks": "Distinguish biochemical loss of drug response from the course of joint symptoms during pegloticase treatment."
+ },
+ {
+  "id": "q7765",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating the vitamin D in a tolerated food portion after measuring recovery of an added standard",
+  "concept": "The increment recovered from a known spike estimates extraction recovery. Correcting the unspiked measurement avoids mistaking analytical loss for insufficient nutrient content.",
+  "asks": "Calculate cholecalciferol in a tolerated portion after separating matrix extraction loss from limited intake and intestinal absorption."
+ },
+ {
+  "id": "q7766",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reconciling early versus late prosthetic-valve FDG uptake with the full Duke-ISCVID clinical tally",
+  "concept": "Early focal prosthetic FDG uptake is a minor criterion and later uptake can be major, but other clinical evidence can make both episodes definite.",
+  "asks": "Classify two prosthetic valve infections after tallying the differently weighted PET findings alongside typical cultures, fever and predisposition."
+ },
+ {
+  "id": "q7767",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing symptomatic anterior tracheal compression from the course of an aortic arch branch",
+  "concept": "An aberrantly leftward origin or course of the innominate artery can bring it across the front of an infant’s trachea.",
+  "asks": "Identify a compressing systemic artery from the direction of its course, the tracheal wall indented and its downstream territory."
+ },
+ {
+  "id": "q7768",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting compensatory passage of surface-deprived red cells after volume loss",
+  "concept": "Reducing cell volume at fixed membrane area can provide more excess area for deformation and improve splenic passage.",
+  "asks": "Distinguish absolute membrane loss from the effect of an independent change in enclosed red-cell volume on slit passage."
+ },
+ {
+  "id": "q7769",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing airway inflammatory protein concentration from changing dilution at bronchoalveolar lavage",
+  "concept": "A higher analyte concentration in recovered lavage can represent a lower undiluted concentration when the recovered lining-fluid fraction rises even more.",
+  "asks": "Use paired plasma and lavage urea to correct an airway protein trend before interpreting a febrile episode in chronic bronchiectasis."
+ },
+ {
+  "id": "q7770",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting the effect of moving a meal on within-day energy deficit despite equal daily intake",
+  "concept": "An earlier snack raises cumulative intake only between its new and original times and can change duration below a within-day energy boundary.",
+  "asks": "Apply a specified timing intervention to a cumulative balance graph and compare revised time in deficit between schedules."
+ },
+ {
+  "id": "q7771",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing ciliated glandular epithelium and a muscular vascular profile within endometrial polyp tissue",
+  "concept": "Apical cilia form a fringe projecting into the gland lumen. A stromal vessel with a thick wall and a narrow central lumen differs from a second epithelial gland.",
+  "asks": "Identify two independently marked tissue structures in a focal endometrial lesion without misreading cilia as secretory vacuolation."
+ },
+ {
+  "id": "q7772",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing evidence of testicular tissue from different endocrine compartments in two children with nonpalpable gonads",
+  "concept": "Age-appropriate Sertoli products and a substantial hCG-stimulated Leydig response are independent lines of evidence for functional testicular tissue. Failure of the other compartment cannot by itself establish bilateral absence.",
+  "asks": "Decide whether either child can be classified as lacking testicular tissue when imaging is nonlocalizing and opposite endocrine compartments remain demonstrably active."
+ },
+ {
+  "id": "q7773",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Correcting the direction and denominator of the symptom index during reflux monitoring",
+  "concept": "The symptom index is the fraction of reported symptoms preceded by reflux in the specified window, independent of the proportion of reflux episodes that cause symptoms.",
+  "asks": "Recover the symptom index when events on both sides of a reflux onset and the total number of reflux episodes are separately given."
+ },
+ {
+  "id": "q7774",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "New neuropsychiatric symptoms during treatment of herpes simplex encephalitis",
+  "concept": "Clinical worsening during antiviral therapy can have a drug-related cause even while the treated infection remains detectable. A decline in renal clearance can increase CNS exposure to acyclovir and its metabolite.",
+  "asks": "Determine the cause of a new symptom pattern using antiviral exposure, kidney function and evidence of the CNS response to treatment."
+ },
+ {
+  "id": "q7775",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isolating an intrinsic oxygen-binding abnormality from the erythrocyte environment",
+  "concept": "Whole-blood P50 incorporates the properties of hemoglobin and the environment inside the erythrocyte. Matching the allosteric conditions around isolated hemoglobin helps separate these contributions.",
+  "asks": "Select a physiologic comparison that separates intrinsic hemoglobin affinity from an abnormal intracellular concentration of an allosteric effector."
+ },
+ {
+  "id": "q7776",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Assigning the increment in urinary protein during suspected tenofovir tubular injury",
+  "concept": "Changes in total protein and albumin should be compared on the same creatinine scale when estimating the composition of newly detected proteinuria. Proximal tubular injury can cause loss of filtered low-molecular-weight proteins along with glucose and phosphate.",
+  "asks": "Calculate the nonalbumin share of new proteinuria across paired albumin and total protein measurements."
+ },
+ {
+  "id": "q7777",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tracing the implicated donor in suspected transfusion-associated graft-versus-host disease",
+  "concept": "In a recipient exposed to several donors, donor chimerism in blood establishes circulating donor material. Comparing affected tissue with the patient and each donor can identify a donor-specific allele at the site of injury.",
+  "asks": "Compare donor-specific and shared alleles in blood, affected skin and unaffected skin before attributing a transfusion reaction."
+ },
+ {
+  "id": "q7778",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting serial hepatic relaxation measurements during intravenous iron treatment",
+  "concept": "Recent ferumoxytol can shorten T2* and raise R2*. The interval effect of the iron formulation can mimic an MRI finding associated with chronic hepatic iron accumulation.",
+  "asks": "Compare hepatic relaxation rates across closely spaced treatment visits before attributing the observed increase to pre-existing hereditary iron overload."
+ },
+ {
+  "id": "q7779",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Correcting a cell-segmentation error when reporting Babesia percent parasitemia",
+  "concept": "Percent parasitemia on a thin film counts infected erythrocytes. An erythrocyte containing more than one distinguishable Babesia profile still supplies only one infected host cell.",
+  "asks": "Identify which photographed erythrocyte generates an excess count if parasite profiles are inadvertently reported as separate infected host cells."
+ },
+ {
+  "id": "q7780",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Comparing two diagnostic assays over a clinically usable region of their ROC curves",
+  "concept": "The clinically useful portion of a diagnostic ROC curve can favor an assay with a smaller global area. Mean sensitivity over a restricted false-positive range is the area in that range divided by its width.",
+  "asks": "Integrate sensitivities over a restricted false-positive range with unequal interval widths rather than choosing the larger overall area."
+ },
+ {
+  "id": "q7781",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing substrate availability with measured arterial dilation after amino-acid supplementation",
+  "concept": "Plasma arginine relative to its endogenous competitor and measured arterial dilation are different physiological outcomes. Comparing measured dilation between visits requires normalizing the diameter change to that visit’s baseline caliber.",
+  "asks": "Use arginine relative to its competitive inhibitor and brachial dilation relative to baseline caliber to evaluate two cardiovascular measurements independently."
+ },
+ {
+  "id": "q7782",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Bounding how many patients improved from ordered functional counts",
+  "concept": "With only ordered before-and-after totals, individual improvement can often be bounded even when exact transitions cannot be recovered. A single patient can contribute to the changes at more than one category boundary.",
+  "asks": "Infer the smallest and largest feasible numbers who moved to a better functional category when individual visit pairs cannot be reconstructed."
+ },
+ {
+  "id": "q7783",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying an abnormal left-sided pressure response relative to exercise flow",
+  "concept": "Exercise wedge pressure reflects the flow that the left heart accommodates. A given increase in pulmonary venous pressure has different implications at a small versus a large increment in cardiac output.",
+  "asks": "Compare wedge-pressure increments per increment in cardiac output in two patients whose peak wedge pressures are identical."
  }
 ]
