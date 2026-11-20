@@ -7,7 +7,7 @@ export const reviewFindings: Record<string, FindingRecord> = {
     questionHash: '672e1a0ba04f18721054c52d8cdcbc1ccbcac8f49b849f2e8cc7977cd28d4a7f',
     assetHash: 'b477c4c91af32de0c266cffd2d4d897e7565a9bddc2088f937426f3d8de85ad6',
     finding: {
-      target: { kind: 'figure', figureIndex: 0, region: { x: 82, y: 26, width: 6, height: 48 } },
+      target: { kind: 'figure', figureIndex: 0, region: { x: 83, y: 26, width: 3.5, height: 48 } },
       why: 'At 40 minutes, 86% of the tagged protein remains with drug and 9% with vehicle. The solid drug curve shows that protein already carrying ubiquitin persists.',
     },
     counterfactuals: {
