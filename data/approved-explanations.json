@@ -190922,20 +190922,20 @@
       "id": "q3228",
       "status": "approved",
       "questionHash": "29e4256ef9fe5885527af9e7927fa313f5fe600af7b1325023a62d220b1d2868",
-      "text": "Older muscle can show less stimulation from a modest protein dose while retaining the capacity for a similar maximal response to a larger dose. This is an example of anabolic resistance in the tested group.\n\nWhy C is correct: The curves differ most at intermediate intakes. Their shared plateau at the two highest doses argues for lower sensitivity in this range rather than a lower maximal synthetic response. Comparable amino acid delivery places the difference downstream of absorption.\n\nWhy A is not correct: Greater sensitivity would produce a larger increase at a modest dose. The older group shows a smaller increase there and a similar high-dose response.\n\nWhy B is not correct: The plot shows changes from baseline, not the absolute fasting rates, and the plateau is similar in both groups.\n\nWhy D is not correct: The matched plasma amino acid responses argue against a reduced supply from the intestine as the principal explanation.\n\nWhy E is not correct: The groups differ at intermediate doses and reach similar high-dose responses. A lower maximum would leave a persistent gap at the upper end.",
+      "text": "Older muscle can show less stimulation from a modest protein dose while retaining the capacity for a similar maximal response to a larger dose. This is an example of anabolic resistance in the tested group.\n\nWhy C is correct: The curves differ most at intermediate intakes. Their shared plateau at the two highest doses argues for lower sensitivity in this range rather than a lower maximal synthetic response. The similar rises in circulating amino acids leave the cause of the different muscle responses unresolved.\n\nWhy A is not correct: Greater sensitivity would produce a larger increase at a modest dose. The older group shows a smaller increase there and a similar high-dose response.\n\nWhy B is not correct: The plot shows changes from baseline, not the absolute fasting rates, and the plateau is similar in both groups.\n\nWhy D is not correct: A plasma concentration reflects both the entry and removal of amino acids. The measurements give no direct evidence that less dietary amino acid entered the circulation from the intestine in the older group.\n\nWhy E is not correct: The groups differ at intermediate doses and reach similar high-dose responses. A lower maximum would leave a persistent gap at the upper end.",
       "parts": {
         "point": "Older muscle can show less stimulation from a modest protein dose while retaining the capacity for a similar maximal response to a larger dose. This is an example of anabolic resistance in the tested group.",
-        "right": "The curves differ most at intermediate intakes. Their shared plateau at the two highest doses argues for lower sensitivity in this range rather than a lower maximal synthetic response. Comparable amino acid delivery places the difference downstream of absorption.",
+        "right": "The curves differ most at intermediate intakes. Their shared plateau at the two highest doses argues for lower sensitivity in this range rather than a lower maximal synthetic response. The similar rises in circulating amino acids leave the cause of the different muscle responses unresolved.",
         "wrong": {
           "A": "Greater sensitivity would produce a larger increase at a modest dose. The older group shows a smaller increase there and a similar high-dose response.",
           "B": "The plot shows changes from baseline, not the absolute fasting rates, and the plateau is similar in both groups.",
-          "D": "The matched plasma amino acid responses argue against a reduced supply from the intestine as the principal explanation.",
+          "D": "A plasma concentration reflects both the entry and removal of amino acids. The measurements give no direct evidence that less dietary amino acid entered the circulation from the intestine in the older group.",
           "E": "The groups differ at intermediate doses and reach similar high-dose responses. A lower maximum would leave a persistent gap at the upper end."
         }
       },
-      "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-19T01:50:15Z",
-      "source": "Owner-authorized unattended batch q3205–q3244. Review 3ab60e33acb48884f203978a57bfc004399a140f. docs/evidence/bank-review/q3205-q3244.json. Sheet SHA-256 0966b67cd9099225df275e22caf9efa1ce31746b79c95c6d21ee9fe0c49fb919.",
+      "reviewedBy": "FirstPass independent clinical teaching reviewers identified in the signed manifest",
+      "reviewedAt": "2026-11-20T22:36:55Z",
+      "source": "8000 clinical and source amendment. docs/evidence/bank-review/8000-clinical-source-amendment.json",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
@@ -190946,9 +190946,9 @@
         },
         {
           "part": "right",
-          "statement": "The curves differ most at intermediate intakes. Their shared plateau at the two highest doses argues for lower sensitivity in this range rather than a lower maximal synthetic response. Comparable amino acid delivery places the difference downstream of absorption.",
+          "statement": "The curves differ most at intermediate intakes. Their shared plateau at the two highest doses argues for lower sensitivity in this range rather than a lower maximal synthetic response. The similar rises in circulating amino acids leave the cause of the different muscle responses unresolved.",
           "page": null,
-          "note": "Human dose-response data showing greater relative protein intake needed to maximize synthesis in older men https://pubmed.ncbi.nlm.nih.gov/25056502/ and evidence for amino acid resistance in aging muscle https://pubmed.ncbi.nlm.nih.gov/15596483/. Original illustrative dose-response plot; values represent the specified study groups rather than population norms."
+          "note": "The illustrated groups have different synthesis responses at intermediate doses and the same observed plateau. Human dose-response data support the underlying comparison: https://pubmed.ncbi.nlm.nih.gov/25056502/. The vignette supplies circulating concentration changes. Gorissen et al. used labeled dietary protein and an intravenous tracer to estimate appearance of dietary amino acid in plasma: https://doi.org/10.1093/jn/nxaa024."
         },
         {
           "part": "wrong.A",
@@ -190964,9 +190964,9 @@
         },
         {
           "part": "wrong.D",
-          "statement": "The matched plasma amino acid responses argue against a reduced supply from the intestine as the principal explanation.",
+          "statement": "A plasma concentration reflects both the entry and removal of amino acids. The measurements give no direct evidence that less dietary amino acid entered the circulation from the intestine in the older group.",
           "page": null,
-          "note": "Human dose-response data showing greater relative protein intake needed to maximize synthesis in older men https://pubmed.ncbi.nlm.nih.gov/25056502/ and evidence for amino acid resistance in aging muscle https://pubmed.ncbi.nlm.nih.gov/15596483/. Original illustrative dose-response plot; values represent the specified study groups rather than population norms."
+          "note": "The case supplies similar plasma amino acid increases for the two groups. Estimating how much ingested amino acid appears in the circulation requires distinguishing dietary influx from other contributors to the measured concentration. Gorissen et al. estimated dietary phenylalanine appearance with oral and intravenous tracers: https://doi.org/10.1093/jn/nxaa024."
         },
         {
           "part": "wrong.E",
@@ -456214,33 +456214,33 @@
       "id": "q7876",
       "status": "approved",
       "questionHash": "a79c2a55ff840d0c9f3fb313a5bc7a44b6168d5c454b85ce05916e0f01e32702",
-      "text": "Mucous membrane pemphigoid can scar the conjunctiva. Shortening of the fornix can precede marked visual impairment as adhesions develop between the eyelid and the globe.\n\nWhy B is correct: A subepithelial mucosal blistering process with linear basement membrane immunoreactants supports mucous membrane pemphigoid. Progressive fornix shortening reflects conjunctival fibrosis and adhesion, or symblepharon as the lid and globe surfaces unite. The new ocular findings warrant ophthalmologic assessment even while acuity and the oral lesions are relatively stable.\n\nWhy A is not correct: Intraocular inflammation can cause pain, photophobia and anterior-chamber cells. It does not shorten the conjunctival fornix.\n\nWhy C is not correct: Failure of the corneal endothelial pump causes stromal edema and blurred vision rather than shortening of a conjunctival recess.\n\nWhy D is not correct: Inflammation of the lacrimal gland may cause superolateral swelling, without the progressive conjunctival surface tethering seen here.\n\nWhy E is not correct: Optic neuritis affects central vision, color vision or the pupillary response rather than the depth of the conjunctival fornix.",
+      "text": "Mucous membrane pemphigoid can scar the conjunctiva and shorten the fornix while visual acuity is still preserved. An adhesion between the eyelid and the globe is called a symblepharon.\n\nWhy B is correct: The oral subepithelial split and linear basement membrane immunoreactants support mucous membrane pemphigoid. The shallower conjunctival fornix indicates progressive scarring. A cicatricial adhesion could account for the shortening, although confirming symblepharon requires seeing a band joining the lid and globe. The change in fornix depth warrants ophthalmologic assessment even with preserved acuity and improved oral symptoms.\n\nWhy A is not correct: Intraocular inflammation can cause pain, photophobia and anterior-chamber cells. It does not shorten the conjunctival fornix.\n\nWhy C is not correct: Failure of the corneal endothelial pump causes stromal edema and blurred vision rather than shortening of a conjunctival recess.\n\nWhy D is not correct: Lacrimal gland inflammation can cause upper eyelid swelling. The change on serial examination here is shortening of the conjunctival fornix.\n\nWhy E is not correct: Optic neuritis affects central vision, color vision or the pupillary response rather than the depth of the conjunctival fornix.",
       "parts": {
-        "point": "Mucous membrane pemphigoid can scar the conjunctiva. Shortening of the fornix can precede marked visual impairment as adhesions develop between the eyelid and the globe.",
-        "right": "A subepithelial mucosal blistering process with linear basement membrane immunoreactants supports mucous membrane pemphigoid. Progressive fornix shortening reflects conjunctival fibrosis and adhesion, or symblepharon as the lid and globe surfaces unite. The new ocular findings warrant ophthalmologic assessment even while acuity and the oral lesions are relatively stable.",
+        "point": "Mucous membrane pemphigoid can scar the conjunctiva and shorten the fornix while visual acuity is still preserved. An adhesion between the eyelid and the globe is called a symblepharon.",
+        "right": "The oral subepithelial split and linear basement membrane immunoreactants support mucous membrane pemphigoid. The shallower conjunctival fornix indicates progressive scarring. A cicatricial adhesion could account for the shortening, although confirming symblepharon requires seeing a band joining the lid and globe. The change in fornix depth warrants ophthalmologic assessment even with preserved acuity and improved oral symptoms.",
         "wrong": {
           "A": "Intraocular inflammation can cause pain, photophobia and anterior-chamber cells. It does not shorten the conjunctival fornix.",
           "C": "Failure of the corneal endothelial pump causes stromal edema and blurred vision rather than shortening of a conjunctival recess.",
-          "D": "Inflammation of the lacrimal gland may cause superolateral swelling, without the progressive conjunctival surface tethering seen here.",
+          "D": "Lacrimal gland inflammation can cause upper eyelid swelling. The change on serial examination here is shortening of the conjunctival fornix.",
           "E": "Optic neuritis affects central vision, color vision or the pupillary response rather than the depth of the conjunctival fornix."
         }
       },
-      "reviewedBy": "FirstPass editorial review (Codex)",
-      "reviewedAt": "2026-11-20T20:57:29Z",
-      "source": "Owner-authorized unattended batch q7864–q7903. Review 3858100b46044fa3fee968372b6d302444132802. docs/evidence/bank-review/q7864-q7903.json. Sheet SHA-256 c4cb3ddacd9602784f987b029fcaae22819ed3bc512f27e8cec1805e669887cf.",
+      "reviewedBy": "FirstPass independent clinical teaching reviewers identified in the signed manifest",
+      "reviewedAt": "2026-11-20T22:36:55Z",
+      "source": "8000 clinical and source amendment. docs/evidence/bank-review/8000-clinical-source-amendment.json",
       "pagesOf": "First Aid for the USMLE Step 1 2026",
       "checks": [
         {
           "part": "point",
-          "statement": "Mucous membrane pemphigoid can scar the conjunctiva. Shortening of the fornix can precede marked visual impairment as adhesions develop between the eyelid and the globe.",
+          "statement": "Mucous membrane pemphigoid can scar the conjunctiva and shorten the fornix while visual acuity is still preserved. An adhesion between the eyelid and the globe is called a symblepharon.",
           "page": 489,
-          "note": "First Aid 2026 p. 489, illustrates autoimmune blistering at different epithelial levels. The European S3 guideline describes fornix shortening, symblepharon and risk of corneal injury in ocular mucous membrane pemphigoid (https://pmc.ncbi.nlm.nih.gov/articles/PMC8457055/)."
+          "note": "First Aid 2026 p. 489 compares the epithelial-level split and linear junctional immunofluorescence of bullous pemphigoid with pemphigus vulgaris. The ocular staging evidence comes from the clinical sources. The European S3 guideline includes conjunctival fibrosis, fornix shortening and symblepharon in ocular mucous membrane pemphigoid (https://pmc.ncbi.nlm.nih.gov/articles/PMC8457055/). The Ege ocular cohort distinguishes shortening without symblepharon from a visible conjunctival adhesion (https://pmc.ncbi.nlm.nih.gov/articles/PMC10127540/)."
         },
         {
           "part": "right",
-          "statement": "A subepithelial mucosal blistering process with linear basement membrane immunoreactants supports mucous membrane pemphigoid. Progressive fornix shortening reflects conjunctival fibrosis and adhesion, or symblepharon as the lid and globe surfaces unite. The new ocular findings warrant ophthalmologic assessment even while acuity and the oral lesions are relatively stable.",
+          "statement": "The oral subepithelial split and linear basement membrane immunoreactants support mucous membrane pemphigoid. The shallower conjunctival fornix indicates progressive scarring. A cicatricial adhesion could account for the shortening, although confirming symblepharon requires seeing a band joining the lid and globe. The change in fornix depth warrants ophthalmologic assessment even with preserved acuity and improved oral symptoms.",
           "page": 489,
-          "note": "First Aid 2026 p. 489, illustrates autoimmune blistering at different epithelial levels. The European S3 guideline describes fornix shortening, symblepharon and risk of corneal injury in ocular mucous membrane pemphigoid (https://pmc.ncbi.nlm.nih.gov/articles/PMC8457055/)."
+          "note": "First Aid 2026 p. 489 compares the epithelial-level split and linear junctional immunofluorescence of bullous pemphigoid with pemphigus vulgaris. The ocular staging evidence comes from the clinical sources. The European S3 guideline includes conjunctival fibrosis, fornix shortening and symblepharon in ocular mucous membrane pemphigoid (https://pmc.ncbi.nlm.nih.gov/articles/PMC8457055/). The Ege ocular cohort distinguishes shortening without symblepharon from a visible conjunctival adhesion (https://pmc.ncbi.nlm.nih.gov/articles/PMC10127540/). A longitudinal measurement study records inferior fornix depth and the extent of symblepharon separately (https://jamanetwork.com/journals/jamaophthalmology/fullarticle/416111)."
         },
         {
           "part": "wrong.A",
@@ -456256,9 +456256,9 @@
         },
         {
           "part": "wrong.D",
-          "statement": "Inflammation of the lacrimal gland may cause superolateral swelling, without the progressive conjunctival surface tethering seen here.",
+          "statement": "Lacrimal gland inflammation can cause upper eyelid swelling. The change on serial examination here is shortening of the conjunctival fornix.",
           "page": 489,
-          "note": "First Aid 2026 p. 489, illustrates autoimmune blistering at different epithelial levels. The European S3 guideline describes fornix shortening, symblepharon and risk of corneal injury in ocular mucous membrane pemphigoid (https://pmc.ncbi.nlm.nih.gov/articles/PMC8457055/)."
+          "note": "First Aid 2026 p. 489 compares the epithelial-level split and linear junctional immunofluorescence of bullous pemphigoid with pemphigus vulgaris. The ocular staging evidence comes from the clinical sources. The pretreatment clinical series of dacryoadenitis documents eyelid edema (https://pubmed.ncbi.nlm.nih.gov/34455901/). The ocular pemphigoid guideline identifies fornix shortening as a conjunctival finding (https://pmc.ncbi.nlm.nih.gov/articles/PMC8457055/)."
         },
         {
           "part": "wrong.E",
