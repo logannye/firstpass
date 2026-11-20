@@ -187,13 +187,13 @@ The app opens on a launcher with two paths: **Exam Mode** runs the post-May 14,
 55-minute shared break bank, eight-hour authoritative deadline); **Study
 Mode** offers four single-block lengths. Exam Mode is drawn first unless the
 link that opened the page asked for a study block (see **The daily dashboard**
-below), in which case Study Mode is. On laptops, both modes and their start
-buttons fit on one screen. Study settings use two columns, and the Exam Mode
-card keeps the full format description alongside its start button. Narrow screens
-stack the controls in reading order. The initial keyboard focus is on the requested mode’s start button when
-it is visible. Otherwise the chooser opens at its heading.
-The launcher uses colours from `reference/step1-orientation-01.png`, with a
-light tint on the Exam Mode card. A link above the title returns students to
+below), in which case Study Mode is. The requested mode leads in a centered
+white panel above a blue rule. The other mode follows beneath it on the same
+sheet. Block lengths appear as a vertical list with their durations. The
+initial keyboard focus is on the requested mode’s start button when it is
+visible. Otherwise the chooser opens at its heading.
+The launcher uses colours from `reference/step1-orientation-01.png`.
+A link above the title returns students to
 their dashboard. The public sample has its own start screen. The USMLE wordmark,
 formal examination heading and FSMB/NBME copyright line in the reference are
 omitted under the project's [NOTICE](NOTICE).

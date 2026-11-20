@@ -1,8 +1,12 @@
 (function (root) {
   "use strict";
 
-  // The pre-test screen keeps the driver's colours and offers two modes. The
-  // link determines which mode appears first in visual and keyboard order.
+  // The pre-test screen. Its layout is taken from the driver's own launcher,
+  // reference/step1-orientation-01.png: a #fcfcfc page, a left-aligned bold
+  // instruction block, a 1px #3852a4 rule, a centred blue section heading over
+  // a radio list, a second rule, and a small footer line. Colours and the
+  // 1024px column were sampled from that capture rather than estimated; see
+  // css/launcher.css for the per-value citations.
   //
   // What is NOT reproduced: the USMLE wordmark and logo, the "United States
   // Medical Licensing Examination® (USMLE®)" heading, and the FSMB/NBME
@@ -80,10 +84,14 @@
         '<label for="size' + n + '">' +
           '<span class="sizeCount">' + n + ' questions</span>' +
           '<span class="sizeClock">' + esc(clockLabel(secs)) + '</span>' +
+          (fullySpecified(spec, n)
+            ? '<span class="sizeNote">matches every published content range</span>'
+            : '<span class="sizeNote sizeNote--partial">closest achievable mix at this length</span>') +
         '</label></li>';
     }).join("");
 
-    // Both modes are sections; launchCard marks the one the reader came for.
+    // The half that leads carries the card. The page's one <h1> is the line
+    // at the top of the sheet, so each half is headed by an <h2>.
     function open(name, leads) {
       return '<section class="launch' + name + (leads ? " launchCard" : "") +
         '" aria-labelledby="' + name.toLowerCase() + 'ModeHeading">' +
@@ -92,8 +100,10 @@
 
     var exam = open("Exam", !studyLeads) +
           '<p class="launchExamFormat">Runs the post-May 14, 2026 Step 1 format: 14 timed blocks of 20 items, ' +
-            'a five-minute optional tutorial, and a shared 55-minute break bank within an eight-hour testing day.</p>' +
-          '<p class="launchExamPace">280 questions · 30 minutes per block</p>' +
+            'a five-minute optional tutorial, and a shared 55-minute break bank ' +
+            'within an eight-hour testing day.</p>' +
+          '<div class="launchFacts"><span>14 blocks</span><span>280 items</span>' +
+            '<span>30 minutes per block</span><span>8 hours total</span></div>' +
           '<div class="launchGo"><button id="beginExam" type="button">Begin Exam</button></div>' +
         '</section>';
 
@@ -127,7 +137,9 @@
         '<h1 class="launchTitle">' + (studyLeads
           ? 'Choose a study block or a full exam-day simulation.'
           : 'Choose a full exam-day simulation or a shorter study block.') + '</h1>' +
-        '<div class="launchModes">' + (studyLeads ? study + exam : exam + study) + '</div>' +
+        (studyLeads ? study : exam) +
+        '<hr>' +
+        (studyLeads ? exam : study) +
         '<hr>' +
         '<p class="launchFoot">Practice interface. Not affiliated with, endorsed by, or ' +
           'produced by the FSMB or the NBME.</p>' +
@@ -164,6 +176,7 @@
     function update() {
       var focused = !!select.value;
       var size = selectedSize(settings);
+      settings.classList.toggle("hasStudyFocus", focused);
       go.disabled = focused && (unseen === null || unseen < size);
       go.textContent = focused ? "Begin " + size + " new questions" : beginLabel(size);
       radios.forEach(function (radio) {
