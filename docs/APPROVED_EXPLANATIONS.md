@@ -1,5 +1,7 @@
 # Approved explanation content
 
+**7,120 of 7,120 approved.** FirstPass editorial review (Codex) reviewed q7104–q7143 under the owner’s unattended release authorization. Each question has a teaching point, a rationale for the key, and an explanation for every distractor. The 238 source checks include 238 printed First Aid pages or page references. The exact reviewed revision and individual blind readings are in [the batch review](evidence/bank-review/q7104-q7143.json).
+
 **7,080 of 7,080 approved.** FirstPass editorial review (Codex) reviewed q7064–q7103 under the owner’s unattended release authorization. Each question has a teaching point, a rationale for the key, and an explanation for every distractor. The 243 source checks include 243 printed First Aid pages or page references. The exact reviewed revision and individual blind readings are in [the batch review](evidence/bank-review/q7064-q7103.json).
 
 **7,040 of 7,040 approved.** FirstPass editorial review (Codex) reviewed q7024–q7063 under the owner’s unattended release authorization. Each question has a teaching point, a rationale for the key, and an explanation for every distractor. The 240 source checks include 180 printed First Aid pages or page references. The exact reviewed revision and individual blind readings are in [the batch review](evidence/bank-review/q7024-q7063.json).

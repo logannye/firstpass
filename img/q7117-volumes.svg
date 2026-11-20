@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="290" viewBox="0 0 640 290" role="img" aria-labelledby="title desc">
+<title id="title">Regional end-systolic volume</title>
+<desc id="desc">Volumes in two nonoverlapping regions of the left ventricle before and after myocardial infarction.</desc>
+<rect width="640" height="290" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="15" fill="#202328">
+<text x="20" y="26" font-size="19" font-weight="bold">End-systolic volume (mL)</text>
+<rect x="184" y="43" width="18" height="14" fill="#32383e"/><text x="210" y="56">Before infarction</text>
+<rect x="388" y="43" width="18" height="14" fill="white" stroke="#32383e"/><text x="414" y="56">After infarction</text>
+<path d="M185 75 V230" fill="none" stroke="#d7dbdf"/>
+<text x="185" y="251" text-anchor="middle">0</text>
+<path d="M285 75 V230" fill="none" stroke="#d7dbdf"/>
+<text x="285" y="251" text-anchor="middle">10</text>
+<path d="M385 75 V230" fill="none" stroke="#d7dbdf"/>
+<text x="385" y="251" text-anchor="middle">20</text>
+<path d="M485 75 V230" fill="none" stroke="#d7dbdf"/>
+<text x="485" y="251" text-anchor="middle">30</text>
+<path d="M585 75 V230" fill="none" stroke="#d7dbdf"/>
+<text x="585" y="251" text-anchor="middle">40</text>
+<text x="170" y="104" text-anchor="end">Anterior region</text>
+<rect x="185" y="81" width="250" height="17" fill="#32383e" stroke="#32383e"/>
+<text x="442" y="95">25</text>
+<rect x="185" y="102" width="340" height="17" fill="white" stroke="#32383e"/>
+<text x="532" y="116">34</text>
+<text x="170" y="177" text-anchor="end">Remaining ventricle</text>
+<rect x="185" y="154" width="310" height="17" fill="#32383e" stroke="#32383e"/>
+<text x="502" y="168">31</text>
+<rect x="185" y="175" width="220" height="17" fill="white" stroke="#32383e"/>
+<text x="412" y="189">22</text>
+<path d="M185 75 V230 H585" fill="none" stroke="#202328"/>
+</g>
+</svg>

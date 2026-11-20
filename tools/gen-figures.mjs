@@ -12402,6 +12402,71 @@ function passiveExpiration7090() {
   return elements.join('') + '</g></svg>';
 }
 
+function familyWithChild7110() {
+  const parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="720" height="390" viewBox="0 0 720 390"><title>Family pedigree</title><rect width="720" height="390" fill="white"/><g stroke="#171717" stroke-width="2.4" fill="none">'];
+  function line(x1, y1, x2, y2) {
+    parts.push('<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '"/>');
+  }
+  function person(x, y, sex, affected) {
+    const fill = affected ? '#202020' : 'white';
+    parts.push(sex === 'F' ? '<circle cx="' + x + '" cy="' + y + '" r="17" fill="' + fill + '"/>' : '<rect x="' + (x - 17) + '" y="' + (y - 17) + '" width="34" height="34" fill="' + fill + '"/>');
+  }
+  const words = [];
+  function label(x, y, t) {
+    words.push('<text x="' + x + '" y="' + y + '" text-anchor="middle">' + t + '</text>');
+  }
+  line(240, 47, 408, 47);
+  line(324, 47, 324, 118);
+  line(122, 118, 526, 118);
+  for (const x of [122, 324, 526]) line(x, 118, x, 153);
+  line(324, 170, 419, 170);
+  line(371.5, 170, 371.5, 267);
+  person(240, 47, 'M', true);
+  label(240, 84, 'I-1');
+  person(408, 47, 'F', false);
+  label(408, 84, 'I-2');
+  person(122, 170, 'F', true);
+  label(122, 210, 'II-1');
+  person(324, 170, 'F', false);
+  label(324, 210, 'II-2');
+  person(419, 170, 'M', false);
+  label(419, 210, 'II-3');
+  person(526, 170, 'M', false);
+  label(526, 210, 'II-4');
+  person(371.5, 283, 'M', false);
+  label(371.5, 323, 'III-1');
+  label(360, 375, 'Filled symbols indicate the clinical disorder.');
+  return parts.join('') + '</g><g font-family="Arial,sans-serif" font-size="19" fill="#171717">' + words.join('') + '</g></svg>';
+}
+
+function regionalEmptying7117() {
+  const systolicVolumes = [{
+    label: 'Anterior region',
+    initial: 25,
+    followup: 34
+  }, {
+    label: 'Remaining ventricle',
+    initial: 31,
+    followup: 22
+  }];
+  const x = volume => 185 + 10 * volume;
+  const svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="640" height="290" viewBox="0 0 640 290" role="img" aria-labelledby="title desc">', '<title id="title">Regional end-systolic volume</title>', '<desc id="desc">Volumes in two nonoverlapping regions of the left ventricle before and after myocardial infarction.</desc>', '<rect width="640" height="290" fill="white"/>', '<g font-family="Arial, sans-serif" font-size="15" fill="#202328">', '<text x="20" y="26" font-size="19" font-weight="bold">End-systolic volume (mL)</text>', '<rect x="184" y="43" width="18" height="14" fill="#32383e"/><text x="210" y="56">Before infarction</text>', '<rect x="388" y="43" width="18" height="14" fill="white" stroke="#32383e"/><text x="414" y="56">After infarction</text>'];
+  for (let t = 0; t <= 40; t += 10) {
+    svg.push('<path d="M' + x(t) + ' 75 V230" fill="none" stroke="#d7dbdf"/>', '<text x="' + x(t) + '" y="251" text-anchor="middle">' + t + '</text>');
+  }
+  for (let i = 0; i < systolicVolumes.length; i++) {
+    const v = systolicVolumes[i],
+      y = 81 + i * 73;
+    svg.push('<text x="170" y="' + (y + 23) + '" text-anchor="end">' + v.label + '</text>');
+    for (const [j, value] of [v.initial, v.followup].entries()) {
+      const top = y + 21 * j;
+      svg.push('<rect x="185" y="' + top + '" width="' + (x(value) - 185) + '" height="17" fill="' + (j ? 'white' : '#32383e') + '" stroke="#32383e"/>', '<text x="' + (x(value) + 7) + '" y="' + (top + 14) + '">' + value + '</text>');
+    }
+  }
+  svg.push('<path d="M185 75 V230 H585" fill="none" stroke="#202328"/>', '</g>', '</svg>');
+  return svg.join('\n');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12914,6 +12979,8 @@ export const FIGURES = {
   'q7059-flow.svg': () => cervicalFlow7059().replace(/\n$/, '') + '\n',
   'q7068-grip.svg': gripAtWristPositions7068,
   'q7090-expiration.svg': passiveExpiration7090,
+  'q7106-family.svg': familyWithChild7110,
+  'q7117-volumes.svg': regionalEmptying7117,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
