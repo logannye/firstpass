@@ -60158,5 +60158,325 @@
   "diagnosis": "Linking nonimmune hemolysis with acute liver failure due to disordered copper handling",
   "concept": "Acute liver failure from Wilson disease can present with Coombs-negative intravascular hemolysis. Copper released into the circulation can injure erythrocytes through oxidative stress.",
   "asks": "Which process best explains the acute red-cell destruction?"
+ },
+ {
+  "id": "q7544",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting a visible anorectal lesion alongside a second confirmed cause of proctitis",
+  "concept": "A positive organism-specific rectal test can establish one cause of proctitis without establishing the cause of a separate perianal lesion. When the skin is ulcerated, an HSV NAAT of the lesion can assess concurrent herpes.",
+  "asks": "Use the genuine external examination to classify the lesion and decide what a positive rectal gonorrhea test establishes about a possible concurrent HSV infection."
+ },
+ {
+  "id": "q7545",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing receptor cross-reactivity from shared ligand expression during checkpoint-associated myocarditis",
+  "concept": "An individual T-cell receptor is cross-reactive when it recognizes more than one distinct ligand. Recognition of a single shared peptide by separate receptors is a different explanation for parallel immune effects.",
+  "asks": "Use receptor and target identity together to distinguish two explanations for overlapping immune responses in myocardium and melanoma."
+ },
+ {
+  "id": "q7546",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Applying collection-specific zinc reference limits during assessment of restricted intake",
+  "concept": "Serum zinc varies with time of collection and fasting status. The appropriate reference limit must be chosen before an individual value can be classified as low.",
+  "asks": "Interpret two serum zinc measurements according to fasting state and collection time rather than assigning severity by the raw concentration."
+ },
+ {
+  "id": "q7547",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pretreatment immune recognition of replacement enzyme in two infants with Pompe disease",
+  "concept": "Pretreatment recognition of an endogenous enzyme protein can favor immunologic tolerance even when the protein is catalytically ineffective. Infants lacking detectable endogenous GAA have a greater group-level risk of sustained antibodies against replacement GAA.",
+  "asks": "Infer relative risk of a sustained antibody response from endogenous enzyme protein rather than severity of catalytic deficiency."
+ },
+ {
+  "id": "q7548",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "A reversible parathyroid contribution to ongoing phosphate wasting after an initial FGF23 excess",
+  "concept": "PTH decreases proximal tubular phosphate reabsorption. During recovery from an initial FGF23 surge, secondary hyperparathyroidism can remain a modifiable contributor to phosphate wasting.",
+  "asks": "Distinguish loss of a secondary PTH stimulus from reduced filtered load or falling intact FGF23 when measured renal phosphate clearance improves."
+ },
+ {
+  "id": "q7549",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Falsely reassuring conduction velocity from an overestimated ulnar nerve path",
+  "concept": "Ulnar nerve displacement can make the usual landmark distance longer than the actual nerve path. Dividing that distance by the latency difference overestimates conduction velocity and can conceal focal slowing.",
+  "asks": "Use ultrasound-measured path and a fixed latency difference to decide whether a negative screening velocity excludes focal slowing at the elbow."
+ },
+ {
+  "id": "q7550",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent hepatic fibrosis despite resolution of cholestasis after a parenteral lipid change",
+  "concept": "Resolution of biochemical cholestasis during parenteral nutrition does not establish regression of preexisting hepatic fibrosis. Portal hypertension may persist with normal bilirubin and preserved synthetic function.",
+  "asks": "Recognize signs of portal hypertension despite improving biochemical cholestasis in a child still requiring intravenous nutrition."
+ },
+ {
+  "id": "q7551",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Goal-dependent use of a visible support to retrieve a toy",
+  "concept": "Intentional use of a support is demonstrated when an infant’s choice follows the physical relation between support and desired object. Success on a single trial can occur through exploration.",
+  "asks": "Select the observation that distinguishes purposeful means-end use from attraction to the support or the toy alone."
+ },
+ {
+  "id": "q7552",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adjudicating a possible left shift on a flagged smear during glucocorticoid therapy",
+  "concept": "A left shift means increased circulating immature neutrophil forms. A rise in the total leukocyte count or the presence of numerous mature neutrophils is insufficient to establish it.",
+  "asks": "Use morphology of the disputed cells to decide whether their classification supports premature marrow release."
+ },
+ {
+  "id": "q7553",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "An abandoned intracardiac lead as a persistent endovascular source after partial device extraction",
+  "concept": "Electrical abandonment does not remove a lead from the bloodstream. A capped transvenous lead can remain an endovascular reservoir in device infection despite extraction of the working system.",
+  "asks": "Reconstruct which retained component remains exposed to the right-sided circulation when bacteremia and pulmonary embolization recur."
+ },
+ {
+  "id": "q7554",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting an influenza result obtained shortly after intranasal vaccination",
+  "concept": "Interpret respiratory results in light of the specimen site and recent vaccine formulation. Pleural fluid and a nasopharyngeal swab have different implications for pneumococcal invasion, while recent intranasal vaccination can produce a nasal influenza signal.",
+  "asks": "Decide which feature of a positive upper-airway influenza test can be attributed to vaccination in a patient with invasive pneumococcal disease."
+ },
+ {
+  "id": "q7555",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Calculating fractional potassium excretion after angiotensin-converting enzyme inhibition",
+  "concept": "Fractional potassium excretion relates urinary potassium output to the filtered potassium load. A higher urine potassium concentration can coexist with a lower fraction excreted.",
+  "asks": "Use the timed urinary output and simultaneous filtered load to evaluate the direction and size of a change in fractional potassium excretion."
+ },
+ {
+  "id": "q7556",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating a direct postsynaptic effect of a ketogenic dietary fatty acid from changes in ketone level",
+  "concept": "A response can be assigned to a receptor by selectively removing the other component. Decanoic acid, a medium-chain fatty acid, can suppress AMPA-receptor currents independently of a change in ketone concentration in the preparation.",
+  "asks": "Compare blocker-isolated currents to localize the component suppressed by decanoic acid."
+ },
+ {
+  "id": "q7557",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing established bony ankylosis on a wrist radiograph in rheumatoid arthritis",
+  "concept": "Bony ankylosis abolishes motion between bones that have fused. Identifying osseous continuity across normally separate joints localizes established structural damage.",
+  "asks": "Use the depicted osseous continuity and residual joint spaces to locate a mechanical restriction."
+ },
+ {
+  "id": "q7558",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Distinguishing misunderstanding of a patient’s alternatives from an informed preference",
+  "concept": "A patient may recall procedure risks yet make a decision on the basis of a mistaken belief about the alternatives. Clarify that belief accessibly and assess how the corrected information applies to the patient’s choice.",
+  "asks": "Clarify the meaning the patient gives to declining a proposed procedure before assessing appreciation or transferring decisional authority."
+ },
+ {
+  "id": "q7559",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing the ionized calcium value that reflects an acute in-vivo pH disturbance",
+  "concept": "Ionized calcium measured at the patient’s actual pH reflects the free fraction available to tissues at that moment. A standardized-pH value answers a different question during a real acid-base disturbance.",
+  "asks": "Identify the post-episode measurements that distinguish a reversible change in free calcium from a persistent reduction in total calcium."
+ },
+ {
+  "id": "q7560",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing an acute abdominal complication during treated enteric fever",
+  "concept": "Typhoid intestinal perforation typically occurs where ulcerated ileal lymphoid tissue extends through the bowel wall. Clearance of bacteremia does not establish that existing intestinal injury has healed.",
+  "asks": "Identify the source of pneumoperitoneum arising late in culture-confirmed enteric fever."
+ },
+ {
+  "id": "q7561",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Disentangling two dietary substitutions in a controlled lipid study",
+  "concept": "A change from one combined diet to another can be separated into contrasts that hold one nutrient constant. The contribution of each substitution is estimated within the stated set of menus.",
+  "asks": "Estimate separate LDL differences attributable to changing saturated fat and dietary cholesterol in the supplied four menus."
+ },
+ {
+  "id": "q7562",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing when internal bowel sequestration changes plasma volume from when drainage changes body mass",
+  "concept": "Internal sequestration of enteric fluid can reduce circulating volume without a comparable fall in body weight. Draining that fluid then decreases body weight without immediately removing the same volume from plasma a second time.",
+  "asks": "Follow the circulating and whole-body compartments before and immediately after decompression of an obstructed bowel."
+ },
+ {
+  "id": "q7563",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Resolving the identity of a newborn before acting on a transferred screening result",
+  "concept": "When clinical information crosses a handoff, verify the identity attached to the original result. Demographics shared by siblings and changing locations cannot distinguish newborn twins.",
+  "asks": "Trace the individual result to its infant-specific identifiers when a summary conflates two newborn siblings."
+ },
+ {
+  "id": "q7564",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A solitary thyroid nodule with an oncocyte-predominant aspirate",
+  "concept": "Combine abundant granular cytoplasm in loosely arranged follicular cells with the background and clinical pattern to choose a provisional thyroid cytology diagnosis.",
+  "asks": "Classify the aspirate without inferring invasion from a smear."
+ },
+ {
+  "id": "q7565",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Partition of a screening-rate change between enrollment composition and within-age improvement",
+  "concept": "Compute an intermediate rate after changing only the age weights and then isolate the increment due to changed completion within age strata.",
+  "asks": "Partition the crude change into its two specified steps."
+ },
+ {
+  "id": "q7566",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating antibody binding from a functional contribution to complement consumption after nephritis",
+  "concept": "Compare selective removal against the mock-treated excess to identify when anti-factor B binding accounts for the functional increase in C3 cleavage.",
+  "asks": "Identify which positive anti-factor B binding result is linked to excess C3 cleavage in the supplied experiment."
+ },
+ {
+  "id": "q7567",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A myeloma-defining MRI pattern without CT-visible osteolysis",
+  "concept": "Recognize qualifying focal marrow lesions as a myeloma-defining event in a patient with at least 10% clonal plasma cells and no conventional end-organ injury.",
+  "asks": "Classify the clonal plasma-cell disorder after whole-body MRI."
+ },
+ {
+  "id": "q7568",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mapping two immunophenotyped populations of CMV-infected cells to the vascular and crypt linings in a colonic biopsy",
+  "concept": "Map ERG and broad-spectrum cytokeratin to different lining cells by distinguishing a vessel containing erythrocytes from a colonic crypt in a genuine H&E section.",
+  "asks": "Identify the corresponding structural sites of two immunophenotyped subsets."
+ },
+ {
+  "id": "q7569",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Counseling about a canned-bean preparation when the patient retains all rinsing liquid",
+  "concept": "Recognize where sodium goes during rinsing as the patient actually prepares the meal and offer an available ingredient change preserving the broth and household constraints.",
+  "asks": "Choose a collaborative response that makes the planned sodium reduction possible in this recipe."
+ },
+ {
+  "id": "q7570",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different event-associated hypoxic loads despite equal apnea–hypopnea indices",
+  "concept": "Combine the area of each desaturation with the event frequency per sleeping hour to distinguish hypoxic burden from simple event count.",
+  "asks": "Compare the two event-associated desaturation burdens per hour."
+ },
+ {
+  "id": "q7571",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Expressing the dissolved oxygen gain from hyperoxia as an equivalent hemoglobin-bound oxygen increment",
+  "concept": "At fixed saturation, separate the change in dissolved oxygen from bound oxygen and convert the gain to the amount of fully saturated hemoglobin that would carry it.",
+  "asks": "Estimate the equivalent increment in hemoglobin concentration."
+ },
+ {
+  "id": "q7572",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Avoiding double-counting formula used to make a partly eaten iron-fortified cereal",
+  "concept": "Track iron from both components of a homogeneous preparation and remove the discarded fraction rather than counting the full prepared formula and a complete dry serving.",
+  "asks": "Calculate the consumed elemental iron from two feeds drawn from the same formula batch."
+ },
+ {
+  "id": "q7573",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Superimposed supranuclear weakness in a patient with old contralateral facial findings",
+  "concept": "Account for the final common pathway already lost on one side and the relative preservation of upper facial cortical drive on the other.",
+  "asks": "Identify the best-preserved voluntary facial movement after the second injury."
+ },
+ {
+  "id": "q7574",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Locating a screening access gap using people at consecutive stages",
+  "concept": "Compare the fraction making each transition among the people who reached the preceding stage. Raw totals can differ solely because the eligible groups differ in size.",
+  "asks": "At which transition does the first disparity appear?"
+ },
+ {
+  "id": "q7575",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relating recovery of alveolar perfusion to carbon dioxide clearance as breathing frequency changes",
+  "concept": "At steady state, arterial PCO₂ varies inversely with effective alveolar ventilation when carbon dioxide production is constant. The volume lost per minute depends on both dead space per breath and breathing frequency.",
+  "asks": "What arterial PCO₂ is most consistent with the second observation?"
+ },
+ {
+  "id": "q7576",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing persistence of a hypnotic interaction after the last inhibitor dose",
+  "concept": "An interacting drug can continue to inhibit metabolism after its last scheduled dose. Separating administration times does not ensure recovery of enzyme activity.",
+  "asks": "Which explanation best accounts for the timing of her new symptoms?"
+ },
+ {
+  "id": "q7577",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Separating a pulley-associated cyst from a nodule carried by a flexor tendon",
+  "concept": "A flexor sheath ganglion can arise from a digital pulley. Its attachment to the sheath lets the tendon glide underneath while the cyst stays at the same site.",
+  "asks": "Which lesion is most likely?"
+ },
+ {
+  "id": "q7578",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using a residual gastric feeding port to correct cytopenias during long-term jejunal nutrition",
+  "concept": "Prolonged feeding beyond the stomach and proximal duodenum can predispose to copper depletion despite delivery of the prescribed daily amount. Copper depletion can suppress granulopoiesis as well as erythropoiesis.",
+  "asks": "Which supplement and delivery port would most directly address the likely deficiency?"
+ },
+ {
+  "id": "q7579",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating a confirmed hair-shaft fungal infection from a different adherent scalp finding",
+  "concept": "One patient can have more than one kind of hair-associated finding. An organized louse egg attached externally to a hair differs morphologically from fungal elements invading a shaft.",
+  "asks": "Which conclusion is supported by the second specimen?"
+ },
+ {
+  "id": "q7580",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing intestinal fat malabsorption after an enterocyte has assembled a nascent lipoprotein",
+  "concept": "Fat-soluble vitamin deficiency can result from a failure to export absorbed lipids. Finding lipidated apolipoprotein B-48 inside an enterocyte places the block after luminal digestion, uptake, and initial lipoprotein assembly.",
+  "asks": "Which transport step is most likely impaired?"
+ },
+ {
+  "id": "q7581",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing restriction when gas transfer per accessible lung volume is preserved",
+  "concept": "Diffuse pleural thickening can limit expansion and reduce the volume of lung participating in gas transfer. The combination of imaging and physiology localizes restriction more reliably than a single transfer coefficient.",
+  "asks": "Which diagnosis best explains the restrictive defect?"
+ },
+ {
+  "id": "q7582",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing direct evidence of infection from nonspecific graft inflammation after transplantation",
+  "concept": "Inflammation alone can accompany rejection or myocarditis. A nest of intracellular amastigotes in myocardium provides direct evidence of a tissue infection in a patient at risk for Chagas reactivation.",
+  "asks": "Which process is directly supported by the myocardial finding shown?"
+ },
+ {
+  "id": "q7583",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing an unassessed secretory risk before sampling an indeterminate adrenal lesion",
+  "concept": "A patient with an indeterminate adrenal mass can have catecholamine-producing tissue despite normal resting blood pressure and an unrevealing symptom history. Tumor manipulation can then produce a sudden cardiovascular response.",
+  "asks": "Which plasma measurement is most relevant to the risk of abrupt hemodynamic instability during sampling of this lesion?"
  }
 ]
