@@ -53438,5 +53438,325 @@
   "diagnosis": "Separating neurologic progression from loss of immune engraftment",
   "concept": "Transplantation can restore hematologic and immune function in Chédiak-Higashi syndrome. Recipient neural tissue retains the inherited defect in lysosomal trafficking, and neurologic disease can progress many years after successful immune reconstitution.",
   "asks": "Distinguish tissue-specific progression of Chédiak-Higashi syndrome from recurrent hematologic disease after successful transplantation."
+ },
+ {
+  "id": "q6704",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Childhood moyamoya presenting with hyperventilation-associated cerebral ischemia",
+  "concept": "Recognize bilateral terminal carotid disease in a child with recurrent focal deficits after crying or sustained blowing.",
+  "asks": "identify the cerebral arteriopathy"
+ },
+ {
+  "id": "q6705",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Withdrawing already recorded teaching material before its first use",
+  "concept": "Explain what can be done with an existing recording under a prior permission that explicitly allows withdrawal before first use.",
+  "asks": "respond to a patient who wants an existing recording removed from teaching"
+ },
+ {
+  "id": "q6706",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accelerated immune response to repeat exposure to a foreign serum protein",
+  "concept": "Relate the shortened latency of an immune-complex illness on repeat exposure to persisting antigen-specific immunity.",
+  "asks": "identify the host factor explaining a shorter interval to symptoms"
+ },
+ {
+  "id": "q6707",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anatomic basis of a raised urticarial plaque",
+  "concept": "Localize the transient elevation of a wheal to edema in the superficial dermis.",
+  "asks": "predict the predominant microscopic change from the photographed eruption"
+ },
+ {
+  "id": "q6708",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Repairing trust after attributing discordant glycemic data to unreported eating",
+  "concept": "Acknowledge an unsupported inference and invite the patient to reconcile their observations with the test results.",
+  "asks": "choose a response to conflicting glucose data and a loss of trust"
+ },
+ {
+  "id": "q6709",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Aortoatrial fistula masquerading as mitral regurgitation during endocarditis",
+  "concept": "Use the time course of flow into the left atrium to distinguish an aortic-root fistula from a mitral regurgitant jet or stenotic mitral inflow.",
+  "asks": "identify the origin of a second jet entering the left atrium"
+ },
+ {
+  "id": "q6710",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognition of nutritional edema in a child with restricted access to food",
+  "concept": "Recognize the edematous phenotype of severe childhood malnutrition from bilateral pedal swelling in the context of dietary deprivation.",
+  "asks": "identify the clinical nutritional syndrome"
+ },
+ {
+  "id": "q6711",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accumulation of ganciclovir during an interval decline in renal function",
+  "concept": "Connect a change in renal drug clearance with marrow toxicity during antiviral treatment despite falling viral burden.",
+  "asks": "predict active antiviral exposure and granulocyte production"
+ },
+ {
+  "id": "q6712",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Inviting participation in a family's requested bedside practice after death",
+  "concept": "Explore the meaning and practical details of a bereaved family's request and involve staff with the family's permission.",
+  "asks": "choose the initial response to a request about care of the body"
+ },
+ {
+  "id": "q6713",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local release of pancreatic enzymes when delayed-release granules are chewed",
+  "concept": "Explain simultaneous oral mucosal irritation and reduced replacement efficacy when pancreatic enzyme granules lose their coating before being swallowed.",
+  "asks": "identify the consequence of disrupting a pancreatic enzyme formulation"
+ },
+ {
+  "id": "q6714",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing recovery of ovulation during nutritional rehabilitation",
+  "concept": "Separate progestin-withdrawal bleeding from the ovarian response to restoration of energy availability.",
+  "asks": "Identify the observation demonstrating a return of endogenous ovulation."
+ },
+ {
+  "id": "q6715",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Food-dependent interference between an iron supplement and dolutegravir",
+  "concept": "Explain a reversible reduction in oral drug exposure during fasting coadministration with iron.",
+  "asks": "Identify the site and process responsible for the change in antiretroviral exposure."
+ },
+ {
+  "id": "q6716",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Explaining discordant platelet counts in a specimen containing erythrocyte fragments",
+  "concept": "Recognize a competing particle in a peripheral smear that can falsely raise a size-based platelet count.",
+  "asks": "Identify what the impedance analyzer counted as platelets."
+ },
+ {
+  "id": "q6717",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating change in maternal red cell volume from plasma volume and hematocrit",
+  "concept": "Distinguish a concentration decrease due to plasma expansion from a decrease in circulating red cells.",
+  "asks": "Calculate the change in maternal red cell volume between two visits."
+ },
+ {
+  "id": "q6718",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Connecting retinal vascular injury to acute systemic arteriolar damage",
+  "concept": "Use the combination of retinal hemorrhage and vascular wall change to distinguish acute pressure injury from stable chronic disease.",
+  "asks": "Select the renal vascular lesion most closely corresponding to the changes in the fundus."
+ },
+ {
+  "id": "q6719",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of changing the chloride-to-acetate ratio in parenteral nutrition",
+  "concept": "Infer how replacing chloride with metabolizable acetate affects pH and accompanying respiratory compensation.",
+  "asks": "Predict both plasma bicarbonate and spontaneous arterial carbon dioxide at the new steady state."
+ },
+ {
+  "id": "q6720",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing invasive soft-tissue infection during resolution of chickenpox",
+  "concept": "Distinguish a secondary fascial infection from the skin and soft-tissue manifestations of resolving varicella.",
+  "asks": "Identify the most likely cause of disproportionate localized deterioration."
+ },
+ {
+  "id": "q6721",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing a deficit of the late blink response with an intact early response",
+  "concept": "Use the responses from both eyes to distinguish a medullary trigeminal afferent pathway from facial motor or peripheral trigeminal failure.",
+  "asks": "Locate the lesion producing a selective stimulus-side deficit."
+ },
+ {
+  "id": "q6722",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inferring stability from a one-sided distal radial cortical buckle",
+  "concept": "Relate the continuity of the opposite cortex to the stability of a pediatric compression injury.",
+  "asks": "Identify the mechanical event responsible for the appearance on radiography."
+ },
+ {
+  "id": "q6723",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Transporting diagnostic sensitivity between clinics with different case severity",
+  "concept": "Weight stratum-specific detection rates by severity among diseased patients in the intended clinic.",
+  "asks": "Estimate how many reference-positive patients the screening test will detect."
+ },
+ {
+  "id": "q6724",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Upper urinary tract dilation during terminal ileal inflammation",
+  "concept": "Transmural terminal ileal inflammation can extend to adjacent retroperitoneal tissue and narrow the right ureter externally. The transition at the inflammatory mass and normal ureter below it locate the obstruction.",
+  "asks": "Localize urinary obstruction from its relation to an ileal inflammatory mass and the level of the transition."
+ },
+ {
+  "id": "q6725",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting linear immunofluorescence in a diabetic kidney biopsy",
+  "concept": "Diabetic kidneys can show linear staining of thickened basement membranes for common plasma proteins, including albumin and IgG. The intensity, associated stains and tissue reaction distinguish this from an isolated pattern name.",
+  "asks": "Distinguish nonspecific basement membrane staining in diabetic nephropathy from destructive anti-basement-membrane injury."
+ },
+ {
+  "id": "q6726",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Locating apparent genital bleeding in a prepubertal child",
+  "concept": "Circumferential eversion of the distal urethral lining can present as apparent vaginal bleeding in a prepubertal girl. The urethral lumen is at the center of the ring.",
+  "asks": "Use the relationship of a bleeding mass to the urinary and vaginal openings to identify its origin."
+ },
+ {
+  "id": "q6727",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Combining two random sampling stages in a school health survey",
+  "concept": "An individual’s inclusion probability is the product of the selection probabilities along the path to that individual. In this design, a smaller probability of drawing one particular classroom is balanced by a larger probability of drawing one particular pupil within it.",
+  "asks": "Compare the probability of selecting an individual when the classroom and child probabilities compensate."
+ },
+ {
+  "id": "q6728",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating a shared nerve delay from variability at individual motor endplates",
+  "concept": "Latency from an external nerve stimulus includes events before and after the axon branches. Subtracting the latency of a shared upstream recording isolates the time taken by each individual terminal branch, neuromuscular junction and recorded muscle fiber.",
+  "asks": "Localize the variable part of response latency by referencing each muscle fiber to a common axonal potential."
+ },
+ {
+  "id": "q6729",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rare dystrophin-positive fibers within affected skeletal muscle",
+  "concept": "Occasional revertant fibers in Duchenne muscular dystrophy can produce an internally shortened dystrophin. Local omission of additional coding sequence during mRNA processing can restore the reading frame downstream of a genomic deletion.",
+  "asks": "Explain how neighboring fibers with the same pathogenic DNA deletion can produce dystrophin of different lengths."
+ },
+ {
+  "id": "q6730",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing true tapered erythrocytes from a smear-preparation artifact",
+  "concept": "Genuine dacrocytes can have tapered ends pointing in different directions. If elongated projections are predominantly sharp and aligned with the direction of spreading, preparation artifact is more likely. The morphology alone does not diagnose its cause.",
+  "asks": "Interpret the direction of erythrocyte projections in an actual blood film before attributing them to preparation."
+ },
+ {
+  "id": "q6731",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating glucose-derived glycerol from newly synthesized fatty acid in hepatic triglyceride",
+  "concept": "Glucose can supply glycerol-3-phosphate through glycolysis or acetyl-CoA for new fatty acids. Label in whole triglyceride does not distinguish those routes. The glycerol and fatty acyl components must be analyzed separately.",
+  "asks": "Identify the triglyceride measurement that requires new fatty acid synthesis from dietary carbohydrate."
+ },
+ {
+  "id": "q6732",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating chest-wall from lung loading during release of constricting thoracic eschar",
+  "concept": "Airway driving pressure during passive static inflation includes the pressure needed to distend the lung plus the pressure needed to expand the chest wall. Airway minus pleural driving pressure estimates the transpulmonary driving pressure.",
+  "asks": "Compare changes in airway and pleural pressure during identical passive inflation."
+ },
+ {
+  "id": "q6733",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying a bowel lesion from paired magnifications and a lineage stain",
+  "concept": "Gastrointestinal smooth muscle tumors can form interlacing bundles beneath the surface crypts. The cells have elongated, bland nuclei and eosinophilic cytoplasm. Desmin positivity in this population supports smooth muscle differentiation.",
+  "asks": "Select the morphologic pattern actually present and an immunostain consistent with that cell population."
+ },
+ {
+  "id": "q6734",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Time of headache relative to ovarian steroid withdrawal",
+  "concept": "Use a shift in the timing of symptoms during an estradiol crossover to distinguish a fall in estrogen from the onset of menstrual bleeding.",
+  "asks": "identify the best-supported hormonal trigger"
+ },
+ {
+  "id": "q6735",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Differential recovery of two intestinal probes during dietary treatment of celiac disease",
+  "concept": "Use the individual recoveries to distinguish improved entry of a small solute from decreased passage of a larger one despite a falling lactulose-to-mannitol ratio.",
+  "asks": "interpret a change in fractional absorption under controlled renal recovery"
+ },
+ {
+  "id": "q6736",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reversible hearing loss during fever with preserved outer hair cell responses",
+  "concept": "Use repeated audiologic measurements at different temperatures to identify dysfunction of transmission from inner hair cells to the auditory nerve.",
+  "asks": "diagnose an inherited fluctuating auditory syndrome"
+ },
+ {
+  "id": "q6737",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Spacing of surrounding symbols in visual acuity testing for amblyopia",
+  "concept": "Distinguish interference by adjacent targets from poor resolution of a single target by varying spacing at a fixed size and contrast.",
+  "asks": "identify which screening design could conceal a deficit"
+ },
+ {
+  "id": "q6738",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redistribution of lung perfusion after device closure of a ductus",
+  "concept": "Combine a new unilateral perfusion deficit with the insertion of the ductus to localize a vessel at risk after device placement.",
+  "asks": "predict the site of a new focal systolic flow acceleration"
+ },
+ {
+  "id": "q6739",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hemostatic content of washed intraoperative red-cell salvage",
+  "concept": "Relate the selective recovery of red cells from shed blood to persistent loss of platelet-dependent and fibrin-dependent hemostasis.",
+  "asks": "predict the properties of a washed autologous blood component"
+ },
+ {
+  "id": "q6740",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Growth hormone pulse timing when sleep onset shifts",
+  "concept": "Use a delayed sleep interval and repeated sampling to distinguish a sleep-associated growth hormone pulse from a fixed clock-time event.",
+  "asks": "interpret an overnight hormone profile after pituitary-region surgery"
+ },
+ {
+  "id": "q6741",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Urine production versus bladder capacity in recurrent nocturia",
+  "concept": "Use a volume diary and evening-to-morning fluid redistribution to distinguish disproportionate overnight urine production from voiding small volumes or excessive whole-day output.",
+  "asks": "diagnose the mechanism behind a change in voiding pattern"
+ },
+ {
+  "id": "q6742",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fractional extraction versus absolute oxygen content difference after iron repletion",
+  "concept": "Compare measured arterial and mixed venous oxygen contents at matched oxygen uptake to infer both cardiac output and fractional extraction.",
+  "asks": "calculate the changes between two exercise studies"
+ },
+ {
+  "id": "q6743",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Widening arterial-to-end-tidal carbon dioxide gradient during transient pulmonary microvascular obstruction",
+  "concept": "Localize a gas-exchange change from simultaneous arterial and end-tidal measurements during otherwise stable mechanical ventilation.",
+  "asks": "predict the cause of an abrupt increase in the carbon dioxide gradient"
  }
 ]
