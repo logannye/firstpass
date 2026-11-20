@@ -1,7 +1,7 @@
 {
-  "total": 502,
+  "total": 508,
   "cdc": {
-    "count": 168,
+    "count": 171,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -141,7 +141,7 @@
     ]
   },
   "cc0": {
-    "count": 243,
+    "count": 246,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -175,6 +175,7 @@
       "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Written informed consent was obtained from the individual, including online publication.",
       "Mikael Häggström, M.D.",
       "Mikael Häggström, MD",
+      "Mont4nha",
       "Narraburra",
       "Olegitch",
       "Ordercrazy",

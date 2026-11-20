@@ -13048,6 +13048,31 @@ function familialLdlHistory7652() {
   return elements.join('');
 }
 
+function cystometryPressure7667() {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="760" height="390" viewBox="0 0 760 390">
+<title>Filling cystometry during a cough</title>
+<rect width="760" height="390" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="15" fill="#203746">
+<path d="M88 70v206h610" fill="none" stroke="#203746" stroke-width="2"/>
+<path d="M88 220h610m-610 -56h610m-610 -56h610" fill="none" stroke="#d5dee2"/>
+<g text-anchor="end"><text x="77" y="281">0</text><text x="77" y="225">20</text><text x="77" y="169">40</text><text x="77" y="113">60</text></g>
+<text x="23" y="174" text-anchor="middle" transform="rotate(-90 23 174)">Pressure (cm H₂O)</text>
+<g text-anchor="middle"><text x="98" y="299">0</text><text x="218" y="299">2</text><text x="338" y="299">4</text><text x="458" y="299">6</text><text x="578" y="299">8</text><text x="698" y="299">10</text><text x="398" y="368">Time (seconds)</text></g>
+<path d="M98 234h105l15 -140 16 140h70q23 0 36 -35q18 -46 52 -47q30 -1 56 7q46 14 79 42q42 34 75 33h96" fill="none" stroke="#175b78" stroke-width="4"/>
+<path d="M98 248h105l15 -140 16 140h464" fill="none" stroke="#aa482d" stroke-width="3.5" stroke-dasharray="8 5"/>
+<path d="M218 75V88" stroke="#203746" stroke-width="2"/><text x="218" y="66" text-anchor="middle">Cough</text>
+<path d="M346 317v8h159v-8" fill="none" stroke="#385039" stroke-width="2.5"/>
+<text x="426" y="345" text-anchor="middle">Recorded urine leakage</text>
+<path d="M305 28h38" stroke="#175b78" stroke-width="4"/><text x="352" y="33">Intravesical</text>
+<path d="M476 28h38" stroke="#aa482d" stroke-width="3.5" stroke-dasharray="8 5"/><text x="524" y="33">Abdominal</text>
+</g></svg>`;
+}
+
+function fixationRecovery7687() {
+  const elements = ["<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"650\" height=\"340\" viewBox=\"0 0 650 340\">", "<title>Initial eye rotation by fixation distance</title>", "<rect width=\"650\" height=\"340\" fill=\"white\"/>", "<g font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#20303a\">", "<path d=\"M85 55H603 M85 100H603 M85 145H603 M85 190H603 M85 235H603\" stroke=\"#dae1e6\" fill=\"none\"/>", "<path d=\"M85 40V235H603\" stroke=\"#344650\" stroke-width=\"2\" fill=\"none\"/>", "<g text-anchor=\"end\">", "<text x=\"71\" y=\"60\">4</text>", "<text x=\"71\" y=\"105\">3</text>", "<text x=\"71\" y=\"150\">2</text>", "<text x=\"71\" y=\"195\">1</text>", "<text x=\"71\" y=\"240\">0</text>", "</g>", "<text x=\"25\" y=\"145\" transform=\"rotate(-90 25 145)\" text-anchor=\"middle\">Eye rotation (degrees)</text>", "<rect x=\"170\" y=\"55\" width=\"54\" height=\"180\" fill=\"#1d5575\"/>", "<rect x=\"232\" y=\"145\" width=\"54\" height=\"90\" fill=\"#b35831\"/>", "<rect x=\"376\" y=\"190\" width=\"54\" height=\"45\" fill=\"#1d5575\"/>", "<rect x=\"438\" y=\"190\" width=\"54\" height=\"45\" fill=\"#b35831\"/>", "<g text-anchor=\"middle\">", "<text x=\"197\" y=\"46\">4</text>", "<text x=\"259\" y=\"136\">2</text>", "<text x=\"403\" y=\"181\">1</text>", "<text x=\"465\" y=\"181\">1</text>", "<text x=\"228\" y=\"261\">Near target</text>", "<text x=\"434\" y=\"261\">Far target</text>", "</g>", "<rect x=\"177\" y=\"295\" width=\"15\" height=\"15\" fill=\"#1d5575\"/>", "<text x=\"201\" y=\"308\">Required</text>", "<rect x=\"352\" y=\"295\" width=\"15\" height=\"15\" fill=\"#b35831\"/>", "<text x=\"377\" y=\"308\">Measured</text>", "</g>", "</svg>"];
+  return elements.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13584,6 +13609,8 @@ export const FIGURES = {
   'q7597-ports.svg': () => compartmentPorts7597().replace(/\n$/, '') + '\n',
   'q7638-volumes.svg': () => spirometryEfforts7638().replace(/\n$/, '') + '\n',
   'q7652-history.svg': familialLdlHistory7652,
+  'q7667-pressure.svg': () => cystometryPressure7667().replace(/\n$/, '') + '\n',
+  'q7687-fixation.svg': fixationRecovery7687,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
