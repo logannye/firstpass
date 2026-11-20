@@ -829,3 +829,36 @@ test('a small bank still gives whole blocks, block after block', () => {
     assert.equal(new Set(block.map((q) => q.id)).size, 20);
   }
 });
+
+test('seeded swap choices retain their order and random draw count', () => {
+  const exact = pct => ({ min: pct, max: pct });
+  const bank = Array.from({ length: 24 }, (_, i) => ({
+    id: 'i' + i, system: i % 2 === 0 ? 'a' : 'b',
+    competency: i % 4 < 2 ? 'diagnosis' : 'knowledge',
+    disciplines: i % 5 === 0 ? ['x', 'y'] : i % 3 === 0 ? ['y'] : ['x'],
+  }));
+  const expected = [
+    [['i23', 'i0', 'i1', 'i14', 'i3', 'i8'], 48],
+    [['i20', 'i19', 'i16', 'i7', 'i10', 'i9'], 80],
+    [['i21', 'i2', 'i5', 'i22', 'i13', 'i18'], 107],
+  ];
+  for (const min of [35, 35.5]) {
+    const spec = {
+      systems: { a: exact(50), b: exact(50) },
+      competencies: { diagnosis: exact(50), knowledge: exact(50) },
+      disciplines: { x: { min, max: 80 }, y: { min: 45, max: 55 } },
+    };
+    const rng = blockplan.seededRng(71), history = [];
+    let calls = 0;
+    for (const [ids, expectedCalls] of expected) {
+      const block = blockplan.planStudyBlock(bank, history, 6, spec, () => {
+        calls++;
+        return rng();
+      });
+      const actual = block.map(q => q.id);
+      assert.deepEqual(actual, ids);
+      assert.equal(calls, expectedCalls);
+      history.push(actual);
+    }
+  }
+});
