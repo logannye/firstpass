@@ -51,30 +51,26 @@ test('every offered size is labelled with the clock it will actually get', () =>
   }
 });
 
-// The one claim on this screen a reader cannot check for themselves.
-test('only 40 is offered as matching every published range', () => {
+test('only the 40-question size can match every published range', () => {
   const matching = launcher.SIZES.filter((n) => launcher.fullySpecified(SPEC, n));
   assert.deepEqual(matching, [40],
     'fullySpecified() disagrees with the specification — at 10/20/30 some cell ' +
     'has no whole number of items inside its published range');
-  const html = launcher.markup(SPEC, 40);
-  assert.match(html, /Mixed blocks of 40 questions can match every published content range\. Other lengths use the closest possible mix\./);
 });
 
 test('fullySpecified is computed from the spec, not hard-coded to 40', () => {
   // A table every count can satisfy: all four sizes qualify.
   const wide = { systems: { a: { min: 0, max: 100 } }, competencies: { b: { min: 0, max: 100 } } };
   for (const n of launcher.SIZES) assert.equal(launcher.fullySpecified(wide, n), true);
-  assert.match(launcher.markup({ ...SPEC, ...wide }, 10), /All four mixed-block lengths can match every published content range/);
   // A range narrower than one item at every offered size: none qualify.
   const narrow = { systems: { a: { min: 1, max: 2 } }, competencies: { b: { min: 0, max: 100 } } };
   for (const n of launcher.SIZES) assert.equal(launcher.fullySpecified(narrow, n), false);
-  assert.match(launcher.markup({ ...SPEC, ...narrow }, 10), /Mixed blocks use the closest possible mix of the published content ranges/);
 });
 
 test('the chosen size is preselected, and only that one', () => {
   for (const n of launcher.SIZES) {
     const html = launcher.markup(SPEC, n);
+    assert.doesNotMatch(html, /launchNote|published content range|closest (possible|whole-number) mix/i);
     assert.equal((html.match(/ checked/g) || []).length, 1, `${n}: exactly one radio is checked`);
     assert.ok(html.includes(`id="size${n}" value="${n}" checked`), `${n} must be the checked one`);
   }
@@ -159,7 +155,7 @@ test('a reader who came for a study block is shown Study Mode first, as the card
   // The line at the top is the screen's title: its one <h1>, and the first thing on the sheet.
   assert.ok(html.includes('<div class="launchSheet"><h1 class="launchTitle">'));
   // Nothing is lost by the reordering: one of each control, one page heading.
-  for (const once of ['id="beginExam"', 'id="beginBlock"', '<h1 ', 'class="launchFoot"', 'class="launchNote"']) {
+  for (const once of ['id="beginExam"', 'id="beginBlock"', '<h1 ', 'class="launchFoot"']) {
     assert.equal(html.split(once).length - 1, 1, once);
   }
   assert.equal((html.match(/name="blockSize"/g) || []).length, 4);

@@ -54,14 +54,6 @@
   // What the study button says: the block it begins, by size.
   function beginLabel(n) { return "Begin " + n + "-question block"; }
 
-  function mixedBlockNote(spec) {
-    var matching = SIZES.filter(function (n) { return fullySpecified(spec, n); });
-    if (!matching.length) return "Mixed blocks use the closest possible mix of the published content ranges.";
-    if (matching.length === SIZES.length) return "All four mixed-block lengths can match every published content range.";
-    return "Mixed blocks of " + matching.join(" or ") + " questions can match every published content range. " +
-      "Other lengths use the closest possible mix.";
-  }
-
   var MIXED_HINT = "Choose a topic to practice unseen questions.";
 
   function topicGroup(label, kind, table) {
@@ -123,7 +115,6 @@
           '<select id="studyFeedback"><option value="block">After the block</option>' +
           '<option value="item">After each question</option></select></label>' +
         '<fieldset class="launchLength"><legend>Block length</legend><ol class="launchSizes">' + rows + '</ol></fieldset>' +
-        '<p class="launchNote">' + mixedBlockNote(spec) + '</p>' +
         '<div class="launchGo"><button id="beginBlock" type="button">' + beginLabel(selected) + '</button></div></fieldset>' +
         '</section>';
 
@@ -176,7 +167,6 @@
     function update() {
       var focused = !!select.value;
       var size = selectedSize(settings);
-      settings.classList.toggle("hasStudyFocus", focused);
       go.disabled = focused && (unseen === null || unseen < size);
       go.textContent = focused ? "Begin " + size + " new questions" : beginLabel(size);
       radios.forEach(function (radio) {

@@ -131,7 +131,6 @@ html.white-on-black .launchHeading { color: var(--dark-accent); }
 html.white-on-black .launchFocus select { background: #000; border-color: #fff; }
 html.white-on-black .launchAvailability, html.white-on-black #retryStudyCount { color: #fff; }
 .launchLength { margin: .65em 0 .4em; }
-#studyBlockSettings.hasStudyFocus .launchNote { display: none; }
 #studyBlockSettings input:disabled + label { color: #66727a; cursor: not-allowed; }
 html.white-on-black #studyBlockSettings input:disabled + label { color: #aaa; }
 
@@ -150,10 +149,6 @@ html.white-on-black #studyBlockSettings input:disabled + label { color: #aaa; }
   flex-wrap: wrap; justify-content: space-between; gap: 0 .5em; cursor: pointer;
 }
 .sizeClock { color: #475a67; font-size: .88em; }
-
-.launchNote {
-  margin: 0; color: #475a67; font-size: .82em;
-}
 
 .launchGo { text-align: center; margin: 26px 0 0; }
 /* Same chrome as #ProceedBtn (css/item.css) — the driver's own button
@@ -212,8 +207,7 @@ html.white-on-black .launchCard { background: #000; border-color: #fff; }
 .launchExamFacts dt { color: #475a67; }
 .launchExamFacts dd { margin: 0; text-align: right; font-weight: 600; }
 html.white-on-black .launchModes > section { background: #000; border-color: #fff; }
-html.white-on-black .launchExamFacts dt, html.white-on-black .launchNote,
-html.white-on-black .sizeClock { color: #fff; }
+html.white-on-black .launchExamFacts dt, html.white-on-black .sizeClock { color: #fff; }
 html.white-on-black .launchSizes li:has(:checked) { border-color: #fff; background: #222; }
 html.white-on-black .launchSizes input { accent-color: var(--dark-accent); }
 html.white-on-black #launcher .launchModes :is(button, select, input):focus-visible {
