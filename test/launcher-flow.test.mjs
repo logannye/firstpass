@@ -343,7 +343,9 @@ test('Customize shows the personal count and starts the selected ten new cardiov
   await cdp.send('Page.setFontSizes', { fontSizes: { standard: 20 } });
   await open('?start=study');
   const focus = page.getByLabel('Organ system or subject', { exact: true });
+  assert.equal(await page.evaluate(() => window.__availabilityReads || 0), 0);
   await focus.selectOption('system:cardiovascular');
+  await page.waitForFunction(() => document.querySelector('#studyAvailability')?.textContent.includes('28 unseen'));
   assert.match(await page.textContent('#studyAvailability'), /\b28\b.*unseen/i);
   assert.deepEqual(await checkedSize(), ['10']);
   assert.equal(await page.textContent('#beginBlock'), 'Begin 10 new questions');
@@ -359,9 +361,7 @@ test('a changed unseen count keeps the selected topic and does not silently star
   await open('?start=study');
   await page.selectOption('#studyFocus', 'system:cardiovascular');
   await page.evaluate(() => {
-    S1.api.studyAvailability = async () => ({
-      unseen: 65, systems: [{ key: 'cardiovascular', label: 'Cardiovascular System', unseen: 8 }], disciplines: [],
-    });
+    S1.api.studyAvailability = async () => ({ unseen: 8 });
     S1.api.createBlock = async () => {
       throw Object.assign(new Error('insufficient unseen'), { status: 409, body: { code: 'insufficient_unseen', available: 8 } });
     };
@@ -371,6 +371,26 @@ test('a changed unseen count keeps the selected topic and does not silently star
   assert.equal(await page.inputValue('#studyFocus'), 'system:cardiovascular');
   assert.equal(await page.isDisabled('#beginBlock'), true);
   assert.deepEqual(await screens(), { launcher: true, exam: false });
+});
+
+test('changing topics while counts load keeps the picker usable and displays only the current count', async () => {
+  await open('?start=study');
+  await page.evaluate(() => {
+    S1.api.studyAvailability = (focus) => new Promise((resolve) => {
+      window.__topicReads ??= {};
+      window.__topicReads[focus.key] = resolve;
+    });
+  });
+  const focus = page.locator('#studyFocus');
+  await focus.selectOption('system:cardiovascular');
+  assert.equal(await focus.isEnabled(), true);
+  assert.equal(await page.isDisabled('#beginBlock'), true);
+  await focus.selectOption('discipline:physiology');
+  await page.evaluate(() => window.__topicReads.physiology({ unseen: 12 }));
+  await page.waitForFunction(() => document.querySelector('#studyAvailability')?.textContent.includes('12 unseen'));
+  await page.evaluate(() => window.__topicReads.cardiovascular({ unseen: 3 }));
+  assert.match(await page.textContent('#studyAvailability'), /12 unseen/);
+  assert.equal(await page.isEnabled('#beginBlock'), true);
 });
 
 test('a subject with too few unseen questions requires an explicit smaller size or a new topic', async () => {

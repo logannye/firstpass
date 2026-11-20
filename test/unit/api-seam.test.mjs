@@ -52,10 +52,10 @@ test('Study availability and a focused start use distinct authenticated block re
   const { calls, fake } = recorder();
   const api = loadApi(fake);
   const focus = { kind: 'system', key: 'cardiovascular' };
-  await api.studyAvailability();
+  await api.studyAvailability(focus);
   await api.createBlock(10, focus);
   assert.deepEqual(calls, [
-    { url: '/api/block?availability=study', method: 'GET', body: null },
+    { url: '/api/block?availability=study&kind=system&key=cardiovascular', method: 'GET', body: null },
     { url: '/api/block', method: 'POST', body: { size: 10, focus } },
   ]);
 });

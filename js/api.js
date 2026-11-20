@@ -73,7 +73,10 @@
   }
 
   function activeBlock() { return request("/api/block", "GET"); }
-  function studyAvailability() { return request("/api/block?availability=study", "GET"); }
+  function studyAvailability(focus) {
+    return request("/api/block?availability=study&kind=" + encodeURIComponent(focus.kind) +
+      "&key=" + encodeURIComponent(focus.key), "GET");
+  }
   function createBlock(size, focus) {
     return request("/api/block", "POST", focus ? { size: size, focus: focus } : { size: size });
   }

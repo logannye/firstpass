@@ -173,16 +173,10 @@ export async function installApiStub(page, options = {}) {
         active = load();
         return active ?? { blockId: null };
       },
-      studyAvailability: async () => {
+      studyAvailability: async (focus) => {
         window.__availabilityReads = (window.__availabilityReads || 0) + 1;
-        return {
-          unseen: 80,
-          systems: [{ key: 'cardiovascular', label: 'Cardiovascular System', unseen: 28 }],
-          disciplines: [
-            { key: 'physiology', label: 'Physiology', unseen: 17 },
-            { key: 'pharmacology', label: 'Pharmacology', unseen: 6 },
-          ],
-        };
+        const counts = { cardiovascular: 28, physiology: 17, pharmacology: 6 };
+        return { unseen: counts[focus.key] ?? 0 };
       },
       createBlock: async (size, focus) => {
         if (!kept) await ready();

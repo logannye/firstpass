@@ -58,6 +58,16 @@
   // What the study button says: the block it begins, by size.
   function beginLabel(n) { return "Begin " + n + "-question block"; }
 
+  var MIXED_HINT = "Choose a topic to practice unseen questions.";
+
+  function topicGroup(label, kind, table) {
+    var options = Object.keys(table).map(function (key) {
+      var name = kind === "system" ? table[key].label : table[key];
+      return '<option value="' + kind + ':' + esc(key) + '">' + esc(name) + '</option>';
+    });
+    return '<optgroup label="' + label + '">' + options.join("") + '</optgroup>';
+  }
+
   // A reader arrives for one half of this screen or the other. The dashboard's
   // "Start a question block" has already made the choice, so that half is
   // drawn first, as the card, and this screen is the confirmation of it: the
@@ -102,8 +112,10 @@
         '<fieldset id="studyBlockSettings" aria-label="Study block settings">' +
         '<div class="launchFocus">' +
           '<label for="studyFocus">Organ system or subject</label>' +
-          '<select id="studyFocus" aria-describedby="studyAvailability" disabled><option value="">Mixed topics</option></select>' +
-          '<div class="launchAvailability"><span id="studyAvailability" role="status">Checking unseen questions…</span> ' +
+          '<select id="studyFocus" aria-describedby="studyAvailability"><option value="">Mixed topics</option>' +
+            topicGroup("Organ systems", "system", spec.systems) +
+            topicGroup("Subjects", "discipline", spec.disciplineLabels) + '</select>' +
+          '<div class="launchAvailability"><span id="studyAvailability" role="status">' + MIXED_HINT + '</span> ' +
             '<button id="retryStudyCount" type="button" hidden>Retry count</button></div>' +
         '</div>' +
         '<fieldset class="launchLength"><legend>Block length</legend><ol class="launchSizes">' + rows + '</ol></fieldset>' +
@@ -153,14 +165,17 @@
     var radios = settings.querySelectorAll('input[name="blockSize"]');
     var initialSize = selectedSize(settings);
     var sizeChosen = !!(opts && opts.presetSize);
-    var choices = new Map();
-    var countsReady = false;
+    var unseen = null;
+    var countRequest = 0;
+
+    function selectedFocus() {
+      var parts = select.value.split(":");
+      return { kind: parts[0], key: parts[1] };
+    }
 
     function update() {
       var focused = !!select.value;
-      var selectedChoice = choices.get(select.value);
       var size = selectedSize(settings);
-      var unseen = countsReady && selectedChoice ? selectedChoice.unseen : null;
       settings.classList.toggle("hasStudyFocus", focused);
       go.disabled = focused && (unseen === null || unseen < size);
       go.textContent = focused ? "Begin " + size + " new questions" : beginLabel(size);
@@ -177,31 +192,24 @@
 
     function loadCounts(event) {
       var changed = event && event.type === "s1:refreshcounts";
-      countsReady = false;
-      status.textContent = changed ? "Availability changed. Checking the new count…" : "Checking unseen questions…";
+      var request = ++countRequest;
+      unseen = null;
       retry.hidden = true;
       update();
-      root.S1.api.studyAvailability().then(function (data) {
-        if (container.querySelector("#studyBlockSettings") !== settings) return;
-        var current = select.value;
-        choices = new Map([["", { unseen: data.unseen }]]);
-        function group(label, kind, entries) {
-          return '<optgroup label="' + label + '">' + entries.map(function (entry) {
-            var value = kind + ":" + entry.key;
-            choices.set(value, { focus: { kind: kind, key: entry.key }, unseen: entry.unseen });
-            return '<option value="' + esc(value) + '">' + esc(entry.label) + '</option>';
-          }).join("") + '</optgroup>';
-        }
-        select.innerHTML = '<option value="">Mixed topics</option>' +
-          group("Organ systems", "system", data.systems) + group("Subjects", "discipline", data.disciplines);
-        select.value = current;
-        select.disabled = false;
-        countsReady = true;
+      if (!select.value) { status.textContent = MIXED_HINT; return; }
+      status.textContent = changed ? "Availability changed. Checking the new count…" : "Checking unseen questions…";
+      function isCurrent() {
+        return request === countRequest && container.querySelector("#studyBlockSettings") === settings;
+      }
+      root.S1.api.studyAvailability(selectedFocus()).then(function (data) {
+        if (!isCurrent()) return;
+        if (!Number.isInteger(data.unseen) || data.unseen < 0) throw new Error("Invalid unseen count");
+        unseen = data.unseen;
         update();
         if (changed) status.textContent = "Availability changed. " + status.textContent;
       }).catch(function () {
-        if (container.querySelector("#studyBlockSettings") !== settings) return;
-        status.textContent = "Unseen counts could not be loaded.";
+        if (!isCurrent()) return;
+        status.textContent = "The unseen count could not be loaded.";
         retry.hidden = false;
         update();
       });
@@ -209,13 +217,13 @@
 
     select.addEventListener("change", function () {
       if (!sizeChosen) settings.querySelector("#size" + (select.value ? 10 : initialSize)).checked = true;
-      update();
+      loadCounts();
     });
     retry.addEventListener("click", loadCounts);
     settings.addEventListener("s1:refreshcounts", loadCounts);
     go.addEventListener("click", function () {
       var detail = { size: selectedSize(settings) };
-      if (select.value) detail.focus = choices.get(select.value).focus;
+      if (select.value) detail.focus = selectedFocus();
       container.dispatchEvent(new CustomEvent("s1:begin", { detail: detail, bubbles: true }));
     });
     radios.forEach(function (r) {
@@ -227,7 +235,6 @@
         if (e.key === "Enter" && go) { e.preventDefault(); go.click(); }
       });
     });
-    loadCounts();
   }
 
   var api = {

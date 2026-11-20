@@ -122,11 +122,19 @@ export async function GET(request?: Request) {
   if (!user) return NextResponse.json({ error: 'unauthenticated' }, { status: 401 });
 
   const db = serviceClient();
-  if (request && new URL(request.url).searchParams.get('availability') === 'study') {
+  const query = request && new URL(request.url).searchParams;
+  if (query?.get('availability') === 'study') {
+    let focus: StudyFocus | undefined;
+    if (query.has('kind') || query.has('key')) {
+      const selected = { kind: query.get('kind'), key: query.get('key') };
+      if (!isStudyFocus(selected)) return NextResponse.json({ error: 'unknown study focus' }, { status: 400 });
+      focus = selected;
+    }
     try {
-      const [bank, seen] = await Promise.all([liveBank(db), allSeenItems(db, user.id)]);
+      const [bank, seen] = await Promise.all([liveBank(db, focus), allSeenItems(db, user.id)]);
       if (!bank) throw new Error('incomplete live bank');
-      return NextResponse.json(studyAvailability(unseenStudyBank(bank, seen)), {
+      const unseen = unseenStudyBank(bank, seen);
+      return NextResponse.json(focus ? { unseen: unseen.length } : studyAvailability(unseen), {
         headers: { 'Cache-Control': 'private, no-store' },
       });
     } catch (problem) {

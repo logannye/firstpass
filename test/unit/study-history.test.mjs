@@ -109,7 +109,7 @@ function route({
   items = Array.from({ length: 10 }, (_, n) => ({ id: `q${n}`, stem: 'stem', options: [], status: 'live' })),
   pageSize = 1000, badPage = null, historyError = false, active = null, activeExam = null, insertError = null, user = { id: 'owner' },
 } = {}) {
-  const calls = { planned: [], history: [], pages: [], inserts: [] };
+  const calls = { planned: [], history: [], pages: [], inserts: [], bankFilters: [] };
   const db = {
     from(table) {
       let after = '', status, system, disciplines, limit = Infinity;
@@ -135,6 +135,7 @@ function route({
         then(resolve) {
           if (table !== 'items') return resolve({ data: [] });
           assert.equal(status, 'live');
+          calls.bankFilters.push({ system, disciplines });
           calls.pages.push(after);
           if (badPage && calls.pages.length === 2) return resolve(badPage);
           const matches = items.filter(q => q.status === status && q.id > after &&
@@ -186,7 +187,7 @@ function route({
   return {
     calls, items,
     run: (focus) => POST(new Request('http://localhost/api/block', { method: 'POST', body: JSON.stringify({ mode, size: 10, focus }) })),
-    counts: () => GET(new Request('http://localhost/api/block?availability=study')),
+    counts: (query = {}) => GET(new Request('http://localhost/api/block?' + new URLSearchParams({ availability: 'study', ...query }))),
   };
 }
 
@@ -320,6 +321,33 @@ test('availability and focused deals use the same live, approved, unseen questio
     assert.equal(response.status, 409);
     assert.equal((await response.json()).code, 'active_block');
   }
+});
+
+test('single-topic availability filters the database read before checking approvals and history', async () => {
+  const r = route({
+    items: [
+      explained('eligible', { status: 'live', disciplines: ['physiology'] }),
+      explained('seen', { status: 'live', disciplines: ['physiology'] }),
+      explained('other', { status: 'live', system: 'gastrointestinal', disciplines: ['nutrition'] }),
+      explained('stale', { status: 'live', stem: 'Edited after approval', disciplines: ['physiology'] }),
+    ],
+    history: [['seen']],
+  });
+  for (const focus of [{ kind: 'system', key: 'cardiovascular' }, { kind: 'discipline', key: 'physiology' }]) {
+    const response = await r.counts(focus);
+    assert.equal(response.status, 200);
+    assert.equal(response.headers.get('cache-control'), 'private, no-store');
+    assert.deepEqual(await response.json(), { unseen: 1 });
+  }
+  assert.deepEqual(r.calls.bankFilters, [
+    { system: 'cardiovascular', disciplines: undefined },
+    { system: undefined, disciplines: ['physiology'] },
+  ]);
+  for (const query of [{ kind: 'system' }, { key: 'physiology' }, { kind: 'system', key: '__proto__' }]) {
+    assert.equal((await r.counts(query)).status, 400);
+  }
+  assert.equal(r.calls.bankFilters.length, 2);
+  assert.deepEqual(r.calls.inserts, []);
 });
 
 test('an ongoing exam day or its concurrent creation is a recoverable focused-start conflict', async () => {

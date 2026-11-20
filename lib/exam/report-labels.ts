@@ -2,9 +2,8 @@
 // disciplines, and the order it lists them in: the order of the USMLE's
 // published content outline, as recorded in reference/step1-specifications.json.
 //
-// data/step1-spec.js carries the same names for systems and tasks, for the
-// exam screen and the database. It has no disciplines, so everything is read
-// here from the one file that has all three, and
+// data/step1-spec.js copies the names for the browser. The server reads all
+// three tables from the reference, including their published order, and
 // test/unit/report-words.test.mjs holds the two files together.
 import spec from '../../reference/step1-specifications.json' with { type: 'json' };
 import type { Order } from './report-core';
