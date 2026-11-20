@@ -12229,6 +12229,89 @@ function ventricularCapture6962() {
   return frame + line + points + end;
 }
 
+// Coordinate transforms and clinical measurements from the two original plots.
+function twoTrialPlot7023(title) {
+  const elements = ['<svg xmlns="http://www.w3.org/2000/svg" width="800" height="475" viewBox="0 0 800 475"><title>' + title + '</title><rect width="800" height="475" fill="white"/><g font-family="Arial,sans-serif" fill="#1c2528">'];
+  const oneDecimal = new Intl.NumberFormat('en-US', {
+    useGrouping: false,
+    minimumFractionDigits: 1,
+    maximumFractionDigits: 1,
+    roundingMode: 'halfEven'
+  });
+  function label(x, y, text, size = 17, anchor = 'middle') {
+    elements.push('<text x="' + x + '" y="' + y + '" font-size="' + size + '" text-anchor="' + anchor + '" >' + text + '</text>');
+  }
+  function line(d, attributes) {
+    elements.push('<path d="' + d + '" ' + attributes + '/>');
+  }
+  function series(points, dash = 'none') {
+    const coords = points.map(([x, y]) => oneDecimal.format(x) + ',' + oneDecimal.format(y)).join(' ');
+    elements.push('<polyline points="' + coords + '" stroke="#222" stroke-width="3.5" fill="none" ' + 'stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="' + dash + '"/>');
+  }
+  function grid(y, value) {
+    line('M110 ' + y.toFixed(1) + 'H735', 'stroke="#d9dbdb" fill="none"');
+    label(92, (y + 6).toFixed(1), value, 17, 'end');
+  }
+  function legend(x, y, name, dash) {
+    series([[x, y], [x + 45, y]], dash);
+    label(x + 58, y + 6, name, 17, 'start');
+  }
+  label(400, 35, title, 23);
+  return {
+    label,
+    line,
+    series,
+    grid,
+    legend,
+    finish: () => elements.join('') + '</g></svg>'
+  };
+}
+function pupilTrials7009() {
+  const plot = twoTrialPlot7023('Left pupil diameter in two separate trials');
+  const xAt = seconds => 125 + 96 * seconds;
+  const yAt = diameter => 326 - (diameter - 2.5) * 68;
+  plot.label(110, 68, 'Diameter (mm)', 17, 'start');
+  for (let d = 2.5; d <= 6; d += 0.5) plot.grid(yAt(d), d);
+  plot.line('M110 81 V326 H735', 'fill="none" stroke="#333" stroke-width="2"');
+  for (let t = 0; t <= 6; t++) plot.label(xAt(t), 351, t);
+  plot.label(420, 381, 'Time (seconds)', 18);
+  const seconds = [0, 0.8, 1, 1.2, 1.4, 1.8, 2.2, 2.5, 2.9, 3.5, 4.1, 4.8, 5.5, 6];
+  const rightIlluminated = [5.5, 5.5, 5.5, 5.47, 5.1, 4, 3.15, 3, 3.2, 3.9, 4.6, 5.1, 5.35, 5.45];
+  const leftIlluminated = [5.5, 5.5, 5.5, 5.48, 5.3, 4.95, 4.72, 4.7, 4.8, 5.04, 5.22, 5.38, 5.48, 5.5];
+  const points = values => values.map((v, i) => [xAt(seconds[i]), yAt(v)]);
+  plot.series(points(rightIlluminated));
+  plot.series(points(leftIlluminated), '9 6');
+  plot.line('M' + xAt(1) + ' 320V238', 'fill="none" stroke="#6a6a6a" stroke-width="1.5"');
+  plot.label(xAt(1) + 6, 232, 'Flash', 15, 'start');
+  plot.legend(120, 421, 'Right eye illuminated');
+  plot.legend(445, 421, 'Left eye illuminated', '9 6');
+  return plot.finish();
+}
+function ventricularRelaxation7010() {
+  const plot = twoTrialPlot7023('Ventricular pressures during early relaxation');
+  const xAt = millis => 135 + 5.7 * millis;
+  const yAt = pressure => 307 - pressure * 2.25;
+  plot.label(110, 68, 'Pressure (mm Hg)', 17, 'start');
+  const ticks = [0, 20, 40, 60, 80, 100];
+  for (const p of ticks) plot.grid(yAt(p), p);
+  plot.line('M110 78 V307 H735', 'fill="none" stroke="#333" stroke-width="2"');
+  for (const t of ticks) plot.label(xAt(t).toFixed(1), 330, t, 16);
+  for (const [t, name] of [[0, 'Aortic closure'], [90, 'Mitral opening']]) {
+    plot.line('M' + xAt(t).toFixed(1) + ' 89V306', 'fill="none" stroke="#8a8a8a" stroke-width="1.4" stroke-dasharray="3 4"');
+    plot.label((xAt(t) + 3).toFixed(1), 358, name, 15);
+  }
+  const millis = [0, 10, 20, 35, 50, 65, 80, 90, 100];
+  const apical = [83, 76, 64, 49, 36, 27, 16, 12, 11];
+  const basal = [79, 55, 34, 17, 13, 11, 10, 9, 9];
+  const points = values => values.map((v, i) => [xAt(millis[i]), yAt(v)]);
+  plot.series(points(apical));
+  plot.series(points(basal), '8 6');
+  plot.label(408, 385, 'Time since aortic valve closure (ms)');
+  plot.legend(145, 425, 'Apical cavity');
+  plot.legend(429, 425, 'Basal cavity', '8 6');
+  return plot.finish();
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12735,6 +12818,8 @@ export const FIGURES = {
   'q6937-branches.svg': interruptedArchBranches6937,
   'q6939-standing.svg': standingPressureComparison6939,
   'q6962-thresholds.svg': ventricularCapture6962,
+  'q7009-pupil.svg': pupilTrials7009,
+  'q7010-pressure.svg': ventricularRelaxation7010,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

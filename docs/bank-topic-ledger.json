@@ -55678,5 +55678,325 @@
   "diagnosis": "Determining which negative antiglobulin result has a functioning detection system",
   "concept": "Use sensitized control erythrocytes added after two negative antiglobulin tests to distinguish a valid negative from failure of antibody detection.",
   "asks": "Decide which negative reaction may be interpreted and which requires a repeat test."
+ },
+ {
+  "id": "q6984",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing protein instability in collected urine from normal proximal tubular reclamation",
+  "concept": "Use paired storage conditions on the same urine and recovery of a known amount of added protein to explain discordant markers of low-molecular-weight proteinuria.",
+  "asks": "Identify the process responsible for the low measured urinary beta-2 microglobulin."
+ },
+ {
+  "id": "q6985",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Locating the timing of abnormal chromatin segregation in an erythroid precursor",
+  "concept": "Use a stained marrow field and separately established DNA content to decide whether nuclear remnants are already present before the erythroblast loses its main nucleus.",
+  "asks": "Choose the inference about the developmental stage in the photographed cell."
+ },
+ {
+  "id": "q6986",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing therapeutic-dose baclofen neurotoxicity after loss of renal clearance",
+  "concept": "Use the drug timeline, renal function, neurologic examination and response to extracorporeal removal to identify a cause of central and respiratory depression.",
+  "asks": "Identify the drug most likely to explain the episode."
+ },
+ {
+  "id": "q6987",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tracing retained inhaled particulate material from distal lung to regional lymph nodes",
+  "concept": "Use the location and appearance of pigment in a human lung section to select its most plausible route to a draining hilar lymph node.",
+  "asks": "Identify the tissue distribution and route of clearance."
+ },
+ {
+  "id": "q6988",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying the component that necessitates red-cell compatibility testing before granulocyte transfusion",
+  "concept": "Apply the cellular composition of an apheresis granulocyte unit to a recipient with a clinically important erythrocyte alloantibody.",
+  "asks": "Identify what the crossmatch is intended to protect against."
+ },
+ {
+  "id": "q6989",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing a fetal venous bypass that temporarily decompresses anomalous pulmonary venous return",
+  "concept": "Trace an infradiaphragmatic anomalous pulmonary venous pathway when postnatal closure raises the resistance between the portal circulation and the systemic venous return.",
+  "asks": "Identify the fetal channel whose closure can newly obstruct this pathway."
+ },
+ {
+  "id": "q6990",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting transfer of a quantity-processing deficit to everyday arithmetic",
+  "concept": "Use retained transcription, reading and memorized products to predict performance on an unpracticed approximate calculation.",
+  "asks": "Predict the least accurate performance at the next visit."
+ },
+ {
+  "id": "q6991",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing when an insulin tolerance study has not delivered the endocrine stimulus being tested",
+  "concept": "Use the achieved glucose nadir to distinguish an uninformative provocation from demonstrated loss of pituitary hormone reserve.",
+  "asks": "Interpret the absent GH rise after the first test."
+ },
+ {
+  "id": "q6992",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Distinguishing consent for a support person's presence from permission to make a lasting recording",
+  "concept": "Respond to a newly discovered recording during a shared telehealth visit while preserving the patient's control over a confidential conversation.",
+  "asks": "Choose the appropriate immediate response."
+ },
+ {
+  "id": "q6993",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing the implications of two trajectories of testicular vessels in a child with nonpalpable gonads",
+  "concept": "Use the endpoints of the vas and testicular vessels on each side to determine where a viable or atrophic undescended gonad remains possible.",
+  "asks": "Choose the interpretation established by the operative anatomy."
+ },
+ {
+  "id": "q6994",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redistribution of insulin action when the route of replacement changes",
+  "concept": "Relate an identical hepatic insulin exposure reached by two routes to the expected difference in insulin exposure of skeletal muscle.",
+  "asks": "Predict which tissue will take up more glucose with peripheral replacement."
+ },
+ {
+  "id": "q6995",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating inadequate cofactor occupancy from low maximal enzyme capacity in nutritional assessment",
+  "concept": "Compare erythrocyte transketolase activity before and after saturating the enzyme with its cofactor, normalized to equal amounts of red-cell protein.",
+  "asks": "Identify which preparation retains normal maximal activity and which remains limited despite cofactor."
+ },
+ {
+  "id": "q6996",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting fracture-blister reepithelialization from the surviving epidermal layer",
+  "concept": "Compare the origin of new epidermis over two otherwise comparable swollen fracture sites when different amounts of basal epithelium survive on the wound bed.",
+  "asks": "Predict which base can be reepithelialized by cells already distributed across its surface."
+ },
+ {
+  "id": "q6997",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Directing emergency help to a traveling patient's current location during a video visit",
+  "concept": "Distinguish a verified location for dispatch from a reliable callback number and a permanent address when an urgent event interrupts telehealth.",
+  "asks": "Choose the immediate communication that enables emergency help to reach the patient."
+ },
+ {
+  "id": "q6998",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relating the sodium needs of an extremely preterm infant to changing renal conservation",
+  "concept": "Compare measured dietary sodium retention and renal filtered load at two postnatal ages to distinguish tubular maturation from a change in plasma sodium concentration.",
+  "asks": "Identify the change in renal handling that permits more of the same sodium intake to be retained for growth."
+ },
+ {
+  "id": "q6999",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying the biopsy correlate of surface openings in a raised epidermal lesion",
+  "concept": "Use the distribution of keratin and the architecture of a skin biopsy to distinguish epidermal pockets from follicular plugs and other keratinizing tumors.",
+  "asks": "Identify how keratin is arranged in the examined field."
+ },
+ {
+  "id": "q7000",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying persistent central hyperventilation in an adult with pontine infiltration",
+  "concept": "Interpret respiratory alkalosis with sustained respiratory drive during sleep after excluding oxygenation, drug, and metabolic causes.",
+  "asks": "Identify the respiratory disorder responsible for the persistent low arterial carbon dioxide."
+ },
+ {
+  "id": "q7001",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing late-onset familial ptosis and pharyngeal weakness",
+  "concept": "Use chronology, motor distribution and inheritance to distinguish a slowly progressive adult muscular dystrophy from junctional and motor neuron disorders.",
+  "asks": "Identify the disorder that explains both the patient's course and the family pattern."
+ },
+ {
+  "id": "q7002",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inferring auditory pitch from a periodic complex without its fundamental frequency",
+  "concept": "Use the common spacing of harmonic components to predict perceived pitch when the lowest harmonic is physically absent.",
+  "asks": "Choose the pure tone that most listeners match to the complex sound."
+ },
+ {
+  "id": "q7003",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tracing a meal-derived acetyl group into a temporary muscle buffer during exercise",
+  "concept": "Decide where two-carbon groups from dietary glucose are temporarily accepted while free mitochondrial coenzyme A is regenerated.",
+  "asks": "Identify the labeled product that can return free CoA to the matrix without discarding the acetyl group."
+ },
+ {
+  "id": "q7004",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating an intermethod sodium gap from common changes during treatment of hyperglycemia",
+  "concept": "Extracellular glucose can draw water into plasma and lower sodium in its aqueous phase. An abnormally large lipid fraction can additionally lower sodium reported per assumed aqueous volume by an indirect electrode that dilutes the specimen.",
+  "asks": "Distinguish an effect on plasma water shared by both electrodes from the persistent gap between paired sodium results."
+ },
+ {
+  "id": "q7005",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient pulmonary blood storage during a breath with unequal ventricular outputs",
+  "concept": "The difference between blood crossing the pulmonary and aortic valves during a short interval changes the combined amount in pulmonary vessels and the left heart. Subtracting the change in left heart volume isolates the pulmonary vascular component.",
+  "asks": "Distinguish the inspiratory accumulation in pulmonary vessels from the portion retained in the left heart using integrated flows."
+ },
+ {
+  "id": "q7006",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure to narrow the pelvic hiatus after focal loss of a muscular attachment",
+  "concept": "The puborectalis originates from the pubis on each side and passes behind the anorectal junction. Loss of its pubic attachment can impair hiatal narrowing despite contraction of the surviving muscle and preservation of the anal sphincters.",
+  "asks": "Separate contraction of pelvic muscle from its attachment-dependent ability to narrow the hiatus."
+ },
+ {
+  "id": "q7007",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Increasing preexcitation by delaying the competing normal wavefront",
+  "concept": "When two impulses activate the ventricles, surface QRS morphology reflects how much myocardium each wavefront reaches first. AV nodal delay can reveal more preexcitation even when transmission time along an accessory connection is unchanged.",
+  "asks": "Use unchanged earliest ventricular timing and delayed His activation to explain a wider paced QRS after adenosine."
+ },
+ {
+  "id": "q7008",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relating gut-derived phenolic tracer recovery to delivery of dietary protein",
+  "concept": "Dietary protein that escapes small-intestinal assimilation can support colonic fermentation. To estimate recovery of a fermentation product per unit available to colonic microbes, use the label reaching the colon as the denominator.",
+  "asks": "Distinguish absolute p-cresol recovery from recovery per unit of dietary tyrosine reaching the colon."
+ },
+ {
+  "id": "q7009",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing afferent inputs by recording the same mobile pupil",
+  "concept": "Light from either eye can trigger constriction of the same functioning pupil through bilateral projections from the pretectal area. Using a single effector allows comparison of the two afferent inputs despite impaired movement of the other iris.",
+  "asks": "Use two light-response curves from one iris to detect which eye sends the weaker afferent signal."
+ },
+ {
+  "id": "q7010",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "An apex-to-base pressure gradient that persists after aortic closure",
+  "concept": "The left ventricle can contain compartments with different pressures when the middle cavity narrows severely. Even while both inlet and outlet valves are closed, blood can redistribute within the ventricle if those compartments relax at different rates.",
+  "asks": "Identify the source of an early diastolic intracavitary jet by comparing simultaneous regional pressures during the interval when both external valves are closed."
+ },
+ {
+  "id": "q7011",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ovarian contribution to luteal-phase screening for adrenal 21-hydroxylase deficiency",
+  "concept": "17-hydroxyprogesterone can originate in the ovary as well as the adrenal cortex. Ovarian production after ovulation can elevate a screening value. Early-morning, early-follicular sampling limits this contribution when evaluating suspected nonclassic adrenal hyperplasia.",
+  "asks": "Interpret a mildly elevated ovarian-cycle-dependent 17-hydroxyprogesterone given a normal follicular ACTH stimulation profile."
+ },
+ {
+  "id": "q7012",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discriminating consumed volume from water bioavailability with texture-modified liquids",
+  "concept": "Hydration depends on the amount of water consumed, the fraction absorbed and ongoing losses. Thickening can improve swallowing safety in an individual while also changing how much of a beverage that person is willing to drink.",
+  "asks": "Use intake records and equivalent recovery of labeled water to identify the reduced component of fluid delivery."
+ },
+ {
+  "id": "q7013",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Attributing incremental absolute benefit to an add-on treatment",
+  "concept": "The number needed to treat is the reciprocal of the absolute risk reduction over a defined period. For an add-on therapy, the relevant comparator is the same baseline regimen without the added agent.",
+  "asks": "Use the event rate on existing treatment to calculate incremental NNT for a second agent."
+ },
+ {
+  "id": "q7014",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting erythrocyte glycolysis during a reticulocyte response",
+  "concept": "Choose a control with the same red cell age distribution to evaluate a potentially selective enzyme deficiency.",
+  "asks": "select the most informative comparison sample"
+ },
+ {
+  "id": "q7015",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "First-pass localization of backward flow into the right atrium",
+  "concept": "Distinguish a local regurgitant route from ordinary recirculation using the order and timing of appearance of an indicator after ventricular injection.",
+  "asks": "identify the sample that demonstrates an abnormal route"
+ },
+ {
+  "id": "q7016",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Benign melanocytic inclusion in a sentinel lymph node",
+  "concept": "Use the nodal compartment, cytologic appearance and comparison with the primary tumor to interpret a melanocytic stain.",
+  "asks": "identify the best diagnosis for the nodal finding"
+ },
+ {
+  "id": "q7017",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Returning attention to the patient after a clinician becomes visibly upset",
+  "concept": "Respond to a patient who shifts into comforting the physician while receiving life-changing information.",
+  "asks": "choose the most appropriate response"
+ },
+ {
+  "id": "q7018",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovery of pituitary responsiveness with pulsatile GnRH priming",
+  "concept": "Use a change in the response to identical GnRH challenges to infer retained anterior pituitary reserve after prolonged deprivation of an upstream signal.",
+  "asks": "identify the best-supported physiologic conclusion"
+ },
+ {
+  "id": "q7019",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mutation location and tissue-specific dystrophin products",
+  "concept": "Predict which of two null variants in full-length dystrophin also affects a shorter protein transcribed from an internal promoter.",
+  "asks": "predict the distribution of preserved protein"
+ },
+ {
+  "id": "q7020",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Overlap of false positives in parallel screening",
+  "concept": "Use paired results to compare the specificity of two combined referral rules with identical component specificities.",
+  "asks": "identify which pairing produces fewer false referrals"
+ },
+ {
+  "id": "q7021",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Two-stage emptying of a bladder diverticulum",
+  "concept": "Use reciprocal changes in a communicating pouch and the bladder after voiding to localize the immediate source of refilling.",
+  "asks": "identify the source of the second void"
+ },
+ {
+  "id": "q7022",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Discordant fetal anemia during maternal alloimmunization",
+  "concept": "Use fetal antigen inheritance and middle cerebral artery velocities to interpret anemia risk in dizygotic twins sharing a maternal antibody exposure.",
+  "asks": "identify the most likely paired fetal findings"
+ },
+ {
+  "id": "q7023",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Fecal buoyancy without excessive fecal fat",
+  "concept": "Interpret a controlled change in stool density together with measured fecal fat to distinguish the source of stool flotation after a dietary change.",
+  "asks": "identify the cause of stool flotation"
  }
 ]
