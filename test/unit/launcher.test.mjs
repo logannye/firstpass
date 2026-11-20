@@ -56,6 +56,9 @@ test('only the 40-question size can match every published range', () => {
   assert.deepEqual(matching, [40],
     'fullySpecified() disagrees with the specification — at 10/20/30 some cell ' +
     'has no whole number of items inside its published range');
+  const html = launcher.markup(SPEC, 40);
+  assert.equal((html.match(/matches every published content range/g) || []).length, 1);
+  assert.equal((html.match(/closest achievable mix at this length/g) || []).length, 3);
 });
 
 test('fullySpecified is computed from the spec, not hard-coded to 40', () => {
@@ -70,7 +73,7 @@ test('fullySpecified is computed from the spec, not hard-coded to 40', () => {
 test('the chosen size is preselected, and only that one', () => {
   for (const n of launcher.SIZES) {
     const html = launcher.markup(SPEC, n);
-    assert.doesNotMatch(html, /launchNote|published content range|closest (possible|whole-number) mix/i);
+    assert.doesNotMatch(html, /launchNote|Only a 40-question block can satisfy|Mixed blocks of 40 questions can match|closest (possible|whole-number) mix/i);
     assert.equal((html.match(/ checked/g) || []).length, 1, `${n}: exactly one radio is checked`);
     assert.ok(html.includes(`id="size${n}" value="${n}" checked`), `${n} must be the checked one`);
   }
@@ -119,8 +122,10 @@ test('Exam Mode advertises the exact post-May-2026 day shape', () => {
   const html = launcher.markup(SPEC, 40);
   const format = 'Runs the post-May 14, 2026 Step 1 format: 14 timed blocks of 20 items, ' +
     'a five-minute optional tutorial, and a shared 55-minute break bank within an eight-hour testing day.';
-  assert.ok(html.includes('<p class="launchExamFormat">' + format + '</p>'));
-  assert.match(html, /280 questions · 30 minutes per block/);
+  assert.ok(html.includes('>' + format + '</p>'));
+  for (const fact of ['14 blocks', '280 items', '30 minutes per block', '8 hours total']) {
+    assert.ok(html.includes('<span>' + fact + '</span>'));
+  }
   assert.equal(launcher.EXAM_BLOCKS, 14);
   assert.equal(launcher.EXAM_BLOCK_SIZE, 20);
 });

@@ -248,7 +248,7 @@ for (const asked of ['15', '0', '400', 'ten', '10.5', '']) {
 const startScreen = () => page.evaluate(() => {
   return {
     focus: document.activeElement.id,
-    first: document.querySelector('.launchModes > section').classList.contains('launchStudy') ? 'study' : 'exam',
+    first: document.querySelector('.launchSheet > section').classList.contains('launchStudy') ? 'study' : 'exam',
     card: document.querySelector('.launchCard').getAttribute('aria-labelledby'),
     cards: document.querySelectorAll('.launchCard').length,
     lead: document.querySelector('h1.launchTitle').textContent,
@@ -514,75 +514,69 @@ test('back on the start screen after a block, a reader who came for a study bloc
   assert.equal(seen.button, 'Begin 20-question block');
 });
 
-test('both modes and their controls fit the laptop at the preferred text size', async () => {
+test('the original single-column chooser keeps the exam description on two laptop lines', async () => {
   await page.setViewportSize({ width: 1280, height: 720 });
   const cdp = await context.newCDPSession(page);
-  await cdp.send('Page.setFontSizes', { fontSizes: { standard: 20 } });
-  for (const query of ['?start=study', '']) {
-    await open(query);
-    const firstButton = query ? 'beginBlock' : 'beginExam';
-    assert.equal(await page.evaluate(() => document.activeElement.id), firstButton);
-    await page.keyboard.press('Tab');
-    assert.equal(await page.evaluate(() => document.activeElement.id), query ? 'beginExam' : 'studyFocus');
-    for (const topic of ['', 'system:cardiovascular']) {
-      if (topic) {
-        await page.selectOption('#studyFocus', topic);
-        await page.waitForFunction(() => /unseen questions? available/.test(document.getElementById('studyAvailability').textContent));
-      }
-      const seen = await page.evaluate(() => {
+  const sentence = 'Runs the post-May 14, 2026 Step 1 format: 14 timed blocks of 20 items, ' +
+    'a five-minute optional tutorial, and a shared 55-minute break bank within an eight-hour testing day.';
+
+  for (const size of [16, 20]) {
+    await cdp.send('Page.setFontSizes', { fontSizes: { standard: size } });
+    for (const query of ['?start=study', '']) {
+      await open(query);
+      const format = page.locator('.launchExam > p').first();
+      await format.scrollIntoViewIfNeeded();
+      const seen = await format.evaluate(paragraph => {
         const launcher = document.getElementById('launcher');
-        const sections = [...launcher.querySelectorAll('.launchModes > section')];
-        const boxes = sections.map(el => el.getBoundingClientRect());
-        const controls = [...launcher.querySelectorAll('a, button, input, select')].filter(el => !el.hidden);
-        const format = launcher.querySelector('.launchExamFormat');
-        const formatBox = format.getBoundingClientRect();
+        const [first, second] = launcher.querySelectorAll('.launchSheet > section');
+        const rules = getComputedStyle(first);
+        const radios = [...launcher.querySelectorAll('input[type="radio"][name="blockSize"]')].map(el => el.getBoundingClientRect());
+        const facts = [...launcher.querySelectorAll('.launchFacts span')];
         const range = document.createRange();
-        range.selectNodeContents(format);
+        range.selectNodeContents(paragraph);
         const lines = [...range.getClientRects()];
+        const box = paragraph.getBoundingClientRect();
         return {
-          first: sections[0].querySelector('h2').textContent,
-          stacked: boxes[0].bottom < boxes[1].top && boxes[0].left === boxes[1].left,
-          backgrounds: sections.map(el => getComputedStyle(el).backgroundColor),
-          sizes: ['#studyFocus', '#studyFeedback', '#beginBlock', '#beginExam'].map(selector => getComputedStyle(launcher.querySelector(selector)).fontSize),
-          format: { size: getComputedStyle(format).fontSize, lines: lines.length,
-            visible: lines.every(r => r.top >= formatBox.top && r.bottom <= formatBox.bottom &&
-              r.left >= formatBox.left && r.right <= formatBox.right && r.top >= 0 && r.bottom <= innerHeight) },
-          lengthPairsAligned: [...launcher.querySelectorAll('.launchSizes label')].every(label => {
-            const count = label.querySelector('.sizeCount').getBoundingClientRect();
-            const clock = label.querySelector('.sizeClock').getBoundingClientRect();
-            return count.top < clock.bottom && clock.top < count.bottom;
-          }),
-          overflow: [launcher.scrollTop, launcher.scrollHeight - launcher.clientHeight, launcher.scrollWidth - launcher.clientWidth],
-          unreachable: controls.filter(el => {
-            const r = el.getBoundingClientRect();
-            return r.top < 0 || r.bottom > innerHeight || r.left < 0 || r.right > innerWidth ||
-              !el.contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2));
-          }).map(el => el.id),
+          lead: first.querySelector('h2').textContent, leadFramed: first.classList.contains('launchCard') &&
+            parseFloat(rules.borderTopWidth) > 0 && rules.backgroundColor === 'rgb(255, 255, 255)',
+          secondaryPlain: !second.classList.contains('launchCard') && getComputedStyle(second).borderTopWidth === '0px',
+          divided: first.nextElementSibling.tagName === 'HR' && first.nextElementSibling.nextElementSibling === second,
+          stacked: first.getBoundingClientRect().bottom < second.getBoundingClientRect().top,
+          centered: [first, second].every(el => getComputedStyle(el.querySelector('h2')).textAlign === 'center' &&
+            getComputedStyle(el.querySelector('.launchGo')).textAlign === 'center'),
+          radioColumn: radios.length === 4 && radios.every((rect, i) =>
+            rect.left === radios[0].left && (!i || radios[i - 1].bottom < rect.top)),
+          inlineFacts: facts.length === 4 && facts.every(el => el.getBoundingClientRect().top === facts[0].getBoundingClientRect().top),
+          text: paragraph.textContent, size: getComputedStyle(paragraph).fontSize, lineCount: lines.length,
+          unclipped: lines.every(r => r.top >= 0 && r.bottom <= innerHeight &&
+            r.left >= box.left && r.right <= box.right && r.left >= 0 && r.right <= innerWidth),
+          overflow: launcher.scrollWidth - launcher.clientWidth,
         };
       });
-      assert.equal(seen.first, query ? 'Study Mode' : 'Exam Mode');
-      assert.equal(seen.stacked, true);
-      assert.notEqual(...seen.backgrounds);
-      assert.deepEqual(seen.sizes, ['20px', '20px', '20px', '20px']);
-      assert.deepEqual(seen.format, { size: '20px', lines: 2, visible: true });
-      assert.equal(seen.lengthPairsAligned, true);
-      assert.deepEqual(seen.overflow, [0, 0, 0]);
-      assert.deepEqual(seen.unreachable, []);
+      assert.deepEqual(seen, { lead: query ? 'Study Mode' : 'Exam Mode', leadFramed: true, secondaryPlain: true,
+        divided: true, stacked: true, centered: true, radioColumn: true, inlineFacts: true, text: sentence,
+        size: size + 'px', lineCount: 2, unclipped: true, overflow: 0 }, JSON.stringify({ size, query, seen }));
+
+      await page.selectOption('#studyFocus', 'system:cardiovascular');
+      await page.waitForFunction(() => /unseen questions? available/.test(document.getElementById('studyAvailability').textContent));
+      assert.ok(await page.locator('#beginBlock').isEnabled());
+      assert.equal(await page.locator('.sizeNote:visible').count(), 0);
     }
   }
+
   await page.evaluate(() => S1.tools.setTheme('white-on-black'));
-  const dark = await page.locator('.launchModes > section').evaluateAll(sections => sections.map(el => {
+  const dark = await page.locator('.launchCard').evaluate(el => {
     const style = getComputedStyle(el);
     return [style.backgroundColor, style.color, style.borderTopColor];
-  }));
-  assert.deepEqual(dark, Array(2).fill(['rgb(0, 0, 0)', 'rgb(255, 255, 255)', 'rgb(255, 255, 255)']));
+  });
+  assert.deepEqual(dark, ['rgb(0, 0, 0)', 'rgb(255, 255, 255)', 'rgb(255, 255, 255)']);
   await page.locator('#beginExam').focus();
   await page.keyboard.press('Tab');
   assert.equal(await page.evaluate(() => getComputedStyle(document.activeElement).outlineColor),
     await page.locator('#examModeHeading').evaluate(el => getComputedStyle(el).color));
 });
 
-// Narrow windows keep the two cards in reading order, with room for the controls.
+// Keep keyboard focus on screen when the restored vertical layout extends past the viewport.
 test('a stacked chooser opens at the top with focus fully visible, including after reopening it', async () => {
   await page.setViewportSize({ width: 390, height: 844 });
   const cdp = await context.newCDPSession(page);
@@ -602,7 +596,7 @@ test('a stacked chooser opens at the top with focus fully visible, including aft
           const title = launcher.querySelector('.launchTitle');
           const button = document.getElementById(id);
           const focus = document.activeElement;
-          const format = launcher.querySelector('.launchExamFormat');
+          const format = launcher.querySelector('.launchExam > p');
           const range = document.createRange();
           range.selectNodeContents(format);
           const lines = [...range.getClientRects()];
@@ -614,7 +608,7 @@ test('a stacked chooser opens at the top with focus fully visible, including aft
           };
           return { scroll: launcher.scrollTop, sideways: launcher.scrollWidth - launcher.clientWidth,
             formatWraps: lines.length > 2 && lines.every(line => line.left >= width.left && line.right <= width.right),
-            size: getComputedStyle(launcher).fontSize, titleVisible: visible(title), focusVisible: visible(focus),
+            size: getComputedStyle(format).fontSize, titleVisible: visible(title), focusVisible: visible(focus),
             focusMatches: focus === (visible(button) ? button : title) };
         }, preferredButton);
         assert.deepEqual(seen, { scroll: 0, sideways: 0, formatWraps: true, size: size + 'px', titleVisible: true,
