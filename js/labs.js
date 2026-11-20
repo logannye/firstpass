@@ -264,7 +264,7 @@
       event.stopPropagation();
       close(true);
     });
-    el.querySelector("#labsClose").addEventListener("click", close);
+    el.querySelector("#labsClose").addEventListener("click", function () { close(false); });
     el.querySelector("#labSearch").addEventListener("input", function (e) {
       query = e.target.value;
       el.classList.toggle("hasSearch", !!query);
@@ -318,12 +318,13 @@
     if (readingPosition) readingPosition.open = readingPosition.pane.scrollTop;
   }
   function close(resumeReading) {
-    // Labs reflows media questions. Restore the original scroll offset only
-    // when the student stayed on the same question and left its pane alone.
+    // Escape returns to the question (true); a dismissal button returns to
+    // its trigger (false). Both preserve the reader's position. Lifecycle
+    // callers omit this argument so navigation can place the new question.
     var saved = readingPosition;
     readingPosition = null;
     var returnTop = null;
-    if (resumeReading === true && saved) {
+    if (typeof resumeReading === "boolean" && saved) {
       var current = saved.pane.scrollTop;
       returnTop = saved.stem && saved.stem.isConnected && Math.abs(current - saved.open) < 1 ? saved.before : current;
     }
@@ -335,13 +336,13 @@
     trigger.setAttribute("aria-expanded", "false");
     var layout = root.S1.studyLayout;
     var destination = layout ? layout.toolTrigger(trigger) : trigger;
+    if (returnTop !== null && destination === trigger) saved.pane.scrollTop = returnTop;
     if (resumeReading === true && layout && destination === trigger) {
-      if (returnTop !== null) saved.pane.scrollTop = returnTop;
       if (layout.focusQuestion(true, { preserveScroll: true })) return;
     }
     destination.focus();
   }
-  function toggle() { el.hidden ? open() : close(); }
+  function toggle() { el.hidden ? open() : close(false); }
 
   var api = { mount: mount, open: open, close: close, toggle: toggle,
               terms: terms, textNodes: textNodes, tabHits: tabHits,

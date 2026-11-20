@@ -1648,13 +1648,17 @@ async function openPressureGradientQuestion() {
   assert.equal(question.media.src, 'img/q2779-pressure-traces.svg');
 }
 
-test('the 125% laptop Study matrix aligns the first line of each answer and accepts a far-column click', async () => {
+async function openLaptopMatrix() {
   const question = await openLaptopBankQuestion('q5352');
   await page.click('#Tools');
   await page.click('#tools-zoom');
   await page.getByRole('menuitem', { name: '125%', exact: true }).click();
   assert.equal(await page.locator('#itemBody').evaluate((el) => Number(getComputedStyle(el).zoom)), 1.25);
+  return question;
+}
 
+test('the 125% laptop Study matrix aligns the first line of each answer and accepts a far-column click', async () => {
+  const question = await openLaptopMatrix();
   const matrix = page.locator('.s1-option-grid');
   assert.deepEqual(await matrix.locator('.s1-option-heading').allTextContents(), question.optionHeaders);
   const rows = await matrix.locator('[data-letter].its-item-tr').evaluateAll((elements) =>
@@ -1685,10 +1689,7 @@ test('the 125% laptop Study matrix aligns the first line of each answer and acce
 });
 
 test('the laptop Study matrix keeps its column headings over the lower answers across a Labs lookup', async () => {
-  await openLaptopBankQuestion('q5352');
-  await page.click('#Tools');
-  await page.click('#tools-zoom');
-  await page.getByRole('menuitem', { name: '125%', exact: true }).click();
+  await openLaptopMatrix();
   const item = page.locator('#itemPane');
   const matrix = item.locator('.s1-option-grid');
   const header = matrix.locator('.s1-option-head');
@@ -1759,6 +1760,36 @@ test('the laptop Study matrix keeps its column headings over the lower answers a
   await item.evaluate((pane) => { pane.scrollTop = 0; });
   assert.ok(Math.abs(await top(matrix) - matrixTop) <= 1);
   assert.ok(await top(header) >= matrixTop - 1, 'the headings must release the reading area above the matrix');
+});
+
+test('closing laptop Study Labs by mouse restores the exact bottom of a matrix and respects a new reading position', async () => {
+  await openLaptopMatrix();
+  const item = page.locator('#itemPane');
+  const labs = page.locator('#LabValues');
+  const answer = page.locator('#opt-q5352-D');
+  const offset = () => item.evaluate((pane) => pane.scrollTop);
+  await item.evaluate((pane) => { pane.scrollTop = pane.scrollHeight; });
+  await page.locator('.its-item-tr[data-letter="D"] .s1-option-cell').last().click();
+  const bottom = await offset();
+  assert.ok(bottom > 0);
+  assert.equal(bottom, await item.evaluate((pane) => pane.scrollHeight - pane.clientHeight));
+  for (const close of [page.locator('#labsClose'), labs]) {
+    await labs.click();
+    await page.fill('#labSearch', 'sodium');
+    await close.click();
+    assert.equal(await page.isVisible('#labsPane'), false);
+    assert.equal(await offset(), bottom);
+    assert.equal(await answer.isChecked(), true);
+    assert.equal(await labs.evaluate((button) => document.activeElement === button), true);
+  }
+
+  await labs.click();
+  const newPosition = await item.evaluate((pane) => { pane.scrollTop -= 125; return pane.scrollTop; });
+  assert.ok(newPosition > 0 && newPosition < bottom);
+  await page.click('#labsClose');
+  assert.equal(await offset(), newPosition, 'scrolling the question while Labs is open chooses a new place to resume');
+  assert.equal(await answer.isChecked(), true);
+  assert.equal(await page.evaluate(() => S1.state.current().id), 'q5352');
 });
 
 test('the laptop Study pressure-gradient exhibit leaves every vignette line readable', async () => {
