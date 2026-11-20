@@ -5843,6 +5843,44 @@
       "contentProvider": "CDC/Dr. Gangarosa",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q6199-marrow.jpg",
+      "sha256": "1035dd014b5d6030f514e5f6c25a244526bdfc46040920c9a4394a902da56145",
+      "originalSha256": "05c48a158563fc577618884cdaeb8c9073607ead74c4e075f00aa9ba7d6bc32a",
+      "bytes": 52926,
+      "width": 700,
+      "height": 460,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 19455",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=19455",
+      "contentProvider": "CDC",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q6218-node.jpg",
+      "sha256": "4b990294bc9b561df89af433d9350a1682966b0a60c6ac4360f0034f46dea542",
+      "originalSha256": "df84556ecf054077a1ea952a3d5a5c062461cac4b6980fa0711390e4c75d67ab",
+      "bytes": 127539,
+      "width": 700,
+      "height": 472,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Philip S. Brachman, MD",
+      "commonsTitle": null,
+      "commonsPage": null,
+      "origin": "CDC Public Health Image Library, image 26279",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=26279",
+      "contentProvider": "CDC/Philip S. Brachman, MD",
+      "photoCredit": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
     }
   ]
 }
