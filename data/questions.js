@@ -1,4 +1,4 @@
-// A 6200-item BANK whose content mix matches the published USMLE Step 1 test
+// A 6240-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        122   1.97%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   672  10.84%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       732  11.81%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              611   9.85%  8-12
-//   Cardiovascular System                                    549   8.85%  7-11
-//   Respiratory & Renal/Urinary Systems                      795  12.82%  11-15
-//   Gastrointestinal System                                  489   7.89%  6-10
-//   Reproductive & Endocrine Systems                         855  13.79%  12-16
-//   Multisystem Processes & Disorders                        611   9.85%  8-12
-//   Biostatistics & Epidemiology/Population Health           306   4.94%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  458   7.39%  6-9
+//   Human Development                                        122   1.96%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   676  10.83%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       737  11.81%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              615   9.86%  8-12
+//   Cardiovascular System                                    553   8.86%  7-11
+//   Respiratory & Renal/Urinary Systems                      800  12.82%  11-15
+//   Gastrointestinal System                                  492   7.88%  6-10
+//   Reproductive & Endocrine Systems                         861  13.80%  12-16
+//   Multisystem Processes & Disorders                        615   9.86%  8-12
+//   Biostatistics & Epidemiology/Population Health           308   4.94%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  461   7.39%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 4040  65.16%  60-70
-//   Patient Care: Diagnosis                                   1396  22.52%  20-25
-//   Communication and Interpersonal Skills                     458   7.39%  6-9
-//   Practice-based Learning & Improvement                      306   4.94%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 4065  65.14%  60-70
+//   Patient Care: Diagnosis                                   1406  22.53%  20-25
+//   Communication and Interpersonal Skills                     461   7.39%  6-9
+//   Practice-based Learning & Improvement                      308   4.94%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -94951,5 +94951,614 @@ window.STEP1_QUESTIONS = [
       { label: "F", text: "C and D" }
     ],
     answer: "E"
+  },
+  {
+    id: "q6224",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "genetics"],
+    stem: "A 6-year-old boy has polyuria, poor growth, and bilateral nephrocalcinosis. Serum potassium is 2.9 mEq/L and bicarbonate is 32 mEq/L. Urinary chloride excretion is high despite volume depletion. Investigators compare thick ascending limb cells carrying his variant with control cells. At high luminal potassium, both groups take up sodium, potassium, and chloride at the same rate through the apical cotransporter. When luminal potassium is scarce, salt uptake falls much more in the variant cells. Electrical recordings show that the variant cells have lost the apical current that normally carries potassium back into the lumen. Which protein is most likely affected?",
+    options: [
+      { label: "A", text: "Aquaporin 2" },
+      { label: "B", text: "Epithelial sodium channel" },
+      { label: "C", text: "Na–Cl cotransporter" },
+      { label: "D", text: "Na–K–2Cl cotransporter" },
+      { label: "E", text: "Renal outer medullary potassium channel" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6225",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A hospitalized woman has just learned that a breast biopsy showed cancer. Her physician asks whether they may put tomorrow's oncology visit on the planning board in her room. She says, “My coworkers are coming this afternoon. I do want to meet the oncologist, but I want to tell them about the cancer myself.” Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“Could you have them visit after the specialist has finished tomorrow?”" },
+      { label: "B", text: "“I can leave the consultation out of your chart for now.”" },
+      { label: "C", text: "“I'll explain to them that this type of consultation is routine.”" },
+      { label: "D", text: "“Shall we put just the appointment time on the board?”" },
+      { label: "E", text: "“Would you like someone from our team to tell them today?”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6226",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 62-year-old man undergoes successful repair of severe chronic mitral regurgitation. Doppler echocardiography shows no residual regurgitation and no mitral stenosis. He has no aortic valve disease or intracardiac shunt.\n\nEchocardiographic measurements\nMeasurement | Before repair | After recovery\nLeft ventricular end-diastolic volume | 180 mL | 138 mL\nLeft ventricular end-systolic volume | 60 mL | 70 mL\nForward aortic stroke volume | 60 mL | 68 mL\n\nHis heart rate is unchanged. An observer notes that the ventricular ejection fraction declined despite increased output into the aorta. Which change best reconciles these findings?",
+    stemBlocks: [{"type": "paragraph", "text": "A 62-year-old man undergoes successful repair of severe chronic mitral regurgitation. Doppler echocardiography shows no residual regurgitation and no mitral stenosis. He has no aortic valve disease or intracardiac shunt."}, {"type": "table", "caption": "Echocardiographic measurements", "headers": ["Measurement", "Before repair", "After recovery"], "rowHeaders": true, "rows": [["Left ventricular end-diastolic volume", "180 mL", "138 mL"], ["Left ventricular end-systolic volume", "60 mL", "70 mL"], ["Forward aortic stroke volume", "60 mL", "68 mL"]]}, {"type": "paragraph", "text": "His heart rate is unchanged. An observer notes that the ventricular ejection fraction declined despite increased output into the aorta. Which change best reconciles these findings?"}],
+    options: [
+      { label: "A", text: "Decreased aortic stroke volume" },
+      { label: "B", text: "Elimination of a systolic outlet" },
+      { label: "C", text: "Increased left-to-right shunting" },
+      { label: "D", text: "New diastolic aortic backflow" },
+      { label: "E", text: "Persistent mitral outflow obstruction" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6227",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 29-year-old woman lands forcefully on her right knee after falling from a loading platform. The joint becomes tense within 2 hours. Initial radiographs show a large effusion but no definite fracture line. Aspirated fluid is bloody. When it stands, a layer of yellow fat forms above the blood. She has never had surgery on the knee. Which injury most likely allowed this material to enter the joint cavity?",
+    options: [
+      { label: "A", text: "Anterior cruciate ligament tear" },
+      { label: "B", text: "Medial meniscus tear" },
+      { label: "C", text: "Patellar tendon rupture" },
+      { label: "D", text: "Prepatellar bursal hemorrhage" },
+      { label: "E", text: "Tibial plateau fracture" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6228",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 67-year-old woman who had a total hysterectomy 12 years ago reports pelvic pressure and a protrusion that appears late in the day. She had four vaginal deliveries. No protrusion is visible at rest. During straining, the transverse surgical scar at the upper end of the vagina descends past the hymen, bringing portions of the anterior and posterior walls with it. Elevating the scar to its usual position eliminates the protrusion even when the examiner leaves both walls unsupported and the patient strains again. Which diagnosis best explains this examination?",
+    options: [
+      { label: "A", text: "Cystocele" },
+      { label: "B", text: "Rectocele" },
+      { label: "C", text: "Urethral diverticulum" },
+      { label: "D", text: "Vaginal cuff dehiscence" },
+      { label: "E", text: "Vaginal vault prolapse" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6229",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["behavioral-sciences"],
+    stem: "Two hospitals review all patients first admitted to either hospital with a particular illness during one year. Each patient had a single uninterrupted episode of inpatient care and was followed until death or discharge home. The first hospital generated 200 discharge records and the second generated 120. These totals include the records made when one hospital transferred a patient directly to the other. Record linkage shows that exactly 40 individuals had such a transfer and none was transferred twice. The records document 29 distinct deaths during inpatient care. What percentage of patients died during their hospital episode?",
+    options: [
+      { label: "A", text: "8.1%" },
+      { label: "B", text: "9.1%" },
+      { label: "C", text: "10.4%" },
+      { label: "D", text: "12.1%" },
+      { label: "E", text: "14.5%" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6230",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "Delivery\n\nA term newborn has mild tachypnea and retractions shortly after an uncomplicated vaginal delivery.\n\nTwo hours after birth\n\nA chest radiograph at 2 hours shows a slightly enlarged, relatively opaque left upper lobe. The diaphragm is intact.\n\nDay 3\n\nOver the next two days, the respiratory rate increases. A repeat radiograph shows that the left upper lobe has become markedly enlarged and hyperlucent. Fine vessels traverse the lucent region to its periphery. The lower lobe is compressed and the mediastinum has shifted to the right. No cyst walls or pleural line are seen.\n\nWhich diagnosis is most likely?",
+    stemBlocks: [{"type": "heading", "text": "Delivery"}, {"type": "paragraph", "text": "A term newborn has mild tachypnea and retractions shortly after an uncomplicated vaginal delivery."}, {"type": "heading", "text": "Two hours after birth"}, {"type": "paragraph", "text": "A chest radiograph at 2 hours shows a slightly enlarged, relatively opaque left upper lobe. The diaphragm is intact."}, {"type": "heading", "text": "Day 3"}, {"type": "paragraph", "text": "Over the next two days, the respiratory rate increases. A repeat radiograph shows that the left upper lobe has become markedly enlarged and hyperlucent. Fine vessels traverse the lucent region to its periphery. The lower lobe is compressed and the mediastinum has shifted to the right. No cyst walls or pleural line are seen."}, {"type": "paragraph", "text": "Which diagnosis is most likely?"}],
+    options: [
+      { label: "A", text: "Bronchopulmonary sequestration" },
+      { label: "B", text: "Congenital diaphragmatic hernia" },
+      { label: "C", text: "Congenital lobar overinflation" },
+      { label: "D", text: "Congenital pulmonary airway malformation" },
+      { label: "E", text: "Tension pneumothorax" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6231",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 48-year-old man has persistent cramps and visible rippling of the muscles in his left hand. Needle electromyography at rest records rapid bursts of motor-unit potentials in a muscle supplied by the ulnar nerve. During a physiologic evaluation, temporary interruption of conduction in the ulnar nerve at the elbow abolishes voluntary activation of the muscle but leaves the spontaneous bursts unchanged. After conduction recovers, interruption at the wrist also abolishes voluntary activation and now the spontaneous bursts disappear. Throughout testing the muscle responds normally to direct electrical stimulation. Which site most likely generates the spontaneous bursts in this patient?",
+    options: [
+      { label: "A", text: "Anterior horn cell" },
+      { label: "B", text: "Hand muscle membrane" },
+      { label: "C", text: "Motor end plate" },
+      { label: "D", text: "Ulnar axon in the forearm" },
+      { label: "E", text: "Ulnar axon in the upper arm" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6232",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "In a renal physiology experiment, investigators study a mammal several hours after relief of a temporary obstruction of the left ureter. The right ureter has remained patent. Following an acid load, arterial bicarbonate falls to 17 mEq/L. Urine is collected separately from the two kidneys at the same time.\n\nSimultaneous kidney measurements\nMeasurement | Left | Right\nGlomerular filtration rate | 30 mL/min | 60 mL/min\nUrine pH | 6.3 | 5.0\nNet acid excretion | 6 µmol/min | 36 µmol/min\n\nUrine cultures are sterile. Which conclusion is best supported by these measurements?",
+    stemBlocks: [{"type": "paragraph", "text": "In a renal physiology experiment, investigators study a mammal several hours after relief of a temporary obstruction of the left ureter. The right ureter has remained patent. Following an acid load, arterial bicarbonate falls to 17 mEq/L. Urine is collected separately from the two kidneys at the same time."}, {"type": "table", "caption": "Simultaneous kidney measurements", "headers": ["Measurement", "Left", "Right"], "rowHeaders": true, "rows": [["Glomerular filtration rate", "30 mL/min", "60 mL/min"], ["Urine pH", "6.3", "5.0"], ["Net acid excretion", "6 µmol/min", "36 µmol/min"]]}, {"type": "paragraph", "text": "Urine cultures are sterile. Which conclusion is best supported by these measurements?"}],
+    options: [
+      { label: "A", text: "Acid excretion per unit filtration is greater on the left" },
+      { label: "B", text: "Different arterial bicarbonate levels account for the asymmetry" },
+      { label: "C", text: "Lower filtration fully explains the left kidney's result" },
+      { label: "D", text: "Reduced tubular acid excretion accompanies lower filtration on the left" },
+      { label: "E", text: "The right kidney fails to acidify its urine" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6233",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A 40-year-old woman has profound right sensorineural deafness and normal hearing on the left. She receives a device that picks up sounds from a microphone near the right ear and sends them to a receiver in the left ear. At a family dinner she can now understand a relative speaking softly on her right. In a laboratory, she hears a low-frequency tone equally well when it is presented from either side. With her eyes closed and her head held still, however, she makes large errors identifying which side produced the tone. Which cue normally helps localize this tone and is unavailable through the device?",
+    options: [
+      { label: "A", text: "Basilar membrane place coding" },
+      { label: "B", text: "Interaural timing difference" },
+      { label: "C", text: "Monaural loudness growth" },
+      { label: "D", text: "Temporal envelope coding" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6234",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "pathology"],
+    stem: "A genetic counselor reviews a family with head and neck paragangliomas and a heterozygous pathogenic SDHD variant. A man who inherited the variant from his father developed bilateral tumors in adulthood. He passed the same variant to a son and a daughter, both of whom later developed tumors. The daughter passed it to two children who are healthy in their fifties. One of those children, a son, subsequently passed the variant to a daughter who developed a tumor at age 28. Testing confirms the same single-nucleotide variant in all identified carriers. Across additional families, expression is much more frequent when the carrier parent is the father. Which genetic feature best explains this pattern?",
+    options: [
+      { label: "A", text: "Age-dependent penetrance alone" },
+      { label: "B", text: "Maternal mitochondrial inheritance" },
+      { label: "C", text: "Parent-of-origin-dependent penetrance" },
+      { label: "D", text: "Progressive repeat expansion" },
+      { label: "E", text: "X-linked recessive inheritance" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6235",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "behavioral-sciences"],
+    stem: "Investigators expose a healthy volunteer to the same modest rise in ambient temperature during two stable sleep periods. In the first period the EEG shows prominent high-amplitude slow waves. In the second it shows low-amplitude mixed frequencies, bursts of eye movement, and very low chin muscle tone. A chest sensor measures local sweat rate in each period before and after warming. In the first period the rate rises from 0.10 to 0.44 mg/cm²/min; in the second it rises from 0.08 to 0.21 mg/cm²/min. Skin temperature immediately before warming is similar in both periods. Which interpretation of the second period is most consistent with these observations?",
+    options: [
+      { label: "A", text: "Non-REM sleep with abolished sweating" },
+      { label: "B", text: "Non-REM sleep with an enhanced response" },
+      { label: "C", text: "REM sleep with an abolished response" },
+      { label: "D", text: "REM sleep with an attenuated response" },
+      { label: "E", text: "REM sleep with an enhanced response" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6236",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "pathology", "histology-cell-biology"],
+    stem: "A 5-year-old girl had diffuse superficial blisters and erosions at birth. Frequent blistering became less prominent after infancy, but broad, thickened, ridged areas of skin developed in the flexures. Her father had a similar progression. Direct immunofluorescence of a skin biopsy does not show intercellular antibody deposition. Light microscopy shows vacuolar degeneration in keratinocytes above the basal layer and marked hyperkeratosis. Basal keratinocytes remain attached to the basement membrane. Which protein pair most directly explains the structural defect in the affected cells?",
+    options: [
+      { label: "A", text: "Collagens IV and VII" },
+      { label: "B", text: "Desmogleins 1 and 3" },
+      { label: "C", text: "Keratins 1 and 10" },
+      { label: "D", text: "Keratins 5 and 14" },
+      { label: "E", text: "Laminin and integrin" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6237",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 25-year-old runner reports tight, painful pressure in the front of her right leg after about 15 minutes of running. If she continues, her foot begins to slap the ground and the skin between the great and second toes feels numb. Within 20 minutes of stopping, both symptoms disappear. Increasing her fluid, salt, and carbohydrate intake before exercise has not prevented recurrences. At rest the leg is soft, with normal strength, sensation, pulses, and creatine kinase. A treadmill reproduces the symptoms. At that moment the anterior leg is firm, toe extension is weak, and direct measurement shows a marked increase in pressure within the anterior fascial compartment that persists briefly after exercise. The ankle-brachial index remains normal during symptoms. Which diagnosis best fits this pattern?",
+    options: [
+      { label: "A", text: "Chronic exertional compartment syndrome" },
+      { label: "B", text: "Deep venous thrombosis" },
+      { label: "C", text: "Distal arterial claudication" },
+      { label: "D", text: "Exertional rhabdomyolysis" },
+      { label: "E", text: "Polymyositis" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q6238",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pharmacology"],
+    stem: "A woman with Graves disease continues to have active orbital swelling despite stable replacement thyroid hormone concentrations after thyroid surgery. Researchers examine orbital fibroblasts from an affected patient. A stimulatory antibody directed against the TSH receptor increases hyaluronan release. Adding a second antibody that selectively blocks the insulin-like growth factor 1 receptor sharply reduces this response; the first antibody's binding to the TSH receptor remains unchanged. The second antibody has no detectable affinity for the TSH receptor. Neither thyroid tissue nor circulating thyroid hormone is present in the cell preparation. Which conclusion best explains the reduced response?",
+    options: [
+      { label: "A", text: "Destruction of circulating thyroid hormone" },
+      { label: "B", text: "Displacement of antibody from the TSH receptor" },
+      { label: "C", text: "Inhibition of thyroidal iodine uptake" },
+      { label: "D", text: "Participation of IGF-1 receptor signaling" },
+      { label: "E", text: "Suppression of pituitary TSH secretion" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6239",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A 71-year-old woman has a left colonic mass and chronic postprandial abdominal pain. Before colectomy, arterial imaging shows that the superior mesenteric artery is occluded at its origin. The celiac and inferior mesenteric origins are patent. During a selective inferior mesenteric injection, contrast first passes up the ascending left colic branch. It then crosses the central mesentery, runs backward into the patent segment of the superior mesenteric trunk, and enters branches normally perfused directly from that trunk. A celiac injection shows no substantial alternative flow to this segment. At operation, a brief clamp on the ascending left colic branch leaves the inferior mesenteric trunk and its other branches open. Mean aortic pressure remains stable. Which capillary bed outside the planned resection is most likely to lose a major source of arterial inflow while the clamp is in place?",
+    options: [
+      { label: "A", text: "Gastric fundus" },
+      { label: "B", text: "Jejunal villi" },
+      { label: "C", text: "Lower rectal mucosa" },
+      { label: "D", text: "Pancreatic tail" },
+      { label: "E", text: "Splenic red pulp" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6240",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "physiology", "pathology"],
+    stem: "A 16-month-old girl is recovering after intestinal surgery. For ten days a parenteral nutrition solution has supplied most of her calories, with dextrose infused continuously. She is beginning to tolerate small enteral feeds. During transport for a study, the infusion is unexpectedly interrupted for 45 minutes. She becomes pale and less responsive. Plasma glucose is 34 mg/dL and beta-hydroxybutyrate is low. No insulin is included in her infusion, and the medication record documents no insulin or secretagogue exposure. She recovers promptly when glucose is restored. Over the next two days parenteral dextrose is reduced gradually as enteral intake increases. Once on full feeds, she tolerates the usual overnight interval between meals with normal blood glucose. Review of her primary care records shows normal growth and no earlier fasting symptoms. Which diagnosis best explains the event?",
+    options: [
+      { label: "A", text: "Congenital hyperinsulinism" },
+      { label: "B", text: "Glucose-6-phosphatase deficiency" },
+      { label: "C", text: "Medium-chain acyl-CoA dehydrogenase deficiency" },
+      { label: "D", text: "Transient postinfusion hypoglycemia" },
+      { label: "E", text: "Untreated primary adrenal insufficiency" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6241",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pharmacology", "biochemistry"],
+    stem: "A 7-month-old boy with acid α-glucosidase deficiency initially gains strength during treatment with intravenous enzyme replacement. Several months later, his motor development stalls. Stored serum from before therapy and a recent sample are compared. Only the recent sample contains IgG that binds the infused enzyme. With either IgG sample, the enzyme cleaves the same amount of substrate in an acidic, cell-free solution. When the enzyme is offered to intact deficient muscle cells, much less glycogen is cleared in the presence of the recent IgG. Direct delivery of the same enzyme into the cells' lysosomes restores glycogen clearance. A separate lysosomal enzyme reaches those cells normally in the presence of either IgG sample. Which step is most likely impaired by the boy's antibodies?",
+    options: [
+      { label: "A", text: "Acidification of lysosomal contents" },
+      { label: "B", text: "Binding of glycogen at the catalytic site" },
+      { label: "C", text: "Cellular uptake of the replacement enzyme" },
+      { label: "D", text: "Expression of the patient's enzyme gene" },
+      { label: "E", text: "Mannose phosphorylation in the producer cell" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6242",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "immunology"],
+    stem: "A 17-year-old boy develops pallor, fever, and bruising. His marrow contains 72% blasts. The laboratory uses single-cell flow cytometry to exclude debris and pairs of adherent cells. One uniform blast population has intense cytoplasmic CD3 staining comparable to that in normal T cells and strong myeloperoxidase staining comparable to that in maturing myeloid cells. Repeat testing demonstrates both signals in the same individual blasts. The cells lack CD19 and cytoplasmic CD79a. A small population of residual mature T cells is present in a different gate. Which combination of lineage differentiation is supported by the markers in the blast population?",
+    options: [
+      { label: "A", text: "B and myeloid" },
+      { label: "B", text: "B and T" },
+      { label: "C", text: "Erythroid and myeloid" },
+      { label: "D", text: "Megakaryocytic and T" },
+      { label: "E", text: "Myeloid and T" },
+      { label: "F", text: "Natural killer and B" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6243",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A 38-year-old runner has foot pain after an ankle inversion injury. A lateral radiograph obtained during the evaluation is shown. The white arrow marks a small bone embedded in a tendon. If that tendon were divided at the marked site while the other tendons remained intact, which movement would be most selectively weakened?",
+    options: [
+      { label: "A", text: "Dorsiflexion of the ankle" },
+      { label: "B", text: "Extension of the great toe" },
+      { label: "C", text: "Flexion of the great toe at the interphalangeal joint" },
+      { label: "D", text: "Inversion of the hindfoot" },
+      { label: "E", text: "Plantarflexion of the first ray" }
+    ],
+    answer: "E",
+    media: { src: "img/q6243-foot.jpg", alt: "Lateral radiograph of a right foot, with a Dx orientation marker. A white outlined arrow points upward to a small rounded ossicle with a corticated margin immediately plantar to the cuboid near the calcaneocuboid joint." }
+  },
+  {
+    id: "q6244",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A physician is discussing an elective procedure with a patient who has requested a qualified interpreter. The patient and interpreter confirm that they speak the same regional language. Through the interpreter, the patient has accurately described the problem and his main goals. When the physician says the procedure may be “palliative,” the interpreter stops and explains to both people that there is no single familiar term in this language that conveys what the physician means. The patient looks at the physician and waits. What is the most appropriate next step?",
+    options: [
+      { label: "A", text: "Ask the interpreter to choose the nearest single word and then continue discussing the risks" },
+      { label: "B", text: "Ask the patient to sign the form after reading a translation of the same technical word" },
+      { label: "C", text: "Defer the explanation until a family member can identify a culturally familiar equivalent" },
+      { label: "D", text: "Describe what the procedure can achieve and ask the interpreter to convey that meaning" },
+      { label: "E", text: "Invite the interpreter to decide which treatment outcome the patient would regard as most important" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6245",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology"],
+    stem: "A 56-year-old woman with a normal platelet count receives two units of packed red cells for surgical blood loss. Eight days later she develops oral bleeding and her platelet count is 3,000/mm³. The transfusion service identifies a new strong antibody against platelet antigen HPA-1a. Her own platelets are HPA-1a negative. The units contained only trace numbers of donor platelets and she received no platelet concentrate. Her marrow contains abundant megakaryocytes. Platelet production has increased, her spleen is normal in size, and there is no evidence of consumption in disseminated coagulation. Which conclusion is warranted about the profound fall below her pretransfusion platelet count?",
+    options: [
+      { label: "A", text: "Destruction confined to donor platelets, with normal survival of host platelets" },
+      { label: "B", text: "Dilution of host platelets during the red-cell infusion" },
+      { label: "C", text: "Impaired marrow release with a compensatory increase in platelet survival" },
+      { label: "D", text: "Loss of recipient platelets as well as any remaining donor platelets" },
+      { label: "E", text: "Sequestration of an enlarged platelet pool in the spleen" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6246",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "Presentation\nA 57-year-old woman is evaluated for intermittent chest discomfort after meals. She has mild heartburn but can swallow both liquids and solid food. Endoscopy shows a sliding hiatal hernia, without stricture, retained food, or a mass.\n\nPressure study\nDuring supine swallows, one catheter sensor at the esophagogastric junction repeatedly records high pressure as it bends at the edge of the hernia. Sequential contractions propagate down the esophageal body. There is no rise in pressure within the swallowed liquid above the junction. When she sits upright and the catheter straightens, the junctional relaxation pressure is normal during repeated swallows.\n\nTransit study\nA timed upright esophagram shows complete liquid clearance and prompt passage of a barium tablet into the stomach.\n\nWhat most likely accounts for the apparently elevated supine relaxation pressure?",
+    stemBlocks: [{"type": "heading", "text": "Presentation"}, {"type": "paragraph", "text": "A 57-year-old woman is evaluated for intermittent chest discomfort after meals. She has mild heartburn but can swallow both liquids and solid food. Endoscopy shows a sliding hiatal hernia, without stricture, retained food, or a mass."}, {"type": "heading", "text": "Pressure study"}, {"type": "paragraph", "text": "During supine swallows, one catheter sensor at the esophagogastric junction repeatedly records high pressure as it bends at the edge of the hernia. Sequential contractions propagate down the esophageal body. There is no rise in pressure within the swallowed liquid above the junction. When she sits upright and the catheter straightens, the junctional relaxation pressure is normal during repeated swallows."}, {"type": "heading", "text": "Transit study"}, {"type": "paragraph", "text": "A timed upright esophagram shows complete liquid clearance and prompt passage of a barium tablet into the stomach."}, {"type": "paragraph", "text": "What most likely accounts for the apparently elevated supine relaxation pressure?"}],
+    options: [
+      { label: "A", text: "Absent primary peristalsis" },
+      { label: "B", text: "Catheter contact with the wall" },
+      { label: "C", text: "Fixed distal stricture" },
+      { label: "D", text: "Incomplete vagal inhibition of the sphincter" },
+      { label: "E", text: "Premature distal contractions" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6247",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences", "gross-anatomy-embryology"],
+    stem: "A 63-year-old bilingual teacher is examined after a frontal lobe stroke. Before the stroke he could conduct an entire lesson in either of his languages and switched only when he chose to. A bilingual examiner now asks him to describe a picture to a listener who understands only his second language. He starts in that language, then repeatedly continues in his first language despite reminders and his stated intention to use the second. The same unwanted switch occurs in the opposite direction with another listener. In short, separately cued trials he names objects, repeats sentences, follows commands, and reads accurately in either language. He translates a series of novel statements correctly in both directions. Which ability is selectively impaired?",
+    options: [
+      { label: "A", text: "Comprehending spoken commands" },
+      { label: "B", text: "Converting a written word into speech" },
+      { label: "C", text: "Forming grammatical sentences" },
+      { label: "D", text: "Maintaining the intended language" },
+      { label: "E", text: "Translating the meaning of unfamiliar statements" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6248",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "physiology", "nutrition"],
+    stem: "A six-month-old infant has poor feeding, megaloblastic anemia, and recurrent infections despite an adequate folate intake. Serum folate and cerebrospinal fluid folate are very low. Cobalamin and methylmalonic acid are normal. An oral dose of free folate produces almost no rise in serum folate, although infants tested with the same preparation show a prompt rise. Parenteral replacement subsequently maintains the infant’s serum folate in its normal range and corrects the anemia. Serial cerebrospinal fluid measurements nevertheless remain far below the age-specific reference interval. Which pair of sites most likely shares the transport defect?",
+    options: [
+      { label: "A", text: "Gastric parietal cells and cerebral cortex" },
+      { label: "B", text: "Ileal enterocytes and posterior spinal columns" },
+      { label: "C", text: "Jejunal enterocytes and choroid plexus" },
+      { label: "D", text: "Pancreatic acini and bone marrow" },
+      { label: "E", text: "Renal collecting ducts and spinal meninges" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6249",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A term newborn has a membrane-covered omphalocele. Just below it, the lower abdominal wall is open. Two moist red surfaces lie on either side of a central segment of exposed intestinal mucosa. Each of the two lateral surfaces intermittently discharges a small jet of clear urine. Meconium emerges from the central segment. There is no anal opening, and ultrasound shows two kidneys in their usual locations. Which congenital abnormality best accounts for the arrangement below the omphalocele?",
+    options: [
+      { label: "A", text: "Bladder exstrophy alone" },
+      { label: "B", text: "Cloacal exstrophy" },
+      { label: "C", text: "Patent urachus" },
+      { label: "D", text: "Persistent cloacal channel" },
+      { label: "E", text: "Persistent vitelline duct" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6250",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pathology"],
+    stem: "An investigator follows the same 160 skeletal muscle fibers before and after blood flow is restored to an ischemic limb segment. A red tracer is present briefly when perfusion first resumes. A green tracer of the same size is given an hour later. Each enters only a cell with a permeable surface membrane at the time of exposure, stays in that cell, and is cleared completely from the extracellular space before the next measurement. Both tracers reach all of the recorded fibers. Fibers carrying red tracer alone can still generate force after the second exposure.\n\nTracer in individual fibers\nPattern | Number\nNeither tracer | 104\nRed only | 37\nGreen only | 6\nBoth tracers | 13\n\nAmong fibers permeable at the first measurement, what fraction had recovered exclusion of tracer by the second measurement?",
+    stemBlocks: [{"type": "paragraph", "text": "An investigator follows the same 160 skeletal muscle fibers before and after blood flow is restored to an ischemic limb segment. A red tracer is present briefly when perfusion first resumes. A green tracer of the same size is given an hour later. Each enters only a cell with a permeable surface membrane at the time of exposure, stays in that cell, and is cleared completely from the extracellular space before the next measurement. Both tracers reach all of the recorded fibers. Fibers carrying red tracer alone can still generate force after the second exposure."}, {"type": "table", "caption": "Tracer in individual fibers", "headers": ["Pattern", "Number"], "rows": [["Neither tracer", "104"], ["Red only", "37"], ["Green only", "6"], ["Both tracers", "13"]], "rowHeaders": true}, {"type": "paragraph", "text": "Among fibers permeable at the first measurement, what fraction had recovered exclusion of tracer by the second measurement?"}],
+    options: [
+      { label: "A", text: "12%" },
+      { label: "B", text: "23%" },
+      { label: "C", text: "26%" },
+      { label: "D", text: "74%" },
+      { label: "E", text: "88%" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6251",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology"],
+    stem: "A woman receiving a continuous infusion of a lipophilic sedative has stable plasma concentrations on extracorporeal support. The circuit is replaced while the infusion continues. Her concentration abruptly falls and then gradually returns to its prior value without a change in the infusion rate. Kidney and liver function, plasma albumin, and the volume of fluid in the circuit are unchanged. In a separate study using the same primed device, drug disappears from the circulating solution immediately after unused tubing is introduced and is recovered intact from the tubing surface. Once the surface is loaded, subsequent samples show little additional loss. Which change in the drug requirement would best fit these observations?",
+    options: [
+      { label: "A", text: "A lower loading requirement and a lower later infusion rate" },
+      { label: "B", text: "A lower loading requirement with an unchanged later infusion rate" },
+      { label: "C", text: "A transient additional loading requirement with an unchanged later infusion rate" },
+      { label: "D", text: "An unchanged loading requirement and a permanently higher infusion rate" },
+      { label: "E", text: "An unchanged loading requirement and a permanently lower infusion rate" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6252",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A cohort of 200 adults starts follow-up immediately after a first stroke. Investigators want the proportion who experience a recurrent stroke within one year, including recurrences followed by death. They verify 24 recurrences and document that 126 participants are alive and recurrence-free at one year. Another 30 die before the end of the year with complete records showing no recurrence before death. The remaining 20 leave the region during the year while recurrence-free, and their subsequent outcomes are unknown. Without making any assumption about what happened after those participants left, which pair gives the tightest possible lower and upper bounds on the one-year recurrence proportion?",
+    options: [
+      { label: "A", text: "0%–10%" },
+      { label: "B", text: "12%–22%" },
+      { label: "C", text: "12%–37%" },
+      { label: "D", text: "13%–24%" },
+      { label: "E", text: "16%–29%" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6253",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "pathology", "genetics"],
+    stem: "A term newborn is treated for sepsis on day 3 of life. Before the illness the absolute neutrophil count was less than 100/mm³. After the infection clears it remains below 100/mm³ on serial measurements. Testing shows profound depletion of T, B, and natural killer cells. Bone marrow examination shows early myeloid precursors with little subsequent granulocytic maturation, but erythroid cells and megakaryocytes are present. A newborn hearing screen is abnormal bilaterally, and auditory brainstem testing confirms sensorineural deafness. The infant had received no aminoglycosides before the hearing screen. An older sibling died of sepsis in infancy. Which disorder best explains these findings?",
+    options: [
+      { label: "A", text: "Congenital thymic aplasia" },
+      { label: "B", text: "Kostmann syndrome" },
+      { label: "C", text: "Neonatal alloimmune neutropenia" },
+      { label: "D", text: "Reticular dysgenesis" },
+      { label: "E", text: "X-linked agammaglobulinemia" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6254",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "Nursery\nA term infant has a right-hand oxygen saturation of 98% and a foot saturation of 97% at 30 hours of age. Both readings have good waveforms. No cyanosis is observed, and the infant feeds well.\n\nDay 5\nThe parents return because the infant tires during feeds and has had only one wet diaper in 12 hours. He is tachypneic, with cool legs. Brachial pulses are brisk; femoral pulses are faint and delayed. Systolic pressure is 86 mm Hg in the right arm and 48 mm Hg in a leg. Oxygen saturation is 97% in the right hand and 96% in the foot, and the chest is clear. There has been no vomiting, diarrhea, fever, or bleeding.\n\nWhich diagnosis best explains the deterioration despite the reassuring oxygen saturation measurements?",
+    stemBlocks: [{"type": "heading", "text": "Nursery"}, {"type": "paragraph", "text": "A term infant has a right-hand oxygen saturation of 98% and a foot saturation of 97% at 30 hours of age. Both readings have good waveforms. No cyanosis is observed, and the infant feeds well."}, {"type": "heading", "text": "Day 5"}, {"type": "paragraph", "text": "The parents return because the infant tires during feeds and has had only one wet diaper in 12 hours. He is tachypneic, with cool legs. Brachial pulses are brisk; femoral pulses are faint and delayed. Systolic pressure is 86 mm Hg in the right arm and 48 mm Hg in a leg. Oxygen saturation is 97% in the right hand and 96% in the foot, and the chest is clear. There has been no vomiting, diarrhea, fever, or bleeding."}, {"type": "paragraph", "text": "Which diagnosis best explains the deterioration despite the reassuring oxygen saturation measurements?"}],
+    options: [
+      { label: "A", text: "Complete atrioventricular septal defect" },
+      { label: "B", text: "Critical aortic coarctation" },
+      { label: "C", text: "Isolated pulmonary stenosis" },
+      { label: "D", text: "Persistent pulmonary hypertension" },
+      { label: "E", text: "Transposition of the great arteries" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6255",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 55-year-old woman needs tissue sampling of a newly discovered mass. She had declined referral to a distant center because she cares for her husband and cannot stay away overnight. Her physician has confirmed two medically reasonable local options. A needle biopsy under local anesthesia can be done tomorrow, but if the result is inconclusive she would need a second procedure. A surgical biopsy the following week is more likely to give a definitive result in one visit but entails greater discomfort and several days of restricted activity. She says, “I’m relieved both are local. I just don’t know which to choose.” What is the most appropriate response?",
+    options: [
+      { label: "A", text: "“Because you care for your husband, I suggest tomorrow’s needle test. I’ll reserve it now so you can plan around that date.”" },
+      { label: "B", text: "“Because you’re concerned about the mass, I recommend surgery next week. One operation is usually preferable to coming back for more testing.”" },
+      { label: "C", text: "“Let’s have your husband choose between the two tests. He knows how each recovery would affect the help you can provide at home.”" },
+      { label: "D", text: "“What matters more to you here: a quicker recovery now or a better chance of getting an answer with one procedure?”" },
+      { label: "E", text: "“You can wait until we find a way for you to travel. That would give you a chance to reconsider the original referral before deciding.”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6256",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "biochemistry"],
+    stem: "Two groups undergo a study of insulin action after an overnight fast. Their arterial glucose is held constant. The same increase in arterial insulin is produced at time zero and maintained. Forearm blood flow and arterial insulin are the same in both groups at the reported times. A calibrated sampling catheter measures insulin immediately outside the muscle cells. At each time forearm glucose uptake is measured independently. In isolated muscle preparations, the two groups have identical glucose uptake responses over the full range of applied insulin concentrations.\n\nResponse to the sustained arterial insulin increase\nTime | Group P: interstitial insulin / glucose uptake | Group Q: interstitial insulin / glucose uptake\n15 min | 40 / 4.0 | 15 / 1.8\n90 min | 60 / 6.0 | 60 / 6.0\n\nInsulin is in arbitrary concentration units and glucose uptake is in mg/min. Which step is delayed in group Q?",
+    stemBlocks: [{"type": "paragraph", "text": "Two groups undergo a study of insulin action after an overnight fast. Their arterial glucose is held constant. The same increase in arterial insulin is produced at time zero and maintained. Forearm blood flow and arterial insulin are the same in both groups at the reported times. A calibrated sampling catheter measures insulin immediately outside the muscle cells. At each time forearm glucose uptake is measured independently. In isolated muscle preparations, the two groups have identical glucose uptake responses over the full range of applied insulin concentrations."}, {"type": "table", "caption": "Response to the sustained arterial insulin increase", "headers": ["Time", "Group P: interstitial insulin / glucose uptake", "Group Q: interstitial insulin / glucose uptake"], "rows": [["15 min", "40 / 4.0", "15 / 1.8"], ["90 min", "60 / 6.0", "60 / 6.0"]], "rowHeaders": true}, {"type": "paragraph", "text": "Insulin is in arbitrary concentration units and glucose uptake is in mg/min. Which step is delayed in group Q?"}],
+    options: [
+      { label: "A", text: "Glucose phosphorylation within the myocyte" },
+      { label: "B", text: "Insulin binding to myocyte receptors" },
+      { label: "C", text: "Insulin release from pancreatic islets" },
+      { label: "D", text: "Insulin transfer across the microvascular barrier" },
+      { label: "E", text: "Movement of GLUT4 to the myocyte surface" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6257",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A 20-year-old woman reports brief attacks of horizontal double vision and blurred distance vision. Between attacks, alignment and eye movements are normal. During an attack she is asked to follow a target first to the left and then to the right with both eyes open. Each eye appears unable to turn fully outward, and both pupils become small. When the examiner covers one eye, the uncovered eye can immediately abduct fully and the pupils enlarge. The pattern can be demonstrated on either side. Limb strength, facial sensation, and optic disc appearances are normal. Which explanation best fits the episodes?",
+    options: [
+      { label: "A", text: "Bilateral abducens neuropathy" },
+      { label: "B", text: "Bilateral internuclear ophthalmoplegia" },
+      { label: "C", text: "Bilateral oculomotor neuropathy" },
+      { label: "D", text: "Spasm of the near response" },
+      { label: "E", text: "Supranuclear horizontal gaze palsy" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6258",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A woman who delivered seven months ago has had no menstrual bleeding since lochia resolved. She recently reduced overnight breastfeeding. As part of a study, ultrasonography last week showed a dominant ovarian follicle. Two days after a urinary LH surge, the follicle was no longer visible and a vascular structure appeared at the same site. Serum progesterone, previously low, rose and remained elevated for the next nine days. She asks whether this sequence could have been fertile despite the lack of a preceding postpartum period. What is the best explanation?",
+    options: [
+      { label: "A", text: "An LH surge can occur only after a menstrual bleed has renewed the endometrium" },
+      { label: "B", text: "Lactation excludes development of a functional corpus luteum" },
+      { label: "C", text: "Progesterone must fall before release of the first postpartum oocyte" },
+      { label: "D", text: "The first postpartum oocyte can be released before endometrial withdrawal bleeding" },
+      { label: "E", text: "The rising progesterone proves a pregnancy has already implanted" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6259",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A woman undergoes removal of a craniopharyngioma. The pituitary stalk is divided below the hypothalamus, and she initially requires desmopressin and several anterior pituitary hormone replacements. Months later, while glucocorticoid replacement remains stable, she begins to concentrate her urine during ordinary overnight intervals without desmopressin. An observed rise in plasma osmolality is accompanied by a measurable rise in endogenous vasopressin. Anterior pituitary deficits persist. MRI shows a new bright focus near the hypothalamic end of the divided stalk, with no continuity to the original posterior lobe. Which surviving cells supply the hormone that explains the improvement?",
+    options: [
+      { label: "A", text: "Anterior pituitary corticotrophs" },
+      { label: "B", text: "Collecting duct principal cells" },
+      { label: "C", text: "Hypothalamic parvocellular GnRH neurons" },
+      { label: "D", text: "Posterior pituitary pituicytes" },
+      { label: "E", text: "Supraoptic and paraventricular magnocellular neurons" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6260",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 44-year-old woman has acute right-sided abdominal pain. Tenderness is greatest near the right iliac crest. A coronal CT image is shown. Additional views show a normal appendix. Which diagnosis best accounts for the large fluid-filled structure extending to the site of greatest tenderness?",
+    options: [
+      { label: "A", text: "Cecal volvulus" },
+      { label: "B", text: "Gallbladder distention" },
+      { label: "C", text: "Hydronephrosis" },
+      { label: "D", text: "Ovarian cyst" },
+      { label: "E", text: "Pancreatic pseudocyst" }
+    ],
+    answer: "B",
+    media: { src: "img/q6260-abdomen.jpg", alt: "Coronal abdominal CT, patient’s right on the viewer’s left. A long single fluid-filled cavity runs immediately under the right liver lobe from its medial inferior surface to the level of the iliac crest. A rim-calcified round focus lies in its upper end. Adjacent bowel loops are distinct." }
+  },
+  {
+    id: "q6261",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A two-year-old girl has a duplicated right collecting system and a known thin-walled sac at the insertion of the right upper-pole ureter. Between episodes she makes a normal urine stream. Her parents report that she sometimes starts voiding and then suddenly stops despite continued straining. Dynamic ultrasonography shows the sac lying beside the right ureteral orifice during filling. During one interrupted void it descends into the bladder neck, and a large volume of urine remains in the bladder. Both renal pelves become fuller during prolonged episodes, including the previously normal left pelvis. The left ureter has a normal insertion, and no reflux is seen. Which mechanism best explains the new left-sided change?",
+    options: [
+      { label: "A", text: "Compression of the left renal vein" },
+      { label: "B", text: "Fixed left ureteropelvic obstruction" },
+      { label: "C", text: "Intermittent obstruction of the bladder outlet" },
+      { label: "D", text: "Reflux from the right upper moiety into the left ureter" },
+      { label: "E", text: "Stenosis of the right upper-pole ureter" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6262",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "History\nA 16-year-old swimmer reports two sensations during hard interval training. Near her fastest pace she feels a sudden throat tightness with an audible inspiratory sound. This clears within two minutes of stopping. Several minutes later she sometimes develops chest tightness and cough that persist for about 20 minutes. She has normal resting examination and spirometry.\n\nPeak exercise\nContinuous flexible laryngoscopy shows transient inward collapse of supraglottic structures on inspiration. When the throat noise disappears, the larynx is open normally. There is no desaturation.\n\nRecovery\nFEV₁ is 3.4 L before exercise, 3.3 L immediately after stopping, and 2.7 L eight minutes later during the cough. It returns to 3.4 L after inhaled albuterol. Each tracing meets repeatability criteria.\n\nWhat best accounts for the two phases of symptoms?",
+    stemBlocks: [{"type": "heading", "text": "History"}, {"type": "paragraph", "text": "A 16-year-old swimmer reports two sensations during hard interval training. Near her fastest pace she feels a sudden throat tightness with an audible inspiratory sound. This clears within two minutes of stopping. Several minutes later she sometimes develops chest tightness and cough that persist for about 20 minutes. She has normal resting examination and spirometry."}, {"type": "heading", "text": "Peak exercise"}, {"type": "paragraph", "text": "Continuous flexible laryngoscopy shows transient inward collapse of supraglottic structures on inspiration. When the throat noise disappears, the larynx is open normally. There is no desaturation."}, {"type": "heading", "text": "Recovery"}, {"type": "paragraph", "text": "FEV₁ is 3.4 L before exercise, 3.3 L immediately after stopping, and 2.7 L eight minutes later during the cough. It returns to 3.4 L after inhaled albuterol. Each tracing meets repeatability criteria."}, {"type": "paragraph", "text": "What best accounts for the two phases of symptoms?"}],
+    options: [
+      { label: "A", text: "Bronchial narrowing followed by fixed tracheal obstruction" },
+      { label: "B", text: "Bronchial narrowing throughout" },
+      { label: "C", text: "Laryngeal narrowing followed by bronchial narrowing" },
+      { label: "D", text: "Laryngeal narrowing throughout" },
+      { label: "E", text: "Physiologic hyperventilation followed by respiratory muscle fatigue" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6263",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "Two patients have distended jugular veins and peripheral edema. Each has a technically adequate Doppler recording from a hepatic vein directed toward the right atrium. In patient M, prominent backward flow occurs during ventricular systole with each heartbeat, regardless of respiratory phase. In patient N, forward systolic flow is preserved, but marked backward flow develops in diastole near the end of expiration. Patient N also has an inspiratory septal shift with preserved medial mitral annular relaxation velocity. Which pair of conditions best explains the respective recordings?",
+    options: [
+      { label: "A", text: "Constrictive pericarditis in M and N" },
+      { label: "B", text: "Constrictive pericarditis in M and tricuspid regurgitation in N" },
+      { label: "C", text: "Tricuspid regurgitation in M and constrictive pericarditis in N" },
+      { label: "D", text: "Tricuspid regurgitation in M and N" }
+    ],
+    answer: "C"
   }
 ];
