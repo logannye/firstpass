@@ -56318,5 +56318,325 @@
   "diagnosis": "Water diuresis during correction of thiazide-associated hyponatremia",
   "concept": "During a brisk water diuresis, desmopressin increases collecting-duct water permeability and limits ongoing urinary water loss. Administered water can then replace water already lost and lower serum sodium under close monitoring.",
   "asks": "Distinguish prevention of further urinary water loss from replacement of previously lost water."
+ },
+ {
+  "id": "q7064",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Impaired comprehension of reversible passive sentences after stroke",
+  "concept": "Separate assignment of agent and recipient from single-word recognition by comparing the same words in active and passive constructions.",
+  "asks": "Identify the impaired language operation."
+ },
+ {
+  "id": "q7065",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distal superficial fibular sensory injury after ankle surgery",
+  "concept": "Use central dorsal sensory loss with intact first web space, lateral border and ankle eversion to localize the lesion beyond the motor branches.",
+  "asks": "Identify the nerve segment involved."
+ },
+ {
+  "id": "q7066",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting marine fatty acid quantities across supplement labels",
+  "concept": "Calculate the actual daily EPA plus DHA dose from product serving sizes, ingredient amounts and capsules taken.",
+  "asks": "Compare the combined EPA and DHA delivered by the two actual regimens."
+ },
+ {
+  "id": "q7067",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Functional consequence of angular forearm shaft malunion",
+  "concept": "Use the level and angulation of the injury on the radiograph to predict the movement that particularly depends on normal radius–ulna alignment.",
+  "asks": "Predict the paired movement most at risk from residual angulation."
+ },
+ {
+  "id": "q7068",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Wrist position and active grip after radial palsy",
+  "concept": "Distinguish active force from passive closure and use wrist position to infer an effective length for functioning extrinsic finger flexors.",
+  "asks": "Explain the position-dependent change in active grip."
+ },
+ {
+  "id": "q7069",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Enabling family-initiated escalation for new inpatient deterioration",
+  "concept": "Explain the caregiver’s direct access to an established rapid-response pathway while the bedside nurse concurrently assesses the patient and contacts the clinical team.",
+  "asks": "Respond to a mother who fears needing permission to escalate her child’s observed deterioration."
+ },
+ {
+  "id": "q7070",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selecting an energy- and protein-adequate snack in treated pancreatic insufficiency",
+  "concept": "Compare fat-derived energy and protein actually available at the portion a child with adequate digestion will eat.",
+  "asks": "Select the snack that reaches both prespecified nutritional goals."
+ },
+ {
+  "id": "q7071",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal CMV seroconversion with a nonspecific fetal ultrasound finding",
+  "concept": "Distinguish the interval of documented maternal IgG seroconversion from the dates of maternal acquisition and possible fetal transmission.",
+  "asks": "Interpret paired maternal specimens in a pregnancy with a new ultrasound finding."
+ },
+ {
+  "id": "q7072",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Site-specific pneumococcal penicillin interpretation in bacteremic pneumonia with meningitis",
+  "concept": "Apply the meningitis and nonmeningitis breakpoints to the same measured pneumococcal MIC.",
+  "asks": "Interpret the report for both documented sites of infection."
+ },
+ {
+  "id": "q7073",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Traumatic superior glenoid labral tear involving the biceps anchor",
+  "concept": "Localize the source of catching to an injured superior labral attachment while distinguishing it from cuff, anterior-inferior labral, or biceps tendon rupture.",
+  "asks": "Identify the lesion producing deep shoulder pain and catching."
+ },
+ {
+  "id": "q7074",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Symptomatic left common iliac vein compression",
+  "concept": "Identify an anatomic cause of repeated left-sided proximal thrombosis using the fixed lesion after clot removal and the artery crossing that lesion.",
+  "asks": "Diagnose the cause of the recurrent ipsilateral iliofemoral thrombosis."
+ },
+ {
+  "id": "q7075",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Weakly acidic liquid reflux during acid suppression",
+  "concept": "Read the direction and substance of a moving esophageal bolus from impedance and classify its acidity independently using the pH nadir.",
+  "asks": "Interpret the individual symptomatic event."
+ },
+ {
+  "id": "q7076",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Severe neutropenia despite a rising total leukocyte count",
+  "concept": "Combine bands and segmented neutrophils with each actual leukocyte denominator to decide when a clinically important count threshold is crossed.",
+  "asks": "Identify the day or days with fewer than 500 circulating neutrophils per cubic millimeter."
+ },
+ {
+  "id": "q7077",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Late postprandial hypoglycemia from overlapping rapid-acting insulin doses",
+  "concept": "Use matched carbohydrate intake, normal fasting glucose and the no-correction comparison to attribute the lows to overlapping meal and correction doses.",
+  "asks": "Diagnose why the first two lunches were followed by symptomatic hypoglycemia."
+ },
+ {
+  "id": "q7078",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Invasive Yersinia infection during treatment of transfusional iron overload",
+  "concept": "Identify the chronic iron chelator whose specific infection warning calls for interruption in documented active Yersinia infection.",
+  "asks": "Choose the implicated long-term medication."
+ },
+ {
+  "id": "q7079",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute lateral paronychia with an intact nail-producing apparatus",
+  "concept": "Localize a fluid collection using the actual toe photograph and distinguish the adjacent injured fold from the proliferating structure required for plate renewal.",
+  "asks": "Identify the site of the collection and the tissue responsible for plate regrowth."
+ },
+ {
+  "id": "q7080",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Correcting a contingency error during handoff",
+  "concept": "Use the receiving clinician’s incorrect conjunction to identify and correct a change in an escalation threshold, then verify the revised understanding before transfer.",
+  "asks": "Choose the statement that establishes a shared contingency plan."
+ },
+ {
+  "id": "q7081",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Filtration fraction and oncotic support of peritubular fluid uptake",
+  "concept": "Calculate the direction of the change in filtration fraction when GFR and plasma flow both fall, then infer the postglomerular force favoring fluid recovery.",
+  "asks": "Predict postglomerular oncotic pressure and its isolated effect on peritubular uptake."
+ },
+ {
+  "id": "q7082",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Object substitution during preschool pretend play",
+  "concept": "Classify a child’s changing use of the same physical object to represent two absent tools, independently of play partners or recalled demonstration.",
+  "asks": "Identify the observed cognitive feature of play."
+ },
+ {
+  "id": "q7083",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Edema after cessation of vomiting in bulimia nervosa",
+  "concept": "Use the switch from chronic salt loss to retention after purging stops to identify persistent secondary aldosterone activity, rather than assuming early weight gain is tissue or phosphate redistribution.",
+  "asks": "Identify the lingering physiologic response that now expands extracellular volume."
+ },
+ {
+  "id": "q7084",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Brief emetic illness confined to diners sharing one dish",
+  "concept": "Vomiting that begins soon after a shared meal and subsides within a day suggests ingestion of toxin already present in the dish. The incubation can identify the mechanism even when the responsible organism remains unknown.",
+  "asks": "Distinguish intoxication from enteric infection using the exposure distribution, incubation and clinical course."
+ },
+ {
+  "id": "q7085",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hypoxemia with a preserved alveolar–arterial difference under two conditions",
+  "concept": "A normal alveolar–arterial oxygen difference favors a fall in alveolar oxygen tension. At altitude, the inspired oxygen tension falls. During hypoventilation, carbon dioxide rises in alveolar gas and alveolar oxygen tension falls.",
+  "asks": "Use the direction of the carbon dioxide change and the setting to differentiate two causes of a normal oxygen gradient."
+ },
+ {
+  "id": "q7086",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Failure of assisted ventilation during fentanyl-associated rigidity",
+  "concept": "Opioid-associated skeletal muscle rigidity can make the chest difficult to inflate even when a patent tracheal tube bypasses the upper airway. A loss of central respiratory drive alone does not explain resistance to an externally delivered breath.",
+  "asks": "Distinguish impaired mechanical inflation from isolated loss of respiratory drive in an intubated patient."
+ },
+ {
+  "id": "q7087",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Replacing a dietary vitamin A source during pregnancy",
+  "concept": "Retinol activity equivalents allow vitamin A from different sources to be added on a common scale. A food substitution should cover the remaining activity requirement after the contribution from the rest of the diet is counted.",
+  "asks": "Calculate a food carotenoid portion from the gap in total dietary retinol activity."
+ },
+ {
+  "id": "q7088",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vehicle-dependent loss of oral sucrase activity during treatment of carbohydrate malabsorption",
+  "concept": "An oral enzyme must retain activity in the liquid used to give it. Product guidance for sacrosidase specifies cold or room-temperature water, milk, or infant formula. Fruit juice can reduce the enzyme's activity.",
+  "asks": "Identify a formulation–food interaction when the sucrose dose, enzyme amount, temperature and timing match a successful home regimen."
+ },
+ {
+  "id": "q7089",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Cost of changing the order of two sequential screening assays",
+  "concept": "When either positive result suffices for referral, changing the assay order preserves each patient's classification. The cheaper sequence depends on how often the first test can spare the cost of the other.",
+  "asks": "Compare the cost of the second assays avoided by each ordering while holding the referral rule fixed."
+ },
+ {
+  "id": "q7090",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Extra volume exhaled during a prolonged passive expiration in emphysema",
+  "concept": "The area under a flow–time curve gives gas volume. Extending expiration in airflow obstruction can reveal the volume still able to leave when the usual next breath would interrupt emptying.",
+  "asks": "Integrate outward flow beyond the usual onset of the next inflation to quantify delayed emptying."
+ },
+ {
+  "id": "q7091",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing two contacts between a transplant recipient and a child with a new exanthem",
+  "concept": "In a child with normal immune function, the cheek eruption of erythema infectiosum generally appears after peak infectiousness. With varicella, a newly appearing vesicular eruption falls within the contagious period. The visible morphology therefore changes the interpretation of two contacts on different days.",
+  "asks": "Distinguish the photographed cheek eruption from vesicular varicella and compare the risk of two visits in light of the usual contagious period."
+ },
+ {
+  "id": "q7092",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting an acid-fast field and selecting rapid organism-specific evidence",
+  "concept": "Acid-fast staining can reveal bacilli in a respiratory specimen, but multiple species share this property. A tuberculosis-complex-specific nucleic acid test interrogates the current specimen directly and quickly while culture proceeds.",
+  "asks": "Report whether this actual sputum field contains acid-fast forms and select a rapid test of the current specimen for the tuberculosis complex."
+ },
+ {
+  "id": "q7093",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Monitoring mineralocorticoid replacement during pregnancy",
+  "concept": "Renin normally rises in pregnancy, making the nonpregnant reference interval unsuitable for titrating fludrocortisone. New evidence of salt loss or extracellular volume depletion carries more weight than an isolated renin elevation.",
+  "asks": "Choose the finding most persuasive for underreplacement when a normal physiologic rise in renin confounds its use."
+ },
+ {
+  "id": "q7094",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reassessment of an apparently monophasic inflammatory neuropathy during recovery",
+  "concept": "An acute demyelinating neuropathy can initially resemble Guillain-Barré syndrome. Renewed objective deterioration more than eight weeks after the onset of weakness raises concern for acute-onset chronic inflammatory demyelinating polyradiculoneuropathy.",
+  "asks": "Select the follow-up observation that distinguishes renewed late disease activity from residual abnormalities after an acute neuropathy."
+ },
+ {
+  "id": "q7095",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Supporting an agent when a specific feeding-tube decision was already made",
+  "concept": "Relieve the surrogate of responsibility for overriding or personally authorizing a decision the patient made while capable, while involving him in remaining care.",
+  "asks": "Respond to a surrogate who equates honoring the refusal with abandonment."
+ },
+ {
+  "id": "q7096",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconstruct the indication for a previous retinal laser pattern",
+  "concept": "Distinguish treatment of widespread ischemic retina driving neovascularization from a focal macular, sectoral or tear-barricade procedure using the distribution of visible scars.",
+  "asks": "Identify the prior laser treatment goal from its distribution."
+ },
+ {
+  "id": "q7097",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed ovulation and discordant first-trimester pregnancy dates",
+  "concept": "Use measured timing of the LH surge and expected interval crown–rump growth to explain a two-week shift from menstrual dating.",
+  "asks": "Identify the event accounting for a stable dating offset."
+ },
+ {
+  "id": "q7098",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discordant body-composition measurements in a child with ascites",
+  "concept": "Use changes in age-adjusted triceps skinfold and estimated muscle circumference to distinguish the particular nutritional reserve declining despite fluid weight gain.",
+  "asks": "Identify the tissue reserve for which depletion is demonstrated."
+ },
+ {
+  "id": "q7099",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Applying ambulatory rehabilitation evidence to a wheelchair user’s transfer goal",
+  "concept": "Specify both the population and the patient-relevant functional outcome required to estimate benefit when the original endpoint and eligibility exclude the proposed use.",
+  "asks": "Choose the additional comparative evidence that most directly answers the patient’s question."
+ },
+ {
+  "id": "q7100",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary phenylalanine requirement during treatment of phenylalanine hydroxylase deficiency",
+  "concept": "Distinguish the essential role of phenylalanine as a protein building block from downstream uses of tyrosine that the medical food already supplies.",
+  "asks": "Identify a direct use of the prescribed dietary phenylalanine."
+ },
+ {
+  "id": "q7101",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Descending aortic obstruction adjacent to a ductal closure implant",
+  "concept": "Combine the labeled vessel relationship with new focal Doppler acceleration to predict the peripheral pulse consequence of aortic encroachment.",
+  "asks": "Select the bedside finding supporting hemodynamic significance at the imaged site."
+ },
+ {
+  "id": "q7102",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Discordance between binding and opsonic activity against an infecting pneumococcal capsule",
+  "concept": "Interpret binding and functional antibody measurements against the same covered serotype while recognizing which patient defense components were not actually tested.",
+  "asks": "Identify the functional antibody abnormality that the paired measurements demonstrate."
+ },
+ {
+  "id": "q7103",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Disproportionate impairment of verbal serial-order retention after stroke",
+  "concept": "Separate loss of the order of briefly presented words from loss of their identity and from a motor sequencing limitation using matched pointing responses.",
+  "asks": "Identify the function whose demand distinguishes the affected condition."
  }
 ]

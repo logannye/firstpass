@@ -1,7 +1,7 @@
 {
-  "total": 426,
+  "total": 432,
   "cdc": {
-    "count": 140,
+    "count": 142,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -36,6 +36,7 @@
       "Dr. Mae Melvin",
       "Dr. Martin Hicklin",
       "Dr. N.J. Fiumara",
+      "Dr. Philip S. Brachman",
       "Dr. Sellers, Grady Hospital",
       "Dr. Steve Kraus",
       "Dr. Thomas Hooten",
@@ -63,7 +64,7 @@
     ]
   },
   "usGovernment": {
-    "count": 19,
+    "count": 20,
     "agencies": [
       "Armed Forces Institute of Pathology",
       "CDC/Nutrition Program",
@@ -79,7 +80,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 48,
+    "count": 49,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -124,7 +125,7 @@
     ]
   },
   "cc0": {
-    "count": 207,
+    "count": 209,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -141,6 +142,7 @@
       "Jmarchn",
       "Ktkvtsh",
       "Lord of Konrad",
+      "M1a1n dee $",
       "MAKY.OREL",
       "Makysm",
       "Mdscottis",
@@ -160,6 +162,7 @@
       "Stillwaterising",
       "Taokinesis",
       "TealComet",
+      "Tewing",
       "Themium",
       "آرمین",
       "డా. గన్నవరపు నరసింహమూర్తి"
