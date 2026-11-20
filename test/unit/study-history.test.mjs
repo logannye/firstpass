@@ -340,6 +340,43 @@ test('single-topic availability counts only verified unseen roster members in th
   assert.deepEqual(r.calls.inserts, []);
 });
 
+test('a combined focus counts and deals the unseen intersection without filling shortages from either broader pool', async () => {
+  const focus = { system: 'cardiovascular', discipline: 'physiology' };
+  const candidates = Array.from({ length: 11 }, (_, n) =>
+    explained(`both-${n}`, { status: 'live', disciplines: ['pathology', 'physiology'] }));
+  const items = [...candidates,
+    explained('cardiac-only', { status: 'live', disciplines: ['pharmacology'] }),
+    explained('physiology-only', { status: 'live', system: 'gastrointestinal', disciplines: ['physiology'] }),
+    explained('retired', { status: 'retired', disciplines: ['physiology'] }),
+    explained('stale', { status: 'live', stem: 'Changed after approval.', disciplines: ['physiology'] }),
+  ];
+  const fixture = { items, history: [['both-0']] };
+  const r = route(fixture);
+  for (const [selection, unseen] of [[{ system: focus.system }, 11], [{ discipline: focus.discipline }, 11], [focus, 10]]) {
+    const counts = await r.counts(selection);
+    assert.equal(counts.status, 200);
+    assert.deepEqual(await counts.json(), { unseen });
+  }
+  const response = await r.run(focus);
+  assert.equal(response.status, 200);
+  const ids = (await response.json()).items.map(q => q.id);
+  assert.equal(ids.length, 10);
+  assert.deepEqual(new Set(ids), new Set(candidates.slice(1).map(q => q.id)));
+  assert.deepEqual(r.calls.inserts[0].item_ids, ids);
+  const depleted = route({ ...fixture, history: [ids, ['both-0']] });
+  assert.deepEqual(await (await depleted.counts(focus)).json(), { unseen: 0 });
+  const shortage = await depleted.run(focus);
+  assert.equal(shortage.status, 409);
+  assert.equal((await shortage.json()).available, 0);
+  assert.deepEqual(depleted.calls.inserts, []);
+
+  for (const invalid of [{ ...focus, discipline: '__proto__' }, { ...focus, system: '' }, { ...focus, kind: 'system', key: 'cardiovascular' }]) {
+    assert.equal((await r.counts(invalid)).status, 400);
+    assert.equal((await r.run(invalid)).status, 400);
+  }
+  assert.equal((await route({ mode: 'exam' }).run(focus)).status, 400);
+});
+
 test('an ongoing exam day or its concurrent creation is a recoverable focused-start conflict', async () => {
   const focus = { kind: 'system', key: 'cardiovascular' };
   for (const status of ['tutorial', 'break']) {

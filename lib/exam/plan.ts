@@ -45,13 +45,28 @@ export function studyBank(bank: any[]): any[] {
   return bank.filter(hasShownExplanation);
 }
 
-export type StudyFocus = { kind: 'system' | 'discipline'; key: string };
+export type StudyFocus = { system?: string; discipline?: string };
 
-export function isStudyFocus(value: unknown): value is StudyFocus {
-  if (!value || typeof value !== 'object' || !('kind' in value) || !('key' in value) ||
-    typeof value.key !== 'string') return false;
-  if (value.kind === 'system') return Object.hasOwn(LABELS.systems, value.key);
-  return value.kind === 'discipline' && Object.hasOwn(LABELS.disciplines, value.key);
+export function parseStudyFocus(value: unknown): StudyFocus | null {
+  if (!value || typeof value !== 'object') return null;
+
+  // Already-open launchers still send one topic as { kind, key }.
+  if ('kind' in value || 'key' in value) {
+    if ('system' in value || 'discipline' in value || !('kind' in value) || !('key' in value) ||
+        (value.kind !== 'system' && value.kind !== 'discipline')) return null;
+    return parseStudyFocus({ [value.kind]: value.key });
+  }
+
+  const focus: StudyFocus = {};
+  if ('system' in value) {
+    if (typeof value.system !== 'string' || !Object.hasOwn(LABELS.systems, value.system)) return null;
+    focus.system = value.system;
+  }
+  if ('discipline' in value) {
+    if (typeof value.discipline !== 'string' || !Object.hasOwn(LABELS.disciplines, value.discipline)) return null;
+    focus.discipline = value.discipline;
+  }
+  return focus.system || focus.discipline ? focus : null;
 }
 
 export function unseenStudyBank(bank: any[], seen: Set<string>): any[] {
@@ -59,14 +74,14 @@ export function unseenStudyBank(bank: any[], seen: Set<string>): any[] {
 }
 
 export function matchingQuestions(unseen: any[], focus: StudyFocus): any[] {
-  return unseen.filter((q) => focus.kind === 'system' ? q.system === focus.key :
-    Array.isArray(q.disciplines) && q.disciplines.includes(focus.key));
+  return unseen.filter(q => (!focus.system || q.system === focus.system) &&
+    (!focus.discipline || (Array.isArray(q.disciplines) && q.disciplines.includes(focus.discipline))));
 }
 
 export function studyAvailability(unseen: any[]) {
-  const options = (kind: StudyFocus['kind'], labels: Record<string, string>) =>
+  const options = (kind: keyof StudyFocus, labels: Record<string, string>) =>
     Object.entries(labels).map(([key, label]) => ({
-      key, label, unseen: matchingQuestions(unseen, { kind, key }).length,
+      key, label, unseen: matchingQuestions(unseen, { [kind]: key }).length,
     }));
   return {
     unseen: unseen.length,

@@ -58,14 +58,12 @@
   // What the study button says: the block it begins, by size.
   function beginLabel(n) { return "Begin " + n + "-question block"; }
 
-  var MIXED_HINT = "Choose a topic to practice unseen questions.";
+  var MIXED_HINT = "Choose either filter or combine both for unseen questions.";
 
-  function topicGroup(label, kind, table) {
-    var options = Object.keys(table).map(function (key) {
-      var name = kind === "system" ? table[key].label : table[key];
-      return '<option value="' + kind + ':' + esc(key) + '">' + esc(name) + '</option>';
-    });
-    return '<optgroup label="' + label + '">' + options.join("") + '</optgroup>';
+  function topicOptions(table) {
+    return Object.keys(table).map(function (key) {
+      return '<option value="' + esc(key) + '">' + esc(table[key].label || table[key]) + '</option>';
+    }).join("");
   }
 
   // A reader arrives for one half of this screen or the other. The dashboard's
@@ -111,10 +109,14 @@
         '<p class="launchStudyLead">Choose what to practice and when to review your answers.</p>' +
         '<fieldset id="studyBlockSettings" aria-label="Study block settings">' +
         '<div class="launchFocus">' +
-          '<label for="studyFocus">Organ system or subject</label>' +
-          '<select id="studyFocus" aria-describedby="studyAvailability"><option value="">Mixed topics</option>' +
-            topicGroup("Organ systems", "system", spec.systems) +
-            topicGroup("Subjects", "discipline", spec.disciplineLabels) + '</select>' +
+          '<div class="launchFocusFields">' +
+            '<div><label for="studySystem">Organ system</label>' +
+              '<select id="studySystem" aria-describedby="studyAvailability"><option value="">All organ systems</option>' +
+                topicOptions(spec.systems) + '</select></div>' +
+            '<div><label for="studySubject">Subject</label>' +
+              '<select id="studySubject" aria-describedby="studyAvailability"><option value="">All subjects</option>' +
+                topicOptions(spec.disciplineLabels) + '</select></div>' +
+          '</div>' +
           '<div class="launchAvailability"><span id="studyAvailability" role="status">' + MIXED_HINT + '</span> ' +
             '<button id="retryStudyCount" type="button" hidden>Retry count</button></div>' +
         '</div>' +
@@ -158,7 +160,8 @@
       container.dispatchEvent(new CustomEvent("s1:beginexam", { bubbles: true }));
     });
     var settings = container.querySelector("#studyBlockSettings");
-    var select = settings.querySelector("#studyFocus");
+    var system = settings.querySelector("#studySystem");
+    var subject = settings.querySelector("#studySubject");
     var status = settings.querySelector("#studyAvailability");
     var retry = settings.querySelector("#retryStudyCount");
     var go = settings.querySelector("#beginBlock");
@@ -169,12 +172,15 @@
     var countRequest = 0;
 
     function selectedFocus() {
-      var parts = select.value.split(":");
-      return { kind: parts[0], key: parts[1] };
+      if (!system.value && !subject.value) return null;
+      var focus = {};
+      if (system.value) focus.system = system.value;
+      if (subject.value) focus.discipline = subject.value;
+      return focus;
     }
 
     function update() {
-      var focused = !!select.value;
+      var focused = !!selectedFocus();
       var size = selectedSize(settings);
       settings.classList.toggle("hasStudyFocus", focused);
       go.disabled = focused && (unseen === null || unseen < size);
@@ -183,7 +189,7 @@
         radio.disabled = focused && unseen !== null && Number(radio.value) > unseen;
       });
       if (unseen === null) return;
-      var text = unseen + " unseen question" + (unseen === 1 ? "" : "s") + " available.";
+      var text = unseen.toLocaleString("en-US") + " unseen question" + (unseen === 1 ? "" : "s") + " available.";
       if (focused && unseen < size) {
         text += unseen < SIZES[0] ? " A focused block needs at least 10." : " Choose a smaller block.";
       }
@@ -196,12 +202,13 @@
       unseen = null;
       retry.hidden = true;
       update();
-      if (!select.value) { status.textContent = MIXED_HINT; return; }
+      var focus = selectedFocus();
+      if (!focus) { status.textContent = MIXED_HINT; return; }
       status.textContent = changed ? "Availability changed. Checking the new count…" : "Checking unseen questions…";
       function isCurrent() {
         return request === countRequest && container.querySelector("#studyBlockSettings") === settings;
       }
-      root.S1.api.studyAvailability(selectedFocus()).then(function (data) {
+      root.S1.api.studyAvailability(focus).then(function (data) {
         if (!isCurrent()) return;
         if (!Number.isInteger(data.unseen) || data.unseen < 0) throw new Error("Invalid unseen count");
         unseen = data.unseen;
@@ -215,15 +222,18 @@
       });
     }
 
-    select.addEventListener("change", function () {
-      if (!sizeChosen) settings.querySelector("#size" + (select.value ? 10 : initialSize)).checked = true;
+    function changeFocus() {
+      if (!sizeChosen) settings.querySelector("#size" + (selectedFocus() ? 10 : initialSize)).checked = true;
       loadCounts();
-    });
+    }
+    system.addEventListener("change", changeFocus);
+    subject.addEventListener("change", changeFocus);
     retry.addEventListener("click", loadCounts);
     settings.addEventListener("s1:refreshcounts", loadCounts);
     go.addEventListener("click", function () {
       var detail = { size: selectedSize(settings) };
-      if (select.value) detail.focus = selectedFocus();
+      var focus = selectedFocus();
+      if (focus) detail.focus = focus;
       var feedback = settings.querySelector("#studyFeedback");
       if (feedback && feedback.value === "item") detail.feedbackMode = "item";
       container.dispatchEvent(new CustomEvent("s1:begin", { detail: detail, bubbles: true }));

@@ -51,13 +51,19 @@ test('activeBlock gets /api/block', async () => {
 test('Study availability and a focused start use distinct authenticated block requests', async () => {
   const { calls, fake } = recorder();
   const api = loadApi(fake);
-  const focus = { kind: 'system', key: 'cardiovascular' };
-  await api.studyAvailability(focus);
-  await api.createBlock(10, focus);
-  assert.deepEqual(calls, [
-    { url: '/api/block?availability=study&kind=system&key=cardiovascular', method: 'GET', body: null },
-    { url: '/api/block', method: 'POST', body: { size: 10, focus } },
-  ]);
+  for (const [focus, query] of [
+    [{ kind: 'system', key: 'cardiovascular' }, 'kind=system&key=cardiovascular'],
+    [{ system: 'cardiovascular' }, 'system=cardiovascular'],
+    [{ discipline: 'physiology' }, 'discipline=physiology'],
+    [{ system: 'cardiovascular', discipline: 'physiology' }, 'system=cardiovascular&discipline=physiology'],
+  ]) {
+    await api.studyAvailability(focus);
+    await api.createBlock(10, focus);
+    assert.deepEqual(calls.splice(0), [
+      { url: '/api/block?availability=study&' + query, method: 'GET', body: null },
+      { url: '/api/block', method: 'POST', body: { size: 10, focus } },
+    ]);
+  }
 });
 
 test('Exam Mode session methods use the session routes and versioned transition payload', async () => {

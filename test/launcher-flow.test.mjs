@@ -404,29 +404,32 @@ test('a link to a study block with no size opens on Study Mode at the usual size
   assert.deepEqual(await checkedSize(), ['40']);
 });
 
-test('Customize shows the personal count and starts the selected ten new cardiovascular questions', async () => {
+test('Customize shows the intersection count and starts ten new cardiovascular physiology questions', async () => {
   await page.setViewportSize({ width: 1280, height: 720 });
   const cdp = await context.newCDPSession(page);
   await cdp.send('Page.setFontSizes', { fontSizes: { standard: 20 } });
   await open('?start=study');
-  const focus = page.getByLabel('Organ system or subject', { exact: true });
+  const system = page.getByLabel('Organ system', { exact: true });
+  const subject = page.getByLabel('Subject', { exact: true });
   assert.equal(await page.evaluate(() => window.__availabilityReads || 0), 0);
-  await focus.selectOption('system:cardiovascular');
+  await system.selectOption('cardiovascular');
   await page.waitForFunction(() => document.querySelector('#studyAvailability')?.textContent.includes('28 unseen'));
-  assert.match(await page.textContent('#studyAvailability'), /\b28\b.*unseen/i);
+  await subject.selectOption('physiology');
+  await page.waitForFunction(() => document.querySelector('#studyAvailability')?.textContent.includes('12 unseen'));
   assert.deepEqual(await checkedSize(), ['10']);
   assert.equal(await page.textContent('#beginBlock'), 'Begin 10 new questions');
-  assert.equal(await focus.evaluate((el) => getComputedStyle(el).fontSize), '20px');
+  for (const el of [system, subject]) assert.equal(await el.evaluate((el) => getComputedStyle(el).fontSize), '20px');
   await page.click('#beginBlock');
   await page.waitForSelector('.ITSStemText');
   assert.deepEqual(await page.evaluate(() => window.__stubCalls.filter((x) => x.call === 'createBlock')),
-    [{ call: 'createBlock', size: 10, focus: { kind: 'system', key: 'cardiovascular' } }]);
+    [{ call: 'createBlock', size: 10, focus: { system: 'cardiovascular', discipline: 'physiology' } }]);
   assert.equal((await examState()).items, 10);
 });
 
 test('a changed unseen count keeps the selected topic and does not silently start mixed practice', async () => {
   await open('?start=study');
-  await page.selectOption('#studyFocus', 'system:cardiovascular');
+  await page.selectOption('#studySystem', 'cardiovascular');
+  await page.selectOption('#studySubject', 'physiology');
   await page.evaluate(() => {
     S1.api.studyAvailability = async () => ({ unseen: 8 });
     S1.api.createBlock = async () => {
@@ -435,7 +438,8 @@ test('a changed unseen count keeps the selected topic and does not silently star
   });
   await page.click('#beginBlock');
   await page.waitForFunction(() => document.querySelector('#studyAvailability')?.textContent.includes('8 unseen'));
-  assert.equal(await page.inputValue('#studyFocus'), 'system:cardiovascular');
+  assert.equal(await page.inputValue('#studySystem'), 'cardiovascular');
+  assert.equal(await page.inputValue('#studySubject'), 'physiology');
   assert.equal(await page.isDisabled('#beginBlock'), true);
   assert.deepEqual(await screens(), { launcher: true, exam: false });
 });
@@ -445,15 +449,15 @@ test('changing topics while counts load keeps the picker usable and displays onl
   await page.evaluate(() => {
     S1.api.studyAvailability = (focus) => new Promise((resolve) => {
       window.__topicReads ??= {};
-      window.__topicReads[focus.key] = resolve;
+      window.__topicReads[[focus.system, focus.discipline].filter(Boolean).join('/')] = resolve;
     });
   });
-  const focus = page.locator('#studyFocus');
-  await focus.selectOption('system:cardiovascular');
-  assert.equal(await focus.isEnabled(), true);
+  const subject = page.locator('#studySubject');
+  await page.selectOption('#studySystem', 'cardiovascular');
+  assert.equal(await subject.isEnabled(), true);
   assert.equal(await page.isDisabled('#beginBlock'), true);
-  await focus.selectOption('discipline:physiology');
-  await page.evaluate(() => window.__topicReads.physiology({ unseen: 12 }));
+  await subject.selectOption('physiology');
+  await page.evaluate(() => window.__topicReads['cardiovascular/physiology']({ unseen: 12 }));
   await page.waitForFunction(() => document.querySelector('#studyAvailability')?.textContent.includes('12 unseen'));
   await page.evaluate(() => window.__topicReads.cardiovascular({ unseen: 3 }));
   assert.match(await page.textContent('#studyAvailability'), /12 unseen/);
@@ -462,14 +466,14 @@ test('changing topics while counts load keeps the picker usable and displays onl
 
 test('a subject with too few unseen questions requires an explicit smaller size or a new topic', async () => {
   await open('?size=20&start=study');
-  const focus = page.locator('#studyFocus');
-  await focus.selectOption('discipline:physiology');
+  const focus = page.locator('#studySubject');
+  await focus.selectOption('physiology');
   assert.match(await page.textContent('#studyAvailability'), /\b17\b.*unseen/i);
   assert.deepEqual(await checkedSize(), ['20'], 'an explicitly requested size is preserved');
   assert.equal(await page.isDisabled('#beginBlock'), true);
   await page.check('#size10');
   assert.equal(await page.isEnabled('#beginBlock'), true);
-  await focus.selectOption('discipline:pharmacology');
+  await focus.selectOption('pharmacology');
   assert.match(await page.textContent('#studyAvailability'), /\b6\b.*unseen/i);
   assert.equal(await page.isDisabled('#beginBlock'), true);
   await focus.selectOption('');
@@ -523,7 +527,7 @@ test('both single-column modes and their start buttons fit the laptop without sc
   async function verifyInitialFit(size, query, topic) {
     const geometry = await page.locator('#launcher').evaluate(launcher => {
       const sections = [...launcher.querySelectorAll('.launchSheet > section')];
-      const controls = [...launcher.querySelectorAll('#studyFocus, #studyFeedback, input[name="blockSize"], #beginBlock, #beginExam')];
+      const controls = [...launcher.querySelectorAll('#studySystem, #studySubject, #studyAvailability, #studyFeedback, input[name="blockSize"], #beginBlock, #beginExam')];
       const inside = rect => rect.width > 0 && rect.height > 0 && rect.top >= 0 &&
         rect.bottom <= innerHeight && rect.left >= 0 && rect.right <= innerWidth;
       return {
@@ -537,7 +541,7 @@ test('both single-column modes and their start buttons fit the laptop without sc
         disabledActions: controls.filter(el => el.tagName === 'BUTTON' && el.disabled).map(el => el.id),
       };
     });
-    assert.deepEqual(geometry, { scroll: [0, 0], sectionsOutsideViewport: [], controls: 8,
+    assert.deepEqual(geometry, { scroll: [0, 0], sectionsOutsideViewport: [], controls: 10,
       unreachable: [], disabledActions: [] }, JSON.stringify({ size, query, topic, geometry }));
   }
 
@@ -578,10 +582,13 @@ test('both single-column modes and their start buttons fit the laptop without sc
         divided: true, stacked: true, centered: true, radioColumn: true, inlineFacts: true, text: sentence,
         size: size + 'px', lineCount: 2, unclipped: true, overflow: 0 }, JSON.stringify({ size, query, seen }));
 
-      await page.selectOption('#studyFocus', 'system:cardiovascular');
+      await page.selectOption('#studySystem', 'cardiovascular');
       await page.waitForFunction(() => /unseen questions? available/.test(document.getElementById('studyAvailability').textContent));
       await verifyInitialFit(size, query, 'cardiovascular');
       assert.equal(await page.locator('.sizeNote:visible').count(), 0);
+      await page.selectOption('#studySubject', 'physiology');
+      await page.waitForFunction(() => /12 unseen/.test(document.getElementById('studyAvailability').textContent));
+      await verifyInitialFit(size, query, 'cardiovascular physiology');
     }
   }
 
