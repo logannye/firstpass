@@ -1,4 +1,4 @@
-import { readFile } from 'node:fs/promises';
+import { readExamShellFile } from '@/lib/exam-shell';
 import { NextResponse } from 'next/server';
 import { resolveAsset } from '@/lib/exam-assets';
 import { launchQuery } from '@/lib/exam/launch-link';
@@ -31,7 +31,7 @@ export async function GET(
 
   let body: Buffer;
   try {
-    body = await readFile(asset.absPath);
+    body = await readExamShellFile((path ?? []).join('/'), asset.absPath);
   } catch {
     return new NextResponse('Not found', { status: 404 });
   }

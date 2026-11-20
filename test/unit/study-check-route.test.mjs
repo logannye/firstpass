@@ -55,7 +55,7 @@ function fixture({ block = owned, includeParts = true, revisionMatches = true, u
   };
   const route = loadTypeScript(new URL('../../app/api/block/[id]/check/route.ts', import.meta.url), deps);
   const blockRoute = loadTypeScript(new URL('../../app/api/block/route.ts', import.meta.url), {
-    ...deps, '@/lib/exam/plan': {}, '@/lib/exam/history': {}, '@/lib/exam/session': {}, '@/lib/exam/limits': {},
+    ...deps, '@/lib/exam/planning-roster': {}, '@/lib/exam/plan': {}, '@/lib/exam/history': {}, '@/lib/exam/session': {}, '@/lib/exam/limits': {},
     '@/lib/billing/membership': {}, '@/lib/billing/runtime': {}, '@/lib/billing/start-decision': {},
   });
   const check = (chosen, itemId = item.id) => route.POST(new Request('http://localhost/check', {
