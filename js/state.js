@@ -6,6 +6,7 @@
   var REQUEST_TIMING_KEY = "__s1RequestTiming";
   var questions = [];
   var s = null;
+  var checking = new Set();
 
   function finiteNumber(value) {
     if (value == null || value === "") return null;
@@ -88,7 +89,7 @@
       blockId: null,
       mode: "study", examSession: null, examSnapshotReceivedAt: null, examClockAnchor: null,
       currentIndex: 0, answers: {}, marked: {}, notes: {}, annotations: {},
-      strikeouts: {},
+      strikeouts: {}, feedbackMode: "block", checkedAnswers: {},
       blockSecondsRemaining: 60 * 60, daySecondsRemaining: 60 * 60,
       theme: "default", zoom: "zoom100", strikeoutVisible: true,
       strictProctoring: false,
@@ -100,7 +101,7 @@
     };
   }
 
-  function create(qs) { questions = qs || []; s = blank(); return s; }
+  function create(qs) { questions = qs || []; checking.clear(); s = blank(); return s; }
   function get() { return s; }
   function questionIds() { return questions.map(function (q) { return q.id; }); }
 
@@ -110,10 +111,35 @@
   // strikeout control does nothing on the answer that is chosen, and the other
   // struck options are left as they are.
   function setAnswer(id, letter) {
+    if (answerLocked(id)) return;
     s.answers[id] = letter;
     var list = s.strikeouts[id];
     var i = list ? list.indexOf(letter) : -1;
     if (i !== -1) list.splice(i, 1);
+  }
+  function answerLocked(id) {
+    return s.mode === "study" && s.feedbackMode === "item" && (!!s.checkedAnswers[id] || checking.has(id));
+  }
+  function setChecking(id, pending) {
+    if (pending) checking.add(id); else checking.delete(id);
+  }
+  function feedbackPaused() {
+    return !!(s && current() && answerLocked(current().id));
+  }
+  function recordChecked(result) {
+    var q = result && questions.find(function (item) { return item.id === result.itemId; });
+    if (s.feedbackMode !== "item" || !q || !q.options.some(function (opt) { return opt.label === result.chosen; }) ||
+        !q.options.some(function (opt) { return opt.label === result.answer; }) ||
+        result.correct !== (result.chosen === result.answer)) return false;
+    checking.delete(q.id);
+    if (!s.checkedAnswers[q.id]) setAnswer(q.id, result.chosen);
+    s.checkedAnswers[q.id] = result;
+    return true;
+  }
+  function installStudyFeedback(block) {
+    s.feedbackMode = block.feedbackMode === "item" ? "item" : "block";
+    s.checkedAnswers = {};
+    if (s.feedbackMode === "item" && block.checkedAnswers) Object.values(block.checkedAnswers).forEach(recordChecked);
   }
   function toggleMark(id) { s.marked[id] = !s.marked[id]; }
   function setNote(id, text) {
@@ -133,6 +159,7 @@
     return clean;
   }
   function toggleStrikeout(id, letter) {
+    if (answerLocked(id)) return;
     var list = s.strikeouts[id] || (s.strikeouts[id] = []);
     var i = list.indexOf(letter);
     // Removing always works, so a block stored before this rule with its
@@ -346,7 +373,8 @@
 
   var api = {
     create: create, get: get, setAnswer: setAnswer, toggleMark: toggleMark,
-    setBlockId: setBlockId,
+    setBlockId: setBlockId, installStudyFeedback: installStudyFeedback, recordChecked: recordChecked,
+    answerLocked: answerLocked, setChecking: setChecking, feedbackPaused: feedbackPaused,
     setNote: setNote, setAnnotations: setAnnotations,
     toggleStrikeout: toggleStrikeout, isStruck: isStruck,
     goto: goto_, current: current, count: count, railItems: railItems,

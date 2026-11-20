@@ -108,7 +108,7 @@
         '</section>';
 
     var study = open("Study", studyLeads) +
-        '<p class="launchStudyLead">Choose a topic and block length. Review your answers after you submit.</p>' +
+        '<p class="launchStudyLead">Choose what to practice and when to review your answers.</p>' +
         '<fieldset id="studyBlockSettings" aria-label="Study block settings">' +
         '<div class="launchFocus">' +
           '<label for="studyFocus">Organ system or subject</label>' +
@@ -118,6 +118,9 @@
           '<div class="launchAvailability"><span id="studyAvailability" role="status">' + MIXED_HINT + '</span> ' +
             '<button id="retryStudyCount" type="button" hidden>Retry count</button></div>' +
         '</div>' +
+        '<label class="studyFeedbackSetting" for="studyFeedback">Answer feedback ' +
+          '<select id="studyFeedback"><option value="block">After the block</option>' +
+          '<option value="item">After each question</option></select></label>' +
         '<fieldset class="launchLength"><legend>Block length</legend><ol class="launchSizes">' + rows + '</ol></fieldset>' +
         '<p class="launchNote">Only a 40-question block can satisfy every published content ' +
           'range. Shorter blocks use the closest whole-number mix: some ranges span less ' +
@@ -224,6 +227,8 @@
     go.addEventListener("click", function () {
       var detail = { size: selectedSize(settings) };
       if (select.value) detail.focus = selectedFocus();
+      var feedback = settings.querySelector("#studyFeedback");
+      if (feedback && feedback.value === "item") detail.feedbackMode = "item";
       container.dispatchEvent(new CustomEvent("s1:begin", { detail: detail, bubbles: true }));
     });
     radios.forEach(function (r) {

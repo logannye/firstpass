@@ -226,7 +226,51 @@ approved explanation. Submit the pair for editorial review together. The
 production seed requires an approved explanation for every live question and
 writes each pair in the same row.
 
-## 10. Bank expansion through q7423
+## 10. Bank expansion through q7863
+
+### q7824–q7863
+
+The cumulative 7,840-question bank satisfies the published ranges for all 11 systems, four competencies and 11 disciplines. This 40-item addition includes 27 foundational-science questions, 8 diagnostic questions, 3 communication questions and 2 questions on interpreting studies. Median vignette length is 118 words, with the middle half at 100–130. It includes 6 exhibits (2 original drawings and 4 licensed clinical images) and 0 answer tables. The independent blind reads, source tallies and review revision are in [the batch review](evidence/bank-review/q7824-q7863.json).
+
+### q7784–q7823
+
+The cumulative 7,800-question bank satisfies the published ranges for all 11 systems, four competencies and 11 disciplines. This 40-item addition includes 25 foundational-science questions, 11 diagnostic questions, 2 communication questions and 2 questions on interpreting studies. Median vignette length is 108 words, with the middle half at 89–126. It includes 6 exhibits (2 original drawings and 4 licensed clinical images) and 2 answer tables. The independent blind reads, source tallies and review revision are in [the batch review](evidence/bank-review/q7784-q7823.json).
+
+### q7744–q7783
+
+The cumulative 7,760-question bank satisfies the published ranges for all 11 systems, four competencies and 11 disciplines. This 40-item addition includes 27 foundational-science questions, 8 diagnostic questions, 3 communication questions and 2 questions on interpreting studies. Median vignette length is 98 words, with the middle half at 79–120. It includes 7 exhibits (3 original drawings and 4 licensed clinical images) and 1 answer tables. The independent blind reads, source tallies and review revision are in [the batch review](evidence/bank-review/q7744-q7783.json).
+
+### q7704–q7743
+
+The cumulative 7,720-question bank satisfies the published ranges for all 11 systems, four competencies and 11 disciplines. This 40-item addition includes 26 foundational-science questions, 9 diagnostic questions, 3 communication questions and 2 questions on interpreting studies. Median vignette length is 104 words, with the middle half at 82–129. It includes 6 exhibits (1 original drawings and 5 licensed clinical images) and 4 answer tables. The independent blind reads, source tallies and review revision are in [the batch review](evidence/bank-review/q7704-q7743.json).
+
+### q7664–q7703
+
+The cumulative 7,680-question bank satisfies the published ranges for all 11 systems, four competencies and 11 disciplines. This 40-item addition includes 25 foundational-science questions, 10 diagnostic questions, 3 communication questions and 2 questions on interpreting studies. Median vignette length is 95 words, with the middle half at 76–128. It includes 8 exhibits (2 original drawings and 6 licensed clinical images) and 9 answer tables. The independent blind reads, source tallies and review revision are in [the batch review](evidence/bank-review/q7664-q7703.json).
+
+### q7624–q7663
+
+The cumulative 7,640-question bank satisfies the published ranges for all 11 systems, four competencies and 11 disciplines. This 40-item addition includes 24 foundational-science questions, 11 diagnostic questions, 3 communication questions and 2 questions on interpreting studies. Median vignette length is 112 words, with the middle half at 90–125. It includes 5 exhibits (2 original drawings and 3 licensed clinical images) and 4 answer tables. The independent blind reads, source tallies and review revision are in [the batch review](evidence/bank-review/q7624-q7663.json).
+
+### q7584–q7623
+
+The cumulative 7,600-question bank satisfies the published ranges for all 11 systems, four competencies and 11 disciplines. This 40-item addition includes 26 foundational-science questions, 10 diagnostic questions, 3 communication questions and 1 questions on interpreting studies. Median vignette length is 100 words, with the middle half at 84–116. It includes 7 exhibits (1 original drawings and 6 licensed clinical images) and 3 answer tables. The independent blind reads, source tallies and review revision are in [the batch review](evidence/bank-review/q7584-q7623.json).
+
+### q7544–q7583
+
+The cumulative 7,560-question bank satisfies the published ranges for all 11 systems, four competencies and 11 disciplines. This 40-item addition includes 27 foundational-science questions, 8 diagnostic questions, 3 communication questions and 2 questions on interpreting studies. Median vignette length is 98 words, with the middle half at 87–118. It includes 9 exhibits (2 original drawings and 7 licensed clinical images) and 3 answer tables. The independent blind reads, source tallies and review revision are in [the batch review](evidence/bank-review/q7544-q7583.json).
+
+### q7504–q7543
+
+The cumulative 7,520-question bank satisfies the published ranges for all 11 systems, four competencies and 11 disciplines. This 40-item addition includes 24 foundational-science questions, 10 diagnostic questions, 3 communication questions and 3 questions on interpreting studies. Median vignette length is 102 words, with the middle half at 86–122. It includes 7 exhibits (2 original drawings and 5 licensed clinical images) and 5 answer tables. The independent blind reads, source tallies and review revision are in [the batch review](evidence/bank-review/q7504-q7543.json).
+
+### q7464–q7503
+
+The cumulative 7,480-question bank satisfies the published ranges for all 11 systems, four competencies and 11 disciplines. This 40-item addition includes 28 foundational-science questions, 8 diagnostic questions, 3 communication questions and 1 questions on interpreting studies. Median vignette length is 101 words, with the middle half at 84–116. It includes 8 exhibits (3 original drawings and 5 licensed clinical images) and 4 answer tables. The independent blind reads, source tallies and review revision are in [the batch review](evidence/bank-review/q7464-q7503.json).
+
+### q7424–q7463
+
+The cumulative 7,440-question bank satisfies the published ranges for all 11 systems, four competencies and 11 disciplines. This 40-item addition includes 26 foundational-science questions, 9 diagnostic questions, 3 communication questions and 2 questions on interpreting studies. Median vignette length is 98 words, with the middle half at 83–124. It includes 5 exhibits (1 original drawings and 4 licensed clinical images) and 6 answer tables. The independent blind reads, source tallies and review revision are in [the batch review](evidence/bank-review/q7424-q7463.json).
 
 ### q7384–q7423
 

@@ -12778,6 +12778,460 @@ function exerciseVolumes7384() {
   return svg.join('');
 }
 
+function oxygenUptake7427() {
+  const s = ['<svg xmlns="http://www.w3.org/2000/svg" width="650" height="325" viewBox="0 0 650 325"><title>Arterial and draining venous oxygen content in a limb</title><rect width="650" height="325" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#222">'];
+  const y = v => 244 - (v - 8) * 13;
+  function label(x, yy, t, a = 'middle') {
+    s.push('<text x="' + x + '" y="' + yy + '" text-anchor="' + a + '">' + t + '</text>');
+  }
+  function line(x1, y1, x2, y2, c, w = 1, extra = '') {
+    s.push('<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + c + '" stroke-width="' + w + '" ' + extra + '/>');
+  }
+  label(22, 24, 'Oxygen content (mL/dL)', 'start');
+  for (const v of [8, 10, 12, 14, 16, 18, 20]) {
+    line(90, y(v), 545, y(v), '#d2d7db');
+    label(78, y(v) + 5, v, 'end');
+  }
+  line(90, y(20), 90, y(8), '#444');
+  line(180, y(19), 455, y(19), '#284766', 3);
+  line(180, y(11), 455, y(15), '#7b4631', 3, 'stroke-dasharray="7 4"');
+  for (const x of [180, 455]) s.push('<circle cx="' + x + '" cy="' + y(19) + '" r="5" fill="#284766"/>');
+  for (const [x, v] of [[180, 11], [455, 15]]) s.push('<rect x="' + (x - 5) + '" y="' + (y(v) - 5) + '" width="10" height="10" fill="#7b4631"/>');
+  label(180, 270, 'Initial study');
+  label(455, 270, 'After flow restoration');
+  line(139, 300, 171, 300, '#284766', 3);
+  label(181, 305, 'Arterial', 'start');
+  line(312, 300, 346, 300, '#7b4631', 3, 'stroke-dasharray="7 4"');
+  label(355, 305, 'Draining vein', 'start');
+  s.push('</g></svg>');
+  return s.join('');
+}
+
+function repairedVenousPressure7471() {
+  const content = ['<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330"><title>Mean invasive pressures after repair</title><rect width="720" height="330" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#202428">'];
+  const x = v => 210 + v * 20;
+  function label(a, b, t, k = 'middle') {
+    content.push('<text x="' + a + '" y="' + b + '" text-anchor="' + k + '">' + t + '</text>');
+  }
+  for (const val of [0, 5, 10, 15, 20]) {
+    content.push('<line x1="' + x(val) + '" y1="48" x2="' + x(val) + '" y2="234" stroke="#d0d7dc"/>');
+    label(x(val), 258, val);
+  }
+  const labels = ['Upper SVC', 'Right atrium', 'Rerouted pulmonary vein', 'Left atrium'];
+  const prior = [6, 5, 8, 7],
+    now = [19, 6, 14, 13];
+  labels.forEach((l, i) => {
+    const y = 67 + i * 49;
+    label(193, y + 4, l, 'end');
+    content.push('<line x1="' + x(prior[i]) + '" y1="' + y + '" x2="' + x(now[i]) + '" y2="' + y + '" stroke="#9da5a9"/>', '<circle cx="' + x(prior[i]) + '" cy="' + y + '" r="6" fill="white" stroke="#283039" stroke-width="2"/>', '<rect x="' + (x(now[i]) - 5) + '" y="' + (y - 5) + '" width="10" height="10" fill="#244a6d"/>');
+    label(x(prior[i]) - 9, y - 10, prior[i]);
+    label(x(now[i]) + 9, y + 17, now[i]);
+  });
+  content.push('<circle cx="223" cy="20" r="5" fill="white" stroke="#283039" stroke-width="2"/>', '<rect x="387" y="15" width="10" height="10" fill="#244a6d"/>');
+  label(236, 25, 'After surgery', 'start');
+  label(404, 25, 'Current study', 'start');
+  label(411, 303, 'Mean pressure (mm Hg)');
+  content.push('</g></svg>');
+  return content.join('');
+}
+
+function mesentericPressure7490() {
+  const elements = ['<svg xmlns="http://www.w3.org/2000/svg" width="650" height="430" viewBox="0 0 650 430"><title>Mesenteric measurements during two episodes</title><rect width="650" height="430" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#202830">'];
+  function label(x, y, value, anchor = 'middle') {
+    elements.push('<text x="' + x + '" y="' + y + '" text-anchor="' + anchor + '">' + value + '</text>');
+  }
+  function line(x1, y1, x2, y2, stroke, width, dash = '') {
+    elements.push('<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + stroke + '" stroke-width="' + width + '" stroke-dasharray="' + dash + '"/>');
+  }
+  const xs = [150, 340, 525],
+    colors = ['#174a75', '#944d18'];
+  function panel(title, top, low, high, a, b, ticks) {
+    const y = v => top + 105 - (v - low) * 105 / (high - low);
+    label(20, top - 12, title, 'start');
+    for (const tick of ticks) {
+      line(85, y(tick), 580, y(tick), '#d7dce0', 1);
+      label(72, y(tick) + 5, tick, 'end');
+    }
+    for (const [j, values] of [a, b].entries()) {
+      for (let i = 1; i < 3; i++) line(xs[i - 1], y(values[i - 1]), xs[i], y(values[i]), colors[j], 3, j ? '8 5' : '');
+      for (let i = 0; i < 3; i++) elements.push(j ? '<rect x="' + (xs[i] - 4) + '" y="' + (y(values[i]) - 4) + '" width="8" height="8" fill="' + colors[j] + '"/>' : '<circle cx="' + xs[i] + '" cy="' + y(values[i]) + '" r="5" fill="' + colors[j] + '"/>');
+    }
+  }
+  panel('Distal branch pressure (mm Hg)', 42, 30, 90, [86, 43, 85], [78, 40, 79], [30, 50, 70, 90]);
+  panel('Open area at branch origin (mm²)', 215, 0, 24, [22, 4, 21], [18, 17, 18], [0, 8, 16, 24]);
+  ['Before pain', 'During pain', 'After pain'].forEach((t, i) => label(xs[i], 348, t));
+  line(130, 393, 168, 393, colors[0], 3);
+  label(177, 398, 'Episode 1', 'start');
+  line(365, 393, 403, 393, colors[1], 3, '8 5');
+  label(412, 398, 'Episode 2', 'start');
+  elements.push('</g></svg>');
+  return elements.join('');
+}
+
+function digitalLatencies7498() {
+  const elements = ['<svg xmlns="http://www.w3.org/2000/svg" width="660" height="320" viewBox="0 0 660 320"><title>Sensory peak latency over equal wrist-to-finger distances</title><rect width="660" height="320" fill="white"/><g font-family="Arial,sans-serif" font-size="17" fill="#202830">'];
+  const left = 105,
+    right = 590;
+  const x = latency => left + (latency - 2) * (right - left) / 3;
+  const text = (xx, yy, label, anchor = 'middle') => elements.push('<text x="' + xx + '" y="' + yy + '" text-anchor="' + anchor + '">' + label + '</text>');
+  for (let tick = 2; tick <= 5; tick += .5) {
+    elements.push('<line x1="' + x(tick) + '" x2="' + x(tick) + '" y1="54" y2="207" stroke="#d7dce0"/>');
+    text(x(tick), 231, tick.toFixed(1));
+  }
+  function points(label, y, median, ulnar) {
+    text(91, y + 5, label, 'end');
+    elements.push('<circle cx="' + x(median) + '" cy="' + (y - 8) + '" r="7" fill="#294a66"/>');
+    elements.push('<rect x="' + (x(ulnar) - 6) + '" y="' + (y + 3) + '" width="12" height="12" fill="white" stroke="#202830" stroke-width="2.5"/>');
+  }
+  points('Left hand', 89, 3.1, 3.0);
+  points('Right hand', 164, 4.4, 3.1);
+  text(348, 267, 'Peak latency (ms)');
+  elements.push('<circle cx="213" cy="296" r="7" fill="#294a66"/>');
+  text(227, 302, 'Median nerve', 'start');
+  elements.push('<rect x="386" y="290" width="12" height="12" fill="white" stroke="#202830" stroke-width="2.5"/>');
+  text(408, 302, 'Ulnar nerve', 'start');
+  elements.push('</g></svg>');
+  return elements.join('');
+}
+
+function serialSolutes7525() {
+  const elements = ['<svg xmlns="http://www.w3.org/2000/svg" width="650" height="390" viewBox="0 0 650 390"><title>Plasma solutes over four hours</title><rect width="650" height="390" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#1e2b38">'];
+  const xs = [133, 328, 523];
+  function text(x, y, value, align = 'middle') {
+    elements.push('<text x="' + x + '" y="' + y + '" text-anchor="' + align + '">' + value + '</text>');
+  }
+  function line(x1, y1, x2, y2, stroke, width) {
+    elements.push('<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + stroke + '" stroke-width="' + width + '"/>');
+  }
+  function panel(title, top, lo, hi, values, ticks) {
+    const y = v => top + 96 - 96 * (v - lo) / (hi - lo);
+    text(25, top - 14, title, 'start');
+    for (const tick of ticks) {
+      line(87, y(tick), 583, y(tick), '#dce3ea', 1);
+      text(72, y(tick) + 5, tick, 'end');
+    }
+    for (let i = 1; i < 3; i++) line(xs[i - 1], y(values[i - 1]), xs[i], y(values[i]), '#27567e', 3);
+    for (let i = 0; i < 3; i++) {
+      elements.push('<circle cx="' + xs[i] + '" cy="' + y(values[i]) + '" r="5" fill="#27567e"/>');
+      text(xs[i] + 13, y(values[i]) - 7, values[i], 'start');
+    }
+  }
+  panel('Plasma sodium (mmol/L)', 44, 138, 150, [140, 146, 147], [138, 144, 150]);
+  panel('Plasma glucose (mmol/L)', 215, 20, 56, [50, 38, 26], [20, 32, 44, 56]);
+  for (let i = 0; i < 3; i++) text(xs[i], 343, [0, 2, 4][i]);
+  text(328, 374, 'Hours from first blood draw');
+  elements.push('</g></svg>');
+  return elements.join('');
+}
+
+function voidingPressures7542() {
+  const elements = ['<svg xmlns="http://www.w3.org/2000/svg" width="620" height="330" viewBox="0 0 620 330"><title>Pressures at maximum urinary flow</title><rect width="620" height="330" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#202830">'];
+  const y = pressure => 238 - 2.75 * pressure;
+  function text(x, baseline, value, anchor = 'middle') {
+    elements.push('<text x="' + x + '" y="' + baseline + '" text-anchor="' + anchor + '">' + value + '</text>');
+  }
+  for (let tick = 0; tick <= 70; tick += 10) {
+    elements.push('<line x1="92" x2="574" y1="' + y(tick) + '" y2="' + y(tick) + '" stroke="#d4d9dc"/>');
+    text(80, y(tick) + 5, tick, 'end');
+  }
+  elements.push('<text transform="translate(32 150) rotate(-90)" text-anchor="middle">Pressure (cm H₂O)</text>');
+  for (const [center, abdominal, label] of [[214, 10, 'Before treatment'], [456, 40, 'After treatment']]) {
+    elements.push('<rect x="' + (center - 44) + '" y="' + y(60) + '" width="40" height="' + (238 - y(60)) + '" fill="#314c61"/>');
+    elements.push('<rect x="' + (center + 4) + '" y="' + y(abdominal) + '" width="40" height="' + (238 - y(abdominal)) + '" fill="#fff" stroke="#263945" stroke-width="2"/>');
+    text(center, 263, label);
+  }
+  elements.push('<rect x="136" y="289" width="17" height="17" fill="#314c61"/>');
+  text(161, 304, 'Vesical pressure', 'start');
+  elements.push('<rect x="322" y="289" width="17" height="17" fill="white" stroke="#263945" stroke-width="2"/>');
+  text(347, 304, 'Abdominal pressure', 'start');
+  elements.push('</g></svg>');
+  return elements.join('');
+}
+
+function supervisedMenuLipids7561() {
+  const header = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"338\" viewBox=\"0 0 640 338\"><title>LDL cholesterol on four supervised menus</title><rect width=\"640\" height=\"338\" fill=\"white\"/><g font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#162a39\">";
+  const axes = "<path d=\"M86 49V237H555\" fill=\"none\" stroke=\"#49545a\" stroke-width=\"2\"/><text x=\"19\" y=\"160\" transform=\"rotate(-90 19 160)\" text-anchor=\"middle\">Mean LDL (mg/dL)</text><text x=\"175\" y=\"263\" text-anchor=\"middle\">8</text><text x=\"460\" y=\"263\" text-anchor=\"middle\">16</text><text x=\"318\" y=\"290\" text-anchor=\"middle\">Saturated fat (g/day)</text>";
+  const legend = "<rect x=\"102\" y=\"311\" width=\"10\" height=\"10\" fill=\"#1a6598\"/><text x=\"119\" y=\"321\">100 mg/day cholesterol</text><circle cx=\"359\" cy=\"316\" r=\"5\" fill=\"#aa4d18\"/><text x=\"370\" y=\"321\">400 mg/day cholesterol</text></g></svg>\n";
+  const elements = [header];
+  const yForLdl = value => 237 - (value - 124) * 7;
+  for (let value = 125; value <= 150; value += 5) {
+    const y = yForLdl(value);
+    elements.push(`<line x1="86" x2="555" y1="${y}" y2="${y}" stroke="#d7dee3"/><text x="74" y="${y + 5}" text-anchor="end">${value}</text>`);
+  }
+  elements.push(axes);
+  for (const [low, high, color, square] of [[128, 141, "#1a6598", true], [132, 145, "#aa4d18", false]]) {
+    elements.push(`<line x1="175" y1="${yForLdl(low)}" x2="460" y2="${yForLdl(high)}" stroke="${color}" stroke-width="3"${square ? ' stroke-dasharray="9 5"' : ''}/>`);
+    for (const [x, value] of [[175, low], [460, high]]) {
+      const y = yForLdl(value);
+      elements.push(square ? `<rect x="${x - 5}" y="${y - 5}" width="10" height="10" fill="${color}"/>` : `<circle cx="${x}" cy="${y}" r="5" fill="${color}"/>`);
+      elements.push(`<text x="${x + (x === 175 ? -13 : 13)}" y="${y + 5}" text-anchor="${x === 175 ? 'end' : 'start'}">${value}</text>`);
+    }
+  }
+  return elements.join('') + legend;
+}
+
+function breathCompartments7575() {
+  const out = ['<svg xmlns="http://www.w3.org/2000/svg" width="600" height="310" viewBox="0 0 600 310"><title>Dead-space components per breath</title><rect width="600" height="310" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#21292b">'];
+  const y = v => 220 - v;
+  function label(x, yy, v, anchor = 'middle') {
+    out.push('<text x="' + x + '" y="' + yy + '" text-anchor="' + anchor + '">' + v + '</text>');
+  }
+  for (const v of [0, 30, 60, 90, 120, 150, 180]) {
+    out.push('<line x1="92" x2="548" y1="' + y(v) + '" y2="' + y(v) + '" stroke="#d5dadc"/>');
+    label(80, y(v) + 5, v, 'end');
+  }
+  out.push('<text transform="translate(29 133) rotate(-90)" text-anchor="middle">Volume per breath (mL)</text>');
+  for (const [x, alv, t] of [[208, 150, 'Initial'], [428, 60, 'Later']]) {
+    out.push('<rect x="' + (x - 46) + '" y="' + y(150) + '" width="42" height="150" fill="#38546a"/>');
+    out.push('<rect x="' + (x + 4) + '" y="' + y(alv) + '" width="42" height="' + alv + '" fill="#fff" stroke="#283940" stroke-width="2"/>');
+    label(x, 245, t);
+  }
+  out.push('<rect x="120" y="267" width="15" height="15" fill="#38546a"/>');
+  label(145, 280, 'Conducting airways', 'start');
+  out.push('<rect x="315" y="267" width="15" height="15" fill="white" stroke="#283940" stroke-width="2"/>');
+  label(340, 280, 'Unperfused alveoli', 'start');
+  out.push('</g></svg>');
+  return out.join('');
+}
+
+function compartmentPorts7597() {
+  const header = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"650\" height=\"335\" viewBox=\"0 0 650 335\"><title>Anterior, deep posterior and lateral compartment pressures</title><rect width=\"650\" height=\"335\" fill=\"#fff\"/><g font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#20323d\">";
+  const axis = "<text x=\"18\" y=\"143\" transform=\"rotate(-90 18 143)\" text-anchor=\"middle\">Tissue pressure (mm Hg)</text>";
+  const legend = "<rect x=\"166\" y=\"298\" width=\"14\" height=\"14\" fill=\"#254c65\"/><text x=\"189\" y=\"311\">9 cm proximal</text><rect x=\"342\" y=\"298\" width=\"14\" height=\"14\" fill=\"#ad5a32\"/><text x=\"365\" y=\"311\">Beside fracture</text></g></svg>\n";
+  const elements = [header];
+  const yForPressure = value => 240 - value * 4;
+  for (let pressure = 0; pressure <= 50; pressure += 10) {
+    const y = yForPressure(pressure);
+    elements.push(`<line x1="78" x2="620" y1="${y}" y2="${y}" stroke="#d9dfe4"/><text x="63" y="${y + 5}" text-anchor="end">${pressure}</text>`);
+  }
+  elements.push(axis);
+  const sites = [["Anterior", 24, 19], ["Deep posterior", 12, 44], ["Lateral", 27, 27]];
+  sites.forEach(([name, proximal, local], index) => {
+    const base = 140 + index * 187;
+    for (const [x, pressure, color] of [[base, proximal, "#254c65"], [base + 46, local, "#ad5a32"]]) {
+      const y = yForPressure(pressure);
+      elements.push(`<rect x="${x - 19}" y="${y}" width="38" height="${240 - y}" fill="${color}"/><text x="${x}" y="${y - 7}" text-anchor="middle">${pressure}</text>`);
+    }
+    elements.push(`<text x="${base + 23}" y="267" text-anchor="middle">${name}</text>`);
+  });
+  return elements.join('') + legend;
+}
+
+function spirometryEfforts7638() {
+  const header = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"650\" height=\"344\" viewBox=\"0 0 650 344\"><title>Paired volumes in three accepted post-treatment efforts</title><rect width=\"650\" height=\"344\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#203442\">";
+  const axes = "<path d=\"M93 26V255H587\" fill=\"none\" stroke=\"#203442\" stroke-width=\"2\"/><text x=\"323\" y=\"320\" text-anchor=\"middle\">Forced vital capacity (L)</text><text x=\"25\" y=\"139\" transform=\"rotate(-90 25 139)\" text-anchor=\"middle\">One-second volume (L)</text>";
+  const close = "</g></svg>\n";
+  const elements = [header];
+  const yForVolume = value => 255 - (value - 2.20) * 750;
+  const xForCapacity = value => 138 + (value - 3.60) * 2250;
+  for (let k = 0; k <= 6; k++) {
+    const volume = 2.20 + k * 0.05,
+      y = yForVolume(volume);
+    elements.push(`<path d="M93 ${y.toFixed(1)}H575" stroke="#e4e8ec"/><text x="80" y="${(y + 5).toFixed(1)}" text-anchor="end">${volume.toFixed(2)}</text>`);
+  }
+  for (let k = 0; k <= 4; k++) {
+    const capacity = 3.60 + k * 0.05,
+      x = xForCapacity(capacity).toFixed(1);
+    elements.push(`<path d="M${x} 255v5" stroke="#203442"/><text x="${x}" y="280" text-anchor="middle">${capacity.toFixed(2)}</text>`);
+  }
+  elements.push(axes);
+  for (const [name, capacity, volume] of [["A", 3.63, 2.36], ["B", 3.75, 2.27], ["C", 3.62, 2.24]]) {
+    const x = xForCapacity(capacity),
+      y = yForVolume(volume);
+    elements.push(`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6" fill="#225979"/><text x="${(x + 12).toFixed(1)}" y="${(y - 10).toFixed(1)}" font-weight="bold">${name} (${capacity.toFixed(2)}, ${volume.toFixed(2)})</text>`);
+  }
+  return elements.join('') + close;
+}
+
+function familialLdlHistory7652() {
+  const elements = ["<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 710 380\" width=\"710\" height=\"380\">", "<title>LDL cholesterol by age</title>", "<rect width=\"710\" height=\"380\" fill=\"white\"/>", "<g font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#182530\">", "<g stroke=\"#d1dce0\">", "<path d=\"M100 50H602 M100 95H602 M100 140H602 M100 185H602 M100 230H602 M100 275H602\"/>", "</g>", "<g text-anchor=\"end\">", "<text x=\"83\" y=\"56\">200</text>", "<text x=\"83\" y=\"101\">180</text>", "<text x=\"83\" y=\"146\">160</text>", "<text x=\"83\" y=\"191\">140</text>", "<text x=\"83\" y=\"236\">120</text>", "<text x=\"83\" y=\"281\">100</text>", "</g>", "<path d=\"M100 36V280H614\" stroke=\"#304651\" fill=\"none\" stroke-width=\"2\"/>", "<text x=\"22\" y=\"165\" transform=\"rotate(-90 22 165)\" text-anchor=\"middle\">Mean LDL (mg/dL)</text>", "<g text-anchor=\"middle\">", "<text x=\"135\" y=\"309\">20</text>", "<text x=\"350\" y=\"309\">30</text>", "<text x=\"565\" y=\"309\">40</text>", "<text x=\"350\" y=\"342\">Age (years)</text>", "</g>", "<path d=\"M135 50L350 185L565 275\" fill=\"none\" stroke=\"#164f72\" stroke-width=\"4\"/>", "<path d=\"M135 207.5L350 140L565 275\" fill=\"none\" stroke=\"#aa512c\" stroke-width=\"4\" stroke-dasharray=\"9 6\"/>", "<g fill=\"#164f72\">", "<circle cx=\"135\" cy=\"50\" r=\"5\"/>", "<circle cx=\"350\" cy=\"185\" r=\"5\"/>", "<circle cx=\"565\" cy=\"275\" r=\"5\"/>", "<text x=\"151\" y=\"43\">A · 200</text>", "<text x=\"342\" y=\"210\">140</text>", "</g>", "<g fill=\"#964426\">", "<path d=\"M135 200.5l7 7-7 7-7-7z M350 133l7 7-7 7-7-7z\" />", "<text x=\"148\" y=\"229\">B · 130</text>", "<text x=\"339\" y=\"127\">160</text>", "</g>", "<text x=\"582\" y=\"264\">A, B · 100</text>", "</g>", "</svg>"];
+  return elements.join('');
+}
+
+function cystometryPressure7667() {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="760" height="390" viewBox="0 0 760 390">
+<title>Filling cystometry during a cough</title>
+<rect width="760" height="390" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="15" fill="#203746">
+<path d="M88 70v206h610" fill="none" stroke="#203746" stroke-width="2"/>
+<path d="M88 220h610m-610 -56h610m-610 -56h610" fill="none" stroke="#d5dee2"/>
+<g text-anchor="end"><text x="77" y="281">0</text><text x="77" y="225">20</text><text x="77" y="169">40</text><text x="77" y="113">60</text></g>
+<text x="23" y="174" text-anchor="middle" transform="rotate(-90 23 174)">Pressure (cm H₂O)</text>
+<g text-anchor="middle"><text x="98" y="299">0</text><text x="218" y="299">2</text><text x="338" y="299">4</text><text x="458" y="299">6</text><text x="578" y="299">8</text><text x="698" y="299">10</text><text x="398" y="368">Time (seconds)</text></g>
+<path d="M98 234h105l15 -140 16 140h70q23 0 36 -35q18 -46 52 -47q30 -1 56 7q46 14 79 42q42 34 75 33h96" fill="none" stroke="#175b78" stroke-width="4"/>
+<path d="M98 248h105l15 -140 16 140h464" fill="none" stroke="#aa482d" stroke-width="3.5" stroke-dasharray="8 5"/>
+<path d="M218 75V88" stroke="#203746" stroke-width="2"/><text x="218" y="66" text-anchor="middle">Cough</text>
+<path d="M346 317v8h159v-8" fill="none" stroke="#385039" stroke-width="2.5"/>
+<text x="426" y="345" text-anchor="middle">Recorded urine leakage</text>
+<path d="M305 28h38" stroke="#175b78" stroke-width="4"/><text x="352" y="33">Intravesical</text>
+<path d="M476 28h38" stroke="#aa482d" stroke-width="3.5" stroke-dasharray="8 5"/><text x="524" y="33">Abdominal</text>
+</g></svg>`;
+}
+
+function fixationRecovery7687() {
+  const elements = ["<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"650\" height=\"340\" viewBox=\"0 0 650 340\">", "<title>Initial eye rotation by fixation distance</title>", "<rect width=\"650\" height=\"340\" fill=\"white\"/>", "<g font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#20303a\">", "<path d=\"M85 55H603 M85 100H603 M85 145H603 M85 190H603 M85 235H603\" stroke=\"#dae1e6\" fill=\"none\"/>", "<path d=\"M85 40V235H603\" stroke=\"#344650\" stroke-width=\"2\" fill=\"none\"/>", "<g text-anchor=\"end\">", "<text x=\"71\" y=\"60\">4</text>", "<text x=\"71\" y=\"105\">3</text>", "<text x=\"71\" y=\"150\">2</text>", "<text x=\"71\" y=\"195\">1</text>", "<text x=\"71\" y=\"240\">0</text>", "</g>", "<text x=\"25\" y=\"145\" transform=\"rotate(-90 25 145)\" text-anchor=\"middle\">Eye rotation (degrees)</text>", "<rect x=\"170\" y=\"55\" width=\"54\" height=\"180\" fill=\"#1d5575\"/>", "<rect x=\"232\" y=\"145\" width=\"54\" height=\"90\" fill=\"#b35831\"/>", "<rect x=\"376\" y=\"190\" width=\"54\" height=\"45\" fill=\"#1d5575\"/>", "<rect x=\"438\" y=\"190\" width=\"54\" height=\"45\" fill=\"#b35831\"/>", "<g text-anchor=\"middle\">", "<text x=\"197\" y=\"46\">4</text>", "<text x=\"259\" y=\"136\">2</text>", "<text x=\"403\" y=\"181\">1</text>", "<text x=\"465\" y=\"181\">1</text>", "<text x=\"228\" y=\"261\">Near target</text>", "<text x=\"434\" y=\"261\">Far target</text>", "</g>", "<rect x=\"177\" y=\"295\" width=\"15\" height=\"15\" fill=\"#1d5575\"/>", "<text x=\"201\" y=\"308\">Required</text>", "<rect x=\"352\" y=\"295\" width=\"15\" height=\"15\" fill=\"#b35831\"/>", "<text x=\"377\" y=\"308\">Measured</text>", "</g>", "</svg>"];
+  return elements.join('');
+}
+
+function aimingProbe7738() {
+  const parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="590" height="322" viewBox="0 0 590 322">', '<title>Hand direction during instructed training and the probe</title>', '<rect width="590" height="322" fill="white"/>', '<g font-family="Arial,sans-serif" font-size="16" fill="#24292c">'];
+  const baseline = 236;
+  const y = degrees => baseline - 6.5 * degrees;
+  function label(x, height, value, anchor = 'middle') {
+    parts.push('<text x="' + x + '" y="' + height + '" text-anchor="' + anchor + '">' + value + '</text>');
+  }
+  for (const value of [0, 5, 10, 15, 20, 25, 30]) {
+    parts.push('<line x1="95" x2="536" y1="' + y(value) + '" y2="' + y(value) + '" stroke="#d0d5d7"/>');
+    label(84, y(value) + 5, value, 'end');
+  }
+  parts.push('<text transform="translate(30 137) rotate(-90)" text-anchor="middle">Change in hand direction (degrees)</text>');
+  for (const [x, first, second, title] of [[214, 24, 25, 'Instructed training'], [422, 2, 16, 'No-feedback probe']]) {
+    parts.push('<rect x="' + (x - 45) + '" y="' + y(first) + '" width="42" height="' + (baseline - y(first)) + '" fill="#344953"/>');
+    parts.push('<rect x="' + (x + 3) + '" y="' + y(second) + '" width="42" height="' + (baseline - y(second)) + '" fill="white" stroke="#344953" stroke-width="2"/>');
+    label(x, 260, title);
+  }
+  parts.push('<rect x="120" y="286" width="16" height="16" fill="#344953"/>');
+  label(145, 300, 'Participant X', 'start');
+  parts.push('<rect x="324" y="286" width="16" height="16" fill="white" stroke="#344953" stroke-width="2"/>');
+  label(349, 300, 'Participant Y', 'start');
+  parts.push('</g></svg>');
+  return parts.join('');
+}
+
+function stimulationWashout7750() {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400"><title>Motor examination after stimulation cessation</title><rect width="800" height="400" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#173441">
+<text x="400" y="32" text-anchor="middle" font-size="21">Motor findings after subthalamic stimulation is switched off</text>
+<path d="M100 282.0h641" stroke="#d4dfe4"/><text x="89" y="287.0" text-anchor="end">0</text>
+<path d="M100 232.5h641" stroke="#d4dfe4"/><text x="89" y="237.5" text-anchor="end">25</text>
+<path d="M100 183.0h641" stroke="#d4dfe4"/><text x="89" y="188.0" text-anchor="end">50</text>
+<path d="M100 133.5h641" stroke="#d4dfe4"/><text x="89" y="138.5" text-anchor="end">75</text>
+<path d="M100 84.0h641" stroke="#d4dfe4"/><text x="89" y="89.0" text-anchor="end">100</text>
+<path d="M100 75v207h641" fill="none" stroke="#173441" stroke-width="2"/><text x="25" y="175" text-anchor="middle" transform="rotate(-90 25 175)">% of stable off-state value</text>
+<text x="100.00" y="305" text-anchor="middle">0</text>
+<text x="140.05" y="305" text-anchor="middle">15</text>
+<text x="260.20" y="305" text-anchor="middle">60</text>
+<text x="420.40" y="305" text-anchor="middle">120</text>
+<text x="580.60" y="305" text-anchor="middle">180</text>
+<text x="740.80" y="305" text-anchor="middle">240</text>
+<text x="420" y="332" text-anchor="middle">Minutes since switching off stimulation</text>
+<polyline points="100.0,234.5 113.3,131.5 140.1,99.8 180.1,88.0 260.2,84.0 420.4,84.0 580.6,84.0 740.8,84.0" fill="none" stroke="#244d75" stroke-width="3.5" />
+<circle cx="100.0" cy="234.5" r="3" fill="#244d75"/>
+<circle cx="113.3" cy="131.5" r="3" fill="#244d75"/>
+<circle cx="140.1" cy="99.8" r="3" fill="#244d75"/>
+<circle cx="180.1" cy="88.0" r="3" fill="#244d75"/>
+<circle cx="260.2" cy="84.0" r="3" fill="#244d75"/>
+<circle cx="420.4" cy="84.0" r="3" fill="#244d75"/>
+<circle cx="580.6" cy="84.0" r="3" fill="#244d75"/>
+<circle cx="740.8" cy="84.0" r="3" fill="#244d75"/>
+<polyline points="100.0,238.4 113.3,230.5 140.1,218.6 180.1,196.9 260.2,167.2 420.4,117.7 580.6,84.0 740.8,84.0" fill="none" stroke="#a6481c" stroke-width="3.5" stroke-dasharray="8 5"/>
+<circle cx="100.0" cy="238.4" r="3" fill="#a6481c"/>
+<circle cx="113.3" cy="230.5" r="3" fill="#a6481c"/>
+<circle cx="140.1" cy="218.6" r="3" fill="#a6481c"/>
+<circle cx="180.1" cy="196.9" r="3" fill="#a6481c"/>
+<circle cx="260.2" cy="167.2" r="3" fill="#a6481c"/>
+<circle cx="420.4" cy="117.7" r="3" fill="#a6481c"/>
+<circle cx="580.6" cy="84.0" r="3" fill="#a6481c"/>
+<circle cx="740.8" cy="84.0" r="3" fill="#a6481c"/>
+<path d="M150 366h44" stroke="#244d75" stroke-width="3.5"/><text x="205" y="371">Resting hand oscillation</text><path d="M469 366h44" stroke="#a6481c" stroke-width="3.5" stroke-dasharray="8 5"/><text x="524" y="371">Steps per half-turn</text></g></svg>`;
+}
+
+function toneThresholds7762() {
+  const header = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"625\" height=\"360\" viewBox=\"0 0 625 360\"><title>Pure tone detection thresholds</title><rect width=\"625\" height=\"360\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#263743\"><text x=\"312\" y=\"29\" font-size=\"21\" text-anchor=\"middle\">Pure-tone detection thresholds</text>";
+  const labels = "<text x=\"315\" y=\"337\" text-anchor=\"middle\">Frequency (kHz)</text><text x=\"25\" y=\"185\" transform=\"rotate(-90 25 185)\" text-anchor=\"middle\">Hearing level (dB)</text><circle cx=\"115\" cy=\"58\" r=\"5\" fill=\"#176a85\"/><text x=\"128\" y=\"63\">Quiet</text><rect x=\"205\" y=\"53\" width=\"10\" height=\"10\" fill=\"#ac4a28\"/><text x=\"224\" y=\"63\">With noise</text><path d=\"M350 58H377\" stroke=\"#1c2327\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><text x=\"384\" y=\"63\">Noise reference</text></g></svg>\n";
+  const elements = [header];
+  const xPositions = [135, 255, 375, 495];
+  const yForLevel = level => 282 - (level - 50) * 5;
+  for (let level = 50; level <= 90; level += 5) {
+    const y = yForLevel(level);
+    elements.push(`<path d="M90 ${y}H540" stroke="#e1e6e9"/><text x="78" y="${y + 5}" text-anchor="end">${level}</text>`);
+  }
+  elements.push(`<path d="M90 ${yForLevel(70)}H540" stroke="#1c2327" stroke-width="2" stroke-dasharray="6 6"/>`);
+  for (const [levels, color, square] of [[[55, 70, 75, 65], "#176a85", false], [[75, 80, 80, 85], "#ac4a28", true]]) {
+    const points = levels.map((level, i) => xPositions[i] + ',' + yForLevel(level)).join(' ');
+    elements.push(`<polyline fill="none" stroke="${color}" stroke-width="2" points="${points}"/>`);
+    levels.forEach((level, i) => {
+      const y = yForLevel(level),
+        x = xPositions[i];
+      elements.push(square ? `<rect x="${x - 5}" y="${y - 5}" width="10" height="10" fill="${color}"/>` : `<circle cx="${x}" cy="${y}" r="6" fill="${color}"/>`);
+    });
+  }
+  ["0.5", "1", "2", "4"].forEach((frequency, i) => elements.push(`<text x="${xPositions[i]}" y="306" text-anchor="middle">${frequency}</text>`));
+  return elements.join('') + labels;
+}
+
+function withinDayEnergyBalance7770() {
+  const elements = ["<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"700\" height=\"390\" viewBox=\"0 0 700 390\">", "<rect width=\"700\" height=\"390\" fill=\"white\"/>", "<g fill=\"#172536\" font-family=\"Arial,sans-serif\" font-size=\"16\">", "<text x=\"350\" y=\"28\" text-anchor=\"middle\" font-size=\"21\" font-weight=\"bold\">Within-day energy balance</text>", "<text x=\"103\" y=\"58\">A</text>", "<line x1=\"125\" y1=\"53\" x2=\"162\" y2=\"53\" stroke=\"#174a78\" stroke-width=\"3\"/>", "<text x=\"184\" y=\"58\">B</text>", "<line x1=\"206\" y1=\"53\" x2=\"243\" y2=\"53\" stroke=\"#ae531f\" stroke-width=\"3\" stroke-dasharray=\"8 4\"/>", "<text x=\"280\" y=\"58\">−300 kcal boundary</text>", "<line x1=\"438\" y1=\"53\" x2=\"481\" y2=\"53\" stroke=\"#53666d\" stroke-width=\"2\" stroke-dasharray=\"2 4\"/>", "<line x1=\"95\" y1=\"85.0\" x2=\"607\" y2=\"85.0\" stroke=\"#d5dce0\"/>", "<text x=\"83\" y=\"90.0\" text-anchor=\"end\">0</text>", "<line x1=\"95\" y1=\"135.0\" x2=\"607\" y2=\"135.0\" stroke=\"#d5dce0\"/>", "<text x=\"83\" y=\"140.0\" text-anchor=\"end\">-100</text>", "<line x1=\"95\" y1=\"185.0\" x2=\"607\" y2=\"185.0\" stroke=\"#d5dce0\"/>", "<text x=\"83\" y=\"190.0\" text-anchor=\"end\">-200</text>", "<line x1=\"95\" y1=\"235.0\" x2=\"607\" y2=\"235.0\" stroke=\"#d5dce0\"/>", "<text x=\"83\" y=\"240.0\" text-anchor=\"end\">-300</text>", "<line x1=\"95\" y1=\"285.0\" x2=\"607\" y2=\"285.0\" stroke=\"#d5dce0\"/>", "<text x=\"83\" y=\"290.0\" text-anchor=\"end\">-400</text>", "<line x1=\"95\" y1=\"335.0\" x2=\"607\" y2=\"335.0\" stroke=\"#d5dce0\"/>", "<text x=\"83\" y=\"340.0\" text-anchor=\"end\">-500</text>", "<line x1=\"95\" y1=\"85\" x2=\"95\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"95\" y=\"358\" text-anchor=\"middle\">0</text>", "<line x1=\"159\" y1=\"85\" x2=\"159\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"159\" y=\"358\" text-anchor=\"middle\">2</text>", "<line x1=\"223\" y1=\"85\" x2=\"223\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"223\" y=\"358\" text-anchor=\"middle\">4</text>", "<line x1=\"287\" y1=\"85\" x2=\"287\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"287\" y=\"358\" text-anchor=\"middle\">6</text>", "<line x1=\"351\" y1=\"85\" x2=\"351\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"351\" y=\"358\" text-anchor=\"middle\">8</text>", "<line x1=\"415\" y1=\"85\" x2=\"415\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"415\" y=\"358\" text-anchor=\"middle\">10</text>", "<line x1=\"479\" y1=\"85\" x2=\"479\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"479\" y=\"358\" text-anchor=\"middle\">12</text>", "<line x1=\"543\" y1=\"85\" x2=\"543\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"543\" y=\"358\" text-anchor=\"middle\">14</text>", "<line x1=\"607\" y1=\"85\" x2=\"607\" y2=\"335\" stroke=\"#e3e8ea\"/>", "<text x=\"607\" y=\"358\" text-anchor=\"middle\">16</text>", "<line x1=\"95\" y1=\"235\" x2=\"607\" y2=\"235\" stroke=\"#53666d\" stroke-width=\"2\" stroke-dasharray=\"2 4\"/>", "<text x=\"350\" y=\"382\" text-anchor=\"middle\">Hours since start of day</text>", "<text transform=\"translate(27 210) rotate(-90)\" text-anchor=\"middle\">Energy balance (kcal)</text>", "<polyline points=\"95,85 159,145 223,235 287,310 351,290 415,250 479,235 543,135 607,85\" fill=\"none\" stroke=\"#174a78\" stroke-width=\"3\" stroke-dasharray=\"\"/>", "<polyline points=\"95,85 159,125 223,175 287,235 351,295 415,235 479,175 543,120 607,85\" fill=\"none\" stroke=\"#ae531f\" stroke-width=\"3\" stroke-dasharray=\"8 4\"/>", "<circle cx=\"95\" cy=\"85.0\" r=\"4.1\" fill=\"#174a78\"/>", "<circle cx=\"159\" cy=\"145.0\" r=\"4.1\" fill=\"#174a78\"/>", "<circle cx=\"223\" cy=\"235.0\" r=\"4.1\" fill=\"#174a78\"/>", "<circle cx=\"287\" cy=\"310.0\" r=\"4.1\" fill=\"#174a78\"/>", "<circle cx=\"351\" cy=\"290.0\" r=\"4.1\" fill=\"#174a78\"/>", "<circle cx=\"415\" cy=\"250.0\" r=\"4.1\" fill=\"#174a78\"/>", "<circle cx=\"479\" cy=\"235.0\" r=\"4.1\" fill=\"#174a78\"/>", "<circle cx=\"543\" cy=\"135.0\" r=\"4.1\" fill=\"#174a78\"/>", "<circle cx=\"607\" cy=\"85.0\" r=\"4.1\" fill=\"#174a78\"/>", "<rect x=\"91.7\" y=\"81.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "<rect x=\"155.7\" y=\"121.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "<rect x=\"219.7\" y=\"171.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "<rect x=\"283.7\" y=\"231.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "<rect x=\"347.7\" y=\"291.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "<rect x=\"411.7\" y=\"231.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "<rect x=\"475.7\" y=\"171.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "<rect x=\"539.7\" y=\"116.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "<rect x=\"603.7\" y=\"81.7\" width=\"6.6\" height=\"6.6\" fill=\"#ae531f\"/>", "</g>", "</svg>"];
+  return elements.join('');
+}
+
+function pacingIntervals7801() {
+  const width = 700;
+  const frame = ['<svg xmlns="http://www.w3.org/2000/svg" width="700" height="286" viewBox="0 0 700 286"><title>Timing of pacing and sensed atrial activation</title>', '<rect width="700" height="286" fill="white"/><g fill="#203543" font-family="Arial,sans-serif" font-size="15">', '<text x="350" y="28" text-anchor="middle" font-size="20">One paced cycle</text>'];
+  const x = time => 138 + time * 0.88;
+  const rows = [{
+    label: 'Ventricular output',
+    y: 79,
+    times: [0, 550],
+    color: '#236187'
+  }, {
+    label: 'Atrial activation',
+    y: 124,
+    times: [250],
+    color: '#86441f'
+  }, {
+    label: 'Atrial output',
+    y: 166,
+    times: [350],
+    color: '#236187'
+  }];
+  for (const row of rows) {
+    frame.push('<text x="128" y="' + (row.y + 4) + '" text-anchor="end">' + row.label + '</text>');
+    frame.push('<path d="M138 ' + row.y + 'H648" stroke="#9daeb6"/>');
+    for (const time of row.times) {
+      frame.push('<path d="M' + x(time) + ' ' + (row.y - 12) + 'v24" stroke="' + row.color + '" stroke-width="4"/>');
+    }
+  }
+  const spans = [[0, 250, 'J'], [250, 350, 'K'], [350, 550, 'L']];
+  for (const [start, end, letter] of spans) {
+    frame.push('<path d="M' + x(start) + ' 196v7H' + x(end) + 'v-7" fill="none" stroke="#526675"/>');
+    frame.push('<text x="' + x((start + end) / 2) + '" y="223" text-anchor="middle">' + letter + '</text>');
+  }
+  for (const time of [0, 250, 350, 550]) {
+    frame.push('<text x="' + x(time) + '" y="251" text-anchor="middle">' + time + '</text>');
+  }
+  frame.push('<text x="' + (width / 2 + 24) + '" y="278" text-anchor="middle">Elapsed time (ms)</text></g></svg>\n');
+  return frame.join('');
+}
+
+function fattyAcidConversion7804() {
+  const elements = ["<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"360\" viewBox=\"0 0 760 360\">", "<title>Recovery of fatty-acid tracer in the indicated product</title>", "<rect width=\"760\" height=\"360\" fill=\"white\"/>", "<g font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#203442\">", "<text x=\"380\" y=\"26\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"20\">Recovery of fatty-acid tracer in the indicated product</text>", "<rect x=\"223\" y=\"43\" width=\"16\" height=\"14\" fill=\"#326889\"/>", "<text x=\"247\" y=\"56\">Control</text>", "<rect x=\"401\" y=\"43\" width=\"16\" height=\"14\" fill=\"#ad5e36\"/>", "<text x=\"425\" y=\"56\">Patient</text>", "<line x1=\"99\" y1=\"270.0\" x2=\"704\" y2=\"270.0\" stroke=\"#d7e1e5\"/>", "<text x=\"84\" y=\"275.0\" text-anchor=\"end\">0</text>", "<line x1=\"99\" y1=\"234.0\" x2=\"704\" y2=\"234.0\" stroke=\"#d7e1e5\"/>", "<text x=\"84\" y=\"239.0\" text-anchor=\"end\">20</text>", "<line x1=\"99\" y1=\"198.0\" x2=\"704\" y2=\"198.0\" stroke=\"#d7e1e5\"/>", "<text x=\"84\" y=\"203.0\" text-anchor=\"end\">40</text>", "<line x1=\"99\" y1=\"162.0\" x2=\"704\" y2=\"162.0\" stroke=\"#d7e1e5\"/>", "<text x=\"84\" y=\"167.0\" text-anchor=\"end\">60</text>", "<line x1=\"99\" y1=\"126.0\" x2=\"704\" y2=\"126.0\" stroke=\"#d7e1e5\"/>", "<text x=\"84\" y=\"131.0\" text-anchor=\"end\">80</text>", "<line x1=\"99\" y1=\"90.0\" x2=\"704\" y2=\"90.0\" stroke=\"#d7e1e5\"/>", "<text x=\"84\" y=\"95.0\" text-anchor=\"end\">100</text>", "<rect x=\"154\" y=\"126.0\" width=\"36\" height=\"144.0\" fill=\"#326889\"/>", "<text x=\"172\" y=\"121.0\" text-anchor=\"middle\">80</text>", "<rect x=\"196\" y=\"122.4\" width=\"36\" height=\"147.6\" fill=\"#ad5e36\"/>", "<text x=\"214\" y=\"117.4\" text-anchor=\"middle\">82</text>", "<text x=\"193\" y=\"296\" text-anchor=\"middle\">22:5 to 24:5</text>", "<rect x=\"359\" y=\"153.0\" width=\"36\" height=\"117.0\" fill=\"#326889\"/>", "<text x=\"377\" y=\"148.0\" text-anchor=\"middle\">65</text>", "<rect x=\"401\" y=\"154.8\" width=\"36\" height=\"115.2\" fill=\"#ad5e36\"/>", "<text x=\"419\" y=\"149.8\" text-anchor=\"middle\">64</text>", "<text x=\"398\" y=\"296\" text-anchor=\"middle\">24:5 to 24:6</text>", "<rect x=\"564\" y=\"167.39999999999998\" width=\"36\" height=\"102.60000000000001\" fill=\"#326889\"/>", "<text x=\"582\" y=\"162.39999999999998\" text-anchor=\"middle\">57</text>", "<rect x=\"606\" y=\"259.2\" width=\"36\" height=\"10.8\" fill=\"#ad5e36\"/>", "<text x=\"624\" y=\"254.2\" text-anchor=\"middle\">6</text>", "<text x=\"603\" y=\"296\" text-anchor=\"middle\">24:6 to 22:6</text>", "<text x=\"396\" y=\"333\" text-anchor=\"middle\">Labeled substrate to measured product (n-3 fatty acids)</text>", "<text transform=\"translate(23 175) rotate(-90)\" text-anchor=\"middle\">Label recovered (%)</text>", "</g>", "</svg>"];
+  return elements.join('');
+}
+
+function contextResponses7835() {
+  const svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="680" height="292" viewBox="0 0 680 292"><title>Acquisition of differential responding</title><rect width="680" height="292" fill="white"/><g fill="#203543" font-family="Arial,sans-serif" font-size="15">'];
+  svg.push('<text x="340" y="25" text-anchor="middle" font-size="19">Anticipatory response to the paired minus unpaired cue</text>');
+  svg.push('<path d="M154 45h26" stroke="#236187" stroke-width="3"/><text x="188" y="50">Previously exposed</text><path d="M390 45h26" stroke="#9b5840" stroke-width="3" stroke-dasharray="7 4"/><text x="424" y="50">Comparison</text>');
+  const x = block => 109 + 103 * (block - 1);
+  const y = value => 228 - 390 * value;
+  for (const value of [0, 0.1, 0.2, 0.3, 0.4]) {
+    svg.push('<path d="M109 ' + y(value) + 'H624" stroke="#d7dfe2"/><text x="95" y="' + (y(value) + 5) + '" text-anchor="end">' + value.toFixed(1) + '</text>');
+  }
+  for (let block = 1; block <= 6; block++) svg.push('<text x="' + x(block) + '" y="250" text-anchor="middle">' + block + '</text>');
+  svg.push('<text transform="translate(34 154) rotate(-90)" text-anchor="middle">Difference (µS)</text><text x="365" y="280" text-anchor="middle">Conditioning block</text>');
+  for (const [values, color, dash] of [[[0.02, 0.07, 0.16, 0.28, 0.32, 0.32], '#236187', ''], [[0.10, 0.23, 0.30, 0.32, 0.32, 0.32], '#9b5840', ' stroke-dasharray="7 4"']]) {
+    const points = values.map((value, i) => x(i + 1) + ',' + y(value)).join(' ');
+    svg.push('<polyline points="' + points + '" fill="none" stroke="' + color + '" stroke-width="3"' + dash + '/>');
+  }
+  svg.push('</g></svg>\n');
+  return svg.join('');
+}
+
+function inertGasDisappearance7845() {
+  const elements = ["<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"730\" height=\"355\" viewBox=\"0 0 730 355\">", "<title>Soluble tracer disappearance after mixing</title>", "<rect width=\"730\" height=\"355\" fill=\"white\"/>", "<g font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#203442\">", "<text x=\"365\" y=\"28\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"21\">Soluble tracer disappearance after mixing</text>", "<line x1=\"227\" y1=\"51\" x2=\"257\" y2=\"51\" stroke=\"#326889\" stroke-width=\"3\"/>", "<text x=\"269\" y=\"57\">J</text>", "<line x1=\"409\" y1=\"51\" x2=\"439\" y2=\"51\" stroke=\"#a95532\" stroke-dasharray=\"7 4\" stroke-width=\"3\"/>", "<text x=\"451\" y=\"57\">K</text>", "<line x1=\"122\" y1=\"268\" x2=\"630\" y2=\"268\" stroke=\"#d6dfe2\"/>", "<text x=\"105\" y=\"273\" text-anchor=\"end\">0.00</text>", "<line x1=\"122\" y1=\"232.0\" x2=\"630\" y2=\"232.0\" stroke=\"#d6dfe2\"/>", "<text x=\"105\" y=\"237.0\" text-anchor=\"end\">0.12</text>", "<line x1=\"122\" y1=\"196.0\" x2=\"630\" y2=\"196.0\" stroke=\"#d6dfe2\"/>", "<text x=\"105\" y=\"201.0\" text-anchor=\"end\">0.24</text>", "<line x1=\"122\" y1=\"160.0\" x2=\"630\" y2=\"160.0\" stroke=\"#d6dfe2\"/>", "<text x=\"105\" y=\"165.0\" text-anchor=\"end\">0.36</text>", "<line x1=\"122\" y1=\"124.0\" x2=\"630\" y2=\"124.0\" stroke=\"#d6dfe2\"/>", "<text x=\"105\" y=\"129.0\" text-anchor=\"end\">0.48</text>", "<line x1=\"122\" y1=\"88.0\" x2=\"630\" y2=\"88.0\" stroke=\"#d6dfe2\"/>", "<text x=\"105\" y=\"93.0\" text-anchor=\"end\">0.60</text>", "<text x=\"140\" y=\"293\" text-anchor=\"middle\">0</text>", "<text x=\"295\" y=\"293\" text-anchor=\"middle\">2</text>", "<text x=\"450\" y=\"293\" text-anchor=\"middle\">4</text>", "<text x=\"605\" y=\"293\" text-anchor=\"middle\">6</text>", "<polyline points=\"140,268.0 295,232.0 450,196.0 605,160.0\" fill=\"none\" stroke=\"#326889\" stroke-dasharray=\"none\" stroke-width=\"3.5\"/>", "<circle cx=\"140\" cy=\"268.0\" r=\"4\" fill=\"#326889\"/>", "<circle cx=\"295\" cy=\"232.0\" r=\"4\" fill=\"#326889\"/>", "<circle cx=\"450\" cy=\"196.0\" r=\"4\" fill=\"#326889\"/>", "<circle cx=\"605\" cy=\"160.0\" r=\"4\" fill=\"#326889\"/>", "<text x=\"624\" y=\"165.0\" fill=\"#326889\">0.36</text>", "<polyline points=\"140,268.0 295,214.0 450,160.0 605,106.0\" fill=\"none\" stroke=\"#a95532\" stroke-dasharray=\"7 4\" stroke-width=\"3.5\"/>", "<circle cx=\"140\" cy=\"268.0\" r=\"4\" fill=\"#a95532\"/>", "<circle cx=\"295\" cy=\"214.0\" r=\"4\" fill=\"#a95532\"/>", "<circle cx=\"450\" cy=\"160.0\" r=\"4\" fill=\"#a95532\"/>", "<circle cx=\"605\" cy=\"106.0\" r=\"4\" fill=\"#a95532\"/>", "<text x=\"624\" y=\"111.0\" fill=\"#a95532\">0.54</text>", "<text x=\"380\" y=\"329\" text-anchor=\"middle\">Time after complete mixing (s)</text>", "<text transform=\"translate(29 178) rotate(-90)\" text-anchor=\"middle\">Fall in log concentration</text>", "</g>", "</svg>"];
+  return elements.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13303,6 +13757,27 @@ export const FIGURES = {
   'q7348-sampling.svg': urineSodium7348,
   'q7375-field-projections.svg': monocularFields7375,
   'q7384-volume.svg': exerciseVolumes7384,
+  'q7427-uptake.svg': oxygenUptake7427,
+  'q7471-pathways.svg': repairedVenousPressure7471,
+  'q7490-branch.svg': mesentericPressure7490,
+  'q7498-latencies.svg': digitalLatencies7498,
+  'q7525-solutes.svg': serialSolutes7525,
+  'q7542-pressures.svg': voidingPressures7542,
+  'q7561-lipids.svg': () => supervisedMenuLipids7561().replace(/\n$/, '') + '\n',
+  'q7575-volumes.svg': breathCompartments7575,
+  'q7597-ports.svg': () => compartmentPorts7597().replace(/\n$/, '') + '\n',
+  'q7638-volumes.svg': () => spirometryEfforts7638().replace(/\n$/, '') + '\n',
+  'q7652-history.svg': familialLdlHistory7652,
+  'q7667-pressure.svg': () => cystometryPressure7667().replace(/\n$/, '') + '\n',
+  'q7687-fixation.svg': fixationRecovery7687,
+  'q7738-aim.svg': aimingProbe7738,
+  'q7750-series.svg': () => stimulationWashout7750().replace(/\n$/, '') + '\n',
+  'q7762-thresholds.svg': () => toneThresholds7762().replace(/\n$/, '') + '\n',
+  'q7770-balance.svg': () => withinDayEnergyBalance7770().replace(/\n$/, '') + '\n',
+  'q7801-timing.svg': () => pacingIntervals7801().replace(/\n$/, '') + '\n',
+  'q7804-conversion.svg': () => fattyAcidConversion7804().replace(/\n$/, '') + '\n',
+  'q7835-context.svg': () => contextResponses7835().replace(/\n$/, '') + '\n',
+  'q7845-rebreathing.svg': () => inertGasDisappearance7845().replace(/\n$/, '') + '\n',
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

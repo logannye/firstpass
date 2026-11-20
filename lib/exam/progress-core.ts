@@ -126,13 +126,13 @@ function sinceReports(blocks: ProgressBlock[]): ProgressBlock[] {
 // stops the figures.
 function scorer(answers: AnswerRow[], items: ItemRow[]): (block: ProgressBlock, itemId: string) => Outcome {
   const bank = new Map(items.map((i) => [i.id, i]));
-  const chosen = new Map<string, string | null>();
-  for (const a of answers) chosen.set(`${a.block_id} ${a.item_id}`, a.chosen);
+  const responses = new Map(answers.map(row => [`${row.block_id} ${row.item_id}`, row]));
   return (block, itemId) => {
     const item = bank.get(itemId);
     if (!item) throw new Error(`progress: question ${itemId} of block ${block.id} is not in the bank`);
-    const letter = chosen.get(`${block.id} ${itemId}`) || null;
-    return { item, correct: letter !== null && letter === item.answer, endedAt: endOf(block) };
+    const response = responses.get(`${block.id} ${itemId}`);
+    const answer = response?.checked_answer ?? item.answer;
+    return { item, correct: response?.chosen === answer, endedAt: endOf(block) };
   };
 }
 

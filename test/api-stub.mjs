@@ -178,12 +178,28 @@ export async function installApiStub(page, options = {}) {
         const counts = { cardiovascular: 28, physiology: 17, pharmacology: 6 };
         return { unseen: counts[focus.key] ?? 0 };
       },
-      createBlock: async (size, focus) => {
+      createBlock: async (size, focus, feedbackMode) => {
         if (!kept) await ready();
         window.__stubCalls.push(focus ? { call: 'createBlock', size, focus } : { call: 'createBlock', size });
         active = { blockId: 'stub-block-' + window.__stubCalls.length, seconds: size * 90, items: mkItems(size) };
+        if (feedbackMode === 'item') {
+          active.feedbackMode = 'item';
+          active.checkedAnswers = {};
+          active.items[0].media = { src: 'img/q311-dose-response.svg', alt: 'Dose response curves' };
+        }
         store(active);
         return active;
+      },
+      checkAnswer: async (blockId, itemId, chosen) => {
+        if (active?.blockId !== blockId || active.feedbackMode !== 'item') throw new Error('Unavailable');
+        const result = active.checkedAnswers[itemId] ?? {
+          itemId, chosen, answer: 'A', correct: chosen === 'A', point: 'Review the mechanism.',
+          chosenRationale: chosen === 'A' ? null : 'Compare the two mechanisms.',
+          correctRationale: 'See the original question figure.', explanation: null,
+        };
+        active.checkedAnswers[itemId] = result;
+        store(active);
+        return result;
       },
       createExamBlock: async () => {
         if (!kept) await ready();

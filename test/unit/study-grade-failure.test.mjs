@@ -161,3 +161,18 @@ test('a block the review page will not show is given no review address', async (
     assert.deepEqual(body.score, { right: 1, total: 2 }, 'the block is graded either way');
   }
 });
+
+test('grading a checked item retains the key, wording and explanation recorded at commitment', async () => {
+  const { state, end } = setup();
+  state.responses.data[0].study_check = {
+    question: { options: [{ label: 'A', text: 'Original option A' }, { label: 'B', text: 'Original option B' }] },
+    feedback: { answer: 'A', point: 'Original point' }, text: 'Original explanation',
+  };
+  const graded = await (await end()).json();
+  assert.equal(graded.results[0].chosen, 'B');
+  assert.equal(graded.results[0].answer, 'A');
+  assert.equal(graded.results[0].correct, false);
+  assert.equal(graded.results[0].answerText, 'Original option A');
+  assert.equal(graded.results[0].explanation, 'Original point');
+  assert.deepEqual(graded.score, { right: 0, total: 2 });
+});

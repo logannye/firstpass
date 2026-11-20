@@ -1351,6 +1351,61 @@ const PINNED = [
     from: 7384, to: 7423,
     digest: 'a8228b65e619d7dc3acb6615769301d703def7a40da61cb97b0246487bdd9c53',
   },
+  {
+    title: 'the recordings made on 2026-11-20 for q7424 to q7463 have not been edited',
+    from: 7424, to: 7463,
+    digest: 'bf1e5961358b94e9bd0bce3d9622407bcb82d956f31464594d8dc3d582cf239e',
+  },
+  {
+    title: 'the recordings made on 2026-11-20 for q7464 to q7503 have not been edited',
+    from: 7464, to: 7503,
+    digest: '25a0cbdfa64dcbd57206ff6dec5f8c07b2722a0333ccc3f60ac7fb75a2d9945d',
+  },
+  {
+    title: 'the recordings made on 2026-11-20 for q7504 to q7543 have not been edited',
+    from: 7504, to: 7543,
+    digest: 'c56b8cb4d24157f40103967c44433f84ff4a4e87811eb5ef464ca684c8c5a429',
+  },
+  {
+    title: 'the recordings made on 2026-11-20 for q7544 to q7583 have not been edited',
+    from: 7544, to: 7583,
+    digest: '6ec1561f31dafb2857adbedb6ae4313f2732a60a559acb2842c9f09be7d6e19b',
+  },
+  {
+    title: 'the recordings made on 2026-11-20 for q7584 to q7623 have not been edited',
+    from: 7584, to: 7623,
+    digest: '0c4f0cfcdd99bafc39f3049964b7307d1cccb7c670e80ac9c844047d4bd7d83b',
+  },
+  {
+    title: 'the recordings made on 2026-11-20 for q7624 to q7663 have not been edited',
+    from: 7624, to: 7663,
+    digest: '88d59ab4119e3a67e5281300cbcd2b8252088226a34fd3f69680c0b1cc90fb9a',
+  },
+  {
+    title: 'the recordings made on 2026-11-20 for q7664 to q7703 have not been edited',
+    from: 7664, to: 7703,
+    digest: '2005804ed5c3abd5df0828a8c21eaee48c10cd96cb1123c78af5672e1d459079',
+  },
+  {
+    title: 'the recordings made on 2026-11-20 for q7704 to q7743 have not been edited',
+    from: 7704, to: 7743,
+    digest: '64f4140f94e3220e7c1b148a465146b113021d791d7f67597babfb36c8f7d2bc',
+  },
+  {
+    title: 'the recordings made on 2026-11-20 for q7744 to q7783 have not been edited',
+    from: 7744, to: 7783,
+    digest: '9a346cfd5e651b413bee4cb50b83341c8e0ebe4789a3f342a5174c3c74ea97c1',
+  },
+  {
+    title: 'the recordings made on 2026-11-20 for q7784 to q7823 have not been edited',
+    from: 7784, to: 7823,
+    digest: '0d9eff18067a99056a5e2bdf58bc341c92ede6066b4871cdbe968af48ef6e2d0',
+  },
+  {
+    title: 'the recordings made on 2026-11-20 for q7824 to q7863 have not been edited',
+    from: 7824, to: 7863,
+    digest: 'ce6e70c24cf68de6db4ab722b4c661c591beff413b818f30af28ebd0fbaf9b95',
+  },
 ];
 
 test('question numbers are written q01 to q99, then q100', () => {

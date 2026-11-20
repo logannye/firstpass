@@ -91,7 +91,7 @@ async function blocksOf(db: Db, userId: string, dayIds: string[]): Promise<Store
 export function answersOf(db: Db, blockIds: string[]): Promise<AnswerRow[]> {
   return inPieces(blockIds, 50, (piece) => readAll<AnswerRow>((from, to) => pageOf(db
     .from('responses')
-    .select('block_id, item_id, chosen, marked', { count: 'exact' })
+    .select('block_id, item_id, chosen, marked, checked_answer:study_check->feedback->>answer', { count: 'exact' })
     .in('block_id', piece)
     .order('block_id')
     .order('item_id')

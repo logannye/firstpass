@@ -167,7 +167,7 @@
       ? '<span class="its-item-td ITSMCOptionStrikeout">' +
           '<button class="strikeout-btn" type="button" data-letter="' + esc(opt.label) + '" ' +
                   'aria-pressed="' + (struck ? "true" : "false") + '" ' +
-                  'title="Strike out this option">' +
+                  (opts.checkedFeedback || opts.checking ? 'disabled ' : '') + 'title="Strike out this option">' +
             '<span class="glyph" aria-hidden="true">ab</span>' +
             '<span class="strikeout-btn-label its-item-visually-hidden">Strike out option ' +
               esc(opt.label) + '</span>' +
@@ -181,7 +181,7 @@
           '<input type="radio" class="ITSMCOptionMarker" name="opt-' + esc(q.id) + '" ' +
                  'id="' + esc(rid) + '" value="' + esc(opt.label) + '"' +
                  (matrixLabel ? ' aria-label="' + esc(opt.label + ". " + matrixLabel) + '"' : "") +
-                 (checked ? " checked" : "") + '>' +
+                 (checked ? " checked" : "") + (opts.checkedFeedback || opts.checking ? " disabled" : "") + '>' +
         '</span>' +
         '<div class="label-box">' +
           '<label class="ITSMCOptionACCLabel" for="' + esc(rid) + '">' +
@@ -314,7 +314,17 @@
     // ITSStemLeft; the gallery is their ITSStemRight sibling. This lets the
     // answers continue below the stem while a tall exhibit remains alongside
     // them, rather than forcing every answer below the image.
-    if (hasMedia(q)) {
+    if (opts.checkedFeedback) {
+      var next = '<button class="studyFeedbackNext" id="ProceedBtn" type="button">' +
+        (opts.last ? "End block" : "Next question") + '</button>';
+      stem = root.S1.studyFeedback.feedback(q, opts.checkedFeedback, next) +
+        '<details class="studyQuestionDetails"><summary>Question and answer choices</summary>' + stem + optionBox + '</details>';
+      optionBox = "";
+      proceed = "";
+    } else if (opts.itemFeedback) {
+      proceed = root.S1.studyFeedback.checkControl(opts.answer, opts.checking);
+    }
+    if (!opts.checkedFeedback && hasMedia(q)) {
       stem = '<div class="ITSStemRow">' +
                '<div class="ITSStemLeft">' + stem + optionBox + proceed + '</div>' +
                '<div class="ITSStemRight" data-media-host>' +
@@ -353,7 +363,17 @@
     }
 
     var mediaHost = container.querySelector("[data-media-host]");
-    if (mediaHost && root.S1.media) root.S1.media.bind(mediaHost);
+    if (opts.preserveMedia && mediaHost) {
+      opts.preserveMedia.className = mediaHost.className;
+      mediaHost.replaceWith(opts.preserveMedia);
+      var viewer = opts.preserveMedia.querySelector(".s1-media-viewer");
+      if (viewer && viewer.hidden) root.S1.media.open(opts.preserveMedia);
+    } else if (mediaHost && root.S1.media) root.S1.media.bind(mediaHost);
+
+    var check = container.querySelector("#checkAnswer");
+    if (check) check.addEventListener("click", function () {
+      container.dispatchEvent(new CustomEvent("s1:checkanswer", { detail: { id: q.id }, bubbles: true }));
+    });
 
     container.querySelectorAll(".ITSMCOptionMarker").forEach(function (radio) {
       radio.addEventListener("change", function () {
@@ -397,7 +417,7 @@
       if (!/^[A-Z]$/.test(key)) return;
       var radio = Array.prototype.find.call(container.querySelectorAll(".ITSMCOptionMarker"),
         function (candidate) { return String(candidate.value).toUpperCase() === key; });
-      if (!radio) return;
+      if (!radio || radio.disabled) return;
       if (!radio.checked) {
         radio.checked = true;
         container.dispatchEvent(new CustomEvent("s1:answer",
