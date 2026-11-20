@@ -5881,6 +5881,40 @@
       "contentProvider": "CDC/Philip S. Brachman, MD",
       "photoCredit": null,
       "changes": "Proportionally resized as needed and re-encoded as JPEG, with file metadata removed."
+    },
+    {
+      "file": "img/q6243-foot.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Os peroneum (annotated) and pes vacus on lateral foot X-ray.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Os_peroneum_(annotated)_and_pes_vacus_on_lateral_foot_X-ray.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG with file metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own clinical acquisition of the credited photographer, expressly dedicated under CC0 on the individual file record.",
+      "originalSha256": "2f44cb98c4fbc55f913a429c004c0060d4ab8a2993b31806e412f07fcfc52721",
+      "sha256": "60d90cd6002e4276f3bcd85e6aeacdcb169cf67ae8261ca1abe61b80b69368ec",
+      "width": 980,
+      "height": 498,
+      "bytes": 85476
+    },
+    {
+      "file": "img/q6260-abdomen.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Enlarged gallbladder with gallstone and cholecystitis.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Enlarged_gallbladder_with_gallstone_and_cholecystitis.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG with file metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own clinical acquisition of the credited photographer, expressly dedicated under CC0 on the individual file record.",
+      "originalSha256": "8ba6e3a4b3e770f823f06888f0c18cb97f9b72777ec55fbeac394692a23bcd95",
+      "sha256": "dfcb113f84ec56d5f422de50acfac72aebec0da37ea3f897f1fbdc5921f217c6",
+      "width": 893,
+      "height": 940,
+      "bytes": 158459
     }
   ]
 }

@@ -49598,5 +49598,325 @@
   "diagnosis": "Spatial overlap of electrically stimulated knee extensor motor units",
   "concept": "Alternating stimulation among spatially distinct sets of motor units reduces the repetition rate imposed on units found in only one set.",
   "asks": "Choose a pair for alternating stimulation from empirical overlap of its axon populations."
+ },
+ {
+  "id": "q6224",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contribution of luminal potassium recycling to salt uptake by the thick ascending limb",
+  "concept": "Use preserved cotransporter function at abundant luminal potassium and selective loss of outward potassium current to localize defective salt transport.",
+  "asks": "identify the defective apical transport protein"
+ },
+ {
+  "id": "q6225",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Confidential use of a bedside planning board following disclosure of a new diagnosis",
+  "concept": "Distinguish a visitor-facing reminder from clinical documentation when responding to a patient's request for privacy.",
+  "asks": "choose the best response to a bedside privacy concern"
+ },
+ {
+  "id": "q6226",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting total ventricular ejection fraction after successful mitral repair",
+  "concept": "Reconcile a lower total ejection fraction with preserved forward flow by distinguishing regurgitant from systemic ejection.",
+  "asks": "explain the change in ventricular ejection fraction"
+ },
+ {
+  "id": "q6227",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Entry of marrow fat into a traumatically swollen knee",
+  "concept": "Distinguish marrow communication with the synovial cavity from soft-tissue bleeding after closed joint trauma.",
+  "asks": "identify the most likely source of material in the joint"
+ },
+ {
+  "id": "q6228",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Descent of the vaginal vault after total hysterectomy",
+  "concept": "Use selective support during examination to distinguish posthysterectomy apical loss of support from an isolated wall defect.",
+  "asks": "identify the primary site of pelvic organ prolapse"
+ },
+ {
+  "id": "q6229",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Patient-level mortality when a transfer creates two discharge records",
+  "concept": "Link contemporaneous discharge records from sending and receiving hospitals to reconstruct the denominator for risk in an incident cohort.",
+  "asks": "calculate mortality during the uninterrupted hospital episode"
+ },
+ {
+  "id": "q6230",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital lobar overinflation during the transition from fetal lung fluid to air",
+  "concept": "Use the evolution of enlargement and the course of vessels within a hyperlucent lobe to distinguish air trapping from pleural air.",
+  "asks": "diagnose the cause of progressive respiratory distress"
+ },
+ {
+  "id": "q6231",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing spontaneous neuromyotonic motor-unit discharges between two recording conditions",
+  "concept": "Distinguish aberrant activity within a motor axon from activity generated in the anterior horn, end plate or muscle membrane.",
+  "asks": "localize the generator of repetitive motor-unit discharges"
+ },
+ {
+  "id": "q6232",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Unilateral failure of urinary acidification after relief of ureteral obstruction",
+  "concept": "Use paired kidney-specific acid excretion per unit filtration during a common acid challenge to distinguish asymmetric tubular dysfunction from a filtration-only effect.",
+  "asks": "interpret the results of separate urine collections"
+ },
+ {
+  "id": "q6233",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Audibility and localization with contralateral routing for single-sided deafness",
+  "concept": "Identify the spatial cue that a device sending both sides to one functioning cochlea cannot restore.",
+  "asks": "identify the missing auditory cue"
+ },
+ {
+  "id": "q6234",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Parent-of-origin-dependent expression of an SDHD-associated tumor predisposition",
+  "concept": "Distinguish a transmission-dependent probability of expression from chromosome linkage or successive repeat expansion using genotype-confirmed relatives.",
+  "asks": "Identify the inheritance feature accounting for discordant expression among carriers."
+ },
+ {
+  "id": "q6235",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Stage-dependent sweating during a controlled thermal load",
+  "concept": "Identify sleep stages independently of temperature and interpret a retained but attenuated sweating response in the same participant.",
+  "asks": "Determine what the physiological measurements show during the rapid-eye-movement period."
+ },
+ {
+  "id": "q6236",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of suprabasal keratin filaments in epidermolytic ichthyosis",
+  "concept": "Localize a dominant keratin defect by distinguishing suprabasal cell rupture from basal cell fragility and basement-membrane separation.",
+  "asks": "Identify the structural proteins expected to fail in the injured epidermal layer."
+ },
+ {
+  "id": "q6237",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reversible anterior leg compartment dysfunction with exertion",
+  "concept": "Distinguish exercise-induced intracompartmental muscle and nerve dysfunction from large-vessel disease or diffuse metabolic muscle injury.",
+  "asks": "Diagnose the reproducible episode of exertional pain and weakness."
+ },
+ {
+  "id": "q6238",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local insulin-like growth factor receptor participation in thyroid eye disease",
+  "concept": "Interpret receptor inhibition in orbital fibroblasts when thyroid hormone concentrations and TSH receptor binding do not change.",
+  "asks": "Determine what can be concluded from a reduced orbital tissue response."
+ },
+ {
+  "id": "q6239",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Remote small-bowel ischemic risk during division of an inferior mesenteric collateral",
+  "concept": "Trace pressure-dependent retrograde inflow to an occluded superior mesenteric trunk and predict which intestinal tissue becomes dependent on the vessel at operation.",
+  "asks": "Identify a remote capillary bed that loses its documented inflow during temporary collateral clamping."
+ },
+ {
+  "id": "q6240",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transient hypoglycemia immediately after abrupt cessation of parenteral carbohydrate",
+  "concept": "Diagnose a transient imbalance between intravenous glucose delivery and insulin effect using the timing of hypoglycemia and subsequent fasting tolerance.",
+  "asks": "Identify the cause of the brief postinfusion metabolic episode."
+ },
+ {
+  "id": "q6241",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of cellular delivery of enzyme replacement after development of anti-drug IgG",
+  "concept": "Use paired antibody samples and compartment-specific activity to distinguish an uptake-neutralizing anti-drug response from catalytic inhibition.",
+  "asks": "Identify the step in enzyme replacement impaired by the acquired antibodies."
+ },
+ {
+  "id": "q6242",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lineage-specific markers coexpressed by a single leukemic blast population",
+  "concept": "Distinguish dual lineage differentiation from aberrant nonspecific surface markers or mixed sampling of blasts and residual mature hematopoietic cells.",
+  "asks": "Identify the lineages supported by the validated marker combination."
+ },
+ {
+  "id": "q6243",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "A plantar lateral-foot sesamoid as a landmark of the fibularis longus tendon",
+  "concept": "Use a genuine lateral foot image to identify the tendon containing a visible accessory ossicle and infer its more distal action.",
+  "asks": "Predict the movement most selectively weakened by loss of the tendon at the indicated point."
+ },
+ {
+  "id": "q6244",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining an unfamiliar medical concept through a qualified interpreter",
+  "concept": "When a technical term lacks a direct translation, explain its clinical meaning in everyday language and let the qualified interpreter convey that explanation.",
+  "asks": "Preserve clinician responsibility for explaining a medical concept whose technical label lacks a direct translation."
+ },
+ {
+  "id": "q6245",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Host platelet loss in delayed posttransfusion purpura",
+  "concept": "Posttransfusion purpura can cause extensive loss of the recipient’s own platelets even when they lack the alloantigen against which antibody is detected.",
+  "asks": "Test whether simple clearance of contaminating donor platelets can account for severe delayed thrombocytopenia."
+ },
+ {
+  "id": "q6246",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Positional artifact in esophagogastric junction manometry",
+  "concept": "Contact between a manometry sensor and the esophageal wall can mimic impaired junctional relaxation, especially when the catheter angles within a hiatal hernia.",
+  "asks": "Distinguish focal catheter contact from a functional obstruction using posture, pressure above the junction and independent transit."
+ },
+ {
+  "id": "q6247",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Impaired control of language selection after frontal injury",
+  "concept": "Selecting and maintaining a language in a bilingual conversation can be impaired independently of word knowledge, comprehension, sentence production, and translation.",
+  "asks": "Identify the language function lost when production, comprehension and translation remain accurate in both languages."
+ },
+ {
+  "id": "q6248",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Combined intestinal and central folate transport failure",
+  "concept": "Loss of the proton-coupled folate transporter can impair both intestinal uptake and delivery of folate across the blood-CSF barrier.",
+  "asks": "Use route-specific folate responses to show an absorptive defect plus a separate failure to deliver folate to CSF."
+ },
+ {
+  "id": "q6249",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cloacal exstrophy with exposed hemibladders and intestinal plate",
+  "concept": "Cloacal exstrophy exposes an intestinal plate between two bladder halves and is often accompanied by omphalocele and imperforate anus.",
+  "asks": "Reconstruct the exposed urinary and intestinal compartments to distinguish an open cloacal defect from a closed common channel."
+ },
+ {
+  "id": "q6250",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovery of sarcolemmal exclusion after reperfusion injury",
+  "concept": "Membrane permeability measured at a single time need not represent persistent loss of membrane integrity. Serial tracers can follow the same cells.",
+  "asks": "Compute the conditional proportion of initially permeable fibers that recover a barrier."
+ },
+ {
+  "id": "q6251",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Initial drug sequestration in a new extracorporeal circuit",
+  "concept": "Finite drug binding by a fresh extracorporeal circuit can create a transient loading requirement even when systemic clearance and the later maintenance requirement are unchanged.",
+  "asks": "Use repeated circuit changes and an independent mass balance to distinguish transient drug removal from a higher ongoing clearance."
+ },
+ {
+  "id": "q6252",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Bounds on cumulative event risk with competing deaths and missing outcomes",
+  "concept": "When outcomes are missing, bounds on absolute risk follow from assigning every unknown outcome first to no event and then to an event. A verified event-free death permanently precludes a later event.",
+  "asks": "Compute limits on a one-year event probability while distinguishing permanently precluded events from unobserved outcomes."
+ },
+ {
+  "id": "q6253",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reticular dysgenesis with impaired granulocyte and lymphocyte maturation",
+  "concept": "Reticular dysgenesis due to adenylate kinase 2 deficiency affects granulocyte and lymphocyte development and is associated with sensorineural deafness.",
+  "asks": "Distinguish a combined early hematopoietic differentiation defect from isolated neutrophil loss or isolated thymic failure."
+ },
+ {
+  "id": "q6254",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neonatal aortic coarctation despite a normal pulse oximetry screen",
+  "concept": "Pulse oximetry samples arterial hemoglobin saturation. Severe loss of lower-body flow from aortic coarctation can emerge during ductal closure without marked arterial desaturation.",
+  "asks": "Identify a flow-limiting arch lesion from evolving arm-leg perfusion differences in a well-saturated infant."
+ },
+ {
+  "id": "q6255",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Choosing between feasible tests with competing benefits",
+  "concept": "Shared decision-making connects the specific tradeoffs between feasible options to the patient’s priorities.",
+  "asks": "Explore what the patient values between two acceptable local approaches after a stated travel constraint has been addressed."
+ },
+ {
+  "id": "q6256",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed insulin delivery from plasma to muscle interstitium",
+  "concept": "A delay between a rise in arterial insulin and its appearance in the interstitial fluid can delay glucose uptake even when muscle responds normally to a given local insulin concentration.",
+  "asks": "Separate delivery of circulating insulin to a muscle cell from the cell’s response once present."
+ },
+ {
+  "id": "q6257",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Near-reflex spasm causing apparent bilateral abduction deficits",
+  "concept": "Excess activation of the near response couples convergence and accommodation with pupillary constriction and can mimic bilateral abducens palsies.",
+  "asks": "Use pupil behavior and monocular ductions to distinguish a near response from ocular motor palsy."
+ },
+ {
+  "id": "q6258",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ovulation before the first postpartum menstrual bleed",
+  "concept": "The first postpartum ovulation can precede the first menstrual bleed. Menstruation following an ovulatory cycle is a downstream consequence of luteal regression.",
+  "asks": "Interpret serial ovarian and endometrial events despite continuing amenorrhea during partial weaning."
+ },
+ {
+  "id": "q6259",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovery of vasopressin release near an interrupted pituitary stalk",
+  "concept": "Vasopressin is synthesized by hypothalamic magnocellular neurons. Surviving neurons can release it from axons proximal to a stalk interruption in some patients.",
+  "asks": "Identify the surviving neuronal source when water conservation partially recovers without anterior pituitary recovery."
+ },
+ {
+  "id": "q6260",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distended gallbladder extending to the right lower abdomen",
+  "concept": "An enlarged gallbladder can extend well below the liver and localize pain to the right lower abdomen.",
+  "asks": "Identify the organ responsible for misleading localization of acute tenderness from its continuity on a coronal CT."
+ },
+ {
+  "id": "q6261",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intermittent bladder outlet obstruction from a mobile ureterocele",
+  "concept": "A ureterocele that prolapses into the bladder outlet can intermittently impede emptying from both sides although it originates from one ureter.",
+  "asks": "Use the changing location of a known right-sided distal ureteral sac to explain episodic failure of both kidneys to drain."
+ },
+ {
+  "id": "q6262",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Coexisting upper and lower airway obstruction at different phases of exertion",
+  "concept": "Exercise-induced laryngeal obstruction can coexist with bronchoconstriction. Continuous visualization during activity and serial expiratory measurements after exercise sample different events.",
+  "asks": "Attribute two temporally separate objective abnormalities to the appropriate airway segments."
+ },
+ {
+  "id": "q6263",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of hepatic venous backflow in competing right-heart disorders",
+  "concept": "Systolic hepatic venous flow reversal supports severe tricuspid regurgitation. Prominent expiratory diastolic reversal with ventricular interdependence supports constrictive pericarditis.",
+  "asks": "Match systolic venous reversal to valve incompetence and expiratory diastolic reversal to constrained filling."
  }
 ]
