@@ -1,7 +1,7 @@
 {
-  "total": 458,
+  "total": 463,
   "cdc": {
-    "count": 152,
+    "count": 154,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -83,7 +83,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 54,
+    "count": 55,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -132,7 +132,7 @@
     ]
   },
   "cc0": {
-    "count": 220,
+    "count": 222,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
