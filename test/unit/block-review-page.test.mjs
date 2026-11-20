@@ -78,6 +78,9 @@ function blockPage(world) {
     '@/lib/exam/block-review-core': core,
     '@/lib/exam/launch-link': { EXAM_LINKS },
     '@/lib/exam/report-labels': { LABELS },
+    './ReviewHighlights': loadTypeScript(new URL('../../app/dashboard/blocks/[id]/ReviewHighlights.tsx', import.meta.url), {
+      'react/jsx-runtime': jsx,
+    }),
     './ReviewKeys': { ReviewKeys: (props) => { world.keys = props; return null; } },
   });
   const { default: Page, generateMetadata } = loadTypeScript(new URL('../../app/dashboard/blocks/[id]/page.tsx', import.meta.url), {
@@ -600,6 +603,56 @@ test('review places the tailored rationale and teaching point before the vignett
   assert.match(onlyMark, />Marked question 1 of 1</);
   assert.deepEqual(linksOf(navOf(onlyMark, 'Previous and next question')).map((a) => [a.text, a.href]),
     [['Finish review', '/dashboard']]);
+});
+
+const highlight = (root, start, quote) => ({ root, start, end: start + quote.length, quote });
+async function questionWithReasoning(changes, q = 2) {
+  const questions = IN_PARTS.questions.map(row => row.number === q ? { ...row, ...changes } : row);
+  return blockPage(world({ review: { ...IN_PARTS, questions } }))({ q: String(q) });
+}
+const markedWords = html => [...html.matchAll(/<mark[^>]*>(.*?)<\/mark>/gs)].map(match => match[1]);
+
+test('review places a saved student note beside their rationale and restores exact personal text on their question', async () => {
+  const note = 'My thought <script>\nRecheck the small fraction.';
+  const html = await questionWithReasoning({
+    parts: [{ kind: 'text', text: 'one low, then low again' }],
+    reasoning: { note, highlights: [highlight('stem:0', 14, 'low'), highlight('option:D', 0, 'Option')] },
+  });
+  assert.match(html, /Your answer · D[\s\S]+Not D\.[\s\S]+<h4[^>]*>Your note<\/h4>[\s\S]+My thought &lt;script&gt;\nRecheck the small fraction\.[\s\S]+<h3[^>]*>Teaching point/);
+  assert.deepEqual(markedWords(html), ['low', 'Option']);
+  assert.match(html, /one low, then <mark/);
+  assert.equal(html.includes('<script>'), false);
+  const empty = await questionWithReasoning({ reasoning: { note: '  ', highlights: [] } });
+  assert.doesNotMatch(empty, /Your note|student-highlight/);
+  const legacy = await questionWithReasoning({ teaching: null, reasoning: { note: 'My clue', highlights: [] } });
+  assert.match(legacy, /Your note<\/h4>[\s\S]+My clue/);
+});
+
+test('student highlights retain their own identity when they overlap a decisive finding', async () => {
+  const html = await questionWithReasoning({
+    parts: [{ kind: 'text', text: 'The clue is right here.' }],
+    distinction: { finding: { why: 'Explanation of the clue.', target: { kind: 'phrase', partIndex: 0, quote: 'clue is right' } }, counterfactual: null },
+    reasoning: { note: '', highlights: [highlight('stem:0', 8, ' is right'), highlight('stem:0', 0, 'Bad')] },
+  });
+  assert.deepEqual(markedWords(html), [' is right']);
+  assert.match(html, /<span data-finding-mark="true">clue<mark[^>]*> is right<\/mark><\/span>/);
+  assert.match(html, /Show the decisive finding/);
+});
+
+test('original exam roots restore breaks, plain lab cells, lists, tables and matrix cells without marking other occurrences', async () => {
+  const html = await questionWithReasoning({
+    plainStem: true,
+    parts: [{ kind: 'text', text: 'AA\nAA\nAA' }, { kind: 'text', text: 'Sodium: 40\nCalcium: 40' },
+      { kind: 'list', ordered: false, items: [{ text: 'Same' }, { text: 'Same' }] },
+      { kind: 'table', caption: 'Study data', headers: ['Change'], rows: [['Low'], ['Low']], rowHeaders: false }],
+    matrix: { headers: ['X','Y'], rows: [{ label: 'B', cells: ['↑','↓'] }, { label: 'D', cells: ['↑','↑'] }] },
+    reasoning: { note: '', highlights: [highlight('stem:0', 2, 'AA'), highlight('stem:1:cell:1:1', 0, '40'),
+      highlight('stem:2:list:1', 0, 'Same'), highlight('stem:3:cell:1:0', 0, 'Low'), highlight('matrix:header:1', 0, 'Y'), highlight('option:D:cell:1', 0, '↑')] },
+  });
+  assert.deepEqual(markedWords(html), ['AA','40','Same','Low','Y','↑']);
+  assert.match(html, /AA\n<mark[^>]*>AA<\/mark>\nAA/);
+  assert.match(html, /Sodium: 40\nCalcium: <mark/);
+  assert.match(html, /<span class="sr-only">increased<\/span>/);
 });
 
 test('the teaching point identifies the key beside an attempted miss, with just the row label for a matrix', async () => {

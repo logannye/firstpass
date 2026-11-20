@@ -1,3 +1,4 @@
+import * as studyReasoning from '../../lib/exam/study-reasoning.ts';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import React from 'react';
@@ -13,7 +14,7 @@ test('actual active/resumed item delivery strips explanation content and audit f
     then(resolve,reject){return Promise.resolve({data:table==='items'?[privateItem]:[]}).then(resolve,reject);}};return query;}};
   const { GET, POST }=loadTypeScript(new URL('../../app/api/block/route.ts',import.meta.url),{
     'next/server':{NextResponse:Response},'@/lib/supabase/server':{createClient:async()=>({auth:{getUser:async()=>({data:{user:{id:'owner'}}})}})},
-    '@/lib/exam/db':{serviceClient:()=>db},'@/lib/exam/planning-roster': {}, '@/lib/exam/plan':{},'@/lib/exam/history':{},'@/lib/exam/session':{},'@/lib/exam/limits':{},
+    '@/lib/exam/study-reasoning':studyReasoning,'@/lib/exam/db':{serviceClient:()=>db},'@/lib/exam/planning-roster': {}, '@/lib/exam/plan':{},'@/lib/exam/history':{},'@/lib/exam/session':{},'@/lib/exam/limits':{},
     '@/lib/billing/membership':{accessFor:()=>{throw Error('resume must not read membership');},weeklyFor:()=>{throw Error('resume must not read allowance');}},
     '@/lib/billing/runtime':{billingLive:()=>{throw Error('resume must not consult new-purchase settings');}},
     '@/lib/billing/start-decision':{startDecision:()=>{throw Error('resume must not admit a new block');}},
@@ -36,7 +37,7 @@ test('ending an Exam block during a running day never reads or returns keys or e
   const db={from(table){if(['items','responses'].includes(table))privateReads++;return{select(){return this;},eq(){return this;},maybeSingle:async()=>({data:table==='blocks'?block:day})};}};
   const { POST }=loadTypeScript(new URL('../../app/api/block/[id]/end/route.ts',import.meta.url),{
     'next/server':{NextResponse:Response},'@/lib/supabase/server':{createClient:async()=>({auth:{getUser:async()=>({data:{user:{id:'owner'}}})}})},
-    '@/lib/exam/db':{serviceClient:()=>db},'@/lib/exam/session':{examSessionSnapshot:()=>({phase:'break'})},
+    '@/lib/exam/study-reasoning':studyReasoning,'@/lib/exam/db':{serviceClient:()=>db},'@/lib/exam/session':{examSessionSnapshot:()=>({phase:'break'})},
     '@/lib/exam/explanations':{approvedPoint:()=>{throw Error('must not read explanation');}},
     '@/lib/exam/report-core':{REPORTS_START:'2026-11-13T00:00:00.000Z'},
   });
@@ -51,7 +52,7 @@ test('review page authenticates before private reads and renders text without ex
     'react/jsx-runtime':jsx,'next/link':({children,...props})=>React.createElement('a',props,children),
     'next/navigation':{redirect:path=>{throw Error(path);},notFound:()=>{throw Error('not found');}},
     '@/lib/supabase/server':{createClient:async()=>({auth:{getUser:async()=>({data:{user}})}})},
-    '@/lib/exam/db':{serviceClient:()=>{reads++;return{};}},
+    '@/lib/exam/study-reasoning':studyReasoning,'@/lib/exam/db':{serviceClient:()=>{reads++;return{};}},
     '@/lib/exam/review':{loadExamReview:async()=>({blocks:[{number:1,questions:[{number:1,chosen:null,answer:'B',answerText:'<script>fixture</script>',explanation:'<img src=x onerror=alert(1)>\n\nFixture paragraph'},{number:2,chosen:'A',chosenText:'First',answer:'B',answerText:'Second',explanation:null}]}]})},
     '@/components/site/Wordmark':{Wordmark:()=>React.createElement('span',null,'firstpass')},
   });

@@ -26,11 +26,12 @@ export function Operator() {
 // desktop widths, a single readable column below that. The effective date is
 // the date of the policies; a page that is not one (the image credits) leaves
 // it off with dated={false}.
-export function LegalPage({ title, intro, sections, dated = true }: {
+export function LegalPage({ title, intro, sections, dated = true, effective = LEGAL.effective }: {
   title: string;
   intro: React.ReactNode;
   sections: LegalSection[];
   dated?: boolean;
+  effective?: string;
 }) {
   return (
     <div className="flex min-h-dvh flex-col">
@@ -62,7 +63,7 @@ export function LegalPage({ title, intro, sections, dated = true }: {
           <h1 className="font-display text-[2.5rem] font-medium leading-[1.08] tracking-[-0.015em] text-ink sm:text-5xl">
             {title}
           </h1>
-          {dated && <p className="!mt-4 text-[0.9375rem] !text-muted">Effective {LEGAL.effective}</p>}
+          {dated && <p className="!mt-4 text-[0.9375rem] !text-muted">Effective {effective}</p>}
           <div className="mt-8 text-lg">{intro}</div>
           {sections.map((s) => (
             <section key={s.id} id={s.id} aria-labelledby={`${s.id}-title`} className="scroll-mt-8">

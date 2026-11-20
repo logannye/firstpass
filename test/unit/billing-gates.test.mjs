@@ -1,3 +1,4 @@
+import * as studyReasoning from '../../lib/exam/study-reasoning.ts';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { billingLive } from '../../lib/billing/runtime.ts';
@@ -101,6 +102,7 @@ function routeFixture({ mode, resuming = false, full = false, live = true, offer
   const deps = {
     'next/server': {NextResponse: Response},
     '@/lib/supabase/server': {createClient: async () => ({auth:{getUser:async()=>({data:{user:{id:'owner'}}})}})},
+    '@/lib/exam/study-reasoning': studyReasoning,
     '@/lib/exam/db': {serviceClient:()=>db},
     '@/lib/exam/session': {findActiveExamSession:async()=>session,normalizeExamSession:async(_db,s)=>s,
       examSessionSnapshot:s=>s,newExamSessionInsert:()=>({})},

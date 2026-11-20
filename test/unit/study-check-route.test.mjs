@@ -1,3 +1,4 @@
+import * as studyReasoning from '../../lib/exam/study-reasoning.ts';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { loadTypeScript } from '../load-typescript.mjs';
@@ -51,6 +52,7 @@ function fixture({ block = owned, includeParts = true, revisionMatches = true, u
     '@/lib/supabase/server': { createClient: async () => ({ auth: {
       getUser: async () => ({ data: { user: user ? { id: user } : null } }),
     } }) },
+    '@/lib/exam/study-reasoning': studyReasoning,
     '@/lib/exam/db': { serviceClient: () => db }, '@/lib/exam/explanations': approvals,
   };
   const route = loadTypeScript(new URL('../../app/api/block/[id]/check/route.ts', import.meta.url), deps);

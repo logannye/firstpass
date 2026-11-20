@@ -150,6 +150,7 @@ html.white-on-black .dialog .closeButton:focus {
    #noteBox and the two buttons below it out past #notes's own fixed 185px
    height. */
 #notes .modal-dialog { margin-top: 40px; padding: 0 10px; }
+#notes .noteReviewHint { position: absolute; top: 12px; left: 10px; margin: 0; font-size: 14px; line-height: 18px; }
 
 /* reference/itd-panels.txt:10247 — outer 354x106, content 348x100. Width/
    height are the OUTER 354x106 for the same border-box reason as #notes

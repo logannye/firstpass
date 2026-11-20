@@ -1,3 +1,4 @@
+import * as studyReasoning from '../../lib/exam/study-reasoning.ts';
 // How the server tells the study-block planner what a student has already
 // been given: lib/exam/history.ts reads it, app/api/block/route.ts passes it
 // on, and lib/exam/plan.ts hands it to js/blockplan.js with the discipline
@@ -139,6 +140,7 @@ function route({
   const { GET, POST } = loadTypeScript(new URL('../../app/api/block/route.ts', import.meta.url), {
     'next/server': { NextResponse: Response },
     '@/lib/supabase/server': { createClient: async () => ({ auth: { getUser: async () => ({ data: { user } }) } }) },
+    '@/lib/exam/study-reasoning': studyReasoning,
     '@/lib/exam/db': { serviceClient: () => db },
     '@/lib/exam/session': {
       findActiveExamSession: async () => mode === 'exam' ? { id: 'day', status: 'block', current_block_index: 0 } : activeExam,

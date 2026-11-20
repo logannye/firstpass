@@ -37,6 +37,7 @@
       '<div class="modal-dialog">' +
         // maxlength=700 -- reference/itd-dom.html:143's own <textarea
         // maxlength="700" ...> for #noteBox, quoted verbatim.
+        '<p class="noteReviewHint" hidden>Saved with this question for review.</p>' +
         '<textarea id="noteBox" aria-label="Notes for this item" maxlength="700"></textarea>' +
       '</div>' +
       '<button class="saveandclose" type="button">Save and Close</button>' +
@@ -46,7 +47,7 @@
     el.querySelector(".closeButton").addEventListener("click", close);
     el.querySelector(".saveandclose").addEventListener("click", saveAndClose);
     el.querySelector(".deletenote").addEventListener("click", function () {
-      root.S1.state.setNote(openForId, "");
+      writeNote("");
       el.querySelector("#noteBox").value = "";
       close();
       root.S1.app.syncRail();
@@ -60,11 +61,17 @@
     });
   }
 
+  function writeNote(text) {
+    var changed = (root.S1.state.get().notes[openForId] || "") !== text;
+    root.S1.state.setNote(openForId, text);
+    if (changed && root.S1.app.saveReasoning) root.S1.app.saveReasoning(openForId, "note");
+  }
+
   // Shared by the Save and Close button and flush() (called from
   // js/app.js's go() before every navigation) — always writes to
   // openForId, never to whatever S1.state.current() happens to be right now.
   function saveAndClose() {
-    root.S1.state.setNote(openForId, el.querySelector("#noteBox").value);
+    writeNote(el.querySelector("#noteBox").value);
     close();
     // syncRail(), not refresh(): refresh() rebuilds the item DOM and would
     // discard any stem highlights the user has applied (same reasoning as
@@ -76,6 +83,8 @@
   function open() {
     var st = root.S1.state.get(), q = root.S1.state.current();
     openForId = q.id;
+    var hint = el.querySelector(".noteReviewHint");
+    if (hint) hint.hidden = !(st.mode === "study" && st.reasoningRevisions && st.reasoningRevisions[q.id]);
     el.querySelector("#noteBox").value = st.notes[q.id] || "";
     el.hidden = false;
     document.getElementById("Note").classList.add("open");

@@ -511,3 +511,30 @@ test('the signed-in shell resolves its active block and exam day in a single req
   assert.deepEqual(await api.resumeWork(), { blockId: null });
   assert.deepEqual(seen, [['/api/block?resume=1', 'GET']]);
 });
+
+test('reasoning PATCH writes one item in edit order and keeps a failed draft for final submission', async () => {
+  const revision = 'a'.repeat(64);
+  const active = { blockId: 'b1', reasoningEdits: { q1: { revision, note: 'First thought' } } };
+  const state = { get: () => active, acknowledgeReasoning(_block, id, sent) {
+    if (active.reasoningEdits[id] === sent) delete active.reasoningEdits[id];
+  } };
+  const requests = [], replies = [];
+  const api = loadApi((url, options) => new Promise(resolve => {
+    requests.push({ url, body: JSON.parse(options.body) }); replies.push(resolve);
+  }), null, { S1: { state } });
+  const first = api.syncReasoning('b1', 'q1');
+  active.reasoningEdits.q1 = { revision, note: 'Revised thought' };
+  const second = api.syncReasoning('b1', 'q1');
+  assert.equal(requests.length, 1);
+  replies.shift()({ ok: true, json: async () => ({ saved: true }) });
+  await first;
+  await new Promise(resolve => setImmediate(resolve));
+  assert.deepEqual(requests[1], { url: '/api/block/b1/reasoning', body: { itemId: 'q1', revision, note: 'Revised thought' } });
+  replies.shift()({ ok: false, status: 503, json: async () => ({}) });
+  await second;
+  assert.equal(active.reasoningEdits.q1.note, 'Revised thought');
+  const retry = api.syncReasoning('b1', 'q1');
+  replies.shift()({ ok: true, json: async () => ({ saved: true }) });
+  await retry;
+  assert.deepEqual(active.reasoningEdits, {});
+});

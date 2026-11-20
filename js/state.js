@@ -89,6 +89,7 @@
       blockId: null,
       mode: "study", examSession: null, examSnapshotReceivedAt: null, examClockAnchor: null,
       currentIndex: 0, answers: {}, marked: {}, notes: {}, annotations: {},
+      reasoningRevisions: {}, reasoningEdits: {}, reasoningFields: {},
       strikeouts: {}, feedbackMode: "block", checkedAnswers: {},
       blockSecondsRemaining: 60 * 60, daySecondsRemaining: 60 * 60,
       theme: "default", zoom: "zoom100", strikeoutVisible: true,
@@ -153,10 +154,67 @@
       var start = Number(record && record.start), end = Number(record && record.end);
       if (!Number.isSafeInteger(start) || !Number.isSafeInteger(end) ||
           start < 0 || end <= start || end > 1000000) return null;
-      return { root: rootKey, start: start, end: end };
+      var clean = { root: rootKey, start: start, end: end };
+      if (typeof record.quote === "string" && record.quote.length === end - start) clean.quote = record.quote;
+      return clean;
     }).filter(Boolean).slice(0, 200);
     if (clean.length) s.annotations[id] = clean; else delete s.annotations[id];
     return clean;
+  }
+  // Drafts are field-specific. An old, browser-only note or highlight is never
+  // uploaded merely because this block was reopened after account saving shipped.
+  function installReasoning(block) {
+    if (!block.reasoningRevisions) { s.reasoningRevisions = {}; return; }
+    var previous = s.reasoningRevisions || {};
+    var saved = block.reasoningByItem || {};
+    s.reasoningRevisions = block.reasoningRevisions;
+    questionIds().forEach(function (id) {
+      var remote = saved[id], fields = s.reasoningFields[id] || {};
+      var localOnly = (s.annotations[id] || []).filter(function (r) { return !r.quote; });
+      if (previous[id] && previous[id] !== s.reasoningRevisions[id]) {
+        delete s.reasoningEdits[id];
+        delete s.notes[id];
+        localOnly = [];
+        setAnnotations(id, []);
+      }
+      var draft = s.reasoningEdits[id] || {};
+      if ((remote && remote.note) || fields.note || "note" in draft) {
+        setNote(id, "note" in draft ? draft.note : remote && remote.note || "");
+        fields.note = true;
+      }
+      if (remote || fields.highlights || "highlights" in draft) {
+        var ranges = "highlights" in draft ? draft.highlights : remote && remote.highlights || [];
+        setAnnotations(id, localOnly.concat(ranges));
+        fields.highlights = true;
+      }
+      if (fields.note || fields.highlights) s.reasoningFields[id] = fields;
+    });
+    save();
+  }
+
+  function editReasoning(id, field) {
+    var revision = s.reasoningRevisions[id];
+    if (s.mode !== "study" || !revision) return;
+    var value = field === "note" ? s.notes[id] || "" :
+      (s.annotations[id] || []).filter(function (range) { return typeof range.quote === "string"; });
+    var draft = Object.assign({}, s.reasoningEdits[id] || {}, { revision: revision });
+    draft[field] = value;
+    s.reasoningEdits[id] = draft;
+    (s.reasoningFields[id] || (s.reasoningFields[id] = {}))[field] = true;
+    save();
+  }
+
+  function acknowledgeReasoning(blockId, id, sent) {
+    if (s.blockId !== blockId || !s.reasoningEdits[id]) return;
+    var draft = s.reasoningEdits[id];
+    if (draft.revision !== sent.revision) return;
+    var remaining = Object.assign({}, draft);
+    ["note", "highlights"].forEach(function (field) {
+      if (field in sent && draft[field] === sent[field]) delete remaining[field];
+    });
+    if ("note" in remaining || "highlights" in remaining) s.reasoningEdits[id] = remaining;
+    else delete s.reasoningEdits[id];
+    save();
   }
   function toggleStrikeout(id, letter) {
     if (answerLocked(id)) return;
@@ -376,6 +434,7 @@
     setBlockId: setBlockId, installStudyFeedback: installStudyFeedback, recordChecked: recordChecked,
     answerLocked: answerLocked, setChecking: setChecking, feedbackPaused: feedbackPaused,
     setNote: setNote, setAnnotations: setAnnotations,
+    installReasoning: installReasoning, editReasoning: editReasoning, acknowledgeReasoning: acknowledgeReasoning,
     toggleStrikeout: toggleStrikeout, isStruck: isStruck,
     goto: goto_, current: current, count: count, railItems: railItems,
     save: save, load: load, reset: reset,

@@ -16,13 +16,26 @@ function canonical(value: any): any {
 // Bind all displayed content, option ordering, the answer key and media
 // references. Tags/status do not change what was reviewed. Media bytes must
 // retain immutable filenames; changing an exhibit requires a new reference.
+function displayedContent(q: any) {
+  return {
+    id: q.id, stem: q.stem, options: q.options, stemBlocks: q.stemBlocks ?? q.stem_blocks ?? null,
+    optionHeaders: q.optionHeaders ?? q.option_headers ?? null, media: q.media ?? null,
+  };
+}
+
+function digest(value: unknown): string {
+  return createHash('sha256').update(JSON.stringify(canonical(value))).digest('hex');
+}
+
 export function questionHash(q: any): string {
   if (typeof q?.id !== 'string' || typeof q.stem !== 'string' || typeof q.answer !== 'string' || !Array.isArray(q.options)) throw new Error('invalid question revision');
-  return createHash('sha256').update(JSON.stringify(canonical({
-    id: q.id, stem: q.stem, answer: q.answer, options: q.options,
-    stemBlocks: q.stemBlocks ?? q.stem_blocks ?? null,
-    optionHeaders: q.optionHeaders ?? q.option_headers ?? null, media: q.media ?? null,
-  }))).digest('hex');
+  return digest({ ...displayedContent(q), answer: q.answer });
+}
+
+// The pre-submit browser may receive this digest. It includes only fields it
+// already sees. Never send questionHash, which would allow testing answer keys.
+export function publicQuestionHash(q: any): string {
+  return digest(displayedContent(q));
 }
 
 function validReviewTimestamp(value: unknown): boolean {

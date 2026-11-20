@@ -262,6 +262,13 @@ test('a stem in parts is shown in its parts, a chart as its numbers', () => {
       rows: [['Mean arterial pressure', '88']], rowHeaders: true },
   ]);
 
+  assert.deepEqual(parts({ stemBlocks: [
+    { type: 'paragraph', content: [{ text: 'First', bold: true }, { type: 'break' }, { text: 'second' }] },
+    { type: 'list', ordered: true, items: [{ content: [{ text: 'one', italic: true }] }, 'two'] },
+  ] }), [
+    { kind: 'text', text: 'First\nsecond', breaks: [5] },
+    { kind: 'list', ordered: true, items: [{ text: 'one' }, { text: 'two' }] },
+  ]);
   // No parts: the plain stem, paragraph by paragraph.
   const plain = [{ kind: 'text', text: 'One.' }, { kind: 'text', text: 'Two.' }];
   for (const stemBlocks of [undefined, null, [], 'x']) {
@@ -271,9 +278,9 @@ test('a stem in parts is shown in its parts, a chart as its numbers', () => {
   // A part this page cannot show: the plain stem, whole, and not half of the parts.
   for (const part of [
     { type: 'table', headers: ['a', 'b'], rows: [['1']] },
-    { type: 'list', items: ['x'] },
+    { type: 'list', items: [null] },
     { type: 'heading', text: 17 },
-    { type: 'paragraph', content: [{ text: 'x', bold: true }] },
+    { type: 'paragraph', content: [{ unexpected: true }] },
     { type: 'chart', values: [] },
     { type: 'chart', values: [1, 'x'] },
     { type: 'chart', data: [1, 2] },

@@ -16,6 +16,8 @@
 // in Node as it is, can follow the import.
 import { ACTIVITY_START, SLOW_SECONDS, type AnswerChange } from './activity-core.ts';
 
+import type { StudyReasoning } from './study-reasoning';
+
 export type ReviewFilter = 'all' | 'wrong' | 'marked' | 'slow' | 'changed';
 export const FILTERS: ReviewFilter[] = ['all', 'wrong', 'marked', 'slow', 'changed'];
 
@@ -42,6 +44,8 @@ export type BlockQuestion = {
   // parts: see teachingOf. null when it is not, or when there is none.
   teaching: Teaching | null;
   distinction?: ReviewDistinction;
+  reasoning?: StudyReasoning;
+  plainStem?: true;
   // The bank's own keys for the question's system and disciplines. null and
   // [] when the row carries none.
   system: string | null; disciplines: string[];
@@ -74,10 +78,11 @@ export type Teaching = {
 
 // Plain text, clinical record headings, a data table, or a chart given as its numbers.
 export type StemPart =
-  | { kind: 'text'; text: string }
-  | { kind: 'heading'; text: string }
+  | { kind: 'text'; text: string; breaks?: number[] }
+  | { kind: 'heading'; text: string; breaks?: number[] }
+  | { kind: 'list'; ordered: boolean; items: { text: string; breaks?: number[] }[] }
   | { kind: 'table'; caption: string; headers: string[]; rows: string[][]; rowHeaders: boolean }
-  | { kind: 'chart'; title: string; caption: string; columnHeaders?: [string, string]; points: { label: string; value: number }[] };
+  | { kind: 'chart'; title: string; caption: string; ticks?: number[]; columnHeaders?: [string, string]; points: { label: string; value: number }[] };
 
 export type BlockReview = {
   endedAt: string; size: number; correct: number; given: number;
@@ -126,6 +131,25 @@ function figuresOf(media: unknown): { src: string; alt: string }[] {
 // The exam screen draws at most this many points of a chart (js/item.js).
 const CHART_POINTS = 12;
 
+// The exam's fixed inline vocabulary contributes text nodes and <br> elements.
+// A break is represented as a newline in review, but has no offset in a DOM Range.
+function reviewInline(value: unknown): { text: string; breaks?: number[] } | null {
+  const pieces = Array.isArray(value) ? value.flat(Infinity) : [value];
+  let text = '';
+  const breaks: number[] = [];
+  for (const piece of pieces) {
+    if (piece && typeof piece === 'object' && piece.type === 'break') {
+      breaks.push(text.length);
+      text += '\n';
+    } else if (typeof piece === 'string' || (piece && typeof piece.text === 'string')) {
+      text += typeof piece === 'string' ? piece : piece.text;
+    } else {
+      return null;
+    }
+  }
+  return breaks.length ? { text, breaks } : { text };
+}
+
 // A stem as it is shown. Most stems are plain words, shown paragraph by
 // paragraph. A stem written in parts (the bank's `stemBlocks`) is shown in
 // those parts, and a chart among them as its numbers: the plain stem beside
@@ -135,16 +159,24 @@ const CHART_POINTS = 12;
 // Preserve supported text, tables and chart data. If any block contains an
 // unsupported format, the plain stem remains the fallback for the whole item.
 export function stemPartsOf(stem: string, blocks: unknown): StemPart[] {
-  const plain = (): StemPart[] => String(stem ?? '').split(/\n\s*\n/).map((text) => ({ kind: 'text', text }));
+  const plain = (): StemPart[] => String(stem ?? '').split(/\n[ \t]*\n+/).map((text) => ({ kind: 'text', text }));
   if (!Array.isArray(blocks) || !blocks.length) return plain();
   const parts: StemPart[] = [];
   for (const entry of blocks) {
     const block = entry as Record<string, unknown> | null;
     if (!block || typeof block !== 'object') return plain();
-    if (block.type === 'paragraph' && typeof block.text === 'string') {
-      parts.push({ kind: 'text', text: block.text });
-    } else if (block.type === 'heading' && typeof block.text === 'string' && block.content == null) {
-      parts.push({ kind: 'heading', text: block.text });
+    if (block.type === 'paragraph' || block.type === 'heading') {
+      const content = reviewInline(block.content ?? block.text);
+      if (!content) return plain();
+      parts.push({ kind: block.type === 'heading' ? 'heading' : 'text', ...content });
+    } else if (block.type === 'list' && Array.isArray(block.items)) {
+      const items = [];
+      for (const item of block.items.slice(0, 50)) {
+        const content = reviewInline(item?.content ?? item);
+        if (!content) return plain();
+        items.push(content);
+      }
+      parts.push({ kind: 'list', ordered: block.ordered === true, items });
     } else if (block.type === 'table' && Array.isArray(block.headers) && block.headers.length > 0
       && block.headers.length <= 20 && block.headers.every((header) => typeof header === 'string')
       && Array.isArray(block.rows) && block.rows.length > 0 && block.rows.length <= 100
@@ -164,6 +196,8 @@ export function stemPartsOf(stem: string, blocks: unknown): StemPart[] {
         kind: 'chart',
         title: typeof block.title === 'string' ? block.title : '',
         caption: typeof block.caption === 'string' ? block.caption : '',
+        ...(Array.isArray(block.yTicks) ? { ticks: block.yTicks.slice(0, 12).filter((v): v is number =>
+          typeof v === 'number' && Number.isFinite(v) && v >= 0) } : {}),
         ...(xAxis || yAxis ? { columnHeaders: [xAxis || 'Point', yAxis || 'Value'] as [string, string] } : {}),
         points: (block.values as number[]).slice(0, CHART_POINTS).map((value, index) => ({
           // A point with no label is numbered, as on the exam screen.
@@ -245,7 +279,7 @@ function lettersOf(answers: unknown, chosen: string | null): string[] {
 export function buildBlockReview(input: {
   block: { item_ids: string[]; size: number; started_at: string; ended_at: string };
   items: ReviewItem[];
-  responses: { item_id: string; chosen: string | null; marked: boolean }[];
+  responses: { item_id: string; chosen: string | null; marked: boolean; reasoning?: StudyReasoning }[];
   activity: { item_id: string; seconds_open: number; answers: AnswerChange[] }[];
 }, distinctionFor?: (item: ReviewItem, question: BlockQuestion) => ReviewDistinction | undefined): BlockReview {
   const items = new Map(input.items.map((row) => [row.id, row]));
@@ -292,6 +326,12 @@ export function buildBlockReview(input: {
         ? item.disciplines.filter((key): key is string => typeof key === 'string' && key !== '')
         : [],
     };
+    if (response?.reasoning) {
+      question.reasoning = response.reasoning;
+      if (response.reasoning.highlights.length && !(Array.isArray(item.stemBlocks) && item.stemBlocks.length)) {
+        question.plainStem = true;
+      }
+    }
     const distinction = distinctionFor?.(item, question);
     if (distinction) question.distinction = distinction;
     return question;

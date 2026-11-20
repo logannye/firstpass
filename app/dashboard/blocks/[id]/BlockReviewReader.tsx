@@ -11,6 +11,8 @@ import { EXAM_LINKS } from '@/lib/exam/launch-link';
 import { percentOf } from '@/lib/exam/report-core';
 import { LABELS } from '@/lib/exam/report-labels';
 import { ReviewKeys } from './ReviewKeys';
+import { reviewParagraph, reviewText } from './ReviewHighlights';
+import type { StudyHighlight } from '@/lib/exam/study-reasoning';
 
 // Where a link to a question lands: on the question, not on the top of the
 // page. On a phone the rail of a long block is taller than the screen.
@@ -163,20 +165,31 @@ function FindingEvidence({ finding, children }: { finding: ReviewFinding; childr
   );
 }
 
-function StemParagraph({ text, finding, partIndex }: { text: string; finding?: ReviewFinding; partIndex: number }) {
+function StemParagraph({ text, finding, partIndex, highlights, plain, breaks }: {
+  text: string; finding?: ReviewFinding; partIndex: number; highlights: StudyHighlight[]; plain: boolean; breaks?: number[];
+}) {
   const target = finding?.target;
-  if (!finding || target?.kind !== 'phrase' || target.partIndex !== partIndex) {
-    return <p className="whitespace-pre-line">{text}</p>;
-  }
-  const start = text.indexOf(target.quote);
+  const quote = target?.kind === 'phrase' && target.partIndex === partIndex ? target.quote : null;
+  const start = quote ? text.indexOf(quote) : -1;
+  const editorial = quote && start >= 0 ? { start, end: start + quote.length } : undefined;
+  const paragraph = <p className="whitespace-pre-line">
+    {reviewParagraph(text, `stem:${partIndex}`, highlights, plain, breaks, editorial)}
+  </p>;
+  return finding && editorial ? <FindingEvidence finding={finding}>{paragraph}</FindingEvidence> : paragraph;
+}
+
+function StudentNote({ text }: { text: string }) {
   return (
-    <FindingEvidence finding={finding}>
-      <p className="whitespace-pre-line">{text.slice(0, start)}<span data-finding-mark>{target.quote}</span>{text.slice(start + target.quote.length)}</p>
-    </FindingEvidence>
+    <section aria-label="Your note" className="mt-3 border-l-2 border-amber-500 pl-3 text-ink">
+      <h4 className="text-sm font-semibold leading-snug">Your note</h4>
+      <p className="mt-1 whitespace-pre-wrap leading-snug">{text}</p>
+    </section>
   );
 }
 
-function AnswerMatrix({ matrix, chosen, answer, target }: { matrix: OptionMatrix; chosen: string | null; answer: string; target?: MatrixFinding }) {
+function AnswerMatrix({ matrix, chosen, answer, target, highlights }: {
+  matrix: OptionMatrix; chosen: string | null; answer: string; target?: MatrixFinding; highlights: StudyHighlight[];
+}) {
   const selected = matrix.rows.find((row) => row.label === chosen);
   const correct = matrix.rows.find((row) => row.label === answer);
   const differs = matrix.headers.map((_, index) => selected && correct &&
@@ -191,7 +204,7 @@ function AnswerMatrix({ matrix, chosen, answer, target }: { matrix: OptionMatrix
             <th scope="col" className={`${heading} w-[6.5rem] sm:w-[8.5rem]`}>Answer</th>
             {matrix.headers.map((header, index) => (
               <th key={index} scope="col" className={`${heading} border-l border-rule`}>
-                {header}
+                {reviewText(header, `matrix:header:${index}`, highlights)}
                 {differs[index] && <span className="block text-sm font-medium text-chrome">Answers differ</span>}
               </th>
             ))}
@@ -210,7 +223,7 @@ function AnswerMatrix({ matrix, chosen, answer, target }: { matrix: OptionMatrix
                 </th>
                 {row.cells.map((cell, index) => (
                   <td key={index} data-finding-mark={target?.rowLabel === row.label && target.columnIndex === index || undefined} className={`border-b border-l border-rule px-3 py-2.5 align-top ${(given || key) && differs[index] ? 'bg-mist font-semibold' : ''}`}>
-                    {cellWord(cell) === cell ? cell : <><span aria-hidden="true">{cell}</span><span className="sr-only">{cellWord(cell)}</span></>}
+                    {cellWord(cell) === cell ? reviewText(cell, `option:${row.label}:cell:${index}`, highlights) : <><span aria-hidden="true">{reviewText(cell, `option:${row.label}:cell:${index}`, highlights)}</span><span className="sr-only">{cellWord(cell)}</span></>}
                   </td>
                 ))}
               </tr>
@@ -233,7 +246,9 @@ function Question({ q, of, progress, next, nextLabel }: {
   const rationale = teaching?.given ?? teaching?.right;
   const finding = q.distinction?.finding;
   const target = finding?.target;
-  const matrix = q.matrix && <AnswerMatrix matrix={q.matrix} chosen={q.chosen} answer={q.answer}
+  const highlights = q.reasoning?.highlights ?? [];
+  const note = q.reasoning?.note.trim() ? q.reasoning.note : null;
+  const matrix = q.matrix && <AnswerMatrix matrix={q.matrix} chosen={q.chosen} answer={q.answer} highlights={highlights}
     target={target?.kind === 'matrix' ? target : undefined} />;
   return (
     <article id={QUESTION} tabIndex={-1} aria-labelledby="question-title" className="group/question min-w-0 scroll-mt-6 break-words focus-visible:outline-none">
@@ -256,6 +271,7 @@ function Question({ q, of, progress, next, nextLabel }: {
               {!q.matrix && `. ${rationale.label === q.answer ? q.answerText : q.chosenText ?? q.chosen}`}
             </h3>
             <p className="mt-1.5 leading-snug">{rationale.why}</p>
+            {note && <StudentNote text={note} />}
             {q.distinction?.counterfactual && (
               <details className="mt-3 border-t border-rule pt-2">
                 <summary className="cursor-pointer text-sm font-semibold text-chrome">When would my answer be right?</summary>
@@ -276,6 +292,7 @@ function Question({ q, of, progress, next, nextLabel }: {
           </div>
         </section>
       )}
+      {note && !(teaching && rationale) && <StudentNote text={note} />}
       {about && <p className="mt-2 text-sm text-muted">{about}</p>}
       {(q.seconds !== null || q.changed) && (
         <p className="mt-2 flex flex-wrap gap-x-6 gap-y-1 text-sm tabular-nums text-muted">
@@ -286,36 +303,47 @@ function Question({ q, of, progress, next, nextLabel }: {
 
       <div className="mt-6 max-w-[70ch] space-y-3 leading-relaxed text-ink">
         {q.parts.map((part, index) => part.kind === 'text'
-          ? <StemParagraph key={index} text={part.text} finding={finding} partIndex={index} />
-          : part.kind === 'heading' ? <h3 key={index} className="font-semibold">{part.text}</h3>
+          ? <StemParagraph key={index} text={part.text} finding={finding} partIndex={index} highlights={highlights} plain={!!q.plainStem} breaks={part.breaks} />
+          : part.kind === 'heading' ? <h3 key={index} className="whitespace-pre-line font-semibold">{reviewText(part.text, `stem:${index}`, highlights, part.breaks)}</h3>
+          : part.kind === 'list' ? (() => {
+            const List = part.ordered ? 'ol' : 'ul';
+            return <List key={index} className={part.ordered ? 'list-decimal pl-6' : 'list-disc pl-6'}>
+              {part.items.map((item, row) => <li key={row} className="whitespace-pre-line">{reviewText(item.text, `stem:${index}:list:${row}`, highlights, item.breaks)}</li>)}
+            </List>;
+          })()
           : part.kind === 'table' ? (
             <div key={index} className="overflow-x-auto">
               <table className="text-left tabular-nums">
-                {part.caption && <caption className="pb-2 text-left font-semibold">{part.caption}</caption>}
-                <thead><tr>{part.headers.map((header, i) => <th key={i} scope="col" className="pr-6">{header}</th>)}</tr></thead>
+                {part.caption && <caption className="pb-2 text-left font-semibold">{reviewText(part.caption, `stem:${index}:caption`, highlights)}</caption>}
+                <thead><tr>{part.headers.map((header, i) => <th key={i} scope="col" className="pr-6">{reviewText(header, `stem:${index}:header:${i}`, highlights)}</th>)}</tr></thead>
                 <tbody>{part.rows.map((row, i) => <tr key={i}>{row.map((cell, j) => j === 0 && part.rowHeaders
-                  ? <th key={j} scope="row" className="pr-6 font-normal">{cell}</th>
-                  : <td key={j} className="pr-6">{cell}</td>)}</tr>)}</tbody>
+                  ? <th key={j} scope="row" className="pr-6 font-normal">{reviewText(cell, `stem:${index}:cell:${i}:${j}`, highlights)}</th>
+                  : <td key={j} className="pr-6">{reviewText(cell, `stem:${index}:cell:${i}:${j}`, highlights)}</td>)}</tr>)}</tbody>
               </table>
             </div>
           ) : (
             // A chart of the stem, as its numbers.
             <figure key={index}>
               <table>
-                {part.title && <caption className="pb-2 text-left font-semibold">{part.title}</caption>}
+                {part.title && <caption className="pb-2 text-left font-semibold">{reviewText(part.title, `stem:${index}:title`, highlights)}</caption>}
                 {part.columnHeaders && <thead><tr>{part.columnHeaders.map((header, column) => (
-                  <th key={column} scope="col" className="pr-8 text-left">{header}</th>
+                  <th key={column} scope="col" className="pr-8 text-left">{reviewText(header, `stem:${index}:${column ? 'y-axis' : 'x-axis'}`, highlights)}</th>
                 ))}</tr></thead>}
                 <tbody>
                   {part.points.map((point, at) => (
                     <tr key={at}>
-                      <th scope="row" className="pr-8 text-left font-normal">{point.label}</th>
+                      <th scope="row" className="pr-8 text-left font-normal">{reviewText(point.label, `stem:${index}:label:${at}`, highlights)}</th>
                       <td className="tabular-nums">{point.value}</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
-              {part.caption && <figcaption className="mt-2 text-sm text-muted">{part.caption}</figcaption>}
+              {part.ticks && highlights.some(mark => mark.root.startsWith(`stem:${index}:tick:`)) && (
+                <p className="mt-2 text-sm text-muted">Vertical axis ticks {part.ticks.map((value, tick) => (
+                  <span key={tick}>{tick ? ', ' : ''}{reviewText(String(value), `stem:${index}:tick:${tick}`, highlights)}</span>
+                ))}</p>
+              )}
+              {part.caption && <figcaption className="mt-2 text-sm text-muted">{reviewText(part.caption, `stem:${index}:caption`, highlights)}</figcaption>}
             </figure>
           ))}
         {q.figures.map((figure, index) => {
@@ -348,7 +376,7 @@ function Question({ q, of, progress, next, nextLabel }: {
                   key ? 'border-chrome bg-mist' : given ? 'border-alert' : 'border-rule'}`}
               >
                 {/* The words take the room, so the marks sit together at the end. */}
-                <span className="mr-auto min-w-0">{`${option.label}. ${option.text}`}</span>
+                <span className="mr-auto min-w-0">{option.label}. {reviewText(option.text, `option:${option.label}`, highlights)}</span>
                 {given && <span className={`text-sm font-semibold ${key ? 'text-chrome' : 'text-alert'}`}>Your answer</span>}
                 {key && <span className="text-sm font-semibold text-chrome">Correct answer</span>}
               </li>
