@@ -98,8 +98,10 @@
         '</section>';
 
     var study = open("Study", studyLeads) +
-        '<p class="launchStudyLead">Select the number of questions for one practice block. ' +
-          'Study Mode keeps immediate end-of-block results and is not part of the exam-day simulation.</p>' +
+        '<p class="launchStudyLead">Choose your block length and when to review your answers.</p>' +
+        '<label class="studyFeedbackSetting" for="studyFeedback">Answer feedback ' +
+          '<select id="studyFeedback"><option value="block">After the block</option>' +
+          '<option value="item">After each question</option></select></label>' +
         '<ol class="launchSizes">' + rows + '</ol>' +
         '<p class="launchNote">Only a 40-question block can satisfy every published content ' +
           'range. Shorter blocks use the closest whole-number mix: some ranges span less ' +
@@ -141,9 +143,10 @@
     });
     var go = container.querySelector("#beginBlock");
     if (go) go.addEventListener("click", function () {
-      container.dispatchEvent(new CustomEvent("s1:begin", {
-        detail: { size: selectedSize(container) }, bubbles: true
-      }));
+      var detail = { size: selectedSize(container) };
+      var feedback = container.querySelector("#studyFeedback");
+      if (feedback && feedback.value === "item") detail.feedbackMode = "item";
+      container.dispatchEvent(new CustomEvent("s1:begin", { detail: detail, bubbles: true }));
     });
     container.querySelectorAll('input[name="blockSize"]').forEach(function (r) {
       // The button names the block it begins, so it follows the choice.
