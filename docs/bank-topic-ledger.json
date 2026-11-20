@@ -57278,5 +57278,325 @@
   "diagnosis": "Persistent follicular hair infection despite improvement of surface scale",
   "concept": "A dermatophyte can involve hair within the follicle in tinea capitis. A topical agent that clears a superficial body lesion is insufficient to eradicate scalp hair infection reliably.",
   "asks": "Which infected structure most directly accounts for the difference?"
+ },
+ {
+  "id": "q7184",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hemoglobin required to sustain exercise within an extraction limit",
+  "concept": "At a fixed blood flow and oxygen uptake, a minimum venous saturation imposes a minimum hemoglobin concentration because it limits the arterial-to-venous oxygen content difference.",
+  "asks": "What is the approximate minimum hemoglobin concentration compatible with their limit?"
+ },
+ {
+  "id": "q7185",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Apparent test sensitivity under a case definition formed by the union of two tests",
+  "concept": "Including an index result in a composite reference can produce an apparent detection rate even in a population independently known to have no disease. Count the test-positive overlap only once when constructing the reference denominator.",
+  "asks": "Among the people this rule is expected to label as cases, approximately what percentage will test positive on X?"
+ },
+ {
+  "id": "q7186",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Controlled observation of mirror self-recognition",
+  "concept": "Using a reflection to direct an action toward a previously unseen mark on one’s own body supports visual self-recognition.",
+  "asks": "Which response best supports the inference that the toddler recognizes the reflected face as their own?"
+ },
+ {
+  "id": "q7187",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Electrographic status defined by cumulative hourly seizure burden",
+  "concept": "Several short electrographic seizures can satisfy the definition of electrographic status through their cumulative duration within one hour.",
+  "asks": "Which interpretation best fits this recording?"
+ },
+ {
+  "id": "q7188",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Offering confidential support after a patient declines to discuss partner safety",
+  "concept": "A patient may decline to disclose details or take material home. Preserve access to care and offer support in a form she considers safe.",
+  "asks": "Which response best respects her request while keeping help accessible?"
+ },
+ {
+  "id": "q7189",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local skin complications of calcinosis at a digital tip",
+  "concept": "A superficial digital calcium deposit can produce localized tenderness, skin breakdown and spontaneous extrusion.",
+  "asks": "Which additional finding would most directly result from the large lesion in the lower left enlargement?"
+ },
+ {
+  "id": "q7190",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing the label content of a patch from effective vitamin B12 replacement",
+  "concept": "Nominal cobalamin content does not establish comparable systemic delivery across formulations. Biochemical status and clinical findings can reveal inadequate replacement despite correct use.",
+  "asks": "Which assumption about the replacement most needs to be verified?"
+ },
+ {
+  "id": "q7191",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "A reversible serum potassium shift superimposed on a negative daily balance",
+  "concept": "External intake minus loss determines the change in total-body potassium. Insulin can independently shift potassium into cells and lower the plasma concentration over a much shorter interval.",
+  "asks": "Which combination best describes his total-body potassium change during the day and the predominant early movement of potassium after the drink?"
+ },
+ {
+  "id": "q7192",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Active chronic HBV replication despite e-antigen seroconversion",
+  "concept": "Loss of HBeAg and appearance of anti-HBe do not establish an inactive state. Serial HBV DNA and aminotransferase levels distinguish ongoing active hepatitis from low-replication infection.",
+  "asks": "Which interpretation best fits the repeated results?"
+ },
+ {
+  "id": "q7193",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Treating recurrent trichomoniasis following reexposure to an untreated partner",
+  "concept": "After a completed multidose regimen, recurrence with documented reexposure warrants repeating the original regimen and treating current sexual partners.",
+  "asks": "Which management plan best addresses the most likely reason for recurrence?"
+ },
+ {
+  "id": "q7194",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pretransfusion recipient viremia during investigation of a later positive donor",
+  "concept": "Use the date and identity of a stored recipient RNA-positive specimen to rule out attribution of the initial infection to later units while leaving subsequent exposures unresolved.",
+  "asks": "Determine which temporally limited conclusion is justified."
+ },
+ {
+  "id": "q7195",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Punctate myometrial lesions despite normal endometrial sampling",
+  "concept": "Use the position and appearance of spots on an authentic uterine cut surface to target the appropriate compartment and select the histology of adenomyosis.",
+  "asks": "Relate the gross abnormality to the specimen obtained by cavity biopsy."
+ },
+ {
+  "id": "q7196",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent distal excitability after focal compression in a patient with diabetic sensory loss",
+  "concept": "Use motor responses evoked above and below the lesion several weeks later to classify the focal nerve injury instead of attributing all deficits to diabetes.",
+  "asks": "Distinguish focal conduction block from distal degeneration and diffuse neuropathy."
+ },
+ {
+  "id": "q7197",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Salt mass and elemental iron strength during a change of infant supplement",
+  "concept": "Use the elemental iron declaration on two formulations to determine whether reducing the administered volume has changed a preterm infant’s iron intake.",
+  "asks": "Quantify the exposure after substitution of a differently labeled supplement."
+ },
+ {
+  "id": "q7198",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Composition of detached plaques in toxin-confirmed pseudomembranous colitis",
+  "concept": "Distinguish surface inflammatory exudate from native or regenerating bowel tissue when a plaque and its underlying crypts are submitted separately.",
+  "asks": "Predict what the detached component contains."
+ },
+ {
+  "id": "q7199",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Concentration-dependent compensation for impaired von Willebrand factor function in cirrhosis",
+  "concept": "Distinguish the effect of high plasma von Willebrand factor abundance from adhesive activity at equal factor concentrations when platelet source and number are held constant.",
+  "asks": "Reconcile native plasma adhesion with the result of an equal-protein comparison."
+ },
+ {
+  "id": "q7200",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bias from substituting aortic pressure into a ventricular wall-stress calculation in stenosis",
+  "concept": "Reconstruct the pressure on the ventricular side of an obstructed valve and quantify the error introduced by using aortic pressure in a supplied wall-stress model.",
+  "asks": "Calculate the pressure-source error in modeled myocardial wall stress."
+ },
+ {
+  "id": "q7201",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Separating a diarrheagenic medication vehicle from its active ingredient",
+  "concept": "Select the clinically feasible substitution that isolates a poorly absorbed osmotic excipient while preserving active treatment and enteral nutrient delivery.",
+  "asks": "Identify the observation that attributes diarrhea specifically to a medication vehicle."
+ },
+ {
+  "id": "q7202",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Suprabasal migration of melanocytes at the edge of a pigmented lesion",
+  "concept": "Pagetoid melanocytic spread describes melanocytes ascending individually or in small groups above the basal layer among keratinocytes. The distribution can be described in one field; the full lesion is needed for diagnosis and assessment of invasion.",
+  "asks": "Which pattern of melanocytic growth can be identified in the photographed field?"
+ },
+ {
+  "id": "q7203",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Language arrest during electrographically confirmed focal seizures with preserved interaction",
+  "concept": "Use nonverbal interaction, memory encoding and concurrent EEG timing to distinguish an ictal language deficit from generalized behavioral unresponsiveness or postictal aphasia.",
+  "asks": "Classify a transient loss of spoken language during a recorded event."
+ },
+ {
+  "id": "q7204",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Staphylococcal persistence on lateral ankle fixation",
+  "concept": "A retained implant at the site of recurrent drainage can support surface-associated bacterial growth even when the recovered organism tests susceptible.",
+  "asks": "Which site and mechanism best explain persistence of infection near the opening?"
+ },
+ {
+  "id": "q7205",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Revising a treatment preference after learning the practical burden",
+  "concept": "A capable patient can reconsider a reasonable recommendation when the practical consequences change how she weighs the options.",
+  "asks": "She asks, “Did I already agree to something I can’t change?"
+ },
+ {
+  "id": "q7206",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Passive antitoxin protection after antibiotic treatment for C. difficile colitis",
+  "concept": "An infused toxin-specific antibody can reduce symptomatic recurrence during follow-up despite similar initial cure rates on antibiotics.",
+  "asks": "Which effect of the infusion best explains the difference?"
+ },
+ {
+  "id": "q7207",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sampling error in the evaluation of inflammatory breast cancer",
+  "concept": "Tumor emboli in dermal lymphatics can be distributed unevenly, so a negative skin punch does not exclude a compatible clinical presentation of inflammatory breast cancer.",
+  "asks": "Which feature of inflammatory breast cancer most directly limits what this negative skin sample can establish?"
+ },
+ {
+  "id": "q7208",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Activation-dependent inhibition of NMDA receptor current by ketamine",
+  "concept": "Ketamine can cause use-dependent inhibition of NMDA receptor currents. Repeated agonist activation provides access to the channel pore and permits block to accumulate.",
+  "asks": "Which property of ketamine best explains the progressive change?"
+ },
+ {
+  "id": "q7209",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Coexisting deep venous reflux and residual post-thrombotic obstruction",
+  "concept": "Residual proximal narrowing and prolonged reverse flow after distal cuff release identify coexisting outflow obstruction and deep valve incompetence.",
+  "asks": "Which abnormality best explains the combined findings on the left?"
+ },
+ {
+  "id": "q7210",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Determining the time of the last verified neurologic examination",
+  "concept": "Copied findings do not establish repeated observations. Separate the last directly verified exam from the current assessment, clarify the record and communicate the uncertainty.",
+  "asks": "Which instruction should the attending give?"
+ },
+ {
+  "id": "q7211",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary fat in a supplement taken separately from pancreatic enzymes",
+  "concept": "Calculate the fat consumed on each eating occasion, including liquid supplements, when assessing overlap between ingested fat and pancreatic enzyme replacement.",
+  "asks": "What fraction of his daily fat intake is consumed without a corresponding dose of enzymes?"
+ },
+ {
+  "id": "q7212",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent cue-driven checking after devaluation of its outcome",
+  "concept": "A well-practiced response that persists when its anticipated consequence has lost its value supports a habit driven by the cue.",
+  "asks": "Which mechanism best explains the continued response under these conditions?"
+ },
+ {
+  "id": "q7213",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Milk flavin cofactor provides vitamin B₂ despite low free riboflavin secretion",
+  "concept": "A milk cofactor can supply vitamin B₂ after digestion even when free riboflavin secretion falls. Measuring only the free vitamin can miss that source.",
+  "asks": "Which process can account for the pups’ preserved vitamin status?"
+ },
+ {
+  "id": "q7214",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Concurrent transient erythroid aplasia and acute splenic sequestration",
+  "concept": "During acute parvovirus infection, transient erythroid aplasia and acute splenic sequestration can coincide in a child with sickle cell disease.",
+  "asks": "Which combination of processes best explains the abrupt changes?"
+ },
+ {
+  "id": "q7215",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible impairment of nitrogen disposal during valproate-associated encephalopathy",
+  "concept": "Valproate can impair conversion of nitrogen to urea. Hyperammonemic encephalopathy can develop with otherwise normal routine liver studies.",
+  "asks": "Which functional change best links the study finding to this patient’s presentation?"
+ },
+ {
+  "id": "q7216",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Choosing a breakfast portion by oat beta-glucan and added sugar",
+  "concept": "Total dietary fiber can include substantial amounts of insoluble fiber. A label-based oat beta-glucan goal requires adding the specific amount delivered by the selected portion.",
+  "asks": "Which breakfast meets both goals?"
+ },
+ {
+  "id": "q7217",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A flow-dependent systolic ejection murmur of pregnancy",
+  "concept": "Pregnancy increases cardiac output. More blood passing through a normal outflow tract can generate a systolic ejection murmur and raise Doppler velocity.",
+  "asks": "Which explanation best fits the current murmur?"
+ },
+ {
+  "id": "q7218",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Between-county comparison after time trends used different fixed age standards",
+  "concept": "Directly standardized rates are weighted averages of age-specific rates. Comparing changes under one age distribution requires using the same fixed weights for all places and years.",
+  "asks": "Which analysis directly addresses the director’s question?"
+ },
+ {
+  "id": "q7219",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating two processes in persistent symptoms after vaginal dysbiosis treatment",
+  "concept": "Bacterial vaginosis and symptomatic vulvovaginal candidiasis can coexist. Resolution of odor and abnormal pH after treatment of bacterial vaginosis can reveal persistent yeast-associated vulvovaginal inflammation.",
+  "asks": "Which interpretation best explains her current symptoms and test results?"
+ },
+ {
+  "id": "q7220",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary source of ergocalciferol from light-exposed edible mushrooms",
+  "concept": "Light exposure can convert ergosterol in edible mushrooms into a precursor of vitamin D₂. This dietary vitamin can contribute to circulating 25-hydroxyvitamin D₂.",
+  "asks": "Which substance in the mushrooms provided the precursor for the vitamin detected in the food?"
+ },
+ {
+  "id": "q7221",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dead-space threshold for preserving effective ventilation after slowing the breathing rate",
+  "concept": "At a fixed minute ventilation, equal alveolar ventilation requires an equal volume of dead-space ventilation per minute. A lower breathing frequency can therefore offset a larger dead space per breath.",
+  "asks": "At what new dead space per breath would the two settings give exactly the same alveolar ventilation?"
+ },
+ {
+  "id": "q7222",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing the peripheral reversed-halo pattern of pulmonary infarction",
+  "concept": "A pleural-based infarct can display a reversed halo, with central ground-glass attenuation enclosed by denser consolidation. This CT pattern must be interpreted alongside vascular findings.",
+  "asks": "Which description best matches the photographed lesion?"
+ },
+ {
+  "id": "q7223",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postural redistribution of nephrotic edema at stable total body water",
+  "concept": "At a stable total fluid burden, posture changes the distribution of edema. The gravitational hydrostatic pressure in vessels of dependent legs favors local filtration when upright.",
+  "asks": "Which change during the upright period best accounts for the ankle findings?"
  }
 ]
