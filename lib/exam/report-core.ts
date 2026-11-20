@@ -40,7 +40,7 @@ export type BlockRow = {
   ended_at: string | null;
 };
 
-export type AnswerRow = { block_id: string; item_id: string; chosen: string | null };
+export type AnswerRow = { block_id: string; item_id: string; chosen: string | null; marked?: boolean };
 
 export type ItemRow = {
   id: string;

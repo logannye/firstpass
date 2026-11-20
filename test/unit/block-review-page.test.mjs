@@ -700,6 +700,7 @@ test('the dashboard links each recent block to its page, and the whole list once
     'next/link': link,
     '@/components/site/LocalTime': { LocalTime: ({ iso, kind }) => React.createElement('time', { dateTime: iso }, `${kind} ${iso}`) },
     '@/lib/exam/launch-link': { EXAM_LINKS: { day: '/exam', study: '/exam?start=study', firstBlock: '/exam?size=10' } },
+    '@/lib/exam/block-review-core': core,
     '@/components/site/SiteChrome': {},
     '@/lib/exam/report-core': reportCore,
     '@/lib/exam/report-labels': { LABELS: {} },

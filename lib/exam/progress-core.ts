@@ -45,6 +45,7 @@ export type Progress = {
   bySystem: SubjectRow[];
   byDiscipline: SubjectRow[];
   recent: RecentBlock[];
+  latestMarked: number;
 };
 
 export const RECENT_LIMIT = 8;
@@ -195,6 +196,10 @@ export function buildProgress(input: {
 
   // Rule 4.
   const recent = studyBlockLines(input).slice(0, RECENT_LIMIT);
+  const latestId = recent[0]?.id;
+  const latestItems = new Set(blocks.find((block) => block.id === latestId)?.item_ids);
+  const latestMarked = input.answers.filter((answer) =>
+    answer.block_id === latestId && answer.marked && latestItems.has(answer.item_id)).length;
 
   const weekAgo = input.now - 7 * DAY_MS;
 
@@ -205,6 +210,6 @@ export function buildProgress(input: {
     weeks,
     bySystem: subjects(firsts, input.live, (q) => [q.system], input.order.systems),
     byDiscipline: subjects(firsts, input.live, (q) => q.disciplines ?? [], input.order.disciplines),
-    recent,
+    recent, latestMarked,
   };
 }

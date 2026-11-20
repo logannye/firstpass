@@ -253,7 +253,7 @@ function Question({ q, of, progress }: { q: BlockQuestion; of: number; progress:
   const about = [q.system ? LABELS.systems[q.system] : null, disciplines].filter(Boolean).join(' · ');
   const firstRationale = progress && q.teaching ? q.teaching.given ?? q.teaching.right : null;
   return (
-    <article id={QUESTION} aria-labelledby="question-title" className="min-w-0 scroll-mt-6 break-words">
+    <article id={QUESTION} tabIndex={-1} aria-labelledby="question-title" className="min-w-0 scroll-mt-6 break-words">
       {progress && <p className="mb-1 text-sm font-semibold text-chrome">{progress}</p>}
       <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
         <h2 id="question-title" className="font-display text-2xl text-ink">{`Question ${q.number} of ${of}`}</h2>

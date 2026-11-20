@@ -4,12 +4,14 @@ import React from 'react';
 import * as jsxRuntime from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
+import { reviewHref } from '../../lib/exam/block-review-core.ts';
 
 const { HowYouAreDoing } = loadTypeScript(new URL('../../app/dashboard/Progress.tsx', import.meta.url), {
   'react/jsx-runtime': jsxRuntime,
   'next/link': { default: ({ children }) => React.createElement('a', null, children) },
   '@/components/site/LocalTime': { LocalTime: () => null },
   '@/lib/exam/launch-link': { EXAM_LINKS: { day: '/exam', study: '/exam?start=study', firstBlock: '/exam?size=10' } },
+  '@/lib/exam/block-review-core': { reviewHref },
   '@/components/site/SiteChrome': {},
   '@/lib/exam/report-core': { percentOf: () => null },
   '@/lib/exam/report-labels': { LABELS: {} },
