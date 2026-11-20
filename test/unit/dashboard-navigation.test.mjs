@@ -96,7 +96,7 @@ test('student dashboard reads start together only after the authoritative sign-i
 test('the dashboard CTA acknowledges a pending navigation and offers direct entry into practice', () => {
   let pending = false;
   const { DashboardLink } = load('../../components/site/DashboardLink.tsx', {
-    'react/jsx-runtime': jsx, 'next/link': { default:link, useLinkStatus: () => ({ pending }) },
+    'react/jsx-runtime': jsx, 'next/link': { __esModule: true, default:link, useLinkStatus: () => ({ pending }) },
     '@/lib/exam/launch-link': { EXAM_LINKS: { study:'/exam?start=study' } },
   });
   const render = () => renderToStaticMarkup(React.createElement(DashboardLink, { className:'primary', quickPractice:true }, 'Go to your dashboard'));
