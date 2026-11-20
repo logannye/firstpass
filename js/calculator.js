@@ -189,6 +189,7 @@
     el.hidden = true;
     var trigger = document.getElementById("Calculator");
     trigger.classList.remove("open");
+    if (root.S1.studyLayout) trigger = root.S1.studyLayout.toolTrigger(trigger);
     if (typeof trigger.focus === "function") trigger.focus();
   }
   function toggle() { el.hidden ? open() : close(); }

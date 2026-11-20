@@ -282,7 +282,8 @@
     document.documentElement.classList.remove("labActive");
     document.getElementById("LabValues").classList.remove("open");
     document.getElementById("LabValues").setAttribute("aria-expanded", "false");
-    document.getElementById("LabValues").focus();
+    var trigger = document.getElementById("LabValues");
+    (root.S1.studyLayout ? root.S1.studyLayout.toolTrigger(trigger) : trigger).focus();
   }
   function toggle() { el.hidden ? open() : close(); }
 

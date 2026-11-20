@@ -14,6 +14,7 @@
     var blockNumber = st.blockNumber || activeBlock.index || session.currentBlock || 1;
     var totalBlocks = st.totalBlocks || activeBlock.total || session.totalBlocks || 1;
     S1.header.setCounter(st.currentIndex, S1.state.count(), blockNumber, totalBlocks);
+    if (S1.studyLayout) S1.studyLayout.sync();
     // A malformed or unexpectedly empty server payload must not turn into a
     // blank page. S1.state.current() returns undefined in that case, so stop
     // before q.id below and give the reader a useful recovery message.
@@ -46,6 +47,7 @@
   // to the stem, and it is unnecessary: the browser has already updated the
   // radio or checkbox that fired the event.
   function syncRail() {
+    if (S1.studyLayout) S1.studyLayout.sync();
     var st = S1.state.get();
     S1.rail.render(els.rail, S1.state.railItems(), st.currentIndex);
     if (S1.overviews && S1.overviews.refresh) S1.overviews.refresh();
@@ -61,6 +63,10 @@
     S1.notes.flush();
     S1.state.goto(index);
     refresh();
+    if (S1.studyLayout) {
+      S1.studyLayout.closeDisclosure(false);
+      S1.studyLayout.focusQuestion();
+    }
     // How the block is taken (js/activity.js): last, and it cannot throw.
     // The sample does not load it.
     if (S1.activity) S1.activity.moved();
@@ -94,6 +100,7 @@
   }
 
   function closeTransientTools() {
+    if (S1.studyLayout) S1.studyLayout.closeAll();
     // Notes captures the item id at open time, and audio/video keep playing
     // when an ancestor is merely hidden. Every phase change therefore closes
     // tools explicitly before clearing the old block state.
@@ -351,6 +358,7 @@
   }
 
   function showSession(snapshot, receivedAt) {
+    if (S1.studyLayout) S1.studyLayout.setSession("exam");
     receivedAt = receivedAt || Date.now();
     stopSessionClock();
     clearServerError();
@@ -487,6 +495,7 @@
   var studyAskedFor = sizeAskedFor !== null || /[?&]start=study(?:&|$)/.test(addressQuery);
 
   function enterLauncher() {
+    if (S1.studyLayout) S1.studyLayout.setSession(null);
     stopSessionClock();
     clearServerError();
     S1.timer.stop();
@@ -524,6 +533,7 @@
     if (ended) ended.remove();
     var frame = document.getElementById("ElementDisplayFrameID");
     if (frame) frame.hidden = false;
+    if (S1.studyLayout) S1.studyLayout.setSession(S1.state.get().mode);
     refresh();
     if (S1.activity) S1.activity.begin();
     var st = S1.state.get();
@@ -533,6 +543,7 @@
       S1.modals.show("timeout");
       if (S1.modals.submitCurrentBlock) S1.modals.submitCurrentBlock(true);
     });
+    if (S1.studyLayout && S1.studyLayout.focusQuestion()) return;
     var choice = els.item.querySelector &&
       (els.item.querySelector(".ITSMCOptionMarker:checked") || els.item.querySelector(".ITSMCOptionMarker"));
     if (choice && choice.focus) choice.focus();
@@ -628,6 +639,12 @@
       toolsBtn.classList.toggle("open", false);
     }
 
+    if (S1.studyLayout) S1.studyLayout.mount(closeToolsMenu);
+    function focusSettings() {
+      var trigger = S1.studyLayout ? S1.studyLayout.toolTrigger(toolsBtn) : toolsBtn;
+      if (trigger.focus) trigger.focus();
+    }
+
     toolsBtn.addEventListener("click", function (e) {
       e.stopPropagation();
       var menu = document.getElementById("tools-menu1");
@@ -671,7 +688,7 @@
         closeToolsMenu();
         // show() records the currently focused node for restoration. Point it
         // at the durable Settings trigger, not the menu item we just hid.
-        if (toolsBtn.focus) toolsBtn.focus();
+        focusSettings();
         S1.modals.show("help");
         return;
       }
@@ -699,7 +716,7 @@
         }).catch(function () {
           setShellBusy(false);
           setLaunchBusy(false);
-          if (toolsBtn.focus) toolsBtn.focus();
+          focusSettings();
           S1.modals.serverUnreachable();
         });
         return;
@@ -709,7 +726,7 @@
       if (li.dataset.action === "strikeout") S1.tools.toggleStrikeout();
       S1.tools.render(toolsAnchor);
       closeToolsMenu();
-      if (toolsBtn.focus) toolsBtn.focus();
+      focusSettings();
       refresh();
     });
 
@@ -740,7 +757,7 @@
       } else if (e.key === "Enter" || e.key === " ") {
         e.preventDefault(); current.click();
       } else if (e.key === "Escape") {
-        e.preventDefault(); closeToolsMenu(); toolsBtn.focus();
+        e.preventDefault(); closeToolsMenu(); focusSettings();
       }
     });
 
@@ -819,7 +836,7 @@
       if (!frame || frame.hidden || !currentQuestion) return;
       var target = event.target;
       if (target && target.closest && target.closest(
-        "input, textarea, select, button, [contenteditable=true], [role=menu], .dialog, #labsPane, .overviewContainer")) return;
+        "input, textarea, select, button, [contenteditable=true], [role=menu], .dialog, #labsPane, .study-questions-open #railNav, .overviewContainer")) return;
       var key = String(event.key || "").toUpperCase();
       if (!/^[A-Z]$/.test(key)) return;
       var radio = Array.prototype.find.call(els.item.querySelectorAll(".ITSMCOptionMarker"),
@@ -953,6 +970,7 @@
     // this is the only place that decides a screen. The finished-block panel
     // it leaves behind stays up until the reader dismisses it.
     document.addEventListener("s1:blockended", function () {
+      if (S1.studyLayout) S1.studyLayout.setSession(null);
       closeTransientTools();
       var back = document.getElementById("backToStart");
       if (back) back.addEventListener("click", enterLauncher);
