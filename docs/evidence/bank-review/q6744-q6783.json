@@ -1,0 +1,2251 @@
+{
+  "range": [
+    6744,
+    6783
+  ],
+  "reviewedRevision": "4a6fb8b24ef5183b78ea1bda97d1bd3086c70b7a",
+  "reviewedAt": "2026-11-20T09:21:15Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 7,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "f89b29c45ada5779dfad7af23b582f2d2c3f95cbccfbe444ce40ec07ce79f807",
+  "sourceChecks": {
+    "total": 229,
+    "printedFirstAidPage": 229,
+    "caseOrSupplementalSource": 0
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 25,
+    "quartiles": [
+      62,
+      82,
+      105
+    ],
+    "maximum": 146,
+    "optionMedian": 4,
+    "choices": {
+      "4": 13,
+      "5": 25,
+      "6": 2
+    },
+    "figures": 6,
+    "tables": 0,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 25,
+      "patient-care-diagnosis": 10,
+      "communication": 3,
+      "practice-based-learning": 2
+    },
+    "systems": {
+      "human-development": 2,
+      "reproductive-endocrine": 6,
+      "behavioral-nervous": 5,
+      "cardiovascular": 4,
+      "msk-skin": 4,
+      "social-sciences": 3,
+      "respiratory-renal": 4,
+      "gastrointestinal": 3,
+      "biostat-epi": 2,
+      "blood-immune": 4,
+      "multisystem": 3
+    },
+    "licensedClinicalImages": 4,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q6744",
+      "selected": "C",
+      "reason": "Ganglionic blockade removes autonomic reflex compensation; matched isoproterenol concentrations produce smaller chronotropy in older participants, supporting diminished cardiac beta-adrenergic responsiveness."
+    },
+    {
+      "id": "q6745",
+      "selected": "B",
+      "reason": "Fetal extravillous trophoblast invades the maternal spiral arterial wall and expresses HLA-G and cytokeratin. The paternally inherited allele establishes conceptus origin."
+    },
+    {
+      "id": "q6746",
+      "selected": "F",
+      "reason": "Pontocerebellar axons arise in the pontine nuclei and cross to enter the opposite middle cerebellar peduncle. Postdecussational fibers interrupted on the left thus originate primarily on the right."
+    },
+    {
+      "id": "q6747",
+      "selected": "B",
+      "reason": "The abrupt appearance of caval contrast at the left atrial septum within two beats when seated localizes the positional right-to-left shunt across the atrial septum. A change in caval flow direction can cause this after pneumonectomy with normal mean right-sided pressures."
+    },
+    {
+      "id": "q6748",
+      "selected": "C",
+      "reason": "The right clavicular shaft has a displaced cortical break well medial to an aligned acromioclavicular joint. The humeral head remains at the glenoid."
+    },
+    {
+      "id": "q6749",
+      "selected": "C",
+      "reason": "She is alert, rejects what the device announced and is actively correcting it. Allowing time for her own message respects her agency and avoids treating autocomplete or her partner as the source."
+    },
+    {
+      "id": "q6750",
+      "selected": "C",
+      "reason": "Psoriatic epidermis is thin over the tips of vascular dermal papillae. Removing scale disrupts the superficial papillary capillaries and yields pinpoint bleeding."
+    },
+    {
+      "id": "q6751",
+      "selected": "A",
+      "reason": "As plasma bicarbonate falls with little change in GFR, its filtered load falls. Greater urinary bicarbonate loss therefore requires less net tubular reclamation, including the contribution from tubular secretion."
+    },
+    {
+      "id": "q6752",
+      "selected": "C",
+      "reason": "The distended gallbladder abuts the liver at the gallbladder fossa. Direct contiguous spread can produce a hepatic abscess in segments IVb and V."
+    },
+    {
+      "id": "q6753",
+      "selected": "E",
+      "reason": "Excess hCG during molar pregnancy stimulates the ovaries, producing bilateral, multicystic theca lutein enlargement that regresses when hCG falls. Luteomas are typically solid."
+    },
+    {
+      "id": "q6754",
+      "selected": "A",
+      "reason": "At the upper right of the fresh slice, a ragged hemorrhagic cleft extends outward from the thick-walled left ventricular cavity. The fixed slice shows dark hemorrhage at the corresponding outer surface, away from the interventricular septum. Rupture of this free wall allows blood to enter the pericardial sac."
+    },
+    {
+      "id": "q6755",
+      "selected": "C",
+      "reason": "In complete duplication, the ureter from the lower pole typically inserts more superiorly and laterally than the one from the upper pole, so the ipsilateral lower calyces opacify."
+    },
+    {
+      "id": "q6756",
+      "selected": "A",
+      "reason": "Postprandial pain has led her to restrict meals despite preserved hunger. Smaller meals reduce intestinal oxygen demand, explaining apparent improvement as she loses weight. Prior peripheral arterial bypass and tobacco use support atherosclerotic mesenteric arterial disease."
+    },
+    {
+      "id": "q6757",
+      "selected": "B",
+      "reason": "The beta-carotene has entered the circulation and can color skin, but conversion of the provitamin carotenoid to retinal is regulated with vitamin A sufficiency, limiting the downstream retinol response."
+    },
+    {
+      "id": "q6758",
+      "selected": "B",
+      "reason": "The exposed intervals at risk are 0 to 3 months, 2 to 7 months, and two intervals of 3 and 2 months. These contribute 3, 5 and 5 exposed person-months, respectively, for a total of 13."
+    },
+    {
+      "id": "q6759",
+      "selected": "C",
+      "reason": "Drug-associated interstitial nephritis can coexist with a minimal-change podocyte lesion. Disproportionately heavy albuminuria with nearly normal glomeruli and negative IF supports foot-process effacement."
+    },
+    {
+      "id": "q6760",
+      "selected": "E",
+      "reason": "Ramelteon acts on melatonin receptors in the suprachiasmatic nucleus of the hypothalamus. The pineal gland produces melatonin but is not the central circadian oscillator."
+    },
+    {
+      "id": "q6761",
+      "selected": "A",
+      "reason": "Hemolysis shortens erythrocyte lifespan and protein turnover/loss distorts fructosamine. Properly measured fasting plasma glucose with repeat confirmation can directly establish diagnostic hyperglycemia without relying on either surrogate."
+    },
+    {
+      "id": "q6762",
+      "selected": "E",
+      "reason": "Entry below the vocal folds on swallowing is aspiration; absence of protective coughing makes it silent. Penetration alone remains above the folds."
+    },
+    {
+      "id": "q6763",
+      "selected": "B",
+      "reason": "Dressing and orienting sleeves require spatial transformation and construction. Copying a block model uses a related spatial function; he demonstrates preserved motor dexterity, object naming, and verbal instructions."
+    },
+    {
+      "id": "q6764",
+      "selected": "E",
+      "reason": "The graph shows peak forward flows of 3 units for B and 2 units for A. Effective area is fixed, so the velocity ratio is 3/2. The peak pressure ratio is its square, 2.25; equal area under the pulses establishes equal stroke volume but not equal peak gradients."
+    },
+    {
+      "id": "q6765",
+      "selected": "D",
+      "reason": "A new rise in antigen-specific antibody after the second booster is functional evidence of an inducible antibody response while the paraprotein falls. A single baseline titer and total IgG cannot demonstrate that response."
+    },
+    {
+      "id": "q6766",
+      "selected": "B",
+      "reason": "Draining the bladder fails to relieve upper tract dilation, while draining the distended vaginal compartment relieves it without changing the ureteral orifices or distal common channel. This localizes the cause to external compression by hydrocolpos."
+    },
+    {
+      "id": "q6767",
+      "selected": "D",
+      "reason": "The rate drop over a minute is 35/min in control and 9/min under muscarinic blockade from the same starting rate. The difference is consistent with rapid return of parasympathetic restraint on the sinus node."
+    },
+    {
+      "id": "q6768",
+      "selected": "E",
+      "reason": "Each arrow selects a red cell with a central pink island, a pale ring and a pink periphery, consistent with target cells. Acquisition of the same shape by donor cells and its attenuation in normal plasma support an effect of plasma on the membrane rather than a fixed intracellular globin defect."
+    },
+    {
+      "id": "q6769",
+      "selected": "B",
+      "reason": "Subtracting the pre-lipase signal removes the apparent excess. Free circulating glycerol rather than excess triglyceride is likely to generate that signal, as when glycerol kinase activity is deficient."
+    },
+    {
+      "id": "q6770",
+      "selected": "C",
+      "reason": "An autosomal dominant germline heterozygous allele segregates to half the children. The second change is confined to a post-germline skin lineage, so it does not segregate as an additional inherited allele."
+    },
+    {
+      "id": "q6771",
+      "selected": "E",
+      "reason": "The matching isolates in two components sealed at division and later used independently implicate a shared upstream source. They do not distinguish bacteremia in the donor from contamination occurring during collection."
+    },
+    {
+      "id": "q6772",
+      "selected": "C",
+      "reason": "In K the Mead/arachidonic ratio has risen eightfold relative to baseline. In L the ratio is unchanged despite both EPA and DHA falling to one quarter of baseline. Alpha-linolenic acid is the essential dietary precursor of that omega-3 family."
+    },
+    {
+      "id": "q6773",
+      "selected": "B",
+      "reason": "The patient describes two priorities: transportation only on certain Fridays and motivation from fellow participants. Tailoring hybrid attendance while discussing how to preserve group contact addresses both without dictating a decision."
+    },
+    {
+      "id": "q6774",
+      "selected": "D",
+      "reason": "Orthostatic tachycardia, a rising creatinine and repeatedly very low urine sodium indicate conservation in the face of gastrointestinal salt loss. A normal plasma sodium concentration is compatible with low total body sodium."
+    },
+    {
+      "id": "q6775",
+      "selected": "D",
+      "reason": "Aching that starts with sustained chewing and resolves with rest is jaw claudication. Transient monocular vision loss and the elevated sedimentation rate support an arteritic cause of inadequate muscle perfusion."
+    },
+    {
+      "id": "q6776",
+      "selected": "A",
+      "reason": "The absolute RNA-rich count falls from 2,000 to 1,600 per microliter even though its fraction doubles. The loss of 400 is one fifth of its starting value."
+    },
+    {
+      "id": "q6777",
+      "selected": "B",
+      "reason": "The growing metaphysis normally removes calcified cartilage during endochondral ossification. Retention gives a radiodense transverse band at the zone of provisional calcification."
+    },
+    {
+      "id": "q6778",
+      "selected": "C",
+      "reason": "The patient values immediate access and names a particular unmet need when results arrive early. Acknowledging it and arranging a contact person and time preserves access and provides support."
+    },
+    {
+      "id": "q6779",
+      "selected": "B",
+      "reason": "An initially simultaneous arrival restricts the location to K or L along the original median plane. Turning left puts K to the right of the new facing direction and L to the left. Earlier arrival at the right ear therefore selects K."
+    },
+    {
+      "id": "q6780",
+      "selected": "C",
+      "reason": "Fat malabsorption and a vitamin-responsive prolonged PT with preserved factor V support maternal vitamin K deficiency. A bleed already present in utero precedes routine neonatal prophylaxis."
+    },
+    {
+      "id": "q6781",
+      "selected": "C",
+      "reason": "Treatment and baseline vascular risk each affect whether the participant reaches the pressure target. Conditioning on that shared outcome can produce different prognoses in the selected arms despite initial randomization."
+    },
+    {
+      "id": "q6782",
+      "selected": "C",
+      "reason": "Without replacement the medium-chain advantage is 26 percentage points. With replacement the difference is 2 points. Both preparations improve and the ordering stays the same."
+    },
+    {
+      "id": "q6783",
+      "selected": "D",
+      "reason": "Opening the tourniquet allows venous return to deliver accumulated tissue CO₂ from the previously isolated limb to the lungs. At unchanged ventilation, arterial and end-tidal CO₂ rise together until the transient load has washed out. A zero inspiratory baseline argues against rebreathing."
+    }
+  ],
+  "styleComparison": {
+    "packet": 19,
+    "first": "q6744",
+    "last": "q6783",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 18,
+        "77to96": 8,
+        "97to127": 9,
+        "atLeast128": 5
+      },
+      "renderedStemBands": {
+        "atMost76": 19,
+        "77to96": 11,
+        "97to127": 6,
+        "atLeast128": 4
+      },
+      "answerOptions": {
+        "4": 13,
+        "5": 25,
+        "6": 2,
+        "7": 0,
+        "9": 0
+      },
+      "authenticAcquisition": 4,
+      "originalRelationshipFigure": 2,
+      "inlineGraph": 0,
+      "stemResultsPanel": 6,
+      "multiColumnAnswer": 0,
+      "sectionedPatientChart": 2,
+      "rowMedianOptionWords": {
+        "atMost3": 16,
+        "over3To6": 16,
+        "over6To10": 5,
+        "over10": 3
+      },
+      "optionWordsByCompetency": {
+        "communication": {
+          "questionCount": 3,
+          "choiceMedian": 17.5,
+          "keyMedian": 20,
+          "distractorMedian": 17
+        },
+        "medical-knowledge": {
+          "questionCount": 25,
+          "choiceMedian": 4,
+          "keyMedian": 4,
+          "distractorMedian": 4
+        },
+        "patient-care-diagnosis": {
+          "questionCount": 10,
+          "choiceMedian": 3,
+          "keyMedian": 3,
+          "distractorMedian": 3
+        },
+        "practice-based-learning": {
+          "questionCount": 2,
+          "choiceMedian": 6,
+          "keyMedian": 5.5,
+          "distractorMedian": 6
+        }
+      },
+      "optionWordsQuartiles": [
+        3,
+        4,
+        6
+      ],
+      "keysUniquelyLongest": 6
+    },
+    "commissionedTargets": {
+      "packet": 19,
+      "start": 6744,
+      "end": 6783,
+      "expectedStemsByWords": {
+        "atMost76": 10,
+        "77to96": 10,
+        "97to127": 10,
+        "atLeast128": 10
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 30,
+        "6": 5,
+        "7": 1,
+        "9": 0
+      },
+      "rowMedianOptionWords": {
+        "atMost3": 25,
+        "over3To6": 9,
+        "over6To10": 4,
+        "over10": 2
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 36,
+        "sectionedPatientChart": 1,
+        "standaloneStudyOrPopulation": 3
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 1
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q6744",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "c6d5270acd026f72fa6da62280e331f5d4e9ad749d3538d995735b5a5ea0a85f",
+      "explanationDigest": "560c0c54359ca7703b61f9ab89599854b79e870566252020e0c329d9223fbc64",
+      "sourceChecksDigest": "12643ba51014d0f54006114a1e04649567bd17bc3144cf884298ff6dcdf62d84",
+      "independentSolves": [
+        {
+          "report": "g1-eight-text-report.json",
+          "reason": "Ganglionic blockade removes autonomic reflex compensation; matched isoproterenol concentrations produce smaller chronotropy in older participants, supporting diminished cardiac beta-adrenergic responsiveness.",
+          "pick": "C"
+        },
+        {
+          "report": "g1-report.json",
+          "reason": "Ganglionic blockade removes autonomic reflex compensation; matched isoproterenol concentrations produce smaller chronotropy in older participants, supporting diminished cardiac beta-adrenergic responsiveness.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        241
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "Human age-comparison studies with ganglionic blockade (PMIDs 7955819 and 15626690) support diminished direct chronotropic responsiveness in older adults. Matching drug concentration and removing major autonomic reflexes separate cardiac response from clearance or transmitter release without identifying a specific signaling defect."
+    },
+    {
+      "id": "q6745",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "78010000911e67184712c2941ec66f711414a45efccec40fa39cf2cb7087b286",
+      "explanationDigest": "e73b7b1b6f6eb1f30265f17cc6e9c1c10222514d6727cca530d3c1e822d51d35",
+      "sourceChecksDigest": "ffe325d168ea302a18e471c762c80bcd37103518cef9ddf2b58316fd2ea13e7d",
+      "independentSolves": [
+        {
+          "report": "g1-three-replacements-report.json",
+          "reason": "Fetal extravillous trophoblast invades the maternal spiral arterial wall and expresses HLA-G and cytokeratin. The paternally inherited allele establishes conceptus origin.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        651
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "The primary immunolocalization study (PMID 10611266) identifies HLA-G in anchoring/invasive extravillous trophoblasts. Paternal inheritance supports conceptus origin, arterial-wall location and epithelial markers favor invasive trophoblast, and both fetal distractors have different anatomic compartments."
+    },
+    {
+      "id": "q6746",
+      "group": 1,
+      "finalKey": "F",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "8623a984e9f1075b668e8e1008ff30ac1339b1f27e8de00ebf3660eb6e6ce60b",
+      "explanationDigest": "2cacf1daaf5484688db89ceecd33c5d17a154431cf8e4a24aa75b87cd0254bd2",
+      "sourceChecksDigest": "6c0492824d70a730a9adf111ba89d5902d97989344812cee6dc8dfb7f0ef6d23",
+      "independentSolves": [
+        {
+          "report": "g1-eight-text-report.json",
+          "reason": "Pontocerebellar axons arise in the pontine nuclei and cross to enter the opposite middle cerebellar peduncle. Postdecussational fibers interrupted on the left thus originate primarily on the right.",
+          "pick": "F"
+        },
+        {
+          "report": "g1-report.json",
+          "reason": "Pontocerebellar axons arise in the pontine nuclei and cross to enter the opposite middle cerebellar peduncle. Postdecussational fibers interrupted on the left thus originate primarily on the right.",
+          "pick": "F"
+        }
+      ],
+      "firstAidPrintedPages": [
+        515
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "The pontocerebellar afferents cross from the contralateral basilar pontine nuclei to the middle cerebellar peduncle. The infarct and hemiataxia mapping articles supplement First Aid. The five alternatives correctly distinguish pontine laterality, inferior-olive climbing fibers, and dentate efferents."
+    },
+    {
+      "id": "q6747",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "73552477a7d19e9d13b08cf8baa7cfaa8ac09c7581a02110950f5c8d55575e2c",
+      "explanationDigest": "5e0aa15acb361f4d57dfb1a18dfdb0ab8f25313a94e1c35949b04f5482550e31",
+      "sourceChecksDigest": "c6b52cf6ec21b8f4cf9cf425c9b1edf0357ed45241a69588b09f4203dc9d3f32",
+      "independentSolves": [
+        {
+          "report": "g1-three-replacements-report.json",
+          "reason": "The abrupt appearance of caval contrast at the left atrial septum within two beats when seated localizes the positional right-to-left shunt across the atrial septum. A change in caval flow direction can cause this after pneumonectomy with normal mean right-sided pressures.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        301
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "The positional contrast table shows an early stream along the atrial septum. The cited clinical cases demonstrate postpneumonectomy preferential inferior caval flow through an atrial communication, including when sustained right atrial hypertension is absent. The competing pulmonary bypass would deliver bubbles through pulmonary veins; two other alternatives have the opposite direction."
+    },
+    {
+      "id": "q6748",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "3d89aa77bae39e9c2d5372da1afa737970ea730ce8a3532cbcb17e0090a74f56",
+      "explanationDigest": "8fc666bd9d520d427b053227593e6cea95516be93aa07ebd1db3c778e91ffb5f",
+      "sourceChecksDigest": "ee795eae8f943077571ba8d1415b03867d631f258b81e0ecf8b13204662c791b",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The right clavicular shaft has a displaced cortical break well medial to an aligned acromioclavicular joint. The humeral head remains at the glenoid.",
+          "pick": "C"
+        },
+        {
+          "report": "g1-two-clinical-report.json",
+          "reason": "The right clavicular shaft has a displaced cortical break well medial to an aligned acromioclavicular joint. The humeral head remains at the glenoid.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        463
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "The frozen radiograph and independently confirmed signed student interpretation identify a clavicular shaft cortical break with intact AC and glenohumeral alignment. PMID 9619941 supplies adult classification; each distractor points to a different intact bone or alignment relationship."
+    },
+    {
+      "id": "q6749",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "a8cde87fe127c0c45cb24f072b2017d66faa485a6f059c8b25229a8c75ee0a05",
+      "explanationDigest": "ba79d1edb5f60b12bf55b298b2ffd25fda38f1365b394444948c03c016c85c12",
+      "sourceChecksDigest": "c2f2708bfb3d301bd2ac4bda333c2ea9b8ac51528305593ead0c8c31a60ad8de",
+      "independentSolves": [
+        {
+          "report": "g1-eight-text-report.json",
+          "reason": "She is alert, rejects what the device announced and is actively correcting it. Allowing time for her own message respects her agency and avoids treating autocomplete or her partner as the source.",
+          "pick": "C"
+        },
+        {
+          "report": "g1-report.json",
+          "reason": "She is alert, rejects what the device announced and is actively correcting it. Allowing time for her own message respects her agency and avoids treating autocomplete or her partner as the source.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        273
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "ASHA’s augmentative communication practice portal supports allowing time to generate a message and involving communication partners while preserving patients’ own expressions. Her immediate editing is direct evidence of an unintended phrase. The alternatives prematurely interpret or replace her message."
+    },
+    {
+      "id": "q6750",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "7c1df3f09771285b276c373efe3ae506cf490709c8bf2ace5c47e06abd59cab1",
+      "explanationDigest": "038cbebe5bee8387baebdd1fc3fb5cc68887830a2bef45b9dfcc3586a5883c7c",
+      "sourceChecksDigest": "ac1e26f82d588300b9c1a9cca309ecb4615512d64ec046a573e10121df1f6331",
+      "independentSolves": [
+        {
+          "report": "g1-eight-text-report.json",
+          "reason": "Psoriatic epidermis is thin over the tips of vascular dermal papillae. Removing scale disrupts the superficial papillary capillaries and yields pinpoint bleeding.",
+          "pick": "C"
+        },
+        {
+          "report": "g1-report.json",
+          "reason": "Psoriatic epidermis is thin over the tips of vascular dermal papillae. Removing scale disrupts the superficial papillary capillaries and yields pinpoint bleeding.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        485
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "Thin suprapapillary epidermis overlies the capillary loops of the dermal papillae, explaining pinpoint bleeding after scale removal. The clinicopathologic sources (PMIDs 19177702, 2370333) support the teaching and its limited specificity. Other offered vessels are too deep."
+    },
+    {
+      "id": "q6751",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "ae6e3e7bf3370533e34269630ebd4c378baf21182889f3826ffda94ae34a8077",
+      "explanationDigest": "c55e490947c2637a9140fa52078b082cbd8d496fe64f49d04d5e632a2c72b410",
+      "sourceChecksDigest": "c203abb72379b9d623b23dd68663f62520dace181d24f7153c6fa5c07be11374",
+      "independentSolves": [
+        {
+          "report": "g1-three-replacements-report.json",
+          "reason": "As plasma bicarbonate falls with little change in GFR, its filtered load falls. Greater urinary bicarbonate loss therefore requires less net tubular reclamation, including the contribution from tubular secretion.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        610
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "The human chloride-repletion study (PMID 2450456) tested bicarbonate excretion during persistent volume contraction. At near-constant GFR and lower plasma bicarbonate the filtered load falls. Increased urinary loss requires reduced net tubular reclamation and is compatible with increased distal secretion; no single tubular mechanism is asserted as obligatory. The subsequent licensed-guide review supersedes the original printed-page attribution. First Aid 2026 pp. 603 and 610, contraction alkalosis and the urine-chloride approach to metabolic alkalosis after vomiting.",
+      "printedGuideReview": {
+        "examinerAssessmentSHA256": "23d387f9eef32553cd7b3eb7a15823814f9b487df1115819528e2c97a3f16de3",
+        "replacementSHA256": "e27fea34de402ac328f1794f29f81b175ffaa38c5ec6505b14ab653fe1666b73",
+        "page": 610
+      }
+    },
+    {
+      "id": "q6752",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "5b9acdd7f65ad317d1b72a3da2d4523a861f1bba5891d9507ee1716d40dd7b3a",
+      "explanationDigest": "b97438cdc0f8427590035345a494e6606e6d86fb25e5aaf0c1897d83133d1c8b",
+      "sourceChecksDigest": "8ad042e5070a1dd16f81111593fee745d5c3f6340b4aba32896aebcc83e457be",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The distended gallbladder abuts the liver at the gallbladder fossa. Direct contiguous spread can produce a hepatic abscess in segments IVb and V.",
+          "pick": "C"
+        },
+        {
+          "report": "g1-two-clinical-report.json",
+          "reason": "The distended gallbladder abuts the liver at the gallbladder fossa. Direct contiguous spread can produce a hepatic abscess in segments IVb and V.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        403
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "The supplied CT localizes the gallbladder fossa, and PMC9229936 describes pericholecystic abscesses in hepatic segments IV/V with direct extension. The rationale correctly identifies IVb/V for the fossa and distinguishes a hypothetical adjacent abscess from a finding actually demonstrated in the pictured patient."
+    },
+    {
+      "id": "q6753",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "f6c5adaa0ba698b5b3db968c89e455221c7a572373fc697723f5fa1f338ce988",
+      "explanationDigest": "66795645fae94ba9e77a33e7b612a4cb723aed21954b8fd3c15462c3c3acffe9",
+      "sourceChecksDigest": "440e38b0cb3559ad4034da575c3dc9b96030ca9ec3d2335abf9d10ec279bc900",
+      "independentSolves": [
+        {
+          "report": "g1-eight-text-report.json",
+          "reason": "Excess hCG during molar pregnancy stimulates the ovaries, producing bilateral, multicystic theca lutein enlargement that regresses when hCG falls. Luteomas are typically solid.",
+          "pick": "E"
+        },
+        {
+          "report": "g1-report.json",
+          "reason": "Excess hCG during molar pregnancy stimulates the ovaries, producing bilateral, multicystic theca lutein enlargement that regresses when hCG falls. Luteomas are typically solid.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        663
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "The molar-pregnancy follow-up series (PMID 2455880) supports bilateral multicystic ovarian enlargement and regression after the gonadotropin stimulus subsides. The explanation distinguishes a solid pregnancy luteoma, persistent ovarian neoplasms, and blood-containing endometriomas."
+    },
+    {
+      "id": "q6754",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "f18cda76105e5bb047c1f4df412645da3d27757c2e9c1c71c6dbb89c3519b62e",
+      "explanationDigest": "8991c3d7621d2e0eb141d27e8aa03b00e85aa3971952318deb369ca8295d0c07",
+      "sourceChecksDigest": "72af0b4e353320c5886200f3013265020c8e1c80f1602744ec62c1b03d78ce1b",
+      "independentSolves": [
+        {
+          "report": "paired-specimen-layout-report.json",
+          "reason": "At the upper right of the fresh slice, a ragged hemorrhagic cleft extends outward from the thick-walled left ventricular cavity. The fixed slice shows dark hemorrhage at the corresponding outer surface, away from the interventricular septum. Rupture of this free wall allows blood to enter the pericardial sac.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        308
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "The actual fresh and fixed gross section supplies the path through the free wall into the sac. The clinical prose now leaves several infarct complications possible. The separately confirmed specimen localization distinguishes tamponade from septal shunt or papillary rupture, in agreement with the cited AHA statement. For the final 716 × 1000 stacked display, a separate editorial check (style7) compared the delivered image with the photographer’s hash-verified original and confirmed the full outlines of the fresh and fixed section, the path of the focal defect, preserved rulers and de-identified label. Neither anatomical inference nor teaching changed."
+    },
+    {
+      "id": "q6755",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "883c2ceffe3d78ae016017e2e6d2beb7f41ddcae8ab4866f929543299fdd8152",
+      "explanationDigest": "232e22e060bed7ef47ec8151547e0023e4e5304022295f3c0c1da9a7ac6090fb",
+      "sourceChecksDigest": "72973e04c540e48cce9d7e8e6419fd683595ee4af2c6c44b5ae2126148a166ec",
+      "independentSolves": [
+        {
+          "report": "g2-final-eight-report.json",
+          "reason": "In complete duplication, the ureter from the lower pole typically inserts more superiorly and laterally than the one from the upper pole, so the ipsilateral lower calyces opacify.",
+          "pick": "C"
+        },
+        {
+          "report": "g2-initial-clinical-report.json",
+          "reason": "In complete duplication, the ureter from the lower pole typically inserts more superiorly and laterally than the one from the upper pole, so the ipsilateral lower calyces opacify.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        597
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "Two right ureteral openings establish complete duplication. The usual Weigert–Meyer anatomy places the lower moiety outlet superolaterally; the stated usual-course condition appropriately allows known exceptions. Other choices describe common distal junction, wrong side, or the upper-pole outlet."
+    },
+    {
+      "id": "q6756",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "dada6c3889d53dee084ba25468b01226e55d6b6822e2fd06981264ece4f1f8bd",
+      "explanationDigest": "631617ff3fe16b9ba24c9e98c920df4146bd59a45746a9c209ee14d7e4f7b809",
+      "sourceChecksDigest": "59c523fb76c956d70a7a7d0d73404d72ae732b612078a41570935e479b075121",
+      "independentSolves": [
+        {
+          "report": "clinical-intake-report.json",
+          "reason": "Postprandial pain has led her to restrict meals despite preserved hunger. Smaller meals reduce intestinal oxygen demand, explaining apparent improvement as she loses weight. Prior peripheral arterial bypass and tobacco use support atherosclerotic mesenteric arterial disease.",
+          "pick": "A"
+        },
+        {
+          "report": "g2-initial-clinical-report.json",
+          "reason": "Postprandial pain has led her to restrict meals despite preserved hunger. Smaller meals reduce intestinal oxygen demand, explaining apparent improvement as she loses weight. Prior peripheral arterial bypass and tobacco use support atherosclerotic mesenteric arterial disease.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        393
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "The Society for Vascular Surgery guideline (PMID 33171195) supports food avoidance in chronic occlusive mesenteric disease. The distinction between smaller meals with preserved hunger and genuine improvement is specifically discriminating. Alternatives address delayed emptying, acid disease and mechanical duodenal obstruction."
+    },
+    {
+      "id": "q6757",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "f26e1388de4cacc79f6afbbda58937404ac7bdd4c3461a4f18caeb83387af360",
+      "explanationDigest": "739887ec3c3af9eda40f1fa61921d5eab8665e67ba830af0084299c05cb9b606",
+      "sourceChecksDigest": "7e85b96171ded8a4efd47e6d1b0409f2c723ba177663526b69bbbbc06b72be31",
+      "independentSolves": [
+        {
+          "report": "g2-final-eight-report.json",
+          "reason": "The beta-carotene has entered the circulation and can color skin, but conversion of the provitamin carotenoid to retinal is regulated with vitamin A sufficiency, limiting the downstream retinol response.",
+          "pick": "B"
+        },
+        {
+          "report": "g2-initial-clinical-report.json",
+          "reason": "The beta-carotene has entered the circulation and can color skin, but conversion of the provitamin carotenoid to retinal is regulated with vitamin A sufficiency, limiting the downstream retinol response.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        64
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "NIH and the primary ISX study (PMID 20061533) differentiate carotenoid deposition from excess preformed vitamin A and document feedback on conversion/uptake. The explanation acknowledges the partial uptake effect while demonstrating that complete exclusion is contradicted by increased circulating carotene."
+    },
+    {
+      "id": "q6758",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "9048f8952110509e1606d09fcda90ca85403d8b7dc4a68b533ca4044ac05ea2b",
+      "explanationDigest": "396299961dd573c2313f4b5f96dbb5cefa7977c38a7a57fd337735efaa4e9a31",
+      "sourceChecksDigest": "0f412434e68cfc5c150e190dc05619700e7e35e08c0a3e52a03de1e07b246da3",
+      "independentSolves": [
+        {
+          "report": "exposure-table-final-report.json",
+          "reason": "The exposed intervals at risk are 0 to 3 months, 2 to 7 months, and two intervals of 3 and 2 months. These contribute 3, 5 and 5 exposed person-months, respectively, for a total of 13.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        262
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "The corrected native presentation displays the full at-risk definition, the three complete exposure intervals and the lead-in. CDC person-time principles support stopping at first events. Independent arithmetic is 3+5+(3+2)=13. Each distractor corresponds to a specified interval inclusion or omission."
+    },
+    {
+      "id": "q6759",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "8635c148bf11d8c08ee302ea8bfc6e097aa9a19e3cff1a14738e277c1cedebfe",
+      "explanationDigest": "2baa5143de6a896e1171861de03c3944a2b479188f8f6bd682d6fa36284619fa",
+      "sourceChecksDigest": "d0d539813d7255528aaedf3413c801ebd2cdfa4cb5ace1be5d9b1b18eb8cd712",
+      "independentSolves": [
+        {
+          "report": "g2-final-eight-report.json",
+          "reason": "Drug-associated interstitial nephritis can coexist with a minimal-change podocyte lesion. Disproportionately heavy albuminuria with nearly normal glomeruli and negative IF supports foot-process effacement.",
+          "pick": "C"
+        },
+        {
+          "report": "g2-initial-clinical-report.json",
+          "reason": "Drug-associated interstitial nephritis can coexist with a minimal-change podocyte lesion. Disproportionately heavy albuminuria with nearly normal glomeruli and negative IF supports foot-process effacement.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        616
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "Naproxen-associated biopsy case PMID 27203163 supports the combination of interstitial nephritis and minimal change. The nephrotic albumin loss with negative IF and normal-appearing glomeruli supports podocyte effacement. The teaching distinguishes interstitial inflammatory and glomerular protein-barrier components. The subsequent licensed-guide review supersedes the original printed-page attribution. First Aid 2026 pp. 612, 616 and 620, urinary casts, podocyte foot-process effacement in minimal-change disease, and NSAID-associated interstitial nephritis.",
+      "printedGuideReview": {
+        "examinerAssessmentSHA256": "23d387f9eef32553cd7b3eb7a15823814f9b487df1115819528e2c97a3f16de3",
+        "replacementSHA256": "e27fea34de402ac328f1794f29f81b175ffaa38c5ec6505b14ab653fe1666b73",
+        "page": 616
+      }
+    },
+    {
+      "id": "q6760",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "studentPresentationDigest": "5cfc9bdc27f16ff762c53de2ddd178e862f1db5ab5f2d7f659d2b368b60118ed",
+      "explanationDigest": "63792887b17f474911bad8381b3ff45aee21044db2ad2b2c90c46362d5b138d1",
+      "sourceChecksDigest": "91c32bd38fddf7a9284d92d2dcfb058d2c5f172821b1c6507142e569ad0fc0c4",
+      "independentSolves": [
+        {
+          "report": "g2-final-eight-report.json",
+          "reason": "Ramelteon acts on melatonin receptors in the suprachiasmatic nucleus of the hypothalamus. The pineal gland produces melatonin but is not the central circadian oscillator.",
+          "pick": "E"
+        },
+        {
+          "report": "g2-initial-clinical-report.json",
+          "reason": "Ramelteon acts on melatonin receptors in the suprachiasmatic nucleus of the hypothalamus. The pineal gland produces melatonin but is not the central circadian oscillator.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        562
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "The labeled MT1/MT2 effects and the suprachiasmatic pacemaker support the anatomically focused sleep-onset question. The revised wrong.F distinguishes wake-promoting histaminergic output from receptor blockade at central targets. Pineal hormone secretion is explicitly distinguished from pacemaker location."
+    },
+    {
+      "id": "q6761",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "e2f16d782feb88149c214f31d6c40acaeaa3b652022a7c1ec353de2677b7faf3",
+      "explanationDigest": "c70e0a64ffcfe9bd9588731767fd3a0ba6a2a50554cdaefae731193d6d4be094",
+      "sourceChecksDigest": "c55f3ccffecc0a661267b57bc1d1c5510f2db5ec527a01071e8feb68302d5254",
+      "independentSolves": [
+        {
+          "report": "g2-final-eight-report.json",
+          "reason": "Hemolysis shortens erythrocyte lifespan and protein turnover/loss distorts fructosamine. Properly measured fasting plasma glucose with repeat confirmation can directly establish diagnostic hyperglycemia without relying on either surrogate.",
+          "pick": "A"
+        },
+        {
+          "report": "g2-initial-clinical-report.json",
+          "reason": "Hemolysis shortens erythrocyte lifespan and protein turnover/loss distorts fructosamine. Properly measured fasting plasma glucose with repeat confirmation can directly establish diagnostic hyperglycemia without relying on either surrogate.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        350
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "ADA laboratory diagnostic criteria favor direct plasma glucose with altered erythrocyte turnover. PMID 1597333 documents the impact of hypoalbuminemia on fructosamine; the teaching gives the confirmable fasting threshold and notes that a normal fasting level can miss isolated postprandial hyperglycemia."
+    },
+    {
+      "id": "q6762",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "974d3c6b3b04b38c4da1259f786efa82e19dad9b1e78f730e530971d6cdd2321",
+      "explanationDigest": "b935967a7750f040f3e0f2dd97b77aca6ba322a7281ca421fba3da0cc64e2c9c",
+      "sourceChecksDigest": "1e044c3ff9e7b72a86d0eb1e67d34aa77ee33157607d63e0a0a7af8fb7e0c80a",
+      "independentSolves": [
+        {
+          "report": "g2-final-eight-report.json",
+          "reason": "Entry below the vocal folds on swallowing is aspiration; absence of protective coughing makes it silent. Penetration alone remains above the folds.",
+          "pick": "E"
+        },
+        {
+          "report": "g2-initial-clinical-report.json",
+          "reason": "Entry below the vocal folds on swallowing is aspiration; absence of protective coughing makes it silent. Penetration alone remains above the folds.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        519
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "The child swallows the thin bolus below the glottis without cough and handles a thicker bolus differently. The videofluoroscopic report and pediatric feeding framework support distinguishing silent aspiration from supraglottic penetration, reflux and oral-stage difficulty. The subsequent licensed-guide review supersedes the original printed-page attribution. First Aid 2026 p. 519, cranial nerve contributions to swallowing and the cough reflex.",
+      "printedGuideReview": {
+        "examinerAssessmentSHA256": "23d387f9eef32553cd7b3eb7a15823814f9b487df1115819528e2c97a3f16de3",
+        "replacementSHA256": "e27fea34de402ac328f1794f29f81b175ffaa38c5ec6505b14ab653fe1666b73",
+        "page": 519
+      }
+    },
+    {
+      "id": "q6763",
+      "group": 2,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "25deaf3b3d5de867bbec2f0b95009425035055aa1fc4e317518539dbf0823ca5",
+      "explanationDigest": "78aa712a401d4b0e3e0fbfdc699d6a1295f0f41e300405450399441e8d5629aa",
+      "sourceChecksDigest": "74b1b66341526991ba52bdd1eeca7cd239830b5df3ca382cdab23ad845e738e4",
+      "independentSolves": [
+        {
+          "report": "g2-final-eight-report.json",
+          "reason": "Dressing and orienting sleeves require spatial transformation and construction. Copying a block model uses a related spatial function; he demonstrates preserved motor dexterity, object naming, and verbal instructions.",
+          "pick": "B"
+        },
+        {
+          "report": "g2-initial-clinical-report.json",
+          "reason": "Dressing and orienting sleeves require spatial transformation and construction. Copying a block model uses a related spatial function; he demonstrates preserved motor dexterity, object naming, and verbal instructions.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        524
+      ],
+      "reviewer": "Independent FirstPass AI editorial medical and source review (release7)",
+      "clinicalAndSourceAssessment": "The MIlan Dressing Assessment study and the supplied examination support distinguishing spatial orientation from lexical or elementary motor failure. A spatial construction task makes an informative additional prediction without presuming a specific hemisphere or unique cause."
+    },
+    {
+      "id": "q6764",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "b201f8eccfb362f5971b93dffe91d4e39466b88e263362fdc949f8d5d2c0c9f2",
+      "explanationDigest": "9cf86f69dae07bb0ccc66d8e6e2f2fe0f2756e59384fd5bc8cb7b29edb692acb",
+      "sourceChecksDigest": "5050c635ae61ca5fc0af1dac49882b0e137cd648f3c1a3155c72446242750bf4",
+      "independentSolves": [
+        {
+          "report": "g3-original-graph-report.json",
+          "reason": "The graph shows peak forward flows of 3 units for B and 2 units for A. Effective area is fixed, so the velocity ratio is 3/2. The peak pressure ratio is its square, 2.25; equal area under the pulses establishes equal stroke volume but not equal peak gradients.",
+          "pick": "E"
+        },
+        {
+          "report": "g3-report.json",
+          "reason": "The graph shows peak forward flows of 3 units for B and 2 units for A. Effective area is fixed, so the velocity ratio is 3/2. The peak pressure ratio is its square, 2.25; equal area under the pulses establishes equal stroke volume but not equal peak gradients.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        292
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "For a fixed orifice the instantaneous peak flow ratio is 3/2, giving a pressure gradient ratio of 2.25 on squaring. The inverse, unsquared and equal-volume distractors represent separate calculation errors. The measured transvalvular physiology supports the approximation."
+    },
+    {
+      "id": "q6765",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "4074dc21acca028e2478214dfac767eca14a1a111fc5fad496727126c31f2378",
+      "explanationDigest": "3345a1bf93a27d03ec515c3711ffe98230908480fae405e52298fff465e168ff",
+      "sourceChecksDigest": "3c48ddf303962d1fe0947581e5e6bcc1cdde3596663caf997afce11b9026313b",
+      "independentSolves": [
+        {
+          "report": "g3-eight-text-report.json",
+          "reason": "A new rise in antigen-specific antibody after the second booster is functional evidence of an inducible antibody response while the paraprotein falls. A single baseline titer and total IgG cannot demonstrate that response.",
+          "pick": "D"
+        },
+        {
+          "report": "g3-report.json",
+          "reason": "A new rise in antigen-specific antibody after the second booster is functional evidence of an inducible antibody response while the paraprotein falls. A single baseline titer and total IgG cannot demonstrate that response.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        436
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "The post-booster change measures an elicited response to a specified antigen. Declining paraprotein, baseline total IgG and baseline specific antibody do not individually establish recovered production. The myeloma study and the paired observations support this limited claim."
+    },
+    {
+      "id": "q6766",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "ac0e159d293dc7728b192a9788f52bdb5d6672d653aeb2a6a4080f057c3f75de",
+      "explanationDigest": "e523fee862531c161407cdb4850a43a6babfe78999bd16c6b74c2dd928e8a293",
+      "sourceChecksDigest": "7a9aab70f130ffdff4990efd43fdabe7fa2eb39d2eb872441b299570a627b821",
+      "independentSolves": [
+        {
+          "report": "g3-eight-text-report.json",
+          "reason": "Draining the bladder fails to relieve upper tract dilation, while draining the distended vaginal compartment relieves it without changing the ureteral orifices or distal common channel. This localizes the cause to external compression by hydrocolpos.",
+          "pick": "B"
+        },
+        {
+          "report": "g3-report.json",
+          "reason": "Draining the bladder fails to relieve upper tract dilation, while draining the distended vaginal compartment relieves it without changing the ureteral orifices or distal common channel. This localizes the cause to external compression by hydrocolpos.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        639
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "Separate drainage responses distinguish pressure from a distended vagina from fixed ureteral disease or bladder retention. The imaging literature supports upper tract compression in neonatal hydrocolpos."
+    },
+    {
+      "id": "q6767",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "71b82d0e92de4dd53255b958167a32eaa7548422ac79b71180f0db867af982c4",
+      "explanationDigest": "5683fb471ffc780c1edf321e8c86f8fec889b3eb1b1d48499cbf10597b14b7be",
+      "sourceChecksDigest": "3413710aa4eaafc2e88f38f7f4d5b11238a89d575ca92dee333ec7d7de971d8d",
+      "independentSolves": [
+        {
+          "report": "g3-eight-text-report.json",
+          "reason": "The rate drop over a minute is 35/min in control and 9/min under muscarinic blockade from the same starting rate. The difference is consistent with rapid return of parasympathetic restraint on the sinus node.",
+          "pick": "D"
+        },
+        {
+          "report": "g3-report.json",
+          "reason": "The rate drop over a minute is 35/min in control and 9/min under muscarinic blockade from the same starting rate. The difference is consistent with rapid return of parasympathetic restraint on the sinus node.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        240
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "Both recovery conditions begin at the same sinus rate. Muscarinic blockade blunts the early decline and isolates a vagal contribution while allowing later sympathetic withdrawal. Oxygen saturation, conduction and catecholamine production distractors address distinct mechanisms. The subsequent licensed-guide review supersedes the original printed-page attribution. First Aid 2026 p. 240, cardiac muscarinic antagonism and the heart-rate effect of atropine.",
+      "printedGuideReview": {
+        "examinerAssessmentSHA256": "23d387f9eef32553cd7b3eb7a15823814f9b487df1115819528e2c97a3f16de3",
+        "replacementSHA256": "e27fea34de402ac328f1794f29f81b175ffaa38c5ec6505b14ab653fe1666b73",
+        "page": 240
+      }
+    },
+    {
+      "id": "q6768",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "aec62d9d54345589365808884e78e850c57b5ca641158eacef7b846446f49f20",
+      "explanationDigest": "c93e455cd4eec0ab81d5fc81680cea9e44286b37aab2326ca4656b60c7bc34d0",
+      "sourceChecksDigest": "663705fefc934034a66e2e0c838e9e9241b6eb35ca46e5aa840a000df4f701ef",
+      "independentSolves": [
+        {
+          "report": "g3-blood-final-report.json",
+          "reason": "Each arrow selects a red cell with a central pink island, a pale ring and a pink periphery, consistent with target cells. Acquisition of the same shape by donor cells and its attenuation in normal plasma support an effect of plasma on the membrane rather than a fixed intracellular globin defect.",
+          "pick": "E"
+        },
+        {
+          "report": "g3-report.json",
+          "reason": "Each arrow selects a red cell with a central pink island, a pale ring and a pink periphery, consistent with target cells. Acquisition of the same shape by donor cells and its attenuation in normal plasma support an effect of plasma on the membrane rather than a fixed intracellular globin defect.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        420
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "The actual marked cells have concentric target morphology. Reversible plasma effects in mature cells implicate extracellular alteration of membrane lipids. A donor cell cannot acquire the patient's globin genotype by incubation. The obstructive jaundice experiments support the inference."
+    },
+    {
+      "id": "q6769",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "8fd078f875dd04f3eda819ff6565d14305ded499f0f0e0473e35433fa43805f1",
+      "explanationDigest": "a48f1fff33fcad94392b3180275d250368c4499a315e6c3e72d823c58a82d7ae",
+      "sourceChecksDigest": "995c742cfc9d3f5ddedb150a2b5df8d0cb5a62bf253424270b2e04abd61eb4eb",
+      "independentSolves": [
+        {
+          "report": "g3-eight-text-report.json",
+          "reason": "Subtracting the pre-lipase signal removes the apparent excess. Free circulating glycerol rather than excess triglyceride is likely to generate that signal, as when glycerol kinase activity is deficient.",
+          "pick": "B"
+        },
+        {
+          "report": "g3-report.json",
+          "reason": "Subtracting the pre-lipase signal removes the apparent excess. Free circulating glycerol rather than excess triglyceride is likely to generate that signal, as when glycerol kinase activity is deficient.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        91
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "The pre-lipase blank must be subtracted before interpretation. Defects causing accumulation of genuine triglyceride-rich particles would still give an elevated corrected value. The glycerol kinase report supports the artifact. The subsequent licensed-guide review supersedes the original printed-page attribution. First Aid 2026 p. 91, triglyceride hydrolysis, glycerol release and lipoprotein lipase.",
+      "printedGuideReview": {
+        "examinerAssessmentSHA256": "23d387f9eef32553cd7b3eb7a15823814f9b487df1115819528e2c97a3f16de3",
+        "replacementSHA256": "e27fea34de402ac328f1794f29f81b175ffaa38c5ec6505b14ab653fe1666b73",
+        "page": 91
+      }
+    },
+    {
+      "id": "q6770",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "68fb7134dd72633de9cb99ecb7cadd2c3d25c3e8ec769a67958da36a35f58f15",
+      "explanationDigest": "886de0658fbfa0985ebfe79b868854a950a2a8374a742b955bb8b16336a1c03f",
+      "sourceChecksDigest": "edacd63e283430cf61e0d3e7181ce8585ed0689bbda8b0b0f5a218fad454cb64",
+      "independentSolves": [
+        {
+          "report": "g3-eight-text-report.json",
+          "reason": "An autosomal dominant germline heterozygous allele segregates to half the children. The second change is confined to a post-germline skin lineage, so it does not segregate as an additional inherited allele.",
+          "pick": "C"
+        },
+        {
+          "report": "g3-report.json",
+          "reason": "An autosomal dominant germline heterozygous allele segregates to half the children. The second change is confined to a post-germline skin lineage, so it does not segregate as an additional inherited allele.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        55
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "One constitutional dominant allele and a second alteration restricted to the skin after germline separation give different transmission probabilities. The two-hit skin phenotype is not the inherited event. The primary lesion study supports the example."
+    },
+    {
+      "id": "q6771",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "a18582c6157792573b36d9bb36ac3553a4373f04043f4897bf92a6a970be288a",
+      "explanationDigest": "92c4135ed23a0a7ad04db55014d914b9b3de885002c1a3f3468eee9a16fb01e3",
+      "sourceChecksDigest": "aaac7c0c830336f848edd0981867a9922f17ad5ed91aebcb96b7f81fe69d44c8",
+      "independentSolves": [
+        {
+          "report": "g3-eight-text-report.json",
+          "reason": "The matching isolates in two components sealed at division and later used independently implicate a shared upstream source. They do not distinguish bacteremia in the donor from contamination occurring during collection.",
+          "pick": "E"
+        },
+        {
+          "report": "g3-report.json",
+          "reason": "The matching isolates in two components sealed at division and later used independently implicate a shared upstream source. They do not distinguish bacteremia in the donor from contamination occurring during collection.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        434
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "The retained products sealed before distribution constrain contamination to a shared upstream source. Bacteremia and environmental entry at collection remain possible. CDC's investigation supports this level of attribution."
+    },
+    {
+      "id": "q6772",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D"
+      ],
+      "studentPresentationDigest": "1b4ae5531f90a746f7e33053450f88a91b5fe02df0ad5ff2770d26315b4fbda0",
+      "explanationDigest": "cad24457e74be56df17e66e7cc216f5f836ff824c2d2a386052e4cb95aabcb0b",
+      "sourceChecksDigest": "973fd84fc6b4f1a68f73f3eb9dfa9c2bc88eb8202fae319b1a4b83e839df9476",
+      "independentSolves": [
+        {
+          "report": "g3-fatty-acids-paired-report.json",
+          "reason": "In K the Mead/arachidonic ratio has risen eightfold relative to baseline. In L the ratio is unchanged despite both EPA and DHA falling to one quarter of baseline. Alpha-linolenic acid is the essential dietary precursor of that omega-3 family.",
+          "pick": "C"
+        },
+        {
+          "report": "g3-report.json",
+          "reason": "In K the Mead/arachidonic ratio has risen eightfold relative to baseline. In L the ratio is unchanged despite both EPA and DHA falling to one quarter of baseline. Alpha-linolenic acid is the essential dietary precursor of that omega-3 family.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        63
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "Mead-to-arachidonate rises eightfold in K. In L the ratio is stable while EPA and DHA each fall to one quarter. The clinical source on dietary alpha-linolenate deficiency supports the essential precursor of that n-3 pattern. Distractors misassign the case or the family."
+    },
+    {
+      "id": "q6773",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "25350bf6ab3474318ba2a1bfb289b5b777ae22042e7d8eaaa777afb0d4bc9b6b",
+      "explanationDigest": "249843e2fa5fc320447a64ede9b7d83ad161c004c11024a973b1ef602a176750",
+      "sourceChecksDigest": "58f2668956cbd34c236aeb02274e0fefcd45c285a25b625c00cc9ba94646b30a",
+      "independentSolves": [
+        {
+          "report": "g3-eight-text-report.json",
+          "reason": "The patient describes two priorities: transportation only on certain Fridays and motivation from fellow participants. Tailoring hybrid attendance while discussing how to preserve group contact addresses both without dictating a decision.",
+          "pick": "B"
+        },
+        {
+          "report": "g3-report.json",
+          "reason": "The patient describes two priorities: transportation only on certain Fridays and motivation from fellow participants. Tailoring hybrid attendance while discussing how to preserve group contact addresses both without dictating a decision.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "The suggested reply addresses transport and the benefit of peer interaction and invites discussion of a hybrid plan. Addressing only access or mandating a care format loses a stated preference. The teaching leaves that decision with the patient."
+    },
+    {
+      "id": "q6774",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "cfd2ce597c065ea717cc4dea12c0d356497322b80fd02b0f8ffb6ed818497cc4",
+      "explanationDigest": "3aa33ef2a0d257a7a4c9803cd9dca68558a614c8ef54e6b2d5c1d19801c0b505",
+      "sourceChecksDigest": "61a46ac5785de4fb0d58fa3dacd6bbe995692da93690198f6a594c99dd6096c2",
+      "independentSolves": [
+        {
+          "report": "g4-nine-text-report.json",
+          "reason": "Orthostatic tachycardia, a rising creatinine and repeatedly very low urine sodium indicate conservation in the face of gastrointestinal salt loss. A normal plasma sodium concentration is compatible with low total body sodium.",
+          "pick": "D"
+        },
+        {
+          "report": "g4-report.json",
+          "reason": "Orthostatic tachycardia, a rising creatinine and repeatedly very low urine sodium indicate conservation in the face of gastrointestinal salt loss. A normal plasma sodium concentration is compatible with low total body sodium.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        607
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "The ileostomy study supports secondary renin-aldosterone activation and low urinary sodium even when plasma sodium is normal. Postural tachycardia and the creatinine change favor depletion over mineralocorticoid excess, resistance or a water disorder."
+    },
+    {
+      "id": "q6775",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "a1d4c0b2245f4e1ffd69ceeb527d3f2832e5bb4395b0e44ac42dc668a6ec6e2f",
+      "explanationDigest": "bdfb46d5a97daef473de5867b3be320c7c847ec79782f28d98b054324b6eebb1",
+      "sourceChecksDigest": "bf50e933113580486118bfba9c6cf8bc42eff2b6cd0b5ef3fecd166476c750e7",
+      "independentSolves": [
+        {
+          "report": "g4-nine-text-report.json",
+          "reason": "Aching that starts with sustained chewing and resolves with rest is jaw claudication. Transient monocular vision loss and the elevated sedimentation rate support an arteritic cause of inadequate muscle perfusion.",
+          "pick": "D"
+        },
+        {
+          "report": "g4-report.json",
+          "reason": "Aching that starts with sustained chewing and resolves with rest is jaw claudication. Transient monocular vision loss and the elevated sedimentation rate support an arteritic cause of inadequate muscle perfusion.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        478
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "Pain after sustained chewing with relief at rest, transient monocular loss and elevated ESR favor ischemic jaw claudication. The orofacial cohort supports this presentation. The alternatives distinguish joint disease, neuralgia and neuromuscular weakness. The subsequent licensed-guide review supersedes the original printed-page attribution. First Aid 2026 p. 478, jaw claudication and visual loss in giant cell arteritis.",
+      "printedGuideReview": {
+        "examinerAssessmentSHA256": "23d387f9eef32553cd7b3eb7a15823814f9b487df1115819528e2c97a3f16de3",
+        "replacementSHA256": "e27fea34de402ac328f1794f29f81b175ffaa38c5ec6505b14ab653fe1666b73",
+        "page": 478
+      }
+    },
+    {
+      "id": "q6776",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "a66b5abcc870a481a5d840430cfd0fc293593c2b5ff862c19079e2ebca5ab9ca",
+      "explanationDigest": "a0911329c0785de00ba446b3af797ff775eeb2ed6e6b915eae45591ffb9fff2f",
+      "sourceChecksDigest": "1a0ce3359cfd0a05ed0f409fd009a676ef2c1c17c7abf3b33c54cd3ce816619b",
+      "independentSolves": [
+        {
+          "report": "g4-nine-text-report.json",
+          "reason": "The absolute RNA-rich count falls from 2,000 to 1,600 per microliter even though its fraction doubles. The loss of 400 is one fifth of its starting value.",
+          "pick": "A"
+        },
+        {
+          "report": "g4-report.json",
+          "reason": "The absolute RNA-rich count falls from 2,000 to 1,600 per microliter even though its fraction doubles. The loss of 400 is one fifth of its starting value.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        413
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "Absolute immature counts are 2,000 and 1,600/μL, a fall of 20%. The distractors confuse a percentage, total count or unchanged absolute count. This comparison does not establish a marrow diagnosis."
+    },
+    {
+      "id": "q6777",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "e2b39b3d91c14868604b2555139082bf2793664bda10c8e922d6066510574b4a",
+      "explanationDigest": "6b798113ae4fd377f5c888e0291f91ab061fd00bb9106ab668c4c5afb6641934",
+      "sourceChecksDigest": "efb71f9a84c1aa58ddb9bf28defa94fa30b46121ea095a015d36172c18ce84c6",
+      "independentSolves": [
+        {
+          "report": "g4-nine-text-report.json",
+          "reason": "The growing metaphysis normally removes calcified cartilage during endochondral ossification. Retention gives a radiodense transverse band at the zone of provisional calcification.",
+          "pick": "B"
+        },
+        {
+          "report": "g4-report.json",
+          "reason": "The growing metaphysis normally removes calcified cartilage during endochondral ossification. Retention gives a radiodense transverse band at the zone of provisional calcification.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        425
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "The histological study identifies retained mineralized cartilage in the metaphyseal dense line. The explanation distinguishes it from pure deposited lead, unmineralized osteoid and tissues in other compartments."
+    },
+    {
+      "id": "q6778",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "86077b3d1a4b34fe0dd88730742b54d9d5775e64e5fba9e715eeaecc36471f0d",
+      "explanationDigest": "e80cbb8f4bf8a284d3b7db47b6e5ab14be54226015169abeee1ba793ecf4e62e",
+      "sourceChecksDigest": "975cfd83a845cb76be6f10802af5859b4c0d2014ca27dcb9f1cd8384e8774349",
+      "independentSolves": [
+        {
+          "report": "g4-nine-text-report.json",
+          "reason": "The patient values immediate access and names a particular unmet need when results arrive early. Acknowledging it and arranging a contact person and time preserves access and provides support.",
+          "pick": "C"
+        },
+        {
+          "report": "g4-report.json",
+          "reason": "The patient values immediate access and names a particular unmet need when results arrive early. Acknowledging it and arranging a contact person and time preserves access and provides support.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        273
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "The patient already prefers immediate access. Acknowledgment and a contact plan address her concern without promising control of release time. The patient research and First Aid's communication principles support treating access and interpretation as separate needs."
+    },
+    {
+      "id": "q6779",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "663ec5b0ae0be6e86de694cb3e7823a6ec3d004bb2971a08d6ac9ef5ad8938f6",
+      "explanationDigest": "0d610dc9f89a585d7aceff55dd1a8e5e16e64ea3db885c6ee4b28f934a784510",
+      "sourceChecksDigest": "b10e994fe6c702b2ee6b4dba150de0a5cdbc0bd886a9ca59f58d5eb579e1ddbb",
+      "independentSolves": [
+        {
+          "report": "g4-original-figure-report.json",
+          "reason": "An initially simultaneous arrival restricts the location to K or L along the original median plane. Turning left puts K to the right of the new facing direction and L to the left. Earlier arrival at the right ear therefore selects K.",
+          "pick": "B"
+        },
+        {
+          "report": "g4-report.json",
+          "reason": "An initially simultaneous arrival restricts the location to K or L along the original median plane. Turning left puts K to the right of the new facing direction and L to the left. Earlier arrival at the right ear therefore selects K.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        547
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "The actual diagram supplies the two midline candidates. After the left turn only K moves to the listener's right and sound reaches that ear first. Human timing data support the interpretation and the teaching covers all three other locations."
+    },
+    {
+      "id": "q6780",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "57653158f9198925dced30d1a42f8e14f9a33a3a0d8329bfada2131344f1172f",
+      "explanationDigest": "b91b0a66da07116f30653df423b500f07d83537b62b38c88516458e655c065bd",
+      "sourceChecksDigest": "081bfd5d6e7578defe89a9e112876ad338d3a9c9f5fa34fd5149d188d25b6856",
+      "independentSolves": [
+        {
+          "report": "g4-nine-text-report.json",
+          "reason": "Fat malabsorption and a vitamin-responsive prolonged PT with preserved factor V support maternal vitamin K deficiency. A bleed already present in utero precedes routine neonatal prophylaxis.",
+          "pick": "C"
+        },
+        {
+          "report": "g4-report.json",
+          "reason": "Fat malabsorption and a vitamin-responsive prolonged PT with preserved factor V support maternal vitamin K deficiency. A bleed already present in utero precedes routine neonatal prophylaxis.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        69
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "Maternal vitamin K-responsive coagulopathy and fetal prenatal hemorrhage establish the sequence. The primary case supports prenatal vulnerability with severe nutritional deficiency. The alternatives distinguish the timing of prophylaxis and factor V findings. The subsequent licensed-guide review supersedes the original printed-page attribution. First Aid 2026 p. 69, vitamin K-dependent coagulation factors and prophylaxis in newborns.",
+      "printedGuideReview": {
+        "examinerAssessmentSHA256": "23d387f9eef32553cd7b3eb7a15823814f9b487df1115819528e2c97a3f16de3",
+        "replacementSHA256": "e27fea34de402ac328f1794f29f81b175ffaa38c5ec6505b14ab653fe1666b73",
+        "page": 69
+      }
+    },
+    {
+      "id": "q6781",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "73127fcbc5deccd5c0bd8fe9a4e686a6f000bfb0c05145912192280a652fdb48",
+      "explanationDigest": "bb8111052f291d55826a55bf33acc5a51ad304bc34481ae1504abdcc95a7ddff",
+      "sourceChecksDigest": "1cbfdf975181e044f7ecec57fcb8d8a66aa9ed5d6dfe2d38162c38c82365948d",
+      "independentSolves": [
+        {
+          "report": "g4-nine-text-report.json",
+          "reason": "Treatment and baseline vascular risk each affect whether the participant reaches the pressure target. Conditioning on that shared outcome can produce different prognoses in the selected arms despite initial randomization.",
+          "pick": "C"
+        },
+        {
+          "report": "g4-report.json",
+          "reason": "Treatment and baseline vascular risk each affect whether the participant reaches the pressure target. Conditioning on that shared outcome can produce different prognoses in the selected arms despite initial randomization.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        263
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "The pressure target is affected by treatment and prognosis, creating selection bias after randomization. The reasoning does not infer harm in a true baseline subgroup. Changes in event definition, initial assignment and detection are unsupported."
+    },
+    {
+      "id": "q6782",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "d3f90e869f12af519895a2026a794ae14ac90c5ec1d6172d115c0e79d22c9ff5",
+      "explanationDigest": "1f0529635884e969d84e939e526ece42a309616b3d6ce5d4f5c4a2af263a3cc5",
+      "sourceChecksDigest": "d1bb69384b1873deb24c098dd84c4565911244781ca5f752085f067cc5d9a7e5",
+      "independentSolves": [
+        {
+          "report": "g4-nine-text-report.json",
+          "reason": "Without replacement the medium-chain advantage is 26 percentage points. With replacement the difference is 2 points. Both preparations improve and the ordering stays the same.",
+          "pick": "C"
+        },
+        {
+          "report": "g4-report.json",
+          "reason": "Without replacement the medium-chain advantage is 26 percentage points. With replacement the difference is 2 points. Both preparations improve and the ordering stays the same.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        404
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "The medium-chain minus long-chain advantage decreases from 26 percentage points to 2 while both absorptions rise. The human study supports improvement even with medium-chain triglycerides. The options describe separately testable claims. The subsequent licensed-guide review supersedes the original printed-page attribution. First Aid 2026 p. 404, pancreatic exocrine insufficiency and steatorrhea.",
+      "printedGuideReview": {
+        "examinerAssessmentSHA256": "23d387f9eef32553cd7b3eb7a15823814f9b487df1115819528e2c97a3f16de3",
+        "replacementSHA256": "e27fea34de402ac328f1794f29f81b175ffaa38c5ec6505b14ab653fe1666b73",
+        "page": 404
+      }
+    },
+    {
+      "id": "q6783",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "f3c9bf58ade30dac1b862349a70b710c272633e01f3c2718d382c0ccff1f6525",
+      "explanationDigest": "fa1d0a60836cd9474a06b6d0dfa09867acac3595b67219294c248789a54e7eed",
+      "sourceChecksDigest": "70901981945383b3883061533afe5a7e015753441b8a25ea9c9e9d290e3d9bd5",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Opening the tourniquet allows venous return to deliver accumulated tissue CO₂ from the previously isolated limb to the lungs. At unchanged ventilation, arterial and end-tidal CO₂ rise together until the transient load has washed out. A zero inspiratory baseline argues against rebreathing.",
+          "pick": "D"
+        },
+        {
+          "report": "g4-transient-gas-final-report.json",
+          "reason": "Opening the tourniquet allows venous return to deliver accumulated tissue CO₂ from the previously isolated limb to the lungs. At unchanged ventilation, arterial and end-tidal CO₂ rise together until the transient load has washed out. A zero inspiratory baseline argues against rebreathing.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        688
+      ],
+      "reviewer": "Independent FirstPass AI editorial review (root)",
+      "clinicalAndSourceAssessment": "The tourniquet study supports a transient CO₂ rise with reperfusion. The rebreathing distractor is distinguished by zero inspired CO₂. The arterial and expiratory time courses discriminate dead space from CO₂ washout. The subsequent licensed-guide review supersedes the original printed-page attribution. First Aid 2026 pp. 683 and 688, alveolar ventilation and the relation between tissue carbon dioxide production and PCO2.",
+      "printedGuideReview": {
+        "examinerAssessmentSHA256": "23d387f9eef32553cd7b3eb7a15823814f9b487df1115819528e2c97a3f16de3",
+        "replacementSHA256": "e27fea34de402ac328f1794f29f81b175ffaa38c5ec6505b14ab653fe1666b73",
+        "page": 688
+      }
+    }
+  ],
+  "existingBankDecisionReview": {
+    "baselineRevision": "0c08465cef123e39c99cdea6128c92aa586de7f6",
+    "candidateCorpusDigest": "87bd4630e94c1eb45b59a9b1a895e0b19492c29b2ab4e4a1462c5287e3879801",
+    "bankSize": 6760,
+    "rankSHA256": "0d9ea084e46e7a4140e201836048dae2f9480aad905e9ac6e571096ba58b43a2",
+    "bindings": {
+      "q6744": {
+        "questionDigest": "abebbab0d8d48654f815c6dcf20ce1ac7b58a045cd472f3a5987d01d14557248",
+        "explanationDigest": "560c0c54359ca7703b61f9ab89599854b79e870566252020e0c329d9223fbc64",
+        "sourceDigest": "12643ba51014d0f54006114a1e04649567bd17bc3144cf884298ff6dcdf62d84",
+        "ledgerDigest": "a288018a69592d047b784602bba052b831f7ce42e32cac491bdd5b2debf3d311"
+      },
+      "q6745": {
+        "questionDigest": "1a4678e1ccc9235994d7554cfbe9f51e78bec0fec027af950a121725d114518c",
+        "explanationDigest": "e73b7b1b6f6eb1f30265f17cc6e9c1c10222514d6727cca530d3c1e822d51d35",
+        "sourceDigest": "ffe325d168ea302a18e471c762c80bcd37103518cef9ddf2b58316fd2ea13e7d",
+        "ledgerDigest": "c42b32c3e79c8d108b7b6d512d15f1bf9c31bf4de960836f29cb3c64432b3f34"
+      },
+      "q6746": {
+        "questionDigest": "b924c4a22e509bbe5c3e1fc78a7224209cd1648f7b329a30626dce032cf50e43",
+        "explanationDigest": "2cacf1daaf5484688db89ceecd33c5d17a154431cf8e4a24aa75b87cd0254bd2",
+        "sourceDigest": "6c0492824d70a730a9adf111ba89d5902d97989344812cee6dc8dfb7f0ef6d23",
+        "ledgerDigest": "5bac27c2d36114a1b01c09ee8a2c8d7b03d0a511985297c3aa34c93fe6f288f8"
+      },
+      "q6747": {
+        "questionDigest": "27751f1b3a44045973899f913e903d03acdc6b373ac34f7d5901a268dc261e69",
+        "explanationDigest": "5e0aa15acb361f4d57dfb1a18dfdb0ab8f25313a94e1c35949b04f5482550e31",
+        "sourceDigest": "c6b52cf6ec21b8f4cf9cf425c9b1edf0357ed45241a69588b09f4203dc9d3f32",
+        "ledgerDigest": "81206d1d24f5d67448e4bead0df67ef55212147ee41b008d9cf83af0bf23cc86"
+      },
+      "q6748": {
+        "questionDigest": "ffcab86dbf5a191fd77d282c31a13c49ce7b1984dca6049931911fa9f5704674",
+        "explanationDigest": "8fc666bd9d520d427b053227593e6cea95516be93aa07ebd1db3c778e91ffb5f",
+        "sourceDigest": "ee795eae8f943077571ba8d1415b03867d631f258b81e0ecf8b13204662c791b",
+        "ledgerDigest": "72c6478035c08dcb1a35d621602d6b53e3121647bd06e49a01bbdf738474e666"
+      },
+      "q6749": {
+        "questionDigest": "71b800dff877dcb44c7cc1de133d8cf2f8961c5278d2fb49314060f50b67f052",
+        "explanationDigest": "ba79d1edb5f60b12bf55b298b2ffd25fda38f1365b394444948c03c016c85c12",
+        "sourceDigest": "c2f2708bfb3d301bd2ac4bda333c2ea9b8ac51528305593ead0c8c31a60ad8de",
+        "ledgerDigest": "5b06fc0be79282889c58be57c532d598c5a47e24b5f06917f5fa4745969ebea6"
+      },
+      "q6750": {
+        "questionDigest": "42966ba3081e825e31753e949b5bd3fa55624e6b24fa4c9a15ea817141fe6044",
+        "explanationDigest": "038cbebe5bee8387baebdd1fc3fb5cc68887830a2bef45b9dfcc3586a5883c7c",
+        "sourceDigest": "ac1e26f82d588300b9c1a9cca309ecb4615512d64ec046a573e10121df1f6331",
+        "ledgerDigest": "4e3a11ce29eb069a466b1e16e092f9c5e51e981e7c7ca5cf608de30c33d3ef2f"
+      },
+      "q6751": {
+        "questionDigest": "8d802046603888d6667bb3a14a5368a1d39e87d3597625bf1fcdecd715a73ebb",
+        "explanationDigest": "c55e490947c2637a9140fa52078b082cbd8d496fe64f49d04d5e632a2c72b410",
+        "sourceDigest": "c203abb72379b9d623b23dd68663f62520dace181d24f7153c6fa5c07be11374",
+        "ledgerDigest": "05f2622e537e66ac65d76315e0778d4d56bce4fa3f17b0c03e193292a20805e2"
+      },
+      "q6752": {
+        "questionDigest": "b7137af84a51b782a385b118161808b84ad56e8648e0089e19584d2276c4ea31",
+        "explanationDigest": "b97438cdc0f8427590035345a494e6606e6d86fb25e5aaf0c1897d83133d1c8b",
+        "sourceDigest": "8ad042e5070a1dd16f81111593fee745d5c3f6340b4aba32896aebcc83e457be",
+        "ledgerDigest": "4c8995fe2d5314ccc58ca9bf57f5f02c9c6e4233e60db0f59ff52d60d5fe676e"
+      },
+      "q6753": {
+        "questionDigest": "96de5f2ec5931aa35ce41ce54eff32380071b3535f132fcdec52a2848349fa5f",
+        "explanationDigest": "66795645fae94ba9e77a33e7b612a4cb723aed21954b8fd3c15462c3c3acffe9",
+        "sourceDigest": "440e38b0cb3559ad4034da575c3dc9b96030ca9ec3d2335abf9d10ec279bc900",
+        "ledgerDigest": "c81b87494d2e4190334fb56facad0ea26a0a8b814cf2da10e6a8f38d681fd1e6"
+      },
+      "q6754": {
+        "questionDigest": "fcabc8e4dda6236525b0c1ddae0f45c7e951c83964ad67ab71c2f30a66064bac",
+        "explanationDigest": "8991c3d7621d2e0eb141d27e8aa03b00e85aa3971952318deb369ca8295d0c07",
+        "sourceDigest": "72af0b4e353320c5886200f3013265020c8e1c80f1602744ec62c1b03d78ce1b",
+        "ledgerDigest": "ce944b27f13a6a4144024630692cb542d89ddbc8cf6c44265c2a32aff82953dc"
+      },
+      "q6755": {
+        "questionDigest": "d632eee2b688bbe538c1cd5cdc118eb21aeee97b8d7cf649f2d6473336829638",
+        "explanationDigest": "232e22e060bed7ef47ec8151547e0023e4e5304022295f3c0c1da9a7ac6090fb",
+        "sourceDigest": "72973e04c540e48cce9d7e8e6419fd683595ee4af2c6c44b5ae2126148a166ec",
+        "ledgerDigest": "e6dea06d992998ee496630454f8206bc250e9511c47d096a28465fa7f5da0716"
+      },
+      "q6756": {
+        "questionDigest": "98d7e69e700ef4280a84e0d6a5d7ee2e01c91ac38e55ec4406d3679924bf1245",
+        "explanationDigest": "631617ff3fe16b9ba24c9e98c920df4146bd59a45746a9c209ee14d7e4f7b809",
+        "sourceDigest": "59c523fb76c956d70a7a7d0d73404d72ae732b612078a41570935e479b075121",
+        "ledgerDigest": "0961464c727138f956e0f2c3377ef174590ddf843123072150ff5995d9a5a4ee"
+      },
+      "q6757": {
+        "questionDigest": "240f64a7c586cac27ec3324fc1c208f5fcca73a29bea6a1be82c7b5af0eb0277",
+        "explanationDigest": "739887ec3c3af9eda40f1fa61921d5eab8665e67ba830af0084299c05cb9b606",
+        "sourceDigest": "7e85b96171ded8a4efd47e6d1b0409f2c723ba177663526b69bbbbc06b72be31",
+        "ledgerDigest": "97f80d23a0567e0c3001ba1cc5ea42296c0d056dbba78ad1731989706d3bf332"
+      },
+      "q6758": {
+        "questionDigest": "a5a8a8581c45d09d48988470bab397627087f0b03789860e131ec97a588b51c9",
+        "explanationDigest": "396299961dd573c2313f4b5f96dbb5cefa7977c38a7a57fd337735efaa4e9a31",
+        "sourceDigest": "0f412434e68cfc5c150e190dc05619700e7e35e08c0a3e52a03de1e07b246da3",
+        "ledgerDigest": "0a0323e6545f433114ddebbd00c9e3e51695ca1d95ac384a118528c62d88c2ed"
+      },
+      "q6759": {
+        "questionDigest": "1cf5021e076dd5026224fb30bb601c37ebc48eb1e34adba04e44dc73ae6dda35",
+        "explanationDigest": "2baa5143de6a896e1171861de03c3944a2b479188f8f6bd682d6fa36284619fa",
+        "sourceDigest": "d0d539813d7255528aaedf3413c801ebd2cdfa4cb5ace1be5d9b1b18eb8cd712",
+        "ledgerDigest": "5fc5a6b4f48cbc9a3149ae8885b5d6026106f56d26b7c9d1ec884142c359c847"
+      },
+      "q6760": {
+        "questionDigest": "956b7d380ea7c1ae5ba1903c345b30b823c91bce02802b59300723f43229cea3",
+        "explanationDigest": "63792887b17f474911bad8381b3ff45aee21044db2ad2b2c90c46362d5b138d1",
+        "sourceDigest": "91c32bd38fddf7a9284d92d2dcfb058d2c5f172821b1c6507142e569ad0fc0c4",
+        "ledgerDigest": "c1a8c30b19d18b812e662ea97e8a25266d346ede28c7def8814eaa78b67d8e86"
+      },
+      "q6761": {
+        "questionDigest": "9386c0ac848bf63104c745a095e5cd204cc93462886e14dc45a9fd9bb7efc461",
+        "explanationDigest": "c70e0a64ffcfe9bd9588731767fd3a0ba6a2a50554cdaefae731193d6d4be094",
+        "sourceDigest": "c55f3ccffecc0a661267b57bc1d1c5510f2db5ec527a01071e8feb68302d5254",
+        "ledgerDigest": "241a3c880bd1c93391cff3defae7c5671f873a250f5b9b0ddbf8295ab3666728"
+      },
+      "q6762": {
+        "questionDigest": "fd32603135a41215d60204063ba0a4473d6f65f59c08c3b1b4f362cf6b177723",
+        "explanationDigest": "b935967a7750f040f3e0f2dd97b77aca6ba322a7281ca421fba3da0cc64e2c9c",
+        "sourceDigest": "1e044c3ff9e7b72a86d0eb1e67d34aa77ee33157607d63e0a0a7af8fb7e0c80a",
+        "ledgerDigest": "faef1e3c151d5aabe42450b042ee2064698f6e9a0e2b0c7c60ae9fa50b15a3e7"
+      },
+      "q6763": {
+        "questionDigest": "6f2dee6d9a6a7f11dc7d3625d5dcb87e0c5a28961bde554666ffe3dbe30ae993",
+        "explanationDigest": "78aa712a401d4b0e3e0fbfdc699d6a1295f0f41e300405450399441e8d5629aa",
+        "sourceDigest": "74b1b66341526991ba52bdd1eeca7cd239830b5df3ca382cdab23ad845e738e4",
+        "ledgerDigest": "9dae63aa54b0ce125d48b63c639b48fa9f982fc7e613ac860d440a274f271ad5"
+      },
+      "q6764": {
+        "questionDigest": "748aff3d5c9c8b748ceb8eb16e2755ea8ff43e2dafd7b8714e7e8d91e2e11b35",
+        "explanationDigest": "9cf86f69dae07bb0ccc66d8e6e2f2fe0f2756e59384fd5bc8cb7b29edb692acb",
+        "sourceDigest": "5050c635ae61ca5fc0af1dac49882b0e137cd648f3c1a3155c72446242750bf4",
+        "ledgerDigest": "6c45d2d1a06b2b2af8dfd3646e69fce1cc6eb5d21d95126a84c116804f1b18ce"
+      },
+      "q6765": {
+        "questionDigest": "e63c6887436c04182f7431e1941ca8086dbf1097458b321ce05183ad3bd63c82",
+        "explanationDigest": "3345a1bf93a27d03ec515c3711ffe98230908480fae405e52298fff465e168ff",
+        "sourceDigest": "3c48ddf303962d1fe0947581e5e6bcc1cdde3596663caf997afce11b9026313b",
+        "ledgerDigest": "0e2cdef36e602b12568315bcb8a2a125df9e3f80a6ad73efb60410be0a118017"
+      },
+      "q6766": {
+        "questionDigest": "e1555548336733cac2f778f44556e50229190c455847588b22003c242b5ce4cf",
+        "explanationDigest": "e523fee862531c161407cdb4850a43a6babfe78999bd16c6b74c2dd928e8a293",
+        "sourceDigest": "7a9aab70f130ffdff4990efd43fdabe7fa2eb39d2eb872441b299570a627b821",
+        "ledgerDigest": "650ec3a2b863906d343539d6e9ceb44755c96b4740912c6ea3cd7ddfaea523f9"
+      },
+      "q6767": {
+        "questionDigest": "4ff50fe46aec829f3751a491166e678fcce7ec518da4d2effe8f44cef9cfc36d",
+        "explanationDigest": "5683fb471ffc780c1edf321e8c86f8fec889b3eb1b1d48499cbf10597b14b7be",
+        "sourceDigest": "3413710aa4eaafc2e88f38f7f4d5b11238a89d575ca92dee333ec7d7de971d8d",
+        "ledgerDigest": "2fe9788b63f5160792fc7dee7be3222c2daa3cd25e7687d3e12e0c430395df45"
+      },
+      "q6768": {
+        "questionDigest": "7d0a8d213b02c09d1a03cf45563ff8667e514b56c07fc4d5fceefd67274f004c",
+        "explanationDigest": "c93e455cd4eec0ab81d5fc81680cea9e44286b37aab2326ca4656b60c7bc34d0",
+        "sourceDigest": "663705fefc934034a66e2e0c838e9e9241b6eb35ca46e5aa840a000df4f701ef",
+        "ledgerDigest": "ea70ee08a0bc522d7e3ef0318708f4f91fc96cf6bbb7cc6196b985ed3a4ed195"
+      },
+      "q6769": {
+        "questionDigest": "32bf7e9fc2ea35837ffbffb873d1bb8e0612213c62be86bd2a2b58173a5ca175",
+        "explanationDigest": "a48f1fff33fcad94392b3180275d250368c4499a315e6c3e72d823c58a82d7ae",
+        "sourceDigest": "995c742cfc9d3f5ddedb150a2b5df8d0cb5a62bf253424270b2e04abd61eb4eb",
+        "ledgerDigest": "754658bab6d2ee537018cd210aabffd85abba52fef14bccacd9f2260d21780a7"
+      },
+      "q6770": {
+        "questionDigest": "04822d48d28f4804473a6f8ec66c974c4a9c5ccde7fbbcfc0bca66c548f34ae6",
+        "explanationDigest": "886de0658fbfa0985ebfe79b868854a950a2a8374a742b955bb8b16336a1c03f",
+        "sourceDigest": "edacd63e283430cf61e0d3e7181ce8585ed0689bbda8b0b0f5a218fad454cb64",
+        "ledgerDigest": "11c1a6d881aa1fbb69645ee27d1bb7444bf22d6b3aec6937c5c94b17c8d41ee0"
+      },
+      "q6771": {
+        "questionDigest": "90706663b5414ef5a4afe1e600edc341f498d7efd447bcd93e7dfa896ef52a49",
+        "explanationDigest": "92c4135ed23a0a7ad04db55014d914b9b3de885002c1a3f3468eee9a16fb01e3",
+        "sourceDigest": "aaac7c0c830336f848edd0981867a9922f17ad5ed91aebcb96b7f81fe69d44c8",
+        "ledgerDigest": "130f115d1a17ef8dfd5a0074601025935b891e3407a13d56c6c7cbe42505694b"
+      },
+      "q6772": {
+        "questionDigest": "4bd8b395e7ab52e4ffb11d292efdb74843ffc275ff6c86298d27cebe1ad21f65",
+        "explanationDigest": "cad24457e74be56df17e66e7cc216f5f836ff824c2d2a386052e4cb95aabcb0b",
+        "sourceDigest": "973fd84fc6b4f1a68f73f3eb9dfa9c2bc88eb8202fae319b1a4b83e839df9476",
+        "ledgerDigest": "5ae1e027fbc19e02a14078a3273e9ae0c2761414239055bd40b054038e03db03"
+      },
+      "q6773": {
+        "questionDigest": "4f60a4b93c5876dee3fdd58f4cea9d901ed8c339a96d2ea82e2e0fd854678ec2",
+        "explanationDigest": "249843e2fa5fc320447a64ede9b7d83ad161c004c11024a973b1ef602a176750",
+        "sourceDigest": "58f2668956cbd34c236aeb02274e0fefcd45c285a25b625c00cc9ba94646b30a",
+        "ledgerDigest": "732e6a7589e588a6e765bab4a4ee5e2b3bfc36c0b132203a37dcfb35a0dd3226"
+      },
+      "q6774": {
+        "questionDigest": "06cafc34169e31442595c30ede8df7f6e843088563ff027cbe81199367d3803c",
+        "explanationDigest": "3aa33ef2a0d257a7a4c9803cd9dca68558a614c8ef54e6b2d5c1d19801c0b505",
+        "sourceDigest": "61a46ac5785de4fb0d58fa3dacd6bbe995692da93690198f6a594c99dd6096c2",
+        "ledgerDigest": "6231539b47ce374060b290ff551357710f47b8d7f598ce92b437dbd0a62f9315"
+      },
+      "q6775": {
+        "questionDigest": "aefe2d92799267a1a7aab5b87cb1a85bfe168ce46cec2ebb972e6d0c55992783",
+        "explanationDigest": "bdfb46d5a97daef473de5867b3be320c7c847ec79782f28d98b054324b6eebb1",
+        "sourceDigest": "bf50e933113580486118bfba9c6cf8bc42eff2b6cd0b5ef3fecd166476c750e7",
+        "ledgerDigest": "1dbd911ff6eabe0b07e6343014f5768f8fb81692ed663ba984ffd107656dc963"
+      },
+      "q6776": {
+        "questionDigest": "45a8b96568aac51154b0a1a52d761f42fc1ca58b0d7b882edf39d83dd7624dd8",
+        "explanationDigest": "a0911329c0785de00ba446b3af797ff775eeb2ed6e6b915eae45591ffb9fff2f",
+        "sourceDigest": "1a0ce3359cfd0a05ed0f409fd009a676ef2c1c17c7abf3b33c54cd3ce816619b",
+        "ledgerDigest": "3de23059189f2fe9609e49730aebf7eca83c091cd24dca4f2c7b442b07e68028"
+      },
+      "q6777": {
+        "questionDigest": "4a3619ea20c8c80c13eefb95e055e3654323f64c356ef46fc9961af4cffaf04d",
+        "explanationDigest": "6b798113ae4fd377f5c888e0291f91ab061fd00bb9106ab668c4c5afb6641934",
+        "sourceDigest": "efb71f9a84c1aa58ddb9bf28defa94fa30b46121ea095a015d36172c18ce84c6",
+        "ledgerDigest": "9d8071235d055b07971e8bd6c190c1daa757992c63a1d2c61b865a8010367db3"
+      },
+      "q6778": {
+        "questionDigest": "04ab6a7fd85a56918b5c282bb2688721f94d459048b6b5aa9b750ac5f1367272",
+        "explanationDigest": "e80cbb8f4bf8a284d3b7db47b6e5ab14be54226015169abeee1ba793ecf4e62e",
+        "sourceDigest": "975cfd83a845cb76be6f10802af5859b4c0d2014ca27dcb9f1cd8384e8774349",
+        "ledgerDigest": "b55e6d5da04e3473aab665ee7dc48291d4c438ea46adc6268ebe839679472f9c"
+      },
+      "q6779": {
+        "questionDigest": "73e9032611c000b6e97f6c04b444b33bc046144020d9c8270eb7c9f02ec24fe3",
+        "explanationDigest": "0d610dc9f89a585d7aceff55dd1a8e5e16e64ea3db885c6ee4b28f934a784510",
+        "sourceDigest": "b10e994fe6c702b2ee6b4dba150de0a5cdbc0bd886a9ca59f58d5eb579e1ddbb",
+        "ledgerDigest": "5c5b275225780919a1a028c746670ea87b390c235aaa8ff5c33da92067040be7"
+      },
+      "q6780": {
+        "questionDigest": "ecfa2c12056bfc457029813e98bd20f651417b6a24a927ca04e6274290a8d4ed",
+        "explanationDigest": "b91b0a66da07116f30653df423b500f07d83537b62b38c88516458e655c065bd",
+        "sourceDigest": "081bfd5d6e7578defe89a9e112876ad338d3a9c9f5fa34fd5149d188d25b6856",
+        "ledgerDigest": "b836c8c2d0ef56d1163b2ab4f9d5f879953707dbe0edef1cb3b11eb8cf846f99"
+      },
+      "q6781": {
+        "questionDigest": "c22ddcb36ba597fcac8fd84a32d761b40674e02f9c0c3873e1986e9e426bae61",
+        "explanationDigest": "bb8111052f291d55826a55bf33acc5a51ad304bc34481ae1504abdcc95a7ddff",
+        "sourceDigest": "1cbfdf975181e044f7ecec57fcb8d8a66aa9ed5d6dfe2d38162c38c82365948d",
+        "ledgerDigest": "44629e9c6e17ec5b986084078af864c71bd387b191b629f551487bc15bad1128"
+      },
+      "q6782": {
+        "questionDigest": "81d72da29dbbe60a6f49a711ddaff62cf4b0a76cfaf1739c3760ab3d6eaa4498",
+        "explanationDigest": "1f0529635884e969d84e939e526ece42a309616b3d6ce5d4f5c4a2af263a3cc5",
+        "sourceDigest": "d1bb69384b1873deb24c098dd84c4565911244781ca5f752085f067cc5d9a7e5",
+        "ledgerDigest": "d54c59e17d459d0415ea5df661e6ccab2f10d3dd3a8e53d9d6d62c611c8d628a"
+      },
+      "q6783": {
+        "questionDigest": "be3e765ac046b799b388941d9bff23266e003498067e3533ff3027397132bccf",
+        "explanationDigest": "fa1d0a60836cd9474a06b6d0dfa09867acac3595b67219294c248789a54e7eed",
+        "sourceDigest": "70901981945383b3883061533afe5a7e015753441b8a25ea9c9e9d290e3d9bd5",
+        "ledgerDigest": "4112a70a0d21ff3c6cf23a9ff021f505a91cb7444cf1440aaeda739b091ce100"
+      }
+    },
+    "comparisons": {
+      "q6744": {
+        "considered": [
+          "q5055",
+          "q4463",
+          "q69"
+        ],
+        "assessment": "Testing the same agonist at matched concentrations and blocked ganglia in two age groups isolates age-dependent end-organ responsiveness. The comparison cases ask about partial agonism, ganglionic withdrawal or the benefit of a blocker."
+      },
+      "q6745": {
+        "considered": [
+          "q1634",
+          "q2915",
+          "q4513",
+          "q4228"
+        ],
+        "assessment": "An inherited marker and location jointly identify normal fetal cells that invade the maternal artery. Prior cases identify the source of circulating mosaic DNA or classify an invasive neoplasm. The original antibody-transfer case duplicated q4228 and was discarded."
+      },
+      "q6746": {
+        "considered": [
+          "q3314",
+          "q2974",
+          "q6331"
+        ],
+        "assessment": "The lesion interrupts crossed afferents in the middle peduncle and the learner must trace them back to pontine cell bodies. Previous cases trace output through a superior peduncle or predict a distant metabolic effect."
+      },
+      "q6747": {
+        "considered": [
+          "q3057",
+          "q6312",
+          "q5408",
+          "q6628"
+        ],
+        "assessment": "Posture-dependent septal streaming follows changed anatomy after pneumonectomy despite normal right-sided pressures. Prior questions require a Valsalva pressure reversal, exercise passage through pulmonary vessels, or elevated right-sided filling pressures. A discarded pressure-subtraction calculation repeated q6628."
+      },
+      "q6748": {
+        "considered": [
+          "q3824",
+          "q60",
+          "q5483"
+        ],
+        "assessment": "A true trauma film localizes a shaft cortical break with preserved shoulder joint alignment. The close AC case relies on physical signs of joint disruption; other cases identify associated neural injury or paired dislocation defects."
+      },
+      "q6749": {
+        "considered": [
+          "q5484",
+          "q4900",
+          "q844"
+        ],
+        "assessment": "The device has voiced text that the patient immediately edits. Allowing correction preserves authorship of this particular message. Earlier cases concern preserving a familiar voice or establishing a workable mode of communication."
+      },
+      "q6750": {
+        "considered": [
+          "q36",
+          "q6707",
+          "q2774"
+        ],
+        "assessment": "Identify the depth and position of the vessel producing each bleeding point. The previous psoriasis vignette asks about keratinocyte proliferation and the urticarial wheal form asks about edema rather than the vascular source of bleeding."
+      },
+      "q6751": {
+        "considered": [
+          "q1583",
+          "q3460",
+          "q5156"
+        ],
+        "assessment": "Persistent volume contraction and stable filtration alongside rising bicarbonate excretion despite a falling plasma concentration require reduced net tubular reclamation. Prior cases explain dilute spot chloride, accompanying cations, or a saturation plateau during rising filtered load."
+      },
+      "q6752": {
+        "considered": [
+          "q6558",
+          "q6260",
+          "q3974"
+        ],
+        "assessment": "Identify the abnormal organ on the CT and then its solid-organ interface vulnerable to contiguous spread. The comparators explain a recurrent postoperative focus, a low abdominal presentation, or intraluminal sludge."
+      },
+      "q6753": {
+        "considered": [
+          "q1315",
+          "q872",
+          "q2874",
+          "q5676"
+        ],
+        "assessment": "Bilateral involuting cysts after a complete mole point to overstimulation of the ovaries. Comparison cases have regression of solid luteomas, excessive sensitivity to ordinary hCG, malignancy in solid ovaries, or classification of a gestation from villous histology."
+      },
+      "q6754": {
+        "considered": [
+          "q5686",
+          "q1260",
+          "q940"
+        ],
+        "assessment": "q5686 and q1260 describe blood contained within or just outside infarcted myocardium. The clinical photograph here shows an outward path that can decompress into the pericardial space; the learner predicts immediate compartment filling after a death whose history does not reveal which infarct complication occurred. q940 supplies a right ventricular oxygen step-up."
+      },
+      "q6755": {
+        "considered": [
+          "q6085",
+          "q6379",
+          "q2466",
+          "q864"
+        ],
+        "assessment": "q6085 traces a ureter in renal fusion, q6379 follows reflux between joined branches, and q2466 names a dilated obstructing ureterocele. This fully duplicated kidney has two openings, whose relative position determines the pole filled by a selective retrograde injection. The prior q864 antireflux-tunnel mechanism was specifically removed as the scored answer."
+      },
+      "q6756": {
+        "considered": [
+          "q4104",
+          "q6239",
+          "q5364"
+        ],
+        "assessment": "q4104 identifies respiratory variability from ligament compression, q6239 evaluates a surgical collateral supplying small bowel, and q5364 tests nutrient-related regional perfusion. Here the patient has already reduced pain by shrinking meal size and has intact hunger with evidence of systemic atherosclerosis."
+      },
+      "q6757": {
+        "considered": [
+          "q4588",
+          "q2355",
+          "q618"
+        ],
+        "assessment": "q618 identifies the pigment by scleral sparing, q4588 explains skeletal toxicity from retinol, and q2355 compares carotene conversion before and after treatment of hypothyroidism. Here a person with adequate retinol adapts to abundant provitamin, requiring understanding of feedback on carotene cleavage."
+      },
+      "q6758": {
+        "considered": [
+          "q2720",
+          "q3489",
+          "q5894"
+        ],
+        "assessment": "q2720 counts censored participants, q3489 combines sequential conditional risks, and q5894 measures initiation after a prescription. Here separate intervals on a changing exposure contribute only before each individual's first event, even when medication use continues afterward."
+      },
+      "q6759": {
+        "considered": [
+          "q6488",
+          "q380",
+          "q4973"
+        ],
+        "assessment": "q6488 explains loss of small proteins from a proximal tubular defect, while q380 predicts hemodynamic NSAID injury. Here the documented interstitial nephritis cannot explain predominantly albumin loss in nephrotic quantities; the separate glomerular ultrastructural lesion is inferred."
+      },
+      "q6760": {
+        "considered": [
+          "q1294",
+          "q6579",
+          "q3548"
+        ],
+        "assessment": "q1294 identifies how the central clock entrains to light and q6579 tests sleep-transition symptoms from an orexin antagonist. Here the student identifies the location targeted by a selective melatonin agonist and distinguishes it from the site that secretes the hormone."
+      },
+      "q6761": {
+        "considered": [
+          "q3341",
+          "q4457",
+          "q4258"
+        ],
+        "assessment": "q3341 compares markers during improving glycemia and q4457 identifies the afternoon pattern from morning steroid treatment. Here concurrent shortened red cell survival and disrupted circulating albumin turnover make both measured glycated markers unsuitable, necessitating direct laboratory plasma glucose for diagnosis."
+      },
+      "q6762": {
+        "considered": [
+          "q5525",
+          "q1845",
+          "q5472"
+        ],
+        "assessment": "q5525 seeks a structural route of aspiration after that route is suspected, q1845 explains maturation of suck-swallow coordination, and q5472 addresses oral manipulation of lumpy foods. Here videofluoroscopy documents the material's position and the lack of a cough, distinguishing silent aspiration from penetration and feeding-skill refusal."
+      },
+      "q6763": {
+        "considered": [
+          "q1692",
+          "q6344",
+          "q3846"
+        ],
+        "assessment": "q1692 identifies difficulty executing a learned gesture on command, q6344 tests using landmarks for navigation, and q3846 separates perceived body vertical from visual vertical. This patient knows the dressing sequence and has intact elementary movements; the predicted deficit is aligning components to reconstruct a model."
+      },
+      "q6764": {
+        "considered": [
+          "q5439",
+          "q1221",
+          "q6422"
+        ],
+        "assessment": "The earlier examples use individual velocities or compare catheter and Doppler pressures. Here two flow curves have equal area and the learner must square their peak ratio for a fixed orifice."
+      },
+      "q6765": {
+        "considered": [
+          "q6650",
+          "q4622",
+          "q6521"
+        ],
+        "assessment": "A specific booster response improves despite falling total immunoglobulin during improvement in myeloma. Earlier questions examine immunoglobulin provenance after transplant, molecular exchange or enteric loss."
+      },
+      "q6766": {
+        "considered": [
+          "q5818",
+          "q6429",
+          "q6261"
+        ],
+        "assessment": "Sequential drainage identifies the vaginal compartment as the cause of persistent hydronephrosis. Earlier cases identify anatomy, prolapse or mobile outlet obstruction instead of a compartmental decompression response."
+      },
+      "q6767": {
+        "considered": [
+          "q1780",
+          "q6626",
+          "q4463"
+        ],
+        "assessment": "Equivalent end-exercise rates permit early recovery comparison under muscarinic blockade. The other cases test respiratory sinus variation, a dialysis shunt clamp or resting ganglionic signaling."
+      },
+      "q6768": {
+        "considered": [
+          "q1570",
+          "q6730",
+          "q1206"
+        ],
+        "assessment": "Directional plasma transfer of target morphology to healthy erythrocytes requires interpreting the arrows and an acquired circulating lipid influence. The comparison cases test immune destruction, smear artifact or an intrinsic elliptocyte defect."
+      },
+      "q6769": {
+        "considered": [
+          "q5268",
+          "q2319",
+          "q1030"
+        ],
+        "assessment": "Subtract a preexisting glycerol signal to distinguish an analytical triglyceride elevation from accumulated lipoproteins. Other questions trace glycerol carbon, lipoprotein clearance or true postprandial transport."
+      },
+      "q6770": {
+        "considered": [
+          "q3433",
+          "q3375",
+          "q3450"
+        ],
+        "assessment": "Distinguish a constitutional allele from a second mutation in a skin-only lineage. The other pedigrees address conventional inheritance, imprinting reset or parental phase of two germline variants."
+      },
+      "q6771": {
+        "considered": [
+          "q2727",
+          "q6716",
+          "q6245"
+        ],
+        "assessment": "Material sealed before two hospital courses limits where a common source could lie without establishing donor bacteremia. Prior items diagnose septic transfusion or explain platelet counts and immune loss."
+      },
+      "q6772": {
+        "considered": [
+          "q1930",
+          "q2366",
+          "q2116"
+        ],
+        "assessment": "The Mead index signals one deficiency but misses an independently measured omega-3 deficit in the second patient. Other questions calculate a single index, choose an exposure measure or test metabolic competition."
+      },
+      "q6773": {
+        "considered": [
+          "q4009",
+          "q4602",
+          "q3645"
+        ],
+        "assessment": "The patient has transport on some dates and values peer exercise. The plan tests how to preserve peer contact. Earlier conversations organize dialysis transport, explain coverage or involve a patient in ward discussions."
+      },
+      "q6774": {
+        "considered": [
+          "q5930",
+          "q3014",
+          "q4202"
+        ],
+        "assessment": "In the infant comparator salt depletion is given and the learner explains potassium clearance after sodium treatment. Here one must recognize total-body sodium depletion despite normal measured sodium, an opposite endocrine pattern to primary aldosteronism."
+      },
+      "q6775": {
+        "considered": [
+          "q377",
+          "q5632",
+          "q6638"
+        ],
+        "assessment": "Identify exertional jaw ischemia as the cause of perceived weakness or fatigue. The arteritis comparator tests a consequence, and the chewing study examines compensatory chewing mechanics."
+      },
+      "q6776": {
+        "considered": [
+          "q1650",
+          "q1847",
+          "q6716"
+        ],
+        "assessment": "The total count and immature percentage move in opposite directions, so the actual number of immature cells must be calculated twice. Other items compare marrow-response fractions or increments after transfusion."
+      },
+      "q6777": {
+        "considered": [
+          "q5890",
+          "q2895",
+          "q3383"
+        ],
+        "assessment": "The lesion is retention of already calcified metaphyseal cartilage during lead exposure. Prior items identify a healing rickets line, longitudinal growth or a source of circulating lead."
+      },
+      "q6778": {
+        "considered": [
+          "q3603",
+          "q3297",
+          "q6225"
+        ],
+        "assessment": "The patient has an explicit preference for prompt release and asks to improve access to support before her NEXT biopsy. Other communication cases address what an already visible result means, repeat a nondiagnostic biopsy or protect bedside information."
+      },
+      "q6779": {
+        "considered": [
+          "q2613",
+          "q2131",
+          "q4574"
+        ],
+        "assessment": "Resolve an initially ambiguous front or back direction by interpreting the sign of an ear timing change with a head rotation. Prior auditory cases identify cues by frequency, measure relay latency or unmask signals."
+      },
+      "q6780": {
+        "considered": [
+          "q956",
+          "q122",
+          "q5120"
+        ],
+        "assessment": "Prenatal hemorrhage precedes delivery and prophylaxis. Maternal vitamin-responsive PT and malabsorption put that timing in context, unlike established postnatal deficiency or fetomaternal loss of red cells."
+      },
+      "q6781": {
+        "considered": [
+          "q1120",
+          "q3626",
+          "q3287"
+        ],
+        "assessment": "Select on a variable influenced by both intervention and prognosis after randomization. The prior cases select on a high baseline value, compare adherence or analyze instrumental-variable assumptions."
+      },
+      "q6782": {
+        "considered": [
+          "q4294",
+          "q6305",
+          "q5832"
+        ],
+        "assessment": "Compare the response of two chain lengths to the same enzyme period. Earlier cases calculate apparent absorption at differing secretory reserve, assess gastric digestion or divert bile."
+      },
+      "q6783": {
+        "considered": [
+          "q6743",
+          "q1947",
+          "q4986"
+        ],
+        "assessment": "Here an abrupt but parallel arterial and expired CO₂ rise follows reperfusion. q6743 instead shows an increasing arterial-to-expired gap from vascular obstruction. The stable inspired baseline excludes the rebreathing mechanism in q1947."
+      }
+    }
+  },
+  "withinPacketDecisionReview": {
+    "studentRankSHA256": "507eeb61f40239e8ea7067fe3552ef9400bbe8ddb93aa6c58edf9c162c14ee97",
+    "reviewer": "FirstPass independent editorial review",
+    "comparisons": [
+      {
+        "first": "q6755",
+        "second": "q6766",
+        "assessment": "q6755 maps the superior lateral ureteral orifice to the lower renal pole in complete ureter duplication. q6766 interprets resolution of hydronephrosis following drainage of an expanded obstructed vagina with unchanged ureteral openings."
+      },
+      {
+        "first": "q6769",
+        "second": "q6782",
+        "assessment": "A pre-lipase glycerol blank in q6769 corrects an abnormal plasma triglyceride result and points to glycerol kinase deficiency. q6782 interprets dietary medium- and long-chain fat absorption under two pancreatic enzyme conditions."
+      },
+      {
+        "first": "q6772",
+        "second": "q6782",
+        "assessment": "q6772 asks when a normal Mead-to-arachidonic ratio conceals a selective n-3 deficit and requires its dietary precursor. q6782 compares measured dietary fat absorption by chain length and pancreatic enzyme administration."
+      },
+      {
+        "first": "q6744",
+        "second": "q6767",
+        "assessment": "q6744 controls reflex and drug concentration to localize lower isoproterenol chronotropic responsiveness to the cardiac beta system in older adults. q6767 uses atropine during early postexercise recovery to identify a vagal contribution to sinus slowing."
+      },
+      {
+        "first": "q6759",
+        "second": "q6774",
+        "assessment": "q6759 asks which additional glomerular lesion explains albumin loss disproportionate to interstitial nephritis. q6774 recognizes gastrointestinal total-body sodium loss from postural symptoms, low urine sodium and activated renin–aldosterone despite normal serum sodium."
+      },
+      {
+        "first": "q6759",
+        "second": "q6761",
+        "assessment": "q6759 uses the albumin component of urinary protein to infer foot-process disease in a patient with interstitial inflammation. q6761 treats urinary protein loss and hemolysis as analytical confounders and selects a glucose-based diabetes test."
+      },
+      {
+        "first": "q6769",
+        "second": "q6772",
+        "assessment": "q6769 identifies an enzyme defect from subtraction of pre-existing free glycerol in a triglyceride assay. q6772 must inspect the individually measured n-3 fatty acids before selecting the dietary precursor for the deficit missed by a ratio."
+      },
+      {
+        "first": "q6751",
+        "second": "q6774",
+        "assessment": "q6751 derives reduced bicarbonate reclamation with increased urinary bicarbonate despite a persistently low filtered load after potassium chloride. q6774 recognizes sodium depletion from GI losses despite normal serum sodium."
+      },
+      {
+        "first": "q6761",
+        "second": "q6774",
+        "assessment": "Underlying protein loss makes glycated plasma protein unreliable in q6761, so a direct fasting glucose measurement is needed. q6774 diagnoses sodium depletion from GI loss using the renal sodium-conserving response."
+      },
+      {
+        "first": "q6746",
+        "second": "q6748",
+        "assessment": "q6746 identifies contralateral pontine nuclei as the origin of middle cerebellar peduncle fibers distal to their decussation. q6748 uses the actual shoulder radiograph to trace a fractured clavicular shaft against intact joint relationships."
+      }
+    ]
+  }
+}
