@@ -1623,9 +1623,8 @@ test('desktop Study preserves rail keyboard traversal while a pointer jump focus
   assert.equal(await page.evaluate(() => Object.keys(S1.state.get().answers).length), 0);
 });
 
-async function openPressureGradientQuestion() {
-  const question = loadBank().find((item) => item.id === 'q2779');
-  assert.equal(question.media.src, 'img/q2779-pressure-traces.svg');
+async function openLaptopBankQuestion(id) {
+  const question = loadBank().find((item) => item.id === id);
   await page.setViewportSize({ width: 1280, height: 720 });
   await page.evaluate((item) => {
     const original = S1.api.createBlock;
@@ -1634,13 +1633,56 @@ async function openPressureGradientQuestion() {
       block.items[2] = item;
       return block;
     };
-  }, { id: question.id, stem: question.stem, options: question.options, media: question.media });
+  }, { id: question.id, stem: question.stem, options: question.options,
+    optionHeaders: question.optionHeaders, media: question.media });
   await page.check('#size10');
   await page.click('#beginBlock');
   await page.getByRole('button', { name: 'Question 3, unanswered', exact: true }).click();
   await page.locator('.s1-media-image').evaluate((img) => img.decode());
   assert.equal(await page.locator('.ITSStemText').innerText(), question.stem);
+  return question;
 }
+
+async function openPressureGradientQuestion() {
+  const question = await openLaptopBankQuestion('q2779');
+  assert.equal(question.media.src, 'img/q2779-pressure-traces.svg');
+}
+
+test('the 125% laptop Study matrix aligns the first line of each answer and accepts a far-column click', async () => {
+  const question = await openLaptopBankQuestion('q5352');
+  await page.click('#Tools');
+  await page.click('#tools-zoom');
+  await page.getByRole('menuitem', { name: '125%', exact: true }).click();
+  assert.equal(await page.locator('#itemBody').evaluate((el) => Number(getComputedStyle(el).zoom)), 1.25);
+
+  const matrix = page.locator('.s1-option-grid');
+  assert.deepEqual(await matrix.locator('.s1-option-heading').allTextContents(), question.optionHeaders);
+  const rows = await matrix.locator('[data-letter].its-item-tr').evaluateAll((elements) =>
+    elements.map((row) => ({
+      letter: row.dataset.letter,
+      cells: [...row.querySelectorAll('.s1-option-cell')].map((cell) => {
+        const range = document.createRange();
+        range.selectNodeContents(cell);
+        const lines = range.getClientRects();
+        return { firstLineTop: lines[0].top, lines: lines.length };
+      }),
+    }))
+  );
+  assert.equal(rows.length, question.options.length);
+  assert.ok(rows.some(({ cells: [left, right] }) => left.lines !== right.lines),
+    'the fixture must have a row with unequal numbers of visible text lines');
+  for (const { letter, cells: [left, right] } of rows) {
+    assert.ok(Math.abs(left.firstLineTop - right.firstLineTop) <= 1,
+      'option ' + letter + ' starts its columns on different lines: ' +
+      JSON.stringify([left.firstLineTop, right.firstLineTop]));
+  }
+
+  const interpretation = matrix.locator('.its-item-tr[data-letter="D"] .s1-option-cell').nth(1);
+  assert.equal(await interpretation.innerText(), question.options.find((option) => option.label === 'D').cells[1]);
+  await interpretation.click();
+  assert.equal(await page.isChecked('#opt-q5352-D'), true);
+  assert.deepEqual(await page.evaluate(() => S1.state.get().answers), { q5352: 'D' });
+});
 
 test('the laptop Study pressure-gradient exhibit leaves every vignette line readable', async () => {
   await openPressureGradientQuestion();

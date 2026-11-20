@@ -18,6 +18,10 @@
     margin: 0;
   }
   html.study-session.hasViewer .s1-media-tabs { overflow-x: auto; }
+
+  /* A short value starts beside its paired interpretation, even when the
+     interpretation wraps across several lines. */
+  html.study-session .its-item-tr[data-letter] .s1-option-cells { align-items: flex-start; }
 }
 
 @media (max-width: 1023px) {
