@@ -363,6 +363,9 @@ export function BlockReviewReader({ id, review, initialShow, initialQuestion, in
     const anchor = event.target instanceof Element ? event.target.closest('a[href]') : null;
     if (!(anchor instanceof HTMLAnchorElement) || anchor.origin !== location.origin || anchor.pathname !== location.pathname ||
         anchor.target || anchor.hasAttribute('download')) return;
+    // A jump within the current question lets the browser scroll and focus
+    // its named target, including the original answer matrix.
+    if (anchor.search === location.search && anchor.hash) return;
     event.preventDefault();
     if (anchor.href !== location.href) window.history.pushState(null, '', anchor.href);
   }
