@@ -10,6 +10,7 @@ import { percentOf, type Tally } from '@/lib/exam/report-core';
 import { LABELS } from '@/lib/exam/report-labels';
 import { tallyWords } from '@/lib/exam/report-words';
 import { StartTenQuestions } from './StartTenQuestions';
+import { ReportPracticeAction, ReportPracticeAvailability } from './ReportPractice';
 
 // The parts of the dashboard that say how a student is doing. Every word of
 // them is in this file. The numbers and what they mean are in
@@ -220,11 +221,13 @@ export function HowYouAreDoing({ progress, examDays }: { progress: Progress | nu
   );
 }
 
-function SubjectTable({ title, column, rows, names }: {
+function SubjectTable({ title, column, rows, names, dimension, canPractice }: {
   title: string;
   column: string;
   rows: SubjectRow[];
   names: Record<string, string>;
+  dimension: 'system' | 'discipline';
+  canPractice: boolean;
 }) {
   if (rows.length === 0) return null;
   return (
@@ -233,7 +236,7 @@ function SubjectTable({ title, column, rows, names }: {
       <thead className="sr-only">
         <tr>
           <th scope="col">{column}</th>
-          <th scope="col">Correct</th>
+          <th scope="col">{canPractice ? 'Correct and practice' : 'Correct'}</th>
         </tr>
       </thead>
       <tbody>
@@ -243,8 +246,9 @@ function SubjectTable({ title, column, rows, names }: {
               {names[row.key] ?? row.key}
               {row.state === 'scored' && <span className="mt-1.5 block max-w-[16rem]"><Bar percent={row.percent} /></span>}
             </th>
-            <td className={`whitespace-nowrap py-2.5 text-right align-top tabular-nums ${row.state === 'none' ? 'text-muted' : 'text-ink'}`}>
-              {row.state === 'none' ? 'Not started' : tallyWords(row)}
+            <td className={`py-2.5 text-right align-top tabular-nums ${row.state === 'none' ? 'text-muted' : 'text-ink'}`}>
+              <span>{row.state === 'none' ? 'Not started' : <Correct tally={row} />}</span>
+              {canPractice && <ReportPracticeAction dimension={dimension} topic={row.key} name={names[row.key] ?? row.key} />}
             </td>
           </tr>
         ))}
@@ -253,7 +257,7 @@ function SubjectTable({ title, column, rows, names }: {
   );
 }
 
-export function BySubject({ progress }: { progress: Progress | null }) {
+export function BySubject({ progress, canPractice }: { progress: Progress | null; canPractice: boolean }) {
   if (progress === null || !progress.started) return null;
   return (
     <section aria-labelledby="by-subject" className={section}>
@@ -261,16 +265,18 @@ export function BySubject({ progress }: { progress: Progress | null }) {
       <p className="mt-3 max-w-[62ch] leading-relaxed text-muted">
         Weakest first. A subject with fewer than ten questions shows its counts and no percent.
       </p>
-      <div className="mt-6 grid gap-x-16 gap-y-10 lg:grid-cols-2">
-        <SubjectTable title="By system" column="System" rows={progress.bySystem} names={LABELS.systems} />
-        <div className="self-start">
-          <SubjectTable title="By discipline" column="Discipline" rows={progress.byDiscipline} names={LABELS.disciplines} />
-          <p className="mt-3 max-w-[46ch] text-sm leading-relaxed text-muted">
-            A question can belong to more than one discipline, or to none, so these rows do not add up to
-            your total.
-          </p>
+      <ReportPracticeAvailability enabled={canPractice}>
+        <div className="mt-6 grid gap-x-16 gap-y-10 lg:grid-cols-2">
+          <SubjectTable dimension="system" canPractice={canPractice} title="By system" column="System" rows={progress.bySystem} names={LABELS.systems} />
+          <div className="self-start">
+            <SubjectTable dimension="discipline" canPractice={canPractice} title="By discipline" column="Discipline" rows={progress.byDiscipline} names={LABELS.disciplines} />
+            <p className="mt-3 max-w-[46ch] text-sm leading-relaxed text-muted">
+              A question can belong to more than one discipline, or to none, so these rows do not add up to
+              your total.
+            </p>
+          </div>
         </div>
-      </div>
+      </ReportPracticeAvailability>
     </section>
   );
 }

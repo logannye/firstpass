@@ -228,6 +228,11 @@
     }
     system.addEventListener("change", changeFocus);
     subject.addEventListener("change", changeFocus);
+    if (opts && opts.focus) {
+      system.value = opts.focus.system || "";
+      subject.value = opts.focus.discipline || "";
+      loadCounts();
+    }
     retry.addEventListener("click", loadCounts);
     settings.addEventListener("s1:refreshcounts", loadCounts);
     go.addEventListener("click", function () {
