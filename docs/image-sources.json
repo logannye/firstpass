@@ -7521,6 +7521,57 @@
       "width": 980,
       "height": 733,
       "bytes": 272288
+    },
+    {
+      "file": "img/q6985-precursor.jpg",
+      "group": "cc0",
+      "author": "Makysm",
+      "commonsTitle": "File:Prominent Howell–Jolly bodies.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Prominent_Howell%E2%80%93Jolly_bodies.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG with file metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own clinical acquisition of the credited photographer, expressly dedicated under CC0 on the individual file record.",
+      "originalSha256": "c6147450ec97ef0359e4f179f09d16fd37b4470d973b2b8c49b9f55d1efe4bd5",
+      "sha256": "e8255afeea858b7441f8fde709e6515e1ffbc7d19412b36b2e605cbde64188f7",
+      "width": 980,
+      "height": 823,
+      "bytes": 195513
+    },
+    {
+      "file": "img/q6987-section.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of pulmonary anthracosis.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_pulmonary_anthracosis.jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG with file metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own clinical acquisition of the credited photographer, expressly dedicated under CC0 on the individual file record.",
+      "originalSha256": "357a4025552efddcdf3309f9430e254384a1149b646e9dad9a942a36bc2a89c2",
+      "sha256": "b8023fcfd8e74e3ae77c4d10d3ff888d2662f4c1334242597aaf23b933f1732f",
+      "width": 980,
+      "height": 793,
+      "bytes": 242183
+    },
+    {
+      "file": "img/q6999-epidermis.jpg",
+      "group": "cc0",
+      "author": "Mikael Häggström",
+      "commonsTitle": "File:Histopathology of seborrheic keratosis, low magnification (original).jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_seborrheic_keratosis,_low_magnification_(original).jpg",
+      "originUrl": null,
+      "changes": "Proportionally resized as needed and re-encoded as JPEG with file metadata removed.",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "Own clinical acquisition of the credited photographer, expressly dedicated under CC0 on the individual file record.",
+      "originalSha256": "6f0f829554489173856b507baa114e0ab80f302c2d9329c43bc96997ca12ea36",
+      "sha256": "345dfa3b6014c6ff09a7da61bde81b53d9784f76f0542080383acece723087af",
+      "width": 735,
+      "height": 980,
+      "bytes": 142100
     }
   ]
 }
