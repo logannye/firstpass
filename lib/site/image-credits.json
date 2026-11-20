@@ -1,7 +1,7 @@
 {
-  "total": 323,
+  "total": 326,
   "cdc": {
-    "count": 107,
+    "count": 110,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -13,6 +13,7 @@
       "Dr. D.S. Martin",
       "Dr. Daniel P. Perl",
       "Dr. Edwin P. Ewing, Jr.",
+      "Dr. Gangarosa",
       "Dr. Gavin Hart",
       "Dr. George Healy",
       "Dr. George R. Healy",
@@ -49,6 +50,7 @@
       "Richard S. Hibbits",
       "Robert Sumpter",
       "Sherry A. Brinkman",
+      "Sherry Brinkman",
       "Steven Glenn",
       "Susan Lindsley",
       "Susan Linsley"
