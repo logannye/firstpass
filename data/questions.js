@@ -1,4 +1,4 @@
-// A 7360-item BANK whose content mix matches the published USMLE Step 1 test
+// A 7400-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        147   2.00%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   798  10.84%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       870  11.82%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              726   9.86%  8-12
-//   Cardiovascular System                                    653   8.87%  7-11
-//   Respiratory & Renal/Urinary Systems                      943  12.81%  11-15
-//   Gastrointestinal System                                  581   7.89%  6-10
-//   Reproductive & Endocrine Systems                         1014  13.78%  12-16
-//   Multisystem Processes & Disorders                        722   9.81%  8-12
-//   Biostatistics & Epidemiology/Population Health           363   4.93%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  543   7.38%  6-9
+//   Human Development                                        147   1.99%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   803  10.85%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       875  11.82%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              730   9.86%  8-12
+//   Cardiovascular System                                    656   8.86%  7-11
+//   Respiratory & Renal/Urinary Systems                      948  12.81%  11-15
+//   Gastrointestinal System                                  584   7.89%  6-10
+//   Reproductive & Endocrine Systems                         1020  13.78%  12-16
+//   Multisystem Processes & Disorders                        726   9.81%  8-12
+//   Biostatistics & Epidemiology/Population Health           365   4.93%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  546   7.38%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 4785  65.01%  60-70
-//   Patient Care: Diagnosis                                   1669  22.68%  20-25
-//   Communication and Interpersonal Skills                     543   7.38%  6-9
-//   Practice-based Learning & Improvement                      363   4.93%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 4808  64.97%  60-70
+//   Patient Care: Diagnosis                                   1681  22.72%  20-25
+//   Communication and Interpersonal Skills                     546   7.38%  6-9
+//   Practice-based Learning & Improvement                      365   4.93%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -112693,5 +112693,620 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Reduced, Undetermined", cells: ["Reduced", "Undetermined"] }
     ],
     answer: "E"
+  },
+  {
+    id: "q7384",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A man with chronic obstructive pulmonary disease feels less wheezy after albuterol but still becomes short of breath as he increases the workload on an exercise bicycle. The figure shows his calibrated lung volume tracing immediately after he begins pedaling harder. Assume respiratory gas exchange and temperature corrections have a negligible effect on the displayed breath volumes. A trainee believes that whenever the lungs remain above their starting end-expiratory volume, every new breath must add still more gas. During which interval did the total volume inspired exceed the total expired?",
+    options: [
+      { label: "A", text: "Both from 2 to 8.8 seconds and during the final cycle" },
+      { label: "B", text: "During the final cycle only" },
+      { label: "C", text: "From 2 to 8.8 seconds only" },
+      { label: "D", text: "Neither interval" }
+    ],
+    answer: "C",
+    media: { src: "img/q7384-volume.svg", alt: "A horizontal dashed line stays at 6.0 L. At times 0 and 2 s the low points are at 3.0 L, and the next low points rise. At 8.8 and 10 s both low points are at 3.8 L, with a peak near 4.9 L between them." }
+  },
+  {
+    id: "q7385",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pharmacology"],
+    stem: "A man referred for resistant hypertension has normal potassium and normal renal function. On metoprolol his plasma renin activity is 0.10 ng/mL/h and his aldosterone is 8 ng/dL. The laboratory flags an aldosterone-to-renin ratio above 20. A prior CT obtained for kidney stones shows a small left adrenal nodule. His clinician safely replaces metoprolol with a less interfering antihypertensive. Two weeks later, with unchanged sodium intake, posture and potassium, renin is 0.9 ng/mL/h and aldosterone is 8.1 ng/dL. Which explanation best accounts for the initial screening result?",
+    options: [
+      { label: "A", text: "Autonomous left adrenal secretion" },
+      { label: "B", text: "Beta-1 receptor blockade" },
+      { label: "C", text: "Increased renin secretion from renal ischemia" },
+      { label: "D", text: "Potassium-stimulated aldosterone release" },
+      { label: "E", text: "Renin release during sodium restriction" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7386",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A woman with nephrotic syndrome has ankle edema, low serum albumin and positive sodium balance. A trainee attributes all of her continued sodium retention to persistent activation of the renin–aldosterone system by arterial underfilling. During a monitored study, albumin expands measured plasma volume and restores effective arterial filling. Her daily sodium intake remains 100 mmol, glomerular filtration is stable, and measured extrarenal sodium loss is negligible. Which pair of findings after the expansion would most directly argue against the trainee’s proposed requirement for continuing hormonal activation?",
+    optionHeaders: ["Plasma renin and aldosterone", "Urinary sodium excretion"],
+    options: [
+      { label: "A", text: "Both remain elevated, 40 mmol/day", cells: ["Both remain elevated", "40 mmol/day"] },
+      { label: "B", text: "Both remain elevated, 100 mmol/day", cells: ["Both remain elevated", "100 mmol/day"] },
+      { label: "C", text: "Both are suppressed, 40 mmol/day", cells: ["Both are suppressed", "40 mmol/day"] },
+      { label: "D", text: "Both are suppressed, 100 mmol/day", cells: ["Both are suppressed", "100 mmol/day"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7387",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology"],
+    stem: "After drinking untreated water, a hiker develops persistent greasy diarrhea and bloating. An experienced microscopist finds no Giardia in the submitted stool. The original specimen has been well preserved and divided into three containers. A colleague suggests examining both remaining containers before deciding whether another collection is worthwhile. No antiparasitic drug has been given and the patient has had no new water exposure. Which additional sampling plan would most directly address an important limitation shared by all three containers?",
+    options: [
+      { label: "A", text: "Examine another container from the original movement" },
+      { label: "B", text: "Obtain convalescent serum for paired IgG testing" },
+      { label: "C", text: "Repeat microscopy on the original slide" },
+      { label: "D", text: "Submit stools from two additional days" },
+      { label: "E", text: "Test household contacts instead of the symptomatic patient" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7388",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A health department is locating mobile retina clinics for patients already receiving treatment for diabetic retinopathy. Every active patient needs one visit next month. District B has a much older population than District A. The registries are complete, the service can travel to either district and no patient is counted twice. The department also asks whether the disease is more frequent in one district after accounting for age.\n\nCurrent district data\nMeasure | District A | District B\nActive patients | 480 | 300\nRate per 1,000 residents aged under 65 | 4 | 4\nRate per 1,000 residents aged 65 or older | 28 | 28\n\nWhich pair of conclusions follows for next month’s visit demand and for disease frequency under a common age distribution?",
+    stemBlocks: [{"type": "paragraph", "text": "A health department is locating mobile retina clinics for patients already receiving treatment for diabetic retinopathy. Every active patient needs one visit next month. District B has a much older population than District A. The registries are complete, the service can travel to either district and no patient is counted twice. The department also asks whether the disease is more frequent in one district after accounting for age."}, {"type": "table", "caption": "Current district data", "headers": ["Measure", "District A", "District B"], "rows": [["Active patients", "480", "300"], ["Rate per 1,000 residents aged under 65", "4", "4"], ["Rate per 1,000 residents aged 65 or older", "28", "28"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which pair of conclusions follows for next month’s visit demand and for disease frequency under a common age distribution?"}],
+    optionHeaders: ["Next month’s clinic demand", "Age-standardized disease frequency"],
+    options: [
+      { label: "A", text: "More visits in A, Higher standardized frequency in A", cells: ["More visits in A", "Higher standardized frequency in A"] },
+      { label: "B", text: "More visits in A, Same standardized frequency", cells: ["More visits in A", "Same standardized frequency"] },
+      { label: "C", text: "More visits in B, Higher standardized frequency in B", cells: ["More visits in B", "Higher standardized frequency in B"] },
+      { label: "D", text: "More visits in B, Same standardized frequency", cells: ["More visits in B", "Same standardized frequency"] },
+      { label: "E", text: "Same visit demand, Same standardized frequency", cells: ["Same visit demand", "Same standardized frequency"] }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7389",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "Three years after Roux-en-Y gastric bypass, a woman has had several episodes of blurred vision and confusion two to three hours after breakfast. During a typical event, venous glucose was 44 mg/dL and her symptoms resolved with glucose. She takes no glucose-lowering drugs and has no fasting episodes. Her breakfast is usually sweet tea and toast with jam. She and her dietitian have agreed on a regular morning meal with a similar total energy content; she can prepare any of the following. Which breakfast is most likely to reduce the recurrence of these delayed episodes?",
+    options: [
+      { label: "A", text: "A large bowl of rice cereal with skim milk" },
+      { label: "B", text: "A small lentil portion with a poached egg" },
+      { label: "C", text: "Fruit juice and a cheese stick" },
+      { label: "D", text: "Sweetened instant oatmeal with jam" },
+      { label: "E", text: "White toast with glucose gel" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7390",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "microbiology"],
+    stem: "A lactating woman previously had a painless breast lump with a fat–fluid level. Aspiration produced milk, the lump collapsed and bacterial culture was negative. Three weeks later the same lump returns with fever, tenderness and surrounding redness. Ultrasound again shows a lipid layer but now also shows a thick wall and internal debris. Fluid obtained directly from the collection before antibiotics contains milk, abundant neutrophils with intracellular gram-positive cocci, and heavy growth of Staphylococcus aureus. A swab of intact nipple skin grows coagulase-negative staphylococci. Which diagnosis best accounts for the change?",
+    options: [
+      { label: "A", text: "A separate lactational abscess beside a sterile milk cyst" },
+      { label: "B", text: "A superficial nipple infection over a sterile milk cyst" },
+      { label: "C", text: "An infected epidermal inclusion cyst" },
+      { label: "D", text: "Mastitis surrounding an uninfected galactocele" },
+      { label: "E", text: "Secondarily infected galactocele" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7391",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A nonsmoking patient is transfused during surgery. A co-oximeter reports carboxyhemoglobin of 0.8% before transfusion and 3.8% immediately afterward. A retained segment from the unit contains 8.0% carboxyhemoglobin. An independent red-cell marker establishes that the transfused unit supplied at most 20% of the hemoglobin in the posttransfusion sample. The anesthesia team first tests a simple mixing explanation before investigating new carbon monoxide exposure or a specimen issue. Assume negligible elimination or redistribution during mixing. What is the highest posttransfusion carboxyhemoglobin fraction that the unit alone could account for, including the recipient’s preexisting carboxyhemoglobin?",
+    options: [
+      { label: "A", text: "0.8%" },
+      { label: "B", text: "1.6%" },
+      { label: "C", text: "2.2%" },
+      { label: "D", text: "3.8%" },
+      { label: "E", text: "8.0%" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7392",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "pharmacology"],
+    stem: "A man previously developed lip swelling, wheals and wheezing within minutes of eating shrimp. Years later, after starting lisinopril, he has three episodes of isolated tongue swelling without itching or wheals on days when he ate no shellfish. During the most recent attack his serum C4 and C1 inhibitor function were normal. The episodes stop after his antihypertensive is changed. Which pair of mediators best fits the shrimp-associated episode and the later isolated swelling, respectively?",
+    optionHeaders: ["After shrimp", "During lisinopril treatment"],
+    options: [
+      { label: "A", text: "Bradykinin, Bradykinin", cells: ["Bradykinin", "Bradykinin"] },
+      { label: "B", text: "Bradykinin, Histamine", cells: ["Bradykinin", "Histamine"] },
+      { label: "C", text: "Histamine, Bradykinin", cells: ["Histamine", "Bradykinin"] },
+      { label: "D", text: "Histamine, Histamine", cells: ["Histamine", "Histamine"] },
+      { label: "E", text: "Serotonin, Histamine", cells: ["Serotonin", "Histamine"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7393",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "pathology"],
+    stem: "A man with food insecurity has lived for months on untreated maize meal with little meat, legumes or fresh produce. He has developed intermittent diarrhea, gum bleeding and several kinds of skin changes. The team considers both niacin and vitamin C deficiency. The photograph shows one of his skin findings. Which paired description of the photograph and finding elsewhere would support a single nutritional cause for both?",
+    optionHeaders: ["Visible hand finding", "Additional examination finding"],
+    options: [
+      { label: "A", text: "Confluent peeling surface, Follicular hemorrhages around coiled hairs", cells: ["Confluent peeling surface", "Follicular hemorrhages around coiled hairs"] },
+      { label: "B", text: "Confluent peeling surface, Sharp sleeve-line border on the opposite arm", cells: ["Confluent peeling surface", "Sharp sleeve-line border on the opposite arm"] },
+      { label: "C", text: "Discrete follicular hemorrhages, Follicular hemorrhages around coiled hairs", cells: ["Discrete follicular hemorrhages", "Follicular hemorrhages around coiled hairs"] },
+      { label: "D", text: "Discrete follicular hemorrhages, Sharp sleeve-line border on the opposite arm", cells: ["Discrete follicular hemorrhages", "Sharp sleeve-line border on the opposite arm"] }
+    ],
+    answer: "B",
+    media: { src: "img/q7393-finding.jpg", alt: "The back of a hand and wrist have broad dark areas with a rough cracked texture, lifting sheets and flakes across the knuckles, and lighter patches where outer layers have come away." }
+  },
+  {
+    id: "q7394",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology"],
+    stem: "First transfusion\nA woman receiving induction chemotherapy develops melena from a bleeding duodenal ulcer. Before a platelet transfusion her count is 9,000/µL. At one hour it is 41,000/µL and at 18 hours it is 12,000/µL. Melena continues throughout this interval. She has previously received several transfusions, and the service is asked whether to seek specially matched platelets.\n\nSecond transfusion\nEndoscopic treatment stops the bleeding. The following day she receives the same dose of platelets from a second ABO-identical donor. Her count rises from 11,000/µL to 43,000/µL at one hour and is 35,000/µL at 18 hours. Neither unit was selected by HLA type. There was no further transfusion during either observation period. Her marrow remains markedly suppressed, and she has no fever, splenomegaly or laboratory evidence of disseminated coagulation.\n\nWhich process most likely accounts for the difference between the two 18-hour increments?",
+    stemBlocks: [{"type": "heading", "text": "First transfusion"}, {"type": "paragraph", "text": "A woman receiving induction chemotherapy develops melena from a bleeding duodenal ulcer. Before a platelet transfusion her count is 9,000/µL. At one hour it is 41,000/µL and at 18 hours it is 12,000/µL. Melena continues throughout this interval. She has previously received several transfusions, and the service is asked whether to seek specially matched platelets."}, {"type": "heading", "text": "Second transfusion"}, {"type": "paragraph", "text": "Endoscopic treatment stops the bleeding. The following day she receives the same dose of platelets from a second ABO-identical donor. Her count rises from 11,000/µL to 43,000/µL at one hour and is 35,000/µL at 18 hours. Neither unit was selected by HLA type. There was no further transfusion during either observation period. Her marrow remains markedly suppressed, and she has no fever, splenomegaly or laboratory evidence of disseminated coagulation."}, {"type": "paragraph", "text": "Which process most likely accounts for the difference between the two 18-hour increments?"}],
+    options: [
+      { label: "A", text: "Alloimmune clearance during initial recovery" },
+      { label: "B", text: "Greater platelet dose after endoscopy" },
+      { label: "C", text: "Ongoing loss during hemorrhage" },
+      { label: "D", text: "Recovery of marrow production" },
+      { label: "E", text: "Splenic pooling after hemostasis" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7395",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences", "pharmacology"],
+    stem: "A teacher with asthma fears that students will notice her hands shaking. A blinded assessment records her postural tremor on separate mornings after albuterol or placebo. She is breathing comfortably at each session. While alone, her tremor is consistently larger after the active inhaler. Reading the same passage to an audience increases it further with either inhaler. Which process best explains the part of the tremor that varies with inhaler use during private sessions?",
+    options: [
+      { label: "A", text: "Anticipated negative evaluation" },
+      { label: "B", text: "Beta-2 receptor stimulation" },
+      { label: "C", text: "Cerebellar dysmetria" },
+      { label: "D", text: "Dopaminergic cell loss" },
+      { label: "E", text: "Respiratory distress" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7396",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A man receiving prednisone and hemodialysis is treated for Strongyloides hyperinfection. Stool last contains larvae on day 3 and sputum on day 8. Daily examinations of both are subsequently negative. On day 14, after a missed dialysis session, he becomes breathless. His neck veins are distended, he is 4 kg above his target weight, and a radiograph shows new symmetric perihilar opacities. Oxygenation and radiographic findings return to baseline with ultrafiltration before the antiparasitic regimen changes. The team requires two weeks of negative stool and sputum examinations to document a sustained parasitological response. How should the day-14 episode be interpreted?",
+    options: [
+      { label: "A", text: "Hydrostatic edema after a completed response" },
+      { label: "B", text: "Hydrostatic edema during an incomplete response interval" },
+      { label: "C", text: "Hydrostatic edema restarting the response interval" },
+      { label: "D", text: "Parasitic relapse after a completed response" },
+      { label: "E", text: "Parasitic relapse restarting the response interval" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7397",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "After wrist fixation, a violinist asks whether a rehabilitation program would give her more time dressing without help during the first year. A small randomized trial recorded exactly when each participant first regained lasting independence in dressing. Everyone survived, completed follow-up and stayed independent once recovered.\n\nNumber first independent at each time\nTime after surgery | Program | Usual care\n1 month | 4 | 1\n5 months | 2 | 8\n11 months | 4 | 1\n\nCompared with usual care, how much additional time dressing independently did the average program participant experience during these 12 months?",
+    stemBlocks: [{"type": "paragraph", "text": "After wrist fixation, a violinist asks whether a rehabilitation program would give her more time dressing without help during the first year. A small randomized trial recorded exactly when each participant first regained lasting independence in dressing. Everyone survived, completed follow-up and stayed independent once recovered."}, {"type": "table", "caption": "Number first independent at each time", "headers": ["Time after surgery", "Program", "Usual care"], "rows": [["1 month", "4", "1"], ["5 months", "2", "8"], ["11 months", "4", "1"]], "rowHeaders": true}, {"type": "paragraph", "text": "Compared with usual care, how much additional time dressing independently did the average program participant experience during these 12 months?"}],
+    options: [
+      { label: "A", text: "0 months" },
+      { label: "B", text: "0.6 months less" },
+      { label: "C", text: "0.6 months more" },
+      { label: "D", text: "3 months more" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7398",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "After emergency surgery for uncontrollable postpartum bleeding, a woman asks whether she can carry another pregnancy. Her obstetrician explains that her uterus had to be removed. The patient says, “So I can’t carry another baby.” She is silent for a while, then begins to cry and asks, “Can I carry another baby?” She is alert and has been following the conversation. Which response is most appropriate now?",
+    options: [
+      { label: "A", text: "“I want to be sure I was clear. Could you tell me again what you remember about the surgery?”" },
+      { label: "B", text: "“No, you can’t carry a pregnancy. I can explain other ways of becoming a parent, if you’d like.”" },
+      { label: "C", text: "“No, you can’t. Would it help to go through the drawing again so you can see exactly what was removed?”" },
+      { label: "D", text: "“No, you won’t be able to carry another pregnancy. I’m here with you. What’s going through your mind?”" },
+      { label: "E", text: "“Would you like me to invite your partner in before we continue this conversation?”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7399",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A walker spent a winter night stranded at −12°C in boots too tight for thick socks. Initially he could feel none of the front of his foot. After supervised rewarming the foot became soft and painful. Several days later the pedal pulses are normal. The clinician takes the photograph shown and documents the location of visible tissue injury for follow-up. Which description best fits the photograph and course?",
+    options: [
+      { label: "A", text: "Bruising limited to nail beds" },
+      { label: "B", text: "Digital frostbite with relative metatarsal sparing" },
+      { label: "C", text: "Frostbite extending across the dorsal metatarsals" },
+      { label: "D", text: "Resolved frostnip of the digits" },
+      { label: "E", text: "Transient vasospasm of the entire forefoot" }
+    ],
+    answer: "B",
+    media: { src: "img/q7399-toes.jpg", alt: "Oblique view of a foot. Several toe tips have dusky patches near and beyond the nail folds. The great toe is swollen with areas of bluish-purple and yellow-brown discoloration. The skin farther back over the foot is pale and comparatively uniform." }
+  },
+  {
+    id: "q7400",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A woman with hair shedding and bone discomfort takes cod-liver oil. On a fasting sample, the total molar concentration of plasma retinol plus retinyl esters is 2.0 µmol/L and esters account for 6% of that total. During a febrile illness the laboratory repeats the fasting measurements. The total is 1.0 µmol/L and the ester fraction is 12%. Her supplement intake has not changed. A consultant wonders if twice as much ester now circulates in each liter of plasma. Which change actually accounts for the higher fraction?",
+    options: [
+      { label: "A", text: "Both retinol and esters decreased" },
+      { label: "B", text: "Both retinol and esters increased" },
+      { label: "C", text: "Esters decreased with stable retinol" },
+      { label: "D", text: "Esters increased with stable retinol" },
+      { label: "E", text: "Retinol decreased with stable esters" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7401",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A teenager with phenylalanine hydroxylase deficiency used to obtain 300 mg of phenylalanine daily from measured portions of ordinary food. The rest of her protein prescription came from two packets of synthetic amino acids. She now prefers a whey-derived glycomacropeptide drink and has replaced both packets with it. Her blood phenylalanine has risen. She is well, with no weight loss, and the weighed food record is complete. She wants to keep at least one whey drink for use at school. The dietitian can adjust the phenylalanine allowance from ordinary food while maintaining energy intake. The goals are to restore the previous total phenylalanine intake and supply exactly 30 g of medical protein equivalent with the largest possible ordinary-food allowance. The products are matched for energy and for all the other required amino acids at the listed serving size.\n\nContent per serving\nMedical product | Protein equivalent | Phenylalanine\nSynthetic amino acid packet | 15 g | 0 mg\nWhey-derived drink | 15 g | 30 mg\n\nWhich daily prescription best meets these goals?",
+    stemBlocks: [{"type": "paragraph", "text": "A teenager with phenylalanine hydroxylase deficiency used to obtain 300 mg of phenylalanine daily from measured portions of ordinary food. The rest of her protein prescription came from two packets of synthetic amino acids. She now prefers a whey-derived glycomacropeptide drink and has replaced both packets with it. Her blood phenylalanine has risen. She is well, with no weight loss, and the weighed food record is complete. She wants to keep at least one whey drink for use at school. The dietitian can adjust the phenylalanine allowance from ordinary food while maintaining energy intake. The goals are to restore the previous total phenylalanine intake and supply exactly 30 g of medical protein equivalent with the largest possible ordinary-food allowance. The products are matched for energy and for all the other required amino acids at the listed serving size."}, {"type": "table", "caption": "Content per serving", "headers": ["Medical product", "Protein equivalent", "Phenylalanine"], "rows": [["Synthetic amino acid packet", "15 g", "0 mg"], ["Whey-derived drink", "15 g", "30 mg"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which daily prescription best meets these goals?"}],
+    options: [
+      { label: "A", text: "240 mg from food and two whey drinks" },
+      { label: "B", text: "270 mg from food, one packet and one whey drink" },
+      { label: "C", text: "270 mg from food and one whey drink" },
+      { label: "D", text: "270 mg from food and two whey drinks" },
+      { label: "E", text: "300 mg from food, one packet and one whey drink" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7402",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology"],
+    stem: "An 8-year-old with fever, neck stiffness and hypotension receives intravenous ceftriaxone before transfer. Once stable, she undergoes lumbar puncture eight hours after the first dose. CSF contains 1,600 leukocytes/µL with 88% neutrophils. Its glucose is low relative to simultaneous plasma glucose and the culture remains negative. A case reviewer wants to know whether bacteria were present in the CSF before treatment and whether meningeal inflammation is still demonstrable. Which conclusions can be drawn, respectively?",
+    options: [
+      { label: "A", text: "Excluded, inflammation persists" },
+      { label: "B", text: "Excluded, inflammation resolved" },
+      { label: "C", text: "Proven, inflammation persists" },
+      { label: "D", text: "Proven, inflammation resolved" },
+      { label: "E", text: "Unconfirmed, inflammation persists" },
+      { label: "F", text: "Unconfirmed, inflammation resolved" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7403",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A man with type 1 diabetes and kidney failure uses an insulin pump. During hemodialysis he has sometimes felt shaky even though he eats the same breakfast. The team measures solutes in blood entering and leaving the dialyzer. Early in a session, incoming glucose is 170 mg/dL and outgoing glucose is 130 mg/dL. The dialysate glucose concentration is maintained at 100 mg/dL. Separate measurements establish that this membrane removes circulating insulin under the conditions of the study. Later, just before a low glucose reading is treated, incoming glucose has fallen to 65 mg/dL. The dialysate still contains 100 mg/dL of glucose and contains no insulin. There is no net water removal during sampling and glucose crosses freely down its concentration gradient. Compared with blood entering the dialyzer at this later time, how should glucose and insulin in the returning blood change?",
+    options: [
+      { label: "A", text: "Glucose decreases, insulin decreases" },
+      { label: "B", text: "Glucose decreases, insulin increases" },
+      { label: "C", text: "Glucose increases, insulin decreases" },
+      { label: "D", text: "Glucose increases, insulin increases" },
+      { label: "E", text: "Glucose unchanged, insulin decreases" },
+      { label: "F", text: "Glucose unchanged, insulin unchanged" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7404",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A woman with rheumatic mitral stenosis undergoes balloon valvotomy. The commissures separate, but the valve area increases only slightly and she later undergoes valve replacement. A low-power section through one of the excised leaflets is shown. Her serum calcium and phosphate were normal. Which structural feature in the specimen could have limited the gain in valve opening even after the commissures separated?",
+    options: [
+      { label: "A", text: "Annular dilation" },
+      { label: "B", text: "Chordal elongation" },
+      { label: "C", text: "Diffuse myxoid expansion" },
+      { label: "D", text: "Intraleaflet mineralization" },
+      { label: "E", text: "Subvalvular cord fusion" }
+    ],
+    answer: "D",
+    media: { src: "img/q7404-leaflet.jpg", alt: "A long, pale pink tissue profile curves through the field. Its central thick portion contains several irregular, densely purple nodules separated by pale cracks. The surface covering these deposits is smoother and paler." }
+  },
+  {
+    id: "q7405",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology"],
+    stem: "A 30-year-old woman is breastfeeding eight weeks after an uncomplicated delivery. Her neurologist checks pituitary hormones during follow-up for headaches that began before pregnancy. Free thyroxine, TSH and morning cortisol are normal. She has full visual fields and makes enough milk for her infant. A prolactin measurement before pregnancy was normal. Her headaches have not changed in frequency or severity, and the feeding schedule has been similar over several weeks. A blood draw obtained just after she nursed shows more prolactin than a sample drawn earlier that morning. On a second day a specimen obtained just before a feed is close to the original prefeed value and another taken 30 minutes later is again substantially higher. She takes only a prenatal vitamin. Which explanation best accounts for the recurring excursions above her own baseline?",
+    options: [
+      { label: "A", text: "Autonomous lactotroph secretion" },
+      { label: "B", text: "Loss of pituitary stalk input" },
+      { label: "C", text: "Primary thyroid failure" },
+      { label: "D", text: "Suckling-related prolactin release" },
+      { label: "E", text: "Withdrawal of placental progesterone" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7406",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 48-year-old chef develops pain under her right heel. The first steps out of bed or after a long car ride are the most painful. It eases after several minutes, then returns toward the end of a shift. The maximal tenderness is just forward of the heel on its medial underside. Which structure is the most likely source of the pain?",
+    options: [
+      { label: "A", text: "Achilles tendon" },
+      { label: "B", text: "Calcaneal fat pad" },
+      { label: "C", text: "Peroneus brevis tendon" },
+      { label: "D", text: "Plantar aponeurosis" },
+      { label: "E", text: "Tibialis posterior tendon" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7407",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 45-year-old woman has painful knee osteoarthritis confirmed by examination and weight-bearing radiographs. She attends physical therapy and can now climb stairs, but the aching remains a daily concern. For eight months she has spent several hours each evening photographing her knees, measuring their circumference and reviewing accounts of joint collapse. She asks her partner to inspect them again before she goes to bed. These checks bring brief relief. She has stopped seeing friends on weekends because she wants to detect any change immediately. Repeated examinations show no new swelling or functional loss, and her clinicians have explained which changes should prompt reassessment. She accepts that the arthritis is real and says her worry concerns what each twinge means for that knee. She reports no persistent sadness or worries about other aspects of her life. Which diagnosis best accounts for this additional impairment?",
+    options: [
+      { label: "A", text: "Generalized anxiety disorder" },
+      { label: "B", text: "Illness anxiety disorder" },
+      { label: "C", text: "Major depressive disorder" },
+      { label: "D", text: "Panic disorder" },
+      { label: "E", text: "Somatic symptom disorder" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7408",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "Two patients receiving mechanical ventilation develop fever and a new basal opacity after abdominal surgery. Ultrasound in each shows air-filled branching structures within tissue-like lung. In Patient 1 the bright branches lengthen outward within the consolidated region during inspiration. In Patient 2 the branches stay in the same position within the tissue while the entire region moves with breathing. The team is considering pneumonia and complete obstructive collapse in each patient. Which interpretation of these observations is best supported?",
+    options: [
+      { label: "A", text: "Complete bronchial obstruction is favored in Patient 1 and a patent airway in Patient 2" },
+      { label: "B", text: "Neither pattern helps distinguish the two causes" },
+      { label: "C", text: "Pneumonia is favored equally strongly in both patients" },
+      { label: "D", text: "Pneumonia is favored in Patient 1, while either process remains possible in Patient 2" },
+      { label: "E", text: "The second pattern excludes complete obstructive collapse" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7409",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "microbiology"],
+    stem: "A woman undergoes cholecystectomy after several episodes of right upper quadrant pain. The gallbladder contains stones. A section of its wall is shown. At the time of surgery a sample of bile was submitted for routine bacterial culture and yielded no growth. Which inflammatory pattern does the section demonstrate despite the negative culture?",
+    options: [
+      { label: "A", text: "Eosinophilic inflammation" },
+      { label: "B", text: "Foamy histiocytic infiltration" },
+      { label: "C", text: "Granulomatous inflammation" },
+      { label: "D", text: "Lymphoplasmacytic inflammation" },
+      { label: "E", text: "Neutrophilic inflammation" }
+    ],
+    answer: "E",
+    media: { src: "img/q7409-wall.jpg", alt: "A high-power pink and purple tissue section contains many small cells with dark nuclei made up of two to five rounded lobes connected by narrow strands. Larger oval, lighter nuclei and scattered red cells are also present." }
+  },
+  {
+    id: "q7410",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 58-year-old man has a ventricular shunt for hydrocephalus following childhood meningitis. He presents with several weeks of thoracic back pain, new leg stiffness and a sensory level at the umbilicus. MRI shows vertebral infection with an adjacent epidural collection indenting the thoracic cord. His current imaging also shows that the cerebral ventricles remain the same size as on prior studies. Before transfer, a lumbar cerebrospinal fluid sample had been obtained. It was yellow, contained 1,200 mg/dL of protein and very few erythrocytes, and formed a soft clot on standing. A second fluid sample, taken from his ventricular shunt that same afternoon, is clear, with a protein concentration of 32 mg/dL. Both samples contain few leukocytes. Which process best explains the pronounced difference between the two fluid samples?",
+    options: [
+      { label: "A", text: "Diffuse choroid plexus hypersecretion" },
+      { label: "B", text: "Generalized meningeal protein leakage" },
+      { label: "C", text: "Impaired spinal fluid mixing below the lesion" },
+      { label: "D", text: "Increased albumin synthesis in the liver" },
+      { label: "E", text: "Recent hemorrhage throughout the subarachnoid space" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7411",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 44-year-old man has donated platelets by apheresis every few weeks for two years. He has never donated a unit of whole blood. Most of his red cells are returned at each visit. His platelet count recovers between sessions, but his serum ferritin has fallen from 82 to 11 ng/mL, transferrin saturation is low, and reticulocyte hemoglobin has declined. C-reactive protein is normal. He eats a mixed diet, and all his recent apheresis sessions were completed without interruption. Which feature of these repeated donations provides the most direct mechanism for his declining iron stores?",
+    options: [
+      { label: "A", text: "Citrate exposure" },
+      { label: "B", text: "Erythrocyte loss" },
+      { label: "C", text: "Plasma albumin loss" },
+      { label: "D", text: "Platelet granule removal" },
+      { label: "E", text: "Thrombopoietin release" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7412",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A woman with unilateral renal artery narrowing undergoes separate measurements of filtration and perfusion in the two kidneys. Together they receive 450 mL of plasma per minute and filter 87 mL/min. The left kidney receives one third of the total renal plasma flow and filters 10% of the plasma delivered to it. What percentage of the plasma delivered to the right kidney is filtered?",
+    options: [
+      { label: "A", text: "10%" },
+      { label: "B", text: "15%" },
+      { label: "C", text: "19.3%" },
+      { label: "D", text: "24%" },
+      { label: "E", text: "30%" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7413",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A man with a healing sacral pressure injury joins a feeding study. Investigators are concerned that a high urinary hydroxyproline value could be attributed to breakdown of the patient’s collagen even if some comes from a new supplement. On the first study morning he drinks a casein preparation containing negligible hydroxyproline. On the second he drinks an equal amount of protein as gelatin. One fifth of the hydroxyproline molecules in this gelatin carry a stable label. There is no other source of the label, and labeled and unlabeled hydroxyproline from this drink have identical recovery in urine. Complete urine collections are obtained for the same six-hour interval after each drink. The table gives the amounts excreted, with labeled material already included in each total.\n\nHydroxyproline in the six-hour urine collection\nStudy drink | Total (mg) | Labeled (mg)\nCasein | 8 | 0\nGelatin | 38 | 5.6\n\nCompared with the casein day, how did urinary hydroxyproline from sources other than the study drinks change on the gelatin day?",
+    stemBlocks: [{"type": "paragraph", "text": "A man with a healing sacral pressure injury joins a feeding study. Investigators are concerned that a high urinary hydroxyproline value could be attributed to breakdown of the patient’s collagen even if some comes from a new supplement. On the first study morning he drinks a casein preparation containing negligible hydroxyproline. On the second he drinks an equal amount of protein as gelatin. One fifth of the hydroxyproline molecules in this gelatin carry a stable label. There is no other source of the label, and labeled and unlabeled hydroxyproline from this drink have identical recovery in urine. Complete urine collections are obtained for the same six-hour interval after each drink. The table gives the amounts excreted, with labeled material already included in each total."}, {"type": "table", "caption": "Hydroxyproline in the six-hour urine collection", "headers": ["Study drink", "Total (mg)", "Labeled (mg)"], "rows": [["Casein", "8", "0"], ["Gelatin", "38", "5.6"]], "rowHeaders": true}, {"type": "paragraph", "text": "Compared with the casein day, how did urinary hydroxyproline from sources other than the study drinks change on the gelatin day?"}],
+    options: [
+      { label: "A", text: "2 mg lower" },
+      { label: "B", text: "0 mg change" },
+      { label: "C", text: "2 mg higher" },
+      { label: "D", text: "24.4 mg higher" },
+      { label: "E", text: "30 mg higher" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7414",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A woman with chronic kidney disease and hypertension was treated for hyperkalemia after changing to a potassium chloride salt substitute. Her potassium is now normal. She wants to keep cooking the same soup. For each pot she uses two teaspoons of her usual seasoning. She wants a substitute without a potassium salt that adds at most 100 mg of sodium to the whole pot. The labels list sodium per serving.\n\nSeasoning labels\nBlend | Potassium salt listed | Serving size (tsp) | Sodium (mg)\nBasil | None | ½ | 35\nDill | Potassium chloride | 1 | 10\nGinger | None | ¼ | 18\nLemon | Potassium chloride | ½ | 0\nPepper | None | 1 | 40\n\nWhich seasoning best fits both goals in the amount she actually uses?",
+    stemBlocks: [{"type": "paragraph", "text": "A woman with chronic kidney disease and hypertension was treated for hyperkalemia after changing to a potassium chloride salt substitute. Her potassium is now normal. She wants to keep cooking the same soup. For each pot she uses two teaspoons of her usual seasoning. She wants a substitute without a potassium salt that adds at most 100 mg of sodium to the whole pot. The labels list sodium per serving."}, {"type": "table", "caption": "Seasoning labels", "headers": ["Blend", "Potassium salt listed", "Serving size (tsp)", "Sodium (mg)"], "rows": [["Basil", "None", "½", "35"], ["Dill", "Potassium chloride", "1", "10"], ["Ginger", "None", "¼", "18"], ["Lemon", "Potassium chloride", "½", "0"], ["Pepper", "None", "1", "40"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which seasoning best fits both goals in the amount she actually uses?"}],
+    options: [
+      { label: "A", text: "Basil" },
+      { label: "B", text: "Dill" },
+      { label: "C", text: "Ginger" },
+      { label: "D", text: "Lemon" },
+      { label: "E", text: "Pepper" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7415",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A transport team uses a flexible thorax model to study a residual pneumothorax during ascent. At an absolute pressure of 750 mm Hg the pleural gas occupies 80 mL. At the simulated cabin altitude the absolute pressure in the pocket is 600 mm Hg. Temperature remains constant and the pocket exchanges no gas with its surroundings during the measurements. The model shows a larger separation of lung from chest wall at altitude. Which change in the gas pocket would be expected from the pressure change alone?",
+    options: [
+      { label: "A", text: "A decrease of 16 mL" },
+      { label: "B", text: "A decrease of 20 mL" },
+      { label: "C", text: "An increase of 16 mL" },
+      { label: "D", text: "An increase of 20 mL" },
+      { label: "E", text: "No change" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7416",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "biochemistry"],
+    stem: "A 69-year-old man with chronic hyponatremia consumes little protein and has stable renal function. A supervised feeding study adds a protein supplement to his usual diet. Each daily portion is mixed in 500 mL of water. The patient finishes the mixture and continues his usual beverages. After several days, the daily urinary excretion of urea nitrogen has increased by 2.8 g, with no change in daily excretion of other solutes. Urine osmolality remains 250 mOsm/kg. For this calculation, 28 g of urea nitrogen represents 1 mol of urea, 1 mmol of urea contributes 1 mOsm, and 1 kg of urinary water occupies approximately 1 L. Water losses outside the kidney and other water inputs are unchanged. Compared with the previous diet, what is the expected change in daily water balance?",
+    options: [
+      { label: "A", text: "Net gain of 100 mL" },
+      { label: "B", text: "Net gain of 500 mL" },
+      { label: "C", text: "Net loss of 100 mL" },
+      { label: "D", text: "Net loss of 400 mL" },
+      { label: "E", text: "No change" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7417",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A man with a duodenal ulcer has Helicobacter pylori identified in gastric biopsies. A pretreatment susceptibility report from the antrum indicates sensitivity to clarithromycin. After a clarithromycin-containing regimen, the infection persists. An isolate from the gastric body is now resistant. The physician suggests that resistance arose during therapy. A microbiologist offers another explanation involving the original distribution of organisms. Separately labeled specimens from both sites taken at the first endoscopy are available. Which laboratory finding would most strongly support the alternative explanation?",
+    options: [
+      { label: "A", text: "Matching fingerprints of the antral isolates before and after treatment" },
+      { label: "B", text: "Matching urease activity in both pretreatment isolates" },
+      { label: "C", text: "Resistance in a second body isolate after treatment" },
+      { label: "D", text: "Resistance in the stored pretreatment body isolate" },
+      { label: "E", text: "Susceptibility of several pretreatment antral isolates" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7418",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A patient with rheumatoid arthritis shows her bilingual physician the label on an unopened bottle of methotrexate. They had agreed that she would take her prescribed tablets every Saturday. The English instructions on the bottle give that schedule, but the Spanish instructions say to take the tablets every morning. She usually reads Spanish at home and correctly marks her next four doses on a calendar. The physician confirms the original prescription in the chart. The patient says, “I know what we agreed, but if the label is wrong now, what will they give me next month?” Which response best addresses the risk she has identified?",
+    options: [
+      { label: "A", text: "“I can ask the pharmacy to print future labels in English so the two versions cannot conflict.”" },
+      { label: "B", text: "“I’ll ask the pharmacist to replace this label and check the Spanish directions saved for your refills.”" },
+      { label: "C", text: "“Let’s use your calendar at home. Bring the next bottle here if its directions still differ.”" },
+      { label: "D", text: "“Show me again how many doses you would take over the next four weeks.”" },
+      { label: "E", text: "“Would it help to have someone who reads English check the label with you every month?”" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7419",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A 26-year-old at 22 weeks of pregnancy has a diffuse rash involving the palms, a reactive treponemal test and a reactive RPR. Her prenatal screening test 12 weeks ago was negative. She has no ocular, auditory or neurologic symptoms. A prior inpatient record documents hypotension, wheezing and generalized urticaria minutes after penicillin, and subsequent allergy testing confirmed immediate hypersensitivity. Which plan offers the best established treatment for infection in both patient and fetus?",
+    options: [
+      { label: "A", text: "Azithromycin during pregnancy" },
+      { label: "B", text: "Ceftriaxone during pregnancy" },
+      { label: "C", text: "Desensitization then benzathine penicillin" },
+      { label: "D", text: "Doxycycline during pregnancy" },
+      { label: "E", text: "Penicillin after delivery" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7420",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 74-year-old woman has a bioprosthetic valve placed for severe calcific aortic stenosis. Before surgery her left ventricular cavity was small and the septum thickened. The next morning her pulse is rapid, the arterial pulse pressure is narrow and a new systolic murmur becomes louder when she sits upright. Echocardiography shows a hyperdynamic left ventricle, symmetric movement of the prosthetic leaflets and no significant aortic or mitral regurgitation. A Doppler beam through the left ventricular outflow and aortic valve records a high peak systolic velocity. To locate the pressure drop, pressures are measured during comparable beats at three sites. Peak systolic pressure is 162 mm Hg in the body of the left ventricle, 103 mm Hg just below the prosthetic leaflets, and 100 mm Hg in the ascending aorta. Which abnormality best accounts for the new pressure gradient?",
+    options: [
+      { label: "A", text: "Aortic prosthesis thrombosis" },
+      { label: "B", text: "Dynamic ventricular narrowing" },
+      { label: "C", text: "Mitral inflow obstruction" },
+      { label: "D", text: "Prosthesis–patient mismatch" },
+      { label: "E", text: "Supravalvular aortic narrowing" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7421",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "immunology", "genetics"],
+    stem: "A 16-year-old boy survives meningococcal sepsis. His maternal uncle had invasive meningococcal disease, as did a son of his mother’s sister. His sisters and his father are well. On two follow-up samples, classical pathway hemolytic activity is normal and alternative pathway activity is markedly reduced. Serum concentrations of C3 and IgG are normal. Suppose his future partner does not carry an allele for the same deficiency. Which deficiency is most likely, and which of this patient’s future biological children would inherit his affected allele?",
+    optionHeaders: ["Protein", "Children inheriting affected allele"],
+    options: [
+      { label: "A", text: "C2, All children", cells: ["C2", "All children"] },
+      { label: "B", text: "C8, All children", cells: ["C8", "All children"] },
+      { label: "C", text: "Factor D, All children", cells: ["Factor D", "All children"] },
+      { label: "D", text: "Properdin, Daughters only", cells: ["Properdin", "Daughters only"] },
+      { label: "E", text: "Properdin, Sons only", cells: ["Properdin", "Sons only"] }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7422",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A woman with migraine has separate prescriptions for headache and for nausea. She reads the printed plan aloud correctly and can give the name and maximum daily dose of each medicine. She nevertheless took the nausea medicine alone on two mornings when head pain kept her from work. Neither drug caused an adverse effect. She calls both the pain and the nausea “a sick spell.” The physician has already checked the labels with the pharmacy and confirmed that the medicines were dispensed correctly. The patient says, “I know which pill is which when I look at the sheet here. At home it never seems as clear.” Which response would best help the physician find out where the instructions fail?",
+    options: [
+      { label: "A", text: "“How would you like the two bottles to be marked so they look different?”" },
+      { label: "B", text: "“Should we ask a relative to check the sheet with you before each dose?”" },
+      { label: "C", text: "“Take me through yesterday’s spell. What did you notice, and how did you choose the first pill?”" },
+      { label: "D", text: "“Which side effects worry you most about taking the headache medicine?”" },
+      { label: "E", text: "“Would you read the directions once more and tell me the most you can take?”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7423",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A man with newly diagnosed Graves disease has bilateral, tender subareolar glandular tissue. Testicular examination and serum hCG are normal. A research cohort has serum from before he developed hyperthyroidism. The paired measurements are shown. The percentage unbound was measured separately for each hormone.\n\nPaired serum measurements\nMeasurement | Before illness | During thyrotoxicosis\nTotal testosterone (ng/dL) | 500 | 1,000\nTestosterone unbound (%) | 2 | 1\nTotal estradiol (pg/mL) | 20 | 60\nEstradiol unbound (%) | 2 | 1\n\nWhich change from his earlier values is most consistent with his new breast findings?",
+    stemBlocks: [{"type": "paragraph", "text": "A man with newly diagnosed Graves disease has bilateral, tender subareolar glandular tissue. Testicular examination and serum hCG are normal. A research cohort has serum from before he developed hyperthyroidism. The paired measurements are shown. The percentage unbound was measured separately for each hormone."}, {"type": "table", "caption": "Paired serum measurements", "headers": ["Measurement", "Before illness", "During thyrotoxicosis"], "rows": [["Total testosterone (ng/dL)", "500", "1,000"], ["Testosterone unbound (%)", "2", "1"], ["Total estradiol (pg/mL)", "20", "60"], ["Estradiol unbound (%)", "2", "1"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which change from his earlier values is most consistent with his new breast findings?"}],
+    options: [
+      { label: "A", text: "Fall in both unbound hormones" },
+      { label: "B", text: "Fall in unbound estradiol alone" },
+      { label: "C", text: "Rise in both unbound hormones" },
+      { label: "D", text: "Rise in unbound estradiol alone" },
+      { label: "E", text: "Rise in unbound testosterone alone" }
+    ],
+    answer: "D"
   }
 ];

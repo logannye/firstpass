@@ -12742,6 +12742,42 @@ function monocularFields7375() {
   return svg.join('');
 }
 
+function exerciseVolumes7384() {
+  const x = value => 82 + value * 49;
+  const y = value => 250 - (value - 2) * 49;
+  const svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="650" height="310" viewBox="0 0 650 310"><title>Respiratory volume during exercise after albuterol</title><rect width="650" height="310" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#222">'];
+  function label(cx, cy, value, anchor = 'middle') {
+    svg.push('<text x="' + cx + '" y="' + cy + '" text-anchor="' + anchor + '">' + value + '</text>');
+  }
+  function line(x1, y1, x2, y2, stroke) {
+    svg.push('<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + stroke + '"/>');
+  }
+  label(20, 23, 'Lung volume (L)', 'start');
+  for (let v = 2; v <= 6; v++) {
+    line(x(0), y(v), x(10), y(v), '#c8d2db');
+    label(x(0) - 12, y(v) + 5, v, 'end');
+  }
+  for (let t = 0; t <= 10; t += 2) {
+    line(x(t), y(2), x(t), y(2) + 5, '#444');
+    label(x(t), y(2) + 23, t);
+  }
+  line(x(0), y(6), x(0), y(2), '#444');
+  const levels = [[0, 3], [0.9, 4.1], [2, 3], [2.7, 4.15], [3.7, 3.12], [4.3, 4.35], [5.1, 3.4], [5.7, 4.55], [6.4, 3.6], [6.95, 4.7], [7.6, 3.7], [8.15, 4.8], [8.8, 3.8], [9.35, 4.9], [10, 3.8]];
+  let path = 'M ' + x(levels[0][0]) + ' ' + y(levels[0][1]);
+  for (let i = 1; i < levels.length; i++) {
+    const [t0, v0] = levels[i - 1],
+      [t1, v1] = levels[i];
+    const dt = t1 - t0;
+    path += ' C ' + x(t0 + dt * 0.34) + ' ' + y(v0) + ', ' + x(t0 + dt * 0.65) + ' ' + y(v1) + ', ' + x(t1) + ' ' + y(v1);
+  }
+  svg.push('<path d="' + path + '" fill="none" stroke="#254968" stroke-width="3.4"/>');
+  svg.push('<path d="M ' + x(0) + ' ' + y(6) + ' H ' + x(10) + '" stroke="#535353" stroke-width="2" stroke-dasharray="6 4"/>');
+  label(x(10), y(6) - 6, 'Measured total lung capacity', 'end');
+  label(325, 295, 'Seconds during increase in exercise intensity');
+  svg.push('</g></svg>');
+  return svg.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13266,6 +13302,7 @@ export const FIGURES = {
   'q7316-retention.svg': gastricRetention7316,
   'q7348-sampling.svg': urineSodium7348,
   'q7375-field-projections.svg': monocularFields7375,
+  'q7384-volume.svg': exerciseVolumes7384,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
