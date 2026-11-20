@@ -2,5 +2,2072 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q6904",
+      "questionHash": "756d982d96a828c2cb8fc4dfecc3ed7e08d4e24a8325b21945f873a809bfcbef",
+      "parts": {
+        "point": "The shape of the pinna filters incoming sound differently depending on its elevation. These direction-dependent spectral changes help distinguish sound sources that have similar arrival times at the two ears.",
+        "right": "The molds change the resonances and reflections created by the external ear, altering the frequency pattern reaching the eardrum from each elevation. Sources on the median plane provide little interaural timing difference. Stable thresholds and retained gross left-right localization argue against a general loss of hearing.",
+        "wrong": {
+          "A": "The cochlea continues to separate frequencies in the usual way. The external molds change the spectrum presented to it.",
+          "B": "Midline sounds arrive at the two ears at nearly the same time across a range of elevations. This cue is more informative for horizontal localization.",
+          "C": "A change in middle-ear pressure can alter sound conduction, but it does not supply the principal direction-dependent pattern changed by molding the outer ear.",
+          "E": "Vestibular receptors signal head motion and orientation. Head position is held fixed, and the manipulation concerns acoustic input."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The shape of the pinna filters incoming sound differently depending on its elevation. These direction-dependent spectral changes help distinguish sound sources that have similar arrival times at the two ears.",
+          "page": 547,
+          "note": "First Aid 2026 p. 547, the pinna and external auditory canal as sound-transmission structures. A primary human experiment altered pinna cues with molds and measured vertical sound localization: https://www.nature.com/articles/nn0998-417."
+        },
+        {
+          "part": "right",
+          "statement": "The molds change the resonances and reflections created by the external ear, altering the frequency pattern reaching the eardrum from each elevation. Sources on the median plane provide little interaural timing difference. Stable thresholds and retained gross left-right localization argue against a general loss of hearing.",
+          "page": 547,
+          "note": "First Aid 2026 p. 547, the pinna and external auditory canal as sound-transmission structures. A primary human experiment altered pinna cues with molds and measured vertical sound localization: https://www.nature.com/articles/nn0998-417."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The cochlea continues to separate frequencies in the usual way. The external molds change the spectrum presented to it.",
+          "page": 547,
+          "note": "First Aid 2026 p. 547, the pinna and external auditory canal as sound-transmission structures. A primary human experiment altered pinna cues with molds and measured vertical sound localization: https://www.nature.com/articles/nn0998-417."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Midline sounds arrive at the two ears at nearly the same time across a range of elevations. This cue is more informative for horizontal localization.",
+          "page": 547,
+          "note": "First Aid 2026 p. 547, the pinna and external auditory canal as sound-transmission structures. A primary human experiment altered pinna cues with molds and measured vertical sound localization: https://www.nature.com/articles/nn0998-417."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A change in middle-ear pressure can alter sound conduction, but it does not supply the principal direction-dependent pattern changed by molding the outer ear.",
+          "page": 547,
+          "note": "First Aid 2026 p. 547, the pinna and external auditory canal as sound-transmission structures. A primary human experiment altered pinna cues with molds and measured vertical sound localization: https://www.nature.com/articles/nn0998-417."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Vestibular receptors signal head motion and orientation. Head position is held fixed, and the manipulation concerns acoustic input.",
+          "page": 547,
+          "note": "First Aid 2026 p. 547, the pinna and external auditory canal as sound-transmission structures. A primary human experiment altered pinna cues with molds and measured vertical sound localization: https://www.nature.com/articles/nn0998-417."
+        }
+      ]
+    },
+    {
+      "id": "q6905",
+      "questionHash": "acf139d57e6f10f693fd2179b6079953cae4dcecd86be1908edeba0ccdbc5ef2",
+      "parts": {
+        "point": "Dietary sodium restriction ordinarily stimulates the renin-angiotensin-aldosterone system. Comparing the diet response with the response to a matched angiotensin II signal can distinguish reduced endogenous stimulation from impaired adrenal responsiveness.",
+        "right": "The older group produces less renin activity during restriction, while a matched angiotensin II input produces a similar aldosterone increment. That pattern places the principal difference upstream of the adrenal response in this experiment. It does not require a fixed loss of steroid-forming capacity in every older adult.",
+        "wrong": {
+          "B": "Comparable aldosterone increments at matched angiotensin II argue against this as the main group difference.",
+          "C": "Potassium was matched. Moreover, greater potassium stimulation favors more aldosterone release.",
+          "D": "The diets were controlled, and urine collections support similar intake between groups.",
+          "E": "A substantial fixed limitation in synthesis would also tend to blunt the response when angiotensin II is supplied directly."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Dietary sodium restriction ordinarily stimulates the renin-angiotensin-aldosterone system. Comparing the diet response with the response to a matched angiotensin II signal can distinguish reduced endogenous stimulation from impaired adrenal responsiveness.",
+          "page": 606,
+          "note": "First Aid 2026 p. 606, renin release, sodium delivery and angiotensin stimulation of aldosterone. A human study varied age, sodium intake and angiotensin II and found a smaller absolute but similar percentage aldosterone increment in older adults: https://pubmed.ncbi.nlm.nih.gov/7001831/. Equal absolute increments at matched angiotensin II are stipulated only in the fictional comparison and support the conditional inference asked here."
+        },
+        {
+          "part": "right",
+          "statement": "The older group produces less renin activity during restriction, while a matched angiotensin II input produces a similar aldosterone increment. That pattern places the principal difference upstream of the adrenal response in this experiment. It does not require a fixed loss of steroid-forming capacity in every older adult.",
+          "page": 606,
+          "note": "First Aid 2026 p. 606, renin release, sodium delivery and angiotensin stimulation of aldosterone. A human study varied age, sodium intake and angiotensin II and found a smaller absolute but similar percentage aldosterone increment in older adults: https://pubmed.ncbi.nlm.nih.gov/7001831/. Equal absolute increments at matched angiotensin II are stipulated only in the fictional comparison and support the conditional inference asked here."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Comparable aldosterone increments at matched angiotensin II argue against this as the main group difference.",
+          "page": 606,
+          "note": "First Aid 2026 p. 606, renin release, sodium delivery and angiotensin stimulation of aldosterone. A human study varied age, sodium intake and angiotensin II and found a smaller absolute but similar percentage aldosterone increment in older adults: https://pubmed.ncbi.nlm.nih.gov/7001831/. Equal absolute increments at matched angiotensin II are stipulated only in the fictional comparison and support the conditional inference asked here."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Potassium was matched. Moreover, greater potassium stimulation favors more aldosterone release.",
+          "page": 606,
+          "note": "First Aid 2026 p. 606, renin release, sodium delivery and angiotensin stimulation of aldosterone. A human study varied age, sodium intake and angiotensin II and found a smaller absolute but similar percentage aldosterone increment in older adults: https://pubmed.ncbi.nlm.nih.gov/7001831/. Equal absolute increments at matched angiotensin II are stipulated only in the fictional comparison and support the conditional inference asked here."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The diets were controlled, and urine collections support similar intake between groups.",
+          "page": 606,
+          "note": "First Aid 2026 p. 606, renin release, sodium delivery and angiotensin stimulation of aldosterone. A human study varied age, sodium intake and angiotensin II and found a smaller absolute but similar percentage aldosterone increment in older adults: https://pubmed.ncbi.nlm.nih.gov/7001831/. Equal absolute increments at matched angiotensin II are stipulated only in the fictional comparison and support the conditional inference asked here."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A substantial fixed limitation in synthesis would also tend to blunt the response when angiotensin II is supplied directly.",
+          "page": 606,
+          "note": "First Aid 2026 p. 606, renin release, sodium delivery and angiotensin stimulation of aldosterone. A human study varied age, sodium intake and angiotensin II and found a smaller absolute but similar percentage aldosterone increment in older adults: https://pubmed.ncbi.nlm.nih.gov/7001831/. Equal absolute increments at matched angiotensin II are stipulated only in the fictional comparison and support the conditional inference asked here."
+        }
+      ]
+    },
+    {
+      "id": "q6906",
+      "questionHash": "327598f999d2691b4a54c0fa6fd87d51ff663677d53fb0a2b035bd9e681139cd",
+      "parts": {
+        "point": "Adult-onset asthma, eosinophilia and pulmonary infiltrates accompanied by mononeuritis multiplex should raise suspicion for eosinophilic granulomatosis with polyangiitis. Injury to unrelated peripheral nerves is evidence of systemic disease.",
+        "right": "The ulnar and fibular injuries are separated in space and time, consistent with ischemia of different vasa nervorum. That finding links relapsing eosinophilic respiratory disease with a small- or medium-vessel vasculitis and helps distinguish it from disorders largely confined to the bronchopulmonary system.",
+        "wrong": {
+          "A": "Asthma and eosinophilia are compatible, but the asynchronous axonal mononeuropathies are not explained by airway sensitization.",
+          "B": "This can cause peripheral infiltrates and eosinophilia. It does not ordinarily account for multifocal ischemic peripheral nerve injury.",
+          "D": "This can involve lung, upper airway and nerves, but the prominent eosinophilia and adult-onset asthma favor the eosinophilic vasculitis.",
+          "E": "Polyarteritis nodosa can cause mononeuritis multiplex but classically spares the pulmonary circulation. The respiratory and eosinophilic findings favor a different process.",
+          "F": "Sarcoidosis may affect lungs and nerves but is less consistent with marked eosinophilia, nasal polyps and this pattern of recurrent asthma."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Adult-onset asthma, eosinophilia and pulmonary infiltrates accompanied by mononeuritis multiplex should raise suspicion for eosinophilic granulomatosis with polyangiitis. Injury to unrelated peripheral nerves is evidence of systemic disease.",
+          "page": 414,
+          "note": "First Aid 2026 pp. 414 and 478, eosinophilia and the asthma, pulmonary and peripheral nerve manifestations of eosinophilic granulomatosis with polyangiitis. ACR/EULAR classification work identifies obstructive airway disease, eosinophilia, nasal polyps and motor neuropathy as discriminating clinical features: https://doi.org/10.1136/annrheumdis-2021-221794."
+        },
+        {
+          "part": "right",
+          "statement": "The ulnar and fibular injuries are separated in space and time, consistent with ischemia of different vasa nervorum. That finding links relapsing eosinophilic respiratory disease with a small- or medium-vessel vasculitis and helps distinguish it from disorders largely confined to the bronchopulmonary system.",
+          "page": 414,
+          "note": "First Aid 2026 pp. 414 and 478, eosinophilia and the asthma, pulmonary and peripheral nerve manifestations of eosinophilic granulomatosis with polyangiitis. ACR/EULAR classification work identifies obstructive airway disease, eosinophilia, nasal polyps and motor neuropathy as discriminating clinical features: https://doi.org/10.1136/annrheumdis-2021-221794."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Asthma and eosinophilia are compatible, but the asynchronous axonal mononeuropathies are not explained by airway sensitization.",
+          "page": 414,
+          "note": "First Aid 2026 pp. 414 and 478, eosinophilia and the asthma, pulmonary and peripheral nerve manifestations of eosinophilic granulomatosis with polyangiitis. ACR/EULAR classification work identifies obstructive airway disease, eosinophilia, nasal polyps and motor neuropathy as discriminating clinical features: https://doi.org/10.1136/annrheumdis-2021-221794."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This can cause peripheral infiltrates and eosinophilia. It does not ordinarily account for multifocal ischemic peripheral nerve injury.",
+          "page": 414,
+          "note": "First Aid 2026 pp. 414 and 478, eosinophilia and the asthma, pulmonary and peripheral nerve manifestations of eosinophilic granulomatosis with polyangiitis. ACR/EULAR classification work identifies obstructive airway disease, eosinophilia, nasal polyps and motor neuropathy as discriminating clinical features: https://doi.org/10.1136/annrheumdis-2021-221794."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This can involve lung, upper airway and nerves, but the prominent eosinophilia and adult-onset asthma favor the eosinophilic vasculitis.",
+          "page": 414,
+          "note": "First Aid 2026 pp. 414 and 478, eosinophilia and the asthma, pulmonary and peripheral nerve manifestations of eosinophilic granulomatosis with polyangiitis. ACR/EULAR classification work identifies obstructive airway disease, eosinophilia, nasal polyps and motor neuropathy as discriminating clinical features: https://doi.org/10.1136/annrheumdis-2021-221794."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Polyarteritis nodosa can cause mononeuritis multiplex but classically spares the pulmonary circulation. The respiratory and eosinophilic findings favor a different process.",
+          "page": 414,
+          "note": "First Aid 2026 pp. 414 and 478, eosinophilia and the asthma, pulmonary and peripheral nerve manifestations of eosinophilic granulomatosis with polyangiitis. ACR/EULAR classification work identifies obstructive airway disease, eosinophilia, nasal polyps and motor neuropathy as discriminating clinical features: https://doi.org/10.1136/annrheumdis-2021-221794."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Sarcoidosis may affect lungs and nerves but is less consistent with marked eosinophilia, nasal polyps and this pattern of recurrent asthma.",
+          "page": 414,
+          "note": "First Aid 2026 pp. 414 and 478, eosinophilia and the asthma, pulmonary and peripheral nerve manifestations of eosinophilic granulomatosis with polyangiitis. ACR/EULAR classification work identifies obstructive airway disease, eosinophilia, nasal polyps and motor neuropathy as discriminating clinical features: https://doi.org/10.1136/annrheumdis-2021-221794."
+        }
+      ]
+    },
+    {
+      "id": "q6907",
+      "questionHash": "f8aca11a0ccdb4c411dba7b4168158b1b90474c64a3c9ce3aa16fc72145f2c5a",
+      "parts": {
+        "point": "Superficial venous collaterals around the umbilicus can communicate inferiorly with superficial epigastric veins, which commonly enter the great saphenous system near its femoral junction. A photograph can localize the surface vessels; Doppler supplies flow direction.",
+        "right": "The enlarged channels extend above as well as below the umbilicus. They do not form only a short transverse bridge over the pubis. A superficial epigastric channel running toward the groin commonly joins the great saphenous vein near its termination. The deep inferior epigastric veins instead drain to the external iliac system.",
+        "wrong": {
+          "A": "The distribution is correct, but the deep inferior epigastric veins drain directly into the external iliac system. The question asks for a usual recipient of the superficial epigastric tributary.",
+          "C": "This does not describe the extensive surface network. Direct external iliac drainage is typical of the deeper inferior epigastric vessels.",
+          "D": "The vessel is a plausible inferior systemic outlet, but the visible channels extend well above the navel."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Superficial venous collaterals around the umbilicus can communicate inferiorly with superficial epigastric veins, which commonly enter the great saphenous system near its femoral junction. A photograph can localize the surface vessels; Doppler supplies flow direction.",
+          "page": 372,
+          "note": "First Aid 2026 p. 372, paraumbilical and superficial epigastric portosystemic collateral pathways. Primary anatomic dissection studies document the variable superficial epigastric connections near the saphenofemoral junction: https://pubmed.ncbi.nlm.nih.gov/37160721/ and https://pubmed.ncbi.nlm.nih.gov/19730303/. The photograph does not determine direction, which is supplied separately by Doppler."
+        },
+        {
+          "part": "right",
+          "statement": "The enlarged channels extend above as well as below the umbilicus. They do not form only a short transverse bridge over the pubis. A superficial epigastric channel running toward the groin commonly joins the great saphenous vein near its termination. The deep inferior epigastric veins instead drain to the external iliac system.",
+          "page": 372,
+          "note": "First Aid 2026 p. 372, paraumbilical and superficial epigastric portosystemic collateral pathways. Primary anatomic dissection studies document the variable superficial epigastric connections near the saphenofemoral junction: https://pubmed.ncbi.nlm.nih.gov/37160721/ and https://pubmed.ncbi.nlm.nih.gov/19730303/. The photograph does not determine direction, which is supplied separately by Doppler."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The distribution is correct, but the deep inferior epigastric veins drain directly into the external iliac system. The question asks for a usual recipient of the superficial epigastric tributary.",
+          "page": 372,
+          "note": "First Aid 2026 p. 372, paraumbilical and superficial epigastric portosystemic collateral pathways. Primary anatomic dissection studies document the variable superficial epigastric connections near the saphenofemoral junction: https://pubmed.ncbi.nlm.nih.gov/37160721/ and https://pubmed.ncbi.nlm.nih.gov/19730303/. The photograph does not determine direction, which is supplied separately by Doppler."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This does not describe the extensive surface network. Direct external iliac drainage is typical of the deeper inferior epigastric vessels.",
+          "page": 372,
+          "note": "First Aid 2026 p. 372, paraumbilical and superficial epigastric portosystemic collateral pathways. Primary anatomic dissection studies document the variable superficial epigastric connections near the saphenofemoral junction: https://pubmed.ncbi.nlm.nih.gov/37160721/ and https://pubmed.ncbi.nlm.nih.gov/19730303/. The photograph does not determine direction, which is supplied separately by Doppler."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The vessel is a plausible inferior systemic outlet, but the visible channels extend well above the navel.",
+          "page": 372,
+          "note": "First Aid 2026 p. 372, paraumbilical and superficial epigastric portosystemic collateral pathways. Primary anatomic dissection studies document the variable superficial epigastric connections near the saphenofemoral junction: https://pubmed.ncbi.nlm.nih.gov/37160721/ and https://pubmed.ncbi.nlm.nih.gov/19730303/. The photograph does not determine direction, which is supplied separately by Doppler."
+        }
+      ]
+    },
+    {
+      "id": "q6908",
+      "questionHash": "8b5ece148bba33e27fc81d964c3d2277f8238e839813dd63b340037c2d6d4cd4",
+      "parts": {
+        "point": "Snellen acuity compares the test distance with the distance at which an eye with reference acuity would resolve the same detail. At a fixed distance a 20/80 eye needs four times the angular detail needed by a 20/20 eye.",
+        "right": "The denominator-to-numerator ratio is 80 divided by 20, or four. A standard gap that would be at the limit of resolution at 80 feet subtends four times that angle at 20 feet. The critical gap therefore subtends 4 minutes of arc, while the whole ring spans 20 minutes of arc.",
+        "wrong": {
+          "A": "This is the fractional acuity 20/80 expressed as a decimal. Impaired resolution requires a larger angular gap than the reference.",
+          "B": "This is the reference 20/20 gap angle. The boy requires a larger target at the same distance.",
+          "D": "This is the full outside diameter of a reference 20/20 ring. It is neither the boy's gap angle nor the outside diameter of his smallest ring.",
+          "E": "This is the outside diameter of the boy's smallest ring. The gap is one fifth of that width."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Snellen acuity compares the test distance with the distance at which an eye with reference acuity would resolve the same detail. At a fixed distance a 20/80 eye needs four times the angular detail needed by a 20/20 eye.",
+          "page": null,
+          "note": "The International Council of Ophthalmology visual acuity measurement standard defines the reference optotype and minimum angle of resolution: https://files.givewell.org/files/DWDA%202009/Interventions/Cataract/VisualAcuityMeasurementStandard-1984.pdf. US National Bureau of Standards relates observer acuity to letter size and distance: https://www.govinfo.gov/content/pkg/GOVPUB-C13-ff8dc22d75e66f29ebdb2bb2085ee683/pdf/GOVPUB-C13-ff8dc22d75e66f29ebdb2bb2085ee683.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The denominator-to-numerator ratio is 80 divided by 20, or four. A standard gap that would be at the limit of resolution at 80 feet subtends four times that angle at 20 feet. The critical gap therefore subtends 4 minutes of arc, while the whole ring spans 20 minutes of arc.",
+          "page": null,
+          "note": "The International Council of Ophthalmology visual acuity measurement standard defines the reference optotype and minimum angle of resolution: https://files.givewell.org/files/DWDA%202009/Interventions/Cataract/VisualAcuityMeasurementStandard-1984.pdf. US National Bureau of Standards relates observer acuity to letter size and distance: https://www.govinfo.gov/content/pkg/GOVPUB-C13-ff8dc22d75e66f29ebdb2bb2085ee683/pdf/GOVPUB-C13-ff8dc22d75e66f29ebdb2bb2085ee683.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This is the fractional acuity 20/80 expressed as a decimal. Impaired resolution requires a larger angular gap than the reference.",
+          "page": null,
+          "note": "The International Council of Ophthalmology visual acuity measurement standard defines the reference optotype and minimum angle of resolution: https://files.givewell.org/files/DWDA%202009/Interventions/Cataract/VisualAcuityMeasurementStandard-1984.pdf. US National Bureau of Standards relates observer acuity to letter size and distance: https://www.govinfo.gov/content/pkg/GOVPUB-C13-ff8dc22d75e66f29ebdb2bb2085ee683/pdf/GOVPUB-C13-ff8dc22d75e66f29ebdb2bb2085ee683.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This is the reference 20/20 gap angle. The boy requires a larger target at the same distance.",
+          "page": null,
+          "note": "The International Council of Ophthalmology visual acuity measurement standard defines the reference optotype and minimum angle of resolution: https://files.givewell.org/files/DWDA%202009/Interventions/Cataract/VisualAcuityMeasurementStandard-1984.pdf. US National Bureau of Standards relates observer acuity to letter size and distance: https://www.govinfo.gov/content/pkg/GOVPUB-C13-ff8dc22d75e66f29ebdb2bb2085ee683/pdf/GOVPUB-C13-ff8dc22d75e66f29ebdb2bb2085ee683.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This is the full outside diameter of a reference 20/20 ring. It is neither the boy's gap angle nor the outside diameter of his smallest ring.",
+          "page": null,
+          "note": "The International Council of Ophthalmology visual acuity measurement standard defines the reference optotype and minimum angle of resolution: https://files.givewell.org/files/DWDA%202009/Interventions/Cataract/VisualAcuityMeasurementStandard-1984.pdf. US National Bureau of Standards relates observer acuity to letter size and distance: https://www.govinfo.gov/content/pkg/GOVPUB-C13-ff8dc22d75e66f29ebdb2bb2085ee683/pdf/GOVPUB-C13-ff8dc22d75e66f29ebdb2bb2085ee683.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This is the outside diameter of the boy's smallest ring. The gap is one fifth of that width.",
+          "page": null,
+          "note": "The International Council of Ophthalmology visual acuity measurement standard defines the reference optotype and minimum angle of resolution: https://files.givewell.org/files/DWDA%202009/Interventions/Cataract/VisualAcuityMeasurementStandard-1984.pdf. US National Bureau of Standards relates observer acuity to letter size and distance: https://www.govinfo.gov/content/pkg/GOVPUB-C13-ff8dc22d75e66f29ebdb2bb2085ee683/pdf/GOVPUB-C13-ff8dc22d75e66f29ebdb2bb2085ee683.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q6909",
+      "questionHash": "2e26403e2e1785ba276fbe9092b99463bf02d22361c8e8efb79bc250899a9984",
+      "parts": {
+        "point": "Subtracting the downstream potassium concentration from the upstream concentration reveals net uptake by the leg when the difference is positive. Skeletal muscle sodium-potassium ATPase moves extracellular potassium into myocytes as their ionic gradients recover after intense exercise.",
+        "right": "During exercise the draining vein contains more potassium than the artery, consistent with release by active fibers. At two minutes the vein contains less potassium than the artery, so potassium is now being removed during passage through the leg. Inward transport by the sodium-potassium pump accounts for this reversal while the muscle is recovering.",
+        "wrong": {
+          "A": "Predominant potassium efflux from muscle would enrich the draining vein. This matches late exercise but gives the opposite sign at two minutes of recovery.",
+          "C": "Leakage from injured fibers adds intracellular potassium to the venous effluent. The venous concentration is lower at the requested time.",
+          "D": "Suppressing this transport would diminish potassium extraction by the recovering muscle rather than account for enhanced removal from the perfusing plasma."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Subtracting the downstream potassium concentration from the upstream concentration reveals net uptake by the leg when the difference is positive. Skeletal muscle sodium-potassium ATPase moves extracellular potassium into myocytes as their ionic gradients recover after intense exercise.",
+          "page": 47,
+          "note": "First Aid 2026 p. 47, the sodium-potassium pump and inward movement of potassium. Direct arterial and femoral venous measurements during intense exercise and recovery: https://pmc.ncbi.nlm.nih.gov/articles/PMC1190075/. The paired concentrations in the original graph illustrate mass balance."
+        },
+        {
+          "part": "right",
+          "statement": "During exercise the draining vein contains more potassium than the artery, consistent with release by active fibers. At two minutes the vein contains less potassium than the artery, so potassium is now being removed during passage through the leg. Inward transport by the sodium-potassium pump accounts for this reversal while the muscle is recovering.",
+          "page": 47,
+          "note": "First Aid 2026 p. 47, the sodium-potassium pump and inward movement of potassium. Direct arterial and femoral venous measurements during intense exercise and recovery: https://pmc.ncbi.nlm.nih.gov/articles/PMC1190075/. The paired concentrations in the original graph illustrate mass balance."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Predominant potassium efflux from muscle would enrich the draining vein. This matches late exercise but gives the opposite sign at two minutes of recovery.",
+          "page": 47,
+          "note": "First Aid 2026 p. 47, the sodium-potassium pump and inward movement of potassium. Direct arterial and femoral venous measurements during intense exercise and recovery: https://pmc.ncbi.nlm.nih.gov/articles/PMC1190075/. The paired concentrations in the original graph illustrate mass balance."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Leakage from injured fibers adds intracellular potassium to the venous effluent. The venous concentration is lower at the requested time.",
+          "page": 47,
+          "note": "First Aid 2026 p. 47, the sodium-potassium pump and inward movement of potassium. Direct arterial and femoral venous measurements during intense exercise and recovery: https://pmc.ncbi.nlm.nih.gov/articles/PMC1190075/. The paired concentrations in the original graph illustrate mass balance."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Suppressing this transport would diminish potassium extraction by the recovering muscle rather than account for enhanced removal from the perfusing plasma.",
+          "page": 47,
+          "note": "First Aid 2026 p. 47, the sodium-potassium pump and inward movement of potassium. Direct arterial and femoral venous measurements during intense exercise and recovery: https://pmc.ncbi.nlm.nih.gov/articles/PMC1190075/. The paired concentrations in the original graph illustrate mass balance."
+        }
+      ]
+    },
+    {
+      "id": "q6910",
+      "questionHash": "8681df724287a6c2210ede503b7e7abc028c066ddede7b1f18e42e2e7ca2c8c4",
+      "parts": {
+        "point": "Peripheral sex steroid exposure can be followed by early activation of the central pubertal axis. A newly pubertal stimulated LH response distinguishes gonadotropin-dependent progression from a second isolated ovarian source of estrogen.",
+        "right": "The first episode had estrogen secretion with a suppressed central response. Tumor removal initially resolved the abnormal hormone pattern. The later pubertal LH response documents a change in the state of the hypothalamic-pituitary-gonadal axis. Normal inhibin and imaging reduce concern for recurrent tumor as the principal explanation.",
+        "wrong": {
+          "B": "Isolated tumor-derived estrogen ordinarily suppresses gonadotropins. Normal imaging and inhibin strengthen the case for a different source of the new progression.",
+          "C": "External estrogen alone would suppress endogenous gonadotropins rather than generate a pubertal stimulated LH response.",
+          "D": "Severe primary hypothyroidism can cause pubertal changes, but thyroid testing is normal and the new LH response points to central activation.",
+          "E": "An autonomous cyst can raise estradiol without a pubertal LH response. No new cystic mass is seen."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Peripheral sex steroid exposure can be followed by early activation of the central pubertal axis. A newly pubertal stimulated LH response distinguishes gonadotropin-dependent progression from a second isolated ovarian source of estrogen.",
+          "page": 654,
+          "note": "First Aid 2026 pp. 654 and 665, central and peripheral precocious puberty and estrogen-producing granulosa cell tumors. A primary pediatric case documents central progression after treatment of a juvenile ovarian granulosa cell tumor: https://pmc.ncbi.nlm.nih.gov/articles/PMC8966063/."
+        },
+        {
+          "part": "right",
+          "statement": "The first episode had estrogen secretion with a suppressed central response. Tumor removal initially resolved the abnormal hormone pattern. The later pubertal LH response documents a change in the state of the hypothalamic-pituitary-gonadal axis. Normal inhibin and imaging reduce concern for recurrent tumor as the principal explanation.",
+          "page": 654,
+          "note": "First Aid 2026 pp. 654 and 665, central and peripheral precocious puberty and estrogen-producing granulosa cell tumors. A primary pediatric case documents central progression after treatment of a juvenile ovarian granulosa cell tumor: https://pmc.ncbi.nlm.nih.gov/articles/PMC8966063/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Isolated tumor-derived estrogen ordinarily suppresses gonadotropins. Normal imaging and inhibin strengthen the case for a different source of the new progression.",
+          "page": 654,
+          "note": "First Aid 2026 pp. 654 and 665, central and peripheral precocious puberty and estrogen-producing granulosa cell tumors. A primary pediatric case documents central progression after treatment of a juvenile ovarian granulosa cell tumor: https://pmc.ncbi.nlm.nih.gov/articles/PMC8966063/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "External estrogen alone would suppress endogenous gonadotropins rather than generate a pubertal stimulated LH response.",
+          "page": 654,
+          "note": "First Aid 2026 pp. 654 and 665, central and peripheral precocious puberty and estrogen-producing granulosa cell tumors. A primary pediatric case documents central progression after treatment of a juvenile ovarian granulosa cell tumor: https://pmc.ncbi.nlm.nih.gov/articles/PMC8966063/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Severe primary hypothyroidism can cause pubertal changes, but thyroid testing is normal and the new LH response points to central activation.",
+          "page": 654,
+          "note": "First Aid 2026 pp. 654 and 665, central and peripheral precocious puberty and estrogen-producing granulosa cell tumors. A primary pediatric case documents central progression after treatment of a juvenile ovarian granulosa cell tumor: https://pmc.ncbi.nlm.nih.gov/articles/PMC8966063/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An autonomous cyst can raise estradiol without a pubertal LH response. No new cystic mass is seen.",
+          "page": 654,
+          "note": "First Aid 2026 pp. 654 and 665, central and peripheral precocious puberty and estrogen-producing granulosa cell tumors. A primary pediatric case documents central progression after treatment of a juvenile ovarian granulosa cell tumor: https://pmc.ncbi.nlm.nih.gov/articles/PMC8966063/."
+        }
+      ]
+    },
+    {
+      "id": "q6911",
+      "questionHash": "613d5d07239a51c9449e10fafaa69ba85feb627a091ec82168b8d6d04f9c08d5",
+      "parts": {
+        "point": "Testing very few lymphocytes can make randomly sampled rearrangements appear disproportionately prominent. Nonreproducible dominant peaks in sparse specimens, combined with a representative polyclonal node, favor sampling-related pseudoclonality.",
+        "right": "A stable neoplastic clone should tend to reproduce the same rearrangement across representative samples. Each sparse sample instead highlights a different sequence-size peak, while separate larger portions show broad diversity and reactive architecture. The initial result alone is insufficient to diagnose lymphoma.",
+        "wrong": {
+          "A": "An inherited deletion would be present across all specimens; it would not account for changing sample-specific dominant peaks.",
+          "B": "This should yield a reproducible rearrangement in the representative portions, and often an abnormal cell population.",
+          "D": "Flow cytometry on the intact node shows both light-chain groups. Depletion of one group would not explain unrelated peaks in the small samples.",
+          "E": "A normal response recruits many B-cell clonotypes. Antigen exposure does not give all responding B cells an identical newly rearranged receptor."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Testing very few lymphocytes can make randomly sampled rearrangements appear disproportionately prominent. Nonreproducible dominant peaks in sparse specimens, combined with a representative polyclonal node, favor sampling-related pseudoclonality.",
+          "page": null,
+          "note": "EuroClonality consensus guidelines specifically address pseudoclonality from scant lymphocytes and the need to compare independently assessed material: https://pmc.ncbi.nlm.nih.gov/articles/PMC3469789/."
+        },
+        {
+          "part": "right",
+          "statement": "A stable neoplastic clone should tend to reproduce the same rearrangement across representative samples. Each sparse sample instead highlights a different sequence-size peak, while separate larger portions show broad diversity and reactive architecture. The initial result alone is insufficient to diagnose lymphoma.",
+          "page": null,
+          "note": "EuroClonality consensus guidelines specifically address pseudoclonality from scant lymphocytes and the need to compare independently assessed material: https://pmc.ncbi.nlm.nih.gov/articles/PMC3469789/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An inherited deletion would be present across all specimens; it would not account for changing sample-specific dominant peaks.",
+          "page": null,
+          "note": "EuroClonality consensus guidelines specifically address pseudoclonality from scant lymphocytes and the need to compare independently assessed material: https://pmc.ncbi.nlm.nih.gov/articles/PMC3469789/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This should yield a reproducible rearrangement in the representative portions, and often an abnormal cell population.",
+          "page": null,
+          "note": "EuroClonality consensus guidelines specifically address pseudoclonality from scant lymphocytes and the need to compare independently assessed material: https://pmc.ncbi.nlm.nih.gov/articles/PMC3469789/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Flow cytometry on the intact node shows both light-chain groups. Depletion of one group would not explain unrelated peaks in the small samples.",
+          "page": null,
+          "note": "EuroClonality consensus guidelines specifically address pseudoclonality from scant lymphocytes and the need to compare independently assessed material: https://pmc.ncbi.nlm.nih.gov/articles/PMC3469789/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A normal response recruits many B-cell clonotypes. Antigen exposure does not give all responding B cells an identical newly rearranged receptor.",
+          "page": null,
+          "note": "EuroClonality consensus guidelines specifically address pseudoclonality from scant lymphocytes and the need to compare independently assessed material: https://pmc.ncbi.nlm.nih.gov/articles/PMC3469789/."
+        }
+      ]
+    },
+    {
+      "id": "q6912",
+      "questionHash": "cc3ff64935774f32fe1d126aabf03d408919425b494133d572f77c2d5eaf2fa1",
+      "parts": {
+        "point": "Blood can accumulate within an atherosclerotic plaque and expand an existing intimal lesion. An aortic intramural hematoma instead occupies the media and need not produce the irregular raised luminal lesions of advanced atheroma.",
+        "right": "The abdominal aorta has multiple uneven raised pale areas, with red-brown foci in and beside them. Erythrocytes are present within the tissue composing those raised lesions. Together these localize the hemorrhage to atheromatous plaques. The specimen alone cannot establish the precise vessel from which blood entered the plaque.",
+        "wrong": {
+          "A": "An intramural hematoma develops within the media. A broad medial collection would not account for erythrocytes interspersed within numerous irregular raised luminal lesions.",
+          "C": "A mural thrombus lies on the luminal surface. No attached clot is present, and the erythrocytes are within the material forming the lesions.",
+          "D": "This involves the media, predominantly of muscular arteries. It does not account for multiple hemorrhagic, protruding aortic lesions.",
+          "E": "Destructive neutrophilic inflammation and microorganisms can damage the wall in infectious aortitis. The gross pattern and described sections instead localize hemorrhage within established surface lesions."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Blood can accumulate within an atherosclerotic plaque and expand an existing intimal lesion. An aortic intramural hematoma instead occupies the media and need not produce the irregular raised luminal lesions of advanced atheroma.",
+          "page": 303,
+          "note": "First Aid 2026 p. 303, atherosclerotic plaques in the arterial intima. CDC documents intimal atherosclerotic plaques and lighter calcified areas in this individual abdominal aorta: https://phil.cdc.gov/Details.aspx?pid=846. The stated microscopy is a separate finding in the fictional case. Human pathology of erythrocyte accumulation in atheroma: https://doi.org/10.1056/NEJMoa035655."
+        },
+        {
+          "part": "right",
+          "statement": "The abdominal aorta has multiple uneven raised pale areas, with red-brown foci in and beside them. Erythrocytes are present within the tissue composing those raised lesions. Together these localize the hemorrhage to atheromatous plaques. The specimen alone cannot establish the precise vessel from which blood entered the plaque.",
+          "page": 303,
+          "note": "First Aid 2026 p. 303, atherosclerotic plaques in the arterial intima. CDC documents intimal atherosclerotic plaques and lighter calcified areas in this individual abdominal aorta: https://phil.cdc.gov/Details.aspx?pid=846. The stated microscopy is a separate finding in the fictional case. Human pathology of erythrocyte accumulation in atheroma: https://doi.org/10.1056/NEJMoa035655."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An intramural hematoma develops within the media. A broad medial collection would not account for erythrocytes interspersed within numerous irregular raised luminal lesions.",
+          "page": 303,
+          "note": "First Aid 2026 p. 303, atherosclerotic plaques in the arterial intima. CDC documents intimal atherosclerotic plaques and lighter calcified areas in this individual abdominal aorta: https://phil.cdc.gov/Details.aspx?pid=846. The stated microscopy is a separate finding in the fictional case. Human pathology of erythrocyte accumulation in atheroma: https://doi.org/10.1056/NEJMoa035655."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A mural thrombus lies on the luminal surface. No attached clot is present, and the erythrocytes are within the material forming the lesions.",
+          "page": 303,
+          "note": "First Aid 2026 p. 303, atherosclerotic plaques in the arterial intima. CDC documents intimal atherosclerotic plaques and lighter calcified areas in this individual abdominal aorta: https://phil.cdc.gov/Details.aspx?pid=846. The stated microscopy is a separate finding in the fictional case. Human pathology of erythrocyte accumulation in atheroma: https://doi.org/10.1056/NEJMoa035655."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This involves the media, predominantly of muscular arteries. It does not account for multiple hemorrhagic, protruding aortic lesions.",
+          "page": 303,
+          "note": "First Aid 2026 p. 303, atherosclerotic plaques in the arterial intima. CDC documents intimal atherosclerotic plaques and lighter calcified areas in this individual abdominal aorta: https://phil.cdc.gov/Details.aspx?pid=846. The stated microscopy is a separate finding in the fictional case. Human pathology of erythrocyte accumulation in atheroma: https://doi.org/10.1056/NEJMoa035655."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Destructive neutrophilic inflammation and microorganisms can damage the wall in infectious aortitis. The gross pattern and described sections instead localize hemorrhage within established surface lesions.",
+          "page": 303,
+          "note": "First Aid 2026 p. 303, atherosclerotic plaques in the arterial intima. CDC documents intimal atherosclerotic plaques and lighter calcified areas in this individual abdominal aorta: https://phil.cdc.gov/Details.aspx?pid=846. The stated microscopy is a separate finding in the fictional case. Human pathology of erythrocyte accumulation in atheroma: https://doi.org/10.1056/NEJMoa035655."
+        }
+      ]
+    },
+    {
+      "id": "q6913",
+      "questionHash": "5afc2b83641fd9713e9afd8a32f0d5222103982122949a3c45384c7e735654aa",
+      "parts": {
+        "point": "Loss of gastric acid favors alkalinization. Loss of pancreatic bicarbonate favors acidification. Multiplying output by measured concentration converts each loss to equivalents that can be compared across drains and days.",
+        "right": "On day 1 the patient loses 40 mEq of gastric acid and 60 mEq of pancreatic base, for a net loss of 20 mEq of base. On day 2 he loses 80 mEq of acid and 50 mEq of base, equivalent to a net loss of 30 mEq of acid. Moving from a 20-mEq acidifying effect to a 30-mEq alkalinizing effect increases the alkalinizing effect by 50 mEq.",
+        "wrong": {
+          "A": "This reverses the signs of acid and base losses. Gastric acid loss rises and pancreatic base loss falls, so both changes favor alkalinization.",
+          "B": "The 10-mEq change in pancreatic output does not account for the larger change in gastric acid loss, and less pancreatic base is lost.",
+          "C": "Both measured concentrations are stable, but the two output volumes change unequally.",
+          "D": "This accounts only for the decrease in loss of pancreatic bicarbonate. The increase in loss of gastric acid adds another 40 mEq."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Loss of gastric acid favors alkalinization. Loss of pancreatic bicarbonate favors acidification. Multiplying output by measured concentration converts each loss to equivalents that can be compared across drains and days.",
+          "page": 380,
+          "note": "First Aid 2026 pp. 380 and 609, bicarbonate in pancreatic secretions and the respiratory response to primary metabolic acid-base change. Measurements of pancreatic juice acid-base composition: https://pmc.ncbi.nlm.nih.gov/articles/PMC2131502/. Clinical fistula-fluid guidance: https://pmc.ncbi.nlm.nih.gov/articles/PMC11713215/."
+        },
+        {
+          "part": "right",
+          "statement": "On day 1 the patient loses 40 mEq of gastric acid and 60 mEq of pancreatic base, for a net loss of 20 mEq of base. On day 2 he loses 80 mEq of acid and 50 mEq of base, equivalent to a net loss of 30 mEq of acid. Moving from a 20-mEq acidifying effect to a 30-mEq alkalinizing effect increases the alkalinizing effect by 50 mEq.",
+          "page": 380,
+          "note": "First Aid 2026 pp. 380 and 609, bicarbonate in pancreatic secretions and the respiratory response to primary metabolic acid-base change. Measurements of pancreatic juice acid-base composition: https://pmc.ncbi.nlm.nih.gov/articles/PMC2131502/. Clinical fistula-fluid guidance: https://pmc.ncbi.nlm.nih.gov/articles/PMC11713215/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This reverses the signs of acid and base losses. Gastric acid loss rises and pancreatic base loss falls, so both changes favor alkalinization.",
+          "page": 380,
+          "note": "First Aid 2026 pp. 380 and 609, bicarbonate in pancreatic secretions and the respiratory response to primary metabolic acid-base change. Measurements of pancreatic juice acid-base composition: https://pmc.ncbi.nlm.nih.gov/articles/PMC2131502/. Clinical fistula-fluid guidance: https://pmc.ncbi.nlm.nih.gov/articles/PMC11713215/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The 10-mEq change in pancreatic output does not account for the larger change in gastric acid loss, and less pancreatic base is lost.",
+          "page": 380,
+          "note": "First Aid 2026 pp. 380 and 609, bicarbonate in pancreatic secretions and the respiratory response to primary metabolic acid-base change. Measurements of pancreatic juice acid-base composition: https://pmc.ncbi.nlm.nih.gov/articles/PMC2131502/. Clinical fistula-fluid guidance: https://pmc.ncbi.nlm.nih.gov/articles/PMC11713215/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Both measured concentrations are stable, but the two output volumes change unequally.",
+          "page": 380,
+          "note": "First Aid 2026 pp. 380 and 609, bicarbonate in pancreatic secretions and the respiratory response to primary metabolic acid-base change. Measurements of pancreatic juice acid-base composition: https://pmc.ncbi.nlm.nih.gov/articles/PMC2131502/. Clinical fistula-fluid guidance: https://pmc.ncbi.nlm.nih.gov/articles/PMC11713215/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This accounts only for the decrease in loss of pancreatic bicarbonate. The increase in loss of gastric acid adds another 40 mEq.",
+          "page": 380,
+          "note": "First Aid 2026 pp. 380 and 609, bicarbonate in pancreatic secretions and the respiratory response to primary metabolic acid-base change. Measurements of pancreatic juice acid-base composition: https://pmc.ncbi.nlm.nih.gov/articles/PMC2131502/. Clinical fistula-fluid guidance: https://pmc.ncbi.nlm.nih.gov/articles/PMC11713215/."
+        }
+      ]
+    },
+    {
+      "id": "q6914",
+      "questionHash": "275333b1aa5687006345f0bb5e961829e932f9e76f04f82fe274a216454d0027",
+      "parts": {
+        "point": "Comparing oral exposure with exposure after an equal intravenous dose separates fractional systemic availability of a dietary sterol from its systemic clearance. A fall in oral exposure alone cannot establish that the intestinal contribution decreased.",
+        "right": "The oral-to-intravenous area ratio is 40/100 before and 20/50 after, or 0.40 both times. Thus the fraction of the oral dose reaching the circulation is unchanged. At the same intravenous dose the area falls by half, so systemic clearance doubles. The lower oral exposure is accounted for by faster systemic removal.",
+        "wrong": {
+          "A": "The clearance change is correct, but both areas fall proportionately. Their ratio, and therefore oral availability, is unchanged.",
+          "B": "The oral area halves, but so does the intravenous area. Comparing oral areas alone confounds availability with clearance.",
+          "D": "The unchanged ratio does show stable availability. A smaller intravenous area at the same dose implies faster clearance.",
+          "E": "Stable availability does not explain why both exposure curves halve. Intravenous exposure demonstrates a clearance change."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Comparing oral exposure with exposure after an equal intravenous dose separates fractional systemic availability of a dietary sterol from its systemic clearance. A fall in oral exposure alone cannot establish that the intestinal contribution decreased.",
+          "page": 229,
+          "note": "First Aid 2026 pp. 229 and 324, systemic bioavailability, clearance and inhibition of intestinal cholesterol absorption by ezetimibe. A clinical report documents the decrease in circulating dietary plant sterols after isolated liver transplantation: https://pmc.ncbi.nlm.nih.gov/articles/PMC1391914/. The equal-dose tracer experiment, measured areas and numerical results are original teaching data."
+        },
+        {
+          "part": "right",
+          "statement": "The oral-to-intravenous area ratio is 40/100 before and 20/50 after, or 0.40 both times. Thus the fraction of the oral dose reaching the circulation is unchanged. At the same intravenous dose the area falls by half, so systemic clearance doubles. The lower oral exposure is accounted for by faster systemic removal.",
+          "page": 229,
+          "note": "First Aid 2026 pp. 229 and 324, systemic bioavailability, clearance and inhibition of intestinal cholesterol absorption by ezetimibe. A clinical report documents the decrease in circulating dietary plant sterols after isolated liver transplantation: https://pmc.ncbi.nlm.nih.gov/articles/PMC1391914/. The equal-dose tracer experiment, measured areas and numerical results are original teaching data."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The clearance change is correct, but both areas fall proportionately. Their ratio, and therefore oral availability, is unchanged.",
+          "page": 229,
+          "note": "First Aid 2026 pp. 229 and 324, systemic bioavailability, clearance and inhibition of intestinal cholesterol absorption by ezetimibe. A clinical report documents the decrease in circulating dietary plant sterols after isolated liver transplantation: https://pmc.ncbi.nlm.nih.gov/articles/PMC1391914/. The equal-dose tracer experiment, measured areas and numerical results are original teaching data."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The oral area halves, but so does the intravenous area. Comparing oral areas alone confounds availability with clearance.",
+          "page": 229,
+          "note": "First Aid 2026 pp. 229 and 324, systemic bioavailability, clearance and inhibition of intestinal cholesterol absorption by ezetimibe. A clinical report documents the decrease in circulating dietary plant sterols after isolated liver transplantation: https://pmc.ncbi.nlm.nih.gov/articles/PMC1391914/. The equal-dose tracer experiment, measured areas and numerical results are original teaching data."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The unchanged ratio does show stable availability. A smaller intravenous area at the same dose implies faster clearance.",
+          "page": 229,
+          "note": "First Aid 2026 pp. 229 and 324, systemic bioavailability, clearance and inhibition of intestinal cholesterol absorption by ezetimibe. A clinical report documents the decrease in circulating dietary plant sterols after isolated liver transplantation: https://pmc.ncbi.nlm.nih.gov/articles/PMC1391914/. The equal-dose tracer experiment, measured areas and numerical results are original teaching data."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Stable availability does not explain why both exposure curves halve. Intravenous exposure demonstrates a clearance change.",
+          "page": 229,
+          "note": "First Aid 2026 pp. 229 and 324, systemic bioavailability, clearance and inhibition of intestinal cholesterol absorption by ezetimibe. A clinical report documents the decrease in circulating dietary plant sterols after isolated liver transplantation: https://pmc.ncbi.nlm.nih.gov/articles/PMC1391914/. The equal-dose tracer experiment, measured areas and numerical results are original teaching data."
+        }
+      ]
+    },
+    {
+      "id": "q6915",
+      "questionHash": "bba2c6a6d4dfd5b180d5fc32daa391bb5bcd3219b008736190132b30153fc5d2",
+      "parts": {
+        "point": "A delayed but substantial ACTH response to supplied corticotropin-releasing hormone demonstrates that functional pituitary corticotropes remain. In a patient with deficient basal central drive, this pattern favors inadequate endogenous hypothalamic stimulation.",
+        "right": "Basal ACTH is inappropriately low for the cortisol concentration. Providing the hypothalamic signal elicits ACTH and subsequently cortisol, so neither complete corticotrope destruction nor failure of the adrenal cortisol-producing cells fits. The result supports inadequate hypothalamic input in this clinical setting.",
+        "wrong": {
+          "A": "Mineralocorticoid failure does not selectively explain low basal ACTH and cortisol. Potassium and renin are normal.",
+          "B": "Substantial primary cortisol synthesis failure would usually increase basal ACTH. Here cortisol rises after the pituitary response.",
+          "D": "The delayed response still demonstrates a sizable secretory reserve in the corticotropes. Complete loss of these cells would prevent that ACTH rise.",
+          "E": "Renin is normal. It regulates aldosterone more directly than the ACTH response to hypothalamic stimulation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A delayed but substantial ACTH response to supplied corticotropin-releasing hormone demonstrates that functional pituitary corticotropes remain. In a patient with deficient basal central drive, this pattern favors inadequate endogenous hypothalamic stimulation.",
+          "page": 332,
+          "note": "First Aid 2026 pp. 332 and 353, hypothalamic CRH stimulation of ACTH and central causes of adrenal insufficiency. Human CRH-stimulation data in patients with hypothalamic and pituitary disorders: https://pubmed.ncbi.nlm.nih.gov/6321536/ and https://pubmed.ncbi.nlm.nih.gov/6327750/. The test pattern is interpreted with the history and basal findings."
+        },
+        {
+          "part": "right",
+          "statement": "Basal ACTH is inappropriately low for the cortisol concentration. Providing the hypothalamic signal elicits ACTH and subsequently cortisol, so neither complete corticotrope destruction nor failure of the adrenal cortisol-producing cells fits. The result supports inadequate hypothalamic input in this clinical setting.",
+          "page": 332,
+          "note": "First Aid 2026 pp. 332 and 353, hypothalamic CRH stimulation of ACTH and central causes of adrenal insufficiency. Human CRH-stimulation data in patients with hypothalamic and pituitary disorders: https://pubmed.ncbi.nlm.nih.gov/6321536/ and https://pubmed.ncbi.nlm.nih.gov/6327750/. The test pattern is interpreted with the history and basal findings."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Mineralocorticoid failure does not selectively explain low basal ACTH and cortisol. Potassium and renin are normal.",
+          "page": 332,
+          "note": "First Aid 2026 pp. 332 and 353, hypothalamic CRH stimulation of ACTH and central causes of adrenal insufficiency. Human CRH-stimulation data in patients with hypothalamic and pituitary disorders: https://pubmed.ncbi.nlm.nih.gov/6321536/ and https://pubmed.ncbi.nlm.nih.gov/6327750/. The test pattern is interpreted with the history and basal findings."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Substantial primary cortisol synthesis failure would usually increase basal ACTH. Here cortisol rises after the pituitary response.",
+          "page": 332,
+          "note": "First Aid 2026 pp. 332 and 353, hypothalamic CRH stimulation of ACTH and central causes of adrenal insufficiency. Human CRH-stimulation data in patients with hypothalamic and pituitary disorders: https://pubmed.ncbi.nlm.nih.gov/6321536/ and https://pubmed.ncbi.nlm.nih.gov/6327750/. The test pattern is interpreted with the history and basal findings."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The delayed response still demonstrates a sizable secretory reserve in the corticotropes. Complete loss of these cells would prevent that ACTH rise.",
+          "page": 332,
+          "note": "First Aid 2026 pp. 332 and 353, hypothalamic CRH stimulation of ACTH and central causes of adrenal insufficiency. Human CRH-stimulation data in patients with hypothalamic and pituitary disorders: https://pubmed.ncbi.nlm.nih.gov/6321536/ and https://pubmed.ncbi.nlm.nih.gov/6327750/. The test pattern is interpreted with the history and basal findings."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Renin is normal. It regulates aldosterone more directly than the ACTH response to hypothalamic stimulation.",
+          "page": 332,
+          "note": "First Aid 2026 pp. 332 and 353, hypothalamic CRH stimulation of ACTH and central causes of adrenal insufficiency. Human CRH-stimulation data in patients with hypothalamic and pituitary disorders: https://pubmed.ncbi.nlm.nih.gov/6321536/ and https://pubmed.ncbi.nlm.nih.gov/6327750/. The test pattern is interpreted with the history and basal findings."
+        }
+      ]
+    },
+    {
+      "id": "q6916",
+      "questionHash": "8ce4d84f9faccabcc20bba46f016656949dc0e1e5f9ae24bcf002198e24deff0",
+      "parts": {
+        "point": "A focal fibrous nodule anterior to an ACL graft can become trapped in the intercondylar notch at terminal extension. A symptomatic nodule causing recurrent extension loss is called cyclops syndrome.",
+        "right": "The patient initially recovered extension, then developed a focal terminal block with a clunk. Imaging places a localized nodule where extension would trap it between the tibia and femur. The continuous graft and retained endpoint favor this focal mechanical problem over graft failure.",
+        "wrong": {
+          "A": "A displaced meniscal fragment can lock the knee, but the menisci are intact and the focal lesion lies in front of the graft.",
+          "C": "Diffuse scar more often restricts motion broadly. The retained flexion and discrete anterior nodule support a localized block.",
+          "D": "Graft failure tends to cause recurrent instability and increased anterior translation. Neither is present.",
+          "E": "Disruption of the extensor mechanism impairs active extension. It does not create this fixed block to passive terminal extension."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A focal fibrous nodule anterior to an ACL graft can become trapped in the intercondylar notch at terminal extension. A symptomatic nodule causing recurrent extension loss is called cyclops syndrome.",
+          "page": 454,
+          "note": "First Aid 2026 p. 454, ACL attachment and clinical examination of knee ligament integrity. Original clinical description of postoperative localized anterior arthrofibrosis and a terminal extension clunk: https://doi.org/10.1016/0749-8063(90)90072-L. A diagnostic MRI and ultrasound case: https://pmc.ncbi.nlm.nih.gov/articles/PMC5021927/."
+        },
+        {
+          "part": "right",
+          "statement": "The patient initially recovered extension, then developed a focal terminal block with a clunk. Imaging places a localized nodule where extension would trap it between the tibia and femur. The continuous graft and retained endpoint favor this focal mechanical problem over graft failure.",
+          "page": 454,
+          "note": "First Aid 2026 p. 454, ACL attachment and clinical examination of knee ligament integrity. Original clinical description of postoperative localized anterior arthrofibrosis and a terminal extension clunk: https://doi.org/10.1016/0749-8063(90)90072-L. A diagnostic MRI and ultrasound case: https://pmc.ncbi.nlm.nih.gov/articles/PMC5021927/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A displaced meniscal fragment can lock the knee, but the menisci are intact and the focal lesion lies in front of the graft.",
+          "page": 454,
+          "note": "First Aid 2026 p. 454, ACL attachment and clinical examination of knee ligament integrity. Original clinical description of postoperative localized anterior arthrofibrosis and a terminal extension clunk: https://doi.org/10.1016/0749-8063(90)90072-L. A diagnostic MRI and ultrasound case: https://pmc.ncbi.nlm.nih.gov/articles/PMC5021927/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Diffuse scar more often restricts motion broadly. The retained flexion and discrete anterior nodule support a localized block.",
+          "page": 454,
+          "note": "First Aid 2026 p. 454, ACL attachment and clinical examination of knee ligament integrity. Original clinical description of postoperative localized anterior arthrofibrosis and a terminal extension clunk: https://doi.org/10.1016/0749-8063(90)90072-L. A diagnostic MRI and ultrasound case: https://pmc.ncbi.nlm.nih.gov/articles/PMC5021927/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Graft failure tends to cause recurrent instability and increased anterior translation. Neither is present.",
+          "page": 454,
+          "note": "First Aid 2026 p. 454, ACL attachment and clinical examination of knee ligament integrity. Original clinical description of postoperative localized anterior arthrofibrosis and a terminal extension clunk: https://doi.org/10.1016/0749-8063(90)90072-L. A diagnostic MRI and ultrasound case: https://pmc.ncbi.nlm.nih.gov/articles/PMC5021927/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Disruption of the extensor mechanism impairs active extension. It does not create this fixed block to passive terminal extension.",
+          "page": 454,
+          "note": "First Aid 2026 p. 454, ACL attachment and clinical examination of knee ligament integrity. Original clinical description of postoperative localized anterior arthrofibrosis and a terminal extension clunk: https://doi.org/10.1016/0749-8063(90)90072-L. A diagnostic MRI and ultrasound case: https://pmc.ncbi.nlm.nih.gov/articles/PMC5021927/."
+        }
+      ]
+    },
+    {
+      "id": "q6917",
+      "questionHash": "a81e5de4dc3999d6ac65274ffa94d594d6c13050b9ff6945ec27b3ab300b4c40",
+      "parts": {
+        "point": "Thermoregulatory sweating requires an intact pathway from central thermoregulatory centers to sympathetic ganglia, postganglionic cholinergic fibers and sweat glands. A normal local axon-reflex sweat response documents function in the distal nerve-gland unit tested.",
+        "right": "The dry skin fails only when it depends on the full thermoregulatory pathway. Local stimulation bypasses central and preganglionic drive, but the adjacent response still requires functioning postganglionic axons and glands. The findings therefore place the deficit proximal to those postganglionic axons, without specifying a unique brain or spinal segment.",
+        "wrong": {
+          "A": "Dysfunction of the local secretory cells would impair the axon-reflex response at the collecting site as well.",
+          "B": "These receptors are needed for sweat secretion after the postganglionic cholinergic fibers fire. A normal reflex response argues against local receptor blockade.",
+          "D": "These fibers must conduct locally for the reflex to activate adjacent glands outside the site of direct drug contact."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Thermoregulatory sweating requires an intact pathway from central thermoregulatory centers to sympathetic ganglia, postganglionic cholinergic fibers and sweat glands. A normal local axon-reflex sweat response documents function in the distal nerve-gland unit tested.",
+          "page": 234,
+          "note": "First Aid 2026 p. 234, sympathetic cholinergic innervation of sweat glands. A primary clinical series localizes anhidrosis by comparing thermoregulatory and axon-reflex sweat responses: https://pmc.ncbi.nlm.nih.gov/articles/PMC5483990/."
+        },
+        {
+          "part": "right",
+          "statement": "The dry skin fails only when it depends on the full thermoregulatory pathway. Local stimulation bypasses central and preganglionic drive, but the adjacent response still requires functioning postganglionic axons and glands. The findings therefore place the deficit proximal to those postganglionic axons, without specifying a unique brain or spinal segment.",
+          "page": 234,
+          "note": "First Aid 2026 p. 234, sympathetic cholinergic innervation of sweat glands. A primary clinical series localizes anhidrosis by comparing thermoregulatory and axon-reflex sweat responses: https://pmc.ncbi.nlm.nih.gov/articles/PMC5483990/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Dysfunction of the local secretory cells would impair the axon-reflex response at the collecting site as well.",
+          "page": 234,
+          "note": "First Aid 2026 p. 234, sympathetic cholinergic innervation of sweat glands. A primary clinical series localizes anhidrosis by comparing thermoregulatory and axon-reflex sweat responses: https://pmc.ncbi.nlm.nih.gov/articles/PMC5483990/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "These receptors are needed for sweat secretion after the postganglionic cholinergic fibers fire. A normal reflex response argues against local receptor blockade.",
+          "page": 234,
+          "note": "First Aid 2026 p. 234, sympathetic cholinergic innervation of sweat glands. A primary clinical series localizes anhidrosis by comparing thermoregulatory and axon-reflex sweat responses: https://pmc.ncbi.nlm.nih.gov/articles/PMC5483990/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "These fibers must conduct locally for the reflex to activate adjacent glands outside the site of direct drug contact.",
+          "page": 234,
+          "note": "First Aid 2026 p. 234, sympathetic cholinergic innervation of sweat glands. A primary clinical series localizes anhidrosis by comparing thermoregulatory and axon-reflex sweat responses: https://pmc.ncbi.nlm.nih.gov/articles/PMC5483990/."
+        }
+      ]
+    },
+    {
+      "id": "q6918",
+      "questionHash": "8a6259e5998f1decc4071655d40bf1ec5db3960fda82b2222b30204e3b67d7d9",
+      "parts": {
+        "point": "For an immediate mixing calculation, the target fibrinogen mass equals the desired concentration multiplied by the final plasma volume. Subtract the mass already circulating to determine how much fibrinogen the infusion must supply.",
+        "right": "The woman starts with 2.0 L times 0.8 g/L, or 1.6 g. The final volume will be 2.1 L, so the target mass is 2.1 times 1.5, or 3.15 g. The infusion must therefore supply at least 1.55 g of fibrinogen. Actual hemorrhage management also accounts for ongoing losses and repeated measurements.",
+        "wrong": {
+          "A": "This is the target concentration multiplied only by the added 0.1 L. It does not correct the existing deficit.",
+          "B": "This is the numerical concentration difference in g/L, without multiplying by the plasma volume or accounting for expansion.",
+          "C": "This would correct the initial 2.0 L at fixed volume. It omits the increase from infusing 0.1 L.",
+          "E": "This is the required total mass after infusion. The plasma already contains 1.6 g."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "For an immediate mixing calculation, the target fibrinogen mass equals the desired concentration multiplied by the final plasma volume. Subtract the mass already circulating to determine how much fibrinogen the infusion must supply.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418, conversion of fibrinogen to fibrin in coagulation. The FDA-approved concentrate prescribing information describes estimating a replacement dose for a measured deficit and checking the achieved level: https://www.fda.gov/media/73604/download. The two-volume balance here uses the explicitly idealized classroom assumptions, not a clinical product-dosing rule."
+        },
+        {
+          "part": "right",
+          "statement": "The woman starts with 2.0 L times 0.8 g/L, or 1.6 g. The final volume will be 2.1 L, so the target mass is 2.1 times 1.5, or 3.15 g. The infusion must therefore supply at least 1.55 g of fibrinogen. Actual hemorrhage management also accounts for ongoing losses and repeated measurements.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418, conversion of fibrinogen to fibrin in coagulation. The FDA-approved concentrate prescribing information describes estimating a replacement dose for a measured deficit and checking the achieved level: https://www.fda.gov/media/73604/download. The two-volume balance here uses the explicitly idealized classroom assumptions, not a clinical product-dosing rule."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This is the target concentration multiplied only by the added 0.1 L. It does not correct the existing deficit.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418, conversion of fibrinogen to fibrin in coagulation. The FDA-approved concentrate prescribing information describes estimating a replacement dose for a measured deficit and checking the achieved level: https://www.fda.gov/media/73604/download. The two-volume balance here uses the explicitly idealized classroom assumptions, not a clinical product-dosing rule."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This is the numerical concentration difference in g/L, without multiplying by the plasma volume or accounting for expansion.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418, conversion of fibrinogen to fibrin in coagulation. The FDA-approved concentrate prescribing information describes estimating a replacement dose for a measured deficit and checking the achieved level: https://www.fda.gov/media/73604/download. The two-volume balance here uses the explicitly idealized classroom assumptions, not a clinical product-dosing rule."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This would correct the initial 2.0 L at fixed volume. It omits the increase from infusing 0.1 L.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418, conversion of fibrinogen to fibrin in coagulation. The FDA-approved concentrate prescribing information describes estimating a replacement dose for a measured deficit and checking the achieved level: https://www.fda.gov/media/73604/download. The two-volume balance here uses the explicitly idealized classroom assumptions, not a clinical product-dosing rule."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This is the required total mass after infusion. The plasma already contains 1.6 g.",
+          "page": 418,
+          "note": "First Aid 2026 p. 418, conversion of fibrinogen to fibrin in coagulation. The FDA-approved concentrate prescribing information describes estimating a replacement dose for a measured deficit and checking the achieved level: https://www.fda.gov/media/73604/download. The two-volume balance here uses the explicitly idealized classroom assumptions, not a clinical product-dosing rule."
+        }
+      ]
+    },
+    {
+      "id": "q6919",
+      "questionHash": "9da4a7ceefdd1a45393f86155f5203bc3dc63569820ab1c0ff807e854e438716",
+      "parts": {
+        "point": "When treatment benefits one subgroup and harms another, the direction of its overall effect depends on subgroup frequencies. On the risk-difference scale the population effect is the prevalence-weighted average of the stratum-specific differences.",
+        "right": "Treatment prevents 8 events per 100 deficient participants and causes 2 additional events per 100 replete participants. One deficient participant offsets four replete participants in expectation. A population of 20 deficient and 80 replete people per 100 therefore balances benefit and harm.",
+        "wrong": {
+          "A": "With 10% deficient participants, the predicted harm in the large replete group still exceeds the predicted benefit.",
+          "C": "An 8-point benefit is four times a 2-point harm. The resulting ratio is one deficient to four replete, not one deficient out of four total.",
+          "D": "Equal sizes do not balance effects of unequal magnitude. Here the larger benefit in the deficient group would dominate.",
+          "E": "This reverses the required proportions. A mostly deficient population would have substantial net benefit in this example."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When treatment benefits one subgroup and harms another, the direction of its overall effect depends on subgroup frequencies. On the risk-difference scale the population effect is the prevalence-weighted average of the stratum-specific differences.",
+          "page": 258,
+          "note": "First Aid 2026 p. 258, absolute risk differences between treatment groups. A primary statistical methods paper describes combining marker prevalence and subgroup treatment effects when evaluating population benefit from treatment-selection strategies: https://pmc.ncbi.nlm.nih.gov/articles/PMC4626364/. Event rates are original constructed data."
+        },
+        {
+          "part": "right",
+          "statement": "Treatment prevents 8 events per 100 deficient participants and causes 2 additional events per 100 replete participants. One deficient participant offsets four replete participants in expectation. A population of 20 deficient and 80 replete people per 100 therefore balances benefit and harm.",
+          "page": 258,
+          "note": "First Aid 2026 p. 258, absolute risk differences between treatment groups. A primary statistical methods paper describes combining marker prevalence and subgroup treatment effects when evaluating population benefit from treatment-selection strategies: https://pmc.ncbi.nlm.nih.gov/articles/PMC4626364/. Event rates are original constructed data."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "With 10% deficient participants, the predicted harm in the large replete group still exceeds the predicted benefit.",
+          "page": 258,
+          "note": "First Aid 2026 p. 258, absolute risk differences between treatment groups. A primary statistical methods paper describes combining marker prevalence and subgroup treatment effects when evaluating population benefit from treatment-selection strategies: https://pmc.ncbi.nlm.nih.gov/articles/PMC4626364/. Event rates are original constructed data."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "An 8-point benefit is four times a 2-point harm. The resulting ratio is one deficient to four replete, not one deficient out of four total.",
+          "page": 258,
+          "note": "First Aid 2026 p. 258, absolute risk differences between treatment groups. A primary statistical methods paper describes combining marker prevalence and subgroup treatment effects when evaluating population benefit from treatment-selection strategies: https://pmc.ncbi.nlm.nih.gov/articles/PMC4626364/. Event rates are original constructed data."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Equal sizes do not balance effects of unequal magnitude. Here the larger benefit in the deficient group would dominate.",
+          "page": 258,
+          "note": "First Aid 2026 p. 258, absolute risk differences between treatment groups. A primary statistical methods paper describes combining marker prevalence and subgroup treatment effects when evaluating population benefit from treatment-selection strategies: https://pmc.ncbi.nlm.nih.gov/articles/PMC4626364/. Event rates are original constructed data."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This reverses the required proportions. A mostly deficient population would have substantial net benefit in this example.",
+          "page": 258,
+          "note": "First Aid 2026 p. 258, absolute risk differences between treatment groups. A primary statistical methods paper describes combining marker prevalence and subgroup treatment effects when evaluating population benefit from treatment-selection strategies: https://pmc.ncbi.nlm.nih.gov/articles/PMC4626364/. Event rates are original constructed data."
+        }
+      ]
+    },
+    {
+      "id": "q6920",
+      "questionHash": "1f5781ef4561106095526efcb37198a1065e4726cb9dbab4169d382c3973f5ab",
+      "parts": {
+        "point": "Chronic mitral disease can affect the chordae as well as the leaflets. Retaining a connection between the papillary muscles and annulus during replacement can support ventricular geometry and systolic performance even when both prostheses have similar valvular hemodynamics.",
+        "right": "Immediately below the leaflets are several abnormally bulky pale cords, some blending into broad attachments. This is more than isolated leaflet thickening. Preserving papillary-to-annular continuity supports effective ventricular shortening, so systolic performance is generally better preserved than after complete division.",
+        "wrong": {
+          "B": "The gross description fits, but removing papillary-to-annular continuity sacrifices a mechanical contribution to ventricular shortening.",
+          "C": "Preserving continuity can benefit ventricular performance, but the visible subleaflet structures include broad adjoining pale bands.",
+          "D": "The photograph shows abnormal bulky attachments as well as finer strands. Preserving these mechanical connections generally favors ventricular performance."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Chronic mitral disease can affect the chordae as well as the leaflets. Retaining a connection between the papillary muscles and annulus during replacement can support ventricular geometry and systolic performance even when both prostheses have similar valvular hemodynamics.",
+          "page": 313,
+          "note": "First Aid 2026 p. 313, papillary muscle disruption as a cause of acute mitral regurgitation. The CDC source confirms thickening of both leaflets and chordae in this specimen: https://phil.cdc.gov/Details.aspx?pid=847. Human randomized valve replacement trials assessed systolic performance following preservation or division of native attachments: https://pubmed.ncbi.nlm.nih.gov/8261152/ and https://pubmed.ncbi.nlm.nih.gov/11986599/."
+        },
+        {
+          "part": "right",
+          "statement": "Immediately below the leaflets are several abnormally bulky pale cords, some blending into broad attachments. This is more than isolated leaflet thickening. Preserving papillary-to-annular continuity supports effective ventricular shortening, so systolic performance is generally better preserved than after complete division.",
+          "page": 313,
+          "note": "First Aid 2026 p. 313, papillary muscle disruption as a cause of acute mitral regurgitation. The CDC source confirms thickening of both leaflets and chordae in this specimen: https://phil.cdc.gov/Details.aspx?pid=847. Human randomized valve replacement trials assessed systolic performance following preservation or division of native attachments: https://pubmed.ncbi.nlm.nih.gov/8261152/ and https://pubmed.ncbi.nlm.nih.gov/11986599/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The gross description fits, but removing papillary-to-annular continuity sacrifices a mechanical contribution to ventricular shortening.",
+          "page": 313,
+          "note": "First Aid 2026 p. 313, papillary muscle disruption as a cause of acute mitral regurgitation. The CDC source confirms thickening of both leaflets and chordae in this specimen: https://phil.cdc.gov/Details.aspx?pid=847. Human randomized valve replacement trials assessed systolic performance following preservation or division of native attachments: https://pubmed.ncbi.nlm.nih.gov/8261152/ and https://pubmed.ncbi.nlm.nih.gov/11986599/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Preserving continuity can benefit ventricular performance, but the visible subleaflet structures include broad adjoining pale bands.",
+          "page": 313,
+          "note": "First Aid 2026 p. 313, papillary muscle disruption as a cause of acute mitral regurgitation. The CDC source confirms thickening of both leaflets and chordae in this specimen: https://phil.cdc.gov/Details.aspx?pid=847. Human randomized valve replacement trials assessed systolic performance following preservation or division of native attachments: https://pubmed.ncbi.nlm.nih.gov/8261152/ and https://pubmed.ncbi.nlm.nih.gov/11986599/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The photograph shows abnormal bulky attachments as well as finer strands. Preserving these mechanical connections generally favors ventricular performance.",
+          "page": 313,
+          "note": "First Aid 2026 p. 313, papillary muscle disruption as a cause of acute mitral regurgitation. The CDC source confirms thickening of both leaflets and chordae in this specimen: https://phil.cdc.gov/Details.aspx?pid=847. Human randomized valve replacement trials assessed systolic performance following preservation or division of native attachments: https://pubmed.ncbi.nlm.nih.gov/8261152/ and https://pubmed.ncbi.nlm.nih.gov/11986599/."
+        }
+      ]
+    },
+    {
+      "id": "q6921",
+      "questionHash": "6df83b4d437f167315e812a25624b73d7799669f1a12c572816f29f767b7c8bc",
+      "parts": {
+        "point": "An accessible monitoring plan preserves the clinical aim while using a recording method the patient can actually use. Her experience with spoken notes offers a way to capture events when they occur and review them together.",
+        "right": "She has already explained the barrier and named an approach she uses independently. Offering to try a short voice-entry format checks whether that format captures both the timing of symptoms and use of the rescue inhaler. It also respects her preference to keep her own record.",
+        "wrong": {
+          "A": "This adds dependence on someone else despite her stated preference and could miss details by the next morning.",
+          "B": "This preserves the physical barrier and lengthens the period over which she must recall events.",
+          "D": "A larger device does not resolve the typing difficulty she specifically described.",
+          "E": "This unnecessarily abandons the agreed prospective information when the patient already uses an accessible method."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An accessible monitoring plan preserves the clinical aim while using a recording method the patient can actually use. Her experience with spoken notes offers a way to capture events when they occur and review them together.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, eliciting and validating the patient's perspective in a clinical interview. The US Department of Justice describes selecting effective communication aids in light of the nature of the information and the person's usual way of communicating: https://www.ada.gov/resources/effective-communication/. The clinical voice diary is an application of those principles, not a quoted guideline requirement."
+        },
+        {
+          "part": "right",
+          "statement": "She has already explained the barrier and named an approach she uses independently. Offering to try a short voice-entry format checks whether that format captures both the timing of symptoms and use of the rescue inhaler. It also respects her preference to keep her own record.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, eliciting and validating the patient's perspective in a clinical interview. The US Department of Justice describes selecting effective communication aids in light of the nature of the information and the person's usual way of communicating: https://www.ada.gov/resources/effective-communication/. The clinical voice diary is an application of those principles, not a quoted guideline requirement."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This adds dependence on someone else despite her stated preference and could miss details by the next morning.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, eliciting and validating the patient's perspective in a clinical interview. The US Department of Justice describes selecting effective communication aids in light of the nature of the information and the person's usual way of communicating: https://www.ada.gov/resources/effective-communication/. The clinical voice diary is an application of those principles, not a quoted guideline requirement."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This preserves the physical barrier and lengthens the period over which she must recall events.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, eliciting and validating the patient's perspective in a clinical interview. The US Department of Justice describes selecting effective communication aids in light of the nature of the information and the person's usual way of communicating: https://www.ada.gov/resources/effective-communication/. The clinical voice diary is an application of those principles, not a quoted guideline requirement."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A larger device does not resolve the typing difficulty she specifically described.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, eliciting and validating the patient's perspective in a clinical interview. The US Department of Justice describes selecting effective communication aids in light of the nature of the information and the person's usual way of communicating: https://www.ada.gov/resources/effective-communication/. The clinical voice diary is an application of those principles, not a quoted guideline requirement."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This unnecessarily abandons the agreed prospective information when the patient already uses an accessible method.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, eliciting and validating the patient's perspective in a clinical interview. The US Department of Justice describes selecting effective communication aids in light of the nature of the information and the person's usual way of communicating: https://www.ada.gov/resources/effective-communication/. The clinical voice diary is an application of those principles, not a quoted guideline requirement."
+        }
+      ]
+    },
+    {
+      "id": "q6922",
+      "questionHash": "860bff09f0f327db1f8053be310311b360d9d05e30fdb2d5c4526aa451f130f7",
+      "parts": {
+        "point": "The thoracodorsal artery is the dominant arterial supply of latissimus dorsi. Segmental intercostal and lumbar sources can contribute in situ, but the dominant axillary pedicle is particularly important once the muscle has been mobilized.",
+        "right": "The actions and posterior axillary position identify latissimus dorsi. Its dominant artery descends with the thoracodorsal nerve on the deep surface of the muscle. Dividing segmental branches during transfer leaves perfusion dependent on the retained thoracodorsal pedicle.",
+        "wrong": {
+          "A": "This vessel courses near the surgical neck toward the proximal humerus. It is not the dominant supply of the transferred muscle.",
+          "B": "Although usually arising from the subscapular system, it courses posteriorly through the triangular space toward the scapula.",
+          "C": "This artery supplies the lateral thoracic wall, including parts of serratus anterior and the breast. It is not the usual dominant pedicle of latissimus dorsi.",
+          "D": "This vessel accompanies the axillary nerve through the quadrangular space to supply the deltoid region.",
+          "E": "This artery reaches the supraspinous and infraspinous fossae and contributes to the scapular anastomosis."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The thoracodorsal artery is the dominant arterial supply of latissimus dorsi. Segmental intercostal and lumbar sources can contribute in situ, but the dominant axillary pedicle is particularly important once the muscle has been mobilized.",
+          "page": null,
+          "note": "Primary study of the subscapular-thoracodorsal system in 100 cadaver dissections: https://pubmed.ncbi.nlm.nih.gov/6498399/. A clinical reconstruction illustrates secondary intercostal supply after thoracodorsal division: https://pmc.ncbi.nlm.nih.gov/articles/PMC10348727/."
+        },
+        {
+          "part": "right",
+          "statement": "The actions and posterior axillary position identify latissimus dorsi. Its dominant artery descends with the thoracodorsal nerve on the deep surface of the muscle. Dividing segmental branches during transfer leaves perfusion dependent on the retained thoracodorsal pedicle.",
+          "page": null,
+          "note": "Primary study of the subscapular-thoracodorsal system in 100 cadaver dissections: https://pubmed.ncbi.nlm.nih.gov/6498399/. A clinical reconstruction illustrates secondary intercostal supply after thoracodorsal division: https://pmc.ncbi.nlm.nih.gov/articles/PMC10348727/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This vessel courses near the surgical neck toward the proximal humerus. It is not the dominant supply of the transferred muscle.",
+          "page": null,
+          "note": "Primary study of the subscapular-thoracodorsal system in 100 cadaver dissections: https://pubmed.ncbi.nlm.nih.gov/6498399/. A clinical reconstruction illustrates secondary intercostal supply after thoracodorsal division: https://pmc.ncbi.nlm.nih.gov/articles/PMC10348727/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Although usually arising from the subscapular system, it courses posteriorly through the triangular space toward the scapula.",
+          "page": null,
+          "note": "Primary study of the subscapular-thoracodorsal system in 100 cadaver dissections: https://pubmed.ncbi.nlm.nih.gov/6498399/. A clinical reconstruction illustrates secondary intercostal supply after thoracodorsal division: https://pmc.ncbi.nlm.nih.gov/articles/PMC10348727/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This artery supplies the lateral thoracic wall, including parts of serratus anterior and the breast. It is not the usual dominant pedicle of latissimus dorsi.",
+          "page": null,
+          "note": "Primary study of the subscapular-thoracodorsal system in 100 cadaver dissections: https://pubmed.ncbi.nlm.nih.gov/6498399/. A clinical reconstruction illustrates secondary intercostal supply after thoracodorsal division: https://pmc.ncbi.nlm.nih.gov/articles/PMC10348727/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This vessel accompanies the axillary nerve through the quadrangular space to supply the deltoid region.",
+          "page": null,
+          "note": "Primary study of the subscapular-thoracodorsal system in 100 cadaver dissections: https://pubmed.ncbi.nlm.nih.gov/6498399/. A clinical reconstruction illustrates secondary intercostal supply after thoracodorsal division: https://pmc.ncbi.nlm.nih.gov/articles/PMC10348727/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This artery reaches the supraspinous and infraspinous fossae and contributes to the scapular anastomosis.",
+          "page": null,
+          "note": "Primary study of the subscapular-thoracodorsal system in 100 cadaver dissections: https://pubmed.ncbi.nlm.nih.gov/6498399/. A clinical reconstruction illustrates secondary intercostal supply after thoracodorsal division: https://pmc.ncbi.nlm.nih.gov/articles/PMC10348727/."
+        }
+      ]
+    },
+    {
+      "id": "q6923",
+      "questionHash": "e0ea1d079237865f525b3fd116676f5eb90e511f95fa74a1230b49a0193b96f3",
+      "parts": {
+        "point": "An acquired uterine arteriovenous fistula can follow instrumentation and cause intermittent heavy bleeding. Direct passage of arterial contrast into a draining vein distinguishes it from an isolated pseudoaneurysm or vascular retained tissue.",
+        "right": "The abnormally early vein is filled directly from a uterine arterial branch. This shows a high-flow communication bypassing the normal capillary bed. An empty cavity and absence of an arterial sac make retained products and pseudoaneurysm less compatible with the complete findings.",
+        "wrong": {
+          "B": "Infection usually causes fever, uterine tenderness or abnormal discharge. It does not explain direct early filling of a pelvic vein.",
+          "C": "This can bleed after pregnancy and may produce little hCG, but typically forms an infiltrative lesion. The demonstrated arterial-to-venous communication better explains this case.",
+          "D": "Vascular retained tissue usually lies in or extends into the endometrial cavity. The empty thin cavity and single direct connection argue against this explanation.",
+          "E": "This can cause delayed bleeding after instrumentation, but angiography typically shows a contained arterial sac. No such sac is present."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An acquired uterine arteriovenous fistula can follow instrumentation and cause intermittent heavy bleeding. Direct passage of arterial contrast into a draining vein distinguishes it from an isolated pseudoaneurysm or vascular retained tissue.",
+          "page": 643,
+          "note": "First Aid 2026 p. 643, the uterine vessels in relation to the uterus and its supporting tissues. An original clinical report documents an acquired uterine arteriovenous fistula following dilation and curettage with angiographic early venous drainage: https://pmc.ncbi.nlm.nih.gov/articles/PMC5417766/."
+        },
+        {
+          "part": "right",
+          "statement": "The abnormally early vein is filled directly from a uterine arterial branch. This shows a high-flow communication bypassing the normal capillary bed. An empty cavity and absence of an arterial sac make retained products and pseudoaneurysm less compatible with the complete findings.",
+          "page": 643,
+          "note": "First Aid 2026 p. 643, the uterine vessels in relation to the uterus and its supporting tissues. An original clinical report documents an acquired uterine arteriovenous fistula following dilation and curettage with angiographic early venous drainage: https://pmc.ncbi.nlm.nih.gov/articles/PMC5417766/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Infection usually causes fever, uterine tenderness or abnormal discharge. It does not explain direct early filling of a pelvic vein.",
+          "page": 643,
+          "note": "First Aid 2026 p. 643, the uterine vessels in relation to the uterus and its supporting tissues. An original clinical report documents an acquired uterine arteriovenous fistula following dilation and curettage with angiographic early venous drainage: https://pmc.ncbi.nlm.nih.gov/articles/PMC5417766/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This can bleed after pregnancy and may produce little hCG, but typically forms an infiltrative lesion. The demonstrated arterial-to-venous communication better explains this case.",
+          "page": 643,
+          "note": "First Aid 2026 p. 643, the uterine vessels in relation to the uterus and its supporting tissues. An original clinical report documents an acquired uterine arteriovenous fistula following dilation and curettage with angiographic early venous drainage: https://pmc.ncbi.nlm.nih.gov/articles/PMC5417766/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Vascular retained tissue usually lies in or extends into the endometrial cavity. The empty thin cavity and single direct connection argue against this explanation.",
+          "page": 643,
+          "note": "First Aid 2026 p. 643, the uterine vessels in relation to the uterus and its supporting tissues. An original clinical report documents an acquired uterine arteriovenous fistula following dilation and curettage with angiographic early venous drainage: https://pmc.ncbi.nlm.nih.gov/articles/PMC5417766/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This can cause delayed bleeding after instrumentation, but angiography typically shows a contained arterial sac. No such sac is present.",
+          "page": 643,
+          "note": "First Aid 2026 p. 643, the uterine vessels in relation to the uterus and its supporting tissues. An original clinical report documents an acquired uterine arteriovenous fistula following dilation and curettage with angiographic early venous drainage: https://pmc.ncbi.nlm.nih.gov/articles/PMC5417766/."
+        }
+      ]
+    },
+    {
+      "id": "q6924",
+      "questionHash": "b977911bbfd3408977a04e7a39daf1051a03b284a4b34f47e0dbf72ade74eab8",
+      "parts": {
+        "point": "Obstructive sleep apnea severity can vary with both posture and sleep stage. A short sample dominated by lateral non-REM sleep may underrepresent an individual’s most vulnerable state.",
+        "right": "With the full-night data the highest rate occurs during supine REM sleep, a condition never sampled on the first night. Supine non-REM and lateral REM have intermediate rates. A low index from the abbreviated study therefore need not reflect the whole night.",
+        "wrong": {
+          "A": "The first study records no REM sleep in either position.",
+          "B": "Supine non-REM has a higher rate than lateral non-REM. It accounts for only 15 minutes of the initial record.",
+          "C": "This is the best-represented and lowest-rate condition in the first study.",
+          "E": "The first study reports recorded sleep time, and the second study supplies rates per hour asleep. The evidence concerns the omitted stage and posture."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Obstructive sleep apnea severity can vary with both posture and sleep stage. A short sample dominated by lateral non-REM sleep may underrepresent an individual’s most vulnerable state.",
+          "page": 697,
+          "note": "First Aid 2026 p. 697, obstructive sleep apnea with continuing respiratory effort against an obstructed airway. original study of sleep-stage and body-position effects on apnea severity https://pmc.ncbi.nlm.nih.gov/articles/PMC3501662/."
+        },
+        {
+          "part": "right",
+          "statement": "With the full-night data the highest rate occurs during supine REM sleep, a condition never sampled on the first night. Supine non-REM and lateral REM have intermediate rates. A low index from the abbreviated study therefore need not reflect the whole night.",
+          "page": 697,
+          "note": "First Aid 2026 p. 697, obstructive sleep apnea with continuing respiratory effort against an obstructed airway. original study of sleep-stage and body-position effects on apnea severity https://pmc.ncbi.nlm.nih.gov/articles/PMC3501662/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The first study records no REM sleep in either position.",
+          "page": 697,
+          "note": "First Aid 2026 p. 697, obstructive sleep apnea with continuing respiratory effort against an obstructed airway. original study of sleep-stage and body-position effects on apnea severity https://pmc.ncbi.nlm.nih.gov/articles/PMC3501662/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Supine non-REM has a higher rate than lateral non-REM. It accounts for only 15 minutes of the initial record.",
+          "page": 697,
+          "note": "First Aid 2026 p. 697, obstructive sleep apnea with continuing respiratory effort against an obstructed airway. original study of sleep-stage and body-position effects on apnea severity https://pmc.ncbi.nlm.nih.gov/articles/PMC3501662/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This is the best-represented and lowest-rate condition in the first study.",
+          "page": 697,
+          "note": "First Aid 2026 p. 697, obstructive sleep apnea with continuing respiratory effort against an obstructed airway. original study of sleep-stage and body-position effects on apnea severity https://pmc.ncbi.nlm.nih.gov/articles/PMC3501662/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The first study reports recorded sleep time, and the second study supplies rates per hour asleep. The evidence concerns the omitted stage and posture.",
+          "page": 697,
+          "note": "First Aid 2026 p. 697, obstructive sleep apnea with continuing respiratory effort against an obstructed airway. original study of sleep-stage and body-position effects on apnea severity https://pmc.ncbi.nlm.nih.gov/articles/PMC3501662/."
+        }
+      ]
+    },
+    {
+      "id": "q6925",
+      "questionHash": "d52e24300379dc32e863c8120f01705cec81cc836bae428d12903aad6b1885ab",
+      "parts": {
+        "point": "Tetrahydrofolate can be regenerated by dihydrofolate reductase acting on dihydrofolate and by methionine synthase transferring a methyl group from 5-methyltetrahydrofolate to homocysteine. Blocking both reactions can intensify a functional folate deficit.",
+        "right": "Methotrexate inhibits dihydrofolate reductase. Inactivation of cobalamin-dependent methionine synthase by nitrous oxide traps folate in its methylated form. Both effects decrease regeneration of usable tetrahydrofolate needed for one-carbon transfer and DNA synthesis, even when measured methotrexate clearance remains usual.",
+        "wrong": {
+          "A": "This is a cofactor for methylmalonyl-CoA mutase. Dihydrofolate reductase does not regenerate it.",
+          "B": "Methotrexate impairs consumption of dihydrofolate to form a reduced folate. Methionine synthase does not normally generate dihydrofolate.",
+          "D": "Methionine synthase consumes homocysteine; when it is blocked, homocysteine can accumulate.",
+          "E": "Methionine synthase produces methionine, but dihydrofolate reductase does not directly regenerate it."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Tetrahydrofolate can be regenerated by dihydrofolate reductase acting on dihydrofolate and by methionine synthase transferring a methyl group from 5-methyltetrahydrofolate to homocysteine. Blocking both reactions can intensify a functional folate deficit.",
+          "page": 66,
+          "note": "First Aid 2026 pp. 66 and 67, folate cofactors, methotrexate-associated deficiency and cobalamin-dependent methionine synthase. methotrexate product labeling on nitrous oxide potentiation https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a6afc4c-819d-4ba9-8040-4504519c116a."
+        },
+        {
+          "part": "right",
+          "statement": "Methotrexate inhibits dihydrofolate reductase. Inactivation of cobalamin-dependent methionine synthase by nitrous oxide traps folate in its methylated form. Both effects decrease regeneration of usable tetrahydrofolate needed for one-carbon transfer and DNA synthesis, even when measured methotrexate clearance remains usual.",
+          "page": 66,
+          "note": "First Aid 2026 pp. 66 and 67, folate cofactors, methotrexate-associated deficiency and cobalamin-dependent methionine synthase. methotrexate product labeling on nitrous oxide potentiation https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a6afc4c-819d-4ba9-8040-4504519c116a."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This is a cofactor for methylmalonyl-CoA mutase. Dihydrofolate reductase does not regenerate it.",
+          "page": 66,
+          "note": "First Aid 2026 pp. 66 and 67, folate cofactors, methotrexate-associated deficiency and cobalamin-dependent methionine synthase. methotrexate product labeling on nitrous oxide potentiation https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a6afc4c-819d-4ba9-8040-4504519c116a."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Methotrexate impairs consumption of dihydrofolate to form a reduced folate. Methionine synthase does not normally generate dihydrofolate.",
+          "page": 66,
+          "note": "First Aid 2026 pp. 66 and 67, folate cofactors, methotrexate-associated deficiency and cobalamin-dependent methionine synthase. methotrexate product labeling on nitrous oxide potentiation https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a6afc4c-819d-4ba9-8040-4504519c116a."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Methionine synthase consumes homocysteine; when it is blocked, homocysteine can accumulate.",
+          "page": 66,
+          "note": "First Aid 2026 pp. 66 and 67, folate cofactors, methotrexate-associated deficiency and cobalamin-dependent methionine synthase. methotrexate product labeling on nitrous oxide potentiation https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a6afc4c-819d-4ba9-8040-4504519c116a."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Methionine synthase produces methionine, but dihydrofolate reductase does not directly regenerate it.",
+          "page": 66,
+          "note": "First Aid 2026 pp. 66 and 67, folate cofactors, methotrexate-associated deficiency and cobalamin-dependent methionine synthase. methotrexate product labeling on nitrous oxide potentiation https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a6afc4c-819d-4ba9-8040-4504519c116a."
+        }
+      ]
+    },
+    {
+      "id": "q6926",
+      "questionHash": "dab14d22f5751ec12c888ee1c5424dafa575903025602aa3de78517b51d51c31",
+      "parts": {
+        "point": "Infective endocarditis can cause immune-mediated glomerulonephritis. A patient whose glomerular injury improves can subsequently develop a separate antibiotic-associated interstitial nephritis.",
+        "right": "Initially low complement, dysmorphic erythrocytes and erythrocyte casts support glomerular inflammation during bacteremia. These resolve. The second decline has a different urine sediment, a new rash and inflammation centered around tubules after beta-lactam exposure, consistent with acute interstitial nephritis.",
+        "wrong": {
+          "A": "The second biopsy has interstitial inflammation with spared glomeruli and no capillary deposits.",
+          "C": "This reverses the compartments identified by the first sediment and later tissue findings.",
+          "D": "The later diagnosis fits, but low complement and dysmorphic cells with red cell casts during infection support glomerular inflammation rather than an isolated embolus.",
+          "E": "Neither tubular necrosis nor an embolus explains the initial glomerular sediment plus the new eosinophil-containing interstitial infiltrate."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Infective endocarditis can cause immune-mediated glomerulonephritis. A patient whose glomerular injury improves can subsequently develop a separate antibiotic-associated interstitial nephritis.",
+          "page": 614,
+          "note": "First Aid 2026 pp. 614 and 620, infection-related glomerulonephritis and drug-induced acute interstitial nephritis. biopsy and autopsy series describing distinct kidney lesions in endocarditis https://pubmed.ncbi.nlm.nih.gov/11071965/."
+        },
+        {
+          "part": "right",
+          "statement": "Initially low complement, dysmorphic erythrocytes and erythrocyte casts support glomerular inflammation during bacteremia. These resolve. The second decline has a different urine sediment, a new rash and inflammation centered around tubules after beta-lactam exposure, consistent with acute interstitial nephritis.",
+          "page": 614,
+          "note": "First Aid 2026 pp. 614 and 620, infection-related glomerulonephritis and drug-induced acute interstitial nephritis. biopsy and autopsy series describing distinct kidney lesions in endocarditis https://pubmed.ncbi.nlm.nih.gov/11071965/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The second biopsy has interstitial inflammation with spared glomeruli and no capillary deposits.",
+          "page": 614,
+          "note": "First Aid 2026 pp. 614 and 620, infection-related glomerulonephritis and drug-induced acute interstitial nephritis. biopsy and autopsy series describing distinct kidney lesions in endocarditis https://pubmed.ncbi.nlm.nih.gov/11071965/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This reverses the compartments identified by the first sediment and later tissue findings.",
+          "page": 614,
+          "note": "First Aid 2026 pp. 614 and 620, infection-related glomerulonephritis and drug-induced acute interstitial nephritis. biopsy and autopsy series describing distinct kidney lesions in endocarditis https://pubmed.ncbi.nlm.nih.gov/11071965/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The later diagnosis fits, but low complement and dysmorphic cells with red cell casts during infection support glomerular inflammation rather than an isolated embolus.",
+          "page": 614,
+          "note": "First Aid 2026 pp. 614 and 620, infection-related glomerulonephritis and drug-induced acute interstitial nephritis. biopsy and autopsy series describing distinct kidney lesions in endocarditis https://pubmed.ncbi.nlm.nih.gov/11071965/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Neither tubular necrosis nor an embolus explains the initial glomerular sediment plus the new eosinophil-containing interstitial infiltrate.",
+          "page": 614,
+          "note": "First Aid 2026 pp. 614 and 620, infection-related glomerulonephritis and drug-induced acute interstitial nephritis. biopsy and autopsy series describing distinct kidney lesions in endocarditis https://pubmed.ncbi.nlm.nih.gov/11071965/."
+        }
+      ]
+    },
+    {
+      "id": "q6927",
+      "questionHash": "b8aa4721335206c22b27936611f68cc15e816bc1d618859eb1debd87a81d6665",
+      "parts": {
+        "point": "Administered immune globulin contributes circulating antibodies without supplying antibody-secreting cells. After a vaccine booster, recipient antigen-specific plasmablasts can transiently appear in circulation.",
+        "right": "Patient-derived blood cells that continue secreting newly made toxoid-specific IgG after extracellular antibody is washed away establish an active cellular response. Serum antibody alone cannot reliably separate his production from the recently administered globulin.",
+        "wrong": {
+          "A": "Either source can supply antigen-binding IgG after the injections.",
+          "B": "Functional antibody is present in the administered immune globulin, so serum neutralization alone does not establish its origin.",
+          "C": "A predominantly IgG result fits both injected IgG and an active secondary response.",
+          "D": "Serum IgG can distribute into extracellular fluid whether it was produced by the patient or injected."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Administered immune globulin contributes circulating antibodies without supplying antibody-secreting cells. After a vaccine booster, recipient antigen-specific plasmablasts can transiently appear in circulation.",
+          "page": 108,
+          "note": "First Aid 2026 p. 108, active immunization versus passive administration of antibody. human tetanus booster study following antigen-specific cells and antibodies https://pmc.ncbi.nlm.nih.gov/articles/PMC3926051/."
+        },
+        {
+          "part": "right",
+          "statement": "Patient-derived blood cells that continue secreting newly made toxoid-specific IgG after extracellular antibody is washed away establish an active cellular response. Serum antibody alone cannot reliably separate his production from the recently administered globulin.",
+          "page": 108,
+          "note": "First Aid 2026 p. 108, active immunization versus passive administration of antibody. human tetanus booster study following antigen-specific cells and antibodies https://pmc.ncbi.nlm.nih.gov/articles/PMC3926051/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Either source can supply antigen-binding IgG after the injections.",
+          "page": 108,
+          "note": "First Aid 2026 p. 108, active immunization versus passive administration of antibody. human tetanus booster study following antigen-specific cells and antibodies https://pmc.ncbi.nlm.nih.gov/articles/PMC3926051/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Functional antibody is present in the administered immune globulin, so serum neutralization alone does not establish its origin.",
+          "page": 108,
+          "note": "First Aid 2026 p. 108, active immunization versus passive administration of antibody. human tetanus booster study following antigen-specific cells and antibodies https://pmc.ncbi.nlm.nih.gov/articles/PMC3926051/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A predominantly IgG result fits both injected IgG and an active secondary response.",
+          "page": 108,
+          "note": "First Aid 2026 p. 108, active immunization versus passive administration of antibody. human tetanus booster study following antigen-specific cells and antibodies https://pmc.ncbi.nlm.nih.gov/articles/PMC3926051/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Serum IgG can distribute into extracellular fluid whether it was produced by the patient or injected.",
+          "page": 108,
+          "note": "First Aid 2026 p. 108, active immunization versus passive administration of antibody. human tetanus booster study following antigen-specific cells and antibodies https://pmc.ncbi.nlm.nih.gov/articles/PMC3926051/."
+        }
+      ]
+    },
+    {
+      "id": "q6928",
+      "questionHash": "180a5be610fc25deb104fd4471cb9cf76bb61abad5c6aa290200b1ff0a2af557",
+      "parts": {
+        "point": "Basophils typically have coarse dark granules that can obscure nuclear detail. A receptor-independent stimulus can confirm the ability to degranulate even when a patient’s cells do not respond to IgE cross-linking.",
+        "right": "Coarse purple granules occupy much of the central cell and overlie parts of its nuclear outline. The bypass control activates the cells, but the IgE cross-linking control does not. A negative drug condition therefore cannot exclude a clinically relevant IgE-dependent response in this assay.",
+        "wrong": {
+          "B": "The morphology fits, but the positive control for the IgE pathway itself did not work.",
+          "C": "The robust receptor-independent control demonstrates a functioning cell population.",
+          "D": "The test interpretation is sound, but the central cell has numerous conspicuous dark granules rather than just a sparse peripheral rim.",
+          "E": "The visible granules occupy much of the cell; in addition, a failed IgE-pathway control precludes this exclusion."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Basophils typically have coarse dark granules that can obscure nuclear detail. A receptor-independent stimulus can confirm the ability to degranulate even when a patient’s cells do not respond to IgE cross-linking.",
+          "page": 103,
+          "note": "First Aid 2026 pp. 103 and 414, IgE-mediated immediate responses and the morphology of basophils. EAACI guidance on positive controls and clinical testing https://doi.org/10.1111/all.15957."
+        },
+        {
+          "part": "right",
+          "statement": "Coarse purple granules occupy much of the central cell and overlie parts of its nuclear outline. The bypass control activates the cells, but the IgE cross-linking control does not. A negative drug condition therefore cannot exclude a clinically relevant IgE-dependent response in this assay.",
+          "page": 103,
+          "note": "First Aid 2026 pp. 103 and 414, IgE-mediated immediate responses and the morphology of basophils. EAACI guidance on positive controls and clinical testing https://doi.org/10.1111/all.15957."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The morphology fits, but the positive control for the IgE pathway itself did not work.",
+          "page": 103,
+          "note": "First Aid 2026 pp. 103 and 414, IgE-mediated immediate responses and the morphology of basophils. EAACI guidance on positive controls and clinical testing https://doi.org/10.1111/all.15957."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The robust receptor-independent control demonstrates a functioning cell population.",
+          "page": 103,
+          "note": "First Aid 2026 pp. 103 and 414, IgE-mediated immediate responses and the morphology of basophils. EAACI guidance on positive controls and clinical testing https://doi.org/10.1111/all.15957."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The visible granules occupy much of the cell; in addition, a failed IgE-pathway control precludes this exclusion.",
+          "page": 103,
+          "note": "First Aid 2026 pp. 103 and 414, IgE-mediated immediate responses and the morphology of basophils. EAACI guidance on positive controls and clinical testing https://doi.org/10.1111/all.15957."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The test interpretation is sound, but the central cell has numerous conspicuous dark granules rather than just a sparse peripheral rim.",
+          "page": 103,
+          "note": "First Aid 2026 pp. 103 and 414, IgE-mediated immediate responses and the morphology of basophils. EAACI guidance on positive controls and clinical testing https://doi.org/10.1111/all.15957."
+        }
+      ]
+    },
+    {
+      "id": "q6929",
+      "questionHash": "a8f943bc24d5b92b0946c461e99b5648d568c876dcf3da30c918e8a92836a40c",
+      "parts": {
+        "point": "The circulating T3 response to energy restriction can depend on dietary composition. A difference in both free and total T3 at matched energy intake cannot be attributed simply to consuming fewer calories in one intervention.",
+        "right": "When fat replaces most carbohydrate, both T3 measures fall more despite similar free T4, iodine and total calories. This supports an effect of the macronutrient substitution under the study conditions. The measurements alone cannot apportion that effect between peripheral T3 production and removal.",
+        "wrong": {
+          "A": "Both interventions supplied the same iodine and produced similar free T4 levels.",
+          "B": "Total energy intake is the same, and the study does not demonstrate a larger deficit in the low-carbohydrate period.",
+          "C": "Binding globulin is comparable, and free as well as total T3 differs.",
+          "E": "Free T4 remains stable and its secretion rate was not directly measured."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The circulating T3 response to energy restriction can depend on dietary composition. A difference in both free and total T3 at matched energy intake cannot be attributed simply to consuming fewer calories in one intervention.",
+          "page": 335,
+          "note": "First Aid 2026 p. 335, peripheral production and metabolism of triiodothyronine. randomized human dietary composition comparison https://pubmed.ncbi.nlm.nih.gov/1249190/."
+        },
+        {
+          "part": "right",
+          "statement": "When fat replaces most carbohydrate, both T3 measures fall more despite similar free T4, iodine and total calories. This supports an effect of the macronutrient substitution under the study conditions. The measurements alone cannot apportion that effect between peripheral T3 production and removal.",
+          "page": 335,
+          "note": "First Aid 2026 p. 335, peripheral production and metabolism of triiodothyronine. randomized human dietary composition comparison https://pubmed.ncbi.nlm.nih.gov/1249190/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Both interventions supplied the same iodine and produced similar free T4 levels.",
+          "page": 335,
+          "note": "First Aid 2026 p. 335, peripheral production and metabolism of triiodothyronine. randomized human dietary composition comparison https://pubmed.ncbi.nlm.nih.gov/1249190/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Binding globulin is comparable, and free as well as total T3 differs.",
+          "page": 335,
+          "note": "First Aid 2026 p. 335, peripheral production and metabolism of triiodothyronine. randomized human dietary composition comparison https://pubmed.ncbi.nlm.nih.gov/1249190/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Total energy intake is the same, and the study does not demonstrate a larger deficit in the low-carbohydrate period.",
+          "page": 335,
+          "note": "First Aid 2026 p. 335, peripheral production and metabolism of triiodothyronine. randomized human dietary composition comparison https://pubmed.ncbi.nlm.nih.gov/1249190/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Free T4 remains stable and its secretion rate was not directly measured.",
+          "page": 335,
+          "note": "First Aid 2026 p. 335, peripheral production and metabolism of triiodothyronine. randomized human dietary composition comparison https://pubmed.ncbi.nlm.nih.gov/1249190/."
+        }
+      ]
+    },
+    {
+      "id": "q6930",
+      "questionHash": "4a07d3d2c82f09d27644ea8b0e677f89c7abec97ee4b85ba13a6b0e8b5cc58d3",
+      "parts": {
+        "point": "An immunoassay can detect growth hormone without establishing that each detected molecule activates its receptor normally. Comparing hormone preparations on common cells and testing reference hormone on patient cells can distinguish impaired ligand activity from target-cell resistance.",
+        "right": "At matched immunoreactive concentrations, patient hormone produces a much smaller response in normal cells. Conversely, his cells respond nearly normally to reference hormone. The abnormality therefore travels with the patient hormone preparation, supporting reduced biological activity without specifying a particular genetic variant.",
+        "wrong": {
+          "A": "Those cells produce 96% of the reference response when given reference hormone.",
+          "B": "A secretory stimulus produces a large immunoreactive peak, and equal amounts of purified hormone differ in activity.",
+          "C": "The investigators matched the amounts as measured by immunoassay; the difference is in biological activity per immunoreactive amount.",
+          "E": "Altered downstream response to IGF-1 cannot explain the weak growth hormone receptor signal in normal reporter cells exposed to patient hormone."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An immunoassay can detect growth hormone without establishing that each detected molecule activates its receptor normally. Comparing hormone preparations on common cells and testing reference hormone on patient cells can distinguish impaired ligand activity from target-cell resistance.",
+          "page": 333,
+          "note": "First Aid 2026 p. 333, growth hormone and IGF-1 signaling. primary patients with low endogenous hormone bioactivity and response to recombinant GH https://pubmed.ncbi.nlm.nih.gov/10468970/."
+        },
+        {
+          "part": "right",
+          "statement": "At matched immunoreactive concentrations, patient hormone produces a much smaller response in normal cells. Conversely, his cells respond nearly normally to reference hormone. The abnormality therefore travels with the patient hormone preparation, supporting reduced biological activity without specifying a particular genetic variant.",
+          "page": 333,
+          "note": "First Aid 2026 p. 333, growth hormone and IGF-1 signaling. primary patients with low endogenous hormone bioactivity and response to recombinant GH https://pubmed.ncbi.nlm.nih.gov/10468970/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Those cells produce 96% of the reference response when given reference hormone.",
+          "page": 333,
+          "note": "First Aid 2026 p. 333, growth hormone and IGF-1 signaling. primary patients with low endogenous hormone bioactivity and response to recombinant GH https://pubmed.ncbi.nlm.nih.gov/10468970/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A secretory stimulus produces a large immunoreactive peak, and equal amounts of purified hormone differ in activity.",
+          "page": 333,
+          "note": "First Aid 2026 p. 333, growth hormone and IGF-1 signaling. primary patients with low endogenous hormone bioactivity and response to recombinant GH https://pubmed.ncbi.nlm.nih.gov/10468970/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The investigators matched the amounts as measured by immunoassay; the difference is in biological activity per immunoreactive amount.",
+          "page": 333,
+          "note": "First Aid 2026 p. 333, growth hormone and IGF-1 signaling. primary patients with low endogenous hormone bioactivity and response to recombinant GH https://pubmed.ncbi.nlm.nih.gov/10468970/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Altered downstream response to IGF-1 cannot explain the weak growth hormone receptor signal in normal reporter cells exposed to patient hormone.",
+          "page": 333,
+          "note": "First Aid 2026 p. 333, growth hormone and IGF-1 signaling. primary patients with low endogenous hormone bioactivity and response to recombinant GH https://pubmed.ncbi.nlm.nih.gov/10468970/."
+        }
+      ]
+    },
+    {
+      "id": "q6931",
+      "questionHash": "543ecb46d1b7eda30152a7c489259f39f08e7eca2c64a0a5b2101f38280b7873",
+      "parts": {
+        "point": "The workload attributable to a screening expansion is determined by the newly screened population. False-positive referrals per true-positive detection equal the expected false positives divided by the expected true positives in that group.",
+        "right": "The added group includes 20 affected people, of whom 16 screen positive. Of the 1980 unaffected people, 99 screen positive. The ratio is 99/16, approximately 6.2. Including either true or false referrals from the unchanged high-risk program would answer a different question.",
+        "wrong": {
+          "A": "This is approximately the reciprocal, the number of true-positive cases per false-positive referral.",
+          "B": "In the existing high-risk program the ratio would be 90/160. That cohort is unchanged.",
+          "C": "Combining both groups gives approximately 189/176; the question asks specifically about the expansion.",
+          "E": "About 115 total referrals are generated for 16 detections. This includes the 16 true-positive referrals in the numerator."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The workload attributable to a screening expansion is determined by the newly screened population. False-positive referrals per true-positive detection equal the expected false positives divided by the expected true positives in that group.",
+          "page": 260,
+          "note": "First Aid 2026 p. 260, sensitivity and specificity in the diagnostic contingency table. NCI screening measures https://www.cancer.gov/about-cancer/screening/hp-screening-overview-pdq."
+        },
+        {
+          "part": "right",
+          "statement": "The added group includes 20 affected people, of whom 16 screen positive. Of the 1980 unaffected people, 99 screen positive. The ratio is 99/16, approximately 6.2. Including either true or false referrals from the unchanged high-risk program would answer a different question.",
+          "page": 260,
+          "note": "First Aid 2026 p. 260, sensitivity and specificity in the diagnostic contingency table. NCI screening measures https://www.cancer.gov/about-cancer/screening/hp-screening-overview-pdq."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This is approximately the reciprocal, the number of true-positive cases per false-positive referral.",
+          "page": 260,
+          "note": "First Aid 2026 p. 260, sensitivity and specificity in the diagnostic contingency table. NCI screening measures https://www.cancer.gov/about-cancer/screening/hp-screening-overview-pdq."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "In the existing high-risk program the ratio would be 90/160. That cohort is unchanged.",
+          "page": 260,
+          "note": "First Aid 2026 p. 260, sensitivity and specificity in the diagnostic contingency table. NCI screening measures https://www.cancer.gov/about-cancer/screening/hp-screening-overview-pdq."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Combining both groups gives approximately 189/176; the question asks specifically about the expansion.",
+          "page": 260,
+          "note": "First Aid 2026 p. 260, sensitivity and specificity in the diagnostic contingency table. NCI screening measures https://www.cancer.gov/about-cancer/screening/hp-screening-overview-pdq."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "About 115 total referrals are generated for 16 detections. This includes the 16 true-positive referrals in the numerator.",
+          "page": 260,
+          "note": "First Aid 2026 p. 260, sensitivity and specificity in the diagnostic contingency table. NCI screening measures https://www.cancer.gov/about-cancer/screening/hp-screening-overview-pdq."
+        }
+      ]
+    },
+    {
+      "id": "q6932",
+      "questionHash": "364e62a1f5e1537ce648cc0c6a81e34d8fb4b903a363d68b27a1a62c6240f493",
+      "parts": {
+        "point": "Access to food can vary across the places an adolescent lives or attends school. Two accounts can both be accurate. A private, specific, nonjudgmental account of when and how meals are obtained can guide practical support and assessment of safety.",
+        "right": "She has already identified a difference by household and day. Acknowledge that her account can coexist with her mother’s, then explore access at the location where meals are missed. This avoids attributing weight loss to intentional restriction or parental conduct before understanding the circumstances.",
+        "wrong": {
+          "B": "Her mother’s account concerns a different setting. Seeking corroboration first frames compatible accounts as a dispute.",
+          "C": "Body-image concerns may be assessed, but this interpretation assumes an intention she has denied before exploring food access.",
+          "D": "Delaying a private assessment may make disclosure harder and postpones identifying a potentially important unmet need.",
+          "E": "Advice about food choices does not first establish which food she can obtain, prepare or safely access."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Access to food can vary across the places an adolescent lives or attends school. Two accounts can both be accurate. A private, specific, nonjudgmental account of when and how meals are obtained can guide practical support and assessment of safety.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 271 and 272, patient-centered interviewing, validation and open inquiry. AAP/FRAC food-insecurity toolkit https://www.aapdc.org/wp-content/uploads/2022/05/FRAC-AAP-Toolkit-2021.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "She has already identified a difference by household and day. Acknowledge that her account can coexist with her mother’s, then explore access at the location where meals are missed. This avoids attributing weight loss to intentional restriction or parental conduct before understanding the circumstances.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 271 and 272, patient-centered interviewing, validation and open inquiry. AAP/FRAC food-insecurity toolkit https://www.aapdc.org/wp-content/uploads/2022/05/FRAC-AAP-Toolkit-2021.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Her mother’s account concerns a different setting. Seeking corroboration first frames compatible accounts as a dispute.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 271 and 272, patient-centered interviewing, validation and open inquiry. AAP/FRAC food-insecurity toolkit https://www.aapdc.org/wp-content/uploads/2022/05/FRAC-AAP-Toolkit-2021.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Body-image concerns may be assessed, but this interpretation assumes an intention she has denied before exploring food access.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 271 and 272, patient-centered interviewing, validation and open inquiry. AAP/FRAC food-insecurity toolkit https://www.aapdc.org/wp-content/uploads/2022/05/FRAC-AAP-Toolkit-2021.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Delaying a private assessment may make disclosure harder and postpones identifying a potentially important unmet need.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 271 and 272, patient-centered interviewing, validation and open inquiry. AAP/FRAC food-insecurity toolkit https://www.aapdc.org/wp-content/uploads/2022/05/FRAC-AAP-Toolkit-2021.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Advice about food choices does not first establish which food she can obtain, prepare or safely access.",
+          "page": 271,
+          "note": "First Aid 2026 pp. 271 and 272, patient-centered interviewing, validation and open inquiry. AAP/FRAC food-insecurity toolkit https://www.aapdc.org/wp-content/uploads/2022/05/FRAC-AAP-Toolkit-2021.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q6933",
+      "questionHash": "5ee322ec55a9d86d012e0abcbfa5e12a2715109295e2f566e8b21b08cb5d5490",
+      "parts": {
+        "point": "The absence of a ureteral jet in a single position in late pregnancy can reflect positional reduction of urine flow. Reappearance after contralateral decubitus positioning helps distinguish this finding from a continuously occluded ureter.",
+        "right": "The reproducible appearance of urine entering the bladder from the right ureter demonstrates patency in the lateral position. A single absent supine jet therefore does not establish fixed complete obstruction. This observation alone cannot exclude intermittent or partial narrowing if symptoms persist.",
+        "wrong": {
+          "A": "Left jets are seen even when the patient is supine, and right jets return laterally.",
+          "B": "Repeated visible right-sided jets demonstrate passage of urine across that ureter at the time they are seen.",
+          "C": "A positional change in detectable distal jets does not establish loss of renal arterial supply.",
+          "E": "Repeated delivery of right-sided urine with position change is incompatible with interpreting the whole study as sustained loss of right renal output."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The absence of a ureteral jet in a single position in late pregnancy can reflect positional reduction of urine flow. Reappearance after contralateral decubitus positioning helps distinguish this finding from a continuously occluded ureter.",
+          "page": 618,
+          "note": "First Aid 2026 pp. 618 and 651, hydronephrosis and the physiological dilation of the collecting system during pregnancy. primary Doppler observation of position-dependent absent ureteral jets in the third trimester https://pubmed.ncbi.nlm.nih.gov/9769844/."
+        },
+        {
+          "part": "right",
+          "statement": "The reproducible appearance of urine entering the bladder from the right ureter demonstrates patency in the lateral position. A single absent supine jet therefore does not establish fixed complete obstruction. This observation alone cannot exclude intermittent or partial narrowing if symptoms persist.",
+          "page": 618,
+          "note": "First Aid 2026 pp. 618 and 651, hydronephrosis and the physiological dilation of the collecting system during pregnancy. primary Doppler observation of position-dependent absent ureteral jets in the third trimester https://pubmed.ncbi.nlm.nih.gov/9769844/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Left jets are seen even when the patient is supine, and right jets return laterally.",
+          "page": 618,
+          "note": "First Aid 2026 pp. 618 and 651, hydronephrosis and the physiological dilation of the collecting system during pregnancy. primary Doppler observation of position-dependent absent ureteral jets in the third trimester https://pubmed.ncbi.nlm.nih.gov/9769844/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Repeated visible right-sided jets demonstrate passage of urine across that ureter at the time they are seen.",
+          "page": 618,
+          "note": "First Aid 2026 pp. 618 and 651, hydronephrosis and the physiological dilation of the collecting system during pregnancy. primary Doppler observation of position-dependent absent ureteral jets in the third trimester https://pubmed.ncbi.nlm.nih.gov/9769844/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A positional change in detectable distal jets does not establish loss of renal arterial supply.",
+          "page": 618,
+          "note": "First Aid 2026 pp. 618 and 651, hydronephrosis and the physiological dilation of the collecting system during pregnancy. primary Doppler observation of position-dependent absent ureteral jets in the third trimester https://pubmed.ncbi.nlm.nih.gov/9769844/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Repeated delivery of right-sided urine with position change is incompatible with interpreting the whole study as sustained loss of right renal output.",
+          "page": 618,
+          "note": "First Aid 2026 pp. 618 and 651, hydronephrosis and the physiological dilation of the collecting system during pregnancy. primary Doppler observation of position-dependent absent ureteral jets in the third trimester https://pubmed.ncbi.nlm.nih.gov/9769844/."
+        }
+      ]
+    },
+    {
+      "id": "q6934",
+      "questionHash": "b0a2b4f0ae3b5f5bd07526f9fc75644d8618a01d747640ee7cffd1b0649a7401",
+      "parts": {
+        "point": "Dapsone can rapidly suppress neutrophil-mediated skin lesions in dermatitis herpetiformis. A gluten-free diet addresses the underlying gluten-sensitive process, including small-intestinal injury and associated nutritional deficits.",
+        "right": "His skin improved while he continued consuming gluten, but iron stores, serology and intestinal architecture still indicate active enteropathy. Relief of the cutaneous inflammatory response does not establish healing of the absorptive mucosa.",
+        "wrong": {
+          "A": "Dapsone changes the inflammatory response; it does not digest or bind dietary gluten.",
+          "B": "Persistent antibody elevation and continued villous injury argue against resolved enteropathy.",
+          "D": "The skin is controlled while the intestinal biopsy remains abnormal, the opposite distribution.",
+          "E": "Dapsone can cause hemolysis, but that would not explain persistent villous injury and transglutaminase antibodies, and isolated hemolysis does not usually deplete iron stores."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Dapsone can rapidly suppress neutrophil-mediated skin lesions in dermatitis herpetiformis. A gluten-free diet addresses the underlying gluten-sensitive process, including small-intestinal injury and associated nutritional deficits.",
+          "page": 388,
+          "note": "First Aid 2026 pp. 388 and 490, celiac malabsorption, granular IgA dermatitis herpetiformis and treatment with diet and dapsone. EADV consensus guidance https://doi.org/10.1111/jdv.17183."
+        },
+        {
+          "part": "right",
+          "statement": "His skin improved while he continued consuming gluten, but iron stores, serology and intestinal architecture still indicate active enteropathy. Relief of the cutaneous inflammatory response does not establish healing of the absorptive mucosa.",
+          "page": 388,
+          "note": "First Aid 2026 pp. 388 and 490, celiac malabsorption, granular IgA dermatitis herpetiformis and treatment with diet and dapsone. EADV consensus guidance https://doi.org/10.1111/jdv.17183."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Dapsone changes the inflammatory response; it does not digest or bind dietary gluten.",
+          "page": 388,
+          "note": "First Aid 2026 pp. 388 and 490, celiac malabsorption, granular IgA dermatitis herpetiformis and treatment with diet and dapsone. EADV consensus guidance https://doi.org/10.1111/jdv.17183."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Persistent antibody elevation and continued villous injury argue against resolved enteropathy.",
+          "page": 388,
+          "note": "First Aid 2026 pp. 388 and 490, celiac malabsorption, granular IgA dermatitis herpetiformis and treatment with diet and dapsone. EADV consensus guidance https://doi.org/10.1111/jdv.17183."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The skin is controlled while the intestinal biopsy remains abnormal, the opposite distribution.",
+          "page": 388,
+          "note": "First Aid 2026 pp. 388 and 490, celiac malabsorption, granular IgA dermatitis herpetiformis and treatment with diet and dapsone. EADV consensus guidance https://doi.org/10.1111/jdv.17183."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Dapsone can cause hemolysis, but that would not explain persistent villous injury and transglutaminase antibodies, and isolated hemolysis does not usually deplete iron stores.",
+          "page": 388,
+          "note": "First Aid 2026 pp. 388 and 490, celiac malabsorption, granular IgA dermatitis herpetiformis and treatment with diet and dapsone. EADV consensus guidance https://doi.org/10.1111/jdv.17183."
+        }
+      ]
+    },
+    {
+      "id": "q6935",
+      "questionHash": "79fab5d16afb54415f0c3a6398b0719a8f153c00139214180575814f317d2f6d",
+      "parts": {
+        "point": "Gonadotropins and testicular testosterone normally rise transiently during early infancy in boys. The axis then becomes relatively quiescent until puberty. A low basal value is more informative during an expected period of activity.",
+        "right": "At 10 weeks an infant born at term usually has appreciable spontaneous activation of the gonadal axis. In a 5-year-old boy basal LH and testosterone can be very low during normal childhood quiescence. The finding warrants age-specific assessment and does not alone establish the precise cause.",
+        "wrong": {
+          "A": "Basal gonadotropin and testosterone concentrations are normally low through much of childhood.",
+          "B": "There is a physiologic postnatal period of activity well before adolescent puberty.",
+          "C": "At five years the hypothalamic-pituitary-gonadal axis is ordinarily quiescent.",
+          "D": "Maternal placental hCG no longer rises after delivery. The postnatal gonadotropin increase is endogenous."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Gonadotropins and testicular testosterone normally rise transiently during early infancy in boys. The axis then becomes relatively quiescent until puberty. A low basal value is more informative during an expected period of activity.",
+          "page": 646,
+          "note": "First Aid 2026 p. 646, LH stimulation of Leydig-cell testosterone production and FSH effects on Sertoli cells. Endocrine Society clinical review https://academic.oup.com/edrv/article/40/2/669/5303368."
+        },
+        {
+          "part": "right",
+          "statement": "At 10 weeks an infant born at term usually has appreciable spontaneous activation of the gonadal axis. In a 5-year-old boy basal LH and testosterone can be very low during normal childhood quiescence. The finding warrants age-specific assessment and does not alone establish the precise cause.",
+          "page": 646,
+          "note": "First Aid 2026 p. 646, LH stimulation of Leydig-cell testosterone production and FSH effects on Sertoli cells. Endocrine Society clinical review https://academic.oup.com/edrv/article/40/2/669/5303368."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Basal gonadotropin and testosterone concentrations are normally low through much of childhood.",
+          "page": 646,
+          "note": "First Aid 2026 p. 646, LH stimulation of Leydig-cell testosterone production and FSH effects on Sertoli cells. Endocrine Society clinical review https://academic.oup.com/edrv/article/40/2/669/5303368."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "There is a physiologic postnatal period of activity well before adolescent puberty.",
+          "page": 646,
+          "note": "First Aid 2026 p. 646, LH stimulation of Leydig-cell testosterone production and FSH effects on Sertoli cells. Endocrine Society clinical review https://academic.oup.com/edrv/article/40/2/669/5303368."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "At five years the hypothalamic-pituitary-gonadal axis is ordinarily quiescent.",
+          "page": 646,
+          "note": "First Aid 2026 p. 646, LH stimulation of Leydig-cell testosterone production and FSH effects on Sertoli cells. Endocrine Society clinical review https://academic.oup.com/edrv/article/40/2/669/5303368."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Maternal placental hCG no longer rises after delivery. The postnatal gonadotropin increase is endogenous.",
+          "page": 646,
+          "note": "First Aid 2026 p. 646, LH stimulation of Leydig-cell testosterone production and FSH effects on Sertoli cells. Endocrine Society clinical review https://academic.oup.com/edrv/article/40/2/669/5303368."
+        }
+      ]
+    },
+    {
+      "id": "q6936",
+      "questionHash": "38b759934203e33a7f92738e090be43539cd80442027775a2cdec5a9f8572a9d",
+      "parts": {
+        "point": "Detached airway epithelial sheets can cause obstruction and remove the surface that transports mucus. Restoration of luminal caliber may precede recovery of local mucociliary function.",
+        "right": "The material has cohesive bands of aligned, nucleated epithelial cells separated from the circumference of the airway. This differs from a homogeneous mucus plug or a simple collection of free erythrocytes. Removing the detached tissue restores patency but does not immediately replace the ciliated surface. Transport of adherent particles toward larger airways can remain impaired.",
+        "wrong": {
+          "A": "The tissue description fits. The conducting airway is not the main exchange barrier between alveolar gas and capillary blood.",
+          "C": "A clot composed predominantly of red cells would not contain the conspicuous nucleated sheet. Gas diffusion occurs chiefly at the alveolar surface.",
+          "D": "The plug is structured tissue rather than homogeneous mucus. Removing it would not imply a failure of the alveolar diffusion barrier.",
+          "E": "Mucus traps particles, but the broad orderly bands of cells show that detached epithelium forms much of this plug. Loss of the lining explains residual dysfunction after it clears."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Detached airway epithelial sheets can cause obstruction and remove the surface that transports mucus. Restoration of luminal caliber may precede recovery of local mucociliary function.",
+          "page": 680,
+          "note": "First Aid 2026 p. 680, ciliated bronchial epithelium and clearance of mucus and debris. actual CC0 micrograph showing airway epithelial shedding https://commons.wikimedia.org/wiki/File:Histopathology_of_respiratory_epithelial_shedding.jpg."
+        },
+        {
+          "part": "right",
+          "statement": "The material has cohesive bands of aligned, nucleated epithelial cells separated from the circumference of the airway. This differs from a homogeneous mucus plug or a simple collection of free erythrocytes. Removing the detached tissue restores patency but does not immediately replace the ciliated surface. Transport of adherent particles toward larger airways can remain impaired.",
+          "page": 680,
+          "note": "First Aid 2026 p. 680, ciliated bronchial epithelium and clearance of mucus and debris. actual CC0 micrograph showing airway epithelial shedding https://commons.wikimedia.org/wiki/File:Histopathology_of_respiratory_epithelial_shedding.jpg."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The tissue description fits. The conducting airway is not the main exchange barrier between alveolar gas and capillary blood.",
+          "page": 680,
+          "note": "First Aid 2026 p. 680, ciliated bronchial epithelium and clearance of mucus and debris. actual CC0 micrograph showing airway epithelial shedding https://commons.wikimedia.org/wiki/File:Histopathology_of_respiratory_epithelial_shedding.jpg."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A clot composed predominantly of red cells would not contain the conspicuous nucleated sheet. Gas diffusion occurs chiefly at the alveolar surface.",
+          "page": 680,
+          "note": "First Aid 2026 p. 680, ciliated bronchial epithelium and clearance of mucus and debris. actual CC0 micrograph showing airway epithelial shedding https://commons.wikimedia.org/wiki/File:Histopathology_of_respiratory_epithelial_shedding.jpg."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The plug is structured tissue rather than homogeneous mucus. Removing it would not imply a failure of the alveolar diffusion barrier.",
+          "page": 680,
+          "note": "First Aid 2026 p. 680, ciliated bronchial epithelium and clearance of mucus and debris. actual CC0 micrograph showing airway epithelial shedding https://commons.wikimedia.org/wiki/File:Histopathology_of_respiratory_epithelial_shedding.jpg."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Mucus traps particles, but the broad orderly bands of cells show that detached epithelium forms much of this plug. Loss of the lining explains residual dysfunction after it clears.",
+          "page": 680,
+          "note": "First Aid 2026 p. 680, ciliated bronchial epithelium and clearance of mucus and debris. actual CC0 micrograph showing airway epithelial shedding https://commons.wikimedia.org/wiki/File:Histopathology_of_respiratory_epithelial_shedding.jpg."
+        }
+      ]
+    },
+    {
+      "id": "q6937",
+      "questionHash": "85fa20bc8bb1d51024dd494b34cace86b882fc5a7fac45af02579017b6169073",
+      "parts": {
+        "point": "The right hand is commonly used to estimate preductal saturation because the right subclavian artery usually arises proximal to the ductal insertion. An anomalous arch branch can invalidate that assumption. Trace the actual branch connections before comparing measurements.",
+        "right": "In this diagram both carotid arteries arise from the proximal aortic segment. Both subclavian arteries and the descending aorta receive blood distal to the interruption, from the ductus. The superficial temporal artery is a branch of the external carotid; it samples the proximal territory even though either hand in this newborn does not.",
+        "wrong": {
+          "A": "This is a continuation of the left subclavian supply, drawn distal to the interruption.",
+          "B": "It receives blood from the left subclavian artery through the brachial artery and therefore samples the distal segment.",
+          "C": "The femoral circulation comes from the descending aorta via the iliac arteries, like the foot.",
+          "D": "Its subclavian source arises beyond the gap in this newborn, unlike the usual preductal right-arm anatomy."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The right hand is commonly used to estimate preductal saturation because the right subclavian artery usually arises proximal to the ductal insertion. An anomalous arch branch can invalidate that assumption. Trace the actual branch connections before comparing measurements.",
+          "page": 286,
+          "note": "First Aid 2026 pp. 286 and 302, ductal vascular connections and preductal versus postductal saturation differences. documented absence of ordinary differential cyanosis with anomalous subclavian origin in interrupted arch https://www.jstage.jst.go.jp/article/sujms/34/4/34_221/_article/-char/en."
+        },
+        {
+          "part": "right",
+          "statement": "In this diagram both carotid arteries arise from the proximal aortic segment. Both subclavian arteries and the descending aorta receive blood distal to the interruption, from the ductus. The superficial temporal artery is a branch of the external carotid; it samples the proximal territory even though either hand in this newborn does not.",
+          "page": 286,
+          "note": "First Aid 2026 pp. 286 and 302, ductal vascular connections and preductal versus postductal saturation differences. documented absence of ordinary differential cyanosis with anomalous subclavian origin in interrupted arch https://www.jstage.jst.go.jp/article/sujms/34/4/34_221/_article/-char/en."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This is a continuation of the left subclavian supply, drawn distal to the interruption.",
+          "page": 286,
+          "note": "First Aid 2026 pp. 286 and 302, ductal vascular connections and preductal versus postductal saturation differences. documented absence of ordinary differential cyanosis with anomalous subclavian origin in interrupted arch https://www.jstage.jst.go.jp/article/sujms/34/4/34_221/_article/-char/en."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "It receives blood from the left subclavian artery through the brachial artery and therefore samples the distal segment.",
+          "page": 286,
+          "note": "First Aid 2026 pp. 286 and 302, ductal vascular connections and preductal versus postductal saturation differences. documented absence of ordinary differential cyanosis with anomalous subclavian origin in interrupted arch https://www.jstage.jst.go.jp/article/sujms/34/4/34_221/_article/-char/en."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The femoral circulation comes from the descending aorta via the iliac arteries, like the foot.",
+          "page": 286,
+          "note": "First Aid 2026 pp. 286 and 302, ductal vascular connections and preductal versus postductal saturation differences. documented absence of ordinary differential cyanosis with anomalous subclavian origin in interrupted arch https://www.jstage.jst.go.jp/article/sujms/34/4/34_221/_article/-char/en."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Its subclavian source arises beyond the gap in this newborn, unlike the usual preductal right-arm anatomy.",
+          "page": 286,
+          "note": "First Aid 2026 pp. 286 and 302, ductal vascular connections and preductal versus postductal saturation differences. documented absence of ordinary differential cyanosis with anomalous subclavian origin in interrupted arch https://www.jstage.jst.go.jp/article/sujms/34/4/34_221/_article/-char/en."
+        }
+      ]
+    },
+    {
+      "id": "q6938",
+      "questionHash": "1fa0a43e3afd47922ca8173b3ea4466810fee3bede0ff22463b311f8a7ad6e9a",
+      "parts": {
+        "point": "A thrombus within a rotary pump can increase resistance to rotor motion and the power required at a given speed. In a pump that estimates flow from power, this can produce an erroneously high displayed flow while shear injury causes intravascular hemolysis.",
+        "right": "Increased motor load at constant speed contrasts with poor unloading and lower independently measured output. Rising plasma-free hemoglobin supports ongoing mechanical red cell injury. A thrombus interacting with the rotating pump best unifies the excess power, misleading display and hemolysis.",
+        "wrong": {
+          "A": "Blood loss can lower preload and output but does not cause a rise in plasma-free hemoglobin or increased mechanical load on the rotor.",
+          "B": "Recirculation can reduce effective systemic output despite high pump flow, but echocardiography excludes important regurgitation and it does not explain the new power and hemolysis pattern.",
+          "C": "Immune hemolysis does not explain rising motor power at constant speed with poor unloading and a negative direct antiglobulin test.",
+          "E": "Less filling typically reduces pump throughput. It does not explain the persistent extra power requirement and characteristic red cell injury."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A thrombus within a rotary pump can increase resistance to rotor motion and the power required at a given speed. In a pump that estimates flow from power, this can produce an erroneously high displayed flow while shear injury causes intravascular hemolysis.",
+          "page": 420,
+          "note": "First Aid 2026 p. 420, laboratory findings of intravascular hemolysis. clinical detection of thrombosis in ventricular assist devices https://pubmed.ncbi.nlm.nih.gov/31294721/."
+        },
+        {
+          "part": "right",
+          "statement": "Increased motor load at constant speed contrasts with poor unloading and lower independently measured output. Rising plasma-free hemoglobin supports ongoing mechanical red cell injury. A thrombus interacting with the rotating pump best unifies the excess power, misleading display and hemolysis.",
+          "page": 420,
+          "note": "First Aid 2026 p. 420, laboratory findings of intravascular hemolysis. clinical detection of thrombosis in ventricular assist devices https://pubmed.ncbi.nlm.nih.gov/31294721/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Blood loss can lower preload and output but does not cause a rise in plasma-free hemoglobin or increased mechanical load on the rotor.",
+          "page": 420,
+          "note": "First Aid 2026 p. 420, laboratory findings of intravascular hemolysis. clinical detection of thrombosis in ventricular assist devices https://pubmed.ncbi.nlm.nih.gov/31294721/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Recirculation can reduce effective systemic output despite high pump flow, but echocardiography excludes important regurgitation and it does not explain the new power and hemolysis pattern.",
+          "page": 420,
+          "note": "First Aid 2026 p. 420, laboratory findings of intravascular hemolysis. clinical detection of thrombosis in ventricular assist devices https://pubmed.ncbi.nlm.nih.gov/31294721/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Immune hemolysis does not explain rising motor power at constant speed with poor unloading and a negative direct antiglobulin test.",
+          "page": 420,
+          "note": "First Aid 2026 p. 420, laboratory findings of intravascular hemolysis. clinical detection of thrombosis in ventricular assist devices https://pubmed.ncbi.nlm.nih.gov/31294721/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Less filling typically reduces pump throughput. It does not explain the persistent extra power requirement and characteristic red cell injury.",
+          "page": 420,
+          "note": "First Aid 2026 p. 420, laboratory findings of intravascular hemolysis. clinical detection of thrombosis in ventricular assist devices https://pubmed.ncbi.nlm.nih.gov/31294721/."
+        }
+      ]
+    },
+    {
+      "id": "q6939",
+      "questionHash": "e77f8edf71e30856bd3c0580360cb767c2719225ee2c4069c9327e07948fc90d",
+      "parts": {
+        "point": "Initial orthostatic hypotension is an early, short-lived pressure drop on becoming upright, often more apparent with active standing. Routine intermittent readings at one and three minutes can miss the nadir entirely.",
+        "right": "The active trace falls by nearly 50 mm Hg within about ten seconds, then returns near its starting level while the student remains upright. The passive trace shows only a small early dip. At 9 seconds the readings are about 72 and 115 mm Hg, a difference of 43. At 60 seconds both are around 120 mm Hg, a difference under 5. Thus a later cuff measurement can miss the striking early difference.",
+        "wrong": {
+          "A": "The late readings are close, but the active-standing pressure is much lower than the passive-tilt pressure at 9 seconds.",
+          "B": "This reverses the timing. The greatest separation appears early and nearly disappears by 60 seconds.",
+          "C": "The late difference fits, but the approximately 115 and 72 mm Hg readings at 9 seconds differ by more than 40 mm Hg.",
+          "E": "This describes the early difference, but the late curves lie nearly together, within a few millimeters of mercury."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Initial orthostatic hypotension is an early, short-lived pressure drop on becoming upright, often more apparent with active standing. Routine intermittent readings at one and three minutes can miss the nadir entirely.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, orthostatic syncope and blood-pressure change after standing. primary study with continuous recordings in young people https://pmc.ncbi.nlm.nih.gov/articles/PMC5104795/."
+        },
+        {
+          "part": "right",
+          "statement": "The active trace falls by nearly 50 mm Hg within about ten seconds, then returns near its starting level while the student remains upright. The passive trace shows only a small early dip. At 9 seconds the readings are about 72 and 115 mm Hg, a difference of 43. At 60 seconds both are around 120 mm Hg, a difference under 5. Thus a later cuff measurement can miss the striking early difference.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, orthostatic syncope and blood-pressure change after standing. primary study with continuous recordings in young people https://pmc.ncbi.nlm.nih.gov/articles/PMC5104795/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The late readings are close, but the active-standing pressure is much lower than the passive-tilt pressure at 9 seconds.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, orthostatic syncope and blood-pressure change after standing. primary study with continuous recordings in young people https://pmc.ncbi.nlm.nih.gov/articles/PMC5104795/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This reverses the timing. The greatest separation appears early and nearly disappears by 60 seconds.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, orthostatic syncope and blood-pressure change after standing. primary study with continuous recordings in young people https://pmc.ncbi.nlm.nih.gov/articles/PMC5104795/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The late difference fits, but the approximately 115 and 72 mm Hg readings at 9 seconds differ by more than 40 mm Hg.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, orthostatic syncope and blood-pressure change after standing. primary study with continuous recordings in young people https://pmc.ncbi.nlm.nih.gov/articles/PMC5104795/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This describes the early difference, but the late curves lie nearly together, within a few millimeters of mercury.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318, orthostatic syncope and blood-pressure change after standing. primary study with continuous recordings in young people https://pmc.ncbi.nlm.nih.gov/articles/PMC5104795/."
+        }
+      ]
+    },
+    {
+      "id": "q6940",
+      "questionHash": "8b8e98edb273c0e3248fc512038a8d49f890370a10ed548e384b96a61d45e14a",
+      "parts": {
+        "point": "Urinary thiamine loss can increase during diuresis. A comparison with a non-drug intervention at a similar urine flow helps assess whether the observed increase requires a specific drug action.",
+        "right": "Both high-flow collections show similarly increased thiamine excretion despite furosemide exposure in only one. This argues that the observed loss can accompany diuresis without requiring a specific effect of furosemide on a thiamine transporter. The short study does not establish long-term deficiency.",
+        "wrong": {
+          "A": "Intake was controlled before each collection, and the measured outcome was increased urinary loss.",
+          "B": "Thiamine loss rose to a similar degree with saline and no loop diuretic.",
+          "D": "Baseline filtration was similar, and a fall in filtration alone would not predict a rise in filtered thiamine loss.",
+          "E": "Increased excretion over a short interval does not measure tissue stores or long-term nutrient balance."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Urinary thiamine loss can increase during diuresis. A comparison with a non-drug intervention at a similar urine flow helps assess whether the observed increase requires a specific drug action.",
+          "page": null,
+          "note": "matched diuretic observations in healthy volunteers https://pubmed.ncbi.nlm.nih.gov/10482308/."
+        },
+        {
+          "part": "right",
+          "statement": "Both high-flow collections show similarly increased thiamine excretion despite furosemide exposure in only one. This argues that the observed loss can accompany diuresis without requiring a specific effect of furosemide on a thiamine transporter. The short study does not establish long-term deficiency.",
+          "page": null,
+          "note": "matched diuretic observations in healthy volunteers https://pubmed.ncbi.nlm.nih.gov/10482308/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Intake was controlled before each collection, and the measured outcome was increased urinary loss.",
+          "page": null,
+          "note": "matched diuretic observations in healthy volunteers https://pubmed.ncbi.nlm.nih.gov/10482308/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Thiamine loss rose to a similar degree with saline and no loop diuretic.",
+          "page": null,
+          "note": "matched diuretic observations in healthy volunteers https://pubmed.ncbi.nlm.nih.gov/10482308/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Baseline filtration was similar, and a fall in filtration alone would not predict a rise in filtered thiamine loss.",
+          "page": null,
+          "note": "matched diuretic observations in healthy volunteers https://pubmed.ncbi.nlm.nih.gov/10482308/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Increased excretion over a short interval does not measure tissue stores or long-term nutrient balance.",
+          "page": null,
+          "note": "matched diuretic observations in healthy volunteers https://pubmed.ncbi.nlm.nih.gov/10482308/."
+        }
+      ]
+    },
+    {
+      "id": "q6941",
+      "questionHash": "2123a8e92610910d262c1d5725fcb647d6f6fa0d090a8aa65002a2ffc9006e46",
+      "parts": {
+        "point": "Prenatal plasma DNA screening analyzes a mixture that includes maternal and placental DNA. Unusual multichromosomal patterns can arise from maternal conditions, including malignancy, but the screen itself does not diagnose a maternal disorder.",
+        "right": "The fetal diagnostic results are reassuring for the conditions assessed. Her plasma result still merits a discussion of its potential sources and a plan for appropriate maternal evaluation. Both the reassurance and the remaining uncertainty should be stated clearly.",
+        "wrong": {
+          "A": "Repeating the same fetal test does not directly address the broader maternal or placental possibilities.",
+          "B": "This fails to address the unusual plasma pattern and possible implications for the pregnant patient herself.",
+          "D": "Such a pattern can prompt evaluation but cannot by itself diagnose malignancy.",
+          "E": "Chromosome number alone does not make a screening result more definitive than fetal diagnostic testing."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Prenatal plasma DNA screening analyzes a mixture that includes maternal and placental DNA. Unusual multichromosomal patterns can arise from maternal conditions, including malignancy, but the screen itself does not diagnose a maternal disorder.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, eliciting and validating a patient's concerns during clinical communication. prospective study of unusual prenatal cfDNA findings and maternal malignancy https://doi.org/10.1056/NEJMoa2401029."
+        },
+        {
+          "part": "right",
+          "statement": "The fetal diagnostic results are reassuring for the conditions assessed. Her plasma result still merits a discussion of its potential sources and a plan for appropriate maternal evaluation. Both the reassurance and the remaining uncertainty should be stated clearly.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, eliciting and validating a patient's concerns during clinical communication. prospective study of unusual prenatal cfDNA findings and maternal malignancy https://doi.org/10.1056/NEJMoa2401029."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This fails to address the unusual plasma pattern and possible implications for the pregnant patient herself.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, eliciting and validating a patient's concerns during clinical communication. prospective study of unusual prenatal cfDNA findings and maternal malignancy https://doi.org/10.1056/NEJMoa2401029."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Such a pattern can prompt evaluation but cannot by itself diagnose malignancy.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, eliciting and validating a patient's concerns during clinical communication. prospective study of unusual prenatal cfDNA findings and maternal malignancy https://doi.org/10.1056/NEJMoa2401029."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Chromosome number alone does not make a screening result more definitive than fetal diagnostic testing.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, eliciting and validating a patient's concerns during clinical communication. prospective study of unusual prenatal cfDNA findings and maternal malignancy https://doi.org/10.1056/NEJMoa2401029."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Repeating the same fetal test does not directly address the broader maternal or placental possibilities.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, eliciting and validating a patient's concerns during clinical communication. prospective study of unusual prenatal cfDNA findings and maternal malignancy https://doi.org/10.1056/NEJMoa2401029."
+        }
+      ]
+    },
+    {
+      "id": "q6942",
+      "questionHash": "dc5898c08e8d77b6bc59559aeac9bb720f5604076cd5c42f6d5ffa11ab206582",
+      "parts": {
+        "point": "When several nutrients are added together, the randomized comparison estimates the effect of the combined formulation. Reduction in area and complete wound closure are distinct healing outcomes.",
+        "right": "The energy- and protein-matched comparison favors greater wound-area reduction with the enriched formula; its interval excludes no difference. No group received isolated arginine, zinc or antioxidants, so an individual component cannot be credited separately. The small counts of complete closure do not establish a comparable effect on that endpoint.",
+        "wrong": {
+          "A": "The trial did not isolate antioxidants and its clearest difference is in area reduction.",
+          "B": "Arginine changed together with zinc and antioxidants; their independent effects cannot be separated.",
+          "D": "Both formulas supplied equal total protein, so protein quantity was not the treatment contrast.",
+          "E": "Neither isolated zinc nor a clear increase in complete closure was demonstrated."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When several nutrients are added together, the randomized comparison estimates the effect of the combined formulation. Reduction in area and complete wound closure are distinct healing outcomes.",
+          "page": 212,
+          "note": "First Aid 2026 pp. 212 and 257, phases of wound healing and randomized therapeutic comparisons. primary randomized pressure-ulcer nutrition trial underlying the comparison design https://pubmed.ncbi.nlm.nih.gov/25643304/."
+        },
+        {
+          "part": "right",
+          "statement": "The energy- and protein-matched comparison favors greater wound-area reduction with the enriched formula; its interval excludes no difference. No group received isolated arginine, zinc or antioxidants, so an individual component cannot be credited separately. The small counts of complete closure do not establish a comparable effect on that endpoint.",
+          "page": 212,
+          "note": "First Aid 2026 pp. 212 and 257, phases of wound healing and randomized therapeutic comparisons. primary randomized pressure-ulcer nutrition trial underlying the comparison design https://pubmed.ncbi.nlm.nih.gov/25643304/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The trial did not isolate antioxidants and its clearest difference is in area reduction.",
+          "page": 212,
+          "note": "First Aid 2026 pp. 212 and 257, phases of wound healing and randomized therapeutic comparisons. primary randomized pressure-ulcer nutrition trial underlying the comparison design https://pubmed.ncbi.nlm.nih.gov/25643304/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Arginine changed together with zinc and antioxidants; their independent effects cannot be separated.",
+          "page": 212,
+          "note": "First Aid 2026 pp. 212 and 257, phases of wound healing and randomized therapeutic comparisons. primary randomized pressure-ulcer nutrition trial underlying the comparison design https://pubmed.ncbi.nlm.nih.gov/25643304/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Both formulas supplied equal total protein, so protein quantity was not the treatment contrast.",
+          "page": 212,
+          "note": "First Aid 2026 pp. 212 and 257, phases of wound healing and randomized therapeutic comparisons. primary randomized pressure-ulcer nutrition trial underlying the comparison design https://pubmed.ncbi.nlm.nih.gov/25643304/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Neither isolated zinc nor a clear increase in complete closure was demonstrated.",
+          "page": 212,
+          "note": "First Aid 2026 pp. 212 and 257, phases of wound healing and randomized therapeutic comparisons. primary randomized pressure-ulcer nutrition trial underlying the comparison design https://pubmed.ncbi.nlm.nih.gov/25643304/."
+        }
+      ]
+    },
+    {
+      "id": "q6943",
+      "questionHash": "a410b9e15d90426bb78f3900af4a42adb798b3c0651c60e3dbdacfd7118654a5",
+      "parts": {
+        "point": "Ovulation can occur in some amenorrheic people using testosterone who retain ovaries. A recently ruptured follicle undergoing luteinization is direct evidence of recent ovarian activity; the absence of bleeding alone does not establish complete suppression of ovulation.",
+        "right": "The described follicle has ruptured and is developing luteal tissue. This supports recent ovulation despite prolonged amenorrhea. It does not establish regular ovulation, pregnancy, or the frequency of future events.",
+        "wrong": {
+          "A": "The ruptured, luteinizing follicle indicates ovarian activity incompatible with complete suppression throughout the interval.",
+          "B": "A single specimen supports a recent event. It does not show how regularly ovulation occurred.",
+          "C": "Ovarian follicular rupture does not establish that uterine bleeding occurred in that cycle or had occurred previously.",
+          "E": "Luteal tissue forms in ovulatory cycles whether or not fertilization occurs; the pregnancy test is negative."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Ovulation can occur in some amenorrheic people using testosterone who retain ovaries. A recently ruptured follicle undergoing luteinization is direct evidence of recent ovarian activity; the absence of bleeding alone does not establish complete suppression of ovulation.",
+          "page": 649,
+          "note": "First Aid 2026 pp. 649 and 650, follicular rupture at ovulation and corpus luteum formation. primary ovarian histology cohort in amenorrheic transmasculine patients receiving testosterone https://pubmed.ncbi.nlm.nih.gov/38402622/."
+        },
+        {
+          "part": "right",
+          "statement": "The described follicle has ruptured and is developing luteal tissue. This supports recent ovulation despite prolonged amenorrhea. It does not establish regular ovulation, pregnancy, or the frequency of future events.",
+          "page": 649,
+          "note": "First Aid 2026 pp. 649 and 650, follicular rupture at ovulation and corpus luteum formation. primary ovarian histology cohort in amenorrheic transmasculine patients receiving testosterone https://pubmed.ncbi.nlm.nih.gov/38402622/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The ruptured, luteinizing follicle indicates ovarian activity incompatible with complete suppression throughout the interval.",
+          "page": 649,
+          "note": "First Aid 2026 pp. 649 and 650, follicular rupture at ovulation and corpus luteum formation. primary ovarian histology cohort in amenorrheic transmasculine patients receiving testosterone https://pubmed.ncbi.nlm.nih.gov/38402622/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A single specimen supports a recent event. It does not show how regularly ovulation occurred.",
+          "page": 649,
+          "note": "First Aid 2026 pp. 649 and 650, follicular rupture at ovulation and corpus luteum formation. primary ovarian histology cohort in amenorrheic transmasculine patients receiving testosterone https://pubmed.ncbi.nlm.nih.gov/38402622/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Ovarian follicular rupture does not establish that uterine bleeding occurred in that cycle or had occurred previously.",
+          "page": 649,
+          "note": "First Aid 2026 pp. 649 and 650, follicular rupture at ovulation and corpus luteum formation. primary ovarian histology cohort in amenorrheic transmasculine patients receiving testosterone https://pubmed.ncbi.nlm.nih.gov/38402622/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Luteal tissue forms in ovulatory cycles whether or not fertilization occurs; the pregnancy test is negative.",
+          "page": 649,
+          "note": "First Aid 2026 pp. 649 and 650, follicular rupture at ovulation and corpus luteum formation. primary ovarian histology cohort in amenorrheic transmasculine patients receiving testosterone https://pubmed.ncbi.nlm.nih.gov/38402622/."
+        }
+      ]
+    }
+  ]
 }

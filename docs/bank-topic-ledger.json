@@ -55038,5 +55038,325 @@
   "diagnosis": "Delayed loss of muscle excitability after exercise",
   "concept": "In a skeletal muscle channelopathy, delayed postexercise reduction in muscle excitability can reduce the compound muscle action potential. Direct stimulation bypasses the motor nerve and neuromuscular junction and can localize an abnormal response to muscle.",
   "asks": "Localize a delayed postexercise response using paired nerve-evoked and directly evoked responses."
+ },
+ {
+  "id": "q6904",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isolating a monaural cue to the elevation of a sound source",
+  "concept": "Use an external-ear perturbation and preserved binaural timing to identify the cue that supports vertical localization.",
+  "asks": "Determine which acoustic property was altered by the molds."
+ },
+ {
+  "id": "q6905",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing the site of an age-associated difference in the aldosterone response to dietary sodium restriction",
+  "concept": "Compare an endogenous dietary response with the response to matched circulating angiotensin II to distinguish an upstream limitation from an adrenal one.",
+  "asks": "Localize the difference responsible for the smaller stimulated aldosterone rise in this sample."
+ },
+ {
+  "id": "q6906",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing eosinophilic systemic vasculitis from asthma with pulmonary eosinophilia",
+  "concept": "Use asynchronous injury to separate peripheral nerves as evidence that pulmonary disease belongs to a systemic vasculitic process.",
+  "asks": "Identify the diagnosis uniting the pulmonary and peripheral nerve findings."
+ },
+ {
+  "id": "q6907",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Locating the caudal systemic outlet of superficial abdominal wall collaterals",
+  "concept": "Use the skin finding and a Doppler direction measurement to track the systemic side of a collateral into the groin.",
+  "asks": "Identify the distribution in the photograph and the systemic vein that commonly receives its inferior superficial tributary."
+ },
+ {
+  "id": "q6908",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Translating measured visual acuity into angular separation of a critical detail",
+  "concept": "Interpret a Snellen-equivalent acuity using the critical gap of a standard Landolt ring rather than the full diameter of the optotype.",
+  "asks": "Calculate the smallest resolvable gap angle at the tested distance."
+ },
+ {
+  "id": "q6909",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Using a translimb potassium gradient to locate potassium movement in exercise recovery",
+  "concept": "Compare inflowing and outflowing plasma at the same positive flow to resolve the direction of muscle potassium movement and the transport process that supports it.",
+  "asks": "Infer the predominant potassium flux in the second minute of recovery."
+ },
+ {
+  "id": "q6910",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing central pubertal activation after resolution of an ovarian source of estrogen",
+  "concept": "Compare two gonadotropin stimulation results and serial ovarian studies when pubertal signs recur after removal of a juvenile granulosa cell tumor.",
+  "asks": "Identify the mechanism of the later progression."
+ },
+ {
+  "id": "q6911",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing an apparently clonal result caused by very limited lymphoid sampling",
+  "concept": "Use reproducibility across independent small samples and a representative intact node to interpret a dominant immunoglobulin rearrangement signal.",
+  "asks": "Identify the explanation that reconciles the molecular and tissue findings."
+ },
+ {
+  "id": "q6912",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing hemorrhage in an aortic plaque from hemorrhage in the media",
+  "concept": "Use the shape and position of an abnormal luminal surface and tissue evidence of recent blood to identify the aortic lesion.",
+  "asks": "Identify the pathologic process responsible for the focal dark red regions."
+ },
+ {
+  "id": "q6913",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Balancing simultaneous external gastric acid and pancreatic bicarbonate losses",
+  "concept": "Use measured secretion composition and output to determine how daily net gastrointestinal acid loss changes after an operation.",
+  "asks": "Calculate the change in the net alkalinizing effect of external drainage."
+ },
+ {
+  "id": "q6914",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating dietary sterol entry from systemic clearance with paired oral and intravenous tracer studies",
+  "concept": "Normalize oral exposure to intravenous exposure within each period to assess systemic availability separately from elimination after a liver graft.",
+  "asks": "Infer the changes in fractional oral availability and total clearance."
+ },
+ {
+  "id": "q6915",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing reduced basal ACTH drive using a response to corticotropin-releasing hormone",
+  "concept": "Distinguish an available pituitary secretory response from inadequate endogenous hypothalamic stimulation after a suprasellar injury.",
+  "asks": "Identify the site of impaired signaling most consistent with the dynamic test."
+ },
+ {
+  "id": "q6916",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying a postoperative focal block to terminal knee extension",
+  "concept": "Use the delayed onset, retained stability, restricted passive extension and location of a focal nodule to diagnose localized anterior arthrofibrosis after ACL reconstruction.",
+  "asks": "Identify the lesion most likely to account for the current examination."
+ },
+ {
+  "id": "q6917",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing impaired thermoregulatory sweating above an intact postganglionic reflex",
+  "concept": "Compare a whole-body heat stimulus with a local test that bypasses descending and preganglionic pathways but still requires local sympathetic axons.",
+  "asks": "Locate the interruption responsible for the difference between the two responses."
+ },
+ {
+  "id": "q6918",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating the concentration required to correct a measured plasma fibrinogen deficit under a volume constraint",
+  "concept": "Balance the fibrinogen already in plasma with the target mass in the expanded plasma volume after a specified infusion.",
+  "asks": "Calculate the minimum fibrinogen concentration in the planned infusion."
+ },
+ {
+  "id": "q6919",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Finding the prevalence at which a population-average dietary treatment effect changes direction",
+  "concept": "Combine randomized, stratum-specific absolute risks to estimate the deficiency prevalence at which population benefit and harm balance.",
+  "asks": "Calculate the target-population prevalence yielding equal expected event rates."
+ },
+ {
+  "id": "q6920",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Linking the appearance of the mitral subvalvular apparatus to ventricular function after valve replacement",
+  "concept": "Distinguish leaflet-limited disease from gross chordal involvement and predict the functional benefit of retaining annular-to-papillary continuity.",
+  "asks": "Choose the observed feature and the expected ventricular effect of preserving continuity."
+ },
+ {
+  "id": "q6921",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Adapting a symptom-monitoring plan to a patient's hand disability",
+  "concept": "Offer an accessible way for the patient to record the same clinically important information when arthritis prevents writing or typing.",
+  "asks": "Choose the response that preserves the agreed goal and the patient's ability to manage her own monitoring."
+ },
+ {
+  "id": "q6922",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying the main arterial pedicle of a transferred latissimus dorsi muscle",
+  "concept": "Use the muscle's origin and action together with the selective loss of segmental supply to identify its dominant arterial pedicle.",
+  "asks": "Identify the artery that must convey flow from the axilla to this mobilized muscle."
+ },
+ {
+  "id": "q6923",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing an acquired uterine arteriovenous fistula from retained tissue and an arterial pseudoaneurysm",
+  "concept": "Use the compartment, timing of venous filling and absence of an arterial sac after uterine instrumentation to identify a vascular cause of recurrent hemorrhage.",
+  "asks": "Identify the diagnosis supported by the selective angiogram."
+ },
+ {
+  "id": "q6924",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Sampling sleep stage and posture in an abbreviated apnea recording",
+  "concept": "Obstructive sleep apnea severity can vary with both posture and sleep stage. A short sample dominated by lateral non-REM sleep may underrepresent an individual’s most vulnerable state.",
+  "asks": "Determine which combination omitted from an early recording has the highest observed obstructive event rate."
+ },
+ {
+  "id": "q6925",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Two drug effects converge on availability of reduced folate",
+  "concept": "Tetrahydrofolate can be regenerated by dihydrofolate reductase acting on dihydrofolate and by methionine synthase transferring a methyl group from 5-methyltetrahydrofolate to homocysteine. Blocking both reactions can intensify a functional folate deficit.",
+  "asks": "Distinguish depletion of usable folate by converging pharmacodynamic mechanisms from delayed renal drug elimination."
+ },
+ {
+  "id": "q6926",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Two distinct kidney lesions across treatment of endocarditis",
+  "concept": "Infective endocarditis can cause immune-mediated glomerulonephritis. A patient whose glomerular injury improves can subsequently develop a separate antibiotic-associated interstitial nephritis.",
+  "asks": "Recognize a change from infection-associated glomerular injury to an interstitial drug reaction during microbiologic recovery."
+ },
+ {
+  "id": "q6927",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Demonstrating an active booster response despite simultaneous passive antibody exposure",
+  "concept": "Administered immune globulin contributes circulating antibodies without supplying antibody-secreting cells. After a vaccine booster, recipient antigen-specific plasmablasts can transiently appear in circulation.",
+  "asks": "Select the observation that establishes new antigen-specific antibody secretion by the patient when serum antibody can have two sources."
+ },
+ {
+  "id": "q6928",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Granule morphology and control failure in a basophil activation test",
+  "concept": "Basophils typically have coarse dark granules that can obscure nuclear detail. A receptor-independent stimulus can confirm the ability to degranulate even when a patient’s cells do not respond to IgE cross-linking.",
+  "asks": "Identify the distribution of visible cytoplasmic granules and decide whether failed pathway-specific positive control permits exclusion of an IgE-mediated response."
+ },
+ {
+  "id": "q6929",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Carbohydrate substitution alters the T3 response to matched energy restriction",
+  "concept": "The circulating T3 response to energy restriction can depend on dietary composition. A difference in both free and total T3 at matched energy intake cannot be attributed simply to consuming fewer calories in one intervention.",
+  "asks": "Use equal-energy, equal-protein diets and free hormone levels to separate macronutrient composition from calories and carrier concentration."
+ },
+ {
+  "id": "q6930",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Low biological activity despite preserved immunoreactive growth hormone secretion",
+  "concept": "An immunoassay can detect growth hormone without establishing that each detected molecule activates its receptor normally. Comparing hormone preparations on common cells and testing reference hormone on patient cells can distinguish impaired ligand activity from target-cell resistance.",
+  "asks": "Exchange ligand and target cell independently to determine which carries a signaling defect."
+ },
+ {
+  "id": "q6931",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Marginal false-positive workload when screening expands to a lower-risk population",
+  "concept": "The workload attributable to a screening expansion is determined by the newly screened population. False-positive referrals per true-positive detection equal the expected false positives divided by the expected true positives in that group.",
+  "asks": "Calculate the additional false referrals generated per additional true case when a screening program adds a defined group."
+ },
+ {
+  "id": "q6932",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Eliciting adolescent food access across two households",
+  "concept": "Access to food can vary across the places an adolescent lives or attends school. Two accounts can both be accurate. A private, specific, nonjudgmental account of when and how meals are obtained can guide practical support and assessment of safety.",
+  "asks": "Respond to apparently inconsistent nutrition histories by asking the adolescent directly about access in each setting."
+ },
+ {
+  "id": "q6933",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a position-dependent absent ureteral jet during pregnancy",
+  "concept": "The absence of a ureteral jet in a single position in late pregnancy can reflect positional reduction of urine flow. Reappearance after contralateral decubitus positioning helps distinguish this finding from a continuously occluded ureter.",
+  "asks": "Use rapid reversible changes in distal ureteral flow to avoid diagnosing fixed obstruction from a single position."
+ },
+ {
+  "id": "q6934",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "A clear skin surface despite ongoing gluten-dependent enteropathy",
+  "concept": "Dapsone can rapidly suppress neutrophil-mediated skin lesions in dermatitis herpetiformis. A gluten-free diet addresses the underlying gluten-sensitive process, including small-intestinal injury and associated nutritional deficits.",
+  "asks": "Separate dapsone suppression of cutaneous inflammation from persistent mucosal injury during ongoing gluten exposure."
+ },
+ {
+  "id": "q6935",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Different meaning of low basal gonadotropins during infancy and childhood",
+  "concept": "Gonadotropins and testicular testosterone normally rise transiently during early infancy in boys. The axis then becomes relatively quiescent until puberty. A low basal value is more informative during an expected period of activity.",
+  "asks": "Use the normal age-dependent activity of the male hypothalamic-pituitary-gonadal axis to interpret low values."
+ },
+ {
+  "id": "q6936",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Airway defense after a detached lining no longer blocks ventilation",
+  "concept": "Detached airway epithelial sheets can cause obstruction and remove the surface that transports mucus. Restoration of luminal caliber may precede recovery of local mucociliary function.",
+  "asks": "Identify the material in the lumen and the function that remains impaired after the lumen reopens."
+ },
+ {
+  "id": "q6937",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Unexpected postductal supply of both arms in an interrupted aortic arch",
+  "concept": "The right hand is commonly used to estimate preductal saturation because the right subclavian artery usually arises proximal to the ductal insertion. An anomalous arch branch can invalidate that assumption. Trace the actual branch connections before comparing measurements.",
+  "asks": "Trace branches on an individual newborn’s vessel diagram to identify a site that actually samples proximal aortic blood."
+ },
+ {
+  "id": "q6938",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intravascular hemolysis with discordant measured and displayed pump flow",
+  "concept": "A thrombus within a rotary pump can increase resistance to rotor motion and the power required at a given speed. In a pump that estimates flow from power, this can produce an erroneously high displayed flow while shear injury causes intravascular hemolysis.",
+  "asks": "Infer the cause of red cell injury in a mechanical circulatory support recipient from changes in power and independent forward flow."
+ },
+ {
+  "id": "q6939",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "A brief fall in arterial pressure missed by routine upright measurements",
+  "concept": "Initial orthostatic hypotension is an early, short-lived pressure drop on becoming upright, often more apparent with active standing. Routine intermittent readings at one and three minutes can miss the nadir entirely.",
+  "asks": "Read paired continuous arterial recordings to distinguish the initial active-standing response from a sustained orthostatic deficit."
+ },
+ {
+  "id": "q6940",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thiamine loss accompanying diuresis by two routes",
+  "concept": "Urinary thiamine loss can increase during diuresis. A comparison with a non-drug intervention at a similar urine flow helps assess whether the observed increase requires a specific drug action.",
+  "asks": "Use a matched-flow comparator to distinguish excess urinary thiamine loss from a mechanism unique to a loop diuretic."
+ },
+ {
+  "id": "q6941",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing a discordant prenatal screening result with a possible maternal source",
+  "concept": "Prenatal plasma DNA screening analyzes a mixture that includes maternal and placental DNA. Unusual multichromosomal patterns can arise from maternal conditions, including malignancy, but the screen itself does not diagnose a maternal disorder.",
+  "asks": "Explain a complex maternal plasma DNA signal after normal fetal diagnostic testing without assigning a diagnosis prematurely."
+ },
+ {
+  "id": "q6942",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating a combined nutritional effect on wound area from the action of one ingredient",
+  "concept": "When several nutrients are added together, the randomized comparison estimates the effect of the combined formulation. Reduction in area and complete wound closure are distinct healing outcomes.",
+  "asks": "Distinguish the randomized nutritional package and measured healing endpoint from untested individual components or outcomes."
+ },
+ {
+  "id": "q6943",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ovarian evidence of recent ovulation despite amenorrhea during testosterone therapy",
+  "concept": "Ovulation can occur in some amenorrheic people using testosterone who retain ovaries. A recently ruptured follicle undergoing luteinization is direct evidence of recent ovarian activity; the absence of bleeding alone does not establish complete suppression of ovulation.",
+  "asks": "Infer recent ovulatory activity from an ovarian structure when menstrual history gives a different impression."
  }
 ]

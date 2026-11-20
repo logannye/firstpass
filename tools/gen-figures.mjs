@@ -12117,6 +12117,101 @@ function tibialGrowthLines6895() {
   return parts.join('');
 }
 
+// Original simultaneous arterial and draining venous potassium concentrations (mmol/L) with original decimal precision.
+function exercisePotassium6909() {
+  const frame = ["<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"420\" viewBox=\"0 0 680 420\">", "<rect width=\"680\" height=\"420\" fill=\"white\"/>", "<g font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#151515\">", "<text x=\"40\" y=\"32\" font-size=\"19\">Plasma potassium (mmol/L)</text>", "<line x1=\"74\" x2=\"616\" y1=\"332\" y2=\"332\" stroke=\"#d2d2d2\"/>", "<text x=\"57\" y=\"338\" text-anchor=\"end\">3</text>", "<line x1=\"74\" x2=\"616\" y1=\"258\" y2=\"258\" stroke=\"#d2d2d2\"/>", "<text x=\"57\" y=\"264\" text-anchor=\"end\">4</text>", "<line x1=\"74\" x2=\"616\" y1=\"184\" y2=\"184\" stroke=\"#d2d2d2\"/>", "<text x=\"57\" y=\"190\" text-anchor=\"end\">5</text>", "<line x1=\"74\" x2=\"616\" y1=\"110\" y2=\"110\" stroke=\"#d2d2d2\"/>", "<text x=\"57\" y=\"116\" text-anchor=\"end\">6</text>", "<line x1=\"74\" x2=\"616\" y1=\"36\" y2=\"36\" stroke=\"#d2d2d2\"/>", "<text x=\"57\" y=\"42\" text-anchor=\"end\">7</text>", "<path d=\"M74 43 V332 H616\" stroke=\"#222\" stroke-width=\"2\" fill=\"none\"/>", "<text x=\"105\" y=\"361\" text-anchor=\"middle\">Rest</text>", "<text x=\"254\" y=\"361\" text-anchor=\"middle\">Late exercise</text>", "<text x=\"402\" y=\"361\" text-anchor=\"middle\">Recovery, 2 min</text>", "<text x=\"552\" y=\"361\" text-anchor=\"middle\">Recovery, 10 min</text>"].join('');
+  const end = ["<line x1=\"150\" x2=\"195\" y1=\"395\" y2=\"395\" stroke=\"#222\" stroke-width=\"2.5\"/>", "<circle cx=\"173\" cy=\"395\" r=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/>", "<text x=\"202\" y=\"400\">Artery</text>", "<line x1=\"337\" x2=\"382\" y1=\"395\" y2=\"395\" stroke=\"#222\" stroke-width=\"2.5\" stroke-dasharray=\"8 5\"/>", "<rect x=\"354\" y=\"391\" width=\"8\" height=\"8\" fill=\"#222\"/>", "<text x=\"390\" y=\"400\">Draining vein</text></g></svg>"].join('');
+  const times = [105, 254, 402, 552];
+  const artery = ['4.1', '5.3', '4.2', '4.0'],
+    vein = ['4.1', '6', '3.5', '4.0'];
+  function y(value, offset = 0) {
+    const coordinate = 332 - (Number(value) - 3) * 74 + offset;
+    return value.includes('.') ? coordinate.toFixed(1) : String(coordinate);
+  }
+  function series(values, offset, dash, circles) {
+    const xs = times.map(x => x + offset);
+    const coordinates = values.map((v, i) => xs[i] + ',' + y(v)).join(' ');
+    const markers = values.map((v, i) => circles ? '<circle cx="' + xs[i] + '" cy="' + y(v) + '" r="5" fill="white" stroke="#222" stroke-width="2"/>' : '<rect x="' + (xs[i] - 4) + '" y="' + y(v, -4) + '" width="8" height="8" fill="#222"/>').join('');
+    return '<polyline points="' + coordinates + '" fill="none" stroke="#222" stroke-width="2.6" stroke-dasharray="' + dash + '"/>' + markers;
+  }
+  return frame + series(artery, -4, 'none', true) + series(vein, 4, '8 5', false) + end;
+}
+
+function interruptedArchBranches6937() {
+  const elements = ['<svg xmlns="http://www.w3.org/2000/svg" width="810" height="435" viewBox="0 0 810 435">', '<title>Vessel connections on echocardiography</title><rect width="810" height="435" fill="white"/>', '<g font-family="Arial,sans-serif" fill="#171a1d"><text x="405" y="35" text-anchor="middle" font-size="23">Vessel connections</text>'];
+  function vessel(path, color = '#4a5056', width = 9) {
+    elements.push(`<path d="${path}" stroke="${color}" stroke-width="${width}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`);
+  }
+  function label(x, y, name, size = 17) {
+    elements.push(`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}">${name}</text>`);
+  }
+  // Each carotid joins the proximal arch. Both subclavian arteries join the distal segment.
+  vessel('M153 342 V205 Q153 159 209 159 H371');
+  for (const x of [241, 324]) vessel(`M${x} 159 V99`);
+  vessel('M416 159 H559 Q610 159 610 220 V344');
+  for (const x of [443, 554]) vessel(`M${x} 159 V99`);
+  vessel('M332 341 V280 Q332 249 357 249 H427');
+  vessel('M394 249 C451 244 499 210 546 158', '#333d49', 8);
+  label(135, 379, 'Ascending aorta');
+  label(344, 379, 'Main pulmonary artery');
+  label(630, 379, 'Descending aorta');
+  label(217, 83, 'Right carotid');
+  label(330, 83, 'Left carotid');
+  label(430, 68, 'Left subclavian');
+  label(580, 89, 'Right subclavian');
+  label(475, 285, 'Patent ductus');
+  label(391, 136, 'Gap', 15);
+  return elements.join('') + '</g></svg>';
+}
+function standingPressureComparison6939() {
+  const elements = ['<svg xmlns="http://www.w3.org/2000/svg" width="720" height="410" viewBox="0 0 720 410">', '<title>Continuous systolic pressure after becoming upright</title><rect width="720" height="410" fill="white"/>', '<g font-family="Arial,sans-serif" fill="#202328"><text x="360" y="35" text-anchor="middle" font-size="22">Systolic pressure after becoming upright</text>'];
+  const xForSeconds = seconds => 93 + seconds * 8.5;
+  const yForPressure = pressure => 275 - (pressure - 50) * 2.25;
+  // Keep the original decimal representation for integer-valued chart coordinates.
+  const coordinate = v => Number.isInteger(v) ? v.toFixed(1) : String(v);
+  for (const pressure of [60, 80, 100, 120]) {
+    const y = yForPressure(pressure);
+    elements.push(`<path d="M93 ${coordinate(y)} H620" fill="none" stroke="#d8dbdd"/><text x="80" y="${coordinate(y + 5)}" text-anchor="end" font-size="15">${pressure}</text>`);
+  }
+  for (const seconds of [0, 10, 20, 30, 40, 50, 60]) {
+    elements.push(`<text x="${coordinate(xForSeconds(seconds))}" y="300" text-anchor="middle" font-size="15">${seconds}</text>`);
+  }
+  elements.push('<text x="98" y="73" font-size="16">mm Hg</text><path d="M93 87 V275 H621" stroke="#222" fill="none" stroke-width="2"/><text x="355" y="332" text-anchor="middle" font-size="17">Seconds upright</text>');
+  const sampleSeconds = [0, 3, 6, 9, 13, 18, 25, 35, 60];
+  const recordings = [{
+    label: 'Active standing',
+    pressures: [120, 118, 90, 72, 85, 107, 119, 118, 118],
+    lineStyle: '',
+    legendStart: 147,
+    legendEnd: 192,
+    labelStart: 204
+  }, {
+    label: 'Passive tilt',
+    pressures: [120, 119, 116, 115, 115, 117, 119, 119, 120],
+    lineStyle: ' stroke-dasharray="10 6"',
+    legendStart: 390,
+    legendEnd: 439,
+    labelStart: 450
+  }];
+  for (const {
+    pressures,
+    lineStyle
+  } of recordings) {
+    const points = sampleSeconds.map((seconds, i) => `${coordinate(xForSeconds(seconds))},${coordinate(yForPressure(pressures[i]))}`).join(' ');
+    elements.push(`<polyline points="${points}" fill="none" stroke="#303840" stroke-width="3.4"${lineStyle}/>`);
+  }
+  for (const {
+    label,
+    lineStyle,
+    legendStart,
+    legendEnd,
+    labelStart
+  } of recordings) {
+    elements.push(`<path d="M${legendStart} 370 H${legendEnd}" stroke="#303840" stroke-width="3.4"${lineStyle}/><text x="${labelStart}" y="376" font-size="17">${label}</text>`);
+  }
+  return elements.join('') + '</g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12619,6 +12714,9 @@ export const FIGURES = {
   'q6869-reservoir.svg': () => reservoirPressure6869().replace(/\n$/, '') + '\n',
   'q6875-volume.svg': () => diastolicFilling6875().replace(/\n$/, '') + '\n',
   'q6895-lines.svg': tibialGrowthLines6895,
+  'q6909-leg-values.svg': exercisePotassium6909,
+  'q6937-branches.svg': interruptedArchBranches6937,
+  'q6939-standing.svg': standingPressureComparison6939,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
