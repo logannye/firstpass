@@ -1,4 +1,4 @@
-// A 7040-item BANK whose content mix matches the published USMLE Step 1 test
+// A 7080-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        139   1.97%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   763  10.84%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       831  11.80%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              694   9.86%  8-12
-//   Cardiovascular System                                    625   8.88%  7-11
-//   Respiratory & Renal/Urinary Systems                      901  12.80%  11-15
-//   Gastrointestinal System                                  555   7.88%  6-10
-//   Reproductive & Endocrine Systems                         971  13.79%  12-16
-//   Multisystem Processes & Disorders                        694   9.86%  8-12
-//   Biostatistics & Epidemiology/Population Health           347   4.93%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  520   7.39%  6-9
+//   Human Development                                        140   1.98%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   767  10.83%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       837  11.82%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              698   9.86%  8-12
+//   Cardiovascular System                                    628   8.87%  7-11
+//   Respiratory & Renal/Urinary Systems                      906  12.80%  11-15
+//   Gastrointestinal System                                  559   7.90%  6-10
+//   Reproductive & Endocrine Systems                         976  13.79%  12-16
+//   Multisystem Processes & Disorders                        697   9.84%  8-12
+//   Biostatistics & Epidemiology/Population Health           349   4.93%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  523   7.39%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 4579  65.04%  60-70
-//   Patient Care: Diagnosis                                   1594  22.64%  20-25
-//   Communication and Interpersonal Skills                     520   7.39%  6-9
-//   Practice-based Learning & Improvement                      347   4.93%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 4604  65.03%  60-70
+//   Patient Care: Diagnosis                                   1604  22.66%  20-25
+//   Communication and Interpersonal Skills                     523   7.39%  6-9
+//   Practice-based Learning & Improvement                      349   4.93%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -107769,5 +107769,626 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Shift extracellular water directly into neurons" }
     ],
     answer: "C"
+  },
+  {
+    id: "q7064",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences", "pathology"],
+    stem: "A 67-year-old man who had a left hemispheric stroke points to the correct picture when his therapist names a dog, a boy, or a girl. He can repeat each noun and the verbs “chases” and “follows.” When shown two drawings with the same characters doing opposite things, he chooses correctly for “the dog chases the boy.” For “the dog is chased by the boy,” he keeps choosing the drawing with the dog doing the chasing. The same error occurs when the sentences are printed. Which language function is most clearly impaired?",
+    options: [
+      { label: "A", text: "Assigning roles from sentence structure" },
+      { label: "B", text: "Discriminating individual speech sounds" },
+      { label: "C", text: "Recognizing familiar visual objects" },
+      { label: "D", text: "Retrieving names for familiar objects" },
+      { label: "E", text: "Sequencing articulatory movements" },
+      { label: "F", text: "Understanding individual action words" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7065",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A 42-year-old woman reports numbness after surgical repair of a lateral ankle fracture. Light touch is reduced across the central dorsum of her foot, including the skin just proximal to the second through fourth toes. Sensation remains intact in the first web space, along the lateral border of the fifth toe and on the sole. Ankle dorsiflexion and eversion are strong. Tapping the distal anterolateral leg reproduces the tingling. Which nerve segment best accounts for the deficit?",
+    options: [
+      { label: "A", text: "Common fibular nerve at the fibular neck" },
+      { label: "B", text: "Deep fibular nerve at the ankle" },
+      { label: "C", text: "Superficial fibular nerve distal to its muscular branches" },
+      { label: "D", text: "Sural nerve behind the lateral malleolus" },
+      { label: "E", text: "Tibial nerve in the tarsal tunnel" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7066",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A 49-year-old man with high triglycerides asks his dietitian whether he changed his intake of the long-chain omega-3 fatty acids EPA and DHA when he switched supplements. He has made no change in how often he eats fish. His former bottle listed 1,000 mg of fish oil per capsule, including 180 mg EPA and 120 mg DHA. He took two capsules daily. The new bottle lists 2,000 mg of fish oil per two-capsule serving, including 600 mg EPA and 400 mg DHA. He takes only one new capsule daily. What is the change in his daily EPA plus DHA intake from supplements?",
+    options: [
+      { label: "A", text: "Decrease of 100 mg" },
+      { label: "B", text: "Decrease of 200 mg" },
+      { label: "C", text: "Increase of 100 mg" },
+      { label: "D", text: "Increase of 400 mg" },
+      { label: "E", text: "No change" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7067",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 10-year-old boy falls from a climbing frame onto his left arm. The initial radiograph is shown. His hand is warm, and finger sensation and movement are preserved. During reduction, the surgeon pays particular attention to restoring the alignment of the shafts. If they united in the configuration shown, which pair of movements would be most directly limited by the altered bony relationship?",
+    options: [
+      { label: "A", text: "Elbow flexion and extension" },
+      { label: "B", text: "Finger flexion and extension" },
+      { label: "C", text: "Pronation and supination" },
+      { label: "D", text: "Shoulder abduction and adduction" },
+      { label: "E", text: "Wrist flexion and extension" }
+    ],
+    answer: "C",
+    media: { src: "img/q7067-arm.jpg", alt: "The two long bones above the left wrist have open distal growth plates. Both shafts change direction near the middle of the visible forearm, with a break and cortical offset at that level." }
+  },
+  {
+    id: "q7068",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 38-year-old man is recovering from a radial nerve injury following a humeral fracture. His wrist drops when the forearm is held horizontally. He can flex each finger against resistance, but he struggles to grip the handle of a shopping bag. During hand therapy, he squeezes the same dynamometer with the forearm supported, the elbow fixed, and the wrist held by a rigid splint in each of three positions. His pain score and the effort he reports are similar at every position. The splint is fitted so that it does not touch the fingers or the dynamometer. The graph shows the force with the hand relaxed and the peak force during each voluntary squeeze. Which mechanism best explains the change in voluntary grip with wrist position?",
+    options: [
+      { label: "A", text: "Activation of cutaneous pain receptors" },
+      { label: "B", text: "Altered length of the long finger flexors" },
+      { label: "C", text: "Immediate reinnervation of the wrist extensors" },
+      { label: "D", text: "Passive finger closure by the splint" },
+      { label: "E", text: "Recruitment of the thumb by the radial nerve" }
+    ],
+    answer: "B",
+    media: { src: "img/q7068-grip.svg", alt: "At 30 degrees of flexion, neutral, and 20 degrees of extension, the relaxed curve reads 1, 2, and 3 kg-force. The voluntary squeeze curve reads 9, 19, and 25 kg-force." }
+  },
+  {
+    id: "q7069",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 9-year-old boy is on the pediatric ward after an operation. His mother tells the nurse that he is much harder to wake than he was an hour ago. The nurse begins reassessing him and pages the surgical resident. The mother points to a card at the bedside with the number for the hospital’s family-activated rapid response team. She says, “You’re checking him, but I’m still worried. Am I allowed to call this number myself, or do we have to wait for the resident?” Which response should the nurse give?",
+    options: [
+      { label: "A", text: "“If you still feel worried after the resident examines him, ask the resident to activate that number for you.”" },
+      { label: "B", text: "“Keep the card handy. That line is for situations in which your child’s nurse has not yet contacted anyone.”" },
+      { label: "C", text: "“Let’s finish his vital signs first. If they cross the team’s alert thresholds, then it will be appropriate for you to call.”" },
+      { label: "D", text: "“The patient relations office can hear your concern while we wait. Would you like me to get that number?”" },
+      { label: "E", text: "“You can call now and describe the change you noticed. I’ll stay with him and continue checking him while help is coming.”" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7070",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 9-year-old girl with cystic fibrosis and pancreatic insufficiency has fallen from the 42nd to the 22nd weight percentile over a year. She has no recent pulmonary exacerbation. Her dietitian observes that she takes her prescribed pancreatic enzymes correctly with meals and snacks. Her stools are formed, and a recent assessment shows adequate fat absorption on this regimen. Her parents have been using reduced-fat products because they worry about diarrhea. She will reliably finish one small cup after school. The dietitian and family compare recipes for this serving size, with enzyme coverage appropriate to each recipe. They want a snack with at least 200 kcal and at least 7 g of protein. The listed nutrients supply all the energy in each serving.\n\nAvocado dip: Fat (g) 16, Carbohydrate (g) 12, Protein (g) 3\nBerry milk: Fat (g) 4, Carbohydrate (g) 23, Protein (g) 8\nCottage cheese with fruit: Fat (g) 3, Carbohydrate (g) 22, Protein (g) 9\nPeanut yogurt: Fat (g) 12, Carbohydrate (g) 16, Protein (g) 8\nSunflower smoothie: Fat (g) 12, Carbohydrate (g) 23, Protein (g) 6\n\nWhich recipe meets both goals at the volume she will finish?",
+    stemBlocks: [{"type": "paragraph", "text": "A 9-year-old girl with cystic fibrosis and pancreatic insufficiency has fallen from the 42nd to the 22nd weight percentile over a year. She has no recent pulmonary exacerbation. Her dietitian observes that she takes her prescribed pancreatic enzymes correctly with meals and snacks. Her stools are formed, and a recent assessment shows adequate fat absorption on this regimen. Her parents have been using reduced-fat products because they worry about diarrhea. She will reliably finish one small cup after school. The dietitian and family compare recipes for this serving size, with enzyme coverage appropriate to each recipe. They want a snack with at least 200 kcal and at least 7 g of protein. The listed nutrients supply all the energy in each serving."}, {"type": "table", "headers": ["Snack", "Fat (g)", "Carbohydrate (g)", "Protein (g)"], "rows": [["Avocado dip", "16", "12", "3"], ["Berry milk", "4", "23", "8"], ["Cottage cheese with fruit", "3", "22", "9"], ["Peanut yogurt", "12", "16", "8"], ["Sunflower smoothie", "12", "23", "6"]], "caption": "Macronutrient content per cup", "rowHeaders": true}, {"type": "paragraph", "text": "Which recipe meets both goals at the volume she will finish?"}],
+    options: [
+      { label: "A", text: "Avocado dip" },
+      { label: "B", text: "Berry milk" },
+      { label: "C", text: "Cottage cheese with fruit" },
+      { label: "D", text: "Peanut yogurt" },
+      { label: "E", text: "Sunflower smoothie" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7071",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "immunology"],
+    stem: "Reason for visit: A 30-year-old patient at 23 weeks of gestation is referred after an ultrasound showed mildly enlarged fetal cerebral ventricles. No specimen from the fetus has been tested.\n\nHistory: She works at a preschool and recalls several brief illnesses during this pregnancy. She asks whether a blood test can tell her exactly which illness mattered.\n\nLaboratory record: Maternal cytomegalovirus IgG was negative at 9 weeks. Stored serum from a visit at 17 weeks and serum from today are both IgG positive. Repeat testing of the stored samples together confirms the results.\n\nWhich conclusion about maternal or fetal infection is best supported?",
+    stemBlocks: [{"type": "heading", "text": "Reason for visit"}, {"type": "paragraph", "text": "A 30-year-old patient at 23 weeks of gestation is referred after an ultrasound showed mildly enlarged fetal cerebral ventricles. No specimen from the fetus has been tested."}, {"type": "heading", "text": "History"}, {"type": "paragraph", "text": "She works at a preschool and recalls several brief illnesses during this pregnancy. She asks whether a blood test can tell her exactly which illness mattered."}, {"type": "heading", "text": "Laboratory record"}, {"type": "paragraph", "text": "Maternal cytomegalovirus IgG was negative at 9 weeks. Stored serum from a visit at 17 weeks and serum from today are both IgG positive. Repeat testing of the stored samples together confirms the results."}, {"type": "paragraph", "text": "Which conclusion about maternal or fetal infection is best supported?"}],
+    options: [
+      { label: "A", text: "Fetal infection occurred before the 17-week maternal sample" },
+      { label: "B", text: "Maternal IgG seroconversion occurred between the 9- and 17-week samples" },
+      { label: "C", text: "Maternal infection began on the date of the 17-week sample" },
+      { label: "D", text: "The positive IgG at 23 weeks indicates a second infection since week 17" },
+      { label: "E", text: "The ultrasound finding establishes an earlier maternal reactivation" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7072",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A 56-year-old man is admitted with lobar pneumonia and neck stiffness. Streptococcus pneumoniae grows from both his blood and his cerebrospinal fluid. The laboratory reports the same intravenous penicillin minimum inhibitory concentration for both isolates, 0.5 µg/mL. An earlier blood culture report displayed “susceptible” when the pneumonia was the only known focus. His clinician now reviews the laboratory’s site-specific interpretive criteria before narrowing treatment. The organism has been reliably identified and the measurements confirmed. Intravenous penicillin is classified as susceptible at ≤2 µg/mL for nonmeningeal infections and at ≤0.06 µg/mL for meningitis. For meningitis, a value of ≥0.12 µg/mL is resistant. For which site does the reported MIC support intravenous penicillin susceptibility?",
+    options: [
+      { label: "A", text: "Both lung and meninges" },
+      { label: "B", text: "Lung only" },
+      { label: "C", text: "Meninges only" },
+      { label: "D", text: "Neither lung nor meninges" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7073",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 29-year-old rock climber grabbed a hold with his right hand to stop a fall. Since then, reaching overhead sometimes causes a painful click deep inside his shoulder. The joint has never dislocated. Passive motion is full. Rotator cuff strength is preserved, and there is no tenderness over the acromioclavicular joint. Magnetic resonance arthrography shows intact cuff tendons. At the top of the glenoid, contrast enters an irregular cleft that extends behind the attachment of the long head of the biceps and separates its anchor from the rim. Which diagnosis best explains the mechanical symptoms?",
+    options: [
+      { label: "A", text: "Acromioclavicular separation" },
+      { label: "B", text: "Adhesive capsulitis" },
+      { label: "C", text: "Anterior-inferior labral tear" },
+      { label: "D", text: "Long head of biceps tendon rupture" },
+      { label: "E", text: "Superior glenoid labral tear" },
+      { label: "F", text: "Supraspinatus tendon tear" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7074",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 34-year-old woman has a second episode of painful swelling of the entire left leg. Her first episode occurred after a long flight three years ago. She has had no recent travel, surgery, or pregnancy. Ultrasound shows an acute thrombus extending from the left common femoral vein into the pelvis. After the thrombus is removed, venography shows persistent focal narrowing of the left common iliac vein precisely where an artery crosses anterior to it. The contralateral veins are patent, and pelvic imaging shows no mass. Which diagnosis best accounts for the recurrent distribution?",
+    options: [
+      { label: "A", text: "Budd-Chiari syndrome" },
+      { label: "B", text: "Inferior vena cava agenesis" },
+      { label: "C", text: "May-Thurner syndrome" },
+      { label: "D", text: "Nutcracker syndrome" },
+      { label: "E", text: "Popliteal entrapment syndrome" },
+      { label: "F", text: "Primary venous valvular incompetence" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7075",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 51-year-old man with a history of heartburn reports fluid reaching his throat after meals. His burning pain improved after he started a proton pump inhibitor, but he still experiences the sensation of fluid rising while sitting upright. He undergoes combined esophageal impedance and pH monitoring. Liquid entering a recording segment causes its impedance to fall; a gas bolus causes it to rise. During one of his typical episodes, impedance falls first at the sensor 3 cm above the lower esophageal sphincter, then at the sensor 9 cm above it, and finally at the sensor 15 cm above it. At the distal sensor, pH falls from 6.8 to 5.3 before returning to baseline. Which event has the recording captured?",
+    options: [
+      { label: "A", text: "Antegrade movement of swallowed liquid" },
+      { label: "B", text: "Isolated acidification without bolus movement" },
+      { label: "C", text: "Retrograde movement of gastric gas" },
+      { label: "D", text: "Strongly acidic liquid reflux" },
+      { label: "E", text: "Weakly acidic liquid reflux" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7076",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology"],
+    stem: "A 48-year-old woman receiving chemotherapy for lymphoma is hospitalized with fever. Antibiotics are started. On the third hospital day she is afebrile and eating well. Her total leukocyte count has increased. The oncology team reviews both differentials to determine on which days her circulating neutrophil count was below 500/mm³. Which days meet that criterion?",
+    stemBlocks: [{"type": "paragraph", "text": "A 48-year-old woman receiving chemotherapy for lymphoma is hospitalized with fever. Antibiotics are started. On the third hospital day she is afebrile and eating well. Her total leukocyte count has increased. The oncology team reviews both differentials to determine on which days her circulating neutrophil count was below 500/mm³."}, {"type": "table", "headers": ["Measurement", "Day 1", "Day 3"], "rows": [["Leukocytes (/mm³)", "1,000", "2,000"], ["Segmented neutrophils", "46%", "12%"], ["Band neutrophils", "6%", "8%"], ["Lymphocytes", "42%", "74%"], ["Monocytes", "6%", "6%"]]}, {"type": "paragraph", "text": "Which days meet that criterion?"}],
+    options: [
+      { label: "A", text: "Both days" },
+      { label: "B", text: "Day 1 only" },
+      { label: "C", text: "Day 3 only" },
+      { label: "D", text: "Neither day" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7077",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pharmacology", "nutrition"],
+    stem: "A 24-year-old man with type 1 diabetes has twice woken from an afternoon nap with tremor and sweating. On both occasions a fingerstick confirmed a glucose concentration below 55 mg/dL. He uses rapid-acting lispro with meals and long-acting glargine at night. His breakfast and overnight glucose records are stable. For three afternoons his lunch contained 60 g of carbohydrate and he took the prescribed meal dose immediately before eating. On each day a reading 75 minutes after lunch was approximately 210 mg/dL. On the first two days he took additional lispro at that point. On the third day he took no additional insulin and his glucose was 118 mg/dL four hours after eating. He had no exercise or alcohol on any of the three days. Which explanation best accounts for his episodes?",
+    stemBlocks: [{"type": "heading", "text": "History"}, {"type": "paragraph", "text": "A 24-year-old man with type 1 diabetes has twice woken from an afternoon nap with tremor and sweating. On both occasions a fingerstick confirmed a glucose concentration below 55 mg/dL. He uses rapid-acting lispro with meals and long-acting glargine at night. His breakfast and overnight glucose records are stable."}, {"type": "heading", "text": "Glucose and meal record"}, {"type": "paragraph", "text": "For three afternoons his lunch contained 60 g of carbohydrate and he took the prescribed meal dose immediately before eating. On each day a reading 75 minutes after lunch was approximately 210 mg/dL. On the first two days he took additional lispro at that point. On the third day he took no additional insulin and his glucose was 118 mg/dL four hours after eating. He had no exercise or alcohol on any of the three days."}, {"type": "paragraph", "text": "Which explanation best accounts for his episodes?"}],
+    options: [
+      { label: "A", text: "Delayed absorption of meal carbohydrate" },
+      { label: "B", text: "Excessive activity of basal insulin" },
+      { label: "C", text: "Increased glucose uptake during exercise" },
+      { label: "D", text: "Insufficient carbohydrate in the meal" },
+      { label: "E", text: "Overlap of two rapid-acting insulin doses" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7078",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A 22-year-old woman with transfusion-dependent beta-thalassemia is admitted with fever, diarrhea, and right lower quadrant pain. Blood cultures grow Yersinia enterocolitica, and she begins appropriate antibiotic treatment. She has received red cells every three weeks since childhood. Liver imaging six months ago showed increased iron stores despite ongoing chelation. She also receives treatment for hypoparathyroidism, primary hypothyroidism, and hypogonadism. Today her creatinine and neutrophil count are unchanged from her outpatient values. Her physicians expect her iron overload to require long-term therapy. Which of these medications should be interrupted specifically because she has developed an invasive infection with this organism?",
+    options: [
+      { label: "A", text: "Calcitriol" },
+      { label: "B", text: "Deferoxamine" },
+      { label: "C", text: "Estradiol" },
+      { label: "D", text: "Folic acid" },
+      { label: "E", text: "Levothyroxine" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7079",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 19-year-old woman has throbbing pain in her great toe. The area of greatest tenderness is shown. Examination confirms a small fluctuant collection. Which part of the toe contains the visible collection, and which structure must remain functional to produce a new nail plate as the toe heals?",
+    optionHeaders: ["Site of collection", "Structure producing new nail plate"],
+    options: [
+      { label: "A", text: "Lateral nail fold, Germinal matrix", cells: ["Lateral nail fold", "Germinal matrix"] },
+      { label: "B", text: "Lateral nail fold, Hyponychium", cells: ["Lateral nail fold", "Hyponychium"] },
+      { label: "C", text: "Lateral nail fold, Nail plate", cells: ["Lateral nail fold", "Nail plate"] },
+      { label: "D", text: "Nail bed, Germinal matrix", cells: ["Nail bed", "Germinal matrix"] },
+      { label: "E", text: "Nail bed, Hyponychium", cells: ["Nail bed", "Hyponychium"] },
+      { label: "F", text: "Nail bed, Nail plate", cells: ["Nail bed", "Nail plate"] },
+      { label: "G", text: "Toe pulp, Germinal matrix", cells: ["Toe pulp", "Germinal matrix"] },
+      { label: "H", text: "Toe pulp, Hyponychium", cells: ["Toe pulp", "Hyponychium"] },
+      { label: "I", text: "Toe pulp, Nail plate", cells: ["Toe pulp", "Nail plate"] }
+    ],
+    answer: "A",
+    media: { src: "img/q7079-toe.jpg", alt: "A yellow-white pocket and swelling lie immediately beside one long edge of the great toenail. The broad central nail plate and the opposite edge remain visible." }
+  },
+  {
+    id: "q7080",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "An intern is handing over the care of a woman who underwent abdominal surgery this morning. She is awake, her systolic pressure is 108 mm Hg, and she has needed one dressing change. The surgical team wants to be called overnight if her systolic pressure falls below 95 mm Hg or if a second dressing becomes saturated within an hour. The incoming intern has the correct written plan. Together they have checked the patient’s identity and the room number on the handoff list. When asked about each value separately, the incoming intern gives the correct pressure threshold and the correct interval between dressing changes. As the outgoing intern turns to leave, the incoming intern says, “I’ll call if another dressing soaks through and her pressure falls below 95.” Which response by the outgoing intern best completes this handoff?",
+    options: [
+      { label: "A", text: "“Either finding warrants a call. When would you call?”" },
+      { label: "B", text: "“I’ll ask the nurse to watch both findings closely.”" },
+      { label: "C", text: "“I’ll highlight both findings on your copy before leaving.”" },
+      { label: "D", text: "“Let’s repeat her blood pressure together before I leave.”" },
+      { label: "E", text: "“Read the plan and call me if anything is unclear.”" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7081",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 55-year-old man is evaluated during a study of fluid losses from his ileostomy. When output is low, his renal plasma flow is 600 mL/min and his glomerular filtration rate is 120 mL/min. On a day with larger losses, these values are 400 mL/min and 100 mL/min, respectively. His arterial plasma albumin concentration is the same on both days, and negligible albumin enters the filtrate. Consider only the effect of filtration on the blood leaving the glomeruli. On the second day, how do the resulting protein osmotic pressure and its contribution to peritubular fluid uptake compare with the first day?",
+    optionHeaders: ["Postglomerular protein osmotic pressure", "Effect on fluid uptake"],
+    options: [
+      { label: "A", text: "Lower, Less uptake", cells: ["Lower", "Less uptake"] },
+      { label: "B", text: "Lower, More uptake", cells: ["Lower", "More uptake"] },
+      { label: "C", text: "Higher, Less uptake", cells: ["Higher", "Less uptake"] },
+      { label: "D", text: "Higher, More uptake", cells: ["Higher", "More uptake"] },
+      { label: "E", text: "Unchanged, No change", cells: ["Unchanged", "No change"] }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7082",
+    system: "human-development",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences"],
+    stem: "At a 3-year-old boy’s well-child visit, he picks up a wooden block and presses it to the wall. “Ding-dong! The doorbell is broken,” he says. He then uses the same block as a screwdriver to repair the pretend doorbell. His father is completing a questionnaire and has not demonstrated either action. Which developmental behavior is most directly illustrated?",
+    options: [
+      { label: "A", text: "Deferred imitation" },
+      { label: "B", text: "Object permanence" },
+      { label: "C", text: "Parallel play" },
+      { label: "D", text: "Social referencing" },
+      { label: "E", text: "Symbolic play" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7083",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences", "physiology"],
+    stem: "A 23-year-old woman with bulimia nervosa enters a treatment program after several months of daily self-induced vomiting. She had been eating regular meals between binges. The vomiting stops on admission. During the next four days her weight rises 3 kg and both ankles become edematous. She has received no intravenous fluids. Her serum albumin, phosphate, and creatinine concentrations are normal, and urinalysis shows no protein. Hypokalemia and metabolic alkalosis present on admission are improving. Persistence of which response to her previous losses most directly explains the new edema?",
+    options: [
+      { label: "A", text: "Aldosterone secretion" },
+      { label: "B", text: "Atrial natriuretic peptide release" },
+      { label: "C", text: "Glomerular albumin leakage" },
+      { label: "D", text: "Insulin-mediated phosphate uptake" },
+      { label: "E", text: "Renal bicarbonate wasting" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7084",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology"],
+    stem: "At a family reunion, eight people eat the same cold pasta dish. Six develop nausea and repeated vomiting within 2 hours. Four relatives who eat everything except the pasta remain well. The affected guests have abdominal cramps without fever or bloody stool, and all are eating normally the next morning. Which process best explains this cluster?",
+    options: [
+      { label: "A", text: "Adherence of protozoa to duodenal mucosa" },
+      { label: "B", text: "Ingestion of a preformed emetic toxin" },
+      { label: "C", text: "Invasion of the colonic epithelium" },
+      { label: "D", text: "Production of enterotoxin after intestinal colonization" },
+      { label: "E", text: "Viral replication in intestinal epithelium" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7085",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology"],
+    stem: "A 37-year-old woman brings the results of two evaluations for low oxygen saturation. The first was obtained on the afternoon she arrived at a mountain lodge, before taking any medication. The second was obtained at sea level while she was drowsy after procedural sedation. On both occasions she breathed room air and had a normal alveolar–arterial oxygen difference for her age. Her arterial carbon dioxide tension was 30 mm Hg at the lodge and 61 mm Hg during sedation. Which pair best explains her low arterial oxygen tension?",
+    optionHeaders: ["At the mountain lodge", "During sedation"],
+    options: [
+      { label: "A", text: "Hypoventilation, Diffusion limitation", cells: ["Hypoventilation", "Diffusion limitation"] },
+      { label: "B", text: "Hypoventilation, Right-to-left shunt", cells: ["Hypoventilation", "Right-to-left shunt"] },
+      { label: "C", text: "Low inspired oxygen tension, Hypoventilation", cells: ["Low inspired oxygen tension", "Hypoventilation"] },
+      { label: "D", text: "Low inspired oxygen tension, Ventilation–perfusion mismatch", cells: ["Low inspired oxygen tension", "Ventilation–perfusion mismatch"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7086",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 52-year-old man is intubated for surgery. His chest rises easily with assisted breaths until shortly after he receives intravenous fentanyl. At the same pressure delivered by hand, his tidal volume suddenly becomes very small. His jaw, abdomen, and limbs are tense. The endotracheal tube remains in the trachea, a suction catheter passes freely, and breath sounds are present bilaterally without wheezing. Ventilation becomes easy again immediately after a neuromuscular blocker relaxes his muscles. Which adverse effect best explains the abrupt change?",
+    options: [
+      { label: "A", text: "Bronchial smooth muscle contraction" },
+      { label: "B", text: "Chest wall muscle rigidity" },
+      { label: "C", text: "Depression of medullary respiratory drive" },
+      { label: "D", text: "Obstruction by vocal cord closure" },
+      { label: "E", text: "Paralysis of the diaphragm" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7087",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A 31-year-old woman at 14 weeks of gestation stops eating a liver spread she used to have every day. Her dietitian estimates that her remaining foods and prenatal vitamin supply 470 micrograms of retinol activity equivalents daily. Her target is 770 micrograms. She wants a replacement food that supplies the difference without adding any preformed vitamin A. The only vitamin A source in the food is naturally occurring beta-carotene. Each 12 micrograms of beta-carotene in food supplies one microgram of retinol activity equivalents. How much beta-carotene should the daily portion provide?",
+    options: [
+      { label: "A", text: "300 micrograms" },
+      { label: "B", text: "600 micrograms" },
+      { label: "C", text: "3,600 micrograms" },
+      { label: "D", text: "5,640 micrograms" },
+      { label: "E", text: "9,240 micrograms" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7088",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A 5-year-old boy with congenital sucrase-isomaltase deficiency began taking an oral yeast-derived sucrase with meals. His mother mixes it in cool water, gives half at the beginning of the meal and the remainder during the meal. At home he can now eat a small portion of sweetened custard without diarrhea. At preschool the same custard causes cramping and watery stools. His mother supplies the custard and the enzyme for both settings. The preschool nurse uses the prescribed amount from a refrigerated bottle and gives it at the same times as his mother. The child finishes each dose, which the nurse mixes into cold orange juice because he prefers the taste. He tolerates the same serving of juice on its own. Which change would best preserve the activity of his enzyme at preschool?",
+    options: [
+      { label: "A", text: "Add lactase to the juice" },
+      { label: "B", text: "Give both portions after the meal" },
+      { label: "C", text: "Mix the dose into cool water" },
+      { label: "D", text: "Stir the dose into hot custard" },
+      { label: "E", text: "Use more juice to dilute each portion" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7089",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["behavioral-sciences"],
+    stem: "A clinic refers a patient for definitive testing whenever either of two screening assays is positive. It can stop screening after the first positive result. Running assay A costs $10, and running assay B costs $6. Both can use the same stored sample, results do not depend on order, and every patient with a negative first result completes the second assay. A pilot study obtained both results in 400 people. Which testing order would have produced the same referrals at the lower total assay cost in this group, and how much would it have saved?\n\nPilot results\nScreening pattern | Disease present | Disease absent\nBoth positive | 52 | 12\nOnly A positive | 18 | 36\nOnly B positive | 8 | 24\nBoth negative | 22 | 228",
+    options: [
+      { label: "A", text: "Assay A first, $132" },
+      { label: "B", text: "Assay A first, $220" },
+      { label: "C", text: "Assay A first, $252" },
+      { label: "D", text: "Assay B first, $132" },
+      { label: "E", text: "Assay B first, $220" },
+      { label: "F", text: "Assay B first, $252" }
+    ],
+    answer: "F"
+  },
+  {
+    id: "q7090",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 66-year-old man with emphysema is receiving mechanical ventilation during surgery. There is no leak around the endotracheal tube, and he makes no spontaneous breathing efforts. After the ventilator rate is increased, the anesthesiologist suspects that some gas that could still leave the lungs is being retained at the end of expiration. For a single breath, the next inflation is delayed while the expiratory valve remains open. The graph shows outward flow during that interval. On the usual schedule, the next inflation would have begun at the dashed line. How much additional gas leaves his lungs between that line and the point when outward flow stops?",
+    options: [
+      { label: "A", text: "90 mL" },
+      { label: "B", text: "180 mL" },
+      { label: "C", text: "270 mL" },
+      { label: "D", text: "360 mL" },
+      { label: "E", text: "540 mL" }
+    ],
+    answer: "B",
+    media: { src: "img/q7090-expiration.svg", alt: "The dashed line lies at 1 second, where outward flow measures 0.18 L/s. Flow then declines in a straight line to zero at 3 seconds." }
+  },
+  {
+    id: "q7091",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology", "physiology"],
+    stem: "A 7-year-old boy comes to the office for a new eruption. The photograph shows the skin finding that his parents first noticed this morning. His school has reported both chickenpox and fifth disease. The boy stayed with a relative six days ago and again today. The relative has recently undergone organ transplantation, and her physician wants to assess the two contacts. The boy has a normal immune system. The parents have no temperature or symptom record from his earlier visit. Which illness best fits the photographed finding, and which contact would usually carry the greater risk of transmission?",
+    optionHeaders: ["Illness in the photographed child", "Visit of greater concern"],
+    options: [
+      { label: "A", cells: ["Erythema infectiosum", "Six days earlier"], text: "Erythema infectiosum, Six days earlier" },
+      { label: "B", cells: ["Erythema infectiosum", "Today"], text: "Erythema infectiosum, Today" },
+      { label: "C", cells: ["Varicella", "Six days earlier"], text: "Varicella, Six days earlier" },
+      { label: "D", cells: ["Varicella", "Today"], text: "Varicella, Today" }
+    ],
+    answer: "A",
+    media: { src: "img/q7091-cheek.jpg", alt: "A broad patch of pink-red skin covers the visible cheek, with paler skin immediately around the lips." }
+  },
+  {
+    id: "q7092",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology"],
+    stem: "A 61-year-old woman with bronchiectasis has worsening cough, fatigue, and weight loss. CT shows small nodules and a new cavity. She lived with a relative who had tuberculosis many years ago, and an interferon-gamma release assay obtained four years ago was positive. A field from a Ziehl–Neelsen-stained sputum specimen is shown. The laboratory has enough sputum for a rapid test directed specifically at the tuberculosis complex while culture is pending. Which observation should be entered for this field, and which test would best address whether the current respiratory specimen contains the tuberculosis complex?",
+    optionHeaders: ["Smear field", "Next test"],
+    options: [
+      { label: "A", cells: ["No acid-fast forms seen", "Interferon-gamma release assay"], text: "No acid-fast forms seen, Interferon-gamma release assay" },
+      { label: "B", cells: ["No acid-fast forms seen", "Tuberculosis-complex nucleic acid test"], text: "No acid-fast forms seen, Tuberculosis-complex nucleic acid test" },
+      { label: "C", cells: ["Red acid-fast rods seen", "Interferon-gamma release assay"], text: "Red acid-fast rods seen, Interferon-gamma release assay" },
+      { label: "D", cells: ["Red acid-fast rods seen", "Tuberculosis-complex nucleic acid test"], text: "Red acid-fast rods seen, Tuberculosis-complex nucleic acid test" }
+    ],
+    answer: "D",
+    media: { src: "img/q7092-sputum.jpg", alt: "Several slender red rods are visible singly and in a small cluster against pale blue background material." }
+  },
+  {
+    id: "q7093",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 29-year-old woman with autoimmune adrenal insufficiency attends a prenatal visit at 25 weeks. She takes hydrocortisone and fludrocortisone. Before conception, her endocrinologist occasionally used plasma renin activity to help monitor the salt-retaining replacement. Today, renin is twice the upper limit printed for nonpregnant adults. She has had no vomiting or salt craving. Her seated and standing blood pressures are similar, weight gain is appropriate, and serum sodium and potassium are normal. Which finding would most strongly support increasing the mineralocorticoid dose at a subsequent visit?",
+    options: [
+      { label: "A", text: "An increase in circulating cortisol-binding globulin" },
+      { label: "B", text: "An isolated further rise in plasma renin" },
+      { label: "C", text: "Dependent edema with elevated blood pressure" },
+      { label: "D", text: "New salt craving with symptomatic orthostasis" },
+      { label: "E", text: "Stable potassium with appropriate gestational weight gain" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7094",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 40-year-old woman develops symmetric leg and arm weakness two weeks after a diarrheal illness. Deep tendon reflexes are absent. Nerve conduction studies show slowing in several motor nerves. She improves after intravenous immune globulin and is discharged with a provisional diagnosis of Guillain-Barré syndrome. Her neurologist follows her serially because a chronic inflammatory demyelinating neuropathy can also begin abruptly. Which subsequent finding would most strongly favor the chronic process?",
+    options: [
+      { label: "A", text: "Absent ankle reflexes after walking returns to normal" },
+      { label: "B", text: "New loss of previously recovered strength at week 12" },
+      { label: "C", text: "Persistent fatigue when climbing stairs at week 12" },
+      { label: "D", text: "Persistent slowing of motor conduction at week 4" },
+      { label: "E", text: "Slow improvement of toe extension during the first month" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7095",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A woman with advanced neurodegenerative disease can no longer understand treatment decisions. She cannot safely meet her nutritional needs by mouth. While she still had capacity, she discussed this exact possibility with her physician, declined gastrostomy even if it would prolong her life, and named her husband as her health care agent. He was present at that discussion. At today’s meeting he says, “I know what she wrote. I’m afraid I’ll be giving up on her unless I sign for the tube.” The directive leaves other care decisions to him. Which response best addresses his concern?",
+    options: [
+      { label: "A", text: "“As her agent, you can consent to the tube if you believe it would prolong her life.”" },
+      { label: "B", text: "“Could you ask your family to agree on whether her choice about the tube still fits?”" },
+      { label: "C", text: "“Let’s wait to decide about the tube until you feel more certain about what she wanted.”" },
+      { label: "D", text: "“She made the tube decision herself. Can we talk about how you can help us care for her now?”" },
+      { label: "E", text: "“Since she declined the tube, I suggest we stop considering any treatment that could prolong life.”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7096",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 62-year-old man transfers his eye care to a new clinic. He remembers that his right retina was treated with a laser, but the procedure note has not arrived. The photograph shows the retina at today’s visit. From the distribution of the old laser marks, which treatment goal best explains the procedure he underwent?",
+    options: [
+      { label: "A", text: "Confine new vessel treatment to one occluded branch vein territory" },
+      { label: "B", text: "Create an adhesive border around a single retinal tear" },
+      { label: "C", text: "Reduce the stimulus for new vessels from widespread retinal ischemia" },
+      { label: "D", text: "Seal individual leaking microaneurysms near the macula" },
+      { label: "E", text: "Treat diffuse edema with a grid centered on the macula" }
+    ],
+    answer: "C",
+    media: { src: "img/q7096-fundus.jpg", alt: "Fundus with many pale round marks above, below and to both sides of the central retina. The region around the macular center is relatively free of these marks." }
+  },
+  {
+    id: "q7097",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A woman who tracks her menstrual cycles is certain of the first day of her last period. Her cycles usually last 38–43 days. During the cycle in which she conceived, her home luteinizing hormone test first became positive on day 27. At a visit 9 weeks after the period began, crown–rump length corresponds to 7 weeks of gestation and cardiac activity is present. Fourteen days later, the measurement corresponds to 9 weeks. Which event best explains the persistent difference between the menstrual and ultrasound dates?",
+    options: [
+      { label: "A", text: "Delayed fertilization after ovulation" },
+      { label: "B", text: "Earlier implantation" },
+      { label: "C", text: "Earlier ovulation" },
+      { label: "D", text: "Later ovulation" },
+      { label: "E", text: "Slower interval embryonic growth" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7098",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 7-year-old child with chronic cholestatic liver disease eats less as abdominal distention worsens. At two visits four months apart, the same dietitian takes arm measurements using the same protocol. There is no arm edema at either visit. Weight rises as ascites accumulates. The age-adjusted triceps skinfold falls from the 40th to the 8th percentile. Mid-arm muscle circumference, estimated from upper-arm circumference and skinfold, stays near the 40th percentile. Which change in nutritional status is best supported?",
+    options: [
+      { label: "A", text: "Expansion of muscle mass" },
+      { label: "B", text: "Increase in total fat stores" },
+      { label: "C", text: "Isolated loss of muscle mass" },
+      { label: "D", text: "Loss of subcutaneous fat stores" },
+      { label: "E", text: "Parallel depletion of muscle and fat" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7099",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["behavioral-sciences"],
+    stem: "A randomized rehabilitation trial enrolled 280 adults who could walk 20 meters without personal assistance. After eight weeks, the exercise group completed a 6-minute walk a mean of 38 meters farther than controls. Follow-up was complete. A patient with the same underlying neurologic disease uses a wheelchair full-time. Her goal is to transfer from the chair to the bed independently. Which additional result would best address whether the program can help her achieve that goal?",
+    options: [
+      { label: "A", text: "A more precise walking-distance estimate in the original study population" },
+      { label: "B", text: "A walking-distance estimate among participants with the same disease duration" },
+      { label: "C", text: "Attendance rates among wheelchair users offered the same exercise program" },
+      { label: "D", text: "Transfer outcomes in wheelchair users randomized to the program or usual care" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7100",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A 6-year-old girl with phenylalanine hydroxylase deficiency has fallen below her treatment target on three plasma phenylalanine measurements. Her parents recently replaced nearly all of her allotted natural protein with phenylalanine-free medical food. The dietitian confirms adequate calories and tyrosine intake. When the team restores a measured portion of her prescribed natural protein, which cellular process can benefit directly from the added phenylalanine even if the child cannot convert it to tyrosine?",
+    options: [
+      { label: "A", text: "Conversion of DOPA to dopamine" },
+      { label: "B", text: "Formation of melanin from tyrosine" },
+      { label: "C", text: "Incorporation into growing polypeptides" },
+      { label: "D", text: "Iodination of thyroglobulin tyrosines" },
+      { label: "E", text: "Synthesis of serotonin from tryptophan" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7101",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "An infant undergoes catheter closure of a patent ductus arteriosus. The implant and two labeled vessels are shown in the echocardiographic image. At follow-up, Doppler sampling of the vessel at the upper arrowhead shows a new focal flow acceleration immediately beside the implant. Velocity is 3.5 m/s there and 1.1 m/s in the vessel at the lower arrowhead. Previously both velocities were below 1.5 m/s. Which additional finding would most directly support clinically important obstruction at the site of the new jet?",
+    options: [
+      { label: "A", text: "Lower left than right pulmonary perfusion" },
+      { label: "B", text: "Lower right than left radial pulse amplitude" },
+      { label: "C", text: "Reduced systolic pressure in both arms relative to the legs" },
+      { label: "D", text: "Similar pulse delay in both arms and both legs" },
+      { label: "E", text: "Weaker femoral than right brachial pulses" }
+    ],
+    answer: "E",
+    media: { src: "img/q7101-echo.jpg", alt: "Grayscale echocardiogram with an echogenic implant between two arrows. The upper arrow, labeled A, points down and left. The lower arrow, labeled P, points right toward the adjacent vessel." }
+  },
+  {
+    id: "q7102",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "immunology"],
+    stem: "A 5-year-old boy is seen after recovery from bacteremic pneumococcal pneumonia. The isolate had a 19F capsule, an antigen in the conjugate vaccine he received. The clinical immunology laboratory reviews an archived serum specimen collected before this illness. His concentration of IgG binding to 19F capsule is similar to that of vaccinated controls. In a separate functional test, his antibody shows little ability to promote phagocytic killing of 19F pneumococci compared with control antibody. The same complement and phagocytes are used for both samples. The child’s antibody performs normally against a second serotype. Which abnormality do these findings demonstrate?",
+    options: [
+      { label: "A", text: "Absence of IgG binding to 19F" },
+      { label: "B", text: "Defective killing by the child’s neutrophils" },
+      { label: "C", text: "Failure of the child’s complement cascade" },
+      { label: "D", text: "General failure of capsular antibody production" },
+      { label: "E", text: "Poor opsonic activity against type 19F" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7103",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences", "physiology"],
+    stem: "A 66-year-old woman recovering from a stroke has trouble following spoken instructions during therapy. Her hearing is adequate for ordinary conversation. The therapist tests her using familiar objects and gives a new sequence each time. For all tasks the woman answers by pointing, so no spoken response is required. The tasks alternate and she remains attentive throughout.\n\nPoint to one named object: Correct trials 10/10\nAfter four names, identify which objects were named, in any order: Correct trials 9/10\nAfter four names, point to the same objects in their original order: Correct trials 3/10\nPoint successively to four objects while the therapist indicates each one: Correct trials 10/10\n\nWhich function is most specifically impaired by this pattern?",
+    stemBlocks: [{"type": "paragraph", "text": "A 66-year-old woman recovering from a stroke has trouble following spoken instructions during therapy. Her hearing is adequate for ordinary conversation. The therapist tests her using familiar objects and gives a new sequence each time. For all tasks the woman answers by pointing, so no spoken response is required. The tasks alternate and she remains attentive throughout."}, {"type": "table", "headers": ["Task", "Correct trials"], "rows": [["Point to one named object", "10/10"], ["After four names, identify which objects were named, in any order", "9/10"], ["After four names, point to the same objects in their original order", "3/10"], ["Point successively to four objects while the therapist indicates each one", "10/10"]], "caption": "Performance with the same familiar objects", "rowHeaders": true}, {"type": "paragraph", "text": "Which function is most specifically impaired by this pattern?"}],
+    options: [
+      { label: "A", text: "Auditory detection of individual words" },
+      { label: "B", text: "Brief retention of serial order" },
+      { label: "C", text: "Comprehension of noun meanings" },
+      { label: "D", text: "Execution of successive pointing movements" },
+      { label: "E", text: "Recognition of familiar visual objects" },
+      { label: "F", text: "Speech articulation" }
+    ],
+    answer: "B"
   }
 ];
