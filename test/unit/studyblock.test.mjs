@@ -565,6 +565,50 @@ for (const [blocks, inventory, seed = 1] of [
   });
 }
 
+for (const [timing, inventory, blocks, seed] of [
+  // C always supplies a diagnosis. A has three fresh diagnoses for its eight
+  // seats in four blocks, so at least three blocks must use both diagnosis seats.
+  ['before', [['a', 2, 8, 3], ['b', 2, 7, 0], ['c', 1, 1, 1]], 4, 4],
+  // C exhausts its two fresh items after block two. Taking a necessary C
+  // repeat in block three still leaves two future blocks to reserve for A and B.
+  ['after', [['a', 2, 10, 4], ['b', 2, 8, 4], ['c', 1, 2, 0]], 5, 11],
+]) {
+  test(`use an earlier diagnosis seat ${timing} another system exhausts its fresh pool`, () => {
+    const fixed = pct => ({ min: pct, max: pct });
+    const spec = {
+      systems: { a: fixed(40), b: fixed(40), c: fixed(20) },
+      competencies: { diagnosis: { min: 20, max: 40 }, knowledge: { min: 60, max: 80 } },
+    };
+    const bank = [], seen = new Set();
+    for (const [system, previous, fresh, diagnoses] of inventory) {
+      for (let i = 0; i < previous; i++) {
+        const id = system + 'seen' + i;
+        bank.push({ id, system, competency: i === 0 && system !== 'b' ? 'diagnosis' : 'knowledge' });
+        seen.add(id);
+      }
+      for (let i = 0; i < fresh; i++) {
+        bank.push({ id: system + i, system, competency: i < diagnoses ? 'diagnosis' : 'knowledge' });
+      }
+    }
+    const history = [[...seen]], rng = blockplan.seededRng(seed);
+    for (let index = 0; index < blocks; index++) {
+      const block = blockplan.planStudyBlock(bank, history, 5, spec, rng);
+      assert.deepEqual(countBy(block, 'system'), { a: 2, b: 2, c: 1 });
+      const diagnoses = block.filter(q => q.competency === 'diagnosis').length;
+      assert.ok(diagnoses >= 1 && diagnoses <= 2);
+      for (const system of Object.keys(spec.systems)) {
+        const picks = block.filter(q => q.system === system);
+        const unseen = bank.filter(q => q.system === system && !seen.has(q.id)).length;
+        assert.equal(picks.filter(q => seen.has(q.id)).length, Math.max(0, picks.length - unseen),
+          `block ${index + 1}, system ${system}`);
+      }
+      history.push(block.map(q => q.id));
+      for (const q of block) seen.add(q.id);
+    }
+  });
+}
+
+
 test('use room inside the task range to keep the remaining full study blocks fresh', () => {
   const spec = {
     systems: { clinical: { min: 100, max: 100 } },
