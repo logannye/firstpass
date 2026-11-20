@@ -13248,6 +13248,22 @@ function graftResponse7882() {
   return svg.join('');
 }
 
+function pharyngealRetention7916() {
+  const svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="690" height="315" viewBox="0 0 690 315"><title>Residual pharyngeal contrast after three upright swallows</title><rect width="690" height="315" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#263b46">'];
+  svg.push('<text x="345" y="26" text-anchor="middle" font-size="19">Residual contrast following each swallow</text><rect x="194" y="42" width="18" height="12" fill="#225879"/><text x="220" y="54">Patient’s left recess</text><rect x="403" y="42" width="18" height="12" fill="#bb7455"/><text x="429" y="54">Patient’s right recess</text>');
+  const y = v => 226 - 135 * v / 40;
+  for (const v of [0, 10, 20, 30, 40]) svg.push('<path d="M105 ' + y(v) + 'H630" stroke="#d1dbdf"/><text x="92" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>');
+  const left = [4, 5, 3],
+    right = [31, 35, 33];
+  for (let i = 0; i < 3; i++) {
+    const x = 176 + 158 * i;
+    for (const [value, color, offset] of [[left[i], '#225879', 0], [right[i], '#bb7455', 35]]) svg.push('<rect x="' + (x + offset) + '" y="' + y(value) + '" width="30" height="' + (226 - y(value)) + '" fill="' + color + '"/>');
+    svg.push('<text x="' + (x + 32) + '" y="252" text-anchor="middle">Swallow ' + (i + 1) + '</text>');
+  }
+  svg.push('<text transform="translate(35 160) rotate(-90)" text-anchor="middle">Bolus retained (%)</text></g></svg>\n');
+  return svg.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13795,6 +13811,7 @@ export const FIGURES = {
   'q7835-context.svg': () => contextResponses7835().replace(/\n$/, '') + '\n',
   'q7845-rebreathing.svg': () => inertGasDisappearance7845().replace(/\n$/, '') + '\n',
   'q7882-graft.svg': () => graftResponse7882().replace(/\n$/, '') + '\n',
+  'q7916-retention.svg': () => pharyngealRetention7916().replace(/\n$/, '') + '\n',
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

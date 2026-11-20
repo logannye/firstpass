@@ -1,7 +1,7 @@
 {
-  "total": 530,
+  "total": 535,
   "cdc": {
-    "count": 182,
+    "count": 186,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -149,7 +149,7 @@
     ]
   },
   "cc0": {
-    "count": 254,
+    "count": 255,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
