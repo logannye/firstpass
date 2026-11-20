@@ -1191,6 +1191,11 @@ const PINNED = [
     from: 6104, to: 6143,
     digest: '7c315f9a7e08556db38b75c7fb4563f4a73179a7da16f1979e8c84e15fa4c80d',
   },
+  {
+    title: 'the recordings made on 2026-11-20 for q6144 to q6183 have not been edited',
+    from: 6144, to: 6183,
+    digest: '2803a40294e4a8be0a4d1319bc90d554d547638129ba00250b8e3d783416f52f',
+  },
 ];
 
 test('question numbers are written q01 to q99, then q100', () => {

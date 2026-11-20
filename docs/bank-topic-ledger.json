@@ -48958,5 +48958,325 @@
   "diagnosis": "Direction of placental bile-acid transfer from paired umbilical vessel samples",
   "concept": "Umbilical arteries carry fetal blood to the placenta; the umbilical vein returns it to the fetus. A higher concentration in returning blood indicates net addition to fetal blood across the placenta when water shifts are negligible.",
   "asks": "Use a placenta-specific arterial–venous difference to identify the change imposed on fetal blood."
+ },
+ {
+  "id": "q6144",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reticulocyte dilution by mature transfused cells",
+  "concept": "Relate a decrease in reticulocyte percentage immediately after transfusion to the measured change in erythrocyte concentration.",
+  "asks": "interpret the overnight change in a reported erythrocyte index"
+ },
+ {
+  "id": "q6145",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting anti-Xa activity during transition between anticoagulants",
+  "concept": "Use a preinfusion specimen and two assay methods to identify residual factor Xa activity attributable to an earlier anticoagulant.",
+  "asks": "explain the discordant anticoagulant measurements"
+ },
+ {
+  "id": "q6146",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Occlusion of the external auditory canal during bone conduction",
+  "concept": "Use controlled changes in canal sound pressure to identify the low-frequency occlusion effect during skull vibration.",
+  "asks": "explain why occluding the ear canal increases the apparent loudness"
+ },
+ {
+  "id": "q6147",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing the return limb of an atrioventricular reentrant circuit",
+  "concept": "Use selective conduction slowing along a bundle branch to determine which ventricular free wall lies in a tachycardia circuit.",
+  "asks": "localize the ventricular insertion of an accessory pathway"
+ },
+ {
+  "id": "q6148",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing pancreatic protein digestion from absorption and oxidation using paired meals",
+  "concept": "Compare recovery of the same stable isotope given within protein or as a free amino acid before and after enzyme replacement.",
+  "asks": "identify the step restored by pancreatic replacement"
+ },
+ {
+  "id": "q6149",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "A seemingly preserved transfer coefficient in unevenly ventilated lungs",
+  "concept": "Determine why a ratio formed using only the reached alveolar volume cannot establish normal gas exchange in the poorly ventilated remainder of the lung.",
+  "asks": "interpret a gas-transfer ratio in obstructive disease"
+ },
+ {
+  "id": "q6150",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Restoration of receptor-dependent LDL clearance with thyroid hormone",
+  "concept": "Infer which hepatic process is restored by thyroid replacement by comparing clearance of native particles and particles unable to bind LDL receptors.",
+  "asks": "identify the affected lipoprotein clearance mechanism"
+ },
+ {
+  "id": "q6151",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "An antigen-experienced B-cell response transmitted with a marrow graft",
+  "concept": "Use a donor-specific cellular marker and a post-booster rise to distinguish transferred cellular memory from transient passive antibody.",
+  "asks": "identify the source of a secondary humoral response in a transplant recipient"
+ },
+ {
+  "id": "q6152",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Segmental hand motor loss during rostral spread of a posttraumatic cord cavity",
+  "concept": "Use segmental denervation with preserved sensory nerve responses to identify the structure responsible for hand wasting beyond the original cord injury.",
+  "asks": "localize new lower motor neuron loss in a patient with chronic spinal injury"
+ },
+ {
+  "id": "q6153",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bile leakage across the hepatocyte barrier during severe leptospirosis",
+  "concept": "Locate an interrupted epithelial barrier using the direction of conjugated bile movement despite intact bile ducts and limited necrosis.",
+  "asks": "identify the junction that maintains separation between bile and blood"
+ },
+ {
+  "id": "q6154",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redistribution of potassium during brief uterine relaxation",
+  "concept": "Distinguish a transcellular potassium shift from loss of body potassium using receptor-dependent uterine relaxation and the time course after drug withdrawal.",
+  "asks": "Identify the tissue action that explains the changing potassium measurement."
+ },
+ {
+  "id": "q6155",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding when an initially normal study is understood as dismissal of symptoms",
+  "concept": "Clarify the limited meaning of a normal test while acknowledging the patient's continuing symptoms and inviting information about an episode.",
+  "asks": "Choose the physician's initial response to a patient's interpretation."
+ },
+ {
+  "id": "q6156",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Necrotizing cutaneous vasculopathy in diffuse multibacillary Hansen disease",
+  "concept": "Integrate the distribution of the original dermal infiltrate with evidence of thrombosis and organisms in vascular endothelium of a new ulcer.",
+  "asks": "Identify the compartment involved in the original lesion and the cause of the necrotic ulcers."
+ },
+ {
+  "id": "q6157",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Direct bone deposition during gradual distraction of an osteotomy",
+  "concept": "Infer a mode of skeletal repair from the tissue that immediately precedes new bone in a slowly lengthened gap.",
+  "asks": "Identify the mechanism of new bone formation in the sampled region."
+ },
+ {
+  "id": "q6158",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Population incidence of a recessive disorder with two pathogenic alleles at one locus",
+  "concept": "Include compound heterozygotes when using the combined frequency of alleles that disable the same autosomal gene.",
+  "asks": "Calculate the number attributable specifically to two different pathogenic alleles."
+ },
+ {
+  "id": "q6159",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Compartment-specific retention of a type IV collagen chain in hereditary nephritis",
+  "concept": "Use preserved alpha-5 staining outside the glomerular capillary basement membrane to identify which collagen network can still assemble.",
+  "asks": "Distinguish loss of one collagen network from complete absence of the alpha-5 product."
+ },
+ {
+  "id": "q6160",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital cervical agenesis with a patent vaginal canal",
+  "concept": "Localize primary outflow obstruction from a blood-filled uterine cavity, an empty patent vagina, and an absent cervical structure.",
+  "asks": "Identify the congenital anomaly responsible for the primary amenorrhea."
+ },
+ {
+  "id": "q6161",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to self-blame for routine physical activity after early pregnancy loss",
+  "concept": "Acknowledge the patient's grief and answer her specific causal concern about ordinary exercise without assigning an unproven cause of the loss.",
+  "asks": "Choose a response that addresses the concern she actually expressed."
+ },
+ {
+  "id": "q6162",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Repetitive non-goal-directed behaviors during intensified dopaminergic therapy",
+  "concept": "Distinguish drug-associated punding from mood-driven activity and from rituals intended to neutralize an intrusive fear.",
+  "asks": "Diagnose the repetitive behavior from its timing, purpose and associated symptoms."
+ },
+ {
+  "id": "q6163",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oncotic opposition to filtration across the endothelial surface layer",
+  "concept": "Distinguish the protein concentration immediately beneath a semipermeable barrier from the bulk interstitial concentration when predicting local fluid movement.",
+  "asks": "Choose which preparation filters more at identical hydrostatic pressure and conductance."
+ },
+ {
+  "id": "q6164",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inherited suprabasal acantholysis with impaired Golgi calcium sequestration",
+  "concept": "Hailey-Hailey disease is an inherited disorder of the Golgi calcium/manganese pump ATP2C1 that disrupts keratinocyte adhesion and causes recurrent flexural erosions.",
+  "asks": "Identify the cell adhesion consequence of an organelle-specific calcium handling defect in familial flexural erosions."
+ },
+ {
+  "id": "q6165",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Paradoxical fall in perfusion during a cerebral vasodilator challenge",
+  "concept": "When resistance vessels downstream of severe arterial narrowing have already dilated, a vasodilator can preferentially increase flow to other vascular beds and reduce collateral-dependent perfusion.",
+  "asks": "Infer exhausted reserve in collateral-dependent tissue from opposite regional flow responses."
+ },
+ {
+  "id": "q6166",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating the limits of an unvalidated translated screening score",
+  "concept": "Unvalidated translations can change what standardized items measure. Explain this limitation directly to the patient and evaluate the concern using a linguistically appropriate assessment.",
+  "asks": "Explain why a numerical cutoff cannot be transferred directly after changing language-dependent items."
+ },
+ {
+  "id": "q6167",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Predominant muscle contribution to an aminotransferase elevation during refeeding",
+  "concept": "Profound phosphate depletion after refeeding can injure skeletal muscle. AST released during rhabdomyolysis can be mistaken for a marker of primary liver injury.",
+  "asks": "Locate the source of the rising aminotransferase using injury markers, symptoms and the subsequent laboratory trajectories."
+ },
+ {
+  "id": "q6168",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Language lateralization during selective transient hemispheric inactivation",
+  "concept": "Language dominance is determined by function and can differ from that predicted by handedness. Selective unilateral inactivation can reveal which hemisphere is necessary for the tested language tasks.",
+  "asks": "Distinguish inability to generate language from the limb weakness expected during unilateral hemispheric testing."
+ },
+ {
+  "id": "q6169",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Restriction at the route to systemic outflow in a double-inlet ventricle",
+  "concept": "When the aorta arises from a rudimentary outlet chamber, systemic blood from a dominant double-inlet ventricle must cross the intervening ventricular communication. Restriction there creates subaortic obstruction.",
+  "asks": "Trace each great artery to its chamber and locate the bottleneck despite a normal aortic valve."
+ },
+ {
+  "id": "q6170",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distal salt sensing during increased delivery after proximal cotransport inhibition",
+  "concept": "Macula densa cells sense luminal salt in part through apical Na⁺-K⁺-2Cl⁻ uptake. Increased luminal delivery can fail to produce tubuloglomerular feedback if this sensing step is blocked.",
+  "asks": "Separate delivery of sodium chloride to the macula densa from transport required to detect it."
+ },
+ {
+  "id": "q6171",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "An upper bound on transported benefit when an excluded stratum has a known untreated risk",
+  "concept": "An excluded group cannot have more first events prevented than would have occurred in that group under usual care. This gives an upper bound even when its treated risk is unknown.",
+  "asks": "Use the number of events possible under usual care to bound benefit in a group excluded from randomization."
+ },
+ {
+  "id": "q6172",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redistribution of perfusion during oxygen administration in heterogeneous lung disease",
+  "concept": "Hypoxic pulmonary vasoconstriction diverts blood away from poorly ventilated lung regions. Raising alveolar oxygen can reverse some of this diversion, worsening regional ventilation–perfusion matching.",
+  "asks": "Explain a directly measured increase in perfusion of poorly ventilated units during an acute change in inspired oxygen."
+ },
+ {
+  "id": "q6173",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Net renal glucose output during a prolonged fast",
+  "concept": "Net release from an organ equals flow multiplied by venous minus arterial concentration. Positive net glucose release can coexist with glucose uptake elsewhere in the same organ.",
+  "asks": "Calculate the direction and amount of renal glucose exchange while distinguishing net from gross production."
+ },
+ {
+  "id": "q6174",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Return of luminal filtrate to blood after ischemic tubular epithelial injury",
+  "concept": "Ischemic injury can disrupt the tubular epithelial barrier, allowing filtrate to leak into the interstitium and return to the circulation. Luminal debris may also obstruct flow, but retention alone cannot explain early venous appearance.",
+  "asks": "Identify the injured compartment on an authentic renal section and the mechanism demonstrated by a luminal tracer."
+ },
+ {
+  "id": "q6175",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retinal inputs and spared light signals in a homonymous sector defect at the lateral geniculate relay",
+  "concept": "The right hemifield projects onto the nasal retina of the right eye and the temporal retina of the left. Their axons meet in the left optic tract. Retinal fibers serving the pupillary reflex reach the pretectum separately from the geniculate relay.",
+  "asks": "Map a corresponding visual-field sector across both retinas and identify the branch spared by a posterior thalamic lesion."
+ },
+ {
+  "id": "q6176",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Clonally related leukemia relapse with a different lineage phenotype",
+  "concept": "A leukemia can recur with a different lineage phenotype. A shared acquired genomic breakpoint in purified populations supports a common clonal origin without identifying the exact cellular route of the change.",
+  "asks": "Use a clone-specific breakpoint to distinguish a myeloid phenotype at relapse from antigen loss alone or an unrelated second malignancy."
+ },
+ {
+  "id": "q6177",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "More observed nonfatal events when competing deaths are prevented",
+  "concept": "A treatment that prevents a competing death can increase the observed cumulative incidence of a later outcome without increasing the conditional risk of that outcome among survivors.",
+  "asks": "Separate an unchanged conditional event probability from a changed cumulative incidence caused by survival to a later interval."
+ },
+ {
+  "id": "q6178",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hyponatremia with an osmolal gap following absorption of nonelectrolyte irrigant",
+  "concept": "Absorption of an electrolyte-free operative irrigant containing glycine can dilute plasma sodium while adding an osmole absent from the routine calculated osmolality.",
+  "asks": "Identify an unmeasured extracellular solute accompanying dilution of plasma sodium after a procedure."
+ },
+ {
+  "id": "q6179",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulsatile progesterone release by an intact midluteal corpus luteum",
+  "concept": "The midluteal corpus luteum can secrete progesterone in pulses associated with pulsatile LH. A single sample can fall between pulses despite documented ovulation.",
+  "asks": "Distinguish short-term hormone fluctuations from ovulation failure using serial LH and progesterone samples."
+ },
+ {
+  "id": "q6180",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anaphylactic response to donor haptoglobin in a recipient congenitally lacking the protein",
+  "concept": "A recipient who congenitally lacks haptoglobin can form antibodies to donor haptoglobin after exposure. The antigen is present in donor plasma in cellular components as well as in plasma units.",
+  "asks": "Identify the plasma antigen capable of triggering a reaction despite normal IgA and red-cell compatibility."
+ },
+ {
+  "id": "q6181",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "An implausibly hypotonic stool specimen during evaluation of watery diarrhea",
+  "concept": "Fluid crossing the intestinal mucosa leaves fresh stool water with an osmolality near plasma. A stool osmolality far below that range indicates dilution after passage or another collection problem.",
+  "asks": "Recognize dilution before inferring an intestinal solute mechanism from a stool electrolyte panel."
+ },
+ {
+  "id": "q6182",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Scope of tissue evidence in esophageal candidiasis",
+  "concept": "Oval yeast and elongated filamentous forms in esophageal tissue support local Candida infection in a patient with odynophagia. An oral swab identifies carriage at a different site; histologic morphology does not establish a particular Candida species or bloodstream dissemination.",
+  "asks": "Distinguish demonstration of fungal forms in the symptomatic organ from oral carriage, species identification and proof of dissemination."
+ },
+ {
+  "id": "q6183",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early motor-unit recruitment after loss of muscle fibers within intact motor units",
+  "concept": "When muscle fibers within otherwise intact motor units are lost, each activated unit produces less force and often a smaller, briefer motor-unit potential. More units must be recruited for a given voluntary force.",
+  "asks": "Explain how a muscle can recruit many motor units during weak effort despite preserved motor axons."
  }
 ]
