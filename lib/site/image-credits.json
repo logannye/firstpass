@@ -1,5 +1,5 @@
 {
-  "total": 443,
+  "total": 448,
   "cdc": {
     "count": 145,
     "library": "https://phil.cdc.gov/",
@@ -81,7 +81,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 53,
+    "count": 54,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -118,6 +118,7 @@
       "Noles1984",
       "Papa1234",
       "Patho",
+      "R.SUNSET",
       "Sapp",
       "Schokohäubchen",
       "Skleeba",
@@ -129,7 +130,7 @@
     ]
   },
   "cc0": {
-    "count": 213,
+    "count": 217,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

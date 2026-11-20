@@ -12520,6 +12520,41 @@ function pairedDeadSpaceVolumes7179() {
   return parts.join('');
 }
 
+function venousFlow7209() {
+  const svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 355" width="760" height="355"><title>Popliteal venous flow after calf cuff release</title><rect width="760" height="355" fill="white"/><g font-family="Arial, sans-serif" fill="#171717" font-size="15">'];
+  const x = t => 120 + (t + 1) * 152,
+    y = v => 170 - v * 2.9;
+  function line(x1, y1, x2, y2, color, dash = '') {
+    svg.push('<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + color + '" stroke-width="1.2" ' + (dash ? 'stroke-dasharray="' + dash + '"' : '') + '/>');
+  }
+  function label(xx, yy, s, anchor = 'middle') {
+    svg.push('<text x="' + xx + '" y="' + yy + '" text-anchor="' + anchor + '">' + s + '</text>');
+  }
+  label(18, 24, 'Flow velocity (cm/s)', 'start');
+  for (const v of [-40, -20, 0, 20, 40]) {
+    line(x(-1), y(v), x(3), y(v), v === 0 ? '#222' : '#ddd');
+    label(x(-1) - 12, y(v) + 5, v, 'end');
+  }
+  line(x(-1), y(-40), x(-1), y(40), '#222');
+  for (const t of [-1, 0, 1, 2, 3]) {
+    line(x(t), y(-40), x(t), y(-40) + 5, '#222');
+    label(x(t), y(-40) + 24, t);
+  }
+  line(x(0), y(40), x(0), y(-40), '#666', '5 4');
+  label(x(0), 42, 'Cuff release');
+  function trace(points, color, dash) {
+    svg.push('<polyline points="' + points.map(([t, v]) => x(t) + ',' + y(v)).join(' ') + '" fill="none" stroke="' + color + '" stroke-width="3.2" stroke-linejoin="round" ' + (dash ? 'stroke-dasharray="9 5"' : '') + '/>');
+  }
+  trace([[-1, 3], [-.8, 11], [-.58, 35], [-.22, 26], [0, 13], [.06, -9], [.18, -4], [.27, 1], [.6, 2], [1.5, 2], [2.5, 3], [3, 2]], '#555', true);
+  trace([[-1, 3], [-.82, 6], [-.58, 14], [-.25, 11], [0, 6], [.10, -16], [.3, -25], [.68, -23], [1, -19], [1.42, -14], [1.72, -10], [1.94, -5], [2.08, 1], [2.5, 2], [3, 3]], '#111', false);
+  line(x(2.1), 65, x(2.32), 65, '#111');
+  label(x(2.38), 70, 'Left', 'start');
+  line(x(2.1), 87, x(2.32), 87, '#555', '6 4');
+  label(x(2.38), 92, 'Right', 'start');
+  label(422, 338, 'Time relative to cuff release (seconds)');
+  return svg.join('') + '</g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13036,6 +13071,7 @@ export const FIGURES = {
   'q7117-volumes.svg': regionalEmptying7117,
   'q7167-flow.svg': expiration7167,
   'q7179-ventilation.svg': pairedDeadSpaceVolumes7179,
+  'q7209-flow.svg': venousFlow7209,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
