@@ -561,6 +561,10 @@ test('both modes and their controls fit the laptop at the preferred text size', 
     return [style.backgroundColor, style.color, style.borderTopColor];
   }));
   assert.deepEqual(dark, Array(2).fill(['rgb(0, 0, 0)', 'rgb(255, 255, 255)', 'rgb(255, 255, 255)']));
+  await page.locator('#beginExam').focus();
+  await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(() => getComputedStyle(document.activeElement).outlineColor),
+    await page.locator('#examModeHeading').evaluate(el => getComputedStyle(el).color));
 });
 
 // Narrow windows keep the two cards in reading order, with room for the controls.

@@ -215,6 +215,10 @@ html.white-on-black .launchModes > section { background: #000; border-color: #ff
 html.white-on-black .launchExamFacts dt, html.white-on-black .launchNote,
 html.white-on-black .sizeClock { color: #fff; }
 html.white-on-black .launchSizes li:has(:checked) { border-color: #fff; background: #222; }
+html.white-on-black .launchSizes input { accent-color: var(--dark-accent); }
+html.white-on-black #launcher .launchModes :is(button, select, input):focus-visible {
+  outline: 2px solid var(--dark-accent); outline-offset: 2px;
+}
 
 /* Keep the wider track with Study on either route. Below this text-relative
    breakpoint the two sections stack in their original reading order. */
