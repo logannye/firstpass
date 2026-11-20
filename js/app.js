@@ -641,8 +641,8 @@
   // its published formats.
   function begin(size, focus, feedbackMode) {
     return S1.api.createBlock(size, focus, feedbackMode).then(function (block) {
-      // A different tab can start an exam day between the resume check and
-      // this POST. Its existing session wins, as it does on a fresh load.
+      // A stale dashboard can open an exam day already running in another tab.
+      // The server returns its existing block before considering a new one.
       if (block && block.mode === "exam" && block.session) return installExamBlock(block, Date.now());
       if (!block || !block.blockId || !Array.isArray(block.items)) throw new Error("study block was not returned");
       S1.state.beginBlock(block.items, block.seconds, block.blockId);
@@ -719,9 +719,9 @@
     }).finally(function () { setLaunchBusy(false); });
   }
 
-  // The old synchronous start() body. Split out, rather than reindented, so
-  // start() can await the server's answer about what block is in progress.
   function boot(resumable, quick) {
+    // The launcher and exam-day tutorial need a state before any item exists.
+    if (!S1.state.get()) S1.state.create([]);
     S1.header.render(document.getElementById("InfoPanelFrameID"));
     S1.footer.render(document.getElementById("ControlPanelFrameID"));
 
@@ -1110,13 +1110,10 @@
     // Values and Calculator buttons run after the ones that open them.
     if (S1.activity) S1.activity.start();
 
+    if (quick) return startStudy(10, true);
     if (resumable && resumable.kind) return openResumed(resumable);
-    if (quick && resumable === false) return startStudy(10, true);
     enterLauncher();
-    if (resumable === "unreachable") {
-      if (quick) launchMessage("Couldn’t open your study block. Check your connection and try again.");
-      else S1.modals.serverUnreachable();
-    }
+    if (resumable === "unreachable") S1.modals.serverUnreachable();
   }
 
   function start() {
@@ -1133,16 +1130,12 @@
       var launcher = document.getElementById("launcher");
       launcher.innerHTML = '<p class="quickStudyLoading" role="status">Opening your study block…</p>';
       launcher.hidden = false;
+      // The Study POST already resumes existing blocks. Only a failed POST
+      // needs a follow-up read (e.g. an exam break or a lost start response).
+      return boot(null, true);
     }
     return resume().then(function (resumable) {
-      // Nothing to resume: install a blank state over an empty block so every
-      // module below (tools.apply, footer, modals) has a state to read while
-      // the launcher is up.
-      // A tutorial/break resume has no item block to initialize state,
-      // but header/tools still need a state object before boot routes to that
-      // phase screen.
-      if (!S1.state.get()) S1.state.create([]);
-      return boot(resumable, quick);
+      return boot(resumable, false);
     });
   }
 

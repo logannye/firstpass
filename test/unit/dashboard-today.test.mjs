@@ -9,6 +9,7 @@ import * as launchLink from '../../lib/exam/launch-link.ts';
 import { reviewHref } from '../../lib/exam/block-review-core.ts';
 
 const quick = loadTypeScript(new URL('../../app/dashboard/StartTenQuestions.tsx', import.meta.url), {
+  react: React,
   'react/jsx-runtime': jsxRuntime,
   '@/components/site/buttons': { buttonPrimary: 'primary' },
   '@/lib/exam/launch-link': launchLink,
@@ -32,7 +33,7 @@ const links = (props) => [...render(props).matchAll(/<a href="([^"]*)"[^>]*>([^<
 test('new and returning students get the ten-question action, timing, review and other study options', () => {
   for (const started of [true, false, null]) {
     assert.deepEqual(links({ started }), [
-      ['Start 10 questions', '/exam?size=10&start=study'],
+      ['Start 10 questions', '/exam/index.html?size=10&start=study'],
       ['Customize block', '/exam?start=study'],
       ['Sit a full exam day', '/exam'],
     ]);
@@ -51,8 +52,14 @@ test('only an ordinary same-tab activation requests an immediate start', (t) => 
     if (original) Object.defineProperty(globalThis, 'window', original);
     else delete globalThis.window;
   });
-  const { onClick } = quick.StartTenQuestions().props;
-  render({});
+  let onClick;
+  const { StartTenQuestions } = loadTypeScript(new URL('../../app/dashboard/StartTenQuestions.tsx', import.meta.url), {
+    react: React,
+    'react/jsx-runtime': { jsx(type, props) { onClick = props.onClick; return jsxRuntime.jsx(type, props); } },
+    '@/components/site/buttons': { buttonPrimary: 'primary' },
+    '@/lib/exam/launch-link': launchLink,
+  });
+  renderToStaticMarkup(React.createElement(StartTenQuestions));
   for (const event of [
     { button: 1 }, { button: 2 }, { defaultPrevented: true },
     { metaKey: true }, { ctrlKey: true }, { shiftKey: true }, { altKey: true },

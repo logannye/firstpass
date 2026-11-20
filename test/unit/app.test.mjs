@@ -278,21 +278,34 @@ function quickStudyEnv(t, { search = quickUrl, marker = '10' } = {}) {
   return { ...dom, stored, app: require('../../js/app.js') };
 }
 
-test('a quick activation checks active sessions first and starts ten exactly once without rendering the chooser', async (t) => {
+test('a quick activation opens ten with a single start-or-resume POST and never renders the chooser', async (t) => {
   const { els, stored, app } = quickStudyEnv(t);
   const calls = [];
   const create = S1.api.createBlock;
-  S1.api.activeBlock = async () => {
-    calls.push('check');
+  S1.api.resumeWork = async () => { calls.push('resume'); return { blockId: null }; };
+  S1.api.createBlock = async (size) => {
+    calls.push(size);
     assert.equal(stored.has('firstpass.quick-study'), false);
     assert.match(els.launcher.innerHTML, /role="status">Opening your study block…/);
-    return { blockId: null };
+    return create(size);
   };
-  S1.api.createBlock = async (size) => { calls.push(size); return create(size); };
   await app.start();
-  assert.deepEqual(calls, ['check', 10]);
+  assert.deepEqual(calls, [10]);
   assert.deepEqual(launcherRenderCalls, []);
   assert.equal(els.mainUI.hidden, false);
+});
+
+test('a prerender keeps the intent untouched until activation', async (t) => {
+  const { docListeners, stored, app } = quickStudyEnv(t);
+  document.prerendering = true;
+  const post = t.mock.method(S1.api, 'createBlock');
+  app.start();
+  assert.equal(post.mock.callCount(), 0);
+  assert.equal(stored.get('firstpass.quick-study'), '10');
+  document.prerendering = false;
+  await docListeners.prerenderingchange();
+  assert.equal(post.mock.callCount(), 1);
+  assert.equal(stored.size, 0);
 });
 
 for (const [search, marker] of [[quickUrl, null], ['?size=20&start=study', '10'], ['?size=10', '10'], ['?start=study', '10']]) {
@@ -306,18 +319,19 @@ for (const [search, marker] of [[quickUrl, null], ['?size=20&start=study', '10']
   });
 }
 
-test('a failed resume check consumes the intent and offers the ten-question chooser without creating a block', async (t) => {
+test('a quick activation offline consumes the intent and never automatically retries the POST', async (t) => {
   const { els, stored, app } = quickStudyEnv(t);
-  S1.api.activeBlock = async () => { throw Error('offline'); };
-  const start = t.mock.method(S1.api, 'createBlock');
+  const calls = [];
+  S1.api.createBlock = async () => { calls.push('POST'); throw Error('offline'); };
+  S1.api.resumeWork = async () => { calls.push('GET'); throw Error('offline'); };
   await app.start();
-  assert.equal(start.mock.callCount(), 0);
+  assert.deepEqual(calls, ['POST', 'GET']);
   assert.equal(stored.size, 0);
   assert.equal(launcherRenderCalls[0][2], 10);
   assert.equal(els.launcher.hidden, false);
 });
 
-test('an existing study session or a lost committed start response recovers without a second POST', async (t) => {
+test('a lost committed start response recovers on the first read without a second POST', async (t) => {
   const { els, app } = quickStudyEnv(t);
   let created = null;
   const create = S1.api.createBlock;
@@ -325,7 +339,10 @@ test('an existing study session or a lost committed start response recovers with
     created = await create(size);
     throw Error('final response interrupted');
   });
-  S1.api.activeBlock = async () => created || { blockId: null };
+  S1.api.resumeWork = async () => {
+    assert.ok(created, 'the recovery read follows the POST');
+    return created;
+  };
   await app.start();
   assert.equal(posts.mock.callCount(), 1);
   assert.equal(S1.state.get().blockId, created.blockId);
