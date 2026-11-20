@@ -58238,5 +58238,325 @@
   "diagnosis": "Active skin site and microscopic injury in a postherpetic eruption",
   "concept": "Persistent acral papules appearing after herpes labialis can reflect erythema multiforme; representative involved skin commonly shows interface injury with apoptotic keratinocytes.",
   "asks": "Which photographed site would be representative, and which change would be expected there?"
+ },
+ {
+  "id": "q7304",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Selecting a representative sample from a possible second dermatophyte site",
+  "concept": "Visible diseased keratin guides sampling of a suspected second dermatophyte site. Recovery of a shared species supports involvement at both sites while leaving the direction of transfer undetermined.",
+  "asks": "Use lesion location to choose the tissue to examine and interpret a species match."
+ },
+ {
+  "id": "q7305",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing clot initiation from the remaining plasma substrate for thrombin",
+  "concept": "Time to a detectable clot and the total thrombin that can be generated interrogate different aspects of coagulation. Supplying prothrombinase leaves the amount of its substrate as a separate constraint.",
+  "asks": "Identify what can restore thrombin yield when upstream activation is supplied experimentally."
+ },
+ {
+  "id": "q7306",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Scheduling an oral medication around twice-daily bile acid resin",
+  "concept": "When cholestyramine binds a concomitant oral drug, each daily dose of that drug must fit between the preceding and following resin doses.",
+  "asks": "Identify the twice-daily schedule that respects both pre-resin and post-resin spacing."
+ },
+ {
+  "id": "q7307",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sequencing source control and stone removal in an infected obstructed kidney",
+  "concept": "An infected obstructed kidney requires early drainage even when blood pressure responds to resuscitation. Definitive stone removal is a separate intervention once the infection is controlled.",
+  "asks": "Distinguish the timing of decompression from the timing of definitive stone fragmentation."
+ },
+ {
+  "id": "q7308",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating improving enzyme leakage from worsening hepatic synthesis after shock",
+  "concept": "After an acute hepatic insult, aminotransferase activity and clotting-factor production can follow different time courses.",
+  "asks": "Identify the liver function measured by a rising INR during falling aminotransferases."
+ },
+ {
+  "id": "q7309",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "A food preparation that inactivates dietary thiamine before absorption",
+  "concept": "The amount of thiamine in the initial ingredients may differ from the amount still intact at consumption. Some freshwater fish contain thiaminase I, which destroys intact thiamine by base exchange and can be inactivated by adequate heating.",
+  "asks": "Localize the source of thiamine loss by comparing two preparations before either is consumed."
+ },
+ {
+  "id": "q7310",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting a chest film and immune sensitization after tuberculosis exposure",
+  "concept": "A positive IGRA identifies immune sensitization. New cavitary pulmonary abnormalities and respiratory symptoms raise concern for active disease and warrant microbiologic assessment.",
+  "asks": "Integrate pulmonary morphology with what a positive IGRA can establish."
+ },
+ {
+  "id": "q7311",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Quantifying the change in filtration fraction with stable renal plasma flow",
+  "concept": "Filtration fraction is GFR divided by renal plasma flow. Distinguish the absolute change in that fraction from its relative change.",
+  "asks": "Calculate the percentage-point change in filtered plasma after ACE inhibition."
+ },
+ {
+  "id": "q7312",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reconciling a substitute home feeding formula with an actual overnight schedule",
+  "concept": "An enteral prescription specifies formula composition, rate, volume, water and feeding time. Review the patient’s actual routine and reconcile the substitute before giving instructions.",
+  "asks": "Select a response that verifies the replacement feeding prescription and the patient’s practical limit."
+ },
+ {
+  "id": "q7313",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accounting for the source of increased intestinal blood flow after a meal",
+  "concept": "An increase in cardiac output can coexist with redistribution of flow. The difference between total output and gastrointestinal inflow gives aggregate perfusion of the other vascular beds.",
+  "asks": "Determine whether an increase in cardiac output fully accounts for the additional flow reaching the gut."
+ },
+ {
+  "id": "q7314",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Confirming a very low positive HIV RNA finding before seroconversion",
+  "concept": "A low-positive HIV RNA result with negative serology can occur early in infection. Confirm very low positive results in a newly collected specimen.",
+  "asks": "Which test would most directly determine whether the low-level RNA finding is reproducible in this patient?"
+ },
+ {
+  "id": "q7315",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reconstructing urea hydrolysis from partially retained struvite nitrogen",
+  "concept": "Urease releases two nitrogen equivalents per molecule of urea. A struvite crystal incorporates one nitrogen per ammonium ion.",
+  "asks": "How many millimoles of urea were hydrolyzed to account for the ammonium measured in this layer?"
+ },
+ {
+  "id": "q7316",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Change in solid gastric half-emptying time after semaglutide",
+  "concept": "Read a gastric half-emptying time at 50% retention on each curve before comparing the studies.",
+  "asks": "Compared with her first study, what is the change in gastric half-emptying time (on-treatment minus pretreatment)?"
+ },
+ {
+  "id": "q7317",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accounting for displaced protein when adding a calcium-fortified food",
+  "concept": "When a fortified food replaces a regular food, subtract the displaced nutrients before assessing the new totals.",
+  "asks": "Which additional daily intake would bring both nutrients to their stated targets?"
+ },
+ {
+  "id": "q7318",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Longitudinal blood pressure change despite a cuff-size error",
+  "concept": "An undersized cuff may overestimate pressure. Compare measurements made with an appropriate cuff at both visits.",
+  "asks": "Seated measurements\nVisit and series | Cuff relative to arm | Mean systolic (mm Hg)\nBaseline | Appropriate | 141\nFollow-up, first | Too small | 151\nFollow-up, second | Appropriate | 136\n\nWhat change in mean systolic pressure (follow-up minus baseline) is supported by the readings taken under comparable conditions?"
+ },
+ {
+  "id": "q7319",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting urinary iodine after a salt change and increased water intake",
+  "concept": "Urinary iodine concentration depends on both iodine output and urine volume. A complete collection permits comparison of the mass excreted on the sampled days.",
+  "asks": "Which conclusion is warranted from the two collection days?"
+ },
+ {
+  "id": "q7320",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testing contractile capacity during hypoglycemic suppression of shivering",
+  "concept": "The absence of spontaneous shivering does not establish failure of the muscle contractile apparatus. Activation and capacity can be tested separately.",
+  "asks": "Which finding recorded during the hypoglycemic interval would most directly argue against this proposed explanation?"
+ },
+ {
+  "id": "q7321",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gross appearance of the convexities in cerebral swelling with a glioma",
+  "concept": "Swelling can expand and flatten the cerebral gyri and compress the intervening sulci. The surface appearance can support an increase in brain volume.",
+  "asks": "Which gross change can be documented from this view?"
+ },
+ {
+  "id": "q7322",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Expressing a recurrent symptom burden without reconstructing unobserved individual outcomes",
+  "concept": "Aggregate symptom-days and the number of affected individuals answer different questions.",
+  "asks": "Which benefit can the clinic quantify directly from this report?"
+ },
+ {
+  "id": "q7323",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Objective evidence for continued sensory axonal deterioration after oxaliplatin cessation",
+  "concept": "Chronic oxaliplatin sensory neuropathy can worsen for a time after treatment ends. Sensory action potential amplitude can track loss of functioning sensory fibers.",
+  "asks": "Which interval change would most directly support ongoing loss of functioning sensory axons after treatment stopped?"
+ },
+ {
+  "id": "q7324",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "A transient electrophoretic peak following immunoglobulin replacement",
+  "concept": "Pooled therapeutic immunoglobulin can produce an apparent monoclonal peak on serum protein electrophoresis. Timing, confirmatory testing and follow-up distinguish this interference from a persistent patient-derived monoclonal protein.",
+  "asks": "Which explanation best fits this sequence?"
+ },
+ {
+  "id": "q7325",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preserving absolute protein intake when measured energy needs decrease",
+  "concept": "When the calorie prescription falls but a specified protein intake is maintained, protein must supply a greater proportion of total energy. Neutral nitrogen balance at one intake does not identify the minimum protein requirement.",
+  "asks": "Measured energy expenditure\nVisit | Daily expenditure\nEarlier | 2,400 kcal\nLater | 1,920 kcal\n\nUsing 4 kcal/g for protein, what percentage of the later energy prescription should come from protein?"
+ },
+ {
+  "id": "q7326",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Venous congestion during early torsion of an inguinal testis",
+  "concept": "Twisting the spermatic cord can obstruct low-pressure venous drainage before eliminating arterial inflow. The resulting congestion enlarges the testis, and residual arterial flow does not exclude torsion.",
+  "asks": "Which disturbance most directly explains the initial swelling despite persistence of an arterial signal?"
+ },
+ {
+  "id": "q7327",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localizing an indented visceral artery origin on sagittal angiography",
+  "concept": "On a sagittal angiogram, the celiac trunk arises from the front of the upper abdominal aorta proximal to the superior mesenteric artery. A localized indentation identifies the affected origin without establishing a symptomatic compression syndrome.",
+  "asks": "Which artery arises at the marked site?"
+ },
+ {
+  "id": "q7328",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selection of a promising seminiferous tubule during microdissection for nonobstructive azoospermia",
+  "concept": "In patchy nonobstructive azoospermia, some persistently active seminiferous tubules stand out under magnification. Relative caliber and opacity can help select a site for embryologic examination.",
+  "asks": "Relative to adjacent tubules in this testis, which appearance would make a small focus the most promising site to sample first?"
+ },
+ {
+  "id": "q7329",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Iron-responsive reactive thrombocytosis accompanying menstrual iron deficiency",
+  "concept": "Iron deficiency may be accompanied by secondary thrombocytosis. A platelet count that falls toward normal with iron repletion supports a reactive process.",
+  "asks": "Her menstrual pattern remains unchanged during follow-up.\n\nSerial blood measurements\nMeasurement | Before iron | Eight weeks later\nHemoglobin (g/dL) | 8.9 | 12.1\nFerritin (ng/mL) | 4 | 62\nPlatelets (/mm³) | 650,000 | 345,000\n\nWhich diagnosis best explains the initial platelet abnormality?"
+ },
+ {
+  "id": "q7330",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pregnancy location remains unresolved despite low progesterone",
+  "concept": "A low progesterone value may indicate a high likelihood of nonviability but does not distinguish a failing intrauterine pregnancy from an ectopic pregnancy.",
+  "asks": "Which entry is most accurate for the record?"
+ },
+ {
+  "id": "q7331",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Eliciting possible regression across both languages when a parent asks about multilingual exposure",
+  "concept": "Communication assessment should include abilities across the child’s languages and settings. Clarifying possible loss of previously acquired skills helps distinguish regression from differences in language exposure.",
+  "asks": "Which response best begins the evaluation?"
+ },
+ {
+  "id": "q7332",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Starting with the patient’s understanding when family recollections conflict",
+  "concept": "When a capable patient wants family present, first elicit her understanding before correcting conflicting accounts. Then explain the verified result clearly and invite questions.",
+  "asks": "What should the clinician say first?"
+ },
+ {
+  "id": "q7333",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Repeating CSF HSV nucleic acid testing after an early negative result in suspected encephalitis",
+  "concept": "An early CSF HSV PCR may be negative despite herpes encephalitis. When the syndrome and subsequent temporal imaging remain compatible, repeat CSF HSV PCR in the recommended interval while maintaining empiric therapy.",
+  "asks": "Which investigation would most directly reassess the suspected infection at this point while empiric treatment continues?"
+ },
+ {
+  "id": "q7334",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Stimulus-dependent distortion of recovered smell after a viral illness",
+  "concept": "Parosmia is distortion of the quality of a real odor. A phantom smell arises without an odor stimulus.",
+  "asks": "What is the most specific term for her current chief symptom?"
+ },
+ {
+  "id": "q7335",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Paired assessment of carbon monoxide transfer using hemoglobin-adjusted predicted values",
+  "concept": "Hemoglobin changes the blood component of DLCO. Serial values can move in opposite directions before and after accounting for hemoglobin.",
+  "asks": "What does the comparison show about the clinician’s inference?"
+ },
+ {
+  "id": "q7336",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovering the remaining protein deficit after interruptions and a rate limit",
+  "concept": "Use the volume already infused and the maximum volume still deliverable to calculate the protein shortfall that will remain.",
+  "asks": "How many grams must be given separately to reach his goal if feeding resumes at that rate?"
+ },
+ {
+  "id": "q7337",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Selecting interpretable hepatitis B markers at infant postvaccination follow-up",
+  "concept": "Postvaccination testing of a perinatally exposed infant uses HBsAg to assess infection and quantitative anti-HBs to assess vaccine response.",
+  "asks": "Which pair of tests should be obtained now to answer the parents’ two questions?"
+ },
+ {
+  "id": "q7338",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sectioning bias in measuring vascular-channel caliber on a cortical bone micrograph",
+  "concept": "In the circular-tube model of a bone channel, an oblique section lengthens the long axis of its profile while preserving the short axis.",
+  "asks": "Identify the profile with the larger proportional long-axis bias and the unbiased in-plane diameter."
+ },
+ {
+  "id": "q7339",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "What concurrent bacteremia and middle-ear disease establish about the route of meningitis",
+  "concept": "Concurrent blood and CSF cultures establish bacteremia and meningitis without establishing the sequence of spread.",
+  "asks": "Which inference is justified by that culture?"
+ },
+ {
+  "id": "q7340",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Replicating an exploratory treatment-by-marker interaction after selecting a cut point",
+  "concept": "An independently tested modifier claim needs the proposed threshold and comparison fixed before outcomes of the replication trial are examined.",
+  "asks": "Which analysis of the second trial offers the most informative independent test?"
+ },
+ {
+  "id": "q7341",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating oral iron uptake from maternal red-cell incorporation using a paired intravenous tracer",
+  "concept": "An intravenous iron tracer measures postabsorptive incorporation into maternal red cells. It can distinguish a lower incorporation fraction from a difference in intestinal absorption.",
+  "asks": "Compared with the other participant, which difference do the measurements show in the woman taking the coated tablet?"
+ },
+ {
+  "id": "q7342",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Testing a tissue-level mitochondrial variant for association with patchy respiratory-chain dysfunction",
+  "concept": "Matching single-fiber mitochondrial variant fractions to enzyme phenotypes can provide functional evidence hidden by a bulk measurement.",
+  "asks": "Which result would provide the strongest support?"
+ },
+ {
+  "id": "q7343",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contraceptive exposure with an enzyme-inducing antiseizure drug depends on the method",
+  "concept": "Hepatic enzyme induction can reduce systemic etonogestrel exposure from an implant. The levonorgestrel intrauterine device retains contraceptive effectiveness with these anticonvulsants.",
+  "asks": "Compared with use without carbamazepine, how is contraceptive effectiveness expected to change?"
  }
 ]

@@ -12669,6 +12669,38 @@ function maternalPressure7287() {
   return svg.join('');
 }
 
+function gastricRetention7316() {
+  const x = time => 92 + 126 * time;
+  const y = percent => 296 - 2.25 * percent;
+  const plot = ['<svg xmlns="http://www.w3.org/2000/svg" width="660" height="361" viewBox="0 0 660 361"><title>Solid meal retained in the stomach over time</title><rect width="660" height="361" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#222">'];
+  function label(px, py, value, anchor = 'middle') {
+    plot.push('<text x="' + px + '" y="' + py + '" text-anchor="' + anchor + '">' + value + '</text>');
+  }
+  function line(x1, y1, x2, y2, color, dash = '') {
+    plot.push('<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + color + '" stroke-width="1.4" ' + dash + '/>');
+  }
+  label(92, 27, 'Initial meal retained (%)', 'start');
+  for (const percent of [0, 25, 50, 75, 100]) {
+    line(x(0), y(percent), x(4), y(percent), '#c2c7cb');
+    label(x(0) - 9, y(percent) + 5, percent, 'end');
+  }
+  for (const time of [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4]) {
+    line(x(time), y(0), x(time), y(0) + 4, '#333');
+    label(x(time), y(0) + 21, time);
+  }
+  line(x(0), y(100), x(0), y(0), '#333');
+  label(x(2), 348, 'Time after test meal (hours)');
+  for (const [values, dashed] of [[[100, 92, 74, 50, 32, 20, 12, 6, 2], false], [[100, 98, 93, 80, 68, 50, 39, 32, 25], true]]) {
+    const points = values.map((p, i) => x(i / 2) + ',' + y(p)).join(' ');
+    plot.push('<polyline points="' + points + '" fill="none" stroke="#273d52" stroke-width="3.2" ' + (dashed ? 'stroke-dasharray="9,5"' : '') + '/>');
+  }
+  line(304, 22, 340, 22, '#273d52');
+  label(347, 27, 'Before', 'start');
+  line(449, 22, 485, 22, '#273d52', 'stroke-dasharray="7,4"');
+  label(492, 27, 'On treatment', 'start');
+  return plot.join('') + '</g></svg>';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13190,6 +13222,7 @@ export const FIGURES = {
   'q7256-trial.svg': treatmentRisks7256,
   'q7276-sampling.svg': hormoneSampling7276,
   'q7287-pressure.svg': maternalPressure7287,
+  'q7316-retention.svg': gastricRetention7316,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
