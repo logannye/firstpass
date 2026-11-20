@@ -11965,6 +11965,90 @@ function chestWallMotion6809() {
   return parts.join('\n');
 }
 
+// Two-year recurrences per 100 at the four original clinical risk scores.
+function recurrenceByRisk6827() {
+  const frame = ["<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 330\">", "<rect width=\"660\" height=\"330\" fill=\"white\"/>", "<g fill=\"#202020\" font-family=\"Arial,sans-serif\" font-size=\"17\">", "<line x1=\"113\" y1=\"52\" x2=\"113\" y2=\"255\" stroke=\"#222\" stroke-width=\"2\" />", "<line x1=\"113\" y1=\"255\" x2=\"593\" y2=\"255\" stroke=\"#222\" stroke-width=\"2\" />", "<line x1=\"106\" y1=\"255\" x2=\"113\" y2=\"255\" stroke=\"#222\" stroke-width=\"2\" />", "<text x=\"98\" y=\"260\" text-anchor=\"end\">0</text>", "<line x1=\"106\" y1=\"210\" x2=\"113\" y2=\"210\" stroke=\"#222\" stroke-width=\"2\" />", "<text x=\"98\" y=\"215\" text-anchor=\"end\">5</text>", "<line x1=\"106\" y1=\"165\" x2=\"113\" y2=\"165\" stroke=\"#222\" stroke-width=\"2\" />", "<text x=\"98\" y=\"170\" text-anchor=\"end\">10</text>", "<line x1=\"106\" y1=\"120\" x2=\"113\" y2=\"120\" stroke=\"#222\" stroke-width=\"2\" />", "<text x=\"98\" y=\"125\" text-anchor=\"end\">15</text>", "<line x1=\"106\" y1=\"75\" x2=\"113\" y2=\"75\" stroke=\"#222\" stroke-width=\"2\" />", "<text x=\"98\" y=\"80\" text-anchor=\"end\">20</text>", "<line x1=\"150\" y1=\"255\" x2=\"150\" y2=\"262\" stroke=\"#222\" stroke-width=\"2\" />", "<text x=\"150\" y=\"283\" text-anchor=\"middle\">10</text>", "<line x1=\"280\" y1=\"255\" x2=\"280\" y2=\"262\" stroke=\"#222\" stroke-width=\"2\" />", "<text x=\"280\" y=\"283\" text-anchor=\"middle\">20</text>", "<line x1=\"410\" y1=\"255\" x2=\"410\" y2=\"262\" stroke=\"#222\" stroke-width=\"2\" />", "<text x=\"410\" y=\"283\" text-anchor=\"middle\">30</text>", "<line x1=\"540\" y1=\"255\" x2=\"540\" y2=\"262\" stroke=\"#222\" stroke-width=\"2\" />", "<text x=\"540\" y=\"283\" text-anchor=\"middle\">40</text>", "<text x=\"345\" y=\"316\" text-anchor=\"middle\">Baseline risk score</text>", "<text transform=\"translate(37,155) rotate(-90)\" text-anchor=\"middle\">Recurrences per 100</text>"].join('');
+  const end = ["</g></svg>\n"].join('');
+  const scores = [10, 20, 30, 40];
+  const placebo = [8, 12, 16, 20],
+    drug = [7, 9, 11, 13];
+  const x = score => 20 + 13 * score;
+  const y = events => 255 - 9 * events;
+  const dash = 'stroke-dasharray="7 5"';
+  const line = (x1, y1, x2, y2, style = '') => '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="#222" stroke-width="2" ' + style + '/>';
+  const label = (x, y, align, v) => '<text x="' + x + '" y="' + y + '" text-anchor="' + align + '">' + v + '</text>';
+  function series(values, style, fill) {
+    const lines = values.slice(1).map((v, i) => line(x(scores[i]), y(values[i]), x(scores[i + 1]), y(v), style));
+    const marks = values.map((v, i) => '<circle cx="' + x(scores[i]) + '" cy="' + y(v) + '" r="5" stroke="#222" stroke-width="2" fill="' + fill + '"/>');
+    return lines.join('') + marks.join('');
+  }
+  const legend = line(187, 31, 224, 31) + label(233, 37, 'start', 'Placebo') + line(354, 31, 391, 31, dash) + label(402, 37, 'start', 'Drug');
+  const values = scores.map((s, i) => label(x(s) - 9, y(placebo[i]) - 9, 'end', placebo[i]) + label(x(s) + 8, y(drug[i]) + 18, 'start', drug[i])).join('');
+  return frame + series(placebo, '', '#222') + series(drug, dash, 'white') + legend + values + end;
+}
+// Each pair gives the measured shivering and sweating onset relative to baseline, in degrees Celsius.
+function temperatureThresholds6829() {
+  const frame = ["<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 300\">", "<rect width=\"660\" height=\"300\" fill=\"white\"/>", "<g fill=\"#202020\" font-family=\"Arial,sans-serif\" font-size=\"17\">", "<line x1=\"120.0\" y1=\"220\" x2=\"610.0\" y2=\"220\" stroke=\"#252525\" stroke-width=\"2\" />", "<line x1=\"365\" y1=\"44\" x2=\"365\" y2=\"220\" stroke=\"#252525\" stroke-width=\"2\" stroke-dasharray=\"5 5\"/>", "<text x=\"365\" y=\"280\" text-anchor=\"middle\">Change from baseline core temperature (°C)</text>", "<circle cx=\"174\" cy=\"25\" r=\"6\" stroke=\"#202020\" stroke-width=\"2\" fill=\"white\"/>", "<text x=\"190\" y=\"31\" text-anchor=\"start\">Shivering</text>", "<circle cx=\"363\" cy=\"25\" r=\"6\" stroke=\"#202020\" stroke-width=\"2\" fill=\"black\"/>", "<text x=\"379\" y=\"31\" text-anchor=\"start\">Sweating</text>", "<line x1=\"155.0\" y1=\"220\" x2=\"155.0\" y2=\"227\" stroke=\"#252525\" stroke-width=\"2\" />", "<text x=\"155.0\" y=\"249\" text-anchor=\"middle\">-0.3</text>", "<line x1=\"225.0\" y1=\"220\" x2=\"225.0\" y2=\"227\" stroke=\"#252525\" stroke-width=\"2\" />", "<text x=\"225.0\" y=\"249\" text-anchor=\"middle\">-0.2</text>", "<line x1=\"295.0\" y1=\"220\" x2=\"295.0\" y2=\"227\" stroke=\"#252525\" stroke-width=\"2\" />", "<text x=\"295.0\" y=\"249\" text-anchor=\"middle\">-0.1</text>", "<line x1=\"365\" y1=\"220\" x2=\"365\" y2=\"227\" stroke=\"#252525\" stroke-width=\"2\" />", "<text x=\"365\" y=\"249\" text-anchor=\"middle\">0</text>", "<line x1=\"435.0\" y1=\"220\" x2=\"435.0\" y2=\"227\" stroke=\"#252525\" stroke-width=\"2\" />", "<text x=\"435.0\" y=\"249\" text-anchor=\"middle\">+0.1</text>", "<line x1=\"505.0\" y1=\"220\" x2=\"505.0\" y2=\"227\" stroke=\"#252525\" stroke-width=\"2\" />", "<text x=\"505.0\" y=\"249\" text-anchor=\"middle\">+0.2</text>", "<line x1=\"575.0\" y1=\"220\" x2=\"575.0\" y2=\"227\" stroke=\"#252525\" stroke-width=\"2\" />", "<text x=\"575.0\" y=\"249\" text-anchor=\"middle\">+0.3</text>"].join('');
+  const end = ["</g></svg>\n"].join('');
+  const groups = [{
+    name: 'Group A',
+    row: 94,
+    shivering: -0.10,
+    sweating: 0.07
+  }, {
+    name: 'Group B',
+    row: 161,
+    shivering: -0.28,
+    sweating: 0.24
+  }];
+  const x = change => (365 + 700 * change).toFixed(1);
+  const circle = (cx, cy, fill) => '<circle cx="' + cx + '" cy="' + cy + '" r="6" stroke="#202020" stroke-width="2" fill="' + fill + '"/>';
+  const markers = groups.map(({
+    name,
+    row,
+    shivering,
+    sweating
+  }) => {
+    const cold = x(shivering),
+      hot = x(sweating);
+    return '<text x="110" y="' + (row + 5) + '" text-anchor="end">' + name + '</text>' + '<line x1="' + cold + '" y1="' + row + '" x2="' + hot + '" y2="' + row + '" stroke="#252525" stroke-width="2" />' + circle(cold, row, 'white') + circle(hot, row, 'black');
+  }).join('');
+  return frame + markers + end;
+}
+
+// Inspired minus expired volume in milliliters; both traces share an origin.
+function expiredGas6835() {
+  const frame = ["<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"690\" height=\"405\" viewBox=\"0 0 690 405\">\n<rect width=\"690\" height=\"405\" fill=\"white\"/>\n<g stroke=\"#dadada\" stroke-width=\"1\">", "<path d=\"M94 291H596M94 244H596M94 197H596M94 150H596M94 103H596M94 56H596\"/></g>\n<g stroke=\"#222\" fill=\"none\" stroke-width=\"2\">", "<path d=\"M94 44V291H598M94 291v6M344 291v6M594 291v6\"/></g>\n<g font-family=\"Arial,sans-serif\" fill=\"#15171a\" font-size=\"17\">\n<g text-anchor=\"end\">", "<text x=\"83\" y=\"296\">0</text>", "<text x=\"83\" y=\"249\">100</text>", "<text x=\"83\" y=\"202\">200</text>", "<text x=\"83\" y=\"155\">300</text>", "<text x=\"83\" y=\"108\">400</text>", "<text x=\"83\" y=\"61\">500</text></g>\n<g text-anchor=\"middle\">", "<text x=\"94\" y=\"318\">0</text>", "<text x=\"344\" y=\"318\">1</text>", "<text x=\"594\" y=\"318\">2</text>", "<text x=\"344\" y=\"346\">Time (min)</text>", "<text transform=\"translate(24 174) rotate(-90)\">Volume difference (mL)</text></g>\n<text x=\"220\" y=\"383\">After CO₂ removal</text>", "<text x=\"486\" y=\"383\">Full expired gas</text></g>\n"].join('');
+  const end = ["</svg>"].join('');
+  const minutes = [0, 1, 2];
+  const removed = [0, 250, 500],
+    full = [0, 50, 100];
+  const x = minute => 94 + 250 * minute;
+  const y = ml => 291 - 0.47 * ml;
+  const trace = values => values.map((v, i) => (i ? 'L' : 'M') + x(minutes[i]) + ' ' + y(v)).join('');
+  const drawn = '<path d="' + trace(removed) + 'M165 377h45" stroke="#13181d" stroke-width="3" fill="none"/>\n' + '<path d="' + trace(full) + 'M432 377h44" stroke="#47515b" stroke-width="3" stroke-dasharray="7 5" fill="none"/>\n';
+  const circles = removed.map((v, i) => '<circle cx="' + x(minutes[i]) + '" cy="' + y(v) + '" r="5"/>').join('');
+  const squares = full.slice(1).map((v, i) => '<rect x="' + (x(minutes[i + 1]) - 4) + '" y="' + (y(v) - 4) + '" width="8" height="8"/>').join('');
+  return frame + drawn + '<g fill="#13181d">' + circles + '</g>\n<g fill="white" stroke="#47515b" stroke-width="2.2">' + squares + '</g>' + end;
+}
+
+function descendingAorticFlow6846() {
+  const parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="760" height="354" viewBox="0 0 760 354"><title>Descending aortic velocity during one cardiac cycle</title><rect width="760" height="354" fill="white"/><g font-family="Arial,sans-serif" fill="#171d20">'];
+  const panels = [[85, 'K', [0, 30, 75, 61, 26, 0, -35, -12, 1, 5, 6, 5, 5, 5, 5]], [427, 'L', [0, 29, 74, 60, 25, 0, -28, -28, -26, -25, -24, -24, -23, -22, -22]]];
+  const y = velocity => 196 - 1.48 * velocity;
+  for (const [left, label, measurements] of panels) {
+    parts.push(`<text x="${left + 121}" y="32" font-size="20" font-weight="bold" text-anchor="middle">${label}</text>`);
+    for (const tick of [-40, -20, 0, 20, 40, 60, 80]) {
+      const color = tick === 0 ? '#363b3e' : '#dadee0';
+      parts.push(`<path d="M${left} ${y(tick).toFixed(1)}h250" fill="none" stroke="${color}" stroke-width="1.1"/><text x="${left - 9}" y="${(y(tick) + 4).toFixed(1)}" text-anchor="end" font-size="13">${tick}</text>`);
+    }
+    const trace = measurements.map((value, i) => `${i ? 'L' : 'M'}${(left + i * 17.5).toFixed(1)},${y(value).toFixed(1)}`).join(' ');
+    parts.push(`<path d="${trace}" stroke="#252b30" stroke-width="3" fill="none"/><path d="M${left} 64v198" stroke="#333"/><path d="M${left + 87.5} 52v211" stroke="#676e71" stroke-dasharray="4 4"/><text x="${left + 42}" y="288" text-anchor="middle" font-size="15">Systole</text><text x="${left + 168}" y="288" text-anchor="middle" font-size="15">Diastole</text>`);
+  }
+  parts.push('<text transform="translate(19 170) rotate(-90)" text-anchor="middle" font-size="16">Flow velocity (cm/s)</text><text x="380" y="326" font-size="15" text-anchor="middle">Time through one cardiac cycle</text></g></svg>');
+  return parts.join('\n');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12460,6 +12544,10 @@ export const FIGURES = {
   'q6764-flow.svg': () => forwardFlow6764().replace(/\n$/, '') + '\n',
   'q6779-speakers.svg': () => rotatingListener6779().replace(/\n$/, '') + '\n',
   'q6809-motion.svg': chestWallMotion6809,
+  'q6827-risks.svg': () => recurrenceByRisk6827().replace(/\n$/, '') + '\n',
+  'q6829-temperatures.svg': () => temperatureThresholds6829().replace(/\n$/, '') + '\n',
+  'q6835-gas.svg': expiredGas6835,
+  'q6846-aorta.svg': descendingAorticFlow6846,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

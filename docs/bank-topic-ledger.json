@@ -54398,5 +54398,325 @@
   "diagnosis": "Distinguishing a healing skin harvest site from a meshed graft bed",
   "concept": "A partial-thickness harvest leaves some epithelial appendages in the donor dermis. Their surviving keratinocytes can form islands of new epidermis within the wound. At a meshed recipient site, the transferred epidermal strips instead supply keratinocytes that advance into openings in the mesh.",
   "asks": "Use the photographed wound geometry and two operative site descriptions to identify the relevant source of epithelial coverage."
+ },
+ {
+  "id": "q6824",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting ionized calcium sampled from two sites during regional anticoagulation",
+  "concept": "Predict how a citrate-anticoagulated extracorporeal circuit can preserve coagulation in the patient while limiting clot formation in the filter.",
+  "asks": "Identify the expected paired ionized calcium measurements."
+ },
+ {
+  "id": "q6825",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing residual dietary polymer from fermentation-related fecal mass",
+  "concept": "Use direct recovery of food-derived polysaccharide to explain stool bulking during a dietary crossover.",
+  "asks": "Identify the material that accounts for most of the difference in dry stool weight."
+ },
+ {
+  "id": "q6826",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tracking sinus timing through a premature ventricular excitation",
+  "concept": "Distinguish regularly timed atrial depolarizations from the long ventricular interval following a premature ventricular beat.",
+  "asks": "Infer why a ventricular pause occurs without an atrial pause."
+ },
+ {
+  "id": "q6827",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Finding the baseline risk at which absolute benefit outweighs a fixed treatment harm",
+  "concept": "Use paired outcome-risk curves and a patient's stated weighting to identify the first risk category with a favorable tradeoff.",
+  "asks": "Identify the lowest displayed baseline score at which the preference favors treatment."
+ },
+ {
+  "id": "q6828",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local exposure accounting for the distribution of early childhood caries",
+  "concept": "Link the location of early mineral loss during repeated bottle feeding with local protection of the lower incisors.",
+  "asks": "Identify the anatomic explanation for the relative sparing of the lower front teeth."
+ },
+ {
+  "id": "q6829",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Defining a smaller gap between heat-loss and cold-defense thresholds after menopause",
+  "concept": "Use the measured thresholds in two groups to predict which normal temperature fluctuations will recruit a defense.",
+  "asks": "Determine the responses to a small change in core temperature."
+ },
+ {
+  "id": "q6830",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding when an apparent refusal of interpretation is based on a cost misunderstanding",
+  "concept": "Clarify the actual cost of the available communication service before treating it as an informed refusal.",
+  "asks": "Identify the most appropriate first response to the patient's stated concern."
+ },
+ {
+  "id": "q6831",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distinguishing painful asymmetric diabetic radiculoplexus neuropathy from a single root or nerve lesion",
+  "concept": "Localize evolving weakness across multiple root and peripheral nerve territories in a patient with diabetes.",
+  "asks": "Identify the diagnosis explaining the sequence and distribution of deficits."
+ },
+ {
+  "id": "q6832",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed effective arterial underfilling after removal of large-volume ascites",
+  "concept": "Interpret neurohormonal and renal changes after removal of peritoneal fluid with an initially stable arterial pressure.",
+  "asks": "Identify why sodium excretion falls several days after an initially tolerated paracentesis."
+ },
+ {
+  "id": "q6833",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing two explanations for a mosaic X-linked phenotype in a boy",
+  "concept": "Use cell-by-cell chromosome and allele findings to distinguish postzygotic mutation from a constitutional second X.",
+  "asks": "Identify the cellular result expected if two cell populations in a boy arose after fertilization."
+ },
+ {
+  "id": "q6834",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sampling a changing intestinal effluent to measure micronutrient loss",
+  "concept": "Determine whether equal-volume aliquots from unequal output periods accurately represent the zinc content of a full-day collection.",
+  "asks": "Calculate the bias in an estimate made from unweighted aliquots."
+ },
+ {
+  "id": "q6835",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating resting energy expenditure from two expired-gas measurements",
+  "concept": "Recover oxygen uptake and carbon dioxide production from paired volumes and use both to estimate resting energy expenditure.",
+  "asks": "Calculate energy expenditure using gas exchange at steady state."
+ },
+ {
+  "id": "q6836",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating muscle mitochondrial content from respiration per mitochondrion",
+  "concept": "Use an independent measure of mitochondrial content to interpret whole-muscle oxygen flux following disuse.",
+  "asks": "Identify the change most consistent with two differently normalized measurements."
+ },
+ {
+  "id": "q6837",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Choosing a confirmatory spinal-fluid test from fungal morphology",
+  "concept": "Select a pathogen-directed cerebrospinal fluid antigen assay when a general serum fungal marker is negative.",
+  "asks": "Identify the assay target most likely to establish the diagnosis."
+ },
+ {
+  "id": "q6838",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting urinary free cortisol when glomerular filtration has fallen",
+  "concept": "Relate a decline in measured urinary free cortisol to the filtered load of unbound hormone in advanced kidney impairment.",
+  "asks": "Identify the mechanism that can explain discordant plasma and 24-hour urinary values."
+ },
+ {
+  "id": "q6839",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Testing a perceived barrier to self-administration before treatment selection",
+  "concept": "Help a patient find out whether she can operate unfamiliar infusion equipment before making a lasting choice about treatment setting.",
+  "asks": "Select the response that addresses an unresolved practical question."
+ },
+ {
+  "id": "q6840",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating the infant's systemic exposure to maternal intravenous contrast",
+  "concept": "Combine transfer into milk with infant oral bioavailability to estimate exposure after maternal imaging.",
+  "asks": "Calculate the mass reaching the infant's circulation."
+ },
+ {
+  "id": "q6841",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Confidentiality while evaluating a contact after a notified exposure",
+  "concept": "Address a contact's personal health concern without confirming the suspected source patient's identity.",
+  "asks": "Choose an appropriate response when a contact doubts the need for evaluation."
+ },
+ {
+  "id": "q6842",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mechanical consequence of a small malleolar insertional avulsion",
+  "concept": "Localize the smaller ankle fragment and infer the motion opposed by the ligament attached to its origin.",
+  "asks": "Identify the foot movement normally checked by the ligament."
+ },
+ {
+  "id": "q6843",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating two sodium decreases after an immunoglobulin infusion",
+  "concept": "Interpret a persistent fall on direct measurement and an additional fall after specimen dilution in a patient receiving sucrose-stabilized immunoglobulin.",
+  "asks": "Determine how much of the apparent decrease persists with direct testing and why."
+ },
+ {
+  "id": "q6844",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent elbow varus after pediatric supracondylar fracture",
+  "concept": "Cubitus varus can follow union of a supracondylar fracture with residual coronal angulation. A persistent deformity that was present immediately after reduction is mechanically distinct from progressive angulation due to asymmetric growth.",
+  "asks": "Distinguish angulation already present at union from later asymmetric physeal growth."
+ },
+ {
+  "id": "q6845",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "High-pressure low-flow voiding with failure of bladder-neck opening",
+  "concept": "Primary bladder-neck obstruction causes poor opening of the bladder neck during voiding despite adequate detrusor contraction and relaxation of the striated external sphincter. Pressure-flow measurements and imaging distinguish it from a weak bladder or external sphincter obstruction.",
+  "asks": "Localize outlet resistance when the detrusor contracts strongly and the external sphincter relaxes."
+ },
+ {
+  "id": "q6846",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistence of reversed descending aortic flow during diastole",
+  "concept": "Substantial aortic regurgitation can maintain backward flow in the descending aorta throughout diastole as blood runs toward the ventricle. A brief early reversal can occur without severe regurgitation. Timing and persistence of reverse flow matter more than an isolated nadir.",
+  "asks": "Use two tracings to distinguish transient early reverse flow from sustained diastolic runoff in aortic regurgitation."
+ },
+ {
+  "id": "q6847",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Protection against delayed muscle injury after a prior lengthening bout",
+  "concept": "A previous bout of eccentric exercise can reduce the functional and biochemical disturbance caused by a later similar bout. This protective adaptation is called the repeated-bout effect and can involve several neural and tissue-level mechanisms.",
+  "asks": "Use a randomized exposure and matched later workload to identify adaptation rather than an artifact of exertion or symptom reporting."
+ },
+ {
+  "id": "q6848",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Positive intrathoracic pressure during a single-breath gas transfer measurement",
+  "concept": "Straining against a closed airway raises intrathoracic pressure and can lower pulmonary capillary blood volume during a single-breath diffusing-capacity measurement. Less blood is then available to bind the test gas, which can reduce measured transfer.",
+  "asks": "Identify the reversible blood-volume effect on CO uptake during an unintended expiratory strain."
+ },
+ {
+  "id": "q6849",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gallbladder wall necrosis despite drainage of hepatic bile into the intestine",
+  "concept": "An ischemically injured gallbladder can develop mucosal sloughing and wall necrosis. Hepatocytes drain through the hepatic ducts into the common bile duct, so gallbladder necrosis can coexist with ongoing delivery of hepatic bile to the duodenum.",
+  "asks": "Interpret tissue viability on the actual gallbladder slide and identify which duct can remain open during isolated gallbladder disease."
+ },
+ {
+  "id": "q6850",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Rapid loss of an initially formed clot during liver transplantation",
+  "concept": "Enhanced fibrinolysis can occur during liver transplantation, including around reperfusion. A clot may form on time and initially reach reasonable firmness, then dissolve rapidly as plasmin degrades fibrin.",
+  "asks": "Use a paired viscoelastic assay to distinguish clot breakdown from failure of clot initiation or initial strength."
+ },
+ {
+  "id": "q6851",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acoustic effect of a defect in bone over the sigmoid sinus",
+  "concept": "A defect in the bony plate over the sigmoid sinus can allow venous flow sounds to reach the middle ear through mastoid air cells. Sound may decline after restoration of the barrier even if the venous source persists.",
+  "asks": "Separate production of a venous flow sound from its transmission to the ear using two simultaneous recordings."
+ },
+ {
+  "id": "q6852",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary mineral limitation despite parathyroid compensation in childhood rickets",
+  "concept": "A shortage of dietary calcium can stimulate parathyroid hormone and active vitamin D production. These responses defend circulating calcium and increase the fraction absorbed but cannot supply calcium that is missing from the intestine.",
+  "asks": "Interpret a three-arm nutrient response in the presence of elevated parathyroid hormone to identify the limiting input."
+ },
+ {
+  "id": "q6853",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Separating a contrast leak from coexisting blood after cerebral reperfusion",
+  "concept": "After revascularization, an injured blood–brain barrier may permit iodinated contrast to enter the tissue. Extravasated blood can coexist with contrast, and both can appear bright on conventional CT. Material-specific reconstructions help separate these contributions.",
+  "asks": "Interpret paired virtual unenhanced and iodine-specific reconstructions without assuming all new postprocedure hyperdensities contain blood."
+ },
+ {
+  "id": "q6854",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "An access-site collection that exchanges blood with an artery",
+  "concept": "Infer the nature of a postprocedural mass from the direction and timing of flow through its connection to the native vessel.",
+  "asks": "diagnose the vascular complication"
+ },
+ {
+  "id": "q6855",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of rapid visual orienting with intact target detection",
+  "concept": "Separate rapid gaze shifts to a new stimulus from visual detection, pupil constriction and the capacity for full conjugate eye movement.",
+  "asks": "localize a deficit to a dorsal midbrain structure"
+ },
+ {
+  "id": "q6856",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "A command-following hand isolated from a systemic neuromuscular blocker",
+  "concept": "Separate evidence of perception during intended anesthesia from the ability to move exposed muscles and the later ability to recall an event.",
+  "asks": "interpret a compartment-specific response to a spoken command"
+ },
+ {
+  "id": "q6857",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "A transient change in measured erythrocyte volume during severe hyperglycemia",
+  "concept": "Use paired diluents and repeated sizing of the same red cells to distinguish osmotic water entry from a change in erythrocyte production.",
+  "asks": "infer the direction of water movement during a laboratory measurement"
+ },
+ {
+  "id": "q6858",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A changing paracolic lesion after ovarian transposition",
+  "concept": "Follow the location of a vascular pedicle and a cycle of follicular growth and involution to recognize ovarian tissue outside its customary position.",
+  "asks": "identify a structure on serial surveillance examinations"
+ },
+ {
+  "id": "q6859",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Light-chain uniformity in a scant nodal aspirate",
+  "concept": "Distinguish the light-chain restriction of a population from the ordinary expression of one light-chain type in each B cell when a clinical specimen contains few cells.",
+  "asks": "interpret apparently discordant nodal specimens"
+ },
+ {
+  "id": "q6860",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A sound audible to the examiner and linked to palatal contraction",
+  "concept": "Identify a mechanical source of objective tinnitus by synchronizing an observed movement with the perceived sound.",
+  "asks": "diagnose the cause of the repetitive ear click"
+ },
+ {
+  "id": "q6861",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "When positive-pressure inspiration turns a ventilated unit into dead space",
+  "concept": "Use local arterial and alveolar pressures at two respiratory phases to explain cyclic interruption of perfusion in an open lung unit.",
+  "asks": "predict the effect of an inspiratory hold on regional gas exchange"
+ },
+ {
+  "id": "q6862",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary fat absorption and measurement of endogenous pancreatic secretion during enzyme replacement",
+  "concept": "Separate the action of oral digestive enzymes in the small bowel from the patient's own pancreatic output when nutritional and laboratory measures disagree.",
+  "asks": "explain the discordant response to treatment"
+ },
+ {
+  "id": "q6863",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Bounding cumulative seroconversion when subjects are sampled on different days",
+  "concept": "Determine what fraction of a cohort could already have crossed a persistent antibody threshold on a specified day when some sampled intervals straddle that day.",
+  "asks": "calculate lower and upper bounds from serial cohort observations"
  }
 ]
