@@ -1,7 +1,7 @@
 {
-  "total": 326,
+  "total": 328,
   "cdc": {
-    "count": 110,
+    "count": 112,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -46,6 +46,7 @@
       "M. Rein",
       "Mr. Gust",
       "Norman Cole (PHIL 24517) and CDC/Normal Cole (PHIL 24516, as cataloged)",
+      "Philip S. Brachman, MD",
       "Renelle Woodall",
       "Richard S. Hibbits",
       "Robert Sumpter",

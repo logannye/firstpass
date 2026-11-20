@@ -49278,5 +49278,325 @@
   "diagnosis": "Early motor-unit recruitment after loss of muscle fibers within intact motor units",
   "concept": "When muscle fibers within otherwise intact motor units are lost, each activated unit produces less force and often a smaller, briefer motor-unit potential. More units must be recruited for a given voluntary force.",
   "asks": "Explain how a muscle can recruit many motor units during weak effort despite preserved motor axons."
+ },
+ {
+  "id": "q6184",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Developmental replacement of a defective fetal neuromuscular receptor subunit",
+  "concept": "Explain severe fetal movement impairment followed by relatively preserved ongoing transmission using the developmental composition of the muscle receptor.",
+  "asks": "explain the change in transmission with maturation"
+ },
+ {
+  "id": "q6185",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predicting another child's search from that child's information",
+  "concept": "Distinguish a false-belief judgment from remembering an object's true location and from assessing its persistence.",
+  "asks": "identify the developmental ability shown in a preschool interaction"
+ },
+ {
+  "id": "q6186",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Passive pulmonary blood flow in a cavopulmonary connection during positive pressure ventilation",
+  "concept": "Use the pressure difference across a passive Fontan pulmonary circuit to predict the effect on filling of the systemic ventricle.",
+  "asks": "estimate the relative change in passive pulmonary flow"
+ },
+ {
+  "id": "q6187",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Different effects of therapy at two thresholds of an ordinal outcome",
+  "concept": "Compute risks for severe disability and for any disability in the same randomized trial and distinguish the two aggregate comparisons.",
+  "asks": "compare treatment effects defined by two outcome thresholds"
+ },
+ {
+  "id": "q6188",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Limited tendon gliding after a healed finger flexor repair",
+  "concept": "Use intact tendon continuity, a mobile joint and impaired excursion at the repair to localize the mechanical source of loss of active flexion.",
+  "asks": "identify the cause of poor movement despite an intact repaired tendon"
+ },
+ {
+  "id": "q6189",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Locating the signal required for reproductive GnRH pulses",
+  "concept": "Contrast preserved responses to pulsatile GnRH with failure of an upstream hypothalamic stimulus to activate the gonadotropin axis.",
+  "asks": "localize the functional block in pubertal signaling"
+ },
+ {
+  "id": "q6190",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Preserving privacy while keeping medication reminders accessible",
+  "concept": "Respond to a specific privacy problem with a shared audio reminder while preserving the patient's established ability to use accessible technology.",
+  "asks": "choose a response to a confidentiality concern about reminder delivery"
+ },
+ {
+  "id": "q6191",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Severe tricuspid regurgitation despite a soft murmur and modest jet velocity",
+  "concept": "Combine rapid right ventricular and atrial pressure equalization with venous systolic flow reversal to interpret unexpectedly low regurgitant jet velocity.",
+  "asks": "identify the mechanism producing the observed tricuspid Doppler pattern"
+ },
+ {
+  "id": "q6192",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Combining adjacent laboratory result categories into a reported interval",
+  "concept": "Calculate the likelihood ratio for a pooled interval and use the distribution among reference-negative participants to explain its relationship to the component likelihood ratios.",
+  "asks": "interpret the effect of pooling two frequency bands of a test"
+ },
+ {
+  "id": "q6193",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Unilateral multicystic renal dysplasia and compensatory growth of the contralateral kidney",
+  "concept": "Distinguish noncommunicating cysts replacing one kidney from dilated portions of an otherwise continuous collecting system on longitudinal diagnostic reports.",
+  "asks": "interpret a neonatal renal imaging history"
+ },
+ {
+  "id": "q6194",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gallbladder hydrops after prolonged isolated cystic duct obstruction",
+  "concept": "Use differing contents of the gallbladder and common bile duct to determine what continues to enter each compartment.",
+  "asks": "Identify the source of the clear gallbladder fluid after outflow is blocked."
+ },
+ {
+  "id": "q6195",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Confidentiality when a patient publicly shares personal medical news",
+  "concept": "Distinguish an individual's public disclosure from permission for their clinician to confirm a result to someone else.",
+  "asks": "Choose an appropriate response to a relative asking the physician to verify public news."
+ },
+ {
+  "id": "q6196",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acquired hypofunction of a retained spleen in celiac disease",
+  "concept": "Localize deficient splenic filtering and protection against encapsulated bacteria despite normal quantitative immunoglobulins.",
+  "asks": "Identify the condition linking the smear and invasive infections."
+ },
+ {
+  "id": "q6197",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Toxicity from accumulation of an intravenous drug solvent during renal impairment",
+  "concept": "Combine a rising osmolal gap, lactate, and renal impairment with the administered formulation to distinguish excipient toxicity from other causes of acidosis.",
+  "asks": "Diagnose the substance responsible for the metabolic disturbance."
+ },
+ {
+  "id": "q6198",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Stereotyped attacks of vestibular paroxysmia",
+  "concept": "Distinguish frequent, brief spontaneous vestibular attacks from gravity-dependent positional vertigo and longer aural or migraine syndromes.",
+  "asks": "Diagnose the disorder from the pattern and treatment response."
+ },
+ {
+  "id": "q6199",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Depleted iron reserves revealed during recovery of effective erythropoiesis",
+  "concept": "Combine pretreatment marrow morphology with the change in iron use that follows restoration of red-cell production by cobalamin.",
+  "asks": "Identify the pictured precursor pattern and the reason earlier circulating iron appeared adequate."
+ },
+ {
+  "id": "q6200",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partitioning nutrient-rich umbilical venous return between liver and ductus venosus",
+  "concept": "Derive blood flow delivered to the fetal hepatic circulation from measured total umbilical and ductus venosus flows.",
+  "asks": "Estimate the change in umbilical nutrient delivery to the fetal liver."
+ },
+ {
+  "id": "q6201",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting the timing of paired albumin samples during evaluation of ascites",
+  "concept": "Identify how pairing an ascitic sample with a later serum sample after infusion changes the inferred pressure-related albumin gradient.",
+  "asks": "Interpret the two samples appropriate for the paracentesis."
+ },
+ {
+  "id": "q6202",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Frequency-dependent airway resistance after a bronchodilator",
+  "concept": "Use respiratory resistance at two oscillation frequencies to identify the component altered despite a near-normal forced expiratory ratio and gas transfer.",
+  "asks": "Identify the change demonstrated by the paired mechanical measurements."
+ },
+ {
+  "id": "q6203",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Late-recognized impairment of automatic ventilation",
+  "concept": "Distinguish defective respiratory drive from airway obstruction or weakness when sleep and sedation expose profound hypoventilation despite preserved voluntary ventilation.",
+  "asks": "Diagnose the disorder responsible for sleep-associated hypercapnia."
+ },
+ {
+  "id": "q6204",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recrudescent epidemic typhus",
+  "concept": "Rickettsia prowazekii can cause a febrile illness years after recovery from epidemic typhus.",
+  "asks": "Distinguish recurrence of remote epidemic typhus from a requirement for repeat exposure."
+ },
+ {
+  "id": "q6205",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pseudoverrucous peristomal skin changes around a urinary conduit",
+  "concept": "Repeated contact with leaking urine can produce verrucous epidermal hyperplasia around a urostomy.",
+  "asks": "Identify chronic urinary irritation using the precise relation of the lesions to the appliance."
+ },
+ {
+  "id": "q6206",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postmenopausal ovarian androgen output",
+  "concept": "The postmenopausal ovary can continue to contribute to circulating testosterone after cyclic follicular function has ceased.",
+  "asks": "Predict which circulating steroid can fall after removal of normal postmenopausal ovaries."
+ },
+ {
+  "id": "q6207",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Presystemic extraction of oral ethanol after sleeve gastrectomy",
+  "concept": "With complete absorption, an increase in the fraction of an oral dose reaching systemic blood intact means less was removed before systemic entry.",
+  "asks": "Distinguish changes in the fraction entering blood intact from changes in uptake rate after gastric surgery."
+ },
+ {
+  "id": "q6208",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible upper-field attenuation from lid position",
+  "concept": "A low upper eyelid can mask the superior field and create apparent progression on perimetry.",
+  "asks": "Separate a changing component of the superior field from a stable glaucomatous defect."
+ },
+ {
+  "id": "q6209",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Temperature dependence of blood carbon dioxide tension",
+  "concept": "The solubility of carbon dioxide in saline increases as temperature falls. A given amount of dissolved gas then exerts a lower partial pressure.",
+  "asks": "Interpret different tensions from a sealed arterial sample without attributing them to ventilation."
+ },
+ {
+  "id": "q6210",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Shared pre-twinning mosaicism",
+  "concept": "A postzygotic variant in a cell lineage that contributes to both monozygotic twins can produce mosaicism of different extent in each twin.",
+  "asks": "Use low variant fractions in independently derived skin lineages to time a single genetic event."
+ },
+ {
+  "id": "q6211",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Secretory depletion from a distal villous adenoma",
+  "concept": "A large distal villous adenoma can hypersecrete mucus, water, and electrolytes and cause hypokalemia, volume depletion, and prerenal azotemia.",
+  "asks": "Identify a discrete rectal source of fasting mucinous fluid and electrolyte loss."
+ },
+ {
+  "id": "q6212",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postpartum low-CSF-volume headache with pituitary engorgement",
+  "concept": "Loss of cerebrospinal fluid after dural puncture can cause orthostatic headache, brain sag, dural enhancement, and compensatory venous engorgement that includes the pituitary.",
+  "asks": "Integrate posture and global MRI changes when an enlarged pituitary is found after dural puncture."
+ },
+ {
+  "id": "q6213",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bolus transport in a denervated transplanted ureter",
+  "concept": "The upper urinary tract can produce and propagate peristaltic contractions without extrinsic innervation.",
+  "asks": "Infer independence from extrinsic innervation when an isolated graft drains by propagating contractions."
+ },
+ {
+  "id": "q6214",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postparalytic ocular-oral facial synkinesis",
+  "concept": "Misdirected regrowth of facial motor axons after injury can link voluntary activation of muscles that originally had separate innervation.",
+  "asks": "Localize abnormal coupling of voluntary facial movements that begins during recovery of an injured motor nerve."
+ },
+ {
+  "id": "q6215",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transmission of co-twin arterial pulses through a shared placental connection",
+  "concept": "A superficial artery-to-artery placental anastomosis can transmit pressure waves from each monochorionic twin and produce cyclic changes in end-diastolic umbilical arterial flow.",
+  "asks": "Infer the type of placental communication from oscillating arterial flow tied to two fetal heartbeats."
+ },
+ {
+  "id": "q6216",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Active cellular crescents versus organized glomerular scars",
+  "concept": "The composition of a glomerular crescent distinguishes a potentially reversible active lesion from an organized fibrous scar.",
+  "asks": "Assess which lesions retain greater potential for recovery when the proportion of affected glomeruli is similar."
+ },
+ {
+  "id": "q6217",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Correcting a diagnosis falsely attributed to an infant after a radiograph mix-up",
+  "concept": "When a verified error changes a clinical conclusion, disclose what happened, clearly correct the conclusion, and make sure the correction reaches people who acted on it.",
+  "asks": "Directly correct a documented erroneous statement while maintaining the other patient’s privacy."
+ },
+ {
+  "id": "q6218",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Histogenesis of epithelioid nodules in a lymph node",
+  "concept": "Epithelioid histiocytes in a granuloma are activated macrophages that have acquired abundant cytoplasm and formed compact cellular aggregates.",
+  "asks": "Determine the effector cell lineage from the cell collections visible in nodal histology."
+ },
+ {
+  "id": "q6219",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mechanical pacing threshold from time-linked pressure waves",
+  "concept": "Effective mechanical capture requires a forward pressure pulse after the pacing output. Pacing artifact or chest-wall movement alone cannot establish that every stimulus ejects blood.",
+  "asks": "Distinguish intermittent and sustained forward ejection despite identical electrical stimulus counts."
+ },
+ {
+  "id": "q6220",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Platelet-derived phospholipid masking a lupus anticoagulant after thawing",
+  "concept": "Residual platelets in frozen-thawed plasma can supply phospholipid and shorten a lupus anticoagulant screening test, masking an inhibitor present in the patient.",
+  "asks": "Explain loss of phospholipid dependence in a preanalytic comparison of the same patient plasma."
+ },
+ {
+  "id": "q6221",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postfracture longitudinal overgrowth in a child",
+  "concept": "A healing femoral shaft fracture in a growing child can be followed by increased longitudinal growth of the affected femur.",
+  "asks": "Distinguish interval length gain beyond the opposite femur from the fixed initial overlap or shaft remodeling."
+ },
+ {
+  "id": "q6222",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Quantifying loss of circulating albumin during hemoconcentration",
+  "concept": "Plasma albumin concentration and plasma volume must both be accounted for when estimating how much albumin remains in the circulation.",
+  "asks": "Calculate a change in intravascular albumin mass using conserved red-cell volume and paired hematocrits."
+ },
+ {
+  "id": "q6223",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Spatial overlap of electrically stimulated knee extensor motor units",
+  "concept": "Alternating stimulation among spatially distinct sets of motor units reduces the repetition rate imposed on units found in only one set.",
+  "asks": "Choose a pair for alternating stimulation from empirical overlap of its axon populations."
  }
 ]
