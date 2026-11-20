@@ -7,6 +7,8 @@
 // answer key, so each test here is about a read that must not happen, or a
 // row that must not be let through.
 import { test } from 'node:test';
+import { reviewDistinction } from '../../lib/exam/review-findings.ts';
+import { loadBank } from '../../tools/right-answers.mjs';
 import assert from 'node:assert/strict';
 import { loadTypeScript } from '../load-typescript.mjs';
 import { readAll, inPieces, REPORTS_START } from '../../lib/exam/report-core.ts';
@@ -81,6 +83,7 @@ function fixture() {
     './report-core': { readAll, inPieces, REPORTS_START },
     './explanations': { approvedExplanation, approvedParts },
     './block-review-core': core,
+    './review-findings': { reviewDistinction },
   });
   return { tables, reads, state, load: (user = 'owner', id = OWNED) => loadBlockReview(db, user, id) };
 }
@@ -231,4 +234,23 @@ test('the finished review preserves the displayed revision and approved reasonin
   assert.equal(first.answer, 'B');
   assert.equal(first.correct, false);
   assert.equal(first.explanation, 'Originally approved rationale');
+});
+
+test('a finding for a checked answer stays with the version that student saw', async () => {
+  const original = loadBank().find(q => q.id === 'q1071');
+  const f = fixture();
+  f.tables.blocks[0].item_ids[0] = original.id;
+  f.tables.items[0] = { ...original, stem: 'A different question revision.', explanation: null };
+  Object.assign(f.tables.responses[0], {
+    item_id: original.id, chosen: 'B', study_check: {
+      question: original, feedback: { answer: original.answer }, text: 'Checked explanation',
+      parts: { point: 'Checked teaching point.', right: 'Why D.', wrong: { A: 'Why A.', B: 'Why B.', C: 'Why C.' } },
+    },
+  });
+  const checked = (await f.load()).questions[0];
+  assert.equal(checked.distinction.finding.target.rowLabel, original.answer);
+  assert.ok(checked.distinction.counterfactual);
+  f.tables.responses[0].study_check.question = { ...original, stem: 'An earlier, unannotated revision.' };
+  f.tables.items[0] = original;
+  assert.equal((await f.load()).questions[0].distinction, undefined);
 });

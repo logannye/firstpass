@@ -19,12 +19,25 @@
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
+/* The review reader places focus on the question as it opens. An animated
+   fragment scroll can continue after that placement and clip the progress line. */
+html:has(article#question) { scroll-behavior: auto; }
+
 body { font-family: var(--font-sans); }
 
 /* In the base layer so a component's own focus utilities can override it. */
 @layer base {
   :focus-visible { outline: 2px solid var(--color-chrome); outline-offset: 2px; }
   .on-chrome :focus-visible { outline-color: #fff; }
+}
+
+/* Only reveal the editorial interpretation on a learner's jump to the evidence.
+   Native fragment navigation restores the original view with Back or the return link. */
+.review-finding .finding-caption, .review-finding .finding-region { display: none; }
+.review-finding:target .finding-caption, .review-finding:target .finding-region { display: block; }
+.review-finding:target [data-finding-mark] {
+  background: #fff3af; color: var(--color-ink);
+  box-shadow: inset 0 -2px var(--color-chrome); font-weight: 600;
 }
 
 /* Long-form reading on /privacy and /terms (components/site/Legal). In the

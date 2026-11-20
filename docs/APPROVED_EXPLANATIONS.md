@@ -605,9 +605,30 @@ the runtime both refuse an entry whose parts do not fit the question or whose
 text is not theirs. An entry without `parts` is valid as before. No migration:
 the column's check requires the six fields and allows others.
 
-The block review page shows an entry in parts in order: the point, why the
-answer given is not correct, why the key is, the other options. The end of a
-study block prints the point only. The exam-day review prints `text` whole.
+Completed Study block review shows the explanation for the student's choice beside
+the teaching point. The reader keeps the original question, exhibits, answer options,
+and full option rationales below. The end of a study block prints the point only.
+The exam-day review prints `text` whole.
+
+An editor can add a decisive finding in `lib/exam/review-findings-data.ts`. Pin the
+reviewed question revision, identify the exact quoted phrase, original figure region,
+or answer-matrix cell, and explain what the student should see there. Pin the original
+image bytes for figures. For a matrix, check the chosen row against the key and author
+an alternate cell when the primary column agrees. Add a counterfactual for a particular
+distractor when a concrete change to the case would support that option. Run
+`node --test test/unit/review-findings.test.mjs` against the current bank.
+
+The initial figure and matrix readings are recorded here for subsequent editors.
+The registry pins the exact question and figure revisions used for these readings.
+
+| Item | Evidence in the original exhibit or answer matrix |
+| --- | --- |
+| q969 | At 40 minutes, 86% of the tagged protein remains with drug and 9% with vehicle. |
+| q1071 | Row D shows increases in both insulin and glucagon. The insulin column separates D from B. |
+| q1099 | A 2-mL pulse raises pressure by 20 mm Hg in Y and 10 mm Hg in X. Row A pairs half the compliance with the larger pressure rise. |
+| q1620 | The falling ventricular trace crosses below aortic pressure at the end of ejection, beside the notch in the aortic trace. |
+| q1901 | Row A pairs lower interstitial oncotic pressure with less outward filtration. A student choosing B agrees about pressure and differs on filtration. |
+| q1940 | Immediately before the next ejection, the assisted pressure is 60 mm Hg and the unassisted pressure is 75 mm Hg. |
 
 Drafts are kept in `data/draft-explanations.json`, apart from the manifest:
 
