@@ -2,5 +2,2093 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q7224",
+      "questionHash": "e6348c1f7cb2fbb72a75252ce72bb7f46d46182aa89248efa5313e1ad5840384",
+      "parts": {
+        "point": "A longer interval before ovulation need not imply a different response to the same progestin concentration. Compare exposure at the physiologic event.",
+        "right": "Group P at week 20 and group Q at week 24 are both near 0.10 ng/mL. Group Q maintained a greater concentration for longer. These data support an exposure difference; they do not identify a universal ovulation threshold.",
+        "wrong": {
+          "A": "Group Q ovulated later. Its higher drug exposure at a given week can account for the delay without a loss of ovarian responsiveness.",
+          "B": "The two groups first ovulated at similar measured concentrations. Earlier ovulation at a different postinjection time does not establish a different sensitivity.",
+          "D": "The Q point at week 24 is approximately level with the P point at week 20.",
+          "E": "The timed observations are consistent with relief of suppression as drug levels decline. They do not establish independence from concentration."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A longer interval before ovulation need not imply a different response to the same progestin concentration. Compare exposure at the physiologic event.",
+          "page": 674,
+          "note": "First Aid 2026 p. 674 covers progestins and contraception. Concentration and ovulation monitoring after depot administration are described in https://pubmed.ncbi.nlm.nih.gov/35281554/. The plot is original hypothetical data; ultrasound dates and concentrations refer only to these groups."
+        },
+        {
+          "part": "right",
+          "statement": "Group P at week 20 and group Q at week 24 are both near 0.10 ng/mL. Group Q maintained a greater concentration for longer. These data support an exposure difference; they do not identify a universal ovulation threshold.",
+          "page": 674,
+          "note": "First Aid 2026 p. 674 covers progestins and contraception. Concentration and ovulation monitoring after depot administration are described in https://pubmed.ncbi.nlm.nih.gov/35281554/. The plot is original hypothetical data; ultrasound dates and concentrations refer only to these groups."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Group Q ovulated later. Its higher drug exposure at a given week can account for the delay without a loss of ovarian responsiveness.",
+          "page": 674,
+          "note": "First Aid 2026 p. 674 covers progestins and contraception. Concentration and ovulation monitoring after depot administration are described in https://pubmed.ncbi.nlm.nih.gov/35281554/. The plot is original hypothetical data; ultrasound dates and concentrations refer only to these groups."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The two groups first ovulated at similar measured concentrations. Earlier ovulation at a different postinjection time does not establish a different sensitivity.",
+          "page": 674,
+          "note": "First Aid 2026 p. 674 covers progestins and contraception. Concentration and ovulation monitoring after depot administration are described in https://pubmed.ncbi.nlm.nih.gov/35281554/. The plot is original hypothetical data; ultrasound dates and concentrations refer only to these groups."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The Q point at week 24 is approximately level with the P point at week 20.",
+          "page": 674,
+          "note": "First Aid 2026 p. 674 covers progestins and contraception. Concentration and ovulation monitoring after depot administration are described in https://pubmed.ncbi.nlm.nih.gov/35281554/. The plot is original hypothetical data; ultrasound dates and concentrations refer only to these groups."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The timed observations are consistent with relief of suppression as drug levels decline. They do not establish independence from concentration.",
+          "page": 674,
+          "note": "First Aid 2026 p. 674 covers progestins and contraception. Concentration and ovulation monitoring after depot administration are described in https://pubmed.ncbi.nlm.nih.gov/35281554/. The plot is original hypothetical data; ultrasound dates and concentrations refer only to these groups."
+        }
+      ]
+    },
+    {
+      "id": "q7225",
+      "questionHash": "406da7b1d6d68519a13ebba8a64329627a1ab40fe0316e215d044699eb55984d",
+      "parts": {
+        "point": "Pleural amylase can be enriched in a nonpancreatic isoenzyme. Multiplying each fraction by its sample total permits a direct comparison in U/L.",
+        "right": "Pancreatic activity equals 0.10 × 800 = 80 U/L in fluid and 0.80 × 100 = 80 U/L in serum. Salivary activity is 720 U/L in fluid and 20 U/L in serum, a 36-fold difference. This result alone cannot identify the anatomic source of that enzyme.",
+        "wrong": {
+          "A": "The pancreatic-type activity is equal in the two samples. The question asks about salivary-type activity.",
+          "B": "This is the ratio of total amylase activities. The isoenzyme fractions differ.",
+          "C": "This divides pleural salivary-type activity by serum pancreatic-type activity.",
+          "E": "This divides total pleural activity by serum salivary-type activity, incorrectly including pancreatic amylase in the numerator."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Pleural amylase can be enriched in a nonpancreatic isoenzyme. Multiplying each fraction by its sample total permits a direct comparison in U/L.",
+          "page": null,
+          "note": "A prospective pleural-fluid study measured both total amylase and isoenzymes and found salivary-type predominance in many nonpancreatic effusions: https://pubmed.ncbi.nlm.nih.gov/1385051/. The two paired activities and arithmetic are case data."
+        },
+        {
+          "part": "right",
+          "statement": "Pancreatic activity equals 0.10 × 800 = 80 U/L in fluid and 0.80 × 100 = 80 U/L in serum. Salivary activity is 720 U/L in fluid and 20 U/L in serum, a 36-fold difference. This result alone cannot identify the anatomic source of that enzyme.",
+          "page": null,
+          "note": "A prospective pleural-fluid study measured both total amylase and isoenzymes and found salivary-type predominance in many nonpancreatic effusions: https://pubmed.ncbi.nlm.nih.gov/1385051/. The two paired activities and arithmetic are case data."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The pancreatic-type activity is equal in the two samples. The question asks about salivary-type activity.",
+          "page": null,
+          "note": "A prospective pleural-fluid study measured both total amylase and isoenzymes and found salivary-type predominance in many nonpancreatic effusions: https://pubmed.ncbi.nlm.nih.gov/1385051/. The two paired activities and arithmetic are case data."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This is the ratio of total amylase activities. The isoenzyme fractions differ.",
+          "page": null,
+          "note": "A prospective pleural-fluid study measured both total amylase and isoenzymes and found salivary-type predominance in many nonpancreatic effusions: https://pubmed.ncbi.nlm.nih.gov/1385051/. The two paired activities and arithmetic are case data."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This divides pleural salivary-type activity by serum pancreatic-type activity.",
+          "page": null,
+          "note": "A prospective pleural-fluid study measured both total amylase and isoenzymes and found salivary-type predominance in many nonpancreatic effusions: https://pubmed.ncbi.nlm.nih.gov/1385051/. The two paired activities and arithmetic are case data."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This divides total pleural activity by serum salivary-type activity, incorrectly including pancreatic amylase in the numerator.",
+          "page": null,
+          "note": "A prospective pleural-fluid study measured both total amylase and isoenzymes and found salivary-type predominance in many nonpancreatic effusions: https://pubmed.ncbi.nlm.nih.gov/1385051/. The two paired activities and arithmetic are case data."
+        }
+      ]
+    },
+    {
+      "id": "q7226",
+      "questionHash": "acde31f11d426ad6fba2c6a30904bc4bbe23629a99011db0baf475443f8295fc",
+      "parts": {
+        "point": "A Richter hernia traps only part of the bowel circumference. Ischemic injury may develop before symptoms of complete intestinal obstruction.",
+        "right": "Only the antimesenteric wall has entered the defect. The mesenteric side still provides a patent channel, explaining continued passage despite the devitalized segment.",
+        "wrong": {
+          "A": "The incarcerated structure in an Amyand hernia is the appendix in an inguinal sac.",
+          "B": "A Littre hernia contains a Meckel diverticulum, a distinct blind-ended structure, rather than a portion of the ordinary ileal wall.",
+          "C": "A Maydl hernia involves two herniated loops and a connecting intra-abdominal segment at risk of ischemia.",
+          "E": "In a sliding hernia part of a viscus forms the sac wall. That relationship does not explain selective entrapment of part of the bowel circumference."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A Richter hernia traps only part of the bowel circumference. Ischemic injury may develop before symptoms of complete intestinal obstruction.",
+          "page": 376,
+          "note": "First Aid 2026 p. 376 supplies groin hernia anatomy. The clinical series defines the characteristic partial circumference, strangulation and possibility of a patent bowel: https://pubmed.ncbi.nlm.nih.gov/11066144/. The operative description distinguishes the alternatives."
+        },
+        {
+          "part": "right",
+          "statement": "Only the antimesenteric wall has entered the defect. The mesenteric side still provides a patent channel, explaining continued passage despite the devitalized segment.",
+          "page": 376,
+          "note": "First Aid 2026 p. 376 supplies groin hernia anatomy. The clinical series defines the characteristic partial circumference, strangulation and possibility of a patent bowel: https://pubmed.ncbi.nlm.nih.gov/11066144/. The operative description distinguishes the alternatives."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The incarcerated structure in an Amyand hernia is the appendix in an inguinal sac.",
+          "page": 376,
+          "note": "First Aid 2026 p. 376 supplies groin hernia anatomy. The clinical series defines the characteristic partial circumference, strangulation and possibility of a patent bowel: https://pubmed.ncbi.nlm.nih.gov/11066144/. The operative description distinguishes the alternatives."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A Littre hernia contains a Meckel diverticulum, a distinct blind-ended structure, rather than a portion of the ordinary ileal wall.",
+          "page": 376,
+          "note": "First Aid 2026 p. 376 supplies groin hernia anatomy. The clinical series defines the characteristic partial circumference, strangulation and possibility of a patent bowel: https://pubmed.ncbi.nlm.nih.gov/11066144/. The operative description distinguishes the alternatives."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A Maydl hernia involves two herniated loops and a connecting intra-abdominal segment at risk of ischemia.",
+          "page": 376,
+          "note": "First Aid 2026 p. 376 supplies groin hernia anatomy. The clinical series defines the characteristic partial circumference, strangulation and possibility of a patent bowel: https://pubmed.ncbi.nlm.nih.gov/11066144/. The operative description distinguishes the alternatives."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "In a sliding hernia part of a viscus forms the sac wall. That relationship does not explain selective entrapment of part of the bowel circumference.",
+          "page": 376,
+          "note": "First Aid 2026 p. 376 supplies groin hernia anatomy. The clinical series defines the characteristic partial circumference, strangulation and possibility of a patent bowel: https://pubmed.ncbi.nlm.nih.gov/11066144/. The operative description distinguishes the alternatives."
+        }
+      ]
+    },
+    {
+      "id": "q7227",
+      "questionHash": "b44dfa57880a3e840c56e82ada5d0d5f7e8b2eb2b4add469e99b716e3a77339d",
+      "parts": {
+        "point": "Comparison with earlier imaging distinguishes new prosthetic dehiscence from preexisting abnormalities and changes in flow.",
+        "right": "One segment of the sewing ring has newly detached. The 2023 Duke-ISCVID criteria count new partial prosthetic dehiscence as a major imaging criterion. The finding contributes to the assessment but does not identify the organism.",
+        "wrong": {
+          "A": "Worsening of previously documented regurgitation alone does not fulfill the criterion for significant new valvular regurgitation.",
+          "C": "Transvalvular gradient varies with flow. A change in gradient alone is not a major endocarditis imaging criterion.",
+          "D": "Persistence of a known calcified lesion demonstrates neither a new infective lesion nor a new prosthetic complication.",
+          "E": "Increased jet velocity can reflect a change in pressure gradient; it does not demonstrate new significant valve regurgitation or prosthetic dehiscence."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Comparison with earlier imaging distinguishes new prosthetic dehiscence from preexisting abnormalities and changes in flow.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318 covers infective endocarditis. The updated Duke-ISCVID criteria distinguish new partial dehiscence and significant new regurgitation from changes in preexisting regurgitation: https://doi.org/10.1093/cid/ciad271. The prior and current echocardiographic observations are supplied."
+        },
+        {
+          "part": "right",
+          "statement": "One segment of the sewing ring has newly detached. The 2023 Duke-ISCVID criteria count new partial prosthetic dehiscence as a major imaging criterion. The finding contributes to the assessment but does not identify the organism.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318 covers infective endocarditis. The updated Duke-ISCVID criteria distinguish new partial dehiscence and significant new regurgitation from changes in preexisting regurgitation: https://doi.org/10.1093/cid/ciad271. The prior and current echocardiographic observations are supplied."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Worsening of previously documented regurgitation alone does not fulfill the criterion for significant new valvular regurgitation.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318 covers infective endocarditis. The updated Duke-ISCVID criteria distinguish new partial dehiscence and significant new regurgitation from changes in preexisting regurgitation: https://doi.org/10.1093/cid/ciad271. The prior and current echocardiographic observations are supplied."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Transvalvular gradient varies with flow. A change in gradient alone is not a major endocarditis imaging criterion.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318 covers infective endocarditis. The updated Duke-ISCVID criteria distinguish new partial dehiscence and significant new regurgitation from changes in preexisting regurgitation: https://doi.org/10.1093/cid/ciad271. The prior and current echocardiographic observations are supplied."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Persistence of a known calcified lesion demonstrates neither a new infective lesion nor a new prosthetic complication.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318 covers infective endocarditis. The updated Duke-ISCVID criteria distinguish new partial dehiscence and significant new regurgitation from changes in preexisting regurgitation: https://doi.org/10.1093/cid/ciad271. The prior and current echocardiographic observations are supplied."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Increased jet velocity can reflect a change in pressure gradient; it does not demonstrate new significant valve regurgitation or prosthetic dehiscence.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318 covers infective endocarditis. The updated Duke-ISCVID criteria distinguish new partial dehiscence and significant new regurgitation from changes in preexisting regurgitation: https://doi.org/10.1093/cid/ciad271. The prior and current echocardiographic observations are supplied."
+        }
+      ]
+    },
+    {
+      "id": "q7228",
+      "questionHash": "33b9df1db443728f2cb873155399fe231cd7280e064da3980d8a365afc0d2d0a",
+      "parts": {
+        "point": "In humans apoB-48 identifies intestinal particles and apoB-100 is made by the liver. Distinguish the change in a fraction from the change in the sum.",
+        "right": "At baseline, liver-derived particles carry 140 − 10 = 130 mg/dL. After the meal they carry 140 − 60 = 80 mg/dL. The decline is 50 mg/dL even though total triglyceride is unchanged. Concentrations alone do not measure secretion rates.",
+        "wrong": {
+          "B": "The intestinal fraction measured 10 mg/dL at baseline. Its change is 50, not its final level of 60.",
+          "C": "This is the increase in intestinal-particle triglyceride. The remaining fraction changed in the opposite direction.",
+          "D": "This is the final intestinal-fraction concentration, not the hepatic change.",
+          "E": "The sum remained constant, but triglyceride was redistributed between the two measured fractions."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In humans apoB-48 identifies intestinal particles and apoB-100 is made by the liver. Distinguish the change in a fraction from the change in the sum.",
+          "page": 91,
+          "note": "First Aid 2026 p. 91 describes lipoprotein trafficking. Human studies distinguish meal-related changes in the two apoB-containing fractions: https://pmc.ncbi.nlm.nih.gov/articles/PMC46022/. The supplied quantities are hypothetical and refer to the isolated fractions."
+        },
+        {
+          "part": "right",
+          "statement": "At baseline, liver-derived particles carry 140 − 10 = 130 mg/dL. After the meal they carry 140 − 60 = 80 mg/dL. The decline is 50 mg/dL even though total triglyceride is unchanged. Concentrations alone do not measure secretion rates.",
+          "page": 91,
+          "note": "First Aid 2026 p. 91 describes lipoprotein trafficking. Human studies distinguish meal-related changes in the two apoB-containing fractions: https://pmc.ncbi.nlm.nih.gov/articles/PMC46022/. The supplied quantities are hypothetical and refer to the isolated fractions."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The intestinal fraction measured 10 mg/dL at baseline. Its change is 50, not its final level of 60.",
+          "page": 91,
+          "note": "First Aid 2026 p. 91 describes lipoprotein trafficking. Human studies distinguish meal-related changes in the two apoB-containing fractions: https://pmc.ncbi.nlm.nih.gov/articles/PMC46022/. The supplied quantities are hypothetical and refer to the isolated fractions."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This is the increase in intestinal-particle triglyceride. The remaining fraction changed in the opposite direction.",
+          "page": 91,
+          "note": "First Aid 2026 p. 91 describes lipoprotein trafficking. Human studies distinguish meal-related changes in the two apoB-containing fractions: https://pmc.ncbi.nlm.nih.gov/articles/PMC46022/. The supplied quantities are hypothetical and refer to the isolated fractions."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This is the final intestinal-fraction concentration, not the hepatic change.",
+          "page": 91,
+          "note": "First Aid 2026 p. 91 describes lipoprotein trafficking. Human studies distinguish meal-related changes in the two apoB-containing fractions: https://pmc.ncbi.nlm.nih.gov/articles/PMC46022/. The supplied quantities are hypothetical and refer to the isolated fractions."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The sum remained constant, but triglyceride was redistributed between the two measured fractions.",
+          "page": 91,
+          "note": "First Aid 2026 p. 91 describes lipoprotein trafficking. Human studies distinguish meal-related changes in the two apoB-containing fractions: https://pmc.ncbi.nlm.nih.gov/articles/PMC46022/. The supplied quantities are hypothetical and refer to the isolated fractions."
+        }
+      ]
+    },
+    {
+      "id": "q7229",
+      "questionHash": "75536abf7fd93f151b2305142d5ed292d376b3c8d66a3fa5a2b369ba59dad4b4",
+      "parts": {
+        "point": "An incomplete arousal from N3 can produce ambulation, poor responsiveness and amnesia. Dream enactment in REM sleep has a different polysomnographic pattern.",
+        "right": "Wandering beginning during a slow-wave arousal with confusion supports a non-REM disorder of arousal. The previous REM event already establishes REM sleep behavior disorder, so a second REM episode does not explain two distinct patterns.",
+        "wrong": {
+          "B": "This would implicate an arousal triggered by respiratory obstruction rather than establishing a separate non-REM disorder of arousal.",
+          "C": "An electrographic seizure would indicate an epileptic event rather than a second parasomnia.",
+          "D": "REM without atonia with dream enactment is the disorder already documented.",
+          "E": "Waking behavior without a transition out of sleep does not establish a parasomnia."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An incomplete arousal from N3 can produce ambulation, poor responsiveness and amnesia. Dream enactment in REM sleep has a different polysomnographic pattern.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507 addresses sleep physiology. The polysomnographically confirmed overlap series documents the coexistence of these parasomnias: https://pubmed.ncbi.nlm.nih.gov/9456462/. The respiratory and EEG alternatives specify different causes of arousal."
+        },
+        {
+          "part": "right",
+          "statement": "Wandering beginning during a slow-wave arousal with confusion supports a non-REM disorder of arousal. The previous REM event already establishes REM sleep behavior disorder, so a second REM episode does not explain two distinct patterns.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507 addresses sleep physiology. The polysomnographically confirmed overlap series documents the coexistence of these parasomnias: https://pubmed.ncbi.nlm.nih.gov/9456462/. The respiratory and EEG alternatives specify different causes of arousal."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This would implicate an arousal triggered by respiratory obstruction rather than establishing a separate non-REM disorder of arousal.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507 addresses sleep physiology. The polysomnographically confirmed overlap series documents the coexistence of these parasomnias: https://pubmed.ncbi.nlm.nih.gov/9456462/. The respiratory and EEG alternatives specify different causes of arousal."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "An electrographic seizure would indicate an epileptic event rather than a second parasomnia.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507 addresses sleep physiology. The polysomnographically confirmed overlap series documents the coexistence of these parasomnias: https://pubmed.ncbi.nlm.nih.gov/9456462/. The respiratory and EEG alternatives specify different causes of arousal."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "REM without atonia with dream enactment is the disorder already documented.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507 addresses sleep physiology. The polysomnographically confirmed overlap series documents the coexistence of these parasomnias: https://pubmed.ncbi.nlm.nih.gov/9456462/. The respiratory and EEG alternatives specify different causes of arousal."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Waking behavior without a transition out of sleep does not establish a parasomnia.",
+          "page": 507,
+          "note": "First Aid 2026 p. 507 addresses sleep physiology. The polysomnographically confirmed overlap series documents the coexistence of these parasomnias: https://pubmed.ncbi.nlm.nih.gov/9456462/. The respiratory and EEG alternatives specify different causes of arousal."
+        }
+      ]
+    },
+    {
+      "id": "q7230",
+      "questionHash": "86c3665ebdf2d3c1f98c9f5a158206ba57c52ab950a5bac837cd104e2c76710f",
+      "parts": {
+        "point": "Interpret a fat-soluble vitamin tracer in the context of its circulating lipid carriers. Absolute intestinal absorption and subsequent tissue delivery require different evidence.",
+        "right": "The apparent age difference disappears at comparable triglyceride responses. That result supports lipid handling as an explanation for the group contrast. It does not establish that aging increases fractional absorption or changes long-term vitamin K stores.",
+        "wrong": {
+          "A": "The age difference disappears in the comparison matched for triglyceride response; fractional absorption was not measured directly.",
+          "B": "The label was administered in food. The liver cannot synthesize a new supply of that administered label.",
+          "C": "A ten-hour circulating tracer curve does not measure long-term tissue stores.",
+          "D": "The labeled dose and meal were identical."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Interpret a fat-soluble vitamin tracer in the context of its circulating lipid carriers. Absolute intestinal absorption and subsequent tissue delivery require different evidence.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes vitamin K. The primary human labeled-meal study examined age, dietary vitamin K status and the triglyceride-response covariate: https://pmc.ncbi.nlm.nih.gov/articles/PMC6351140/. Quantities of labeled material and the absence of tissue measurements are case conditions."
+        },
+        {
+          "part": "right",
+          "statement": "The apparent age difference disappears at comparable triglyceride responses. That result supports lipid handling as an explanation for the group contrast. It does not establish that aging increases fractional absorption or changes long-term vitamin K stores.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes vitamin K. The primary human labeled-meal study examined age, dietary vitamin K status and the triglyceride-response covariate: https://pmc.ncbi.nlm.nih.gov/articles/PMC6351140/. Quantities of labeled material and the absence of tissue measurements are case conditions."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The age difference disappears in the comparison matched for triglyceride response; fractional absorption was not measured directly.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes vitamin K. The primary human labeled-meal study examined age, dietary vitamin K status and the triglyceride-response covariate: https://pmc.ncbi.nlm.nih.gov/articles/PMC6351140/. Quantities of labeled material and the absence of tissue measurements are case conditions."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The label was administered in food. The liver cannot synthesize a new supply of that administered label.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes vitamin K. The primary human labeled-meal study examined age, dietary vitamin K status and the triglyceride-response covariate: https://pmc.ncbi.nlm.nih.gov/articles/PMC6351140/. Quantities of labeled material and the absence of tissue measurements are case conditions."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A ten-hour circulating tracer curve does not measure long-term tissue stores.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes vitamin K. The primary human labeled-meal study examined age, dietary vitamin K status and the triglyceride-response covariate: https://pmc.ncbi.nlm.nih.gov/articles/PMC6351140/. Quantities of labeled material and the absence of tissue measurements are case conditions."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The labeled dose and meal were identical.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes vitamin K. The primary human labeled-meal study examined age, dietary vitamin K status and the triglyceride-response covariate: https://pmc.ncbi.nlm.nih.gov/articles/PMC6351140/. Quantities of labeled material and the absence of tissue measurements are case conditions."
+        }
+      ]
+    },
+    {
+      "id": "q7231",
+      "questionHash": "7fe07be97d9750ec55e85fcd2238df995cf14900905e7f4fc5f5478881af4dcd",
+      "parts": {
+        "point": "When vesicles are present, examine whether any remain uncrusted. The alternative 24-hour criterion applies to vaccinated cases whose lesions do not crust.",
+        "right": "Raised shiny vesicles remain among dry crusts, so this unvaccinated child has not reached the usual endpoint for contagiousness. Absence of fever or recently noticed new spots does not replace that examination.",
+        "wrong": {
+          "B": "Residual pigment may remain after lesions have healed. Its disappearance is not the endpoint of contagiousness.",
+          "C": "An already crusted lesion does not have to shed its scab before the usual infectious period ends.",
+          "D": "Several lesions still have a raised, shiny, fluid-containing appearance next to darker crusted lesions.",
+          "E": "Defervescence alone does not establish that a child with vesicular varicella is no longer contagious."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When vesicles are present, examine whether any remain uncrusted. The alternative 24-hour criterion applies to vaccinated cases whose lesions do not crust.",
+          "page": 487,
+          "note": "First Aid 2026 p. 487 describes crops of varicella lesions at different stages. CDC specifies the infectious period and the special rule for nonvesicular breakthrough disease: https://www.cdc.gov/chickenpox/hcp/clinical-overview/. The actual clinical photograph is CDC PHIL 10484: https://phil.cdc.gov/Details.aspx?pid=10484."
+        },
+        {
+          "part": "right",
+          "statement": "Raised shiny vesicles remain among dry crusts, so this unvaccinated child has not reached the usual endpoint for contagiousness. Absence of fever or recently noticed new spots does not replace that examination.",
+          "page": 487,
+          "note": "First Aid 2026 p. 487 describes crops of varicella lesions at different stages. CDC specifies the infectious period and the special rule for nonvesicular breakthrough disease: https://www.cdc.gov/chickenpox/hcp/clinical-overview/. The actual clinical photograph is CDC PHIL 10484: https://phil.cdc.gov/Details.aspx?pid=10484."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Residual pigment may remain after lesions have healed. Its disappearance is not the endpoint of contagiousness.",
+          "page": 487,
+          "note": "First Aid 2026 p. 487 describes crops of varicella lesions at different stages. CDC specifies the infectious period and the special rule for nonvesicular breakthrough disease: https://www.cdc.gov/chickenpox/hcp/clinical-overview/. The actual clinical photograph is CDC PHIL 10484: https://phil.cdc.gov/Details.aspx?pid=10484."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "An already crusted lesion does not have to shed its scab before the usual infectious period ends.",
+          "page": 487,
+          "note": "First Aid 2026 p. 487 describes crops of varicella lesions at different stages. CDC specifies the infectious period and the special rule for nonvesicular breakthrough disease: https://www.cdc.gov/chickenpox/hcp/clinical-overview/. The actual clinical photograph is CDC PHIL 10484: https://phil.cdc.gov/Details.aspx?pid=10484."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Several lesions still have a raised, shiny, fluid-containing appearance next to darker crusted lesions.",
+          "page": 487,
+          "note": "First Aid 2026 p. 487 describes crops of varicella lesions at different stages. CDC specifies the infectious period and the special rule for nonvesicular breakthrough disease: https://www.cdc.gov/chickenpox/hcp/clinical-overview/. The actual clinical photograph is CDC PHIL 10484: https://phil.cdc.gov/Details.aspx?pid=10484."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Defervescence alone does not establish that a child with vesicular varicella is no longer contagious.",
+          "page": 487,
+          "note": "First Aid 2026 p. 487 describes crops of varicella lesions at different stages. CDC specifies the infectious period and the special rule for nonvesicular breakthrough disease: https://www.cdc.gov/chickenpox/hcp/clinical-overview/. The actual clinical photograph is CDC PHIL 10484: https://phil.cdc.gov/Details.aspx?pid=10484."
+        }
+      ]
+    },
+    {
+      "id": "q7232",
+      "questionHash": "b7c947bcd0bba5bbf69b4049c2057862d83e09a8dd6fd4b4d77735ebc10f200b",
+      "parts": {
+        "point": "An interaction can change the concentration-effect relationship even when neither drug changes the other’s disposition. The inference is tied to the endpoint and the chosen reference model.",
+        "right": "The fractions total 0.55, below the additive value of 1. Less combined normalized drug exposure produces the same sedation endpoint. This supports pharmacodynamic synergism under the supplied model; it does not provide a dosing rule.",
+        "wrong": {
+          "A": "Competitive antagonism would oppose the response rather than permit it at a smaller combined fractional dose.",
+          "C": "Plasma measurements exclude an altered disposition as the explanation for this combination result.",
+          "D": "The prespecified additive total is 1. The observed total is 0.55.",
+          "E": "Tolerance would involve a diminished response after exposure and is not demonstrated by this between-regimen comparison."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An interaction can change the concentration-effect relationship even when neither drug changes the other’s disposition. The inference is tied to the endpoint and the chosen reference model.",
+          "page": 588,
+          "note": "First Aid 2026 p. 588 describes benzodiazepine and opioid CNS and respiratory effects separately. Human studies document clinically important interaction of opioid and benzodiazepine effects: https://pubmed.ncbi.nlm.nih.gov/2122773/. The normalized fractions, reference model and sedation endpoint are explicitly hypothetical and are not estimates from that study."
+        },
+        {
+          "part": "right",
+          "statement": "The fractions total 0.55, below the additive value of 1. Less combined normalized drug exposure produces the same sedation endpoint. This supports pharmacodynamic synergism under the supplied model; it does not provide a dosing rule.",
+          "page": 588,
+          "note": "First Aid 2026 p. 588 describes benzodiazepine and opioid CNS and respiratory effects separately. Human studies document clinically important interaction of opioid and benzodiazepine effects: https://pubmed.ncbi.nlm.nih.gov/2122773/. The normalized fractions, reference model and sedation endpoint are explicitly hypothetical and are not estimates from that study."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Competitive antagonism would oppose the response rather than permit it at a smaller combined fractional dose.",
+          "page": 588,
+          "note": "First Aid 2026 p. 588 describes benzodiazepine and opioid CNS and respiratory effects separately. Human studies document clinically important interaction of opioid and benzodiazepine effects: https://pubmed.ncbi.nlm.nih.gov/2122773/. The normalized fractions, reference model and sedation endpoint are explicitly hypothetical and are not estimates from that study."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Plasma measurements exclude an altered disposition as the explanation for this combination result.",
+          "page": 588,
+          "note": "First Aid 2026 p. 588 describes benzodiazepine and opioid CNS and respiratory effects separately. Human studies document clinically important interaction of opioid and benzodiazepine effects: https://pubmed.ncbi.nlm.nih.gov/2122773/. The normalized fractions, reference model and sedation endpoint are explicitly hypothetical and are not estimates from that study."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The prespecified additive total is 1. The observed total is 0.55.",
+          "page": 588,
+          "note": "First Aid 2026 p. 588 describes benzodiazepine and opioid CNS and respiratory effects separately. Human studies document clinically important interaction of opioid and benzodiazepine effects: https://pubmed.ncbi.nlm.nih.gov/2122773/. The normalized fractions, reference model and sedation endpoint are explicitly hypothetical and are not estimates from that study."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Tolerance would involve a diminished response after exposure and is not demonstrated by this between-regimen comparison.",
+          "page": 588,
+          "note": "First Aid 2026 p. 588 describes benzodiazepine and opioid CNS and respiratory effects separately. Human studies document clinically important interaction of opioid and benzodiazepine effects: https://pubmed.ncbi.nlm.nih.gov/2122773/. The normalized fractions, reference model and sedation endpoint are explicitly hypothetical and are not estimates from that study."
+        }
+      ]
+    },
+    {
+      "id": "q7233",
+      "questionHash": "fd75030970df34d011bba3718a9b295da0485854b48f4cbeb97067d1a0e7c5cc",
+      "parts": {
+        "point": "Count diagnoses that first occurred while a person was a resident during the surveillance interval. Movement of someone with existing disease affects the registry census.",
+        "right": "Sixty-four long-term residents and ten new residents developed diagnosed disease while living in the county. Their combined 74 events satisfy the registry definition. The 38 prevalent arrivals and eight departures affect counts of residents with disease.",
+        "wrong": {
+          "A": "This subtracts the eight departures from the diagnoses among long-term residents and excludes incident disease among newer residents.",
+          "B": "This counts only long-term residents and omits the ten first diagnosed after establishing residence.",
+          "C": "This subtracts departures from the 74 new diagnoses. Departures with established disease do not cancel incident events.",
+          "E": "This is the net change in registry size after departures, a different quantity from new diagnoses.",
+          "F": "This includes people already diagnosed before moving into the county."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Count diagnoses that first occurred while a person was a resident during the surveillance interval. Movement of someone with existing disease affects the registry census.",
+          "page": 262,
+          "note": "First Aid 2026 p. 262 distinguishes prevalence and incident disease. The surveillance definition is stipulated; CDC explains the incidence numerator in Principles of Epidemiology, lesson 3: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html."
+        },
+        {
+          "part": "right",
+          "statement": "Sixty-four long-term residents and ten new residents developed diagnosed disease while living in the county. Their combined 74 events satisfy the registry definition. The 38 prevalent arrivals and eight departures affect counts of residents with disease.",
+          "page": 262,
+          "note": "First Aid 2026 p. 262 distinguishes prevalence and incident disease. The surveillance definition is stipulated; CDC explains the incidence numerator in Principles of Epidemiology, lesson 3: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This subtracts the eight departures from the diagnoses among long-term residents and excludes incident disease among newer residents.",
+          "page": 262,
+          "note": "First Aid 2026 p. 262 distinguishes prevalence and incident disease. The surveillance definition is stipulated; CDC explains the incidence numerator in Principles of Epidemiology, lesson 3: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This counts only long-term residents and omits the ten first diagnosed after establishing residence.",
+          "page": 262,
+          "note": "First Aid 2026 p. 262 distinguishes prevalence and incident disease. The surveillance definition is stipulated; CDC explains the incidence numerator in Principles of Epidemiology, lesson 3: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This subtracts departures from the 74 new diagnoses. Departures with established disease do not cancel incident events.",
+          "page": 262,
+          "note": "First Aid 2026 p. 262 distinguishes prevalence and incident disease. The surveillance definition is stipulated; CDC explains the incidence numerator in Principles of Epidemiology, lesson 3: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This is the net change in registry size after departures, a different quantity from new diagnoses.",
+          "page": 262,
+          "note": "First Aid 2026 p. 262 distinguishes prevalence and incident disease. The surveillance definition is stipulated; CDC explains the incidence numerator in Principles of Epidemiology, lesson 3: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "This includes people already diagnosed before moving into the county.",
+          "page": 262,
+          "note": "First Aid 2026 p. 262 distinguishes prevalence and incident disease. The surveillance definition is stipulated; CDC explains the incidence numerator in Principles of Epidemiology, lesson 3: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html."
+        }
+      ]
+    },
+    {
+      "id": "q7234",
+      "questionHash": "dc88450f72a81c18897e9074878dbb03ee4700dd40f6c8318892accb9a962f65",
+      "parts": {
+        "point": "An indexed filtration result must be multiplied by the patient’s body surface area divided by 1.73 m² to obtain an absolute rate.",
+        "right": "Her rate is 50 × 1.21/1.73, or about 35 mL/min. This falls below the protocol threshold. The use of an exogenous marker avoids dependence on her muscle creatinine production.",
+        "wrong": {
+          "A": "Thirty underestimates the volume filtered after scaling by the actual area.",
+          "C": "Forty is the assignment threshold, not her calculated filtration rate.",
+          "D": "Fifty is the value normalized to a larger reference body size.",
+          "E": "Dividing by the body surface area ratio rather than multiplying reverses the adjustment."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An indexed filtration result must be multiplied by the patient’s body surface area divided by 1.73 m² to obtain an absolute rate.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 describes renal clearance and filtration markers. NIDDK explains converting an indexed GFR to absolute mL/min for drug dosing: https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/ckd-drug-dosing-providers."
+        },
+        {
+          "part": "right",
+          "statement": "Her rate is 50 × 1.21/1.73, or about 35 mL/min. This falls below the protocol threshold. The use of an exogenous marker avoids dependence on her muscle creatinine production.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 describes renal clearance and filtration markers. NIDDK explains converting an indexed GFR to absolute mL/min for drug dosing: https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/ckd-drug-dosing-providers."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Thirty underestimates the volume filtered after scaling by the actual area.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 describes renal clearance and filtration markers. NIDDK explains converting an indexed GFR to absolute mL/min for drug dosing: https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/ckd-drug-dosing-providers."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Forty is the assignment threshold, not her calculated filtration rate.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 describes renal clearance and filtration markers. NIDDK explains converting an indexed GFR to absolute mL/min for drug dosing: https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/ckd-drug-dosing-providers."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Fifty is the value normalized to a larger reference body size.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 describes renal clearance and filtration markers. NIDDK explains converting an indexed GFR to absolute mL/min for drug dosing: https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/ckd-drug-dosing-providers."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Dividing by the body surface area ratio rather than multiplying reverses the adjustment.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 describes renal clearance and filtration markers. NIDDK explains converting an indexed GFR to absolute mL/min for drug dosing: https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/ckd-drug-dosing-providers."
+        }
+      ]
+    },
+    {
+      "id": "q7235",
+      "questionHash": "8f64d9b0bc96cf429d43f467587ed3f3193e4a725d917786a989975c7eea5013",
+      "parts": {
+        "point": "A chemical identification that combines enantiomers can confirm the substance without establishing which stereoisomer is present.",
+        "right": "A stereospecific analysis of the retained patient sample answers whether it contained the dextrorotatory molecule. The reported inhaler provides a possible source for the levorotatory molecule. Even detection of a particular form cannot by itself establish the timing, dose, or cause of her symptoms.",
+        "wrong": {
+          "A": "A repeat total concentration would still combine both forms.",
+          "C": "Creatinine can indicate urine concentration but cannot distinguish molecular handedness.",
+          "D": "An antibody screening result does not establish which form contributed to the confirmed analyte.",
+          "E": "Identifying the ingredient in the product cannot determine which forms were present in the patient’s specimen."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A chemical identification that combines enantiomers can confirm the substance without establishing which stereoisomer is present.",
+          "page": 588,
+          "note": "First Aid 2026 p. 588 covers stimulant intoxication and amphetamine exposures. Controlled human inhaler study distinguishing total methamphetamine confirmation from stereospecific analysis: https://pubmed.ncbi.nlm.nih.gov/25217541/."
+        },
+        {
+          "part": "right",
+          "statement": "A stereospecific analysis of the retained patient sample answers whether it contained the dextrorotatory molecule. The reported inhaler provides a possible source for the levorotatory molecule. Even detection of a particular form cannot by itself establish the timing, dose, or cause of her symptoms.",
+          "page": 588,
+          "note": "First Aid 2026 p. 588 covers stimulant intoxication and amphetamine exposures. Controlled human inhaler study distinguishing total methamphetamine confirmation from stereospecific analysis: https://pubmed.ncbi.nlm.nih.gov/25217541/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A repeat total concentration would still combine both forms.",
+          "page": 588,
+          "note": "First Aid 2026 p. 588 covers stimulant intoxication and amphetamine exposures. Controlled human inhaler study distinguishing total methamphetamine confirmation from stereospecific analysis: https://pubmed.ncbi.nlm.nih.gov/25217541/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Creatinine can indicate urine concentration but cannot distinguish molecular handedness.",
+          "page": 588,
+          "note": "First Aid 2026 p. 588 covers stimulant intoxication and amphetamine exposures. Controlled human inhaler study distinguishing total methamphetamine confirmation from stereospecific analysis: https://pubmed.ncbi.nlm.nih.gov/25217541/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "An antibody screening result does not establish which form contributed to the confirmed analyte.",
+          "page": 588,
+          "note": "First Aid 2026 p. 588 covers stimulant intoxication and amphetamine exposures. Controlled human inhaler study distinguishing total methamphetamine confirmation from stereospecific analysis: https://pubmed.ncbi.nlm.nih.gov/25217541/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Identifying the ingredient in the product cannot determine which forms were present in the patient’s specimen.",
+          "page": 588,
+          "note": "First Aid 2026 p. 588 covers stimulant intoxication and amphetamine exposures. Controlled human inhaler study distinguishing total methamphetamine confirmation from stereospecific analysis: https://pubmed.ncbi.nlm.nih.gov/25217541/."
+        }
+      ]
+    },
+    {
+      "id": "q7236",
+      "questionHash": "0f6b8caa40cbe91fd17e373c77e3ed994133e8592bb5c0a086efdc70083ac652",
+      "parts": {
+        "point": "Relief of downstream pressure favors filtration, but a larger simultaneous fall in glomerular capillary pressure can reduce net filtration pressure.",
+        "right": "Before drainage, net pressure is 55 − 25 − 20 = 10 mm Hg. After drainage it is 40 − 15 − 20 = 5 mm Hg, a fall of 5 mm Hg.",
+        "wrong": {
+          "B": "This uses only the change in glomerular capillary hydrostatic pressure.",
+          "C": "Capillary pressure falls more than the opposing downstream pressure.",
+          "D": "The net change has the opposite sign.",
+          "E": "This uses just the fall in downstream pressure and ignores the concurrent capillary pressure change."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Relief of downstream pressure favors filtration, but a larger simultaneous fall in glomerular capillary pressure can reduce net filtration pressure.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 illustrates the pressures determining glomerular filtration. All three paired pressures are supplied observations."
+        },
+        {
+          "part": "right",
+          "statement": "Before drainage, net pressure is 55 − 25 − 20 = 10 mm Hg. After drainage it is 40 − 15 − 20 = 5 mm Hg, a fall of 5 mm Hg.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 illustrates the pressures determining glomerular filtration. All three paired pressures are supplied observations."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This uses only the change in glomerular capillary hydrostatic pressure.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 illustrates the pressures determining glomerular filtration. All three paired pressures are supplied observations."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Capillary pressure falls more than the opposing downstream pressure.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 illustrates the pressures determining glomerular filtration. All three paired pressures are supplied observations."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The net change has the opposite sign.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 illustrates the pressures determining glomerular filtration. All three paired pressures are supplied observations."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This uses just the fall in downstream pressure and ignores the concurrent capillary pressure change.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 illustrates the pressures determining glomerular filtration. All three paired pressures are supplied observations."
+        }
+      ]
+    },
+    {
+      "id": "q7237",
+      "questionHash": "9bb09768f4a4412362642d47fe8f1d7fabe82737862528aae25e148d96cebe5c",
+      "parts": {
+        "point": "Normal daily osmole excretion and maximally dilute urine can coexist with water retention when intake exceeds maximum urine volume plus nonrenal losses.",
+        "right": "At 50 mOsm/kg, 650 mOsm supports about 13 L of urine. Net water input exceeded 15 L. His diet history suggests another possibility, but measured solute excretion was adequate and water intake exceeded even his normal excretory capacity.",
+        "wrong": {
+          "A": "Cortisol deficiency generally promotes vasopressin release and impairs maximal dilution.",
+          "B": "Reduced osmole production can limit water excretion, but the measured daily load during this episode is normal.",
+          "D": "Salt wasting tends to produce volume depletion and a stimulus for vasopressin.",
+          "E": "The urine is at his minimum osmolality even though plasma is hypotonic."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Normal daily osmole excretion and maximally dilute urine can coexist with water retention when intake exceeds maximum urine volume plus nonrenal losses.",
+          "page": 342,
+          "note": "First Aid 2026 p. 342 contrasts inappropriate antidiuresis and primary polydipsia. The supplied intake, minimum urine osmolality and timed osmole excretion establish the balance. European hyponatremia guideline: https://doi.org/10.1530/EJE-13-1020."
+        },
+        {
+          "part": "right",
+          "statement": "At 50 mOsm/kg, 650 mOsm supports about 13 L of urine. Net water input exceeded 15 L. His diet history suggests another possibility, but measured solute excretion was adequate and water intake exceeded even his normal excretory capacity.",
+          "page": 342,
+          "note": "First Aid 2026 p. 342 contrasts inappropriate antidiuresis and primary polydipsia. The supplied intake, minimum urine osmolality and timed osmole excretion establish the balance. European hyponatremia guideline: https://doi.org/10.1530/EJE-13-1020."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cortisol deficiency generally promotes vasopressin release and impairs maximal dilution.",
+          "page": 342,
+          "note": "First Aid 2026 p. 342 contrasts inappropriate antidiuresis and primary polydipsia. The supplied intake, minimum urine osmolality and timed osmole excretion establish the balance. European hyponatremia guideline: https://doi.org/10.1530/EJE-13-1020."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Reduced osmole production can limit water excretion, but the measured daily load during this episode is normal.",
+          "page": 342,
+          "note": "First Aid 2026 p. 342 contrasts inappropriate antidiuresis and primary polydipsia. The supplied intake, minimum urine osmolality and timed osmole excretion establish the balance. European hyponatremia guideline: https://doi.org/10.1530/EJE-13-1020."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Salt wasting tends to produce volume depletion and a stimulus for vasopressin.",
+          "page": 342,
+          "note": "First Aid 2026 p. 342 contrasts inappropriate antidiuresis and primary polydipsia. The supplied intake, minimum urine osmolality and timed osmole excretion establish the balance. European hyponatremia guideline: https://doi.org/10.1530/EJE-13-1020."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The urine is at his minimum osmolality even though plasma is hypotonic.",
+          "page": 342,
+          "note": "First Aid 2026 p. 342 contrasts inappropriate antidiuresis and primary polydipsia. The supplied intake, minimum urine osmolality and timed osmole excretion establish the balance. European hyponatremia guideline: https://doi.org/10.1530/EJE-13-1020."
+        }
+      ]
+    },
+    {
+      "id": "q7238",
+      "questionHash": "7c459ea10f8d14050422f925b61cb9b9777d34538faf4acd871110257eb44f28",
+      "parts": {
+        "point": "Flexor pollicis longus can compensate for loss of thumb adduction by flexing the distal thumb during a lateral pinch.",
+        "right": "The splint selectively removes flexion at the thumb interphalangeal joint. The long flexor crosses this joint and inserts on the distal phalanx. The original ulnar motor deficit impairs adductor pollicis.",
+        "wrong": {
+          "A": "This thenar muscle abducts the thumb rather than flexing its distal joint.",
+          "B": "Thumb adduction is the lost action. The interphalangeal splint leaves the thumb base mobile.",
+          "C": "The long extensor straightens the interphalangeal joint.",
+          "D": "The short flexor acts mainly at the metacarpophalangeal joint, which remains free.",
+          "F": "Opposition brings the thumb across the palm at its base."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Flexor pollicis longus can compensate for loss of thumb adduction by flexing the distal thumb during a lateral pinch.",
+          "page": 450,
+          "note": "First Aid 2026 p. 450 covers median and ulnar innervation of forearm and hand muscles. AO Surgery Reference identifies the long thumb flexor insertion and action: https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/further-reading/hand-flexor-tendon-mechanism."
+        },
+        {
+          "part": "right",
+          "statement": "The splint selectively removes flexion at the thumb interphalangeal joint. The long flexor crosses this joint and inserts on the distal phalanx. The original ulnar motor deficit impairs adductor pollicis.",
+          "page": 450,
+          "note": "First Aid 2026 p. 450 covers median and ulnar innervation of forearm and hand muscles. AO Surgery Reference identifies the long thumb flexor insertion and action: https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/further-reading/hand-flexor-tendon-mechanism."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This thenar muscle abducts the thumb rather than flexing its distal joint.",
+          "page": 450,
+          "note": "First Aid 2026 p. 450 covers median and ulnar innervation of forearm and hand muscles. AO Surgery Reference identifies the long thumb flexor insertion and action: https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/further-reading/hand-flexor-tendon-mechanism."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Thumb adduction is the lost action. The interphalangeal splint leaves the thumb base mobile.",
+          "page": 450,
+          "note": "First Aid 2026 p. 450 covers median and ulnar innervation of forearm and hand muscles. AO Surgery Reference identifies the long thumb flexor insertion and action: https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/further-reading/hand-flexor-tendon-mechanism."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The long extensor straightens the interphalangeal joint.",
+          "page": 450,
+          "note": "First Aid 2026 p. 450 covers median and ulnar innervation of forearm and hand muscles. AO Surgery Reference identifies the long thumb flexor insertion and action: https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/further-reading/hand-flexor-tendon-mechanism."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The short flexor acts mainly at the metacarpophalangeal joint, which remains free.",
+          "page": 450,
+          "note": "First Aid 2026 p. 450 covers median and ulnar innervation of forearm and hand muscles. AO Surgery Reference identifies the long thumb flexor insertion and action: https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/further-reading/hand-flexor-tendon-mechanism."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Opposition brings the thumb across the palm at its base.",
+          "page": 450,
+          "note": "First Aid 2026 p. 450 covers median and ulnar innervation of forearm and hand muscles. AO Surgery Reference identifies the long thumb flexor insertion and action: https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/further-reading/hand-flexor-tendon-mechanism."
+        }
+      ]
+    },
+    {
+      "id": "q7239",
+      "questionHash": "b603dc5cd6d52c45fee10e1625101ed1e5fe6351403070c7d8d56c407374a9bf",
+      "parts": {
+        "point": "In scarring alopecia, a remaining hair with perifollicular scale can mark ongoing follicular injury and provide a more diagnostic biopsy than an established scar.",
+        "right": "The initial biopsy shows the common end result of follicular destruction. The collar of scale identifies a remaining follicle at which the disease may still be active. Sampling there can reveal the location and type of inflammatory infiltrate responsible for injury.",
+        "wrong": {
+          "A": "Both centers lack follicular openings. Repeating the biopsy in the smaller center may again show fibrous tracts with little evidence of what injured the follicles.",
+          "B": "Linear excoriations reflect scratching. Tissue from that site may show surface injury while missing the inflammation around affected follicles.",
+          "D": "An uninvolved occipital specimen could show the patient’s background follicular architecture, but it is less likely to contain the active disease."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In scarring alopecia, a remaining hair with perifollicular scale can mark ongoing follicular injury and provide a more diagnostic biopsy than an established scar.",
+          "page": 483,
+          "note": "First Aid 2026 p. 483 defines scale as flaking of stratum corneum. The dermoscopy-guided biopsy study identifies perifollicular scale as a marker for selecting affected follicles in cicatricial alopecia: https://pubmed.ncbi.nlm.nih.gov/22449222/."
+        },
+        {
+          "part": "right",
+          "statement": "The initial biopsy shows the common end result of follicular destruction. The collar of scale identifies a remaining follicle at which the disease may still be active. Sampling there can reveal the location and type of inflammatory infiltrate responsible for injury.",
+          "page": 483,
+          "note": "First Aid 2026 p. 483 defines scale as flaking of stratum corneum. The dermoscopy-guided biopsy study identifies perifollicular scale as a marker for selecting affected follicles in cicatricial alopecia: https://pubmed.ncbi.nlm.nih.gov/22449222/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Both centers lack follicular openings. Repeating the biopsy in the smaller center may again show fibrous tracts with little evidence of what injured the follicles.",
+          "page": 483,
+          "note": "First Aid 2026 p. 483 defines scale as flaking of stratum corneum. The dermoscopy-guided biopsy study identifies perifollicular scale as a marker for selecting affected follicles in cicatricial alopecia: https://pubmed.ncbi.nlm.nih.gov/22449222/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Linear excoriations reflect scratching. Tissue from that site may show surface injury while missing the inflammation around affected follicles.",
+          "page": 483,
+          "note": "First Aid 2026 p. 483 defines scale as flaking of stratum corneum. The dermoscopy-guided biopsy study identifies perifollicular scale as a marker for selecting affected follicles in cicatricial alopecia: https://pubmed.ncbi.nlm.nih.gov/22449222/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "An uninvolved occipital specimen could show the patient’s background follicular architecture, but it is less likely to contain the active disease.",
+          "page": 483,
+          "note": "First Aid 2026 p. 483 defines scale as flaking of stratum corneum. The dermoscopy-guided biopsy study identifies perifollicular scale as a marker for selecting affected follicles in cicatricial alopecia: https://pubmed.ncbi.nlm.nih.gov/22449222/."
+        }
+      ]
+    },
+    {
+      "id": "q7240",
+      "questionHash": "b50a9decf6e2c6a4b28bfb83a5f08f9f053ffc166bd19a7f566d7d41f1dd6bcb",
+      "parts": {
+        "point": "Embryonic age is counted from fertilization, whereas conventional gestational age is counted from the start of the last menstrual period. This difference matters when considering the folate-sensitive closure window.",
+        "right": "The expected event is 14 + 28 = 42 days from the last menstrual period, or six gestational weeks. Starting folate at eight menstrual weeks was later than that event. The history alone cannot establish the cause of this specific defect.",
+        "wrong": {
+          "A": "Two menstrual weeks corresponds approximately to fertilization here.",
+          "B": "Four menstrual weeks is only about two weeks after fertilization.",
+          "C": "Five menstrual weeks is three weeks after fertilization.",
+          "E": "Seven menstrual weeks is five weeks after fertilization.",
+          "F": "Eight menstrual weeks is six weeks after fertilization, beyond the stipulated closure.",
+          "G": "Ten menstrual weeks is eight weeks after fertilization."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Embryonic age is counted from fertilization, whereas conventional gestational age is counted from the start of the last menstrual period. This difference matters when considering the folate-sensitive closure window.",
+          "page": 66,
+          "note": "First Aid 2026 p. 66 describes folate and prevention of neural tube defects. CDC advises folic acid before conception and early in pregnancy: https://www.cdc.gov/folic-acid/about/index.html. The dating offsets are supplied in the case."
+        },
+        {
+          "part": "right",
+          "statement": "The expected event is 14 + 28 = 42 days from the last menstrual period, or six gestational weeks. Starting folate at eight menstrual weeks was later than that event. The history alone cannot establish the cause of this specific defect.",
+          "page": 66,
+          "note": "First Aid 2026 p. 66 describes folate and prevention of neural tube defects. CDC advises folic acid before conception and early in pregnancy: https://www.cdc.gov/folic-acid/about/index.html. The dating offsets are supplied in the case."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Two menstrual weeks corresponds approximately to fertilization here.",
+          "page": 66,
+          "note": "First Aid 2026 p. 66 describes folate and prevention of neural tube defects. CDC advises folic acid before conception and early in pregnancy: https://www.cdc.gov/folic-acid/about/index.html. The dating offsets are supplied in the case."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Four menstrual weeks is only about two weeks after fertilization.",
+          "page": 66,
+          "note": "First Aid 2026 p. 66 describes folate and prevention of neural tube defects. CDC advises folic acid before conception and early in pregnancy: https://www.cdc.gov/folic-acid/about/index.html. The dating offsets are supplied in the case."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Five menstrual weeks is three weeks after fertilization.",
+          "page": 66,
+          "note": "First Aid 2026 p. 66 describes folate and prevention of neural tube defects. CDC advises folic acid before conception and early in pregnancy: https://www.cdc.gov/folic-acid/about/index.html. The dating offsets are supplied in the case."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Seven menstrual weeks is five weeks after fertilization.",
+          "page": 66,
+          "note": "First Aid 2026 p. 66 describes folate and prevention of neural tube defects. CDC advises folic acid before conception and early in pregnancy: https://www.cdc.gov/folic-acid/about/index.html. The dating offsets are supplied in the case."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Eight menstrual weeks is six weeks after fertilization, beyond the stipulated closure.",
+          "page": 66,
+          "note": "First Aid 2026 p. 66 describes folate and prevention of neural tube defects. CDC advises folic acid before conception and early in pregnancy: https://www.cdc.gov/folic-acid/about/index.html. The dating offsets are supplied in the case."
+        },
+        {
+          "part": "wrong.G",
+          "statement": "Ten menstrual weeks is eight weeks after fertilization.",
+          "page": 66,
+          "note": "First Aid 2026 p. 66 describes folate and prevention of neural tube defects. CDC advises folic acid before conception and early in pregnancy: https://www.cdc.gov/folic-acid/about/index.html. The dating offsets are supplied in the case."
+        }
+      ]
+    },
+    {
+      "id": "q7241",
+      "questionHash": "90a8c1eb4400077160558ffd7e6301147fb62ab0bde518319b7243796e4f9093",
+      "parts": {
+        "point": "A newly elevated streptococcal antibody titer can document a recent host response after the pharyngeal organism is no longer detectable.",
+        "right": "Testing the patient’s own paired sera demonstrates an interval antibody rise. This supports an antecedent streptococcal infection within the stated clinical timeline. A negative throat culture now does not reverse that evidence.",
+        "wrong": {
+          "A": "A classmate’s response cannot date or confirm infection in this patient.",
+          "B": "Stable low titers do not demonstrate a new antibody response.",
+          "D": "Nonspecific cell counts do not document a group A streptococcal exposure.",
+          "E": "Negative blood cultures cannot document pharyngeal infection several weeks earlier."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A newly elevated streptococcal antibody titer can document a recent host response after the pharyngeal organism is no longer detectable.",
+          "page": 134,
+          "note": "First Aid 2026 p. 134 relates streptococcal antibodies to antecedent infection in rheumatic fever. CDC lists elevated or rising streptococcal antibody titers among evidence of preceding infection: https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/diagnosing-acute-rheumatic-fever.html."
+        },
+        {
+          "part": "right",
+          "statement": "Testing the patient’s own paired sera demonstrates an interval antibody rise. This supports an antecedent streptococcal infection within the stated clinical timeline. A negative throat culture now does not reverse that evidence.",
+          "page": 134,
+          "note": "First Aid 2026 p. 134 relates streptococcal antibodies to antecedent infection in rheumatic fever. CDC lists elevated or rising streptococcal antibody titers among evidence of preceding infection: https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/diagnosing-acute-rheumatic-fever.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A classmate’s response cannot date or confirm infection in this patient.",
+          "page": 134,
+          "note": "First Aid 2026 p. 134 relates streptococcal antibodies to antecedent infection in rheumatic fever. CDC lists elevated or rising streptococcal antibody titers among evidence of preceding infection: https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/diagnosing-acute-rheumatic-fever.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Stable low titers do not demonstrate a new antibody response.",
+          "page": 134,
+          "note": "First Aid 2026 p. 134 relates streptococcal antibodies to antecedent infection in rheumatic fever. CDC lists elevated or rising streptococcal antibody titers among evidence of preceding infection: https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/diagnosing-acute-rheumatic-fever.html."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Nonspecific cell counts do not document a group A streptococcal exposure.",
+          "page": 134,
+          "note": "First Aid 2026 p. 134 relates streptococcal antibodies to antecedent infection in rheumatic fever. CDC lists elevated or rising streptococcal antibody titers among evidence of preceding infection: https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/diagnosing-acute-rheumatic-fever.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Negative blood cultures cannot document pharyngeal infection several weeks earlier.",
+          "page": 134,
+          "note": "First Aid 2026 p. 134 relates streptococcal antibodies to antecedent infection in rheumatic fever. CDC lists elevated or rising streptococcal antibody titers among evidence of preceding infection: https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/diagnosing-acute-rheumatic-fever.html."
+        }
+      ]
+    },
+    {
+      "id": "q7242",
+      "questionHash": "1508b1d43720e17f46cf548e9c7bf788b1a9325b7c23d7405cdfc369832e5df3",
+      "parts": {
+        "point": "Mechanical damage to numerous fragile leukemic cells after collection can increase the measured plasma potassium in a transport-dependent manner.",
+        "right": "The paired tubes differ in their journey to the laboratory. Only the mechanically transported tube shows a high potassium concentration and disrupted lymphocytes. A low red-cell hemolysis index does not measure leukocyte damage.",
+        "wrong": {
+          "A": "A renal disturbance before collection should affect both simultaneously collected specimens.",
+          "C": "A systemic transcellular shift would be present in both samples.",
+          "D": "Both specimens were anticoagulated, and the platelet count was normal.",
+          "E": "Intravascular lysis before collection would affect both tubes and the bedside value."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Mechanical damage to numerous fragile leukemic cells after collection can increase the measured plasma potassium in a transport-dependent manner.",
+          "page": 437,
+          "note": "First Aid 2026 p. 437 describes chronic lymphocytic leukemia and the fragility reflected by smudge cells. Paired tube and transport study in leukemia: https://pubmed.ncbi.nlm.nih.gov/24045303/. A CLL case with matched heparin plasma transport: https://pubmed.ncbi.nlm.nih.gov/22877885/."
+        },
+        {
+          "part": "right",
+          "statement": "The paired tubes differ in their journey to the laboratory. Only the mechanically transported tube shows a high potassium concentration and disrupted lymphocytes. A low red-cell hemolysis index does not measure leukocyte damage.",
+          "page": 437,
+          "note": "First Aid 2026 p. 437 describes chronic lymphocytic leukemia and the fragility reflected by smudge cells. Paired tube and transport study in leukemia: https://pubmed.ncbi.nlm.nih.gov/24045303/. A CLL case with matched heparin plasma transport: https://pubmed.ncbi.nlm.nih.gov/22877885/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A renal disturbance before collection should affect both simultaneously collected specimens.",
+          "page": 437,
+          "note": "First Aid 2026 p. 437 describes chronic lymphocytic leukemia and the fragility reflected by smudge cells. Paired tube and transport study in leukemia: https://pubmed.ncbi.nlm.nih.gov/24045303/. A CLL case with matched heparin plasma transport: https://pubmed.ncbi.nlm.nih.gov/22877885/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A systemic transcellular shift would be present in both samples.",
+          "page": 437,
+          "note": "First Aid 2026 p. 437 describes chronic lymphocytic leukemia and the fragility reflected by smudge cells. Paired tube and transport study in leukemia: https://pubmed.ncbi.nlm.nih.gov/24045303/. A CLL case with matched heparin plasma transport: https://pubmed.ncbi.nlm.nih.gov/22877885/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Both specimens were anticoagulated, and the platelet count was normal.",
+          "page": 437,
+          "note": "First Aid 2026 p. 437 describes chronic lymphocytic leukemia and the fragility reflected by smudge cells. Paired tube and transport study in leukemia: https://pubmed.ncbi.nlm.nih.gov/24045303/. A CLL case with matched heparin plasma transport: https://pubmed.ncbi.nlm.nih.gov/22877885/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Intravascular lysis before collection would affect both tubes and the bedside value.",
+          "page": 437,
+          "note": "First Aid 2026 p. 437 describes chronic lymphocytic leukemia and the fragility reflected by smudge cells. Paired tube and transport study in leukemia: https://pubmed.ncbi.nlm.nih.gov/24045303/. A CLL case with matched heparin plasma transport: https://pubmed.ncbi.nlm.nih.gov/22877885/."
+        }
+      ]
+    },
+    {
+      "id": "q7243",
+      "questionHash": "84c7f2a9f7ec253ca4c4ac7c731a681e80398480b1dc943d690605f9d248c73a",
+      "parts": {
+        "point": "Uterine oxygen delivery equals its share of maternal cardiac output times maternal arterial oxygen content. An unchanged systemic total can be distributed differently.",
+        "right": "Whole-body oxygen transport is 5 × 10 × 20 = 1,000 mL/min initially and 6.25 × 10 × 16 = 1,000 subsequently. The uterine share declines from 100 to 80 mL/min. These data concern delivery to the uterus, before any measurement of placental extraction or fetal uptake.",
+        "wrong": {
+          "A": "Whole-body delivery is 1,000 mL/min on both occasions.",
+          "B": "Systemic delivery stays constant, and the uterine share becomes smaller.",
+          "C": "The products of maternal cardiac output and arterial oxygen content are equal, and uterine delivery changes."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Uterine oxygen delivery equals its share of maternal cardiac output times maternal arterial oxygen content. An unchanged systemic total can be distributed differently.",
+          "page": 289,
+          "note": "First Aid 2026 p. 289 describes cardiac output and the flow basis of oxygen transport. The cardiac output, arterial content and fractional distribution are supplied. Fick relationships are applied separately to the designated circulations."
+        },
+        {
+          "part": "right",
+          "statement": "Whole-body oxygen transport is 5 × 10 × 20 = 1,000 mL/min initially and 6.25 × 10 × 16 = 1,000 subsequently. The uterine share declines from 100 to 80 mL/min. These data concern delivery to the uterus, before any measurement of placental extraction or fetal uptake.",
+          "page": 289,
+          "note": "First Aid 2026 p. 289 describes cardiac output and the flow basis of oxygen transport. The cardiac output, arterial content and fractional distribution are supplied. Fick relationships are applied separately to the designated circulations."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Whole-body delivery is 1,000 mL/min on both occasions.",
+          "page": 289,
+          "note": "First Aid 2026 p. 289 describes cardiac output and the flow basis of oxygen transport. The cardiac output, arterial content and fractional distribution are supplied. Fick relationships are applied separately to the designated circulations."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Systemic delivery stays constant, and the uterine share becomes smaller.",
+          "page": 289,
+          "note": "First Aid 2026 p. 289 describes cardiac output and the flow basis of oxygen transport. The cardiac output, arterial content and fractional distribution are supplied. Fick relationships are applied separately to the designated circulations."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The products of maternal cardiac output and arterial oxygen content are equal, and uterine delivery changes.",
+          "page": 289,
+          "note": "First Aid 2026 p. 289 describes cardiac output and the flow basis of oxygen transport. The cardiac output, arterial content and fractional distribution are supplied. Fick relationships are applied separately to the designated circulations."
+        }
+      ]
+    },
+    {
+      "id": "q7244",
+      "questionHash": "c1fc51d1bfd14ca81da15f153ee6a39adba351a5b2ce0b14ff3bc37c497d73c8",
+      "parts": {
+        "point": "Focal deficits during bacterial meningitis can reflect cerebral infarction. A vessel containing occlusive material within adjacent rarefied parenchyma illustrates ischemic tissue injury.",
+        "right": "The dark thrombosed vessel lies in a pale, vacuolated region that contrasts with the surrounding brain. This reference specimen illustrates a resolving infarct. It does not establish what originally caused the thrombosis.",
+        "wrong": {
+          "A": "The center is rarefied rather than filled with a dense mass of neutrophils.",
+          "B": "The pale center does not contain a confluent collection of extravasated erythrocytes.",
+          "C": "The section does not show an organized cuff of epithelioid histiocytes or giant cells.",
+          "E": "The abnormality lies within brain parenchyma. No meningeal boundary or subdural collection is shown."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Focal deficits during bacterial meningitis can reflect cerebral infarction. A vessel containing occlusive material within adjacent rarefied parenchyma illustrates ischemic tissue injury.",
+          "page": null,
+          "note": "The cohort in PMID 21989842 documents cerebral infarction during bacterial meningitis: https://pubmed.ncbi.nlm.nih.gov/21989842/. The original CDC teaching section shows an occluded vessel and resolving cerebral infarct of unspecified cause: https://wwwn.cdc.gov/phil/Details.aspx?pid=22341. It is explicitly a reference section."
+        },
+        {
+          "part": "right",
+          "statement": "The dark thrombosed vessel lies in a pale, vacuolated region that contrasts with the surrounding brain. This reference specimen illustrates a resolving infarct. It does not establish what originally caused the thrombosis.",
+          "page": null,
+          "note": "The cohort in PMID 21989842 documents cerebral infarction during bacterial meningitis: https://pubmed.ncbi.nlm.nih.gov/21989842/. The original CDC teaching section shows an occluded vessel and resolving cerebral infarct of unspecified cause: https://wwwn.cdc.gov/phil/Details.aspx?pid=22341. It is explicitly a reference section."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The center is rarefied rather than filled with a dense mass of neutrophils.",
+          "page": null,
+          "note": "The cohort in PMID 21989842 documents cerebral infarction during bacterial meningitis: https://pubmed.ncbi.nlm.nih.gov/21989842/. The original CDC teaching section shows an occluded vessel and resolving cerebral infarct of unspecified cause: https://wwwn.cdc.gov/phil/Details.aspx?pid=22341. It is explicitly a reference section."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The pale center does not contain a confluent collection of extravasated erythrocytes.",
+          "page": null,
+          "note": "The cohort in PMID 21989842 documents cerebral infarction during bacterial meningitis: https://pubmed.ncbi.nlm.nih.gov/21989842/. The original CDC teaching section shows an occluded vessel and resolving cerebral infarct of unspecified cause: https://wwwn.cdc.gov/phil/Details.aspx?pid=22341. It is explicitly a reference section."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The section does not show an organized cuff of epithelioid histiocytes or giant cells.",
+          "page": null,
+          "note": "The cohort in PMID 21989842 documents cerebral infarction during bacterial meningitis: https://pubmed.ncbi.nlm.nih.gov/21989842/. The original CDC teaching section shows an occluded vessel and resolving cerebral infarct of unspecified cause: https://wwwn.cdc.gov/phil/Details.aspx?pid=22341. It is explicitly a reference section."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The abnormality lies within brain parenchyma. No meningeal boundary or subdural collection is shown.",
+          "page": null,
+          "note": "The cohort in PMID 21989842 documents cerebral infarction during bacterial meningitis: https://pubmed.ncbi.nlm.nih.gov/21989842/. The original CDC teaching section shows an occluded vessel and resolving cerebral infarct of unspecified cause: https://wwwn.cdc.gov/phil/Details.aspx?pid=22341. It is explicitly a reference section."
+        }
+      ]
+    },
+    {
+      "id": "q7245",
+      "questionHash": "f7ea8e6f75f7fa667f7b4fabf5b0c6731cd1a554c3e8c7c867383aaa3caecdfd",
+      "parts": {
+        "point": "A buoyant alginate preparation can displace or cover the proximal postprandial acid pocket, reducing the acidity of material that refluxes.",
+        "right": "The acid layer moves away from the gastroesophageal junction even though reflux events continue. The different position and composition of the refluxate explain the result despite comparable neutralizing capacity.",
+        "wrong": {
+          "A": "Histamine receptor blockade suppresses acid secretion. It does not account for the observed displacement by an alginate preparation.",
+          "C": "The study documents altered acidity despite similar numbers of events. It does not demonstrate a rise in sphincter pressure.",
+          "D": "Alginate does not irreversibly block the parietal proton pump.",
+          "E": "Systemic pepsin neutralization does not explain relocation of the layer at the meal surface."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A buoyant alginate preparation can displace or cover the proximal postprandial acid pocket, reducing the acidity of material that refluxes.",
+          "page": 384,
+          "note": "First Aid 2026 p. 384 describes gastroesophageal reflux disease. A mechanistic human study localized alginate relative to the acid pocket: https://pubmed.ncbi.nlm.nih.gov/23669304/. A double-blind crossover study measured acidity after alginate-antacid versus antacid: https://pubmed.ncbi.nlm.nih.gov/25041141/."
+        },
+        {
+          "part": "right",
+          "statement": "The acid layer moves away from the gastroesophageal junction even though reflux events continue. The different position and composition of the refluxate explain the result despite comparable neutralizing capacity.",
+          "page": 384,
+          "note": "First Aid 2026 p. 384 describes gastroesophageal reflux disease. A mechanistic human study localized alginate relative to the acid pocket: https://pubmed.ncbi.nlm.nih.gov/23669304/. A double-blind crossover study measured acidity after alginate-antacid versus antacid: https://pubmed.ncbi.nlm.nih.gov/25041141/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Histamine receptor blockade suppresses acid secretion. It does not account for the observed displacement by an alginate preparation.",
+          "page": 384,
+          "note": "First Aid 2026 p. 384 describes gastroesophageal reflux disease. A mechanistic human study localized alginate relative to the acid pocket: https://pubmed.ncbi.nlm.nih.gov/23669304/. A double-blind crossover study measured acidity after alginate-antacid versus antacid: https://pubmed.ncbi.nlm.nih.gov/25041141/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The study documents altered acidity despite similar numbers of events. It does not demonstrate a rise in sphincter pressure.",
+          "page": 384,
+          "note": "First Aid 2026 p. 384 describes gastroesophageal reflux disease. A mechanistic human study localized alginate relative to the acid pocket: https://pubmed.ncbi.nlm.nih.gov/23669304/. A double-blind crossover study measured acidity after alginate-antacid versus antacid: https://pubmed.ncbi.nlm.nih.gov/25041141/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Alginate does not irreversibly block the parietal proton pump.",
+          "page": 384,
+          "note": "First Aid 2026 p. 384 describes gastroesophageal reflux disease. A mechanistic human study localized alginate relative to the acid pocket: https://pubmed.ncbi.nlm.nih.gov/23669304/. A double-blind crossover study measured acidity after alginate-antacid versus antacid: https://pubmed.ncbi.nlm.nih.gov/25041141/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Systemic pepsin neutralization does not explain relocation of the layer at the meal surface.",
+          "page": 384,
+          "note": "First Aid 2026 p. 384 describes gastroesophageal reflux disease. A mechanistic human study localized alginate relative to the acid pocket: https://pubmed.ncbi.nlm.nih.gov/23669304/. A double-blind crossover study measured acidity after alginate-antacid versus antacid: https://pubmed.ncbi.nlm.nih.gov/25041141/."
+        }
+      ]
+    },
+    {
+      "id": "q7246",
+      "questionHash": "74ae242df932fdf7d466a25c268ad55dc7bd1b2cb2b1c2d527c910a7954f8d16",
+      "parts": {
+        "point": "Vitamin C absent from boiled solids may still be present in the cooking liquid. The fraction recoverable from that liquid uses the amount missing from the solids as its denominator.",
+        "right": "The solids contain 36 mg less than the original 60 mg. The liquid returns 18 mg of that difference, so the meal recovers 18/36, or one half. The remaining 18 mg was not detected in either portion.",
+        "wrong": {
+          "A": "One fourth of the missing 36 mg would be 9 mg. The broth contains 18 mg.",
+          "C": "Three fifths corresponds to the fraction of the raw amount missing from the solids before the broth is returned.",
+          "D": "Two thirds of 36 mg would require 24 mg in the liquid. That is the amount measured in the solids.",
+          "E": "Three fourths of 36 mg would require 27 mg in the liquid."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Vitamin C absent from boiled solids may still be present in the cooking liquid. The fraction recoverable from that liquid uses the amount missing from the solids as its denominator.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 describes vitamin C deficiency and scurvy. Vegetable cooking and retention measurements are documented in https://pubmed.ncbi.nlm.nih.gov/30263756/. The batch mass-balance figures are supplied in the stem."
+        },
+        {
+          "part": "right",
+          "statement": "The solids contain 36 mg less than the original 60 mg. The liquid returns 18 mg of that difference, so the meal recovers 18/36, or one half. The remaining 18 mg was not detected in either portion.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 describes vitamin C deficiency and scurvy. Vegetable cooking and retention measurements are documented in https://pubmed.ncbi.nlm.nih.gov/30263756/. The batch mass-balance figures are supplied in the stem."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "One fourth of the missing 36 mg would be 9 mg. The broth contains 18 mg.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 describes vitamin C deficiency and scurvy. Vegetable cooking and retention measurements are documented in https://pubmed.ncbi.nlm.nih.gov/30263756/. The batch mass-balance figures are supplied in the stem."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Three fifths corresponds to the fraction of the raw amount missing from the solids before the broth is returned.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 describes vitamin C deficiency and scurvy. Vegetable cooking and retention measurements are documented in https://pubmed.ncbi.nlm.nih.gov/30263756/. The batch mass-balance figures are supplied in the stem."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Two thirds of 36 mg would require 24 mg in the liquid. That is the amount measured in the solids.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 describes vitamin C deficiency and scurvy. Vegetable cooking and retention measurements are documented in https://pubmed.ncbi.nlm.nih.gov/30263756/. The batch mass-balance figures are supplied in the stem."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Three fourths of 36 mg would require 27 mg in the liquid.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 describes vitamin C deficiency and scurvy. Vegetable cooking and retention measurements are documented in https://pubmed.ncbi.nlm.nih.gov/30263756/. The batch mass-balance figures are supplied in the stem."
+        }
+      ]
+    },
+    {
+      "id": "q7247",
+      "questionHash": "b5def3960c54893689334679c91fe3118d01cffcc9cf2bad343d65cf05c82c0c",
+      "parts": {
+        "point": "The arousal index divides the number of scored arousals by hours of sleep. Equal time in bed does not ensure equal sleep exposure.",
+        "right": "On night one, 60/4 gives 15 arousals per hour asleep. On night two, 72/6 gives 12. The larger absolute count on night two is distributed over two additional hours of sleep.",
+        "wrong": {
+          "A": "These values divide both counts by eight hours in bed.",
+          "B": "These numbers apply the sleep duration from the other night to each count.",
+          "C": "This reverses the correctly calculated night-specific indices.",
+          "E": "The second number uses the first night’s four hours as its denominator."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The arousal index divides the number of scored arousals by hours of sleep. Equal time in bed does not ensure equal sleep exposure.",
+          "page": null,
+          "note": "The Sleep Heart Health Study polysomnography variable definitions specify arousals per hour of sleep: https://sleepdata.org/datasets/shhs/variables?folder=Sleep+Monitoring%2FPolysomnography%2FArousals. The two recordings provide the numerators and exposure durations."
+        },
+        {
+          "part": "right",
+          "statement": "On night one, 60/4 gives 15 arousals per hour asleep. On night two, 72/6 gives 12. The larger absolute count on night two is distributed over two additional hours of sleep.",
+          "page": null,
+          "note": "The Sleep Heart Health Study polysomnography variable definitions specify arousals per hour of sleep: https://sleepdata.org/datasets/shhs/variables?folder=Sleep+Monitoring%2FPolysomnography%2FArousals. The two recordings provide the numerators and exposure durations."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "These values divide both counts by eight hours in bed.",
+          "page": null,
+          "note": "The Sleep Heart Health Study polysomnography variable definitions specify arousals per hour of sleep: https://sleepdata.org/datasets/shhs/variables?folder=Sleep+Monitoring%2FPolysomnography%2FArousals. The two recordings provide the numerators and exposure durations."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "These numbers apply the sleep duration from the other night to each count.",
+          "page": null,
+          "note": "The Sleep Heart Health Study polysomnography variable definitions specify arousals per hour of sleep: https://sleepdata.org/datasets/shhs/variables?folder=Sleep+Monitoring%2FPolysomnography%2FArousals. The two recordings provide the numerators and exposure durations."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This reverses the correctly calculated night-specific indices.",
+          "page": null,
+          "note": "The Sleep Heart Health Study polysomnography variable definitions specify arousals per hour of sleep: https://sleepdata.org/datasets/shhs/variables?folder=Sleep+Monitoring%2FPolysomnography%2FArousals. The two recordings provide the numerators and exposure durations."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The second number uses the first night’s four hours as its denominator.",
+          "page": null,
+          "note": "The Sleep Heart Health Study polysomnography variable definitions specify arousals per hour of sleep: https://sleepdata.org/datasets/shhs/variables?folder=Sleep+Monitoring%2FPolysomnography%2FArousals. The two recordings provide the numerators and exposure durations."
+        }
+      ]
+    },
+    {
+      "id": "q7248",
+      "questionHash": "6c7596df8280f96d9330ee9548dcd7b212ee37443ade627565b4d06e151145a6",
+      "parts": {
+        "point": "Renal cortical echogenicity can be compared with adjacent hepatic parenchyma in the same acquisition. Increased echogenicity supports parenchymal disease but is not etiologically specific.",
+        "right": "The renal parenchyma in the lower portion of the image has brighter echoes than the adjacent liver. The finding is observable even though the image does not quantify filtration, kidney length or the cause of albuminuria.",
+        "wrong": {
+          "A": "There is no branching network of fluid-filled spaces in the renal sinus.",
+          "C": "The dark band crosses the adjacent hepatic field. It does not originate from a discrete echogenic focus in the renal pelvis.",
+          "D": "There are no multiple sharply marginated, fluid-filled circular cortical lesions.",
+          "E": "The renal parenchyma is brighter than the adjacent liver in this frame."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Renal cortical echogenicity can be compared with adjacent hepatic parenchyma in the same acquisition. Increased echogenicity supports parenchymal disease but is not etiologically specific.",
+          "page": null,
+          "note": "The original CC0 acquisition explicitly compares renal and hepatic echogenicity: https://commons.wikimedia.org/wiki/File:Ultrasonography_of_kidney_with_diabetic_nephropathy.jpg. Histopathologic-sonographic correlations and limited etiologic specificity are documented in https://pubmed.ncbi.nlm.nih.gov/15780105/."
+        },
+        {
+          "part": "right",
+          "statement": "The renal parenchyma in the lower portion of the image has brighter echoes than the adjacent liver. The finding is observable even though the image does not quantify filtration, kidney length or the cause of albuminuria.",
+          "page": null,
+          "note": "The original CC0 acquisition explicitly compares renal and hepatic echogenicity: https://commons.wikimedia.org/wiki/File:Ultrasonography_of_kidney_with_diabetic_nephropathy.jpg. Histopathologic-sonographic correlations and limited etiologic specificity are documented in https://pubmed.ncbi.nlm.nih.gov/15780105/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "There is no branching network of fluid-filled spaces in the renal sinus.",
+          "page": null,
+          "note": "The original CC0 acquisition explicitly compares renal and hepatic echogenicity: https://commons.wikimedia.org/wiki/File:Ultrasonography_of_kidney_with_diabetic_nephropathy.jpg. Histopathologic-sonographic correlations and limited etiologic specificity are documented in https://pubmed.ncbi.nlm.nih.gov/15780105/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The dark band crosses the adjacent hepatic field. It does not originate from a discrete echogenic focus in the renal pelvis.",
+          "page": null,
+          "note": "The original CC0 acquisition explicitly compares renal and hepatic echogenicity: https://commons.wikimedia.org/wiki/File:Ultrasonography_of_kidney_with_diabetic_nephropathy.jpg. Histopathologic-sonographic correlations and limited etiologic specificity are documented in https://pubmed.ncbi.nlm.nih.gov/15780105/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "There are no multiple sharply marginated, fluid-filled circular cortical lesions.",
+          "page": null,
+          "note": "The original CC0 acquisition explicitly compares renal and hepatic echogenicity: https://commons.wikimedia.org/wiki/File:Ultrasonography_of_kidney_with_diabetic_nephropathy.jpg. Histopathologic-sonographic correlations and limited etiologic specificity are documented in https://pubmed.ncbi.nlm.nih.gov/15780105/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The renal parenchyma is brighter than the adjacent liver in this frame.",
+          "page": null,
+          "note": "The original CC0 acquisition explicitly compares renal and hepatic echogenicity: https://commons.wikimedia.org/wiki/File:Ultrasonography_of_kidney_with_diabetic_nephropathy.jpg. Histopathologic-sonographic correlations and limited etiologic specificity are documented in https://pubmed.ncbi.nlm.nih.gov/15780105/."
+        }
+      ]
+    },
+    {
+      "id": "q7249",
+      "questionHash": "c327170bba9bd9a104ba6bb1f3d2d03fc1cc534c0dbd6e927cf7c1b3db7b5b18",
+      "parts": {
+        "point": "Infection can perforate a valve leaflet. A regurgitant jet passing through the leaflet body away from the coaptation line localizes the defect.",
+        "right": "A separate systolic channel through the anterior leaflet permits ventricular blood to reach the left atrium even though the free edges close normally.",
+        "wrong": {
+          "A": "An aortoatrial connection typically also transmits aortic blood during diastole. The abnormal jet here arises in the mitral leaflet body.",
+          "B": "Rupture of supporting chordae produces a flail segment and regurgitation at the coaptation region.",
+          "D": "Papillary displacement tethers the leaflets and impairs coaptation rather than creating a hole through a leaflet.",
+          "E": "A ventricular septal defect generally directs a systolic jet between ventricles. It does not produce flow through the mitral leaflet."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Infection can perforate a valve leaflet. A regurgitant jet passing through the leaflet body away from the coaptation line localizes the defect.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318 describes infective endocarditis and valve involvement. The EACVI recommendations describe color Doppler visualization of flow through a leaflet perforation: https://www.escardio.org/static-file/Escardio/Subspecialty/EACVI/position-papers/recommendations-endocarditis.full.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "A separate systolic channel through the anterior leaflet permits ventricular blood to reach the left atrium even though the free edges close normally.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318 describes infective endocarditis and valve involvement. The EACVI recommendations describe color Doppler visualization of flow through a leaflet perforation: https://www.escardio.org/static-file/Escardio/Subspecialty/EACVI/position-papers/recommendations-endocarditis.full.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An aortoatrial connection typically also transmits aortic blood during diastole. The abnormal jet here arises in the mitral leaflet body.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318 describes infective endocarditis and valve involvement. The EACVI recommendations describe color Doppler visualization of flow through a leaflet perforation: https://www.escardio.org/static-file/Escardio/Subspecialty/EACVI/position-papers/recommendations-endocarditis.full.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Rupture of supporting chordae produces a flail segment and regurgitation at the coaptation region.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318 describes infective endocarditis and valve involvement. The EACVI recommendations describe color Doppler visualization of flow through a leaflet perforation: https://www.escardio.org/static-file/Escardio/Subspecialty/EACVI/position-papers/recommendations-endocarditis.full.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Papillary displacement tethers the leaflets and impairs coaptation rather than creating a hole through a leaflet.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318 describes infective endocarditis and valve involvement. The EACVI recommendations describe color Doppler visualization of flow through a leaflet perforation: https://www.escardio.org/static-file/Escardio/Subspecialty/EACVI/position-papers/recommendations-endocarditis.full.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A ventricular septal defect generally directs a systolic jet between ventricles. It does not produce flow through the mitral leaflet.",
+          "page": 318,
+          "note": "First Aid 2026 p. 318 describes infective endocarditis and valve involvement. The EACVI recommendations describe color Doppler visualization of flow through a leaflet perforation: https://www.escardio.org/static-file/Escardio/Subspecialty/EACVI/position-papers/recommendations-endocarditis.full.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q7250",
+      "questionHash": "42711a6eee6b585f32137b2c9b452da418465265364dee5bb7506bf976407072",
+      "parts": {
+        "point": "Severe maternal vitamin K deficiency has been associated with fetal nasal hypoplasia and stippled epiphyses. Undercarboxylated prothrombin is a functional marker of vitamin K insufficiency.",
+        "right": "Vitamin K is required for gamma-carboxylation of prothrombin. Excess undercarboxylated prothrombin in blood collected during maternal malnutrition supports impaired vitamin K availability at that time. The association supports a nutritional explanation without excluding genetic causes of epiphyseal stippling.",
+        "wrong": {
+          "A": "Low retinol would support vitamin A insufficiency. It does not specifically support the vitamin K–associated developmental pattern.",
+          "B": "Homocysteine may rise with folate, cobalamin or other metabolic disturbances and does not specifically indicate impaired vitamin K–dependent carboxylation.",
+          "C": "Methylmalonic acid can rise in cobalamin deficiency. It does not identify vitamin K insufficiency.",
+          "E": "Low 25-hydroxyvitamin D identifies a different nutritional problem affecting mineralization. It does not specifically support the maternal vitamin K–associated pattern."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Severe maternal vitamin K deficiency has been associated with fetal nasal hypoplasia and stippled epiphyses. Undercarboxylated prothrombin is a functional marker of vitamin K insufficiency.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes vitamin K–dependent carboxylation of prothrombin. A primary case series documents the association of gestational vitamin K insufficiency with nasal hypoplasia and epiphyseal stippling: https://pubmed.ncbi.nlm.nih.gov/23404932/. A clinical report describes PIVKA-II as an early functional marker: https://pmc.ncbi.nlm.nih.gov/articles/PMC4549487/. The case asks for supporting evidence and preserves genetic causes in the differential."
+        },
+        {
+          "part": "right",
+          "statement": "Vitamin K is required for gamma-carboxylation of prothrombin. Excess undercarboxylated prothrombin in blood collected during maternal malnutrition supports impaired vitamin K availability at that time. The association supports a nutritional explanation without excluding genetic causes of epiphyseal stippling.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes vitamin K–dependent carboxylation of prothrombin. A primary case series documents the association of gestational vitamin K insufficiency with nasal hypoplasia and epiphyseal stippling: https://pubmed.ncbi.nlm.nih.gov/23404932/. A clinical report describes PIVKA-II as an early functional marker: https://pmc.ncbi.nlm.nih.gov/articles/PMC4549487/. The case asks for supporting evidence and preserves genetic causes in the differential."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Low retinol would support vitamin A insufficiency. It does not specifically support the vitamin K–associated developmental pattern.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes vitamin K–dependent carboxylation of prothrombin. A primary case series documents the association of gestational vitamin K insufficiency with nasal hypoplasia and epiphyseal stippling: https://pubmed.ncbi.nlm.nih.gov/23404932/. A clinical report describes PIVKA-II as an early functional marker: https://pmc.ncbi.nlm.nih.gov/articles/PMC4549487/. The case asks for supporting evidence and preserves genetic causes in the differential."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Homocysteine may rise with folate, cobalamin or other metabolic disturbances and does not specifically indicate impaired vitamin K–dependent carboxylation.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes vitamin K–dependent carboxylation of prothrombin. A primary case series documents the association of gestational vitamin K insufficiency with nasal hypoplasia and epiphyseal stippling: https://pubmed.ncbi.nlm.nih.gov/23404932/. A clinical report describes PIVKA-II as an early functional marker: https://pmc.ncbi.nlm.nih.gov/articles/PMC4549487/. The case asks for supporting evidence and preserves genetic causes in the differential."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Methylmalonic acid can rise in cobalamin deficiency. It does not identify vitamin K insufficiency.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes vitamin K–dependent carboxylation of prothrombin. A primary case series documents the association of gestational vitamin K insufficiency with nasal hypoplasia and epiphyseal stippling: https://pubmed.ncbi.nlm.nih.gov/23404932/. A clinical report describes PIVKA-II as an early functional marker: https://pmc.ncbi.nlm.nih.gov/articles/PMC4549487/. The case asks for supporting evidence and preserves genetic causes in the differential."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Low 25-hydroxyvitamin D identifies a different nutritional problem affecting mineralization. It does not specifically support the maternal vitamin K–associated pattern.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes vitamin K–dependent carboxylation of prothrombin. A primary case series documents the association of gestational vitamin K insufficiency with nasal hypoplasia and epiphyseal stippling: https://pubmed.ncbi.nlm.nih.gov/23404932/. A clinical report describes PIVKA-II as an early functional marker: https://pmc.ncbi.nlm.nih.gov/articles/PMC4549487/. The case asks for supporting evidence and preserves genetic causes in the differential."
+        }
+      ]
+    },
+    {
+      "id": "q7251",
+      "questionHash": "c7aaf46a2c3e30e7524b8b3395b35cb9976df24a985e4eed06d050cfd00a1eef",
+      "parts": {
+        "point": "Delayed contact sensitivity to topical neomycin does not ordinarily contraindicate a neomycin-containing vaccine. An anaphylactic reaction to the component warrants specialist evaluation first.",
+        "right": "Prompt respiratory and circulatory involvement after neomycin is compatible with anaphylaxis to a vaccine component. The localized delayed eczema in the original history fits contact hypersensitivity.",
+        "wrong": {
+          "A": "A delayed patch reaction supports the same contact mechanism already described.",
+          "B": "A family member’s reaction to an unrelated antibiotic does not establish immediate neomycin hypersensitivity in this child.",
+          "C": "A later isolated fever is not evidence of anaphylaxis to neomycin.",
+          "D": "A delayed local injection reaction alone does not establish immediate component allergy."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Delayed contact sensitivity to topical neomycin does not ordinarily contraindicate a neomycin-containing vaccine. An anaphylactic reaction to the component warrants specialist evaluation first.",
+          "page": 110,
+          "note": "First Aid 2026 pp. 110–111 distinguishes immediate and delayed contact hypersensitivity. CDC differentiates delayed neomycin contact reactions from neomycin anaphylaxis for vaccine decisions: https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html."
+        },
+        {
+          "part": "right",
+          "statement": "Prompt respiratory and circulatory involvement after neomycin is compatible with anaphylaxis to a vaccine component. The localized delayed eczema in the original history fits contact hypersensitivity.",
+          "page": 110,
+          "note": "First Aid 2026 pp. 110–111 distinguishes immediate and delayed contact hypersensitivity. CDC differentiates delayed neomycin contact reactions from neomycin anaphylaxis for vaccine decisions: https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A delayed patch reaction supports the same contact mechanism already described.",
+          "page": 110,
+          "note": "First Aid 2026 pp. 110–111 distinguishes immediate and delayed contact hypersensitivity. CDC differentiates delayed neomycin contact reactions from neomycin anaphylaxis for vaccine decisions: https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A family member’s reaction to an unrelated antibiotic does not establish immediate neomycin hypersensitivity in this child.",
+          "page": 110,
+          "note": "First Aid 2026 pp. 110–111 distinguishes immediate and delayed contact hypersensitivity. CDC differentiates delayed neomycin contact reactions from neomycin anaphylaxis for vaccine decisions: https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A later isolated fever is not evidence of anaphylaxis to neomycin.",
+          "page": 110,
+          "note": "First Aid 2026 pp. 110–111 distinguishes immediate and delayed contact hypersensitivity. CDC differentiates delayed neomycin contact reactions from neomycin anaphylaxis for vaccine decisions: https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A delayed local injection reaction alone does not establish immediate component allergy.",
+          "page": 110,
+          "note": "First Aid 2026 pp. 110–111 distinguishes immediate and delayed contact hypersensitivity. CDC differentiates delayed neomycin contact reactions from neomycin anaphylaxis for vaccine decisions: https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html."
+        }
+      ]
+    },
+    {
+      "id": "q7252",
+      "questionHash": "adffc7672f2cc79dca3d3a3a161eef36de44394f71d2adcb0ba5540c66e05540",
+      "parts": {
+        "point": "A demonstration of the home sequence can expose a delivery problem that a correct syringe demonstration misses. The amount prepared and the amount actually swallowed may differ.",
+        "right": "Inviting the caregiver to recreate the feeding and explain her decision reveals how partial intake is handled. The clinician can then plan a reliable delivery method with her without presuming that a full dose was swallowed or redosing an uncertain amount.",
+        "wrong": {
+          "A": "A yes-or-no estimate asks about one feeding and does not show how the caregiver decides a dose was delivered.",
+          "B": "Assigning someone else changes the caregiver before identifying the actual process.",
+          "C": "She has already demonstrated both labeled volumes correctly. The unresolved question is what happens after mixing.",
+          "E": "A dose chart may record an attempted dose without showing how much of the bottle was consumed."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A demonstration of the home sequence can expose a delivery problem that a correct syringe demonstration misses. The amount prepared and the amount actually swallowed may differ.",
+          "page": null,
+          "note": "AHRQ’s Teach-Back Method includes show-me demonstrations to assess actual administration: https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html. The bottle volume and uncertain delivered amount are explicit clinical observations."
+        },
+        {
+          "part": "right",
+          "statement": "Inviting the caregiver to recreate the feeding and explain her decision reveals how partial intake is handled. The clinician can then plan a reliable delivery method with her without presuming that a full dose was swallowed or redosing an uncertain amount.",
+          "page": null,
+          "note": "AHRQ’s Teach-Back Method includes show-me demonstrations to assess actual administration: https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html. The bottle volume and uncertain delivered amount are explicit clinical observations."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A yes-or-no estimate asks about one feeding and does not show how the caregiver decides a dose was delivered.",
+          "page": null,
+          "note": "AHRQ’s Teach-Back Method includes show-me demonstrations to assess actual administration: https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html. The bottle volume and uncertain delivered amount are explicit clinical observations."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Assigning someone else changes the caregiver before identifying the actual process.",
+          "page": null,
+          "note": "AHRQ’s Teach-Back Method includes show-me demonstrations to assess actual administration: https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html. The bottle volume and uncertain delivered amount are explicit clinical observations."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "She has already demonstrated both labeled volumes correctly. The unresolved question is what happens after mixing.",
+          "page": null,
+          "note": "AHRQ’s Teach-Back Method includes show-me demonstrations to assess actual administration: https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html. The bottle volume and uncertain delivered amount are explicit clinical observations."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A dose chart may record an attempted dose without showing how much of the bottle was consumed.",
+          "page": null,
+          "note": "AHRQ’s Teach-Back Method includes show-me demonstrations to assess actual administration: https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html. The bottle volume and uncertain delivered amount are explicit clinical observations."
+        }
+      ]
+    },
+    {
+      "id": "q7253",
+      "questionHash": "4504867ba15c1328ff3bdcd6b95b71a0695f4888dbba4a34f405b5ef8d26f67c",
+      "parts": {
+        "point": "A hypertonic-saline stimulated copeptin cutoff is conditional on achieving an adequate osmotic stimulus. Earlier values cannot be classified using the stimulated decision threshold.",
+        "right": "At sodium 151 mmol/L the protocol’s stimulus criterion is met. Copeptin is then 6.1 pmol/L, above its specified cutoff. This favors primary polydipsia in the stated differential.",
+        "wrong": {
+          "A": "The threshold was defined for stimulated testing. It cannot classify the resting sample.",
+          "B": "The serum sodium of 146 mmol/L had not yet met the required stimulus criterion.",
+          "C": "The protocol defines the endpoint sample. Averaging baseline and stimulated samples is not its decision rule.",
+          "E": "Exceeding 149 mmol/L is the condition required for this protocol’s endpoint."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A hypertonic-saline stimulated copeptin cutoff is conditional on achieving an adequate osmotic stimulus. Earlier values cannot be classified using the stimulated decision threshold.",
+          "page": null,
+          "note": "The head-to-head prospective diagnostic study used copeptin at sodium above 149 mmol/L and a cutoff of 4.9 pmol/L: https://doi.org/10.1056/NEJMoa2306263. The clinical question supplies both threshold and stimulus criterion, with constructed serial values."
+        },
+        {
+          "part": "right",
+          "statement": "At sodium 151 mmol/L the protocol’s stimulus criterion is met. Copeptin is then 6.1 pmol/L, above its specified cutoff. This favors primary polydipsia in the stated differential.",
+          "page": null,
+          "note": "The head-to-head prospective diagnostic study used copeptin at sodium above 149 mmol/L and a cutoff of 4.9 pmol/L: https://doi.org/10.1056/NEJMoa2306263. The clinical question supplies both threshold and stimulus criterion, with constructed serial values."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The threshold was defined for stimulated testing. It cannot classify the resting sample.",
+          "page": null,
+          "note": "The head-to-head prospective diagnostic study used copeptin at sodium above 149 mmol/L and a cutoff of 4.9 pmol/L: https://doi.org/10.1056/NEJMoa2306263. The clinical question supplies both threshold and stimulus criterion, with constructed serial values."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The serum sodium of 146 mmol/L had not yet met the required stimulus criterion.",
+          "page": null,
+          "note": "The head-to-head prospective diagnostic study used copeptin at sodium above 149 mmol/L and a cutoff of 4.9 pmol/L: https://doi.org/10.1056/NEJMoa2306263. The clinical question supplies both threshold and stimulus criterion, with constructed serial values."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The protocol defines the endpoint sample. Averaging baseline and stimulated samples is not its decision rule.",
+          "page": null,
+          "note": "The head-to-head prospective diagnostic study used copeptin at sodium above 149 mmol/L and a cutoff of 4.9 pmol/L: https://doi.org/10.1056/NEJMoa2306263. The clinical question supplies both threshold and stimulus criterion, with constructed serial values."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Exceeding 149 mmol/L is the condition required for this protocol’s endpoint.",
+          "page": null,
+          "note": "The head-to-head prospective diagnostic study used copeptin at sodium above 149 mmol/L and a cutoff of 4.9 pmol/L: https://doi.org/10.1056/NEJMoa2306263. The clinical question supplies both threshold and stimulus criterion, with constructed serial values."
+        }
+      ]
+    },
+    {
+      "id": "q7254",
+      "questionHash": "8610301910ff171e89ab0c5a1aba6686cd90479b84de78106ff239fc2da32c31",
+      "parts": {
+        "point": "Extensive gastric intestinal metaplasia remains a marker of gastric cancer risk even after successful H. pylori eradication. Current infection and persistence of a premalignant mucosal change are distinct observations.",
+        "right": "The appropriately timed infection testing supports eradication. Persistent metaplasia can reflect preceding chronic injury. A post-eradication cohort found that intestinal metaplasia, especially involving the corpus, predicted subsequent gastric cancer.",
+        "wrong": {
+          "A": "A persistent epithelial phenotype does not require ongoing infection.",
+          "C": "Metaplasia describes replacement by another differentiated epithelial type. The pathologist explicitly finds no dysplasia.",
+          "D": "The biopsy establishes a mucosal change, not continuing infection after treatment.",
+          "E": "The biopsies describe current sampled mucosa; they cannot exclude a future malignancy."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Extensive gastric intestinal metaplasia remains a marker of gastric cancer risk even after successful H. pylori eradication. Current infection and persistence of a premalignant mucosal change are distinct observations.",
+          "page": 386,
+          "note": "First Aid 2026 p. 386 covers chronic gastritis, H. pylori and associated mucosal injury. A longitudinal post-eradication cohort linked histologic intestinal metaplasia to subsequent gastric cancer: https://pubmed.ncbi.nlm.nih.gov/26995689/. Scope is a risk marker rather than a predetermined outcome."
+        },
+        {
+          "part": "right",
+          "statement": "The appropriately timed infection testing supports eradication. Persistent metaplasia can reflect preceding chronic injury. A post-eradication cohort found that intestinal metaplasia, especially involving the corpus, predicted subsequent gastric cancer.",
+          "page": 386,
+          "note": "First Aid 2026 p. 386 covers chronic gastritis, H. pylori and associated mucosal injury. A longitudinal post-eradication cohort linked histologic intestinal metaplasia to subsequent gastric cancer: https://pubmed.ncbi.nlm.nih.gov/26995689/. Scope is a risk marker rather than a predetermined outcome."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A persistent epithelial phenotype does not require ongoing infection.",
+          "page": 386,
+          "note": "First Aid 2026 p. 386 covers chronic gastritis, H. pylori and associated mucosal injury. A longitudinal post-eradication cohort linked histologic intestinal metaplasia to subsequent gastric cancer: https://pubmed.ncbi.nlm.nih.gov/26995689/. Scope is a risk marker rather than a predetermined outcome."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Metaplasia describes replacement by another differentiated epithelial type. The pathologist explicitly finds no dysplasia.",
+          "page": 386,
+          "note": "First Aid 2026 p. 386 covers chronic gastritis, H. pylori and associated mucosal injury. A longitudinal post-eradication cohort linked histologic intestinal metaplasia to subsequent gastric cancer: https://pubmed.ncbi.nlm.nih.gov/26995689/. Scope is a risk marker rather than a predetermined outcome."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The biopsy establishes a mucosal change, not continuing infection after treatment.",
+          "page": 386,
+          "note": "First Aid 2026 p. 386 covers chronic gastritis, H. pylori and associated mucosal injury. A longitudinal post-eradication cohort linked histologic intestinal metaplasia to subsequent gastric cancer: https://pubmed.ncbi.nlm.nih.gov/26995689/. Scope is a risk marker rather than a predetermined outcome."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The biopsies describe current sampled mucosa; they cannot exclude a future malignancy.",
+          "page": 386,
+          "note": "First Aid 2026 p. 386 covers chronic gastritis, H. pylori and associated mucosal injury. A longitudinal post-eradication cohort linked histologic intestinal metaplasia to subsequent gastric cancer: https://pubmed.ncbi.nlm.nih.gov/26995689/. Scope is a risk marker rather than a predetermined outcome."
+        }
+      ]
+    },
+    {
+      "id": "q7255",
+      "questionHash": "a842522e6d4f77271f0fb936dd80e76e646be1666e08e1f8f29a0c578be2c478",
+      "parts": {
+        "point": "A measure that counts several structurally related corrinoids can overstate the amount of nutritionally active vitamin B₁₂ in a spirulina product.",
+        "right": "The measured total includes molecules the human body cannot use as a normal cobalamin source. Speciation directly shows that little of the tablet content is true cobalamin despite the high broad-assay value.",
+        "wrong": {
+          "A": "A high methylmalonate concentration supports impaired cobalamin-dependent metabolism in this patient with normal renal function. Faster elimination would tend to lower it.",
+          "C": "The tablet measurement does not establish excess body stores, and the clinical findings fit inadequate usable B₁₂.",
+          "D": "Folate depletion would not explain a high value in the broad corrinoid test or the excess methylmalonate.",
+          "E": "The question concerns chemical identity of the tablet contents. No treatment response has yet been described."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A measure that counts several structurally related corrinoids can overstate the amount of nutritionally active vitamin B₁₂ in a spirulina product.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 describes cobalamin deficiency and methylmalonate. Primary chemical characterization found predominantly pseudovitamin B12 in tested spirulina tablets: https://pubmed.ncbi.nlm.nih.gov/10552882/. The supplied assay defines what it measures in this specific product."
+        },
+        {
+          "part": "right",
+          "statement": "The measured total includes molecules the human body cannot use as a normal cobalamin source. Speciation directly shows that little of the tablet content is true cobalamin despite the high broad-assay value.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 describes cobalamin deficiency and methylmalonate. Primary chemical characterization found predominantly pseudovitamin B12 in tested spirulina tablets: https://pubmed.ncbi.nlm.nih.gov/10552882/. The supplied assay defines what it measures in this specific product."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A high methylmalonate concentration supports impaired cobalamin-dependent metabolism in this patient with normal renal function. Faster elimination would tend to lower it.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 describes cobalamin deficiency and methylmalonate. Primary chemical characterization found predominantly pseudovitamin B12 in tested spirulina tablets: https://pubmed.ncbi.nlm.nih.gov/10552882/. The supplied assay defines what it measures in this specific product."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The tablet measurement does not establish excess body stores, and the clinical findings fit inadequate usable B₁₂.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 describes cobalamin deficiency and methylmalonate. Primary chemical characterization found predominantly pseudovitamin B12 in tested spirulina tablets: https://pubmed.ncbi.nlm.nih.gov/10552882/. The supplied assay defines what it measures in this specific product."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Folate depletion would not explain a high value in the broad corrinoid test or the excess methylmalonate.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 describes cobalamin deficiency and methylmalonate. Primary chemical characterization found predominantly pseudovitamin B12 in tested spirulina tablets: https://pubmed.ncbi.nlm.nih.gov/10552882/. The supplied assay defines what it measures in this specific product."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The question concerns chemical identity of the tablet contents. No treatment response has yet been described.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 describes cobalamin deficiency and methylmalonate. Primary chemical characterization found predominantly pseudovitamin B12 in tested spirulina tablets: https://pubmed.ncbi.nlm.nih.gov/10552882/. The supplied assay defines what it measures in this specific product."
+        }
+      ]
+    },
+    {
+      "id": "q7256",
+      "questionHash": "1c596804846e86c1d7183d7befe3b91fb7ca4b96951acd44af66b0598f96a599",
+      "parts": {
+        "point": "Redistributing a fixed number of treatments requires counting both the benefit gained by newly treated patients and the benefit forgone by those who lose treatment.",
+        "right": "One hundred courses move from the lower-risk group to the higher-risk group. Per 100 treated patients, the figure gives an absolute benefit of 2 events at lower risk and 8 at higher risk. The net gain is 8 − 2 = 6 additional events prevented.",
+        "wrong": {
+          "A": "Two events are the benefit forgone in the 100 lower-risk patients who lose treatment.",
+          "C": "Eight events are prevented in the newly treated higher-risk patients, before subtracting the benefit forgone elsewhere.",
+          "D": "Sixteen events are prevented across all 200 higher-risk patients given treatment. Half of them were already treated.",
+          "E": "Twenty-two events is the total benefit of the new allocation compared with treating no one. The comparison plan already prevents 16 events."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Redistributing a fixed number of treatments requires counting both the benefit gained by newly treated patients and the benefit forgone by those who lose treatment.",
+          "page": null,
+          "note": "The one-year risks shown in the author-drawn figure are hypothetical trial data. Treatment allocation and available courses are case data. Treatment effect on an absolute scale depends on baseline risk even when the relative risk is shared: https://pubmed.ncbi.nlm.nih.gov/31711134/."
+        },
+        {
+          "part": "right",
+          "statement": "One hundred courses move from the lower-risk group to the higher-risk group. Per 100 treated patients, the figure gives an absolute benefit of 2 events at lower risk and 8 at higher risk. The net gain is 8 − 2 = 6 additional events prevented.",
+          "page": null,
+          "note": "The one-year risks shown in the author-drawn figure are hypothetical trial data. Treatment allocation and available courses are case data. Treatment effect on an absolute scale depends on baseline risk even when the relative risk is shared: https://pubmed.ncbi.nlm.nih.gov/31711134/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Two events are the benefit forgone in the 100 lower-risk patients who lose treatment.",
+          "page": null,
+          "note": "The one-year risks shown in the author-drawn figure are hypothetical trial data. Treatment allocation and available courses are case data. Treatment effect on an absolute scale depends on baseline risk even when the relative risk is shared: https://pubmed.ncbi.nlm.nih.gov/31711134/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Eight events are prevented in the newly treated higher-risk patients, before subtracting the benefit forgone elsewhere.",
+          "page": null,
+          "note": "The one-year risks shown in the author-drawn figure are hypothetical trial data. Treatment allocation and available courses are case data. Treatment effect on an absolute scale depends on baseline risk even when the relative risk is shared: https://pubmed.ncbi.nlm.nih.gov/31711134/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Sixteen events are prevented across all 200 higher-risk patients given treatment. Half of them were already treated.",
+          "page": null,
+          "note": "The one-year risks shown in the author-drawn figure are hypothetical trial data. Treatment allocation and available courses are case data. Treatment effect on an absolute scale depends on baseline risk even when the relative risk is shared: https://pubmed.ncbi.nlm.nih.gov/31711134/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Twenty-two events is the total benefit of the new allocation compared with treating no one. The comparison plan already prevents 16 events.",
+          "page": null,
+          "note": "The one-year risks shown in the author-drawn figure are hypothetical trial data. Treatment allocation and available courses are case data. Treatment effect on an absolute scale depends on baseline risk even when the relative risk is shared: https://pubmed.ncbi.nlm.nih.gov/31711134/."
+        }
+      ]
+    },
+    {
+      "id": "q7257",
+      "questionHash": "f425a7d18cc7f09829c8264b1cef75e7569e1625b90f7c32e464bb07dc04ca3a",
+      "parts": {
+        "point": "A difference between folate forms in maternal red cell folate cannot establish their relative effectiveness in preventing neural tube defects.",
+        "right": "The trial measured red cell folate in nonpregnant women. A larger rise supports a difference in folate status, but comparative prevention would require appropriate pregnancy-outcome evidence. Folic acid has direct prevention evidence.",
+        "wrong": {
+          "A": "Randomization supports a difference in the measured biomarker. It cannot provide the relative rate of defects in pregnancies that were not followed.",
+          "B": "Equal numbers of administered molecules do not establish equal effects on a fetal outcome.",
+          "D": "No tested subgroup, lower-dose comparison or pregnancy outcome establishes a reduced requirement.",
+          "E": "A smaller rise with folic acid is compatible with a response in that group."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A difference between folate forms in maternal red cell folate cannot establish their relative effectiveness in preventing neural tube defects.",
+          "page": 66,
+          "note": "First Aid 2026 p. 66 links folate deficiency to neural tube defects. The randomized biomarker comparison is PMID 16825690, https://pubmed.ncbi.nlm.nih.gov/16825690/. The MRC prevention trial measured affected pregnancies, DOI 10.1016/0140-6736(91)90133-A."
+        },
+        {
+          "part": "right",
+          "statement": "The trial measured red cell folate in nonpregnant women. A larger rise supports a difference in folate status, but comparative prevention would require appropriate pregnancy-outcome evidence. Folic acid has direct prevention evidence.",
+          "page": 66,
+          "note": "First Aid 2026 p. 66 links folate deficiency to neural tube defects. The randomized biomarker comparison is PMID 16825690, https://pubmed.ncbi.nlm.nih.gov/16825690/. The MRC prevention trial measured affected pregnancies, DOI 10.1016/0140-6736(91)90133-A."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Randomization supports a difference in the measured biomarker. It cannot provide the relative rate of defects in pregnancies that were not followed.",
+          "page": 66,
+          "note": "First Aid 2026 p. 66 links folate deficiency to neural tube defects. The randomized biomarker comparison is PMID 16825690, https://pubmed.ncbi.nlm.nih.gov/16825690/. The MRC prevention trial measured affected pregnancies, DOI 10.1016/0140-6736(91)90133-A."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Equal numbers of administered molecules do not establish equal effects on a fetal outcome.",
+          "page": 66,
+          "note": "First Aid 2026 p. 66 links folate deficiency to neural tube defects. The randomized biomarker comparison is PMID 16825690, https://pubmed.ncbi.nlm.nih.gov/16825690/. The MRC prevention trial measured affected pregnancies, DOI 10.1016/0140-6736(91)90133-A."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "No tested subgroup, lower-dose comparison or pregnancy outcome establishes a reduced requirement.",
+          "page": 66,
+          "note": "First Aid 2026 p. 66 links folate deficiency to neural tube defects. The randomized biomarker comparison is PMID 16825690, https://pubmed.ncbi.nlm.nih.gov/16825690/. The MRC prevention trial measured affected pregnancies, DOI 10.1016/0140-6736(91)90133-A."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A smaller rise with folic acid is compatible with a response in that group.",
+          "page": 66,
+          "note": "First Aid 2026 p. 66 links folate deficiency to neural tube defects. The randomized biomarker comparison is PMID 16825690, https://pubmed.ncbi.nlm.nih.gov/16825690/. The MRC prevention trial measured affected pregnancies, DOI 10.1016/0140-6736(91)90133-A."
+        }
+      ]
+    },
+    {
+      "id": "q7258",
+      "questionHash": "8b89d642d29593ad6ccf82aa138801799190259ff20a1e208e0b4ad0bfdb8aad",
+      "parts": {
+        "point": "Distinguish a blood-filled vascular space from widespread hepatocellular vacuolation when evaluating fatty change on routine histology.",
+        "right": "The broad right-edge space contains densely packed red cells. Far from this vessel, rounded empty-appearing spaces occupy hepatocytes in the upper left, as elsewhere in the field. This supports steatosis in this specimen. Histology alone cannot establish which nutritional or metabolic process caused it.",
+        "wrong": {
+          "B": "The right-edge profile does contain blood, but conspicuous clear vacuoles are present among hepatocytes at the upper left.",
+          "C": "The upper-left hepatocytes are vacuolated, but the profile near the right edge contains red cells in a lumen rather than forming a collagen septum.",
+          "D": "The right-hand profile contains blood; at the opposite side the hepatocytes show abundant round cytoplasmic spaces."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Distinguish a blood-filled vascular space from widespread hepatocellular vacuolation when evaluating fatty change on routine histology.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes fatty liver in edematous malnutrition. CDC PHIL 21261 identifies fat vacuoles in hepatocytes from the photographed specimen, https://phil.cdc.gov/Details.aspx?pid=21261. The two spatial observations are grounded in independent inspection of this exact field."
+        },
+        {
+          "part": "right",
+          "statement": "The broad right-edge space contains densely packed red cells. Far from this vessel, rounded empty-appearing spaces occupy hepatocytes in the upper left, as elsewhere in the field. This supports steatosis in this specimen. Histology alone cannot establish which nutritional or metabolic process caused it.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes fatty liver in edematous malnutrition. CDC PHIL 21261 identifies fat vacuoles in hepatocytes from the photographed specimen, https://phil.cdc.gov/Details.aspx?pid=21261. The two spatial observations are grounded in independent inspection of this exact field."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The right-edge profile does contain blood, but conspicuous clear vacuoles are present among hepatocytes at the upper left.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes fatty liver in edematous malnutrition. CDC PHIL 21261 identifies fat vacuoles in hepatocytes from the photographed specimen, https://phil.cdc.gov/Details.aspx?pid=21261. The two spatial observations are grounded in independent inspection of this exact field."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The upper-left hepatocytes are vacuolated, but the profile near the right edge contains red cells in a lumen rather than forming a collagen septum.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes fatty liver in edematous malnutrition. CDC PHIL 21261 identifies fat vacuoles in hepatocytes from the photographed specimen, https://phil.cdc.gov/Details.aspx?pid=21261. The two spatial observations are grounded in independent inspection of this exact field."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The right-hand profile contains blood; at the opposite side the hepatocytes show abundant round cytoplasmic spaces.",
+          "page": 69,
+          "note": "First Aid 2026 p. 69 describes fatty liver in edematous malnutrition. CDC PHIL 21261 identifies fat vacuoles in hepatocytes from the photographed specimen, https://phil.cdc.gov/Details.aspx?pid=21261. The two spatial observations are grounded in independent inspection of this exact field."
+        }
+      ]
+    },
+    {
+      "id": "q7259",
+      "questionHash": "998c4c4d4d410e4e121c9f1ceeb8e59a032623db7421c7f796554fd4dd238184",
+      "parts": {
+        "point": "Vertebral body and disk abnormalities may persist or worsen on MRI during successful treatment of vertebral osteomyelitis. Clinical trajectory and epidural or paraspinal soft-tissue evolution help interpret the images.",
+        "right": "The patient’s symptoms, inflammatory marker and soft-tissue collection have improved. Worsening bone appearance alone cannot establish treatment failure or identify a resistant organism. The new symptom was appropriately evaluated.",
+        "wrong": {
+          "A": "A bone imaging change cannot identify a new organism.",
+          "B": "Imaging does not establish ongoing bloodstream infection.",
+          "C": "Resistance requires microbiologic or other supporting evidence. Isolated bony progression is insufficient.",
+          "E": "Improvement does not prove all infection has cleared at four weeks."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Vertebral body and disk abnormalities may persist or worsen on MRI during successful treatment of vertebral osteomyelitis. Clinical trajectory and epidural or paraspinal soft-tissue evolution help interpret the images.",
+          "page": null,
+          "note": "Primary follow-up MRI study in spinal infection found poor correlation between bony changes and clinical outcome: https://www.ajnr.org/content/28/4/693. IDSA native vertebral osteomyelitis guidance describes differing bone and soft-tissue responses: https://doi.org/10.1093/cid/civ482."
+        },
+        {
+          "part": "right",
+          "statement": "The patient’s symptoms, inflammatory marker and soft-tissue collection have improved. Worsening bone appearance alone cannot establish treatment failure or identify a resistant organism. The new symptom was appropriately evaluated.",
+          "page": null,
+          "note": "Primary follow-up MRI study in spinal infection found poor correlation between bony changes and clinical outcome: https://www.ajnr.org/content/28/4/693. IDSA native vertebral osteomyelitis guidance describes differing bone and soft-tissue responses: https://doi.org/10.1093/cid/civ482."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A bone imaging change cannot identify a new organism.",
+          "page": null,
+          "note": "Primary follow-up MRI study in spinal infection found poor correlation between bony changes and clinical outcome: https://www.ajnr.org/content/28/4/693. IDSA native vertebral osteomyelitis guidance describes differing bone and soft-tissue responses: https://doi.org/10.1093/cid/civ482."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Imaging does not establish ongoing bloodstream infection.",
+          "page": null,
+          "note": "Primary follow-up MRI study in spinal infection found poor correlation between bony changes and clinical outcome: https://www.ajnr.org/content/28/4/693. IDSA native vertebral osteomyelitis guidance describes differing bone and soft-tissue responses: https://doi.org/10.1093/cid/civ482."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Resistance requires microbiologic or other supporting evidence. Isolated bony progression is insufficient.",
+          "page": null,
+          "note": "Primary follow-up MRI study in spinal infection found poor correlation between bony changes and clinical outcome: https://www.ajnr.org/content/28/4/693. IDSA native vertebral osteomyelitis guidance describes differing bone and soft-tissue responses: https://doi.org/10.1093/cid/civ482."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Improvement does not prove all infection has cleared at four weeks.",
+          "page": null,
+          "note": "Primary follow-up MRI study in spinal infection found poor correlation between bony changes and clinical outcome: https://www.ajnr.org/content/28/4/693. IDSA native vertebral osteomyelitis guidance describes differing bone and soft-tissue responses: https://doi.org/10.1093/cid/civ482."
+        }
+      ]
+    },
+    {
+      "id": "q7260",
+      "questionHash": "fd9e5c21ece3809b2c26be31da5e6d0bb23a0ecb2e0fd886425d91fd82ca3553",
+      "parts": {
+        "point": "Removing a name does not ensure that a clinical case is anonymous. Omit incidental identifying details and let the patient consider the remaining recognition risk in the actual draft.",
+        "right": "The exposure can be explained without the unique job title, town or exact date. Reviewing the revised report with the patient allows her to judge residual identifiability before deciding whether the educational use is acceptable to her.",
+        "wrong": {
+          "A": "Protecting the editorial review process does not address the clues that coworkers could see in the published report.",
+          "C": "Inventing a different place and date introduces inaccuracies. The clinically unimportant details can instead be omitted or generalized.",
+          "D": "The remaining date and unique occupation still connect the report to a public event, and neither is essential to understanding the exposure.",
+          "E": "A pseudonym and removal of the town do not resolve the combination of the publicly known accident date and unique occupation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Removing a name does not ensure that a clinical case is anonymous. Omit incidental identifying details and let the patient consider the remaining recognition risk in the actual draft.",
+          "page": 269,
+          "note": "First Aid 2026 p. 269 describes the elements of informed consent. ICMJE explicitly addresses patient privacy, omission of incidental identifying details, manuscript review by identifiable patients and disclosure of public availability: https://icmje.org/recommendations/browse/roles-and-responsibilities/protection-of-research-participants.html."
+        },
+        {
+          "part": "right",
+          "statement": "The exposure can be explained without the unique job title, town or exact date. Reviewing the revised report with the patient allows her to judge residual identifiability before deciding whether the educational use is acceptable to her.",
+          "page": 269,
+          "note": "First Aid 2026 p. 269 describes the elements of informed consent. ICMJE explicitly addresses patient privacy, omission of incidental identifying details, manuscript review by identifiable patients and disclosure of public availability: https://icmje.org/recommendations/browse/roles-and-responsibilities/protection-of-research-participants.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Protecting the editorial review process does not address the clues that coworkers could see in the published report.",
+          "page": 269,
+          "note": "First Aid 2026 p. 269 describes the elements of informed consent. ICMJE explicitly addresses patient privacy, omission of incidental identifying details, manuscript review by identifiable patients and disclosure of public availability: https://icmje.org/recommendations/browse/roles-and-responsibilities/protection-of-research-participants.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Inventing a different place and date introduces inaccuracies. The clinically unimportant details can instead be omitted or generalized.",
+          "page": 269,
+          "note": "First Aid 2026 p. 269 describes the elements of informed consent. ICMJE explicitly addresses patient privacy, omission of incidental identifying details, manuscript review by identifiable patients and disclosure of public availability: https://icmje.org/recommendations/browse/roles-and-responsibilities/protection-of-research-participants.html."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The remaining date and unique occupation still connect the report to a public event, and neither is essential to understanding the exposure.",
+          "page": 269,
+          "note": "First Aid 2026 p. 269 describes the elements of informed consent. ICMJE explicitly addresses patient privacy, omission of incidental identifying details, manuscript review by identifiable patients and disclosure of public availability: https://icmje.org/recommendations/browse/roles-and-responsibilities/protection-of-research-participants.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A pseudonym and removal of the town do not resolve the combination of the publicly known accident date and unique occupation.",
+          "page": 269,
+          "note": "First Aid 2026 p. 269 describes the elements of informed consent. ICMJE explicitly addresses patient privacy, omission of incidental identifying details, manuscript review by identifiable patients and disclosure of public availability: https://icmje.org/recommendations/browse/roles-and-responsibilities/protection-of-research-participants.html."
+        }
+      ]
+    },
+    {
+      "id": "q7261",
+      "questionHash": "cf7710d14246622d38cc819567f28907a7522da4a32c5560c73d6aa2fbec73d1",
+      "parts": {
+        "point": "When a patient asks about a personal goal, describe any measured component using the original cohort and assess the remaining demands separately.",
+        "right": "Of the 100 people followed from the comparable starting point, 42 were both alive and able to climb stairs. The 42/70 estimate answers a question conditional on survival. Neither proportion establishes the probability of completing travel.",
+        "wrong": {
+          "B": "Survival includes people who could not climb the necessary stairs and supplies no car-ride information.",
+          "C": "Six in ten refers only to survivors. It also omits travel tolerance.",
+          "D": "The study does provide a relevant joint functional outcome, which the patient wants to use.",
+          "E": "Ability to climb stairs does not establish completion or tolerance of the car trip."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When a patient asks about a personal goal, describe any measured component using the original cohort and assess the remaining demands separately.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271 addresses patient-centered communication. ASCO’s patient–clinician communication guideline, https://doi.org/10.1200/JCO-26-00118, supports discussing uncertainty and specific goals. The conditional and joint proportions are calculated directly from the supplied cohort."
+        },
+        {
+          "part": "right",
+          "statement": "Of the 100 people followed from the comparable starting point, 42 were both alive and able to climb stairs. The 42/70 estimate answers a question conditional on survival. Neither proportion establishes the probability of completing travel.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271 addresses patient-centered communication. ASCO’s patient–clinician communication guideline, https://doi.org/10.1200/JCO-26-00118, supports discussing uncertainty and specific goals. The conditional and joint proportions are calculated directly from the supplied cohort."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Survival includes people who could not climb the necessary stairs and supplies no car-ride information.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271 addresses patient-centered communication. ASCO’s patient–clinician communication guideline, https://doi.org/10.1200/JCO-26-00118, supports discussing uncertainty and specific goals. The conditional and joint proportions are calculated directly from the supplied cohort."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Six in ten refers only to survivors. It also omits travel tolerance.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271 addresses patient-centered communication. ASCO’s patient–clinician communication guideline, https://doi.org/10.1200/JCO-26-00118, supports discussing uncertainty and specific goals. The conditional and joint proportions are calculated directly from the supplied cohort."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The study does provide a relevant joint functional outcome, which the patient wants to use.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271 addresses patient-centered communication. ASCO’s patient–clinician communication guideline, https://doi.org/10.1200/JCO-26-00118, supports discussing uncertainty and specific goals. The conditional and joint proportions are calculated directly from the supplied cohort."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Ability to climb stairs does not establish completion or tolerance of the car trip.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271 addresses patient-centered communication. ASCO’s patient–clinician communication guideline, https://doi.org/10.1200/JCO-26-00118, supports discussing uncertainty and specific goals. The conditional and joint proportions are calculated directly from the supplied cohort."
+        }
+      ]
+    },
+    {
+      "id": "q7262",
+      "questionHash": "04e2886345beec5375767dd16dc73b93dba7c73b2ff2ce2fcacfee29fb4b3594",
+      "parts": {
+        "point": "Bleeding with a closed cervix and a continuing intrauterine pregnancy is classified as threatened miscarriage. Passage of a blood clot alone does not establish expulsion of gestational tissue.",
+        "right": "Ultrasound after the bleeding episode establishes ongoing cardiac activity. A closed cervix, intrauterine embryo and absence of demonstrated tissue passage support threatened miscarriage.",
+        "wrong": {
+          "A": "Complete miscarriage would require loss of the intrauterine pregnancy; it is still visible with cardiac activity.",
+          "B": "Incomplete miscarriage involves passage of some products with retained gestational tissue after loss. A clot is not proof of such passage.",
+          "C": "Inevitable miscarriage typically involves cervical dilation with bleeding before expulsion.",
+          "D": "A missed miscarriage involves a nonviable intrauterine pregnancy. Cardiac activity is present."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Bleeding with a closed cervix and a continuing intrauterine pregnancy is classified as threatened miscarriage. Passage of a blood clot alone does not establish expulsion of gestational tissue.",
+          "page": null,
+          "note": "NICE NG126 addresses vaginal bleeding with a confirmed intrauterine pregnancy and fetal heartbeat under threatened miscarriage: https://www.nice.org.uk/guidance/ng126/chapter/management-of-miscarriage. The supplied post-event ultrasound and closed cervix determine the classification."
+        },
+        {
+          "part": "right",
+          "statement": "Ultrasound after the bleeding episode establishes ongoing cardiac activity. A closed cervix, intrauterine embryo and absence of demonstrated tissue passage support threatened miscarriage.",
+          "page": null,
+          "note": "NICE NG126 addresses vaginal bleeding with a confirmed intrauterine pregnancy and fetal heartbeat under threatened miscarriage: https://www.nice.org.uk/guidance/ng126/chapter/management-of-miscarriage. The supplied post-event ultrasound and closed cervix determine the classification."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Complete miscarriage would require loss of the intrauterine pregnancy; it is still visible with cardiac activity.",
+          "page": null,
+          "note": "NICE NG126 addresses vaginal bleeding with a confirmed intrauterine pregnancy and fetal heartbeat under threatened miscarriage: https://www.nice.org.uk/guidance/ng126/chapter/management-of-miscarriage. The supplied post-event ultrasound and closed cervix determine the classification."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Incomplete miscarriage involves passage of some products with retained gestational tissue after loss. A clot is not proof of such passage.",
+          "page": null,
+          "note": "NICE NG126 addresses vaginal bleeding with a confirmed intrauterine pregnancy and fetal heartbeat under threatened miscarriage: https://www.nice.org.uk/guidance/ng126/chapter/management-of-miscarriage. The supplied post-event ultrasound and closed cervix determine the classification."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Inevitable miscarriage typically involves cervical dilation with bleeding before expulsion.",
+          "page": null,
+          "note": "NICE NG126 addresses vaginal bleeding with a confirmed intrauterine pregnancy and fetal heartbeat under threatened miscarriage: https://www.nice.org.uk/guidance/ng126/chapter/management-of-miscarriage. The supplied post-event ultrasound and closed cervix determine the classification."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A missed miscarriage involves a nonviable intrauterine pregnancy. Cardiac activity is present.",
+          "page": null,
+          "note": "NICE NG126 addresses vaginal bleeding with a confirmed intrauterine pregnancy and fetal heartbeat under threatened miscarriage: https://www.nice.org.uk/guidance/ng126/chapter/management-of-miscarriage. The supplied post-event ultrasound and closed cervix determine the classification."
+        }
+      ]
+    },
+    {
+      "id": "q7263",
+      "questionHash": "81c4fdd31d72891189e25c51b2f904976099e16c0cb5be440cc240bdc7e38d4f",
+      "parts": {
+        "point": "Shared rearranged immunoglobulin junctions and somatic mutations can identify clonally related memory B cells and subsequent antibody-secreting cells after a booster. A low baseline serum titer does not exclude this cellular memory.",
+        "right": "Matched uncommon junctions and mutations in paired chains support shared lineages before and after the booster. The experiment does not show that every new antibody-secreting cell arose from the sampled memory pool.",
+        "wrong": {
+          "B": "A resting cell can carry a specific receptor without secreting substantial antibody. The observations do not measure secretion by every resting cell.",
+          "C": "Independent rearrangements would not routinely recreate identical paired junctions and uncommon mutations.",
+          "D": "The sequence overlap informs cell ancestry. It does not measure vaccine antigen persistence.",
+          "E": "The sequences came from immunoglobulin genes inside cells, not from serum antibody reentering those cells."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Shared rearranged immunoglobulin junctions and somatic mutations can identify clonally related memory B cells and subsequent antibody-secreting cells after a booster. A low baseline serum titer does not exclude this cellular memory.",
+          "page": 108,
+          "note": "First Aid 2026 p. 108 contrasts active immunization and durable immunologic memory. A human primary study traced sequence-defined clones across memory B cells and circulating plasmablasts: https://pmc.ncbi.nlm.nih.gov/articles/PMC9276532/. The paired sequence matches and sampling limits are authored data."
+        },
+        {
+          "part": "right",
+          "statement": "Matched uncommon junctions and mutations in paired chains support shared lineages before and after the booster. The experiment does not show that every new antibody-secreting cell arose from the sampled memory pool.",
+          "page": 108,
+          "note": "First Aid 2026 p. 108 contrasts active immunization and durable immunologic memory. A human primary study traced sequence-defined clones across memory B cells and circulating plasmablasts: https://pmc.ncbi.nlm.nih.gov/articles/PMC9276532/. The paired sequence matches and sampling limits are authored data."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A resting cell can carry a specific receptor without secreting substantial antibody. The observations do not measure secretion by every resting cell.",
+          "page": 108,
+          "note": "First Aid 2026 p. 108 contrasts active immunization and durable immunologic memory. A human primary study traced sequence-defined clones across memory B cells and circulating plasmablasts: https://pmc.ncbi.nlm.nih.gov/articles/PMC9276532/. The paired sequence matches and sampling limits are authored data."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Independent rearrangements would not routinely recreate identical paired junctions and uncommon mutations.",
+          "page": 108,
+          "note": "First Aid 2026 p. 108 contrasts active immunization and durable immunologic memory. A human primary study traced sequence-defined clones across memory B cells and circulating plasmablasts: https://pmc.ncbi.nlm.nih.gov/articles/PMC9276532/. The paired sequence matches and sampling limits are authored data."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The sequence overlap informs cell ancestry. It does not measure vaccine antigen persistence.",
+          "page": 108,
+          "note": "First Aid 2026 p. 108 contrasts active immunization and durable immunologic memory. A human primary study traced sequence-defined clones across memory B cells and circulating plasmablasts: https://pmc.ncbi.nlm.nih.gov/articles/PMC9276532/. The paired sequence matches and sampling limits are authored data."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The sequences came from immunoglobulin genes inside cells, not from serum antibody reentering those cells.",
+          "page": 108,
+          "note": "First Aid 2026 p. 108 contrasts active immunization and durable immunologic memory. A human primary study traced sequence-defined clones across memory B cells and circulating plasmablasts: https://pmc.ncbi.nlm.nih.gov/articles/PMC9276532/. The paired sequence matches and sampling limits are authored data."
+        }
+      ]
+    }
+  ]
 }

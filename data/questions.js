@@ -1,4 +1,4 @@
-// A 7200-item BANK whose content mix matches the published USMLE Step 1 test
+// A 7240-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        143   1.99%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   781  10.85%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       851  11.82%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              710   9.86%  8-12
-//   Cardiovascular System                                    638   8.86%  7-11
-//   Respiratory & Renal/Urinary Systems                      921  12.79%  11-15
-//   Gastrointestinal System                                  569   7.90%  6-10
-//   Reproductive & Endocrine Systems                         992  13.78%  12-16
-//   Multisystem Processes & Disorders                        708   9.83%  8-12
-//   Biostatistics & Epidemiology/Population Health           355   4.93%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  532   7.39%  6-9
+//   Human Development                                        143   1.98%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   785  10.84%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       856  11.82%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              714   9.86%  8-12
+//   Cardiovascular System                                    642   8.87%  7-11
+//   Respiratory & Renal/Urinary Systems                      927  12.80%  11-15
+//   Gastrointestinal System                                  572   7.90%  6-10
+//   Reproductive & Endocrine Systems                         998  13.78%  12-16
+//   Multisystem Processes & Disorders                        711   9.82%  8-12
+//   Biostatistics & Epidemiology/Population Health           357   4.93%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  535   7.39%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 4682  65.03%  60-70
-//   Patient Care: Diagnosis                                   1631  22.65%  20-25
-//   Communication and Interpersonal Skills                     532   7.39%  6-9
-//   Practice-based Learning & Improvement                      355   4.93%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 4706  65.00%  60-70
+//   Patient Care: Diagnosis                                   1642  22.68%  20-25
+//   Communication and Interpersonal Skills                     535   7.39%  6-9
+//   Practice-based Learning & Improvement                      357   4.93%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -110236,5 +110236,620 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "New renal sodium retention limited to the feet" }
     ],
     answer: "B"
+  },
+  {
+    id: "q7224",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "Investigators monitor women after their last injection of depot medroxyprogesterone. Two groups received different injection formulations. The graph shows representative serum drug concentrations for each group. On serial ultrasonography, follicles first rupture at approximately week 20 in group P and week 24 in group Q. Before concluding that one group’s ovaries are more sensitive to the progestin, the investigators compare the drug concentrations at those events. Which interpretation best fits the observations?",
+    options: [
+      { label: "A", text: "Earlier loss of ovarian responsiveness in group Q" },
+      { label: "B", text: "Greater ovarian sensitivity in group P" },
+      { label: "C", text: "Longer circulating exposure in group Q" },
+      { label: "D", text: "Ovulation at a higher concentration in group Q" },
+      { label: "E", text: "Suppression independent of drug concentration" }
+    ],
+    answer: "C",
+    media: { src: "img/q7224-progestin.svg", alt: "Both lines decline across five observations. At weeks 8, 12, 16, 20 and 24, P measures 0.46, 0.31, 0.19, 0.10 and 0.06; Q measures 0.58, 0.45, 0.33, 0.20 and 0.10 ng/mL." }
+  },
+  {
+    id: "q7225",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A woman with lung adenocarcinoma has a large pleural effusion. Amylase activity is 800 U/L in the pleural fluid and 100 U/L in serum collected at the same time. Electrophoresis shows that pancreatic-type amylase accounts for 10% of pleural activity and 80% of serum activity. The remaining activity in each sample is salivary type. A clinician wonders whether the high total activity in the chest indicates pancreatic injury. By what factor does salivary-type amylase activity per liter in the pleural fluid exceed its activity per liter in the serum?",
+    options: [
+      { label: "A", text: "1-fold" },
+      { label: "B", text: "8-fold" },
+      { label: "C", text: "9-fold" },
+      { label: "D", text: "36-fold" },
+      { label: "E", text: "40-fold" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7226",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "An 80-year-old woman has pain and a firm lump just below the inguinal ligament. She continues to pass flatus. At operation a tight ring traps a dark segment of the antimesenteric wall of the ileum. The opposite wall and the mesentery remain inside the abdomen, and the lumen is patent. Which type of hernia accounts for these findings?",
+    options: [
+      { label: "A", text: "Amyand hernia" },
+      { label: "B", text: "Littre hernia" },
+      { label: "C", text: "Maydl hernia" },
+      { label: "D", text: "Richter hernia" },
+      { label: "E", text: "Sliding hernia" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7227",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A man with a prosthetic aortic valve has fever and several weeks of malaise. One blood sample grows a skin commensal. A clinician evaluating him for infective endocarditis reviews his current and previous echocardiograms. Neither study shows a vegetation. Which comparison would independently satisfy a major imaging criterion for infective endocarditis?",
+    options: [
+      { label: "A", text: "A previously documented mild mitral regurgitant jet is now moderate" },
+      { label: "B", text: "A previously secure prosthetic sewing ring is now partly detached" },
+      { label: "C", text: "An aortic valve gradient is higher during the current febrile illness" },
+      { label: "D", text: "An unchanged calcified nodule remains visible on a mitral annulus" },
+      { label: "E", text: "Tricuspid regurgitant velocity is higher than on the previous examination" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7228",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "nutrition", "physiology"],
+    stem: "A woman eats a standardized fat-containing breakfast after an overnight fast. In a study, all the triglyceride in isolated plasma triglyceride-rich particles is assigned to one of two nonoverlapping fractions, one containing apolipoprotein B-48 and the other apolipoprotein B-100. Recovery is complete at both time points.\n\nTriglyceride concentrations\nTime | Both fractions (mg/dL) | B-48 fraction (mg/dL)\nBefore breakfast | 140 | 10\nFour hours later | 140 | 60\n\nCompared with the fasting measurement, by how much has the triglyceride concentration carried by liver-derived particles changed?",
+    stemBlocks: [{"type": "paragraph", "text": "A woman eats a standardized fat-containing breakfast after an overnight fast. In a study, all the triglyceride in isolated plasma triglyceride-rich particles is assigned to one of two nonoverlapping fractions, one containing apolipoprotein B-48 and the other apolipoprotein B-100. Recovery is complete at both time points."}, {"type": "table", "caption": "Triglyceride concentrations", "headers": ["Time", "Both fractions (mg/dL)", "B-48 fraction (mg/dL)"], "rows": [["Before breakfast", "140", "10"], ["Four hours later", "140", "60"]], "rowHeaders": true}, {"type": "paragraph", "text": "Compared with the fasting measurement, by how much has the triglyceride concentration carried by liver-derived particles changed?"}],
+    options: [
+      { label: "A", text: "Decreased by 50 mg/dL" },
+      { label: "B", text: "Decreased by 60 mg/dL" },
+      { label: "C", text: "Increased by 50 mg/dL" },
+      { label: "D", text: "Increased by 60 mg/dL" },
+      { label: "E", text: "Remained unchanged" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7229",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences", "physiology"],
+    stem: "A 55-year-old man has video-confirmed dream enactment during rapid eye movement sleep, with increased chin muscle activity during those events. His partner now describes a second pattern. Within an hour of going to bed, he sometimes sits up and wanders into the hallway with his eyes open. It is difficult to engage him, and he usually has no memory of leaving the bed. The sleep physician wants to establish whether these episodes represent a second parasomnia in addition to his documented disorder. Which finding during a typical wandering episode would most strongly support that interpretation?",
+    options: [
+      { label: "A", text: "Arousal from slow-wave sleep with persistent disorientation" },
+      { label: "B", text: "Awakening immediately after an obstructive apnea" },
+      { label: "C", text: "Generalized epileptiform activity before ambulation" },
+      { label: "D", text: "Loss of chin atonia during REM sleep" },
+      { label: "E", text: "Normal wakefulness throughout the reported interval" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7230",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "physiology"],
+    stem: "Two groups of adults eat an identical meal containing a tracer dose of phylloquinone. They have similar fasting vitamin K status. The older adults have a higher combined plasma exposure to the labeled vitamin over the next ten hours. They also have a larger postmeal rise in triglycerides. When participants with comparable triglyceride responses are compared, the difference in circulating tracer between age groups disappears. No measurement of fecal tracer recovery or tissue uptake is available. Which conclusion about the original group difference is best supported?",
+    options: [
+      { label: "A", text: "Age increased intestinal vitamin absorption independently of lipid handling" },
+      { label: "B", text: "Hepatic synthesis supplied additional labeled vitamin in the older group" },
+      { label: "C", text: "Older adults had chronically greater tissue vitamin K stores" },
+      { label: "D", text: "The groups consumed different amounts of phylloquinone" },
+      { label: "E", text: "The larger lipid response can account for the apparent age difference" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7231",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A previously healthy, unvaccinated child is recovering from laboratory-confirmed chickenpox. She has been afebrile since yesterday and feels well. Her parent has not noticed new spots for more than 24 hours. The photograph shows the child’s skin today. A newborn relative is expected to visit. Which interpretation of her current skin findings should guide the family’s decision about contact?",
+    options: [
+      { label: "A", text: "Delay contact until all remaining vesicles have crusted" },
+      { label: "B", text: "Delay contact until all residual dark marks have faded" },
+      { label: "C", text: "Delay contact until the last dry scab falls away" },
+      { label: "D", text: "Permit contact because all the visible lesions have crusted" },
+      { label: "E", text: "Permit contact because the fever has resolved" }
+    ],
+    answer: "A",
+    media: { src: "img/q7231-trunk.jpg", alt: "The skin has several raised shiny gray lesions and several darker, dry, irregularly surfaced spots in the same field." }
+  },
+  {
+    id: "q7232",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "During a monitored procedural-sedation study, an opioid and a benzodiazepine are assessed alone and together. The chosen endpoint is loss of response to a spoken command in 50% of participants. The investigators express each drug amount as a fraction of the amount producing this same endpoint when that drug is used alone. Under their dose-addition model, an additive combination has fractions summing to 1. The endpoint is reached with a combination containing 0.30 of the opioid amount and 0.25 of the benzodiazepine amount. Measured plasma concentrations show that neither drug alters the disposition of the other. Which interaction is demonstrated at this endpoint?",
+    options: [
+      { label: "A", text: "Competitive receptor antagonism" },
+      { label: "B", text: "Pharmacodynamic synergism" },
+      { label: "C", text: "Reduced hepatic drug clearance" },
+      { label: "D", text: "Simple dose additivity" },
+      { label: "E", text: "Tolerance to the sedative effect" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7233",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A county registry counts incident type 1 diabetes at the first confirmed diagnosis in a county resident. In one year it adds 112 records. Sixty-four are for long-term residents first diagnosed during the year. Thirty-eight are for people who moved into the county with established diabetes. The remaining ten moved into the county without diabetes and were first diagnosed several months later, while still living there. Eight previously registered patients moved away during the year. How many incident diagnoses belong in the county’s numerator?",
+    options: [
+      { label: "A", text: "56" },
+      { label: "B", text: "64" },
+      { label: "C", text: "66" },
+      { label: "D", text: "74" },
+      { label: "E", text: "104" },
+      { label: "F", text: "112" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7234",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pharmacology"],
+    stem: "After substantial loss of muscle mass, a woman is being evaluated for a medication cleared by glomerular filtration. Her physician requests a filtration measurement with an exogenous marker. The laboratory reports 50 mL/min per 1.73 m². The patient’s measured body surface area is 1.21 m². The study protocol assigns participants to a lower-dose group if their absolute filtration rate is below 40 mL/min. The only filtration result available in the chart has already been standardized to 1.73 m². What absolute filtration rate should be compared with the protocol cutoff?",
+    options: [
+      { text: "30 mL/min", label: "A" },
+      { text: "35 mL/min", label: "B" },
+      { text: "40 mL/min", label: "C" },
+      { text: "50 mL/min", label: "D" },
+      { text: "71 mL/min", label: "E" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7235",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "biochemistry"],
+    stem: "A woman being evaluated for palpitations reports using an over-the-counter nasal inhaler. Its label lists levmetamfetamine, the levorotatory form of methamphetamine, as the sole active ingredient. Her urine contains methamphetamine on an initial screen. A second laboratory confirms the chemical identity by mass spectrometry. Its report gives one concentration for total methamphetamine and states that specimens containing either mirror-image form produce the same reported result. The patient has no prescription for a stimulant, but the team has not independently established her full exposure history. One physician interprets the confirmatory result as evidence of exposure to the dextrorotatory form; another notes that an inhaler constituent could also account for the finding. The laboratory has retained some of the original urine. Which additional analysis would most directly resolve whether the dextrorotatory form was present in that sample?",
+    options: [
+      { text: "A second measurement of total methamphetamine", label: "A" },
+      { text: "An assay separating the two enantiomers", label: "B" },
+      { text: "Measurement of the urine creatinine concentration", label: "C" },
+      { text: "Repetition of the original antibody screen", label: "D" },
+      { text: "Testing the inhaler for the labeled ingredient", label: "E" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7236",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A man has bilateral hydronephrosis from bladder outlet obstruction. Before bladder drainage and again immediately afterward, a physiologic model estimates pressures in the same functioning nephron. The second observation is made during a transient fall in systemic blood pressure. Protein is absent from Bowman space. The glomerular filtration coefficient does not change.\n\nEstimated pressures\nSite and pressure | Before | After\nGlomerular capillary hydrostatic | 55 mm Hg | 40 mm Hg\nBowman space hydrostatic | 25 mm Hg | 15 mm Hg\nGlomerular capillary oncotic | 20 mm Hg | 20 mm Hg\n\nBy how much does the net pressure favoring filtration change immediately after drainage?",
+    stemBlocks: [{"type": "paragraph", "text": "A man has bilateral hydronephrosis from bladder outlet obstruction. Before bladder drainage and again immediately afterward, a physiologic model estimates pressures in the same functioning nephron. The second observation is made during a transient fall in systemic blood pressure. Protein is absent from Bowman space. The glomerular filtration coefficient does not change."}, {"type": "table", "caption": "Estimated pressures", "headers": ["Site and pressure", "Before", "After"], "rows": [["Glomerular capillary hydrostatic", "55 mm Hg", "40 mm Hg"], ["Bowman space hydrostatic", "25 mm Hg", "15 mm Hg"], ["Glomerular capillary oncotic", "20 mm Hg", "20 mm Hg"]], "rowHeaders": true}, {"type": "paragraph", "text": "By how much does the net pressure favoring filtration change immediately after drainage?"}],
+    options: [
+      { text: "Falls by 5 mm Hg", label: "A" },
+      { text: "Falls by 15 mm Hg", label: "B" },
+      { text: "Remains unchanged", label: "C" },
+      { text: "Rises by 5 mm Hg", label: "D" },
+      { text: "Rises by 10 mm Hg", label: "E" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7237",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "physiology"],
+    stem: "History\n\nA man with several weeks of low-protein meals presents with new hypotonic hyponatremia. He has also begun drinking water throughout each shift to meet a self-imposed target. He has no edema or signs of volume depletion.\n\nObserved intake and timed urine collection\n\nHis kidneys can dilute urine to 50 mOsm/kg. During the onset, a complete 24-hour collection shows urine osmolality of 50 mOsm/kg and total osmole excretion of 650 mOsm, within the usual range for his size. His measured water intake exceeded 16 L that day, and nonrenal losses were below 1 L.\n\nWhich diagnosis best explains the positive water balance?",
+    stemBlocks: [{"type": "heading", "text": "History"}, {"type": "paragraph", "text": "A man with several weeks of low-protein meals presents with new hypotonic hyponatremia. He has also begun drinking water throughout each shift to meet a self-imposed target. He has no edema or signs of volume depletion."}, {"type": "heading", "text": "Observed intake and timed urine collection"}, {"type": "paragraph", "text": "His kidneys can dilute urine to 50 mOsm/kg. During the onset, a complete 24-hour collection shows urine osmolality of 50 mOsm/kg and total osmole excretion of 650 mOsm, within the usual range for his size. His measured water intake exceeded 16 L that day, and nonrenal losses were below 1 L."}, {"type": "paragraph", "text": "Which diagnosis best explains the positive water balance?"}],
+    options: [
+      { text: "Adrenal insufficiency", label: "A" },
+      { text: "Low dietary solute intake", label: "B" },
+      { text: "Primary polydipsia", label: "C" },
+      { text: "Renal salt wasting", label: "D" },
+      { text: "Syndrome of inappropriate antidiuresis", label: "E" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7238",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A violinist has lost active thumb adduction after a deep cut at the wrist. When she holds a card between the side of the index finger and the thumb, the thumb tip curls and helps her retain the card. The therapist applies a small splint that leaves the thumb carpometacarpal and metacarpophalangeal joints free but prevents interphalangeal flexion. Her ability to retain the card now deteriorates markedly. Which functioning muscle supplied the compensation removed by the splint?",
+    options: [
+      { text: "Abductor pollicis brevis", label: "A" },
+      { text: "Adductor pollicis", label: "B" },
+      { text: "Extensor pollicis longus", label: "C" },
+      { text: "Flexor pollicis brevis", label: "D" },
+      { text: "Flexor pollicis longus", label: "E" },
+      { text: "Opponens pollicis", label: "F" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7239",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 46-year-old woman has had two slowly enlarging patches of hair loss for 9 months. She sometimes feels burning at the vertex. In the center of each patch the skin is smooth and shiny, with no visible follicular openings. Hair density is reduced near the margins, where collars of white scale surround some of the remaining hairs. The intervening scalp appears normal except for a few linear excoriations. A punch biopsy from the center of the larger patch showed fibrous tracts replacing hair follicles, with little inflammation. The dermatologist wants a second specimen to identify the process that caused the scarring. Which site is most likely to yield that information?",
+    options: [
+      { label: "A", text: "Center of the smaller patch" },
+      { label: "B", text: "Excoriated intervening scalp" },
+      { label: "C", text: "Follicle with surrounding scale" },
+      { label: "D", text: "Normal-appearing occipital scalp" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7240",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "gross-anatomy-embryology"],
+    stem: "A woman with regular 28-day cycles is 12 weeks pregnant by menstrual dating when ultrasound shows an open neural tube defect. Her dietary record shows little folate before she started a supplement at eight weeks by menstrual dating. For this case, fertilization occurred 14 days after the last menstrual period, and the caudal neuropore normally closes about 28 days after fertilization. At approximately which gestational age by menstrual dating was this closing event expected?",
+    options: [
+      { text: "2 weeks", label: "A" },
+      { text: "4 weeks", label: "B" },
+      { text: "5 weeks", label: "C" },
+      { text: "6 weeks", label: "D" },
+      { text: "7 weeks", label: "E" },
+      { text: "8 weeks", label: "F" },
+      { text: "10 weeks", label: "G" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7241",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "immunology"],
+    stem: "A teenager has migratory large-joint arthritis and a new mitral regurgitant murmur three weeks after a sore throat. The throat culture obtained on admission is negative. Several classmates recently had streptococcal pharyngitis. The local laboratory stores residual serum from earlier outpatient visits and can test samples together. Which comparison would supply the strongest evidence that this patient had a recent group A streptococcal infection preceding the current illness?",
+    options: [
+      { text: "A higher antistreptolysin O titer in a classmate than in this patient on the same day", label: "A" },
+      { text: "An identical low antistreptolysin O titer in serum obtained before the sore throat and at admission", label: "B" },
+      { text: "An increase from a low preillness antistreptolysin O titer to a high admission titer in this patient", label: "C" },
+      { text: "Similar leukocyte counts measured before and after the onset of joint symptoms", label: "D" },
+      { text: "Two negative routine blood cultures obtained several hours apart after the murmur appeared", label: "E" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7242",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A man with untreated chronic lymphocytic leukemia has a white blood cell count of 190,000/μL. His creatinine and urine output are unchanged. A plasma potassium result of 7.7 mmol/L prompts an immediate evaluation. The ECG is unchanged, and potassium measured at the bedside before any treatment is 4.2 mmol/L. There is no thrombocytosis. The laboratory repeats the collection from a fresh venipuncture and divides it between two identical lithium-heparin tubes. The laboratory staff document the routes and ensure the two tubes are centrifuged and assayed after the same interval. The red-cell hemolysis index is low in both samples. The laboratory sees many disrupted lymphocytes in a smear from the tube that traveled through the pneumatic system.\n\nPaired repeat measurements\nTransport route | Plasma potassium\nHand-carried | 4.3 mmol/L\nPneumatic tube | 7.6 mmol/L\n\nWhich mechanism most directly accounts for the potassium discrepancy?",
+    stemBlocks: [{"type": "paragraph", "text": "A man with untreated chronic lymphocytic leukemia has a white blood cell count of 190,000/μL. His creatinine and urine output are unchanged. A plasma potassium result of 7.7 mmol/L prompts an immediate evaluation. The ECG is unchanged, and potassium measured at the bedside before any treatment is 4.2 mmol/L. There is no thrombocytosis. The laboratory repeats the collection from a fresh venipuncture and divides it between two identical lithium-heparin tubes. The laboratory staff document the routes and ensure the two tubes are centrifuged and assayed after the same interval. The red-cell hemolysis index is low in both samples. The laboratory sees many disrupted lymphocytes in a smear from the tube that traveled through the pneumatic system."}, {"type": "table", "caption": "Paired repeat measurements", "headers": ["Transport route", "Plasma potassium"], "rows": [["Hand-carried", "4.3 mmol/L"], ["Pneumatic tube", "7.6 mmol/L"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which mechanism most directly accounts for the potassium discrepancy?"}],
+    options: [
+      { text: "Decreased renal potassium excretion", label: "A" },
+      { text: "Efflux from damaged leukocytes during transport", label: "B" },
+      { text: "Extracellular shift during systemic acidosis", label: "C" },
+      { text: "Platelet release during clot formation", label: "D" },
+      { text: "Tumor destruction in the circulation", label: "E" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7243",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "At the first of two research visits during pregnancy, maternal cardiac output is 5 L/min and arterial oxygen content is 20 mL/dL. At the second visit the corresponding values are 6.25 L/min and 16 mL/dL. The same arterial blood supplies the uterus and the rest of the body. Doppler measurements show that the uterus receives 10% of cardiac output at the first visit and 8% at the second. Which statement best describes the change in oxygen delivery between visits?",
+    options: [
+      { text: "Both systemic and uterine delivery fell", label: "A" },
+      { text: "Both systemic and uterine delivery rose", label: "B" },
+      { text: "Systemic delivery fell and uterine delivery was stable", label: "C" },
+      { text: "Systemic delivery was stable and uterine delivery fell", label: "D" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7244",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A patient receiving treatment for pneumococcal meningitis develops new focal weakness. The team considers several complications that can injure brain tissue during infection. At conference, the pathologist shows a reference section representing one of these complications. Which lesion is present in the photomicrograph shown?",
+    options: [
+      { label: "A", text: "Abscess with a dense neutrophilic center" },
+      { label: "B", text: "Cortical hemorrhage with confluent extravasated blood" },
+      { label: "C", text: "Granuloma with surrounding giant cells" },
+      { label: "D", text: "Infarct around an occluded vessel" },
+      { label: "E", text: "Subdural collection along the meningeal surface" }
+    ],
+    answer: "D",
+    media: { src: "img/q7244-tissue.jpg", alt: "A stained section of brain tissue is shown." }
+  },
+  {
+    id: "q7245",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A man with reflux after meals participates in a crossover study comparing an alginate-containing antacid with an antacid of similar neutralizing capacity. With the alginate preparation, impedance detects about the same number of reflux events, but material reaching his esophagus has a higher pH. Before treatment, imaging shows a layer of unbuffered acid at the top of the meal near the gastroesophageal junction. After alginate, that acid layer is farther below the junction. Which action best explains the difference between the preparations?",
+    options: [
+      { label: "A", text: "Decreasing acid secretion through histamine receptor blockade" },
+      { label: "B", text: "Displacing the proximal acid layer with a floating raft" },
+      { label: "C", text: "Increasing basal lower esophageal sphincter pressure" },
+      { label: "D", text: "Inhibiting the gastric proton pump irreversibly" },
+      { label: "E", text: "Neutralizing pepsin through systemic absorption" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7246",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A child with scurvy is receiving vitamin C replacement. The dietitian also reviews preparation of the vegetables the child accepts. Samples taken from an entire batch before and after boiling yield the amounts shown. No vitamin C was added during cooking. The family usually discards all the liquid and serves the entire portion of solids.\n\nVitamin C in one batch\nSample | Vitamin C\nRaw vegetables before cooking | 60 mg\nDrained solids after cooking | 24 mg\nAll cooking liquid after cooking | 18 mg\n\nIf all the cooking liquid is served as soup, approximately what percentage of the vitamin C missing from the drained solids will be recovered in the meal?",
+    stemBlocks: [{"type": "paragraph", "text": "A child with scurvy is receiving vitamin C replacement. The dietitian also reviews preparation of the vegetables the child accepts. Samples taken from an entire batch before and after boiling yield the amounts shown. No vitamin C was added during cooking. The family usually discards all the liquid and serves the entire portion of solids."}, {"type": "table", "caption": "Vitamin C in one batch", "headers": ["Sample", "Vitamin C"], "rows": [["Raw vegetables before cooking", "60 mg"], ["Drained solids after cooking", "24 mg"], ["All cooking liquid after cooking", "18 mg"]], "rowHeaders": true}, {"type": "paragraph", "text": "If all the cooking liquid is served as soup, approximately what percentage of the vitamin C missing from the drained solids will be recovered in the meal?"}],
+    options: [
+      { label: "A", text: "25%" },
+      { label: "B", text: "50%" },
+      { label: "C", text: "60%" },
+      { label: "D", text: "67%" },
+      { label: "E", text: "75%" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7247",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A woman undergoing evaluation for unrefreshing sleep spends eight hours in bed on each of two polysomnography nights. The first recording contains 60 scored cortical arousals during four hours of sleep. The second contains 72 during six hours of sleep. Oxygen saturation remains normal on both nights. The technician compares the arousal index in events per hour of actual sleep. What are the indices on the two nights?",
+    optionHeaders: ["Night one", "Night two"],
+    options: [
+      { label: "A", text: "7.5, 9", cells: ["7.5", "9"] },
+      { label: "B", text: "10, 18", cells: ["10", "18"] },
+      { label: "C", text: "12, 15", cells: ["12", "15"] },
+      { label: "D", text: "15, 12", cells: ["15", "12"] },
+      { label: "E", text: "15, 18", cells: ["15", "18"] }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7248",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A patient has persistent albuminuria and a stable estimated glomerular filtration rate. The sonographer obtains one view containing renal tissue and adjacent liver. No measurement calipers are displayed. The ultrasound image is shown. Which finding can be reported directly?",
+    options: [
+      { label: "A", text: "Branching anechoic dilation in the collecting system" },
+      { label: "B", text: "Cortical echoes greater than those in adjacent liver" },
+      { label: "C", text: "Discrete shadowing calculus in the renal pelvis" },
+      { label: "D", text: "Multiple round anechoic cortical cysts" },
+      { label: "E", text: "Renal cortex uniformly darker than adjacent liver" }
+    ],
+    answer: "B",
+    media: { src: "img/q7248-scan.jpg", alt: "An abdominal ultrasound image shows the kidney and adjacent liver." }
+  },
+  {
+    id: "q7249",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A patient receiving antibiotics for left-sided infective endocarditis develops a new apical systolic murmur. The mitral leaflet edges meet normally during systole, and there is no annular dilation, flail segment or prolapse. On transesophageal color Doppler, a narrow systolic jet enters the left atrium through the body of the anterior leaflet several millimeters away from its free edge. There is no abnormal diastolic jet. Which structural lesion best explains the new murmur?",
+    options: [
+      { label: "A", text: "Annular abscess with an aortoatrial fistula" },
+      { label: "B", text: "Chordal rupture" },
+      { label: "C", text: "Leaflet perforation" },
+      { label: "D", text: "Papillary muscle displacement" },
+      { label: "E", text: "Ventricular septal defect" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7250",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "An infant has a hypoplastic nasal bridge and punctate calcifications in several epiphyses. During the first half of pregnancy, the mother was repeatedly hospitalized for prolonged vomiting, weight loss and minimal food intake. She has never taken an anticoagulant. Her intake and coagulation studies are now normal. A genetic evaluation of the infant is under way. The team also has access to maternal serum stored during the period of vomiting. Which finding in that specimen would most specifically support a maternal nutritional contribution to this skeletal phenotype?",
+    options: [
+      { label: "A", text: "Decreased retinol" },
+      { label: "B", text: "Elevated homocysteine" },
+      { label: "C", text: "Elevated methylmalonic acid" },
+      { label: "D", text: "Elevated undercarboxylated prothrombin" },
+      { label: "E", text: "Low 25-hydroxyvitamin D" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7251",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology"],
+    stem: "A child needs a routine vaccine containing a trace of neomycin. After topical neomycin was applied to a scrape last year, an itchy eczematous rash developed two days later and remained limited to the treated skin. The child has never reacted to a vaccine. Which additional history would most strongly warrant allergy evaluation before giving this vaccine?",
+    options: [
+      { label: "A", text: "A blister at a neomycin patch-test site two days after application" },
+      { label: "B", text: "A parent with immediate hives after taking penicillin" },
+      { label: "C", text: "Fever the day after an earlier inactivated vaccine" },
+      { label: "D", text: "Localized swelling the day after a prior injection" },
+      { label: "E", text: "Wheezing and hypotension minutes after injected neomycin" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7252",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "An infant’s grandmother gives two prescribed liquid medicines each morning. In clinic she identifies each labeled oral syringe and draws up both doses accurately. She explains that at home she adds them to the child’s first bottle of formula. The infant sometimes finishes the bottle and sometimes falls asleep after drinking only part. Before planning a change, the clinician wants to learn how the grandmother decides whether each dose was taken. Which response best serves that purpose?",
+    options: [
+      { label: "A", text: "“Are you sure he took enough of his formula yesterday?”" },
+      { label: "B", text: "“Could someone else give the medicines whenever he seems sleepy?”" },
+      { label: "C", text: "“Please repeat the name and prescribed volume of each medicine once more.”" },
+      { label: "D", text: "“Show me what happens from filling his bottle until you decide how much medicine he received.”" },
+      { label: "E", text: "“Would it help if I gave you a chart for marking each morning’s doses?”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7253",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology"],
+    stem: "An adult has confirmed hypotonic polyuria. An initial water-deprivation test was inconclusive. During a monitored hypertonic-saline test, a protocol specifies that stimulated copeptin above 4.9 pmol/L favors primary polydipsia over arginine vasopressin deficiency once serum sodium exceeds 149 mmol/L. At baseline sodium is 141 mmol/L and copeptin is 2.0 pmol/L. At sodium 146 mmol/L it is 3.7 pmol/L. The infusion is stopped at sodium 151 mmol/L, when copeptin is 6.1 pmol/L. Which interpretation follows from the protocol?",
+    options: [
+      { label: "A", text: "A baseline value below the cutoff establishes complete vasopressin deficiency" },
+      { label: "B", text: "An intermediate value below the cutoff establishes partial vasopressin deficiency" },
+      { label: "C", text: "Averaging all three copeptin values favors vasopressin deficiency" },
+      { label: "D", text: "The adequately stimulated value favors primary polydipsia" },
+      { label: "E", text: "The final value is uninterpretable because sodium exceeded 149 mmol/L" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7254",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A man was treated for Helicobacter pylori after biopsies from both the antrum and body showed chronic gastritis and patches of intestinal-type epithelium. A properly timed test after treatment was negative. Two years later an endoscopy for a new swallowing complaint finds no visible gastric mass. Repeat gastric biopsies are negative for organisms and dysplasia, but intestinal metaplasia remains in both regions. He wonders how the negative organism tests affect the significance of the biopsies. Which interpretation best fits these findings?",
+    options: [
+      { label: "A", text: "Active infection is required for metaplasia to persist" },
+      { label: "B", text: "Cancer risk remains associated with the metaplastic mucosa" },
+      { label: "C", text: "Dysplasia is established by intestinal cell differentiation" },
+      { label: "D", text: "Eradication failed because both regions still contain metaplasia" },
+      { label: "E", text: "Negative biopsies exclude future gastric cancer" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7255",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A woman avoiding all animal products takes spirulina tablets as her only claimed source of vitamin B₁₂. Over several years she develops macrocytosis, loss of position sense and an elevated methylmalonic acid concentration with normal kidney function. An independent laboratory examines the tablets. A total corrinoid assay yields a high result, but separation by chemical structure shows little true cobalamin. Most of the measured material has a different lower ligand. The laboratory measurements are reproducible. What best explains why the label estimate can coexist with functional vitamin B₁₂ deficiency?",
+    options: [
+      { label: "A", text: "Accelerated renal elimination of methylmalonate" },
+      { label: "B", text: "Cross-detection of inactive vitamin analogues" },
+      { label: "C", text: "Excess stored cobalamin inhibiting its own action" },
+      { label: "D", text: "Loss of folate during tablet storage" },
+      { label: "E", text: "Reduced reticulocyte production after recovery" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7256",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A trial compares a prevention drug with usual care in lower-risk and higher-risk participants. Their one-year event risks are shown in the figure. A clinic has 1,000 eligible patients, 800 at lower risk and 200 at higher risk. It can provide exactly 500 one-year treatment courses. Under its current plan, 400 lower-risk and 100 higher-risk patients will receive treatment. A new plan would provide a course to every higher-risk patient and distribute the remaining courses to lower-risk patients. The clinic expects the trial risks to apply within each stratum. Everyone without a treatment course receives usual care; adherence and harms are assumed equal across plans. How many additional events would the new allocation prevent during the year compared with the current allocation?",
+    options: [
+      { label: "A", text: "2" },
+      { label: "B", text: "6" },
+      { label: "C", text: "8" },
+      { label: "D", text: "16" },
+      { label: "E", text: "22" }
+    ],
+    answer: "B",
+    media: { src: "img/q7256-trial.svg", alt: "Among lower-risk participants, one-year events occurred in 8% with usual care and 6% with treatment. Among higher-risk participants the corresponding rates were 32% and 24%." }
+  },
+  {
+    id: "q7257",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A woman planning her first pregnancy brings an advertisement for a prenatal supplement containing L-methylfolate. The advertisement cites a blinded trial in nonpregnant women comparing equivalent molar doses of L-methylfolate and folic acid. Red blood cell folate increased more in the L-methylfolate group after 24 weeks. Her current supplement contains folic acid. She asks whether switching would protect a future pregnancy more effectively against a neural tube defect. Which conclusion about the trial is most justified?",
+    options: [
+      { label: "A", text: "It establishes greater preventive efficacy at the dose compared." },
+      { label: "B", text: "It establishes preventive equivalence because the doses were equimolar." },
+      { label: "C", text: "It identifies a stronger biomarker response but leaves comparative prevention unresolved." },
+      { label: "D", text: "It identifies a subgroup needing less folate before conception." },
+      { label: "E", text: "It shows that maternal red cell folate failed to respond to folic acid." }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7258",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "pathology"],
+    stem: "A 2-year-old child is evaluated for poor growth and persistent hepatomegaly. Nutritional, metabolic and inflammatory causes are under consideration. The photograph shows a routine section of the liver. The pathologist compares the broad profile that reaches the right border just below mid-height with the parenchyma at the opposite upper left corner. Which pair of observations accurately records what is present in those two regions?",
+    optionHeaders: ["Right-edge profile", "Upper-left parenchyma"],
+    options: [
+      { label: "A", text: "Erythrocyte-filled lumen, Hepatocytes with widespread rounded vacuoles", cells: ["Erythrocyte-filled lumen", "Hepatocytes with widespread rounded vacuoles"] },
+      { label: "B", text: "Erythrocyte-filled lumen, Hepatocytes without conspicuous vacuoles", cells: ["Erythrocyte-filled lumen", "Hepatocytes without conspicuous vacuoles"] },
+      { label: "C", text: "Fibrous septum, Hepatocytes with widespread rounded vacuoles", cells: ["Fibrous septum", "Hepatocytes with widespread rounded vacuoles"] },
+      { label: "D", text: "Fibrous septum, Hepatocytes without conspicuous vacuoles", cells: ["Fibrous septum", "Hepatocytes without conspicuous vacuoles"] }
+    ],
+    answer: "A",
+    media: { src: "img/q7258-liver.jpg", alt: "At the right edge below mid-height, a defined space is densely packed with red material and has a thin, darker border. At the upper left, large polygonal cells contain many sharply outlined clear circular spaces of varying sizes." }
+  },
+  {
+    id: "q7259",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A man with vertebral osteomyelitis and a paravertebral collection has received four weeks of treatment directed against an organism recovered from blood and the collection. He is now afebrile, pain has decreased markedly, and C-reactive protein has fallen. During a visit he reports new transient leg tingling, prompting repeat MRI. There is no cord or nerve root compression, no epidural extension and no new collection. The paravertebral soft-tissue abnormality is much smaller, but the adjacent vertebral endplates look more irregular than on the original images. His neurologic examination is normal. What is the best interpretation of the increased endplate irregularity?",
+    options: [
+      { label: "A", text: "Established infection with a second organism" },
+      { label: "B", text: "Evidence that blood cultures must still be positive" },
+      { label: "C", text: "Proof of a resistant strain at the original site" },
+      { label: "D", text: "Radiographic bone evolution despite clinical improvement" },
+      { label: "E", text: "Resolution of infection in all tissue compartments" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7260",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A physician would like to publish a case report about a lung injury after an unusual workplace accident. The patient is the only person in her small town with her occupation. The accident was reported in the local newspaper. She reads the proposed report, which omits her name but gives the town, occupation and accident date. “I want other doctors to learn from this. I can live with a reader knowing the type of exposure. I don’t want my coworkers to connect the report to me.” The type of exposure is clinically important. Her exact job title, town and accident date are incidental. The physician has not submitted the case. Which response best addresses her concern before she decides whether to authorize publication?",
+    options: [
+      { label: "A", text: "“I can ask the editor to keep your identity confidential during review and show you the journal’s usual consent form.”" },
+      { label: "B", text: "“I can describe the exposure without those details. Let’s review that version and discuss who might still recognize you.”" },
+      { label: "C", text: "“I can move the date to another month and use a neighboring town so the clinical sequence still reads naturally.”" },
+      { label: "D", text: "“I can omit the newspaper citation and your age while preserving the date and occupation for readers assessing the exposure.”" },
+      { label: "E", text: "“I can use a different set of initials and remove the town, keeping the date and precise job title for context.”" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7261",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A man with advanced cancer wants to attend his granddaughter’s wedding in three months. Of 100 comparable patients followed from today’s stage of illness, 70 were alive at three months. Among those 70, 42 could independently climb the flight of stairs required at the venue. No one recorded tolerance for the long car ride. He says, “I know a study can’t predict what will happen to me. I want to know what those numbers can tell us when I talk to my granddaughter about the trip.” Which response best uses these results in planning with him?",
+    options: [
+      { label: "A", text: "“About four in ten were alive and could manage stairs. Let’s also assess how you tolerate a car ride.”" },
+      { label: "B", text: "“About seven in ten were alive, so that’s the estimate I would share with her about attending. We can discuss travel closer to the date.”" },
+      { label: "C", text: "“About six in ten could manage stairs, so that’s the best starting estimate for making the trip. Let’s plan around that.”" },
+      { label: "D", text: "“I would leave the stairs out of the estimate because travel wasn’t measured. We can still use the survival result to plan.”" },
+      { label: "E", text: "“Since four in ten were able to climb stairs, I’d tell her four in ten completed a comparable trip. Then we can consider accommodations.”" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7262",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 28-year-old at nine weeks’ gestation passes a dark blood clot after several hours of spotting. Her cervix is closed and no gestational tissue is identified. Ultrasound performed after she passed the clot shows an embryo in the uterine cavity with cardiac activity appropriate for gestational age. She is hemodynamically stable and has no adnexal pain. How should the current episode be classified?",
+    options: [
+      { label: "A", text: "Complete miscarriage" },
+      { label: "B", text: "Incomplete miscarriage" },
+      { label: "C", text: "Inevitable miscarriage" },
+      { label: "D", text: "Missed miscarriage" },
+      { label: "E", text: "Threatened miscarriage" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7263",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "histology-cell-biology"],
+    stem: "A woman received a three-dose protein vaccine many years ago. Before a booster, her serum antibody concentration is low. A research team saved blood cells from this waiting period and again one week after the booster. Before the booster it isolated rare resting B cells that bind the vaccine antigen. Afterward it isolated antigen-specific cells actively secreting antibody. The table summarizes immunoglobulin sequences from the two samples. Each listed pair has the same heavy-chain junction, paired light-chain junction and several uncommon sequence changes. Unrelated antigen-specific cells from other volunteers have different junctions. The experiment does not sample the entire lymphocyte population.\n\nLineages found in each sample\nCell group | Observed sequence families\nResting antigen-binding B cells before booster | R, S and T\nAntibody-secreting cells one week later | R, T and U\n\nWhat do the matching sequences most directly support?",
+    stemBlocks: [{"type": "paragraph", "text": "A woman received a three-dose protein vaccine many years ago. Before a booster, her serum antibody concentration is low. A research team saved blood cells from this waiting period and again one week after the booster. Before the booster it isolated rare resting B cells that bind the vaccine antigen. Afterward it isolated antigen-specific cells actively secreting antibody. The table summarizes immunoglobulin sequences from the two samples. Each listed pair has the same heavy-chain junction, paired light-chain junction and several uncommon sequence changes. Unrelated antigen-specific cells from other volunteers have different junctions. The experiment does not sample the entire lymphocyte population."}, {"type": "table", "caption": "Lineages found in each sample", "headers": ["Cell group", "Observed sequence families"], "rows": [["Resting antigen-binding B cells before booster", "R, S and T"], ["Antibody-secreting cells one week later", "R, T and U"]]}, {"type": "paragraph", "text": "What do the matching sequences most directly support?"}],
+    options: [
+      { label: "A", text: "Activation of preexisting antigen-experienced B-cell lineages" },
+      { label: "B", text: "Continued secretion by every resting B cell before the booster" },
+      { label: "C", text: "Independent creation of identical receptors in all newly activated naive cells" },
+      { label: "D", text: "Persistence of vaccine protein throughout the intervening years" },
+      { label: "E", text: "Return of secreted serum antibodies into the cells that produced them" }
+    ],
+    answer: "A"
   }
 ];

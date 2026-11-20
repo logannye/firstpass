@@ -57598,5 +57598,325 @@
   "diagnosis": "Postural redistribution of nephrotic edema at stable total body water",
   "concept": "At a stable total fluid burden, posture changes the distribution of edema. The gravitational hydrostatic pressure in vessels of dependent legs favors local filtration when upright.",
   "asks": "Which change during the upright period best accounts for the ankle findings?"
+ },
+ {
+  "id": "q7224",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Time to ovulation after two depot formulations",
+  "concept": "Compare circulating progestin concentrations at follicular rupture before attributing a calendar delay to greater target-organ sensitivity.",
+  "asks": "Distinguish differences in exposure from evidence of a shifted concentration-response relationship."
+ },
+ {
+  "id": "q7225",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Amylase enrichment in a malignant pleural effusion",
+  "concept": "An increase in total pleural amylase does not identify its isoenzyme source. Compare paired absolute activities.",
+  "asks": "Identify the selectively enriched isoenzyme after accounting for different total activities."
+ },
+ {
+  "id": "q7226",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Partial bowel-wall entrapment with preserved luminal patency",
+  "concept": "A tight defect can strangulate part of a bowel wall even when the remaining circumference permits continued passage.",
+  "asks": "Identify the hernia pattern from the operative anatomy rather than from the location of the neck alone."
+ },
+ {
+  "id": "q7227",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interval change in prosthetic attachment in suspected infective endocarditis",
+  "concept": "A new partial dehiscence compared with previous prosthetic-valve imaging fulfills a major imaging criterion even if a vegetation is absent.",
+  "asks": "Recognize the qualifying interval change among other real changes in valve measurements."
+ },
+ {
+  "id": "q7228",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Redistribution between intestinal and hepatic triglyceride-rich particles after a meal",
+  "concept": "A stable total triglyceride concentration can conceal different postprandial changes in intestinal and liver-derived particles.",
+  "asks": "Infer the change in the hepatic component from the total and the measured intestinal component."
+ },
+ {
+  "id": "q7229",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Coexisting sleepwalking and REM sleep behavior disorder",
+  "concept": "Non-REM disorders of arousal and REM sleep behavior disorder can coexist. The stage and behavior during the actual event distinguish them.",
+  "asks": "Select the event-level sleep finding establishing a second parasomnia."
+ },
+ {
+  "id": "q7230",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting a postprandial vitamin K tracer response in groups of different ages",
+  "concept": "A larger circulating meal-derived vitamin K response may accompany a larger triglyceride response; it need not represent an independent age effect on absorption.",
+  "asks": "Determine which causal interpretation survives matching on postprandial lipid response."
+ },
+ {
+  "id": "q7231",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Infectious period assessed from a recovering child’s varicella eruption",
+  "concept": "With typical vesicular varicella, contagiousness extends until all lesions have crusted. Residual pigmentation or persistence of already dry crusts does not prolong the usual isolation interval.",
+  "asks": "Use current photographed lesion stages to decide whether the cutaneous endpoint for avoiding contact has been met."
+ },
+ {
+  "id": "q7232",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Clinical sedation achieved below the dose-addition isobole",
+  "concept": "If doses are normalized to an identical response, a combination yielding that response at a summed fraction below one is supra-additive under the stated model.",
+  "asks": "Compare observed equal-effect fractions against a specified additive benchmark, controlling for altered disposition."
+ },
+ {
+  "id": "q7233",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Incident diagnoses after migration into a county registry",
+  "concept": "Classify each person by residence and disease status at diagnosis. Registration of a previously diagnosed in-migrant changes the prevalent caseload.",
+  "asks": "Construct the incident numerator for a dynamic resident population."
+ },
+ {
+  "id": "q7234",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "De-indexing measured filtration for a small adult",
+  "concept": "An indexed filtration result must be multiplied by the patient’s body surface area divided by 1.73 m² to obtain an absolute rate.",
+  "asks": "What absolute filtration rate should be compared with the protocol cutoff?"
+ },
+ {
+  "id": "q7235",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Resolving which methamphetamine stereoisomer is present after a nonspecific total confirmation",
+  "concept": "A chemical identification that combines enantiomers can confirm the substance without establishing which stereoisomer is present.",
+  "asks": "Which additional analysis would most directly resolve whether the dextrorotatory form was present in that sample?"
+ },
+ {
+  "id": "q7236",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Net filtration during concurrent decompression and hypotension",
+  "concept": "Relief of downstream pressure favors filtration, but a larger simultaneous fall in glomerular capillary pressure can reduce net filtration pressure.",
+  "asks": "Estimated pressures\nSite and pressure | Before | After\nGlomerular capillary hydrostatic | 55 mm Hg | 40 mm Hg\nBowman space hydrostatic | 25 mm Hg | 15 mm Hg\nGlomerular capillary oncotic | 20 mm Hg | 20 mm Hg\n\nBy how much does the net pressure favoring filtration change immediately after drainage?"
+ },
+ {
+  "id": "q7237",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Excessive water intake despite normal urinary osmole supply",
+  "concept": "Normal daily osmole excretion and maximally dilute urine can coexist with water retention when intake exceeds maximum urine volume plus nonrenal losses.",
+  "asks": "Which diagnosis best explains the positive water balance?"
+ },
+ {
+  "id": "q7238",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective loss of compensation when the distal thumb is splinted",
+  "concept": "Flexor pollicis longus can compensate for loss of thumb adduction by flexing the distal thumb during a lateral pinch.",
+  "asks": "Which functioning muscle supplied the compensation removed by the splint?"
+ },
+ {
+  "id": "q7239",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Sampling active follicular inflammation in cicatricial alopecia",
+  "concept": "In scarring alopecia, a remaining hair with perifollicular scale can mark ongoing follicular injury and provide a more diagnostic biopsy than an established scar.",
+  "asks": "Which site is most likely to yield that information?"
+ },
+ {
+  "id": "q7240",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dating caudal neuropore closure during review of maternal folate exposure",
+  "concept": "Embryonic age is counted from fertilization, whereas conventional gestational age is counted from the start of the last menstrual period. This difference matters when considering the folate-sensitive closure window.",
+  "asks": "At approximately which gestational age by menstrual dating was this closing event expected?"
+ },
+ {
+  "id": "q7241",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Evidence of recent group A streptococcal exposure from stored paired sera",
+  "concept": "A newly elevated streptococcal antibody titer can document a recent host response after the pharyngeal organism is no longer detectable.",
+  "asks": "Which comparison would supply the strongest evidence that this patient had a recent group A streptococcal infection preceding the current illness?"
+ },
+ {
+  "id": "q7242",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Potassium release from leukemic lymphocytes in a mechanically transported sample",
+  "concept": "Mechanical damage to numerous fragile leukemic cells after collection can increase the measured plasma potassium in a transport-dependent manner.",
+  "asks": "6 mmol/L\n\nWhich mechanism most directly accounts for the potassium discrepancy?"
+ },
+ {
+  "id": "q7243",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Divergence of maternal systemic and uterine oxygen delivery",
+  "concept": "Uterine oxygen delivery equals its share of maternal cardiac output times maternal arterial oxygen content. An unchanged systemic total can be distributed differently.",
+  "asks": "Which statement best describes the change in oxygen delivery between visits?"
+ },
+ {
+  "id": "q7244",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Histologic recognition of a vascular complication of bacterial meningitis",
+  "concept": "Focal deficits during bacterial meningitis can reflect cerebral infarction. A vessel containing occlusive material within adjacent rarefied parenchyma illustrates ischemic tissue injury.",
+  "asks": "Which lesion is present in the photomicrograph shown?"
+ },
+ {
+  "id": "q7245",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Displacement of the postprandial gastric acid pocket by an alginate formulation",
+  "concept": "A buoyant alginate preparation can displace or cover the proximal postprandial acid pocket, reducing the acidity of material that refluxes.",
+  "asks": "Which action best explains the difference between the preparations?"
+ },
+ {
+  "id": "q7246",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recoverable vitamin C in cooking liquid after preparation of vegetables",
+  "concept": "Vitamin C absent from boiled solids may still be present in the cooking liquid. The fraction recoverable from that liquid uses the amount missing from the solids as its denominator.",
+  "asks": "If all the cooking liquid is served as soup, approximately what percentage of the vitamin C missing from the drained solids will be recovered in the meal?"
+ },
+ {
+  "id": "q7247",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing sleep fragmentation with the correct exposure time",
+  "concept": "The arousal index divides the number of scored arousals by hours of sleep. Equal time in bed does not ensure equal sleep exposure.",
+  "asks": "What are the indices on the two nights?"
+ },
+ {
+  "id": "q7248",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing increased renal parenchymal echogenicity in a kidney–liver view",
+  "concept": "Renal cortical echogenicity can be compared with adjacent hepatic parenchyma in the same acquisition. Increased echogenicity supports parenchymal disease but is not etiologically specific.",
+  "asks": "Which finding can be reported directly?"
+ },
+ {
+  "id": "q7249",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Identifying an endocarditic mitral leaflet perforation from transleaflet flow",
+  "concept": "Infection can perforate a valve leaflet. A regurgitant jet passing through the leaflet body away from the coaptation line localizes the defect.",
+  "asks": "Which structural lesion best explains the new murmur?"
+ },
+ {
+  "id": "q7250",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Evidence for maternal vitamin K deficiency during development of epiphyseal stippling",
+  "concept": "Severe maternal vitamin K deficiency has been associated with fetal nasal hypoplasia and stippled epiphyses. Undercarboxylated prothrombin is a functional marker of vitamin K insufficiency.",
+  "asks": "Which finding in that specimen would most specifically support a maternal nutritional contribution to this skeletal phenotype?"
+ },
+ {
+  "id": "q7251",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Immediate neomycin hypersensitivity versus delayed contact dermatitis before vaccination",
+  "concept": "Delayed contact sensitivity to topical neomycin does not ordinarily contraindicate a neomycin-containing vaccine. An anaphylactic reaction to the component warrants specialist evaluation first.",
+  "asks": "Which additional history would most strongly warrant allergy evaluation before giving this vaccine?"
+ },
+ {
+  "id": "q7252",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Teach-back of the full administration sequence when a medicated bottle is unfinished",
+  "concept": "A demonstration of the home sequence can expose a delivery problem that a correct syringe demonstration misses. The amount prepared and the amount actually swallowed may differ.",
+  "asks": "Which response best serves that purpose?"
+ },
+ {
+  "id": "q7253",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Interpreting stimulated copeptin only after an adequate osmotic stimulus",
+  "concept": "A hypertonic-saline stimulated copeptin cutoff is conditional on achieving an adequate osmotic stimulus. Earlier values cannot be classified using the stimulated decision threshold.",
+  "asks": "Which interpretation follows from the protocol?"
+ },
+ {
+  "id": "q7254",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent gastric intestinal metaplasia after documented H. pylori eradication",
+  "concept": "Extensive gastric intestinal metaplasia remains a marker of gastric cancer risk even after successful H. pylori eradication. Current infection and persistence of a premalignant mucosal change are distinct observations.",
+  "asks": "Which interpretation best fits these findings?"
+ },
+ {
+  "id": "q7255",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inactive corrinoids in a supplement with a high apparent vitamin B12 content",
+  "concept": "A measure that counts several structurally related corrinoids can overstate the amount of nutritionally active vitamin B₁₂ in a spirulina product.",
+  "asks": "What best explains why the label estimate can coexist with functional vitamin B₁₂ deficiency?"
+ },
+ {
+  "id": "q7256",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Incremental event prevention when scarce treatment courses are reassigned between risk strata",
+  "concept": "Redistributing a fixed number of treatments requires counting both the benefit gained by newly treated patients and the benefit forgone by those who lose treatment.",
+  "asks": "How many additional events would the new allocation prevent during the year compared with the current allocation?"
+ },
+ {
+  "id": "q7257",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Comparing a maternal folate biomarker trial with neural tube defect prevention evidence",
+  "concept": "A difference between folate forms in maternal red cell folate cannot establish their relative effectiveness in preventing neural tube defects.",
+  "asks": "Which conclusion about the trial is most justified?"
+ },
+ {
+  "id": "q7258",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Paired regional observations of a vascular lumen and hepatocellular fatty change",
+  "concept": "Distinguish a blood-filled vascular space from widespread hepatocellular vacuolation when evaluating fatty change on routine histology.",
+  "asks": "Which pair of observations accurately records what is present in those two regions?"
+ },
+ {
+  "id": "q7259",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discordant osseous and soft-tissue MRI findings during treatment of vertebral osteomyelitis",
+  "concept": "Vertebral body and disk abnormalities may persist or worsen on MRI during successful treatment of vertebral osteomyelitis. Clinical trajectory and epidural or paraspinal soft-tissue evolution help interpret the images.",
+  "asks": "What is the best interpretation of the increased endplate irregularity?"
+ },
+ {
+  "id": "q7260",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Indirect identification in a proposed publication about a public workplace event",
+  "concept": "Removing a name does not ensure that a clinical case is anonymous. Omit incidental identifying details and let the patient consider the remaining recognition risk in the actual draft.",
+  "asks": "Which response best addresses her concern before she decides whether to authorize publication?"
+ },
+ {
+  "id": "q7261",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating the observed joint survival and stair-climbing outcome for a personal travel goal",
+  "concept": "When a patient asks about a personal goal, describe any measured component using the original cohort and assess the remaining demands separately.",
+  "asks": "Which response best uses these results in planning with him?"
+ },
+ {
+  "id": "q7262",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Classification of current first-trimester bleeding after passage of a clot",
+  "concept": "Bleeding with a closed cervix and a continuing intrauterine pregnancy is classified as threatened miscarriage. Passage of a blood clot alone does not establish expulsion of gestational tissue.",
+  "asks": "How should the current episode be classified?"
+ },
+ {
+  "id": "q7263",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inferring clonal origin of an early booster response by paired antibody sequences",
+  "concept": "Shared rearranged immunoglobulin junctions and somatic mutations can identify clonally related memory B cells and subsequent antibody-secreting cells after a booster. A low baseline serum titer does not exclude this cellular memory.",
+  "asks": "What do the matching sequences most directly support?"
  }
 ]
