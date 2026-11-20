@@ -1,0 +1,2952 @@
+{
+  "version": 1,
+  "base": "76b2358949a619ee7486ad85d5991bd459e42665",
+  "mode": "production",
+  "scope": "Same-ID clinical and printed-reference amendments",
+  "sealSHA256": "aabb35a266cb03f335f1bb5fb81caa56846fde88b0f68f58be4263071ecc795e",
+  "reviewedAt": "2026-11-20T10:37:34Z",
+  "reviewedBy": "FirstPass independent clinical and printed-source review",
+  "independentReviewSHA256": "8d21533946df4f9d78b93b0e2fbdc21e47807b77dacffec1fb4be89d14bc1aa7",
+  "cases": [
+    {
+      "id": "q1230",
+      "candidateSHA256": "7841f9778d27bc460f8d13e4826a230efee1e60bc7c893cbe8578f166f74adfc",
+      "original": "7244ddb1d87431249c7cdb4b06329879515f180af177f747a0bd7c54897e1923",
+      "beforeHash": "030085692f681d92a2789b5185d183107742a23f62155937d48539c03b184982",
+      "afterHash": "030085692f681d92a2789b5185d183107742a23f62155937d48539c03b184982",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-18T11:32:18Z",
+        "source": "Owner-authorized unattended batch q1205–q1244. Review f250bb9ca8088c3ec29df1da1ab24881121b28fe. docs/evidence/bank-review/q1205-q1244.json. Sheet SHA-256 e18604d70904f274d77b820e0d3856e97a27329bff0f279bacd2822478054eed."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Chronic red-cell transfer from twin A to twin B through small vascular connections"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q2357",
+      "candidateSHA256": "428a683bc86e3e7fedfb9630a2051fe413d30beaf560efdb0d6b60ceab281bb6",
+      "original": "ab20f8e6e2befe36324071db679c69fabcb9b2e8010f14a8c2637e3afd82ea22",
+      "beforeHash": "8b0449f891941bc9af77100b6084c8963f8101899740365f023a24b31e17d94e",
+      "afterHash": "c5a62cf604b70c8fe15467a0fd9653ccd9078cdab286b46d041090c8c3cbdaf1",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-18T18:35:17Z",
+        "source": "Owner-authorized unattended batch q2325–q2364. Review 7ba54f426e9587a4e880ad2d132a53350f261373. docs/evidence/bank-review/q2325-q2364.json. Sheet SHA-256 41f453a1fbf549e4e78420d5ff9f46dcf62d0c8010e42b68d808f498a5d376f8."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Neurocysticercosis"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q4793",
+      "candidateSHA256": "8706ecb0259fc922e6b868b8c41fd05096d14b1bf2f9564c6f8c838d980a0559",
+      "original": "43000e269aa65066abda3e262b09f65f2662515a98813b72af1c3efa6fd168f6",
+      "beforeHash": "c91c2b2b57111f08bf9284d82d2359c2ec10cafeab1a2efd8a570f4f5f093164",
+      "afterHash": "c91c2b2b57111f08bf9284d82d2359c2ec10cafeab1a2efd8a570f4f5f093164",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-19T09:57:39Z",
+        "source": "Owner-authorized unattended batch q4787–q4826. Review 482b6e16039c1a0c804eeeed491f41ee6d5a0df3. docs/evidence/bank-review/q4787-q4826.json. Sheet SHA-256 facece3045febe1f69827bcabd2f635808f7ce23ac2ef34efa408b9da5c655f5."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "A single-nucleated Entamoeba polecki cyst with an inclusion, most likely a coincident finding"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6027",
+      "candidateSHA256": "5b31f62cc916d3406ba78695f32479906bc87c388bcfef707708dfcb3a369d88",
+      "original": "efead28aaec6b9d14a64480e53101060c3442b9faa02029f011e7235b5271c74",
+      "beforeHash": "f2f80b792f343dae41023679e980b3cdec48f8ab3f23cfe60f776e5436ac96c3",
+      "afterHash": "f2f80b792f343dae41023679e980b3cdec48f8ab3f23cfe60f776e5436ac96c3",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T03:04:09Z",
+        "source": "Owner-authorized unattended batch q6024–q6063. Review f88af872009629ff59cf241390b0b9ac91c8518e. docs/evidence/bank-review/q6024-q6063.json. Sheet SHA-256 2e0395606fc87afe89cb66317a0ca40cd442971b2560cff88cc2405e9e6ee45b."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "Right mainstem intubation"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6028",
+      "candidateSHA256": "2e046c82bb5a5f85da9da96351bb8eeb49a033d0886ddb275ed6537dfd1e9747",
+      "original": "bd3b435d91bf3ba9a066092cf95e90adc3a0638178ee03c8fc763f73bfbeb902",
+      "beforeHash": "660e68e2f4208c83643fff6feccf69c7c33f1567d6f39091b2a090f7710bf27d",
+      "afterHash": "660e68e2f4208c83643fff6feccf69c7c33f1567d6f39091b2a090f7710bf27d",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T03:04:09Z",
+        "source": "Owner-authorized unattended batch q6024–q6063. Review f88af872009629ff59cf241390b0b9ac91c8518e. docs/evidence/bank-review/q6024-q6063.json. Sheet SHA-256 2e0395606fc87afe89cb66317a0ca40cd442971b2560cff88cc2405e9e6ee45b."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Bronchus"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6030",
+      "candidateSHA256": "7e4cf6571933b5b24611bbbfa9507e23f238b68fd94eb023013cc7ec4da5c684",
+      "original": "ecb0c523f92d8e3d0cb805f36f974dbe94f8e66da531c7f7ac18a4d570d36bb5",
+      "beforeHash": "3bf31008b310ab0ea7cdfdfd772244c202b4a2ca93beb71406acae27be027bfd",
+      "afterHash": "3bf31008b310ab0ea7cdfdfd772244c202b4a2ca93beb71406acae27be027bfd",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T03:04:09Z",
+        "source": "Owner-authorized unattended batch q6024–q6063. Review f88af872009629ff59cf241390b0b9ac91c8518e. docs/evidence/bank-review/q6024-q6063.json. Sheet SHA-256 2e0395606fc87afe89cb66317a0ca40cd442971b2560cff88cc2405e9e6ee45b."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Repeat-tract stability"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6031",
+      "candidateSHA256": "aa28c1b215654bb33007318301c7bc7886853c7ccae077e2dae6272092eb76b6",
+      "original": "5ff24640c2d7c0931f89f5a670ab8d6364d31261fecf024f7ce3edbe398d8ec7",
+      "beforeHash": "20dae7bb586da59a31eb33754975ebe758160141a3e7d336059672ba02af3522",
+      "afterHash": "20dae7bb586da59a31eb33754975ebe758160141a3e7d336059672ba02af3522",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T03:04:09Z",
+        "source": "Owner-authorized unattended batch q6024–q6063. Review f88af872009629ff59cf241390b0b9ac91c8518e. docs/evidence/bank-review/q6024-q6063.json. Sheet SHA-256 2e0395606fc87afe89cb66317a0ca40cd442971b2560cff88cc2405e9e6ee45b."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Atrial natriuretic peptide"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6036",
+      "candidateSHA256": "2e6a681d82d1db12d6d6c45dfc10932ada956907c94c1c8be11f6ca7287d6814",
+      "original": "8edf4242ef651c3169af3edf870255dc033ffb84f2627d6a1b1f6778e9893111",
+      "beforeHash": "233223f961401701ed852531ed0cac72615e8f87b695914e062cdbe02c8b3f37",
+      "afterHash": "233223f961401701ed852531ed0cac72615e8f87b695914e062cdbe02c8b3f37",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T03:04:09Z",
+        "source": "Owner-authorized unattended batch q6024–q6063. Review f88af872009629ff59cf241390b0b9ac91c8518e. docs/evidence/bank-review/q6024-q6063.json. Sheet SHA-256 2e0395606fc87afe89cb66317a0ca40cd442971b2560cff88cc2405e9e6ee45b."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Common iliac bifurcation"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6053",
+      "candidateSHA256": "4498f3c31087b93d82209219dfd1d9af83745e3c9805629bb23db2fec83b67ed",
+      "original": "f34a6b2b8d0eb13c7c77969376e7efa331026fd1394b9f9c1a870ca84f60316f",
+      "beforeHash": "a2cb2cb765583a24e8b0f50d39ab3db1625029e01d68c008f7e589b557941d3d",
+      "afterHash": "a2cb2cb765583a24e8b0f50d39ab3db1625029e01d68c008f7e589b557941d3d",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T03:04:09Z",
+        "source": "Owner-authorized unattended batch q6024–q6063. Review f88af872009629ff59cf241390b0b9ac91c8518e. docs/evidence/bank-review/q6024-q6063.json. Sheet SHA-256 2e0395606fc87afe89cb66317a0ca40cd442971b2560cff88cc2405e9e6ee45b."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "“I can use a mask with a clear panel. Let’s see how well that works for you.”"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6056",
+      "candidateSHA256": "be3588bb0c292bea495cecf5d8f70665723b8a5c03d11ab71ccc87b28d86a4ef",
+      "original": "4cff99f7308d8b348155302c7cecf697fd1a52775f8642df5a12eb99d7fd34b9",
+      "beforeHash": "8a52d4548c246af0733dd5610f4aa9a4660056f17f6dc8a47fb82e0ef3c446e1",
+      "afterHash": "8a52d4548c246af0733dd5610f4aa9a4660056f17f6dc8a47fb82e0ef3c446e1",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T03:04:09Z",
+        "source": "Owner-authorized unattended batch q6024–q6063. Review f88af872009629ff59cf241390b0b9ac91c8518e. docs/evidence/bank-review/q6024-q6063.json. Sheet SHA-256 2e0395606fc87afe89cb66317a0ca40cd442971b2560cff88cc2405e9e6ee45b."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Orbital apex"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6060",
+      "candidateSHA256": "769509d51619223a70489886d9646094fb2f42aca0fa98d3c3a57d746d1073ba",
+      "original": "5009e905c65c3c810283a8481d7fa6c512315c35db4ddd7042e95f85bdfa0bdd",
+      "beforeHash": "588f4966722df1c4e9008cc2722524eaaeb342b9ab2649c30abd1e3a3e920bf2",
+      "afterHash": "588f4966722df1c4e9008cc2722524eaaeb342b9ab2649c30abd1e3a3e920bf2",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T03:04:09Z",
+        "source": "Owner-authorized unattended batch q6024–q6063. Review f88af872009629ff59cf241390b0b9ac91c8518e. docs/evidence/bank-review/q6024-q6063.json. Sheet SHA-256 2e0395606fc87afe89cb66317a0ca40cd442971b2560cff88cc2405e9e6ee45b."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "Vitamin E"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6061",
+      "candidateSHA256": "6ea611c2ee2edf65ab52c6dafaa3c86fb27a9e00b1b738330ed8803229d60f02",
+      "original": "005e91d2ecd4a3b83e7cd93350431eaece3f0f04c6df5e80d12e96fa0905435f",
+      "beforeHash": "955b09f4e6c0a00653952479161db5681a167decc052944ee2cd5385ea3437b1",
+      "afterHash": "955b09f4e6c0a00653952479161db5681a167decc052944ee2cd5385ea3437b1",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T03:04:09Z",
+        "source": "Owner-authorized unattended batch q6024–q6063. Review f88af872009629ff59cf241390b0b9ac91c8518e. docs/evidence/bank-review/q6024-q6063.json. Sheet SHA-256 2e0395606fc87afe89cb66317a0ca40cd442971b2560cff88cc2405e9e6ee45b."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Lumbar artery"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6062",
+      "candidateSHA256": "873460c746a4b65e2c220004e4d255f24ed3d27aca14a7e0d1828a9205a5f127",
+      "original": "00936004c78e09b6daa5321408049fe06b896fdbfc6f799d6d40d815bb98f084",
+      "beforeHash": "549647c2d9a4071641a5ba52f0575a0feb341146a4899c90ab6e2e9729e64df5",
+      "afterHash": "549647c2d9a4071641a5ba52f0575a0feb341146a4899c90ab6e2e9729e64df5",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T03:04:09Z",
+        "source": "Owner-authorized unattended batch q6024–q6063. Review f88af872009629ff59cf241390b0b9ac91c8518e. docs/evidence/bank-review/q6024-q6063.json. Sheet SHA-256 2e0395606fc87afe89cb66317a0ca40cd442971b2560cff88cc2405e9e6ee45b."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Transphyseal vascular channels"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6065",
+      "candidateSHA256": "f9ca72f1035a2cd8f4d6f3267829cc1ce960bd807240c33981dd8ddc19e3408a",
+      "original": "a2121380042d9bda3ccd04387e0336824fec0b475da0f27d72297b5b775c6022",
+      "beforeHash": "4f3132fb73b652b3c79ca5379f76fc023d6c686079443e13c204ea29f31cb0f8",
+      "afterHash": "4f3132fb73b652b3c79ca5379f76fc023d6c686079443e13c204ea29f31cb0f8",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T03:41:36Z",
+        "source": "Owner-authorized unattended batch q6064–q6103. Review 0b48f5f7bbc6c92aa2169171875a295bdfe24546. docs/evidence/bank-review/q6064-q6103.json. Sheet SHA-256 ef74f1039e8f9159da965db41c553af4a3385ed7b2cae82cfc78956be849a9f7."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Thrombus in transit"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6070",
+      "candidateSHA256": "552f6cb979ad8e6327a7f9f83c142814291efaf97f1d3f7467464bf49df1b015",
+      "original": "022ef18f5927758151d5dd1b88f437d9434f461d675b7e115b808e2e224a4e97",
+      "beforeHash": "6a12df66bea057473222eb5482c4381a50d52888012212f26d128fe159c260c4",
+      "afterHash": "6a12df66bea057473222eb5482c4381a50d52888012212f26d128fe159c260c4",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T03:41:36Z",
+        "source": "Owner-authorized unattended batch q6064–q6103. Review 0b48f5f7bbc6c92aa2169171875a295bdfe24546. docs/evidence/bank-review/q6064-q6103.json. Sheet SHA-256 ef74f1039e8f9159da965db41c553af4a3385ed7b2cae82cfc78956be849a9f7."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Low inspired oxygen pressure"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6071",
+      "candidateSHA256": "899affbab95ef55b5d66fabb3bab9ae3dc84f29617849066b3aa826b1c6651a3",
+      "original": "bb5e6d038dac4af42138af368737223c03938300dfa0c255a2f02697834f9681",
+      "beforeHash": "e1cf8b1f45aa43f5669c0e70cd8288772a2c1cc40d78678213bdc2f0329c1af6",
+      "afterHash": "e1cf8b1f45aa43f5669c0e70cd8288772a2c1cc40d78678213bdc2f0329c1af6",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T03:41:36Z",
+        "source": "Owner-authorized unattended batch q6064–q6103. Review 0b48f5f7bbc6c92aa2169171875a295bdfe24546. docs/evidence/bank-review/q6064-q6103.json. Sheet SHA-256 ef74f1039e8f9159da965db41c553af4a3385ed7b2cae82cfc78956be849a9f7."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Leukocyte adhesion deficiency type II"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6076",
+      "candidateSHA256": "542e29c1472f2ae592f5c1b673f5a9600179f39ef5af1bd07081bf094977a67b",
+      "original": "814c7f1a429edbc9dfcf3dbd5260f491110971b42091b11caacf9ee9d3cff62d",
+      "beforeHash": "c612324c586628b133857a969aa500fd9e98c2275f7a8db1d1c34f0f0edef0a8",
+      "afterHash": "c612324c586628b133857a969aa500fd9e98c2275f7a8db1d1c34f0f0edef0a8",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T03:41:36Z",
+        "source": "Owner-authorized unattended batch q6064–q6103. Review 0b48f5f7bbc6c92aa2169171875a295bdfe24546. docs/evidence/bank-review/q6064-q6103.json. Sheet SHA-256 ef74f1039e8f9159da965db41c553af4a3385ed7b2cae82cfc78956be849a9f7."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Desmosomes"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6089",
+      "candidateSHA256": "01563b5b1b07b4919e30c1529a930aba0bd140b836feccee48b57e68c44134a3",
+      "original": "ec778be42dfab414dea4c40966f89a5374b908291f425bf1dcb1a9c3945ceaac",
+      "beforeHash": "39d6e1725c0fdcf4c2fa88452eabcb3ca8177682c4a29a2379e7a8ed3a9d269c",
+      "afterHash": "39d6e1725c0fdcf4c2fa88452eabcb3ca8177682c4a29a2379e7a8ed3a9d269c",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T03:41:36Z",
+        "source": "Owner-authorized unattended batch q6064–q6103. Review 0b48f5f7bbc6c92aa2169171875a295bdfe24546. docs/evidence/bank-review/q6064-q6103.json. Sheet SHA-256 ef74f1039e8f9159da965db41c553af4a3385ed7b2cae82cfc78956be849a9f7."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Cutaneous antigen presentation"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6101",
+      "candidateSHA256": "d1f4960170705cc4991dacf5f8425399a9d8802c7fbdd950eba05abbd6f04ac0",
+      "original": "d5dc0fa120056d662aec7456053d114c8b64f14c77556f696972675e8e2c04a0",
+      "beforeHash": "e04f63dfc0ade18a92181312a89c7d91168ff8b405dc3dc8e86285e47ae40717",
+      "afterHash": "e04f63dfc0ade18a92181312a89c7d91168ff8b405dc3dc8e86285e47ae40717",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T03:41:36Z",
+        "source": "Owner-authorized unattended batch q6064–q6103. Review 0b48f5f7bbc6c92aa2169171875a295bdfe24546. docs/evidence/bank-review/q6064-q6103.json. Sheet SHA-256 ef74f1039e8f9159da965db41c553af4a3385ed7b2cae82cfc78956be849a9f7."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Increased proximal phosphate reclamation"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6111",
+      "candidateSHA256": "84492230c39658906e333e6ed1e024dd3702feeb67a73d959d53317d03a017bb",
+      "original": "24b9a9c1be9f139d4ff7efc24d5b4107f5c29a643b0810de6a908e76cc9452f0",
+      "beforeHash": "8d81add5ed933e7a405ac522455f4ce2d655e4b8296b1b5f195125a2698a5f59",
+      "afterHash": "8d81add5ed933e7a405ac522455f4ce2d655e4b8296b1b5f195125a2698a5f59",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T04:22:10Z",
+        "source": "Owner-authorized unattended batch q6104–q6143. Review 2cfb42d642f43daec0d5122be388bbf3a5f51b47. docs/evidence/bank-review/q6104-q6143.json. Sheet SHA-256 66c848c38ec20fbeb9dc3c47491fdf0583ca408e3771fe598dd8532177939015."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "Symmetrical peripheral gangrene"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6114",
+      "candidateSHA256": "f4fc0002ca4b7d7515da79a8a47d1e5f39721710f29ccb8dd3165d378937b766",
+      "original": "0f79482c2702b1ef76e1ca4d12a5c4b45b670a483735e04896ee905d7556c4bc",
+      "beforeHash": "055f41214c9b19abfe4a4e6a64c4b2fb9abffd5547cb7e54cbfd96d95902604f",
+      "afterHash": "055f41214c9b19abfe4a4e6a64c4b2fb9abffd5547cb7e54cbfd96d95902604f",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T04:22:10Z",
+        "source": "Owner-authorized unattended batch q6104–q6143. Review 2cfb42d642f43daec0d5122be388bbf3a5f51b47. docs/evidence/bank-review/q6104-q6143.json. Sheet SHA-256 66c848c38ec20fbeb9dc3c47491fdf0583ca408e3771fe598dd8532177939015."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "48 events"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6115",
+      "candidateSHA256": "1262612473801ec7068ca1a24f804d3e297d31fd1696f456e1499106e35d1fed",
+      "original": "a47e47d988e62e56fd91ecc36ec7067e737caa152e0d7e2069df046baad64073",
+      "beforeHash": "57b97c045686a31dc655acdd90a869082d009670014586ee8b00f5bc38c0c1f4",
+      "afterHash": "57b97c045686a31dc655acdd90a869082d009670014586ee8b00f5bc38c0c1f4",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T04:22:10Z",
+        "source": "Owner-authorized unattended batch q6104–q6143. Review 2cfb42d642f43daec0d5122be388bbf3a5f51b47. docs/evidence/bank-review/q6104-q6143.json. Sheet SHA-256 66c848c38ec20fbeb9dc3c47491fdf0583ca408e3771fe598dd8532177939015."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "36 percentage points"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6122",
+      "candidateSHA256": "de74bf01df85ee5b5934d10084005d391b4f6bbeba2e4e74ef3b9bf22284b10b",
+      "original": "15f842a24614e4a2b69dd6d6e3f315c4bda9aa5c1f8e56581312908098e6ba41",
+      "beforeHash": "45818abc20b0291a58e7446b8b64231ba38e995be1b633a9a33a85212841b0de",
+      "afterHash": "22fd715a58a477fd35cba76b7c73483a03a152d078bfa8470c2728c4a004a28a",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T04:22:10Z",
+        "source": "Owner-authorized unattended batch q6104–q6143. Review 2cfb42d642f43daec0d5122be388bbf3a5f51b47. docs/evidence/bank-review/q6104-q6143.json. Sheet SHA-256 66c848c38ec20fbeb9dc3c47491fdf0583ca408e3771fe598dd8532177939015."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "T cells fail to provide class-switch help"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6128",
+      "candidateSHA256": "8a45b92f6b6da8b2203ee01cf90c4b452032ca24f8735461e0e424c2c9de65a1",
+      "original": "1583e31b907f2685f6ffaf97859afd9b9c6e8efcedbe3c39a2edcea54bbbbd6d",
+      "beforeHash": "f16e0729b0bafd595473a498057f1fa97d9e2c36e4c822f39b61dce5b55b0c80",
+      "afterHash": "f16e0729b0bafd595473a498057f1fa97d9e2c36e4c822f39b61dce5b55b0c80",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T04:22:10Z",
+        "source": "Owner-authorized unattended batch q6104–q6143. Review 2cfb42d642f43daec0d5122be388bbf3a5f51b47. docs/evidence/bank-review/q6104-q6143.json. Sheet SHA-256 66c848c38ec20fbeb9dc3c47491fdf0583ca408e3771fe598dd8532177939015."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "“I’ll ask your mother what else she would like me to share.”"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6129",
+      "candidateSHA256": "8b9d627d0cb2223e95205088ed681f935b6711060ce6f351396709a1a49f479f",
+      "original": "d4bf6638519301c3a1d9275cbc60f232cd613e1418f2f81dc754256dd7bdb6eb",
+      "beforeHash": "331ff29fe0da9d3508ce9daa5ed73512826ef163246494bb345e887943f63a07",
+      "afterHash": "331ff29fe0da9d3508ce9daa5ed73512826ef163246494bb345e887943f63a07",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T04:22:10Z",
+        "source": "Owner-authorized unattended batch q6104–q6143. Review 2cfb42d642f43daec0d5122be388bbf3a5f51b47. docs/evidence/bank-review/q6104-q6143.json. Sheet SHA-256 66c848c38ec20fbeb9dc3c47491fdf0583ca408e3771fe598dd8532177939015."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "Reduced vertical projection of the growing spine"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6130",
+      "candidateSHA256": "10de3d009085a7aed0169eabf205d64d1907320a57c29c1b1a1eac1a8cd7e3d3",
+      "original": "32e854d4ad21920f5702edb710f43a72f0bba2b1a437ebebd5fc9a39503d3431",
+      "beforeHash": "7d1e8df655154f63917ae106b944804d312c37461aa473a676136c657d44ba61",
+      "afterHash": "7d1e8df655154f63917ae106b944804d312c37461aa473a676136c657d44ba61",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T04:22:10Z",
+        "source": "Owner-authorized unattended batch q6104–q6143. Review 2cfb42d642f43daec0d5122be388bbf3a5f51b47. docs/evidence/bank-review/q6104-q6143.json. Sheet SHA-256 66c848c38ec20fbeb9dc3c47491fdf0583ca408e3771fe598dd8532177939015."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Entry of newly generated carbon dioxide"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6132",
+      "candidateSHA256": "a26a5bdb62056a741227f8ba485b828424fd7d8ce48246dd8d1dd17912a65c22",
+      "original": "a9bbe0495d02c961bde025413d977af0858b61adb613baa21e5ec7739bf0722a",
+      "beforeHash": "66c6981c462e81be4b3debdedf96e03585776f4dbf9b8ffa586739d59339d0b7",
+      "afterHash": "66c6981c462e81be4b3debdedf96e03585776f4dbf9b8ffa586739d59339d0b7",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T04:22:10Z",
+        "source": "Owner-authorized unattended batch q6104–q6143. Review 2cfb42d642f43daec0d5122be388bbf3a5f51b47. docs/evidence/bank-review/q6104-q6143.json. Sheet SHA-256 66c848c38ec20fbeb9dc3c47491fdf0583ca408e3771fe598dd8532177939015."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Forward flexion of the humerus"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6137",
+      "candidateSHA256": "1152367e994f9a36f63955fc86cc4b01d8f46402d0b19873870fca94d172878c",
+      "original": "777c1b4b19b95fed2d4c9528bfb5e8d14b51b27375a3c643e30f86b94dc8041b",
+      "beforeHash": "14dab8c40695538bc3c8894b2983cebd935e23f8da7d446534e58f1c1820640a",
+      "afterHash": "14dab8c40695538bc3c8894b2983cebd935e23f8da7d446534e58f1c1820640a",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T04:22:10Z",
+        "source": "Owner-authorized unattended batch q6104–q6143. Review 2cfb42d642f43daec0d5122be388bbf3a5f51b47. docs/evidence/bank-review/q6104-q6143.json. Sheet SHA-256 66c848c38ec20fbeb9dc3c47491fdf0583ca408e3771fe598dd8532177939015."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "Patient 2, The donor epitope is absent from self tissues"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6157",
+      "candidateSHA256": "40d58e4a2ec77080c1882a612e37d4b7ae62dc3884f09a3071e901e2387396bd",
+      "original": "b1b31ff526437a0c8c6abc0a3af66f264ac3d0f13e9e604df336a1a42111e512",
+      "beforeHash": "61e624333da3fc51d947f3f43754d7a2f9a5bf1d5cdb81c7ff256653a4a25cdd",
+      "afterHash": "61e624333da3fc51d947f3f43754d7a2f9a5bf1d5cdb81c7ff256653a4a25cdd",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T04:47:42Z",
+        "source": "Owner-authorized unattended batch q6144–q6183. Review 1e8e1a78521ec3bf551ff39c1f029e3c3e7c092c. docs/evidence/bank-review/q6144-q6183.json. Sheet SHA-256 b9da4335b1eb9def28a5f17b74f41da4530f1487d3fffb3d8f6f3aec8ed38d86."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Intramembranous ossification"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6171",
+      "candidateSHA256": "1df92c4457349c014029b2c1e4e51e8a9d3dd83b44230976ecc11731438d081b",
+      "original": "3891a27b5f3d4c9192d044b3217d08a067521d1e4e3e5291f973a7b6b4e82a2d",
+      "beforeHash": "c5ca18aa3e4e785036f81e7f476d17ed498ba71ba02df6a622477b352fd9dd00",
+      "afterHash": "c5ca18aa3e4e785036f81e7f476d17ed498ba71ba02df6a622477b352fd9dd00",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T04:47:42Z",
+        "source": "Owner-authorized unattended batch q6144–q6183. Review 1e8e1a78521ec3bf551ff39c1f029e3c3e7c092c. docs/evidence/bank-review/q6144-q6183.json. Sheet SHA-256 b9da4335b1eb9def28a5f17b74f41da4530f1487d3fffb3d8f6f3aec8ed38d86."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "10.2 percentage points"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6177",
+      "candidateSHA256": "7b2f6147bc4e94829829d55a56429c3bfdf7c98f00c6c532b95947cd3db66117",
+      "original": "3f497c527c0fef2ced449ad75bbff521543508b420f6a04285d3b8fc900ec226",
+      "beforeHash": "ab5003de85506db06a45396d3ee8d731397bc6ec859b308efe214b6fac282321",
+      "afterHash": "ab5003de85506db06a45396d3ee8d731397bc6ec859b308efe214b6fac282321",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T04:47:42Z",
+        "source": "Owner-authorized unattended batch q6144–q6183. Review 1e8e1a78521ec3bf551ff39c1f029e3c3e7c092c. docs/evidence/bank-review/q6144-q6183.json. Sheet SHA-256 b9da4335b1eb9def28a5f17b74f41da4530f1487d3fffb3d8f6f3aec8ed38d86."
+      },
+      "unchangedAnswer": {
+        "answer": "A",
+        "text": "More treated participants survived into the outcome period"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6178",
+      "candidateSHA256": "5e9ddfada7a20ae041b02995d399a8541f7f1e08500333317c00c73d1c1ed949",
+      "original": "b5577335b42287ad355671ac4b407772893897dda505a28bd94b625c75f18168",
+      "beforeHash": "5715ccb3a8ad7cb0a73f6abccd74726cd27eea1ad2eba4b88210f4905db9e795",
+      "afterHash": "5715ccb3a8ad7cb0a73f6abccd74726cd27eea1ad2eba4b88210f4905db9e795",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T04:47:42Z",
+        "source": "Owner-authorized unattended batch q6144–q6183. Review 1e8e1a78521ec3bf551ff39c1f029e3c3e7c092c. docs/evidence/bank-review/q6144-q6183.json. Sheet SHA-256 b9da4335b1eb9def28a5f17b74f41da4530f1487d3fffb3d8f6f3aec8ed38d86."
+      },
+      "unchangedAnswer": {
+        "answer": "A",
+        "text": "Absorption of glycine-containing irrigation fluid"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6180",
+      "candidateSHA256": "5db776e586f8683d431b0d47112629124c2e1f691022ae69e77140c49731d0a2",
+      "original": "3635d1bebc617f6699f38e89019f50067c0d5d558f638d01456dda16e69ba170",
+      "beforeHash": "ca74fdeae0fca743e1cb33b7e2fe5a94b27c32a5faa552e895e58b671a0765d4",
+      "afterHash": "ca74fdeae0fca743e1cb33b7e2fe5a94b27c32a5faa552e895e58b671a0765d4",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T04:47:42Z",
+        "source": "Owner-authorized unattended batch q6144–q6183. Review 1e8e1a78521ec3bf551ff39c1f029e3c3e7c092c. docs/evidence/bank-review/q6144-q6183.json. Sheet SHA-256 b9da4335b1eb9def28a5f17b74f41da4530f1487d3fffb3d8f6f3aec8ed38d86."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Haptoglobin in donor plasma"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6181",
+      "candidateSHA256": "1649314a0c6b87a4b208b91ebdee2c69cd28c3651874562920118286722e12d4",
+      "original": "cf6830ee9ccf81096ae983f2c1b91ea4966022f09e72e048204f5fbb2e01db99",
+      "beforeHash": "1463f25b3dee6e94d1f3d13fbf732e38b694be6f689cceddcb62edb25a3540bb",
+      "afterHash": "1463f25b3dee6e94d1f3d13fbf732e38b694be6f689cceddcb62edb25a3540bb",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T04:47:42Z",
+        "source": "Owner-authorized unattended batch q6144–q6183. Review 1e8e1a78521ec3bf551ff39c1f029e3c3e7c092c. docs/evidence/bank-review/q6144-q6183.json. Sheet SHA-256 b9da4335b1eb9def28a5f17b74f41da4530f1487d3fffb3d8f6f3aec8ed38d86."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "The specimen is diluted and requires recollection"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6193",
+      "candidateSHA256": "f763a53d664ddacd78b0341b71ff17d10013492e6786a1ceea4336d0ff1b3609",
+      "original": "abbaf73721eb3cb59c6eb78b9bab07a72fc6432fce399cb8ba6a8315a864c1b3",
+      "beforeHash": "8d64e52928d8a961167d58d00cc893dbc18e1f7a1f3cb8502bd21dab944da199",
+      "afterHash": "8d64e52928d8a961167d58d00cc893dbc18e1f7a1f3cb8502bd21dab944da199",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T05:14:06Z",
+        "source": "Owner-authorized unattended batch q6184–q6223. Review b1d756f1d018f771fd33b794792a8f2bb6cabfb9. docs/evidence/bank-review/q6184-q6223.json. Sheet SHA-256 405f63ae855154155a72341a5040d4a278664adbe2a85554c89836c8765787e1."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Multicystic dysplastic kidney"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6208",
+      "candidateSHA256": "9fec23badca6dee9d462d1edc5590abba2d05ac2a2a2975f136112b5e2f19e91",
+      "original": "3e2375bb855d7ea436fa59f8c57be4b774d14a05e8a2efa64bf56f9dabb35699",
+      "beforeHash": "ce6845242eace28af7a20fe51a3c382296ffe5af947dc5d5a6315abd1ee9394b",
+      "afterHash": "ce6845242eace28af7a20fe51a3c382296ffe5af947dc5d5a6315abd1ee9394b",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T05:14:06Z",
+        "source": "Owner-authorized unattended batch q6184–q6223. Review b1d756f1d018f771fd33b794792a8f2bb6cabfb9. docs/evidence/bank-review/q6184-q6223.json. Sheet SHA-256 405f63ae855154155a72341a5040d4a278664adbe2a85554c89836c8765787e1."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "Obstruction by the upper lid"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6219",
+      "candidateSHA256": "2b14c7f7b4efc9974c8a629b60ee76721d11adba491973ed7f12f172e915bf3c",
+      "original": "8759f261ab8920d9a878178aaa42f8493bb5e2c6214b585ffba9e5ee6c064f3b",
+      "beforeHash": "30b7b63136dca4a159a3ca2930c650a7d9d3d54b16d88408d08cbccd3d2c16b4",
+      "afterHash": "30b7b63136dca4a159a3ca2930c650a7d9d3d54b16d88408d08cbccd3d2c16b4",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T05:14:06Z",
+        "source": "Owner-authorized unattended batch q6184–q6223. Review b1d756f1d018f771fd33b794792a8f2bb6cabfb9. docs/evidence/bank-review/q6184-q6223.json. Sheet SHA-256 405f63ae855154155a72341a5040d4a278664adbe2a85554c89836c8765787e1."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "70 mA"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6222",
+      "candidateSHA256": "a20b5d995b3076cd80c189eb1178e21d17f5d01070342263f7a11a09ffb3c380",
+      "original": "ad1aefc9e58a9b6508fa0aed11e0da9180ed4c12a62bc0667261ebc166f02a6d",
+      "beforeHash": "755e6d61015c6a7eeaf8215d1fa8de4b18eef078cc00ddcf75a6883c58d8a9a2",
+      "afterHash": "755e6d61015c6a7eeaf8215d1fa8de4b18eef078cc00ddcf75a6883c58d8a9a2",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T05:14:06Z",
+        "source": "Owner-authorized unattended batch q6184–q6223. Review b1d756f1d018f771fd33b794792a8f2bb6cabfb9. docs/evidence/bank-review/q6184-q6223.json. Sheet SHA-256 405f63ae855154155a72341a5040d4a278664adbe2a85554c89836c8765787e1."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "0.50"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6225",
+      "candidateSHA256": "0af95e38ebdfff2b396d5af3040f44c07fc8106acc8ece18f93e2157198eb50f",
+      "original": "d8acc90f03cc4ef5b3e68cde459ae5b6ffa873c820005ccfe9b7fd800f3becc9",
+      "beforeHash": "0bc09a3880c8cc755cc16ec923e2e4555bdf7e3b2d5957edb333949f78737e7b",
+      "afterHash": "0bc09a3880c8cc755cc16ec923e2e4555bdf7e3b2d5957edb333949f78737e7b",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T05:34:15Z",
+        "source": "Owner-authorized unattended batch q6224–q6263. Review 7fe73c8a5b75816f8bba08a07e6cd7b07805530a. docs/evidence/bank-review/q6224-q6263.json. Sheet SHA-256 dd3b1ede24eb4e58fe7f7cabb5508c2a988da9d7adfa88d91129912dcff4f729."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "“Shall we put just the appointment time on the board?”"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6239",
+      "candidateSHA256": "82f8ccaabe8a76cb6b1e578d713ab01e2201ef4a7c39d6e767bf676c681a3fa3",
+      "original": "06a4f8612b1ffba45f94571b6f15e326b6aa9da86cde2ecdc9f9a877fff1a927",
+      "beforeHash": "fd22fb4d2e9067bdc14f73ed9b93cf71c6c46c33c80990b69656713a0514724a",
+      "afterHash": "fd22fb4d2e9067bdc14f73ed9b93cf71c6c46c33c80990b69656713a0514724a",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T05:34:15Z",
+        "source": "Owner-authorized unattended batch q6224–q6263. Review 7fe73c8a5b75816f8bba08a07e6cd7b07805530a. docs/evidence/bank-review/q6224-q6263.json. Sheet SHA-256 dd3b1ede24eb4e58fe7f7cabb5508c2a988da9d7adfa88d91129912dcff4f729."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Jejunal villi"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6245",
+      "candidateSHA256": "f8d2a872dc135b9040b7dc99dbf5b7472be699061ca79b831a273981f46c6a5e",
+      "original": "3b56245ee4b69af1d653c96e8d87d7bec772cdffaf9813f0cf844e93d6b0fc7d",
+      "beforeHash": "427dcad337e1e790ef55849479c13a55e3a93072f0df1ae84c2f6b2eb2e5dea0",
+      "afterHash": "427dcad337e1e790ef55849479c13a55e3a93072f0df1ae84c2f6b2eb2e5dea0",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T05:34:15Z",
+        "source": "Owner-authorized unattended batch q6224–q6263. Review 7fe73c8a5b75816f8bba08a07e6cd7b07805530a. docs/evidence/bank-review/q6224-q6263.json. Sheet SHA-256 dd3b1ede24eb4e58fe7f7cabb5508c2a988da9d7adfa88d91129912dcff4f729."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Loss of recipient platelets as well as any remaining donor platelets"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6246",
+      "candidateSHA256": "4fca79084e1746071d3632f74aba03c88b992027125b6a2960b99682ea403002",
+      "original": "b40a01ae927254a5c1837f6beb4c5b7cc4eecdf9b7dd84e707ac8998b2cb7217",
+      "beforeHash": "e6e255fb697792b234a05cd897521475bdcc9626b965adea39a12ad9afbc0cb0",
+      "afterHash": "e6e255fb697792b234a05cd897521475bdcc9626b965adea39a12ad9afbc0cb0",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T05:34:15Z",
+        "source": "Owner-authorized unattended batch q6224–q6263. Review 7fe73c8a5b75816f8bba08a07e6cd7b07805530a. docs/evidence/bank-review/q6224-q6263.json. Sheet SHA-256 dd3b1ede24eb4e58fe7f7cabb5508c2a988da9d7adfa88d91129912dcff4f729."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Catheter contact with the wall"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6252",
+      "candidateSHA256": "6eb3dee2418c39067c893bfbe3a17f12c03a719be0b3775614512a8e530efa1c",
+      "original": "8692bade3f0114226d5ad3066e72fba882cd769409c559e51bd6397dbf2d2140",
+      "beforeHash": "57ff3d6de310be9383c8e5624e0a412d1e109b183b87afa4d9492cc750ab91dc",
+      "afterHash": "57ff3d6de310be9383c8e5624e0a412d1e109b183b87afa4d9492cc750ab91dc",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T05:34:15Z",
+        "source": "Owner-authorized unattended batch q6224–q6263. Review 7fe73c8a5b75816f8bba08a07e6cd7b07805530a. docs/evidence/bank-review/q6224-q6263.json. Sheet SHA-256 dd3b1ede24eb4e58fe7f7cabb5508c2a988da9d7adfa88d91129912dcff4f729."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "12%–22%"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6253",
+      "candidateSHA256": "269dfb60ed864cb70246dd08605df30801cdb449ea8ecd93b555be89f50d0b05",
+      "original": "db4d9152ed6ef4867b2dcbf1e822c91a76a40f1774678d87038ba1cfb47c6976",
+      "beforeHash": "d45ea6014d16cdf3ee28d0c7dc1092a4e3c0253c60d27b9cd7b364f6f3620691",
+      "afterHash": "d45ea6014d16cdf3ee28d0c7dc1092a4e3c0253c60d27b9cd7b364f6f3620691",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T05:34:15Z",
+        "source": "Owner-authorized unattended batch q6224–q6263. Review 7fe73c8a5b75816f8bba08a07e6cd7b07805530a. docs/evidence/bank-review/q6224-q6263.json. Sheet SHA-256 dd3b1ede24eb4e58fe7f7cabb5508c2a988da9d7adfa88d91129912dcff4f729."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Reticular dysgenesis"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6254",
+      "candidateSHA256": "9ed64b335ae684b3d0aec81f054a32a8cc24a8dfec7f9107182be53c96f3fadc",
+      "original": "8943db66c22c58638e025ac58643c6b8162891eef6e954a9e6d39f7d2275c16a",
+      "beforeHash": "3474bb34623cecdda6db104e2ffdd2a5d5577656e6b8b99f2198c8997687fbf5",
+      "afterHash": "3474bb34623cecdda6db104e2ffdd2a5d5577656e6b8b99f2198c8997687fbf5",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T05:34:15Z",
+        "source": "Owner-authorized unattended batch q6224–q6263. Review 7fe73c8a5b75816f8bba08a07e6cd7b07805530a. docs/evidence/bank-review/q6224-q6263.json. Sheet SHA-256 dd3b1ede24eb4e58fe7f7cabb5508c2a988da9d7adfa88d91129912dcff4f729."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Critical aortic coarctation"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6257",
+      "candidateSHA256": "bdbbbeafc18dee8892a67c82d9f7183e2e264ff623c0299021967a88e6963b2b",
+      "original": "1009e447632e4d1bd080bd2eb2258b02a505b9162006988c8f2cf4d690b7d16b",
+      "beforeHash": "5976a85ffbead80f434b7ff4b6d09ee670de7fbaf261b78413c6aa9ce18bb116",
+      "afterHash": "5976a85ffbead80f434b7ff4b6d09ee670de7fbaf261b78413c6aa9ce18bb116",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T05:34:15Z",
+        "source": "Owner-authorized unattended batch q6224–q6263. Review 7fe73c8a5b75816f8bba08a07e6cd7b07805530a. docs/evidence/bank-review/q6224-q6263.json. Sheet SHA-256 dd3b1ede24eb4e58fe7f7cabb5508c2a988da9d7adfa88d91129912dcff4f729."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Spasm of the near response"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6296",
+      "candidateSHA256": "306a0757bcfc817fbbec1930971c4b3ceae886e407a4c302a843ed19ad4ec6a9",
+      "original": "17a7d7b5c98cde852ad34f1558dd78c331ae5bd5b5e525cd97a5f3be926800ea",
+      "beforeHash": "b04975bfee52784a5794b6533564ad4995178da7d2743bbffe2bb1dfe49ecb5e",
+      "afterHash": "b04975bfee52784a5794b6533564ad4995178da7d2743bbffe2bb1dfe49ecb5e",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T05:57:56Z",
+        "source": "Owner-authorized unattended batch q6264–q6303. Review 3d4f99176737bf1686b3f3713b1e797a2cec6862. docs/evidence/bank-review/q6264-q6303.json. Sheet SHA-256 b575d6057130a8ade994c5fa865b223a8c70cb6500040bf3f5c98c28b433091f."
+      },
+      "unchangedAnswer": {
+        "answer": "F",
+        "text": "Phosphoglycerate mutase"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6297",
+      "candidateSHA256": "821874a8f296fd2532956e74bfebbdc595613f884ddd0dac7cec7ad5b4cd5b25",
+      "original": "4844f005d49364a5afcc8ecf69c7896ca90ec1c1ad8cb1b6ccd3f1e9622c2669",
+      "beforeHash": "2ef1e4eda44d5f2a9d1d8da407f1959c412082585c7858c9cc2d34ca7ff96788",
+      "afterHash": "2ef1e4eda44d5f2a9d1d8da407f1959c412082585c7858c9cc2d34ca7ff96788",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T05:57:56Z",
+        "source": "Owner-authorized unattended batch q6264–q6303. Review 3d4f99176737bf1686b3f3713b1e797a2cec6862. docs/evidence/bank-review/q6264-q6303.json. Sheet SHA-256 b575d6057130a8ade994c5fa865b223a8c70cb6500040bf3f5c98c28b433091f."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Mixing with predose urine"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6299",
+      "candidateSHA256": "c270bdd321fd7591e33c6f3cfa9d7c58cecae5b77fd164ecd3964ab28896b7d7",
+      "original": "086417017ff51e1ebf9a00fa23d0dc8a8e47cea2cfb82191f9df248d9cdf35bf",
+      "beforeHash": "612379286b616f61d2d23b17d37fa3ee2de1b06cd4ede4a961e8c17838b7f41b",
+      "afterHash": "262409d93fe33f71dfe984247de5fe4f930810af9b02652b0df5045145db086d",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T05:57:56Z",
+        "source": "Owner-authorized unattended batch q6264–q6303. Review 3d4f99176737bf1686b3f3713b1e797a2cec6862. docs/evidence/bank-review/q6264-q6303.json. Sheet SHA-256 b575d6057130a8ade994c5fa865b223a8c70cb6500040bf3f5c98c28b433091f."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Transient depletion by maternal antibody therapy"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6303",
+      "candidateSHA256": "087626d44e750bfe2ea6f906bc0ac1f9154c18a339583614795e6b6cdfb892ab",
+      "original": "ccd92f4d009bb3410988478ca22162795e652179b194cf77956d41c2cc307cda",
+      "beforeHash": "f2e8b1b775f022bae3f74ab7a151cec678fcf0650fab3ff8dd86a1136433c262",
+      "afterHash": "f2e8b1b775f022bae3f74ab7a151cec678fcf0650fab3ff8dd86a1136433c262",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T05:57:56Z",
+        "source": "Owner-authorized unattended batch q6264–q6303. Review 3d4f99176737bf1686b3f3713b1e797a2cec6862. docs/evidence/bank-review/q6264-q6303.json. Sheet SHA-256 b575d6057130a8ade994c5fa865b223a8c70cb6500040bf3f5c98c28b433091f."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "PML::RARA"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6304",
+      "candidateSHA256": "b2e39f5adcca6230b4ac25be66566f87c12ddd7d3082fad94266115afccb63f4",
+      "original": "cf0941400a4994339be4acbc0f3f006b867935d0d0b2b6f2c49f9e6f8d0aba1a",
+      "beforeHash": "17edb505506e1ceddb824867746dc9c2ffb96501726284a5b4db619f239c6978",
+      "afterHash": "17edb505506e1ceddb824867746dc9c2ffb96501726284a5b4db619f239c6978",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T06:22:48Z",
+        "source": "Owner-authorized unattended batch q6304–q6343. Review 0786f5acb5dc5d0d161c54dfe01ba272bc938cbe. docs/evidence/bank-review/q6304-q6343.json. Sheet SHA-256 cca5cf7fbebababa34717dcfca934569f41cb2411f482e8df3ee6c42fbba59bd."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Grating acuity"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6305",
+      "candidateSHA256": "f25241d19102ba60658f5630462aa9342dfe6cd95c1be1128561acef9e4a4d39",
+      "original": "37857257b8731e9b55886a64ea936bc5166b1281be5b6a7d645c81fde2853635",
+      "beforeHash": "deeff34bc91ba2c1862c3b527dc745de693d82b1b8cc1f22e1f86e74beda5ac7",
+      "afterHash": "deeff34bc91ba2c1862c3b527dc745de693d82b1b8cc1f22e1f86e74beda5ac7",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T06:22:48Z",
+        "source": "Owner-authorized unattended batch q6304–q6343. Review 0786f5acb5dc5d0d161c54dfe01ba272bc938cbe. docs/evidence/bank-review/q6304-q6343.json. Sheet SHA-256 cca5cf7fbebababa34717dcfca934569f41cb2411f482e8df3ee6c42fbba59bd."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Gastric lipase"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6307",
+      "candidateSHA256": "f9bc7c398084f16eaff50e149bcb610b1a0d208ca8ab9a56c35dd2eedda38b1d",
+      "original": "8898d7f9450fd6dbd8fe167178bb3d3be5f9ec47a1a926b7bc6ed7bd4422c059",
+      "beforeHash": "34edf3682014db28146f45f07d7709e4c0cf86ba94b4aaaeb6458be7766dd2a0",
+      "afterHash": "34edf3682014db28146f45f07d7709e4c0cf86ba94b4aaaeb6458be7766dd2a0",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T06:22:48Z",
+        "source": "Owner-authorized unattended batch q6304–q6343. Review 0786f5acb5dc5d0d161c54dfe01ba272bc938cbe. docs/evidence/bank-review/q6304-q6343.json. Sheet SHA-256 cca5cf7fbebababa34717dcfca934569f41cb2411f482e8df3ee6c42fbba59bd."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Bilateral subclavian stenosis"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6313",
+      "candidateSHA256": "18d07c8c69a87e243f3f543f9c999c8ebeb674b094bf7b33d4e8c2a4df6253eb",
+      "original": "f5e3a27a2dfb484426278d72957386e5952affeb77cd1d4011f55dff4b14ac89",
+      "beforeHash": "8a954c354e785ea1f371e4ffc756af14206dc42178aa2cb01a21827af9a4acf9",
+      "afterHash": "8a954c354e785ea1f371e4ffc756af14206dc42178aa2cb01a21827af9a4acf9",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T06:22:48Z",
+        "source": "Owner-authorized unattended batch q6304–q6343. Review 0786f5acb5dc5d0d161c54dfe01ba272bc938cbe. docs/evidence/bank-review/q6304-q6343.json. Sheet SHA-256 cca5cf7fbebababa34717dcfca934569f41cb2411f482e8df3ee6c42fbba59bd."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Decreased A determinant on new red cells"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6316",
+      "candidateSHA256": "70e1ba340954a99de9de629c0ff3d4afb86ef7adbc4834e5e933a45c8a299800",
+      "original": "0b4423a479b3e36f098a508f4d17689148e08814d9a2e8e2f36be1edb7332ea4",
+      "beforeHash": "9b132abdc90d61e9b1edb714b92705c4034dc83c1f2c220c2f74754a4c02016b",
+      "afterHash": "9b132abdc90d61e9b1edb714b92705c4034dc83c1f2c220c2f74754a4c02016b",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T06:22:48Z",
+        "source": "Owner-authorized unattended batch q6304–q6343. Review 0786f5acb5dc5d0d161c54dfe01ba272bc938cbe. docs/evidence/bank-review/q6304-q6343.json. Sheet SHA-256 cca5cf7fbebababa34717dcfca934569f41cb2411f482e8df3ee6c42fbba59bd."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Posterior, collateral-to-recurrent elbow branches"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6320",
+      "candidateSHA256": "3e0773e43d16d4ec416d14064123904571fc82d01c8c2c44d33dcb6e389fd61d",
+      "original": "96ae591071d5929b4ea4ca5a8d463b42f8615dbda79edf3d9e2e35abfada7d62",
+      "beforeHash": "53da9eccaaae5369567aed80fcd37f8676018b7de192573f2883d50807e20e97",
+      "afterHash": "53da9eccaaae5369567aed80fcd37f8676018b7de192573f2883d50807e20e97",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T06:22:48Z",
+        "source": "Owner-authorized unattended batch q6304–q6343. Review 0786f5acb5dc5d0d161c54dfe01ba272bc938cbe. docs/evidence/bank-review/q6304-q6343.json. Sheet SHA-256 cca5cf7fbebababa34717dcfca934569f41cb2411f482e8df3ee6c42fbba59bd."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Mass spectrometry of microdissected glomerular deposits"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6328",
+      "candidateSHA256": "0f5a5f998bfd8a3c6953c2e284b953c8ca687d8079e8115a8d4af04d97dc5d72",
+      "original": "2fa436979b1b126099b1bdd56e18b4e7a7ba676363497a070e9c7be8943eed41",
+      "beforeHash": "7b9162ad08b109993e53cf8c3547fd7654a1acd820fbce10f7d219aee5e82ed3",
+      "afterHash": "7b9162ad08b109993e53cf8c3547fd7654a1acd820fbce10f7d219aee5e82ed3",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T06:22:48Z",
+        "source": "Owner-authorized unattended batch q6304–q6343. Review 0786f5acb5dc5d0d161c54dfe01ba272bc938cbe. docs/evidence/bank-review/q6304-q6343.json. Sheet SHA-256 cca5cf7fbebababa34717dcfca934569f41cb2411f482e8df3ee6c42fbba59bd."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Differential absorption of oximeter light"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6335",
+      "candidateSHA256": "595e540e7956b020cfce8b0b54a1fe7fce63009c72cb5137bcee512f5ddf939e",
+      "original": "04584daf67fd95f9adb68bcdc7f9eece98d65639d04bc8f9de90a08169412ba3",
+      "beforeHash": "15d5f07fa4343f35ab923d2f169d2b1720671eb7855b6a03bfe727e63856ba0a",
+      "afterHash": "15d5f07fa4343f35ab923d2f169d2b1720671eb7855b6a03bfe727e63856ba0a",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T06:22:48Z",
+        "source": "Owner-authorized unattended batch q6304–q6343. Review 0786f5acb5dc5d0d161c54dfe01ba272bc938cbe. docs/evidence/bank-review/q6304-q6343.json. Sheet SHA-256 cca5cf7fbebababa34717dcfca934569f41cb2411f482e8df3ee6c42fbba59bd."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "1.6 L"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6336",
+      "candidateSHA256": "808a36b7ce4b13834075e6ef2f21ae8b337834120337a0e5cf921851efbfdd21",
+      "original": "1ad70a95a9b8e023ea19ac2d3dba002c7b4750180cf4b000f0338ed840c90214",
+      "beforeHash": "fd4fe353c6105160752f66d99467973d42e8dc2a449cb6739c1a760902aa1aa5",
+      "afterHash": "fd4fe353c6105160752f66d99467973d42e8dc2a449cb6739c1a760902aa1aa5",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T06:22:48Z",
+        "source": "Owner-authorized unattended batch q6304–q6343. Review 0786f5acb5dc5d0d161c54dfe01ba272bc938cbe. docs/evidence/bank-review/q6304-q6343.json. Sheet SHA-256 cca5cf7fbebababa34717dcfca934569f41cb2411f482e8df3ee6c42fbba59bd."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Local differentiation of the initially recruited monocytes"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6350",
+      "candidateSHA256": "644904af20b186f5071cee9e290b1ddd63bca88efd9e74712d918e1df3c991f9",
+      "original": "a876b34b0eab91ff03a4bdbcf45c926f054b91a53b14c24701e39f34a9784fd1",
+      "beforeHash": "27bd676d5f6c4cf55b460ca875dec309595b4adb8a367c5e87cd6d8619cd0e5b",
+      "afterHash": "27bd676d5f6c4cf55b460ca875dec309595b4adb8a367c5e87cd6d8619cd0e5b",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T06:47:48Z",
+        "source": "Owner-authorized unattended batch q6344–q6383. Review 8a195d8615c1596fd0a6c7c0708c20d5907b4994. docs/evidence/bank-review/q6344-q6383.json. Sheet SHA-256 bd2177d6b7f5abcad2365007dd8c14ee9368407213e2464f69c9d3e67c031add."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "P and R"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6358",
+      "candidateSHA256": "2068892abc1e5d5f505a24e394cc1c405cea81f62409d553800c0b2dfaba24ac",
+      "original": "3cc66c820a2e4655b741ed05a1f86cd43d81cfbe5a6a60bea8ced71ed125ffb9",
+      "beforeHash": "70b7aa5ddf196f584155c9739df5b0ff4829ca8c9e27584fce3bf2f1888968ae",
+      "afterHash": "70b7aa5ddf196f584155c9739df5b0ff4829ca8c9e27584fce3bf2f1888968ae",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T06:47:48Z",
+        "source": "Owner-authorized unattended batch q6344–q6383. Review 8a195d8615c1596fd0a6c7c0708c20d5907b4994. docs/evidence/bank-review/q6344-q6383.json. Sheet SHA-256 bd2177d6b7f5abcad2365007dd8c14ee9368407213e2464f69c9d3e67c031add."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Gluteus medius tendon avulsion"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6360",
+      "candidateSHA256": "0cf896fc7d6dbc503d8676408e1f8ebb98959a3a137f62f3d5d4bfca0a48d505",
+      "original": "d710888817598baab49246c0ba807da4c1e4adc6c6de5785927242e2b6a7110c",
+      "beforeHash": "c26306f7820a37c29da6183f90d58f15ccccfae03d18cf27c3df86d2107e51c3",
+      "afterHash": "c26306f7820a37c29da6183f90d58f15ccccfae03d18cf27c3df86d2107e51c3",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T06:47:48Z",
+        "source": "Owner-authorized unattended batch q6344–q6383. Review 8a195d8615c1596fd0a6c7c0708c20d5907b4994. docs/evidence/bank-review/q6344-q6383.json. Sheet SHA-256 bd2177d6b7f5abcad2365007dd8c14ee9368407213e2464f69c9d3e67c031add."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "2,200 kcal, 20 g fat, 35 g protein"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6364",
+      "candidateSHA256": "db9052eb024cd732aed71cbdbe8e6117e15f0db7386a032ff821c5eb0e272b4a",
+      "original": "504cd7b87a64f27f5fbaceef440ad2fe692bd3f3afc6baf8a86f30704bd093ab",
+      "beforeHash": "43f0a47f1e0969b451050be10c2f1695301430943a37f692b01d58db20f945bb",
+      "afterHash": "43f0a47f1e0969b451050be10c2f1695301430943a37f692b01d58db20f945bb",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T06:47:48Z",
+        "source": "Owner-authorized unattended batch q6344–q6383. Review 8a195d8615c1596fd0a6c7c0708c20d5907b4994. docs/evidence/bank-review/q6344-q6383.json. Sheet SHA-256 bd2177d6b7f5abcad2365007dd8c14ee9368407213e2464f69c9d3e67c031add."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Macular photoreceptor mosaic"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6369",
+      "candidateSHA256": "a1ee7f32a97eb00fae265177ce6c28d09951bd2ab95c9ddd4cfcd91fabf5d99c",
+      "original": "6cda7e3adcf1458601510bce45ce6c278cf6cad7d5ef975452fdbb0cac05fb4e",
+      "beforeHash": "8cd2e4a22afb6f481a9ff3465ab24dc30be977c0bc1fe5ce1835224920dc6836",
+      "afterHash": "8cd2e4a22afb6f481a9ff3465ab24dc30be977c0bc1fe5ce1835224920dc6836",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T06:47:48Z",
+        "source": "Owner-authorized unattended batch q6344–q6383. Review 8a195d8615c1596fd0a6c7c0708c20d5907b4994. docs/evidence/bank-review/q6344-q6383.json. Sheet SHA-256 bd2177d6b7f5abcad2365007dd8c14ee9368407213e2464f69c9d3e67c031add."
+      },
+      "unchangedAnswer": {
+        "answer": "F",
+        "text": "Sucrose"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6377",
+      "candidateSHA256": "16db39568a99288f4619d2394e88a0b5c542d983d1d0e53fa0769f8d441b8420",
+      "original": "e8312f1ced009bf0abcac991dccda91c639128c0dae3ef104b247f90b8df5c69",
+      "beforeHash": "1ec69e15980c3ed4f94899d6bce433ac049e262640d2ee02acc3966b50fca3d2",
+      "afterHash": "1ec69e15980c3ed4f94899d6bce433ac049e262640d2ee02acc3966b50fca3d2",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T06:47:48Z",
+        "source": "Owner-authorized unattended batch q6344–q6383. Review 8a195d8615c1596fd0a6c7c0708c20d5907b4994. docs/evidence/bank-review/q6344-q6383.json. Sheet SHA-256 bd2177d6b7f5abcad2365007dd8c14ee9368407213e2464f69c9d3e67c031add."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Immature junctions on collateral axonal sprouts"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6384",
+      "candidateSHA256": "1704d5e76caf7077a7ff18fbc620b104200b567cdc24dfc90daea00796650185",
+      "original": "0a4e634902d96025c8e716e7c8270730ad0a24e64061c954b7b8cb7fb78670e3",
+      "beforeHash": "31e0d283b01c8cd8b2ea126cf2fd309298659c0ce211de6cf0ffacbc6a7f4611",
+      "afterHash": "31e0d283b01c8cd8b2ea126cf2fd309298659c0ce211de6cf0ffacbc6a7f4611",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:07:39Z",
+        "source": "Owner-authorized unattended batch q6384–q6423. Review 5eb736f1cc55583f934326228ecc4f10a188dac2. docs/evidence/bank-review/q6384-q6423.json. Sheet SHA-256 1c097caddcdd26393301506aeb13f92a26aef373819c210eaf970aeac55ec265."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Increases, Decreases"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6400",
+      "candidateSHA256": "8b558e5a6900e3800d00413a6ddd8742725cdb5ac311f1c407bfff5d0ec67251",
+      "original": "3785d0a07a3c072ae270ea5eb398e8ab9fdb3ca7c086b4809f8acc206ef8800f",
+      "beforeHash": "ad1af77c4ea5df429eba0f00d490c8c39595569fec31e594f5f2bda92c277767",
+      "afterHash": "ad1af77c4ea5df429eba0f00d490c8c39595569fec31e594f5f2bda92c277767",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:07:39Z",
+        "source": "Owner-authorized unattended batch q6384–q6423. Review 5eb736f1cc55583f934326228ecc4f10a188dac2. docs/evidence/bank-review/q6384-q6423.json. Sheet SHA-256 1c097caddcdd26393301506aeb13f92a26aef373819c210eaf970aeac55ec265."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Hypoglossal and recurrent laryngeal nerves"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6405",
+      "candidateSHA256": "fb0b976df844924f43c9d8804e4c202fd61cbcff9ba6fbd724c8a361ee7cfe95",
+      "original": "cd11927ad3090aaa73d65174b5f9e153d326e5980f23785c278146e2e09036c2",
+      "beforeHash": "f92e44d604afb158c90a9300c66c4565e1a635c212c0919e5fe532ef8ccd894d",
+      "afterHash": "f92e44d604afb158c90a9300c66c4565e1a635c212c0919e5fe532ef8ccd894d",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:07:39Z",
+        "source": "Owner-authorized unattended batch q6384–q6423. Review 5eb736f1cc55583f934326228ecc4f10a188dac2. docs/evidence/bank-review/q6384-q6423.json. Sheet SHA-256 1c097caddcdd26393301506aeb13f92a26aef373819c210eaf970aeac55ec265."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "Plasmacytoid dendritic precursor"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6407",
+      "candidateSHA256": "11177575a8d8717c6edcaf3eb122b31fd9017ea1c98536e383acc102a9496c84",
+      "original": "b7475bf4b6667f0ab2cd3fdfa9edd76b423091d29afbdfa6e9a6aaacd91f7f6b",
+      "beforeHash": "5edc60312d0fa7bad6b50be9ed87c7eedf2234add21d630f5dd13b11a3fdf15a",
+      "afterHash": "5edc60312d0fa7bad6b50be9ed87c7eedf2234add21d630f5dd13b11a3fdf15a",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:07:39Z",
+        "source": "Owner-authorized unattended batch q6384–q6423. Review 5eb736f1cc55583f934326228ecc4f10a188dac2. docs/evidence/bank-review/q6384-q6423.json. Sheet SHA-256 1c097caddcdd26393301506aeb13f92a26aef373819c210eaf970aeac55ec265."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "FVC alone meets the criterion, with reduced residual gas"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6408",
+      "candidateSHA256": "fa5631cdf76caf794c53bd5d262b3fac7656d11dd416e4265078e4872d9497e6",
+      "original": "79eaeb7b4683738e7965ab65d9064c9639bbf21d60d8d4105a405ebba423651c",
+      "beforeHash": "dc96887c876ed3a85a4e656387947ee55546fe13fc0e255122a2375a4431ebe0",
+      "afterHash": "dc96887c876ed3a85a4e656387947ee55546fe13fc0e255122a2375a4431ebe0",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:07:39Z",
+        "source": "Owner-authorized unattended batch q6384–q6423. Review 5eb736f1cc55583f934326228ecc4f10a188dac2. docs/evidence/bank-review/q6384-q6423.json. Sheet SHA-256 1c097caddcdd26393301506aeb13f92a26aef373819c210eaf970aeac55ec265."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Persistent sciatic artery"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6409",
+      "candidateSHA256": "52f4957a9eef8f3f9e0526ebe91e08ff6eadd553132145649a4762a3c171d11b",
+      "original": "b3190570da7167a5dd6f37140482e5c41e2abd989f02de7ae7a8df63c40e0efa",
+      "beforeHash": "ba60c960019989aea1954ecfcf799b4d6139f6ddd2c0759400725094fc74604a",
+      "afterHash": "ba60c960019989aea1954ecfcf799b4d6139f6ddd2c0759400725094fc74604a",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:07:39Z",
+        "source": "Owner-authorized unattended batch q6384–q6423. Review 5eb736f1cc55583f934326228ecc4f10a188dac2. docs/evidence/bank-review/q6384-q6423.json. Sheet SHA-256 1c097caddcdd26393301506aeb13f92a26aef373819c210eaf970aeac55ec265."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Conversion of glyceraldehyde 3-phosphate to 1,3-bisphosphoglycerate"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6410",
+      "candidateSHA256": "65f86e67a2c77c77e1b81d5f19357898c22d9c9e8e3ff3591f42fbacd63f730b",
+      "original": "d2f0dc19451fa5da123a631b1bd5cb2611d67df3d9be8967c405292e4f36ea2f",
+      "beforeHash": "9fad46f9e670fd8943468abe0eac6f263388575222e1cdc7ccccc1b415160af4",
+      "afterHash": "9fad46f9e670fd8943468abe0eac6f263388575222e1cdc7ccccc1b415160af4",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:07:39Z",
+        "source": "Owner-authorized unattended batch q6384–q6423. Review 5eb736f1cc55583f934326228ecc4f10a188dac2. docs/evidence/bank-review/q6384-q6423.json. Sheet SHA-256 1c097caddcdd26393301506aeb13f92a26aef373819c210eaf970aeac55ec265."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Diversion neovaginitis"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6413",
+      "candidateSHA256": "78e8812abd0e9b0627f0a4f5a07bb3ab94bfe385e12b0b4d8e4580e4de93ebdb",
+      "original": "7a545e59f1dc92a29016e5c8f4af216358fd2fe53540285b93a68dec0cd6b126",
+      "beforeHash": "2278a61cd17647d56e325ea9723d4fc6cbc01224723ba7a3d3cc4f76cad62b59",
+      "afterHash": "2278a61cd17647d56e325ea9723d4fc6cbc01224723ba7a3d3cc4f76cad62b59",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:07:39Z",
+        "source": "Owner-authorized unattended batch q6384–q6423. Review 5eb736f1cc55583f934326228ecc4f10a188dac2. docs/evidence/bank-review/q6384-q6423.json. Sheet SHA-256 1c097caddcdd26393301506aeb13f92a26aef373819c210eaf970aeac55ec265."
+      },
+      "unchangedAnswer": {
+        "answer": "A",
+        "text": "It decreases by one half"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6415",
+      "candidateSHA256": "e05e5dbf52db375b617d74ac1e607f5068a0f46a57ffb106f94dec0bde39a1d3",
+      "original": "892178d576a4d572a601aa80dd9400877d2162de96a59b119120198ab5a0df09",
+      "beforeHash": "701c02d052f7f9d7bb5b8d5899f1c80b8b401da2c0ba0a90233b2fb4953fc753",
+      "afterHash": "701c02d052f7f9d7bb5b8d5899f1c80b8b401da2c0ba0a90233b2fb4953fc753",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:07:39Z",
+        "source": "Owner-authorized unattended batch q6384–q6423. Review 5eb736f1cc55583f934326228ecc4f10a188dac2. docs/evidence/bank-review/q6384-q6423.json. Sheet SHA-256 1c097caddcdd26393301506aeb13f92a26aef373819c210eaf970aeac55ec265."
+      },
+      "unchangedAnswer": {
+        "answer": "A",
+        "text": "Age-dependent ascertainment"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6423",
+      "candidateSHA256": "3a9eb5d2ea073fd8267ee5193f69fa93d46594496ebae635416b17f384090ad4",
+      "original": "3f12c2ff7bd30a8dbd7804fc1abe5bbf3a42421a39621ff569138bf059280074",
+      "beforeHash": "2c116e13442983129861180e297e909df1f8500c64f274d8fc677caa4dbbf7a2",
+      "afterHash": "2c116e13442983129861180e297e909df1f8500c64f274d8fc677caa4dbbf7a2",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:07:39Z",
+        "source": "Owner-authorized unattended batch q6384–q6423. Review 5eb736f1cc55583f934326228ecc4f10a188dac2. docs/evidence/bank-review/q6384-q6423.json. Sheet SHA-256 1c097caddcdd26393301506aeb13f92a26aef373819c210eaf970aeac55ec265."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "Slowed renal elimination"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6429",
+      "candidateSHA256": "23b46dcbf133e3cc25ec5ab35dae86818be61ebeeaf3ab7a3d4ff964263f7699",
+      "original": "a3b01a55dabc0bc9271942c97332be11cf8fbeaf9ba2be19ded6ad88c52d98bb",
+      "beforeHash": "213e3884c0e12d6021f98daa63cb8b6a1fbe80451707b8717985d8b84b8a5f6e",
+      "afterHash": "213e3884c0e12d6021f98daa63cb8b6a1fbe80451707b8717985d8b84b8a5f6e",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:28:45Z",
+        "source": "Owner-authorized unattended batch q6424–q6463. Review 574ca2ecd21222f5e7d85783aaa73d9ecc4a05d1. docs/evidence/bank-review/q6424-q6463.json. Sheet SHA-256 daa414bd4616149a7f1dd561b4cde67a64e1e8b67e106dd40ff3f734b5ad9648."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Distortion of the pelvic ureters"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6431",
+      "candidateSHA256": "ec5b7a9507d204f4176a69746877606edf28bbf0959511e76b411713a4bbe48e",
+      "original": "cc9f3f6821fadad2b44be5c4f043105432fe39ab061979cec3fff1ecea35bc83",
+      "beforeHash": "64e1861400c3c1a796ee93ee0b70b2a0672045c537386197f04b03e93e31865d",
+      "afterHash": "64e1861400c3c1a796ee93ee0b70b2a0672045c537386197f04b03e93e31865d",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:28:45Z",
+        "source": "Owner-authorized unattended batch q6424–q6463. Review 574ca2ecd21222f5e7d85783aaa73d9ecc4a05d1. docs/evidence/bank-review/q6424-q6463.json. Sheet SHA-256 daa414bd4616149a7f1dd561b4cde67a64e1e8b67e106dd40ff3f734b5ad9648."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "250 N"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6449",
+      "candidateSHA256": "1ced562e168e8057a43166ab6d40a8482aa163194f919e072584bd43557e4115",
+      "original": "4b7e36b77978781849e7a436929336d0672cee6ceaded72b9e4b8e6c1f4d6415",
+      "beforeHash": "6510a5830b299603792d24398fbdc4477bb60f8fb6ae8f52510aafa85b48c9c3",
+      "afterHash": "6510a5830b299603792d24398fbdc4477bb60f8fb6ae8f52510aafa85b48c9c3",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:28:45Z",
+        "source": "Owner-authorized unattended batch q6424–q6463. Review 574ca2ecd21222f5e7d85783aaa73d9ecc4a05d1. docs/evidence/bank-review/q6424-q6463.json. Sheet SHA-256 daa414bd4616149a7f1dd561b4cde67a64e1e8b67e106dd40ff3f734b5ad9648."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Increased colonic pigment absorption"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6452",
+      "candidateSHA256": "0e24436d6bae00373547fd740b87073fde40f0b46a4bb8aa5a97b39ade648c2a",
+      "original": "26556a03a5854672bc09da9cd8a9e9e4c371079df4018a41234d10882f6b59ee",
+      "beforeHash": "9d0f4bd413379f2cea675062e2e02e13471958f302450221c7220dd571f79342",
+      "afterHash": "9d0f4bd413379f2cea675062e2e02e13471958f302450221c7220dd571f79342",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:28:45Z",
+        "source": "Owner-authorized unattended batch q6424–q6463. Review 574ca2ecd21222f5e7d85783aaa73d9ecc4a05d1. docs/evidence/bank-review/q6424-q6463.json. Sheet SHA-256 daa414bd4616149a7f1dd561b4cde67a64e1e8b67e106dd40ff3f734b5ad9648."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "Ulna–triangular fibrocartilage–lunate"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6454",
+      "candidateSHA256": "3883ce62846d60b5fc98a0b10ef76d6874e79b34bc0462f93065fca96e45c5e0",
+      "original": "6abc4b0245598667c41c973cfb8074fd6ebb9c949ccf64a90aaea60e198df173",
+      "beforeHash": "429a3e1f032971c4c07a126f22b26078fb428219f37d3c8e6715e61b23202825",
+      "afterHash": "429a3e1f032971c4c07a126f22b26078fb428219f37d3c8e6715e61b23202825",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:28:45Z",
+        "source": "Owner-authorized unattended batch q6424–q6463. Review 574ca2ecd21222f5e7d85783aaa73d9ecc4a05d1. docs/evidence/bank-review/q6424-q6463.json. Sheet SHA-256 daa414bd4616149a7f1dd561b4cde67a64e1e8b67e106dd40ff3f734b5ad9648."
+      },
+      "unchangedAnswer": {
+        "answer": "A",
+        "text": "8%"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6458",
+      "candidateSHA256": "a7346fcfe96a7c22b6481b40ddb8c0d3c6e700233b15f01a0c2ad9a0bd42ea06",
+      "original": "56968d34f298f4d82c7c42bcad777aea9a97b1cfe9872b7dc1f1e25a571636c6",
+      "beforeHash": "09689b5fd14b5179cfe0003c3eee1c0efbdd2495752b0ded12ffaa3db5c30952",
+      "afterHash": "09689b5fd14b5179cfe0003c3eee1c0efbdd2495752b0ded12ffaa3db5c30952",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:28:45Z",
+        "source": "Owner-authorized unattended batch q6424–q6463. Review 574ca2ecd21222f5e7d85783aaa73d9ecc4a05d1. docs/evidence/bank-review/q6424-q6463.json. Sheet SHA-256 daa414bd4616149a7f1dd561b4cde67a64e1e8b67e106dd40ff3f734b5ad9648."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Latency of stapedius contraction"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6459",
+      "candidateSHA256": "026a7cf054b25f653e448221e39bb31e20a10d5024134df0ba24cf5035b65f65",
+      "original": "43f08322dc1ecf2dccacf53d9a9897c24d43e0bdcb2ce5c1199ed92f5fb88b30",
+      "beforeHash": "756be58485f613f24d96a9e7a90b3ab1965270df4b4c0f29faf2db829a6c689b",
+      "afterHash": "756be58485f613f24d96a9e7a90b3ab1965270df4b4c0f29faf2db829a6c689b",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:28:45Z",
+        "source": "Owner-authorized unattended batch q6424–q6463. Review 574ca2ecd21222f5e7d85783aaa73d9ecc4a05d1. docs/evidence/bank-review/q6424-q6463.json. Sheet SHA-256 daa414bd4616149a7f1dd561b4cde67a64e1e8b67e106dd40ff3f734b5ad9648."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Increased tissue drug content"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6463",
+      "candidateSHA256": "ea443a85dd8dde7cb203e56effae74b2d99ac411739b2a897c248f4d7fe5237e",
+      "original": "e7e2868d6ec2753b03936b389d623d62ac6505cc2ecc8a456ea08dce890a5b85",
+      "beforeHash": "a3899a6e1202806ed8a7855582858531b1c3a2c4e678328e841a85f19b82dd9e",
+      "afterHash": "a3899a6e1202806ed8a7855582858531b1c3a2c4e678328e841a85f19b82dd9e",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:28:45Z",
+        "source": "Owner-authorized unattended batch q6424–q6463. Review 574ca2ecd21222f5e7d85783aaa73d9ecc4a05d1. docs/evidence/bank-review/q6424-q6463.json. Sheet SHA-256 daa414bd4616149a7f1dd561b4cde67a64e1e8b67e106dd40ff3f734b5ad9648."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "Newly synthesized target pre-mRNA"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6466",
+      "candidateSHA256": "5235c2db36e0b66931fa53e528750a4a0f52f199f7a023bcd52fc039893a27a1",
+      "original": "92b739e59894804f4810834a555ecee26c0d809290f4da83524256fb325737f7",
+      "beforeHash": "39db28a315cd8b2fea37bc5200d940e00a73284a91888c1b5a451ee7c31b79ac",
+      "afterHash": "39db28a315cd8b2fea37bc5200d940e00a73284a91888c1b5a451ee7c31b79ac",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:48:38Z",
+        "source": "Owner-authorized unattended batch q6464–q6503. Review 9ac5b1c1e05c08f8f666cd5e70069fa77cbf906f. docs/evidence/bank-review/q6464-q6503.json. Sheet SHA-256 c9f2aaf12c7a97ae127b07c3fec6d12c56af65a8fce34b067ec281a6d637289f."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Pulmonic closure"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6472",
+      "candidateSHA256": "93b47fc792b7aaf5aceafd32f396ec686b379ce1761a7c2cbe23b86e24b6d18b",
+      "original": "1b11656cc30befe6f37ce361b8dc8ff9ef6c0464af595fa2f90250fc7c9904ec",
+      "beforeHash": "73032a07ad91fbc32048b1080f6d97c3c1c7c43892406f29117fb12abd2c900f",
+      "afterHash": "73032a07ad91fbc32048b1080f6d97c3c1c7c43892406f29117fb12abd2c900f",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:48:38Z",
+        "source": "Owner-authorized unattended batch q6464–q6503. Review 9ac5b1c1e05c08f8f666cd5e70069fa77cbf906f. docs/evidence/bank-review/q6464-q6503.json. Sheet SHA-256 c9f2aaf12c7a97ae127b07c3fec6d12c56af65a8fce34b067ec281a6d637289f."
+      },
+      "unchangedAnswer": {
+        "answer": "A",
+        "text": "From bladder to renal pelvis"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6474",
+      "candidateSHA256": "4cb093d0205bde3fe1e1f4ab133b252eadf0ddaad19d73c29768efcb03fa12ab",
+      "original": "5e24c61c61815feb34ce6d81fbe76612c3d86304d9aa43655227482928488f86",
+      "beforeHash": "acb9bcea9db1447002a789bb12d372b4df2a0676650ea42f2cf3638074e1154b",
+      "afterHash": "acb9bcea9db1447002a789bb12d372b4df2a0676650ea42f2cf3638074e1154b",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:48:38Z",
+        "source": "Owner-authorized unattended batch q6464–q6503. Review 9ac5b1c1e05c08f8f666cd5e70069fa77cbf906f. docs/evidence/bank-review/q6464-q6503.json. Sheet SHA-256 c9f2aaf12c7a97ae127b07c3fec6d12c56af65a8fce34b067ec281a6d637289f."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "Local contamination of the specimen"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6476",
+      "candidateSHA256": "fff28bb33724d1573de51607e34fc0ac8b6c37ec9f965abf71ff783d9cf0b201",
+      "original": "5b478db68836b6121f21b201b5bdd023b13871368011555517fcf7ffa8dd2e17",
+      "beforeHash": "71857f264613ad25c2b96c98966151880e95c1c1dab5aae1ccfd62d35bae916f",
+      "afterHash": "71857f264613ad25c2b96c98966151880e95c1c1dab5aae1ccfd62d35bae916f",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:48:38Z",
+        "source": "Owner-authorized unattended batch q6464–q6503. Review 9ac5b1c1e05c08f8f666cd5e70069fa77cbf906f. docs/evidence/bank-review/q6464-q6503.json. Sheet SHA-256 c9f2aaf12c7a97ae127b07c3fec6d12c56af65a8fce34b067ec281a6d637289f."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Weakened, Preserved"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6479",
+      "candidateSHA256": "f280e2affce7e0624079cddeef061af66d279021e7f2444506480342a300ed77",
+      "original": "2826c7663a7759db506379d93664634195804ed708731dc122c0531a6bbaf4d5",
+      "beforeHash": "2d35407ee4b6d7694c2e1573b46c7fdabd70045eb80b5e4bb8df1007238585d7",
+      "afterHash": "2d35407ee4b6d7694c2e1573b46c7fdabd70045eb80b5e4bb8df1007238585d7",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:48:38Z",
+        "source": "Owner-authorized unattended batch q6464–q6503. Review 9ac5b1c1e05c08f8f666cd5e70069fa77cbf906f. docs/evidence/bank-review/q6464-q6503.json. Sheet SHA-256 c9f2aaf12c7a97ae127b07c3fec6d12c56af65a8fce34b067ec281a6d637289f."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Increase of 250 mL/min"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6486",
+      "candidateSHA256": "3e0e8b0bbef24fec582644d715608fa17e11f55b6e49d7783ea3988518996746",
+      "original": "e4d36bc23f054c99941c97eccb7b17df9857ccd9a22824d82deb552f21df913c",
+      "beforeHash": "f13f1e832f3765c839ea0980e0c06255a63424eddcc11e8acdc6ee5ce2b27ad5",
+      "afterHash": "f13f1e832f3765c839ea0980e0c06255a63424eddcc11e8acdc6ee5ce2b27ad5",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:48:38Z",
+        "source": "Owner-authorized unattended batch q6464–q6503. Review 9ac5b1c1e05c08f8f666cd5e70069fa77cbf906f. docs/evidence/bank-review/q6464-q6503.json. Sheet SHA-256 c9f2aaf12c7a97ae127b07c3fec6d12c56af65a8fce34b067ec281a6d637289f."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Retinal vessels; choriocapillaris"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6488",
+      "candidateSHA256": "570994b31f9aa245c0d2268fbefbd8451cc032f07bf6a711a8e39b381ad29b08",
+      "original": "92b05e4e6b6bd61a5794dc19e7fa192d1782701c1bd6e0f6e378bf0c26b4ccfc",
+      "beforeHash": "69bc0a056e2ab2786ab94b46ecef46af3c38f213b32cc6640ea20ad496932d4a",
+      "afterHash": "69bc0a056e2ab2786ab94b46ecef46af3c38f213b32cc6640ea20ad496932d4a",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:48:38Z",
+        "source": "Owner-authorized unattended batch q6464–q6503. Review 9ac5b1c1e05c08f8f666cd5e70069fa77cbf906f. docs/evidence/bank-review/q6464-q6503.json. Sheet SHA-256 c9f2aaf12c7a97ae127b07c3fec6d12c56af65a8fce34b067ec281a6d637289f."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Interstitial inflammatory infiltrate; impaired protein reclamation"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6496",
+      "candidateSHA256": "ef24da46fce87022bca241f2f2c912c222e4e6821d298891a584535815c52944",
+      "original": "9fa406e4d110c6e878cde8c9b924fd99342531f72e28190c88bc3ce113ef48ec",
+      "beforeHash": "7f009bc995204ca2b3d28e0de651142ffb20e9a9174ed87ecf7d184145cf781b",
+      "afterHash": "7f009bc995204ca2b3d28e0de651142ffb20e9a9174ed87ecf7d184145cf781b",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:48:38Z",
+        "source": "Owner-authorized unattended batch q6464–q6503. Review 9ac5b1c1e05c08f8f666cd5e70069fa77cbf906f. docs/evidence/bank-review/q6464-q6503.json. Sheet SHA-256 c9f2aaf12c7a97ae127b07c3fec6d12c56af65a8fce34b067ec281a6d637289f."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Cutaneous mechanoreception"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6498",
+      "candidateSHA256": "9ca2919d87df9e4d9643b56be124030f1bd94fbed1c857d7014242e5fae7cfaf",
+      "original": "bd0e0021c3df250971caddb0f5a49f406a17f81e1297dd34d4d1537a29ef5ce7",
+      "beforeHash": "27fb3a2cda6744fdf2fc32d9ba102b8437eb5fed38f0913b00f6b2bbc99add11",
+      "afterHash": "27fb3a2cda6744fdf2fc32d9ba102b8437eb5fed38f0913b00f6b2bbc99add11",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T07:48:38Z",
+        "source": "Owner-authorized unattended batch q6464–q6503. Review 9ac5b1c1e05c08f8f666cd5e70069fa77cbf906f. docs/evidence/bank-review/q6464-q6503.json. Sheet SHA-256 c9f2aaf12c7a97ae127b07c3fec6d12c56af65a8fce34b067ec281a6d637289f."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "A lower NADH-to-NAD⁺ ratio"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6509",
+      "candidateSHA256": "7b3d675fd46c9957a9ca8844803cb27625fad3577078a25eb6b8ac88fa811b2a",
+      "original": "b3a90e4d2fcb509a36271791e2ac0b930abb0c580c9aeb544bec8325ad978d0e",
+      "beforeHash": "4527e968a44082782a4d61c89a8f77e1796e3e26e79d11684c00db6a7844fa7a",
+      "afterHash": "4527e968a44082782a4d61c89a8f77e1796e3e26e79d11684c00db6a7844fa7a",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:00:10Z",
+        "source": "Owner-authorized unattended batch q6504–q6543. Review 233ae83a56a33a93950a3b451ad786dfc895707f. docs/evidence/bank-review/q6504-q6543.json. Sheet SHA-256 97c2cf506650bbdc01368ccb32b548bf670b8aa2af0f50ba0d08f133743d22d9."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Enterogastric reflux"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6512",
+      "candidateSHA256": "3a66ba9319ef5d09a7def58ee0e39760e37d1cf33d50f3d893e10cb2958c96b3",
+      "original": "b74cbe86d7770f8ae3da600b61b661d18d9ffbead10ee89431d3a17545d09831",
+      "beforeHash": "b05fa5b752983e1abbe57e82f65859769c418efb2b5195828f8e8dda51401c1f",
+      "afterHash": "b05fa5b752983e1abbe57e82f65859769c418efb2b5195828f8e8dda51401c1f",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:00:10Z",
+        "source": "Owner-authorized unattended batch q6504–q6543. Review 233ae83a56a33a93950a3b451ad786dfc895707f. docs/evidence/bank-review/q6504-q6543.json. Sheet SHA-256 97c2cf506650bbdc01368ccb32b548bf670b8aa2af0f50ba0d08f133743d22d9."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Cerebral hyperperfusion syndrome"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6519",
+      "candidateSHA256": "01b833c8eaae20d3ede78fd441f7c0152be8a887eea502780c97e5e586ebf061",
+      "original": "cf4db01e9cc2cc01011f95dc4ab373f7f0b7ee8148d7e1c4fe18a39b9dd44303",
+      "beforeHash": "4c7525adacf69a5b7c8dca870210f81eb8a91565ba94db84d93faebe9c0cba2e",
+      "afterHash": "4c7525adacf69a5b7c8dca870210f81eb8a91565ba94db84d93faebe9c0cba2e",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:00:10Z",
+        "source": "Owner-authorized unattended batch q6504–q6543. Review 233ae83a56a33a93950a3b451ad786dfc895707f. docs/evidence/bank-review/q6504-q6543.json. Sheet SHA-256 97c2cf506650bbdc01368ccb32b548bf670b8aa2af0f50ba0d08f133743d22d9."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "50%"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6524",
+      "candidateSHA256": "2c70bdc1be563b83a36d79575ab98123d765f182f15629837f568ecaa42e339d",
+      "original": "5161a41824c6fa19e98645fd13b26e30c2b58e2f274a43c15deb6f36f2ad7c03",
+      "beforeHash": "dba7e104ee649aae85a8be933f473f4a8f1fe52445bb070b245e64ab2d9c90be",
+      "afterHash": "dba7e104ee649aae85a8be933f473f4a8f1fe52445bb070b245e64ab2d9c90be",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:00:10Z",
+        "source": "Owner-authorized unattended batch q6504–q6543. Review 233ae83a56a33a93950a3b451ad786dfc895707f. docs/evidence/bank-review/q6504-q6543.json. Sheet SHA-256 97c2cf506650bbdc01368ccb32b548bf670b8aa2af0f50ba0d08f133743d22d9."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Anterior peritoneal reflection"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6531",
+      "candidateSHA256": "e8a931e2cc5dc3c4208e712e29afd91f7824b394569e8059c138017aca69acd6",
+      "original": "a6d515b557bdf8bd850c849ff9272b13223ea9809b9e6928c2d7ecae0f59f9de",
+      "beforeHash": "f82f3fe7aca09110876a87746b4f57c69f9a399a91bc5de4879cd1911eb0c977",
+      "afterHash": "f82f3fe7aca09110876a87746b4f57c69f9a399a91bc5de4879cd1911eb0c977",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:00:10Z",
+        "source": "Owner-authorized unattended batch q6504–q6543. Review 233ae83a56a33a93950a3b451ad786dfc895707f. docs/evidence/bank-review/q6504-q6543.json. Sheet SHA-256 97c2cf506650bbdc01368ccb32b548bf670b8aa2af0f50ba0d08f133743d22d9."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Digital arterial vasoconstriction"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6532",
+      "candidateSHA256": "2b5e4f39db649ce0dbcb455b208525909814c96c6f99a06a568b1485b5915405",
+      "original": "23eaed2bfa20746f648ecc0410512da2ed7b2d48e26bdc4fb9e5264c1cd0e4ef",
+      "beforeHash": "53d655d959b5ab2a2662b7fb8727edca7c60002fc344a867d8f21f1818c97170",
+      "afterHash": "53d655d959b5ab2a2662b7fb8727edca7c60002fc344a867d8f21f1818c97170",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:00:10Z",
+        "source": "Owner-authorized unattended batch q6504–q6543. Review 233ae83a56a33a93950a3b451ad786dfc895707f. docs/evidence/bank-review/q6504-q6543.json. Sheet SHA-256 97c2cf506650bbdc01368ccb32b548bf670b8aa2af0f50ba0d08f133743d22d9."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Present storage iron; hemoglobin"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6552",
+      "candidateSHA256": "89e7c23914ce65877499a8b6cc40505699da97c9ca425eb96c5853d81db9906b",
+      "original": "e056d5925ba64eccb253188367fe61c3d6c0c3a36bfc90f987894361fb36461a",
+      "beforeHash": "58ac810b9d450ae78ee84b2c6f96fabb03a3621dc878e6b8aee7022c76dfb286",
+      "afterHash": "58ac810b9d450ae78ee84b2c6f96fabb03a3621dc878e6b8aee7022c76dfb286",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:12:33Z",
+        "source": "Owner-authorized unattended batch q6544–q6583. Review 0330f1252d4716802dee82c7ed30bbf0b9eacf11. docs/evidence/bank-review/q6544-q6583.json. Sheet SHA-256 dfcfe5ebb34d562a717338188fa58947147cabf25cb7303409d5af12ba5bab0e."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Tubular epithelium, Conservation"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6554",
+      "candidateSHA256": "1b2c47215f25bceed3750897bd1d4c5993e01863659809554a92ad17b343e91f",
+      "original": "5ae0e815eb649f7e227bd0155db28de425b0ece1ea09bd56532e64030cc73c0a",
+      "beforeHash": "218df88deee36661fbeb04b8ac2a068e69fb948b6f034aef367cb53e7db90e1a",
+      "afterHash": "218df88deee36661fbeb04b8ac2a068e69fb948b6f034aef367cb53e7db90e1a",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:12:33Z",
+        "source": "Owner-authorized unattended batch q6544–q6583. Review 0330f1252d4716802dee82c7ed30bbf0b9eacf11. docs/evidence/bank-review/q6544-q6583.json. Sheet SHA-256 dfcfe5ebb34d562a717338188fa58947147cabf25cb7303409d5af12ba5bab0e."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Premature maneuver termination"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6559",
+      "candidateSHA256": "fe92d98970a49bdb43d120dd5389686769587b22e60e055ca433084901394fc0",
+      "original": "4c4e28ad86d93bb54702a810038492d430acafb9dafe2488022b9ea7bcc4c7fc",
+      "beforeHash": "ccd49d5e1c59bff91ebd0eb6aeb63140c2272e713053be40486523cd89e04622",
+      "afterHash": "ccd49d5e1c59bff91ebd0eb6aeb63140c2272e713053be40486523cd89e04622",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:12:33Z",
+        "source": "Owner-authorized unattended batch q6544–q6583. Review 0330f1252d4716802dee82c7ed30bbf0b9eacf11. docs/evidence/bank-review/q6544-q6583.json. Sheet SHA-256 dfcfe5ebb34d562a717338188fa58947147cabf25cb7303409d5af12ba5bab0e."
+      },
+      "unchangedAnswer": {
+        "answer": "A",
+        "text": "Cells released before treatment"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6561",
+      "candidateSHA256": "42f4d6bc0f0169b8984802814ecc5cd45d662cfa526abbecf69be3d276ccfa2e",
+      "original": "04227dbd10dc4e1b661a7d2a466c8561bf934a74ca8f1e18fc1d9f9150ab242a",
+      "beforeHash": "d5f47166d0e17438c2ebbfd983c38808e864a97aa23b06cbf20cb802e53f1535",
+      "afterHash": "d5f47166d0e17438c2ebbfd983c38808e864a97aa23b06cbf20cb802e53f1535",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:12:33Z",
+        "source": "Owner-authorized unattended batch q6544–q6583. Review 0330f1252d4716802dee82c7ed30bbf0b9eacf11. docs/evidence/bank-review/q6544-q6583.json. Sheet SHA-256 dfcfe5ebb34d562a717338188fa58947147cabf25cb7303409d5af12ba5bab0e."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Peritoneal gas absorption"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6565",
+      "candidateSHA256": "32e982ed7e36e8a8cf84079dcad8c9141312e5de946d4ec864a2d68c11413197",
+      "original": "9412930e69e87c9cac6b4cf63d5896a595b3ad9f0c11579684535afa938b295f",
+      "beforeHash": "4a66d22ac0b91ed18ffb5f0627baa7de97ff15b97e9001dfeefebf1a80bd08dc",
+      "afterHash": "4a66d22ac0b91ed18ffb5f0627baa7de97ff15b97e9001dfeefebf1a80bd08dc",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:12:33Z",
+        "source": "Owner-authorized unattended batch q6544–q6583. Review 0330f1252d4716802dee82c7ed30bbf0b9eacf11. docs/evidence/bank-review/q6544-q6583.json. Sheet SHA-256 dfcfe5ebb34d562a717338188fa58947147cabf25cb7303409d5af12ba5bab0e."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Fibrous septa; preserved synthesis"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6572",
+      "candidateSHA256": "e8709ac7c993d19ccb08a8d9958f16a2d8d1e82d3b9f4758d706cd528e2eab28",
+      "original": "f98be6e84b6ca42ea994c6bae1458cb1523c7db9a6d5908401e3bf1cb6e4bdcf",
+      "beforeHash": "488839ff1ee4635768fb0339655c2e44f137eedf933056db28881053bc5e0872",
+      "afterHash": "488839ff1ee4635768fb0339655c2e44f137eedf933056db28881053bc5e0872",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:12:33Z",
+        "source": "Owner-authorized unattended batch q6544–q6583. Review 0330f1252d4716802dee82c7ed30bbf0b9eacf11. docs/evidence/bank-review/q6544-q6583.json. Sheet SHA-256 dfcfe5ebb34d562a717338188fa58947147cabf25cb7303409d5af12ba5bab0e."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Attenuated middle-ear transmission"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6584",
+      "candidateSHA256": "a9dfe0883c29cf1bb76c4849951b81a525a9a91bb8792a71200bec547c3719d9",
+      "original": "31ac1177cd7138e01fc314cea03691b416d7e7c8562d53c21af19713d3e1e1a3",
+      "beforeHash": "360484eaf60f4bc9fa0b40a51ba1fd7d2f11f44164aeca435e41b86fcd585582",
+      "afterHash": "360484eaf60f4bc9fa0b40a51ba1fd7d2f11f44164aeca435e41b86fcd585582",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:25:14Z",
+        "source": "Owner-authorized unattended batch q6584–q6623. Review e1961cb047139228ee7dba5e152f828738594fb1. docs/evidence/bank-review/q6584-q6623.json. Sheet SHA-256 1a768243a8d42dcb3f9bd7939ed380d2f1bd0f00bc573b55c7a704a5409e4c8e."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Nephrocalcinosis and nephrolithiasis"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6589",
+      "candidateSHA256": "57cec2001ac55e24bd795dfa7bbc93834cfaf55f1b50e4d77324869d420ce04b",
+      "original": "540b422ce382333c7816e8f7e6f9659baf3767fa26e3321b9022261e0cea0710",
+      "beforeHash": "2354d435ad7ed1492388403c7d43800d53b8a855353034349d6bd70e87d68981",
+      "afterHash": "2354d435ad7ed1492388403c7d43800d53b8a855353034349d6bd70e87d68981",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:25:14Z",
+        "source": "Owner-authorized unattended batch q6584–q6623. Review e1961cb047139228ee7dba5e152f828738594fb1. docs/evidence/bank-review/q6584-q6623.json. Sheet SHA-256 1a768243a8d42dcb3f9bd7939ed380d2f1bd0f00bc573b55c7a704a5409e4c8e."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Lichen planopilaris"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6591",
+      "candidateSHA256": "7ee8d3ca4d92a992e5457315f099388e628ca6771edc3c337edaab52b047b705",
+      "original": "22aa002a50fb5839ab43c3cfeb306d29f2c845a5f5826d12a4ccd5cc804bf883",
+      "beforeHash": "7e5d6ed6f2882bea828549eb90854b3d749bf11d3106f8250603edf9ee612f09",
+      "afterHash": "7e5d6ed6f2882bea828549eb90854b3d749bf11d3106f8250603edf9ee612f09",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:25:14Z",
+        "source": "Owner-authorized unattended batch q6584–q6623. Review e1961cb047139228ee7dba5e152f828738594fb1. docs/evidence/bank-review/q6584-q6623.json. Sheet SHA-256 1a768243a8d42dcb3f9bd7939ed380d2f1bd0f00bc573b55c7a704a5409e4c8e."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Position-dependent sensor compression"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6601",
+      "candidateSHA256": "7b3df37682151bd7a408a433a507719f1e2f45ef571306639d39e5fd4dadc1a7",
+      "original": "c443c7de9f787b66b22c00f145d26c72023dcbca2438b54e758dcbbd1f0ff864",
+      "beforeHash": "79d15daf78b2853721b6e158b86ac83b1d29abee414ffab45cc0529b07a8aabc",
+      "afterHash": "79d15daf78b2853721b6e158b86ac83b1d29abee414ffab45cc0529b07a8aabc",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:25:14Z",
+        "source": "Owner-authorized unattended batch q6584–q6623. Review e1961cb047139228ee7dba5e152f828738594fb1. docs/evidence/bank-review/q6584-q6623.json. Sheet SHA-256 1a768243a8d42dcb3f9bd7939ed380d2f1bd0f00bc573b55c7a704a5409e4c8e."
+      },
+      "unchangedAnswer": {
+        "answer": "A",
+        "text": "Decreased filtration with preserved tubular sodium reabsorption"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6602",
+      "candidateSHA256": "e7f8241e423a1b2a8baac086f5b272a10a07df2d3c8cc5326216dc5171408c77",
+      "original": "f65416e865cab5c03e7a89a56d3422599d5ad1898cccdd31c1520293cfba9c6a",
+      "beforeHash": "684232ae5cf9fa6d230256746545ec6162fbc8503e0f74c696c33831b035dd29",
+      "afterHash": "684232ae5cf9fa6d230256746545ec6162fbc8503e0f74c696c33831b035dd29",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:25:14Z",
+        "source": "Owner-authorized unattended batch q6584–q6623. Review e1961cb047139228ee7dba5e152f828738594fb1. docs/evidence/bank-review/q6584-q6623.json. Sheet SHA-256 1a768243a8d42dcb3f9bd7939ed380d2f1bd0f00bc573b55c7a704a5409e4c8e."
+      },
+      "unchangedAnswer": {
+        "answer": "A",
+        "text": "Caudally toward lumbar veins"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6603",
+      "candidateSHA256": "3b7492115f6d396aaba00ec94c41bbc957e159dc56603a894e09939ad433ee00",
+      "original": "54162d81576d1177750f71518f4d422dab0d1ed064b4f2c9610065debc4f118e",
+      "beforeHash": "7f60717bb0dfcd966593dfc9f77252ac5c51e961017088096f534de07060f890",
+      "afterHash": "7f60717bb0dfcd966593dfc9f77252ac5c51e961017088096f534de07060f890",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:25:14Z",
+        "source": "Owner-authorized unattended batch q6584–q6623. Review e1961cb047139228ee7dba5e152f828738594fb1. docs/evidence/bank-review/q6584-q6623.json. Sheet SHA-256 1a768243a8d42dcb3f9bd7939ed380d2f1bd0f00bc573b55c7a704a5409e4c8e."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Loss of the nucleus with temporary retention of ribosomal RNA"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6605",
+      "candidateSHA256": "8aed1771025914aad825f2f239ab81f692b1f14a282ea25f20e71ae1aaaca68d",
+      "original": "40f653330fae28590ead06cb27823bdce0751c8824ca53de4b493e3fd0f1faca",
+      "beforeHash": "ad78e553a46b05cd0d9fd5d5c57e0a0b56ddbc9ccaab74fcd3ff44bb46763a54",
+      "afterHash": "ad78e553a46b05cd0d9fd5d5c57e0a0b56ddbc9ccaab74fcd3ff44bb46763a54",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:25:14Z",
+        "source": "Owner-authorized unattended batch q6584–q6623. Review e1961cb047139228ee7dba5e152f828738594fb1. docs/evidence/bank-review/q6584-q6623.json. Sheet SHA-256 1a768243a8d42dcb3f9bd7939ed380d2f1bd0f00bc573b55c7a704a5409e4c8e."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Convergence"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6609",
+      "candidateSHA256": "864d0705ff9d4856873457e06e59ab950392a0cc1a1d0edbda9d8dc976c54849",
+      "original": "25f1a703034245b44725dd3e71a45e87b1828cbf00a6b88867260060fbbcb4e3",
+      "beforeHash": "481604db9fe9a64842f6b0b4398960299cfcb79ff74d8cdb348ca264e775c93d",
+      "afterHash": "481604db9fe9a64842f6b0b4398960299cfcb79ff74d8cdb348ca264e775c93d",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:25:14Z",
+        "source": "Owner-authorized unattended batch q6584–q6623. Review e1961cb047139228ee7dba5e152f828738594fb1. docs/evidence/bank-review/q6584-q6623.json. Sheet SHA-256 1a768243a8d42dcb3f9bd7939ed380d2f1bd0f00bc573b55c7a704a5409e4c8e."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Reduced early peripheral clearance"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6610",
+      "candidateSHA256": "bf0f6588d71899345c53c5998024b2df93965b9feb462f8525d033dddee2735f",
+      "original": "d202e756652746e50a0a857a77ff56b5d0ef2964d344591bc02fef56539ced9e",
+      "beforeHash": "c084106275868c2d15649a9ed5b66470ace2f3ac4aa74f0cf1dbc38b921ad310",
+      "afterHash": "c084106275868c2d15649a9ed5b66470ace2f3ac4aa74f0cf1dbc38b921ad310",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:25:14Z",
+        "source": "Owner-authorized unattended batch q6584–q6623. Review e1961cb047139228ee7dba5e152f828738594fb1. docs/evidence/bank-review/q6584-q6623.json. Sheet SHA-256 1a768243a8d42dcb3f9bd7939ed380d2f1bd0f00bc573b55c7a704a5409e4c8e."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "Suppurative inflammation"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6611",
+      "candidateSHA256": "a4e7b711bd23d9352c67bffeb48f0664968066bc9a328d40f8ffa263e583abe2",
+      "original": "2959d555888e26e0e1bffbd9264b493845f81ae92829962608507131a6245f73",
+      "beforeHash": "4d4b6e3a287630cf49efc2eac635b7c53b39d2aca90fb051248d83c502c6e8d2",
+      "afterHash": "4d4b6e3a287630cf49efc2eac635b7c53b39d2aca90fb051248d83c502c6e8d2",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:25:14Z",
+        "source": "Owner-authorized unattended batch q6584–q6623. Review e1961cb047139228ee7dba5e152f828738594fb1. docs/evidence/bank-review/q6584-q6623.json. Sheet SHA-256 1a768243a8d42dcb3f9bd7939ed380d2f1bd0f00bc573b55c7a704a5409e4c8e."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Decreased hepatic bilirubin conjugation"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6618",
+      "candidateSHA256": "b8dde0fd84bfe4f86cbd192c2ea8c01ab16b4d6461245e5bad9f442dc417d672",
+      "original": "d4bdf4a317422615cc5e939ac1e0e2e62a1112c0b85433098ea357d51633caee",
+      "beforeHash": "7dfe055299a38b563a312d555b7698726f51de6077a9c026286d8626840842a4",
+      "afterHash": "7dfe055299a38b563a312d555b7698726f51de6077a9c026286d8626840842a4",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:25:14Z",
+        "source": "Owner-authorized unattended batch q6584–q6623. Review e1961cb047139228ee7dba5e152f828738594fb1. docs/evidence/bank-review/q6584-q6623.json. Sheet SHA-256 1a768243a8d42dcb3f9bd7939ed380d2f1bd0f00bc573b55c7a704a5409e4c8e."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "Superior fibular retinaculum"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6620",
+      "candidateSHA256": "8084e7a99ba6ef3f1bdd08a8cc8bf453f595cb1e9943947eab6271923a31b625",
+      "original": "db0a97358bdb04691cad7c72018fef10412096cc2d1897f354472e3a028485d8",
+      "beforeHash": "c2f805c2aec94e6bae769197d0f9828e89dbdb1fe2672d15ea986b33c1dba09b",
+      "afterHash": "c2f805c2aec94e6bae769197d0f9828e89dbdb1fe2672d15ea986b33c1dba09b",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:25:14Z",
+        "source": "Owner-authorized unattended batch q6584–q6623. Review e1961cb047139228ee7dba5e152f828738594fb1. docs/evidence/bank-review/q6584-q6623.json. Sheet SHA-256 1a768243a8d42dcb3f9bd7939ed380d2f1bd0f00bc573b55c7a704a5409e4c8e."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "238 mg"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6622",
+      "candidateSHA256": "448a47a05704c7e3e502c28e3e5758c96e5828a77117b43d9f044d4e646ef685",
+      "original": "8c391f9acd5f48462e3106350663e3d6b9ccc591066e23fb5d15e96b8adfc1ad",
+      "beforeHash": "7199f714ba63d45497da5b3f9744db8cfbc20adcad40c48736daada55f4a776e",
+      "afterHash": "7199f714ba63d45497da5b3f9744db8cfbc20adcad40c48736daada55f4a776e",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:25:14Z",
+        "source": "Owner-authorized unattended batch q6584–q6623. Review e1961cb047139228ee7dba5e152f828738594fb1. docs/evidence/bank-review/q6584-q6623.json. Sheet SHA-256 1a768243a8d42dcb3f9bd7939ed380d2f1bd0f00bc573b55c7a704a5409e4c8e."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Phenylalanine to tyrosine"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6633",
+      "candidateSHA256": "f48095bd05d82413f58d59a9879ee26c979bc7aa08e9c3ea8e409e26770628aa",
+      "original": "8d706cbdd6c476b56346f95e51cf3699361b4d2f13e0f2c96376b62c88b1dbc1",
+      "beforeHash": "76f2312fec0276c54e3ae774e7b5f05cd8616c86f86701c5516b795487853b97",
+      "afterHash": "76f2312fec0276c54e3ae774e7b5f05cd8616c86f86701c5516b795487853b97",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:44:32Z",
+        "source": "Owner-authorized unattended batch q6624–q6663. Review 3d129a8b4c99d55ae83b97725b8f1c1f2df8b7b3. docs/evidence/bank-review/q6624-q6663.json. Sheet SHA-256 1d8bc7cca1ec12770fd7edba8d73b534796af0975c7d50b2a600aa5e459ef7e6."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Pubertal uterine hypoplasia"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6635",
+      "candidateSHA256": "c33a545e96f5cf9ae9cf804328a8c0ccf644171c954b7790490c7663a2e7fb51",
+      "original": "26db971f92d40c62633247fee9ee24ce9904435430eca38ade14551a28935654",
+      "beforeHash": "11d496e155e77b6eedc0554c70e13f33c3b1a00f2859cf71a11b95cb6e3d3054",
+      "afterHash": "11d496e155e77b6eedc0554c70e13f33c3b1a00f2859cf71a11b95cb6e3d3054",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:44:32Z",
+        "source": "Owner-authorized unattended batch q6624–q6663. Review 3d129a8b4c99d55ae83b97725b8f1c1f2df8b7b3. docs/evidence/bank-review/q6624-q6663.json. Sheet SHA-256 1d8bc7cca1ec12770fd7edba8d73b534796af0975c7d50b2a600aa5e459ef7e6."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "1.00"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6639",
+      "candidateSHA256": "e95dc46a6baa76268ac8c0b6e61de8da87ca1f3cc229bf15cdb5083e22f60d70",
+      "original": "e9ad35f7d640ffa03a984a65ce7a29ffc63065e38ddc723b148c0602b12c9129",
+      "beforeHash": "aec578511f0a2df255b379620e0b69a809378882f39048bc51d7dcdef7086b66",
+      "afterHash": "aec578511f0a2df255b379620e0b69a809378882f39048bc51d7dcdef7086b66",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:44:32Z",
+        "source": "Owner-authorized unattended batch q6624–q6663. Review 3d129a8b4c99d55ae83b97725b8f1c1f2df8b7b3. docs/evidence/bank-review/q6624-q6663.json. Sheet SHA-256 1d8bc7cca1ec12770fd7edba8d73b534796af0975c7d50b2a600aa5e459ef7e6."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Impaired platelet activation"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6640",
+      "candidateSHA256": "b25c99e428a25e13fb8d1456f4639cfcdaaa0132feea6e2a27cb0c6ab40e07cc",
+      "original": "cfa22242a522d3937cd5d156c0d4682102729d3088a31fb0e31b59c02ecae8d6",
+      "beforeHash": "1df9688326175d7877d2242f5a59f252f58514f06d13fd0ff6edbb369db104d4",
+      "afterHash": "1df9688326175d7877d2242f5a59f252f58514f06d13fd0ff6edbb369db104d4",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:44:32Z",
+        "source": "Owner-authorized unattended batch q6624–q6663. Review 3d129a8b4c99d55ae83b97725b8f1c1f2df8b7b3. docs/evidence/bank-review/q6624-q6663.json. Sheet SHA-256 1d8bc7cca1ec12770fd7edba8d73b534796af0975c7d50b2a600aa5e459ef7e6."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "“Could we find a board you can identify and store separately? We can also plan how to clear a space before you cook.”"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6642",
+      "candidateSHA256": "ab3d8cfdc95f6d4b74789d9023dcb2d151c952d725c6ee14f11a7ce41b59ab71",
+      "original": "b2a67e6e9cebcec826df9e3e5c6f3a23a6cfbd13100eef0f61d0c0cdb0f6f26d",
+      "beforeHash": "0187b3c4a35831f985a32aaaf9f07675d8f72f86c5f17d9af64401be98d939bb",
+      "afterHash": "0187b3c4a35831f985a32aaaf9f07675d8f72f86c5f17d9af64401be98d939bb",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:44:32Z",
+        "source": "Owner-authorized unattended batch q6624–q6663. Review 3d129a8b4c99d55ae83b97725b8f1c1f2df8b7b3. docs/evidence/bank-review/q6624-q6663.json. Sheet SHA-256 1d8bc7cca1ec12770fd7edba8d73b534796af0975c7d50b2a600aa5e459ef7e6."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Seminal vesicle"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6647",
+      "candidateSHA256": "998401e88e6fee915f557e407c5383aff60f155d16bb91f23492e53927da97f0",
+      "original": "c343bfb96563f8fcc886bce15b66eca66e16d9ba25fce32c8481684429e66d73",
+      "beforeHash": "3e8edd69848f3c0931bc37fd9e7863d63b0614ddf0c4b10c22c11256deeecdd3",
+      "afterHash": "3e8edd69848f3c0931bc37fd9e7863d63b0614ddf0c4b10c22c11256deeecdd3",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:44:32Z",
+        "source": "Owner-authorized unattended batch q6624–q6663. Review 3d129a8b4c99d55ae83b97725b8f1c1f2df8b7b3. docs/evidence/bank-review/q6624-q6663.json. Sheet SHA-256 1d8bc7cca1ec12770fd7edba8d73b534796af0975c7d50b2a600aa5e459ef7e6."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Apical to nuclei; signal retained"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6674",
+      "candidateSHA256": "0051bd58baaaa312212493438bdf34e0be8f1f40d4d12706c099815c9fb99167",
+      "original": "9b73e6238b737fd98e94ca1d61593cccfde0f4c0331c6b361342207cd735f58e",
+      "beforeHash": "32751fe9960815dc011fe008f9f474c8cd4044ae30a51ab37aab94d49ab64179",
+      "afterHash": "32751fe9960815dc011fe008f9f474c8cd4044ae30a51ab37aab94d49ab64179",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:57:43Z",
+        "source": "Owner-authorized unattended batch q6664–q6703. Review 11b4c08bce661fa326c40ee157eca4d46310c770. docs/evidence/bank-review/q6664-q6703.json. Sheet SHA-256 f5b3d9a6db921d808ec4a53868e2bdb285f57691f7df30cb1c847dc01900927d."
+      },
+      "unchangedAnswer": {
+        "answer": "A",
+        "text": "Bacilli within viable dermis"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6678",
+      "candidateSHA256": "bf757ee9960d93c372e1e1e5b1da1985359d535598d0cfd0e7685491d3f13196",
+      "original": "f831cd7ad90cea1e04abc03773aa7dd5814d08d66a261011b4efdc3b9e777d35",
+      "beforeHash": "09173341411136c1cd34c709016a5f356ecfdb024f0fb142d51966a141f9260f",
+      "afterHash": "09173341411136c1cd34c709016a5f356ecfdb024f0fb142d51966a141f9260f",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:57:43Z",
+        "source": "Owner-authorized unattended batch q6664–q6703. Review 11b4c08bce661fa326c40ee157eca4d46310c770. docs/evidence/bank-review/q6664-q6703.json. Sheet SHA-256 f5b3d9a6db921d808ec4a53868e2bdb285f57691f7df30cb1c847dc01900927d."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "Phenazopyridine"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6679",
+      "candidateSHA256": "521dc0fbf6756174e47b75f1cdbccdf72f3913c853c070012fd68ec413162ab5",
+      "original": "b6f17e2557ef821380b010a503f1929746a74d265ee1508d08432804227e5635",
+      "beforeHash": "3ed33341a3a6582b845ce1aba459a5cbfb247c9f1f4f2c5b1f21b43114f63382",
+      "afterHash": "3ed33341a3a6582b845ce1aba459a5cbfb247c9f1f4f2c5b1f21b43114f63382",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:57:43Z",
+        "source": "Owner-authorized unattended batch q6664–q6703. Review 11b4c08bce661fa326c40ee157eca4d46310c770. docs/evidence/bank-review/q6664-q6703.json. Sheet SHA-256 f5b3d9a6db921d808ec4a53868e2bdb285f57691f7df30cb1c847dc01900927d."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Loss across an injured epithelial surface"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6680",
+      "candidateSHA256": "15d793a6b572f3f0fc08bbdcaa6bc8ced5622aaa68fbbef48be439cb746a881b",
+      "original": "8a9427bf1c93357f6077fa3a8cfd37d4211a04149a22d8a7c8657b6896804ebc",
+      "beforeHash": "f28c02a99b6dab86384f92641217eab61f2b17cd53f50b908ab19f329ad4e10c",
+      "afterHash": "f28c02a99b6dab86384f92641217eab61f2b17cd53f50b908ab19f329ad4e10c",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:57:43Z",
+        "source": "Owner-authorized unattended batch q6664–q6703. Review 11b4c08bce661fa326c40ee157eca4d46310c770. docs/evidence/bank-review/q6664-q6703.json. Sheet SHA-256 f5b3d9a6db921d808ec4a53868e2bdb285f57691f7df30cb1c847dc01900927d."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Individual intake linked to dental outcomes"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6684",
+      "candidateSHA256": "e73e728cd716640fa37f84451dfe3ab3db347cd5deed1bb2f90e50a5b9bfb386",
+      "original": "f8ec2bacf3ffd7f6e0804e30d135f3863d5a7b048579114990416e8e90264eef",
+      "beforeHash": "030d447e53950ebc33ce868f97a465cf6c5a7d787b67263661e686620f521473",
+      "afterHash": "030d447e53950ebc33ce868f97a465cf6c5a7d787b67263661e686620f521473",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:57:43Z",
+        "source": "Owner-authorized unattended batch q6664–q6703. Review 11b4c08bce661fa326c40ee157eca4d46310c770. docs/evidence/bank-review/q6664-q6703.json. Sheet SHA-256 f5b3d9a6db921d808ec4a53868e2bdb285f57691f7df30cb1c847dc01900927d."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "31 mm Hg"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6685",
+      "candidateSHA256": "1a63314dd222321640769b6a655c972ef7064ba237a3754db6ce50c1711abd85",
+      "original": "649d3f4ddea3c637817a388cb3a662b2c000d619c03dbafa14932321228349d6",
+      "beforeHash": "348e57a7cc49933dc5d576e6ee8e4989bd5f8ff41d9baea3d92665d9505b2b28",
+      "afterHash": "348e57a7cc49933dc5d576e6ee8e4989bd5f8ff41d9baea3d92665d9505b2b28",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:57:43Z",
+        "source": "Owner-authorized unattended batch q6664–q6703. Review 11b4c08bce661fa326c40ee157eca4d46310c770. docs/evidence/bank-review/q6664-q6703.json. Sheet SHA-256 f5b3d9a6db921d808ec4a53868e2bdb285f57691f7df30cb1c847dc01900927d."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Posterior to the hilum; lower ratio"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6687",
+      "candidateSHA256": "bf3e63ceed80122b7ce59380d6b90e3dd7f54b0913b8306e219ece48c200a2b3",
+      "original": "f31f070f4313db889b39aa8b4a0d605f6db52f5fa1e5e49eb6a660f8daaab3f2",
+      "beforeHash": "99952034637d3673bd6754099b501be471d00efa5eaf87c9a8ad44458903f22d",
+      "afterHash": "99952034637d3673bd6754099b501be471d00efa5eaf87c9a8ad44458903f22d",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:57:43Z",
+        "source": "Owner-authorized unattended batch q6664–q6703. Review 11b4c08bce661fa326c40ee157eca4d46310c770. docs/evidence/bank-review/q6664-q6703.json. Sheet SHA-256 f5b3d9a6db921d808ec4a53868e2bdb285f57691f7df30cb1c847dc01900927d."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "Ulnar nerve traction at the elbow"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6693",
+      "candidateSHA256": "bcd886bd5bd50530b4edfb20e91478cd454432ad6f3f54eaa70bab6635390b8e",
+      "original": "6c2215c84a64ac28d8e42d6b4ea813db484a9b9a8841ac0f2b81f328951e0eb1",
+      "beforeHash": "774ba05cfc8074add71c75d62421135af242c7f3392c93ba22fba99f1c184f87",
+      "afterHash": "774ba05cfc8074add71c75d62421135af242c7f3392c93ba22fba99f1c184f87",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:57:43Z",
+        "source": "Owner-authorized unattended batch q6664–q6703. Review 11b4c08bce661fa326c40ee157eca4d46310c770. docs/evidence/bank-review/q6664-q6703.json. Sheet SHA-256 f5b3d9a6db921d808ec4a53868e2bdb285f57691f7df30cb1c847dc01900927d."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Nasal mucosal uptake"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6702",
+      "candidateSHA256": "65a75cf8f13422a234726afec6eceb3d81c041c7916890f9ffc8d8d251eea88c",
+      "original": "a6f6279dbcd83b89270d8e03b0276fb9488ea06c6e26b37d0999667f7e7d6622",
+      "beforeHash": "696ad66d0d73c74e7c1fb60a577b05bd16367b091c6ab4c6206e1c56aaf67930",
+      "afterHash": "696ad66d0d73c74e7c1fb60a577b05bd16367b091c6ab4c6206e1c56aaf67930",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T08:57:43Z",
+        "source": "Owner-authorized unattended batch q6664–q6703. Review 11b4c08bce661fa326c40ee157eca4d46310c770. docs/evidence/bank-review/q6664-q6703.json. Sheet SHA-256 f5b3d9a6db921d808ec4a53868e2bdb285f57691f7df30cb1c847dc01900927d."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "Fine bilateral granularity; smaller increment"
+      },
+      "sourceReview": {
+        "file": "../fresh-reader-v2-teaching.json",
+        "sha256": "d9ed430aa03e50a5097294a422eb59e39b6edcd69a49851f435fc4f21e594e95"
+      }
+    },
+    {
+      "id": "q6705",
+      "candidateSHA256": "0d1fe0ab7a5f613b9bf54ef170ed895a4627b6cfcb59ed07e7a0b34baba589bf",
+      "original": "855a380836863e9a612b86e2d5cb83a7912bb94681bda41bd103b968eb0b8b9e",
+      "beforeHash": "9c8d080c68050b50f08542f58f45fa0eff7d61ef96d907af02db2055161b0187",
+      "afterHash": "e2bfe069e829b81fe718e1b1a1722c1f0ef1edb9a716414c451f68dc4e6aec61",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T09:07:18Z",
+        "source": "Owner-authorized unattended batch q6704–q6743. Review 70894b52f5e55b006a14fdadaff103e030ad90fd. docs/evidence/bank-review/q6704-q6743.json. Sheet SHA-256 c1887b3c885f9fcc228f9b35f0cd4173c96b29839909d0061212d90e0e6c21a6."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "“We can withdraw it from teaching now. I’ll contact the library and confirm that with you.”"
+      },
+      "sourceReview": {
+        "file": "../latest-06-v2/fresh-teaching.json",
+        "sha256": "19cd0713883eb355e9977bd00d06d4173c83d0c8f35a6661d15c98e020009c89"
+      }
+    },
+    {
+      "id": "q6711",
+      "candidateSHA256": "5a9be906b1d123c6991073f14549f0f676b961617e9fe844a61a091e16d49e17",
+      "original": "3f67dac129429212fa4fb3a40f77c5d1ec4ec4090dd515930641541574abbace",
+      "beforeHash": "d1c3ce9fc485ed12e00bcbc916ce91f15836e6122fca56a265fbbe54cee957a8",
+      "afterHash": "d1c3ce9fc485ed12e00bcbc916ce91f15836e6122fca56a265fbbe54cee957a8",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T09:07:18Z",
+        "source": "Owner-authorized unattended batch q6704–q6743. Review 70894b52f5e55b006a14fdadaff103e030ad90fd. docs/evidence/bank-review/q6704-q6743.json. Sheet SHA-256 c1887b3c885f9fcc228f9b35f0cd4173c96b29839909d0061212d90e0e6c21a6."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Increased, decreased"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6713",
+      "candidateSHA256": "510341d7e467a68cdae8642d42f998d1840aaf85899fa481a784484c0bcd05f0",
+      "original": "5d1955756ab209fc66c52c36a9291460fb6e0e2bbaf6e09b975f6f4a1cfd22e9",
+      "beforeHash": "f601db7f0df17e5d010c6501f0819a0d282cbabdde0712e6476490ec785b55b4",
+      "afterHash": "f601db7f0df17e5d010c6501f0819a0d282cbabdde0712e6476490ec785b55b4",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T09:07:18Z",
+        "source": "Owner-authorized unattended batch q6704–q6743. Review 70894b52f5e55b006a14fdadaff103e030ad90fd. docs/evidence/bank-review/q6704-q6743.json. Sheet SHA-256 c1887b3c885f9fcc228f9b35f0cd4173c96b29839909d0061212d90e0e6c21a6."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Premature enzyme release"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6714",
+      "candidateSHA256": "adc0fe85882766c35dd7851dbd80819aac4fadc0131facd3292616372b6c662f",
+      "original": "435ec12b1bd06351ca9c227a0478a4610bdef6159fdcb1cfc2ced8ac65408d9c",
+      "beforeHash": "540967ceecd8fd717a2b1e076039f33e9b0c5c34b95849afc9fafdb9b32dfeb3",
+      "afterHash": "540967ceecd8fd717a2b1e076039f33e9b0c5c34b95849afc9fafdb9b32dfeb3",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T09:07:18Z",
+        "source": "Owner-authorized unattended batch q6704–q6743. Review 70894b52f5e55b006a14fdadaff103e030ad90fd. docs/evidence/bank-review/q6704-q6743.json. Sheet SHA-256 c1887b3c885f9fcc228f9b35f0cd4173c96b29839909d0061212d90e0e6c21a6."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Premenstrual progesterone of 9 ng/mL"
+      },
+      "sourceReview": {
+        "file": "../latest-06-v2/fresh-teaching.json",
+        "sha256": "19cd0713883eb355e9977bd00d06d4173c83d0c8f35a6661d15c98e020009c89"
+      }
+    },
+    {
+      "id": "q6724",
+      "candidateSHA256": "d9a0c423255fbcba33e01d8333abcb29b58955b14333c4b2f112f452d1bcf638",
+      "original": "17a04e1adecc20454621ee90bd64cd3dac48e6c7e6a1833186d2e07529526520",
+      "beforeHash": "10878015b659ffee7d0aa5502fd68ecdb266c9d2e3bbdf24b7866c004cc02b3c",
+      "afterHash": "10878015b659ffee7d0aa5502fd68ecdb266c9d2e3bbdf24b7866c004cc02b3c",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T09:07:18Z",
+        "source": "Owner-authorized unattended batch q6704–q6743. Review 70894b52f5e55b006a14fdadaff103e030ad90fd. docs/evidence/bank-review/q6704-q6743.json. Sheet SHA-256 c1887b3c885f9fcc228f9b35f0cd4173c96b29839909d0061212d90e0e6c21a6."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Periureteral inflammatory entrapment"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6727",
+      "candidateSHA256": "cb340b7a0efa66fe2eb277607bd64d0226dafbedc32fe48600526fe47de1afd9",
+      "original": "ca842bf6e75409a7f9b307e46eebe00918a196dd19adfd070af0c883a4f0e1ad",
+      "beforeHash": "13e54b76cd3ce5875cab755678475760e5197535ee6b4497ff4e00a2680a7b6d",
+      "afterHash": "13e54b76cd3ce5875cab755678475760e5197535ee6b4497ff4e00a2680a7b6d",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T09:07:18Z",
+        "source": "Owner-authorized unattended batch q6704–q6743. Review 70894b52f5e55b006a14fdadaff103e030ad90fd. docs/evidence/bank-review/q6704-q6743.json. Sheet SHA-256 c1887b3c885f9fcc228f9b35f0cd4173c96b29839909d0061212d90e0e6c21a6."
+      },
+      "unchangedAnswer": {
+        "answer": "A",
+        "text": "Equally likely"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6729",
+      "candidateSHA256": "3e14e51dff17b58bff91a12cc14513ec55c595b5e45599c6f1fff1a2cb2e7993",
+      "original": "b6676b07e3c903951335eaa6eb1420eb798bcde21a3de397950d47e97d28e27b",
+      "beforeHash": "75cbf03f0ee42519388e1b1ad98ebf959889fcb58a9780bf6139f2ca24889d04",
+      "afterHash": "75cbf03f0ee42519388e1b1ad98ebf959889fcb58a9780bf6139f2ca24889d04",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T09:07:18Z",
+        "source": "Owner-authorized unattended batch q6704–q6743. Review 70894b52f5e55b006a14fdadaff103e030ad90fd. docs/evidence/bank-review/q6704-q6743.json. Sheet SHA-256 c1887b3c885f9fcc228f9b35f0cd4173c96b29839909d0061212d90e0e6c21a6."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Compensatory exon skipping"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6734",
+      "candidateSHA256": "e4887b24ed60ae98c69fc080e6cf323f046395f9f714fc91c208208cdd855742",
+      "original": "754bf66e31348ba06eccef3aaa3f9ff0d28c6a8f570beaef3a67ec9517877583",
+      "beforeHash": "8931b7a7ce866e55189567bac1730369c9b7b1e5a8604f7a83526ddd8c5aa0db",
+      "afterHash": "8931b7a7ce866e55189567bac1730369c9b7b1e5a8604f7a83526ddd8c5aa0db",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T09:07:18Z",
+        "source": "Owner-authorized unattended batch q6704–q6743. Review 70894b52f5e55b006a14fdadaff103e030ad90fd. docs/evidence/bank-review/q6704-q6743.json. Sheet SHA-256 c1887b3c885f9fcc228f9b35f0cd4173c96b29839909d0061212d90e0e6c21a6."
+      },
+      "unchangedAnswer": {
+        "answer": "A",
+        "text": "Decline in estradiol"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6741",
+      "candidateSHA256": "a370311e2f853c5cdd7a68a037969260a586dc7c4bbe623b3a26d573a2070cc7",
+      "original": "c863a1c797fb129bd628d5ad2424994218a0518afdbde9f66ffb7caa67589f86",
+      "beforeHash": "1260e5e8aa46363031bb91be9d0be1bc5a300da9da33c098f7b953c746f11ae4",
+      "afterHash": "1260e5e8aa46363031bb91be9d0be1bc5a300da9da33c098f7b953c746f11ae4",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T09:07:18Z",
+        "source": "Owner-authorized unattended batch q6704–q6743. Review 70894b52f5e55b006a14fdadaff103e030ad90fd. docs/evidence/bank-review/q6704-q6743.json. Sheet SHA-256 c1887b3c885f9fcc228f9b35f0cd4173c96b29839909d0061212d90e0e6c21a6."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Increased overnight urine production"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6742",
+      "candidateSHA256": "8b1414c65102a37b9f1f935d4e5fbccd2c8dbfe910b85b4696173d70f7311ae1",
+      "original": "262a7f04027fff955c69e7c6d7700fbeb0a9d65e76d11456c77da5186cb44716",
+      "beforeHash": "7d2c50d2b832e7b93fc62987d4dafd002a5476cdd65d1a7970d80e5fdd806284",
+      "afterHash": "7d2c50d2b832e7b93fc62987d4dafd002a5476cdd65d1a7970d80e5fdd806284",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T09:07:18Z",
+        "source": "Owner-authorized unattended batch q6704–q6743. Review 70894b52f5e55b006a14fdadaff103e030ad90fd. docs/evidence/bank-review/q6704-q6743.json. Sheet SHA-256 c1887b3c885f9fcc228f9b35f0cd4173c96b29839909d0061212d90e0e6c21a6."
+      },
+      "unchangedAnswer": {
+        "answer": "A",
+        "text": "Both decrease"
+      },
+      "sourceReview": {
+        "file": "../bundle-guide-b1-b18/supplement-independent.json",
+        "sha256": "e5fac2456046e73a02e5a888b76af7ab2d6ee8876d2c719286d77f89bd9894e8"
+      }
+    },
+    {
+      "id": "q6779",
+      "candidateSHA256": "836ede6b2deab2ff99797dc981bd8421d800c97a49bf4790d4e7d77783c5067c",
+      "original": "4446097540ce97c8c262ffd01a141ab8ebbec766a8f41b774798102609aba77f",
+      "beforeHash": "3ce99ff9ae2621bb7b7aeccf8db6a09e8edfa45c210231d2515b02a5c7a1ebf4",
+      "afterHash": "4cef0c4650a211f05e3ec3d17fb4e9ea187b9490c6efd69c9dbb7024b5d6e3a5",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T09:21:15Z",
+        "source": "Owner-authorized unattended batch q6744–q6783. Review 4a6fb8b24ef5183b78ea1bda97d1bd3086c70b7a. docs/evidence/bank-review/q6744-q6783.json. Sheet SHA-256 f89b29c45ada5779dfad7af23b582f2d2c3f95cbccfbe444ce40ec07ce79f807."
+      },
+      "unchangedAnswer": {
+        "answer": "B",
+        "text": "Speaker K"
+      },
+      "sourceReview": {
+        "file": "../latest-06-v2/fresh-teaching.json",
+        "sha256": "19cd0713883eb355e9977bd00d06d4173c83d0c8f35a6661d15c98e020009c89"
+      }
+    },
+    {
+      "id": "q6789",
+      "candidateSHA256": "07263297c3dc78d1809b381b288bd62ecafabea3566eff8e70b15c41a1327316",
+      "original": "8744a8a1e49b5f4908dd533573fb4f2a4c33e3781bba037615108e69b4d6ef0e",
+      "beforeHash": "1a3f7fb6aa265231e23bf9bf86ae03d890476b9b0bf2f4581a9ba580cde96326",
+      "afterHash": "1a3f7fb6aa265231e23bf9bf86ae03d890476b9b0bf2f4581a9ba580cde96326",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T09:30:50Z",
+        "source": "Owner-authorized unattended batch q6784–q6823. Review 2a4e49098ef74926f036365934b7b8e621f4876e. docs/evidence/bank-review/q6784-q6823.json. Sheet SHA-256 3bd9b74dc688f5bb205e98326eedd671f981b3da866063fcb2d39ea49c58f540."
+      },
+      "unchangedAnswer": {
+        "answer": "A",
+        "text": "Distal left sixth arch artery"
+      },
+      "sourceReview": {
+        "file": "../latest-06-v2/fresh-teaching.json",
+        "sha256": "19cd0713883eb355e9977bd00d06d4173c83d0c8f35a6661d15c98e020009c89"
+      }
+    },
+    {
+      "id": "q6835",
+      "candidateSHA256": "8110c478868ec0a44143b1a0005e4923bff7ddc0ef50259d0be0e50b85ea3360",
+      "original": "2ff30f4ab3c743760d6672cc118b61fc935b395646a10cb4d826d0c100823c85",
+      "beforeHash": "10e2c9c026e144bab54b6a7e70f792574da7ff67ffa5def06f89eddb4221489b",
+      "afterHash": "de17f6f68f41189264a906ae2481edff2c478971076c6ee98e33c7361d4ac689",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T09:41:40Z",
+        "source": "Owner-authorized unattended batch q6824–q6863. Review a5741bf8fd98aea56ef93c189b1f73ae515897b6. docs/evidence/bank-review/q6824-q6863.json. Sheet SHA-256 02bc90f0c5496dc9f388dd74e019e898cd0443eb90a39ad77c54e442306dcf79."
+      },
+      "unchangedAnswer": {
+        "answer": "D",
+        "text": "1.20 kcal/min"
+      },
+      "sourceReview": {
+        "file": "../latest-07-v1/fresh-teaching.json",
+        "sha256": "15e247c4a9ac45c38dc3f93e586095229ebaa1addbf8e64f08a0a29b7b6fd087"
+      }
+    },
+    {
+      "id": "q6887",
+      "candidateSHA256": "4255331da1f8871626649a27acbba948243cc0f1785498fcd56c11cacfd1ab6b",
+      "original": "6cef5fe741735b81f1b494c6088f7f398d890faec56261a53d8cd9a23c48d272",
+      "beforeHash": "89b8de9f49f9407c47c054cfad4accc7761b94ed09a403c3e27cddfdf57d59b8",
+      "afterHash": "62f010d1f5ac3d8edcb383a8e64db430f2ec4798e43e3879674068ba19b8f1c9",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T09:51:33Z",
+        "source": "Owner-authorized unattended batch q6864–q6903. Review 9aeebc2635b9aaf55ce6cc042aac1228a2b4551f. docs/evidence/bank-review/q6864-q6903.json. Sheet SHA-256 76a713bf7ebb949588df349edd5cdecf6d86905dd72ac80ca9837317043de983."
+      },
+      "unchangedAnswer": {
+        "answer": "E",
+        "text": "Tapered crescent cells, membrane skeleton"
+      },
+      "sourceReview": {
+        "file": "../latest-07-v1/fresh-teaching.json",
+        "sha256": "15e247c4a9ac45c38dc3f93e586095229ebaa1addbf8e64f08a0a29b7b6fd087"
+      }
+    },
+    {
+      "id": "q7005",
+      "candidateSHA256": "a68442274e66384a3af51163092b152b8fc99074d388797466795f0a932236d3",
+      "original": "1e31fa29836f34810666dddf296aa7edaa36eeb34d9c7c0564c485dbf942a484",
+      "beforeHash": "d2fd959a5b49e5b780e7896c35c74841a9a93349baf0a2d1fd53ef3b86ef6195",
+      "afterHash": "d2fd959a5b49e5b780e7896c35c74841a9a93349baf0a2d1fd53ef3b86ef6195",
+      "priorApproval": {
+        "reviewedBy": "FirstPass editorial review (Codex)",
+        "reviewedAt": "2026-11-20T10:21:32Z",
+        "source": "Owner-authorized unattended batch q6984–q7023. Review b5d16767a556f2a168f6a18b0aa942407ca09b63. docs/evidence/bank-review/q6984-q7023.json. Sheet SHA-256 4a74ff4849a1d5e6f8a7d4e20bf502302585a4f1d19bc9676bf7b8ca70c1722f."
+      },
+      "unchangedAnswer": {
+        "answer": "C",
+        "text": "Increases by 25 mL"
+      },
+      "sourceReview": {
+        "file": "../latest-08-v1/fresh-teaching.json",
+        "sha256": "c5de3197a9e08b086affcba604225e378fdc3e7f25068d148d0c11e8ae61900c"
+      }
+    }
+  ]
+}
