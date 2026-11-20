@@ -145,6 +145,17 @@
     node("studyLock").addEventListener("click", function () { node("Lock").click(); });
     node("studyEnd").addEventListener("click", function () { node("EndBlock").click(); });
 
+    node("itemPane").addEventListener("focusin", function (event) {
+      if (viewport.matches || !event.target.matches(".ITSMCOptionMarker:focus-visible, .strikeout-btn:focus-visible")) return;
+      var matrix = event.target.closest("html.study-session .s1-option-grid");
+      if (!matrix) return;
+      // Native focus scrolling considers a control underneath a sticky header
+      // visible. Reveal its row using the height of the actual wrapped labels.
+      var rowTop = event.target.closest(".its-item-tr").getBoundingClientRect().top;
+      var covered = matrix.querySelector(".s1-option-head").getBoundingClientRect().bottom - rowTop;
+      if (covered > 0) event.currentTarget.scrollTop -= Math.ceil(covered);
+    });
+
     function dismissOutside(event) {
       if (openDisclosure && !openDisclosure.panel.contains(event.target) &&
           !openDisclosure.trigger.contains(event.target)) closeDisclosure(false);

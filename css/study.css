@@ -22,6 +22,15 @@
   /* A short value starts beside its paired interpretation, even when the
      interpretation wraps across several lines. */
   html.study-session .its-item-tr[data-letter] .s1-option-cells { align-items: flex-start; }
+  html.study-session .s1-option-head {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    padding-block: .25em;
+    background: var(--ground);
+    border-bottom: 1px solid var(--row-alt);
+    cursor: default;
+  }
 }
 
 @media (max-width: 1023px) {

@@ -1684,6 +1684,83 @@ test('the 125% laptop Study matrix aligns the first line of each answer and acce
   assert.deepEqual(await page.evaluate(() => S1.state.get().answers), { q5352: 'D' });
 });
 
+test('the laptop Study matrix keeps its column headings over the lower answers across a Labs lookup', async () => {
+  await openLaptopBankQuestion('q5352');
+  await page.click('#Tools');
+  await page.click('#tools-zoom');
+  await page.getByRole('menuitem', { name: '125%', exact: true }).click();
+  const item = page.locator('#itemPane');
+  const matrix = item.locator('.s1-option-grid');
+  const header = matrix.locator('.s1-option-head');
+  const offset = () => item.evaluate((pane) => pane.scrollTop);
+  const top = (element) => element.evaluate((el) => el.getBoundingClientRect().top);
+  const matrixTop = await top(matrix);
+  assert.ok(matrixTop > await top(item), 'the vignette and figure must come before the matrix');
+  assert.ok(await top(header) >= matrixTop - 1, 'the headings must start with the matrix');
+
+  await item.evaluate((pane) => { pane.scrollTop = pane.scrollHeight - pane.clientHeight - 25; });
+  const savedScroll = await offset();
+  assert.ok(savedScroll > 0);
+  assert.ok(await top(matrix) < await top(item), 'the original header position must be scrolled away');
+  const lowerRow = matrix.locator('.its-item-tr[data-letter="D"]');
+  const compare = async () => {
+    const pane = await item.boundingBox();
+    const band = await header.boundingBox();
+    assert.ok(band.y >= pane.y - 1 && band.y + band.height <= pane.y + pane.height + 1,
+      'column headings must be fully visible while comparing the lower rows');
+    const columns = (row) => row.locator('.s1-option-cell').evaluateAll((cells) =>
+      cells.map((cell) => { const rect = cell.getBoundingClientRect(); return rect.left + rect.width / 2; })
+    );
+    const [headings, values] = await Promise.all([columns(header), columns(lowerRow)]);
+    assert.equal(headings.length, 2);
+    assert.ok(headings.every((center, i) => Math.abs(center - values[i]) <= 3),
+      'each visible heading must stay over its own answer column');
+    assert.ok(await top(lowerRow) >= band.y + band.height, 'the sticky band must leave row D clickable');
+  };
+  await compare();
+  await lowerRow.locator('.s1-option-cell').nth(1).click();
+  assert.equal(await page.isChecked('#opt-q5352-D'), true);
+  assert.equal(await offset(), savedScroll, 'clicking the visible row must not move the viewport');
+  const assertReturn = async () => {
+    assert.equal(await page.isVisible('#labsPane'), false);
+    assert.equal(await page.isChecked('#opt-q5352-D'), true);
+    assert.equal(await page.evaluate(() => S1.state.current().id), 'q5352');
+    assert.equal(await offset(), savedScroll);
+    await compare();
+  };
+  await page.click('#LabValues');
+  await page.fill('#labSearch', 'sodium');
+  await page.locator('#labBody mark').first().waitFor();
+  await page.keyboard.press('Escape');
+  await assertReturn();
+
+  await page.click('#LabValues');
+  await page.click('#labsClose');
+  await assertReturn();
+
+  // Chromium can move radio focus upward into the sticky band without
+  // scrolling: the target is technically in the viewport yet obscured.
+  await lowerRow.locator('.s1-option-cell').nth(1).click();
+  await page.keyboard.press('ArrowUp');
+  await page.keyboard.press('ArrowUp');
+  const assertExposedFocus = async (control) => {
+    const hit = await control.evaluate((el) => {
+      const rect = el.getBoundingClientRect();
+      const band = el.closest('.s1-option-grid').querySelector('.s1-option-head').getBoundingClientRect();
+      const center = document.elementFromPoint(rect.left + rect.width / 2, rect.top + rect.height / 2);
+      return el === document.activeElement && rect.top >= band.bottom - 1 && el.contains(center);
+    });
+    assert.ok(hit, 'the focused matrix control must remain visible and reachable underneath its heading');
+  };
+  await assertExposedFocus(page.locator('#opt-q5352-B'));
+  await page.keyboard.press('Tab');
+  await assertExposedFocus(matrix.locator('.strikeout-btn[data-letter="B"]'));
+
+  await item.evaluate((pane) => { pane.scrollTop = 0; });
+  assert.ok(Math.abs(await top(matrix) - matrixTop) <= 1);
+  assert.ok(await top(header) >= matrixTop - 1, 'the headings must release the reading area above the matrix');
+});
+
 test('the laptop Study pressure-gradient exhibit leaves every vignette line readable', async () => {
   await openPressureGradientQuestion();
   const viewer = page.locator('.s1-media-viewer');
