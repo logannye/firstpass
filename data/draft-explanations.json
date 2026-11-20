@@ -2,5 +2,2030 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q7344",
+      "questionHash": "3400245b04ad8f4cd25fde241684f65e4d2dad9da703e7b3f1ce4ca6b71bf1c4",
+      "parts": {
+        "point": "In pituitary disease, a tropic hormone must be interpreted against the stimulus exerted by low target-gland hormone. TSH can be within its reference interval despite central hypothyroidism.",
+        "right": "The postoperative ACTH concentration is low when a fall in cortisol should disinhibit ACTH release. TSH is likewise inappropriately normal for the low free T4. The pattern supports new central dysfunction of both axes.",
+        "wrong": {
+          "A": "A low free T4 ordinarily increases TSH. A TSH within range is inappropriate in this setting.",
+          "C": "Primary thyroid failure would usually increase TSH substantially and does not explain low cortisol with low ACTH.",
+          "D": "The thyroid interpretation fits, but primary adrenal failure should increase ACTH.",
+          "E": "Loss of both target hormones should increase both tropic hormones when pituitary responses are intact."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In pituitary disease, a tropic hormone must be interpreted against the stimulus exerted by low target-gland hormone. TSH can be within its reference interval despite central hypothyroidism.",
+          "page": 343,
+          "note": "First Aid 2026 p. 343, describes hypopituitarism after pituitary surgery. Endocrine Society guidance interprets low free T4 with low, normal or mildly elevated TSH in pituitary disease and uses morning cortisol to assess adrenal reserve: https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism."
+        },
+        {
+          "part": "right",
+          "statement": "The postoperative ACTH concentration is low when a fall in cortisol should disinhibit ACTH release. TSH is likewise inappropriately normal for the low free T4. The pattern supports new central dysfunction of both axes.",
+          "page": 343,
+          "note": "First Aid 2026 p. 343, describes hypopituitarism after pituitary surgery. Endocrine Society guidance interprets low free T4 with low, normal or mildly elevated TSH in pituitary disease and uses morning cortisol to assess adrenal reserve: https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A low free T4 ordinarily increases TSH. A TSH within range is inappropriate in this setting.",
+          "page": 343,
+          "note": "First Aid 2026 p. 343, describes hypopituitarism after pituitary surgery. Endocrine Society guidance interprets low free T4 with low, normal or mildly elevated TSH in pituitary disease and uses morning cortisol to assess adrenal reserve: https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Primary thyroid failure would usually increase TSH substantially and does not explain low cortisol with low ACTH.",
+          "page": 343,
+          "note": "First Aid 2026 p. 343, describes hypopituitarism after pituitary surgery. Endocrine Society guidance interprets low free T4 with low, normal or mildly elevated TSH in pituitary disease and uses morning cortisol to assess adrenal reserve: https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The thyroid interpretation fits, but primary adrenal failure should increase ACTH.",
+          "page": 343,
+          "note": "First Aid 2026 p. 343, describes hypopituitarism after pituitary surgery. Endocrine Society guidance interprets low free T4 with low, normal or mildly elevated TSH in pituitary disease and uses morning cortisol to assess adrenal reserve: https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Loss of both target hormones should increase both tropic hormones when pituitary responses are intact.",
+          "page": 343,
+          "note": "First Aid 2026 p. 343, describes hypopituitarism after pituitary surgery. Endocrine Society guidance interprets low free T4 with low, normal or mildly elevated TSH in pituitary disease and uses morning cortisol to assess adrenal reserve: https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism."
+        }
+      ]
+    },
+    {
+      "id": "q7345",
+      "questionHash": "6dcf7947cbd65f2f84d07abfee2a547713963ae2fa5bb946449e5adeb92d1802",
+      "parts": {
+        "point": "Available carbohydrate includes sugars and digestible starch. The amount eaten depends on both composition and the number of servings in the meal.",
+        "right": "Two servings of X supply 2 × (3 + 15) = 36 g of available carbohydrate, which exceeds the usual bowl. One serving of Y supplies 3 + 22 = 25 g, which falls below it. Human small-intestinal enzymes do not convert cellulose to absorbable monosaccharides.",
+        "wrong": {
+          "A": "This would fit one serving of each cereal. Two servings of X provide 36 g.",
+          "B": "The proposed Y bowl contains 25 g, below the usual 30 g.",
+          "C": "Per serving X contains less available carbohydrate than Y. The planned X bowl contains twice as many servings.",
+          "E": "The products have equal listed sugars and total carbohydrate per serving. Fiber content and serving counts differ."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Available carbohydrate includes sugars and digestible starch. The amount eaten depends on both composition and the number of servings in the meal.",
+          "page": 381,
+          "note": "First Aid 2026 p. 381, describes small-intestinal transport of monosaccharides. FDA explains label serving sizes and distinguishes total carbohydrate, dietary fiber and total sugars: https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label. The measured amounts and digestibility are supplied."
+        },
+        {
+          "part": "right",
+          "statement": "Two servings of X supply 2 × (3 + 15) = 36 g of available carbohydrate, which exceeds the usual bowl. One serving of Y supplies 3 + 22 = 25 g, which falls below it. Human small-intestinal enzymes do not convert cellulose to absorbable monosaccharides.",
+          "page": 381,
+          "note": "First Aid 2026 p. 381, describes small-intestinal transport of monosaccharides. FDA explains label serving sizes and distinguishes total carbohydrate, dietary fiber and total sugars: https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label. The measured amounts and digestibility are supplied."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This would fit one serving of each cereal. Two servings of X provide 36 g.",
+          "page": 381,
+          "note": "First Aid 2026 p. 381, describes small-intestinal transport of monosaccharides. FDA explains label serving sizes and distinguishes total carbohydrate, dietary fiber and total sugars: https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label. The measured amounts and digestibility are supplied."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The proposed Y bowl contains 25 g, below the usual 30 g.",
+          "page": 381,
+          "note": "First Aid 2026 p. 381, describes small-intestinal transport of monosaccharides. FDA explains label serving sizes and distinguishes total carbohydrate, dietary fiber and total sugars: https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label. The measured amounts and digestibility are supplied."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Per serving X contains less available carbohydrate than Y. The planned X bowl contains twice as many servings.",
+          "page": 381,
+          "note": "First Aid 2026 p. 381, describes small-intestinal transport of monosaccharides. FDA explains label serving sizes and distinguishes total carbohydrate, dietary fiber and total sugars: https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label. The measured amounts and digestibility are supplied."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The products have equal listed sugars and total carbohydrate per serving. Fiber content and serving counts differ.",
+          "page": 381,
+          "note": "First Aid 2026 p. 381, describes small-intestinal transport of monosaccharides. FDA explains label serving sizes and distinguishes total carbohydrate, dietary fiber and total sugars: https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label. The measured amounts and digestibility are supplied."
+        }
+      ]
+    },
+    {
+      "id": "q7346",
+      "questionHash": "83bc12e6e19efa427f82fefbe76526f902e3fe17b12a5cb0316a1666f4a72138",
+      "parts": {
+        "point": "Longstanding catheter bacteriuria can coexist with a new urinary pathogen. Pair current symptoms and independently collected specimens before attributing the systemic illness.",
+        "right": "Klebsiella is recovered from separate blood draws and urine from the new catheter during a syndrome compatible with pyelonephritis. Enterococcus was detected previously without symptoms and now only on the removed device. A urinary source is supported, although cultures alone do not prove direction of travel.",
+        "wrong": {
+          "A": "Neither current blood set contains Enterococcus.",
+          "B": "Independent blood cultures, new-catheter urine and focal symptoms all support a true infection.",
+          "D": "Both organisms on the prior device do not establish both in blood.",
+          "E": "The illness began before the exchange and blood cultures repeatedly grew the same organism."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Longstanding catheter bacteriuria can coexist with a new urinary pathogen. Pair current symptoms and independently collected specimens before attributing the systemic illness.",
+          "page": 619,
+          "note": "First Aid 2026 p. 619, covers acute pyelonephritis. IDSA catheter-associated UTI guidance distinguishes asymptomatic bacteriuria from symptomatic infection and recommends obtaining urine from a freshly replaced catheter when indicated: https://doi.org/10.1086/650482."
+        },
+        {
+          "part": "right",
+          "statement": "Klebsiella is recovered from separate blood draws and urine from the new catheter during a syndrome compatible with pyelonephritis. Enterococcus was detected previously without symptoms and now only on the removed device. A urinary source is supported, although cultures alone do not prove direction of travel.",
+          "page": 619,
+          "note": "First Aid 2026 p. 619, covers acute pyelonephritis. IDSA catheter-associated UTI guidance distinguishes asymptomatic bacteriuria from symptomatic infection and recommends obtaining urine from a freshly replaced catheter when indicated: https://doi.org/10.1086/650482."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Neither current blood set contains Enterococcus.",
+          "page": 619,
+          "note": "First Aid 2026 p. 619, covers acute pyelonephritis. IDSA catheter-associated UTI guidance distinguishes asymptomatic bacteriuria from symptomatic infection and recommends obtaining urine from a freshly replaced catheter when indicated: https://doi.org/10.1086/650482."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Independent blood cultures, new-catheter urine and focal symptoms all support a true infection.",
+          "page": 619,
+          "note": "First Aid 2026 p. 619, covers acute pyelonephritis. IDSA catheter-associated UTI guidance distinguishes asymptomatic bacteriuria from symptomatic infection and recommends obtaining urine from a freshly replaced catheter when indicated: https://doi.org/10.1086/650482."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Both organisms on the prior device do not establish both in blood.",
+          "page": 619,
+          "note": "First Aid 2026 p. 619, covers acute pyelonephritis. IDSA catheter-associated UTI guidance distinguishes asymptomatic bacteriuria from symptomatic infection and recommends obtaining urine from a freshly replaced catheter when indicated: https://doi.org/10.1086/650482."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The illness began before the exchange and blood cultures repeatedly grew the same organism.",
+          "page": 619,
+          "note": "First Aid 2026 p. 619, covers acute pyelonephritis. IDSA catheter-associated UTI guidance distinguishes asymptomatic bacteriuria from symptomatic infection and recommends obtaining urine from a freshly replaced catheter when indicated: https://doi.org/10.1086/650482."
+        }
+      ]
+    },
+    {
+      "id": "q7347",
+      "questionHash": "5bb98d8b1f7b65b5131670f0c48a853045688e553e287a343113e2d6327480c8",
+      "parts": {
+        "point": "Parathyroid secretion responds principally to ionized extracellular calcium. The total concentration also includes calcium bound to albumin and other solutes.",
+        "right": "The citrate-exposed patient has low ionized calcium and reduced calcium-sensing receptor stimulation, favoring increased PTH. In the patient losing albumin, the measured free calcium is normal despite low total calcium. The total measurement alone provides no additional PTH stimulus.",
+        "wrong": {
+          "A": "The equal total calcium values conceal different free calcium concentrations.",
+          "B": "Citrate lowered the measured free calcium in the second patient, creating a stimulus for PTH secretion.",
+          "D": "Loss of bound calcium lowers the total concentration while the directly measured free value remains in range."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Parathyroid secretion responds principally to ionized extracellular calcium. The total concentration also includes calcium bound to albumin and other solutes.",
+          "page": 336,
+          "note": "First Aid 2026 pp. 336, 337, describe the PTH response to reduced free calcium, calcium binding to albumin and the distinct calcium fractions. The two direct measurements and normal magnesium are stipulated."
+        },
+        {
+          "part": "right",
+          "statement": "The citrate-exposed patient has low ionized calcium and reduced calcium-sensing receptor stimulation, favoring increased PTH. In the patient losing albumin, the measured free calcium is normal despite low total calcium. The total measurement alone provides no additional PTH stimulus.",
+          "page": 336,
+          "note": "First Aid 2026 pp. 336, 337, describe the PTH response to reduced free calcium, calcium binding to albumin and the distinct calcium fractions. The two direct measurements and normal magnesium are stipulated."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The equal total calcium values conceal different free calcium concentrations.",
+          "page": 336,
+          "note": "First Aid 2026 pp. 336, 337, describe the PTH response to reduced free calcium, calcium binding to albumin and the distinct calcium fractions. The two direct measurements and normal magnesium are stipulated."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Loss of bound calcium lowers the total concentration while the directly measured free value remains in range.",
+          "page": 336,
+          "note": "First Aid 2026 pp. 336, 337, describe the PTH response to reduced free calcium, calcium binding to albumin and the distinct calcium fractions. The two direct measurements and normal magnesium are stipulated."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Citrate lowered the measured free calcium in the second patient, creating a stimulus for PTH secretion.",
+          "page": 336,
+          "note": "First Aid 2026 pp. 336, 337, describe the PTH response to reduced free calcium, calcium binding to albumin and the distinct calcium fractions. The two direct measurements and normal magnesium are stipulated."
+        }
+      ]
+    },
+    {
+      "id": "q7348",
+      "questionHash": "f7b4cda97426cd14ebbe613070c561694d86c7b652bf51a10427749905e8a5dd",
+      "parts": {
+        "point": "Fractional sodium excretion is the fraction of the filtered load that appears in urine. A smaller fraction of a larger filtered load can correspond to greater absolute urinary sodium loss.",
+        "right": "Fractional excretion falls from 2.7% to 2.1%. Sodium excretion increases from approximately 4.0 × 0.027 = 0.108 mmol/min to 6.5 × 0.021 = 0.137 mmol/min. The fraction reabsorbed also increases, from 97.3% to 97.9%.",
+        "wrong": {
+          "A": "The fall in fractional excretion increases the fraction reabsorbed, while the rise in filtered load is large enough to increase the absolute urine sodium excretion.",
+          "B": "The fraction reabsorbed increases, but multiplying each excreted fraction by the corresponding filtered load shows that absolute sodium excretion also increases.",
+          "C": "The mass excreted per minute rises, but the fraction reabsorbed is one minus the fraction excreted and also rises."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Fractional sodium excretion is the fraction of the filtered load that appears in urine. A smaller fraction of a larger filtered load can correspond to greater absolute urinary sodium loss.",
+          "page": 620,
+          "note": "First Aid 2026 pp. 620, 626, cover fractional sodium excretion during acute kidney injury and the inhibition of salt transport by loop diuretics. Pépin et al. analyzed fractional sodium indices during AKI and diuretic use, PMID 17900456: https://pubmed.ncbi.nlm.nih.gov/17900456/. The excreted amount is the fractional excretion multiplied by the filtered load measured in this hypothetical clearance study."
+        },
+        {
+          "part": "right",
+          "statement": "Fractional excretion falls from 2.7% to 2.1%. Sodium excretion increases from approximately 4.0 × 0.027 = 0.108 mmol/min to 6.5 × 0.021 = 0.137 mmol/min. The fraction reabsorbed also increases, from 97.3% to 97.9%.",
+          "page": 620,
+          "note": "First Aid 2026 pp. 620, 626, cover fractional sodium excretion during acute kidney injury and the inhibition of salt transport by loop diuretics. Pépin et al. analyzed fractional sodium indices during AKI and diuretic use, PMID 17900456: https://pubmed.ncbi.nlm.nih.gov/17900456/. The excreted amount is the fractional excretion multiplied by the filtered load measured in this hypothetical clearance study."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The fall in fractional excretion increases the fraction reabsorbed, while the rise in filtered load is large enough to increase the absolute urine sodium excretion.",
+          "page": 620,
+          "note": "First Aid 2026 pp. 620, 626, cover fractional sodium excretion during acute kidney injury and the inhibition of salt transport by loop diuretics. Pépin et al. analyzed fractional sodium indices during AKI and diuretic use, PMID 17900456: https://pubmed.ncbi.nlm.nih.gov/17900456/. The excreted amount is the fractional excretion multiplied by the filtered load measured in this hypothetical clearance study."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The fraction reabsorbed increases, but multiplying each excreted fraction by the corresponding filtered load shows that absolute sodium excretion also increases.",
+          "page": 620,
+          "note": "First Aid 2026 pp. 620, 626, cover fractional sodium excretion during acute kidney injury and the inhibition of salt transport by loop diuretics. Pépin et al. analyzed fractional sodium indices during AKI and diuretic use, PMID 17900456: https://pubmed.ncbi.nlm.nih.gov/17900456/. The excreted amount is the fractional excretion multiplied by the filtered load measured in this hypothetical clearance study."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The mass excreted per minute rises, but the fraction reabsorbed is one minus the fraction excreted and also rises.",
+          "page": 620,
+          "note": "First Aid 2026 pp. 620, 626, cover fractional sodium excretion during acute kidney injury and the inhibition of salt transport by loop diuretics. Pépin et al. analyzed fractional sodium indices during AKI and diuretic use, PMID 17900456: https://pubmed.ncbi.nlm.nih.gov/17900456/. The excreted amount is the fractional excretion multiplied by the filtered load measured in this hypothetical clearance study."
+        }
+      ]
+    },
+    {
+      "id": "q7349",
+      "questionHash": "5ad59dc5b7d928c2352f4ac34eb937042eb435c6f7418f4bdd957814dc9614ef",
+      "parts": {
+        "point": "An estate representative’s record-access rights and a surviving caregiver’s ability to receive information relevant to prior involvement have different scopes.",
+        "right": "The son’s identity and appointment can be verified for his formal records request. The clinician can separately address the daughter’s insulin question within her documented role and the patient’s known preferences.",
+        "wrong": {
+          "A": "Verification would establish the son’s role, but kinship does not give the daughter the same right to a record copy.",
+          "B": "Sibling agreement is not the basis for acting as estate representative or receiving care-relevant information.",
+          "C": "This overlooks the independent permitted route for discussing information relevant to the daughter’s documented involvement.",
+          "D": "The verified representative can exercise access rights relevant to the representation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An estate representative’s record-access rights and a surviving caregiver’s ability to receive information relevant to prior involvement have different scopes.",
+          "page": null,
+          "note": "HHS explains the rights of a deceased person’s authorized representative and the permitted disclosure of relevant information to others previously involved in care: https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/health-information-of-deceased-individuals/index.html. The appointment and applicable local authority are stated in the case."
+        },
+        {
+          "part": "right",
+          "statement": "The son’s identity and appointment can be verified for his formal records request. The clinician can separately address the daughter’s insulin question within her documented role and the patient’s known preferences.",
+          "page": null,
+          "note": "HHS explains the rights of a deceased person’s authorized representative and the permitted disclosure of relevant information to others previously involved in care: https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/health-information-of-deceased-individuals/index.html. The appointment and applicable local authority are stated in the case."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Verification would establish the son’s role, but kinship does not give the daughter the same right to a record copy.",
+          "page": null,
+          "note": "HHS explains the rights of a deceased person’s authorized representative and the permitted disclosure of relevant information to others previously involved in care: https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/health-information-of-deceased-individuals/index.html. The appointment and applicable local authority are stated in the case."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Sibling agreement is not the basis for acting as estate representative or receiving care-relevant information.",
+          "page": null,
+          "note": "HHS explains the rights of a deceased person’s authorized representative and the permitted disclosure of relevant information to others previously involved in care: https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/health-information-of-deceased-individuals/index.html. The appointment and applicable local authority are stated in the case."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This overlooks the independent permitted route for discussing information relevant to the daughter’s documented involvement.",
+          "page": null,
+          "note": "HHS explains the rights of a deceased person’s authorized representative and the permitted disclosure of relevant information to others previously involved in care: https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/health-information-of-deceased-individuals/index.html. The appointment and applicable local authority are stated in the case."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The verified representative can exercise access rights relevant to the representation.",
+          "page": null,
+          "note": "HHS explains the rights of a deceased person’s authorized representative and the permitted disclosure of relevant information to others previously involved in care: https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/health-information-of-deceased-individuals/index.html. The appointment and applicable local authority are stated in the case."
+        }
+      ]
+    },
+    {
+      "id": "q7350",
+      "questionHash": "e05ce36dac3b6d08347df9c759033966990eabfb63ccdf744f828388bea041f1",
+      "parts": {
+        "point": "A corrected address protects future reminders, but an already prepared mailing must be handled separately.",
+        "right": "The clinician can provide the appointment information privately now and contact the mailroom to intercept and redirect the envelope before it leaves. The family has already confirmed where the patient can be reached.",
+        "wrong": {
+          "A": "The scheduler already shows the verified new address. The printed envelope still carries the old one.",
+          "C": "A second copy would coexist with the pending incorrectly addressed one.",
+          "D": "Waiting allows a preventable repeat disclosure and delays a reliable reminder.",
+          "E": "The envelope is still under the clinic’s control. Contacting the cousin would involve someone whom the parent has not authorized."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A corrected address protects future reminders, but an already prepared mailing must be handled separately.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, covers patient-centered interviewing and responding to concerns. The envelope, mailroom status and confirmed address are facts of this case."
+        },
+        {
+          "part": "right",
+          "statement": "The clinician can provide the appointment information privately now and contact the mailroom to intercept and redirect the envelope before it leaves. The family has already confirmed where the patient can be reached.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, covers patient-centered interviewing and responding to concerns. The envelope, mailroom status and confirmed address are facts of this case."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The scheduler already shows the verified new address. The printed envelope still carries the old one.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, covers patient-centered interviewing and responding to concerns. The envelope, mailroom status and confirmed address are facts of this case."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A second copy would coexist with the pending incorrectly addressed one.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, covers patient-centered interviewing and responding to concerns. The envelope, mailroom status and confirmed address are facts of this case."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Waiting allows a preventable repeat disclosure and delays a reliable reminder.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, covers patient-centered interviewing and responding to concerns. The envelope, mailroom status and confirmed address are facts of this case."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The envelope is still under the clinic’s control. Contacting the cousin would involve someone whom the parent has not authorized.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271, covers patient-centered interviewing and responding to concerns. The envelope, mailroom status and confirmed address are facts of this case."
+        }
+      ]
+    },
+    {
+      "id": "q7351",
+      "questionHash": "4a32da49a2dfea648a421b98addd6f8aecc134f192e2b866223188ec505584df",
+      "parts": {
+        "point": "Late new proteinuria, thrombocytopenia and liver injury in chronic hypertension support superimposed preeclampsia. Different features can resolve on different timelines after delivery.",
+        "right": "Protein excretion, platelet count and AST returned near the early-pregnancy values, while pressure returned to her chronic hypertensive range on the original dose. This supports regression of the superimposed syndrome with persistence of baseline hypertension.",
+        "wrong": {
+          "A": "Postpartum pressure remains elevated while AST has normalized.",
+          "B": "Hypertension preceded conception and isolated gestational hypertension does not account for the new laboratory changes.",
+          "C": "Postpartum urinary protein returned to the early low value. The previous hypertension already accounts for the pressure trend.",
+          "D": "The platelet count recovered and neither ongoing hemolysis nor persistent organ dysfunction is shown."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Late new proteinuria, thrombocytopenia and liver injury in chronic hypertension support superimposed preeclampsia. Different features can resolve on different timelines after delivery.",
+          "page": 660,
+          "note": "First Aid 2026 p. 660, describes preeclampsia, end-organ findings and risk from preexisting hypertension. ACOG Practice Bulletin 203 addresses chronic hypertension and superimposed preeclampsia: https://pubmed.ncbi.nlm.nih.gov/30575676/. The longitudinal measurements are hypothetical."
+        },
+        {
+          "part": "right",
+          "statement": "Protein excretion, platelet count and AST returned near the early-pregnancy values, while pressure returned to her chronic hypertensive range on the original dose. This supports regression of the superimposed syndrome with persistence of baseline hypertension.",
+          "page": 660,
+          "note": "First Aid 2026 p. 660, describes preeclampsia, end-organ findings and risk from preexisting hypertension. ACOG Practice Bulletin 203 addresses chronic hypertension and superimposed preeclampsia: https://pubmed.ncbi.nlm.nih.gov/30575676/. The longitudinal measurements are hypothetical."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Postpartum pressure remains elevated while AST has normalized.",
+          "page": 660,
+          "note": "First Aid 2026 p. 660, describes preeclampsia, end-organ findings and risk from preexisting hypertension. ACOG Practice Bulletin 203 addresses chronic hypertension and superimposed preeclampsia: https://pubmed.ncbi.nlm.nih.gov/30575676/. The longitudinal measurements are hypothetical."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Hypertension preceded conception and isolated gestational hypertension does not account for the new laboratory changes.",
+          "page": 660,
+          "note": "First Aid 2026 p. 660, describes preeclampsia, end-organ findings and risk from preexisting hypertension. ACOG Practice Bulletin 203 addresses chronic hypertension and superimposed preeclampsia: https://pubmed.ncbi.nlm.nih.gov/30575676/. The longitudinal measurements are hypothetical."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Postpartum urinary protein returned to the early low value. The previous hypertension already accounts for the pressure trend.",
+          "page": 660,
+          "note": "First Aid 2026 p. 660, describes preeclampsia, end-organ findings and risk from preexisting hypertension. ACOG Practice Bulletin 203 addresses chronic hypertension and superimposed preeclampsia: https://pubmed.ncbi.nlm.nih.gov/30575676/. The longitudinal measurements are hypothetical."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The platelet count recovered and neither ongoing hemolysis nor persistent organ dysfunction is shown.",
+          "page": 660,
+          "note": "First Aid 2026 p. 660, describes preeclampsia, end-organ findings and risk from preexisting hypertension. ACOG Practice Bulletin 203 addresses chronic hypertension and superimposed preeclampsia: https://pubmed.ncbi.nlm.nih.gov/30575676/. The longitudinal measurements are hypothetical."
+        }
+      ]
+    },
+    {
+      "id": "q7352",
+      "questionHash": "24f58c24293b16e8567d57fa96d0679a46dc76bfb83d602a80789ea03ca30cab",
+      "parts": {
+        "point": "Disseminated gonococcal infection can accompany subtle or absent mucosal symptoms. Describe the actual skin lesion and assess the mucosal evidence separately.",
+        "right": "The pictured lesion has a raised dusky center within a red halo. Its center projects above the surrounding skin. The patient can have an asymptomatic mucosal infection even without dysuria. The results do not identify the direction of spread or establish a unique original mucosal site.",
+        "wrong": {
+          "A": "The inference about symptoms fits, but the image has a raised dark center with surrounding redness rather than a flat purpuric spot.",
+          "B": "Both the description and the claimed direction of spread lack support.",
+          "D": "The description fits the image. Absence of genital symptoms cannot demonstrate initial inoculation at the skin lesion."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Disseminated gonococcal infection can accompany subtle or absent mucosal symptoms. Describe the actual skin lesion and assess the mucosal evidence separately.",
+          "page": 140,
+          "note": "First Aid 2026 p. 140, includes gonococcal septic arthritis. CDC describes acral skin findings and often minimally symptomatic mucosal infection in disseminated gonorrhea: https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm. CDC PHIL 6384 identifies the pictured cutaneous lesion: https://phil.cdc.gov/Details.aspx?pid=6384."
+        },
+        {
+          "part": "right",
+          "statement": "The pictured lesion has a raised dusky center within a red halo. Its center projects above the surrounding skin. The patient can have an asymptomatic mucosal infection even without dysuria. The results do not identify the direction of spread or establish a unique original mucosal site.",
+          "page": 140,
+          "note": "First Aid 2026 p. 140, includes gonococcal septic arthritis. CDC describes acral skin findings and often minimally symptomatic mucosal infection in disseminated gonorrhea: https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm. CDC PHIL 6384 identifies the pictured cutaneous lesion: https://phil.cdc.gov/Details.aspx?pid=6384."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The inference about symptoms fits, but the image has a raised dark center with surrounding redness rather than a flat purpuric spot.",
+          "page": 140,
+          "note": "First Aid 2026 p. 140, includes gonococcal septic arthritis. CDC describes acral skin findings and often minimally symptomatic mucosal infection in disseminated gonorrhea: https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm. CDC PHIL 6384 identifies the pictured cutaneous lesion: https://phil.cdc.gov/Details.aspx?pid=6384."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Both the description and the claimed direction of spread lack support.",
+          "page": 140,
+          "note": "First Aid 2026 p. 140, includes gonococcal septic arthritis. CDC describes acral skin findings and often minimally symptomatic mucosal infection in disseminated gonorrhea: https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm. CDC PHIL 6384 identifies the pictured cutaneous lesion: https://phil.cdc.gov/Details.aspx?pid=6384."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The description fits the image. Absence of genital symptoms cannot demonstrate initial inoculation at the skin lesion.",
+          "page": 140,
+          "note": "First Aid 2026 p. 140, includes gonococcal septic arthritis. CDC describes acral skin findings and often minimally symptomatic mucosal infection in disseminated gonorrhea: https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm. CDC PHIL 6384 identifies the pictured cutaneous lesion: https://phil.cdc.gov/Details.aspx?pid=6384."
+        }
+      ]
+    },
+    {
+      "id": "q7353",
+      "questionHash": "6fc8a2bea3d03c8accc5fea4eaa3847846d724f85c237f6a33406c5144a90492",
+      "parts": {
+        "point": "Improved absorption of one macronutrient need not increase the net energy obtained from the complete diet. A balance study can separate those two outcomes.",
+        "right": "With equal dietary energy and unchanged net absorption, total energy loss through the stoma is unchanged. Fat-energy loss fell, so nonfat-energy loss must have risen by an equal amount. These data do not identify how much of the additional loss was protein or carbohydrate.",
+        "wrong": {
+          "A": "Fat and nonfat loss would both fall, increasing total net absorption.",
+          "B": "Expenditure might affect body weight but cannot reconcile two measurements made across the intestinal lumen.",
+          "D": "The diets supply the same essential fatty acids. An energy balance does not diagnose a specific deficiency.",
+          "E": "Higher fat absorption with unchanged nonfat absorption would increase the measured total."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Improved absorption of one macronutrient need not increase the net energy obtained from the complete diet. A balance study can separate those two outcomes.",
+          "page": 382,
+          "note": "First Aid 2026 p. 382, describes the role of bile salts in fat absorption. Jeppesen and Mortensen compared medium-chain and long-chain fat diets after bowel resection and measured whole-diet energy balance, PMID 9824573: https://pubmed.ncbi.nlm.nih.gov/9824573/. The matched essential fatty acids and two-component energy accounting are case assumptions."
+        },
+        {
+          "part": "right",
+          "statement": "With equal dietary energy and unchanged net absorption, total energy loss through the stoma is unchanged. Fat-energy loss fell, so nonfat-energy loss must have risen by an equal amount. These data do not identify how much of the additional loss was protein or carbohydrate.",
+          "page": 382,
+          "note": "First Aid 2026 p. 382, describes the role of bile salts in fat absorption. Jeppesen and Mortensen compared medium-chain and long-chain fat diets after bowel resection and measured whole-diet energy balance, PMID 9824573: https://pubmed.ncbi.nlm.nih.gov/9824573/. The matched essential fatty acids and two-component energy accounting are case assumptions."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Fat and nonfat loss would both fall, increasing total net absorption.",
+          "page": 382,
+          "note": "First Aid 2026 p. 382, describes the role of bile salts in fat absorption. Jeppesen and Mortensen compared medium-chain and long-chain fat diets after bowel resection and measured whole-diet energy balance, PMID 9824573: https://pubmed.ncbi.nlm.nih.gov/9824573/. The matched essential fatty acids and two-component energy accounting are case assumptions."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Expenditure might affect body weight but cannot reconcile two measurements made across the intestinal lumen.",
+          "page": 382,
+          "note": "First Aid 2026 p. 382, describes the role of bile salts in fat absorption. Jeppesen and Mortensen compared medium-chain and long-chain fat diets after bowel resection and measured whole-diet energy balance, PMID 9824573: https://pubmed.ncbi.nlm.nih.gov/9824573/. The matched essential fatty acids and two-component energy accounting are case assumptions."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The diets supply the same essential fatty acids. An energy balance does not diagnose a specific deficiency.",
+          "page": 382,
+          "note": "First Aid 2026 p. 382, describes the role of bile salts in fat absorption. Jeppesen and Mortensen compared medium-chain and long-chain fat diets after bowel resection and measured whole-diet energy balance, PMID 9824573: https://pubmed.ncbi.nlm.nih.gov/9824573/. The matched essential fatty acids and two-component energy accounting are case assumptions."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Higher fat absorption with unchanged nonfat absorption would increase the measured total.",
+          "page": 382,
+          "note": "First Aid 2026 p. 382, describes the role of bile salts in fat absorption. Jeppesen and Mortensen compared medium-chain and long-chain fat diets after bowel resection and measured whole-diet energy balance, PMID 9824573: https://pubmed.ncbi.nlm.nih.gov/9824573/. The matched essential fatty acids and two-component energy accounting are case assumptions."
+        }
+      ]
+    },
+    {
+      "id": "q7354",
+      "questionHash": "240c17c6f952f1b09bd074c2c4cc63c058fd5571b5c907caccb78c940933fa17",
+      "parts": {
+        "point": "Osteoclast counts can rise during long-term alendronate therapy even as total resorptive activity falls.",
+        "right": "An osteoclast requires a sealed contact with bone to acidify a resorption compartment. Large detached osteoclasts contribute to the histologic count while making little contribution to bone resorption. Such cells were observed during long-term alendronate treatment.",
+        "wrong": {
+          "A": "Stronger acid secretion at an active interface favors mineral dissolution and does not explain reduced resorption.",
+          "B": "Deeper new pits would indicate greater excavation at those sites.",
+          "C": "An expanded resorptive membrane would favor activity on the contacted surface.",
+          "E": "A tight seal permits an osteoclast to maintain its acidic resorption compartment."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Osteoclast counts can rise during long-term alendronate therapy even as total resorptive activity falls.",
+          "page": 496,
+          "note": "First Aid 2026 p. 496, Alendronate inhibits osteoclast activity. Human biopsy findings during long-term alendronate treatment: Weinstein et al., https://doi.org/10.1056/NEJMoa0802633."
+        },
+        {
+          "part": "right",
+          "statement": "An osteoclast requires a sealed contact with bone to acidify a resorption compartment. Large detached osteoclasts contribute to the histologic count while making little contribution to bone resorption. Such cells were observed during long-term alendronate treatment.",
+          "page": 496,
+          "note": "First Aid 2026 p. 496, Alendronate inhibits osteoclast activity. Human biopsy findings during long-term alendronate treatment: Weinstein et al., https://doi.org/10.1056/NEJMoa0802633."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Stronger acid secretion at an active interface favors mineral dissolution and does not explain reduced resorption.",
+          "page": 496,
+          "note": "First Aid 2026 p. 496, Alendronate inhibits osteoclast activity. Human biopsy findings during long-term alendronate treatment: Weinstein et al., https://doi.org/10.1056/NEJMoa0802633."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Deeper new pits would indicate greater excavation at those sites.",
+          "page": 496,
+          "note": "First Aid 2026 p. 496, Alendronate inhibits osteoclast activity. Human biopsy findings during long-term alendronate treatment: Weinstein et al., https://doi.org/10.1056/NEJMoa0802633."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "An expanded resorptive membrane would favor activity on the contacted surface.",
+          "page": 496,
+          "note": "First Aid 2026 p. 496, Alendronate inhibits osteoclast activity. Human biopsy findings during long-term alendronate treatment: Weinstein et al., https://doi.org/10.1056/NEJMoa0802633."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A tight seal permits an osteoclast to maintain its acidic resorption compartment.",
+          "page": 496,
+          "note": "First Aid 2026 p. 496, Alendronate inhibits osteoclast activity. Human biopsy findings during long-term alendronate treatment: Weinstein et al., https://doi.org/10.1056/NEJMoa0802633."
+        }
+      ]
+    },
+    {
+      "id": "q7355",
+      "questionHash": "fb1794f5744c8e085e1b0542e61af4174d7f7ce71c75ffdd3cc65565f74d865c",
+      "parts": {
+        "point": "An apparent loss of consciousness with preserved blood pressure, cardiac rhythm and waking EEG during a typical event supports psychogenic pseudosyncope.",
+        "right": "The prior hypotensive episode is compatible with reflex syncope. During the newer, prolonged habitual spell there is no hypotension, bradyarrhythmia, EEG slowing or ictal pattern. These positive features support functional apparent loss of consciousness. They provide no evidence of intentional production.",
+        "wrong": {
+          "A": "A typical absence is brief and ordinarily has ictal generalized spike-and-wave activity, unlike this prolonged event with organized waking activity.",
+          "B": "A cardioinhibitory spell would involve prominent bradycardia or asystole.",
+          "C": "This diagnosis requires a sustained pressure fall after standing, which is absent during the captured attack.",
+          "E": "Vasodepression can explain the prior hypotensive faint but cannot account for maintained arterial pressure and waking EEG during this attack."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An apparent loss of consciousness with preserved blood pressure, cardiac rhythm and waking EEG during a typical event supports psychogenic pseudosyncope.",
+          "page": 583,
+          "note": "First Aid 2026 p. 583, Functional neurologic symptoms are distinguished from intentional production. Tilt recordings supply the positive signs for this particular presentation: https://pubmed.ncbi.nlm.nih.gov/23873974/ and https://pubmed.ncbi.nlm.nih.gov/26561288/."
+        },
+        {
+          "part": "right",
+          "statement": "The prior hypotensive episode is compatible with reflex syncope. During the newer, prolonged habitual spell there is no hypotension, bradyarrhythmia, EEG slowing or ictal pattern. These positive features support functional apparent loss of consciousness. They provide no evidence of intentional production.",
+          "page": 583,
+          "note": "First Aid 2026 p. 583, Functional neurologic symptoms are distinguished from intentional production. Tilt recordings supply the positive signs for this particular presentation: https://pubmed.ncbi.nlm.nih.gov/23873974/ and https://pubmed.ncbi.nlm.nih.gov/26561288/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A typical absence is brief and ordinarily has ictal generalized spike-and-wave activity, unlike this prolonged event with organized waking activity.",
+          "page": 583,
+          "note": "First Aid 2026 p. 583, Functional neurologic symptoms are distinguished from intentional production. Tilt recordings supply the positive signs for this particular presentation: https://pubmed.ncbi.nlm.nih.gov/23873974/ and https://pubmed.ncbi.nlm.nih.gov/26561288/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A cardioinhibitory spell would involve prominent bradycardia or asystole.",
+          "page": 583,
+          "note": "First Aid 2026 p. 583, Functional neurologic symptoms are distinguished from intentional production. Tilt recordings supply the positive signs for this particular presentation: https://pubmed.ncbi.nlm.nih.gov/23873974/ and https://pubmed.ncbi.nlm.nih.gov/26561288/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This diagnosis requires a sustained pressure fall after standing, which is absent during the captured attack.",
+          "page": 583,
+          "note": "First Aid 2026 p. 583, Functional neurologic symptoms are distinguished from intentional production. Tilt recordings supply the positive signs for this particular presentation: https://pubmed.ncbi.nlm.nih.gov/23873974/ and https://pubmed.ncbi.nlm.nih.gov/26561288/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Vasodepression can explain the prior hypotensive faint but cannot account for maintained arterial pressure and waking EEG during this attack.",
+          "page": 583,
+          "note": "First Aid 2026 p. 583, Functional neurologic symptoms are distinguished from intentional production. Tilt recordings supply the positive signs for this particular presentation: https://pubmed.ncbi.nlm.nih.gov/23873974/ and https://pubmed.ncbi.nlm.nih.gov/26561288/."
+        }
+      ]
+    },
+    {
+      "id": "q7356",
+      "questionHash": "d5f1c7f9dbc50fb55b0d8d5a891c2647bd2ee073f6807ac687b61781d5b0feb6",
+      "parts": {
+        "point": "Blood exiting a bicarbonate dialyzer can acquire dissolved carbon dioxide from the dialysate before the blood returns to the lungs.",
+        "right": "The CO₂ increase appears across the active dialyzer and vanishes during bypass. Systemic hypoventilation alone would raise the incoming blood value as well. A high postfilter measurement therefore cannot be interpreted as the patient’s arterial PCO₂.",
+        "wrong": {
+          "A": "Unchanged ventilation does not explain the newly developed gradient across the active filter with the same incoming PCO₂.",
+          "C": "Muscle metabolism occurs in the patient and cannot explain a filter-specific inlet-to-outlet rise.",
+          "D": "A fall in endogenous production would not produce a higher postfilter PCO₂.",
+          "E": "Ultrafiltration was zero in both comparisons."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Blood exiting a bicarbonate dialyzer can acquire dissolved carbon dioxide from the dialysate before the blood returns to the lungs.",
+          "page": 609,
+          "note": "First Aid 2026 p. 609, Carbon dioxide and bicarbonate determine blood pH. Inlet/outlet and dialysate measurements directly demonstrated carbon dioxide loading during bicarbonate dialysis, including a dialysate-bypass comparison: https://pubmed.ncbi.nlm.nih.gov/16266303/. The paired values are constructed examples."
+        },
+        {
+          "part": "right",
+          "statement": "The CO₂ increase appears across the active dialyzer and vanishes during bypass. Systemic hypoventilation alone would raise the incoming blood value as well. A high postfilter measurement therefore cannot be interpreted as the patient’s arterial PCO₂.",
+          "page": 609,
+          "note": "First Aid 2026 p. 609, Carbon dioxide and bicarbonate determine blood pH. Inlet/outlet and dialysate measurements directly demonstrated carbon dioxide loading during bicarbonate dialysis, including a dialysate-bypass comparison: https://pubmed.ncbi.nlm.nih.gov/16266303/. The paired values are constructed examples."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Unchanged ventilation does not explain the newly developed gradient across the active filter with the same incoming PCO₂.",
+          "page": 609,
+          "note": "First Aid 2026 p. 609, Carbon dioxide and bicarbonate determine blood pH. Inlet/outlet and dialysate measurements directly demonstrated carbon dioxide loading during bicarbonate dialysis, including a dialysate-bypass comparison: https://pubmed.ncbi.nlm.nih.gov/16266303/. The paired values are constructed examples."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Muscle metabolism occurs in the patient and cannot explain a filter-specific inlet-to-outlet rise.",
+          "page": 609,
+          "note": "First Aid 2026 p. 609, Carbon dioxide and bicarbonate determine blood pH. Inlet/outlet and dialysate measurements directly demonstrated carbon dioxide loading during bicarbonate dialysis, including a dialysate-bypass comparison: https://pubmed.ncbi.nlm.nih.gov/16266303/. The paired values are constructed examples."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A fall in endogenous production would not produce a higher postfilter PCO₂.",
+          "page": 609,
+          "note": "First Aid 2026 p. 609, Carbon dioxide and bicarbonate determine blood pH. Inlet/outlet and dialysate measurements directly demonstrated carbon dioxide loading during bicarbonate dialysis, including a dialysate-bypass comparison: https://pubmed.ncbi.nlm.nih.gov/16266303/. The paired values are constructed examples."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Ultrafiltration was zero in both comparisons.",
+          "page": 609,
+          "note": "First Aid 2026 p. 609, Carbon dioxide and bicarbonate determine blood pH. Inlet/outlet and dialysate measurements directly demonstrated carbon dioxide loading during bicarbonate dialysis, including a dialysate-bypass comparison: https://pubmed.ncbi.nlm.nih.gov/16266303/. The paired values are constructed examples."
+        }
+      ]
+    },
+    {
+      "id": "q7357",
+      "questionHash": "1cacc0a5f1aedc50c1d044eb5aba4944d08d91cb95fbe5f493efa038f41213ff",
+      "parts": {
+        "point": "A focal echogenic inclusion within the imaged extrahepatic duct can suggest a calculus when seen apart from adjacent flow signals.",
+        "right": "The small bright focus lies within the oblique dark lumen beyond the common hepatic and cystic duct junction. That location supports a suspected common bile duct stone. The nearby color signal marks flow in a neighboring structure. A single frame does not establish impaction or infection.",
+        "wrong": {
+          "A": "Intraluminal gas tends to produce dirty shadowing or reverberation; this single discrete echogenic focus in the mildly expanded duct favors a calculus.",
+          "C": "External compression produces displacement or narrowing at the wall. It does not account for this separate bright focus within the lumen.",
+          "D": "A chain of narrowed and expanded segments would be expected. The image instead shows a localized intraluminal finding.",
+          "E": "A smooth fluid-filled channel with no internal focus would favor this interpretation. The visible oval warrants further evaluation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A focal echogenic inclusion within the imaged extrahepatic duct can suggest a calculus when seen apart from adjacent flow signals.",
+          "page": 403,
+          "note": "First Aid 2026 p. 403, Choledocholithiasis denotes a stone within the common bile duct. Häggström’s original CC0 ultrasound with source interpretation: https://commons.wikimedia.org/wiki/File:Ultrasonography_of_common_bile_duct_stone.jpg."
+        },
+        {
+          "part": "right",
+          "statement": "The small bright focus lies within the oblique dark lumen beyond the common hepatic and cystic duct junction. That location supports a suspected common bile duct stone. The nearby color signal marks flow in a neighboring structure. A single frame does not establish impaction or infection.",
+          "page": 403,
+          "note": "First Aid 2026 p. 403, Choledocholithiasis denotes a stone within the common bile duct. Häggström’s original CC0 ultrasound with source interpretation: https://commons.wikimedia.org/wiki/File:Ultrasonography_of_common_bile_duct_stone.jpg."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Intraluminal gas tends to produce dirty shadowing or reverberation; this single discrete echogenic focus in the mildly expanded duct favors a calculus.",
+          "page": 403,
+          "note": "First Aid 2026 p. 403, Choledocholithiasis denotes a stone within the common bile duct. Häggström’s original CC0 ultrasound with source interpretation: https://commons.wikimedia.org/wiki/File:Ultrasonography_of_common_bile_duct_stone.jpg."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "External compression produces displacement or narrowing at the wall. It does not account for this separate bright focus within the lumen.",
+          "page": 403,
+          "note": "First Aid 2026 p. 403, Choledocholithiasis denotes a stone within the common bile duct. Häggström’s original CC0 ultrasound with source interpretation: https://commons.wikimedia.org/wiki/File:Ultrasonography_of_common_bile_duct_stone.jpg."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A chain of narrowed and expanded segments would be expected. The image instead shows a localized intraluminal finding.",
+          "page": 403,
+          "note": "First Aid 2026 p. 403, Choledocholithiasis denotes a stone within the common bile duct. Häggström’s original CC0 ultrasound with source interpretation: https://commons.wikimedia.org/wiki/File:Ultrasonography_of_common_bile_duct_stone.jpg."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A smooth fluid-filled channel with no internal focus would favor this interpretation. The visible oval warrants further evaluation.",
+          "page": 403,
+          "note": "First Aid 2026 p. 403, Choledocholithiasis denotes a stone within the common bile duct. Häggström’s original CC0 ultrasound with source interpretation: https://commons.wikimedia.org/wiki/File:Ultrasonography_of_common_bile_duct_stone.jpg."
+        }
+      ]
+    },
+    {
+      "id": "q7358",
+      "questionHash": "6a7b45f060b35005f382934f7a1f8bf8571a82795f5c23210a3ec78a2c079dc6",
+      "parts": {
+        "point": "Pancreatic extracts supply enzyme activity and a variable amount of purine. A replacement can provide fewer purines at the same total lipase activity even when its purine content per capsule is higher.",
+        "right": "Four A capsules supply 24,000 lipase units and 8 mg uric acid equivalents. Two B capsules supply the same activity and 6 mg equivalents. A single C capsule would meet the lipase requirement with the fewest pills but would provide 9 mg equivalents. The comparison concerns precursor intake and does not predict the exact change in urinary excretion.",
+        "wrong": {
+          "A": "The purine load is lower, but 12,000 lipase units is half the activity that controls this child’s steatorrhea.",
+          "B": "This supplies the full 24,000 units in one capsule, but increases the purine load from 8 to 9 mg equivalents.",
+          "C": "This delivers 6 mg equivalents but only 18,000 lipase units.",
+          "E": "This doubles the required activity and provides 18 mg uric acid equivalents."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Pancreatic extracts supply enzyme activity and a variable amount of purine. A replacement can provide fewer purines at the same total lipase activity even when its purine content per capsule is higher.",
+          "page": 404,
+          "note": "First Aid 2026 p. 404, Exocrine pancreatic insufficiency can cause steatorrhea. Hyperuricosuria during high-dose pancreatic extract use in children was examined in https://pubmed.ncbi.nlm.nih.gov/934188/. Different enzyme preparations contained differing amounts of purines in https://pubmed.ncbi.nlm.nih.gov/6926538/. The label values and fixed activity requirement are supplied for this case, not product recommendations."
+        },
+        {
+          "part": "right",
+          "statement": "Four A capsules supply 24,000 lipase units and 8 mg uric acid equivalents. Two B capsules supply the same activity and 6 mg equivalents. A single C capsule would meet the lipase requirement with the fewest pills but would provide 9 mg equivalents. The comparison concerns precursor intake and does not predict the exact change in urinary excretion.",
+          "page": 404,
+          "note": "First Aid 2026 p. 404, Exocrine pancreatic insufficiency can cause steatorrhea. Hyperuricosuria during high-dose pancreatic extract use in children was examined in https://pubmed.ncbi.nlm.nih.gov/934188/. Different enzyme preparations contained differing amounts of purines in https://pubmed.ncbi.nlm.nih.gov/6926538/. The label values and fixed activity requirement are supplied for this case, not product recommendations."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The purine load is lower, but 12,000 lipase units is half the activity that controls this child’s steatorrhea.",
+          "page": 404,
+          "note": "First Aid 2026 p. 404, Exocrine pancreatic insufficiency can cause steatorrhea. Hyperuricosuria during high-dose pancreatic extract use in children was examined in https://pubmed.ncbi.nlm.nih.gov/934188/. Different enzyme preparations contained differing amounts of purines in https://pubmed.ncbi.nlm.nih.gov/6926538/. The label values and fixed activity requirement are supplied for this case, not product recommendations."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This supplies the full 24,000 units in one capsule, but increases the purine load from 8 to 9 mg equivalents.",
+          "page": 404,
+          "note": "First Aid 2026 p. 404, Exocrine pancreatic insufficiency can cause steatorrhea. Hyperuricosuria during high-dose pancreatic extract use in children was examined in https://pubmed.ncbi.nlm.nih.gov/934188/. Different enzyme preparations contained differing amounts of purines in https://pubmed.ncbi.nlm.nih.gov/6926538/. The label values and fixed activity requirement are supplied for this case, not product recommendations."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This delivers 6 mg equivalents but only 18,000 lipase units.",
+          "page": 404,
+          "note": "First Aid 2026 p. 404, Exocrine pancreatic insufficiency can cause steatorrhea. Hyperuricosuria during high-dose pancreatic extract use in children was examined in https://pubmed.ncbi.nlm.nih.gov/934188/. Different enzyme preparations contained differing amounts of purines in https://pubmed.ncbi.nlm.nih.gov/6926538/. The label values and fixed activity requirement are supplied for this case, not product recommendations."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This doubles the required activity and provides 18 mg uric acid equivalents.",
+          "page": 404,
+          "note": "First Aid 2026 p. 404, Exocrine pancreatic insufficiency can cause steatorrhea. Hyperuricosuria during high-dose pancreatic extract use in children was examined in https://pubmed.ncbi.nlm.nih.gov/934188/. Different enzyme preparations contained differing amounts of purines in https://pubmed.ncbi.nlm.nih.gov/6926538/. The label values and fixed activity requirement are supplied for this case, not product recommendations."
+        }
+      ]
+    },
+    {
+      "id": "q7359",
+      "questionHash": "0c97cd50f19f98d14c5aab1ccc0ba7accfad82284e038882f2b5b4813d3af9a1",
+      "parts": {
+        "point": "Opposed injured bronchial surfaces may heal together after a long-standing airway foreign body is removed.",
+        "right": "The fixed bridge joining previously injured walls creates a bronchial synechia. The appearance and location identify an adhesion, even when removal of the original foreign body improved symptoms.",
+        "wrong": {
+          "A": "A cast is intraluminal material conforming to the airway. It does not join opposing healed mucosal walls.",
+          "B": "Malacic airway narrowing changes with expiration and would not produce this fixed bridge.",
+          "D": "The examination shows tissue continuous with both walls and no residual object.",
+          "E": "Edema produces swelling of the wall rather than a smooth persistent bridge with two passages."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Opposed injured bronchial surfaces may heal together after a long-standing airway foreign body is removed.",
+          "page": 693,
+          "note": "First Aid 2026 p. 693, Foreign bodies can cause airway obstruction. The documented post-extraction bronchial adhesion and its appearance are reported in https://pubmed.ncbi.nlm.nih.gov/12677601/."
+        },
+        {
+          "part": "right",
+          "statement": "The fixed bridge joining previously injured walls creates a bronchial synechia. The appearance and location identify an adhesion, even when removal of the original foreign body improved symptoms.",
+          "page": 693,
+          "note": "First Aid 2026 p. 693, Foreign bodies can cause airway obstruction. The documented post-extraction bronchial adhesion and its appearance are reported in https://pubmed.ncbi.nlm.nih.gov/12677601/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A cast is intraluminal material conforming to the airway. It does not join opposing healed mucosal walls.",
+          "page": 693,
+          "note": "First Aid 2026 p. 693, Foreign bodies can cause airway obstruction. The documented post-extraction bronchial adhesion and its appearance are reported in https://pubmed.ncbi.nlm.nih.gov/12677601/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Malacic airway narrowing changes with expiration and would not produce this fixed bridge.",
+          "page": 693,
+          "note": "First Aid 2026 p. 693, Foreign bodies can cause airway obstruction. The documented post-extraction bronchial adhesion and its appearance are reported in https://pubmed.ncbi.nlm.nih.gov/12677601/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The examination shows tissue continuous with both walls and no residual object.",
+          "page": 693,
+          "note": "First Aid 2026 p. 693, Foreign bodies can cause airway obstruction. The documented post-extraction bronchial adhesion and its appearance are reported in https://pubmed.ncbi.nlm.nih.gov/12677601/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Edema produces swelling of the wall rather than a smooth persistent bridge with two passages.",
+          "page": 693,
+          "note": "First Aid 2026 p. 693, Foreign bodies can cause airway obstruction. The documented post-extraction bronchial adhesion and its appearance are reported in https://pubmed.ncbi.nlm.nih.gov/12677601/."
+        }
+      ]
+    },
+    {
+      "id": "q7360",
+      "questionHash": "9c316f0a212bde969e0b8fd9043c318994137269879a3be760f20652ac02b44b",
+      "parts": {
+        "point": "Once cGMP synthesis is stopped, its disappearance provides a way to observe reduced hydrolysis independently of ongoing production.",
+        "right": "Sildenafil inhibits PDE5. Starting from the same concentration with synthesis shut off, cGMP should take longer to fall to half its starting value. A concentration measured with active synthesis would instead reflect both formation and removal.",
+        "wrong": {
+          "A": "Accelerated loss would indicate more rapid removal.",
+          "B": "A higher peak during active synthesis could reflect either greater formation or slower removal.",
+          "D": "A smaller peak does not demonstrate reduced hydrolysis and also depends on synthesis.",
+          "E": "The onset of formation does not isolate removal of cGMP after its production has stopped."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Once cGMP synthesis is stopped, its disappearance provides a way to observe reduced hydrolysis independently of ongoing production.",
+          "page": 245,
+          "note": "First Aid 2026 pp. 245, 322, PDE5 inhibitors reduce cGMP hydrolysis and interact with nitrates. Transient cGMP kinetics in primary vascular smooth muscle were examined in https://pubmed.ncbi.nlm.nih.gov/17207606/."
+        },
+        {
+          "part": "right",
+          "statement": "Sildenafil inhibits PDE5. Starting from the same concentration with synthesis shut off, cGMP should take longer to fall to half its starting value. A concentration measured with active synthesis would instead reflect both formation and removal.",
+          "page": 245,
+          "note": "First Aid 2026 pp. 245, 322, PDE5 inhibitors reduce cGMP hydrolysis and interact with nitrates. Transient cGMP kinetics in primary vascular smooth muscle were examined in https://pubmed.ncbi.nlm.nih.gov/17207606/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Accelerated loss would indicate more rapid removal.",
+          "page": 245,
+          "note": "First Aid 2026 pp. 245, 322, PDE5 inhibitors reduce cGMP hydrolysis and interact with nitrates. Transient cGMP kinetics in primary vascular smooth muscle were examined in https://pubmed.ncbi.nlm.nih.gov/17207606/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A higher peak during active synthesis could reflect either greater formation or slower removal.",
+          "page": 245,
+          "note": "First Aid 2026 pp. 245, 322, PDE5 inhibitors reduce cGMP hydrolysis and interact with nitrates. Transient cGMP kinetics in primary vascular smooth muscle were examined in https://pubmed.ncbi.nlm.nih.gov/17207606/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A smaller peak does not demonstrate reduced hydrolysis and also depends on synthesis.",
+          "page": 245,
+          "note": "First Aid 2026 pp. 245, 322, PDE5 inhibitors reduce cGMP hydrolysis and interact with nitrates. Transient cGMP kinetics in primary vascular smooth muscle were examined in https://pubmed.ncbi.nlm.nih.gov/17207606/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The onset of formation does not isolate removal of cGMP after its production has stopped.",
+          "page": 245,
+          "note": "First Aid 2026 pp. 245, 322, PDE5 inhibitors reduce cGMP hydrolysis and interact with nitrates. Transient cGMP kinetics in primary vascular smooth muscle were examined in https://pubmed.ncbi.nlm.nih.gov/17207606/."
+        }
+      ]
+    },
+    {
+      "id": "q7361",
+      "questionHash": "ace4370426ac082f3895560f4d519688a5bb3a2dfe17460f6b56f7ab9ebaff0c",
+      "parts": {
+        "point": "Antigen-specific cellular responses can be detected after vaccination during B-cell depletion, even if circulating vaccine-specific antibody is undetectable.",
+        "right": "The newly demonstrable response of CD8 cells to spike peptides shows antigen-specific T-cell recognition. This assay does not measure neutralization, direct killing of infected cells, or individual clinical protection.",
+        "wrong": {
+          "A": "Neutralization requires functional antibody testing. Peptide-triggered cytokine release by CD8 cells does not demonstrate it.",
+          "B": "The responding cells are CD8 T cells, not class-switching B cells.",
+          "C": "The assay measures cellular cytokine production rather than complement activation.",
+          "E": "The assay contains peptide stimulus but no infected target-cell killing endpoint."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Antigen-specific cellular responses can be detected after vaccination during B-cell depletion, even if circulating vaccine-specific antibody is undetectable.",
+          "page": 446,
+          "note": "First Aid 2026 p. 446, Rituximab targets CD20 on B cells. SARS-CoV-2 antigen-specific T-cell responses in patients receiving rituximab are described in https://pubmed.ncbi.nlm.nih.gov/38019932/. The control and paired observations are stipulated."
+        },
+        {
+          "part": "right",
+          "statement": "The newly demonstrable response of CD8 cells to spike peptides shows antigen-specific T-cell recognition. This assay does not measure neutralization, direct killing of infected cells, or individual clinical protection.",
+          "page": 446,
+          "note": "First Aid 2026 p. 446, Rituximab targets CD20 on B cells. SARS-CoV-2 antigen-specific T-cell responses in patients receiving rituximab are described in https://pubmed.ncbi.nlm.nih.gov/38019932/. The control and paired observations are stipulated."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Neutralization requires functional antibody testing. Peptide-triggered cytokine release by CD8 cells does not demonstrate it.",
+          "page": 446,
+          "note": "First Aid 2026 p. 446, Rituximab targets CD20 on B cells. SARS-CoV-2 antigen-specific T-cell responses in patients receiving rituximab are described in https://pubmed.ncbi.nlm.nih.gov/38019932/. The control and paired observations are stipulated."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The responding cells are CD8 T cells, not class-switching B cells.",
+          "page": 446,
+          "note": "First Aid 2026 p. 446, Rituximab targets CD20 on B cells. SARS-CoV-2 antigen-specific T-cell responses in patients receiving rituximab are described in https://pubmed.ncbi.nlm.nih.gov/38019932/. The control and paired observations are stipulated."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The assay measures cellular cytokine production rather than complement activation.",
+          "page": 446,
+          "note": "First Aid 2026 p. 446, Rituximab targets CD20 on B cells. SARS-CoV-2 antigen-specific T-cell responses in patients receiving rituximab are described in https://pubmed.ncbi.nlm.nih.gov/38019932/. The control and paired observations are stipulated."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The assay contains peptide stimulus but no infected target-cell killing endpoint.",
+          "page": 446,
+          "note": "First Aid 2026 p. 446, Rituximab targets CD20 on B cells. SARS-CoV-2 antigen-specific T-cell responses in patients receiving rituximab are described in https://pubmed.ncbi.nlm.nih.gov/38019932/. The control and paired observations are stipulated."
+        }
+      ]
+    },
+    {
+      "id": "q7362",
+      "questionHash": "bafed52db4659d0bbf45370639d15b20c1eb263e5523132e96e2060a6023a899",
+      "parts": {
+        "point": "The quantity of vitamin D ingested today and the circulating 25-hydroxyvitamin D pool reflect different time scales.",
+        "right": "At a fixed milk volume, the lower cholecalciferol concentration means the infant ingested less that day. Serum 25-hydroxyvitamin D reflects preceding intake, metabolism and stores. A result within the reference range can therefore coexist with a decline in current delivery. These two days cannot establish the infant’s future vitamin D status.",
+        "wrong": {
+          "A": "A serum 25-hydroxyvitamin D concentration does not measure fractional intestinal absorption.",
+          "B": "Equal volumes contained different quantities of cholecalciferol.",
+          "D": "The measured milk cholecalciferol was in the expressed milk before the infant consumed it.",
+          "E": "Current serum 25-hydroxyvitamin D is not a direct measurement of vitamin D in that day’s feed."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The quantity of vitamin D ingested today and the circulating 25-hydroxyvitamin D pool reflect different time scales.",
+          "page": 68,
+          "note": "First Aid 2026 p. 68, Maternal and infant vitamin D physiology. Oberhelman et al. measured maternal serum metabolites, milk cholecalciferol, and infant 25-hydroxyvitamin D under single-dose and daily maternal schedules: https://pubmed.ncbi.nlm.nih.gov/24290111/. The question concerns exposure through milk on a particular day rather than a dosing recommendation."
+        },
+        {
+          "part": "right",
+          "statement": "At a fixed milk volume, the lower cholecalciferol concentration means the infant ingested less that day. Serum 25-hydroxyvitamin D reflects preceding intake, metabolism and stores. A result within the reference range can therefore coexist with a decline in current delivery. These two days cannot establish the infant’s future vitamin D status.",
+          "page": 68,
+          "note": "First Aid 2026 p. 68, Maternal and infant vitamin D physiology. Oberhelman et al. measured maternal serum metabolites, milk cholecalciferol, and infant 25-hydroxyvitamin D under single-dose and daily maternal schedules: https://pubmed.ncbi.nlm.nih.gov/24290111/. The question concerns exposure through milk on a particular day rather than a dosing recommendation."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A serum 25-hydroxyvitamin D concentration does not measure fractional intestinal absorption.",
+          "page": 68,
+          "note": "First Aid 2026 p. 68, Maternal and infant vitamin D physiology. Oberhelman et al. measured maternal serum metabolites, milk cholecalciferol, and infant 25-hydroxyvitamin D under single-dose and daily maternal schedules: https://pubmed.ncbi.nlm.nih.gov/24290111/. The question concerns exposure through milk on a particular day rather than a dosing recommendation."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Equal volumes contained different quantities of cholecalciferol.",
+          "page": 68,
+          "note": "First Aid 2026 p. 68, Maternal and infant vitamin D physiology. Oberhelman et al. measured maternal serum metabolites, milk cholecalciferol, and infant 25-hydroxyvitamin D under single-dose and daily maternal schedules: https://pubmed.ncbi.nlm.nih.gov/24290111/. The question concerns exposure through milk on a particular day rather than a dosing recommendation."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The measured milk cholecalciferol was in the expressed milk before the infant consumed it.",
+          "page": 68,
+          "note": "First Aid 2026 p. 68, Maternal and infant vitamin D physiology. Oberhelman et al. measured maternal serum metabolites, milk cholecalciferol, and infant 25-hydroxyvitamin D under single-dose and daily maternal schedules: https://pubmed.ncbi.nlm.nih.gov/24290111/. The question concerns exposure through milk on a particular day rather than a dosing recommendation."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Current serum 25-hydroxyvitamin D is not a direct measurement of vitamin D in that day’s feed.",
+          "page": 68,
+          "note": "First Aid 2026 p. 68, Maternal and infant vitamin D physiology. Oberhelman et al. measured maternal serum metabolites, milk cholecalciferol, and infant 25-hydroxyvitamin D under single-dose and daily maternal schedules: https://pubmed.ncbi.nlm.nih.gov/24290111/. The question concerns exposure through milk on a particular day rather than a dosing recommendation."
+        }
+      ]
+    },
+    {
+      "id": "q7363",
+      "questionHash": "bde6a5b96aea59edc68f14beaca11856254f1ae7398f576221e38a39a21c1446",
+      "parts": {
+        "point": "Mechanical disruption of a fragile leukocyte can leave a smudge cell. EBV capsid and nuclear antigen IgG already present before illness document prior infection.",
+        "right": "The purple material trails into pale wisps without a complete cell outline, supporting a disrupted leukocyte. The patient had evidence of previous EBV infection before symptoms began. The cell appearance does not give the cause of this illness.",
+        "wrong": {
+          "A": "The morphology is compatible, but both specific IgG antibodies predated the current symptoms.",
+          "C": "The profile lacks a preserved cell boundary, and the old serologic result conflicts with a new primary infection.",
+          "D": "The serology fits; an intact reactive lymphocyte would retain a recognizable nucleus and surrounding cytoplasm.",
+          "E": "A collection of discrete small granular platelets would not have this trailing chromatin appearance. The antibody history also predates the illness.",
+          "F": "Past infection is supported, but the pictured material is disrupted nuclear material rather than discrete clustered platelets."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Mechanical disruption of a fragile leukocyte can leave a smudge cell. EBV capsid and nuclear antigen IgG already present before illness document prior infection.",
+          "page": 162,
+          "note": "First Aid 2026 pp. 162, 437, EBV-related reactive lymphocytes and smudge-cell morphology in hematology. The original CC0 field is https://commons.wikimedia.org/wiki/File:Smudge_cell_in_a_peripheral_blood_smear.jpg. CDC serologic interpretation: https://www.cdc.gov/epstein-barr/php/laboratories/. A smudge cell has also been documented during infectious mononucleosis: https://pubmed.ncbi.nlm.nih.gov/33598404/."
+        },
+        {
+          "part": "right",
+          "statement": "The purple material trails into pale wisps without a complete cell outline, supporting a disrupted leukocyte. The patient had evidence of previous EBV infection before symptoms began. The cell appearance does not give the cause of this illness.",
+          "page": 162,
+          "note": "First Aid 2026 pp. 162, 437, EBV-related reactive lymphocytes and smudge-cell morphology in hematology. The original CC0 field is https://commons.wikimedia.org/wiki/File:Smudge_cell_in_a_peripheral_blood_smear.jpg. CDC serologic interpretation: https://www.cdc.gov/epstein-barr/php/laboratories/. A smudge cell has also been documented during infectious mononucleosis: https://pubmed.ncbi.nlm.nih.gov/33598404/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The morphology is compatible, but both specific IgG antibodies predated the current symptoms.",
+          "page": 162,
+          "note": "First Aid 2026 p. 162, EBV illness and atypical reactive lymphocytes. CDC describes VCA IgG and EBNA IgG together as evidence of past infection: https://www.cdc.gov/epstein-barr/php/laboratories/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The profile lacks a preserved cell boundary, and the old serologic result conflicts with a new primary infection.",
+          "page": 162,
+          "note": "First Aid 2026 pp. 162, 437, EBV-related reactive lymphocytes and smudge-cell morphology in hematology. The original CC0 field is https://commons.wikimedia.org/wiki/File:Smudge_cell_in_a_peripheral_blood_smear.jpg. CDC serologic interpretation: https://www.cdc.gov/epstein-barr/php/laboratories/. A smudge cell has also been documented during infectious mononucleosis: https://pubmed.ncbi.nlm.nih.gov/33598404/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The serology fits; an intact reactive lymphocyte would retain a recognizable nucleus and surrounding cytoplasm.",
+          "page": 437,
+          "note": "First Aid 2026 p. 437, Smudge cells can appear in CLL. Original CC0 blood micrograph: https://commons.wikimedia.org/wiki/File:Smudge_cell_in_a_peripheral_blood_smear.jpg. A non-CLL infectious case with smudge cells is documented in https://pubmed.ncbi.nlm.nih.gov/33598404/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A collection of discrete small granular platelets would not have this trailing chromatin appearance. The antibody history also predates the illness.",
+          "page": 162,
+          "note": "First Aid 2026 pp. 162, 437, EBV-related reactive lymphocytes and smudge-cell morphology in hematology. The original CC0 field is https://commons.wikimedia.org/wiki/File:Smudge_cell_in_a_peripheral_blood_smear.jpg. CDC serologic interpretation: https://www.cdc.gov/epstein-barr/php/laboratories/. A smudge cell has also been documented during infectious mononucleosis: https://pubmed.ncbi.nlm.nih.gov/33598404/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Past infection is supported, but the pictured material is disrupted nuclear material rather than discrete clustered platelets.",
+          "page": 437,
+          "note": "First Aid 2026 p. 437, Smudge cells can appear in CLL. Original CC0 blood micrograph: https://commons.wikimedia.org/wiki/File:Smudge_cell_in_a_peripheral_blood_smear.jpg. A non-CLL infectious case with smudge cells is documented in https://pubmed.ncbi.nlm.nih.gov/33598404/."
+        }
+      ]
+    },
+    {
+      "id": "q7364",
+      "questionHash": "30665d71f856c573fcd7a66247b7b39bf7d82e1f3c2fa8871f71f5f0dd6aa2fc",
+      "parts": {
+        "point": "Improved expiratory flow after a beta-2 agonist establishes a reversible airway component. A concurrent radiographic abnormality may still require its own explanation.",
+        "right": "Fine markings extend across both lungs, without a large fluid collection or a single region of dense lobar opacification. Albuterol relaxes bronchial smooth muscle, accounting for the airflow response. Neither that response nor the film alone establishes the cause of the parenchymal process.",
+        "wrong": {
+          "B": "The film distribution fits. Albuterol increases airway caliber through beta-2 stimulation; the observed airflow response does not require diuresis.",
+          "C": "A large unilateral effusion would obscure the dependent lung and blunt the relevant costophrenic angle. Both angles are visible here.",
+          "D": "There is no large unilateral effusion and a diuretic effect does not explain the prompt improvement in expiratory flow.",
+          "E": "The drug effect fits the spirometry. The film lacks a solitary dense lobar opacity and shows markings in both lungs.",
+          "F": "The markings extend across both lungs and the drug acts on airway smooth muscle. A focal consolidation treated by diuresis does not fit."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Improved expiratory flow after a beta-2 agonist establishes a reversible airway component. A concurrent radiographic abnormality may still require its own explanation.",
+          "page": 704,
+          "note": "First Aid 2026 p. 704 describes albuterol-mediated bronchial smooth muscle relaxation. The original public-domain chest film and creator’s description identify fine interstitial markings in both lungs: https://commons.wikimedia.org/wiki/File:PCP_CAP_CXR.JPG. The mixed clinical scenario is hypothetical. NIH describes diffuse infiltrates as one possible appearance of PCP: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis."
+        },
+        {
+          "part": "right",
+          "statement": "Fine markings extend across both lungs, without a large fluid collection or a single region of dense lobar opacification. Albuterol relaxes bronchial smooth muscle, accounting for the airflow response. Neither that response nor the film alone establishes the cause of the parenchymal process.",
+          "page": 704,
+          "note": "First Aid 2026 p. 704 describes albuterol-mediated bronchial smooth muscle relaxation. The original public-domain chest film and creator’s description identify fine interstitial markings in both lungs: https://commons.wikimedia.org/wiki/File:PCP_CAP_CXR.JPG. The mixed clinical scenario is hypothetical. NIH describes diffuse infiltrates as one possible appearance of PCP: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The film distribution fits. Albuterol increases airway caliber through beta-2 stimulation; the observed airflow response does not require diuresis.",
+          "page": 704,
+          "note": "First Aid 2026 p. 704 describes albuterol-mediated bronchial smooth muscle relaxation. The original public-domain chest film and creator’s description identify fine interstitial markings in both lungs: https://commons.wikimedia.org/wiki/File:PCP_CAP_CXR.JPG. The mixed clinical scenario is hypothetical. NIH describes diffuse infiltrates as one possible appearance of PCP: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A large unilateral effusion would obscure the dependent lung and blunt the relevant costophrenic angle. Both angles are visible here.",
+          "page": 704,
+          "note": "First Aid 2026 p. 704 describes albuterol-mediated bronchial smooth muscle relaxation. The original public-domain chest film and creator’s description identify fine interstitial markings in both lungs: https://commons.wikimedia.org/wiki/File:PCP_CAP_CXR.JPG. The mixed clinical scenario is hypothetical. NIH describes diffuse infiltrates as one possible appearance of PCP: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "There is no large unilateral effusion and a diuretic effect does not explain the prompt improvement in expiratory flow.",
+          "page": 704,
+          "note": "First Aid 2026 p. 704 describes albuterol-mediated bronchial smooth muscle relaxation. The original public-domain chest film and creator’s description identify fine interstitial markings in both lungs: https://commons.wikimedia.org/wiki/File:PCP_CAP_CXR.JPG. The mixed clinical scenario is hypothetical. NIH describes diffuse infiltrates as one possible appearance of PCP: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The drug effect fits the spirometry. The film lacks a solitary dense lobar opacity and shows markings in both lungs.",
+          "page": 704,
+          "note": "First Aid 2026 p. 704 describes albuterol-mediated bronchial smooth muscle relaxation. The original public-domain chest film and creator’s description identify fine interstitial markings in both lungs: https://commons.wikimedia.org/wiki/File:PCP_CAP_CXR.JPG. The mixed clinical scenario is hypothetical. NIH describes diffuse infiltrates as one possible appearance of PCP: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "The markings extend across both lungs and the drug acts on airway smooth muscle. A focal consolidation treated by diuresis does not fit.",
+          "page": 704,
+          "note": "First Aid 2026 p. 704 describes albuterol-mediated bronchial smooth muscle relaxation. The original public-domain chest film and creator’s description identify fine interstitial markings in both lungs: https://commons.wikimedia.org/wiki/File:PCP_CAP_CXR.JPG. The mixed clinical scenario is hypothetical. NIH describes diffuse infiltrates as one possible appearance of PCP: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis."
+        }
+      ]
+    },
+    {
+      "id": "q7365",
+      "questionHash": "b31ec45c984ec9b09e731b23e9c60a066b932fb8a9343920ea2ff0fcdd8ccc67",
+      "parts": {
+        "point": "Permission for a relative to help with one task can be narrower than permission to disclose the diagnosis or visit record. Ask the adolescent to define the new scope and discuss practical limits.",
+        "right": "The patient can revise her earlier preference. Asking what she wants shared, including what may be apparent from the medication label, lets her authorize a workable pickup plan without assuming access to the rest of her visit.",
+        "wrong": {
+          "A": "She can authorize limited help even if she chooses to keep the diagnosis private. Requiring a diagnostic discussion creates an unnecessary obstacle.",
+          "B": "Disclosure of the diagnosis and schedule exceeds the permission she has expressed so far.",
+          "C": "A partly redacted visit summary can still reveal sensitive details. First establish what this patient actually wants to share.",
+          "E": "Her earlier decision can change. Asking her to select someone else avoids clarifying the help she now requests."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Permission for a relative to help with one task can be narrower than permission to disclose the diagnosis or visit record. Ask the adolescent to define the new scope and discuss practical limits.",
+          "page": 270,
+          "note": "First Aid 2026 p. 270 covers patient confidentiality and consent to disclosure. The case stipulates the governing consent rules. AAP adolescent confidentiality policy supports respecting adolescents’ wishes and discussing potential confidentiality limits: https://doi.org/10.1542/peds.2024-066326. HHS limits disclosures to family helping with care to relevant information: https://www.hhs.gov/hipaa/for-individuals/family-members-friends/index.html."
+        },
+        {
+          "part": "right",
+          "statement": "The patient can revise her earlier preference. Asking what she wants shared, including what may be apparent from the medication label, lets her authorize a workable pickup plan without assuming access to the rest of her visit.",
+          "page": 270,
+          "note": "First Aid 2026 p. 270 covers patient confidentiality and consent to disclosure. The case stipulates the governing consent rules. AAP adolescent confidentiality policy supports respecting adolescents’ wishes and discussing potential confidentiality limits: https://doi.org/10.1542/peds.2024-066326. HHS limits disclosures to family helping with care to relevant information: https://www.hhs.gov/hipaa/for-individuals/family-members-friends/index.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "She can authorize limited help even if she chooses to keep the diagnosis private. Requiring a diagnostic discussion creates an unnecessary obstacle.",
+          "page": 270,
+          "note": "First Aid 2026 p. 270 covers patient confidentiality and consent to disclosure. The case stipulates the governing consent rules. AAP adolescent confidentiality policy supports respecting adolescents’ wishes and discussing potential confidentiality limits: https://doi.org/10.1542/peds.2024-066326. HHS limits disclosures to family helping with care to relevant information: https://www.hhs.gov/hipaa/for-individuals/family-members-friends/index.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Disclosure of the diagnosis and schedule exceeds the permission she has expressed so far.",
+          "page": 270,
+          "note": "First Aid 2026 p. 270 covers patient confidentiality and consent to disclosure. The case stipulates the governing consent rules. AAP adolescent confidentiality policy supports respecting adolescents’ wishes and discussing potential confidentiality limits: https://doi.org/10.1542/peds.2024-066326. HHS limits disclosures to family helping with care to relevant information: https://www.hhs.gov/hipaa/for-individuals/family-members-friends/index.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A partly redacted visit summary can still reveal sensitive details. First establish what this patient actually wants to share.",
+          "page": 270,
+          "note": "First Aid 2026 p. 270 covers patient confidentiality and consent to disclosure. The case stipulates the governing consent rules. AAP adolescent confidentiality policy supports respecting adolescents’ wishes and discussing potential confidentiality limits: https://doi.org/10.1542/peds.2024-066326. HHS limits disclosures to family helping with care to relevant information: https://www.hhs.gov/hipaa/for-individuals/family-members-friends/index.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Her earlier decision can change. Asking her to select someone else avoids clarifying the help she now requests.",
+          "page": 270,
+          "note": "First Aid 2026 p. 270 covers patient confidentiality and consent to disclosure. The case stipulates the governing consent rules. AAP adolescent confidentiality policy supports respecting adolescents’ wishes and discussing potential confidentiality limits: https://doi.org/10.1542/peds.2024-066326. HHS limits disclosures to family helping with care to relevant information: https://www.hhs.gov/hipaa/for-individuals/family-members-friends/index.html."
+        }
+      ]
+    },
+    {
+      "id": "q7366",
+      "questionHash": "771468401be4cf4fa16a5f62c9627728ad661244365e9ec232d222e453afd5c4",
+      "parts": {
+        "point": "A resected physeal bar leaves adjacent epiphyseal and metaphyseal bone surfaces. Interposition is intended to discourage reformation of an osseous tether.",
+        "right": "The fat occupies the space where the bony bridge was removed. Keeping the raw surfaces apart can allow the remaining functional physis to contribute growth. Interposition does not guarantee restoration of normal alignment or growth.",
+        "wrong": {
+          "A": "The fat graft is not a replacement population of growth-plate chondrocytes.",
+          "B": "The fracture has already united. Soft fat provides no rigid fixation of fragments.",
+          "C": "Interposition does not immediately change the orientation of the segments. Subsequent growth and any separate correction determine alignment.",
+          "D": "Compression across remaining viable cartilage is not the aim of bar excision and could impede growth."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A resected physeal bar leaves adjacent epiphyseal and metaphyseal bone surfaces. Interposition is intended to discourage reformation of an osseous tether.",
+          "page": 467,
+          "note": "First Aid 2026 p. 467 relates longitudinal growth to endochondral ossification. The clinical series https://pubmed.ncbi.nlm.nih.gov/2250063/ describes resection and fat interposition for established partial physeal arrest. This concerns a resected bar, not prophylactic fat at an acute fracture."
+        },
+        {
+          "part": "right",
+          "statement": "The fat occupies the space where the bony bridge was removed. Keeping the raw surfaces apart can allow the remaining functional physis to contribute growth. Interposition does not guarantee restoration of normal alignment or growth.",
+          "page": 467,
+          "note": "First Aid 2026 p. 467 relates longitudinal growth to endochondral ossification. The clinical series https://pubmed.ncbi.nlm.nih.gov/2250063/ describes resection and fat interposition for established partial physeal arrest. This concerns a resected bar, not prophylactic fat at an acute fracture."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The fat graft is not a replacement population of growth-plate chondrocytes.",
+          "page": 467,
+          "note": "First Aid 2026 p. 467 relates longitudinal growth to endochondral ossification. The clinical series https://pubmed.ncbi.nlm.nih.gov/2250063/ describes resection and fat interposition for established partial physeal arrest. This concerns a resected bar, not prophylactic fat at an acute fracture."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The fracture has already united. Soft fat provides no rigid fixation of fragments.",
+          "page": 467,
+          "note": "First Aid 2026 p. 467 relates longitudinal growth to endochondral ossification. The clinical series https://pubmed.ncbi.nlm.nih.gov/2250063/ describes resection and fat interposition for established partial physeal arrest. This concerns a resected bar, not prophylactic fat at an acute fracture."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Interposition does not immediately change the orientation of the segments. Subsequent growth and any separate correction determine alignment.",
+          "page": 467,
+          "note": "First Aid 2026 p. 467 relates longitudinal growth to endochondral ossification. The clinical series https://pubmed.ncbi.nlm.nih.gov/2250063/ describes resection and fat interposition for established partial physeal arrest. This concerns a resected bar, not prophylactic fat at an acute fracture."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Compression across remaining viable cartilage is not the aim of bar excision and could impede growth.",
+          "page": 467,
+          "note": "First Aid 2026 p. 467 relates longitudinal growth to endochondral ossification. The clinical series https://pubmed.ncbi.nlm.nih.gov/2250063/ describes resection and fat interposition for established partial physeal arrest. This concerns a resected bar, not prophylactic fat at an acute fracture."
+        }
+      ]
+    },
+    {
+      "id": "q7367",
+      "questionHash": "fb768eeb161e33bced43bf64a87eab981ab238f0f6bf664ab06da208320a6286",
+      "parts": {
+        "point": "A replacement changes intake by the difference between foods, while a new snack contributes its whole portion. Account for how often each occurred.",
+        "right": "The seven nut portions add 7 × 180 = 1,260 kcal. Four omitted pastries remove 4 × 210 = 840 kcal. The net difference is +420 kcal in seven days, or +60 kcal per day.",
+        "wrong": {
+          "A": "This reverses the sign of the weekly difference.",
+          "B": "A 30-kcal decrease occurs on each of the four days when nuts actually replace a pastry. It does not describe the entire week.",
+          "C": "The three days with added nuts more than offset the small decreases on the four substitution days; the average increase is 60 kcal.",
+          "E": "180 kcal describes a day when nuts are added with no pastry removed. Four other days involved a substitution."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A replacement changes intake by the difference between foods, while a new snack contributes its whole portion. Account for how often each occurred.",
+          "page": 303,
+          "note": "First Aid 2026 p. 303 gives the atherosclerotic disease context. A randomized trial examined nutrient displacement when participants were instructed to replace usual snacks with pecans: https://pmc.ncbi.nlm.nih.gov/articles/PMC12083908/. The energy changes here use only the stipulated seven-day record, without a body-weight prediction."
+        },
+        {
+          "part": "right",
+          "statement": "The seven nut portions add 7 × 180 = 1,260 kcal. Four omitted pastries remove 4 × 210 = 840 kcal. The net difference is +420 kcal in seven days, or +60 kcal per day.",
+          "page": 303,
+          "note": "First Aid 2026 p. 303 gives the atherosclerotic disease context. A randomized trial examined nutrient displacement when participants were instructed to replace usual snacks with pecans: https://pmc.ncbi.nlm.nih.gov/articles/PMC12083908/. The energy changes here use only the stipulated seven-day record, without a body-weight prediction."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This reverses the sign of the weekly difference.",
+          "page": 303,
+          "note": "First Aid 2026 p. 303 gives the atherosclerotic disease context. A randomized trial examined nutrient displacement when participants were instructed to replace usual snacks with pecans: https://pmc.ncbi.nlm.nih.gov/articles/PMC12083908/. The energy changes here use only the stipulated seven-day record, without a body-weight prediction."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A 30-kcal decrease occurs on each of the four days when nuts actually replace a pastry. It does not describe the entire week.",
+          "page": 303,
+          "note": "First Aid 2026 p. 303 gives the atherosclerotic disease context. A randomized trial examined nutrient displacement when participants were instructed to replace usual snacks with pecans: https://pmc.ncbi.nlm.nih.gov/articles/PMC12083908/. The energy changes here use only the stipulated seven-day record, without a body-weight prediction."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The three days with added nuts more than offset the small decreases on the four substitution days; the average increase is 60 kcal.",
+          "page": 303,
+          "note": "First Aid 2026 p. 303 gives the atherosclerotic disease context. A randomized trial examined nutrient displacement when participants were instructed to replace usual snacks with pecans: https://pmc.ncbi.nlm.nih.gov/articles/PMC12083908/. The energy changes here use only the stipulated seven-day record, without a body-weight prediction."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "180 kcal describes a day when nuts are added with no pastry removed. Four other days involved a substitution.",
+          "page": 303,
+          "note": "First Aid 2026 p. 303 gives the atherosclerotic disease context. A randomized trial examined nutrient displacement when participants were instructed to replace usual snacks with pecans: https://pmc.ncbi.nlm.nih.gov/articles/PMC12083908/. The energy changes here use only the stipulated seven-day record, without a body-weight prediction."
+        }
+      ]
+    },
+    {
+      "id": "q7368",
+      "questionHash": "bcdc48fd3a7f30aa7b28a361f08b2db85d65c6d440618b31143a097378d24817",
+      "parts": {
+        "point": "Time of day is only a proxy for posture. A specimen formed after the patient has been upright cannot serve as the overnight recumbent comparison.",
+        "right": "He should empty his bladder before going to bed, collect the first void on rising before sustained upright activity, and provide another specimen later while active. Comparing protein-to-creatinine ratios from these samples directly tests posture dependence.",
+        "wrong": {
+          "A": "Both of these specimens include urine formed during upright activity. Neither isolates the overnight recumbent period.",
+          "B": "An exercise challenge tests exercise-associated protein excretion. It does not provide the required overnight comparator.",
+          "D": "Changing the day of the week does not establish a posture difference at the two sampling times.",
+          "E": "Both samples would reproduce the mis-timed upright collection that prompted the question."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Time of day is only a proxy for posture. A specimen formed after the patient has been upright cannot serve as the overnight recumbent comparison.",
+          "page": 613,
+          "note": "First Aid 2026 p. 613 describes pathologic urinary protein excretion. Human measurements in healthy children compare upright and supine urinary protein excretion: https://pubmed.ncbi.nlm.nih.gov/20165888/. Its protocol and clinical interpretation support appropriate first-morning timing after the bladder is emptied at bedtime."
+        },
+        {
+          "part": "right",
+          "statement": "He should empty his bladder before going to bed, collect the first void on rising before sustained upright activity, and provide another specimen later while active. Comparing protein-to-creatinine ratios from these samples directly tests posture dependence.",
+          "page": 613,
+          "note": "First Aid 2026 p. 613 describes pathologic urinary protein excretion. Human measurements in healthy children compare upright and supine urinary protein excretion: https://pubmed.ncbi.nlm.nih.gov/20165888/. Its protocol and clinical interpretation support appropriate first-morning timing after the bladder is emptied at bedtime."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Both of these specimens include urine formed during upright activity. Neither isolates the overnight recumbent period.",
+          "page": 613,
+          "note": "First Aid 2026 p. 613 describes pathologic urinary protein excretion. Human measurements in healthy children compare upright and supine urinary protein excretion: https://pubmed.ncbi.nlm.nih.gov/20165888/. Its protocol and clinical interpretation support appropriate first-morning timing after the bladder is emptied at bedtime."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "An exercise challenge tests exercise-associated protein excretion. It does not provide the required overnight comparator.",
+          "page": 613,
+          "note": "First Aid 2026 p. 613 describes pathologic urinary protein excretion. Human measurements in healthy children compare upright and supine urinary protein excretion: https://pubmed.ncbi.nlm.nih.gov/20165888/. Its protocol and clinical interpretation support appropriate first-morning timing after the bladder is emptied at bedtime."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Changing the day of the week does not establish a posture difference at the two sampling times.",
+          "page": 613,
+          "note": "First Aid 2026 p. 613 describes pathologic urinary protein excretion. Human measurements in healthy children compare upright and supine urinary protein excretion: https://pubmed.ncbi.nlm.nih.gov/20165888/. Its protocol and clinical interpretation support appropriate first-morning timing after the bladder is emptied at bedtime."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Both samples would reproduce the mis-timed upright collection that prompted the question.",
+          "page": 613,
+          "note": "First Aid 2026 p. 613 describes pathologic urinary protein excretion. Human measurements in healthy children compare upright and supine urinary protein excretion: https://pubmed.ncbi.nlm.nih.gov/20165888/. Its protocol and clinical interpretation support appropriate first-morning timing after the bladder is emptied at bedtime."
+        }
+      ]
+    },
+    {
+      "id": "q7369",
+      "questionHash": "61e9035d10b5731c1d026f7bbc97a50a860735a3af6a23d3edfb36c3a9af0486",
+      "parts": {
+        "point": "A focal fascial defect permits contracting muscle to bulge at one spot and recede immediately with relaxation. A resting examination can miss it.",
+        "right": "The anterior tibial muscle contracts during dorsiflexion. The identical focal swelling appears and disappears with repeated contraction in the same standing position, consistent with muscle protruding through a fascial defect. Dynamic ultrasonography can demonstrate this change.",
+        "wrong": {
+          "A": "A ganglion is a fluid-filled mass near a joint or tendon sheath. It would not repeatedly vanish and return in synchrony with contraction in a fixed position.",
+          "B": "A hematoma can follow trauma, but an organized blood collection would remain between contractions and be visible at rest.",
+          "D": "A lipoma is a persistent fatty mass. Its presence would not depend on moment-to-moment dorsiflexor activation.",
+          "E": "A superficial vein can distend with standing. Its size would usually follow venous filling; this focal prominence tracks contraction and disappears while the leg remains dependent."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A focal fascial defect permits contracting muscle to bulge at one spot and recede immediately with relaxation. A resting examination can miss it.",
+          "page": 457,
+          "note": "First Aid 2026 p. 457 identifies tibialis anterior as a dorsiflexor supplied by the deep fibular nerve. Clinical reports directly demonstrate a fascial defect, increasing protrusion on dorsiflexion and reduction at rest: https://pubmed.ncbi.nlm.nih.gov/26885428/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4244664/."
+        },
+        {
+          "part": "right",
+          "statement": "The anterior tibial muscle contracts during dorsiflexion. The identical focal swelling appears and disappears with repeated contraction in the same standing position, consistent with muscle protruding through a fascial defect. Dynamic ultrasonography can demonstrate this change.",
+          "page": 457,
+          "note": "First Aid 2026 p. 457 identifies tibialis anterior as a dorsiflexor supplied by the deep fibular nerve. Clinical reports directly demonstrate a fascial defect, increasing protrusion on dorsiflexion and reduction at rest: https://pubmed.ncbi.nlm.nih.gov/26885428/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4244664/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A ganglion is a fluid-filled mass near a joint or tendon sheath. It would not repeatedly vanish and return in synchrony with contraction in a fixed position.",
+          "page": 457,
+          "note": "First Aid 2026 p. 457 identifies tibialis anterior as a dorsiflexor supplied by the deep fibular nerve. Clinical reports directly demonstrate a fascial defect, increasing protrusion on dorsiflexion and reduction at rest: https://pubmed.ncbi.nlm.nih.gov/26885428/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4244664/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A hematoma can follow trauma, but an organized blood collection would remain between contractions and be visible at rest.",
+          "page": 457,
+          "note": "First Aid 2026 p. 457 identifies tibialis anterior as a dorsiflexor supplied by the deep fibular nerve. Clinical reports directly demonstrate a fascial defect, increasing protrusion on dorsiflexion and reduction at rest: https://pubmed.ncbi.nlm.nih.gov/26885428/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4244664/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A lipoma is a persistent fatty mass. Its presence would not depend on moment-to-moment dorsiflexor activation.",
+          "page": 457,
+          "note": "First Aid 2026 p. 457 identifies tibialis anterior as a dorsiflexor supplied by the deep fibular nerve. Clinical reports directly demonstrate a fascial defect, increasing protrusion on dorsiflexion and reduction at rest: https://pubmed.ncbi.nlm.nih.gov/26885428/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4244664/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A superficial vein can distend with standing. Its size would usually follow venous filling; this focal prominence tracks contraction and disappears while the leg remains dependent.",
+          "page": 457,
+          "note": "First Aid 2026 p. 457 identifies tibialis anterior as a dorsiflexor supplied by the deep fibular nerve. Clinical reports directly demonstrate a fascial defect, increasing protrusion on dorsiflexion and reduction at rest: https://pubmed.ncbi.nlm.nih.gov/26885428/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC4244664/."
+        }
+      ]
+    },
+    {
+      "id": "q7370",
+      "questionHash": "c49ca0f7a4f402641026d9807e99aef695a36e4c7f396ddc1569acf6ee4818b7",
+      "parts": {
+        "point": "Patient antibodies can interfere with a binding reagent in some cobalamin assays. Controls without those antibodies may still be measured correctly.",
+        "right": "The original assay uses intrinsic factor and the patient has an antibody that binds that reagent. Her independent measurement and metabolic findings both support deficiency. Concordant control measurements make a general calibration error less likely. A reference laboratory can investigate whether the antibody affected this particular assay.",
+        "wrong": {
+          "A": "Increased haptocorrin can raise biologically unavailable circulating cobalamin. It does not explain why a second measurement of total cobalamin on the same specimen is low as well as an interference specific to the first reagent does.",
+          "B": "The first laboratory measures low and normal controls correctly, arguing against a general upward calibration shift.",
+          "D": "The reference laboratory also classifies the controls correctly. Its low patient result agrees with the metabolic and neurological evidence.",
+          "E": "A recent meal might affect the circulating concentration, but both methods used aliquots of the same specimen. It does not explain the method-specific difference."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Patient antibodies can interfere with a binding reagent in some cobalamin assays. Controls without those antibodies may still be measured correctly.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 covers cobalamin deficiency, loss of posterior-column function, elevated methylmalonate and intrinsic factor. Clinically investigated assay interference appears in https://pubmed.ncbi.nlm.nih.gov/37987415/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10349311/. The comparison is specific to the assays stipulated."
+        },
+        {
+          "part": "right",
+          "statement": "The original assay uses intrinsic factor and the patient has an antibody that binds that reagent. Her independent measurement and metabolic findings both support deficiency. Concordant control measurements make a general calibration error less likely. A reference laboratory can investigate whether the antibody affected this particular assay.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 covers cobalamin deficiency, loss of posterior-column function, elevated methylmalonate and intrinsic factor. Clinically investigated assay interference appears in https://pubmed.ncbi.nlm.nih.gov/37987415/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10349311/. The comparison is specific to the assays stipulated."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Increased haptocorrin can raise biologically unavailable circulating cobalamin. It does not explain why a second measurement of total cobalamin on the same specimen is low as well as an interference specific to the first reagent does.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 covers cobalamin deficiency, loss of posterior-column function, elevated methylmalonate and intrinsic factor. Clinically investigated assay interference appears in https://pubmed.ncbi.nlm.nih.gov/37987415/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10349311/. The comparison is specific to the assays stipulated."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The first laboratory measures low and normal controls correctly, arguing against a general upward calibration shift.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 covers cobalamin deficiency, loss of posterior-column function, elevated methylmalonate and intrinsic factor. Clinically investigated assay interference appears in https://pubmed.ncbi.nlm.nih.gov/37987415/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10349311/. The comparison is specific to the assays stipulated."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The reference laboratory also classifies the controls correctly. Its low patient result agrees with the metabolic and neurological evidence.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 covers cobalamin deficiency, loss of posterior-column function, elevated methylmalonate and intrinsic factor. Clinically investigated assay interference appears in https://pubmed.ncbi.nlm.nih.gov/37987415/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10349311/. The comparison is specific to the assays stipulated."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A recent meal might affect the circulating concentration, but both methods used aliquots of the same specimen. It does not explain the method-specific difference.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 covers cobalamin deficiency, loss of posterior-column function, elevated methylmalonate and intrinsic factor. Clinically investigated assay interference appears in https://pubmed.ncbi.nlm.nih.gov/37987415/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10349311/. The comparison is specific to the assays stipulated."
+        }
+      ]
+    },
+    {
+      "id": "q7371",
+      "questionHash": "3c5330b8937518d837264c2f3ddb1663f698dbbb834309ed8ebc3994d2c39fc3",
+      "parts": {
+        "point": "Normal respiratory burst in circulating phagocytes can coexist with markedly impaired oxidase function in differentiated macrophages in rare CYBB-associated mycobacterial susceptibility.",
+        "right": "A defect in superoxide generation by macrophages would link the shared oxidase-subunit variant to a cell type important in controlling mycobacteria, while explaining the preserved function of the circulating phagocytes. This lineage-dependent pattern is documented in affected families.",
+        "wrong": {
+          "B": "Myeloperoxidase acts downstream of NADPH oxidase and is encoded separately. Its deficiency would not demonstrate loss of the CYBB-encoded activity.",
+          "C": "Defective antibody maturation would implicate a different immune pathway and would not explain a selective impairment attributable to the oxidase subunit.",
+          "D": "Complement activation is mediated by separate proteins. This result would not connect the oxidase variant to the family phenotype.",
+          "E": "An interferon-gamma receptor defect is an alternative cause of mycobacterial susceptibility, but the normal signaling response and the specific oxidase variant point elsewhere."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Normal respiratory burst in circulating phagocytes can coexist with markedly impaired oxidase function in differentiated macrophages in rare CYBB-associated mycobacterial susceptibility.",
+          "page": 115,
+          "note": "First Aid 2026 p. 115 describes NADPH oxidase deficiency, respiratory burst and the DHR assay in classic CGD. The primary family study describes germline CYBB variants with preserved respiratory burst in neutrophils and monocytes and defective macrophage oxidase activity: https://pubmed.ncbi.nlm.nih.gov/21278736/. The case describes qualitative clinical laboratory findings."
+        },
+        {
+          "part": "right",
+          "statement": "A defect in superoxide generation by macrophages would link the shared oxidase-subunit variant to a cell type important in controlling mycobacteria, while explaining the preserved function of the circulating phagocytes. This lineage-dependent pattern is documented in affected families.",
+          "page": 115,
+          "note": "First Aid 2026 p. 115 describes NADPH oxidase deficiency, respiratory burst and the DHR assay in classic CGD. The primary family study describes germline CYBB variants with preserved respiratory burst in neutrophils and monocytes and defective macrophage oxidase activity: https://pubmed.ncbi.nlm.nih.gov/21278736/. The case describes qualitative clinical laboratory findings."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Myeloperoxidase acts downstream of NADPH oxidase and is encoded separately. Its deficiency would not demonstrate loss of the CYBB-encoded activity.",
+          "page": 115,
+          "note": "First Aid 2026 p. 115 describes NADPH oxidase deficiency, respiratory burst and the DHR assay in classic CGD. The primary family study describes germline CYBB variants with preserved respiratory burst in neutrophils and monocytes and defective macrophage oxidase activity: https://pubmed.ncbi.nlm.nih.gov/21278736/. The case describes qualitative clinical laboratory findings."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Defective antibody maturation would implicate a different immune pathway and would not explain a selective impairment attributable to the oxidase subunit.",
+          "page": 115,
+          "note": "First Aid 2026 p. 115 describes NADPH oxidase deficiency, respiratory burst and the DHR assay in classic CGD. The primary family study describes germline CYBB variants with preserved respiratory burst in neutrophils and monocytes and defective macrophage oxidase activity: https://pubmed.ncbi.nlm.nih.gov/21278736/. The case describes qualitative clinical laboratory findings."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Complement activation is mediated by separate proteins. This result would not connect the oxidase variant to the family phenotype.",
+          "page": 115,
+          "note": "First Aid 2026 p. 115 describes NADPH oxidase deficiency, respiratory burst and the DHR assay in classic CGD. The primary family study describes germline CYBB variants with preserved respiratory burst in neutrophils and monocytes and defective macrophage oxidase activity: https://pubmed.ncbi.nlm.nih.gov/21278736/. The case describes qualitative clinical laboratory findings."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An interferon-gamma receptor defect is an alternative cause of mycobacterial susceptibility, but the normal signaling response and the specific oxidase variant point elsewhere.",
+          "page": 115,
+          "note": "First Aid 2026 p. 115 describes NADPH oxidase deficiency, respiratory burst and the DHR assay in classic CGD. The primary family study describes germline CYBB variants with preserved respiratory burst in neutrophils and monocytes and defective macrophage oxidase activity: https://pubmed.ncbi.nlm.nih.gov/21278736/. The case describes qualitative clinical laboratory findings."
+        }
+      ]
+    },
+    {
+      "id": "q7372",
+      "questionHash": "ce048c6feedce788ad915b5185bb100c263b36cb9fc43dba497b6f615ad45a47",
+      "parts": {
+        "point": "Specimen site and strain relatedness answer different questions. Blood isolation documents maternal invasion. Genetically related isolates plus compatible exposure support an epidemiologic link.",
+        "right": "Listeria in Patient 2’s blood documents invasive maternal disease despite the strain difference from the sampled cheese. Patient 1’s stool isolate is closely related to the cheese isolate and she ate the recalled lot, supporting a link. Stool shedding alone does not establish invasive disease.",
+        "wrong": {
+          "A": "Only Patient 2 has a positive culture from a normally sterile site. The strain link is correctly assigned to Patient 1.",
+          "B": "Patient 1 has a nonsterile stool isolate. Only her isolate clusters with the one from the cheese.",
+          "C": "This reverses both assignments. The sterile-site specimen belongs to Patient 2 and the closely related strain belongs to Patient 1.",
+          "D": "The blood culture establishes invasive disease in Patient 2. Her exposure history alone does not connect a genetically distant isolate to the sampled strain."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Specimen site and strain relatedness answer different questions. Blood isolation documents maternal invasion. Genetically related isolates plus compatible exposure support an epidemiologic link.",
+          "page": 137,
+          "note": "First Aid 2026 p. 137 covers foodborne Listeria and pregnancy risk. CDC discusses intermittent stool shedding and clinical use of blood cultures at https://www.cdc.gov/listeria/hcp/clinical-care/. CDC explains how strain relatedness and exposure history support outbreak links at https://www.cdc.gov/listeria/surveillance/whole-genome-sequencing.html. The question limits linkage to the strain actually sampled."
+        },
+        {
+          "part": "right",
+          "statement": "Listeria in Patient 2’s blood documents invasive maternal disease despite the strain difference from the sampled cheese. Patient 1’s stool isolate is closely related to the cheese isolate and she ate the recalled lot, supporting a link. Stool shedding alone does not establish invasive disease.",
+          "page": 137,
+          "note": "First Aid 2026 p. 137 covers foodborne Listeria and pregnancy risk. CDC discusses intermittent stool shedding and clinical use of blood cultures at https://www.cdc.gov/listeria/hcp/clinical-care/. CDC explains how strain relatedness and exposure history support outbreak links at https://www.cdc.gov/listeria/surveillance/whole-genome-sequencing.html. The question limits linkage to the strain actually sampled."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Only Patient 2 has a positive culture from a normally sterile site. The strain link is correctly assigned to Patient 1.",
+          "page": 137,
+          "note": "First Aid 2026 p. 137 covers foodborne Listeria and pregnancy risk. CDC discusses intermittent stool shedding and clinical use of blood cultures at https://www.cdc.gov/listeria/hcp/clinical-care/. CDC explains how strain relatedness and exposure history support outbreak links at https://www.cdc.gov/listeria/surveillance/whole-genome-sequencing.html. The question limits linkage to the strain actually sampled."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Patient 1 has a nonsterile stool isolate. Only her isolate clusters with the one from the cheese.",
+          "page": 137,
+          "note": "First Aid 2026 p. 137 covers foodborne Listeria and pregnancy risk. CDC discusses intermittent stool shedding and clinical use of blood cultures at https://www.cdc.gov/listeria/hcp/clinical-care/. CDC explains how strain relatedness and exposure history support outbreak links at https://www.cdc.gov/listeria/surveillance/whole-genome-sequencing.html. The question limits linkage to the strain actually sampled."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This reverses both assignments. The sterile-site specimen belongs to Patient 2 and the closely related strain belongs to Patient 1.",
+          "page": 137,
+          "note": "First Aid 2026 p. 137 covers foodborne Listeria and pregnancy risk. CDC discusses intermittent stool shedding and clinical use of blood cultures at https://www.cdc.gov/listeria/hcp/clinical-care/. CDC explains how strain relatedness and exposure history support outbreak links at https://www.cdc.gov/listeria/surveillance/whole-genome-sequencing.html. The question limits linkage to the strain actually sampled."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The blood culture establishes invasive disease in Patient 2. Her exposure history alone does not connect a genetically distant isolate to the sampled strain.",
+          "page": 137,
+          "note": "First Aid 2026 p. 137 covers foodborne Listeria and pregnancy risk. CDC discusses intermittent stool shedding and clinical use of blood cultures at https://www.cdc.gov/listeria/hcp/clinical-care/. CDC explains how strain relatedness and exposure history support outbreak links at https://www.cdc.gov/listeria/surveillance/whole-genome-sequencing.html. The question limits linkage to the strain actually sampled."
+        }
+      ]
+    },
+    {
+      "id": "q7373",
+      "questionHash": "f185775cc057800609a7d9487993ae9069f5c052e7f3d4ac7febe1905de7614e",
+      "parts": {
+        "point": "Cervical roots through C7 exit above the correspondingly numbered vertebra. A C5–C6 foraminal lesion can affect C6, which contributes prominently to the brachioradialis reflex.",
+        "right": "Counting from C2, the vertebra with the odontoid, places the conspicuous opposing anterior spurs at C5–C6. The root exiting this foramen is C6. Its involvement can reduce the brachioradialis reflex.",
+        "wrong": {
+          "A": "The Achilles reflex chiefly tests S1. The film and foraminal abnormality are cervical.",
+          "C": "The jaw jerk tests the trigeminal reflex circuit in the brainstem rather than a cervical spinal root.",
+          "D": "The patellar reflex tests lumbar roots, predominantly L4.",
+          "E": "Triceps principally tests C7, which exits one interspace lower at C6–C7."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Cervical roots through C7 exit above the correspondingly numbered vertebra. A C5–C6 foraminal lesion can affect C6, which contributes prominently to the brachioradialis reflex.",
+          "page": 523,
+          "note": "First Aid 2026 p. 523 maps the limb tendon reflexes. First Aid 2026 p. 519 identifies the masseter afferent and efferent limbs of the jaw jerk. The CC0 source includes the original radiologist’s report confirming degenerative C5–C6 changes and foraminal narrowing on the full series: https://commons.wikimedia.org/wiki/File:Cervical_Xray_Lateral_View.jpg. Clinical localization variability is documented by https://pmc.ncbi.nlm.nih.gov/articles/PMC9816603/."
+        },
+        {
+          "part": "right",
+          "statement": "Counting from C2, the vertebra with the odontoid, places the conspicuous opposing anterior spurs at C5–C6. The root exiting this foramen is C6. Its involvement can reduce the brachioradialis reflex.",
+          "page": 523,
+          "note": "First Aid 2026 p. 523 maps the limb tendon reflexes. First Aid 2026 p. 519 identifies the masseter afferent and efferent limbs of the jaw jerk. The CC0 source includes the original radiologist’s report confirming degenerative C5–C6 changes and foraminal narrowing on the full series: https://commons.wikimedia.org/wiki/File:Cervical_Xray_Lateral_View.jpg. Clinical localization variability is documented by https://pmc.ncbi.nlm.nih.gov/articles/PMC9816603/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The Achilles reflex chiefly tests S1. The film and foraminal abnormality are cervical.",
+          "page": 523,
+          "note": "First Aid 2026 p. 523 maps the limb tendon reflexes. First Aid 2026 p. 519 identifies the masseter afferent and efferent limbs of the jaw jerk. The CC0 source includes the original radiologist’s report confirming degenerative C5–C6 changes and foraminal narrowing on the full series: https://commons.wikimedia.org/wiki/File:Cervical_Xray_Lateral_View.jpg. Clinical localization variability is documented by https://pmc.ncbi.nlm.nih.gov/articles/PMC9816603/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The jaw jerk tests the trigeminal reflex circuit in the brainstem rather than a cervical spinal root.",
+          "page": 523,
+          "note": "First Aid 2026 p. 523 maps the limb tendon reflexes. First Aid 2026 p. 519 identifies the masseter afferent and efferent limbs of the jaw jerk. The CC0 source includes the original radiologist’s report confirming degenerative C5–C6 changes and foraminal narrowing on the full series: https://commons.wikimedia.org/wiki/File:Cervical_Xray_Lateral_View.jpg. Clinical localization variability is documented by https://pmc.ncbi.nlm.nih.gov/articles/PMC9816603/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The patellar reflex tests lumbar roots, predominantly L4.",
+          "page": 523,
+          "note": "First Aid 2026 p. 523 maps the limb tendon reflexes. First Aid 2026 p. 519 identifies the masseter afferent and efferent limbs of the jaw jerk. The CC0 source includes the original radiologist’s report confirming degenerative C5–C6 changes and foraminal narrowing on the full series: https://commons.wikimedia.org/wiki/File:Cervical_Xray_Lateral_View.jpg. Clinical localization variability is documented by https://pmc.ncbi.nlm.nih.gov/articles/PMC9816603/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Triceps principally tests C7, which exits one interspace lower at C6–C7.",
+          "page": 523,
+          "note": "First Aid 2026 p. 523 maps the limb tendon reflexes. First Aid 2026 p. 519 identifies the masseter afferent and efferent limbs of the jaw jerk. The CC0 source includes the original radiologist’s report confirming degenerative C5–C6 changes and foraminal narrowing on the full series: https://commons.wikimedia.org/wiki/File:Cervical_Xray_Lateral_View.jpg. Clinical localization variability is documented by https://pmc.ncbi.nlm.nih.gov/articles/PMC9816603/."
+        }
+      ]
+    },
+    {
+      "id": "q7374",
+      "questionHash": "178fe612cd7c9106fa6a7c5e6c9206545f0133274fc24bfffff707fe908435a6",
+      "parts": {
+        "point": "Sepsis can consume protein C, and infused plasma temporarily supplies it. Persistent deficiency on appropriately timed, age-adjusted testing supports an underlying disorder.",
+        "right": "Acute disseminated coagulation can lower protein C along with other coagulation proteins. After recovery and clearance of replacement protein, a repeatedly low value relative to healthy infants of the same age is more informative about baseline activity. Family assessment or molecular testing can help establish the specific cause.",
+        "wrong": {
+          "A": "Age matching avoids an adult reference error, but acute consumption can still markedly lower activity.",
+          "B": "Both systemic consumption and the normally lower neonatal value can distort this comparison.",
+          "D": "Later sampling addresses consumption and replacement, but comparison with an adult range can falsely label a physiologically low infant value."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Sepsis can consume protein C, and infused plasma temporarily supplies it. Persistent deficiency on appropriately timed, age-adjusted testing supports an underlying disorder.",
+          "page": 433,
+          "note": "First Aid 2026 pp. 433, 733, The guide describes the anticoagulant role of protein C and sepsis-associated DIC. The ISTH recommendations describe age-appropriate and acquired causes of low activity: https://doi.org/10.1111/jth.14667."
+        },
+        {
+          "part": "right",
+          "statement": "Acute disseminated coagulation can lower protein C along with other coagulation proteins. After recovery and clearance of replacement protein, a repeatedly low value relative to healthy infants of the same age is more informative about baseline activity. Family assessment or molecular testing can help establish the specific cause.",
+          "page": 433,
+          "note": "First Aid 2026 pp. 433, 733, The guide describes the anticoagulant role of protein C and sepsis-associated DIC. The ISTH recommendations describe age-appropriate and acquired causes of low activity: https://doi.org/10.1111/jth.14667."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Age matching avoids an adult reference error, but acute consumption can still markedly lower activity.",
+          "page": 433,
+          "note": "First Aid 2026 pp. 433, 733, The guide describes the anticoagulant role of protein C and sepsis-associated DIC. The ISTH recommendations describe age-appropriate and acquired causes of low activity: https://doi.org/10.1111/jth.14667."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Both systemic consumption and the normally lower neonatal value can distort this comparison.",
+          "page": 433,
+          "note": "First Aid 2026 pp. 433, 733, The guide describes the anticoagulant role of protein C and sepsis-associated DIC. The ISTH recommendations describe age-appropriate and acquired causes of low activity: https://doi.org/10.1111/jth.14667."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Later sampling addresses consumption and replacement, but comparison with an adult range can falsely label a physiologically low infant value.",
+          "page": 433,
+          "note": "First Aid 2026 pp. 433, 733, The guide describes the anticoagulant role of protein C and sepsis-associated DIC. The ISTH recommendations describe age-appropriate and acquired causes of low activity: https://doi.org/10.1111/jth.14667."
+        }
+      ]
+    },
+    {
+      "id": "q7375",
+      "questionHash": "5955b928caaa79f125eb2dd4490cece5f276b9639ca6e9b41e06a145f29fc721",
+      "parts": {
+        "point": "To map a field defect onto the retinas, reverse both the vertical and horizontal axes of visual space and identify the nasal and temporal sides separately for each eye.",
+        "right": "Both fields lack the lower right quadrant. Light from below fixation reaches the superior retinal halves. In the left eye, the missing field is nasal and projects onto temporal retina. In the right eye it is temporal and projects onto nasal retina.",
+        "wrong": {
+          "A": "These areas receive the upper left quadrant. Both vertical and horizontal projections differ from the field defect.",
+          "B": "This nasal-temporal pairing is correct for a defect in right visual space, but inferior retina receives the superior field.",
+          "C": "The superior retinal halves receive light from below fixation, but this pairing maps to the lower left rather than the lower right."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "To map a field defect onto the retinas, reverse both the vertical and horizontal axes of visual space and identify the nasal and temporal sides separately for each eye.",
+          "page": 557,
+          "note": "First Aid 2026 p. 557 maps superior retinal fibers to the contralateral lower field and inferior retinal fibers to the contralateral upper field. The binocular field maps were drawn for this item."
+        },
+        {
+          "part": "right",
+          "statement": "Both fields lack the lower right quadrant. Light from below fixation reaches the superior retinal halves. In the left eye, the missing field is nasal and projects onto temporal retina. In the right eye it is temporal and projects onto nasal retina.",
+          "page": 557,
+          "note": "First Aid 2026 p. 557 maps superior retinal fibers to the contralateral lower field and inferior retinal fibers to the contralateral upper field. The binocular field maps were drawn for this item."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "These areas receive the upper left quadrant. Both vertical and horizontal projections differ from the field defect.",
+          "page": 557,
+          "note": "First Aid 2026 p. 557 maps superior retinal fibers to the contralateral lower field and inferior retinal fibers to the contralateral upper field. The binocular field maps were drawn for this item."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This nasal-temporal pairing is correct for a defect in right visual space, but inferior retina receives the superior field.",
+          "page": 557,
+          "note": "First Aid 2026 p. 557 maps superior retinal fibers to the contralateral lower field and inferior retinal fibers to the contralateral upper field. The binocular field maps were drawn for this item."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The superior retinal halves receive light from below fixation, but this pairing maps to the lower left rather than the lower right.",
+          "page": 557,
+          "note": "First Aid 2026 p. 557 maps superior retinal fibers to the contralateral lower field and inferior retinal fibers to the contralateral upper field. The binocular field maps were drawn for this item."
+        }
+      ]
+    },
+    {
+      "id": "q7376",
+      "questionHash": "5061306588d748e45244d379fc70df35e3b016de6e7e909e9c2c5a1651870718",
+      "parts": {
+        "point": "The maternal kidney supplies most of the rise in circulating calcitriol during normal pregnancy. Local production by placental tissue does not fully replace this endocrine source.",
+        "right": "The substrate, 25-hydroxyvitamin D, is present, but maternal renal proximal tubular cells are absent. Their 1α-hydroxylase normally converts substrate to calcitriol, supporting adaptation of calcium absorption during pregnancy. The discrepancy concerns maternal circulating hormone; it does not imply that placental cells lack the enzyme.",
+        "wrong": {
+          "A": "Fetal kidneys can regulate the fetal compartment. They do not replace the principal source of the normal rise in circulating maternal calcitriol.",
+          "B": "Liver hydroxylation generates the measured 25-hydroxy precursor, which is available in this case.",
+          "C": "Parathyroid hormone can regulate renal hydroxylation, but the glands are not the principal site of calcitriol synthesis.",
+          "E": "Placental tissue has local hydroxylase activity. The low maternal concentration despite an ongoing pregnancy is consistent with its limited contribution to the maternal circulation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The maternal kidney supplies most of the rise in circulating calcitriol during normal pregnancy. Local production by placental tissue does not fully replace this endocrine source.",
+          "page": 68,
+          "note": "First Aid 2026 pp. 68, 336, The guide locates the activating hydroxylation in renal proximal tubular cells. A human pregnancy in an anephric woman specifically examines the maternal kidney contribution: https://pubmed.ncbi.nlm.nih.gov/3211093/."
+        },
+        {
+          "part": "right",
+          "statement": "The substrate, 25-hydroxyvitamin D, is present, but maternal renal proximal tubular cells are absent. Their 1α-hydroxylase normally converts substrate to calcitriol, supporting adaptation of calcium absorption during pregnancy. The discrepancy concerns maternal circulating hormone; it does not imply that placental cells lack the enzyme.",
+          "page": 68,
+          "note": "First Aid 2026 pp. 68, 336, The guide locates the activating hydroxylation in renal proximal tubular cells. A human pregnancy in an anephric woman specifically examines the maternal kidney contribution: https://pubmed.ncbi.nlm.nih.gov/3211093/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Fetal kidneys can regulate the fetal compartment. They do not replace the principal source of the normal rise in circulating maternal calcitriol.",
+          "page": 68,
+          "note": "First Aid 2026 pp. 68, 336, The guide locates the activating hydroxylation in renal proximal tubular cells. A human pregnancy in an anephric woman specifically examines the maternal kidney contribution: https://pubmed.ncbi.nlm.nih.gov/3211093/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Liver hydroxylation generates the measured 25-hydroxy precursor, which is available in this case.",
+          "page": 68,
+          "note": "First Aid 2026 pp. 68, 336, The guide locates the activating hydroxylation in renal proximal tubular cells. A human pregnancy in an anephric woman specifically examines the maternal kidney contribution: https://pubmed.ncbi.nlm.nih.gov/3211093/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Parathyroid hormone can regulate renal hydroxylation, but the glands are not the principal site of calcitriol synthesis.",
+          "page": 68,
+          "note": "First Aid 2026 pp. 68, 336, The guide locates the activating hydroxylation in renal proximal tubular cells. A human pregnancy in an anephric woman specifically examines the maternal kidney contribution: https://pubmed.ncbi.nlm.nih.gov/3211093/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Placental tissue has local hydroxylase activity. The low maternal concentration despite an ongoing pregnancy is consistent with its limited contribution to the maternal circulation.",
+          "page": 68,
+          "note": "First Aid 2026 pp. 68, 336, The guide locates the activating hydroxylation in renal proximal tubular cells. A human pregnancy in an anephric woman specifically examines the maternal kidney contribution: https://pubmed.ncbi.nlm.nih.gov/3211093/."
+        }
+      ]
+    },
+    {
+      "id": "q7377",
+      "questionHash": "a09b4ef854ccd8cf7fc99692746a7c01995aabb30720cbc8de4bf2d473a90f03",
+      "parts": {
+        "point": "A confidence interval may exclude a zero mean effect while also excluding the prespecified minimum important average benefit.",
+        "right": "All values in the interval favor the intervention, but its upper bound is below 25 m. The study supports a small positive mean effect. The mean and its interval do not establish how much any one participant improved.",
+        "wrong": {
+          "A": "Both ends of this interval are above zero.",
+          "B": "The prespecified 25-m threshold lies above the upper confidence bound of 14 m.",
+          "D": "A confidence interval for a difference in means does not set a boundary on individual changes."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A confidence interval may exclude a zero mean effect while also excluding the prespecified minimum important average benefit.",
+          "page": 267,
+          "note": "First Aid 2026 p. 267, The guide describes confidence intervals and comparison with the null. The prespecified clinical threshold and all trial values are hypothetical."
+        },
+        {
+          "part": "right",
+          "statement": "All values in the interval favor the intervention, but its upper bound is below 25 m. The study supports a small positive mean effect. The mean and its interval do not establish how much any one participant improved.",
+          "page": 267,
+          "note": "First Aid 2026 p. 267, The guide describes confidence intervals and comparison with the null. The prespecified clinical threshold and all trial values are hypothetical."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The prespecified 25-m threshold lies above the upper confidence bound of 14 m.",
+          "page": 267,
+          "note": "First Aid 2026 p. 267, The guide describes confidence intervals and comparison with the null. The prespecified clinical threshold and all trial values are hypothetical."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Both ends of this interval are above zero.",
+          "page": 267,
+          "note": "First Aid 2026 p. 267, The guide describes confidence intervals and comparison with the null. The prespecified clinical threshold and all trial values are hypothetical."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A confidence interval for a difference in means does not set a boundary on individual changes.",
+          "page": 267,
+          "note": "First Aid 2026 p. 267, The guide describes confidence intervals and comparison with the null. The prespecified clinical threshold and all trial values are hypothetical."
+        }
+      ]
+    },
+    {
+      "id": "q7378",
+      "questionHash": "1ee86c81aefcee8edb9dfd06d369f5147f598aa883d63109c0fe7f2ed980cfcb",
+      "parts": {
+        "point": "When blood pools in dependent veins, blood-cell tracer activity rises there and falls centrally, even though the total number of circulating cells has not changed.",
+        "right": "An increase in the leg venous blood pool accompanied by a decrease in the thoracic pool demonstrates redistribution away from the heart. A stable whole-body count supports a change in location over this short interval. The observations do not require blood loss or an abrupt change in red-cell production.",
+        "wrong": {
+          "A": "Depletion of both measured pools could reflect redistribution to a different region, but it does not demonstrate storage in leg veins.",
+          "B": "This represents movement toward the thorax, the opposite of the proposed mechanism.",
+          "D": "An increase in both pools does not demonstrate a shift from thoracic blood to dependent veins."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When blood pools in dependent veins, blood-cell tracer activity rises there and falls centrally, even though the total number of circulating cells has not changed.",
+          "page": 322,
+          "note": "First Aid 2026 p. 322, The guide describes nitrate-induced venodilation. A primary study uses labeled red cells to assess regional blood distribution after nitroglycerin: https://pubmed.ncbi.nlm.nih.gov/3119340/. The specified positional comparison is hypothetical."
+        },
+        {
+          "part": "right",
+          "statement": "An increase in the leg venous blood pool accompanied by a decrease in the thoracic pool demonstrates redistribution away from the heart. A stable whole-body count supports a change in location over this short interval. The observations do not require blood loss or an abrupt change in red-cell production.",
+          "page": 322,
+          "note": "First Aid 2026 p. 322, The guide describes nitrate-induced venodilation. A primary study uses labeled red cells to assess regional blood distribution after nitroglycerin: https://pubmed.ncbi.nlm.nih.gov/3119340/. The specified positional comparison is hypothetical."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Depletion of both measured pools could reflect redistribution to a different region, but it does not demonstrate storage in leg veins.",
+          "page": 322,
+          "note": "First Aid 2026 p. 322, The guide describes nitrate-induced venodilation. A primary study uses labeled red cells to assess regional blood distribution after nitroglycerin: https://pubmed.ncbi.nlm.nih.gov/3119340/. The specified positional comparison is hypothetical."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This represents movement toward the thorax, the opposite of the proposed mechanism.",
+          "page": 322,
+          "note": "First Aid 2026 p. 322, The guide describes nitrate-induced venodilation. A primary study uses labeled red cells to assess regional blood distribution after nitroglycerin: https://pubmed.ncbi.nlm.nih.gov/3119340/. The specified positional comparison is hypothetical."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "An increase in both pools does not demonstrate a shift from thoracic blood to dependent veins.",
+          "page": 322,
+          "note": "First Aid 2026 p. 322, The guide describes nitrate-induced venodilation. A primary study uses labeled red cells to assess regional blood distribution after nitroglycerin: https://pubmed.ncbi.nlm.nih.gov/3119340/. The specified positional comparison is hypothetical."
+        }
+      ]
+    },
+    {
+      "id": "q7379",
+      "questionHash": "efbae75a40903d089bb6052380251c487de7bcb77d2e21726b28f88e8798f10e",
+      "parts": {
+        "point": "With comparable risk sets and balanced assignment, precision of a treatment hazard ratio depends strongly on the number of observed endpoint events.",
+        "right": "Each first hospitalization contributes a comparison between the affected participant and others still at risk. With similar allocation and effects, the expected number of such events is central to the precision of the estimated hazard ratio. Doubling enrollment can still yield little extra information if follow-up is short and few events occur.",
+        "wrong": {
+          "A": "The total enrollment alone does not show how many hospitalizations will be observed before the trial closes.",
+          "C": "Recording more visits does not create first hospitalization events. A participant can contribute at most one endpoint.",
+          "D": "Screening includes people who never enter the randomized risk sets and does not determine how many endpoints occur."
+        }
+      },
+      "checks": [
+        {
+          "page": 267,
+          "note": "First Aid 2026 p. 267 describes statistical power and confidence intervals. Schoenfeld derives event requirements in proportional-hazards designs: https://pubmed.ncbi.nlm.nih.gov/6354290/. The two trial plans are hypothetical.",
+          "part": "point",
+          "statement": "With comparable risk sets and balanced assignment, precision of a treatment hazard ratio depends strongly on the number of observed endpoint events."
+        },
+        {
+          "page": 267,
+          "note": "First Aid 2026 p. 267 describes statistical power and confidence intervals. Schoenfeld derives event requirements in proportional-hazards designs: https://pubmed.ncbi.nlm.nih.gov/6354290/. The two trial plans are hypothetical.",
+          "part": "right",
+          "statement": "Each first hospitalization contributes a comparison between the affected participant and others still at risk. With similar allocation and effects, the expected number of such events is central to the precision of the estimated hazard ratio. Doubling enrollment can still yield little extra information if follow-up is short and few events occur."
+        },
+        {
+          "page": 267,
+          "note": "First Aid 2026 p. 267 describes statistical power and confidence intervals. Schoenfeld derives event requirements in proportional-hazards designs: https://pubmed.ncbi.nlm.nih.gov/6354290/. The two trial plans are hypothetical.",
+          "part": "wrong.A",
+          "statement": "The total enrollment alone does not show how many hospitalizations will be observed before the trial closes."
+        },
+        {
+          "page": 267,
+          "note": "First Aid 2026 p. 267 describes statistical power and confidence intervals. Schoenfeld derives event requirements in proportional-hazards designs: https://pubmed.ncbi.nlm.nih.gov/6354290/. The two trial plans are hypothetical.",
+          "part": "wrong.C",
+          "statement": "Recording more visits does not create first hospitalization events. A participant can contribute at most one endpoint."
+        },
+        {
+          "page": 267,
+          "note": "First Aid 2026 p. 267 describes statistical power and confidence intervals. Schoenfeld derives event requirements in proportional-hazards designs: https://pubmed.ncbi.nlm.nih.gov/6354290/. The two trial plans are hypothetical.",
+          "part": "wrong.D",
+          "statement": "Screening includes people who never enter the randomized risk sets and does not determine how many endpoints occur."
+        }
+      ]
+    },
+    {
+      "id": "q7380",
+      "questionHash": "bba147e14b3a5d1c22f414c02cf67fbd5f6cd55f3903f871ce68cb243f336a7a",
+      "parts": {
+        "point": "The mechanical effect of a dialysis fill on meal tolerance is best evaluated by changing intraperitoneal volume while accounting for absorbed glucose and the meal itself.",
+        "right": "At visits 1 and 4, he absorbs 12 g of glucose and is offered the same meal. Increasing the fill from 0.8 to 1.8 L accompanies a fall in dinner intake from 82% to 54%. Visits 2 and 3 show the same direction at 24 g. This supports an effect of abdominal filling on meal tolerance within this patient.",
+        "wrong": {
+          "A": "Fill volume is unchanged while absorbed glucose doubles. This comparison evaluates a possible glucose effect at the smaller fill volume.",
+          "B": "Fill volume and glucose uptake both rise. The reduction in meal intake could reflect either change.",
+          "D": "The larger fill is accompanied by lower glucose uptake. Both exposures differ between visits.",
+          "E": "The two visits use the same larger fill volume. They compare different amounts of absorbed glucose."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The mechanical effect of a dialysis fill on meal tolerance is best evaluated by changing intraperitoneal volume while accounting for absorbed glucose and the meal itself.",
+          "page": 620,
+          "note": "First Aid 2026 p. 620, The guide introduces dialysis in kidney failure. A human crossover study documents slower solid gastric emptying during a filled versus drained peritoneal cavity: https://pubmed.ncbi.nlm.nih.gov/10406514/. The proposed comparison and measured glucose matching are hypothetical."
+        },
+        {
+          "part": "right",
+          "statement": "At visits 1 and 4, he absorbs 12 g of glucose and is offered the same meal. Increasing the fill from 0.8 to 1.8 L accompanies a fall in dinner intake from 82% to 54%. Visits 2 and 3 show the same direction at 24 g. This supports an effect of abdominal filling on meal tolerance within this patient.",
+          "page": 620,
+          "note": "First Aid 2026 p. 620, The guide introduces dialysis in kidney failure. A human crossover study documents slower solid gastric emptying during a filled versus drained peritoneal cavity: https://pubmed.ncbi.nlm.nih.gov/10406514/. The proposed comparison and measured glucose matching are hypothetical."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Fill volume is unchanged while absorbed glucose doubles. This comparison evaluates a possible glucose effect at the smaller fill volume.",
+          "page": 620,
+          "note": "First Aid 2026 p. 620, The guide introduces dialysis in kidney failure. A human crossover study documents slower solid gastric emptying during a filled versus drained peritoneal cavity: https://pubmed.ncbi.nlm.nih.gov/10406514/. The proposed comparison and measured glucose matching are hypothetical."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Fill volume and glucose uptake both rise. The reduction in meal intake could reflect either change.",
+          "page": 620,
+          "note": "First Aid 2026 p. 620, The guide introduces dialysis in kidney failure. A human crossover study documents slower solid gastric emptying during a filled versus drained peritoneal cavity: https://pubmed.ncbi.nlm.nih.gov/10406514/. The proposed comparison and measured glucose matching are hypothetical."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The larger fill is accompanied by lower glucose uptake. Both exposures differ between visits.",
+          "page": 620,
+          "note": "First Aid 2026 p. 620, The guide introduces dialysis in kidney failure. A human crossover study documents slower solid gastric emptying during a filled versus drained peritoneal cavity: https://pubmed.ncbi.nlm.nih.gov/10406514/. The proposed comparison and measured glucose matching are hypothetical."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The two visits use the same larger fill volume. They compare different amounts of absorbed glucose.",
+          "page": 620,
+          "note": "First Aid 2026 p. 620, The guide introduces dialysis in kidney failure. A human crossover study documents slower solid gastric emptying during a filled versus drained peritoneal cavity: https://pubmed.ncbi.nlm.nih.gov/10406514/. The proposed comparison and measured glucose matching are hypothetical."
+        }
+      ]
+    },
+    {
+      "id": "q7381",
+      "questionHash": "864c04dfa2c42c65d75f0860ae07484e580232fa1b0b1555897da434a67814a2",
+      "parts": {
+        "point": "Over a concentration range where ethanol disappears at a near-constant absolute rate, the time needed to remove half of the amount present decreases as the starting concentration falls.",
+        "right": "The measurements show a decline of 20 mg/dL each hour. Removing 120 mg/dL took six hours. Under the stated condition, removing another 60 mg/dL takes three hours, or half as long. A constant half-life would instead require removal of a constant fraction per unit time.",
+        "wrong": {
+          "B": "A fourfold reduction in time would require an additional change in the rate beyond the observed pattern.",
+          "C": "Equal times for successive halvings occur with a constant fractional elimination rate. These measurements show a constant absolute decline.",
+          "D": "At the same absolute rate, eliminating a smaller concentration difference takes less time, not more."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Over a concentration range where ethanol disappears at a near-constant absolute rate, the time needed to remove half of the amount present decreases as the starting concentration falls.",
+          "page": 230,
+          "note": "First Aid 2026 p. 230, The guide describes near-zero-order elimination when the responsible enzymes are saturated, including ethanol. The calculation applies only over the observed and stipulated concentration range."
+        },
+        {
+          "part": "right",
+          "statement": "The measurements show a decline of 20 mg/dL each hour. Removing 120 mg/dL took six hours. Under the stated condition, removing another 60 mg/dL takes three hours, or half as long. A constant half-life would instead require removal of a constant fraction per unit time.",
+          "page": 230,
+          "note": "First Aid 2026 p. 230, The guide describes near-zero-order elimination when the responsible enzymes are saturated, including ethanol. The calculation applies only over the observed and stipulated concentration range."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A fourfold reduction in time would require an additional change in the rate beyond the observed pattern.",
+          "page": 230,
+          "note": "First Aid 2026 p. 230, The guide describes near-zero-order elimination when the responsible enzymes are saturated, including ethanol. The calculation applies only over the observed and stipulated concentration range."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Equal times for successive halvings occur with a constant fractional elimination rate. These measurements show a constant absolute decline.",
+          "page": 230,
+          "note": "First Aid 2026 p. 230, The guide describes near-zero-order elimination when the responsible enzymes are saturated, including ethanol. The calculation applies only over the observed and stipulated concentration range."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "At the same absolute rate, eliminating a smaller concentration difference takes less time, not more.",
+          "page": 230,
+          "note": "First Aid 2026 p. 230, The guide describes near-zero-order elimination when the responsible enzymes are saturated, including ethanol. The calculation applies only over the observed and stipulated concentration range."
+        }
+      ]
+    },
+    {
+      "id": "q7382",
+      "questionHash": "a3928f738d1533f004fd0ba7d65417f94292b81a31f22f3c4e51fbced1adb8d4",
+      "parts": {
+        "point": "Antistreptolysin O is directed at a secreted antigen shared by more than one streptococcal group. A rising titer does not establish the Lancefield group of the organism.",
+        "right": "The rapid test and serogroup assignment concern cell-wall carbohydrate, whereas the paired sera measure antibody to streptolysin O. Some group C streptococci also elicit that antibody. The titer therefore need not contradict direct classification of the throat isolate.",
+        "wrong": {
+          "A": "Cross-reaction with cardiac proteins can occur in rheumatic disease. It does not explain a rising antibody against streptolysin O in this setting.",
+          "B": "There was no such exposure. A rising titer in paired sera also supports active antibody production.",
+          "D": "Antibody to the group-defining cell-wall carbohydrate would represent a different specificity from the assay performed."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Antistreptolysin O is directed at a secreted antigen shared by more than one streptococcal group. A rising titer does not establish the Lancefield group of the organism.",
+          "page": 131,
+          "note": "First Aid 2026 p. 131, The guide distinguishes streptolysin O and the host antibodies used to recognize recent exposure. Primary studies document ASO rises with group C pharyngeal organisms: https://pubmed.ncbi.nlm.nih.gov/368961/ and https://doi.org/10.1177/000992288602501003."
+        },
+        {
+          "part": "right",
+          "statement": "The rapid test and serogroup assignment concern cell-wall carbohydrate, whereas the paired sera measure antibody to streptolysin O. Some group C streptococci also elicit that antibody. The titer therefore need not contradict direct classification of the throat isolate.",
+          "page": 131,
+          "note": "First Aid 2026 p. 131, The guide distinguishes streptolysin O and the host antibodies used to recognize recent exposure. Primary studies document ASO rises with group C pharyngeal organisms: https://pubmed.ncbi.nlm.nih.gov/368961/ and https://doi.org/10.1177/000992288602501003."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cross-reaction with cardiac proteins can occur in rheumatic disease. It does not explain a rising antibody against streptolysin O in this setting.",
+          "page": 131,
+          "note": "First Aid 2026 p. 131, The guide distinguishes streptolysin O and the host antibodies used to recognize recent exposure. Primary studies document ASO rises with group C pharyngeal organisms: https://pubmed.ncbi.nlm.nih.gov/368961/ and https://doi.org/10.1177/000992288602501003."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "There was no such exposure. A rising titer in paired sera also supports active antibody production.",
+          "page": 131,
+          "note": "First Aid 2026 p. 131, The guide distinguishes streptolysin O and the host antibodies used to recognize recent exposure. Primary studies document ASO rises with group C pharyngeal organisms: https://pubmed.ncbi.nlm.nih.gov/368961/ and https://doi.org/10.1177/000992288602501003."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Antibody to the group-defining cell-wall carbohydrate would represent a different specificity from the assay performed.",
+          "page": 131,
+          "note": "First Aid 2026 p. 131, The guide distinguishes streptolysin O and the host antibodies used to recognize recent exposure. Primary studies document ASO rises with group C pharyngeal organisms: https://pubmed.ncbi.nlm.nih.gov/368961/ and https://doi.org/10.1177/000992288602501003."
+        }
+      ]
+    },
+    {
+      "id": "q7383",
+      "questionHash": "db7226832a8a2e06ad9871f5ea3a59bdb670f6c854c6d94d2da29b0f171e2fbd",
+      "parts": {
+        "point": "A stress-injected perfusion tracer and a gated recording acquired later can describe different moments of the same study. The latter cannot reconstruct wall thickening during peak exercise.",
+        "right": "The reversible reduction in relative anterolateral counts indicates less tracer delivery to that region during stress than at rest. Wall thickening is measured by comparing frames acquired during actual heartbeats 40 minutes later. It was normal then. The study did not record ventricular motion at peak exercise.",
+        "wrong": {
+          "A": "The gated frames show normal thickening after exercise. The exercise-injected tracer shows a regional perfusion deficit relative to the rest study.",
+          "B": "Peak thickening was not recorded, but the reversible tracer defect indicates relatively reduced perfusion at peak exercise.",
+          "C": "Normal contractions recorded during recovery do not establish how this wall contracted at peak exercise.",
+          "D": "Regional ischemia can impair contraction. The later recording cannot establish that this occurred at the peak of this patient’s exercise."
+        }
+      },
+      "checks": [
+        {
+          "page": 306,
+          "note": "First Aid 2026 p. 306 provides exercise-related myocardial ischemia as background. The clinical validation of stress perfusion and postexercise gated wall motion is https://pubmed.ncbi.nlm.nih.gov/8144776/. A human study comparing exercise-injected perfusion with delayed gated regional function is https://pubmed.ncbi.nlm.nih.gov/16247208/.",
+          "part": "point",
+          "statement": "A stress-injected perfusion tracer and a gated recording acquired later can describe different moments of the same study. The latter cannot reconstruct wall thickening during peak exercise."
+        },
+        {
+          "page": 306,
+          "note": "First Aid 2026 p. 306 provides exercise-related myocardial ischemia as background. The clinical validation of stress perfusion and postexercise gated wall motion is https://pubmed.ncbi.nlm.nih.gov/8144776/. A human study comparing exercise-injected perfusion with delayed gated regional function is https://pubmed.ncbi.nlm.nih.gov/16247208/.",
+          "part": "right",
+          "statement": "The reversible reduction in relative anterolateral counts indicates less tracer delivery to that region during stress than at rest. Wall thickening is measured by comparing frames acquired during actual heartbeats 40 minutes later. It was normal then. The study did not record ventricular motion at peak exercise."
+        },
+        {
+          "page": 306,
+          "note": "First Aid 2026 p. 306 provides exercise-related myocardial ischemia as background. The clinical validation of stress perfusion and postexercise gated wall motion is https://pubmed.ncbi.nlm.nih.gov/8144776/. A human study comparing exercise-injected perfusion with delayed gated regional function is https://pubmed.ncbi.nlm.nih.gov/16247208/.",
+          "part": "wrong.A",
+          "statement": "The gated frames show normal thickening after exercise. The exercise-injected tracer shows a regional perfusion deficit relative to the rest study."
+        },
+        {
+          "page": 306,
+          "note": "First Aid 2026 p. 306 provides exercise-related myocardial ischemia as background. The clinical validation of stress perfusion and postexercise gated wall motion is https://pubmed.ncbi.nlm.nih.gov/8144776/. A human study comparing exercise-injected perfusion with delayed gated regional function is https://pubmed.ncbi.nlm.nih.gov/16247208/.",
+          "part": "wrong.B",
+          "statement": "Peak thickening was not recorded, but the reversible tracer defect indicates relatively reduced perfusion at peak exercise."
+        },
+        {
+          "page": 306,
+          "note": "First Aid 2026 p. 306 provides exercise-related myocardial ischemia as background. The clinical validation of stress perfusion and postexercise gated wall motion is https://pubmed.ncbi.nlm.nih.gov/8144776/. A human study comparing exercise-injected perfusion with delayed gated regional function is https://pubmed.ncbi.nlm.nih.gov/16247208/.",
+          "part": "wrong.C",
+          "statement": "Normal contractions recorded during recovery do not establish how this wall contracted at peak exercise."
+        },
+        {
+          "page": 306,
+          "note": "First Aid 2026 p. 306 provides exercise-related myocardial ischemia as background. The clinical validation of stress perfusion and postexercise gated wall motion is https://pubmed.ncbi.nlm.nih.gov/8144776/. A human study comparing exercise-injected perfusion with delayed gated regional function is https://pubmed.ncbi.nlm.nih.gov/16247208/.",
+          "part": "wrong.D",
+          "statement": "Regional ischemia can impair contraction. The later recording cannot establish that this occurred at the peak of this patient’s exercise."
+        }
+      ]
+    }
+  ]
 }

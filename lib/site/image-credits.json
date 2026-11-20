@@ -1,7 +1,7 @@
 {
-  "total": 463,
+  "total": 468,
   "cdc": {
-    "count": 154,
+    "count": 155,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -42,6 +42,7 @@
       "Dr. Sellers, Grady Hospital",
       "Dr. Steve Kraus",
       "Dr. Thomas Hooten",
+      "Dr. Wiesner",
       "Edwin P. Ewing",
       "George Hermann",
       "Hilliard F. Hardin",
@@ -83,7 +84,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 55,
+    "count": 56,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -121,6 +122,7 @@
       "Papa1234",
       "Patho",
       "R.SUNSET",
+      "Samir (The Scope)",
       "Sapp",
       "Schokohäubchen",
       "Skleeba",
@@ -132,7 +134,7 @@
     ]
   },
   "cc0": {
-    "count": 222,
+    "count": 225,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
