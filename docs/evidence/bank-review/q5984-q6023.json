@@ -1,0 +1,1362 @@
+{
+  "range": [
+    5984,
+    6023
+  ],
+  "reviewedRevision": "83e07e307c76e7dbcfe5ddc5f7554e7137b062c1",
+  "reviewedAt": "2026-11-20T00:50:46Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion through 6,000 active questions in batches of 40, November 19, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "ff03b0412863365d3cc547aef9fe881b4328996a79a3cd046f65820c35451dab",
+  "sourceChecks": {
+    "total": 244,
+    "printedFirstAidPage": 226,
+    "caseOrSupplementalSource": 18
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 39,
+    "quartiles": [
+      66,
+      86,
+      108
+    ],
+    "maximum": 144,
+    "optionMedian": 8.0,
+    "choices": {
+      "4": 3,
+      "6": 7,
+      "5": 30
+    },
+    "figures": 6,
+    "tables": 8,
+    "labs": 0,
+    "competencies": {
+      "patient-care-diagnosis": 9,
+      "medical-knowledge": 26,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "behavioral-nervous": 4,
+      "reproductive-endocrine": 6,
+      "biostat-epi": 2,
+      "gastrointestinal": 3,
+      "multisystem": 4,
+      "respiratory-renal": 5,
+      "social-sciences": 3,
+      "cardiovascular": 4,
+      "msk-skin": 4,
+      "human-development": 1,
+      "blood-immune": 4
+    },
+    "licensedClinicalImages": 4,
+    "originalDrawings": 2
+  },
+  "blindReview": [
+    {
+      "id": "q5984",
+      "selected": "D",
+      "reason": "Preserved matching of unfamiliar voices demonstrates perceptual discrimination. Recognizing familiar individuals from faces confirms cross-modal personal knowledge. The dissociation specifically implicates access to identity from the voice."
+    },
+    {
+      "id": "q5985",
+      "selected": "B",
+      "reason": "Metyrapone's 11β-hydroxylase block raises 11-deoxycortisol. Added precursor cross-reacts in an antibody assay but cannot alter actual cortisol in a cell-free mixture measured by a separating mass-spectrometry method."
+    },
+    {
+      "id": "q5986",
+      "selected": "C",
+      "reason": "Reclassification of the identical hospitalizations when an allocation cue disappears isolates observer thresholds for the subjective endpoint. Event generation, care seeking and loss to follow-up cannot change between these reads."
+    },
+    {
+      "id": "q5987",
+      "selected": "E",
+      "reason": "An aberrant right subclavian leaves no normally placed right arterial loop to carry the recurrent laryngeal nerve caudally; a nonrecurrent right inferior laryngeal branch can travel from cervical vagus directly to larynx."
+    },
+    {
+      "id": "q5988",
+      "selected": "B",
+      "reason": "Seven-carbon fatty acid can supply a five-carbon ketone. Oxidation/activation of 3-hydroxypentanoate permits cleavage to C2 acetyl-CoA and C3 propionyl-CoA; a C4 ketone yields only even-carbon products."
+    },
+    {
+      "id": "q5989",
+      "selected": "E",
+      "reason": "Bile pigment surrounded by giant cells, lipid-laden histiocytes and microabscesses in a thickened gallbladder wall support xanthogranulomatous cholecystitis. The lack of invasive epithelial glands argues against gallbladder carcinoma."
+    },
+    {
+      "id": "q5990",
+      "selected": "D",
+      "reason": "The authentic fundus shows a ring superior and temporal to the fovea (opposite the nasal disc). Inverting the retinal map across both axes yields an inferior nasal monocular field defect."
+    },
+    {
+      "id": "q5991",
+      "selected": "E",
+      "reason": "Predelivery plasma binds soluble growth factor in a cell-free mixture and reversibly reduces endothelial signaling. A placenta-derived soluble receptor accounts for sequestration, a normal response to a direct nitric oxide donor, and improvement after delivery."
+    },
+    {
+      "id": "q5992",
+      "selected": "E",
+      "reason": "Acquired labial adhesions follow prior normal openings and can develop when inflamed hypoestrogenic prepubertal surfaces heal apposed. Congenital sinus anomalies, prenatal virilization and hymenal disorders do not explain this interval superficial bridge."
+    },
+    {
+      "id": "q5993",
+      "selected": "A",
+      "reason": "Targeted occlusion of a culprit hilar lymphatic branch should selectively reduce bronchial tracer while an intact main thoracic duct continues to deliver tracer to its venous opening. A purely recirculating source would not show this dissociation."
+    },
+    {
+      "id": "q5994",
+      "selected": "D",
+      "reason": "Carbon supplied only in hydroxyproline can enter glyoxylate catabolism and then urinary oxalate. Ordinary enteric oxalate and changes in dilution, filtration or citrate do not account for label transfer."
+    },
+    {
+      "id": "q5995",
+      "selected": "E",
+      "reason": "Initial serology, biopsy findings and early steroid response overlap between both diagnoses. Long-lasting normal aminotransferases and IgG after stopping both the potential culprit and immunosuppression favors a drug-associated course, although it does not prove causality."
+    },
+    {
+      "id": "q5996",
+      "selected": "A",
+      "reason": "The chart has a discrete flow deflection immediately after each arterial pulse. Only the two higher pulse-linked flows cross the trigger threshold and generate an assisted breath, supporting cardiogenic oscillation rather than independent respiratory effort, fluid or a continuous leak."
+    },
+    {
+      "id": "q5997",
+      "selected": "D",
+      "reason": "Recurrence of underlying airway inflammation after withdrawing a controller does not suggest compulsive use. Acknowledge the experience, explain controller action and discuss the lowest effective regimen."
+    },
+    {
+      "id": "q5998",
+      "selected": "A",
+      "reason": "The new coding would convert a prior 300 to 375. The excess is 15/375=4%; equivalently divide the raw 1.30 rate ratio by the 1.25 comparability ratio."
+    },
+    {
+      "id": "q5999",
+      "selected": "E",
+      "reason": "Failure specifically in the NO branch with preserved ANP particulate cyclase and downstream cGMP analog relaxation implicates soluble NO-responsive guanylyl cyclase. Removing endothelium and matching NO generation isolate that step."
+    },
+    {
+      "id": "q6000",
+      "selected": "D",
+      "reason": "A vascular follicle-containing inguinal structure absent from its normal ovarian location with uterus and contralateral ovary present is herniated ovary. A simple hydrocele lacks follicles, and a bowel loop has a gut wall signature."
+    },
+    {
+      "id": "q6001",
+      "selected": "D",
+      "reason": "Loss of coaptation between the new free mitral margins permits systolic LV-to-LA reflux. The left atrium then fills from both the pulmonary veins and ventricle in systole, enlarging the v wave."
+    },
+    {
+      "id": "q6002",
+      "selected": "C",
+      "reason": "The inspected tissue shows fine connective tissue fronds lined by a relatively uniform, nondysplastic epithelium. No foamy macrophage-rich core, invasive malignant glands, deep mucosal sinuses or marked dysplasia supports a hyperplastic mucosal polyp."
+    },
+    {
+      "id": "q6003",
+      "selected": "E",
+      "reason": "Immediate superficial stripping with scales transferred to adhesive and increased transepidermal water loss reflects loss of stratum corneum and its intercellular lipids. A delayed T-cell rash and deep connective tissue disease do not fit the timescale."
+    },
+    {
+      "id": "q6004",
+      "selected": "D",
+      "reason": "Endothelial positivity validates the stain. Loss of tumor SDHB also occurs with defects of assembly partners, so the pattern supports complex deficiency without distinguishing the affected gene or germline from tumor-only change."
+    },
+    {
+      "id": "q6005",
+      "selected": "E",
+      "reason": "The azygos vein's anomalous course into the upper lobe carries pleural folds and isolates a piece of normally supplied lung. The normal segmental bronchi distinguish this from a true independent lobe or sequestration."
+    },
+    {
+      "id": "q6006",
+      "selected": "C",
+      "reason": "Malignant phyllodes tumor spreads hematogenously via its mesenchymal compartment. The actual reference field labels pale spindle-bearing stromal core A and darker epithelium B; the pulmonary spindle-cell clone matches A."
+    },
+    {
+      "id": "q6007",
+      "selected": "A",
+      "reason": "Recurrent atraumatic hemarthrosis, diffuse synovial proliferation, gradient-echo susceptibility from hemosiderin and giant cells strongly favor diffuse tenosynovial giant cell tumor (PVNS)."
+    },
+    {
+      "id": "q6008",
+      "selected": "C",
+      "reason": "Nonbiliary luminal activity is 67−13−6=48 with metformin and 28−12−2=14 with placebo; the additional amount is 34 units. Total bowel or fecal activity alone would not isolate this route."
+    },
+    {
+      "id": "q6009",
+      "selected": "B",
+      "reason": "Greater separation reduces diffusion of tracer into the return limb before the vascular turn. It also reduces the oxygen shunt, so more oxygen continues on to the tip at fixed inflow and metabolic consumption."
+    },
+    {
+      "id": "q6010",
+      "selected": "C",
+      "reason": "A safe hospital transfer does not establish bathroom access at home. Explore the patient's actual setup and preferences and coordinate with therapists before selecting equipment or relying on a relative to carry her."
+    },
+    {
+      "id": "q6011",
+      "selected": "C",
+      "reason": "Medial epicondylar and coronoid heads inserting on lateral midradius identify pronator teres. Loss of its insertion adds a pronation deficit when quadratus is absent from both limbs; preserved biceps and supinator spare supination."
+    },
+    {
+      "id": "q6012",
+      "selected": "D",
+      "reason": "Fen occurs in scenes 2 and 4. The star is the only item in both scenes; the varied positions and label order supply no positional cue."
+    },
+    {
+      "id": "q6013",
+      "selected": "B",
+      "reason": "Closing a parallel collateral requires all fixed renal venous inflow to traverse the remaining narrowed segment. With constant resistance and IVC pressure, a greater hilar-to-IVC gradient and higher flow in the narrowed route are required."
+    },
+    {
+      "id": "q6014",
+      "selected": "E",
+      "reason": "Reflecting both the patient's wish to communicate and her fear keeps the choice of form and amount of contact with her. The other replies prescribe a visit, reconciliation, permanent delay or family delegation."
+    },
+    {
+      "id": "q6015",
+      "selected": "E",
+      "reason": "Only basilar velocity falls on rotation, from 44 to 16, while middle cerebral velocity, heart rate and systemic pressure are preserved. Right vertebral flow supplies the basilar because the left terminates in PICA."
+    },
+    {
+      "id": "q6016",
+      "selected": "C",
+      "reason": "At equal hemoglobin concentration the saturation falls by 42 points before but 32 points during treatment, giving less oxygen release per gram. ATP increases from 4.1 to 5.8."
+    },
+    {
+      "id": "q6017",
+      "selected": "C",
+      "reason": "Neither atrium nor ventricle depolarizes with the premature His signal. Concealed excitation makes tissue refractory when the normally timed next sinus impulse arrives."
+    },
+    {
+      "id": "q6018",
+      "selected": "E",
+      "reason": "The photograph shows a raised ulcerated mass, not a diverticular or diffuse ischemic lesion. Matching organisms at noncontiguous distant sites and gas in the aorta support hematogenous seeding."
+    },
+    {
+      "id": "q6019",
+      "selected": "B",
+      "reason": "Oral estradiol reaches the liver first through the portal circulation. With the same growth hormone dose and similar IGF-1 clearance, the lower steady concentration is best explained by lower hepatic production. The paired alternatives separately test each relationship."
+    },
+    {
+      "id": "q6020",
+      "selected": "A",
+      "reason": "Factor IX antigen and activity rise together after puberty in affected maternal relatives, fitting a low-basal-expression F9 promoter whose transcription improves with age. Increased activation or cofactor assembly could change activity without the parallel antigen rise. Improved vitamin K carboxylation would not selectively increase factor IX antigen, and an inhibitor from replacement cannot explain the original pretreatment measurements and familial timing."
+    },
+    {
+      "id": "q6021",
+      "selected": "E",
+      "reason": "Total cases fell from 100 to 44, with included serotypes down by 68 and other serotypes up by 12 at equal surveillance time. Partial disease replacement fits, with no basis for inferring individual capsular switches."
+    },
+    {
+      "id": "q6022",
+      "selected": "D",
+      "reason": "The ultrabrief unilateral group loses fewer previously accessible memories on average and 64 percent meet the mood-response criterion. Individual response, the specific causal component and treatment equivalence cannot be deduced."
+    },
+    {
+      "id": "q6023",
+      "selected": "E",
+      "reason": "One-copy cells fall below the activity sustained by two-copy cells after comparable drug exposure. Restoring kinase rescues colony formation, favoring limited functional reserve rather than mutant-specific binding or unlinked toxicity."
+    }
+  ],
+  "styleComparison": {
+    "packet": 25,
+    "first": "q5984",
+    "last": "q6023",
+    "count": 40,
+    "measured": {
+      "rawStemBands": {
+        "atMost76": 14,
+        "77to96": 14,
+        "97to127": 8,
+        "atLeast128": 4
+      },
+      "renderedStemBands": {
+        "atMost76": 15,
+        "77to96": 19,
+        "97to127": 3,
+        "atLeast128": 3
+      },
+      "answerOptions": {
+        "4": 3,
+        "5": 30,
+        "6": 7,
+        "7": 0
+      },
+      "authenticAcquisition": 4,
+      "originalRelationshipFigure": 2,
+      "inlineGraph": 0,
+      "stemResultsPanel": 7,
+      "multiColumnAnswer": 8,
+      "sectionedPatientChart": 0
+    },
+    "commissionedTargets": {
+      "packet": 25,
+      "expectedStemsByWords": {
+        "atMost76": 11,
+        "77to96": 9,
+        "97to127": 8,
+        "atLeast128": 12
+      },
+      "answerOptions": {
+        "4": 4,
+        "5": 30,
+        "6": 5,
+        "7": 1
+      },
+      "cognitiveDemand": {
+        "focusedApplication": 8,
+        "integratedApplication": 24,
+        "extendedApplication": 8
+      },
+      "presentation": {
+        "patientNarrative": 35,
+        "sectionedPatientChart": 2,
+        "standaloneStudyOrPopulation": 3
+      },
+      "formatOpportunities": {
+        "authenticAcquisition": 5,
+        "originalRelationshipFigure": 2,
+        "stemResultsPanel": 5,
+        "multiColumnAnswer": 1
+      }
+    }
+  },
+  "caseReviews": [
+    {
+      "id": "q5984",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "de0174bcd6ca6882e20a0c11c9525680469fc5cb2568d821c48cd4f383ad46e3",
+      "explanationDigest": "aebe96246dbd184d9b986e47847a3c78780c4d63011eb9fda09db6ebfa253594",
+      "sourceChecksDigest": "8222829542b8e78604711bc3ba21f0d9b5e08282fa3b1f812d1467e56d12ad25",
+      "independentSolves": [
+        {
+          "report": "dual-observations-report.json",
+          "reason": "Preserved matching of unfamiliar voices demonstrates perceptual discrimination. Recognizing familiar individuals from faces confirms cross-modal personal knowledge. The dissociation specifically implicates access to identity from the voice.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        508
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Intact unfamiliar-voice discrimination and person knowledge through faces jointly isolate the voice-to-identity association. The reported anterior temporal case supports the distinction between perceptual and associative phonagnosia."
+    },
+    {
+      "id": "q5985",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "098b53ae0de2be94bf3d1d2fa4bed9e8e1a605da04d2f18a54474343f112aacd",
+      "explanationDigest": "d088c2a49fda7f915610d29b02a058167913dd06c359db04569c93bc044b773e",
+      "sourceChecksDigest": "968314cf8ed988f29afbee84d8541dc2f5e2b7df768501c427c5111f1cb89941",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Metyrapone's 11β-hydroxylase block raises 11-deoxycortisol. Added precursor cross-reacts in an antibody assay but cannot alter actual cortisol in a cell-free mixture measured by a separating mass-spectrometry method.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        339
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Adding precursor to an enzyme-free sample cannot synthesize cortisol. Human metyrapone-method comparisons support positively biased immunoassay with unchanged specifically measured cortisol."
+    },
+    {
+      "id": "q5986",
+      "group": 1,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "1f5395b63e22e57b53cd590d7df1516a98d88c2b9de4fcc3dc05b2ce19f6e7e8",
+      "explanationDigest": "e4cf1281849b9457db8f728adcd8542fafdefd801a1c085d89eabaeadef459b1",
+      "sourceChecksDigest": "baac8e496352eb2af41d17d7b7bf540809133918f762b5d31b0ad7f90b85cad2",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Reclassification of the identical hospitalizations when an allocation cue disappears isolates observer thresholds for the subjective endpoint. Event generation, care seeking and loss to follow-up cannot change between these reads.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        263
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Holding records, patients and neurologic information constant isolates outcome classification after masking an allocation clue. The observer-bias comparison supports differential ascertainment rather than imbalance in prior events."
+    },
+    {
+      "id": "q5987",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "67e8bc20763fdd556c347f36fec5b5c1771f8484bc8033bfaf248332fc89446b",
+      "explanationDigest": "a9248e4ba2d64d4d28af134216e84dfcd1bee6d5165c0d9b20b7f662e8888a29",
+      "sourceChecksDigest": "f81eb00c71957a80dc41e65808369af8c3a5a3db7b58824d4332555f69766be7",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "An aberrant right subclavian leaves no normally placed right arterial loop to carry the recurrent laryngeal nerve caudally; a nonrecurrent right inferior laryngeal branch can travel from cervical vagus directly to larynx.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        347
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A retroesophageal aberrant right subclavian can leave the inferior laryngeal branch without its normal vascular loop. Operative imaging validates a possible nonrecurrent right nerve without claiming it in every such patient."
+    },
+    {
+      "id": "q5988",
+      "group": 1,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "fcb85977bebb2ddc3842df301dd83fa04560df356c8a9aad214a34e02b6b8e97",
+      "explanationDigest": "f1eb37c0799134782900d88da9ffb3583cb0a207612e699e5405bc1532a01e8e",
+      "sourceChecksDigest": "1f0704df1d8174d4e7d5f35a6e579d8053da68510fda100d5ff55f91b8336fce",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Seven-carbon fatty acid can supply a five-carbon ketone. Oxidation/activation of 3-hydroxypentanoate permits cleavage to C2 acetyl-CoA and C3 propionyl-CoA; a C4 ketone yields only even-carbon products.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        76
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The five-carbon ketone alone splits into two- and three-carbon acyl units after utilization. Human heptanoate studies and the odd-chain route distinguish this from ordinary four-carbon ketones."
+    },
+    {
+      "id": "q5989",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "3522ce0b1ee984aae24ead919f7ee630bfd004cd0016b86816fcb7e6649d29c3",
+      "explanationDigest": "c43cc2890a35fb320d535af1b59fe6c3b6ecdb5f159598aef6d35d9904bc1cfe",
+      "sourceChecksDigest": "ac0879b0fc0ca92f191d69b487ab51eaa8cd1a1a40ff885a01dda7cb7c22d7a9",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Bile pigment surrounded by giant cells, lipid-laden histiocytes and microabscesses in a thickened gallbladder wall support xanthogranulomatous cholecystitis. The lack of invasive epithelial glands argues against gallbladder carcinoma.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        402
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The destructive bile-centered, foam-cell and giant-cell process without invasive glands favors xanthogranulomatous cholecystitis. Histology discriminates wall invasion from mimicking gross adherence."
+    },
+    {
+      "id": "q5990",
+      "group": 1,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "4744e4760ebe360cd502e2ff342524884a8872820eeca98eca4a37805c3d2f7f",
+      "explanationDigest": "34756ff23d33bb067770c3f6e468274c3363af017300b2262ef341367a90df3b",
+      "sourceChecksDigest": "e1df4bed20de207a35b3fa0b233a51ad7723c0fc977b8eed3d4601a56785b642",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "The authentic fundus shows a ring superior and temporal to the fovea (opposite the nasal disc). Inverting the retinal map across both axes yields an inferior nasal monocular field defect.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        554
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I used optic disc versus macula and the actual circled mark to locate the superior temporal retina, mapping to the inferior nasal visual field. The provided anatomy reference and NIH fundus support both axes of the interpretation."
+    },
+    {
+      "id": "q5991",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "6a1942b28d16cd06f6dc4701314e24c5acfefffbeb96e3439e08a65eccd1826e",
+      "explanationDigest": "0875e5159181f981a04b6a45d2af26f315d6f8fe713de64030041f5267e2e3f3",
+      "sourceChecksDigest": "c2997e7686af97dc7935b9900100af2a88f086091a7bf065dce0c83143372fab",
+      "independentSolves": [
+        {
+          "report": "dual-observations-report.json",
+          "reason": "Predelivery plasma binds soluble growth factor in a cell-free mixture and reversibly reduces endothelial signaling. A placenta-derived soluble receptor accounts for sequestration, a normal response to a direct nitric oxide donor, and improvement after delivery.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        657
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The reversible cell-free high-molecular-weight ligand complex is needed to discriminate circulating sequestration from impaired synthesis, receptor signaling and proteolysis. The placental sFlt-1 human plasma study supports the finding."
+    },
+    {
+      "id": "q5992",
+      "group": 1,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "b24b51e3716324de37b222b97152fe16857b206eaeac0875232c3c293c2be1ec",
+      "explanationDigest": "f0cb3da7b088af6188df49860afaa33598fe13595b0c6cf384dbd9e38f62e906",
+      "sourceChecksDigest": "ceff672af4e978dba6f1be230ebdbbc6c58d3c35cacf9896d0a555ed757f61dd",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Acquired labial adhesions follow prior normal openings and can develop when inflamed hypoestrogenic prepubertal surfaces heal apposed. Congenital sinus anomalies, prenatal virilization and hymenal disorders do not explain this interval superficial bridge.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        641
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Previously documented normal separation and subsequent irritation support an acquired adhesion of inner labia in the low-estrogen period. The clinical study and external development reference support alternatives."
+    },
+    {
+      "id": "q5993",
+      "group": 1,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "4b27b16db96b55cc404041216e567a0c6afae75891b3139675730e3cda798aa6",
+      "explanationDigest": "3ab6f7a43e87218ed762ae25b3d72b0745ff500e4b12fa910692515272b15e94",
+      "sourceChecksDigest": "01fe57a9d11547035411f3d630af6bcb0e73846228342a2fda975c583fdbb0b7",
+      "independentSolves": [
+        {
+          "report": "g1-report.json",
+          "reason": "Targeted occlusion of a culprit hilar lymphatic branch should selectively reduce bronchial tracer while an intact main thoracic duct continues to deliver tracer to its venous opening. A purely recirculating source would not show this dissociation.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        301
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A selective loss of pulmonary lymph-to-airway tracer with preserved systemic venous recovery demonstrates the regional connection. Clinical lymphangiography/embolization after congenital heart palliation supports the stated distinction."
+    },
+    {
+      "id": "q5994",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "563faddbadc0cf77c0740ee98b7be4740239b8e3abd2bd64e662344cf380c6b8",
+      "explanationDigest": "2873cf21190a808bc571c9da2dd20ba21e2aa9c54d781c77731a52a48cb26c22",
+      "sourceChecksDigest": "c9c3344b9b6184ef865e60001a482f923aee859652317748ec060b1dbcac194b",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Carbon supplied only in hydroxyproline can enter glyoxylate catabolism and then urinary oxalate. Ordinary enteric oxalate and changes in dilution, filtration or citrate do not account for label transfer.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        617
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Appearance of the dietary amino-acid carbon in urinary oxalate identifies an endogenous conversion contribution. The human hydroxyproline feeding study supports it; water balance and unlabeled intestinal oxalate cannot introduce the isotope."
+    },
+    {
+      "id": "q5995",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "60062041efb5acce1c69f0e2c6a4ae313334e9f8d4c582934bb8c55db6afc24b",
+      "explanationDigest": "a2eef78f0f1443aaab203e0bb8298d725b4a89289a11cc8345aaf5651f53ab9b",
+      "sourceChecksDigest": "8378dc91bb030a44ac487cfd7ee1263e902fd10ab83300aadf716feb67d206e6",
+      "independentSolves": [
+        {
+          "report": "three-intervals-report.json",
+          "reason": "Initial serology, biopsy findings and early steroid response overlap between both diagnoses. Long-lasting normal aminotransferases and IgG after stopping both the potential culprit and immunosuppression favors a drug-associated course, although it does not prove causality.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Nitrofurantoin injury can share autoantibodies, raised IgG and interface hepatitis with idiopathic disease. Sustained relapse-free remission off both drug and steroids favors a drug trigger without proving it in isolation."
+    },
+    {
+      "id": "q5996",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "43d470027e5699df8b9735f6ddf66168fec13e7b30d9c55de9dbe54cfe1e3665",
+      "explanationDigest": "913fa5ba742cdbe551893c724edceef09de09396eb380baf5404aef454401048",
+      "sourceChecksDigest": "977c65a4576cabdaafe77289981d63f29f866388ea326cc7a4ebc9bd0f95cdb3",
+      "independentSolves": [
+        {
+          "report": "three-intervals-report.json",
+          "reason": "The chart has a discrete flow deflection immediately after each arterial pulse. Only the two higher pulse-linked flows cross the trigger threshold and generate an assisted breath, supporting cardiogenic oscillation rather than independent respiratory effort, fluid or a continuous leak.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The redrawn original graph pairs frequent subthreshold oscillations and the triggered circuit events with arterial pulses. Human recordings support a cardiogenic artifact rather than water, periodic mandatory cycling or sustained leak."
+    },
+    {
+      "id": "q5997",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "00b7ec46d34362e1e7baabeaac239b7acaf07d2ec6e426346b41c43abdf854e6",
+      "explanationDigest": "b5037bebe237f58db48277655177f7b8a894759034a360b278613bf5f3263b94",
+      "sourceChecksDigest": "3b96d325abd35d997b0ff3f69b624a8a6bdc36c4f7e3f8e15ebf99845b5de3dc",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Recurrence of underlying airway inflammation after withdrawing a controller does not suggest compulsive use. Acknowledge the experience, explain controller action and discuss the lowest effective regimen.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Relapse when preventive treatment stops does not imply addiction. The response addresses the patient's stated meaning and invites discussion; the beliefs study is used as context for the communication decision."
+    },
+    {
+      "id": "q5998",
+      "group": 2,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "d596150802d5cdb6b60c6204ab3fcb8d02446e12f9220fa9a6c1d60b96018ebf",
+      "explanationDigest": "b8eaa80f26338eacdf2b0f73004182a03299c27bc4e6cfc48548b1e468ef7595",
+      "sourceChecksDigest": "679ac38a3f9b14000b0c17169ecef3e29e610fb86a85965cdb29e33b4149c5f1",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The new coding would convert a prior 300 to 375. The excess is 15/375=4%; equivalently divide the raw 1.30 rate ratio by the 1.25 comparability ratio.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        262
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Applying the measured dual-coding ratio yields 375 formerly equivalent deaths, then a 15/375 or 4 percent increase. National bridge coding supports the comparability correction."
+    },
+    {
+      "id": "q5999",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "f83803c03a81f3b345baa650b03da24e1a4d23df0950ea61748ad623d67a3956",
+      "explanationDigest": "1820a8dd8b3fa29fedfa750e7b883a4a81eb7cc7a0c2b550f38efaccbe0e4c03",
+      "sourceChecksDigest": "75b99c6c6c03df068349d7ebc1dab01f85f42c83de0cbcba1e343e6d5fb12369",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Failure specifically in the NO branch with preserved ANP particulate cyclase and downstream cGMP analog relaxation implicates soluble NO-responsive guanylyl cyclase. Removing endothelium and matching NO generation isolate that step.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        322
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Preserved ANP and membrane-permeant cGMP responses localize the loss of NO signaling to soluble cyclase rather than the membrane receptor or downstream effectors. The original comparison directly documents distinct enzymes."
+    },
+    {
+      "id": "q6000",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "6ec566ef3945fce09eb50f8212b897b8f6f3fe55b31abb97f6bd01fd1bcf8cb1",
+      "explanationDigest": "55089d69072e7fd8154118966d578c4fd2355e1ce409592d523e88dfd582e5aa",
+      "sourceChecksDigest": "8974deb7a6e298fb2eee29adf1185d4a7ff1564a12bc11ba18c7f3459ce7e62f",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "A vascular follicle-containing inguinal structure absent from its normal ovarian location with uterus and contralateral ovary present is herniated ovary. A simple hydrocele lacks follicles, and a bowel loop has a gut wall signature.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        377
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Follicles within perfused inguinal tissue and an absent ipsilateral pelvic ovary identify the herniated ovary. A patent processus is the route, and a hydrocele lacks this organized parenchyma."
+    },
+    {
+      "id": "q6001",
+      "group": 2,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "376c46f2f7419b75e64fd682f4e22a9a382125b3479c0a60065c93db99fff50f",
+      "explanationDigest": "d872b41220a1e8e598c00ef20aca6385f15dc161dded3def4fe316a274587d84",
+      "sourceChecksDigest": "a474faf4a5c78370a26197087cfe35ca3e72e83ac49e1de72a05a23c9fc9572a",
+      "independentSolves": [
+        {
+          "report": "three-intervals-report.json",
+          "reason": "Loss of coaptation between the new free mitral margins permits systolic LV-to-LA reflux. The left atrium then fills from both the pulmonary veins and ventricle in systole, enlarging the v wave.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        292
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "After loss of leaflet coaptation, normal low forward gradient cannot protect against systolic LV-to-LA leakage and an increased v wave. The double-orifice clinical sources anchor structure and mitral repair."
+    },
+    {
+      "id": "q6002",
+      "group": 2,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "89f3c1be4e5f0820368c0b4b0e2ea7af3aa2930b98334c4b27d095a4c5adfb1e",
+      "explanationDigest": "f1d444f563eb8c39d771398783ad52181a3f0d862e8daf66df10aaec73d079f2",
+      "sourceChecksDigest": "1e2f02d06983f2c56e885cb631c4fdd7dab0c193482b2e2025f7943a5d2e1eb9",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "The inspected tissue shows fine connective tissue fronds lined by a relatively uniform, nondysplastic epithelium. No foamy macrophage-rich core, invasive malignant glands, deep mucosal sinuses or marked dysplasia supports a hyperplastic mucosal polyp.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The two actual power fields show benign epithelial-lined mucosal projections without foam-cell clusters, dysplasia or invasion. The gallbladder polyp series substantiates the differential."
+    },
+    {
+      "id": "q6003",
+      "group": 2,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "b309abb01374776f20ad74b46eb202fb0164301590a3b013bfb0be9a27baad77",
+      "explanationDigest": "08fbecb47ad98fd5962cd7444f00b8efa49b29cf473119651fe393323c97ebc0",
+      "sourceChecksDigest": "f6317faba040a1e70918740b6bf6f238a61386619dc28f782c162e17b8e0716b",
+      "independentSolves": [
+        {
+          "report": "g2-report.json",
+          "reason": "Immediate superficial stripping with scales transferred to adhesive and increased transepidermal water loss reflects loss of stratum corneum and its intercellular lipids. A delayed T-cell rash and deep connective tissue disease do not fit the timescale.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        481
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Immediate scale transfer and focal water loss indicate barrier stripping of stratum corneum rather than delayed adhesive allergy. The reported adhesive-associated wound and epidermal anatomy distinguish the alternatives."
+    },
+    {
+      "id": "q6004",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "5a778e01c971415d792c6a4b6c45a48ef13f63d842a4d647b4717feb8ab7e217",
+      "explanationDigest": "97ffbf7d4437b1ce33070f5e8247efa507cb5cfab2563dd07f60af4d525acbd7",
+      "sourceChecksDigest": "02553ecdcb397340275446d470c3529281ba4db10ee0682dba0bbb44eecd8a82",
+      "independentSolves": [
+        {
+          "report": "three-contexts-report.json",
+          "reason": "Endothelial positivity validates the stain. Loss of tumor SDHB also occurs with defects of assembly partners, so the pattern supports complex deficiency without distinguishing the affected gene or germline from tumor-only change.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        355
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Endothelial controls and selective tumor staining loss support screening for SDH-complex deficiency, not gene or inheritance assignment. The primary genotype/IHC comparison supports this limitation."
+    },
+    {
+      "id": "q6005",
+      "group": 3,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "7d7605dbcaac31e59f7c83e3c9a97bf56fb9d16e1aee0bd6ebab24645ad39cf9",
+      "explanationDigest": "ba3c6a29e1e08872504d8f2a4413f4d9c8059a647d59b8d55382cedf850b29c1",
+      "sourceChecksDigest": "18a089eb3a0b9f9ecd82122355b78b380417dda99707dd2433fc381df5f0664d",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "The azygos vein's anomalous course into the upper lobe carries pleural folds and isolates a piece of normally supplied lung. The normal segmental bronchi distinguish this from a true independent lobe or sequestration.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        287
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "A vein in an apical pleural sleeve draining to the SVC indicates aberrant azygos arch, not an additional lobar bronchus. The operative study and normal mediastinal diagram support the inference."
+    },
+    {
+      "id": "q6006",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "c9ee3a96aecd85d4e0fd129ee875c8d74007c5cd9cecb167756b6f7b3bd8fec5",
+      "explanationDigest": "d6619c07125d343ceced74b3b73e71fbf83c39fc5744ad0892bf002663205584",
+      "sourceChecksDigest": "44411ec94b2036f51605d5f0d43a591a27526b0c131bfd1fb3ea6b96e2128bc8",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Malignant phyllodes tumor spreads hematogenously via its mesenchymal compartment. The actual reference field labels pale spindle-bearing stromal core A and darker epithelium B; the pulmonary spindle-cell clone matches A.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        667
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "I inspected the actual tissue and located core versus epithelial compartments. Clonal matching to metastatic spindle cells identifies the malignant stroma; the lung metastasis case supports this biphasic pattern."
+    },
+    {
+      "id": "q6007",
+      "group": 3,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "0e52a8f4b181db0b7a85825a75198f98c64e65071b39e1ff5f9c8a820111fec9",
+      "explanationDigest": "b9e16465ffad2abf441d8e812d0e7bd9944db67a94f10c0a867ae961971b6ae5",
+      "sourceChecksDigest": "1975be3748537779c6d55707715fafa2077baa034079dfd15361aeccd711433f",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Recurrent atraumatic hemarthrosis, diffuse synovial proliferation, gradient-echo susceptibility from hemosiderin and giant cells strongly favor diffuse tenosynovial giant cell tumor (PVNS).",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        216
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Recurrent monoarticular bleeding with nodular iron-rich villonodular synovium and susceptibility effects identifies diffuse tenosynovial giant cell tumor; prior q3693 addresses its signaling, not diagnosis."
+    },
+    {
+      "id": "q6008",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "90fd5a2f23108653eca89e9dd5251e52dfef4f1bb9daef285849904aa1f1cbe1",
+      "explanationDigest": "c07d850b74bb80d4850e83bc16b7df26c4b6b6847a99873840143666e5a56624",
+      "sourceChecksDigest": "124b9d09d19e8ec0b50f85d05f4b60ab15b25433d0a997aafb4b8b7d6b06b267",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Nonbiliary luminal activity is 67−13−6=48 with metformin and 28−12−2=14 with placebo; the additional amount is 34 units. Total bowel or fecal activity alone would not isolate this route.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        359
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Subtract wall and biliary signals within each arm before comparing luminal transfer: 48 minus 14 equals 34. The explanation appropriately limits inference to the studied analogue rather than whole glycemic control."
+    },
+    {
+      "id": "q6009",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "f2e56db6326e38eb9b45bc07b3cba75018a32dda4bc61c404b6154df3e639772",
+      "explanationDigest": "12d8067ad4c0bdf9d8fbc77b477fcd1e45fa4f2c662fcb131d25b6e9f6efab48",
+      "sourceChecksDigest": "0141f9d8a659ec646e48b43f174ca5b446295fae67b61728814b7130fa500ee9",
+      "independentSolves": [
+        {
+          "report": "three-contexts-report.json",
+          "reason": "Greater separation reduces diffusion of tracer into the return limb before the vascular turn. It also reduces the oxygen shunt, so more oxygen continues on to the tip at fixed inflow and metabolic consumption.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        369
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Increasing diffusional path at matched flow reduces early vascular tracer shunting while preserving additional oxygen to the tip. Experimental villus countercurrent work directly supports this paired prediction."
+    },
+    {
+      "id": "q6010",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "bfb7606c01c751bb1a361ad265874e605b94f370db08184c0bd6066d02937a04",
+      "explanationDigest": "a91d1a52f8ea689d97011ac453bf4818fb561910fae2f01520cd82307e3ed270",
+      "sourceChecksDigest": "21f580e01e9da517bd9d4a0a136b906355b06d92cd1a5f469b5c049badbe3884",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "A safe hospital transfer does not establish bathroom access at home. Explore the patient's actual setup and preferences and coordinate with therapists before selecting equipment or relying on a relative to carry her.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "An unsafe transfer and equipment that cannot fit the bathroom require a patient-centered home-specific transfer plan. The accessible choice and AHRQ guidance do not presume a relative's consent or safety expertise."
+    },
+    {
+      "id": "q6011",
+      "group": 3,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "20ba5d49282fd504273b9e7d0cd4486d4f31476db86c321621bd7395a214fb5f",
+      "explanationDigest": "c675c2e5876d752cdd7b55ce26b4d74f72e8d6f38c3255e009ea9d246749ea3a",
+      "sourceChecksDigest": "963d48585f2f70c983348cda4a7597986918888f597cec9a32e15e4c0897d50f",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Medial epicondylar and coronoid heads inserting on lateral midradius identify pronator teres. Loss of its insertion adds a pronation deficit when quadratus is absent from both limbs; preserved biceps and supinator spare supination.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        450
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Pronation is selectively lost when the additional level removes the teres insertion in a stump already lacking quadratus. The cadaveric residual-rotation measurements substantiate the anatomy and spared supinators."
+    },
+    {
+      "id": "q6012",
+      "group": 3,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "studentPresentationDigest": "9b6d8e0c359330a6261faff601799c172ac0b776fec1041c4f982f2debd1b9b4",
+      "explanationDigest": "305bb4c5048a42b4b45cc3a76cdec5955bbffde85b31afc5706e11a037f5ed9c",
+      "sourceChecksDigest": "fce722e33bc947769186b67c8be44a2f4ee6a9b787acd1f05d038843b466938e",
+      "independentSolves": [
+        {
+          "report": "three-contexts-report.json",
+          "reason": "Fen occurs in scenes 2 and 4. The star is the only item in both scenes; the varied positions and label order supply no positional cue.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        572
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Across the ambiguous trials, the star alone co-occurs with fen on both exposures. Balancing frequency and varying position distinguish inference from simple preference; the infant learning study supports the design."
+    },
+    {
+      "id": "q6013",
+      "group": 3,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "17bf7096fbdd6a0823281a387361bf10e7fa25e6e83a916dd828992f3fb54a7c",
+      "explanationDigest": "abcca8f31f4e9ebf213ecaa7b58f95ae78ee378847c4cf41e937eb5af5930c4a",
+      "sourceChecksDigest": "a9ee2c293784e40943aa65c44867b8b5d088f43981dad581ae232da44c7a579e",
+      "independentSolves": [
+        {
+          "report": "g3-report.json",
+          "reason": "Closing a parallel collateral requires all fixed renal venous inflow to traverse the remaining narrowed segment. With constant resistance and IVC pressure, a greater hilar-to-IVC gradient and higher flow in the narrowed route are required.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        370
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Conservation of venous flow and a fixed caval pressure require greater hilar pressure after a parallel collateral is closed. The clinical renal Doppler studies support the anatomic scenario; the direction follows from the stated model."
+    },
+    {
+      "id": "q6014",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "1abff41f5dff0686508c6bc27451cd49953802160744ef1f762e7f52e69f8d0a",
+      "explanationDigest": "b27ff898ec591b2a3e5ae07158e0a3edeb26e5172bf70c38b1f3f0c6d8a21e09",
+      "sourceChecksDigest": "3d9747f530c10b144d9e005c4b92e0f844bb131fa0db9041970052304ba8568c",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Reflecting both the patient's wish to communicate and her fear keeps the choice of form and amount of contact with her. The other replies prescribe a visit, reconciliation, permanent delay or family delegation.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        271
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Recognizing both connection and personal safety preserves the patient's choice of contact. Unlike q2884's request for preparation and optional postmortem viewing, here forgiveness and future communication are the active issues."
+    },
+    {
+      "id": "q6015",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "62969203ebba2e8f05abcff0b11ed8c3279eb471e19efb539063d16d2e1485be",
+      "explanationDigest": "9822fd9e6e34ae7adeeaee09499a246122412552acc3ee35ec5d6c82e26ae2e6",
+      "sourceChecksDigest": "ec201b65d662f2893a80c9a93ae945145cdb6e72dc74d3defaa3389bd3c05335",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Only basilar velocity falls on rotation, from 44 to 16, while middle cerebral velocity, heart rate and systemic pressure are preserved. Right vertebral flow supplies the basilar because the left terminates in PICA.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        514
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The actual positional graph shows selective basilar velocity loss with stable middle cerebral velocity and systemic pressure. The PICA-ending left vertebral artery localizes positional interruption to the dominant right vertebral inflow, as in clinical rotational occlusion studies."
+    },
+    {
+      "id": "q6016",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "b2a13490cd12aa32ed3b04fd2135e8391418d78d731f4273e9c744498da478bc",
+      "explanationDigest": "1244d8c61862b5a3f552471738fb50fe031b521bd1b6cd5d02544ca08288cf50",
+      "sourceChecksDigest": "32197c66481a077648835bacab356df6a75dc926538f30a223b7276fa753a0e6",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "At equal hemoglobin concentration the saturation falls by 42 points before but 32 points during treatment, giving less oxygen release per gram. ATP increases from 4.1 to 5.8.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        428
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "At equal hemoglobin 42 versus 32 saturation points gives less oxygen released and higher ATP supply with mitapivat. Two direct human red-cell studies support the linked but distinct effects."
+    },
+    {
+      "id": "q6017",
+      "group": 4,
+      "finalKey": "C",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "studentPresentationDigest": "a8f8397f703ea8c0a42c48efc34a8eaef6af64ad1268e2014343eab26bf2f8de",
+      "explanationDigest": "9814951ca96367b6f990c714a4a6e629c4fdd7808eccd8ea2f1e49d5a5aa09d8",
+      "sourceChecksDigest": "eda3acc1ed123fbe6dadcd0c204cc26a0ace34b433018986b1f2688124318e29",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Neither atrium nor ventricle depolarizes with the premature His signal. Concealed excitation makes tissue refractory when the normally timed next sinus impulse arrives.",
+          "pick": "C"
+        }
+      ],
+      "firstAidPrintedPages": [
+        312
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The extra isolated His potential precedes an on-time nonconducted atrial beat, quite unlike absent sinus activity or recorded His followed by an infra-His block. Human recordings document this concealed extrasystole."
+    },
+    {
+      "id": "q6018",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "29eec6158202aabca66d5bb1f7ef1a8bd9bfba9dbd171a6418de3ee51d004864",
+      "explanationDigest": "31065be265ebe2a23df0a3192f440ea2f1e3d307f84e5e23027c499551f5a93a",
+      "sourceChecksDigest": "ef4674c5d449744fd8d7912e32ece08134a34dccc35df40a8a114da274d3cb18",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The photograph shows a raised ulcerated mass, not a diverticular or diffuse ischemic lesion. Matching organisms at noncontiguous distant sites and gas in the aorta support hematogenous seeding.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        136
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The real gross photograph shows a raised ulcerated lesion. Remote positive aortic culture and healthy intervening tissue require hematogenous spread; two clinical reports document septic aortitis and colorectal carcinoma."
+    },
+    {
+      "id": "q6019",
+      "group": 4,
+      "finalKey": "B",
+      "distractorsReviewed": [
+        "A",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "5c090f8b56e0ca031c6592030c2485144f6d05d1d63572eeb1000095aa0dcb11",
+      "explanationDigest": "5fe01bee3e5f284cb32bee5e01b8fb127976adc4cf4a10316cd2ab6f9453b598",
+      "sourceChecksDigest": "dfbc145996496b773b1c43a86b97e105a6373949aa94731b18a2463c6b2e2876",
+      "independentSolves": [
+        {
+          "report": "two-serum-series-report.json",
+          "reason": "Oral estradiol reaches the liver first through the portal circulation. With the same growth hormone dose and similar IGF-1 clearance, the lower steady concentration is best explained by lower hepatic production. The paired alternatives separately test each relationship.",
+          "pick": "B"
+        }
+      ],
+      "firstAidPrintedPages": [
+        333
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The final four-way matrix requires both higher hepatic portal estrogen exposure after oral therapy and lower production of IGF-1 at matched clearance. The fixed-GH crossover study and printed anterior pituitary physiology support both links."
+    },
+    {
+      "id": "q6020",
+      "group": 4,
+      "finalKey": "A",
+      "distractorsReviewed": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "studentPresentationDigest": "0cdd99bb2a548f617a47ee4002a174a92a8647f9172e53edd1d25483a764c1d7",
+      "explanationDigest": "de784d020d5d4ffbe829e4be3e3728defccd2128b712b4f5e9adb0d71b4c45ea",
+      "sourceChecksDigest": "f970ed32c86c81dded1eb83dd56f042ffa7ba2dc103eba588f5d2f5b1b898b42",
+      "independentSolves": [
+        {
+          "report": "different-ages-report.json",
+          "reason": "Factor IX antigen and activity rise together after puberty in affected maternal relatives, fitting a low-basal-expression F9 promoter whose transcription improves with age. Increased activation or cofactor assembly could change activity without the parallel antigen rise. Improved vitamin K carboxylation would not selectively increase factor IX antigen, and an inhibitor from replacement cannot explain the original pretreatment measurements and familial timing.",
+          "pick": "A"
+        }
+      ],
+      "firstAidPrintedPages": [
+        431
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Childhood through postpubertal parallel rise in factor IX antigen and activity in related males points to altered age-dependent F9 transcription rather than factor activation, factor VIII binding or loss of an inhibitor. The original hemophilia B Leyden promoter study directly supports the decision."
+    },
+    {
+      "id": "q6021",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "b71e314ab53b65562f41a0515164f372f6524f60d9fe605928eb051b95aaaf36",
+      "explanationDigest": "3768ad836cca9be758e9ff0351aed0dbac919b98e66a52151d6d8480bfda48b3",
+      "sourceChecksDigest": "87234c8c7fa21ab36f0f032b5b907efbed65e9258b3165dbb1c4525507348c94",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "Total cases fell from 100 to 44, with included serotypes down by 68 and other serotypes up by 12 at equal surveillance time. Partial disease replacement fits, with no basis for inferring individual capsular switches.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        134
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "At equal person-time the actual nonvaccine counts rise by 12 but vaccine-type cases fall by 68. The population pneumococcal surveillance study supports partial replacement without assigning bacterial lineage."
+    },
+    {
+      "id": "q6022",
+      "group": 4,
+      "finalKey": "D",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "studentPresentationDigest": "21e498ba4b7e2ee5f9534d685ef658bce3535aaf95122b27553e217e6393bd44",
+      "explanationDigest": "fd71ef94de6f7415b7bd53ba0e200f8a29926aa0cedba4ff546864f55d143f6d",
+      "sourceChecksDigest": "ac3e674b020b86e29b238023cd79e4fe522456688240adab5e592baf6073cd6c",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "The ultrabrief unilateral group loses fewer previously accessible memories on average and 64 percent meet the mood-response criterion. Individual response, the specific causal component and treatment equivalence cannot be deduced.",
+          "pick": "D"
+        }
+      ],
+      "firstAidPrintedPages": [
+        578
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "The data show reduced mean autobiographical recall loss alongside substantial group response with the ultrabrief unilateral regimen. The randomized trial supports discussing tradeoffs without attributing them to a single changing parameter."
+    },
+    {
+      "id": "q6023",
+      "group": 4,
+      "finalKey": "E",
+      "distractorsReviewed": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "studentPresentationDigest": "15039860a58a3e4d38af7416f8e4202b63c802fb06b3c79ab0ab24c1dc079882",
+      "explanationDigest": "d9fcf12b571789ee08be2b02d40202a54bcaffc78df1f769f170396467975a3d",
+      "sourceChecksDigest": "d921d27da1fbaea84cb4ef2f9f533126ac2a895cd11207fff251f54f3e4221cf",
+      "independentSolves": [
+        {
+          "report": "g4-report.json",
+          "reason": "One-copy cells fall below the activity sustained by two-copy cells after comparable drug exposure. Restoring kinase rescues colony formation, favoring limited functional reserve rather than mutant-specific binding or unlinked toxicity.",
+          "pick": "E"
+        }
+      ],
+      "firstAidPrintedPages": [
+        436
+      ],
+      "reviewer": "release6",
+      "clinicalAndSourceAssessment": "Kinase rescue despite drug exposure supports a copy-dose vulnerability of the intact CK1α, matched exposure excluding altered uptake. Lenalidomide-induced degradation in primary del(5q) work supports the mechanism."
+    }
+  ]
+}
