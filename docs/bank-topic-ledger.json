@@ -52158,5 +52158,325 @@
   "diagnosis": "Documenting the surface lesion of a wrist scald",
   "concept": "A bulla is a fluid-filled elevation larger than 1 cm. Its contents and the integrity of its roof are visible features that can be described independently of the depth of a thermal injury.",
   "asks": "Identify the morphology and contents of the photographed lesion before its roof changes or separates."
+ },
+ {
+  "id": "q6544",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of recruited muscle fibers during repetitive nerve stimulation",
+  "concept": "Distinguish the number of muscle fibers contributing to a compound potential from the amplitude of a single muscle action potential.",
+  "asks": "identify the source of a declining compound muscle response"
+ },
+ {
+  "id": "q6545",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Preserving a patient's unexplained expression during an interpreted psychiatric assessment",
+  "concept": "Ask a patient to explain their own words when an interpreter identifies an expression without an established equivalent.",
+  "asks": "choose the physician's response to an uncertain interpretation"
+ },
+ {
+  "id": "q6546",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent arm pulse asymmetry after a historical systemic-to-pulmonary shunt",
+  "concept": "Relate an operative anastomosis used for pulmonary palliation to the route supplying the ipsilateral arm.",
+  "asks": "identify the original anastomosis from its effects on lung and arm perfusion"
+ },
+ {
+  "id": "q6547",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed unilateral renal contrast transit upstream of a ureteral focus",
+  "concept": "Use the imaged side and position of a calculus to predict the side of delayed renal parenchymal enhancement.",
+  "asks": "predict the expected delayed contrast pattern from the actual CT"
+ },
+ {
+  "id": "q6548",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Influence of nutrient route on late hypoglycemia after gastric bypass",
+  "concept": "Use a within-patient route comparison to assess whether postprandial insulin excess depends on altered nutrient delivery.",
+  "asks": "interpret paired meal tests after Roux-en-Y gastric bypass"
+ },
+ {
+  "id": "q6549",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tissue destruction in an intramyocardial focus during bacterial endocarditis",
+  "concept": "Distinguish suppurative destruction from an ischemic myocardial lesion using the change in tissue architecture.",
+  "asks": "identify the form of necrosis in the pictured focus"
+ },
+ {
+  "id": "q6550",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diagnosing secondary antibody loss during nephrotic relapse",
+  "concept": "Distinguish recurrent urinary loss of IgG from an intrinsic failure to produce immunoglobulin.",
+  "asks": "identify the cause of a child's newly low IgG"
+ },
+ {
+  "id": "q6551",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying the source of inherited mitochondrial DNA in a donated-oocyte pregnancy",
+  "concept": "Separate the gestational relationship from the oocyte origin when interpreting a mitochondrial pedigree.",
+  "asks": "identify whose mitochondrial genotype is transmitted to the embryo"
+ },
+ {
+  "id": "q6552",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing potassium-depletion injury with renal histology and urinary potassium",
+  "concept": "Combine the cellular compartment of vacuolation with urinary evidence of renal potassium conservation.",
+  "asks": "select the injured compartment and the renal response to potassium depletion"
+ },
+ {
+  "id": "q6553",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "A flexible forefoot deviation in an otherwise well newborn",
+  "concept": "Distinguish flexible metatarsus adductus from deformities that involve the hindfoot or are fixed.",
+  "asks": "identify a correctable positional foot finding"
+ },
+ {
+  "id": "q6554",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "False improvement in forced vital capacity after premature termination of baseline spirometry",
+  "concept": "Use the volume-time course and a coached predrug repeat to distinguish a measurement artifact from a pharmacologic response.",
+  "asks": "Identify why the first reported forced vital capacity was low."
+ },
+ {
+  "id": "q6555",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Identifying the joint surface interrupted by a wrist fracture",
+  "concept": "Use the position of the bony step on a patient film to identify the opposing articular surfaces disrupted by the injury.",
+  "asks": "Identify the articulation with visible loss of congruity."
+ },
+ {
+  "id": "q6556",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Addressing an unnecessary dietary barrier to completing an immunochemical stool test",
+  "concept": "Distinguish a patient's concern about an older stool test from the requirements of the offered test and agree on a feasible plan.",
+  "asks": "Select the response that best addresses why the patient has not completed screening."
+ },
+ {
+  "id": "q6557",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Normal basal FSH in the presence of an early estradiol rise",
+  "concept": "Apply negative feedback to predict the direction of a basal FSH shift under matched ovarian reserve and a different early-follicular estradiol.",
+  "asks": "Predict how gonadotropin secretion would differ if rising follicular estradiol were absent."
+ },
+ {
+  "id": "q6558",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing a dropped gallstone as a persistent focus after cholecystectomy",
+  "concept": "Localize the source of recurrent inflammation by distinguishing a calcified extrabiliary focus from an obstructing duct stone or postoperative leak.",
+  "asks": "Identify the source that allows an abscess to recur after adequate drainage."
+ },
+ {
+  "id": "q6559",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Erythrocyte zinc protoporphyrin as a record of past iron-restricted heme synthesis",
+  "concept": "Interpret a persistent red-cell heme synthesis marker shortly after effective iron treatment by comparing cells made before and after repletion.",
+  "asks": "Identify which circulating cells account for the persistent abnormality."
+ },
+ {
+  "id": "q6560",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bifocal intracranial germinoma affecting the hypothalamic-pituitary tract and dorsal midbrain",
+  "concept": "Combine progressive central vasopressin deficiency with impaired upgaze and two anatomically related intracranial masses to identify the most likely tumor.",
+  "asks": "Identify the tumor that can account for both lesions."
+ },
+ {
+  "id": "q6561",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Physiologic source of extra carbon dioxide during laparoscopy",
+  "concept": "Separate the effect of insufflation gas from the mechanical effect of abdominal pressure on ventilation and gas exchange.",
+  "asks": "Identify the source of the increased carbon dioxide delivered to the lungs."
+ },
+ {
+  "id": "q6562",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Age-related flattening of the dermoepidermal junction and resistance to shear",
+  "concept": "Relate structural remodeling at a specific tissue interface in normal aging to the tendency of superficial skin to tear under tangential stress.",
+  "asks": "Identify the normal structural change that reduces anchoring surface area."
+ },
+ {
+  "id": "q6563",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recognizing threatened compartment perfusion when systemic pressure falls",
+  "concept": "Compare the diastolic-to-compartment pressure difference over time and avoid relying on distal pulses or absolute compartment pressure alone.",
+  "asks": "Identify the observation period with the least pressure reserve for muscle perfusion."
+ },
+ {
+  "id": "q6564",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Specificity needed to maintain a false-positive count when disease prevalence changes",
+  "concept": "Specificity is the fraction of disease-free people whose results are negative. To meet a limit on false positives per total screened, divide the permitted number of false positives by the number who do not have the disease.",
+  "asks": "Determine the required specificity from the maximum number of false alarms and the number actually free of disease."
+ },
+ {
+  "id": "q6565",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Structural liver disease despite preserved serum measures of protein synthesis",
+  "concept": "Fibrous septa can alter liver architecture before abnormalities in albumin and prothrombin time become apparent. Histology and blood tests describe different aspects of the disease.",
+  "asks": "Read the dominant structural change in the biopsy and determine what concurrent albumin and INR imply about synthesis."
+ },
+ {
+  "id": "q6566",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating transfer of a diffusible substance from delivery of fetal urine to amniotic fluid",
+  "concept": "Fetal urine contributes to the volume of amniotic fluid. A freely diffusible small molecule can also enter that fluid from the adjacent blood and tissues. A marker confined to fetal urine depends on a different route.",
+  "asks": "Predict what happens to two amniotic solutes after diverting only the urinary contribution."
+ },
+ {
+  "id": "q6567",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transient mitral regurgitation during dynamic ventricular outflow obstruction",
+  "concept": "In a small hyperdynamic ventricle, systolic anterior motion of the mitral valve can narrow the outflow tract and interfere with leaflet coaptation. The resulting mitral regurgitant jet often points posteriorly.",
+  "asks": "Identify the leaflet motion linking a reversible subaortic obstruction to an eccentric systolic atrial jet."
+ },
+ {
+  "id": "q6568",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preserved proximal renal response to PTH in magnesium-depletion hypocalcemia",
+  "concept": "Exogenous PTH bypasses the parathyroid gland. Its cyclic AMP and phosphaturic responses test renal hormone signaling, whereas endogenous PTH during hypocalcemia reflects the ability to increase hormone secretion.",
+  "asks": "Interpret an exogenous hormone challenge independently of the subsequent change in endogenous secretion."
+ },
+ {
+  "id": "q6569",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Protecting each patient’s choice during a joint appointment",
+  "concept": "Each patient controls whether the clinician shares that patient’s personal results with a companion. One person’s wish to share information does not establish the other person’s preference.",
+  "asks": "Determine disclosure preferences for two independently tested adults before reviewing identifiable results in the same room."
+ },
+ {
+  "id": "q6570",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Linking a circulating leukocyte’s morphology to its surface phenotype",
+  "concept": "Monocytes are large mononuclear cells with an indented or folded nucleus and relatively abundant cytoplasm. The predominant classical subset of circulating monocytes expresses high levels of CD14.",
+  "asks": "Identify the photographed leukocyte and select the antigen strongly expressed by the predominant circulating subset of its lineage."
+ },
+ {
+  "id": "q6571",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary precursors of increased urinary uric acid at equal protein intake",
+  "concept": "Dietary purine bases can be degraded to uric acid. Two menus with identical amounts of protein can deliver different purine loads because their cellular and nucleic acid contents differ.",
+  "asks": "Separate the dietary source of urinary uric acid from the amino acid nitrogen chiefly excreted as urea."
+ },
+ {
+  "id": "q6572",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Absent ear-canal otoacoustic emissions in a child with middle-ear effusion",
+  "concept": "An ear-canal emission test requires sound to reach the cochlea and a cochlear response to travel back to the microphone. Middle-ear disease can attenuate acoustic energy along both paths.",
+  "asks": "Interpret a missing cochlear signal in the context of the inward and outward transmission pathways used to record it."
+ },
+ {
+  "id": "q6573",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hyperopia masked by accommodation during childhood refraction",
+  "concept": "A young eye can accommodate during routine refraction and partially conceal hyperopia. Cycloplegia relaxes the ciliary muscle, revealing how much extra positive lens power the unaccommodated eye needs.",
+  "asks": "Interpret a more positive refractive result after cycloplegia with normal corrected vision."
+ },
+ {
+  "id": "q6574",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognizing a tissue helminth within skeletal muscle",
+  "concept": "Trichinella larvae enter skeletal muscle cells. In tissue sections an individual elongated larva can be seen within the altered muscle fiber. Other parasites in muscle form cysts with different contents.",
+  "asks": "Classify the structure inside a muscle fiber from a genuine infected tissue section."
+ },
+ {
+  "id": "q6575",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Structural colonic source of depleted iron stores",
+  "concept": "Iron is absorbed chiefly in the duodenum and proximal jejunum. A colonic lesion can deplete body iron through repeated microscopic blood loss even if the patient has never seen blood in his stool.",
+  "asks": "Pair the actual endoscopic lesion with a mechanism of iron depletion compatible with its location."
+ },
+ {
+  "id": "q6576",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Late loss of motor-unit compensation after paralytic poliomyelitis",
+  "concept": "After anterior horn cell loss, surviving motor neurons can sprout collateral branches that reinnervate denervated fibers. Very large reinnervated motor units may later lose some of these connections.",
+  "asks": "Distinguish deterioration of previously enlarged motor units from recurrent viral infection or impaired sensory conduction."
+ },
+ {
+  "id": "q6577",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Direct factor Xa inhibition masquerading as a lupus anticoagulant",
+  "concept": "Direct factor Xa inhibitors can interfere with phospholipid-dependent clotting tests used to detect lupus anticoagulants. A drug-associated abnormality in such an assay does not establish an antiphospholipid antibody.",
+  "asks": "Use paired drug removal and unaffected antibody immunoassays to interpret a positive clot-based screen."
+ },
+ {
+  "id": "q6578",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different effects of lactose hydrolysis in intestinal lactase deficiency and classic galactosemia",
+  "concept": "Lactase hydrolyzes lactose into glucose and galactose. Enzymatic pretreatment can replace the missing digestive step in lactase deficiency, but it keeps the liberated galactose in the drink.",
+  "asks": "Track the products of enzymatic food processing across an intestinal enzyme defect and a cellular galactose metabolism defect."
+ },
+ {
+  "id": "q6579",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Sleep-transition symptoms during orexin-receptor antagonist treatment",
+  "concept": "Orexin signaling helps stabilize wakefulness and the boundaries between sleep states. An orexin receptor antagonist can produce sleep paralysis and vivid perceptions around falling asleep or awakening.",
+  "asks": "Distinguish a time-linked medication effect from an independent chronic central hypersomnolence disorder."
+ },
+ {
+  "id": "q6580",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Blood-film stage and persistence of a falciparum antigen after therapy",
+  "concept": "Early asexual falciparum trophozoites can appear as small rings in erythrocytes. Histidine-rich protein 2 can remain detectable after the circulating asexual parasites have cleared.",
+  "asks": "Identify the stage shown before treatment and distinguish later antigen positivity from direct evidence of ongoing asexual parasitemia."
+ },
+ {
+  "id": "q6581",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Venous compartment recruited by abdominal compression during standing",
+  "concept": "The abdominal splanchnic veins are a large capacitance reservoir. External abdominal compression can limit pooling in them during standing and improve central filling, especially when sympathetic venoconstriction is impaired.",
+  "asks": "Use a regional intervention and independent measurements of resistance to identify the source of improved ventricular filling."
+ },
+ {
+  "id": "q6582",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of pulmonary arterial diastolic pressure on right ventricular isovolumic contraction time",
+  "concept": "The pulmonic valve opens when rising right ventricular pressure exceeds pulmonary arterial pressure. At a fixed starting pressure and rate of pressure rise, a lower pulmonary arterial diastolic pressure shortens the time to ejection.",
+  "asks": "Calculate the shift in valve-opening time when only the pressure threshold for forward ejection changes."
+ },
+ {
+  "id": "q6583",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "A language production deficit in a fluent signer after focal cerebral injury",
+  "concept": "Signed languages use structured words and grammar independent of speech. Injury to language networks can impair signed word production or grammatical structure despite preserved ability to see and perform nonlinguistic gestures.",
+  "asks": "Use the dissociation between signed language and nonlinguistic hand movements to identify aphasia."
  }
 ]
