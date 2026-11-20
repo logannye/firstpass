@@ -51,8 +51,10 @@ for (const [width, height] of [[320, 568], [390, 844], [844, 390]]) {
     await page.click('#studyTools');
     await assertSeparateControls(['#LabValues', '#Note', '#Calculator', '#Tools', '#studyLock', '#studyEnd']);
     await page.click('#LabValues');
+    const labOffset = await page.locator('#labBody').evaluate((body) => body.scrollTop);
     await page.fill('#labSearch', 'sodium');
     assert.match(await page.innerText('#labBody mark'), /sodium/i);
+    assert.equal(await page.locator('#labBody').evaluate((body) => body.scrollTop), labOffset);
     await page.click('#labsClose');
     assert.equal(await page.isVisible('#labsPane'), false);
     assert.equal(await page.evaluate(() => document.activeElement.id), 'studyTools');
