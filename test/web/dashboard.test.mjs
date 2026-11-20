@@ -151,13 +151,15 @@ test('a new account is told where to start, and has no figures', { skip }, async
   assert.equal(res.status, 200, text.slice(0, 300));
   for (const expected of [
     'Start with 10 questions.',
-    'Start a question block',
+    'Start 10 questions',
+    'The 15-minute timer starts when you begin.',
+    'Customize block',
     'Your numbers appear here after your first block.',
     'Your exam-day reports appear here.',
   ]) {
     assert.ok(text.includes(expected), `a new account's dashboard does not say "${expected}". It says: ${text.slice(0, 1200)}`);
   }
-  assert.ok(html.includes('href="/exam?size=10"'), 'the first button does not open the start screen at ten questions');
+  assert.ok(html.includes('href="/exam?size=10&amp;start=study"'), 'the quick start address is missing');
   assert.doesNotMatch(text, /\d+ of \d+/, 'a new account is shown a count');
   assert.doesNotMatch(text, /By subject|Recent study blocks|Week by week|New to you/);
 });
@@ -238,7 +240,10 @@ test('the link to a ten-question block keeps its size through the exam\'s redire
   const kept = await get('/exam?size=10', fixture.otherCookie);
   assert.equal(kept.status, 307);
   assert.equal(kept.headers.get('location'), '/exam/index.html?size=10');
-  // So does a plain request for a study block, from "Start a study block".
+  const quick = await get('/exam?size=10&start=study', fixture.otherCookie);
+  assert.equal(quick.status, 307);
+  assert.equal(quick.headers.get('location'), '/exam/index.html?size=10&start=study');
+  // A plain request from "Customize block" reaches the usual setup.
   const study = await get('/exam?start=study', fixture.otherCookie);
   assert.equal(study.status, 307);
   assert.equal(study.headers.get('location'), '/exam/index.html?start=study');

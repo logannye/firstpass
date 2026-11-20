@@ -16,6 +16,7 @@ import * as jsx from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
 import * as core from '../../lib/exam/block-review-core.ts';
+import { EXAM_LINKS } from '../../lib/exam/launch-link.ts';
 import * as reportCore from '../../lib/exam/report-core.ts';
 import { LABELS } from '../../lib/exam/report-labels.ts';
 import { ACTIVITY_START } from '../../lib/exam/activity-core.ts';
@@ -75,6 +76,7 @@ function blockPage(world) {
     react: React,
     'next/navigation': { useSearchParams: () => null },
     '@/lib/exam/block-review-core': core,
+    '@/lib/exam/launch-link': { EXAM_LINKS },
     '@/lib/exam/report-labels': { LABELS },
     './ReviewKeys': { ReviewKeys: (props) => { world.keys = props; return null; } },
   });
@@ -88,6 +90,7 @@ function blockPage(world) {
       return world.review;
     } },
     '@/lib/exam/block-review-core': core,
+    '@/lib/exam/launch-link': { EXAM_LINKS },
     '@/lib/exam/report-labels': { LABELS },
     './BlockReviewReader': reader,
   });
@@ -134,6 +137,91 @@ test('a block that is not this student\'s to review is not found', async () => {
   const w = world({ review: null });
   await assert.rejects(blockPage(w)(), /not found/);
   assert.deepEqual(w.asked, [{ userId: 'owner', blockId: BLOCK_ID }]);
+});
+
+test('the saved summary requires the same signed-in owner as a question', async () => {
+  const signedOut = world({ user: null });
+  const absent = world({ review: null });
+  const summary = { view: 'summary' };
+  await assert.rejects(blockPage(signedOut)(summary), /\/login/);
+  assert.equal((await blockPage(signedOut).metadata(summary)).title, 'Study block');
+  assert.equal(signedOut.reads, 0);
+  await assert.rejects(blockPage(absent)(summary), /not found/);
+  assert.deepEqual(absent.asked, [{ userId: 'owner', blockId: BLOCK_ID }]);
+  assert.equal((await blockPage(absent).metadata(summary)).title, 'Study block');
+  assert.deepEqual(await blockPage(world()).metadata(summary), {
+    title: 'Block summary · Study block', robots: { index: false, follow: false },
+  });
+});
+
+test('the saved summary counts blanks among misses and links to each explanation', async () => {
+  const w = world();
+  const html = await blockPage(w)({ view: 'summary' });
+  assert.match(html, /<h1[^>]*>1 of 3 correct<\/h1>/);
+  assert.match(html, />2 of 3 questions answered</);
+  const actions = navOf(html, 'Review this block');
+  assert.match(actions, /<a [^>]*id="reviewBlock"[^>]*autoFocus=""/i);
+  assert.deepEqual(linksOf(actions).map((a) => [a.text, a.href]), [
+    ['Review 2 missed questions', at(BLOCK_ID, '?show=wrong#question')],
+    ['Review 1 marked question', at(BLOCK_ID, '?show=marked#question')],
+    ['Review all 3 questions', at(BLOCK_ID)],
+  ]);
+  const key = html.match(/<details([^>]*)>(.*?)<\/details>/s);
+  assert.ok(key);
+  assert.doesNotMatch(key[1], /\bopen\b/);
+  assert.match(key[2], /<summary[^>]*>Answer key<\/summary>/);
+  const rows = [...key[2].matchAll(/<li[^>]*>(.*?)<\/li>/gs)].map((m) => m[1]);
+  assert.equal(rows.length, 3);
+  for (const [i, row] of rows.entries()) {
+    const [a] = linksOf(row);
+    assert.equal(a.label, 'Review question ' + (i + 1));
+    assert.equal(a.href, at(BLOCK_ID, '?q=' + (i + 1) + '#question'));
+  }
+  assert.match(rows[0], />Correct</);
+  assert.match(rows[0], /Why A/);
+  assert.doesNotMatch(rows[0], /<script>/);
+  assert.match(rows[1], /Incorrect · Marked/);
+  assert.match(rows[1], /Your answer<\/span> · D\. Option D/);
+  assert.match(rows[1], /Correct answer<\/span> · B\. Option B/);
+  assert.match(rows[2], />Not answered</);
+  assert.match(rows[2], /Why C/);
+  assert.equal(w.keys, undefined);
+  assert.equal(linksOf(html).find((a) => a.text === 'Start another block')?.href, EXAM_LINKS.study);
+});
+
+test('a perfect summary prioritizes marked questions, then all questions when none were marked', async () => {
+  const responses = ITEMS.map((item) => ({ item_id: item.id, chosen: item.answer, marked: false }));
+  for (const marked of [true, false]) {
+    const review = core.buildBlockReview({
+      block: BLOCK, items: ITEMS, activity: [],
+      responses: [{ ...responses[0], marked }, ...responses.slice(1)],
+    });
+    const html = await blockPage(world({ review }))({ view: 'summary' });
+    assert.match(html, /<h1[^>]*>3 of 3 correct<\/h1>/);
+    assert.deepEqual(linksOf(navOf(html, 'Review this block')).map((a) => a.href),
+      marked ? [at(BLOCK_ID, '?show=marked#question'), at(BLOCK_ID)] : [at(BLOCK_ID)]);
+  }
+});
+
+test('a block with no reviewable questions gives a route back to study', async () => {
+  const review = core.buildBlockReview({
+    block: { ...BLOCK, size: 0, item_ids: [] }, items: [], activity: [], responses: [],
+  });
+  const html = await blockPage(world({ review }))({ view: 'summary' });
+  assert.match(html, /<h1[^>]*>No questions in this block<\/h1>/);
+  assert.doesNotMatch(html, /Review this block|Answer key|0 of 0/);
+  assert.equal(linksOf(html).find((a) => a.text === 'Back to dashboard')?.href, '/dashboard');
+  assert.equal(linksOf(html).find((a) => a.text === 'Start another block')?.href, EXAM_LINKS.study);
+});
+
+test('both the full review and the last miss link back to the saved summary', async () => {
+  const page = blockPage(world());
+  for (const query of [{}, { show: 'wrong', q: '3' }]) {
+    const html = await page(query);
+    assert.equal(linksOf(html).find((a) => a.text === 'Block summary')?.href, at(BLOCK_ID, '?view=summary'));
+  }
+  const finish = linksOf(navOf(await page({ show: 'wrong', q: '3' }), 'Previous and next question'));
+  assert.equal(finish.find((a) => a.text === 'Finish review')?.href, '/dashboard');
 });
 
 // The page changes its question without changing its address's path, so the
@@ -265,17 +353,22 @@ test('under a filter, Previous and Next walk the filter, and a question outside 
   const w = world();
   const page = blockPage(w);
   const wrong = await page({ show: 'wrong' });
+  assert.match(wrong, />Missed question 1 of 2</);
   assert.match(wrong, /<h2[^>]*>Question 2 of 3<\/h2>/, 'the first incorrect question');
   // The rail keeps every question. The one outside the filter leaves it.
   assert.deepEqual(linksOf(navOf(wrong, 'Questions of this block')).map((a) => a.href),
     [at(BLOCK_ID, '?q=1#question'), at(BLOCK_ID, '?show=wrong&q=2#question'), at(BLOCK_ID, '?show=wrong&q=3#question')]);
   assert.deepEqual(linksOf(navOf(wrong, 'Previous and next question')),
-    [{ href: at(BLOCK_ID, '?show=wrong&q=3#question'), label: undefined, current: null, text: 'Next: question 3' }]);
+    [{ href: at(BLOCK_ID, '?show=wrong&q=3#question'), label: undefined, current: null, text: 'Next missed question' }]);
   assert.deepEqual(w.keys, { previous: null, next: at(BLOCK_ID, '?show=wrong&q=3#question') });
 
   const last = await page({ show: 'wrong', q: '3' });
+  assert.match(last, />Missed question 2 of 2</);
   assert.deepEqual(linksOf(navOf(last, 'Previous and next question')),
-    [{ href: at(BLOCK_ID, '?show=wrong&q=2#question'), label: undefined, current: null, text: 'Previous: question 2' }]);
+    [
+      { href: at(BLOCK_ID, '?show=wrong&q=2#question'), label: undefined, current: null, text: 'Previous missed question' },
+      { href: '/dashboard', label: undefined, current: null, text: 'Finish review' },
+    ]);
   assert.deepEqual(w.keys, { previous: at(BLOCK_ID, '?show=wrong&q=2#question'), next: null });
 
   // Every question: 2 lies between 1 and 3.
@@ -303,7 +396,7 @@ test('the filters are links with their counts, and the current one is named as c
   const page = blockPage(world());
   const all = linksOf(navOf(await page(), 'Questions shown'));
   assert.deepEqual(all.map((a) => a.text),
-    ['All (3)', 'Incorrect (2)', 'Marked (1)', 'Over 90 seconds (1)', 'Changed answer (1)']);
+    ['All (3)', 'Missed (2)', 'Marked (1)', 'Over 90 seconds (1)', 'Changed answer (1)']);
   assert.deepEqual(all.map((a) => a.current), ['page', null, null, null, null]);
   assert.deepEqual(all.map((a) => a.href), [
     at(BLOCK_ID), at(BLOCK_ID, '?show=wrong'), at(BLOCK_ID, '?show=marked'),
@@ -319,7 +412,8 @@ test('a filter with no question says so, and the rail still lists the block', as
   });
   const w = world({ review: none });
   const html = await blockPage(w)({ show: 'marked' });
-  assert.ok(html.includes('No questions here.'));
+  assert.ok(html.includes('You didn’t mark any questions in this block.'));
+  assert.equal(linksOf(html).find((link) => link.text === 'Review all questions')?.href, at(BLOCK_ID));
   assert.doesNotMatch(html, /<article|<h2/);
   assert.deepEqual(linksOf(navOf(html, 'Questions of this block')).map((a) => [a.href, a.current]),
     [[at(BLOCK_ID, '?q=1#question'), null], [at(BLOCK_ID, '?q=2#question'), null], [at(BLOCK_ID, '?q=3#question'), null]]);
@@ -340,8 +434,8 @@ test('a block begun before recording did says when recording begins, and shows n
   // An address that names a filter this block does not have shows every question.
   const asked = await page({ show: 'slow' });
   assert.deepEqual(linksOf(navOf(asked, 'Questions shown')).map((a) => [a.text, a.current]),
-    [['All (3)', 'page'], ['Incorrect (2)', null], ['Marked (1)', null]]);
-  assert.ok(!asked.includes('No questions here.'));
+    [['All (3)', 'page'], ['Missed (2)', null], ['Marked (1)', null]]);
+  assert.match(asked, /<article/);
 });
 
 test('a later block with nothing recorded says so, and does not say when recording begins', async () => {
@@ -356,14 +450,75 @@ test('a later block with nothing recorded says so, and does not say when recordi
   }
 });
 
-test('a question whose options are rows of a table names their columns, and a chart in a stem is shown as its numbers', async () => {
-  const headers = ['Serum Calcium', 'Serum Phosphorus'];
+test('matrix review keeps the original columns and identifies exactly where the chosen row differs', async () => {
+  const headers = ['Serum Calcium', 'Serum Phosphorus', 'PTH'];
   const row = (label, cells) => ({ label, text: cells.join(', '), cells });
+  const rows = [
+    row('A', ['Normal', '↑', 'Normal']),
+    row('B', ['Normal', '↓', 'Normal']),
+    row('C', ['Low', '↓', 'High']),
+  ];
+  const matrixPage = (chosen, options = rows) => blockPage(world({ review: core.buildBlockReview({
+    block: BLOCK, items: [{ ...ITEMS[0], answer: 'B', optionHeaders: headers, options }, ...ITEMS.slice(1)],
+    responses: chosen ? [{ item_id: 'q1', chosen, marked: false }] : [], activity: [],
+  }) }));
+  const tableOf = (html) => {
+    const table = html.match(/<table\b[^>]*aria-label="Answer options"[^>]*>(.*?)<\/table>/s);
+    assert.ok(table, 'answer options must be a named table');
+    return table[1];
+  };
+  const table = tableOf(await matrixPage('A')({ q: '1', show: 'wrong' }));
+  const headings = [...table.matchAll(/<th\b[^>]*scope="col"[^>]*>(.*?)<\/th>/gs)].map(([, inside]) => inside);
+  assert.equal(headings.length, headers.length + 1, 'one option heading and the original columns');
+  for (const [index, heading] of headers.entries()) {
+    assert.ok(headings[index + 1].includes(heading), heading);
+    assert.equal(headings[index + 1].includes('Answers differ'), index === 1, heading);
+  }
+
+  const body = table.match(/<tbody\b[^>]*>(.*?)<\/tbody>/s)[1];
+  const answerRows = [...body.matchAll(/<tr\b[^>]*>(.*?)<\/tr>/gs)].map(([, inside]) => inside);
+  assert.equal(answerRows.length, rows.length);
+  for (const [index, source] of rows.entries()) {
+    const result = answerRows[index];
+    const rowHeader = result.match(/<th\b[^>]*scope="row"[^>]*>(.*?)<\/th>/s);
+    assert.ok(rowHeader && rowHeader[1].includes(source.label), `row ${source.label}`);
+    assert.equal(result.includes('Your answer'), source.label === 'A');
+    assert.equal(result.includes('Correct answer'), source.label === 'B');
+    const cells = [...result.matchAll(/<td\b[^>]*>(.*?)<\/td>/gs)].map(([, inside]) => inside);
+    assert.equal(cells.length, headers.length);
+    for (const [column, value] of source.cells.entries()) assert.ok(cells[column].includes(value), value);
+  }
+  assert.match(answerRows[0], /increased/i, 'the up arrow has an accessible name');
+  assert.match(answerRows[1], /decreased/i, 'the down arrow has an accessible name');
+
+  const multiple = tableOf(await matrixPage('C')({ q: '1', show: 'wrong' }));
+  const differences = [...multiple.matchAll(/<th\b[^>]*scope="col"[^>]*>(.*?)<\/th>/gs)]
+    .map(([, heading]) => heading).filter((heading) => heading.includes('Answers differ'));
+  assert.equal(differences.length, 2);
+  assert.match(differences[0], /Serum Calcium/);
+  assert.match(differences[1], /PTH/);
+
+  const unanswered = tableOf(await matrixPage(null)({ q: '1', show: 'wrong' }));
+  assert.doesNotMatch(unanswered, /Answers differ|Your answer/);
+  assert.match(unanswered, /Correct answer/);
+  const correct = tableOf(await matrixPage('B')({ q: '1' }));
+  assert.doesNotMatch(correct, /Answers differ/);
+  assert.match(correct, /Your answer/);
+  assert.match(correct, /Correct answer/);
+
+  const malformed = await matrixPage('A', [rows[0], rows[1], row('C', ['Low'])])({ q: '1', show: 'wrong' });
+  assert.deepEqual(optionsOf(malformed), [
+    { text: 'A. Serum Calcium: Normal; Serum Phosphorus: increased; PTH: Normal', marks: ['Your answer'] },
+    { text: 'B. Serum Calcium: Normal; Serum Phosphorus: decreased; PTH: Normal', marks: ['Correct answer'] },
+    { text: 'C. Low', marks: [] },
+  ]);
+});
+
+test('a chart in a stem is shown in place as its numbers', async () => {
   const review = core.buildBlockReview({
     block: BLOCK,
     items: [
-      { ...ITEMS[0], answer: 'B', optionHeaders: headers,
-        options: [row('A', ['Increased', 'Decreased']), row('B', ['Decreased', 'Increased'])] },
+      ITEMS[0],
       { ...ITEMS[1], stemBlocks: [
         { type: 'paragraph', text: 'The results are shown.' },
         { type: 'chart', title: 'Stroke volume at each volume', labels: ['80', '100'], values: [38, 54], caption: 'Volume in mL',
@@ -375,11 +530,6 @@ test('a question whose options are rows of a table names their columns, and a ch
     responses: RESPONSES, activity: ACTIVITY,
   });
   const page = blockPage(world({ review }));
-  assert.deepEqual(optionsOf(await page({ q: '1' })), [
-    { text: 'A. Serum Calcium: Increased; Serum Phosphorus: Decreased', marks: ['Your answer'] },
-    { text: 'B. Serum Calcium: Decreased; Serum Phosphorus: Increased', marks: ['Correct answer'] },
-  ]);
-
   const html = await page({ q: '2' });
   assert.match(html, /<caption[^>]*>Stroke volume at each volume<\/caption>/);
   assert.match(html, /<thead><tr><th scope="col"[^>]*>End-diastolic volume \(mL\)<\/th><th scope="col"[^>]*>Stroke volume \(mL\)<\/th><\/tr><\/thead>/);
@@ -431,6 +581,47 @@ const IN_PARTS = core.buildBlockReview({
   block: BLOCK, responses: RESPONSES, activity: ACTIVITY,
   items: [ITEMS[0], { ...ITEMS[1], explanation: 'The plain text of it', parts: PARTS },
     { ...ITEMS[2], parts: { ...PARTS, right: 'Why C.', wrong: { A: 'Not A.', B: 'Not B.', D: 'Not D.', E: 'Not E.' } } }],
+});
+
+test('focused review presents the applicable rationale once, ahead of the vignette', async () => {
+  const page = blockPage(world({ review: IN_PARTS }));
+  const missed = await page({ show: 'wrong' });
+  assert.match(missed, />Your answer · D\. Option D</);
+  assert.equal(missed.split('>Not D.</p>').length - 1, 1);
+  assert.ok(missed.indexOf('>Not D.</p>') < missed.indexOf('Stem of q2'));
+  const blank = await page({ show: 'wrong', q: '3' });
+  assert.match(blank, />Correct answer · C\. Option C</);
+  assert.equal(blank.split('>Why C.</p>').length - 1, 1);
+  const onlyMark = await page({ show: 'marked' });
+  assert.match(onlyMark, />Marked question 1 of 1</);
+  assert.deepEqual(linksOf(navOf(onlyMark, 'Previous and next question')).map((a) => [a.text, a.href]),
+    [['Finish review', '/dashboard']]);
+});
+
+test('one miss can finish immediately, and a perfect block can return to all questions', async () => {
+  const responses = ITEMS.map((item) => ({ item_id: item.id, chosen: item.answer, marked: false }));
+  const pageFor = (responses) => blockPage(world({
+    review: core.buildBlockReview({ block: BLOCK, items: ITEMS, responses, activity: [] }),
+  }));
+  const perfect = await pageFor(responses)({ show: 'wrong' });
+  assert.match(perfect, />You answered every question correctly\.</);
+  assert.equal(linksOf(perfect).find((link) => link.text === 'Review all questions')?.href, at(BLOCK_ID));
+  assert.doesNotMatch(perfect, /<article|>Finish review</);
+  const oneMiss = await pageFor([...responses.slice(0, 2), { ...responses[2], chosen: null }])({ show: 'wrong' });
+  assert.match(oneMiss, />Missed question 1 of 1</);
+  assert.deepEqual(linksOf(navOf(oneMiss, 'Previous and next question')).map((a) => [a.text, a.href]),
+    [['Finish review', '/dashboard']]);
+});
+
+test('a multi-item marked set names its navigation in both directions', async () => {
+  const review = core.buildBlockReview({
+    block: BLOCK, items: ITEMS, responses: RESPONSES.map((response) => ({ ...response, marked: true })), activity: ACTIVITY,
+  });
+  const page = blockPage(world({ review }));
+  assert.deepEqual(linksOf(navOf(await page({ show: 'marked' }), 'Previous and next question')).map((a) => a.text),
+    ['Next marked question']);
+  assert.deepEqual(linksOf(navOf(await page({ show: 'marked', q: '2' }), 'Previous and next question')).map((a) => a.text),
+    ['Previous marked question', 'Finish review']);
 });
 // The explanation on the page: its headings in order, and its words.
 const explanationOf = (html) => {
@@ -517,10 +708,12 @@ test('the dashboard links each recent block to its page, and the whole list once
     'next/link': link,
     '@/components/site/LocalTime': { LocalTime: ({ iso, kind }) => React.createElement('time', { dateTime: iso }, `${kind} ${iso}`) },
     '@/lib/exam/launch-link': { EXAM_LINKS: { day: '/exam', study: '/exam?start=study', firstBlock: '/exam?size=10' } },
+    '@/lib/exam/block-review-core': core,
     '@/components/site/SiteChrome': {},
     '@/lib/exam/report-core': reportCore,
     '@/lib/exam/report-labels': { LABELS: {} },
     '@/lib/exam/report-words': { tallyWords: () => '' },
+    './StartTenQuestions': { StartTenQuestions: () => null },
   });
   const html = renderToStaticMarkup(React.createElement(RecentBlocks, { progress: { recent: LINES } }));
   const links = [...html.matchAll(/<a [^>]*href="([^"]*)"[^>]*>(.*?)<\/a>/g)].map(([, href, inside]) => ({ href, inside }));

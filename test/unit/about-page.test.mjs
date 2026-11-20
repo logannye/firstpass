@@ -26,7 +26,9 @@ import { ABOUT } from '../../lib/site/about.ts';
 import { indexedPaths } from '../../lib/site/url.ts';
 import { WEEKLY_QUESTION_LIMIT } from '../../lib/billing/terms.ts';
 
-const { POLICY } = createRequire(import.meta.url)('../../lib/exam/session-core.js');
+const require = createRequire(import.meta.url);
+const { POLICY } = require('../../lib/exam/session-core.js');
+const { SIZES } = require('../../js/launcher.js');
 const SITE = 'https://firstpass.test';
 const read = (rel) => readFileSync(new URL(`../../${rel}`, import.meta.url), 'utf8');
 const Link = ({ children, ...props }) => jsx.jsx('a', { ...props, children });
@@ -174,10 +176,9 @@ test('the day the page describes is the day the exam shell runs', () => {
     `${minutes(POLICY.baseBreakDurationMs)} minutes of break time to spend between blocks, ` +
     `and ${words[minutes(POLICY.dayDurationMs) / 60]} hours on one clock`;
   for (const [name, state] of Object.entries(STATES)) assert.ok(text(state).includes(day), `${name}: expected "${day}"`);
-  // The sizes of a study block, as the dashboard tells a student they are.
-  const sizes = '10, 20, 30 or 40 questions';
+  // Customize block opens the launcher, which owns the available study sizes.
+  const sizes = `${SIZES.slice(0, -1).join(', ')} or ${SIZES.at(-1)} questions`;
   assert.ok(text(STATES['billing off']).includes(sizes));
-  assert.ok(read('app/dashboard/Progress.tsx').includes(sizes), 'the dashboard no longer offers these sizes');
 });
 
 test('the page links to each guide by the guide’s own words, to the exam’s materials, and plainly to the sample block', () => {

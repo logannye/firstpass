@@ -201,7 +201,10 @@
     var parsed;
     try { parsed = JSON.parse(raw); } catch (e) { return false; }
     if (!parsed || !parsed.ids || !parsed.state) return false;
-    if (blockId && parsed.state.blockId !== blockId) return false;
+    // Older Study records did not name a mode. A sealed identity still
+    // distinguishes them from this tab’s unrelated work.
+    if (blockId && (parsed.state.blockId !== blockId || (parsed.state.mode && parsed.state.mode !== "study") ||
+        parsed.state.blockStarted === false)) return false;
     // Refuse a session saved against a different question set.
     var mine = questionIds();
     if (parsed.ids.length !== mine.length) return false;
@@ -251,14 +254,16 @@
 
   function restorePrefs(prefs) { if (prefs) Object.assign(s, prefs); }
 
-  // Start a fresh block over `qs`, with `seconds` on both clocks. Deliberately
-  // built on create() (which installs a blank state) rather than mutating the
-  // current one: beginning a block must not inherit answers, marks, notes or a
-  // part-spent clock from whatever came before it.
-  function beginBlock(qs, seconds) {
+  // Install a Study block over its questions. Without a matching saved block,
+  // both clocks start fresh and only display preferences carry forward.
+  function beginBlock(qs, seconds, blockId) {
     var prefs = capturePrefs();
     create(qs);
+    // Both a fresh request and a reload can return an already-active block.
+    // Restore its work only when its server ID and ordered question set match.
+    if (blockId && load(blockId)) return s;
     restorePrefs(prefs);
+    s.blockId = blockId || null;
     s.mode = "study";
     s.strictProctoring = false;
     s.examSession = null;

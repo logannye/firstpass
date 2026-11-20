@@ -131,13 +131,21 @@
     }
   };
 
+  function currentStudyBlock() {
+    var state = root.S1.state && root.S1.state.get();
+    return state && state.mode === "study" && state.blockId && state.blockStarted && !root.S1.sample ? state : null;
+  }
+
   function helpMarkup() {
+    var study = currentStudyBlock();
     return '<div class="helpcontent" tabindex="0">' +
       '<section><h3>Exam Navigation</h3><table><tbody>' +
       '<tr><th scope="row">Question Status Panel</th><td>Select any numbered row to visit that item. The status symbols identify unanswered, marked, and noted items.</td></tr>' +
       '<tr class="blueCell"><th scope="row">Previous/Next</th><td>Moves one item backward or forward within the current block.</td></tr>' +
       '<tr><th scope="row">Lock</th><td>Locks the exam during an unauthorized break. The block timer continues to run.</td></tr>' +
-      '<tr class="blueCell"><th scope="row">End Block</th><td>Finalizes the current block. You cannot return to it after it has ended.</td></tr>' +
+      '<tr class="blueCell"><th scope="row">End Block</th><td>' + (study
+        ? 'Submitting locks your answers. You can review your questions and explanations afterward.'
+        : 'Finalizes the current block. You cannot return to it after it has ended.') + '</td></tr>' +
       '</tbody></table></section>' +
       '<section><h3>Managing Time</h3><table><thead><tr><th>Time</th><th>Explanation</th></tr></thead><tbody>' +
       '<tr><th scope="row">Block Time Remaining</th><td>Time available for the current block.</td></tr>' +
@@ -162,7 +170,9 @@
       '<tr><th scope="row">Escape</th><td>Close the active overlay, dropdown, viewer, or dialog.</td></tr>' +
       '<tr class="blueCell"><th scope="row">Individual Letter Keys</th><td>Select the response carrying that letter.</td></tr>' +
       '</tbody></table></section>' +
-      '<section><h3>Exiting a Block</h3><p>When time runs out, the current response is recorded and the software advances. Ending a block early is final; questions from an ended block cannot be revisited.</p></section>' +
+      '<section><h3>Exiting a Block</h3><p>' + (study
+        ? 'When time runs out, your study block submits automatically. Before submitting early, you can return to your unanswered or marked questions.'
+        : 'When time runs out, the current response is recorded and the software advances. Ending a block early is final; questions from an ended block cannot be revisited.') + '</p></section>' +
       '<section><h3>Settings</h3><p>Resize Text, Color Theme, Show/Hide Strikeout, and Help are available from the Settings menu.</p></section>' +
       '</div>';
   }
@@ -197,11 +207,49 @@
     return typeof at === "string" && REVIEW_ADDRESS.test(at) ? at : null;
   }
 
-  // A DIVERGENCE, like the panel it sits in: the exam has nothing after a
-  // block but the next block. See docs/FINDINGS.md.
-  function reviewLinkMarkup(address) {
-    if (!address) return "";
-    return '<a id="reviewBlock" class="reviewBlock" href="' + esc(address) + '">Review this block</a>';
+  // Navigate only to the server's receipt for the block just submitted.
+  // Older responses without a receipt keep their local end screen.
+  function summaryAddress(result, blockId) {
+    var review = reviewAddress(result);
+    return review && review === "/dashboard/blocks/" + blockId && result.summary === review + "?view=summary"
+      ? result.summary : null;
+  }
+
+  // Wrong includes blanks, as it does on the persistent review page. A
+  // completed snapshot takes precedence over the marks in this tab on a retry.
+  function studyResultMarkup(score, result, review, state) {
+    var rows = Array.isArray(result.results) ? result.results : [];
+    var missed = score.total - score.right;
+    var marked = rows.filter(function (row) {
+      return typeof row.marked === "boolean" ? row.marked : !!(state.marked && state.marked[row.itemId]);
+    }).length;
+    var answered = rows.length === score.total
+      ? rows.filter(function (row) { return row.chosen != null; }).length
+      : Object.keys(state.answers || {}).length;
+    var actions = [];
+    function addReview(filter, label) {
+      var href = esc(review + (filter ? "?show=" + filter + "#question" : ""));
+      var attrs = actions.length ? 'class="studySecondaryReview"' : 'id="reviewBlock" class="reviewBlock"';
+      actions.push('<a ' + attrs + ' href="' + href + '">' + esc(label) + '</a>');
+    }
+    function questionCount(n, kind) {
+      return n + " " + kind + (n === 1 ? " question" : " questions");
+    }
+    if (missed) addReview("wrong", "Review " + questionCount(missed, "missed"));
+    if (marked) addReview("marked", "Review " + questionCount(marked, "marked"));
+    addReview("", score.total === 1 ? "Review the question" : "Review all " + score.total + " questions");
+    var key = answerKeyMarkup(rows, review);
+    return '<header class="studyResultNav"><a href="/dashboard" aria-label="firstpass home" class="studyResultWordmark">' +
+      '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/>' +
+      '<circle cx="10" cy="10" r="3.5" fill="currentColor"/></svg>firstpass</a>' +
+      '<a href="/dashboard">Back to dashboard</a></header>' +
+      '<main class="studyResultBody" aria-labelledby="studyScore">' +
+      '<p class="studyResultStatus">Study block complete</p>' +
+      '<h1 id="studyScore">' + esc(score.right) + ' of ' + esc(score.total) + ' correct</h1>' +
+      '<p class="studyResultAnswered">' + esc(answered) + ' of ' + esc(score.total) + ' questions answered</p>' +
+      '<nav class="studyResultActions" aria-label="Review this block">' + actions.join("") + '</nav>' +
+      (key ? '<details class="studyResultKey"><summary>Answer key</summary>' + key + '</details>' : '') +
+      '<button id="backToStart" type="button">Start another block</button></main>';
   }
 
   // `review` is reviewAddress()'s: with one, each question number links to
@@ -238,6 +286,48 @@
     return Object.keys(st.answers).length >= n ? "complete" : "incomplete";
   }
 
+  // The Study confirmation reflects the live responses in block order.
+  // The full exam and public sample retain the exam driver's prompts.
+  function studyConfirmMarkup(kind) {
+    if (kind !== "complete" && kind !== "incomplete") return null;
+    var state = currentStudyBlock();
+    if (!state) return null;
+    var rows = root.S1.state.railItems();
+    if (!rows.length) return null;
+    var unanswered = [], marked = [];
+    rows.forEach(function (row, index) {
+      if (state.answers[row.id] == null) unanswered.push(index);
+      if (row.marked) marked.push(index);
+    });
+    var title = unanswered.length
+      ? unanswered.length + " unanswered question" + (unanswered.length === 1 ? "" : "s")
+      : "Submit your study block?";
+    var description = unanswered.length
+      ? "Unanswered questions count as incorrect."
+      : (rows.length === 1 ? "You answered the question." : "You answered all " + rows.length + " questions.");
+    description += " " + marked.length + " marked for review.";
+    var buttons = [];
+    if (unanswered.length) {
+      buttons.push({ cls: "studyConfirmPrimary", action: "question", index: unanswered[0],
+        label: "Go to question " + (unanswered[0] + 1) });
+      buttons.push({ cls: "studyConfirmSecondary", action: "end", label: "Submit anyway" });
+    } else {
+      buttons.push({ cls: "studyConfirmPrimary", action: "end", label: "Submit block" });
+      if (marked.length) buttons.push({ cls: "studyConfirmSecondary", action: "question",
+        index: marked[0], label: marked.length === 1 ? "Review marked question" : "Review marked questions" });
+    }
+    buttons.push({ cls: "studyConfirmCancel", action: "close", label: "Keep studying" });
+    return '<div class="modal-dialog"><h2 id="studyConfirmTitle">' + title + '</h2>' +
+      '<p id="studyConfirmDescription">' + description + '</p>' + buttonsMarkup(buttons) + '</div>';
+  }
+
+  function buttonsMarkup(buttons) {
+    return '<div class="modalButtons">' + buttons.map(function (button) {
+      return '<button type="button" class="' + (button.cls || "") + '" data-action="' + button.action + '"' +
+        (button.index == null ? "" : ' data-index="' + button.index + '"') + '>' + button.label + '</button>';
+    }).join("") + '</div>';
+  }
+
   // No #scrim: none of the driver's own tool dialogs (calculator/notes/
   // help — see css/panels.css's own note above this file) render a
   // backdrop, and an earlier round's invented one was removed for the same
@@ -254,11 +344,12 @@
 
     el.addEventListener("click", function (e) {
       var b = e.target.closest("button[data-action]");
-      if (!b) return;
+      if (!b || b.disabled || submitting) return;
       if (b.dataset.action === "close") hide();
-      else if (b.dataset.action === "end") {
-        submitCurrentBlock(false);
-      }
+      else if (b.dataset.action === "question") {
+        hide(false);
+        root.S1.app.go(Number(b.dataset.index), true);
+      } else if (b.dataset.action === "end") submitCurrentBlock(false);
     });
     if (el.addEventListener) el.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && submitting) { e.preventDefault(); return; }
@@ -309,7 +400,8 @@
     // measured End/Timeout/Lock/fullscreen geometry of the next prompt.
     if (el.removeAttribute) el.removeAttribute("style");
     else if (el.style) el.style.cssText = "";
-    el.className = "dialog" +
+    var study = studyConfirmMarkup(kind);
+    el.className = study ? "dialog studyEndConfirm" : "dialog" +
       (c.headClass ? " " + c.headClass : "") +
       (c.center ? " center" : "") +
       (c.alert ? " alert" : "") +
@@ -318,10 +410,18 @@
       (c.fullscreen ? " fullscreen" : "");
     if (el.setAttribute) {
       el.setAttribute("role", "dialog");
-      el.setAttribute("aria-label", c.title);
       el.setAttribute("aria-modal", c.blocking ? "true" : "false");
+      if (study) {
+        el.removeAttribute("aria-label");
+        el.setAttribute("aria-labelledby", "studyConfirmTitle");
+        el.setAttribute("aria-describedby", "studyConfirmDescription");
+      } else {
+        el.removeAttribute("aria-labelledby");
+        el.removeAttribute("aria-describedby");
+        el.setAttribute("aria-label", c.title);
+      }
     }
-    el.innerHTML =
+    el.innerHTML = study ||
       (c.fullscreen ? "" :
         '<div class="handle"><h2>' + c.title + '</h2>' +
         (c.closable ?
@@ -334,12 +434,7 @@
           '<h1 class="breakTitle">' + c.title + '</h1>' +
           '<p class="breakWarn">' + c.warn + '</p>' : "") +
         (c.help ? helpMarkup() : '<p>' + c.body + '</p>') +
-        '<div class="modalButtons">' +
-          c.buttons.map(function (b) {
-            return '<button type="button" class="' + (b.cls || "") +
-              '" data-action="' + b.action + '">' + b.label + '</button>';
-          }).join("") +
-        '</div>' +
+        buttonsMarkup(c.buttons) +
       '</div>';
     setBlocked(!!c.blocking);
     el.hidden = false;
@@ -350,12 +445,12 @@
     if (first) first.focus();
   }
 
-  function hide() {
+  function hide(restoreFocus) {
     if (!el) return;
     el.hidden = true;
     setBlocked(false);
     activeKind = null;
-    if (returnFocus && returnFocus.focus) returnFocus.focus();
+    if (restoreFocus !== false && returnFocus && returnFocus.focus) returnFocus.focus();
     returnFocus = null;
   }
 
@@ -483,19 +578,15 @@
       ? '<p>You answered <strong>' + score.right + ' of ' + score.total + '</strong> correctly.</p>'
       : '<p>Your answers were saved, but the results could not be loaded. ' +
         'Nothing has been lost.</p>';
-    // Only a block the server graded has a review to go to. The two ways on
-    // sit together under the score and ABOVE the key: the key can be forty
-    // rows long, js/app.js gives the keyboard to "Return to Start Screen",
-    // and the browser scrolls to whatever takes the keyboard. Under the key,
-    // that button dragged the score and the link out of sight on arrival.
-    var review = score ? reviewAddress(result) : null;
-    panel.innerHTML =
+    var review = score && !root.S1.sample ? reviewAddress(result) : null;
+    var summary = review ? summaryAddress(result, currentState.blockId) : null;
+    panel.className = review ? "studyBlockResult" : "";
+    panel.innerHTML = review ? studyResultMarkup(score, result, review, currentState) :
       '<h1>This block has ended.</h1>' +
       '<p>Answered ' + answered + ' of ' + total + ' items.</p>' +
       scoreLine +
-      '<p class="blockEndedActions">' + reviewLinkMarkup(review) +
-      '<button id="backToStart" type="button">Return to Start Screen</button></p>' +
-      answerKeyMarkup(result && result.results, review);
+      '<p class="blockEndedActions"><button id="backToStart" type="button">Return to Start Screen</button></p>' +
+      answerKeyMarkup(result && result.results);
     // A block that has ended must not be resumable: without clearing the
     // saved session, the next load would restore this finished block instead
     // of offering the launcher, and "you will not be able to revisit the
@@ -504,7 +595,7 @@
     // Announced rather than called, so this module keeps knowing nothing
     // about screens. js/app.js owns which screen is up and listens for this.
     document.dispatchEvent(new CustomEvent("s1:blockended",
-      { detail: { answered: answered, total: total } }));
+      { detail: { answered: answered, total: total, summary: summary } }));
   }
 
   // The client holds a block the server does not recognise, or the network is
@@ -534,7 +625,7 @@
     submitCurrentBlock: submitCurrentBlock,
     serverUnreachable: serverUnreachable, helpMarkup: helpMarkup,
     answerKeyMarkup: answerKeyMarkup,
-    reviewAddress: reviewAddress, reviewLinkMarkup: reviewLinkMarkup,
+    reviewAddress: reviewAddress, summaryAddress: summaryAddress, studyResultMarkup: studyResultMarkup,
     isOpen: isOpen, isSubmitting: function () { return submitting; },
     activeKind: function () { return activeKind; }
   };

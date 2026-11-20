@@ -150,9 +150,13 @@ before(async () => {
   app = await browser.newPage({ viewport: { width: 1280, height: 1024 } });
   await installApiStub(app);
   await app.goto('file://' + join(root, 'index.html'));
-  await app.waitForSelector('#beginBlock', { timeout: 5000 });
-  await app.evaluate(() => S1.app.begin(40));
+  // This suite compares the calibrated full-exam panel against the driver.
+  // Desktop Study deliberately brings its nearest search result into view.
+  await app.click('#beginExam');
+  await app.click('[data-session-action="finish-tutorial"]');
   await app.waitForSelector('.ITSStemText', { timeout: 5000 });
+  assert.equal(await app.evaluate(() => S1.state.get().mode), 'exam');
+  await app.evaluate(() => S1.timer.stop());
   await app.click('#LabValues');
   await app.waitForSelector('#labTable');
 });

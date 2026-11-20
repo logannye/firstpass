@@ -1,6 +1,7 @@
 (function (root) {
   "use strict";
   var el = null, activeTab = "Serum", si = false, query = "";
+  var readingPosition = null;
 
   // Same escaping js/item.js's own `esc()` does, at every point below that
   // interpolates user-editable data/labvalues.js content into markup --
@@ -179,7 +180,33 @@
       }).join("") + '</tbody></table>';
   }
 
-  function paint() {
+  function desktopStudy() {
+    var trigger = document.getElementById("LabValues");
+    return document.documentElement.classList.contains("study-session") &&
+      root.S1.studyLayout.toolTrigger(trigger) === trigger;
+  }
+
+  // Only the lab table moves. Keep a match already in view while the query
+  // is refined; an explicit category change starts at that table's first hit.
+  function revealMatch(body, firstOnly) {
+    var height = body.clientHeight;
+    if (!height) return;
+    var top = body.getBoundingClientRect().top + body.clientTop;
+    var marks = body.querySelectorAll("mark");
+    var first;
+    for (var i = 0; i < marks.length; i++) {
+      var mark = marks[i].getBoundingClientRect();
+      if (!mark.height) continue; // SI cells can match while hidden.
+      var row = marks[i].closest("tr").getBoundingClientRect();
+      var target = row.height > height ? mark : row;
+      if (target.top >= top && target.bottom <= top + height) return;
+      if (!first) first = target;
+      if (firstOnly) break;
+    }
+    if (first) body.scrollTop += first.top - top - Math.max(0, (height - first.height) / 2);
+  }
+
+  function paint(firstOnly) {
     var data = root.STEP1_LABS || {};
     var names = Object.keys(data);
     if (names.length && !Object.prototype.hasOwnProperty.call(data, activeTab)) activeTab = names[0];
@@ -188,10 +215,11 @@
     var body = el.querySelector("#labBody");
     body.innerHTML = tableMarkup(tab.rows, query, si, tab.table);
     body.setAttribute("aria-labelledby", "labTab-" + Math.max(0, names.indexOf(activeTab)));
+    if (!el.hidden && query.trim() && desktopStudy()) revealMatch(body, firstOnly);
   }
 
   function select(name, focus) {
-    activeTab = name; paint();
+    activeTab = name; paint(true);
     if (!focus) return;
     var tab = Array.prototype.find.call(el.querySelectorAll(".labTab"), function (t) {
       return t.dataset.tab === activeTab;
@@ -229,7 +257,14 @@
       '</div>';
     document.getElementById("MainContainerID").appendChild(el);
 
-    el.querySelector("#labsClose").addEventListener("click", close);
+    el.addEventListener("keydown", function (event) {
+      if (event.key !== "Escape" || event.defaultPrevented || event.isComposing || event.keyCode === 229 ||
+          !document.documentElement.classList.contains("study-session")) return;
+      event.preventDefault();
+      event.stopPropagation();
+      close(true);
+    });
+    el.querySelector("#labsClose").addEventListener("click", function () { close(false); });
     el.querySelector("#labSearch").addEventListener("input", function (e) {
       query = e.target.value;
       el.classList.toggle("hasSearch", !!query);
@@ -269,22 +304,45 @@
   }
 
   function open() {
+    var trigger = document.getElementById("LabValues");
+    if (el.hidden && desktopStudy()) {
+      var pane = document.getElementById("itemPane");
+      readingPosition = { pane: pane, stem: pane.querySelector(".ITSStemText"), before: pane.scrollTop };
+    }
     el.hidden = false;
     document.getElementById("MainContainerID").classList.add("labsOpen");
     document.documentElement.classList.add("labActive");
-    document.getElementById("LabValues").classList.add("open");
-    document.getElementById("LabValues").setAttribute("aria-expanded", "true");
+    trigger.classList.add("open");
+    trigger.setAttribute("aria-expanded", "true");
     el.querySelector("#labsClose").focus();
+    if (readingPosition) readingPosition.open = readingPosition.pane.scrollTop;
   }
-  function close() {
+  function close(resumeReading) {
+    // Escape returns to the question (true); a dismissal button returns to
+    // its trigger (false). Both preserve the reader's position. Lifecycle
+    // callers omit this argument so navigation can place the new question.
+    var saved = readingPosition;
+    readingPosition = null;
+    var returnTop = null;
+    if (typeof resumeReading === "boolean" && saved) {
+      var current = saved.pane.scrollTop;
+      returnTop = saved.stem && saved.stem.isConnected && Math.abs(current - saved.open) < 1 ? saved.before : current;
+    }
     el.hidden = true;
     document.getElementById("MainContainerID").classList.remove("labsOpen");
     document.documentElement.classList.remove("labActive");
-    document.getElementById("LabValues").classList.remove("open");
-    document.getElementById("LabValues").setAttribute("aria-expanded", "false");
-    document.getElementById("LabValues").focus();
+    var trigger = document.getElementById("LabValues");
+    trigger.classList.remove("open");
+    trigger.setAttribute("aria-expanded", "false");
+    var layout = root.S1.studyLayout;
+    var destination = layout ? layout.toolTrigger(trigger) : trigger;
+    if (returnTop !== null && destination === trigger) saved.pane.scrollTop = returnTop;
+    if (resumeReading === true && layout && destination === trigger) {
+      if (layout.focusQuestion(true, { preserveScroll: true })) return;
+    }
+    destination.focus();
   }
-  function toggle() { el.hidden ? open() : close(); }
+  function toggle() { el.hidden ? open() : close(false); }
 
   var api = { mount: mount, open: open, close: close, toggle: toggle,
               terms: terms, textNodes: textNodes, tabHits: tabHits,

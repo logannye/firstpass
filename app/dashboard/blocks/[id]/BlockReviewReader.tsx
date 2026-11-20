@@ -5,8 +5,9 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { LocalTime } from '@/components/site/LocalTime';
 import { Wordmark } from '@/components/site/Wordmark';
-import { clock, filterQuestions, offeredFilters, reviewHref, viewOf,
-  type BlockQuestion, type BlockReview, type ReviewFilter } from '@/lib/exam/block-review-core';
+import { cellWord, clock, filterQuestions, offeredFilters, reviewHref, viewOf,
+  type BlockQuestion, type BlockReview, type OptionMatrix, type ReviewFilter } from '@/lib/exam/block-review-core';
+import { EXAM_LINKS } from '@/lib/exam/launch-link';
 import { percentOf } from '@/lib/exam/report-core';
 import { LABELS } from '@/lib/exam/report-labels';
 import { ReviewKeys } from './ReviewKeys';
@@ -18,15 +19,89 @@ const toQuestion = (id: string, filter: ReviewFilter, number: number) => `${revi
 
 const NAMES: Record<ReviewFilter, string> = {
   all: 'All',
-  wrong: 'Incorrect',
+  wrong: 'Missed',
   marked: 'Marked',
   slow: 'Over 90 seconds',
   changed: 'Changed answer',
 };
 
 const link = 'font-semibold text-chrome underline underline-offset-4';
+const primary = 'inline-flex min-h-11 items-center justify-center rounded-md bg-chrome px-4 py-2 text-center font-semibold text-white hover:opacity-90';
 
 const resultOf = (q: BlockQuestion) => q.chosen === null ? 'Not answered' : q.correct ? 'Correct' : 'Incorrect';
+
+function BlockHeader() {
+  return (
+    <header className="border-b border-rule px-5 py-3 sm:px-8">
+      <div className="mx-auto flex max-w-5xl items-center justify-between gap-3">
+        <Wordmark href="/dashboard" className="text-chrome" />
+        <Link href="/dashboard" className="inline-flex min-h-11 items-center text-sm font-semibold text-chrome hover:underline">Back to dashboard</Link>
+      </div>
+    </header>
+  );
+}
+
+function BlockSummary({ id, review }: { id: string; review: BlockReview }) {
+  const count = review.given;
+  const answered = review.questions.filter((q) => q.chosen !== null).length;
+  const missed = filterQuestions(review.questions, 'wrong').length;
+  const marked = filterQuestions(review.questions, 'marked').length;
+  const actions: { filter: ReviewFilter; label: string }[] = [];
+  if (missed) actions.push({ filter: 'wrong', label: `Review ${missed} missed question${missed === 1 ? '' : 's'}` });
+  if (marked) actions.push({ filter: 'marked', label: `Review ${marked} marked question${marked === 1 ? '' : 's'}` });
+  if (count) actions.push({ filter: 'all', label: count === 1 ? 'Review the question' : `Review all ${count} questions` });
+
+  return (
+    <div className="min-h-dvh">
+      <BlockHeader />
+      <main className="mx-auto max-w-[38rem] px-5 py-8 sm:px-8 sm:py-14" aria-labelledby="studyScore">
+        <p className="text-sm font-semibold text-chrome">Study block complete</p>
+        <h1 id="studyScore" className="mt-2 font-display text-4xl leading-tight text-ink sm:text-5xl">
+          {count ? `${review.correct} of ${count} correct` : 'No questions in this block'}
+        </h1>
+        {count > 0 && (
+          <>
+            <p className="mt-3 text-muted">{`${answered} of ${count} questions answered`}</p>
+            <nav aria-label="Review this block" className="mt-7 grid gap-2.5">
+              {actions.map(({ filter, label }, index) => (
+                <a key={filter}
+                  id={index === 0 ? 'reviewBlock' : undefined}
+                  autoFocus={index === 0}
+                  href={`${reviewHref(id, filter, null)}${filter === 'all' ? '' : '#question'}`}
+                  className={index === 0 ? primary : 'inline-flex min-h-11 items-center justify-center rounded-md border border-rule px-4 py-2 text-center font-semibold text-chrome hover:bg-mist'}
+                >{label}</a>
+              ))}
+            </nav>
+            <details className="mt-7 border-y border-rule">
+              <summary className="cursor-pointer py-3 font-semibold text-ink">Answer key</summary>
+              <ol className="divide-y divide-rule">
+                {review.questions.map((question) => {
+                  const explanation = question.teaching?.point ?? question.explanation;
+                  return (
+                    <li key={question.number} className="space-y-2 py-4 leading-relaxed text-ink">
+                      <div className="flex flex-wrap items-center justify-between gap-x-3">
+                        <a href={toQuestion(id, 'all', question.number)} aria-label={`Review question ${question.number}`} className={`inline-flex min-h-11 items-center ${link}`}>
+                          {`Question ${question.number}`}
+                        </a>
+                        <span className="text-sm font-semibold">{resultOf(question)}{question.marked ? ' · Marked' : ''}</span>
+                      </div>
+                      {!question.correct && question.chosen && (
+                        <p><span className="font-semibold">Your answer</span>{` · ${question.chosen}. ${question.chosenText ?? question.chosen}`}</p>
+                      )}
+                      <p><span className="font-semibold">Correct answer</span>{` · ${question.answer}. ${question.answerText}`}</p>
+                      {explanation && <p className="whitespace-pre-line text-muted">{explanation}</p>}
+                    </li>
+                  );
+                })}
+              </ol>
+            </details>
+          </>
+        )}
+        <a href={EXAM_LINKS.study} className={`mt-3 inline-flex min-h-11 items-center ${link}`}>Start another block</a>
+      </main>
+    </div>
+  );
+}
 
 // The rail: every question of the block, with its result as a sign beside
 // its number. The sign is for the eye; the link is named in words.
@@ -34,8 +109,10 @@ function Rail({ id, review, filter, shown, current }: {
   id: string; review: BlockReview; filter: ReviewFilter; shown: BlockQuestion[]; current: BlockQuestion | null;
 }) {
   return (
-    <nav aria-label="Questions of this block">
-      <ol className="grid grid-cols-5 gap-1 sm:grid-cols-10 lg:grid-cols-2">
+    <nav aria-label="Questions of this block" className="min-w-0">
+      <ol className={filter === 'all'
+        ? 'grid grid-cols-5 gap-1 sm:grid-cols-10 lg:grid-cols-2'
+        : 'flex gap-1 overflow-x-auto py-1 lg:grid lg:grid-cols-2 lg:overflow-visible'}>
         {review.questions.map((q) => {
           const here = q === current;
           const within = shown.includes(q);
@@ -46,9 +123,10 @@ function Rail({ id, review, filter, shown, current }: {
                 // A question outside the filter is still a question of the
                 // block: choosing it leaves the filter.
                 href={toQuestion(id, within ? filter : 'all', q.number)}
-                aria-label={`Question ${q.number}: ${resultOf(q).toLowerCase()}${q.marked ? ', marked' : ''}`}
+                aria-label={`Question ${q.number}: ${resultOf(q).toLowerCase()}${q.marked ? ', marked' : ''}${within ? '' : ', open in all questions'}`}
+                title={within ? undefined : `Open question ${q.number} in all questions`}
                 aria-current={here ? 'true' : undefined}
-                className={`flex items-center gap-2 rounded px-2 py-1 tabular-nums hover:bg-mist ${
+                className={`flex min-h-11 min-w-11 items-center justify-center gap-1 rounded px-2 py-1 tabular-nums hover:bg-mist ${
                   here ? 'bg-mist font-semibold text-ink' : within ? 'text-ink' : 'text-muted'}`}
               >
                 <span aria-hidden="true" className={q.chosen === null ? 'text-muted' : q.correct ? 'text-chrome' : 'text-alert'}>{sign}</span>
@@ -67,18 +145,76 @@ function Rail({ id, review, filter, shown, current }: {
   );
 }
 
-function Question({ q, of }: { q: BlockQuestion; of: number }) {
+function AnswerMatrix({ matrix, chosen, answer }: { matrix: OptionMatrix; chosen: string | null; answer: string }) {
+  const selected = matrix.rows.find((row) => row.label === chosen);
+  const correct = matrix.rows.find((row) => row.label === answer);
+  const differs = matrix.headers.map((_, index) => selected && correct &&
+    selected.cells[index].trim() !== correct.cells[index].trim());
+  const heading = 'border-b border-rule bg-mist px-3 py-2.5 align-top text-left font-semibold sm:sticky sm:top-0';
+
+  return (
+    <div id="answer-matrix" tabIndex={-1} className="mt-6 max-w-full scroll-mt-4 overflow-x-auto sm:overflow-visible">
+      <table aria-label="Answer options" className="w-full min-w-[30rem] table-fixed border-separate border-spacing-0 border border-rule text-base leading-snug text-ink sm:min-w-0">
+        <thead>
+          <tr>
+            <th scope="col" className={`${heading} w-[6.5rem] sm:w-[8.5rem]`}>Answer</th>
+            {matrix.headers.map((header, index) => (
+              <th key={index} scope="col" className={`${heading} border-l border-rule`}>
+                {header}
+                {differs[index] && <span className="block text-sm font-medium text-chrome">Answers differ</span>}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {matrix.rows.map((row) => {
+            const given = row.label === chosen;
+            const key = row.label === answer;
+            return (
+              <tr key={row.label}>
+                <th scope="row" className="border-b border-rule px-3 py-2.5 text-left align-top font-semibold">
+                  {row.label}
+                  {given && <span className={`block text-sm ${key ? 'text-chrome' : 'text-alert'}`}>Your answer</span>}
+                  {key && <span className="block text-sm text-chrome">Correct answer</span>}
+                </th>
+                {row.cells.map((cell, index) => (
+                  <td key={index} className={`border-b border-l border-rule px-3 py-2.5 align-top ${(given || key) && differs[index] ? 'bg-mist font-semibold' : ''}`}>
+                    {cellWord(cell) === cell ? cell : <><span aria-hidden="true">{cell}</span><span className="sr-only">{cellWord(cell)}</span></>}
+                  </td>
+                ))}
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+function Question({ q, of, progress }: { q: BlockQuestion; of: number; progress: string | null }) {
   // The bank's own names for what the question is about. A key the names do
   // not know is not printed.
   const disciplines = q.disciplines.map((key) => LABELS.disciplines[key]).filter(Boolean).join(', ');
   const about = [q.system ? LABELS.systems[q.system] : null, disciplines].filter(Boolean).join(' · ');
+  const firstRationale = progress && q.teaching ? q.teaching.given ?? q.teaching.right : null;
   return (
-    <article id={QUESTION} aria-labelledby="question-title" className="min-w-0 scroll-mt-6 break-words">
+    <article id={QUESTION} tabIndex={-1} aria-labelledby="question-title" className="group/question min-w-0 scroll-mt-6 break-words focus-visible:outline-none">
+      {progress && <p className="mb-1 text-sm font-semibold text-chrome">{progress}</p>}
       <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
-        <h2 id="question-title" tabIndex={-1} className="font-display text-2xl text-ink">{`Question ${q.number} of ${of}`}</h2>
+        <h2 id="question-title" tabIndex={-1} className="rounded-sm font-display text-2xl text-ink group-focus-visible/question:outline-2 group-focus-visible/question:outline-offset-2 group-focus-visible/question:outline-chrome">{`Question ${q.number} of ${of}`}</h2>
         <span className={`text-sm font-semibold ${q.chosen !== null && !q.correct ? 'text-alert' : 'text-ink'}`}>{resultOf(q)}</span>
         {q.marked && <span className="text-sm text-muted">Marked</span>}
       </div>
+      {firstRationale && (
+        <section aria-label="Answer reasoning" className="mt-4 max-w-[70ch] rounded-md border border-rule bg-mist px-4 py-3 leading-relaxed text-ink">
+          <h3 className="font-semibold">
+            {firstRationale.label === q.answer ? 'Correct answer' : 'Your answer'} · {firstRationale.label}
+            {!q.matrix && `. ${firstRationale.label === q.answer ? q.answerText : q.chosenText ?? q.chosen}`}
+          </h3>
+          <p className="mt-1">{firstRationale.why}</p>
+          {q.matrix && <a href="#answer-matrix" className={`mt-2 inline-block ${link}`}>See answer matrix</a>}
+        </section>
+      )}
       {about && <p className="mt-2 text-sm text-muted">{about}</p>}
       {(q.seconds !== null || q.changed) && (
         <p className="mt-2 flex flex-wrap gap-x-6 gap-y-1 text-sm tabular-nums text-muted">
@@ -129,24 +265,26 @@ function Question({ q, of }: { q: BlockQuestion; of: number }) {
 
       {/* The answer given and the correct answer, marked where they are: in
           words, with colour only beside them. */}
-      <ul aria-label="Answer options" className="mt-6 max-w-[70ch] space-y-2 leading-relaxed text-ink">
-        {q.options.map((option) => {
-          const key = option.label === q.answer;
-          const given = option.label === q.chosen;
-          return (
-            <li
-              key={option.label}
-              className={`flex flex-wrap items-baseline gap-x-4 gap-y-1 rounded border px-3 py-2 ${
-                key ? 'border-chrome bg-mist' : given ? 'border-alert' : 'border-rule'}`}
-            >
-              {/* The words take the room, so the marks sit together at the end. */}
-              <span className="mr-auto min-w-0">{`${option.label}. ${option.text}`}</span>
-              {given && <span className={`text-sm font-semibold ${key ? 'text-chrome' : 'text-alert'}`}>Your answer</span>}
-              {key && <span className="text-sm font-semibold text-chrome">Correct answer</span>}
-            </li>
-          );
-        })}
-      </ul>
+      {q.matrix ? <AnswerMatrix matrix={q.matrix} chosen={q.chosen} answer={q.answer} /> : (
+        <ul aria-label="Answer options" className="mt-6 max-w-[70ch] space-y-2 leading-relaxed text-ink">
+          {q.options.map((option) => {
+            const key = option.label === q.answer;
+            const given = option.label === q.chosen;
+            return (
+              <li
+                key={option.label}
+                className={`flex flex-wrap items-baseline gap-x-4 gap-y-1 rounded border px-3 py-2 ${
+                  key ? 'border-chrome bg-mist' : given ? 'border-alert' : 'border-rule'}`}
+              >
+                {/* The words take the room, so the marks sit together at the end. */}
+                <span className="mr-auto min-w-0">{`${option.label}. ${option.text}`}</span>
+                {given && <span className={`text-sm font-semibold ${key ? 'text-chrome' : 'text-alert'}`}>Your answer</span>}
+                {key && <span className="text-sm font-semibold text-chrome">Correct answer</span>}
+              </li>
+            );
+          })}
+        </ul>
+      )}
 
       {q.teaching
         // In parts, in the order they are read (teachingOf): the point, why
@@ -155,14 +293,18 @@ function Question({ q, of }: { q: BlockQuestion; of: number }) {
           <section aria-label="Explanation" className="mt-8 max-w-[70ch] space-y-3 leading-relaxed text-ink">
             <h3 className="font-semibold">Explanation</h3>
             <p>{q.teaching.point}</p>
-            {q.teaching.given && (
+            {q.teaching.given && firstRationale !== q.teaching.given && (
               <>
                 <h4 className="pt-2 font-semibold">{`Why ${q.teaching.given.label} is not correct`}</h4>
                 <p>{q.teaching.given.why}</p>
               </>
             )}
-            <h4 className="pt-2 font-semibold">{`Why ${q.teaching.right.label} is correct`}</h4>
-            <p>{q.teaching.right.why}</p>
+            {firstRationale !== q.teaching.right && (
+              <>
+                <h4 className="pt-2 font-semibold">{`Why ${q.teaching.right.label} is correct`}</h4>
+                <p>{q.teaching.right.why}</p>
+              </>
+            )}
             {q.teaching.others.length > 0 && (
               <>
                 <h4 className="pt-2 font-semibold">The other options</h4>
@@ -188,18 +330,23 @@ function Question({ q, of }: { q: BlockQuestion; of: number }) {
   );
 }
 
-export function BlockReviewReader({ id, review, initialShow, initialQuestion }: {
-  id: string; review: BlockReview; initialShow?: string; initialQuestion?: string;
+export function BlockReviewReader({ id, review, initialShow, initialQuestion, initialScreen }: {
+  id: string; review: BlockReview; initialShow?: string; initialQuestion?: string; initialScreen?: string;
 }) {
   const search = useSearchParams();
   const show = search ? search.get('show') : initialShow;
   const q = search ? search.get('q') : initialQuestion;
+  const summary = (search ? search.get('view') : initialScreen) === 'summary';
   const view = viewOf(review, show, q);
   const percent = percentOf(review.correct, review.given);
   const previous = view.previous ? toQuestion(id, view.filter, view.previous.number) : null;
   const next = view.next ? toQuestion(id, view.filter, view.next.number) : null;
+  const setName = view.filter === 'wrong' || view.filter === 'marked' ? NAMES[view.filter] : null;
+  const progress = setName && view.position !== null
+    ? `${setName} question ${view.position} of ${view.shown.length}`
+    : null;
 
-  const title = view.current
+  const title = summary ? 'Block summary · Study block | firstpass' : view.current
     ? `Question ${view.current.number} of ${review.questions.length} · Study block | firstpass`
     : 'Study block | firstpass';
   useEffect(() => {
@@ -216,21 +363,24 @@ export function BlockReviewReader({ id, review, initialShow, initialQuestion }: 
     const anchor = event.target instanceof Element ? event.target.closest('a[href]') : null;
     if (!(anchor instanceof HTMLAnchorElement) || anchor.origin !== location.origin || anchor.pathname !== location.pathname ||
         anchor.target || anchor.hasAttribute('download')) return;
+    // A jump within the current question lets the browser scroll and focus
+    // its named target, including the original answer matrix.
+    if (anchor.search === location.search && anchor.hash) return;
     event.preventDefault();
     if (anchor.href !== location.href) window.history.pushState(null, '', anchor.href);
   }
 
+  if (summary) return <div onClick={followQuestion}><BlockSummary id={id} review={review} /></div>;
+
   return (
     <div className="min-h-dvh">
-      <header className="border-b border-rule px-5 py-4 sm:px-8">
-        <div className="mx-auto max-w-5xl"><Wordmark href="/dashboard" className="text-chrome" /></div>
-      </header>
-      <main onClick={followQuestion} className="mx-auto max-w-5xl px-5 py-10 sm:px-8">
-        <Link href="/dashboard" className={link}>Back to your dashboard</Link>
-        <h1 className="mt-8 font-display text-3xl text-ink">Study block</h1>
-        <p className="mt-4 leading-relaxed text-muted">
+      <BlockHeader />
+      <main onClick={followQuestion} className="mx-auto max-w-5xl px-5 py-5 sm:px-8 sm:py-10">
+        <a href={`${reviewHref(id, 'all', null)}?view=summary`} className={link}>Block summary</a>
+        <h1 className="mt-4 font-display text-3xl text-ink sm:mt-8">Study block</h1>
+        <p className="mt-2 flex flex-wrap gap-x-6 leading-relaxed text-muted sm:mt-4">
           <LocalTime iso={review.endedAt} kind="date" />
-          <span className="ml-6 tabular-nums text-ink">
+          <span className="tabular-nums text-ink">
             {`${review.correct} of ${review.given} correct${percent === null ? '' : ` (${percent}%)`}`}
           </span>
         </p>
@@ -242,14 +392,15 @@ export function BlockReviewReader({ id, review, initialShow, initialQuestion }: 
         {!review.timed && !review.begunBefore && (
           <p className="mt-4 leading-relaxed text-muted">No time was recorded for this block.</p>
         )}
-        <nav aria-label="Questions shown" className="mt-8">
-          <ul className="flex flex-wrap gap-x-6 gap-y-2">
+        <nav aria-label="Questions shown" className="mt-4">
+          <ul className="flex gap-2 overflow-x-auto py-1 sm:flex-wrap">
             {offeredFilters(review).map((filter) => (
               <li key={filter}>
                 <a
                   href={reviewHref(id, filter, null)}
                   aria-current={filter === view.filter ? 'page' : undefined}
-                  className={filter === view.filter ? 'font-semibold text-ink' : link}
+                  className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-md border px-3 text-sm font-semibold ${
+                    filter === view.filter ? 'border-chrome bg-mist text-ink' : 'border-rule text-chrome hover:bg-mist'}`}
                 >
                   {`${NAMES[filter]} (${filterQuestions(review.questions, filter).length})`}
                 </a>
@@ -258,22 +409,28 @@ export function BlockReviewReader({ id, review, initialShow, initialQuestion }: 
           </ul>
         </nav>
 
-        <div className="mt-8 grid gap-8 border-t border-rule pt-8 lg:grid-cols-[9rem_minmax(0,1fr)] lg:gap-12">
+        <div className="mt-4 grid min-w-0 gap-4 border-t border-rule pt-4 lg:mt-8 lg:grid-cols-[9rem_minmax(0,1fr)] lg:gap-12 lg:pt-8">
           <Rail id={id} review={review} filter={view.filter} shown={view.shown} current={view.current} />
           {view.current === null
-            ? <p className="leading-relaxed text-muted">No questions here.</p>
+            ? (
+              <div className="space-y-4">
+                <p className="leading-relaxed text-muted">
+                  {view.filter === 'wrong' ? 'You answered every question correctly.' :
+                    view.filter === 'marked' ? 'You didn’t mark any questions in this block.' : 'No questions in this set.'}
+                </p>
+                <a href={reviewHref(id, 'all', null)} className={link}>Review all questions</a>
+              </div>
+            )
             : (
               <div className="min-w-0">
-                <Question q={view.current} of={review.questions.length} />
-                {(previous || next) && (
-                  <>
-                    <nav aria-label="Previous and next question" className="mt-10 flex flex-wrap justify-between gap-4 border-t border-rule pt-5">
-                      {previous ? <a href={previous} className={link}>{`Previous: question ${view.previous!.number}`}</a> : <span />}
-                      {next ? <a href={next} className={link}>{`Next: question ${view.next!.number}`}</a> : <span />}
-                    </nav>
-                    <p className="mt-4 hidden text-sm text-muted sm:block">The left and right arrow keys move between questions.</p>
-                  </>
-                )}
+                <Question q={view.current} of={review.questions.length} progress={progress} />
+                <nav aria-label="Previous and next question" className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-rule pt-4">
+                  {previous && <a href={previous} className={`inline-flex min-h-11 items-center ${link}`}>{setName ? `Previous ${setName.toLowerCase()} question` : `Previous: question ${view.previous!.number}`}</a>}
+                  {next
+                    ? <a href={next} className={`ml-auto ${primary}`}>{setName ? `Next ${setName.toLowerCase()} question` : `Next: question ${view.next!.number}`}</a>
+                    : <Link href="/dashboard" className={`ml-auto ${primary}`}>Finish review</Link>}
+                </nav>
+                {(previous || next) && <p className="mt-4 hidden text-sm text-muted sm:block">The left and right arrow keys move between questions.</p>}
               </div>
             )}
         </div>

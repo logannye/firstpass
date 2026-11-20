@@ -1077,18 +1077,19 @@ and answers and counts them (`lib/exam/progress.ts`), with the service key, so
 every query on blocks and exam days carries the signed-in student's id. The
 page holds totals only: no question id, stem, option or key.
 
-Each of the dashboard's buttons opens the exam's start screen on the half it
-names (`lib/exam/launch-link.ts`):
+The dashboard actions use the exam addresses defined in `lib/exam/launch-link.ts`.
 
-| Button | Address | The start screen |
+| Button | Address | Where it leads |
 |---|---|---|
-| Start a question block (a new account) | `/exam?size=10` | Study Mode first, ten chosen |
-| Start a study block, Resume your block | `/exam?start=study` | Study Mode first, the size last used |
+| Start 10 questions | `/exam?size=10&start=study` | Starts ten questions on an ordinary dashboard activation in the same tab |
+| Customize block, Resume your block | `/exam?start=study` | Study Mode setup or the open study block |
 | Sit a full exam day, Open the exam | `/exam` | Exam Mode first |
 
 The exam's redirect carries a size over only if it is 10, 20, 30 or 40, the
-word `study` only as `start`, and nothing else of the address. Neither starts
-anything: the start screen is the confirm step. The half that leads is drawn
+word `study` only as `start`, and nothing else of the address. The immediate
+ten-question start also requires a one-time intent set in the dashboard tab
+when the student activates the link. Visiting or prefetching the address
+alone opens setup. On the start screen, the half that leads is drawn
 as the card and has the keyboard on its button, so Enter begins what the
 dashboard's button named. The study button says which block it begins
 ("Begin 10-question block") and follows the size chosen. A size in the address

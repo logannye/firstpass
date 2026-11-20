@@ -86,6 +86,7 @@
     el.hidden = true;
     var trigger = document.getElementById("Note");
     trigger.classList.remove("open");
+    if (root.S1.studyLayout) trigger = root.S1.studyLayout.toolTrigger(trigger);
     if (typeof trigger.focus === "function") trigger.focus();
   }
 

@@ -18,7 +18,7 @@
     "test:driver": "node --test test/item-driver.test.mjs",
     "test:labs": "node --test test/labs-driver.test.mjs",
     "test:panels": "node --test test/panel-geometry.test.mjs",
-    "test:flow": "node --test test/launcher-flow.test.mjs",
+    "test:flow": "node --test test/launcher-flow.test.mjs test/compact-study-flow.test.mjs",
     "test:activity": "node --test test/activity-flow.test.mjs",
     "test:sample": "node --test test/sample-flow.test.mjs",
     "test:web": "npm run build && node --env-file-if-exists=.env.local --test-global-setup=./test/web/global-setup.mjs --test test/web/*.test.mjs"

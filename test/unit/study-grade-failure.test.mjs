@@ -87,6 +87,17 @@ test('a successful empty responses query legitimately grades every question blan
   assert.ok(body.results.every((r) => r.chosen === null && r.answer === 'B'));
 });
 
+test('review counts can use the sealed marks when a finished Study block is reopened or retried', async () => {
+  const { state, end } = setup();
+  state.responses.data[0].marked = true;
+  const response = await end(), retry = await end();
+  for (const body of [await response.json(), await retry.json()]) {
+    assert.equal(body.summary, `/dashboard/blocks/${blockId}?view=summary`);
+    assert.deepEqual(body.results.map(({ itemId, marked }) => [itemId, marked]), [['q1', true], ['q2', false]]);
+  }
+  assert.equal(state.finalizations, 1);
+});
+
 test('Study returns only revision-verified explanation text after the saved block is sealed', async () => {
   const { state, end } = setup();
   const q = state.items.data[0];
@@ -124,7 +135,9 @@ test('a graded Study block says where it is reviewed, and an ungraded one does n
   failing.state.items = { data: null, error: { message: 'unavailable' } };
   const failed = await failing.end();
   assert.equal(failed.status, 503);
-  assert.equal((await failed.json()).review, undefined);
+  const failure = await failed.json();
+  assert.equal(failure.review, undefined);
+  assert.equal(failure.summary, undefined);
   assert.equal(state.block.status, 'ended');
 });
 
@@ -144,6 +157,7 @@ test('a block the review page will not show is given no review address', async (
     assert.equal(response.status, 200, String(startedAt));
     const body = await response.json();
     assert.equal(body.review, review, String(startedAt));
+    assert.equal(body.summary, review ? review + '?view=summary' : undefined, String(startedAt));
     assert.deepEqual(body.score, { right: 1, total: 2 }, 'the block is graded either way');
   }
 });

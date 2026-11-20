@@ -1,9 +1,12 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { serviceClient } from '@/lib/exam/db';
-import { planEligibleStudyBlock, planExamBlock, blockSeconds, EXAM_BLOCK_SIZE } from '@/lib/exam/plan';
+import {
+  planEligibleStudyBlock, planExamBlock, blockSeconds, EXAM_BLOCK_SIZE, isStudyFocus,
+  matchingQuestions, studyAvailability, planFocusedBlock, type StudyFocus,
+} from '@/lib/exam/plan';
+import { allSeenItems, blocksGiven } from '@/lib/exam/history';
 import { planningRoster, chosenRows } from '@/lib/exam/planning-roster';
-import { blocksGiven } from '@/lib/exam/history';
 import {
   examSessionSnapshot,
   findActiveExamSession,
@@ -16,6 +19,10 @@ import { billingLive, billingOffersLive } from '@/lib/billing/runtime';
 import { startDecision } from '@/lib/billing/start-decision';
 
 const SIZES = [10, 20, 30, 40];
+
+function focusedStartConflict() {
+  return NextResponse.json({ code: 'active_block', error: 'resume your active session before starting a focused block' }, { status: 409 });
+}
 
 // Active questions contain only what the student can see before checking.
 function publicItem(row: any) {
@@ -70,13 +77,16 @@ async function resumeStudy(db: any, block: any) {
   }, { headers });
 }
 
-async function selectQuestions(db: any, study: boolean, plan: (bank: any[]) => Promise<any[]> | any[]) {
+async function selectQuestions(db: any, study: boolean, plan: (bank: any[]) => any[] | NextResponse | Promise<any[] | NextResponse>, allowEmpty = false) {
   try {
     for (let attempt = 0; attempt < 3; attempt++) {
       const bank = await planningRoster(db, study);
-      if (!bank.length) return { refusal: NextResponse.json({ error: 'no items' }, { status: 500 }) };
+      if (!bank.length && !allowEmpty) return { refusal: NextResponse.json({ error: 'no items' }, { status: 500 }) };
       let selected;
-      try { selected = await plan(bank); }
+      try {
+        selected = await plan(bank);
+        if (!Array.isArray(selected)) return { refusal: selected };
+      }
       catch (error) {
         console.error('could not fill the requested block', error);
         return { refusal: NextResponse.json(
@@ -129,7 +139,26 @@ export async function GET(request?: Request) {
   if (!user) return NextResponse.json({ error: 'unauthenticated' }, { status: 401 });
 
   const db = serviceClient();
-  const resume = request && new URL(request.url).searchParams.get('resume') === '1';
+  const query = request && new URL(request.url).searchParams;
+  if (query?.get('availability') === 'study') {
+    let focus: StudyFocus | undefined;
+    if (query.has('kind') || query.has('key')) {
+      const selected = { kind: query.get('kind'), key: query.get('key') };
+      if (!isStudyFocus(selected)) return NextResponse.json({ error: 'unknown study focus' }, { status: 400 });
+      focus = selected;
+    }
+    try {
+      const [bank, seen] = await Promise.all([planningRoster(db, true), allSeenItems(db, user.id)]);
+      const unseen = bank.filter(q => !seen.has(q.id));
+      return NextResponse.json(focus ? { unseen: matchingQuestions(unseen, focus).length } : studyAvailability(unseen), {
+        headers: { 'Cache-Control': 'private, no-store' },
+      });
+    } catch (problem) {
+      console.error('could not count unseen study questions', problem);
+      return NextResponse.json({ error: 'could not count unseen questions; try again' }, { status: 503 });
+    }
+  }
+  const resume = query?.get('resume') === '1';
   const [block, day] = await Promise.all([
     activeBlock(db, user.id), resume ? findActiveExamSession(db, user.id) : null,
   ]);
@@ -153,8 +182,12 @@ export async function POST(request: Request) {
 
   const db = serviceClient();
 
-  const body = await request.json().catch(() => ({}));
+  const body = await request.json().catch(() => ({})) ?? {};
   const requestedMode = body.mode === 'exam' ? 'exam' : 'study';
+  const focus = body.focus;
+  if (focus !== undefined && (requestedMode !== 'study' || !isStudyFocus(focus))) {
+    return NextResponse.json({ error: 'unknown study focus' }, { status: 400 });
+  }
   const itemFeedback = body.feedbackMode === 'item';
   if (body.feedbackMode !== undefined &&
       (requestedMode !== 'study' || (body.feedbackMode !== 'block' && !itemFeedback))) {
@@ -165,6 +198,7 @@ export async function POST(request: Request) {
   // test/launcher-flow.test.mjs already gates: a reload resumes.
   const existing = await activeBlock(db, user.id);
   if (existing) {
+    if (focus) return focusedStartConflict();
     if (existing.mode === 'exam') {
       const payload = await examBlockPayload(db, user.id, existing);
       return NextResponse.json(payload ?? { blockId: null });
@@ -260,6 +294,7 @@ export async function POST(request: Request) {
   if (activeExam) {
     const normalizedExam = await normalizeExamSession(db, activeExam);
     if (['tutorial', 'block', 'break'].includes(normalizedExam.status)) {
+      if (focus) return focusedStartConflict();
       return NextResponse.json(
         { error: 'finish or abandon the active Exam Mode session first' },
         { status: 409 }
@@ -298,10 +333,26 @@ export async function POST(request: Request) {
     return NextResponse.json(refusal.body, { status: refusal.status, headers: refusal.headers });
   }
 
-  // Read this learner's history while the shared question metadata arrives.
-  const history = blocksGiven(db, user.id);
-  const { chosen, refusal } = await selectQuestions(db, true, async bank =>
-    planEligibleStudyBlock(bank, size, await history));
+  let outcome;
+  if (focus) {
+    try {
+      const seen = await allSeenItems(db, user.id);
+      outcome = await selectQuestions(db, true, bank => {
+        const unseen = bank.filter(q => !seen.has(q.id));
+        const { items, available } = planFocusedBlock(unseen, focus, size);
+        return available < size ? NextResponse.json(
+          { code: 'insufficient_unseen', available, error: 'not enough unseen questions in this topic' }, { status: 409 },
+        ) : items;
+      }, true);
+    } catch (problem) {
+      console.error('could not plan a focused study block', problem);
+      return NextResponse.json({ error: 'could not check unseen questions; try again' }, { status: 503 });
+    }
+  } else {
+    const history = blocksGiven(db, user.id);
+    outcome = await selectQuestions(db, true, async bank => planEligibleStudyBlock(bank, size, await history));
+  }
+  const { chosen, refusal } = outcome;
   if (refusal) return refusal;
   const seconds = blockSeconds(size);
 
@@ -336,6 +387,7 @@ export async function POST(request: Request) {
   }
 
   if (insErr || !inserted) {
+    if (focus && (insErr?.code === '23505' || insErr?.code === 'P0001')) return focusedStartConflict();
     if (insErr?.code === 'P0001') {
       return NextResponse.json({ error: 'finish or abandon the active Exam Mode session first' }, { status: 409 });
     }

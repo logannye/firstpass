@@ -30,8 +30,9 @@ const load = cache(async (id: string): Promise<{ user: boolean; review: BlockRev
 // followed) that it did.
 export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
   const { id } = await params;
-  const { show, q } = await searchParams;
+  const { show, q, view } = await searchParams;
   const { review } = await load(id);
+  if (review && view === 'summary') return { title: 'Block summary · Study block', robots: { index: false, follow: false } };
   const current = review ? viewOf(review, show, q).current : null;
   return {
     title: current ? `Question ${current.number} of ${review!.questions.length} · Study block` : 'Study block',
@@ -41,12 +42,13 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
 
 export default async function StudyBlockPage({ params, searchParams }: Props) {
   const { id } = await params;
-  const { show, q } = await searchParams;
+  const { show, q, view } = await searchParams;
   const { user, review } = await load(id);
   if (!user) redirect('/login');
   if (!review) notFound();
 
   return <BlockReviewReader key={id} id={id} review={review}
     initialShow={typeof show === 'string' ? show : undefined}
+    initialScreen={typeof view === 'string' ? view : undefined}
     initialQuestion={typeof q === 'string' ? q : undefined} />;
 }

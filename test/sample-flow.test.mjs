@@ -88,6 +88,9 @@ test('Begin Block starts five questions on a 7:30 clock', async () => {
   assert.equal(state.counter, 'Item: 1 of 5');
   assert.ok(state.seconds <= 450 && state.seconds >= 445, `clock started at ${state.seconds}`);
   assert.equal(state.mode, 'study');
+  assert.equal(await page.locator('.ITSMCOptionMarker').first().evaluate((radio) => radio === document.activeElement), true);
+  await page.click('#Next');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'Next');
 });
 
 // How a block is taken is recorded for a signed-in student's blocks only
@@ -113,6 +116,8 @@ test('the sample\'s last question ends the block from its own button', async () 
   assert.equal(await page.textContent('#ProceedBtn'), 'End Block');
   await page.click('#ProceedBtn');
   await page.waitForSelector('#modal button[data-action="end"]');
+  assert.equal(await page.locator('#modal.studyEndConfirm').count(), 0);
+  assert.equal(await page.getByRole('button', { name: 'Yes, End Block' }).isVisible(), true);
 });
 
 test('the question that is a table of changes renders as one', async () => {
