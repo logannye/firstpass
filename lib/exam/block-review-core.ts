@@ -16,6 +16,7 @@
 // in Node as it is, can follow the import.
 import { ACTIVITY_START, SLOW_SECONDS, type AnswerChange } from './activity-core.ts';
 
+import type { MissedReviewState } from './missed-review';
 import type { StudyReasoning } from './study-reasoning';
 
 export type ReviewFilter = 'all' | 'wrong' | 'marked' | 'slow' | 'changed';
@@ -85,6 +86,7 @@ export type StemPart =
   | { kind: 'chart'; title: string; caption: string; ticks?: number[]; columnHeaders?: [string, string]; points: { label: string; value: number }[] };
 
 export type BlockReview = {
+  missedReview?: MissedReviewState | null;
   endedAt: string; size: number; correct: number; given: number;
   // Whether any question of the block has a time. A block with none says so
   // instead of showing zeros.

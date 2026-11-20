@@ -19,6 +19,7 @@
 import { pageOf } from './report';
 import { REPORTS_START, inPieces, readAll } from './report-core';
 import { approvedExplanation, approvedParts, publicQuestionHash } from './explanations';
+import { missedReviewState } from './missed-review';
 import { savedReasoning } from './study-reasoning';
 import { reviewDistinction } from './review-findings';
 import { buildBlockReview, type BlockReview, type ReviewItem } from './block-review-core';
@@ -31,7 +32,7 @@ export async function loadBlockReview(db: Db, userId: string, blockId: string): 
   if (!UUID.test(blockId)) return null;
   const { data: block, error } = await db
     .from('blocks')
-    .select('id, mode, status, size, item_ids, started_at, ended_at')
+    .select('id, mode, status, size, item_ids, started_at, ended_at, missed_review')
     .eq('id', blockId)
     .eq('user_id', userId)
     .maybeSingle();
@@ -80,7 +81,7 @@ export async function loadBlockReview(db: Db, userId: string, blockId: string): 
   });
 
   const displayed = new Map(items.map(item => [item.id, item]));
-  return buildBlockReview({
+  const review = buildBlockReview({
     // A block the server closed without a stamp ended, as far as anyone can
     // say, when it began: the dashboard's list says the same (rule 5).
     block: {
@@ -99,4 +100,5 @@ export async function loadBlockReview(db: Db, userId: string, blockId: string): 
       answers: Array.isArray(row.answers) ? row.answers : [],
     })),
   }, reviewDistinction);
+  return { ...review, missedReview: missedReviewState(block.missed_review) };
 }

@@ -13,6 +13,7 @@ import assert from 'node:assert/strict';
 import { loadTypeScript } from '../load-typescript.mjs';
 import { readAll, inPieces, REPORTS_START } from '../../lib/exam/report-core.ts';
 import { questionHash, publicQuestionHash, approvedExplanation, approvedParts, textOf } from '../../lib/exam/explanations.ts';
+import * as missedReview from '../../lib/exam/missed-review.ts';
 import * as studyReasoning from '../../lib/exam/study-reasoning.ts';
 import * as core from '../../lib/exam/block-review-core.ts';
 import { ACTIVITY_START } from '../../lib/exam/activity-core.ts';
@@ -83,6 +84,7 @@ function fixture() {
     './report': { pageOf: async (query) => { const r = await query; if (r.error) throw r.error; return { rows: r.data ?? [], total: r.count }; } },
     './report-core': { readAll, inPieces, REPORTS_START },
     './study-reasoning': studyReasoning,
+    './missed-review': missedReview,
     './explanations': { approvedExplanation, approvedParts, publicQuestionHash },
     './block-review-core': core,
     './review-findings': { reviewDistinction },
@@ -277,4 +279,20 @@ test('the completed owner sees original notes and highlights bound to the displa
   f.tables.responses[0].study_check = { question: { id: item.id, options: item.options, stem: 'Stem of q1' },
     feedback: { answer: item.answer }, text: 'Stored explanation', parts: null };
   assert.deepEqual((await f.load()).questions[0].reasoning, { note: stored.note, highlights: [mark] });
+});
+
+
+test('missed-review position belongs to the completed block and does not affect the score', async () => {
+  const f = fixture();
+  const original = await f.load();
+  assert.equal(original.missedReview, null);
+  const state = { question: 3, version: 2, finished: false, updatedAt: ENDED };
+  f.tables.blocks[0].missed_review = state;
+  f.tables.blocks[1].missed_review = { ...state, question: 1 };
+  const loaded = await f.load();
+  assert.deepEqual(loaded.missedReview, state);
+  assert.deepEqual(loaded.questions, original.questions);
+  assert.equal(loaded.correct, original.correct);
+  f.tables.blocks[0].missed_review = { ...state, question: -1 };
+  assert.equal((await f.load()).missedReview, null);
 });

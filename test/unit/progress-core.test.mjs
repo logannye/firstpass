@@ -187,6 +187,45 @@ test('rule 4: every finished study block has a line, and the dashboard shows the
   assert.deepEqual(p.recent, lines.slice(0, 8));
 });
 
+test('the missed review uses the original question and includes blanks in its filtered position', () => {
+  const made = block('graded', 1, 'cwnbc', 0, {
+    missedReview: { question: 4, finished: false, version: 2, updatedAt: at(HOUR) },
+  });
+  // The second question was checked against a different historical answer.
+  made.answers.find(answer => answer.item_id === id(2)).checked_answer = wrongOf(2);
+  const p = progressOf([made]);
+  assert.equal(p.recent[0].correct, 3);
+  assert.deepEqual(p.recent[0].review, { question: 4, position: 2, finished: false, updatedAt: at(HOUR) });
+  assert.equal(p.earlierReview, null);
+  for (const question of [2, 6, 0]) {
+    made.row.missedReview.question = question;
+    assert.equal(progressOf([made]).recent[0].review, undefined);
+  }
+});
+
+test('resuming chooses the most recently interrupted review, including older blocks outside Recent', () => {
+  const made = Array.from({ length: 10 }, (_, k) => block(`b${k}`, 1 + 10 * k, 'ccww', k * HOUR));
+  const cursor = (updated, finished = false) => ({ question: 4, finished, version: 2, updatedAt: at(updated * HOUR) });
+  made[0].row.missedReview = cursor(16);
+  made[1].row.missedReview = cursor(14);
+  made[9].row.missedReview = cursor(17, true);
+  let p = progressOf(made);
+  assert.equal(p.recent[0].id, 'b9');
+  assert.equal(p.recent.length, 8);
+  assert.equal(p.earlierReview.id, 'b0');
+  assert.equal(p.earlierReview.review.position, 2);
+  made[9].row.missedReview = cursor(18);
+  assert.equal(progressOf(made).earlierReview, null, 'the latest block already shows its own resume action');
+  made[9].row.missedReview = cursor(15, true);
+  made[0].row.missedReview = cursor(16, true);
+  made[1].row.missedReview = cursor(14, true);
+  p = progressOf(made);
+  assert.equal(p.earlierReview.id, 'b0', 'an explicitly finished older pass can be revisited');
+  assert.equal(p.earlierReview.review.finished, true);
+  const next = block('next', 101, 'ccww', 17 * HOUR);
+  assert.equal(progressOf([...made, next]).earlierReview, null, 'a finished older review does not displace a new block');
+});
+
 test('rule 5: the last 7 days is 168 hours back from now, by when the block ended', () => {
   const now = START + 7 * DAY + HOUR;                   // so the line is at START + 1 hour
   const p = progressOf([
