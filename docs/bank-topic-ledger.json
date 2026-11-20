@@ -48638,5 +48638,325 @@
   "diagnosis": "Early marrow recovery after transient interruption of erythropoiesis",
   "concept": "Parvovirus B19 can temporarily suppress production by erythroid precursors. In patients with shortened red-cell survival, hemoglobin can fall sharply while reticulocyte output is suppressed.",
   "asks": "identify production recovery that precedes restoration of total circulating red-cell mass"
+ },
+ {
+  "id": "q6104",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Loss of visual access during an interpreted consultation",
+  "concept": "Identify a change in the examination environment that restores the patient's chosen means of communicating.",
+  "asks": "Choose how to continue the patient interview."
+ },
+ {
+  "id": "q6105",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ketoacidosis after a binge ends and oral intake stops",
+  "concept": "Distinguish alcohol-associated ketoacidosis from withdrawal and diabetic ketoacidosis using the timing of drinking, intake, and metabolic findings.",
+  "asks": "Diagnose the complication responsible for the acidemia."
+ },
+ {
+  "id": "q6106",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective loss of emotional expression in speech after stroke",
+  "concept": "Use dissociation of emotional intonation production, understanding, and propositional language to identify the disrupted communication function.",
+  "asks": "Identify the process impaired during speech."
+ },
+ {
+  "id": "q6107",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nuclear growth hormone signaling after intact receptor activation",
+  "concept": "Locate a postreceptor failure of hormone-stimulated gene transcription when receptor binding and proximal kinase activation are preserved.",
+  "asks": "Predict the direct consequence of a failure of nuclear signal transmission."
+ },
+ {
+  "id": "q6108",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chamber distending pressure during purulent pericardial tamponade",
+  "concept": "Distinguish measured right atrial pressure from the transmural filling pressure before and after removal of external compression.",
+  "asks": "Calculate the change in right atrial distending pressure."
+ },
+ {
+  "id": "q6109",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Carbon loss from levodopa during pyridoxine-dependent peripheral metabolism",
+  "concept": "Determine the fate of levodopa's carboxyl carbon from the cofactor dependence and product of its peripheral enzymatic conversion.",
+  "asks": "Identify the molecule that receives the labeled carbon during dopamine formation."
+ },
+ {
+  "id": "q6110",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Defective vitamin D activation in a child with a rachitic growth plate",
+  "concept": "Combine growth-plate morphology with a selective lack of active vitamin D despite an adequate circulating precursor to identify the metabolic disorder.",
+  "asks": "Identify the observed growth-plate lesion and the vitamin D defect together."
+ },
+ {
+  "id": "q6111",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Symmetrical distal gangrene with preserved large-vessel flow after shock",
+  "concept": "Diagnose the pattern of distal ischemic tissue loss in a recovering patient with disseminated coagulation and patent limb arteries.",
+  "asks": "Identify the disorder responsible for the simultaneous acral lesions."
+ },
+ {
+  "id": "q6112",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renovascular injury during hepatitis B-associated medium-vessel arteritis",
+  "concept": "Distinguish ischemic kidney injury from glomerulonephritis when renovascular hypertension, wedge-shaped infarcts, and arterial aneurysms occur with little urinary inflammation.",
+  "asks": "Locate the vascular lesion responsible for the kidney findings."
+ },
+ {
+  "id": "q6113",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Simultaneous intrauterine and tubal gestations after assisted reproduction",
+  "concept": "Reconcile a documented ongoing intrauterine pregnancy with chorionic villi in a separate extrauterine specimen.",
+  "asks": "Identify the diagnosis accounting for both implantation sites."
+ },
+ {
+  "id": "q6114",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Expected absolute benefit per prevention invitation",
+  "concept": "Combine untreated risk, proportional benefit among participants, and uptake to estimate the benefit achievable with a fixed number of invitations.",
+  "asks": "Calculate the largest expected number of events prevented."
+ },
+ {
+  "id": "q6115",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Empirical antibody threshold selection with timed paired specimens",
+  "concept": "Choose a cutoff that meets a prespecified false-positive constraint, then quantify how sensitivity changes as the antibody response matures.",
+  "asks": "Determine the sensitivity gain at the most sensitive permissible threshold."
+ },
+ {
+  "id": "q6116",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Worsening fasting hypoglycemia during somatostatin analogue exposure",
+  "concept": "Predict which counterregulatory metabolic flux will decrease when inappropriate beta-cell secretion persists while alpha-cell secretion falls.",
+  "asks": "Identify the process whose suppression worsens glycemia."
+ },
+ {
+  "id": "q6117",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bypass of a lost renal tissue-pressure response by local cyclic GMP",
+  "concept": "Interpret a rescue experiment separating local second-messenger availability, external arterial pressure and renal sodium excretion.",
+  "asks": "Infer which causal relationship the intervention establishes."
+ },
+ {
+  "id": "q6118",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Trauma-related blisters from basal keratinocyte cytolysis",
+  "concept": "Combine an authentic distribution of skin lesions with the level of tissue separation to identify a failing intracellular structural system.",
+  "asks": "Identify the visible lesion and the cellular structure implicated by biopsy."
+ },
+ {
+  "id": "q6119",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Closing volume measured from the late rise in expired nitrogen",
+  "concept": "Distinguish gas exhaled after the onset of dependent airway closure from all gas present at that instant using a single-breath washout and residual volume.",
+  "asks": "Calculate the closing volume from the two endpoints of the final expiratory phase."
+ },
+ {
+  "id": "q6120",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of vitamin K recycling in hereditary combined coagulation-factor deficiency",
+  "concept": "Separate an inability to regenerate reduced vitamin K from a failure of the carboxylase that uses it by bypassing one reaction.",
+  "asks": "Identify the defective enzymatic step from substrate rescue."
+ },
+ {
+  "id": "q6121",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reconciling conflicting accounts of a missed clinical appointment",
+  "concept": "Explore the sequence of an apparent missed visit when the patient's and clinic's records disagree, then identify the obstacle that should be repaired.",
+  "asks": "Choose the initial response to an apparent missed visit."
+ },
+ {
+  "id": "q6122",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reciprocal lymphocyte combinations localize deficient class-switch help",
+  "concept": "Distinguish a defect of T-cell help from B-cell-intrinsic class-switch failure using the responses of patient and unaffected cells in both combinations.",
+  "asks": "Locate the failing immune function."
+ },
+ {
+  "id": "q6123",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversal of ophthalmic collateral flow across a carotid occlusion",
+  "concept": "Use the pressure difference and angiographic sequence to infer the direction of orbital collateral blood flow supplying the distal internal carotid circulation.",
+  "asks": "Identify the sequence of arterial flow."
+ },
+ {
+  "id": "q6124",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Paired skeletal and ocular findings after a lateral midface fracture",
+  "concept": "The zygoma contributes to the inferior orbital rim, lateral orbital wall and zygomatic arch. Restriction of passive ocular elevation supports mechanical limitation rather than isolated weakness of an elevator.",
+  "asks": "Identify the shared bone at three fracture sites and predict the passive movement finding that supports mechanical tethering."
+ },
+ {
+  "id": "q6125",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional immune-mediated muscle injury in dermatomyositis",
+  "concept": "Dermatomyositis can show perifascicular fiber atrophy, reduced capillary density and terminal complement deposition in intramuscular microvessels. Interpretation depends on where the staining localizes.",
+  "asks": "connect a fascicular pattern to the tissue compartment showing complement deposition"
+ },
+ {
+  "id": "q6126",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Residual microscopic biliary outflow at the portal plate in extrahepatic biliary atresia",
+  "concept": "Portoenterostomy in extrahepatic biliary atresia can drain residual microscopic bile channels at the porta hepatis into a jejunal limb, even when the macroscopic extrahepatic ducts have been obliterated.",
+  "asks": "Identify the surface that communicates with remaining intrahepatic bile channels despite obliteration of the macroscopic ducts."
+ },
+ {
+  "id": "q6127",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of end-plate receptor organization in MuSK-antibody myasthenia",
+  "concept": "Agrin-dependent activation of muscle-specific kinase helps concentrate nicotinic acetylcholine receptors at the neuromuscular junction. Some MuSK autoantibodies disrupt this organizing signal.",
+  "asks": "predict the postsynaptic consequence of interrupted agrin signaling"
+ },
+ {
+  "id": "q6128",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Permission to share one part of a visit does not establish permission to share a new result",
+  "concept": "A capable patient can specify the scope of information shared with a family member. Permission to discuss one issue does not automatically extend to an unrelated result.",
+  "asks": "clarify the patient’s wishes when the requested disclosure exceeds the original scope"
+ },
+ {
+  "id": "q6129",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Standing stature during adolescent growth with progressive spinal curvature",
+  "concept": "Increasing spinal curvature can reduce the vertical contribution of a growing spine to standing height. Serial segment lengths help distinguish this from failure of skeletal growth.",
+  "asks": "Separate growing axial length from its vertical contribution to standing height."
+ },
+ {
+  "id": "q6130",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient intracellular acidification after extracellular bicarbonate buffering",
+  "concept": "When bicarbonate buffers extracellular acid, carbon dioxide can enter cells rapidly and generate hydrogen ions there. Measured intracellular pH can transiently fall while extracellular pH rises.",
+  "asks": "Explain why extracellular and intracellular pH initially change in opposite directions in a measured closed system."
+ },
+ {
+  "id": "q6131",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tubal implantation opposite the ovary with the corpus luteum",
+  "concept": "The corpus luteum marks an ovulated follicle. An oocyte from one ovary can reach the tube on the opposite side through the peritoneal cavity.",
+  "asks": "Distinguish the ovary supplying the oocyte from the tube containing gestational tissue."
+ },
+ {
+  "id": "q6132",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective pectoralis major injury with preserved shoulder flexion from the anatomical position",
+  "concept": "The clavicular portion of pectoralis major contributes to flexion of the humerus from the anatomical position. The sternocostal fibers contribute to extension from a flexed position.",
+  "asks": "Connect a spared proximal muscle attachment to its retained direction of pull on the humerus."
+ },
+ {
+  "id": "q6133",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective loss of osmotic regulation of thirst and vasopressin after anterior hypothalamic injury",
+  "concept": "Osmotic signals normally stimulate both thirst and vasopressin release. A selective defect in osmotic regulation can coexist with preserved release in response to nonosmotic stimuli.",
+  "asks": "Distinguish loss of an afferent osmotic signal from complete loss of hormone synthesis or renal responsiveness."
+ },
+ {
+  "id": "q6134",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective release of transferrin receptors during reticulocyte maturation",
+  "concept": "Maturing reticulocytes remove unneeded membrane proteins, including transferrin receptors, by releasing receptor-bearing extracellular vesicles.",
+  "asks": "Determine how a maturing red cell removes an intact membrane receptor while retaining cytoplasmic hemoglobin."
+ },
+ {
+  "id": "q6135",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital absence of the right ventricular free-wall myocardium",
+  "concept": "Congenital absence of most right ventricular free-wall myocardium can leave a wide, poorly contracting chamber with a normally positioned tricuspid valve. This pattern is called Uhl anomaly.",
+  "asks": "Distinguish absence of a ventricular pump from displacement or atresia of its inlet valve."
+ },
+ {
+  "id": "q6136",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent opioid effect from a retained active glucuronide",
+  "concept": "Conjugation can produce an active metabolite. Impaired renal elimination of morphine-6-glucuronide can prolong opioid effects even after parent morphine becomes undetectable.",
+  "asks": "Interpret parent drug and metabolite concentrations after dosing stops in acute kidney injury."
+ },
+ {
+  "id": "q6137",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Evaluating potential anti-Fyᵇ alloimmunization in erythroid-specific antigen silencing",
+  "concept": "Erythroid-specific promoter silencing can remove Fyᵇ from red cells while preserving expression elsewhere and immune tolerance to the epitope. Red-cell phenotype alone does not establish alloimmunization risk.",
+  "asks": "Distinguish an antigen-negative blood type from complete absence of its epitope in the recipient."
+ },
+ {
+  "id": "q6138",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Simultaneous hypocontractility of neonatal bladder and bowel with patent outlets",
+  "concept": "Visceral smooth muscle dysfunction can cause a poorly emptying enlarged bladder, microcolon and intestinal hypoperistalsis without a mechanical obstruction. ACTG2-related visceral myopathy is one cause.",
+  "asks": "Recognize a shared visceral muscle disorder from paired anatomic and functional evaluations."
+ },
+ {
+  "id": "q6139",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thymic stromal control of an early T-versus-B lineage decision",
+  "concept": "Notch1 activation by a thymic epithelial ligand supports commitment of newly arrived hematopoietic progenitors to the T lineage and suppresses alternative lineage fates.",
+  "asks": "Distinguish the instructional role of thymic epithelium from later positive selection on MHC."
+ },
+ {
+  "id": "q6140",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maintained arterial pulse amplitude during sustained Valsalva strain in heart failure",
+  "concept": "High left-sided filling pressures can sustain ventricular filling and arterial pulse pressure during Valsalva strain, producing the square-wave response associated with congestive heart failure.",
+  "asks": "Connect a strain-phase arterial pressure contour with persistence of left ventricular filling."
+ },
+ {
+  "id": "q6141",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Absolute albumin production from the fractional synthesis rate and circulating pool",
+  "concept": "The measured fractional albumin synthesis rate multiplied by the size of its corresponding pool gives the absolute synthesis rate. A plasma concentration after infusion cannot substitute for this measurement.",
+  "asks": "Separate normal concentration after albumin infusion from measured endogenous synthesis in chronic liver disease."
+ },
+ {
+  "id": "q6142",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of an opening snap as stenotic mitral leaflets lose mobility",
+  "concept": "The mitral opening snap requires mobile stenotic leaflets to move and then tense abruptly. Advanced rigidity can abolish the sound despite persistent obstruction.",
+  "asks": "Distinguish disappearance of an acoustic event from improvement of the underlying valve obstruction."
+ },
+ {
+  "id": "q6143",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Direction of placental bile-acid transfer from paired umbilical vessel samples",
+  "concept": "Umbilical arteries carry fetal blood to the placenta; the umbilical vein returns it to the fetus. A higher concentration in returning blood indicates net addition to fetal blood across the placenta when water shifts are negligible.",
+  "asks": "Use a placenta-specific arterial–venous difference to identify the change imposed on fetal blood."
  }
 ]
