@@ -660,27 +660,29 @@
   // questions identify any matching work in this browser. An unreachable
   // server must never be mistaken for an account with no active work.
   function resume() {
-    var sessionRequest = S1.api.activeExamSession ?
-      S1.api.activeExamSession() : Promise.resolve({ session: null });
-    return sessionRequest.then(function (sessionResult) {
-      var snapshot = sessionResult && sessionResult.session;
-      if (snapshot) {
+    function install(block) {
+      if (block && block.session) {
+        var snapshot = block.session;
         if (snapshot.phase !== "block") return { kind: "session", session: snapshot };
-        return S1.api.createExamBlock(snapshot.sessionId).then(function (block) {
-          prepareExamBlock(block, Date.now());
-          return { kind: "exam" };
+        if (!block.blockId) return S1.api.createExamBlock(snapshot.sessionId).then(function (started) {
+          if (!started || (!started.blockId && started.session && started.session.phase === "block")) {
+            throw new Error("Exam block was not returned");
+          }
+          return install(started);
         });
+        prepareExamBlock(block, Date.now());
+        return { kind: "exam" };
       }
-      return S1.api.activeBlock().then(function (block) {
-        if (!block || !block.blockId) return false;
-        if (block.mode === "exam" && block.session) {
-          prepareExamBlock(block, Date.now());
-          return { kind: "exam" };
-        }
-        S1.state.beginBlock(block.items, block.seconds, block.blockId);
-        if (block.feedbackMode === "item" || S1.state.get().feedbackMode === "item") S1.state.installStudyFeedback(block);
-        return { kind: "study" };
-      });
+      if (!block || !block.blockId) return false;
+      S1.state.beginBlock(block.items, block.seconds, block.blockId);
+      if (block.feedbackMode === "item" || S1.state.get().feedbackMode === "item") S1.state.installStudyFeedback(block);
+      return { kind: "study" };
+    }
+    if (S1.api.resumeWork) return S1.api.resumeWork().then(install).catch(function () { return "unreachable"; });
+    // The public sample keeps its own local adapter.
+    var sessionRequest = S1.api.activeExamSession ? S1.api.activeExamSession() : Promise.resolve({});
+    return sessionRequest.then(function (result) {
+      return result && result.session ? install(result) : S1.api.activeBlock().then(install);
     }).catch(function () { return "unreachable"; });
   }
 

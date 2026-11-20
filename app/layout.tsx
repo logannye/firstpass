@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { Public_Sans, Spectral } from 'next/font/google';
 import './globals.css';
+import { DashboardTransition } from '@/components/site/DashboardTransition';
 import { POSITIONING } from '@/lib/site/positioning';
 import { SITE_URL } from '@/lib/site/url';
 
@@ -49,7 +50,7 @@ export const viewport: Viewport = { themeColor: '#004976' };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${spectral.variable} ${publicSans.variable}`}>
-      <body className="bg-white text-ink antialiased">{children}</body>
+      <body className="bg-white text-ink antialiased"><DashboardTransition>{children}</DashboardTransition></body>
     </html>
   );
 }

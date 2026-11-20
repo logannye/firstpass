@@ -331,15 +331,15 @@ function planModule() {
   });
 }
 async function dashboardPage(plan) {
-  const module = loadTypeScript(new URL('../../app/dashboard/page.tsx', import.meta.url), {
+  const module = loadTypeScript(new URL('../../app/dashboard/(overview)/page.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link, 'next/navigation': { redirect() { throw new Error('unexpected redirect'); } },
     '@/components/site/FormControls': { Notice: empty }, '@/components/site/LocalTime': { LocalTime },
     '@/components/site/SiteChrome': { Disclaimer: empty }, '@/components/site/Wordmark': { Wordmark: empty },
     '@/lib/exam/db': { serviceClient: () => ({}) },
     '@/lib/exam/progress': { loadProgress: async () => ({ progress: null, open: null }) },
     '@/lib/exam/report': { LIST_LIMIT: 10, listExamDays: async () => ({ days: [], more: false }) },
-    '@/lib/supabase/server': { createClient: async () => ({ auth: { getUser: async () => ({ data: { user: { id: 'owner', email: 'student@example.test' } } }) } }) },
-    './Progress': { BySubject: empty, HowYouAreDoing: empty, RecentBlocks: empty, Today: () => jsx.jsx('h1', { children: 'TODAY' }) }, './Plan': planModule(),
+    '@/lib/supabase/dashboard-user': { dashboardUser: async () => ({ id: 'owner', email: 'student@example.test' }) },
+    '../Progress': { BySubject: empty, HowYouAreDoing: empty, RecentBlocks: empty, Today: () => jsx.jsx('h1', { children: 'TODAY' }) }, '../Plan': planModule(),
     '@/lib/billing/runtime': { billingLive: () => true, billingOffersLive: () => true, serviceConfigured: () => true },
     '@/lib/billing/membership': { planFor: async () => plan },
   });
@@ -481,11 +481,11 @@ test('the one-payment copy keeps the site\'s voice', async () => {
 // own screens follow the plan; only the public pages follow the switch.
 test('only the public pages read the switch, and they read it through one function', async () => {
   for (const on of [true, false]) await withSwitch(on, () => { assert.equal(pricingCopy.shownOffer(), fullAccessOffer()); assert.equal(pricingCopy.shownOffer(), on ? 'one_payment' : 'capped'); });
-  for (const file of ['app/dashboard/PlanActions.tsx', 'app/dashboard/Plan.tsx', 'app/dashboard/page.tsx', 'app/full-access/page.tsx']) {
+  for (const file of ['app/dashboard/PlanActions.tsx', 'app/dashboard/Plan.tsx', 'app/dashboard/(overview)/page.tsx', 'app/full-access/page.tsx']) {
     assert.doesNotMatch(read(file), /shownOffer|process\.env|fullAccessOffer|onePaymentOffered/, `${file} decides the offer for itself`);
   }
   assert.match(read('app/full-access/page.tsx'), /plan\.offer === 'one_payment' \? <OnePaymentPurchase \/> : <FullAccessPurchase paymentsLeft=\{plan\.paymentsLeft\} \/>/);
-  assert.match(read('app/dashboard/page.tsx'), /<FullAccessPrompt offer=\{plan\.offer\} \/>/);
+  assert.match(read('app/dashboard/(overview)/page.tsx'), /<FullAccessPrompt offer=\{plan\.offer\} \/>/);
   // Each public page reads the offer once and branches on what it read.
   for (const file of ['app/pricing/page.tsx', 'app/terms/page.tsx', 'app/privacy/page.tsx']) {
     assert.equal(read(file).match(/shownOffer\(\)/g)?.length, file === 'app/pricing/page.tsx' ? 2 : 1, file);

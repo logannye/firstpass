@@ -495,3 +495,13 @@ test('recording never throws into the exam, whatever it is handed', async () => 
   }
   await api.flushActivity();
 });
+
+test('the signed-in shell resolves its active block and exam day in a single request', async () => {
+  const seen = [];
+  const api = loadApi(async (url, options) => {
+    seen.push([url, options.method]);
+    return { ok: true, json: async () => ({ blockId: null }) };
+  });
+  assert.deepEqual(await api.resumeWork(), { blockId: null });
+  assert.deepEqual(seen, [['/api/block?resume=1', 'GET']]);
+});

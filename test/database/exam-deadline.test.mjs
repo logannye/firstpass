@@ -262,3 +262,37 @@ test('weekly free study creation records item feedback atomically and respects p
   assert.equal(JSON.parse(lines[2]).allowed, false);
   assert.equal(lines[3], '0');
 });
+
+test('planning verdicts track editorial revisions, tags, validator versions and live status', { skip }, () => {
+  const result = sql(`begin; ${fixture}
+    update items set status='live';
+    update items set explanation = jsonb_build_object('status','approved','questionHash',repeat('a',64),
+      'text','Example','reviewedBy','Test','reviewedAt','2026-11-01T00:00:00Z','source','Test') where id='q1';
+    create temporary table old_revision as select study_planning_revision from items where id='q1';
+    select live_block_planning_roster(true,1);
+    select record_study_planning_verdicts(1,jsonb_build_array(jsonb_build_object('id','q1','eligible',true,
+      'revision',(select study_planning_revision from old_revision))));
+    update items set disciplines=array['anatomy'] where id='q1';
+    select live_block_planning_roster(true,1);
+    select live_block_planning_roster(true,2);
+    update items set stem='Edited' where id='q1';
+    select record_study_planning_verdicts(1,jsonb_build_array(jsonb_build_object('id','q1','eligible',true,
+      'revision',(select study_planning_revision from old_revision))));
+    select live_block_planning_roster(true,1);
+    update items set status='retired' where id='q1';
+    select live_block_planning_roster(false,1);
+    select has_function_privilege('authenticated', 'live_block_planning_roster(boolean,integer)', 'EXECUTE');
+    rollback;`).split('\n');
+  assert.equal(JSON.parse(result[0]).groups[0].needs_check, true);
+  assert.equal(result[1], '1');
+  const refreshed = JSON.parse(result[2]);
+  assert.equal(refreshed.total, 1);
+  assert.deepEqual(refreshed.groups[0].ids, ['q1']);
+  assert.deepEqual(refreshed.groups[0].disciplines, ['anatomy']);
+  assert.equal(refreshed.groups[0].needs_check, false);
+  assert.equal(JSON.parse(result[3]).groups[0].needs_check, true);
+  assert.equal(result[4], '0');
+  assert.equal(JSON.parse(result[5]).groups[0].needs_check, true);
+  assert.deepEqual(JSON.parse(result[6]).groups[0].ids, ['q2']);
+  assert.equal(result[7], 'f');
+});

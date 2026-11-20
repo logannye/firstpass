@@ -82,7 +82,7 @@ test('"you can delete your account yourself from your dashboard" matches the cod
     'that an account can be deleted by its owner');
   says(TERMS, /you can delete your account from your dashboard/, 'that an account can be deleted by its owner');
   // The link the policy names is on the dashboard, under that name.
-  says(read('app/dashboard/page.tsx'), /<Link href="\/account\/delete"[^>]*> Delete account <\/Link>/, 'the dashboard link');
+  says(read('app/dashboard/(overview)/page.tsx'), /<Link href="\/account\/delete"[^>]*> Delete account <\/Link>/, 'the dashboard link');
   // "Immediately": the action deletes the sign-in record itself, in the same
   // request, and the account it deletes is the session's own.
   const action = read('app/account/delete/actions.ts');

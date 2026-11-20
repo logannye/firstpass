@@ -1,11 +1,12 @@
 {
-  "total": 525,
+  "total": 530,
   "cdc": {
-    "count": 179,
+    "count": 182,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
       "Arthur E. Kaye",
+      "Bill Schwartz",
       "Carl Flint",
       "CDC",
       "Dr. Andre J. Lebrun",
@@ -148,7 +149,7 @@
     ]
   },
   "cc0": {
-    "count": 252,
+    "count": 254,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

@@ -2,10 +2,11 @@ import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { serviceClient } from '@/lib/exam/db';
 import {
-  planBlock, planExamBlock, blockSeconds, EXAM_BLOCK_SIZE, isStudyFocus,
-  unseenStudyBank, studyAvailability, planFocusedBlock, type StudyFocus,
+  planEligibleStudyBlock, planExamBlock, blockSeconds, EXAM_BLOCK_SIZE, isStudyFocus,
+  matchingQuestions, studyAvailability, planFocusedBlock, type StudyFocus,
 } from '@/lib/exam/plan';
 import { allSeenItems, blocksGiven } from '@/lib/exam/history';
+import { planningRoster, chosenRows } from '@/lib/exam/planning-roster';
 import {
   examSessionSnapshot,
   findActiveExamSession,
@@ -50,7 +51,7 @@ async function activeBlock(db: any, userId: string) {
 }
 
 async function itemsFor(db: any, ids: string[]) {
-  const { data } = await db.from('items').select('*').in('id', ids);
+  const { data } = await db.from('items').select('id,stem,options,stem_blocks,option_headers,media').in('id', ids);
   const byId = Object.fromEntries((data ?? []).map((r: any) => [r.id, r]));
   // Preserve the stored ORDER: the arrangement (no two consecutive items
   // sharing a system) is part of the plan, and `in` does not preserve it.
@@ -76,32 +77,30 @@ async function resumeStudy(db: any, block: any) {
   }, { headers });
 }
 
-// The database caps rows per response. Keep the whole live row for Study's
-// explanation check, and advance by the last primary key actually returned.
-async function liveBank(db: any, focus?: StudyFocus): Promise<any[] | null> {
-  const bank: any[] = [];
-  let remaining: number | undefined;
+async function selectQuestions(db: any, study: boolean, plan: (bank: any[]) => any[] | NextResponse | Promise<any[] | NextResponse>, allowEmpty = false) {
   try {
-    for (;;) {
-      let query = db.from('items').select('*', { count: 'exact' })
-        .eq('status', 'live').order('id', { ascending: true }).limit(1000);
-      if (focus?.kind === 'system') query = query.eq('system', focus.key);
-      if (focus?.kind === 'discipline') query = query.contains('disciplines', [focus.key]);
-      if (bank.length) query = query.gt('id', bank[bank.length - 1].id);
-      const { data, error, count } = await query;
-      if (error) throw error;
-      if (!Array.isArray(data) || typeof count !== 'number' || data.length > count ||
-          (remaining !== undefined && remaining !== count) || (!data.length && count > 0)) {
-        throw new Error('incomplete live item bank');
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const bank = await planningRoster(db, study);
+      if (!bank.length && !allowEmpty) return { refusal: NextResponse.json({ error: 'no items' }, { status: 500 }) };
+      let selected;
+      try {
+        selected = await plan(bank);
+        if (!Array.isArray(selected)) return { refusal: selected };
       }
-      bank.push(...data);
-      remaining = count - data.length;
-      if (remaining === 0) return bank;
+      catch (error) {
+        console.error('could not fill the requested block', error);
+        return { refusal: NextResponse.json(
+          { error: study ? 'item bank cannot satisfy a block of this size' : 'item bank cannot satisfy the next exam block plan' },
+          { status: 409 },
+        ) };
+      }
+      const chosen = await chosenRows(db, selected, study);
+      if (chosen) return { chosen };
     }
   } catch (error) {
     console.error('could not load the live item bank', error);
-    return null;
   }
+  return { refusal: NextResponse.json({ error: 'could not load item bank' }, { status: 503 }) };
 }
 
 async function ownedExamSession(db: any, userId: string, id: string) {
@@ -115,8 +114,8 @@ async function ownedExamSession(db: any, userId: string, id: string) {
   return data as ExamSessionRow | null;
 }
 
-async function examBlockPayload(db: any, userId: string, block: any) {
-  const found = await ownedExamSession(db, userId, block.exam_session_id);
+async function examBlockPayload(db: any, userId: string, block: any, activeSession?: ExamSessionRow | null) {
+  const found = activeSession?.id === block.exam_session_id ? activeSession : await ownedExamSession(db, userId, block.exam_session_id);
   if (!found) return null;
   const now = Date.now();
   const session = await normalizeExamSession(db, found, now);
@@ -149,10 +148,9 @@ export async function GET(request?: Request) {
       focus = selected;
     }
     try {
-      const [bank, seen] = await Promise.all([liveBank(db, focus), allSeenItems(db, user.id)]);
-      if (!bank) throw new Error('incomplete live bank');
-      const unseen = unseenStudyBank(bank, seen);
-      return NextResponse.json(focus ? { unseen: unseen.length } : studyAvailability(unseen), {
+      const [bank, seen] = await Promise.all([planningRoster(db, true), allSeenItems(db, user.id)]);
+      const unseen = bank.filter(q => !seen.has(q.id));
+      return NextResponse.json(focus ? { unseen: matchingQuestions(unseen, focus).length } : studyAvailability(unseen), {
         headers: { 'Cache-Control': 'private, no-store' },
       });
     } catch (problem) {
@@ -160,11 +158,18 @@ export async function GET(request?: Request) {
       return NextResponse.json({ error: 'could not count unseen questions; try again' }, { status: 503 });
     }
   }
-  const block = await activeBlock(db, user.id);
-  if (!block) return NextResponse.json({ blockId: null });
+  const resume = query?.get('resume') === '1';
+  const [block, day] = await Promise.all([
+    activeBlock(db, user.id), resume ? findActiveExamSession(db, user.id) : null,
+  ]);
+  if (!block) {
+    if (!day) return NextResponse.json({ blockId: null });
+    const session = await normalizeExamSession(db, day);
+    return NextResponse.json({ blockId: null, mode: 'exam', session: examSessionSnapshot(session) });
+  }
 
   if (block.mode === 'exam') {
-    const payload = await examBlockPayload(db, user.id, block);
+    const payload = await examBlockPayload(db, user.id, block, day);
     return NextResponse.json(payload ?? { blockId: null });
   }
 
@@ -221,12 +226,6 @@ export async function POST(request: Request) {
       );
     }
 
-    const bank = await liveBank(db);
-    if (!bank) return NextResponse.json({ error: 'could not load item bank' }, { status: 503 });
-    if (!bank.length) {
-      return NextResponse.json({ error: 'no items' }, { status: 500 });
-    }
-
     const { data: prior, error: priorError } = await db
       .from('blocks')
       .select('item_ids, block_index')
@@ -243,17 +242,8 @@ export async function POST(request: Request) {
       .filter((row: any) => row.block_index < session.current_block_index)
       .map((row: any) => row.item_ids ?? []);
 
-    let chosen;
-    try {
-      chosen = planExamBlock(bank, priorBlocks);
-    } catch {
-      // Only reachable when the bank, less the previous block, cannot fill one
-      // block: fewer than 40 live items.
-      return NextResponse.json(
-        { error: 'item bank cannot satisfy the next exam block plan' },
-        { status: 409 }
-      );
-    }
+    const { chosen, refusal } = await selectQuestions(db, false, bank => planExamBlock(bank, priorBlocks));
+    if (refusal) return refusal;
 
     const { data: inserted, error: insertError } = await db
       .from('blocks')
@@ -343,38 +333,27 @@ export async function POST(request: Request) {
     return NextResponse.json(refusal.body, { status: refusal.status, headers: refusal.headers });
   }
 
-  const bank = await liveBank(db, focus);
-  if (!bank) return NextResponse.json({ error: 'could not load item bank' }, { status: 503 });
-  if (!focus && !bank.length) {
-    return NextResponse.json({ error: 'no items' }, { status: 500 });
-  }
-
-  // Planned for this student: questions they have not been given come before
-  // any repeat, and the mix carries over from their earlier blocks. A failed
-  // read of those blocks is logged there and plans as for a new student.
-  // planBlock deals only the questions that have an explanation to show
-  // (studyBank in lib/exam/plan.ts), which is why the rows are read whole.
-  let chosen: any[];
+  let outcome;
   if (focus) {
     try {
-      const unseen = unseenStudyBank(bank, await allSeenItems(db, user.id));
-      const { items, available } = planFocusedBlock(unseen, focus, size);
-      if (available < size) {
-        return NextResponse.json({ code: 'insufficient_unseen', available, error: 'not enough unseen questions in this topic' }, { status: 409 });
-      }
-      chosen = items;
+      const seen = await allSeenItems(db, user.id);
+      outcome = await selectQuestions(db, true, bank => {
+        const unseen = bank.filter(q => !seen.has(q.id));
+        const { items, available } = planFocusedBlock(unseen, focus, size);
+        return available < size ? NextResponse.json(
+          { code: 'insufficient_unseen', available, error: 'not enough unseen questions in this topic' }, { status: 409 },
+        ) : items;
+      }, true);
     } catch (problem) {
       console.error('could not plan a focused study block', problem);
       return NextResponse.json({ error: 'could not check unseen questions; try again' }, { status: 503 });
     }
   } else {
-    try {
-      chosen = planBlock(bank, size, await blocksGiven(db, user.id));
-    } catch (problem) {
-      console.error(`study block of ${size} for ${user.id}: the bank cannot fill it`, problem);
-      return NextResponse.json({ error: 'item bank cannot satisfy a block of this size' }, { status: 409 });
-    }
+    const history = blocksGiven(db, user.id);
+    outcome = await selectQuestions(db, true, async bank => planEligibleStudyBlock(bank, size, await history));
   }
+  const { chosen, refusal } = outcome;
+  if (refusal) return refusal;
   const seconds = blockSeconds(size);
 
   let inserted: { id: string } | null;

@@ -72,6 +72,7 @@
     });
   }
 
+  function resumeWork() { return request("/api/block?resume=1", "GET"); }
   function activeBlock() { return request("/api/block", "GET"); }
   function studyAvailability(focus) {
     return request("/api/block?availability=study&kind=" + encodeURIComponent(focus.kind) +
@@ -284,7 +285,7 @@
   }
 
   var api = {
-    activeBlock: activeBlock, studyAvailability: studyAvailability, createBlock: createBlock, checkAnswer: checkAnswer, syncResponse: syncResponse,
+    resumeWork: resumeWork, activeBlock: activeBlock, studyAvailability: studyAvailability, createBlock: createBlock, checkAnswer: checkAnswer, syncResponse: syncResponse,
     syncActivity: syncActivity, flushActivity: flushActivity,
     activeExamSession: activeExamSession, startExamSession: startExamSession,
     transitionExamSession: transitionExamSession, createExamBlock: createExamBlock,
