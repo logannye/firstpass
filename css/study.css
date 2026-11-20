@@ -2,6 +2,24 @@
    study block the same question, annotations and tools use a reading layout. */
 .study-bar, .study-actions, .study-tool-extra { display: none; }
 
+/* The simulator's floating gallery can cover its neighbor. In desktop
+   Study the exhibit fits the space alongside the vignette or above it when
+   Labs or enlarged text reflows the item. Zoom still opens the full viewer. */
+@media (min-width: 1024px) {
+  html.study-session.hasViewer.zoom100:not(.labActive) .ITSStemLeft {
+    margin-right: clamp(16px, 2vw, 32px);
+  }
+  html.study-session.hasViewer .ITSStemRight {
+    align-self: stretch;
+    max-width: min(100%, calc(813px / var(--zoom)));
+  }
+  html.study-session.hasViewer .s1-media-viewer:not(.s1-media-viewer--fullscreen) {
+    width: 100%;
+    margin: 0;
+  }
+  html.study-session.hasViewer .s1-media-tabs { overflow-x: auto; }
+}
+
 @media (max-width: 1023px) {
   html.study-session {
     --study-navy: #193e60;

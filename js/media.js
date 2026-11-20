@@ -149,6 +149,10 @@
   function fitViewer(host) {
     var viewer = host && host.querySelector(".s1-media-viewer");
     if (!viewer || viewer.hidden || !root.innerWidth) return;
+    // Study sizes its exhibit against the live question column. A viewport
+    // measurement taken on opening would become stale when Labs opens or
+    // text size changes.
+    if (host.closest && host.closest("html.study-session")) return;
     viewer.style.maxWidth = Math.max(320, root.innerWidth - viewer.getBoundingClientRect().left - 6) + "px";
   }
 

@@ -14,6 +14,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { chromium } from 'playwright';
 import { installApiStub } from './api-stub.mjs';
+import { loadBank } from '../tools/audit-bank.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SIZES = [10, 20, 30, 40];
@@ -1617,6 +1618,77 @@ test('desktop Study preserves rail keyboard traversal while a pointer jump focus
   const stem = page.getByRole('region', { name: 'Question 6 of 10', exact: true });
   assert.equal(await stem.evaluate((el) => el === document.activeElement), true);
   assert.equal(await page.evaluate(() => Object.keys(S1.state.get().answers).length), 0);
+});
+
+test('the laptop Study pressure-gradient exhibit leaves every vignette line readable', async () => {
+  const question = loadBank().find((item) => item.id === 'q2779');
+  assert.equal(question.media.src, 'img/q2779-pressure-traces.svg');
+  await page.setViewportSize({ width: 1280, height: 720 });
+  await page.evaluate((item) => {
+    const original = S1.api.createBlock;
+    S1.api.createBlock = async (size) => {
+      const block = await original(size);
+      block.items[2] = item;
+      return block;
+    };
+  }, { id: question.id, stem: question.stem, options: question.options, media: question.media });
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.getByRole('button', { name: 'Question 3, unanswered', exact: true }).click();
+  const viewer = page.locator('.s1-media-viewer');
+  const image = viewer.locator('.s1-media-image');
+  await image.evaluate((img) => img.decode());
+  assert.equal(await page.locator('.ITSStemText').innerText(), question.stem);
+  const checkLayout = async (name) => {
+    const result = await viewer.evaluate((card) => {
+      // The historical defect lived in the viewer's negative margin. Its
+      // column could pass a geometric check while the card covered eight
+      // actual lines. Range rectangles capture what the student reads.
+      const pane = document.getElementById('itemPane');
+      const bounds = pane.getBoundingClientRect();
+      const rect = card.getBoundingClientRect();
+      const fig = card.querySelector('img').getBoundingClientRect();
+      const walker = document.createTreeWalker(document.querySelector('.ITSStemText'), NodeFilter.SHOW_TEXT);
+      const range = document.createRange();
+      const lines = [];
+      while (walker.nextNode()) {
+        if (!walker.currentNode.textContent.trim()) continue;
+        range.selectNodeContents(walker.currentNode);
+        lines.push(...range.getClientRects());
+      }
+      const overlap = lines.filter((line) => line.left < rect.right && rect.left < line.right &&
+        line.top < rect.bottom && rect.top < line.bottom);
+      return {
+        lines: lines.length, covered: overlap.length,
+        paneContainsCard: rect.left >= bounds.left - 1 && rect.right <= bounds.right + 1,
+        cardContainsImage: fig.left >= rect.left - 1 && fig.right <= rect.right + 1,
+        imageWidth: fig.width,
+        overflow: pane.scrollWidth - pane.clientWidth,
+      };
+    });
+    assert.ok(result.lines > 1, name);
+    assert.equal(result.covered, 0, name + ': ' + JSON.stringify(result));
+    assert.ok(result.paneContainsCard && result.cardContainsImage && result.imageWidth > 0 && result.overflow <= 1,
+      name + ': ' + JSON.stringify(result));
+  };
+  await checkLayout('initial Question 3');
+  await page.click('#LabValues');
+  await page.fill('#labSearch', 'sodium');
+  await page.locator('#labBody mark').first().waitFor();
+  await checkLayout('with Labs open');
+  await page.click('#labsClose');
+  await checkLayout('after closing Labs');
+  await page.click('[data-media-action="zoom"]');
+  await page.locator('.s1-media-viewer--fullscreen').waitFor();
+  await page.keyboard.press('Escape');
+  await page.locator('.s1-media-open').click();
+  await checkLayout('reopened figure');
+  await page.evaluate(() => S1.tools.setZoom('zoom125'));
+  await checkLayout('125% study text');
+  await page.locator('.ITSMCOptionMarker[value="B"]').check();
+  await page.click('#ProceedBtn');
+  assert.equal(await page.evaluate(() => S1.state.get().answers.q2779), 'B');
+  assert.equal(await page.getByRole('region', { name: 'Question 4 of 10' }).isVisible(), true);
 });
 
 test('navigating away from a media item pauses the viewer before its host is detached', async () => {
