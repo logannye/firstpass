@@ -1,7 +1,7 @@
 {
-  "total": 486,
+  "total": 493,
   "cdc": {
-    "count": 162,
+    "count": 165,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -12,6 +12,7 @@
       "Dr. Brinkman",
       "Dr. D.S. Martin",
       "Dr. Daniel P. Perl",
+      "Dr. Dennis Juranek",
       "Dr. Edwin P. Ewing, Jr.",
       "Dr. Flynt",
       "Dr. Gangarosa",
@@ -138,7 +139,7 @@
     ]
   },
   "cc0": {
-    "count": 235,
+    "count": 239,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

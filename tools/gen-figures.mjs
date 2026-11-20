@@ -12948,6 +12948,52 @@ function voidingPressures7542() {
   return elements.join('');
 }
 
+function supervisedMenuLipids7561() {
+  const header = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"338\" viewBox=\"0 0 640 338\"><title>LDL cholesterol on four supervised menus</title><rect width=\"640\" height=\"338\" fill=\"white\"/><g font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#162a39\">";
+  const axes = "<path d=\"M86 49V237H555\" fill=\"none\" stroke=\"#49545a\" stroke-width=\"2\"/><text x=\"19\" y=\"160\" transform=\"rotate(-90 19 160)\" text-anchor=\"middle\">Mean LDL (mg/dL)</text><text x=\"175\" y=\"263\" text-anchor=\"middle\">8</text><text x=\"460\" y=\"263\" text-anchor=\"middle\">16</text><text x=\"318\" y=\"290\" text-anchor=\"middle\">Saturated fat (g/day)</text>";
+  const legend = "<rect x=\"102\" y=\"311\" width=\"10\" height=\"10\" fill=\"#1a6598\"/><text x=\"119\" y=\"321\">100 mg/day cholesterol</text><circle cx=\"359\" cy=\"316\" r=\"5\" fill=\"#aa4d18\"/><text x=\"370\" y=\"321\">400 mg/day cholesterol</text></g></svg>\n";
+  const elements = [header];
+  const yForLdl = value => 237 - (value - 124) * 7;
+  for (let value = 125; value <= 150; value += 5) {
+    const y = yForLdl(value);
+    elements.push(`<line x1="86" x2="555" y1="${y}" y2="${y}" stroke="#d7dee3"/><text x="74" y="${y + 5}" text-anchor="end">${value}</text>`);
+  }
+  elements.push(axes);
+  for (const [low, high, color, square] of [[128, 141, "#1a6598", true], [132, 145, "#aa4d18", false]]) {
+    elements.push(`<line x1="175" y1="${yForLdl(low)}" x2="460" y2="${yForLdl(high)}" stroke="${color}" stroke-width="3"${square ? ' stroke-dasharray="9 5"' : ''}/>`);
+    for (const [x, value] of [[175, low], [460, high]]) {
+      const y = yForLdl(value);
+      elements.push(square ? `<rect x="${x - 5}" y="${y - 5}" width="10" height="10" fill="${color}"/>` : `<circle cx="${x}" cy="${y}" r="5" fill="${color}"/>`);
+      elements.push(`<text x="${x + (x === 175 ? -13 : 13)}" y="${y + 5}" text-anchor="${x === 175 ? 'end' : 'start'}">${value}</text>`);
+    }
+  }
+  return elements.join('') + legend;
+}
+
+function breathCompartments7575() {
+  const out = ['<svg xmlns="http://www.w3.org/2000/svg" width="600" height="310" viewBox="0 0 600 310"><title>Dead-space components per breath</title><rect width="600" height="310" fill="white"/><g font-family="Arial,sans-serif" font-size="15" fill="#21292b">'];
+  const y = v => 220 - v;
+  function label(x, yy, v, anchor = 'middle') {
+    out.push('<text x="' + x + '" y="' + yy + '" text-anchor="' + anchor + '">' + v + '</text>');
+  }
+  for (const v of [0, 30, 60, 90, 120, 150, 180]) {
+    out.push('<line x1="92" x2="548" y1="' + y(v) + '" y2="' + y(v) + '" stroke="#d5dadc"/>');
+    label(80, y(v) + 5, v, 'end');
+  }
+  out.push('<text transform="translate(29 133) rotate(-90)" text-anchor="middle">Volume per breath (mL)</text>');
+  for (const [x, alv, t] of [[208, 150, 'Initial'], [428, 60, 'Later']]) {
+    out.push('<rect x="' + (x - 46) + '" y="' + y(150) + '" width="42" height="150" fill="#38546a"/>');
+    out.push('<rect x="' + (x + 4) + '" y="' + y(alv) + '" width="42" height="' + alv + '" fill="#fff" stroke="#283940" stroke-width="2"/>');
+    label(x, 245, t);
+  }
+  out.push('<rect x="120" y="267" width="15" height="15" fill="#38546a"/>');
+  label(145, 280, 'Conducting airways', 'start');
+  out.push('<rect x="315" y="267" width="15" height="15" fill="white" stroke="#283940" stroke-width="2"/>');
+  label(340, 280, 'Unperfused alveoli', 'start');
+  out.push('</g></svg>');
+  return out.join('');
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -13479,6 +13525,8 @@ export const FIGURES = {
   'q7498-latencies.svg': digitalLatencies7498,
   'q7525-solutes.svg': serialSolutes7525,
   'q7542-pressures.svg': voidingPressures7542,
+  'q7561-lipids.svg': () => supervisedMenuLipids7561().replace(/\n$/, '') + '\n',
+  'q7575-volumes.svg': breathCompartments7575,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
