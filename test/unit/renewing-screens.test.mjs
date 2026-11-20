@@ -469,7 +469,7 @@ test('the renewing copy keeps the site\'s voice and states no size for the bank'
 // its offer by the page and never looks the switch up itself.
 test('only the public pages read the switch, and the agreement is sent from one place', async () => {
   await withSwitch(true, () => { assert.equal(pricingCopy.shownOffer(), fullAccessOffer()); assert.equal(pricingCopy.shownOffer(), 'renewing'); });
-  for (const file of ['app/dashboard/PlanActions.tsx', 'app/dashboard/Plan.tsx', 'app/dashboard/page.tsx', 'app/full-access/page.tsx']) {
+  for (const file of ['app/dashboard/PlanActions.tsx', 'app/dashboard/Plan.tsx', 'app/dashboard/(overview)/page.tsx', 'app/full-access/page.tsx']) {
     assert.doesNotMatch(read(file), /shownOffer|process\.env|fullAccessOffer|renewingOffered/, `${file} decides the offer for itself`);
   }
   assert.match(read('app/full-access/page.tsx'), /plan\.offer === 'renewing' \? <RenewingPurchase \/>/);

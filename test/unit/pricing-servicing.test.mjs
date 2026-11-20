@@ -41,15 +41,15 @@ test('a failed plan read preserves payment management and an accessible support 
 function dashboardFixture({ offersLive = false, accessLive = offersLive, servicing = false, plan = summary(), fail = false, settings } = {}) {
   if (settings) { accessLive = billingLive(settings); offersLive = billingOffersLive(settings); servicing = serviceConfigured(settings); }
   const counts = { plan: 0 }; const empty = () => null;
-  const module = loadTypeScript(new URL('../../app/dashboard/page.tsx', import.meta.url), {
+  const module = loadTypeScript(new URL('../../app/dashboard/(overview)/page.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link, 'next/navigation': { redirect() { throw new Error('unexpected redirect'); } },
     '@/components/site/FormControls': { Notice: empty }, '@/components/site/LocalTime': { LocalTime },
     '@/components/site/SiteChrome': { Disclaimer: empty }, '@/components/site/Wordmark': { Wordmark: empty },
     '@/lib/exam/db': { serviceClient: () => ({}) },
     '@/lib/exam/progress': { loadProgress: async () => ({ progress: null, open: null }) },
     '@/lib/exam/report': { LIST_LIMIT: 10, listExamDays: async () => ({ days: [], more: false }) },
-    '@/lib/supabase/server': { createClient: async () => ({ auth: { getUser: async () => ({ data: { user: { id: 'owner', email: 'student@example.test' } } }) } }) },
-    './Progress': { BySubject: empty, HowYouAreDoing: empty, RecentBlocks: empty, Today: () => jsx.jsx('h1', { children: 'TODAY' }) }, './Plan': planModule,
+    '@/lib/supabase/dashboard-user': { dashboardUser: async () => ({ id: 'owner', email: 'student@example.test' }) },
+    '../Progress': { BySubject: empty, HowYouAreDoing: empty, RecentBlocks: empty, Today: () => jsx.jsx('h1', { children: 'TODAY' }) }, '../Plan': planModule,
     '@/lib/billing/runtime': { billingLive: () => accessLive, billingOffersLive: () => offersLive, serviceConfigured: () => servicing },
     '@/lib/billing/membership': { planFor: async (_db, user, _now, access) => { counts.plan++; assert.equal(user, 'owner'); assert.equal(access, accessLive); if (fail) throw new Error('read unavailable'); return plan; } },
   });
