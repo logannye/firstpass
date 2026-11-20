@@ -640,6 +640,58 @@ test('use room inside the task range to keep the remaining full study blocks fre
   }
 });
 
+// The aggregate unseen count suggests four or five blocks. A slow-dealt
+// system still has unseen questions afterward. Future task choices must
+// remain feasible on those actual dates, even if a fixed-task system itself
+// cannot reach its published task window at every date.
+for (const { label, shares, stock, seed, emptyHistory } of [
+  { label: 'beyond the nominal last block', shares: [45, 35, 20], seed: 14,
+    stock: [[6, 4, 10, 7], [3, 2, 13, 4], [4, 3, 7, 1]] },
+  { label: 'starting with an empty history', shares: [45, 35, 20], seed: 18, emptyHistory: true,
+    stock: [[3, 2, 11, 0], [3, 1, 8, 2], [6, 2, 12, 0]] },
+  { label: 'when fixed task dates cannot meet their own range', shares: [40, 35, 20, 5], seed: 31,
+    stock: [[3, 1, 19, 9], [3, 2, 9, 4], [4, 2, 4, 4]] },
+]) {
+  test(`reserve first-pass supply ${label}`, () => {
+    const names = ['a', 'b', 'c', 'd'];
+    const systems = Object.fromEntries(shares.map((share, i) => [names[i], { min: share, max: share }]));
+    const competencies = { diagnosis: { min: 25, max: 40 }, knowledge: { min: 60, max: 75 } };
+    const bank = [], seen = new Set();
+    stock.forEach(([previous, previousDx, fresh, freshDx], s) => {
+      for (let i = 0; i < previous + fresh; i++) {
+        const diagnosis = i < previous ? i < previousDx : i - previous < freshDx;
+        const id = names[s] + i;
+        bank.push({ id, system: names[s], competency: diagnosis ? 'diagnosis' : 'knowledge' });
+        if (i < previous) seen.add(id);
+      }
+    });
+    if (shares.length === 4) {
+      competencies.knowledge.min = 50;
+      competencies.communication = { min: 12.5, max: 12.5 };
+      for (let i = 0; i < 4; i++) bank.push({ id: 'd' + i, system: 'd', competency: 'communication' });
+      seen.add('d0');
+    }
+    if (emptyHistory) seen.clear();
+    const history = seen.size ? [[...seen]] : [], rng = blockplan.seededRng(seed);
+    for (let b = 0; b < 18 && seen.size < bank.length; b++) {
+      const block = blockplan.planStudyBlock(bank, history, 8, { systems, competencies }, rng);
+      assert.equal(new Set(block.map(q => q.id)).size, 8);
+      const tasks = countBy(block, 'competency');
+      assert.ok(tasks.diagnosis >= 2 && tasks.diagnosis <= 3);
+      assert.ok(tasks.knowledge >= (shares.length === 4 ? 4 : 5) && tasks.knowledge <= 6);
+      for (const system of Object.keys(systems)) {
+        const picks = block.filter(q => q.system === system);
+        const unseen = bank.filter(q => q.system === system && !seen.has(q.id)).length;
+        assert.equal(picks.filter(q => seen.has(q.id)).length, Math.max(0, picks.length - unseen),
+          `block ${b + 1}, system ${system}`);
+      }
+      history.push(block.map(q => q.id));
+      for (const q of block) seen.add(q.id);
+    }
+    assert.equal(seen.size, bank.length);
+  });
+}
+
 // --- no favoured question ----------------------------------------------------
 
 test('repairing two discipline shortfalls gives single-discipline items a fair chance', () => {
