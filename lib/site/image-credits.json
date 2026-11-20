@@ -1,7 +1,7 @@
 {
-  "total": 437,
+  "total": 443,
   "cdc": {
-    "count": 143,
+    "count": 145,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Armed Forces Institute of Pathology (AFIP)",
@@ -81,7 +81,7 @@
     ]
   },
   "publicDomainAuthors": {
-    "count": 50,
+    "count": 53,
     "authors": [
       "Ann McGrath",
       "anonyme973",
@@ -94,6 +94,7 @@
       "Ellisbjohns",
       "Feedmecereal~commonswiki",
       "Glitzy queen00",
+      "Haymanj",
       "Hg6996",
       "James Heilman, MD",
       "Jari Keinänen",
@@ -110,6 +111,7 @@
       "MBq",
       "Med Chaos",
       "Mikir",
+      "Mnokel (Arabic Wikipedia)",
       "Mutleysmith",
       "Mynameisderek",
       "Nalimilan",
@@ -127,7 +129,7 @@
     ]
   },
   "cc0": {
-    "count": 212,
+    "count": 213,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -148,6 +150,7 @@
       "MAKY.OREL",
       "Makysm",
       "Mdscottis",
+      "Membeth",
       "Micaela E.",
       "Michellescot",
       "Mikael Häggström",
