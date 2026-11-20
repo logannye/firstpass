@@ -47678,5 +47678,325 @@
   "diagnosis": "Extralaryngeal extension of an air-filled laryngeal saccule",
   "concept": "Use communication with the laryngeal lumen and pressure-dependent neck swelling to identify the route through the laryngeal framework.",
   "asks": "identify the opening through which the air-containing sac reaches the neck"
+ },
+ {
+  "id": "q5984",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dissociating perceptual from associative impairment in recognition of familiar voices",
+  "concept": "Choose the paired test results that differentiate an auditory identity-association deficit from a perceptual discrimination deficit or multimodal loss of person knowledge.",
+  "asks": "distinguish two mechanisms of an acquired recognition deficit"
+ },
+ {
+  "id": "q5985",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cross-reactivity of a cortisol immunoassay during inhibition of adrenal 11β-hydroxylase",
+  "concept": "Separate the concentration of cortisol from the concentration reported by an assay that also detects an accumulating precursor.",
+  "asks": "predict the effect of adding a steroid precursor to matched reference samples"
+ },
+ {
+  "id": "q5986",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Outcome ascertainment after a treatment clue compromises blinded adjudication",
+  "concept": "Use discordant classification of unchanged patient records to separate an observer effect from biological treatment effects and differential follow-up.",
+  "asks": "identify the source of a change in a randomized trial's estimated effect"
+ },
+ {
+  "id": "q5987",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "A nonrecurrent right inferior laryngeal nerve associated with a retroesophageal right subclavian artery",
+  "concept": "Infer altered vagal branch anatomy from the aortic arch vessel that produces dysphagia.",
+  "asks": "predict the vulnerable nerve course during thyroid surgery"
+ },
+ {
+  "id": "q5988",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transport of five-carbon ketone bodies after a seven-carbon nutritional supplement",
+  "concept": "Distinguish the circulating ketone that can yield both a two-carbon and a three-carbon acyl unit in muscle from the usual fasting ketones.",
+  "asks": "identify a liver-derived carrier of odd-chain carbon to working muscle"
+ },
+ {
+  "id": "q5989",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Xanthogranulomatous cholecystitis masquerading as infiltrating carcinoma",
+  "concept": "Integrate a destructive gallbladder mass with bile-centered histiocytic inflammation and adequate examination for tumor.",
+  "asks": "diagnose the process responsible for an infiltrative gallbladder mass"
+ },
+ {
+  "id": "q5990",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing a monocular field deficit from a marked retinal position",
+  "concept": "Use the optic disc to establish nasal orientation and the macula to determine a marked site's location relative to fixation.",
+  "asks": "predict the visual field affected by focal retinal damage"
+ },
+ {
+  "id": "q5991",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "A circulating antiangiogenic factor in preeclampsia",
+  "concept": "Use dissimilar responses to two vasodilator stimuli and placental delivery to distinguish extracellular sequestration from impaired smooth-muscle responsiveness.",
+  "asks": "identify the most likely circulating mediator of a reversible maternal vascular defect"
+ },
+ {
+  "id": "q5992",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquired adhesion of the labia minora in a prepubertal child",
+  "concept": "Use documented postnatal anatomy, a thin midline raphe and the absence of virilization to distinguish acquired adhesion from altered prenatal differentiation.",
+  "asks": "explain a new external genital finding in a young child"
+ },
+ {
+  "id": "q5993",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Aberrant pulmonary lymphatic flow into the bronchi after Fontan palliation",
+  "concept": "Use timing and selective interruption of lymph flow to distinguish a bronchopulmonary leak from ordinary airway secretion or a leak into the pleural space.",
+  "asks": "predict how blocking an abnormal lymphatic branch changes pulmonary and systemic tracer return"
+ },
+ {
+  "id": "q5994",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contribution of dietary hydroxyproline to urinary oxalate",
+  "concept": "Use a carbon label and matched intestinal oxalate input to distinguish metabolic precursor conversion from absorption of oxalate already present in food.",
+  "asks": "identify the source of the additional urinary oxalate"
+ },
+ {
+  "id": "q5995",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Autoimmune-like hepatitis during prolonged nitrofurantoin prophylaxis",
+  "concept": "Distinguish a medication-associated autoimmune phenotype from self-sustaining autoimmune hepatitis using the course after withdrawal and the limits of serology.",
+  "asks": "select the finding most informative about the role of the medication"
+ },
+ {
+  "id": "q5996",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ventilator autotriggering by pulse-synchronous changes in airway flow",
+  "concept": "Use the relative timing of the arterial and airway signals to diagnose why assisted breaths are being delivered in the absence of matching inspiratory effort.",
+  "asks": "identify what initiates the extra breaths"
+ },
+ {
+  "id": "q5997",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying a patient's concern about dependence on a preventive inhaler",
+  "concept": "Identify what a patient means by dependence and explain return of the underlying airway inflammation while respecting the wish to minimize treatment.",
+  "asks": "choose a response that directly addresses the patient's concern"
+ },
+ {
+  "id": "q5998",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Bridging a change in cause-of-death coding across surveillance years",
+  "concept": "Use a dual-coded sample to put two years on the same classification basis before interpreting an apparent change in mortality.",
+  "asks": "identify the estimated change on a comparable coding basis"
+ },
+ {
+  "id": "q5999",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Soluble and membrane-associated guanylyl cyclases in vascular smooth muscle",
+  "concept": "Use an internal pathway control to localize loss of a vasodilator response upstream of the common cyclic GMP effector.",
+  "asks": "identify the selectively inhibited target"
+ },
+ {
+  "id": "q6000",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ovarian tissue within an inguinal mass in an infant with female external anatomy",
+  "concept": "Use follicular architecture, comparison with the pelvis and the mass's inguinal course to distinguish a herniated ovary from a fluid collection or testis.",
+  "asks": "identify the structure in the groin"
+ },
+ {
+  "id": "q6001",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Systolic competence of a congenitally divided mitral valve",
+  "concept": "Predict the functional cost of disrupting a chordally supported leaflet bridge from the direction and timing of the new abnormal flow.",
+  "asks": "identify the expected consequence of losing central leaflet support"
+ },
+ {
+  "id": "q6002",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nonneoplastic hyperplastic mucosal polyp of the gallbladder",
+  "concept": "Use low- and high-power architecture of a true clinical specimen to distinguish a benign epithelial polyp from a lipid-laden or dysplastic lesion.",
+  "asks": "identify the diagnosis favored by the tissue section"
+ },
+ {
+  "id": "q6003",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Immediate adhesive-related stripping of the stratum corneum",
+  "concept": "Compare the local timing and permeability measurements after adhesive removal to distinguish mechanical loss of the outer barrier from a delayed immune response.",
+  "asks": "identify the structural change responsible for water loss"
+ },
+ {
+  "id": "q6004",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Subunit B immunostaining as a marker of succinate dehydrogenase complex deficiency in a paraganglioma",
+  "concept": "Separate the supported inference about an unstable enzyme complex from conclusions about a specific gene or the inherited status of a variant.",
+  "asks": "interpret selective loss of a tumor immunostain in the presence of informative internal controls"
+ },
+ {
+  "id": "q6005",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Developmental infolding of pleura by the azygos vein",
+  "concept": "Distinguish an abnormal path of the azygos vein through the lung apex from an independently branching accessory lobe.",
+  "asks": "predict bronchial supply and the threatened vessel at an unusual apical pleural fold"
+ },
+ {
+  "id": "q6006",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pulmonary metastasis from the stromal component of a malignant phyllodes tumor",
+  "concept": "Identify which component of a biphasic breast neoplasm accounts for a distant spindle-cell deposit and locate that compartment in a reference section.",
+  "asks": "pair the diagnosis of a metastatic breast lesion with its tissue compartment"
+ },
+ {
+  "id": "q6007",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diffuse tenosynovial giant cell tumor producing recurrent hemarthrosis",
+  "concept": "Integrate joint-limited recurrent hemorrhage with hemosiderin in diffuse nodular synovium to distinguish a proliferative lesion from a systemic bleeding disorder.",
+  "asks": "diagnose unilateral recurrent hemorrhagic knee effusions with synovial proliferation"
+ },
+ {
+  "id": "q6008",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating intestinal glucose-analogue transfer from mucosal and biliary signals during metformin use",
+  "concept": "Use whole-bowel, wall and biliary measurements to isolate the net appearance of a circulating glucose analogue in the lumen through a nonbiliary route.",
+  "asks": "quantify the contribution to a drug-associated bowel tracer signal that cannot be attributed to tissue retention or bile"
+ },
+ {
+  "id": "q6009",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effects of vessel separation on diffusional bypass of the intestinal villus tip",
+  "concept": "Predict early venous tracer recovery and oxygen delivery to a villus tip when the opposing limbs of the same capillary circuit are moved farther apart.",
+  "asks": "predict how two measurements change when the diffusion path across a villus is lengthened"
+ },
+ {
+  "id": "q6010",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Adapting a discharge plan when an assistive device cannot be used in the patient's home",
+  "concept": "Identify the specific environmental barrier, include the patient in assessing feasible equipment and communicate the arrangement before discharge.",
+  "asks": "respond to a patient whose home layout makes a proposed mobility plan impractical"
+ },
+ {
+  "id": "q6011",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Residual forearm pronation when distal and proximal rotator insertions differ after amputation",
+  "concept": "Use tendon insertions and retained residual limb length to predict which active movement is selectively weakened between two levels.",
+  "asks": "identify the movement most affected by loss of the midradial pronator insertion"
+ },
+ {
+  "id": "q6012",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inferring a word's referent across individually ambiguous scenes",
+  "concept": "Use the stable co-occurrence of an object and a spoken label across changing scenes to distinguish cross-situational learning from a familiarity or spatial preference.",
+  "asks": "identify the object most consistently associated with a spoken label across learning trials"
+ },
+ {
+  "id": "q6013",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressure consequences of occluding a compensatory collateral during left renal vein compression",
+  "concept": "Use the flow direction in an enlarged collateral and fixed arterial inflow to predict which venous pressure changes upstream of a renal outflow obstruction.",
+  "asks": "predict a local hemodynamic change during temporary collateral occlusion"
+ },
+ {
+  "id": "q6014",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "An adult child's ambivalence about visiting an estranged dying parent",
+  "concept": "Respond to the wish to communicate and the limit the family member has set, and invite her to choose the form of contact.",
+  "asks": "choose an initial response to the daughter's conflict about visiting"
+ },
+ {
+  "id": "q6015",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient posterior circulation hypoperfusion with neck rotation",
+  "concept": "Localize a position-dependent fall in regional blood flow using a second arterial territory and systemic measurements as controls.",
+  "asks": "identify the structure most likely to undergo intermittent compression"
+ },
+ {
+  "id": "q6016",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pyruvate kinase activation, red-cell ATP and oxygen unloading",
+  "concept": "Distinguish a change in oxygen released per gram of hemoglobin at specified partial pressures from a change in intracellular energy supply.",
+  "asks": "predict how oxygen unloading and membrane pump energy change together"
+ },
+ {
+  "id": "q6017",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Apparent second-degree atrioventricular block from concealed His extrasystoles",
+  "concept": "Infer the origin of a premature depolarization that renders the conduction system refractory without producing a surface QRS complex.",
+  "asks": "identify the electrical mechanism of the dropped beat"
+ },
+ {
+  "id": "q6018",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "An ulcerated colonic lesion and hematogenous infection of the aortic wall",
+  "concept": "Use gross bowel morphology and the anatomic separation of two sites to explain an unusual infected aorta.",
+  "asks": "identify the likely bowel lesion and route to the aortic wall"
+ },
+ {
+  "id": "q6019",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Route of estradiol administration and IGF-1 availability to bone during growth hormone replacement",
+  "concept": "Separate hepatic from systemic estrogen exposure and use steady-state IGF-1 and its fractional clearance to infer how the liver responds to growth hormone.",
+  "asks": "predict hepatic estrogen exposure and hepatic IGF-1 production on the oral regimen"
+ },
+ {
+  "id": "q6020",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Age-dependent expression of factor IX in a family with hemophilia B",
+  "concept": "Identify a regulatory cause of inherited bleeding when endogenous factor IX production rises through puberty while its protein sequence and specific activity are preserved.",
+  "asks": "identify the variant most consistent with the age-dependent change in factor IX"
+ },
+ {
+  "id": "q6021",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Absolute changes in invasive pneumococcal disease after conjugate vaccination",
+  "concept": "Compare vaccine-type and other-serotype disease against the same population denominator to distinguish serotype-specific protection with partial replacement from a purely proportional change.",
+  "asks": "interpret the change in disease by capsular type"
+ },
+ {
+  "id": "q6022",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Balancing antidepressant response and memory effects across ECT techniques",
+  "concept": "Interpret mood and memory outcomes together when counseling a patient about the electrode placement and stimulus pulse width used for ECT.",
+  "asks": "select the conclusion justified by the two measured outcomes"
+ },
+ {
+  "id": "q6023",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dependence of del(5q) marrow cells on residual casein kinase 1 alpha",
+  "concept": "Use a target-restoration experiment to explain why further degradation of a normal protein selectively harms a clone with one remaining gene copy.",
+  "asks": "identify the basis of clone-selective growth suppression"
  }
 ]

@@ -11693,6 +11693,41 @@ function flow5969() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 263"><rect width="440" height="263" fill="white"/><g font-family="Arial,sans-serif" fill="#222" font-size="14">' + [15, 20, 25, 30, 35, 40].map(p => '<path d="M65 ' + y(p) + ' H388" stroke="#ddd"/>' + label(58, y(p) + 4, p, 'end')).join('') + '<path d="M69 37 V207 H390" fill="none" stroke="#222"/>' + [1, 3, 5, 7].map(f => label(x(f), 229, f)).join('') + label(225, 252, 'Supplemental oxygen flow (L/min)') + '<text transform="translate(21 124) rotate(-90)" text-anchor="middle">End-tidal CO₂ (mm Hg)</text>' + series + '</g></svg>\n';
 }
 
+function respiration5996() {
+  const left = 150,
+    x = t => left + t * 87,
+    pulses = [0.5, 1.3, 2.1, 2.9, 3.7];
+  const pulseShape = t => t < 0 ? 0 : t < 0.065 ? t / 0.065 : t < 0.34 ? Math.exp(-(t - 0.065) / 0.096) : 0;
+  const trace = (y, fn) => Array.from({
+    length: 481
+  }, (_, i) => {
+    const t = i / 120;
+    return x(t).toFixed(2) + ',' + (y - fn(t)).toFixed(2);
+  }).join(' ');
+  const artery = trace(90, t => pulses.reduce((s, p) => s + 32 * pulseShape(t - p), 0));
+  const flow = trace(185, t => pulses.reduce((s, p, i) => s + (i % 2 === 1 ? 25 : 14) * pulseShape(t - p - 0.038), 0));
+  const ticks = [0, 1, 2, 3, 4].map(i => '<path d="M' + x(i) + ' 215v5" stroke="#111"/><text x="' + x(i) + '" y="240" text-anchor="middle">' + i + '</text>').join('');
+  const marks = [1.3, 2.9].map(i => {
+    const a = x(i + .112);
+    return '<path d="M' + (a - 5) + ' 128h10l-5 9z" fill="#111"/>';
+  }).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 545 292"><rect width="545" height="292" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#171717"><text x="12" y="76">Arterial pressure</text><text x="12" y="181">Flow at trigger</text><path d="M150 165H498" stroke="#555" stroke-dasharray="5 4"/><text x="149" y="32">▼ Assisted breath</text><text x="323" y="32">– – Trigger threshold</text><polyline points="' + artery + '" fill="none" stroke="#161616" stroke-width="2.2"/><polyline points="' + flow + '" fill="none" stroke="#161616" stroke-width="2.2"/>' + marks + '<path d="M150 215H498" stroke="#111"/>' + ticks + '<text x="324" y="271" text-anchor="middle">Time (seconds)</text></g></svg>\n';
+}
+
+function positions6015() {
+  const xs = [124, 285, 446];
+  function panel(top, label, units, min, max, values) {
+    const y = v => top + 90 - (v - min) * 90 / (max - min);
+    const mid = (min + max) / 2;
+    const ticks = [min, mid, max].map(v => '<path d="M95 ' + y(v) + 'H467" stroke="#d4d4d4"/><text x="86" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>').join('');
+    const points = values.map((v, i) => xs[i] + ',' + y(v)).join(' ');
+    const dots = values.map((v, i) => '<circle cx="' + xs[i] + '" cy="' + y(v) + '" r="4" fill="#222"/><text x="' + xs[i] + '" y="' + (y(v) - 11) + '" text-anchor="middle">' + v + '</text>').join('');
+    return '<text x="22" y="' + (top - 18) + '" font-weight="bold">' + label + ' (' + units + ')</text>' + ticks + '<polyline fill="none" stroke="#222" stroke-width="2.3" points="' + points + '"/>' + dots;
+  }
+  const labels = ['Neutral', 'Rotated right', 'Neutral again'].map((s, i) => '<text x="' + xs[i] + '" y="474" text-anchor="middle">' + s + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 525 492"><rect width="525" height="492" fill="white"/><g font-family="Arial,sans-serif" font-size="16" fill="#151515">' + panel(42, 'Basilar mean velocity', 'cm/s', 0, 60, [44, 16, 43]) + panel(197, 'Middle cerebral mean velocity', 'cm/s', 0, 80, [56, 55, 56]) + panel(351, 'Mean arterial pressure', 'mm Hg', 60, 120, [92, 91, 92]) + labels + '</g></svg>\n';
+}
+
 export const FIGURES = {
   'q1830-swallow-latencies.svg': swallowLatencies,
   'q281-rhythm-strip.svg': ecgIrregular,
@@ -12171,6 +12206,8 @@ export const FIGURES = {
   'q5922-flow.svg': reactiveFlow5922,
   'q5958-gradient.svg': diastolicGradient5958,
   'q5969-flow.svg': flow5969,
+  'q5996-recordings.svg': respiration5996,
+  'q6015-positions.svg': positions6015,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
