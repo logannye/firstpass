@@ -36139,7 +36139,7 @@ window.STEP1_QUESTIONS = [
     system: "multisystem",
     competency: "patient-care-diagnosis",
     disciplines: ["microbiology", "pathology"],
-    stem: "A 30-year-old man has a first focal seizure that spreads bilaterally. He grew up in a rural region of Central America and moved abroad six years ago. He has no fever, immunosuppressive treatment or history of malignancy. Earlier that year he had several brief episodes of involuntary movement of his right hand without loss of consciousness. He did not seek care because the symptoms lasted less than a minute. A malignancy workup has not identified a primary tumor. CT shows scattered small calcifications in the brain. MRI identifies several additional small parenchymal cysts, some with surrounding edema and one with an eccentric dot attached to its inner wall. There is no single dominant mass or abscess. Between episodes he has no focal deficit and is able to work normally. Examination also reveals a small painless subcutaneous nodule. Which diagnosis best accounts for the lesions at different stages?",
+    stem: "A 30-year-old man has a seizure that begins with jerking of his right hand. For the first time, he loses consciousness and develops stiffening and rhythmic jerking of all four limbs. He grew up in a rural region of Central America and moved abroad six years ago. He has no fever, immunosuppressive treatment or history of malignancy. Earlier that year he had several brief episodes of involuntary movement of his right hand without loss of consciousness. He did not seek care because the symptoms lasted less than a minute. A malignancy workup has not identified a primary tumor. CT shows scattered small calcifications in the brain. MRI identifies several additional small parenchymal cysts, some with surrounding edema and one with an eccentric dot attached to its inner wall. There is no single dominant mass or abscess. Between episodes he has no focal deficit and is able to work normally. Examination also reveals a small painless subcutaneous nodule. Which diagnosis best accounts for the lesions at different stages?",
     options: [
       { label: "A", text: "Cerebral toxoplasmosis" },
       { label: "B", text: "Echinococcal disease of the brain" },
@@ -93365,7 +93365,7 @@ window.STEP1_QUESTIONS = [
     system: "blood-immune",
     competency: "medical-knowledge",
     disciplines: ["immunology", "genetics"],
-    stem: "A 4-year-old boy has recurrent respiratory infections. Serum IgG and IgA are very low, whereas IgM is elevated. His blood contains both B lymphocytes and CD4 T lymphocytes. The low IgG could reflect a defect in activated helper cells or a defect inside B cells that have received normal help. Investigators compare antibody production by purified cells from the child and an unaffected donor. To avoid differences in antigen recognition, they activate the T cells in the same way before adding them to B cells. Cytokines and culture conditions are identical. Patient B cells release IgG when paired with donor T cells. Donor B cells release IgM but little IgG when paired with patient T cells. Which conclusion is best supported?",
+    stem: "A 4-year-old boy has recurrent respiratory infections. Serum IgG and IgA are very low, whereas IgM is elevated. His blood contains both B lymphocytes and CD4 T lymphocytes. The low IgG could reflect a defect in activated helper cells or a defect inside B cells that have received normal help. Investigators isolate mature, unswitched B cells and CD4 T cells from the child and an unaffected donor. At the start of culture, all B cells express surface IgM and IgD. To avoid differences in antigen recognition, they activate the T cells in the same way before adding them to B cells. Cytokines and culture conditions are identical. Patient B cells release IgG when paired with donor T cells. Donor B cells release IgM but little IgG when paired with patient T cells. Which conclusion is best supported?",
     options: [
       { label: "A", text: "B cells cannot assemble immunoglobulin variable regions" },
       { label: "B", text: "B cells cannot respond to switching signals" },
@@ -96105,7 +96105,7 @@ window.STEP1_QUESTIONS = [
     system: "blood-immune",
     competency: "medical-knowledge",
     disciplines: ["immunology", "pharmacology"],
-    stem: "A girl is born at term to a woman who received rituximab during the third trimester for refractory immune thrombocytopenia. Cord blood contains the drug and has a normal total IgG concentration but almost no circulating CD19-positive B cells. The counts of T cells and natural killer cells are appropriate for age. At two months, the drug concentration has fallen and B cells are still scarce. At six months, without immunoglobulin replacement or transplantation, B cells are present in age-appropriate numbers and an antigen-specific antibody response is documented after immunization. Which explanation best accounts for the sequence?",
+    stem: "A girl is born at term to a woman who received rituximab during the third trimester for refractory immune thrombocytopenia. Cord blood contains the drug and has a normal total IgG concentration but almost no circulating CD19-positive B cells. The counts of T cells and natural killer cells are appropriate for age. At two months, the drug concentration has fallen and B cells are still scarce. At six months, without immunoglobulin replacement or transplantation, B cells are present in age-appropriate numbers. At ten months, testing documents an antigen-specific antibody response after immunization. Which explanation best accounts for the sequence?",
     options: [
       { label: "A", text: "Congenital thymic aplasia" },
       { label: "B", text: "Defective class switching" },
@@ -102305,7 +102305,7 @@ window.STEP1_QUESTIONS = [
     system: "social-sciences",
     competency: "communication",
     disciplines: ["behavioral-sciences"],
-    stem: "At the end of a neurology clinic visit, a 42-year-old woman asks about a video of her gait just recorded for resident teaching. It has been placed in the hospital's teaching library but has never been shown. Her agreement permits withdrawal before the first class. She says, “You can keep the description in my chart. But I want the video back. Can they still show it because I signed that form?” Which response is most appropriate?",
+    stem: "At the end of a neurology clinic visit, a 42-year-old woman asks about a video of her gait just recorded for resident teaching. It has been placed in the hospital's teaching library but has never been shown. She signed a form permitting its use in resident teaching. She says, “You can keep the description in my chart. But I want the video back. Can they still show it because I signed that form?” Which response is most appropriate?",
     options: [
       { label: "A", text: "“Once the library has it, the class can still see it under the form you signed.”" },
       { label: "B", text: "“The video can stay in the library if we replace your name with a study number.”" },
@@ -103417,7 +103417,7 @@ window.STEP1_QUESTIONS = [
     system: "behavioral-nervous",
     competency: "medical-knowledge",
     disciplines: ["physiology", "gross-anatomy-embryology"],
-    stem: "A volunteer in a sound laboratory hears a low-frequency click from one of the four loudspeakers in the figure shown. All speakers are the same distance from the center. Initially the click arrives at the two ears simultaneously. The listener then turns the head as indicated while the speaker stays fixed. Now the click arrives at the right ear first. Which speaker emitted the click?",
+    stem: "In a sound laboratory, one of the four loudspeakers in the figure shown emits two identical low-frequency clicks several seconds apart. All speakers are the same distance from the center. The first click reaches both ears simultaneously. The listener then turns the head as indicated. With the head in the new position, the second click reaches the right ear first. Which speaker emitted both clicks?",
     options: [
       { label: "A", text: "Speaker J" },
       { label: "B", text: "Speaker K" },
@@ -104265,7 +104265,7 @@ window.STEP1_QUESTIONS = [
     system: "respiratory-renal",
     competency: "medical-knowledge",
     disciplines: ["physiology", "nutrition"],
-    stem: "A nutrition team measures resting gas exchange before adjusting a patient's tube feeding. Inspired and expired gas volumes are measured at the same temperature and pressure. One calculation uses the full expired volume and the other uses the same expired gas after removal of carbon dioxide. The graph shows the cumulative inspired-minus-expired volume with each method. The patient is at metabolic steady state, with negligible net nitrogen gas exchange. For this calculation, resting energy expenditure in kcal/min is approximately 4 times oxygen uptake in L/min plus carbon dioxide output in L/min. Which value is closest to the patient's resting energy expenditure?",
+    stem: "A nutrition team measures resting gas exchange before adjusting a patient's tube feeding. Inspired and expired gas volumes are expressed at standard temperature and pressure after correction for water vapor. Inspired carbon dioxide is negligible. One calculation uses the full expired volume and the other uses the same expired gas after removal of carbon dioxide. The graph shows the cumulative inspired-minus-expired volume with each method. The patient is at metabolic steady state, with negligible net nitrogen gas exchange. For this calculation, resting energy expenditure in kcal/min is approximately 4 times oxygen uptake in L/min plus carbon dioxide output in L/min. Which value is closest to the patient's resting energy expenditure?",
     options: [
       { label: "A", text: "0.40 kcal/min" },
       { label: "B", text: "0.80 kcal/min" },
@@ -105051,7 +105051,7 @@ window.STEP1_QUESTIONS = [
     system: "blood-immune",
     competency: "patient-care-diagnosis",
     disciplines: ["pathology", "histology-cell-biology"],
-    stem: "A 19-year-old woman is evaluated at the hematology clinic for chronic anemia. A peripheral blood film is shown. Investigators isolate a sample of the distinctly misshapen cells visible in the lower half of the field. After soluble hemoglobin and membrane lipids are removed, many of the remaining protein frameworks retain the original outline of the cells. Which pairing identifies their contour in the film and the component capable of maintaining that contour in the preparation?",
+    stem: "A 19-year-old woman is evaluated at the hematology clinic for chronic anemia. A peripheral blood film is shown. Investigators isolate a sample of the distinctly misshapen cells visible in the lower half of the field. Detergent extraction removes most of the membrane lipids. No hemoglobin is detectable in the remaining protein frameworks, many of which retain the original cell outline. Which pairing identifies their contour in the film and the component capable of maintaining that contour in the preparation?",
     options: [
       { label: "A", text: "Cells with blunt oval ends, hemoglobin polymers" },
       { label: "B", text: "Cells with blunt oval ends, membrane skeleton" },

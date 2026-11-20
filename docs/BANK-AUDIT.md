@@ -2419,7 +2419,7 @@ Unclassified closing questions:
 - In which patient would this index miss a fatty acid shortfall, and which essential dietary precursor supplies the family that is low in that patient?
 - Which change actually occurred in the absolute number of RNA-rich platelets per microliter?
 - Which material is abnormally retained in these bands because its normal removal at the growing metaphysis is impaired?
-- Which speaker emitted the click?
+- Which speaker emitted both clicks?
 - Which explanation best connects the maternal findings with the timing of the fetal bleed?
 - Which interpretation of the effect of chain length is best supported in this patient?
 - Which event most likely caused the transient gas abnormality?
